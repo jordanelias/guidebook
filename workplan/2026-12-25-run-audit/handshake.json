@@ -1,0 +1,263 @@
+{
+ "root_causes": [
+  {
+   "id": "RC-1",
+   "title": "Each run writes its own loading script, and the script fills judged cells for every row at once and repeats one refused mistake per row",
+   "topdown": [
+    "T-1"
+   ],
+   "causes": [
+    "A-1",
+    "B-9",
+    "C-7",
+    "C-6"
+   ],
+   "plan": [
+    "P-1",
+    "P-3",
+    "P-9"
+   ],
+   "settled": "Both sides see it. Top-down also asked for one committed loader; bottom-up (C-7) advised against. Settled for the instruction only: the committed part would be the 40-line caller, which carries none of the judged constants (they sit in each run's load_rows.py), and nothing would make a run use it. Top-down traced the group defaults to run-pipeline's 'Worked defaults', which are the owner's (2026-11-14) and stay."
+  },
+  {
+   "id": "RC-2",
+   "title": "The second reading has no standing brief, its answers are applied by a script each run rewrites, and 'verified' rests on a report matched by row number only",
+   "topdown": [
+    "T-5"
+   ],
+   "causes": [
+    "C-1",
+    "C-2",
+    "C-3",
+    "C-9",
+    "A-17",
+    "A-18"
+   ],
+   "plan": [
+    "P-2",
+    "P-5",
+    "P-1"
+   ],
+   "settled": "Same cause on both sides; three different fixes proposed (echo the cells, a time stamp, the value only, or nothing). Settled on the report naming the packet the reader was given, compared cell by cell: nothing is retyped and the setting is covered. A-18 (statements about provisions can never be verified) is real in the code and changes nothing shown today: no change, OD-186."
+  },
+  {
+   "id": "RC-3",
+   "title": "A stored row can be corrected only in the cells a typed list names, so each new cell is a hand fix first",
+   "topdown": [
+    "T-4"
+   ],
+   "causes": [
+    "A-6",
+    "B-11",
+    "A-5",
+    "A-7",
+    "A-8",
+    "A-16",
+    "B-5",
+    "B-12"
+   ],
+   "plan": [
+    "P-8",
+    "P-7",
+    "P-1"
+   ],
+   "settled": "Same cause. Top-down's first remedy (critic before the first migration) is not taken: retire-and-rewrite is available after the first migration as before it, and hand fixes fell to 5 in run 14 once the list was widened (counted in gap_handfixes). The list stays a list, because which cells are a recorder's own words is a judgment and a missing entry fails safe; the cells hand-fixed in the window that no writer verifies are added. A wrong quote or qualitative value (A-7) is retired and rewritten, by instruction. Direction and kind warrant (A-16): no change."
+  },
+  {
+   "id": "RC-4",
+   "title": "The register lists by burst count, hides right refusals that keep recurring, and lets a row be closed as fixed with nothing fixed",
+   "topdown": [
+    "T-10"
+   ],
+   "causes": [
+    "B-7",
+    "B-1",
+    "A-N1",
+    "A-N5"
+   ],
+   "plan": [
+    "P-4",
+    "P-1"
+   ],
+   "settled": "Bottom-up (A-N1, B-N1) believed 'issues --open' shows any closed row that recurs. It shows only rows closed as fixed: 29 rows closed as invalid have 320 occurrences since and are hidden (queried). Top-down is right. On who closes: top-down said a run closes nothing, bottom-up said a run sweeps its right refusals; settled as a run closes only rows it opened itself, as invalid, never as fixed."
+  },
+  {
+   "id": "RC-5",
+   "title": "Instructions conflict, miss the rule that would have prevented the fault, or send a run to something this environment refuses",
+   "topdown": [
+    "T-8",
+    "T-13"
+   ],
+   "causes": [
+    "A-21",
+    "A-22",
+    "A-23",
+    "C-4",
+    "C-8",
+    "C-10",
+    "C-11",
+    "C-12",
+    "C-14",
+    "C-15",
+    "C-16"
+   ],
+   "plan": [
+    "P-1",
+    "P-2",
+    "P-3"
+   ],
+   "settled": "Same on both sides. C-14's fix (widen the attestation schema's commit pattern) is rejected: the adherence audit looks the value up in a list of doctrine states by its exact text, so a longer id would validate and then match nothing; one occurrence, no change. The two CLAUDE.md sentences are the owner's (OD-187). Trimming run-pipeline's per-verb refusal lists (top-down) is not done now."
+  },
+  {
+   "id": "RC-6",
+   "title": "Writers ask for what they already hold, refuse without naming the way out, or need two calls for one act",
+   "topdown": [
+    "T-11"
+   ],
+   "causes": [
+    "A-2",
+    "A-3",
+    "A-4",
+    "A-9",
+    "A-10",
+    "A-14",
+    "A-15",
+    "A-20",
+    "B-2",
+    "B-3",
+    "B-4",
+    "B-6",
+    "B-8",
+    "B-10",
+    "C-5"
+   ],
+   "plan": [
+    "P-6",
+    "P-7",
+    "P-9",
+    "P-10",
+    "P-11"
+   ],
+   "settled": "Top-down named the class and four examples; bottom-up found the instances. Top-down's 'derive the page of a quote' and 'count the result list' are not built (the page is now correctable by a verb). A-4, A-14, A-15 and the kind-warrant half are real and rare: no change, named in PLAN.md."
+  },
+  {
+   "id": "RC-7",
+   "title": "A scratch copy taken before another merge can write old values back over that merge, and nothing refuses it",
+   "topdown": [
+    "T-9"
+   ],
+   "causes": [
+    "A-11",
+    "A-12",
+    "A-13"
+   ],
+   "plan": [
+    "P-12"
+   ],
+   "settled": "Same cause; two fixes proposed (a hash file written at session open, or the applied-migrations table). The second needs no new file or step and is taken. No reverted cell was found or searched for. A-11 (order of UPDATEs) fails loudly and was met in one run: no change."
+  },
+  {
+   "id": "RC-8",
+   "title": "Repairs reach main unread: the next run's critic is pointed at them by a query that misses repair sessions, and what it does not reach is recorded nowhere",
+   "topdown": [
+    "T-3"
+   ],
+   "causes": [
+    "C-N6"
+   ],
+   "plan": [
+    "P-1"
+   ],
+   "settled": "Bottom-up filed these findings as 'the routine already has the next critic read the repairs'. The query in research-run.md takes the newest pass of a session named research-run only, so the three repairs of the repair session of runs 9 to 13 (pass 38) could not be returned by it; run 14 read them because its brief said so. Top-down is right. Its derived list of unread repairs cannot be built: a pass records one subject, not what else it read."
+  },
+  {
+   "id": "RC-9",
+   "title": "Questions only the owner can answer: grades on open questions, the size of a run, when a topic counts as done, units the vocabulary lacks",
+   "topdown": [
+    "T-2",
+    "T-6",
+    "T-7",
+    "T-12"
+   ],
+   "causes": [
+    "A-19",
+    "C-N2",
+    "C-N11"
+   ],
+   "plan": [
+    "P-1"
+   ],
+   "no_change": "No code. OD-177 to OD-182 stand open; OD-183 to OD-186 are new. P-1 adds one sentence (a grade that waits on an open question is not regraded). Top-down's remedy for T-6 (file a figure with no unit as a statement about a provision) is rejected: glossary section 7 item 58 leaves that open for the owner and says nothing is built until he answers."
+  },
+  {
+   "id": "RC-10",
+   "title": "Faults only a reader's judgment catches: which measure a figure belongs under, what a source says, whom it speaks for",
+   "topdown": [],
+   "causes": [
+    "C-N3",
+    "C-N4",
+    "C-N5",
+    "C-13"
+   ],
+   "plan": [
+    "P-13",
+    "P-2"
+   ],
+   "settled": "Only the bottom-up pass counts these (108 findings); top-down folds them into the loader and the sample. No tool can know them. The standing reader brief (P-2) is the earlier stop; one existing gate is widened (P-13)."
+  },
+  {
+   "id": "RC-11",
+   "title": "Already fixed in the current code or data, and holding",
+   "topdown": [],
+   "causes": [
+    "A-N4",
+    "B-N1",
+    "B-N2",
+    "C-N1"
+   ],
+   "no_change": "Checked by the passes against the code at 3bbdfe9e; this step re-checked those a plan part touches. Register rows still open are closed in the later data change."
+  },
+  {
+   "id": "RC-12",
+   "title": "Outside the repository: publisher, network, harness, permission check",
+   "topdown": [],
+   "causes": [
+    "A-N2",
+    "A-N3",
+    "B-N4",
+    "C-N8"
+   ],
+   "no_change": "Nothing in the repository causes them. A register row per HTTP status gathers unrelated hosts; these are closed with a reason in the later data change."
+  },
+  {
+   "id": "RC-13",
+   "title": "Right refusals and slips met once or twice, hardening no run has met, and lines this audit's own collation mistook for errors",
+   "topdown": [],
+   "causes": [
+    "A-N7",
+    "A-N8",
+    "B-N3",
+    "C-N7",
+    "C-N9",
+    "C-N10"
+   ],
+   "no_change": "Build nothing (owner: as little machinery as possible). Three items are moved out of here because they are real: GAP-760 (fixed by P-11), GAP-745 and GAP-388 (the owner's, RC-9)."
+  },
+  {
+   "id": "RC-14",
+   "title": "Wrong or misfiled data, not code",
+   "topdown": [],
+   "causes": [
+    "A-N6"
+   ],
+   "no_change": "Data work for a later, separate change; listed in PLAN.md."
+  }
+ ],
+ "reassigned": {
+  "GAP-760": "RC-6",
+  "GAP-745": "RC-9",
+  "GAP-388": "RC-9",
+  "GAP-702": "RC-5",
+  "GAP-879": "RC-9"
+ }
+}
