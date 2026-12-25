@@ -1,0 +1,619 @@
+{
+"q.rshc": {
+"extraction_id": 4250,
+"ref_id": "REF-00468",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 14142,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 14143,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 14144,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "there is no need to change that dimension",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"loc4132": {
+"extraction_id": 4132,
+"field": "source_section",
+"old": "4.3.6, PDF p. 104 (report p. 100)",
+"new": "4.3.6, PDF p. 104 to 105 (report p. 100 to 101)",
+"changed": true,
+"dry_run": false
+},
+"pre4132": {
+"extraction_id": 4132,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"loc4162": {
+"extraction_id": 4162,
+"field": "source_section",
+"old": "4.3.2, PDF p. 89 (report p. 85)",
+"new": "4.3.2, PDF p. 89 to 90 (report p. 85 to 86)",
+"changed": true,
+"dry_run": false
+},
+"pre4162": {
+"extraction_id": 4162,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"loc4135": {
+"extraction_id": 4135,
+"field": "source_section",
+"old": "3.3.15.3 and figure 3-17, PDF p. 74 (report p. 70)",
+"new": "3.3.15.3 and figure 3-17, PDF p. 74 to 75 (report p. 70 to 71)",
+"changed": true,
+"dry_run": false
+},
+"pre4135": {
+"extraction_id": 4135,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"q.side": {
+"extraction_id": 4251,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-444",
+"lens": [
+{
+"link_id": 14145,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 14146,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 14147,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "requiring either side reach access to all targets within the scope of standards or limiting front reach to locations where knee clearance is provided beyond the plane on which the target is located",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"gr1": {
+"ref_id": "REF-01194",
+"field": "evidence_type",
+"changed": true,
+"was_chars": 8,
+"now_chars": 4,
+"type_was": "clinical",
+"type_now": "grey",
+"scope_was": "high_control",
+"scope_now": "intrinsic",
+"tier_was": 1,
+"tier_now": 3,
+"nulled": [],
+"ledger_segment": "2026-12-24 evidence_type CORRECTED (Critic, pass 37, point 2 of the report: a first pilot study of three pages in the proceedings of a conference, which do not say that anybody reviewed it. The two sources named as precedent are articles of journals. Held as grey until the owner answers OD-182.). Replaced text was: 'clinical'. scope 'high_control' -> 'intrinsic'; tier 1 -> 3, derived from (evidence_type, scope) by the ratified ladder in the same statement as the type.",
+"still_owed": "grey_flag is 0 on a grey source: amend --field grey_reason, then --field grey_flag 1"
+},
+"gr2": {
+"ref_id": "REF-01194",
+"field": "grey_reason",
+"changed": true,
+"was_chars": 0,
+"now_chars": 103
+},
+"gr3": {
+"ref_id": "REF-01194",
+"field": "grey_flag",
+"changed": true,
+"was_chars": 1,
+"now_chars": 1
+},
+"gr4": {
+"ref_id": "REF-01194",
+"field": "notes",
+"changed": true,
+"was_chars": 475,
+"now_chars": 545
+},
+"x4212": {
+"extraction_id": 4212,
+"retired": true,
+"retired_at": "2026-12-24 23:52",
+"dry_run": false
+},
+"q.dist": {
+"extraction_id": 4252,
+"ref_id": "REF-01194",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 14148,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14149,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14150,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "selbst bei geringen Nachhallzeiten bereits ein störender Effekt auf das Sprachverstehen, der sich mit zunehmender Nachhallzeit weiter verstärkte",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+549
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"q.dist.tr": {
+"translation_id": 2872,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x4245": {
+"extraction_id": 4245,
+"retired": true,
+"retired_at": "2026-12-24 23:52",
+"dry_run": false
+},
+"q.alarm": {
+"extraction_id": 4253,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 14151,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14152,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14153,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "hörbehinderte Personen hören ihn nicht",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"q.alarm.tr": {
+"translation_id": 2873,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x4247": {
+"extraction_id": 4247,
+"retired": true,
+"retired_at": "2026-12-24 23:52",
+"dry_run": false
+},
+"q.lift": {
+"extraction_id": 4254,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-419",
+"lens": [
+{
+"link_id": 14154,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14155,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14156,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "verstehen die Anweisungen nicht, die vom Notdienst aus dem Lautsprecher kommen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"q.lift.tr": {
+"translation_id": 2874,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n87b.o": {
+"observation_id": 1119,
+"created": true,
+"verbatim": "scoped"
+},
+"n87b.j": {
+"adjudication_id": 1137,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"n87b.a": {
+"term_id": "TERM-286",
+"alias": "Grab Bar Height",
+"language": "en",
+"route": "observation",
+"form_id": 3266,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"n87b.n": {
+"term_id": "TERM-286",
+"was": "toilet support rail height above the floor",
+"now": "grab bar height",
+"pick_id": 3,
+"judge": "claude-opus-5-6, quality control of run 13",
+"changed": true,
+"seed_matches": [],
+"dry_run": false
+},
+"n121.o": {
+"observation_id": 1120,
+"created": true,
+"verbatim": "scoped"
+},
+"n121.j": {
+"adjudication_id": 1138,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"n121.a": {
+"term_id": "TERM-414",
+"alias": "depth of tactile paving",
+"language": "en",
+"route": "observation",
+"form_id": 3267,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"n121.n": {
+"term_id": "TERM-414",
+"was": "depth of a tactile strip at a crossing or lift",
+"now": "depth of tactile paving",
+"pick_id": 4,
+"judge": "claude-opus-5-6, quality control of run 13",
+"changed": true,
+"seed_matches": [],
+"dry_run": false
+},
+"d87": {
+"term_id": "TERM-286",
+"field": "definition",
+"changed": true
+},
+"d56": {
+"term_id": "TERM-179",
+"field": "definition",
+"changed": true
+},
+"x3700": {
+"extraction_id": 3700,
+"retired": true,
+"retired_at": "2026-12-24 23:52",
+"dry_run": false
+},
+"q.upr": {
+"extraction_id": 4255,
+"ref_id": "REF-00139",
+"parameter_id": null,
+"provision_term_id": "TERM-446",
+"lens": [
+{
+"link_id": 14157,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 14158,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 14159,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "extend to a minimum height of 1400 mm from the floor level",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"pre3702": {
+"extraction_id": 3702,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"pre3325": {
+"extraction_id": 3325,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"pre4213": {
+"extraction_id": 4213,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"pre4214": {
+"extraction_id": 4214,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"pre4215": {
+"extraction_id": 4215,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"q.diff": {
+"extraction_id": 4256,
+"ref_id": "REF-01194",
+"parameter_id": 107,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 14160,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14161,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14162,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "etwa 4,5 dB",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"q.diff.tr": {
+"translation_id": 2875,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c60": {
+"table": "connections",
+"con_id": "CON-0060",
+"was": {
+"description": "Echo and noise add up for people with cochlear implants. From no echo to an echo of half a second they needed 2 to 3 dB more speech over the noise to understand half of it, and they began about 4.5 dB worse than hearing people. A limit for noise and a limit for echo cannot be judged apart."
+},
+"now": {
+"description": "Echo and noise add up for people with cochlear implants. From no echo to an echo of half a second they needed 2 to 3 dB more speech over the noise to understand half of it, about as much more as hearing people did; but at every amount of echo they needed about 4.5 dB more than the hearing people, who were also much younger. A limit for noise and a limit for echo cannot be judged apart."
+},
+"dry_run": false
+},
+"pre4086": {
+"extraction_id": 4086,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"pm1": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-24-resea-REF-01194-DEAF",
+"was": {
+"sample_size": 55,
+"mismatch_note": "People with implants of one maker, all hearing and speaking; nobody who signs and nobody with hearing aids alone. A simulated hall and steady noise, not a real room with voices."
+},
+"now": {
+"sample_size": "38",
+"mismatch_note": "People with implants of one maker; nobody with hearing aids alone. The paper does not say what languages they use or whether any of them signs. The 17 hearing people are the comparison group and are not counted in the sample. A simulated hall and steady noise, not a real room with voices."
+},
+"dry_run": false
+},
+"pm2": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-24-resea-REF-01195-DEAF",
+"was": {
+"mismatch_note": "Written by an organisation of people with hearing loss; it reports no survey and does not say who wrote it. Deaf people who sign are not addressed."
+},
+"now": {
+"mismatch_note": "Published by an organisation of people with hearing loss; it reports no survey. It names one person who supported it and one who revised it, and does not say whether they are disabled. Deaf people who sign are not addressed."
+},
+"dry_run": false
+},
+"ti": {
+"translation_id": 2876,
+"status": "translated",
+"supersedes": 2871,
+"dry_run": false
+},
+"n95": {
+"ref_id": "REF-01195",
+"field": "notes",
+"changed": true,
+"was_chars": 466,
+"now_chars": 465
+},
+"s222": {
+"table": "source_scans",
+"scan_id": 222,
+"was": {
+"notes": "Read whole, 5 pages, on 2026-12-24. It gives no measure; for measures it points to DIN 18040-1, DIN 4109, DIN 18041, VDI 2569 and ASR A3.7."
+},
+"now": {
+"notes": "Read whole, 5 pages, on 2026-12-24. It gives no measure; for measures it points to DIN 18040-1, DIN 4109, DIN 18041, VDI 2569 and ASR 3.7."
+},
+"dry_run": false
+},
+"cf7": {
+"updated": "CONF-0007"
+},
+"pre4133": {
+"extraction_id": 4133,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"pre120": {
+"extraction_id": 120,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"pre149": {
+"extraction_id": 149,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"g953": {
+"gap_id": "GAP-953",
+"appended": true,
+"status": "OPEN",
+"chars": 555
+},
+"g954": {
+"gap_id": "GAP-954",
+"appended": true,
+"status": "OPEN",
+"chars": 936
+},
+"gneed": {
+"gap_id": "GAP-957",
+"dry_run": false
+}
+}

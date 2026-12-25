@@ -1,0 +1,6755 @@
+{
+"a.t360a": {
+"extraction_id": 4082,
+"ref_id": "REF-00468",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13592,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13593,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13594,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1525",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+522
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.t360s": {
+"extraction_id": 4083,
+"ref_id": "REF-00468",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13595,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13596,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13597,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "250",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.t360w": {
+"extraction_id": 4084,
+"ref_id": "REF-00468",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13598,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13599,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13600,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "210",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a.t360m": {
+"extraction_id": 4085,
+"ref_id": "REF-00468",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13601,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13602,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13603,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "160",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a.t360u": {
+"extraction_id": 4086,
+"ref_id": "REF-00468",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13604,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13605,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13606,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "4200",
+"figure_role": "finding",
+"comparator": "approx",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"a.t360d": {
+"extraction_id": 4087,
+"ref_id": "REF-00468",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13607,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13608,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13609,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a 360- degree turn should be used as the basis for the minimum space required",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"a.t360o": {
+"extraction_id": 4088,
+"ref_id": "REF-00468",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13610,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13611,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13612,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "recommend starting broad discussion of options among stakeholders before a concrete proposal is made",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"a.t360n": {
+"extraction_id": 4089,
+"ref_id": "REF-00468",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13613,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13614,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13615,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the 360- degree turn clearances should be provided at the turning area",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"a.tbig": {
+"extraction_id": 4090,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-142",
+"lens": [
+{
+"link_id": 13616,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13617,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13618,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "one companion toilet room could be required in every building that accommodates both assisted use and the largest devices",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.t90h": {
+"extraction_id": 4091,
+"ref_id": "REF-00468",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13619,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13620,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13621,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "less than 80% of power and manual wheelchair users in our sample are accommodated by the standard",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+523
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a.t90m": {
+"extraction_id": 4092,
+"ref_id": "REF-00468",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13622,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13623,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13624,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "85",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"a.t90u": {
+"extraction_id": 4093,
+"ref_id": "REF-00468",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13625,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13626,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13627,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "The same values should be used for the 90-degree turn and the T-turn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"a.t180h": {
+"extraction_id": 4094,
+"ref_id": "REF-00468",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13628,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13629,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13630,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1525",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+524
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"a.t180s": {
+"extraction_id": 4095,
+"ref_id": "REF-00468",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13631,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13632,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13633,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "210",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"a.t180m": {
+"extraction_id": 4096,
+"ref_id": "REF-00468",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13634,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13635,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13636,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "130",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"a.tbar": {
+"extraction_id": 4097,
+"ref_id": "REF-00468",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13637,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13638,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13639,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "89.5",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"a.land": {
+"extraction_id": 4098,
+"ref_id": "REF-00468",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13640,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13641,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13642,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the 180-degree turn around an obstruction should be used at ramp landings",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.cfu.1": {
+"extraction_id": 4099,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13643,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13644,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13645,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "860",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.cfu.2": {
+"extraction_id": 4100,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13646,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13647,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13648,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1480",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.cfm.1": {
+"extraction_id": 4101,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13649,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13650,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13651,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "820",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.cfm.2": {
+"extraction_id": 4102,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13652,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13653,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13654,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1420",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.cfp.1": {
+"extraction_id": 4103,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13655,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13656,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13657,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "850",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a.cfp.2": {
+"extraction_id": 4104,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13658,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13659,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13660,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1480",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a.cfs.1": {
+"extraction_id": 4105,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13661,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13662,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13663,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "860",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"a.cfs.2": {
+"extraction_id": 4106,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13664,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13665,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13666,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1440",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"a.cfh.1": {
+"extraction_id": 4107,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13667,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13668,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13669,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "760",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+525
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"a.cfh.2": {
+"extraction_id": 4108,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13670,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13671,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13672,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1220",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+526
+],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"a.cfw": {
+"extraction_id": 4109,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13673,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13674,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13675,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "10-20% of individuals measured in our study have an occupied width that is greater than the U.S. standard of 760 mm",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+527
+],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"a.cfx": {
+"extraction_id": 4110,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13676,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13677,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13678,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1008",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"a.cfy": {
+"extraction_id": 4111,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13679,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13680,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13681,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1708",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"a.seat": {
+"extraction_id": 4112,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13682,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13683,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13684,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1480",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 13,
+"dry_run": false
+},
+"a.two": {
+"extraction_id": 4113,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13685,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13686,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13687,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1676",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 14,
+"dry_run": false
+},
+"a.cfr": {
+"extraction_id": 4114,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13688,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13689,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13690,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1430",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 15,
+"dry_run": false
+},
+"a.cfr.R.d445": {
+"link_id": 13691,
+"extraction_id": 4114,
+"lens": "icf_code",
+"code": "d445",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a.cfb": {
+"extraction_id": 4115,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13692,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13693,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13694,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the universal clear floor space for reach (see accommodation model) should be provided and centered on the target",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 16,
+"dry_run": false
+},
+"a.cfb.R.d445": {
+"link_id": 13695,
+"extraction_id": 4115,
+"lens": "icf_code",
+"code": "d445",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a.kh": {
+"extraction_id": 4116,
+"ref_id": "REF-00468",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13696,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13697,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13698,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "711",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.th": {
+"extraction_id": 4117,
+"ref_id": "REF-00468",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13699,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13700,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13701,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "356",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.tcab": {
+"extraction_id": 4118,
+"ref_id": "REF-00468",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13702,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13703,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13704,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "127",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.kd.1": {
+"extraction_id": 4119,
+"ref_id": "REF-00468",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13705,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13706,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13707,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "305",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.kd.2": {
+"extraction_id": 4120,
+"ref_id": "REF-00468",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13708,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13709,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13710,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "406",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.kw": {
+"extraction_id": 4121,
+"ref_id": "REF-00468",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13711,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13712,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13713,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "813",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.td": {
+"extraction_id": 4122,
+"ref_id": "REF-00468",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13714,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13715,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13716,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "127",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.kslope": {
+"extraction_id": 4123,
+"ref_id": "REF-00468",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13717,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13718,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13719,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "should not be sloped, in other words, it should be the same depth throughout",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a.kdh": {
+"extraction_id": 4124,
+"ref_id": "REF-00468",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13720,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13721,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13722,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "The U.S. standard on knee clearance depth accommodated just over 50% of our overall sample",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+528
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a.kd4": {
+"extraction_id": 4125,
+"ref_id": "REF-00468",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13723,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13724,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13725,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "400",
+"figure_role": "finding",
+"comparator": ">",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"a.toeh": {
+"extraction_id": 4126,
+"ref_id": "REF-00468",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13726,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13727,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13728,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "do not accommodate the vast majority of WhMD users, especially in the U.S.",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+529
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.adj": {
+"extraction_id": 4127,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-265",
+"lens": [
+{
+"link_id": 13729,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13730,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13731,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "adjustable and adaptable counters are a valuable design strategy",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.rf": {
+"extraction_id": 4128,
+"ref_id": "REF-00468",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13732,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13733,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13734,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "600",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.rfh": {
+"extraction_id": 4129,
+"ref_id": "REF-00468",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13735,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13736,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13737,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "will not be within the reach of a majority of wheeled mobility users, even if the maximum reach height limit were reduced to shoulder height",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+530
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.rs": {
+"extraction_id": 4130,
+"ref_id": "REF-00468",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13738,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13739,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13740,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "700 to 1400",
+"figure_role": "finding",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.rsl": {
+"extraction_id": 4131,
+"ref_id": "REF-00468",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13741,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13742,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13743,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "700",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.rsh": {
+"extraction_id": 4132,
+"ref_id": "REF-00468",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13744,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13745,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13746,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1220",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a.rsmall": {
+"extraction_id": 4133,
+"ref_id": "REF-00468",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13747,
+"lens": "identity_code",
+"code": "LPA"
+},
+{
+"link_id": 13748,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13749,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"LPA"
+],
+"claim_type": "qualitative",
+"claimed_value": "this may result in limitations for people of small stature",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a.rlow": {
+"extraction_id": 4134,
+"ref_id": "REF-00468",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13750,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13751,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13752,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "only 48% of manual wheelchair users, 32% of power wheelchair users and 22% of scooter users could complete a reach",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+531
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"a.rob": {
+"extraction_id": 4135,
+"ref_id": "REF-00468",
+"parameter_id": 26,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13753,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13754,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13755,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "610",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+532
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.robr": {
+"extraction_id": 4136,
+"ref_id": "REF-00468",
+"parameter_id": 26,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13756,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13757,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13758,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the recommended maximum depth of 610 mm (24 in.) obstruction would need to be reduced significantly",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.rside": {
+"extraction_id": 4137,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-444",
+"lens": [
+{
+"link_id": 13759,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13760,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13761,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Side reach access is far more preferable to forward reach access",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.rknee": {
+"extraction_id": 4138,
+"ref_id": "REF-00468",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13762,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13763,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13764,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "knee clearance should be provided that allows an individual to extend their legs and front part of their wheelchair beyond the plane on which the target is located",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"a.rknee.K.d465": {
+"link_id": 13765,
+"extraction_id": 4138,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a.rlift": {
+"extraction_id": 4139,
+"ref_id": "REF-00468",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13766,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13767,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13768,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "avoid designs that require people to reach to objects above counter height",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"a.rstor": {
+"extraction_id": 4140,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-265",
+"lens": [
+{
+"link_id": 13769,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13770,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13771,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Adjustable storage units that building occupants can customize to their own needs can improve usability",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.rout": {
+"extraction_id": 4141,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-268",
+"lens": [
+{
+"link_id": 13772,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13773,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13774,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "one outlet in a room or a work station area could be required to be within the safe reach range",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.fpow": {
+"extraction_id": 4142,
+"ref_id": "REF-00468",
+"parameter_id": 6,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13775,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13776,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 13777,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "22",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.fpih": {
+"extraction_id": 4143,
+"ref_id": "REF-00468",
+"parameter_id": 6,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13778,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13779,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 13780,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "approximately 25% of the WhMD users could not exert a maximum lateral pinch force that exceeded 5 lbf. About 25% of male WhMD users and 50% of female WhMD users could not exert a thumb-forefinger grip that exceeded 5 lbf",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+533
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.fclo": {
+"extraction_id": 4144,
+"ref_id": "REF-00468",
+"parameter_id": 6,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13781,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13782,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13783,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "must be set to the lowest operating force possible",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a.clh": {
+"extraction_id": 4145,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-132",
+"lens": [
+{
+"link_id": 13784,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13785,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13786,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Fifty-two percent of the pushing trials were rated at “maximal effort” or “impossible” for door 3",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+534
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.cla": {
+"extraction_id": 4146,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-132",
+"lens": [
+{
+"link_id": 13787,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13788,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13789,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "they reduce the difficulty of the most difficult maneuvering tasks",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.gprec": {
+"extraction_id": 4147,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 13790,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13791,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 13792,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "reduce the need for high precision grip postures and/or pinch forces",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.gprec.LG1.LMB": {
+"link_id": 13793,
+"extraction_id": 4147,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"a.gbr": {
+"extraction_id": 4148,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 13794,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13795,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 13796,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Broader handles and larger gripping surface areas facilitate stronger grips",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.glat": {
+"extraction_id": 4149,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 13797,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13798,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 13799,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a lateral pinch is recommended over a thumb‐forefinger tip pinch grip",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.glat.LG2.LMB": {
+"link_id": 13800,
+"extraction_id": 4149,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"a.glr": {
+"extraction_id": 4150,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 13801,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13802,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 13803,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "should allow for both right‐ and left‐handed operation",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.gone": {
+"extraction_id": 4151,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 13804,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13805,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 13806,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "use by only one hand",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a.gone.LG3.LMB": {
+"link_id": 13807,
+"extraction_id": 4151,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"a.dw": {
+"extraction_id": 4152,
+"ref_id": "REF-00468",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13808,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13809,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13810,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "815",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+535
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.dpass": {
+"extraction_id": 4153,
+"ref_id": "REF-00468",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13811,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13812,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13813,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Forty-four percent of the pushing trials were rated at “maximal effort” or “impossible” for door 3",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+536
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.dmax": {
+"extraction_id": 4154,
+"ref_id": "REF-00468",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13814,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13815,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13816,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "there is no need to put an upper limit on the size of doors in regulations at this time",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.dlat": {
+"extraction_id": 4155,
+"ref_id": "REF-00468",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13817,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13818,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13819,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "457",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.dlat.R.d445": {
+"link_id": 13820,
+"extraction_id": 4155,
+"lens": "icf_code",
+"code": "d445",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a.dlath": {
+"extraction_id": 4156,
+"ref_id": "REF-00468",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13821,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13822,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13823,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "76",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+537
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.dlath.R.d445": {
+"link_id": 13824,
+"extraction_id": 4156,
+"lens": "icf_code",
+"code": "d445",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a.daut": {
+"extraction_id": 4157,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 13825,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13826,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13827,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "at least one automated door at primary entries would be highly desirable",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.daux": {
+"extraction_id": 4158,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 13828,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13829,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13830,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Automating frequently used doors that are kept closed and require closers will increase accessibility substantially",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.dcl": {
+"extraction_id": 4159,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-132",
+"lens": [
+{
+"link_id": 13831,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13832,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13833,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "electromechanical closer that would not increase opening force would benefit wheelchair users significantly",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.trc": {
+"extraction_id": 4160,
+"ref_id": "REF-00468",
+"parameter_id": 104,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13834,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13835,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 13836,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "508",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.trc.T.d530": {
+"link_id": 13837,
+"extraction_id": 4160,
+"lens": "icf_code",
+"code": "d530",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a.trc.T.A-SELFCARE": {
+"link_id": 13838,
+"extraction_id": 4160,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a.trt": {
+"extraction_id": 4161,
+"ref_id": "REF-00468",
+"parameter_id": 54,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13839,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13840,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 13841,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "508",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.trm": {
+"extraction_id": 4162,
+"ref_id": "REF-00468",
+"parameter_id": 104,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13842,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13843,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 13844,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "495 to 549",
+"figure_role": "finding",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.trr": {
+"extraction_id": 4163,
+"ref_id": "REF-00468",
+"parameter_id": 104,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13845,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13846,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 13847,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "430 to 635",
+"figure_role": "finding",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.trh": {
+"extraction_id": 4164,
+"ref_id": "REF-00468",
+"parameter_id": 104,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13848,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13849,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 13850,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the values of the current U.S. accessibility standards are below the mean values of each of the three WhMD user groups",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+538
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.trh.T.d530": {
+"link_id": 13851,
+"extraction_id": 4164,
+"lens": "icf_code",
+"code": "d530",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a.trh.T.A-SELFCARE": {
+"link_id": 13852,
+"extraction_id": 4164,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a.trwalk": {
+"extraction_id": 4165,
+"ref_id": "REF-00468",
+"parameter_id": 104,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13853,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13854,
+"lens": "icf_code",
+"code": "d410"
+},
+{
+"link_id": 13855,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Designing only for WhMD users would cause discomfort and safety problems for too many people",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a.clr": {
+"extraction_id": 4166,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-444",
+"lens": [
+{
+"link_id": 13856,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13857,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13858,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Adequate clear floor space should be provided to access controls and switches from either the left or the right",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.galt": {
+"extraction_id": 4167,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 13859,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13860,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 13861,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "designs that allow operation using alternate grip configurations such as a flat hand, fist or a more convenient power grip or hook grip",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a.galt.LG0.LMB": {
+"link_id": 13862,
+"extraction_id": 4167,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"a.gpin": {
+"extraction_id": 4168,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 13863,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13864,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 13865,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Not allowing such grips at all may create usability problems for even more building users than it helps",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"a.gno": {
+"extraction_id": 4169,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 13866,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13867,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 13868,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "approx. 12% in our sample) have very limited or no grasping ability",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"a.gdraw": {
+"extraction_id": 4170,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 13869,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13870,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 13871,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "adding a more ergonomically designed handle and rollers to the bottom of the drawer allows it to open with ease",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"a.rslid": {
+"extraction_id": 4171,
+"ref_id": "REF-00468",
+"parameter_id": 26,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13872,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13873,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13874,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "sliding shelves that reduce the length of reach tasks",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.rpow": {
+"extraction_id": 4172,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-268",
+"lens": [
+{
+"link_id": 13875,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13876,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13877,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "power strips should be used to provide access to outlets",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.r380": {
+"extraction_id": 4173,
+"ref_id": "REF-00468",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13878,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13879,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13880,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "380",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+539
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"a.rfb": {
+"extraction_id": 4174,
+"ref_id": "REF-00468",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13881,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13882,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13883,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "600 to 1100",
+"figure_role": "finding",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"a.rflow": {
+"extraction_id": 4175,
+"ref_id": "REF-00468",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13884,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13885,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13886,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Only 32% of our study’s manual wheelchair users, 22% of power chair users and 8% of the scooter users could complete forward reaches",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+540
+],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"a.rwei": {
+"extraction_id": 4176,
+"ref_id": "REF-00468",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13887,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13888,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13889,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "20-25% of all three WhMD users could not reach to the same heights as to the no-weight condition",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"a.d406": {
+"extraction_id": 4177,
+"ref_id": "REF-00468",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13890,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13891,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13892,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "406",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.d406.R.d445": {
+"link_id": 13893,
+"extraction_id": 4177,
+"lens": "icf_code",
+"code": "d445",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a.clp": {
+"extraction_id": 4178,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-132",
+"lens": [
+{
+"link_id": 13894,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13895,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13896,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Forty percent of the pulling trials were rated at “maximal effort” or “impossible” for door 3",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+541
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.clt": {
+"extraction_id": 4179,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-132",
+"lens": [
+{
+"link_id": 13897,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13898,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13899,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "requires the user to continue to apply pressure to the door while passing through the opening",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a.th6": {
+"extraction_id": 4180,
+"ref_id": "REF-00468",
+"parameter_id": 24,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13900,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13901,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13902,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "6",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.clom": {
+"extraction_id": 4181,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-252",
+"lens": [
+{
+"link_id": 13903,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13904,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13905,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "“Closing Maneuver” was rated at “maximal effort” or “impossible” for 36%, 26% and 100% of the pushing trials and 57%, 42%, and 100% of the pulling trials for doors 1, 2 and 3",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.clod": {
+"extraction_id": 4182,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-252",
+"lens": [
+{
+"link_id": 13906,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13907,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13908,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the closing maneuver is the most difficult aspect of door use for wheelchair users",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.dact": {
+"extraction_id": 4183,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 13909,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13910,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13911,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "with proper placement of an activator to open the door, it eliminates the need for a latch side clearance",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.dten": {
+"extraction_id": 4184,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 13912,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13913,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 13914,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "would increase usability for more than 10% of the wheelchair users in our sample",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.side": {
+"extraction_id": 4185,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-444",
+"lens": [
+{
+"link_id": 13915,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13916,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13917,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "side access as well as front access or at least one fully accessible unit in a building or department",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.tod": {
+"extraction_id": 4186,
+"ref_id": "REF-00468",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13918,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13919,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13920,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the U.S. standard accommodates fewer than 50% of our sample",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+542
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"a.kh8": {
+"extraction_id": 4187,
+"ref_id": "REF-00468",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13921,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13922,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13923,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the level of accommodation drops to 80% in relation to measured knee heights",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a.trk": {
+"extraction_id": 4188,
+"ref_id": "REF-00468",
+"parameter_id": 104,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13924,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13925,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 13926,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "close to the height of a wheelchair seat",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a.trk.T.d530": {
+"link_id": 13927,
+"extraction_id": 4188,
+"lens": "icf_code",
+"code": "d530",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a.trk.T.A-SELFCARE": {
+"link_id": 13928,
+"extraction_id": 4188,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a.adeq": {
+"extraction_id": 4189,
+"ref_id": "REF-00468",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13929,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13930,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13931,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Adequate space without an obstruction under a design element to the floor is essential",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"a.over": {
+"extraction_id": 4190,
+"ref_id": "REF-00468",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13932,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13933,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13934,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Overlap of toe clearance and turning clearances can be allowed",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"a.wide": {
+"extraction_id": 4191,
+"ref_id": "REF-00468",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13935,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13936,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13937,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "should be wider to accommodate two- way traffic and egress requirements",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"a.tarm": {
+"extraction_id": 4192,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13938,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13939,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13940,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the clear floor space to determine the length of each arm. The overall width should be the same in both arms",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 17,
+"dry_run": false
+},
+"a.t90s": {
+"extraction_id": 4193,
+"ref_id": "REF-00468",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13941,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13942,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13943,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "The mean values for scooters in our sample are in excess of the current standards",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+543
+],
+"siblings_for_this_subject": 13,
+"dry_run": false
+},
+"a.t180x": {
+"extraction_id": 4194,
+"ref_id": "REF-00468",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13944,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13945,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13946,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2300",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 14,
+"dry_run": false
+},
+"a.tsec": {
+"extraction_id": 4195,
+"ref_id": "REF-00468",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13947,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13948,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13949,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "provide a turning space in all covered public spaces like toilet rooms, laundries and shared kitchenettes to accommodate the 50th or 75th percentile and, in addition, require at least one of each type of space somewhere in a building to be large enough to accommodate the largest devices",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"a.tlob": {
+"extraction_id": 4196,
+"ref_id": "REF-00468",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13950,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13951,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13952,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "The largest turning space could also be required in places where the impact of increasing turning spaces is insignificant, for example, in a lobby or outdoors",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"a.tdead": {
+"extraction_id": 4197,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 13953,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13954,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13955,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "better space planning can also be used to avoid dead end spaces entirely",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.tnot": {
+"extraction_id": 4198,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13956,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13957,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13958,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "only require a clear floor space outside the arc of a swinging door",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 18,
+"dry_run": false
+},
+"a.cu.1": {
+"extraction_id": 4199,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13959,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13960,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13961,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "786",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 19,
+"dry_run": false
+},
+"a.cu.2": {
+"extraction_id": 4200,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13962,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13963,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13964,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1362",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 20,
+"dry_run": false
+},
+"a.cu.3": {
+"extraction_id": 4201,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13965,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13966,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13967,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "827",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 21,
+"dry_run": false
+},
+"a.cu.4": {
+"extraction_id": 4202,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13968,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13969,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13970,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1415",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 22,
+"dry_run": false
+},
+"a.cu.5": {
+"extraction_id": 4203,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13971,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13972,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13973,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "837",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 23,
+"dry_run": false
+},
+"a.cu.6": {
+"extraction_id": 4204,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13974,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13975,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13976,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1435",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 24,
+"dry_run": false
+},
+"a.wsp": {
+"extraction_id": 4205,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-364",
+"lens": [
+{
+"link_id": 13977,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13978,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13979,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Requiring some rear or front entry seating areas in each facility could be an alternative strategy",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.uk1": {
+"extraction_id": 4206,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13980,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13981,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13982,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1350",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+544
+],
+"siblings_for_this_subject": 25,
+"dry_run": false
+},
+"a.uk2": {
+"extraction_id": 4207,
+"ref_id": "REF-00468",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13983,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13984,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13985,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "The U.K. standard accommodates the occupied widths of most everyone",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 26,
+"dry_run": false
+},
+"a.eye": {
+"extraction_id": 4208,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-482",
+"lens": [
+{
+"link_id": 13986,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13987,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13988,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Basic data on eye height is needed in the standard to help designers determine whether lines of sight are adequate",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.arm": {
+"extraction_id": 4209,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-444",
+"lens": [
+{
+"link_id": 13989,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13990,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 13991,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "The height of armrests on WhMD is useful for design of work stations, dining areas and other equipment and furnishings",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.seatadj": {
+"extraction_id": 4210,
+"ref_id": "REF-00468",
+"parameter_id": null,
+"provision_term_id": "TERM-265",
+"lens": [
+{
+"link_id": 13992,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 13993,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 13994,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "height adjustable seat and support surfaces",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"w.d5": {
+"extraction_id": 4211,
+"ref_id": "REF-01194",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13995,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 13996,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 13997,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "350 ms bzw. 500 ms",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w.d5.tr": {
+"translation_id": 2831,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w.dh": {
+"extraction_id": 4212,
+"ref_id": "REF-01194",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 13998,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 13999,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14000,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "selbst bei geringen Nachhallzeiten bereits ein störender Effekt auf das Sprachverstehen, der sich mit zunehmender Nachhallzeit weiter verstärkte",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+545
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"w.dh.tr": {
+"translation_id": 2832,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w.din": {
+"extraction_id": 4213,
+"ref_id": "REF-01194",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 14001,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14002,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14003,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "numerical",
+"claimed_value": "1.2",
+"figure_role": "finding",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"w.din.tr": {
+"translation_id": 2833,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w.din9": {
+"extraction_id": 4214,
+"ref_id": "REF-01194",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 14004,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14005,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14006,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "maximale mittlere Nachhallzeit von 900 ms für Unterricht/Kommunikation",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"w.din9.tr": {
+"translation_id": 2834,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w.snr": {
+"extraction_id": 4215,
+"ref_id": "REF-01194",
+"parameter_id": 107,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 14007,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14008,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14009,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "range",
+"claimed_value": "-3 to 0",
+"figure_role": "finding",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w.snr.tr": {
+"translation_id": 2835,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w.snrd": {
+"extraction_id": 4216,
+"ref_id": "REF-01194",
+"parameter_id": 107,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 14010,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14011,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14012,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "verschlechterte sich die SVS mit zunehmender Nachhallzeit etwa ähnlich um 2-3 dB",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"w.snrd.tr": {
+"translation_id": 2836,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w.absp": {
+"extraction_id": 4217,
+"ref_id": "REF-01194",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 14013,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14014,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14015,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Absorptionsgrade von 80 % und 60 %",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w.absp.tr": {
+"translation_id": 2837,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w.real": {
+"extraction_id": 4218,
+"ref_id": "REF-01194",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 14016,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14017,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14018,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "eher längere Nachhallzeiten vorherrschen, sodass hier noch drastischere Verschlechterungen zu erwarten sind",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"w.real.tr": {
+"translation_id": 2838,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w.daily": {
+"extraction_id": 4219,
+"ref_id": "REF-01194",
+"parameter_id": null,
+"provision_term_id": "TERM-050",
+"lens": [
+{
+"link_id": 14019,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14020,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14021,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "wirkt sich die zusätzliche Verschlechterung durch den Nachhall im Alltag umso dramatischer aus",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w.daily.tr": {
+"translation_id": 2839,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w.dist": {
+"extraction_id": 4220,
+"ref_id": "REF-01194",
+"parameter_id": null,
+"provision_term_id": "TERM-396",
+"lens": [
+{
+"link_id": 14022,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14023,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14024,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "kann die Entfernung in Hörsälen 10 m und mehr betragen, was ein ungünstigeres Verhältnis von Direkt- und Diffusschall zur Folge hat",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w.dist.tr": {
+"translation_id": 2840,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.open": {
+"extraction_id": 4221,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-226",
+"lens": [
+{
+"link_id": 14025,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14026,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14027,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "gestalten Sie ihn offen und ohne störende Verglasung",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.open.tr": {
+"translation_id": 2841,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.loopg": {
+"extraction_id": 4222,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 14028,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14029,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14030,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "statten Sie diesen Bereich mit einer Induktionsschleife aus",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.loopg.tr": {
+"translation_id": 2842,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.loopn": {
+"extraction_id": 4223,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 14031,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14032,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14033,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Eine Induktionsschleife ist auch sinnvoll",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.loopn.tr": {
+"translation_id": 2843,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.loops": {
+"extraction_id": 4224,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 14034,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14035,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14036,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Kennzeichnen Sie Bereiche mit Induktionsschleife",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c.loops.tr": {
+"translation_id": 2844,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.lip": {
+"extraction_id": 4225,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-460",
+"lens": [
+{
+"link_id": 14037,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14038,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14039,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "gute Sichtbarkeit des Mundbildes des Personals",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.lip.tr": {
+"translation_id": 2845,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.lipl": {
+"extraction_id": 4226,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-302",
+"lens": [
+{
+"link_id": 14040,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14041,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14042,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "durch geeignete Beleuchtung",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.lipl.tr": {
+"translation_id": 2846,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.refl": {
+"extraction_id": 4227,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-139",
+"lens": [
+{
+"link_id": 14043,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14044,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14045,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Vermeidung von Spiegelungen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.refl.tr": {
+"translation_id": 2847,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.call": {
+"extraction_id": 4228,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 14046,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14047,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14048,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "nicht nur aufzurufen, sondern auch visuell darauf aufmerksam zu machen, dass sie an der Reihe sind",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.call.tr": {
+"translation_id": 2848,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.nois": {
+"extraction_id": 4229,
+"ref_id": "REF-01195",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 14049,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14050,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14051,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "können sich mit ihren technischen Hörhilfen schlechter gegen Geräusche abschirmen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.nois.tr": {
+"translation_id": 2849,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.win": {
+"extraction_id": 4230,
+"ref_id": "REF-01195",
+"parameter_id": 45,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 14052,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14053,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14054,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Reduzieren Sie Störlärm, etwa durch schalldämmende Fenster und Türen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.win.tr": {
+"translation_id": 2850,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.wall": {
+"extraction_id": 4231,
+"ref_id": "REF-01195",
+"parameter_id": 45,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 14055,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14056,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14057,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "müssen mit ausreichendem Schallschutz versehen sein",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.wall.tr": {
+"translation_id": 2851,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.absr": {
+"extraction_id": 4232,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 14058,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14059,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14060,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Reduzieren Sie Nachhall und Echo durch hochgradig wirksame Schallabsorptionsmaterialien",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.absr.tr": {
+"translation_id": 2852,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.abso": {
+"extraction_id": 4233,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 14061,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14062,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14063,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "nutzen Sie zusätzlich zu Decken- und Wandabsorbern lärmabsorbierende Stellwände, Tischaufsätze oder Raumtrenner",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.abso.tr": {
+"translation_id": 2853,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.felt": {
+"extraction_id": 4234,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-300",
+"lens": [
+{
+"link_id": 14064,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14065,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14066,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Filzgleiter unter Stühlen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.felt.tr": {
+"translation_id": 2854,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.pad": {
+"extraction_id": 4235,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-392",
+"lens": [
+{
+"link_id": 14067,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14068,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14069,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Schreibunterlagen auf Tischen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.pad.tr": {
+"translation_id": 2855,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.carp": {
+"extraction_id": 4236,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-137",
+"lens": [
+{
+"link_id": 14070,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14071,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14072,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Teppichboden, falls möglich, dämpft die Geräuschentwicklung am Boden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.carp.tr": {
+"translation_id": 2856,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.face": {
+"extraction_id": 4237,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-460",
+"lens": [
+{
+"link_id": 14073,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14074,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14075,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "dass die Besucherin oder der Besucher das Mundbild aller Sprecher gut sehen kann",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.face.tr": {
+"translation_id": 2857,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.scr": {
+"extraction_id": 4238,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 14076,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14077,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14078,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ermöglichen Sie Ihren Besuchern das Mitverfolgen der Bearbeitung ihrer Anliegen auf dem Bildschirm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.scr.tr": {
+"translation_id": 2858,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.als": {
+"extraction_id": 4239,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-399",
+"lens": [
+{
+"link_id": 14079,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14080,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14081,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Statten Sie die Bearbeitungsplätze mit technischen Übertragungsanlagen (Induktionsschleife, drahtloses Übertragungssystem etc.) aus",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.als.tr": {
+"translation_id": 2859,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.alsr": {
+"extraction_id": 4240,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-516",
+"lens": [
+{
+"link_id": 14082,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14083,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14084,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Kennzeichnen Sie diese Schalter oder Räume deutlich",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.alsr.tr": {
+"translation_id": 2860,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.staff": {
+"extraction_id": 4241,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-399",
+"lens": [
+{
+"link_id": 14085,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14086,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14087,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "auch die evtl. mitgebrachten Übertragungsanlagen der Besucher*innen zu verwenden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.staff.tr": {
+"translation_id": 2861,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.writ": {
+"extraction_id": 4242,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-086",
+"lens": [
+{
+"link_id": 14088,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14089,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14090,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "schriftlich und in leichter, allgemein verständlicher Sprache",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.writ.tr": {
+"translation_id": 2862,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.fire": {
+"extraction_id": 4243,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 14091,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14092,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14093,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Statten Sie alle Alarmsysteme wie Rauch- oder Brandalarm mit einer optischen Signalfunktion aus",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.fire.tr": {
+"translation_id": 2863,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.firew": {
+"extraction_id": 4244,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 14094,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14095,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14096,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Denken Sie dabei auch an Waschräume, Toiletten und andere Räume, wo sich Menschen mit Hörbehinderung allein aufhalten",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.firew.tr": {
+"translation_id": 2864,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.fireh": {
+"extraction_id": 4245,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 14097,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14098,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14099,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "hörbehinderte Personen hören ihn nicht",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+546
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c.fireh.tr": {
+"translation_id": 2865,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.two": {
+"extraction_id": 4246,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 14100,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14101,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14102,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Das oberste Prinzip in Sachen Sicherheit ist das Zwei-Sinne-Prinzip",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c.two.tr": {
+"translation_id": 2866,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.lifth": {
+"extraction_id": 4247,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-419",
+"lens": [
+{
+"link_id": 14103,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14104,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14105,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "verstehen die Anweisungen nicht, die vom Notdienst aus dem Lautsprecher kommen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+547
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.lifth.tr": {
+"translation_id": 2867,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.btn": {
+"extraction_id": 4248,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-515",
+"lens": [
+{
+"link_id": 14106,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14107,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14108,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "taktil erfassbar, beleuchtet oder nachleuchtend",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.btn.tr": {
+"translation_id": 2868,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.liftr": {
+"extraction_id": 4249,
+"ref_id": "REF-01195",
+"parameter_id": null,
+"provision_term_id": "TERM-515",
+"lens": [
+{
+"link_id": 14109,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 14110,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 14111,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "zusätzliche optische Anweisungen bzw. Rückmeldungen des Hilfspersonals",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.liftr.tr": {
+"translation_id": 2869,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

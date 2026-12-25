@@ -1,0 +1,1573 @@
+[
+{
+"id": 195,
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1000",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "width of a passage at a right-angled turn, enough for at least 95 percent of all 368 people tested taken together; 95 percent of scooter users alone need 1100 mm; more is needed for two-way traffic and for escape",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.5.1",
+"quote": "We recommend revising the ADA-ABA standard for 90-degree turning width to 1000 mm (39 in.) which would accommodate at least 95% of our sample.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 196,
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1700",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "width between two parallel walls, or in a dead-end passage, for turning back (180 degrees); 95 percent of manual and powered wheelchair users and 90 percent of scooter users",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.5.2",
+"quote": "Our findings indicated that a width of 1700 mm (67 in.) would accommodate 95% of manual and power wheelchair users and 90% of the scooter users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 197,
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1095",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "turn of 180 degrees round the end of a wall or shelf, both aisles and the depth of the turning place all of this width; more than 95 percent of all wheelchair and scooter users tested; the wall in the test was 11 cm thick",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.5.3",
+"quote": "We recommend using this approach in future ADA-ABA standards with a minimum width of 1095 mm (43 in.) which would accommodate more than 95% of all WhMD users in the sample.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 216,
+"measure_or_provision": "door width: Clear opening width of accessible door",
+"value": "860",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "clear opening of a doorway for wheelchair and scooter users; the report says it takes in the widest of its sample, but its own tables give widths up to 1008 mm (95 percent of the sample are no wider than 818 mm)",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.9",
+"quote": "Adopting a clear opening width of 860 mm (34 in.) would accommodate the widest occupied devices in our sample.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 218,
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "22.2",
+"unit": "N",
+"comparator": "<=",
+"role": "claim",
+"setting": "opening doors; the report says the limit was set by what door closers can do",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.8",
+"quote": "The 5 lbf (22.2 N) maximum force could be retained for operating forces for opening doors. This limit was based on the limitations of door closer technology.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 219,
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1065",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "turn of 180 degrees round the end of a wall or shelf, both aisles and the depth of the turning place all of this width; more than 90 percent of manual and more than 95 percent of powered wheelchair users, but less than 80 percent of scooter users",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.5.3",
+"quote": "We found that a width of 1065 mm (42 in.) for all three dimensions would accommodate more than 90% of the manual wheelchair and more than 95% of the power chair users but less than 80% of the scooter users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 220,
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "110",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"setting": "width of a passage at a right-angled turn; 95 percent of the 19 scooter users (the figure is the widest need seen, as the sample was small)",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.5.1, Figure 4-4 long description",
+"quote": "A width of 100 cm (39 in.) was required in order for 95% of manual wheelchair and power chair users to complete the turn, with 95% of scooter users needing a width of at least 110 cm (43 in.)",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4082,
+"key": "a.t360a",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "1525",
+"unit": "mm",
+"role": "finding",
+"setting": "turning diameter the American standard asks for; full turn tested in a closed square space, 339 people; no scooter user and fewer than half of the wheelchair users managed it in this size",
+"where": "3.3.13, PDF p. 65 (report p. 61)",
+"quote": "1525 mm (60 in.) in the U.S. Less than 50% of our manual and powered wheelchair users completed a 360-degree turn within the United States standard turning diameter (Figure 3-12). None of our sample’s scooter users were able to complete a turn within the U.S. standard.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4083,
+"key": "a.t360s",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "250",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"setting": "full turn in a closed square space, several short turns allowed; side of the square that 95 percent of the 15 scooter users needed (the figure is the widest need seen, as the sample was small)",
+"where": "4.3.5.4, figure 4-7, PDF p. 103 (report p. 99)",
+"quote": "with 95% of scooter users needing a space of at least 250 x 250 cm (98 in.)",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4086,
+"key": "a.t360u",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "4200",
+"unit": "mm",
+"comparator": "approx",
+"role": "finding",
+"setting": "full turn in the open, no side blocked; largest need among 41 people with powered chairs or scooters in Winnipeg, one of whom most likely had a trailer on the wheelchair",
+"where": "3.3.13, PDF p. 65 (report p. 61)",
+"quote": "A diameter of about 4200 mm (165 in.) would be needed to accommodate their entire sample.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4094,
+"key": "a.t180h",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1525",
+"unit": "mm",
+"role": "finding",
+"setting": "width between walls for turning back in a dead-end passage, at the size the American standard asks for; just over 80 percent of wheelchair users and fewer than half of scooter users managed",
+"where": "3.3.11, PDF p. 62 (report p. 58)",
+"quote": "1525 mm (60 in.) accommodates just over 80% of the manual and powered wheelchair users, but less than 50% of the scooter users in our sample.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4095,
+"key": "a.t180s",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "210",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"setting": "width between walls for turning back in a dead-end passage; 95 percent of the 16 scooter users (the figure is the widest need seen, as the sample was small)",
+"where": "Appendix 2 (figure 4-5), PDF p. 167",
+"quote": "with 95% of scooter users needing a width of at least 210 cm (83 in.)",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4096,
+"key": "a.t180m",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "130",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"setting": "width between walls for turning back in a dead-end passage; half of the manual wheelchair users",
+"where": "4.3.5.2, figure 4-5, PDF p. 99 (report p. 95)",
+"quote": "a width of at least 130 cm (51 in.) was required for 50% of the manual wheelchair users measured in this study to perform a 90-degree turn.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4098,
+"key": "a.land",
+"measure_or_provision": "landing length: Usable length of a level landing, measured in the direction of travel.",
+"value": "the 180-degree turn around an obstruction should be used at ramp landings",
+"role": "claim",
+"setting": "landing where a ramp turns back on itself; that clearance is 1095 mm for both ramps and for the depth of the landing (4.3.5.3)",
+"where": "4.3.5, PDF p. 97 (report p. 93)",
+"quote": "the 180-degree turn around an obstruction should be used at ramp landings rather than the 180-degree unobstructed turn clearance.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4101,
+"key": "a.cfm.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "820",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a manual wheelchair user stays; 95 percent, width and length taken together; width",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "the minimum clear floor area dimensions recommended for accommodating 95% of the WhMD users based on a bi-variate analysis are: 820 mm x 1420 mm (32 in. x 56 in.) for manual chair users, 850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users, and 860 mm x 1440 mm (34 in. x 57 in.) for scooter users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4102,
+"key": "a.cfm.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1420",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a manual wheelchair user stays; 95 percent, width and length taken together; length",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "the minimum clear floor area dimensions recommended for accommodating 95% of the WhMD users based on a bi-variate analysis are: 820 mm x 1420 mm (32 in. x 56 in.) for manual chair users, 850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users, and 860 mm x 1440 mm (34 in. x 57 in.) for scooter users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4103,
+"key": "a.cfp.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "850",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a powered wheelchair user stays; 95 percent, width and length taken together; width",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "the minimum clear floor area dimensions recommended for accommodating 95% of the WhMD users based on a bi-variate analysis are: 820 mm x 1420 mm (32 in. x 56 in.) for manual chair users, 850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users, and 860 mm x 1440 mm (34 in. x 57 in.) for scooter users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4104,
+"key": "a.cfp.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1480",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a powered wheelchair user stays; 95 percent, width and length taken together; length",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "the minimum clear floor area dimensions recommended for accommodating 95% of the WhMD users based on a bi-variate analysis are: 820 mm x 1420 mm (32 in. x 56 in.) for manual chair users, 850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users, and 860 mm x 1440 mm (34 in. x 57 in.) for scooter users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4105,
+"key": "a.cfs.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "860",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a scooter user stays; 95 percent, width and length taken together; width",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "the minimum clear floor area dimensions recommended for accommodating 95% of the WhMD users based on a bi-variate analysis are: 820 mm x 1420 mm (32 in. x 56 in.) for manual chair users, 850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users, and 860 mm x 1440 mm (34 in. x 57 in.) for scooter users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4106,
+"key": "a.cfs.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1440",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a scooter user stays; 95 percent, width and length taken together; length",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "the minimum clear floor area dimensions recommended for accommodating 95% of the WhMD users based on a bi-variate analysis are: 820 mm x 1420 mm (32 in. x 56 in.) for manual chair users, 850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users, and 860 mm x 1440 mm (34 in. x 57 in.) for scooter users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4107,
+"key": "a.cfh.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "760",
+"unit": "mm",
+"role": "finding",
+"setting": "place where a wheelchair or scooter user stays: size the American standard asks for, which the report finds too small for the larger devices and wants increased; width",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "The basic clear floor space requirement, 760 mm x 1220 mm (30 in. x 48 in.), should be increased.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4108,
+"key": "a.cfh.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1220",
+"unit": "mm",
+"role": "finding",
+"setting": "place where a wheelchair or scooter user stays: size the American standard asks for, which the report finds too small for the larger devices and wants increased; length",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "The basic clear floor space requirement, 760 mm x 1220 mm (30 in. x 48 in.), should be increased.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4114,
+"key": "a.cfr",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1430",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "side of a square floor space before a switch, socket or other thing to be reached, centred on it, for reaching to the front or to the side; not for places where reaching is critical to the task, such as a cash machine, which need more",
+"where": "4.3.7, PDF p. 108 (report p. 104)",
+"quote": "For all other reach tasks, a square clear floor space, 1430 mm x 1430 mm (56 x 56 in.) should be provided, centered on the target.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4115,
+"key": "a.cfb",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "the universal clear floor space for reach (see accommodation model) should be provided and centered on the target",
+"role": "claim",
+"setting": "floor before a cash machine or other place where reaching is needed to do the task",
+"where": "4.3.7, PDF p. 108 (report p. 104)",
+"quote": "Where reaching is critical for completing a task, e.g. an ATM machine, the universal clear floor space for reach (see accommodation model) should be provided and centered on the target. The size of the space should accommodate the 95th percentile of scooter users to accommodate the full range WhMD users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4117,
+"key": "a.th",
+"measure_or_provision": "knee and toe clearance height: Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "356",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a counter, table or basin approached from the front; for 95 percent of the manual and powered wheelchair users measured (scooter users were not measured for this); at the feet",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Toe clearance height: 356 mm (14 in.) minimum , measured from the floor",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4119,
+"key": "a.kd.1",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "305",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a counter or basin approached from the front; for 95 percent of the manual and powered wheelchair users measured (scooter users were not measured for this); at the knees, from the front edge of the space for the feet",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Knee clearance depth: 305 mm (12 in.) minimum, measured from the leading edge of the toe clearance or 406 (16 in.) minimum, measured from the wall if there is no separate toe clearance.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4120,
+"key": "a.kd.2",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "406",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a counter or basin approached from the front; for 95 percent of the manual and powered wheelchair users measured (scooter users were not measured for this); at the knees, from the wall, where there is no separate space for the feet",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Knee clearance depth: 305 mm (12 in.) minimum, measured from the leading edge of the toe clearance or 406 (16 in.) minimum, measured from the wall if there is no separate toe clearance.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4121,
+"key": "a.kw",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "813",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under workstations, lunch counters and dining tables, measured from the wall; for 95 percent of the manual and powered wheelchair users measured (scooter users were not measured for depth)",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Knee clearance depth for workstations, lunch counters and dining tables: 813 mm (32 in.) minimum, measured from the wall.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4122,
+"key": "a.td",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "127",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "under a counter, table or basin: the low part for the feet alone may be no deeper than this, measured from the wall; at the feet",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Toe clearance depth: 127 mm (5 in.) maximum, measured from wall",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4128,
+"key": "a.rf",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "600",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "lowest height for reach to the front with nothing in the way; at 600 to 700 mm 71 percent of manual, 52 percent of powered wheelchair users and 38 percent of scooter users still reached beyond their feet or device. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all.",
+"where": "3.3.15.1, PDF p. 70 (report p. 66)",
+"quote": "The lower limit of the U.S. standard would need to be raised from 380 mm (15 in.) to at least 600 mm (23.6 in.) in order to accommodate over 70%, 50% and 38% of our study’s manual wheelchair users, powered chair users and scooter users, respectively.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4130,
+"key": "a.rs",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "700 to 1400",
+"unit": "mm",
+"comparator": "between",
+"role": "finding",
+"setting": "lowest to highest height for reach to the side with nothing in the way; over 90 percent of wheelchair users and over 80 percent of scooter users. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all.",
+"where": "3.3.15.2, PDF p. 72 (report p. 68)",
+"quote": "In order to accommodate over 90% of the manual and powered chair users, and over 80% of the scooter users in our sample, a shift from 380-1220 mm (15-48 in.) to 700-1400 mm (27.5-55 in.) is needed.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4131,
+"key": "a.rsl",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "700",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "lowest control within reach to the side; to be asked only of controls and devices that people need for the services of a business, such as a place to recharge a phone or a wheelchair",
+"where": "4.3.6, PDF p. 105 (report p. 101)",
+"quote": "The lower limit of side reach should be increased to 700 mm (28 in.). We recommend that the lower limit only be applied to controls and devices that are needed for business services (e.g. recharging station for mobile phones or wheelchairs).",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4132,
+"key": "a.rsh",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "1220",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "highest control within reach to the side with nothing in the way; reached by 99, 95 and 96 percent of manual wheelchair, powered wheelchair and scooter users, so the report would keep it. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all.",
+"where": "4.3.6, PDF p. 104 (report p. 100)",
+"quote": "The upper height limit in the current ADA-ABA standard for unobstructed side reach, 1220 mm (48 in.) will accommodate the 99th, 95th and 96th percentile of manual wheelchair,",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4134,
+"key": "a.rlow",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "only 48% of manual wheelchair users, 32% of power wheelchair users and 22% of scooter users could complete a reach",
+"role": "finding",
+"setting": "reach to the side at 500 to 600 mm above the floor, a height the American standard allows; figure 3-16 of the report gives 23 percent, not 22, for scooter users. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all.",
+"where": "3.3.15.2, PDF p. 72 (report p. 68)",
+"quote": "For heights of 500-600 mm only 48% of manual wheelchair users, 32% of power wheelchair users and 22% of scooter users could complete a reach beyond the most lateral portion of their WhMD.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4135,
+"key": "a.rob",
+"measure_or_provision": "reach depth: Horizontal distance over a surface or into a fitting across which a person must reach.",
+"value": "610",
+"unit": "mm",
+"role": "finding",
+"setting": "reach to the side across an obstacle 610 mm deep, at about the 1170 mm above the floor that the American standard allows: most could not do it. The text says 31 percent of manual, 24 percent of powered wheelchair and 13 percent of scooter users could; the report's own figure 3-17 (next page) gives 24, 12 and 31 percent at 1100 to 1200 mm. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all.",
+"where": "3.3.15.3 and figure 3-17, PDF p. 74 (report p. 70)",
+"quote": "only 31% of the manual wheelchair users, 24% of the power wheelchair users and 13% of the scooter users could reach 610 mm (24 in.) beyond the most lateral point of the WhMD.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4136,
+"key": "a.robr",
+"measure_or_provision": "reach depth: Horizontal distance over a surface or into a fitting across which a person must reach.",
+"value": "the recommended maximum depth of 610 mm (24 in.) obstruction would need to be reduced significantly",
+"role": "finding",
+"setting": "reach to the side across an obstacle",
+"where": "3.3.15.3, PDF p. 74 (report p. 70)",
+"quote": "The results suggest that the recommended maximum depth of 610 mm (24 in.) obstruction would need to be reduced significantly in order to accommodate a majority of our study’s WhMD users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4138,
+"key": "a.rknee",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "knee clearance should be provided that allows an individual to extend their legs and front part of their wheelchair beyond the plane on which the target is located",
+"role": "claim",
+"setting": "controls and other things that can be reached only from the front",
+"where": "4.3.6, PDF p. 104 (report p. 100)",
+"quote": "When forward reach is the only alternative, knee clearance should be provided that allows an individual to extend their legs and front part of their wheelchair beyond the plane on which the target is located.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4139,
+"key": "a.rlift",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "avoid designs that require people to reach to objects above counter height",
+"role": "claim",
+"setting": "highest place, in any building, from which a person has to lift things: no higher than a counter",
+"where": "4.3.6, PDF p. 105 (report p. 101)",
+"quote": "When designing environments for tasks that require lifting objects, avoid designs that require people to reach to objects above counter height.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4140,
+"key": "a.rstor",
+"measure_or_provision": "height-adjustable furniture: Furniture and worktops whose height can be changed.",
+"value": "Adjustable storage units that building occupants can customize to their own needs can improve usability",
+"role": "claim",
+"setting": "shelves and cupboards",
+"where": "4.3.6, PDF p. 105 (report p. 101)",
+"quote": "Adjustable storage units that building occupants can customize to their own needs can improve usability. Devices like sliding shelves that reduce the length of reach tasks are another beneficial strategy.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4143,
+"key": "a.fpih",
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "approximately 25% of the WhMD users could not exert a maximum lateral pinch force that exceeded 5 lbf. About 25% of male WhMD users and 50% of female WhMD users could not exert a thumb-forefinger grip that exceeded 5 lbf",
+"role": "finding",
+"setting": "controls worked with a pinch grip, where the American standard allows 5 lbf (22 N); shares of the wheelchair and scooter users who could close their hand in a power grip at all",
+"where": "3.3.14, PDF p. 67 (report p. 63)",
+"quote": "For the WhMD users who were able to perform a power grip in this study, approximately 25% of the WhMD users could not exert a maximum lateral pinch force that exceeded 5 lbf. About 25% of male WhMD users and 50% of female WhMD users could not exert a thumb-forefinger grip that exceeded 5 lbf.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4144,
+"key": "a.fclo",
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "must be set to the lowest operating force possible",
+"role": "claim",
+"setting": "door closers",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"quote": "Their impact on passage through the door indicates that they must be set to the lowest operating force possible to insure that they accommodate the broadest population.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4146,
+"key": "a.cla",
+"measure_or_provision": "door closer: A device that closes a door by itself.",
+"value": "they reduce the difficulty of the most difficult maneuvering tasks",
+"role": "finding",
+"setting": "door closers: a person need not turn back to shut the door",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"quote": "Closers are not necessarily bad for accessibility. In fact, they reduce the difficulty of the most difficult maneuvering tasks, i.e. closing maneuver and closing tasks.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4147,
+"key": "a.gprec",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "reduce the need for high precision grip postures and/or pinch forces",
+"role": "claim",
+"setting": "controls, handles and hardware",
+"where": "4.3.8, PDF p. 111 (report p. 107)",
+"quote": "Designers should reduce the need for high precision grip postures and/or pinch forces given the lack of finger dexterity, motor control or pinching capabilities of persons with disabilities.",
+"groups": [
+"MOB (study_participants): wheeled mobility device",
+"LMB (named_in_text): lack of finger dexterity, motor control or pinching capabilities"
+]
+},
+{
+"id": 4149,
+"key": "a.glat",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "a lateral pinch is recommended over a thumb‐forefinger tip pinch grip",
+"role": "claim",
+"setting": "small controls that cannot do without a pinch grip",
+"where": "4.3.8, PDF p. 111 (report p. 107)",
+"quote": "a lateral pinch is recommended over a thumb‐forefinger tip pinch grip because a lateral pinch grip provides a larger finger contact surface;",
+"groups": [
+"MOB (study_participants): wheeled mobility device",
+"LMB (named_in_text): Individuals with limited finger dexterity and strength"
+]
+},
+{
+"id": 4151,
+"key": "a.gone",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "use by only one hand",
+"role": "claim",
+"setting": "controls and hardware: they are to be workable with one hand alone, as the American standard already asks",
+"where": "4.3.8, PDF p. 113 (report p. 109)",
+"quote": "Retaining the requirement for use by only one hand.",
+"groups": [
+"MOB (study_participants): wheeled mobility device",
+"LMB (named_in_text): people with limitations of grip"
+]
+},
+{
+"id": 4152,
+"key": "a.dw",
+"measure_or_provision": "door width: Clear opening width of accessible door",
+"value": "815",
+"unit": "mm",
+"role": "finding",
+"setting": "clear opening of a doorway that the American standard asks for; the report says a wider one would be easier to use",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"quote": "A wider clear opening than current ADA-ABA standards 815 mm (32 in.) would improve usability.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4156,
+"key": "a.dlath",
+"measure_or_provision": "handle-side door clearance: Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"value": "76",
+"unit": "mm",
+"role": "finding",
+"setting": "beside the latch on the push side of a tested door of 825 mm clear opening without a closer. Shutting it behind oneself took least effort in 37 percent of trials when pushing and 13 percent when pulling, against 42 and 23 percent at a door of 1040 mm (table 3-6 f); the report lays this to the small clearance, though its table 2-3 gives 800 mm on the pull side of the first door and 406 mm on that of the second",
+"where": "3.3.16, PDF p. 79 (report p. 75)",
+"quote": "The difference in rating was therefore more likely to have been influenced by the latch side clearance than door size, especially on the pull side. Door 1 only had a 76 mm (3 in.) latch side clearance.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4157,
+"key": "a.daut",
+"measure_or_provision": "power-operated door: A door or gate opened or closed by a drive instead of by hand.",
+"value": "at least one automated door at primary entries would be highly desirable",
+"role": "claim",
+"setting": "main entrances of buildings",
+"where": "4.3.9, PDF p. 115 (report p. 111)",
+"quote": "Requiring at least one automated door at primary entries would be highly desirable.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4162,
+"key": "a.trm",
+"measure_or_provision": "Transfer Height: Height above the floor of a seat, bench, wall or platform onto which a person moves over from a wheelchair.",
+"value": "495 to 549",
+"unit": "mm",
+"comparator": "between",
+"role": "finding",
+"setting": "seat to which a wheelchair or scooter user moves over, level with the average seat of each kind of device; the report calls this range more accommodating than the American 430 to 485 mm",
+"where": "4.3.2, PDF p. 89 (report p. 85)",
+"quote": "If the goal is to accommodate the mean seat height for each of the WhMD user groups, a range of 495 mm – 549 mm (19.5 in. - 21.6 in.)",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4163,
+"key": "a.trr",
+"measure_or_provision": "Transfer Height: Height above the floor of a seat, bench, wall or platform onto which a person moves over from a wheelchair.",
+"value": "430 to 635",
+"unit": "mm",
+"comparator": "between",
+"role": "finding",
+"setting": "seat to which a wheelchair or scooter user moves over, from the low manual chair (5th percentile) to the high scooter (95th percentile)",
+"where": "4.3.2, PDF p. 90 (report p. 86)",
+"quote": "If the goal is to accommodate the 5th percentile occupied manual chair user seat height and the 95th percentile scooter user seat height, a range of 430 mm - 635 mm (17 in. - 25 in.) is needed.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4165,
+"key": "a.trwalk",
+"measure_or_provision": "Transfer Height: Height above the floor of a seat, bench, wall or platform onto which a person moves over from a wheelchair.",
+"value": "Designing only for WhMD users would cause discomfort and safety problems for too many people",
+"role": "claim",
+"setting": "seats at the height of wheelchairs, for people who walk",
+"where": "4.3.2, PDF p. 89 (report p. 85)",
+"quote": "Designing only for WhMD users would cause discomfort and safety problems for too many people.",
+"groups": [
+"MOB (context): Said of people who walk in general, the vast majority of the population, as against wheelchair and scooter users"
+]
+},
+{
+"id": 4166,
+"key": "a.clr",
+"measure_or_provision": "room to come close in a wheelchair: That there is floor space before a bath, counter or machine, or inside a room, in which a wheelchair user comes close or turns; no size is given.",
+"value": "Adequate clear floor space should be provided to access controls and switches from either the left or the right",
+"role": "claim",
+"setting": "controls and switches",
+"where": "4.3.8, PDF p. 112 (report p. 108)",
+"quote": "Adequate clear floor space should be provided to access controls and switches from either the left or the right",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4167,
+"key": "a.galt",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "designs that allow operation using alternate grip configurations such as a flat hand, fist or a more convenient power grip or hook grip",
+"role": "claim",
+"setting": "controls, handles and hardware, in place of a precise or strong pinch",
+"where": "4.3.8, PDF p. 111 (report p. 107)",
+"quote": "This can be achieved by designs that allow operation using alternate grip configurations such as a flat hand, fist or a more convenient power grip or hook grip.",
+"groups": [
+"MOB (study_participants): wheeled mobility device",
+"LMB (named_in_text): lack of finger dexterity, motor control or pinching capabilities"
+]
+},
+{
+"id": 4168,
+"key": "a.gpin",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "Not allowing such grips at all may create usability problems for even more building users than it helps",
+"role": "claim",
+"setting": "controls worked with a pinch grip: not to be forbidden outright, but another way of working them is to be given",
+"where": "4.3.8, PDF p. 113 (report p. 109)",
+"quote": "Not allowing such grips at all may create usability problems for even more building users than it helps.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4169,
+"key": "a.gno",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "approx. 12% in our sample) have very limited or no grasping ability",
+"role": "finding",
+"setting": "controls that must be gripped; the limit of 22 N does not serve these people (PDF p. 113)",
+"where": "4.3.8, PDF p. 112 (report p. 108)",
+"quote": "a sizeable proportion of WhMD users (approx. 12% in our sample) have very limited or no grasping ability",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4170,
+"key": "a.gdraw",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "adding a more ergonomically designed handle and rollers to the bottom of the drawer allows it to open with ease",
+"role": "claim",
+"setting": "drawers and cupboards",
+"where": "4.3.8, PDF p. 112 (report p. 108)",
+"quote": "many drawers or cabinets require tight pinching to open but adding a more ergonomically designed handle and rollers to the bottom of the drawer allows it to open with ease",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4171,
+"key": "a.rslid",
+"measure_or_provision": "reach depth: Horizontal distance over a surface or into a fitting across which a person must reach.",
+"value": "sliding shelves that reduce the length of reach tasks",
+"role": "claim",
+"setting": "shelves and cupboards",
+"where": "4.3.6, PDF p. 105 (report p. 101)",
+"quote": "Devices like sliding shelves that reduce the length of reach tasks are another beneficial strategy.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4172,
+"key": "a.rpow",
+"measure_or_provision": "raised socket outlet: A socket outlet set or extended higher on the wall, so that it is reached without bending.",
+"value": "power strips should be used to provide access to outlets",
+"role": "claim",
+"setting": "workplaces used for a long time",
+"where": "4.3.6, PDF p. 105 (report p. 101)",
+"quote": "For long term use in work sites, power strips should be used to provide access to outlets.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4173,
+"key": "a.r380",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "380",
+"unit": "mm",
+"role": "finding",
+"setting": "lowest height the American standard allows for reach to the side; figure 3-16 (PDF p. 73) shows nobody reaching at 300 to 400 mm and 9, 4 and 4 percent at 400 to 500 mm. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all.",
+"where": "4.3.6, PDF p. 105 (report p. 101)",
+"quote": "a large percentage of the sub-sample of individuals who had functional reach could not safely reach to the lower limit of 380 mm (15 in.)",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4174,
+"key": "a.rfb",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "600 to 1100",
+"unit": "mm",
+"comparator": "between",
+"role": "finding",
+"setting": "reach to the front with nothing in the way, the best band of heights: 78 percent of manual, 55 percent of powered wheelchair and 48 percent of scooter users reached beyond their feet or device at one point of it at least. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all.",
+"where": "3.3.15.1, PDF p. 70 (report p. 66)",
+"quote": "only 78% of the manual chair users, 55% of the power chair users and 48% of the scooter users could reach beyond their mobility device or foot for at least one point between 600 mm (23.6 in.) and 1100 mm (43.3 in.) from the floor",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4175,
+"key": "a.rflow",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "Only 32% of our study’s manual wheelchair users, 22% of power chair users and 8% of the scooter users could complete forward reaches",
+"role": "finding",
+"setting": "reach to the front at 500 to 600 mm above the floor, a height the American standard allows. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all.",
+"where": "3.3.15.1, PDF p. 70 (report p. 66)",
+"quote": "Only 32% of our study’s manual wheelchair users, 22% of power chair users and 8% of the scooter users could complete forward reaches beyond the mobility device or foot at heights of 500-600 mm (19.7-23.6 in.).",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4176,
+"key": "a.rwei",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "20-25% of all three WhMD users could not reach to the same heights as to the no-weight condition",
+"role": "finding",
+"setting": "lifting things heavier than 56 g, against an empty cylinder",
+"where": "4.3.6, PDF p. 104 (report p. 100)",
+"quote": "we found that 20-25% of all three WhMD users could not reach to the same heights as to the no-weight condition",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4177,
+"key": "a.d406",
+"measure_or_provision": "handle-side door clearance: Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"value": "406",
+"unit": "mm",
+"role": "finding",
+"setting": "beside the latch on the pull side of a door of 1040 mm without a closer; going through was no harder than at a door of 825 mm with 800 mm there",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"quote": "The lack of differences between the findings for the passage task on the pull sides of Doors 1, 800 mm (31.5 in.) latch clearance, and Door 2, 406 mm (16 in.) latch clearance",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4178,
+"key": "a.clp",
+"measure_or_provision": "door closer: A device that closes a door by itself.",
+"value": "Forty percent of the pulling trials were rated at “maximal effort” or “impossible” for door 3",
+"role": "finding",
+"setting": "opening a door that has a closer (31 to 36 N) by pulling, against two doors without a closer",
+"where": "3.3.16, PDF p. 78 (report p. 74)",
+"quote": "Forty percent of the pulling trials were rated at “maximal effort” or “impossible” for door 3, as compared to 13% for door 1and 27% for door 2.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4179,
+"key": "a.clt",
+"measure_or_provision": "door closer: A device that closes a door by itself.",
+"value": "requires the user to continue to apply pressure to the door while passing through the opening",
+"role": "finding",
+"setting": "going through a door that has a closer",
+"where": "3.3.16, PDF p. 78 (report p. 74)",
+"quote": "The presence of the closer requires the user to continue to apply pressure to the door while passing through the opening.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4180,
+"key": "a.th6",
+"measure_or_provision": "threshold height: Vertical height of a raised threshold or lower door stop above the floor it crosses.",
+"value": "6",
+"unit": "mm",
+"role": "finding",
+"setting": "threshold of the door that was hardest to go through: 44 percent of pushing trials at maximal effort or impossible, against 11 percent at a door with 3 mm and 6 percent at one with none; the report names closer, threshold and narrow opening together as causes",
+"where": "3.3.16, PDF p. 78 (report p. 74)",
+"quote": "door 3 had a 6 mm (1/4 in.) threshold, and was the narrowest of the three doors (755 mm or 29.75 in.)",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4181,
+"key": "a.clom",
+"measure_or_provision": "device to close a door behind oneself: A fitting by which a person who has gone through a door closes it without turning back.",
+"value": "“Closing Maneuver” was rated at “maximal effort” or “impossible” for 36%, 26% and 100% of the pushing trials and 57%, 42%, and 100% of the pulling trials for doors 1, 2 and 3",
+"role": "finding",
+"setting": "coming round to shut a door behind oneself, doors 1 and 2 without a closer; the 100 percent of door 3 says little, since most of its trials could not be seen (19 percent pushing and 4 percent pulling if those are counted as easy, PDF p. 79)",
+"where": "3.3.16, PDF p. 78 (report p. 74)",
+"quote": "“Closing Maneuver” was rated at “maximal effort” or “impossible” for 36%, 26% and 100% of the pushing trials and 57%, 42%, and 100% of the pulling trials for doors 1, 2 and 3, respectively (Table 3-6 e).",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4182,
+"key": "a.clod",
+"measure_or_provision": "device to close a door behind oneself: A fitting by which a person who has gone through a door closes it without turning back.",
+"value": "the closing maneuver is the most difficult aspect of door use for wheelchair users",
+"role": "finding",
+"setting": "hinged doors",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"quote": "the closing maneuver is the most difficult aspect of door use for wheelchair users",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4183,
+"key": "a.dact",
+"measure_or_provision": "power-operated door: A door or gate opened or closed by a drive instead of by hand.",
+"value": "with proper placement of an activator to open the door, it eliminates the need for a latch side clearance",
+"role": "claim",
+"setting": "automatic doors",
+"where": "4.3.9, PDF p. 115 (report p. 111)",
+"quote": "with proper placement of an activator to open the door, it eliminates the need for a latch side clearance",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4184,
+"key": "a.dten",
+"measure_or_provision": "power-operated door: A door or gate opened or closed by a drive instead of by hand.",
+"value": "would increase usability for more than 10% of the wheelchair users in our sample",
+"role": "finding",
+"setting": "at least one automatic door at main entrances",
+"where": "4.3.9, PDF p. 115 (report p. 111)",
+"quote": "This would increase usability for more than 10% of the wheelchair users in our sample and have multiple benefits for all building users",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4185,
+"key": "a.side",
+"measure_or_provision": "room to come close in a wheelchair: That there is floor space before a bath, counter or machine, or inside a room, in which a wheelchair user comes close or turns; no size is given.",
+"value": "side access as well as front access or at least one fully accessible unit in a building or department",
+"role": "claim",
+"setting": "counters, drinking fountains and the like, for people whose knees need more height than there is; offered as an option",
+"where": "4.1, PDF p. 85 (report p. 81)",
+"quote": "providing side access as well as front access or at least one fully accessible unit in a building or department",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4186,
+"key": "a.tod",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "the U.S. standard accommodates fewer than 50% of our sample",
+"role": "finding",
+"setting": "under a counter or basin, at the feet, where the American standard asks for a depth of 150 mm and the Canadian for 230 mm; manual and powered wheelchair users",
+"where": "3.3.9, PDF p. 59 (report p. 55)",
+"quote": "While the Canadian standard accommodates over 85% of our WhMD users, the U.S. standard accommodates fewer than 50% of our sample.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4187,
+"key": "a.kh8",
+"measure_or_provision": "knee and toe clearance height: Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "the level of accommodation drops to 80% in relation to measured knee heights",
+"role": "finding",
+"setting": "under a counter or basin, at the knees, where the American standard asks for 685 mm",
+"where": "3.3.6, PDF p. 54 (report p. 50)",
+"quote": "In the case of the U.S. and Canadian standards, however, the level of accommodation drops to 80% in relation to measured knee heights among wheelchair users in their respective countries.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4188,
+"key": "a.trk",
+"measure_or_provision": "Transfer Height: Height above the floor of a seat, bench, wall or platform onto which a person moves over from a wheelchair.",
+"value": "close to the height of a wheelchair seat",
+"role": "claim",
+"setting": "seats and surfaces onto which a person moves over from a wheelchair, bath and toilet rooms above all",
+"where": "4.3.2, PDF p. 89 (report p. 85)",
+"quote": "Keeping the height of a transfer surface close to the height of a wheelchair seat reduces the effort necessary to transfer and provides a safer environment, especially in bathing and toilet rooms.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4189,
+"key": "a.adeq",
+"measure_or_provision": "room to come close in a wheelchair: That there is floor space before a bath, counter or machine, or inside a room, in which a wheelchair user comes close or turns; no size is given.",
+"value": "Adequate space without an obstruction under a design element to the floor is essential",
+"role": "claim",
+"setting": "basins, drinking fountains, kitchen worktops, information points, cash machines, places to eat and work",
+"where": "4.3.4, PDF p. 93 (report p. 89)",
+"quote": "Adequate space without an obstruction under a design element to the floor is essential for WhMD users to approach sufficiently close in a forward direction to access equipment, controls, goods and other items, and to participate effectively in activities such as eating and work.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4190,
+"key": "a.over",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "Overlap of toe clearance and turning clearances can be allowed",
+"role": "claim",
+"setting": "turning space that reaches under a fitting, into the room for the feet",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Overlap of toe clearance and turning clearances can be allowed.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4191,
+"key": "a.wide",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "should be wider to accommodate two- way traffic and egress requirements",
+"role": "claim",
+"setting": "ways where people pass in both directions or escape",
+"where": "4.3.5.1, PDF p. 97 (report p. 93)",
+"quote": "The width of circulation spaces should be wider to accommodate two- way traffic and egress requirements.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4192,
+"key": "a.tarm",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "the clear floor space to determine the length of each arm. The overall width should be the same in both arms",
+"role": "claim",
+"setting": "T-shaped turning space",
+"where": "4.3.5, PDF p. 97 (report p. 93)",
+"quote": "T shaped space is not included here because it can be derived from the 90-degree turn to establish the width of the arms of the T and the clear floor space to determine the length of each arm. The overall width should be the same in both arms.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4193,
+"key": "a.t90s",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "The mean values for scooters in our sample are in excess of the current standards",
+"role": "finding",
+"setting": "width of a way at a right-angled turn: the 19 scooter users needed 942 mm on average (figure 3-10), against 915 mm in the American standard",
+"where": "4.3.5.1, PDF p. 97 (report p. 93)",
+"quote": "The mean values for scooters in our sample are in excess of the current standards.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4194,
+"key": "a.t180x",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "2300",
+"unit": "mm",
+"role": "finding",
+"setting": "width between walls for turning back in a dead-end passage: the widest need of the 354 people tested, a manual wheelchair user's",
+"where": "3.3.11, figure 3-11, PDF p. 63 (report p. 59)",
+"quote": "Overall 354 1100 1300 1444 1500 1700 1700 2300",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4195,
+"key": "a.tsec",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "provide a turning space in all covered public spaces like toilet rooms, laundries and shared kitchenettes to accommodate the 50th or 75th percentile and, in addition, require at least one of each type of space somewhere in a building to be large enough to accommodate the largest devices",
+"role": "claim",
+"setting": "public rooms such as toilet rooms, laundries and shared kitchenettes; offered as an option",
+"where": "4.3.5.4, PDF p. 102 (report p. 98)",
+"quote": "A second strategy is to provide a turning space in all covered public spaces like toilet rooms, laundries and shared kitchenettes to accommodate the 50th or 75th percentile and, in addition, require at least one of each type of space somewhere in a building to be large enough to accommodate the largest devices.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4196,
+"key": "a.tlob",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "The largest turning space could also be required in places where the impact of increasing turning spaces is insignificant, for example, in a lobby or outdoors",
+"role": "claim",
+"setting": "lobbies and outdoor places; offered as an option",
+"where": "4.3.5.4, PDF p. 102 (report p. 98)",
+"quote": "The largest turning space could also be required in places where the impact of increasing turning spaces is insignificant, for example, in a lobby or outdoors.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4197,
+"key": "a.tdead",
+"measure_or_provision": "circulation route: Continuous route through a building used for horizontal movement between spaces",
+"value": "better space planning can also be used to avoid dead end spaces entirely",
+"role": "claim",
+"setting": "layout of buildings; the authors add that a standard cannot demand it",
+"where": "4.3.5.4, PDF p. 102 (report p. 98)",
+"quote": "Obviously, better space planning can also be used to avoid dead end spaces entirely but that cannot be mandated in a standard.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4198,
+"key": "a.tnot",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "only require a clear floor space outside the arc of a swinging door",
+"role": "claim",
+"setting": "rooms in which a person need not turn round; offered as an option",
+"where": "4.3.5.4, PDF p. 102 (report p. 98)",
+"quote": "In spaces in which turning around is not critical for usability, another basis for determining the minimum floor area can be used as in the Fair Housing Accessibility Guidelines which only require a clear floor space outside the arc of a swinging door.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4199,
+"key": "a.cu.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "786",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "place where a user stays and only one side matters, such as a niche beside an open space; 95 percent, each side taken by itself; manual wheelchair, width",
+"where": "4.3.3, PDF p. 90 (report p. 86)",
+"quote": "requires a minimum clear floor area dimensions of 786 mm x 1362 mm (31 in. x 54 in.) for manual chairs, 827 mm x 1415 mm (33 in. x 56 in.) for powered chairs, 837 mm x 1435 mm (33 in. x 56 in.) for scooters.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4200,
+"key": "a.cu.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1362",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "place where a user stays and only one side matters, such as a niche beside an open space; 95 percent, each side taken by itself; manual wheelchair, length",
+"where": "4.3.3, PDF p. 90 (report p. 86)",
+"quote": "requires a minimum clear floor area dimensions of 786 mm x 1362 mm (31 in. x 54 in.) for manual chairs, 827 mm x 1415 mm (33 in. x 56 in.) for powered chairs, 837 mm x 1435 mm (33 in. x 56 in.) for scooters.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4201,
+"key": "a.cu.3",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "827",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "place where a user stays and only one side matters, such as a niche beside an open space; 95 percent, each side taken by itself; powered wheelchair, width",
+"where": "4.3.3, PDF p. 90 (report p. 86)",
+"quote": "requires a minimum clear floor area dimensions of 786 mm x 1362 mm (31 in. x 54 in.) for manual chairs, 827 mm x 1415 mm (33 in. x 56 in.) for powered chairs, 837 mm x 1435 mm (33 in. x 56 in.) for scooters.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4202,
+"key": "a.cu.4",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1415",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "place where a user stays and only one side matters, such as a niche beside an open space; 95 percent, each side taken by itself; powered wheelchair, length",
+"where": "4.3.3, PDF p. 90 (report p. 86)",
+"quote": "requires a minimum clear floor area dimensions of 786 mm x 1362 mm (31 in. x 54 in.) for manual chairs, 827 mm x 1415 mm (33 in. x 56 in.) for powered chairs, 837 mm x 1435 mm (33 in. x 56 in.) for scooters.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4203,
+"key": "a.cu.5",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "837",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "place where a user stays and only one side matters, such as a niche beside an open space; 95 percent, each side taken by itself; scooter, width",
+"where": "4.3.3, PDF p. 90 (report p. 86)",
+"quote": "requires a minimum clear floor area dimensions of 786 mm x 1362 mm (31 in. x 54 in.) for manual chairs, 827 mm x 1415 mm (33 in. x 56 in.) for powered chairs, 837 mm x 1435 mm (33 in. x 56 in.) for scooters.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4204,
+"key": "a.cu.6",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1435",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "place where a user stays and only one side matters, such as a niche beside an open space; 95 percent, each side taken by itself; scooter, length",
+"where": "4.3.3, PDF p. 90 (report p. 86)",
+"quote": "requires a minimum clear floor area dimensions of 786 mm x 1362 mm (31 in. x 54 in.) for manual chairs, 827 mm x 1415 mm (33 in. x 56 in.) for powered chairs, 837 mm x 1435 mm (33 in. x 56 in.) for scooters.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4205,
+"key": "a.wsp",
+"measure_or_provision": "wheelchair spaces: Places in the seating of a hall, cinema or stadium kept for people who stay in their wheelchair.",
+"value": "Requiring some rear or front entry seating areas in each facility could be an alternative strategy",
+"role": "claim",
+"setting": "seating of a hall: only some of the places for wheelchairs made deeper; offered as an option",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "Requiring some rear or front entry seating areas in each facility could be an alternative strategy.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4206,
+"key": "a.uk1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1350",
+"unit": "mm",
+"role": "finding",
+"setting": "place where a wheelchair or scooter user stays, length; the longest of the four standards compared is still too short for the longest devices of every study",
+"where": "3.3.4, PDF p. 50 (report p. 46)",
+"quote": "The largest occupied lengths reported in all the anthropometric studies exceed the current standards, even the U.K. BS8300 standard of 1350 mm (53 in.).",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4207,
+"key": "a.uk2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "The U.K. standard accommodates the occupied widths of most everyone",
+"role": "finding",
+"setting": "place where a wheelchair or scooter user stays, where the British standard asks for a width of 900 mm",
+"where": "3.3.3, PDF p. 48 (report p. 44)",
+"quote": "The U.K. standard accommodates the occupied widths of most everyone in all of the studies, except for a small sample of the largest widths measured in our study.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4208,
+"key": "a.eye",
+"measure_or_provision": "sight lines: That a person sees stage, speaker, screen and sign language interpreter from their place, seated in a wheelchair included.",
+"value": "Basic data on eye height is needed in the standard to help designers determine whether lines of sight are adequate",
+"role": "claim",
+"setting": "places for wheelchairs in a hall; the eyes of the 495 people were 1021 mm (5th percentile) to 1269 mm (95th) above the floor, 1152 mm on average (Appendix 2, table 2)",
+"where": "4.3.1, PDF p. 89 (report p. 85)",
+"quote": "Basic data on eye height is needed in the standard to help designers determine whether lines of sight are adequate.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4209,
+"key": "a.arm",
+"measure_or_provision": "room to come close in a wheelchair: That there is floor space before a bath, counter or machine, or inside a room, in which a wheelchair user comes close or turns; no size is given.",
+"value": "The height of armrests on WhMD is useful for design of work stations, dining areas and other equipment and furnishings",
+"role": "claim",
+"setting": "workplaces, dining places and other furniture that a wheelchair user comes close to; armrests stood 645 mm (5th percentile) to 801 mm (95th) above the floor on 445 devices (Appendix 2, table 3)",
+"where": "4.3.1, PDF p. 89 (report p. 85)",
+"quote": "The height of armrests on WhMD is useful for design of work stations, dining areas and other equipment and furnishings that WhMD users approach as close as possible.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4210,
+"key": "a.seatadj",
+"measure_or_provision": "height-adjustable furniture: Furniture and worktops whose height can be changed.",
+"value": "height adjustable seat and support surfaces",
+"role": "claim",
+"setting": "seats to move over to, whose users differ too much in height for one fixed seat",
+"where": "4.3.2, PDF p. 90 (report p. 86)",
+"quote": "This finding suggests that the solution to the problem should be sought in technology rather than building standards, just like it has with ergonomic office chairs. The findings could be applied to establish the range of height adjustable seat and support surfaces.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4211,
+"key": "w.d5",
+"measure_or_provision": "reverberation time: Time for sound to decay 60 dB (RT60)",
+"value": "350 ms bzw. 500 ms",
+"role": "finding",
+"setting": "simulated empty lecture hall of 3520 m³, speaker 5 m away, tested at 350 ms and at 500 ms with 38 cochlear implant users and 17 hearing people in steady noise of 65 dB; at 500 ms speech had to be 2 to 3 dB louder than with no echo for them to understand half of it",
+"where": "Material und Methoden, PDF p. 1 (p. 327)",
+"quote": "Die mittlere Nachhallzeit betrug 350 ms bzw. 500 ms.",
+"english": "The mean reverberation time was 350 ms and 500 ms respectively.",
+"groups": [
+"DEAF (study_participants): cochlear implants"
+]
+},
+{
+"id": 4213,
+"key": "w.din",
+"measure_or_provision": "reverberation time: Time for sound to decay 60 dB (RT60)",
+"value": "1.2",
+"unit": "s",
+"comparator": "<=",
+"role": "finding",
+"setting": "lecture hall of 3520 m³; for speech and lectures; longest mean reverberation time that the German standard DIN 18041 allows, as reported by the study",
+"where": "Material und Methoden, PDF p. 1 (p. 327)",
+"quote": "Beide Konditionen unterschritten die nach DIN 18041 [4] bei dem Raumvolumen geforderte maximale mittlere Nachhallzeit von 900 ms für Unterricht/Kommunikation bzw. 1,2 s für Sprache/Vortrag.",
+"english": "Both conditions were below the maximum mean reverberation time of 900 ms for teaching/communication, or 1.2 s for speech/lecture, required by DIN 18041 [4] at this room volume.",
+"groups": [
+"DEAF (context): The limit of DIN 18041, quoted in a study of cochlear implant users; it was not tested on them"
+]
+},
+{
+"id": 4214,
+"key": "w.din9",
+"measure_or_provision": "reverberation time: Time for sound to decay 60 dB (RT60)",
+"value": "maximale mittlere Nachhallzeit von 900 ms für Unterricht/Kommunikation",
+"role": "finding",
+"setting": "lecture hall of 3520 m³; for teaching and communication; longest mean reverberation time that the German standard DIN 18041 allows, as reported by the study",
+"where": "Material und Methoden, PDF p. 1 (p. 327)",
+"quote": "Beide Konditionen unterschritten die nach DIN 18041 [4] bei dem Raumvolumen geforderte maximale mittlere Nachhallzeit von 900 ms für Unterricht/Kommunikation bzw. 1,2 s für Sprache/Vortrag.",
+"english": "Both conditions were below the maximum mean reverberation time of 900 ms for teaching/communication, or 1.2 s for speech/lecture, required by DIN 18041 [4] at this room volume.",
+"groups": [
+"DEAF (context): The limit of DIN 18041, quoted in a study of cochlear implant users; it was not tested on them"
+]
+},
+{
+"id": 4215,
+"key": "w.snr",
+"measure_or_provision": "signal-to-noise ratio: How far the level of speech or another wanted sound lies above the level of the noise around it.",
+"value": "-3 to 0",
+"unit": "dB",
+"comparator": "between",
+"role": "finding",
+"setting": "how far speech must lie above steady noise of 65 dB for cochlear implant users to understand half of it, as the averages of four groups (38 users in all), from no echo to an echo of 500 ms in a simulated empty lecture hall; single users needed more or less; hearing people needed about 4.5 dB less",
+"where": "Ergebnisse, PDF p. 2 (p. 328)",
+"quote": "Die CI-Gruppen hatten mittlere SVS zwischen etwa -3 und 0 dB SNR.",
+"english": "The CI groups had mean speech reception thresholds between about -3 and 0 dB SNR.",
+"groups": [
+"DEAF (study_participants): cochlear implants"
+]
+},
+{
+"id": 4216,
+"key": "w.snrd",
+"measure_or_provision": "signal-to-noise ratio: How far the level of speech or another wanted sound lies above the level of the noise around it.",
+"value": "verschlechterte sich die SVS mit zunehmender Nachhallzeit etwa ähnlich um 2-3 dB",
+"role": "finding",
+"setting": "how much louder speech had to be over steady noise of 65 dB for people to understand half of it, at an echo of 500 ms compared with no echo; simulated empty lecture hall; 38 cochlear implant users and 17 hearing people, all groups about alike",
+"where": "Ergebnisse, PDF p. 2 (p. 328)",
+"quote": "In allen Gruppen verschlechterte sich die SVS mit zunehmender Nachhallzeit etwa ähnlich um 2-3 dB (Freifeld zu 60 % Absorption).",
+"english": "In all groups the speech reception threshold worsened with increasing reverberation time by roughly the same amount, 2-3 dB (free field to 60 % absorption).",
+"groups": [
+"DEAF (study_participants): cochlear implants"
+]
+},
+{
+"id": 4217,
+"key": "w.absp",
+"measure_or_provision": "acoustic absorption: Conversion of incident sound energy within a material rather than reflection back into the room",
+"value": "Absorptionsgrade von 80 % und 60 %",
+"role": "finding",
+"setting": "simulated empty lecture hall of 3520 m³: surfaces that take up 80 % of the sound gave an echo of 350 ms, 60 % gave 500 ms; speech in noise was harder to understand at 60 %",
+"where": "Material und Methoden, PDF p. 1 (p. 327)",
+"quote": "Die Raumsimulation wurde jeweils für Absorptionsgrade von 80 % und 60 % durchgeführt. Die mittlere Nachhallzeit betrug 350 ms bzw. 500 ms.",
+"english": "The room simulation was carried out for absorption coefficients of 80 % and 60 % respectively. The mean reverberation time was 350 ms and 500 ms respectively.",
+"groups": [
+"DEAF (study_participants): cochlear implants"
+]
+},
+{
+"id": 4218,
+"key": "w.real",
+"measure_or_provision": "reverberation time: Time for sound to decay 60 dB (RT60)",
+"value": "eher längere Nachhallzeiten vorherrschen, sodass hier noch drastischere Verschlechterungen zu erwarten sind",
+"role": "finding",
+"setting": "real lecture halls, compared with the 350 and 500 ms tested; what the authors expect, not measured",
+"where": "Diskussion, PDF p. 2 (p. 328)",
+"quote": "In der Realität werden in solchen Hörsituationen eher längere Nachhallzeiten vorherrschen, sodass hier noch drastischere Verschlechterungen zu erwarten sind.",
+"english": "In reality, longer reverberation times will tend to prevail in such listening situations, so that even more drastic deteriorations are to be expected here.",
+"groups": [
+"DEAF (context): A remark of the authors in a study of cochlear implant users; only a distance of 5 m and echoes up to 500 ms were tested"
+]
+},
+{
+"id": 4219,
+"key": "w.daily",
+"measure_or_provision": "speech intelligibility: Proportion of speech content correctly understood by a listener in a given acoustic environment",
+"value": "wirkt sich die zusätzliche Verschlechterung durch den Nachhall im Alltag umso dramatischer aus",
+"role": "finding",
+"setting": "cochlear implant users, who even with no echo understand speech in noise almost 5 dB worse than hearing people",
+"where": "Diskussion, PDF p. 2 (p. 328)",
+"quote": "Da die Sprachverständlichkeitsschwellen aber bereits in Freifeldbedingungen um fast 5 dB schlechter sind, wirkt sich die zusätzliche Verschlechterung durch den Nachhall im Alltag umso dramatischer aus.",
+"english": "But since the speech reception thresholds are already almost 5 dB worse in free-field conditions, the additional deterioration through reverberation has an all the more dramatic effect in everyday life.",
+"groups": [
+"DEAF (study_participants): cochlear implants"
+]
+},
+{
+"id": 4220,
+"key": "w.dist",
+"measure_or_provision": "distance between speaker and listener: How near the person who speaks is to the person who listens.",
+"value": "kann die Entfernung in Hörsälen 10 m und mehr betragen, was ein ungünstigeres Verhältnis von Direkt- und Diffusschall zur Folge hat",
+"role": "finding",
+"setting": "lecture halls; the test placed the listener 5 m from the speaker",
+"where": "Diskussion, PDF p. 2 (p. 328)",
+"quote": "Während in dieser Arbeit die Simulation für eine Entfernung von 5 m simuliert wurde, kann die Entfernung in Hörsälen 10 m und mehr betragen, was ein ungünstigeres Verhältnis von Direkt- und Diffusschall zur Folge hat.",
+"english": "While in this work the simulation was made for a distance of 5 m, the distance in lecture halls can be 10 m and more, which results in a less favourable ratio of direct to diffuse sound.",
+"groups": [
+"DEAF (context): A remark of the authors in a study of cochlear implant users; only a distance of 5 m and echoes up to 500 ms were tested"
+]
+},
+{
+"id": 4226,
+"key": "c.lipl",
+"measure_or_provision": "light on the face of the speaker: Light on the face of a person who speaks or signs, or on the stage or wall where that person stands.",
+"value": "durch geeignete Beleuchtung",
+"role": "claim",
+"setting": "entrance area of a public office, counter behind glass",
+"where": "Der Eingangsbereich, PDF p. 2",
+"quote": "Sorgen Sie außerdem bei einer Verglasung für die gute Sichtbarkeit des Mundbildes des Personals, etwa durch geeignete Beleuchtung und Vermeidung von Spiegelungen.",
+"english": "With glazing, also make sure that the lip movements of the staff can be seen well, for instance by suitable lighting and by avoiding reflections.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4227,
+"key": "c.refl",
+"measure_or_provision": "low-reflection surface: A floor, wall, furniture or glass surface that does not mirror images or throw back glare.",
+"value": "Vermeidung von Spiegelungen",
+"role": "claim",
+"setting": "entrance area of a public office, counter behind glass",
+"where": "Der Eingangsbereich, PDF p. 2",
+"quote": "Sorgen Sie außerdem bei einer Verglasung für die gute Sichtbarkeit des Mundbildes des Personals, etwa durch geeignete Beleuchtung und Vermeidung von Spiegelungen.",
+"english": "With glazing, also make sure that the lip movements of the staff can be seen well, for instance by suitable lighting and by avoiding reflections.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4234,
+"key": "c.felt",
+"measure_or_provision": "caps on chair legs against noise: Rubber caps, felt glides or tennis balls on the legs of chairs, so that they make less noise when moved.",
+"value": "Filzgleiter unter Stühlen",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Reduzieren Sie Geräusche, wo es möglich ist, z. B. durch Filzgleiter unter Stühlen und Schreibunterlagen auf Tischen.",
+"english": "Reduce noises where possible, e.g. by felt glides under chairs and desk pads on tables.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4238,
+"key": "c.scr",
+"measure_or_provision": "two-senses principle: Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "Ermöglichen Sie Ihren Besuchern das Mitverfolgen der Bearbeitung ihrer Anliegen auf dem Bildschirm",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served, as far as data protection allows",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Ermöglichen Sie Ihren Besuchern das Mitverfolgen der Bearbeitung ihrer Anliegen auf dem Bildschirm (sofern datenschutzrechtlich zulässig).",
+"english": "Allow your visitors to follow the handling of their business on the screen (where data protection allows it).",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4240,
+"key": "c.alsr",
+"measure_or_provision": "counter or room marked as good to hear in: A counter or room set aside as especially suited to people who hear badly, and clearly marked as such.",
+"value": "Kennzeichnen Sie diese Schalter oder Räume deutlich",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served; an option",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Weisen Sie optional bestimmte Schalter oder Räume als besonders hörgerecht für Menschen mit Hörbehinderung aus. Kennzeichnen Sie diese Schalter oder Räume deutlich.",
+"english": "As an option, designate certain counters or rooms as especially suited to people with a hearing disability. Mark these counters or rooms clearly.",
+"groups": [
+"DEAF (named_in_text): hörgerecht für Menschen mit Hörbehinderung"
+]
+},
+{
+"id": 4241,
+"key": "c.staff",
+"measure_or_provision": "Assistive listening systems: Equipment that carries a wanted sound past the noise and echo of a room to the person who listens, by hearing loop, radio, infrared light or wire.",
+"value": "auch die evtl. mitgebrachten Übertragungsanlagen der Besucher*innen zu verwenden",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served; the listening equipment a visitor brings along",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Sensibilisieren Sie Ihr Personal dafür, auch die evtl. mitgebrachten Übertragungsanlagen der Besucher*innen zu verwenden.",
+"english": "Make your staff aware that they should also use any transmission systems that visitors may bring with them.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4248,
+"key": "c.btn",
+"measure_or_provision": "emergency call button: A button with which a person calls for help in a building, in a lift or elsewhere, and what tells them that the call was heard.",
+"value": "taktil erfassbar, beleuchtet oder nachleuchtend",
+"role": "claim",
+"setting": "buttons to call for help, in lifts and elsewhere",
+"where": "Notrufe und Alarmierungen für alle, PDF p. 4",
+"quote": "Gestalten Sie Notrufknöpfe taktil erfassbar, beleuchtet oder nachleuchtend.",
+"english": "Design emergency call buttons so that they can be felt, are lit or glow in the dark.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4249,
+"key": "c.liftr",
+"measure_or_provision": "emergency call button: A button with which a person calls for help in a building, in a lift or elsewhere, and what tells them that the call was heard.",
+"value": "zusätzliche optische Anweisungen bzw. Rückmeldungen des Hilfspersonals",
+"role": "claim",
+"setting": "answer to a call for help, in lifts for instance",
+"where": "Notrufe und Alarmierungen für alle, PDF p. 4",
+"quote": "Sorgen Sie für zusätzliche optische Anweisungen bzw. Rückmeldungen des Hilfspersonals z.B. in Aufzügen („bitte sprechen!“, „Hilfe kommt!“)",
+"english": "Provide additional optical instructions or feedback from the helpers, e.g. in lifts (“please speak!”, “help is coming!”).",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+}
+]

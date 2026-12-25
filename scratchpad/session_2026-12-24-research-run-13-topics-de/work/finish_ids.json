@@ -1,0 +1,143 @@
+{
+"close958": {
+"closed": "GAP-958",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 23:58",
+"resolved_by_session": "session_2026-12-24-research-run-13-topics-de",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The path of the transcript was empty; the call was made again with the right one.",
+"dry_run": false
+},
+"close959": {
+"closed": "GAP-959",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 23:58",
+"resolved_by_session": "session_2026-12-24-research-run-13-topics-de",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The numeral was written once in the right column.",
+"dry_run": false
+},
+"close961": {
+"closed": "GAP-961",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 23:58",
+"resolved_by_session": "session_2026-12-24-research-run-13-topics-de",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The form was written first and the name then taken from it.",
+"dry_run": false
+},
+"close960": {
+"closed": "GAP-960",
+"status": "CLOSED-DUPLICATE",
+"resolved_at": "2026-12-24 23:58",
+"resolved_by_session": "session_2026-12-24-research-run-13-topics-de",
+"resolution_kind": "duplicate",
+"resolution_ref": "GAP-964",
+"dry_run": false
+},
+"d788": {
+"finding_id": 788,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"d789": {
+"finding_id": 789,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"d790": {
+"finding_id": 790,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"d791": {
+"finding_id": 791,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"d792": {
+"finding_id": 792,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"d793": {
+"finding_id": 793,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"d797": {
+"finding_id": 797,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"d799": {
+"finding_id": 799,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"d801": {
+"finding_id": 801,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"d802": {
+"finding_id": 802,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"d803": {
+"finding_id": 803,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"d804": {
+"finding_id": 804,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"d805": {
+"finding_id": 805,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"d806": {
+"finding_id": 806,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224235828_2026-12-24-research-run-13-topics-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-13-topics-de",
+"disposed_at": "2026-12-24 23:58"
+},
+"close": {
+"pass_id": 37,
+"closed_at": "2026-12-24 23:58",
+"findings": 20,
+"unresolved": {},
+"database_only": {}
+}
+}

@@ -1,0 +1,111 @@
+{
+ "checked": 113,
+ "faults": [
+  {
+   "id": 4199,
+   "key": "a.cu.1",
+   "field": "quote",
+   "problem": "Starts in mid-sentence: the words that bear the 95 percent, on which the setting rests, are cut off. Same fault as was repaired in a.cfm to a.cfs.",
+   "correct": "To accommodate the 95th percentile values of both occupied width and length requires a minimum clear floor area dimensions of 786 mm x 1362 mm (31 in. x 54 in.) for manual chairs, 827 mm x 1415 mm (33 in. x 56 in.) for powered chairs, 837 mm x 1435 mm (33 in. x 56 in.) for scooters."
+  },
+  {
+   "id": 4199,
+   "key": "a.cu.1",
+   "field": "notes",
+   "problem": "The note on 1414 mm concerns only the length for powered chairs (a.cu.4, 1415 mm); this row's figure is the same in figure 4-1.",
+   "correct": ""
+  },
+  {
+   "id": 4200,
+   "key": "a.cu.2",
+   "field": "quote",
+   "problem": "Starts in mid-sentence: the words that bear the 95 percent, on which the setting rests, are cut off. Same fault as was repaired in a.cfm to a.cfs.",
+   "correct": "To accommodate the 95th percentile values of both occupied width and length requires a minimum clear floor area dimensions of 786 mm x 1362 mm (31 in. x 54 in.) for manual chairs, 827 mm x 1415 mm (33 in. x 56 in.) for powered chairs, 837 mm x 1435 mm (33 in. x 56 in.) for scooters."
+  },
+  {
+   "id": 4200,
+   "key": "a.cu.2",
+   "field": "notes",
+   "problem": "The note on 1414 mm concerns only the length for powered chairs (a.cu.4, 1415 mm); this row's figure is the same in figure 4-1.",
+   "correct": ""
+  },
+  {
+   "id": 4201,
+   "key": "a.cu.3",
+   "field": "quote",
+   "problem": "Starts in mid-sentence: the words that bear the 95 percent, on which the setting rests, are cut off. Same fault as was repaired in a.cfm to a.cfs.",
+   "correct": "To accommodate the 95th percentile values of both occupied width and length requires a minimum clear floor area dimensions of 786 mm x 1362 mm (31 in. x 54 in.) for manual chairs, 827 mm x 1415 mm (33 in. x 56 in.) for powered chairs, 837 mm x 1435 mm (33 in. x 56 in.) for scooters."
+  },
+  {
+   "id": 4201,
+   "key": "a.cu.3",
+   "field": "notes",
+   "problem": "The note on 1414 mm concerns only the length for powered chairs (a.cu.4, 1415 mm); this row's figure is the same in figure 4-1.",
+   "correct": ""
+  },
+  {
+   "id": 4202,
+   "key": "a.cu.4",
+   "field": "quote",
+   "problem": "Starts in mid-sentence: the words that bear the 95 percent, on which the setting rests, are cut off. Same fault as was repaired in a.cfm to a.cfs.",
+   "correct": "To accommodate the 95th percentile values of both occupied width and length requires a minimum clear floor area dimensions of 786 mm x 1362 mm (31 in. x 54 in.) for manual chairs, 827 mm x 1415 mm (33 in. x 56 in.) for powered chairs, 837 mm x 1435 mm (33 in. x 56 in.) for scooters."
+  },
+  {
+   "id": 4203,
+   "key": "a.cu.5",
+   "field": "quote",
+   "problem": "Starts in mid-sentence: the words that bear the 95 percent, on which the setting rests, are cut off. Same fault as was repaired in a.cfm to a.cfs.",
+   "correct": "To accommodate the 95th percentile values of both occupied width and length requires a minimum clear floor area dimensions of 786 mm x 1362 mm (31 in. x 54 in.) for manual chairs, 827 mm x 1415 mm (33 in. x 56 in.) for powered chairs, 837 mm x 1435 mm (33 in. x 56 in.) for scooters."
+  },
+  {
+   "id": 4203,
+   "key": "a.cu.5",
+   "field": "notes",
+   "problem": "The note on 1414 mm concerns only the length for powered chairs (a.cu.4, 1415 mm); this row's figure is the same in figure 4-1.",
+   "correct": ""
+  },
+  {
+   "id": 4204,
+   "key": "a.cu.6",
+   "field": "quote",
+   "problem": "Starts in mid-sentence: the words that bear the 95 percent, on which the setting rests, are cut off. Same fault as was repaired in a.cfm to a.cfs.",
+   "correct": "To accommodate the 95th percentile values of both occupied width and length requires a minimum clear floor area dimensions of 786 mm x 1362 mm (31 in. x 54 in.) for manual chairs, 827 mm x 1415 mm (33 in. x 56 in.) for powered chairs, 837 mm x 1435 mm (33 in. x 56 in.) for scooters."
+  },
+  {
+   "id": 4204,
+   "key": "a.cu.6",
+   "field": "notes",
+   "problem": "The note on 1414 mm concerns only the length for powered chairs (a.cu.4, 1415 mm); this row's figure is the same in figure 4-1.",
+   "correct": ""
+  },
+  {
+   "id": 4115,
+   "key": "a.cfb",
+   "field": "setting",
+   "problem": "Asks for a space without saying how large, though figure 4-9 (PDF p. 109, table in the picture) gives it; the first report asked for these figures and they were left out of every row.",
+   "correct": "floor before a cash machine or other place where reaching is needed to do the task, for either hand and for coming head on or alongside; for 95 percent of scooter users figure 4-9 (PDF p. 109) gives a T-shaped space: 2369 mm wide along the wall to a depth of 837 mm, then 1269 mm wide to a depth of 1435 mm"
+  },
+  {
+   "id": 4189,
+   "key": "a.adeq",
+   "field": "subject",
+   "problem": "The passage asks for free space under a basin or worktop, down to the floor; the definition speaks of floor space before a thing. Row a.rknee was moved for the same reason.",
+   "correct": "knee and toe clearance depth"
+  },
+  {
+   "id": 4174,
+   "key": "a.rfb",
+   "field": "setting",
+   "problem": "The source's own figure 3-15 (PDF p. 71) gives 50 percent of scooter users at 900 to 1000 mm, more than the 48 percent said to reach at any point of the band; the first report named it and the row does not say so.",
+   "correct": "reach to the front with nothing in the way, the best band of heights: 78 percent of manual, 55 percent of powered wheelchair and 48 percent of scooter users reached beyond their feet or device at one point of it at least. Figure 3-15 of the report gives 50 percent, not 48, for scooter users at 900 to 1000 mm. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all."
+  },
+  {
+   "id": 4176,
+   "key": "a.rwei",
+   "field": "setting",
+   "problem": "Does not say whose share: only people who could lift the empty cylinder above the shoulder were measured (same page); the other reach rows say so.",
+   "correct": "lifting things heavier than 56 g, against an empty cylinder; the shares are only of people who could lift the empty cylinder above their shoulder"
+  }
+ ],
+ "missing": []
+}

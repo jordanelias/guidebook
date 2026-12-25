@@ -1,0 +1,828 @@
+[
+{
+"id": 193,
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "2500",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "full turn in a closed square space, several short turns allowed; the report writes diameter, but the space was a square; what the widest-turning of the 339 people tested needed",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 3.3.13",
+"quote": "The 360-degree turning diameter would have to be increased to 2500 mm (a little over 98 in.) to accommodate our entire study sample.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 194,
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "1900",
+"unit": "mm",
+"role": "finding",
+"setting": "full turn in a closed square space; the tightest turn of any of the 15 scooter users tested",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 3.3.13",
+"quote": "In fact, the tightest 360 turn performed by a scooter user was 1900 mm (75 in.) in diameter!",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 195,
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1000",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "width of a passage at a 90-degree (L) turn",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.5.1",
+"quote": "We recommend revising the ADA-ABA standard for 90-degree turning width to 1000 mm (39 in.) which would accommodate at least 95% of our sample.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 196,
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1700",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "width of a space bounded by two parallel walls or three walls, 180-degree turn",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.5.2",
+"quote": "Our findings indicated that a width of 1700 mm (67 in.) would accommodate 95% of manual and power wheelchair users and 90% of the scooter users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 197,
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1095",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "uniform width for a 180-degree turn around an obstacle",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.5.3",
+"quote": "We recommend using this approach in future ADA-ABA standards with a minimum width of 1095 mm (43 in.) which would accommodate more than 95% of all WhMD users in the sample.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 219,
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1065",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "uniform width, 180-degree turn around an obstacle",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.5.3",
+"quote": "We found that a width of 1065 mm (42 in.) for all three dimensions would accommodate more than 90% of the manual wheelchair and more than 95% of the power chair users but less than 80% of the scooter users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 220,
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "110",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"setting": "width of a passage at a 90-degree turn; 95 percent of scooter users",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.5.1, Figure 4-4 long description",
+"quote": "A width of 100 cm (39 in.) was required in order for 95% of manual wheelchair and power chair users to complete the turn, with 95% of scooter users needing a width of at least 110 cm (43 in.)",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4082,
+"key": "a.t360s",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "250",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"setting": "full turn in a closed square space, several short turns allowed; side of the square that 95 percent of the 15 scooter users needed",
+"where": "4.3.5.4, figure 4-7, PDF p. 103 (report p. 99)",
+"quote": "with 95% of scooter users needing a space of at least 250 x 250 cm (98 in.)",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4083,
+"key": "a.t360w",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "210",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"setting": "full turn in a closed square space, several short turns allowed; side of the square that 95 percent of manual and powered wheelchair users needed",
+"where": "4.3.5.4, figure 4-7, PDF p. 103 (report p. 99)",
+"quote": "A space of 210 x 210 cm (83 in.) was required in order for 95% of manual wheelchair and power chair users to complete the turn,",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4084,
+"key": "a.t360m",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "160",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"setting": "full turn in a closed square space, several short turns allowed; side of the square that half of the manual wheelchair users needed",
+"where": "4.3.5.4, figure 4-7, PDF p. 103 (report p. 99)",
+"quote": "a square space of at least 160 x 160 cm (63 in.) was required for 50% of the manual wheelchair users measured in this study to perform a 360-degree turn.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4085,
+"key": "a.t360u",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "4200",
+"unit": "mm",
+"comparator": "approx",
+"role": "finding",
+"setting": "full turn in the open, no side blocked; largest need among 41 people with powered chairs or scooters in Winnipeg, one of them with a trailer",
+"where": "3.3.13, PDF p. 65 (report p. 61)",
+"quote": "A diameter of about 4200 mm (165 in.) would be needed to accommodate their entire sample.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4086,
+"key": "a.t360d",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "a 360- degree turn should be used as the basis for the minimum space required",
+"role": "claim",
+"setting": "dead-end spaces with one way in",
+"where": "4.3.5, PDF p. 97 (report p. 93)",
+"quote": "In confined dead end spaces, a 360- degree turn should be used as the basis for the minimum space required since individuals often move around within small space without actually leaving it.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4087,
+"key": "a.t360o",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "recommend starting broad discussion of options among stakeholders before a concrete proposal is made",
+"role": "claim",
+"setting": "size of the turning space in buildings; the authors give no figure of their own",
+"where": "4.3.5.4, PDF p. 102 (report p. 98)",
+"quote": "The implications of these findings are so significant that the authors recommend starting broad discussion of options among stakeholders before a concrete proposal is made to adopt a particular strategy.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4088,
+"key": "a.t360n",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "the 360- degree turn clearances should be provided at the turning area",
+"role": "claim",
+"setting": "turn round the end of a wall or shelf where the aisles are narrower than 1095 mm",
+"where": "4.3.5.3, PDF p. 100 (report p. 96)",
+"quote": "When the entry and egress aisles are less than this width, the 360- degree turn clearances should be provided at the turning area.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4089,
+"key": "a.tbig",
+"measure_or_provision": "additional space for aids and assistance: Floor space beyond the usual allowance for a wheelchair, rollator, personal assistant, assistance dog or medical device.",
+"value": "one companion toilet room could be required in every building that accommodates both assisted use and the largest devices",
+"role": "claim",
+"setting": "toilet rooms of a public building; offered as one option",
+"where": "4.3.5.4, PDF p. 102 (report p. 98)",
+"quote": "For example, one companion toilet room could be required in every building that accommodates both assisted use and the largest devices while the other toilet rooms meet less space intensive requirements.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4090,
+"key": "a.t90m",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "85",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"setting": "width of a way at a right-angled turn; half of the manual and powered wheelchair users",
+"where": "4.3.5.1, figure 4-4, PDF p. 98 (report p. 94)",
+"quote": "a width of at least 85 cm (33 in.) was required for 50% of the manual and power wheelchair users measured in this study to perform a 90-degree turn.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4091,
+"key": "a.t90u",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "The same values should be used for the 90-degree turn and the T-turn",
+"role": "claim",
+"setting": "arms of a T-shaped turning space",
+"where": "4.3.5, PDF p. 97 (report p. 93)",
+"quote": "The same values should be used for the 90-degree turn and the T-turn.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4092,
+"key": "a.t180s",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "210",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"setting": "width between walls for turning back in a dead-end passage; 95 percent of the 16 scooter users",
+"where": "Appendix 2 (figure 4-5), PDF p. 167",
+"quote": "with 95% of scooter users needing a width of at least 210 cm (83 in.)",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4093,
+"key": "a.t180m",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "130",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"setting": "width between walls for turning back in a dead-end passage; half of the manual wheelchair users",
+"where": "Appendix 2 (figure 4-5), PDF p. 99 (report p. 95)",
+"quote": "a width of at least 130 cm (51 in.) was required for 50% of the manual wheelchair users measured in this study to perform a 90-degree turn.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4094,
+"key": "a.tbar",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "89.5",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"setting": "turn round the end of a wall or shelf, aisles and turning place of one width; half of the manual and powered wheelchair users",
+"where": "4.3.5.3, figure 4-6, PDF p. 101 (report p. 97)",
+"quote": "a uniform width of at least 89.5 cm (35 in.) was required for 50% of the manual and power wheelchair users measured in this study to perform a 180-degree turn around the obstruction.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4095,
+"key": "a.land",
+"measure_or_provision": "landing length: Usable length of a level landing, measured in the direction of travel.",
+"value": "the 180-degree turn around an obstruction should be used at ramp landings",
+"role": "claim",
+"setting": "landing where a ramp turns back on itself",
+"where": "4.3.5, PDF p. 97 (report p. 93)",
+"quote": "the 180-degree turn around an obstruction should be used at ramp landings rather than the 180-degree unobstructed turn clearance.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4096,
+"key": "a.cfu.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "860",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a wheelchair or scooter user stays; for 95 percent of all three kinds of device; width",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "Thus, a “universal space” to accommodate 95% of the total population would be 860 mm x 1480 mm (34 in. x 58 in.).",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4097,
+"key": "a.cfu.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1480",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a wheelchair or scooter user stays; for 95 percent of all three kinds of device; length",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "Thus, a “universal space” to accommodate 95% of the total population would be 860 mm x 1480 mm (34 in. x 58 in.).",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4098,
+"key": "a.cfm.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "820",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a manual wheelchair user stays; 95 percent, width and length taken together; width",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "820 mm x 1420 mm (32 in. x 56 in.) for manual chair users,",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4099,
+"key": "a.cfm.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1420",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a manual wheelchair user stays; 95 percent, width and length taken together; length",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "820 mm x 1420 mm (32 in. x 56 in.) for manual chair users,",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4100,
+"key": "a.cfp.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "850",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a powered wheelchair user stays; 95 percent, width and length taken together; width",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users,",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4101,
+"key": "a.cfp.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1480",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a powered wheelchair user stays; 95 percent, width and length taken together; length",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users,",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4102,
+"key": "a.cfs.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "860",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a scooter user stays; 95 percent, width and length taken together; width",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "860 mm x 1440 mm (34 in. x 57 in.) for scooter users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4103,
+"key": "a.cfs.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1440",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place where a scooter user stays; 95 percent, width and length taken together; length",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "860 mm x 1440 mm (34 in. x 57 in.) for scooter users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4104,
+"key": "a.cfx",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1008",
+"unit": "mm",
+"role": "finding",
+"setting": "widest of the 495 wheelchair and scooter users measured, with their device",
+"where": "3.3.3, figure 3-3, PDF p. 49 (report p. 45)",
+"quote": "All Device Types* 495 488 595 691 742 780 818 1008",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4105,
+"key": "a.cfy",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1708",
+"unit": "mm",
+"role": "finding",
+"setting": "longest of the 495 wheelchair and scooter users measured, with their device",
+"where": "3.3.4, figure 3-4, PDF p. 51 (report p. 47)",
+"quote": "All Device Types* 495 743 960 1171 1280 1340 1386 1708",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4106,
+"key": "a.seat",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1480",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place for a wheelchair among the seats of a hall, entered from the front or the back; the report also allows 1525 mm, for one size whichever way it is entered; depth",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "The depth of this space should be increased from 1220 mm (48 in.) to 1480 mm (58 in.), or, to be consistent with the side entry condition, 1525 mm (60 in.) required by the ADA-ABA.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4107,
+"key": "a.two",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1676",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "two places for wheelchairs side by side, width of both together; width",
+"where": "4.3.3, PDF p. 92 (report p. 88)",
+"quote": "clear floor space for two devices, a lower overall width of 1676 mm (66 in.) is probably sufficient.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4110,
+"key": "a.kh",
+"measure_or_provision": "knee and toe clearance height: Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "711",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a counter, table or basin approached from the front; for 95 percent of the sample; at the knees",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Knee clearance height: 711 mm (28 in.) minimum, measured from the floor",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4111,
+"key": "a.th",
+"measure_or_provision": "knee and toe clearance height: Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "356",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a counter, table or basin approached from the front; for 95 percent of the sample; at the feet",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Toe clearance height: 356 mm (14 in.) minimum , measured from the floor",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4112,
+"key": "a.tcab",
+"measure_or_provision": "knee and toe clearance height: Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "127",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "foot of a cupboard or other place without room for the knees; at the feet",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Toe clearances at cabinets and other locations without knee clearance should be a minimum 127 mm (5 in.) high but a minimum or maximum limit is not necessary.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4113,
+"key": "a.kd.1",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "305",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a counter or basin approached from the front; for 95 percent of the sample; at the knees, from the front edge of the space for the feet",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Knee clearance depth: 305 mm (12 in.) minimum, measured from the leading edge of the toe clearance or 406 (16 in.) minimum, measured from the wall if there is no separate toe clearance.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4114,
+"key": "a.kd.2",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "406",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a counter or basin approached from the front; for 95 percent of the sample; at the knees, from the wall, where there is no separate space for the feet",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Knee clearance depth: 305 mm (12 in.) minimum, measured from the leading edge of the toe clearance or 406 (16 in.) minimum, measured from the wall if there is no separate toe clearance.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4115,
+"key": "a.kw",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "813",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under workstations, lunch counters and dining tables; for 95 percent of the sample",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Knee clearance depth for workstations, lunch counters and dining tables: 813 mm (32 in.) minimum, measured from the wall.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4116,
+"key": "a.td",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "127",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "under a counter, table or basin: the low part for the feet alone may be no deeper than this; at the feet",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Toe clearance depth: 127 mm (5 in.) maximum, measured from wall",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4117,
+"key": "a.kslope",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "should not be sloped, in other words, it should be the same depth throughout",
+"role": "claim",
+"setting": "under a counter, table or basin approached from the front",
+"where": "4.3.4, PDF p. 94 (report p. 90)",
+"quote": "Knee clearance should not be sloped, in other words, it should be the same depth throughout.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4118,
+"key": "a.kd4",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "400",
+"unit": "mm",
+"comparator": ">",
+"role": "finding",
+"setting": "depth from the front of the knee to the foremost point, close to 95 percent of manual and powered wheelchair users",
+"where": "3.3.8, PDF p. 58 (report p. 54)",
+"quote": "A knee clearance depth of over 400 mm (16 in.) is needed to accommodate close to 95% of our sample’s manual and powered wheelchair users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4119,
+"key": "a.adj",
+"measure_or_provision": "height-adjustable furniture: Furniture and worktops whose height can be changed.",
+"value": "adjustable and adaptable counters are a valuable design strategy",
+"role": "claim",
+"setting": "counters and worktops with room for the knees",
+"where": "4.1, PDF p. 85 (report p. 81)",
+"quote": "The results clearly provide evidence that adjustable and adaptable counters are a valuable design strategy. They suggest that more emphasis should be placed on adjustability and that the range of adjustment should be fairly large.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4130,
+"key": "a.rout",
+"measure_or_provision": "raised socket outlet: A socket outlet set or extended higher on the wall, so that it is reached without bending.",
+"value": "one outlet in a room or a work station area could be required to be within the safe reach range",
+"role": "claim",
+"setting": "socket outlets of a room or workplace; offered as an option",
+"where": "4.1, PDF p. 85 (report p. 81)",
+"quote": "perhaps one outlet in a room or a work station area could be required to be within the safe reach range.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4144,
+"key": "a.trc",
+"measure_or_provision": "Transfer Height: Height above the floor of a seat, bench, wall or platform onto which a person moves over from a wheelchair.",
+"value": "508",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "toilets, shower and bath seats and other things a wheelchair user moves over to: top of the range allowed, which begins at 430 mm",
+"where": "4.3.2, PDF p. 90 (report p. 86)",
+"quote": "Meanwhile, we recommend that the current top of the acceptable range be increased to 508 mm (20 in.) and that consideration be given to providing an assistive technology solution, a seat riser, in temporary lodging settings.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4145,
+"key": "a.trt",
+"measure_or_provision": "toilet seat height: Height of the top of a toilet seat above the floor.",
+"value": "508",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "toilet seat: top of the range allowed, which begins at 430 mm",
+"where": "4.3.2, PDF p. 90 (report p. 86)",
+"quote": "Meanwhile, we recommend that the current top of the acceptable range be increased to 508 mm (20 in.) and that consideration be given to providing an assistive technology solution, a seat riser, in temporary lodging settings.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4146,
+"key": "a.trm",
+"measure_or_provision": "Transfer Height: Height above the floor of a seat, bench, wall or platform onto which a person moves over from a wheelchair.",
+"value": "495 to 549",
+"unit": "mm",
+"comparator": "between",
+"role": "finding",
+"setting": "seat to which a wheelchair or scooter user moves over, level with the average seat of each kind of device",
+"where": "4.3.2, PDF p. 89 (report p. 85)",
+"quote": "If the goal is to accommodate the mean seat height for each of the WhMD user groups, a range of 495 mm – 549 mm (19.5 in. - 21.6 in.)",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4147,
+"key": "a.trr",
+"measure_or_provision": "Transfer Height: Height above the floor of a seat, bench, wall or platform onto which a person moves over from a wheelchair.",
+"value": "430 to 635",
+"unit": "mm",
+"comparator": "between",
+"role": "finding",
+"setting": "seat to which a wheelchair or scooter user moves over, from the low manual chair (5th percentile) to the high scooter (95th percentile)",
+"where": "4.3.2, PDF p. 90 (report p. 86)",
+"quote": "a range of 430 mm - 635 mm (17 in. - 25 in.) is needed.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4148,
+"key": "a.trwalk",
+"measure_or_provision": "Transfer Height: Height above the floor of a seat, bench, wall or platform onto which a person moves over from a wheelchair.",
+"value": "Designing only for WhMD users would cause discomfort and safety problems for too many people",
+"role": "claim",
+"setting": "seats at the height of wheelchairs, for people who walk",
+"where": "4.3.2, PDF p. 89 (report p. 85)",
+"quote": "Designing only for WhMD users would cause discomfort and safety problems for too many people.",
+"groups": [
+"MOB (context): Said of people who walk, among them those who walk with difficulty and find a high seat unsafe"
+]
+},
+{
+"id": 4176,
+"key": "a.t360a",
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "1525",
+"unit": "mm",
+"role": "finding",
+"setting": "full turn in a closed square space, 339 people tested; no scooter user and fewer than half of the wheelchair users managed it",
+"where": "3.3.13, PDF p. 65 (report p. 61)",
+"quote": "1525 mm (60 in.) in the U.S. Less than 50% of our manual and powered wheelchair users completed a 360-degree turn within the United States standard turning diameter (Figure 3-12). None of our sample’s scooter users were able to complete a turn within the U.S. standard.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4177,
+"key": "a.t90h",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "less than 80% of power and manual wheelchair users in our sample are accommodated by the standard",
+"role": "finding",
+"setting": "width of a way at a right-angled turn, where the American standard asks for 915 mm",
+"where": "4.3.5.1, PDF p. 97 (report p. 93)",
+"quote": "In addition, less than 80% of power and manual wheelchair users in our sample are accommodated by the standard.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4178,
+"key": "a.t180h",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1525",
+"unit": "mm",
+"role": "finding",
+"setting": "width between walls for turning back in a dead-end passage; just over 80 percent of wheelchair users and fewer than half of scooter users managed",
+"where": "3.3.11, PDF p. 62 (report p. 58)",
+"quote": "1525 mm (60 in.) accommodates just over 80% of the manual and powered wheelchair users, but less than 50% of the scooter users in our sample.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4179,
+"key": "a.cfh.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "760",
+"unit": "mm",
+"role": "finding",
+"setting": "place where a wheelchair or scooter user stays; width",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "The basic clear floor space requirement, 760 mm x 1220 mm (30 in. x 48 in.), should be increased.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4180,
+"key": "a.cfh.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1220",
+"unit": "mm",
+"role": "finding",
+"setting": "place where a wheelchair or scooter user stays; length",
+"where": "4.3.3, PDF p. 91 (report p. 87)",
+"quote": "The basic clear floor space requirement, 760 mm x 1220 mm (30 in. x 48 in.), should be increased.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4181,
+"key": "a.cfw",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "10-20% of individuals measured in our study have an occupied width that is greater than the U.S. standard of 760 mm",
+"role": "finding",
+"setting": "place where a wheelchair or scooter user stays, width; many cannot draw in their arms and legs",
+"where": "3.3.3, PDF p. 48 (report p. 44)",
+"quote": "Therefore, 10-20% of individuals measured in our study have an occupied width that is greater than the U.S. standard of 760 mm (30 in.).",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4182,
+"key": "a.kdh",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "The U.S. standard on knee clearance depth accommodated just over 50% of our overall sample",
+"role": "finding",
+"setting": "under a counter or basin, where the American standard asks for 280 mm",
+"where": "3.3.8, PDF p. 58 (report p. 54)",
+"quote": "The U.S. standard on knee clearance depth accommodated just over 50% of our overall sample, and was well below the 80th percentile values of maximum knee height for manual wheelchair users (369 mm or 14.5 in.) and power chair users (345 mm or 13.5 in.).",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4183,
+"key": "a.toeh",
+"measure_or_provision": "knee and toe clearance height: Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "do not accommodate the vast majority of WhMD users, especially in the U.S.",
+"role": "finding",
+"setting": "under a counter or basin, at the feet, where the standards ask for 230 mm (United States), 280 mm (Australia) and 300 mm (United Kingdom)",
+"where": "3.3.7, PDF p. 56 (report p. 52)",
+"quote": "the standards required in each of the countries, do not accommodate the vast majority of WhMD users, especially in the U.S.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4191,
+"key": "a.trh",
+"measure_or_provision": "Transfer Height: Height above the floor of a seat, bench, wall or platform onto which a person moves over from a wheelchair.",
+"value": "the values of the current U.S. accessibility standards are below the mean values of each of the three WhMD user groups",
+"role": "finding",
+"setting": "toilets, shower and bath seats, for which the American standard allows 430 to 485 mm",
+"where": "4.3.2, PDF p. 89 (report p. 85)",
+"quote": "Our findings show that the values of the current U.S. accessibility standards are below the mean values of each of the three WhMD user groups.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+}
+]

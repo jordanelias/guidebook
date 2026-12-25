@@ -1,0 +1,1232 @@
+{
+"am193": {
+"extraction_id": 193,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am193measurement_paradigm": {
+"extraction_id": 193,
+"field": "measurement_paradigm",
+"old": null,
+"new": "swept_path_dynamic",
+"changed": true,
+"dry_run": false
+},
+"am193device_class": {
+"extraction_id": 193,
+"field": "device_class",
+"old": null,
+"new": "mixed",
+"changed": true,
+"dry_run": false
+},
+"am193root_type": {
+"extraction_id": 193,
+"field": "root_type",
+"old": null,
+"new": "measurement_primary",
+"changed": true,
+"dry_run": false
+},
+"am193root_ref_id": {
+"extraction_id": 193,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-00468",
+"changed": true,
+"dry_run": false
+},
+"ln193MOB": {
+"link_id": 14112,
+"extraction_id": 193,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": 178,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln193d465": {
+"link_id": 14113,
+"extraction_id": 193,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln193A-REACH": {
+"link_id": 14114,
+"extraction_id": 193,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am194": {
+"extraction_id": 194,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am194measurement_paradigm": {
+"extraction_id": 194,
+"field": "measurement_paradigm",
+"old": null,
+"new": "swept_path_dynamic",
+"changed": true,
+"dry_run": false
+},
+"am194device_class": {
+"extraction_id": 194,
+"field": "device_class",
+"old": null,
+"new": "scooter",
+"changed": true,
+"dry_run": false
+},
+"am194root_type": {
+"extraction_id": 194,
+"field": "root_type",
+"old": null,
+"new": "measurement_primary",
+"changed": true,
+"dry_run": false
+},
+"am194root_ref_id": {
+"extraction_id": 194,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-00468",
+"changed": true,
+"dry_run": false
+},
+"ln194MOB": {
+"link_id": 14115,
+"extraction_id": 194,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": 179,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln194d465": {
+"link_id": 14116,
+"extraction_id": 194,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln194A-REACH": {
+"link_id": 14117,
+"extraction_id": 194,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am195": {
+"extraction_id": 195,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am195measurement_paradigm": {
+"extraction_id": 195,
+"field": "measurement_paradigm",
+"old": null,
+"new": "swept_path_dynamic",
+"changed": true,
+"dry_run": false
+},
+"am195device_class": {
+"extraction_id": 195,
+"field": "device_class",
+"old": null,
+"new": "mixed",
+"changed": true,
+"dry_run": false
+},
+"am195root_type": {
+"extraction_id": 195,
+"field": "root_type",
+"old": null,
+"new": "measurement_primary",
+"changed": true,
+"dry_run": false
+},
+"am195root_ref_id": {
+"extraction_id": 195,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-00468",
+"changed": true,
+"dry_run": false
+},
+"ln195MOB": {
+"link_id": 14118,
+"extraction_id": 195,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": 180,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln195d465": {
+"link_id": 14119,
+"extraction_id": 195,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln195A-REACH": {
+"link_id": 14120,
+"extraction_id": 195,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am196": {
+"extraction_id": 196,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am196measurement_paradigm": {
+"extraction_id": 196,
+"field": "measurement_paradigm",
+"old": null,
+"new": "swept_path_dynamic",
+"changed": true,
+"dry_run": false
+},
+"am196device_class": {
+"extraction_id": 196,
+"field": "device_class",
+"old": null,
+"new": "mixed",
+"changed": true,
+"dry_run": false
+},
+"am196root_type": {
+"extraction_id": 196,
+"field": "root_type",
+"old": null,
+"new": "measurement_primary",
+"changed": true,
+"dry_run": false
+},
+"am196root_ref_id": {
+"extraction_id": 196,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-00468",
+"changed": true,
+"dry_run": false
+},
+"ln196MOB": {
+"link_id": 14121,
+"extraction_id": 196,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": 181,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln196d465": {
+"link_id": 14122,
+"extraction_id": 196,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln196A-REACH": {
+"link_id": 14123,
+"extraction_id": 196,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am197": {
+"extraction_id": 197,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am197measurement_paradigm": {
+"extraction_id": 197,
+"field": "measurement_paradigm",
+"old": null,
+"new": "swept_path_dynamic",
+"changed": true,
+"dry_run": false
+},
+"am197device_class": {
+"extraction_id": 197,
+"field": "device_class",
+"old": null,
+"new": "mixed",
+"changed": true,
+"dry_run": false
+},
+"am197root_type": {
+"extraction_id": 197,
+"field": "root_type",
+"old": null,
+"new": "measurement_primary",
+"changed": true,
+"dry_run": false
+},
+"am197root_ref_id": {
+"extraction_id": 197,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-00468",
+"changed": true,
+"dry_run": false
+},
+"ln197MOB": {
+"link_id": 14124,
+"extraction_id": 197,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": 182,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln197d465": {
+"link_id": 14125,
+"extraction_id": 197,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln197A-REACH": {
+"link_id": 14126,
+"extraction_id": 197,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am219": {
+"extraction_id": 219,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am219measurement_paradigm": {
+"extraction_id": 219,
+"field": "measurement_paradigm",
+"old": null,
+"new": "swept_path_dynamic",
+"changed": true,
+"dry_run": false
+},
+"am219device_class": {
+"extraction_id": 219,
+"field": "device_class",
+"old": null,
+"new": "mixed",
+"changed": true,
+"dry_run": false
+},
+"am219root_type": {
+"extraction_id": 219,
+"field": "root_type",
+"old": null,
+"new": "measurement_primary",
+"changed": true,
+"dry_run": false
+},
+"am219root_ref_id": {
+"extraction_id": 219,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-00468",
+"changed": true,
+"dry_run": false
+},
+"ln219MOB": {
+"link_id": 14127,
+"extraction_id": 219,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": 204,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln219d465": {
+"link_id": 14128,
+"extraction_id": 219,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln219A-REACH": {
+"link_id": 14129,
+"extraction_id": 219,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am220": {
+"extraction_id": 220,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am220measurement_paradigm": {
+"extraction_id": 220,
+"field": "measurement_paradigm",
+"old": null,
+"new": "swept_path_dynamic",
+"changed": true,
+"dry_run": false
+},
+"am220device_class": {
+"extraction_id": 220,
+"field": "device_class",
+"old": null,
+"new": "scooter",
+"changed": true,
+"dry_run": false
+},
+"am220root_type": {
+"extraction_id": 220,
+"field": "root_type",
+"old": null,
+"new": "measurement_primary",
+"changed": true,
+"dry_run": false
+},
+"am220root_ref_id": {
+"extraction_id": 220,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-00468",
+"changed": true,
+"dry_run": false
+},
+"ln220MOB": {
+"link_id": 14130,
+"extraction_id": 220,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": 205,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln220d465": {
+"link_id": 14131,
+"extraction_id": 220,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln220A-REACH": {
+"link_id": 14132,
+"extraction_id": 220,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am216": {
+"extraction_id": 216,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am216measurement_paradigm": {
+"extraction_id": 216,
+"field": "measurement_paradigm",
+"old": null,
+"new": "field_observation",
+"changed": true,
+"dry_run": false
+},
+"am216device_class": {
+"extraction_id": 216,
+"field": "device_class",
+"old": null,
+"new": "mixed",
+"changed": true,
+"dry_run": false
+},
+"am216root_type": {
+"extraction_id": 216,
+"field": "root_type",
+"old": null,
+"new": "measurement_primary",
+"changed": true,
+"dry_run": false
+},
+"am216root_ref_id": {
+"extraction_id": 216,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-00468",
+"changed": true,
+"dry_run": false
+},
+"ln216MOB": {
+"link_id": 14133,
+"extraction_id": 216,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": 201,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln216d465": {
+"link_id": 14134,
+"extraction_id": 216,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln216A-REACH": {
+"link_id": 14135,
+"extraction_id": 216,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am217": {
+"extraction_id": 217,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am217measurement_paradigm": {
+"extraction_id": 217,
+"field": "measurement_paradigm",
+"old": null,
+"new": "instrumented_physical_measurement",
+"changed": true,
+"dry_run": false
+},
+"am217device_class": {
+"extraction_id": 217,
+"field": "device_class",
+"old": null,
+"new": "mixed",
+"changed": true,
+"dry_run": false
+},
+"am217root_type": {
+"extraction_id": 217,
+"field": "root_type",
+"old": null,
+"new": "measurement_primary",
+"changed": true,
+"dry_run": false
+},
+"am217root_ref_id": {
+"extraction_id": 217,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-00468",
+"changed": true,
+"dry_run": false
+},
+"ln217MOB": {
+"link_id": 14136,
+"extraction_id": 217,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": 202,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln217d440": {
+"link_id": 14137,
+"extraction_id": 217,
+"lens": "icf_code",
+"code": "d440",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln217A-PRECISION": {
+"link_id": 14138,
+"extraction_id": 217,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am218": {
+"extraction_id": 218,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am218measurement_paradigm": {
+"extraction_id": 218,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"am218device_class": {
+"extraction_id": 218,
+"field": "device_class",
+"old": null,
+"new": "mixed",
+"changed": true,
+"dry_run": false
+},
+"am218root_type": {
+"extraction_id": 218,
+"field": "root_type",
+"old": null,
+"new": "measurement_primary",
+"changed": true,
+"dry_run": false
+},
+"am218root_ref_id": {
+"extraction_id": 218,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-00468",
+"changed": true,
+"dry_run": false
+},
+"ln218MOB": {
+"link_id": 14139,
+"extraction_id": 218,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": 203,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln218d445": {
+"link_id": 14140,
+"extraction_id": 218,
+"lens": "icf_code",
+"code": "d445",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln218A-REACH": {
+"link_id": 14141,
+"extraction_id": 218,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am218e": {
+"extraction_id": 218,
+"field": "echo_of",
+"old": null,
+"new": "ADA-ABA Accessibility Guidelines",
+"changed": true,
+"dry_run": false
+},
+"credit": {
+"ref_id": "REF-01195",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Ruhe, Carsten"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Jaggo, Thomas"
+}
+],
+"dry_run": false
+},
+"blk": {
+"relation_id": 548,
+"from_extraction_id": 4089,
+"relation": "condition_on",
+"dry_run": false
+},
+"ls REF-00468 reach-range-and-accessible-controls": {
+"ref_id": "REF-00468",
+"slug": "reach-range-and-accessible-controls",
+"local_ref_id": "AWM-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Reach to the front and side, floor space for reaching, forces of controls (3.3.14, 3.3.15, 4.3.6 to 4.3.8).",
+"dry_run": false
+},
+"ls REF-00468 manoeuvring-footprint-vs-turning-radius-methodology": {
+"ref_id": "REF-00468",
+"slug": "manoeuvring-footprint-vs-turning-radius-methodology",
+"local_ref_id": "AWM-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Room for four kinds of turn, measured with 495 people (3.3.10 to 3.3.13, 4.3.5).",
+"dry_run": false
+},
+"ls REF-00468 mobility-built-environment": {
+"ref_id": "REF-00468",
+"slug": "mobility-built-environment",
+"local_ref_id": "AWM-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Sizes, turns and reach of people in wheelchairs and on scooters.",
+"dry_run": false
+},
+"ls REF-00468 threshold-door-hardware": {
+"ref_id": "REF-00468",
+"slug": "threshold-door-hardware",
+"local_ref_id": "AWM-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Width, latch side, closers and force of doors (3.3.16, 4.3.9).",
+"dry_run": false
+},
+"ls REF-00468 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-00468",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "AWM-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Seat heights for moving over and room for knees under basins (4.3.2, 4.3.4).",
+"dry_run": false
+},
+"ls REF-00468 residential-kitchen-and-task-surfaces": {
+"ref_id": "REF-00468",
+"slug": "residential-kitchen-and-task-surfaces",
+"local_ref_id": "AWM-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Room for knees and feet under counters and tables (4.3.4).",
+"dry_run": false
+},
+"ls REF-00468 upper-limb-impairment-built-environment": {
+"ref_id": "REF-00468",
+"slug": "upper-limb-impairment-built-environment",
+"local_ref_id": "AWM-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Grip strength and the force of controls (3.3.14, 4.3.8).",
+"dry_run": false
+},
+"ls REF-01194 deaf-acoustic-built-environment": {
+"ref_id": "REF-01194",
+"slug": "deaf-acoustic-built-environment",
+"local_ref_id": "DAGA-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "How echo in a hall worsens speech understanding with cochlear implants.",
+"dry_run": false
+},
+"ls REF-01194 room-acoustic-performance": {
+"ref_id": "REF-01194",
+"slug": "room-acoustic-performance",
+"local_ref_id": "DAGA-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "A hall that keeps the German standard still disturbs speech understanding.",
+"dry_run": false
+},
+"ls REF-01195 deaf-acoustic-built-environment": {
+"ref_id": "REF-01195",
+"slug": "deaf-acoustic-built-environment",
+"local_ref_id": "DCIG-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Advice of people with cochlear implants for public offices.",
+"dry_run": false
+},
+"ls REF-01195 counter-intercom-communication-access": {
+"ref_id": "REF-01195",
+"slug": "counter-intercom-communication-access",
+"local_ref_id": "DCIG-01",
+"slug_status": "STUB",
+"action": "inserted",
+"relevance_note": "Counters, glass, intercoms and hearing loops.",
+"dry_run": false
+},
+"ls REF-01195 assistive-listening-systems": {
+"ref_id": "REF-01195",
+"slug": "assistive-listening-systems",
+"local_ref_id": "DCIG-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Where hearing loops and other systems belong.",
+"dry_run": false
+},
+"ls REF-01195 visual-alerting-and-wayfinding-light": {
+"ref_id": "REF-01195",
+"slug": "visual-alerting-and-wayfinding-light",
+"local_ref_id": "DCIG-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Alarms and calls that can be seen.",
+"dry_run": false
+},
+"tiREF-01194": {
+"translation_id": 2870,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tiREF-01195": {
+"translation_id": 2871,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"fwd": {
+"exec_id": 545,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"f1": {
+"candidate_id": "710",
+"dry_run": false
+},
+"f2": {
+"candidate_id": "711",
+"dry_run": false
+},
+"f3": {
+"candidate_id": "712",
+"dry_run": false
+},
+"f4": {
+"candidate_id": "713",
+"dry_run": false
+},
+"f5": {
+"candidate_id": "714",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01196",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01197",
+"dry_run": false
+},
+"l3": {
+"ref_id": "REF-01198",
+"dry_run": false
+},
+"l4": {
+"ref_id": "REF-01199",
+"dry_run": false
+},
+"l5": {
+"ref_id": "REF-01200",
+"dry_run": false
+},
+"l6": {
+"ref_id": "REF-01201",
+"dry_run": false
+},
+"l7": {
+"ref_id": "REF-01202",
+"dry_run": false
+},
+"mAb": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false,
+"deferral_still_standing": "Not run in this batch, by choice: the batch's scope was the turning and passage figures of this report and the three non-English code readings. Backward: the bibliography (PDF pages 159-173, persisted in e664fb2f8174f4f8-full-text.txt) is ready to mine and includes the Canadian UDI study and BS 8300 research the report compares against. Forward: no citation-index query was made. The deferral is assigned to the next batch (GAP-025 mechanism)."
+},
+"mAf": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false,
+"deferral_still_standing": "Not run in this batch, by choice: the batch's scope was the turning and passage figures of this report and the three non-English code readings. Backward: the bibliography (PDF pages 159-173, persisted in e664fb2f8174f4f8-full-text.txt) is ready to mine and includes the Canadian UDI study and BS 8300 research the report compares against. Forward: no citation-index query was made. The deferral is assigned to the next batch (GAP-025 mechanism)."
+},
+"mWb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mWf": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"mCb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mCf": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0057",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0058",
+"dry_run": false
+},
+"con3": {
+"con_id": "CON-0059",
+"dry_run": false
+},
+"con4": {
+"con_id": "CON-0060",
+"dry_run": false
+},
+"conf1": {
+"conflict_id": "CONF-0007",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-951",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-952",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-953",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-954",
+"dry_run": false
+},
+"g6": {
+"gap_id": "GAP-955",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-956",
+"dry_run": false
+}
+}

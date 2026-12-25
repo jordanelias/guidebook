@@ -1,0 +1,121 @@
+{
+"c60": {
+"table": "connections",
+"con_id": "CON-0060",
+"was": {
+"description": "Echo and noise add up for people with cochlear implants. From no echo to an echo of half a second they needed 2 to 3 dB more speech over the noise to understand half of it, about as much more as hearing people did; but at every amount of echo they needed about 4.5 dB more than the hearing people, who were also much younger. A limit for noise and a limit for echo cannot be judged apart. || CORRECTED 2026-12-24 by session_2026-12-24-research-run-13-topics-de: rewritten: Critic, pass 37, point 2 and 6 of the report: the ages of the two groups and the like worsening of both were left out."
+},
+"now": {
+"description": "Echo and noise add up for people with cochlear implants. With an echo of half a second speech had to be 2 to 3 dB louder over the noise than with no echo for them to understand half of it, about the same worsening as for hearing people; but with every amount of echo, and with none, speech had to be about 4.5 dB louder for them than for the hearing people, who were also much younger. A limit for noise and a limit for echo cannot be judged apart."
+},
+"dry_run": false
+},
+"g954": {
+"gap_id": "GAP-954",
+"appended": true,
+"status": "OPEN",
+"chars": 1187
+},
+"l12246": {
+"table": "extraction_lens_links",
+"link_id": 12246,
+"was": {
+"basis_reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+},
+"now": {
+"basis_reason": "The section is headed 'Urinals for Persons with Ambulant Mobility Impairment'."
+},
+"dry_run": false
+},
+"l12247": {
+"table": "extraction_lens_links",
+"link_id": 12247,
+"was": {
+"basis_reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+},
+"now": {
+"basis_reason": "The section is headed 'Urinals for Persons with Ambulant Mobility Impairment'."
+},
+"dry_run": false
+},
+"l12248": {
+"table": "extraction_lens_links",
+"link_id": 12248,
+"was": {
+"basis_reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+},
+"now": {
+"basis_reason": "The section is headed 'Urinals for Persons with Ambulant Mobility Impairment'."
+},
+"dry_run": false
+},
+"l14157": {
+"table": "extraction_lens_links",
+"link_id": 14157,
+"was": {
+"basis_reason": "Typically concerns people who walk with difficulty or with an aid and need a hold while standing"
+},
+"now": {
+"basis_reason": "The section is headed 'Urinals for Persons with Ambulant Mobility Impairment'."
+},
+"dry_run": false
+},
+"l14158": {
+"table": "extraction_lens_links",
+"link_id": 14158,
+"was": {
+"basis_reason": "Typically concerns people who walk with difficulty or with an aid and need a hold while standing"
+},
+"now": {
+"basis_reason": "The section is headed 'Urinals for Persons with Ambulant Mobility Impairment'."
+},
+"dry_run": false
+},
+"l14159": {
+"table": "extraction_lens_links",
+"link_id": 14159,
+"was": {
+"basis_reason": "Typically concerns people who walk with difficulty or with an aid and need a hold while standing"
+},
+"now": {
+"basis_reason": "The section is headed 'Urinals for Persons with Ambulant Mobility Impairment'."
+},
+"dry_run": false
+},
+"o97": {
+"adjudication_id": 1139,
+"outcome": "NAMES-EXISTING",
+"contested": true
+},
+"a97": {
+"term_id": "TERM-003",
+"alias": "turning clearance",
+"language": "en",
+"route": "observation",
+"form_id": 3268,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"o98": {
+"adjudication_id": 1140,
+"outcome": "NAMES-EXISTING",
+"contested": true
+},
+"a98": {
+"term_id": "TERM-002",
+"alias": "90-degree turning width",
+"language": "en",
+"route": "observation",
+"form_id": 3269,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

@@ -1,0 +1,773 @@
+{
+"cc102": {
+"table": "term_aliases",
+"form_id": 102,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "SYNONYM"
+},
+"dry_run": false
+},
+"cc88": {
+"table": "term_aliases",
+"form_id": 88,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "SYNONYM"
+},
+"dry_run": false
+},
+"d300": {
+"term_id": "TERM-300",
+"field": "definition",
+"changed": true
+},
+"ecall.obs": {
+"observation_id": 1087,
+"created": true,
+"verbatim": "scoped"
+},
+"ecall.term": {
+"term_id": "TERM-515",
+"canonical_en": "emergency call button",
+"adjudication_id": 1105,
+"from_surface_form": "Notrufknöpfe",
+"from_ref_id": "REF-01195",
+"form_id": 3236,
+"form": "Notrufknöpfe",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ecall.decl": {
+"term_id": "TERM-515",
+"canonical_en": "emergency call button",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-13-topics-de",
+"dry_run": false
+},
+"mark.obs": {
+"observation_id": 1088,
+"created": true,
+"verbatim": "scoped"
+},
+"mark.term": {
+"term_id": "TERM-516",
+"canonical_en": "counter or room marked as good to hear in",
+"adjudication_id": 1106,
+"from_surface_form": "besonders hörgerecht",
+"from_ref_id": "REF-01195",
+"form_id": 3237,
+"form": "besonders hörgerecht",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"mark.decl": {
+"term_id": "TERM-516",
+"canonical_en": "counter or room marked as good to hear in",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-13-topics-de",
+"dry_run": false
+},
+"cfh clear floor space.obs": {
+"observation_id": 1089,
+"created": true,
+"verbatim": "scoped"
+},
+"cfh clear floor space.adj": {
+"adjudication_id": 1107,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"cfh clear floor space.alias": {
+"term_id": "TERM-168",
+"alias": "clear floor space",
+"language": "en",
+"route": "observation",
+"form_id": 3238,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"t360m 360-degree turn.obs": {
+"observation_id": 1090,
+"created": true,
+"verbatim": "scoped"
+},
+"t360m 360-degree turn.adj": {
+"adjudication_id": 1108,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"t360m 360-degree turn.alias": {
+"term_id": "TERM-003",
+"alias": "360-degree turn",
+"language": "en",
+"route": "observation",
+"form_id": 3239,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"kh Knee clearance height.obs": {
+"observation_id": 1091,
+"created": true,
+"verbatim": "scoped"
+},
+"kh Knee clearance height.adj": {
+"adjudication_id": 1109,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"kh Knee clearance height.alias": {
+"term_id": "TERM-111",
+"alias": "Knee clearance height",
+"language": "en",
+"route": "observation",
+"form_id": 3240,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"th Toe clearance height.obs": {
+"observation_id": 1092,
+"created": true,
+"verbatim": "scoped"
+},
+"th Toe clearance height.adj": {
+"adjudication_id": 1110,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"th Toe clearance height.alias": {
+"term_id": "TERM-111",
+"alias": "Toe clearance height",
+"language": "en",
+"route": "observation",
+"form_id": 3241,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"kd Knee clearance depth.obs": {
+"observation_id": 1093,
+"created": true,
+"verbatim": "scoped"
+},
+"kd Knee clearance depth.adj": {
+"adjudication_id": 1111,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"kd Knee clearance depth.alias": {
+"term_id": "TERM-166",
+"alias": "Knee clearance depth",
+"language": "en",
+"route": "observation",
+"form_id": 3242,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"td Toe clearance depth.obs": {
+"observation_id": 1094,
+"created": true,
+"verbatim": "scoped"
+},
+"td Toe clearance depth.adj": {
+"adjudication_id": 1112,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"td Toe clearance depth.alias": {
+"term_id": "TERM-166",
+"alias": "Toe clearance depth",
+"language": "en",
+"route": "observation",
+"form_id": 3243,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rsl side reach.obs": {
+"observation_id": 1095,
+"created": true,
+"verbatim": "scoped"
+},
+"rsl side reach.adj": {
+"adjudication_id": 1113,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rsl side reach.alias": {
+"term_id": "TERM-108",
+"alias": "side reach",
+"language": "en",
+"route": "observation",
+"form_id": 3244,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"fpow operating force.obs": {
+"observation_id": 1096,
+"created": true,
+"verbatim": "scoped"
+},
+"fpow operating force.adj": {
+"adjudication_id": 1114,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"fpow operating force.alias": {
+"term_id": "TERM-005",
+"alias": "operating force",
+"language": "en",
+"route": "observation",
+"form_id": 3245,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"dw clear opening.obs": {
+"observation_id": 1097,
+"created": true,
+"verbatim": "scoped"
+},
+"dw clear opening.adj": {
+"adjudication_id": 1115,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"dw clear opening.alias": {
+"term_id": "TERM-021",
+"alias": "clear opening",
+"language": "en",
+"route": "observation",
+"form_id": 3246,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"dlath latch side clearance.obs": {
+"observation_id": 1098,
+"created": true,
+"verbatim": "scoped"
+},
+"dlath latch side clearance.adj": {
+"adjudication_id": 1116,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"dlath latch side clearance.alias": {
+"term_id": "TERM-113",
+"alias": "latch side clearance",
+"language": "en",
+"route": "observation",
+"form_id": 3247,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"daut automated door.obs": {
+"observation_id": 1099,
+"created": true,
+"verbatim": "scoped"
+},
+"daut automated door.adj": {
+"adjudication_id": 1117,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"daut automated door.alias": {
+"term_id": "TERM-130",
+"alias": "automated door",
+"language": "en",
+"route": "observation",
+"form_id": 3248,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"adj adjustable and adaptable counters.obs": {
+"observation_id": 1100,
+"created": true,
+"verbatim": "scoped"
+},
+"adj adjustable and adaptable counters.adj": {
+"adjudication_id": 1118,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"adj adjustable and adaptable counters.alias": {
+"term_id": "TERM-265",
+"alias": "adjustable and adaptable counters",
+"language": "en",
+"route": "observation",
+"form_id": 3249,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"d5 Nachhallzeit.obs": {
+"observation_id": 1101,
+"created": true,
+"verbatim": "scoped"
+},
+"d5 Nachhallzeit.adj": {
+"adjudication_id": 1119,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"d5 Nachhallzeit.alias": {
+"term_id": "TERM-007",
+"alias": "Nachhallzeit",
+"language": "de",
+"route": "observation",
+"form_id": 102,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"dh Sprachverstehen.obs": {
+"observation_id": 1102,
+"created": true,
+"verbatim": "scoped"
+},
+"dh Sprachverstehen.adj": {
+"adjudication_id": 1120,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"dh Sprachverstehen.alias": {
+"term_id": "TERM-050",
+"alias": "Sprachverstehen",
+"language": "de",
+"route": "observation",
+"form_id": 3250,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"snr dB SNR.obs": {
+"observation_id": 1103,
+"created": true,
+"verbatim": "scoped"
+},
+"snr dB SNR.adj": {
+"adjudication_id": 1121,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"snr dB SNR.alias": {
+"term_id": "TERM-374",
+"alias": "dB SNR",
+"language": "de",
+"route": "observation",
+"form_id": 3251,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"dist Entfernung.obs": {
+"observation_id": 1104,
+"created": true,
+"verbatim": "scoped"
+},
+"dist Entfernung.adj": {
+"adjudication_id": 1122,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"dist Entfernung.alias": {
+"term_id": "TERM-396",
+"alias": "Entfernung",
+"language": "de",
+"route": "observation",
+"form_id": 3252,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-125"
+],
+"seed_matches": [],
+"dry_run": false
+},
+"open Informationstresen.obs": {
+"observation_id": 1105,
+"created": true,
+"verbatim": "scoped"
+},
+"open Informationstresen.adj": {
+"adjudication_id": 1123,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"open Informationstresen.alias": {
+"term_id": "TERM-226",
+"alias": "Informationstresen",
+"language": "de",
+"route": "observation",
+"form_id": 3253,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"loopg Induktionsschleife.obs": {
+"observation_id": 1106,
+"created": true,
+"verbatim": "scoped"
+},
+"loopg Induktionsschleife.adj": {
+"adjudication_id": 1124,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"loopg Induktionsschleife.alias": {
+"term_id": "TERM-006",
+"alias": "Induktionsschleife",
+"language": "de",
+"route": "observation",
+"form_id": 88,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"lip Sichtbarkeit des Mundbildes.obs": {
+"observation_id": 1107,
+"created": true,
+"verbatim": "scoped"
+},
+"lip Sichtbarkeit des Mundbildes.adj": {
+"adjudication_id": 1125,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lip Sichtbarkeit des Mundbildes.alias": {
+"term_id": "TERM-460",
+"alias": "Sichtbarkeit des Mundbildes",
+"language": "de",
+"route": "observation",
+"form_id": 3254,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"call Nummern-Anzeige.obs": {
+"observation_id": 1108,
+"created": true,
+"verbatim": "scoped"
+},
+"call Nummern-Anzeige.adj": {
+"adjudication_id": 1126,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"call Nummern-Anzeige.alias": {
+"term_id": "TERM-169",
+"alias": "Nummern-Anzeige",
+"language": "de",
+"route": "observation",
+"form_id": 3255,
+"alias_type": "NARROWER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"wall Schallschutz.obs": {
+"observation_id": 1109,
+"created": true,
+"verbatim": "scoped"
+},
+"wall Schallschutz.adj": {
+"adjudication_id": 1127,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"wall Schallschutz.alias": {
+"term_id": "TERM-145",
+"alias": "Schallschutz",
+"language": "de",
+"route": "observation",
+"form_id": 3256,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"absr Schallabsorptionsmaterialien.obs": {
+"observation_id": 1110,
+"created": true,
+"verbatim": "scoped"
+},
+"absr Schallabsorptionsmaterialien.adj": {
+"adjudication_id": 1128,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"absr Schallabsorptionsmaterialien.alias": {
+"term_id": "TERM-049",
+"alias": "Schallabsorptionsmaterialien",
+"language": "de",
+"route": "observation",
+"form_id": 3257,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"felt Filzgleiter.obs": {
+"observation_id": 1111,
+"created": true,
+"verbatim": "scoped"
+},
+"felt Filzgleiter.adj": {
+"adjudication_id": 1129,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"felt Filzgleiter.alias": {
+"term_id": "TERM-300",
+"alias": "Filzgleiter",
+"language": "de",
+"route": "observation",
+"form_id": 3258,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"carp Teppichboden.obs": {
+"observation_id": 1112,
+"created": true,
+"verbatim": "scoped"
+},
+"carp Teppichboden.adj": {
+"adjudication_id": 1130,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"carp Teppichboden.alias": {
+"term_id": "TERM-137",
+"alias": "Teppichboden",
+"language": "de",
+"route": "observation",
+"form_id": 3259,
+"alias_type": "NARROWER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"als Übertragungsanlagen.obs": {
+"observation_id": 1113,
+"created": true,
+"verbatim": "scoped"
+},
+"als Übertragungsanlagen.adj": {
+"adjudication_id": 1131,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"als Übertragungsanlagen.alias": {
+"term_id": "TERM-399",
+"alias": "Übertragungsanlagen",
+"language": "de",
+"route": "observation",
+"form_id": 3260,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"writ leichter, allgemein verständlicher Sprache.obs": {
+"observation_id": 1114,
+"created": true,
+"verbatim": "scoped"
+},
+"writ leichter, allgemein verständlicher Sprache.adj": {
+"adjudication_id": 1132,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"writ leichter, allgemein verständlicher Sprache.alias": {
+"term_id": "TERM-086",
+"alias": "leichter, allgemein verständlicher Sprache",
+"language": "de",
+"route": "observation",
+"form_id": 3261,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"fire optischen Signalfunktion.obs": {
+"observation_id": 1115,
+"created": true,
+"verbatim": "scoped"
+},
+"fire optischen Signalfunktion.adj": {
+"adjudication_id": 1133,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"fire optischen Signalfunktion.alias": {
+"term_id": "TERM-013",
+"alias": "optischen Signalfunktion",
+"language": "de",
+"route": "observation",
+"form_id": 3262,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"two Zwei-Sinne-Prinzip.obs": {
+"observation_id": 1116,
+"created": true,
+"verbatim": "scoped"
+},
+"two Zwei-Sinne-Prinzip.adj": {
+"adjudication_id": 1134,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"two Zwei-Sinne-Prinzip.alias": {
+"term_id": "TERM-128",
+"alias": "Zwei-Sinne-Prinzip",
+"language": "de",
+"route": "observation",
+"form_id": 3263,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"win schalldämmende Fenster und Türen.obs": {
+"observation_id": 1117,
+"created": true,
+"verbatim": "scoped"
+},
+"win schalldämmende Fenster und Türen.adj": {
+"adjudication_id": 1135,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"win schalldämmende Fenster und Türen.alias": {
+"term_id": "TERM-145",
+"alias": "schalldämmende Fenster und Türen",
+"language": "de",
+"route": "observation",
+"form_id": 3264,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"nois Geräusche.obs": {
+"observation_id": 1118,
+"created": true,
+"verbatim": "scoped"
+},
+"nois Geräusche.adj": {
+"adjudication_id": 1136,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"nois Geräusche.alias": {
+"term_id": "TERM-096",
+"alias": "Geräusche",
+"language": "de",
+"route": "observation",
+"form_id": 3265,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

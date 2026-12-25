@@ -1,0 +1,490 @@
+[
+{
+"id": 216,
+"measure_or_provision": "door width: Clear opening width of accessible door",
+"value": "860",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "clear opening of a doorway",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.9",
+"quote": "Adopting a clear opening width of 860 mm (34 in.) would accommodate the widest occupied devices in our sample.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 217,
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "9",
+"unit": "N",
+"comparator": "<=",
+"role": "claim",
+"setting": "small controls and hardware worked with a pinch grip",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.8",
+"quote": "For small controls and hardware that normally would be operated with pinch grips, the maximum operating force should be 2 lbf (9 N).",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 218,
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "22.2",
+"unit": "N",
+"comparator": "<=",
+"role": "claim",
+"setting": "opening doors; the report says the limit was set by what door closers can do",
+"where": "Anthropometry of Wheeled Mobility Project Final Report, section 4.3.8",
+"quote": "The 5 lbf (22.2 N) maximum force could be retained for operating forces for opening doors.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4108,
+"key": "a.cfr",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1430",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "floor before a switch, socket or other thing to be reached, centred on it",
+"where": "4.3.7, PDF p. 108 (report p. 104)",
+"quote": "For all other reach tasks, a square clear floor space, 1430 mm x 1430 mm (56 x 56 in.) should be provided, centered on the target.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4109,
+"key": "a.cfb",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "the universal clear floor space for reach (see accommodation model) should be provided and centered on the target",
+"role": "claim",
+"setting": "floor before a cash machine or other place where reaching is needed to do the task",
+"where": "4.3.7, PDF p. 108 (report p. 104)",
+"quote": "Where reaching is critical for completing a task, e.g. an ATM machine, the universal clear floor space for reach (see accommodation model) should be provided and centered on the target.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4120,
+"key": "a.rf",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "600",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "reach to the front with nothing in the way; at this height 71 percent of manual, 52 percent of powered wheelchair users and 38 percent of scooter users still reached beyond their feet",
+"where": "3.3.15.1, PDF p. 70 (report p. 66)",
+"quote": "The lower limit of the U.S. standard would need to be raised from 380 mm (15 in.) to at least 600 mm (23.6 in.) in order to accommodate over 70%, 50% and 38% of our study’s manual wheelchair users, powered chair users and scooter users, respectively.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4121,
+"key": "a.rs",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "700 to 1400",
+"unit": "mm",
+"comparator": "between",
+"role": "finding",
+"setting": "reach to the side with nothing in the way; over 90 percent of wheelchair users and over 80 percent of scooter users",
+"where": "3.3.15.2, PDF p. 72 (report p. 68)",
+"quote": "In order to accommodate over 90% of the manual and powered chair users, and over 80% of the scooter users in our sample, a shift from 380-1220 mm (15-48 in.) to 700-1400 mm (27.5-55 in.) is needed.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4122,
+"key": "a.rsl",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "700",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "lowest control within reach to the side; to be asked only of controls and devices needed for the service of a building",
+"where": "4.3.6, PDF p. 105 (report p. 101)",
+"quote": "The lower limit of side reach should be increased to 700 mm (28 in.).",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4123,
+"key": "a.rsh",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "1220",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "highest control within reach to the side with nothing in the way; reached by 99, 95 and 96 percent of manual wheelchair, powered wheelchair and scooter users, so the report would keep it",
+"where": "4.3.6, PDF p. 104 (report p. 100)",
+"quote": "The upper height limit in the current ADA-ABA standard for unobstructed side reach, 1220 mm (48 in.) will accommodate the 99th, 95th and 96th percentile of manual wheelchair,",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4124,
+"key": "a.rlow",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "only 48% of manual wheelchair users, 32% of power wheelchair users and 22% of scooter users could complete a reach",
+"role": "finding",
+"setting": "reach to the side at 500 to 600 mm above the floor, a height the American standard allows",
+"where": "3.3.15.2, PDF p. 72 (report p. 68)",
+"quote": "For heights of 500-600 mm only 48% of manual wheelchair users, 32% of power wheelchair users and 22% of scooter users could complete a reach beyond the most lateral portion of their WhMD.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4125,
+"key": "a.robr",
+"measure_or_provision": "reach depth: Horizontal distance over a surface or into a fitting across which a person must reach.",
+"value": "the recommended maximum depth of 610 mm (24 in.) obstruction would need to be reduced significantly",
+"role": "claim",
+"setting": "reach to the side across an obstacle",
+"where": "3.3.15.3, PDF p. 74 (report p. 70)",
+"quote": "the recommended maximum depth of 610 mm (24 in.) obstruction would need to be reduced significantly in order to accommodate a majority of our study’s WhMD users.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4126,
+"key": "a.rside",
+"measure_or_provision": "room to come close in a wheelchair: That there is floor space before a bath, counter or machine, or inside a room, in which a wheelchair user comes close or turns; no size is given.",
+"value": "Side reach access is far more preferable to forward reach access",
+"role": "claim",
+"setting": "controls and other things on a wall",
+"where": "4.3.6, PDF p. 104 (report p. 100)",
+"quote": "Side reach access is far more preferable to forward reach access, which is quite restricted among the wheelchair user population.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4127,
+"key": "a.rknee",
+"measure_or_provision": "room to come close in a wheelchair: That there is floor space before a bath, counter or machine, or inside a room, in which a wheelchair user comes close or turns; no size is given.",
+"value": "knee clearance should be provided that allows an individual to extend their legs and front part of their wheelchair beyond the plane on which the target is located",
+"role": "claim",
+"setting": "controls and other things that can be reached only from the front",
+"where": "4.3.6, PDF p. 104 (report p. 100)",
+"quote": "When forward reach is the only alternative, knee clearance should be provided that allows an individual to extend their legs and front part of their wheelchair beyond the plane on which the target is located.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4128,
+"key": "a.rlift",
+"measure_or_provision": "storage reached from a wheelchair: Wardrobes, cupboards and rails in a home that a person using a wheelchair or rollator can come up to, open and reach into.",
+"value": "avoid designs that require people to reach to objects above counter height",
+"role": "claim",
+"setting": "places where things are lifted, such as shelves and cupboards",
+"where": "4.3.6, PDF p. 105 (report p. 101)",
+"quote": "When designing environments for tasks that require lifting objects, avoid designs that require people to reach to objects above counter height.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4129,
+"key": "a.rstor",
+"measure_or_provision": "storage reached from a wheelchair: Wardrobes, cupboards and rails in a home that a person using a wheelchair or rollator can come up to, open and reach into.",
+"value": "Adjustable storage units that building occupants can customize to their own needs can improve usability",
+"role": "claim",
+"setting": "shelves and cupboards",
+"where": "4.3.6, PDF p. 105 (report p. 101)",
+"quote": "Adjustable storage units that building occupants can customize to their own needs can improve usability. Devices like sliding shelves that reduce the length of reach tasks are another beneficial strategy.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4131,
+"key": "a.fpow",
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "22",
+"unit": "N",
+"comparator": "<=",
+"role": "claim",
+"setting": "controls and handles worked with the whole hand; for 95 percent of those who could grip at all",
+"where": "4.3.8, PDF p. 112 (report p. 108)",
+"quote": "For other types of operable parts, the upper limit for operating force should be retained at a maximum of 5 lbf (22 N) to accommodate 95% of the sample.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4132,
+"key": "a.fclo",
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "must be set to the lowest operating force possible",
+"role": "claim",
+"setting": "door closers",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"quote": "they must be set to the lowest operating force possible to insure that they accommodate the broadest population.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4133,
+"key": "a.cla",
+"measure_or_provision": "door closer: A device that closes a door by itself.",
+"value": "they reduce the difficulty of the most difficult maneuvering tasks",
+"role": "finding",
+"setting": "door closers: a person need not turn back to shut the door",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"quote": "In fact, they reduce the difficulty of the most difficult maneuvering tasks, i.e. closing maneuver and closing tasks.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4134,
+"key": "a.gprec",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "reduce the need for high precision grip postures and/or pinch forces",
+"role": "claim",
+"setting": "controls, handles and hardware",
+"where": "4.3.8, PDF p. 111 (report p. 107)",
+"quote": "Designers should reduce the need for high precision grip postures and/or pinch forces given the lack of finger dexterity, motor control or pinching capabilities of persons with disabilities.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4135,
+"key": "a.gbr",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "Broader handles and larger gripping surface areas facilitate stronger grips",
+"role": "claim",
+"setting": "handles",
+"where": "4.3.8, PDF p. 111 (report p. 107)",
+"quote": "Broader handles and larger gripping surface areas facilitate stronger grips.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4136,
+"key": "a.glat",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "a lateral pinch is recommended over a thumb‐forefinger tip pinch grip",
+"role": "claim",
+"setting": "small controls that cannot do without a pinch grip",
+"where": "4.3.8, PDF p. 111 (report p. 107)",
+"quote": "a lateral pinch is recommended over a thumb‐forefinger tip pinch grip because a lateral pinch grip provides a larger finger contact surface;",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4137,
+"key": "a.glr",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "should allow for both right‐ and left‐handed operation",
+"role": "claim",
+"setting": "controls and things to be grasped",
+"where": "4.3.8, PDF p. 112 (report p. 108)",
+"quote": "Further, tasks and products that require operation of controls or object grasping should allow for both right‐ and left‐handed operation, given that more than 25% of wheeled mobility device users in this study were left‐hand dominant.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4138,
+"key": "a.gone",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "use by only one hand",
+"role": "claim",
+"setting": "controls",
+"where": "4.3.8, PDF p. 113 (report p. 109)",
+"quote": "Retaining the requirement for use by only one hand.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4139,
+"key": "a.dmax",
+"measure_or_provision": "door width: Clear opening width of accessible door",
+"value": "there is no need to put an upper limit on the size of doors in regulations at this time",
+"role": "claim",
+"setting": "clear opening of a doorway, up to the 1040 mm tested",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"quote": "The findings demonstrate that wider doors are better for accessibility and there is no need to put an upper limit on the size of doors in regulations at this time, although doors wider than this could pose some problems.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4140,
+"key": "a.dlat",
+"measure_or_provision": "handle-side door clearance: Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"value": "457",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "door set back in a wall, beside the latch on the side towards which it opens; whether the 305 mm asked for at other doors is enough the report cannot say",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"quote": "457 mm (18 in.) clearance required in recessed doors is acceptable although we do not have data to demonstrate whether the 305 mm (12 in.) latch clearance on other doors is satisfactory.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4141,
+"key": "a.daut",
+"measure_or_provision": "power-operated door: A door or gate opened or closed by a drive instead of by hand.",
+"value": "at least one automated door at primary entries would be highly desirable",
+"role": "claim",
+"setting": "main entrances of public buildings",
+"where": "4.3.9, PDF p. 115 (report p. 111)",
+"quote": "Requiring at least one automated door at primary entries would be highly desirable.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4142,
+"key": "a.daux",
+"measure_or_provision": "power-operated door: A door or gate opened or closed by a drive instead of by hand.",
+"value": "Automating frequently used doors that are kept closed and require closers will increase accessibility substantially",
+"role": "claim",
+"setting": "doors much used, kept shut and with a closer, outer doors above all",
+"where": "4.3.9, PDF p. 115 (report p. 111)",
+"quote": "Automating frequently used doors that are kept closed and require closers will increase accessibility substantially, especially on exterior doors where the operating forces are higher to conserve energy and insure positive latching.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4143,
+"key": "a.dcl",
+"measure_or_provision": "door closer: A device that closes a door by itself.",
+"value": "electromechanical closer that would not increase opening force would benefit wheelchair users significantly",
+"role": "claim",
+"setting": "door closers; a wish for a product, not a rule for buildings",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"quote": "development of a low cost electromechanical closer that would not increase opening force would benefit wheelchair users significantly.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4184,
+"key": "a.rfh",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "will not be within the reach of a majority of wheeled mobility users, even if the maximum reach height limit were reduced to shoulder height",
+"role": "finding",
+"setting": "things on a wall before a wheelchair user, reached to the front with no room for the feet beneath",
+"where": "4.3.6, PDF p. 104 (report p. 100)",
+"quote": "Targets at locations along the plane of the anterior most point will not be within the reach of a majority of wheeled mobility users, even if the maximum reach height limit were reduced to shoulder height.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4185,
+"key": "a.rob",
+"measure_or_provision": "reach depth: Horizontal distance over a surface or into a fitting across which a person must reach.",
+"value": "610",
+"unit": "mm",
+"role": "finding",
+"setting": "reach to the side across an obstacle, at about the 1170 mm above the floor that the American standard allows",
+"where": "3.3.15.3, PDF p. 74 (report p. 70)",
+"quote": "only 31% of the manual wheelchair users, 24% of the power wheelchair users and 13% of the scooter users could reach 610 mm (24 in.) beyond the most lateral point of the WhMD.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4186,
+"key": "a.fpih",
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "approximately 25% of the WhMD users could not exert a maximum lateral pinch force that exceeded 5 lbf. About 25% of male WhMD users and 50% of female WhMD users could not exert a thumb-forefinger grip that exceeded 5 lbf",
+"role": "finding",
+"setting": "controls worked with a pinch grip, where the American standard allows 5 lbf (22 N)",
+"where": "3.3.14, PDF p. 67 (report p. 63)",
+"quote": "approximately 25% of the WhMD users could not exert a maximum lateral pinch force that exceeded 5 lbf. About 25% of male WhMD users and 50% of female WhMD users could not exert a thumb-forefinger grip that exceeded 5 lbf.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4187,
+"key": "a.clh",
+"measure_or_provision": "door closer: A device that closes a door by itself.",
+"value": "Fifty-two percent of the pushing trials were rated at “maximal effort” or “impossible” for door 3",
+"role": "finding",
+"setting": "opening a door that has a closer (31 to 36 N, 755 mm wide, threshold of 6 mm), against two doors without a closer",
+"where": "3.3.16, PDF p. 78 (report p. 74)",
+"quote": "Fifty-two percent of the pushing trials were rated at “maximal effort” or “impossible” for door 3, as compared to 12% for door 1 and 9% for door 2 (Table 3-6 c).",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4188,
+"key": "a.dw",
+"measure_or_provision": "door width: Clear opening width of accessible door",
+"value": "815",
+"unit": "mm",
+"role": "finding",
+"setting": "clear opening of a doorway",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"quote": "A wider clear opening than current ADA-ABA standards 815 mm (32 in.) would improve usability.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4189,
+"key": "a.dpass",
+"measure_or_provision": "door width: Clear opening width of accessible door",
+"value": "Forty-four percent of the pushing trials were rated at “maximal effort” or “impossible” for door 3",
+"role": "finding",
+"setting": "passing through a door of 755 mm clear opening with a closer and a threshold of 6 mm, against doors of 825 and 1040 mm without a closer",
+"where": "3.3.16, PDF p. 78 (report p. 74)",
+"quote": "Forty-four percent of the pushing trials were rated at “maximal effort” or “impossible” for door 3, as compared to 11% for door 1 and 6% for door 2 (Table 3-6 d).",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4190,
+"key": "a.dlath",
+"measure_or_provision": "handle-side door clearance: Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"value": "76",
+"unit": "mm",
+"role": "finding",
+"setting": "shutting a door behind oneself",
+"where": "3.3.16, PDF p. 79 (report p. 75)",
+"quote": "The difference in rating was therefore more likely to have been influenced by the latch side clearance than door size, especially on the pull side. Door 1 only had a 76 mm (3 in.) latch side clearance.",
+"groups": [
+"MOB (study_participants): wheeled mobility device"
+]
+},
+{
+"id": 4199,
+"key": "a.rsmall",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "this may result in limitations for people of small stature",
+"role": "finding",
+"setting": "highest control within reach to the side, above the 1220 mm of the American standard",
+"where": "4.3.6, PDF p. 105 (report p. 101)",
+"quote": "Our results also indicate that the upper limit of reach could be increased for wheeled mobility users but this may result in limitations for people of small stature.",
+"groups": [
+"LPA (named_in_text): people of small stature"
+]
+}
+]
