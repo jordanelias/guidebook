@@ -125,7 +125,7 @@ topic, not read.
 in a research run. A fix by hand is made only within `workplan/2026-12-23-research-routine/PLAN.md` section 4: the content is right and no verb can write it; on the
 scratch copy; one line per cell in `spot-repairs.jsonl`. Never by hand: a way past a rule correctly enforced, a source's tier, a new
 code or number, a critic's finding, any author, title or figure not in something fetched, a committed migration.
-Do not run `scripts/fix_stop_hook_loop.sh`. When the stop hook fires only for transcripts or command logs, do not commit for it.
+When the stop hook fires only for transcripts or command logs, do not commit for it.
 
 **7. One independent critic.** Emit and commit the first migration, then `/adversarial` (the `antagonist` agent, a different model from the author's where one is available). Its brief names this run's rows and
 hand fixes, **and everything written to main since the last research run's first migration, which no critic has read**: the migrations this

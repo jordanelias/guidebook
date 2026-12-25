@@ -678,7 +678,7 @@ A Status may add the standing of one part (`; the columns: DERIVED`) and, once, 
 ### unverified
 - **Means:** For the warning sign: a source that could not be retrieved, stored `verification_status = 'UNVERIFIED'`.
 - **Authority:** "Owner statement 2026-11-14 (last) — grey, thin and unverified sources are kept, and carry a triangle warning"; `governance/tier-system.md` §5.
-- **Not:** ○ for unverified — `.claude/skills/evidence-auditor/SKILL.md:47`, `:55`, `.claude/skills/run-pipeline/SKILL.md:162-163`, `:202` — retired; `UNVERIFIED-1`, `UNVERIFIED-2` — retired (section 6); a retrieved source stored UNVERIFIED for identity or edition — OD-99, REFERRED BACK TO THE OWNER.
+- **Not:** ○ for unverified — `.claude/skills/evidence-auditor/SKILL.md:47`, `:55`, `.claude/skills/run-pipeline/SKILL.md:162-163`, `:202` — retired; `UNVERIFIED-1`, `UNVERIFIED-2` — retired (section 6); a retrieved source stored UNVERIFIED for identity or edition — OD-99, answered 2026-12-06 (it takes ⚠; not yet built).
 - **Status:** RULED; the retrieved-but-unconfirmed sense: OWNER DECISION NEEDED, open: section 7 item 16
 
 ### verified

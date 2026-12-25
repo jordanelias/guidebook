@@ -87,15 +87,6 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash \"${CLAUDE_PROJECT_DIR:-.}/scripts/fix_stop_hook_loop.sh\" >/dev/null 2>&1 || true",
-            "timeout": 30
-          }
-        ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
             "command": "bash \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/rulings-guide-reminder.sh\" 2>/dev/null || true"
           }
         ]

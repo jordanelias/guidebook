@@ -491,11 +491,6 @@ open. Do not read `slug × population` as any part of the answer: `base_taxonomy
   construction teaches its reader to ignore it) arriving as a fresh imperative each
   turn, which is why it beats a remembered rule. Scope the question instead:
   `git diff --quiet -- :/ ':(exclude)transcripts/' ':(exclude)*commands.jsonl'`.
-  `scripts/fix_stop_hook_loop.sh` patches the harness hook
-  to read that exclusion from `git config stophook.ignorePath`. Run it whenever the
-  `grep -c` below prints 0 (owner, 2026-12-04); if the harness classifier blocks
-  it, ask the owner to run it. SessionStart also runs it silently
-  (`.claude/settings.json`); whether it took: `grep -c stophook.ignorePath ~/.claude/stop-hook-git-check.sh`.
 - **`run_checks.py --all` over `--changed-from origin/main` is the expensive
   default.** `--all` runs every battery and prints every subject; §1's gate is the
   diff-scoped form, and `--battery <name> --kinds <kinds>` answers a targeted question (§1 says what it selects). Reach for
