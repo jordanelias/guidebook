@@ -1956,5 +1956,135 @@
 "also_an_alias_of": [],
 "seed_matches": [],
 "dry_run": false
+},
+"lreg.obs": {
+"observation_id": 1206,
+"created": true,
+"verbatim": "scoped"
+},
+"lreg.term": {
+"term_id": "TERM-518",
+"canonical_en": "visible signal that a lift call has been taken",
+"adjudication_id": 1226,
+"from_surface_form": "sinais visuais",
+"from_ref_id": "REF-01032",
+"form_id": 3355,
+"form": "sinais visuais",
+"form_language": "pt",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"lreg.decl": {
+"term_id": "TERM-518",
+"canonical_en": "visible signal that a lift call has been taken",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-14-eu-fr",
+"dry_run": false
+},
+"scroll.obs": {
+"observation_id": 1207,
+"created": true,
+"verbatim": "scoped"
+},
+"scroll.term": {
+"term_id": "TERM-519",
+"canonical_en": "horizontal scrolling speed",
+"adjudication_id": 1227,
+"from_surface_form": "horizontal scrolling speed",
+"from_ref_id": "REF-01203",
+"form_id": 3356,
+"form": "horizontal scrolling speed",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"scroll.decl": {
+"term_id": "TERM-519",
+"canonical_en": "horizontal scrolling speed",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-14-eu-fr",
+"dry_run": false
+},
+"vend.obs": {
+"observation_id": 1208,
+"created": true,
+"verbatim": "scoped"
+},
+"vend.term": {
+"term_id": "TERM-520",
+"canonical_en": "vending machines",
+"adjudication_id": 1228,
+"from_surface_form": "vending machines",
+"from_ref_id": "REF-01203",
+"form_id": 3357,
+"form": "vending machines",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"vend.decl": {
+"term_id": "TERM-520",
+"canonical_en": "vending machines",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-14-eu-fr",
+"dry_run": false
+},
+"tvm.obs": {
+"observation_id": 1209,
+"created": true,
+"verbatim": "scoped"
+},
+"utest.obs": {
+"observation_id": 1210,
+"created": true,
+"verbatim": "scoped"
+},
+"utest.term": {
+"term_id": "TERM-521",
+"canonical_en": "trial by a representative group of users",
+"adjudication_id": 1229,
+"from_surface_form": "groupes représentatifs de PMR",
+"from_ref_id": "REF-01204",
+"form_id": 3358,
+"form": "groupes représentatifs de PMR",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"utest.decl": {
+"term_id": "TERM-521",
+"canonical_en": "trial by a representative group of users",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-14-eu-fr",
+"dry_run": false
+},
+"tvm.term": {
+"term_id": "TERM-522",
+"canonical_en": "ticket vending machines",
+"adjudication_id": 1230,
+"from_surface_form": "ticket vending machines",
+"from_ref_id": "REF-01203",
+"form_id": 3359,
+"form": "ticket vending machines",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"tvm.decl": {
+"term_id": "TERM-522",
+"canonical_en": "ticket vending machines",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-14-eu-fr",
+"dry_run": false
 }
 }

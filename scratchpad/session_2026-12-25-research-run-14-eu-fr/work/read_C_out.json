@@ -1,0 +1,473 @@
+{
+ "rows": [
+  {
+   "id": 4396,
+   "ok": true
+  },
+  {
+   "id": 4397,
+   "ok": true
+  },
+  {
+   "id": 4398,
+   "ok": true
+  },
+  {
+   "id": 4399,
+   "ok": true
+  },
+  {
+   "id": 4400,
+   "ok": true
+  },
+  {
+   "id": 4401,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of 2.9.16 1), which applies to all rails beside accessible sanitary fixtures.",
+     "correct": "rails in a shower that a wheelchair enters; shorter of the two rails; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4402,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of 2.9.16 1), which applies to all rails beside accessible sanitary fixtures.",
+     "correct": "rails in a shower that a wheelchair enters; longer of the two rails; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4403,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of 2.9.16 1), which applies to all rails beside accessible sanitary fixtures.",
+     "correct": "rails in a shower that a wheelchair enters; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4404,
+   "ok": true
+  },
+  {
+   "id": 4405,
+   "ok": true
+  },
+  {
+   "id": 4406,
+   "ok": true
+  },
+  {
+   "id": 4407,
+   "ok": true
+  },
+  {
+   "id": 4408,
+   "ok": true
+  },
+  {
+   "id": 4409,
+   "ok": true
+  },
+  {
+   "id": 4410,
+   "ok": true
+  },
+  {
+   "id": 4411,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of 2.9.16 1), which applies to all rails beside accessible sanitary fixtures.",
+     "correct": "upright rails at an accessible urinal, 0.3 m from its middle line; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4412,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of 2.9.16 1), which applies to all rails beside accessible sanitary fixtures.",
+     "correct": "upright rails at an accessible urinal, 0.3 m from its middle line; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4413,
+   "ok": true
+  },
+  {
+   "id": 4414,
+   "ok": true
+  },
+  {
+   "id": 4415,
+   "ok": true
+  },
+  {
+   "id": 4416,
+   "ok": true
+  },
+  {
+   "id": 4417,
+   "ok": true
+  },
+  {
+   "id": 4418,
+   "ok": true
+  },
+  {
+   "id": 4419,
+   "ok": true
+  },
+  {
+   "id": 4420,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "DEAF and BLIND are not fairly inferred: the alert goes to the system that warns outside (2.9.15 1)), for whoever comes to help, not to the person in the room; the reason given for BLIND (finding a place, not striking an obstacle) does not fit an alarm. MOB rests on 2.9.15 5), which names a person who has fallen and a person in a wheelchair.",
+     "correct": "MOB only"
+    }
+   ]
+  },
+  {
+   "id": 4421,
+   "ok": true
+  },
+  {
+   "id": 4422,
+   "ok": true
+  },
+  {
+   "id": 4423,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The value is a permission; the setting leaves out the condition on which it holds.",
+     "correct": "support rails beside accessible sanitary fixtures, if their gripping surfaces are in the places defined or it is proven that they suit the needs of the users better"
+    }
+   ]
+  },
+  {
+   "id": 4424,
+   "ok": true
+  },
+  {
+   "id": 4425,
+   "ok": true
+  },
+  {
+   "id": 4426,
+   "ok": true
+  },
+  {
+   "id": 4427,
+   "ok": true
+  },
+  {
+   "id": 4428,
+   "ok": true
+  },
+  {
+   "id": 4429,
+   "ok": true
+  },
+  {
+   "id": 4430,
+   "ok": true
+  },
+  {
+   "id": 4431,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 2.10.1: only one of each set of changing or fitting rooms need meet the section.",
+     "correct": "changing room or fitting room closed by a curtain, at least one in each set; opening closed by a curtain"
+    }
+   ]
+  },
+  {
+   "id": 4432,
+   "ok": true
+  },
+  {
+   "id": 4433,
+   "ok": true
+  },
+  {
+   "id": 4434,
+   "ok": true
+  },
+  {
+   "id": 4435,
+   "ok": true
+  },
+  {
+   "id": 4436,
+   "ok": true
+  },
+  {
+   "id": 4437,
+   "ok": true
+  },
+  {
+   "id": 4438,
+   "ok": true
+  },
+  {
+   "id": 4439,
+   "ok": true
+  },
+  {
+   "id": 4440,
+   "ok": true
+  },
+  {
+   "id": 4441,
+   "ok": true
+  },
+  {
+   "id": 4442,
+   "ok": true
+  },
+  {
+   "id": 4443,
+   "ok": true
+  },
+  {
+   "id": 4444,
+   "ok": true
+  },
+  {
+   "id": 4445,
+   "ok": true
+  },
+  {
+   "id": 4446,
+   "ok": true
+  },
+  {
+   "id": 4447,
+   "ok": true
+  },
+  {
+   "id": 4448,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that floors for parking, storage and other common use count towards the storeys and the height; a block with such a basement may not qualify.",
+     "correct": "block of homes of fewer than five storeys, one above the other, and of not more than 11.5 m between floors in use; floors for parking, storage and other common use are counted"
+    }
+   ]
+  },
+  {
+   "id": 4449,
+   "ok": true
+  },
+  {
+   "id": 4450,
+   "ok": true
+  },
+  {
+   "id": 4451,
+   "ok": true
+  },
+  {
+   "id": 4452,
+   "ok": true
+  },
+  {
+   "id": 4453,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in the same clause.",
+     "correct": "inside a home; corridors and other ways; 0.9 m is enough on parts not longer than 1.5 m onto which no room door opens at the side"
+    }
+   ]
+  },
+  {
+   "id": 4454,
+   "ok": true
+  },
+  {
+   "id": 4455,
+   "ok": true
+  },
+  {
+   "id": 4456,
+   "ok": true
+  },
+  {
+   "id": 4457,
+   "ok": true
+  },
+  {
+   "id": 4458,
+   "ok": true
+  },
+  {
+   "id": 4459,
+   "ok": true
+  },
+  {
+   "id": 4460,
+   "ok": true
+  },
+  {
+   "id": 4461,
+   "ok": true
+  },
+  {
+   "id": 4462,
+   "ok": true
+  },
+  {
+   "id": 4463,
+   "ok": true
+  },
+  {
+   "id": 4464,
+   "ok": true
+  },
+  {
+   "id": 4465,
+   "ok": true
+  },
+  {
+   "id": 4466,
+   "ok": true
+  },
+  {
+   "id": 4467,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says the room is reached on the level, by lift or by ramp (\"acessível de nível, por ascensor ou por rampa\"); the setting keeps only \"on the level\".",
+     "correct": "school or training building of several floors; in an existing building where this cannot be done, at least one room of each kind must be reachable on the level, by lift or by ramp"
+    },
+    {
+     "field": "english",
+     "problem": "\"alternative accesses to the stairs\" can be read as other ways to reach the stairs; the source means ways other than the stairs.",
+     "correct": "In buildings with several floors for students there must be means of access other than the stairs, by lifts and/or ramps;"
+    }
+   ]
+  },
+  {
+   "id": 4468,
+   "ok": true
+  },
+  {
+   "id": 4469,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "3.6.5 covers alteration or conservation works (\"obras de alteração ou conservação\"); the setting names alteration only.",
+     "correct": "wheelchair places in a hall; in a building that is altered or repaired they may be grouped if it is not practicable to spread them"
+    }
+   ]
+  },
+  {
+   "id": 4470,
+   "ok": true
+  },
+  {
+   "id": 4471,
+   "ok": true
+  },
+  {
+   "id": 4472,
+   "ok": true
+  },
+  {
+   "id": 4473,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "2.9.14 3)",
+   "page": 13,
+   "quote": "O bordo superior da superfície reflectora do espelho deve estar a uma altura do piso não inferior a 1,8 m.",
+   "what": "Upper edge of a mirror above an accessible washbasin, at least 1.8 m above the floor."
+  },
+  {
+   "clause": "2.9.15 1)",
+   "page": 13,
+   "quote": "Deve estar ligado ao sistema de alerta para o exterior;",
+   "what": "The alarm of an accessible toilet facility must be linked to the system that alerts outside."
+  },
+  {
+   "clause": "2.9.18 2)",
+   "page": 14,
+   "quote": "Não devem ter calhas no piso ou nas zonas de transferências das pessoas em cadeira de rodas;",
+   "what": "Screens of an accessible bath or shower: no tracks on the floor or in the transfer zones."
+  },
+  {
+   "clause": "2.9.19 1)",
+   "page": 14,
+   "quote": "Deve ser possível inscrever uma zona de manobra, não afectada pelo movimento de abertura da porta de acesso, que permita rotação de 360o;",
+   "what": "Room with accessible sanitary fixtures: a 360° turning zone clear of the door swing. Also binds one bathroom of each home (3.3.4 4))."
+  },
+  {
+   "clause": "2.10.2",
+   "page": 14,
+   "quote": "o espaço interior deve ter dimensões que permitam inscrever uma zona de manobra para rotação de 180o e que não se sobreponha ao movimento da porta.",
+   "what": "Changing or fitting room with a hinged or sliding door: a 180° turning zone clear of the door swing."
+  },
+  {
+   "clause": "2.11.1 6)",
+   "page": 14,
+   "quote": "As teclas numéricas devem seguir o mesmo arranjo do teclado, com a tecla do n.o 1 no canto superior esquerdo e a tecla do n.o 5 no meio;",
+   "what": "Self-service machine: fixed layout of number keys, 1 at the upper left and 5 in the middle."
+  },
+  {
+   "clause": "2.13.1 5)",
+   "page": 15,
+   "quote": "Utilizar números do teclado com referência táctil (exemplos: em alto-relevo ou braille).",
+   "what": "Public telephone: number keys with a tactile reference."
+  },
+  {
+   "clause": "3.2.2 1) and 2), 3.2.3",
+   "page": 15,
+   "quote": "Ascensores de cabina que satisfaçam o especificado na secção 2.6, no caso de edifícios com três e quatro pisos.",
+   "what": "What must be possible to add later in a block built without a lift: stair platform lift or other means at two floors, cabin lift at three and four; to be fitted in the common parts only, without altering foundations, structure or installations."
+  },
+  {
+   "clause": "3.2.4",
+   "page": 15,
+   "quote": "todos os pisos dos espaços de estacionamento e das arrecadações devem ser servidos pelo ascensor.",
+   "what": "Block of homes with a lift: it must serve every basement floor of parking and storage used by residents."
+  },
+  {
+   "clause": "3.4.1",
+   "page": 16,
+   "quote": "Nos balneários, pelo menos uma das cabinas de duche para cada sexo deve satisfazer o especificado nos n.os 2.9.7, 2.9.8, 2.9.9, 2.9.10, 2.9.11, 2.9.16 e 2.9.17.",
+   "what": "Sports changing facilities: at least one accessible shower cubicle for each sex."
+  },
+  {
+   "clause": "3.6.2 6) and 7)",
+   "page": 16,
+   "quote": "Estar recuados 0,3 m em relação ao lugar ao lado, de modo que a pessoa em cadeira de rodas e os seus eventuais acompanhantes fiquem lado a lado; 7) Ter um lado totalmente desobstruído contíguo a um percurso acessível.",
+   "what": "Wheelchair place in a hall: set back 0.3 m from the seat beside it, so that companions sit side by side; one side wholly open to an accessible route."
+  }
+ ]
+}

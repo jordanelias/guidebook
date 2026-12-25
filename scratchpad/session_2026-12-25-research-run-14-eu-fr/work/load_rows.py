@@ -25,6 +25,7 @@ G = { # identity, ICF, needs, words that name the group, reason when the clause 
  "FS": ("MOB", ["d450"], ["A-STABLE"], r"$^", "Concerns people who stand unsteadily or move over from a wheelchair and may slip on a wet surface"),
  "HT": ("SCI", ["d510"], ["A-SELFCARE"], r"$^", "Concerns people whose legs do not feel an edge beneath a washbasin"),
  "C": ("ID", ["b164"], ["A-PLAIN"], r"$^", "Concerns people for whom much, fast or changing information at once is hard to take in"),
+ "LS": ("MOB", ["d455"], ["A-REACH"], r"$^", "Concerns people who cannot leave a lift that has stopped, or get up from the floor, without help"),
  "NV": ("NDV", [], ["A-STIMULUS"], r"$^", "Concerns people whom noise and crowds in a large station overwhelm"),
 }
 NOTE = {"fig": "Read in the drawing (page image of this session): the text layer gives the numbers beside letters, the drawing says what each letter measures."}
@@ -33,7 +34,7 @@ def warrant(g, q):
     if m and m[0].strip(): return ["named_in_text", m[0].strip(), None]
     return ["context", " ".join(q.split()[:10]), G[g][4]]
 def subject(t):
-    if t.isdigit(): return int(t), True
+    if t.isdigit() or t[0] == "P": return int(t.strip("P")), True
     return (terms[t[2:] + ".term"]["term_id"] if t[:2] == "V:" else "TERM-" + t[1:]), False
 def write(ref, pre, x):
     tag, cl, q, setting, grp, tg = x[:6]; o = opts(x[6]); en = x[7] if len(x) > 7 else None
@@ -66,7 +67,7 @@ def write(ref, pre, x):
 COND = [("p.rise6", 109), ("p.rise8", 110), ("p.r10.2", "p.r10.1"), ("p.r10.3", "p.r10.1"), ("p.r12.1", 111), ("p.r12.2", 111), ("p.rhh.1", 109), ("p.srmp.2", "p.srmp.1"), ("p.srml", "p.srmp.1")]
 def main():
     Q = {}
-    for name, ref, pre in (("rows_p", PT, "p"), ("rows_d", DF, "d"), ("rows_g", GF, "g")):
+    for name, ref, pre in (("rows_p", PT, "p"), ("rows_q", PT, "q"), ("rows_d", DF, "d"), ("rows_g", GF, "g"), ("rows_e", DF, "e"), ("rows_h", GF, "h")):
         for x in rows(name): write(ref, pre, x); Q[f"{pre}.{x[0]}"] = find(ref, x[2])[0]
     q6, q8 = Q["p.rise6"], Q["p.rise8"]
     for f, t in COND:

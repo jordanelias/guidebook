@@ -1,0 +1,194 @@
+{
+ "rows": [
+  {
+   "id": 4611,
+   "ok": true,
+   "note": "The sentence is TSI text (4.2.1 (2)) reprinted by the guide; the role 'finding' and the setting already say so."
+  },
+  {
+   "id": 4612,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words are on approval by a representative group of users, not on a certified expert who examines drawings.",
+     "correct": "approval or trial by a representative group of users"
+    },
+    {
+     "field": "setting",
+     "problem": "Does not say that this concerns a company's own rules, nor that approval by users is one of two ways: rules derived from the listed standards may be used without it.",
+     "correct": "a company's own rules for railway stations, used where the regulation has words only; one of two ways, the other being that the rules are derived from the ISO or EN standards the guide lists or an equivalent national, regional or local one"
+    }
+   ]
+  },
+  {
+   "id": 4613,
+   "ok": true
+  },
+  {
+   "id": 4614,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that these means are allowed, not asked for ('peuvent être utilisés').",
+     "correct": "barrier-free ways of a railway station, beside the tactile paving, not in its place; allowed, not required"
+    }
+   ]
+  },
+  {
+   "id": 4615,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "Text of the regulation that the guide only reprints (the guide's 1.2 says that extracts of the TSI stand in coloured boxes before the explanation; this is a numbered paragraph of the TSI); the cell is empty. Point 4.2.1.5 (1); row 3926 already holds the same clause from the regulation.",
+     "correct": "TSI PRM"
+    },
+    {
+     "field": "setting",
+     "problem": "Leaves out glass doors ('portes vitrées ou parois transparentes').",
+     "correct": "glass doors and transparent walls on or along the ways of a railway station"
+    }
+   ]
+  },
+  {
+   "id": 4616,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "'suffisamment larges (100 mm de hauteur …)' (wide enough) gives the height from which a handrail or frame may count: a least value, not a plain point.",
+     "correct": ">="
+    }
+   ]
+  },
+  {
+   "id": 4617,
+   "ok": true
+  },
+  {
+   "id": 4618,
+   "ok": true
+  },
+  {
+   "id": 4619,
+   "ok": true
+  },
+  {
+   "id": 4620,
+   "ok": true
+  },
+  {
+   "id": 4621,
+   "ok": true
+  },
+  {
+   "id": 4622,
+   "ok": true
+  },
+  {
+   "id": 4623,
+   "ok": true
+  },
+  {
+   "id": 4624,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The source says 'un système de guidage approprié' (a suitable guidance system) and does not say that it is tactile paving.",
+     "correct": "wayfinding"
+    }
+   ]
+  },
+  {
+   "id": 4625,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The figure is extra length of the lift's platform, not whether a platform lift may stand in place of a ramp.",
+     "correct": "clear dimensions of the platform"
+    },
+    {
+     "field": "echo_of",
+     "problem": "Text of the regulation that the guide only reprints (the guide's 1.2 says that extracts of the TSI stand in coloured boxes before the explanation; this is a numbered paragraph of the TSI); the cell is empty. Point 5.3.1.3 (5), with Appendix M.",
+     "correct": "TSI PRM"
+    }
+   ]
+  },
+  {
+   "id": 4626,
+   "ok": true
+  },
+  {
+   "id": 4627,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The condition is put only on a dark blue that tends towards black; the setting speaks of dark blue signs in general, whose contrast the guide gives as 0.6.",
+     "correct": "signs with a white symbol in a railway station, where the dark blue ground tends towards black"
+    }
+   ]
+  },
+  {
+   "id": 4628,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words are on trials with representative groups of persons with reduced mobility, not on a certified expert who examines drawings.",
+     "correct": "approval or trial by a representative group of users"
+    },
+    {
+     "field": "setting",
+     "problem": "Leaves out that trials are one of two ways to show equivalence, and which rules are meant.",
+     "correct": "solution for a railway station that follows no international, European, national, regional or local standard and no validated company rule; one of two ways to show that it is equivalent, the other being the 'innovative solution' procedure of article 7 of the regulation"
+    }
+   ]
+  },
+  {
+   "id": 4629,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The value holds R9 and R10 only for indoor floors and toilets; the setting says floors of railway stations at large, though platforms need more: at least R10 under cover, R11 or R10 / V4 in the open.",
+     "correct": "indoor floors of railway stations, classes of DIN 51130 that the guide accepts; outdoors under cover, such as platforms, at least R10; outdoors in the open R11 or R10 / V4"
+    }
+   ]
+  },
+  {
+   "id": 4630,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "2.4.6",
+   "page": 15,
+   "quote": "Aucune exigence n’est imposée aux obstacles transparents inférieurs à 950 mm.",
+   "what": "No marking is required on transparent obstacles lower than 950 mm; bears on 4615 and 4616."
+  },
+  {
+   "clause": "2.4.7",
+   "page": 15,
+   "quote": "L’espace à langer doit être accessible aux utilisateurs de fauteuil roulant (aussi bien hommes que femmes).",
+   "what": "Baby-changing space usable by wheelchair users, men and women."
+  },
+  {
+   "clause": "2.4.11",
+   "page": 20,
+   "quote": "Il n’est pas nécessaire de marquer la surface du quai.",
+   "what": "The guide says the boarding place for wheelchair users need not be marked on the platform surface, only in the information on train composition; the European Disability Forum asks for the mark on the platform (4592)."
+  },
+  {
+   "clause": "5, index G",
+   "page": 42,
+   "quote": "Un coefficient dynamique de friction de 0,3 et plus est acceptable",
+   "what": "Slip resistance by EN 13893:2002, at least 0.3; beside it NF XP 05-011: PC6 and above, PC10 and above in toilets. Other ways than the DIN 51130 classes of 4629."
+  }
+ ]
+}

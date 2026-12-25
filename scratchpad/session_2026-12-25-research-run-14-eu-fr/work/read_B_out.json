@@ -1,0 +1,587 @@
+{
+ "rows": [
+  {
+   "id": 4319,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "1.7.1 1) (PDF p. 8) asks at least 1.5 m, as a \"more demanding\" rule on top of 2.5, for ramps of footbridges and underpasses, so the relief to 0.9 m does not hold there.",
+     "correct": "ramp of a horizontal length of not more than 5 m; not for ramps of a bridge or underpass for pedestrians, at least 1.5 m (1.7.1)"
+    }
+   ]
+  },
+  {
+   "id": 4320,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "1.7.1 1) (PDF p. 8) asks at least 1.5 m, as a \"more demanding\" rule on top of 2.5, for ramps of footbridges and underpasses, so the relief to 0.9 m does not hold there.",
+     "correct": "two ramps on the same route; not for ramps of a bridge or underpass for pedestrians, at least 1.5 m (1.7.1)"
+    }
+   ]
+  },
+  {
+   "id": 4321,
+   "ok": true
+  },
+  {
+   "id": 4322,
+   "ok": true
+  },
+  {
+   "id": 4323,
+   "ok": true
+  },
+  {
+   "id": 4324,
+   "ok": true
+  },
+  {
+   "id": 4325,
+   "ok": true
+  },
+  {
+   "id": 4326,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "A single rail at 0.85 to 0.95 m does not do on every gentle ramp: ramps of footbridges and underpasses (1.7.1 2)) and ramps into swimming pools (3.4.6) need double rails at 0.75 and 0.9 m whatever their slope.",
+     "correct": "handrail of a ramp, from the floor of the ramp to the top of the rail; slope of not more than 6 %, one rail at least; ramps of a bridge or underpass for pedestrians (1.7.1) and ramps into a swimming pool (3.4.6) need double rails at 0.75 and 0.9 m"
+    }
+   ]
+  },
+  {
+   "id": 4327,
+   "ok": true
+  },
+  {
+   "id": 4328,
+   "ok": true
+  },
+  {
+   "id": 4329,
+   "ok": true
+  },
+  {
+   "id": 4330,
+   "ok": true
+  },
+  {
+   "id": 4331,
+   "ok": true
+  },
+  {
+   "id": 4332,
+   "ok": true
+  },
+  {
+   "id": 4333,
+   "ok": true
+  },
+  {
+   "id": 4334,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.6.3 lets inner linings stand out from the structural panels by up to 0.015 m, so the size is not the clear size of the finished car. No row holds 2.6.3.",
+     "correct": "lift car, between the panels of its structure; linings up to 0.015 m thick may stand out from them (2.6.3); width"
+    }
+   ]
+  },
+  {
+   "id": 4335,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.6.3 lets inner linings stand out from the structural panels by up to 0.015 m, so the size is not the clear size of the finished car. No row holds 2.6.3.",
+     "correct": "lift car, between the panels of its structure; linings up to 0.015 m thick may stand out from them (2.6.3); depth"
+    }
+   ]
+  },
+  {
+   "id": 4336,
+   "ok": true
+  },
+  {
+   "id": 4337,
+   "ok": true
+  },
+  {
+   "id": 4338,
+   "ok": true
+  },
+  {
+   "id": 4339,
+   "ok": true
+  },
+  {
+   "id": 4340,
+   "ok": true
+  },
+  {
+   "id": 4341,
+   "ok": true
+  },
+  {
+   "id": 4342,
+   "ok": true
+  },
+  {
+   "id": 4343,
+   "ok": true
+  },
+  {
+   "id": 4344,
+   "ok": true
+  },
+  {
+   "id": 4345,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The parameter is defined as a light or number that shows at which floor the car is; the clause asks for a signal at the control that the call or command has been registered.",
+     "correct": "a visible signal that a lift command has been registered (no parameter of this meaning is among the subjects of the rows; \"visible signals\" as defined does not fit)"
+    }
+   ]
+  },
+  {
+   "id": 4346,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The reason given (lets a wheelchair pass, stand, turn or come close) does not fit an alarm and an emergency stop button, and the clause names no group; it serves anyone stuck in the car.",
+     "correct": "no group named; if MOB is kept, a reason that fits, e.g. people who cannot leave a stopped lift by other means"
+    }
+   ]
+  },
+  {
+   "id": 4347,
+   "ok": true
+  },
+  {
+   "id": 4348,
+   "ok": true
+  },
+  {
+   "id": 4349,
+   "ok": true
+  },
+  {
+   "id": 4350,
+   "ok": true
+  },
+  {
+   "id": 4351,
+   "ok": true
+  },
+  {
+   "id": 4352,
+   "ok": true
+  },
+  {
+   "id": 4353,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "\"Platform lifts\" is defined as whether a platform lift may stand in place of a ramp or lift; 2.7.7 is about where the control is and who can work it.",
+     "correct": "operable control"
+    }
+   ]
+  },
+  {
+   "id": 4354,
+   "ok": true
+  },
+  {
+   "id": 4355,
+   "ok": true
+  },
+  {
+   "id": 4356,
+   "ok": true
+  },
+  {
+   "id": 4357,
+   "ok": true
+  },
+  {
+   "id": 4358,
+   "ok": true
+  },
+  {
+   "id": 4359,
+   "ok": true
+  },
+  {
+   "id": 4360,
+   "ok": true
+  },
+  {
+   "id": 4361,
+   "ok": true
+  },
+  {
+   "id": 4362,
+   "ok": true
+  },
+  {
+   "id": 4363,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "One side is enough only where frequent use by people with reduced mobility is not foreseeable; 2.9.4 4) otherwise asks for both sides.",
+     "correct": "accessible toilet for general use, where people with reduced mobility are not expected to use it often (else both sides, 2.9.4 4)); size as in 4.1.1"
+    }
+   ]
+  },
+  {
+   "id": 4364,
+   "ok": true
+  },
+  {
+   "id": 4365,
+   "ok": true
+  },
+  {
+   "id": 4366,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails at an accessible toilet, first of two layouts: a folding rail on each side; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4367,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails at an accessible toilet, first of two layouts: a folding rail on each side; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4368,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails at an accessible toilet, first of two layouts: a folding rail on each side; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4369,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails at an accessible toilet, second of two layouts: one rail on the side wall, one on the wall behind; each of the two rails; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4370,
+   "ok": true
+  },
+  {
+   "id": 4371,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails at an accessible toilet, second of two layouts: one rail on the side wall, one on the wall behind; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4372,
+   "ok": true
+  },
+  {
+   "id": 4373,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Holds only where frequent use by people with reduced mobility is not foreseeable; 2.9.6 1) otherwise asks for 2.2 by 2.2 m.",
+     "correct": "cubicle with an accessible toilet; width, along the wall on which the toilet stands; where people with reduced mobility are expected to use it often, 2.2 by 2.2 m (2.9.6)"
+    }
+   ]
+  },
+  {
+   "id": 4374,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Holds only where frequent use by people with reduced mobility is not foreseeable; 2.9.6 1) otherwise asks for 2.2 by 2.2 m.",
+     "correct": "cubicle with an accessible toilet; length; where people with reduced mobility are expected to use it often, 2.2 by 2.2 m (2.9.6)"
+    }
+   ]
+  },
+  {
+   "id": 4375,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Holds only where frequent use by people with reduced mobility is not foreseeable; 2.9.6 3) otherwise asks for a 360° rotation.",
+     "correct": "cubicle with an accessible toilet, after the fixtures are in; size as in 4.4.1; where people with reduced mobility are expected to use it often, 360° (2.9.6)"
+    }
+   ]
+  },
+  {
+   "id": 4376,
+   "ok": true
+  },
+  {
+   "id": 4377,
+   "ok": true
+  },
+  {
+   "id": 4378,
+   "ok": true
+  },
+  {
+   "id": 4379,
+   "ok": true
+  },
+  {
+   "id": 4380,
+   "ok": true
+  },
+  {
+   "id": 4381,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails at an accessible bath with the seat inside it; rail on the long wall; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4382,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails at an accessible bath with the seat inside it; lower rail; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4383,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails at an accessible bath with the seat inside it; upper rail; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4384,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails at an accessible bath with the seat on a platform at its end; rail on the long wall; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4385,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails at an accessible bath with the seat on a platform at its end; lower rail; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4386,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails at an accessible bath with the seat on a platform at its end; upper rail; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4387,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The value is one of two alternatives (\"pelo menos uma das seguintes formas\"); the setting reads as if every accessible shower had to be entered in the wheelchair.",
+     "correct": "accessible shower; one of two ways of use, at least one of which must be possible, the other being to move over to a seat inside it"
+    }
+   ]
+  },
+  {
+   "id": 4388,
+   "ok": true
+  },
+  {
+   "id": 4389,
+   "ok": true
+  },
+  {
+   "id": 4390,
+   "ok": true
+  },
+  {
+   "id": 4391,
+   "ok": true
+  },
+  {
+   "id": 4392,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails in a shower entered by moving over to a seat; longer of the two rails; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4393,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails in a shower entered by moving over to a seat; shorter of the two rails; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4394,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.9.16 1) (PDF p. 13) lets rails have other shapes, sizes, fixings and places if the gripping surfaces are where the drawing puts them, or if it is proven that they suit the users better. The figure is not absolute and the setting does not say so (row 4423 holds the exception alone).",
+     "correct": "rails in a shower entered by moving over to a seat; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+    }
+   ]
+  },
+  {
+   "id": 4395,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "2.5.8 3)",
+   "page": 10,
+   "quote": "Ser paralelos ao piso da rampa.",
+   "what": "handrails of a ramp must run parallel to its floor"
+  },
+  {
+   "clause": "2.5.11",
+   "page": 10,
+   "quote": "extensão lateral do pavimento da rampa com uma dimensão não inferior a 0,3 m do lado exterior ao plano do corrimão",
+   "what": "edge protection of a ramp, one of five ways: floor carried on at least 0.3 m beyond the plane of the handrail"
+  },
+  {
+   "clause": "2.5.11",
+   "page": 10,
+   "quote": "paredes ou muretes sem interrupções com extensão superior a 0,3 m",
+   "what": "edge protection of a ramp, one of five ways: walls or low walls without breaks longer than 0.3 m"
+  },
+  {
+   "clause": "2.6.1 3)",
+   "page": 10,
+   "quote": "Estar desobstruídos de degraus ou outros obstáculos que possam impedir ou dificultar a manobra de uma pessoa em cadeira de rodas.",
+   "what": "landing before a lift free of steps and other obstacles; names wheelchair users"
+  },
+  {
+   "clause": "2.7.6",
+   "page": 10,
+   "quote": "Caso as plataformas elevatórias sejam instaladas sobre escadas, devem ser rebatíveis de modo a permitir o uso de toda a largura da escada quando a plataforma não está em uso.",
+   "what": "platform lift over a stair must fold away to leave the whole width of the stair"
+  },
+  {
+   "clause": "2.8.2 5)",
+   "page": 11,
+   "quote": "Se existir mais de um local de entrada/saída no espaço de estacionamento, estar dispersos e localizados perto dos referidos locais;",
+   "what": "reserved parking places spread out near each entrance/exit; also qualifies row 4358"
+  },
+  {
+   "clause": "2.8.2 6)",
+   "page": 11,
+   "quote": "Ter os seus limites demarcados por linhas pintadas no piso em cor contrastante com a da restante superfície;",
+   "what": "reserved parking places marked by lines in a contrasting colour"
+  },
+  {
+   "clause": "2.9.2",
+   "page": 11,
+   "quote": "esta pode servir para o sexo masculino e para o sexo feminino e deve estar integrada ou próxima das restantes instalações sanitárias.",
+   "what": "separate accessible toilet may serve both sexes and must be within or near the other toilets"
+  },
+  {
+   "clause": "2.9.4 7)",
+   "page": 11,
+   "quote": "o ângulo entre o assento da sanita e o tanque de água acoplado deve ser superior a 90°.",
+   "what": "toilet with a cistern behind: angle between seat and cistern more than 90°, and the rails must stay usable"
+  },
+  {
+   "clause": "2.9.5 2)",
+   "page": 11,
+   "quote": "É recomendável a instalação de um lavatório acessível que não interfira com a área de transferência para a sanita;",
+   "what": "cubicle: accessible washbasin clear of the transfer area recommended"
+  },
+  {
+   "clause": "2.9.6 2)",
+   "page": 12,
+   "quote": "Deve ser instalado um lavatório acessível que não interfira com a área de transferência para a sanita;",
+   "what": "cubicle with frequent use expected: accessible washbasin clear of the transfer area required"
+  },
+  {
+   "clause": "2.9.7 4), 5)",
+   "page": 12,
+   "quote": "em uso deve ser fixado seguramente de modo a não deslizar",
+   "what": "bath seat fixed so that it does not slide; surface watertight and slip-resistant but not too rough"
+  },
+  {
+   "clause": "2.9.7 6), both drawings",
+   "page": 12,
+   "quote": "A≥ 0,60; C≥ 0,30",
+   "what": "bath rails on the end walls: at least 0.60 m long at the end away from the seat (A), at least 0.30 m at the seat end (C). Rows 4381 and 4384 hold only the rail on the long wall (B); gap g1 speaks of the places of the bath rails, not these lengths"
+  },
+  {
+   "clause": "2.9.9 1), 3)",
+   "page": 12,
+   "quote": "Deve existir uma zona livre, que satisfaça ao especificado no n.o 4.1.1, localizada ao lado da base de duche e com um recuo de 0,3 m relativamente ao assento",
+   "what": "shower entered by moving over: free zone beside it, and a seat inside is required; the bath has such a row (4379), the shower has none"
+  }
+ ]
+}

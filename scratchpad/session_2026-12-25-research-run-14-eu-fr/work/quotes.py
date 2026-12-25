@@ -24,10 +24,10 @@ def rows(name):
     for l in open(f"{R}/scratchpad/{S}/work/{name}.txt", encoding="utf8"):
         if l.strip() and l[0] != "#": yield [x.strip() for x in l.rstrip("\n").split(" § ")]
 def targets(s):
-    for x in re.split(r"; (?=[TNV\d])", s):
-        x, _, suf = x.partition("@") if not re.match(r"[TV]", x) else (x, "", "")
+    for x in re.split(r"; (?=T\d{3}:|V:|P\d+:|\d+[<>=])", s):
+        x, _, suf = x.partition("@") if not re.match(r"[TVP]", x) else (x, "", "")
         m = re.match(r"(N:\w+|\d+)(>=|<=|<>|<|=)(\S+(?: to \S+)?) (.+)$", x)
         if m: yield (m[1], m[3], m[4], "between" if m[2] == "<>" else m[2], suf)
-        else: t, _, w = x.partition(":") if x[0] == "T" else (x[:x.index(":", 2)], 0, x[x.index(":", 2) + 1:]); yield (t, w)
+        else: t, _, w = x.partition(":") if x[0] in "TP" else (x[:x.index(":", 2)], 0, x[x.index(":", 2) + 1:]); yield (t, w)
 def opts(s):
     o = dict(re.findall(r"(\w+)=(.+?)(?= \w+=|$)", s or "")); o["rec"] = "rec" in (s or "").split(); o["fig"] = "fig" in (s or "").split(); return o
