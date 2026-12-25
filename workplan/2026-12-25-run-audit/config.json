@@ -1,0 +1,10 @@
+{
+  "since_session": "session_2026-12-23",
+  "since_date": "2026-12-23",
+  "database": "data/guidebook.db",
+  "session_folders": "scratchpad",
+  "transcripts": "transcripts",
+  "register_category": "SW",
+  "finding_verdicts": ["SUSTAINED", "WITHHELD-FOR-OWNER"],
+  "derived": "derived"
+}

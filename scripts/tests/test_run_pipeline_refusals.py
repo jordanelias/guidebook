@@ -592,9 +592,23 @@ else:
         for _rows in ([{"id": int(f"{full_row}0"), "ok": True}], [{"id": full_row, "ok": False}], [full_row], [{"id": full_row, "ok": True}]):
             _file.write_text(json.dumps({"rows": _rows}))
             r.append(_say())
+        # The report must also name the packet the reader was given, and the packet must hold the row as it stands now.
+        _cells = sorted(db._READ_CELLS)
+        _now = {"id": full_row, **dict(zip(_cells, q(f"SELECT {', '.join(_cells)} FROM source_value_extractions "
+                                                     f"WHERE extraction_id=?", full_row)[0]))}
+        _file.write_text(json.dumps({"packet": "scratchpad/packet.json", "rows": [{"id": full_row, "ok": True}]}))
+        for _packet in ({"rows": [_now]}, {"rows": [{**_now, "setting": f"{_now['setting']} TASK-FIXTURE other"}]},
+                        {"rows": [{k: v for k, v in _now.items() if k != "comparator"}]}, {"nothing": 1}):
+            (pathlib.Path(_d) / "scratchpad" / "packet.json").write_text(json.dumps(_packet))
+            r.append(_say())
     dbcore.REPO_ROOT = _root
-    record("V06", "amend-extraction marks a figure verified when --reason names a report that finds it right; refused: no report, one that "
-           "does not exist, of another figure, that finds it wrong, that only names it", all("second reader" in (x or "") for x in r[:5]) and r[5] is None, r)
+    record("V06", "amend-extraction marks a figure verified when --reason names a report that finds it right and whose packet holds "
+           "the row as it stands; refused: no report, one that does not exist, of another figure, that finds it wrong, that only "
+           "names it, one that names no packet",
+           all("second reader" in (x or "") for x in r[:6]) and r[6] is None, r)
+    record("V06c", "a packet whose setting differs from the row is refused naming it; one lacking a read cell is refused naming "
+           "it; a packet of another shape is refused",
+           "setting was" in (r[7] or "") and "lacks comparator" in (r[8] or "") and "holds no row with id" in (r[9] or ""), r[7:])
 any_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND parameter_id<=? AND "
                  "retired_at IS NULL LIMIT 1", FULL_REF, FULL_CV)
 held = scalar("SELECT extraction_method FROM source_value_extractions WHERE extraction_id=?", any_row)

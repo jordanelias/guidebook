@@ -440,17 +440,18 @@ def load_issues(folder, session: str, dry_run: bool = False) -> dict:
 
 
 def print_issues(match: str = None, open_only: bool = False, gap_id: str = None) -> None:
-    """The register, most frequent first (v_issue_register); with a gap, its occurrences and the hand fixes made for it."""
+    """The register, met in the most sessions first (v_issue_register); with a gap, its occurrences and hand fixes."""
     with connect(readonly=True) as conn:
         rows = conn.execute(
             "SELECT * FROM v_issue_register r WHERE (? IS NULL OR gap_id = ?) AND (NOT ? OR " + _OPEN_GAP
-            + " OR (status = 'CLOSED-FIXED' AND since_closed > 0)) "
+            + " OR since_closed > 0) "
             "AND (? IS NULL OR instr(lower(description), lower(?)) > 0 OR EXISTS (SELECT 1 FROM gap_occurrences o "
             "WHERE o.gap_id = r.gap_id AND instr(lower(COALESCE(o.tool, '') || ' ' || o.issue_key), lower(?)) > 0)) "
-            "ORDER BY occurrences DESC, gap_id", (gap_id, gap_id, open_only, match, match, match)).fetchall()
+            "ORDER BY session_count DESC, handfixes DESC, occurrences DESC, gap_id",
+            (gap_id, gap_id, open_only, match, match, match)).fetchall()
         for r in rows:
             text = r["description"] if gap_id else re.sub(r"\s+", " ", r["description"])[:200]
-            print(f"{r['occurrences']}x  {r['gap_id']}  {r['status']} {r['priority']}  sessions {r['session_count']}, "
+            print(f"{r['session_count']} session(s), {r['occurrences']}x  {r['gap_id']}  {r['status']} {r['priority']}  "
                   f"{r['first_at'][:10]} to {r['last_at'][:10]}, hand fixes {r['handfixes']}"
                   + (f", {r['since_closed']} since it was closed" if r["since_closed"] else "")
                   + f"\n      {text}")
@@ -667,17 +668,17 @@ def insert_gap(data: dict, session: str, dry_run: bool = False, *, distinct_from
                     f"reached through specifications.gap_register_id; typing it again here would store "
                     f"the fact twice (rule 5). Nothing was written.")
         if any(v is not None for v in subject.values()):
-            twin = conn.execute(
+            twins = [t[0] for t in conn.execute(
                 f"SELECT gap_id FROM gaps WHERE {_OPEN_GAP} AND " +
                 " AND ".join(f"{c} IS ?" for c in subject)
-                + f" AND gap_id NOT IN ({','.join('?' * len(distinct_from))}) ORDER BY gap_id LIMIT 1",
-                [*subject.values(), *distinct_from]).fetchone()
-            if twin:
+                + f" AND gap_id NOT IN ({','.join('?' * len(distinct_from))}) ORDER BY gap_id",
+                [*subject.values(), *distinct_from]).fetchall()]
+            if twins:
                 raise Refusal(
-                    f"add-gap: open gap {twin[0]} already names exactly this subject "
+                    f"add-gap: open gap {', '.join(twins[:10])} already names exactly this subject "
                     f"({', '.join(f'{k}={v}' for k, v in subject.items() if v is not None)}). Amend or "
                     f"close that gap rather than filing it twice; if this is a different matter about the same "
-                    f"subject, say so with --distinct-from {twin[0]}. Nothing was written.")
+                    f"subject, say so with --distinct-from {' '.join(twins)}. Nothing was written.")
         cols = ", ".join(row)
         ph = ", ".join(["?"] * len(row))
         conn.execute(
@@ -2329,7 +2330,13 @@ def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs:
                              "languages_unrecorded": ids(
                                  "SELECT x.extraction_id FROM source_value_extractions x JOIN evidence_sources s USING "
                                  f"(ref_id) WHERE x.extraction_id IN ({qs}) AND TRIM(COALESCE(s.lang_detected, '')) = '' "
-                                 "ORDER BY x.extraction_id", *extractions)}}
+                                 "ORDER BY x.extraction_id", *extractions),
+                             # figures that state no group yet: owed `add-lens-link` at judgment (GAP-388); not narrowed
+                             # by the cell's lens, since such a figure is in none
+                             "groups_unrecorded": ids(
+                                 "SELECT e.extraction_id FROM source_value_extractions e WHERE e.parameter_id = ? AND "
+                                 "e.retired_at IS NULL AND NOT EXISTS (SELECT 1 FROM v_live_lens_links l WHERE "
+                                 "l.extraction_id = e.extraction_id) ORDER BY e.extraction_id", parameter_id)}}
         # ---- synthesis: what weighs these figures together, and the gaps still open on the parameter -------
         synthesis = {"held": {"conflicts": ids("SELECT conflict_id FROM conflicts WHERE parameter_id = ? ORDER BY conflict_id", parameter_id),
                               "connections": ids("SELECT DISTINCT ct.con_id FROM connection_targets ct JOIN connections c USING (con_id) "
@@ -2747,7 +2754,7 @@ def main():
                         help="Live vocabulary, derived from the table; not a list in this file")
     p_cand.add_argument("--title", required=True)
     p_cand.add_argument("--locator")
-    p_cand.add_argument("--locator-status")
+    p_cand.add_argument("--locator-status", choices=dbcore.schema_choices("search_candidates", "locator_status"))
     p_cand.add_argument("--tier-guess", type=int)
     p_cand.add_argument("--harm-finding", type=int, default=0, choices=[0, 1])
     p_cand.add_argument("--why-not-admitted",
@@ -2953,7 +2960,8 @@ def main():
     p_li.add_argument("--dry-run", action="store_true")
     p_is = sub.add_parser("issues", help="The issue register: each problem with how often it happened, where and when")
     p_is.add_argument("--match", help="only problems whose text, tool or key contains this")
-    p_is.add_argument("--open", action="store_true", dest="open_only")
+    p_is.add_argument("--open", action="store_true", dest="open_only",
+                      help="open problems, and closed ones met again since")
     p_is.add_argument("--gap-id", help="one problem in full, with its occurrences and the hand fixes made for it")
     p_cc = sub.add_parser("correct-cell", help="Correct a recorded label or class in place (an alias type, a clause label, "
                                                "a search's slug, language or absence class, an edition or ISBN, the note on "
@@ -3106,7 +3114,7 @@ def main():
     p_ams.add_argument("--ref-id", required=True)
     p_ams.add_argument("--field", required=True,
                        help="A judgement field, not a bibliographic one. Bibliographic "
-                            "fields belong to correct-source and are refused here.")
+                            f"fields belong to correct-source and are refused here. Amendable: {', '.join(_AMENDABLE)}.")
     p_ams.add_argument("--replacement", required=True)
     p_ams.add_argument("--reason", required=True,
                        help="Why the previous text was wrong. Recorded in "
@@ -3556,7 +3564,8 @@ def main():
     p_aal.add_argument("--alias-type", dest="alias_type", required=True,
                        choices=dbcore.schema_choices("term_aliases", "alias_type"),
                        help="from the column's CHECK; DEPRECATED, TRANSLATION and DOMAIN are legacy "
-                            "values no route writes")
+                            "values no route writes. SYNONYM only if the phrase alone names the term and nothing wider; "
+                            "a general word used for it in context is BROADER.")
     p_aal.add_argument("--usage-type", dest="usage_type",
                        choices=dbcore.schema_choices("term_aliases", "usage_type"),
                        help="the form's usage, from the column's CHECK (optional)")
@@ -3850,7 +3859,7 @@ def main():
                       help="terms.term_id of the provision a qualitative, framework or absent statement is "
                            "about (how to place or install it, that it be present; owner 2026-12-09, "
                            "migration 170); exactly one of this and --parameter-id")
-    # The three lenses. At least one is required (D-0182); the CLI names them by lens
+    # The three lenses. None is required (owner 2026-12-06, GAP-388); the CLI names them by lens
     # rather than by column so the operator is choosing a LENS, not filling a field. Each flag
     # may be repeated (OR-1c): one link per code, all with the warrant of --lens-basis.
     _add_lens_flags(p_ax)
@@ -4060,7 +4069,9 @@ def main():
                        help="A column of source_value_extractions that is not excluded (the refusal "
                             "lists them). claimed_value, claimed_unit and setting take a reformat "
                             "only (same numbers; a unit already in the cell, or a row of base_units that spells it out; an empty setting; OR-3). "
-                            "A different figure is a SECOND ROW and a contest (D-0168).")
+                            "A different figure is a SECOND ROW and a contest (D-0168). "
+                            f"Not amendable: {', '.join(sorted(_NOT_AMENDABLE_SVE))}. correct-cell reaches: "
+                            f"{', '.join(_CORRECTABLE_CELLS['source_value_extractions'][1])}.")
     p_amx_v = p_amx.add_mutually_exclusive_group(required=True)
     p_amx_v.add_argument("--value")
     p_amx_v.add_argument("--clear", action="store_true", help=f"empty the field; only {', '.join(_CLEARABLE_SVE)}")
@@ -4094,7 +4105,7 @@ def main():
     p_all.add_argument("--dry-run", action="store_true")
 
     p_rll = sub.add_parser("retire-lens-link",
-                           help="Retire one lens link in place (never the figure's last live one)")
+                           help="Retire one lens link in place")
     p_rll.add_argument("--link-id", dest="link_id", type=int, required=True)
     p_rll.add_argument("--reason", required=True)
     p_rll.add_argument("--session", required=True)
@@ -4212,7 +4223,7 @@ def main():
     p_ag.add_argument("--needs", help="access_needs.need_code the gap is in")
     p_ag.add_argument("--jurisdiction", help="the jurisdiction the gap is in (omit for none)")
     p_ag.add_argument("--language", help="ISO 639-1 language the gap is in (omit for none)")
-    p_ag.add_argument("--distinct-from", dest="distinct_from", nargs="+", default=[], metavar="GAP-ID",
+    p_ag.add_argument("--distinct-from", dest="distinct_from", nargs="+", action="extend", default=[], metavar="GAP-ID",
                       help="Open gaps on exactly this subject that were read and are a different matter")
     p_ag.add_argument("--dry-run", action="store_true")
 
@@ -4327,7 +4338,7 @@ def main():
     p_ls.add_argument("--admitted-ref-id", action="append", dest="admitted_ref_ids",
                       help="repeatable; also written to the search_admissions junction")
     p_ls.add_argument("--findings-note")
-    p_ls.add_argument("--harm-finding", type=int, default=0,
+    p_ls.add_argument("--harm-finding", type=int, default=0, choices=[0, 1],
                       help="R7: failure/harm/inadequacy is first-class evidence")
     p_ls.add_argument("--absence-class",
                       choices=dbcore.schema_choices("search_executions", "absence_class"),
@@ -7363,7 +7374,7 @@ def resolve_candidate(candidate_id: int, disposition: str, redescription: str,
                       f"each other. Pass one.")
     with connect(dry_run) as conn:
         row = conn.execute("SELECT candidate_id, disposition, notes, title, suggested_slug, "
-                           "found_under_slug, why_not_admitted FROM search_candidates WHERE candidate_id=?",
+                           "found_under_slug, why_not_admitted, exec_id FROM search_candidates WHERE candidate_id=?",
                            [candidate_id]).fetchone()
         if row is None:
             raise Refusal(f"{subject}: no such staged candidate.")
@@ -7396,6 +7407,10 @@ def resolve_candidate(candidate_id: int, disposition: str, redescription: str,
             raise Refusal(
                 f"{subject}: ADMITTED without --admitted-ref-id names no "
                 f"evidence row. Say which source it became.")
+        if admitted_ref_id and disposition != "ADMITTED":
+            raise Refusal(
+                f"{subject}: --admitted-ref-id names the source a candidate became; with --disposition {disposition} "
+                f"it would point at a source it did not become. Nothing was written.")
         if admitted_ref_id and not conn.execute(
                 "SELECT 1 FROM evidence_sources WHERE ref_id=?", [admitted_ref_id]).fetchone():
             raise Refusal(
@@ -7404,7 +7419,7 @@ def resolve_candidate(candidate_id: int, disposition: str, redescription: str,
         new_slug = (None if clear_suggested_slug
                     else suggested_slug if suggested_slug is not None
                     else row["suggested_slug"])
-        detail = "R15, re-described from the source"
+        detail = "R15, re-described from the source" if disposition == "ADMITTED" else f"R15, resolved {disposition}"
         detail += f"; admitted as {admitted_ref_id}" if admitted_ref_id else ""
         if new_slug != row["suggested_slug"]:
             detail += f"; suggested_slug {row['suggested_slug']} -> {new_slug}"
@@ -7436,9 +7451,15 @@ def resolve_candidate(candidate_id: int, disposition: str, redescription: str,
                                                stamp["updated_at"]),
                       admitted_ref_id, new_slug, why_not_admitted,
                       stamp["updated_at"], stamp["updated_by_session"], candidate_id])
-        return {"candidate_id": candidate_id, "was": row["disposition"],
-                "now": disposition, "admitted_ref_id": admitted_ref_id,
-                "suggested_slug": new_slug}
+        result = {"candidate_id": candidate_id, "was": row["disposition"],
+                  "now": disposition, "admitted_ref_id": admitted_ref_id,
+                  "suggested_slug": new_slug}
+        if disposition == "ADMITTED" and row["exec_id"] is not None and not conn.execute(
+                "SELECT 1 FROM search_admissions WHERE exec_id=? AND ref_id=?",
+                [row["exec_id"], admitted_ref_id]).fetchone():
+            result["edge_owed"] = (f"db.py link-admission --exec-id {row['exec_id']} --ref-id {admitted_ref_id} "
+                                   f"--reason ... --session ...")
+        return result
 
 
 def _results_admitted_after(was, edges: int, linked: bool) -> int:
@@ -13489,11 +13510,11 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
       satisfied the at-least-one test at the NEXT lens (truthy), was INSERTed as '',
       and produced a `PRAGMA foreign_key_check` violation against `base_taxonomy_identity`.
 
-    * NO LENS AT ALL. D-0182: absence in a lens is fine, absence in all three is not (the medical lens was deleted, migration 138).
-      A value attached to no lens is a value about nobody. Since migration 131 (OR-1c) the lens
-      is a set of LINKS, not the figure's three columns (held NULL): each lens key of `data`
-      takes one code or a list, `lens_basis` / `lens_basis_text` (not columns) are the warrant of
-      every link the call writes, and the figure and its links land in one transaction.
+    * NO LENS IS ACCEPTED (owner 2026-12-06, GAP-388): a figure that settles no
+      group is written with no link and judgment adds them. A warrant given with no group is refused.
+      Since migration 131 (OR-1c) the lens is a set of LINKS, not the figure's three columns (held NULL):
+      each lens key of `data` takes one code or a list, `lens_basis` / `lens_basis_text` (not columns) are
+      the warrant of every link the call writes, and the figure and its links land in one transaction.
 
     * The claim/value contradiction, IN WORDS. The table's own CHECK already refuses
       `claim_type='absent'` with a value and any other claim_type without one; this
@@ -13668,6 +13689,14 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
         # the verified ones: python3 scripts/audit/verified_scan_integrity.py).
         subject = f"parameter {pid}" if pid is not None else f"provision {tid}"
         if _covering_scan(conn, ref, pid) is None:
+            v = None if pid is None else conn.execute(
+                "SELECT max(catalogue_version) FROM source_scans WHERE ref_id=? AND mode='catalogue'", (ref,)).fetchone()[0]
+            if v is not None:     # read, but before this parameter was minted: not "never read" (GAP-481)
+                raise Refusal(
+                    f"add-extraction: {ref} was read against the catalogue before parameter {pid} existed (that reading "
+                    f"covers parameters up to {v}). If the reading read for it, record so: db.py record-scan --ref-id {ref} "
+                    f"--mode targeted --target-parameter-id {pid} ...; next time mint parameters before the catalogue "
+                    f"record-scan. Nothing was written.")
             raise Refusal(
                 f"add-extraction: no source_scans row covers {ref} for {subject}. "
                 f"Record the reading first -- db.py record-scan --ref-id {ref} --mode "
@@ -13680,11 +13709,13 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
                           "verified. Nothing was written.")
 
         # --- the lenses ------------------------------------------------------
-        if not any(lens.values()):
-            raise Refusal(
-                "an extraction must be stated in at least one lens (D-0182): pass one or "
-                "more of --identity / --icf / --needs. A value attached to no "
-                "lens is a value about nobody.")
+        # A figure that settles no group is recorded as it is; judgment adds the groups (owner 2026-12-06, GAP-388).
+        if not any(lens.values()) and any(v is not None for v in (lens_basis, lens_basis_text, lens_basis_reason,
+                                                                  lens_connection_ref)):
+            raise Refusal("add-extraction: a lens warrant (--lens-basis, --lens-basis-text, --lens-basis-reason or "
+                          "--lens-connection-ref) was given with no --identity / --icf / --needs. A warrant with no "
+                          "group links nothing: give the group, or leave the warrant out and let judgment add both "
+                          "(db.py add-lens-link). Nothing was written.")
         for col, codes in lens.items():
             dup = sorted({c for c in codes if codes.count(c) > 1})
             if dup:
@@ -13740,12 +13771,13 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
             _refuse_gloss_as_value(conn, ref, claim_type, value, row["claim_text"], "add-extraction")
 
         # THE LENS WARRANT: the words that name the group are the figure's own (or its source's).
-        lens_basis_text, lens_basis_reason = _require_lens_warrant(
-            conn, lens_basis, lens_basis_text, ref, row.get("claim_text"),
-            row.get("source_section") or _clause_heading(conn, row.get("clause_id")),
-            "add-extraction", basis_reason=lens_basis_reason, from_clause=not row.get("source_section"))
-        lens_connection_ref = _require_connection_ref(conn, lens_basis, lens_connection_ref, "add-extraction")
-        _refuse_all_by_context(lens_basis, lens["identity_code"], "add-extraction")
+        if any(lens.values()):
+            lens_basis_text, lens_basis_reason = _require_lens_warrant(
+                conn, lens_basis, lens_basis_text, ref, row.get("claim_text"),
+                row.get("source_section") or _clause_heading(conn, row.get("clause_id")),
+                "add-extraction", basis_reason=lens_basis_reason, from_clause=not row.get("source_section"))
+            lens_connection_ref = _require_connection_ref(conn, lens_basis, lens_connection_ref, "add-extraction")
+            _refuse_all_by_context(lens_basis, lens["identity_code"], "add-extraction")
 
         # THE CLAUSE (T-031, OD-23). A figure read from an inventoried clause points at its source_clauses row, and
         # its locator is reached through that pointer (rule 5): any locator field beside it (_sve_locator_fields) is
@@ -13969,6 +14001,10 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
                                               session, basis_reason=lens_basis_reason,
                                               connection_ref_id=lens_connection_ref), "lens": col, "code": code}
                  for col, codes in lens.items() for code in codes]
+        if not links:
+            print(f"NOTE: extraction {extraction_id} states no group; judgment adds them (db.py add-lens-link)."
+                  + ("" if pid is None else f" cell-status --parameter-id {pid} lists it under groups_unrecorded."),
+                  file=sys.stderr)
 
         # THE EDGES, IN THIS SAME TRANSACTION -- the `add-term` precedent (a term
         # and its adjudication land together). `relations` is `[]` for the literal
@@ -14017,8 +14053,7 @@ def add_lens_link(extraction_id: int, session: str, *, identity: str = None, icf
     (`_require_lens_warrant`); a live link already holding the code, EXCEPT a `carried` one, or a `context` one
     replaced on another basis, which is retired in this same transaction ("superseded by judged link <id>") because
     a stated or judged warrant replaces a carried or a contextual one in one act (the judgment stage's confirm-or-
-    replace walk, T-126: a figure whose only link is the context link could otherwise never take its replacement,
-    since retire-lens-link refuses its last live link). The retirement is written first and its reason completed
+    replace walk, T-126). The retirement is written first and its reason completed
     once the new link has an id: the partial unique index admits one live link per (figure, code)."""
     given = {col: code for col, code in (("identity_code", identity), ("icf_code", icf),
                                          ("needs_code", needs))
@@ -14082,8 +14117,8 @@ def add_lens_link(extraction_id: int, session: str, *, identity: str = None, icf
 def retire_lens_link(link_id: int, reason: str, session: str, dry_run: bool = False):
     """Retire one lens link in place (OD-29): the three retired_* columns and the updated_* pair.
 
-    Refuses: no such link; already retired; a blank reason; and the figure's LAST live link, because a
-    figure with no lens is a value about nobody (D-0182) and the schema no longer holds that rule."""
+    Refuses: no such link; already retired; a blank reason. A figure's last live link may be
+    retired: a wrong group is worse than none, and judgment adds the right one (owner 2026-12-06, GAP-388)."""
     with dbcore.connect(dry_run) as conn:
         link = conn.execute("SELECT extraction_id, retired_at FROM extraction_lens_links WHERE link_id=?",
                             (link_id,)).fetchone()
@@ -14095,13 +14130,6 @@ def retire_lens_link(link_id: int, reason: str, session: str, dry_run: bool = Fa
         if not (reason or "").strip():
             raise Refusal("retire-lens-link: --reason is blank. Say why the figure is no longer stated "
                           "in this group. Nothing was written.")
-        # The link table's own live links, not v_live_lens_links: the view lists no link of a retired figure (T-078).
-        if conn.execute("SELECT COUNT(*) FROM extraction_lens_links WHERE extraction_id=? AND retired_at IS NULL",
-                        (link["extraction_id"],)).fetchone()[0] == 1:
-            raise Refusal(
-                f"retire-lens-link: link {link_id} is extraction {link['extraction_id']}'s last live link. "
-                f"Add the replacing link first with add-lens-link; a figure with no lens is a value about "
-                f"nobody (D-0182). Nothing was written.")
         conn.execute(
             "UPDATE extraction_lens_links SET retired_at=?, retired_by_session=?, retirement_reason=?, "
             "updated_at=?, updated_by_session=? WHERE link_id=?",
@@ -14558,15 +14586,45 @@ def _unread(row, fields):
     return {}, ""
 
 
-def _read_as_right(reason, extraction_id):
-    """Does `reason` name a reader's report under scratchpad/ whose row for this figure says "ok": true?"""
+def _read_as_right(reason, row):
+    """None when `reason` names a reader's report under scratchpad/ that calls this figure right and names the packet
+    the reader was given, whose read cells (_READ_CELLS) equal the row as it stands; else the sentence saying why not."""
+    why = "no report named in --reason calls this figure right"
     for f in re.findall(r"scratchpad/[\w./-]+\.json\b", reason):
-        if ".." not in f and (dbcore.REPO_ROOT / f).is_file():
+        if ".." in f or not (dbcore.REPO_ROOT / f).is_file():
+            continue
+        try:
             said = json.loads((dbcore.REPO_ROOT / f).read_text(encoding="utf-8"))
-            if any(r.get("id") == extraction_id and r.get("ok") is True
-                   for r in (said.get("rows") if isinstance(said, dict) else None) or [] if isinstance(r, dict)):
-                return True
-    return False
+        except ValueError:
+            why = f"{f} is not JSON"
+            continue
+        rows = said.get("rows") if isinstance(said, dict) else None
+        if not any(isinstance(r, dict) and r.get("id") == row["extraction_id"] and r.get("ok") is True
+                   for r in (rows if isinstance(rows, list) else [])):
+            continue
+        p = said.get("packet")
+        if not (isinstance(p, str) and re.fullmatch(r"scratchpad/[\w./-]+\.json", p) and ".." not in p
+                and (dbcore.REPO_ROOT / p).is_file()):
+            why = f'{f} names no packet ("packet": "scratchpad/<session>/<file>.json", repository-relative)'
+            continue
+        try:
+            given = json.loads((dbcore.REPO_ROOT / p).read_text(encoding="utf-8"))
+        except ValueError:
+            why = f"{p} is not JSON"
+            continue
+        given = given.get("rows") if isinstance(given, dict) else given
+        obj = next((o for o in (given if isinstance(given, list) else [])
+                    if isinstance(o, dict) and o.get("id") == row["extraction_id"]), None)
+        if obj is None:
+            why = f"{p} holds no row with id {row['extraction_id']}"
+            continue
+        bad = next((c for c in sorted(_READ_CELLS) if c not in obj
+                    or (None if obj[c] is None else str(obj[c])) != (None if row[c] is None else str(row[c]))), None)
+        if bad is None:
+            return None
+        why = (f"{p} lacks {bad}" if bad not in obj else
+               f"{bad} was {obj[bad]!r} when it was read and is {row[bad]!r} now: it is read again as it stands")
+    return why
 
 
 def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
@@ -14647,11 +14705,15 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
         if field == "extraction_status" and value == "verified":
             _require_full_scan_for_verified(conn, row["ref_id"], row["parameter_id"],
                                             "amend-extraction")
-            if not _read_as_right(reason, extraction_id):
+            why = _read_as_right(reason, row)
+            if why:
                 raise Refusal(f"amend-extraction: --reason must name the second reader's report (scratchpad/<session>/....json), "
                               f'whose "rows" hold {{"id": {extraction_id}, "ok": true}}: a figure is verified when someone who did '
                               f"not write it has read it against the source as it stands and found it right. One read as wrong is "
-                              f"corrected and read again. Nothing was written.")
+                              f"corrected and read again. "
+                              f'The report also names the packet the reader was given ("packet": "scratchpad/<session>/<file>.json"), '
+                              f"whose row holds id and the six read cells under their column names. Here: {why}. "
+                              f"Nothing was written.")
         if field == "figure_role":
             if row["claim_type"] == "absent" and value != "finding":
                 raise Refusal(
@@ -15537,9 +15599,11 @@ def insert_search_candidate(data: dict, session: str, dry_run: bool = False) -> 
         _check_surfaced_in(conn, data.get("exec_id"), data.get("surfaced_in"),
                            data.get("surfaced_quote"), data.get("locator"),
                            "add-candidate")
-        slugless = data.get("exec_id") is not None and conn.execute(
-            "SELECT slug IS NULL FROM search_executions WHERE exec_id=?",
-            [data["exec_id"]]).fetchone()[0]
+        search_slug = None if data.get("exec_id") is None else conn.execute(
+            "SELECT slug FROM search_executions WHERE exec_id=?", [data["exec_id"]]).fetchone()[0]
+        slugless = data.get("exec_id") is not None and search_slug is None
+        if data.get("found_under_slug") is None and search_slug is not None:
+            data = {**data, "found_under_slug": search_slug}      # a candidate is found under its search's slug
         if data.get("found_under_slug") is None:
             if not slugless:
                 raise Refusal(
@@ -15554,6 +15618,11 @@ def insert_search_candidate(data: dict, session: str, dry_run: bool = False) -> 
         elif not dbcore.exists(conn, "slugs", "slug", data["found_under_slug"]):
             raise Refusal(
                 f"found_under_slug {data.get('found_under_slug')!r} is not in `slugs`.")
+        elif search_slug is not None and data["found_under_slug"] != search_slug:
+            raise Refusal(
+                f"found_under_slug {data['found_under_slug']!r} differs from the slug of exec {data['exec_id']} "
+                f"({search_slug!r}). A candidate is found under the slug its search had; where it belongs is "
+                f"--suggested-slug. Nothing was written.")
         dbcore.check_vocab(conn, "search_candidates", "disposition",
                            data.get("disposition"), "insert_search_candidate")
         # A candidate staged as not admitted says why (premise check F45; OM-11:8, "explicitly record all issues").

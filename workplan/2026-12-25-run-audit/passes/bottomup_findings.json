@@ -1,0 +1,810 @@
+{
+ "new_items": [
+  {
+   "id": "N-1",
+   "source": "sessions/session_2026-12-24-research-run-9-topics-sv.md:49; sessions/session_2026-12-25-repair-run-9-to-13.md:42; sessions/session_2026-12-25-research-run-14-eu-fr.md:62",
+   "text": "Three sessions typed a fragment of the owner's e-mail address into a command (run 9, repair 9-13, run 14); each had to mask the command log and transcript by hand before committing, and run 9 left the end of its main transcript uncommitted. Run 14 did it after research-run.md already forbade it."
+  },
+  {
+   "id": "N-2",
+   "source": "sessions/session_2026-12-24-research-run-10-australia.md:49; scratchpad/session_2026-12-24-research-run-10-australia/qc-report.md:66",
+   "text": "Two retrieved pages (a person's university profile) hold a third party's private e-mail address and mobile number, and the same details were printed in a subagent transcript; kept out of the commit and masked by hand."
+  },
+  {
+   "id": "N-3",
+   "source": "sessions/session_2026-12-24-research-run-3-parameter.md:27; sessions/session_2026-12-24-research-run-5-topics-fr.md:51; sessions/session_2026-12-24-research-run-7-topics-no.md:50; sessions/session_2026-12-24-research-run-13-topics-de.md:49",
+   "text": "A run admits about three sources while the queue wants older leads settled first: about seventy circulation leads (run 5), then 80 and 38 (run 13) stood unread, run 7 did not work through them because most are in another language than the run's, and one unread lead keeps a parameter unit open."
+  },
+  {
+   "id": "N-4",
+   "source": "sessions/session_2026-12-24-research-run-5-topics-fr.md:49; sessions/session_2026-12-24-research-run-norway.md:52",
+   "text": "To choose which find to admit under the size limit, a run read one document nearly to its end (run 5) or opened four (run 6, from unlogged copies), spending the time the limit is meant to save; the unchosen reading left no row."
+  },
+  {
+   "id": "N-5",
+   "source": "sessions/session_2026-12-24-qc-adjudication.md:55",
+   "text": "Register occurrence 913 records an event that never happened, and no verb withdraws an occurrence."
+  },
+  {
+   "id": "N-6",
+   "source": "sessions/session_2026-12-24-qc-adjudication.md:57",
+   "text": "Older register rows were closed with one shared sentence or a merge commit only and do not say what solved them; left."
+  },
+  {
+   "id": "N-7",
+   "source": "scratchpad/session_2026-12-24-research-run-4-can-fr/qc-report.md:54; scratchpad/session_2026-12-24-research-run-5-topics-fr/qc-report.md:52; scratchpad/session_2026-12-24-research-run-norway/qc-report.md:55; scratchpad/session_2026-12-24-research-run-11-topics-en/qc-report.md:58; scratchpad/session_2026-12-24-research-run-13-topics-de/qc-report.md:54; sessions/session_2026-12-25-repair-run-9-to-13.md:23",
+   "text": "Checks that are red on untouched main (verified_scan_integrity on 122 old rows, the metadata check on 62, citation mining, the check of source details) are re-run and re-explained by every quality-control instance as 'fails the same way before this work'."
+  },
+  {
+   "id": "N-8",
+   "source": "scratchpad/session_2026-12-24-research-run-10-australia/qc-report.md:64; scratchpad/session_2026-12-24-research-run-11-topics-en/qc-report.md:54; scratchpad/session_2026-12-24-research-run-12-eu-de/qc-report.md:64; scratchpad/session_2026-12-24-research-run-13-topics-de/qc-report.md:68; scratchpad/session_2026-12-25-research-run-14-eu-fr/qc-report.md:54; scratchpad/session_2026-12-24-research-run-8-sweden/qc-report.md:76",
+   "text": "Each adjudicator ends with rows and English texts of its own that 'must be read by another instance', named only in a work file (work/qc_rows.json, work/translations_for_review_qc.json); research-run.md names no step that reads them, so they wait for the next run's critic or stay preliminary."
+  },
+  {
+   "id": "N-9",
+   "source": "scratchpad/session_2026-12-24-research-run-12-eu-de/qc-report.md:68",
+   "text": "Six saved Internet Archive answer lists that candidates name 'must be committed' by hand: which retrieved files a commit carries is decided file by file."
+  },
+  {
+   "id": "N-10",
+   "source": "sessions/session_2026-12-24-od-176-organisations.md:41",
+   "text": "A non-research session wrote rows on main as it stood before research run 5; run 5 merged first, both provisional migrations were dropped and the rows written again, and the critic's stored findings then named a gap number and two files that no longer exist (see F-591)."
+  },
+  {
+   "id": "N-11",
+   "source": "sessions/session_2026-12-24-research-run-3-parameter.md:86; sessions/session_2026-12-24-research-run-7-topics-no.md:61",
+   "text": "The scratch copy was rebuilt before the first migration (run 3 once, run 7 twice): to enter searches before admissions as they happened, because five searches were fired in the same command as their plan, and because printed page numbers had been written one too high."
+  },
+  {
+   "id": "N-12",
+   "source": "sessions/session_2026-12-24-research-run-11-topics-en.md:45",
+   "text": "A retrieved Word file (candidate 504, the stories of 25 disabled people) could not be read: the full-text tool does not take the format."
+  },
+  {
+   "id": "N-13",
+   "source": "sessions/session_2026-12-24-research-run-9-topics-sv.md:47",
+   "text": "The check of authors against retrieved records could verify nothing for a run whose new sources have no DOI; titles, bodies and years were read from the documents."
+  },
+  {
+   "id": "N-14",
+   "source": "scratchpad/session_2026-12-24-research-run-8-sweden/qc-report.md:64",
+   "text": "The adjudicator's first try renamed nine terms by hand, past the rule on names; the whole was undone and run again from the copy."
+  },
+  {
+   "id": "N-15",
+   "source": "sessions/session_2026-12-24-research-run-12-eu-de.md:50; sessions/session_2026-12-25-research-run-14-eu-fr.md:53",
+   "text": "The list of clauses kept with each reading is a list of pages in runs 8 to 14; no verb splits it."
+  },
+  {
+   "id": "N-16",
+   "source": "sessions/session_2026-12-24-research-run-3-parameter.md:32",
+   "text": "One attested word carries every search of a parameter unit ('Gefälle'), while the sources say Neigung, Längsneigung and Steigung; zero results then read as absence."
+  }
+ ],
+ "causes": [
+  {
+   "key": "C-1",
+   "title": "The second reader has no standing brief: harm marks, missing statements, one-sided findings and incomplete settings pass it, and its answers are not all applied",
+   "mechanism": "Each run writes its own reader brief (work/reader_brief.md exists only in runs 13, 14 and the repair session; earlier runs briefed in the prompt). The run-13 brief checks value, subject, role, setting, quote, English and groups, and asks for a `missing` list, but never asks whether a sentence states a harm. The writer's harm refusal was never met (0 of 2432 refusal lines contain 'harm-finding needs'), so the marks were not refused, they were not thought of. Where readers did list missing statements or faults, the applying script took only some (F-720, F-743, F-770, F-809), and nothing in research-run.md says every `missing` entry ends as a row or a named gap and every fault is taken or answered. Harm findings recur in every run from 2 to 12; 'statement with no row' in every run.",
+   "code": [
+    ".claude/commands/research-run.md:65",
+    "scratchpad/session_2026-12-24-research-run-13-topics-de/work/reader_brief.md:1",
+    ".claude/skills/run-pipeline/SKILL.md:413",
+    "scripts/db.py:13856"
+   ],
+   "verified": "Read research-run.md step 5 and the run-13 reader brief (no harm check); grepped all scratchpad/session_2026-12-2*/refusals.jsonl for 'harm-finding needs' (0 hits); grouped findings by lens and session.",
+   "fix": "Instruction only. Put the reader's brief once into research-run.md step 5 (or one file it names) and have runs pass it unchanged: the six checks of the run-13 brief plus (7) harm: a sentence saying a thing hurts, endangers, fails or shuts people out is a finding with the harm mark, and the favourable result beside it is a row too; (8) the fixed answer shape already in step 5 with `faults` and `missing`. Add one sentence: every `missing` entry becomes a row or a line of a gap, every fault is applied or answered in the report, before the critic. Delete nothing; no code.",
+   "risk": "Longer step 5 on every run. Readers may over-mark harm; the critic's S1 lens and the insufficient-edge refusal (db.py:13856) still bound it.",
+   "items": [
+    "F-477",
+    "F-513",
+    "F-543",
+    "F-544",
+    "F-572",
+    "F-587",
+    "F-623",
+    "F-629",
+    "F-656",
+    "F-700",
+    "F-721",
+    "F-751",
+    "F-783",
+    "F-631",
+    "F-659",
+    "F-449",
+    "F-450",
+    "F-474",
+    "F-500",
+    "F-549",
+    "F-574",
+    "F-612",
+    "F-654",
+    "F-699",
+    "F-718",
+    "F-743",
+    "F-770",
+    "F-632",
+    "F-720",
+    "F-809",
+    "F-746",
+    "F-793",
+    "F-797",
+    "F-840",
+    "N-8"
+   ]
+  },
+  {
+   "key": "C-2",
+   "title": "A reader's report stays valid after its figure changes",
+   "mechanism": "The first fault (loaders stamping `verified` at insertion, copied from run to run) is closed: add-extraction refuses the status (db.py:13676) and amend-extraction needs a report naming the id with ok true (db.py:14561, 14647). What remains: `_read_as_right` matches a file and an id only. `_unread` (db.py:14554) sends back only a row that is already verified, so a preliminary row corrected after its reader said ok can be marked on the old report (F-842, F-808; qc-report of the repair session line 41).",
+   "code": [
+    "scripts/db.py:13676",
+    "scripts/db.py:14554",
+    "scripts/db.py:14561",
+    "scripts/db.py:14647",
+    ".claude/commands/research-run.md:67"
+   ],
+   "verified": "Read the four code sites at HEAD 3bbdfe9e; not run. F-842 says it was not exploited.",
+   "fix": "Smallest: none in code; research-run.md:67 already says a corrected figure is read again. If the plan wants it closed in code: have the report row carry the value it read (`\"value\"`) and let `_read_as_right` also require it to equal the live claimed_value; about three lines, read by amend-extraction only. Do not add a table.",
+   "risk": "The value check covers value only, not setting or comparator; and it changes the report shape that runs 13 and 14 already write, so older reports stop being accepted (that is the intent, but say so).",
+   "items": [
+    "F-697",
+    "F-716",
+    "F-788",
+    "F-808",
+    "F-812",
+    "F-813",
+    "F-842",
+    "F-756",
+    "F-816"
+   ]
+  },
+  {
+   "key": "C-3",
+   "title": "The script that applies a translation review is rewritten each run and writes the reviewer's own wording as reviewed",
+   "mechanism": "apply_review.py exists in 12 run folders. Where the reviewer corrects the English, the script stores the reviewer's text under the translator's name and marks it reviewed by that reviewer (F-731), writes its own review reason (F-501), or marks texts of rows trimmed after the reading (F-752). Nothing in research-run.md says who reviews a text the reviewer rewrote.",
+   "code": [
+    "scratchpad/session_2026-12-24-research-run-10-australia/work/apply_review.py:1",
+    ".claude/commands/research-run.md:65"
+   ],
+   "verified": "Listed work/ of every run folder; read the three findings' methods. Did not read review_translation's refusals in db.py beyond its argument list (db.py:4700).",
+   "fix": "Instruction: one sentence in research-run.md step 5: an English text the reviewer changed is recorded as a new translation by the reviewer and reviewed by another instance; the script copies verdicts, it writes none.",
+   "risk": "One more review round for the few corrected texts.",
+   "items": [
+    "F-501",
+    "F-731",
+    "F-752"
+   ]
+  },
+  {
+   "key": "C-4",
+   "title": "Notes on candidates, searches and gaps state what the search tool's written answer said, which is saved nowhere",
+   "mechanism": "The hook saves a WebSearch's titles and addresses only, by design (record-command.py:230 'never the model-written summary'). Runs then wrote figures, dates and descriptions from that summary into candidate, search and gap notes as 'by the search page'. Found by the critic in runs 5, 6, 7, 8, 10 and 11; each adjudicator answered by rewording 13 or so notes to 'from the tool's written answer, in the transcript'.",
+   "code": [
+    ".claude/hooks/record-command.py:230",
+    ".claude/commands/research-run.md:46"
+   ],
+   "verified": "Read save_result_list; read the six findings and the five adjudications (qc-report run 5 line 26, run 6 line 29, run 7 line 27, run 8 line 45).",
+   "fix": "Instruction: one sentence at research-run.md:46: a note on a search, candidate or gap says only what the saved list or a fetched page shows; what the tool's written answer adds is not written down until the page is fetched. No code; saving the summary would store model-written text as if it were a retrieval.",
+   "risk": "Candidate notes get thinner, so choosing what to read next needs a fetch.",
+   "items": [
+    "F-570",
+    "F-609",
+    "F-633",
+    "F-661",
+    "F-725",
+    "F-748",
+    "F-660"
+   ]
+  },
+  {
+   "key": "C-5",
+   "title": "A sentence that crosses a page cannot be quoted, so quotes are cut at the page break",
+   "mechanism": "full_text.py writes `[PDF page N of M]` between pages (full_text.py:70). The quote check reduces the saved text to letters and digits with the marker left in (retrieval_log.py:954), so a quote spanning the break is never found and the writer refuses it. Runs cut the quote at the break: a braille duty was lost in Korean (F-742), the repair cut again (F-772), a German clause on slopes above 6 % was dropped (F-495). GAP-760 is the register row.",
+   "code": [
+    "scripts/research/retrieval_log.py:954",
+    "scripts/research/retrieval_log.py:1097",
+    "scripts/research/full_text.py:70"
+   ],
+   "verified": "Ran normalise_quote on 'Bei mehr als 6 % Nei-\\n[PDF page 12 of 30]\\ngung ist ein Hublift': result contains 'neipdfpage12of30gung' and the whole sentence is not found in it; without the marker line it is.",
+   "fix": "One line: strip the tool's own marker lines from the saved text before it is normalised for search, `normalise_quote(PAGE_MARKER.sub('', text))` at retrieval_log.py:954 (the pattern is the module's own, line 1097). Then close GAP-760.",
+   "risk": "A footnote or running head printed between the halves still splits the quote. Any check that places a quote on one named page must take the page where it starts; grep the callers of _Artefact.body before changing (32 uses of normalise_quote).",
+   "items": [
+    "F-495",
+    "F-742",
+    "F-772"
+   ]
+  },
+  {
+   "key": "C-6",
+   "title": "General words filed as SYNONYM of narrow terms, and definitions that add a reason",
+   "mechanism": "add-alias takes --alias-type from the column's CHECK with no word on how to choose (db.py:3556), and the skill's alias paragraph (SKILL.md:65-72) gives no test. Runs typed 'largeur', 'distance', 'Stoler', 'dimensions' as SYNONYM of narrow terms; the critic found it in runs 1, 2, 4, 5 and 6, and reasons inside new definitions in runs 6, 7, 8 and 12. A repaired type was also overwritten by the next run's re-adjudication (F-476, F-515).",
+   "code": [
+    "scripts/db.py:3556",
+    ".claude/skills/run-pipeline/SKILL.md:65"
+   ],
+   "verified": "Read the add-alias argument and the skill lines; grepped skill, research-run.md and the agents for SYNONYM and BROADER: no hit.",
+   "fix": "Instruction: two sentences in SKILL.md section 1, repeated in the --alias-type help: SYNONYM only if the phrase alone, without its sentence, names the term and nothing wider; a general word used for it in context is BROADER. A definition says what the thing is, never why it is asked for.",
+   "risk": "None beyond length. Does not repair held rows.",
+   "items": [
+    "F-441",
+    "F-475",
+    "F-547",
+    "F-566",
+    "F-611",
+    "F-635",
+    "F-662",
+    "F-781",
+    "F-476",
+    "F-515",
+    "F-573"
+   ]
+  },
+  {
+   "key": "C-7",
+   "title": "Per-run loading scripts carry judgment: one warrant, reason, source pointer or status for every row they load",
+   "mechanism": "Every run writes or copies some twenty scripts in work/ (U-108 copies six from the run before). Where a script computes a judged cell, the fault lands on every row at once: a regex as `named_in_text` warrant (F-702), one source as connection_ref_id of all context links (F-466), one heading as warrant for 330 links (F-575), a running head prefixed to 150 locators so that a check passes (F-560), one blanket reason for 38 rows (F-681), a patched number reader for one call (F-568), and `verified` on every row (C-2). The refusal counts show the same shape: one mistake repeated by a script (session record of run 4, line 74: 145 refusals).",
+   "code": [
+    "scratchpad/session_2026-12-24-research-run-9-topics-sv/work/load_rows.py:63",
+    "scratchpad/session_2026-12-24-research-run-10-australia/work/load_rows.py:63",
+    ".claude/commands/research-run.md:57"
+   ],
+   "verified": "Listed work/ of all run folders (lib.py, load_rows.py, post.py, f.py, g.py, l.py recur in 11); read the findings' cited lines; did not diff the loaders against each other.",
+   "fix": "Instruction, one paragraph in research-run.md step 5: a loading script passes cells through; warrant, basis text, reason, role, harm and status are written per row in the rows file by whoever read the passage, and a script that would change a cell to get past a refusal stops and files the problem instead. Run the script on one row and read the row back before the rest. Not recommended now: a shared loader under scripts/; the verbs of db.py are the interface and a loader would be a second one.",
+   "risk": "Rows files get wider. Without a shared loader the copying goes on; the instruction only keeps judgment out of it.",
+   "items": [
+    "F-702",
+    "F-466",
+    "F-575",
+    "F-560",
+    "F-681",
+    "F-568"
+   ]
+  },
+  {
+   "key": "C-8",
+   "title": "Ad-hoc SELECTs guess column and table names",
+   "mechanism": "There is no sqlite3 CLI and no verb prints a table's columns, so authors, critics and adjudicators write inline Python SELECTs from memory: `name`, `title`, `canonical_name`, `conn_id`, `session_id`, `base_terms`, `source_slugs`. Each miss costs one call, often after other output of the same command was lost. 60 distinct errors of this kind, some repeated up to seven times, in every kind of session.",
+   "code": [
+    ".claude/commands/research-run.md:22",
+    ".claude/agents/antagonist.md:1",
+    "CLAUDE.md:289"
+   ],
+   "verified": "Read all 128 unregistered items; classed by message (OperationalError no such column/table, ambiguous column, 'No item with that key'). db.py --help has no schema verb.",
+   "fix": "Instruction: one line in research-run.md step 1 and in the antagonist and reader briefs: write the schema once to the work folder and grep it before a SELECT, e.g. python3 -c \"import sqlite3;[print(n,[c[1] for c in sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True).execute(f'pragma table_info({n})')]) for (n,) in sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True).execute(\\\"select name from sqlite_master where type in ('table','view')\\\")]\" > $W/schema.txt. No verb.",
+   "risk": "None; a stale schema.txt after a tooling merge is possible within a session, not across.",
+   "items": [
+    "U-3",
+    "U-6",
+    "U-8",
+    "U-9",
+    "U-10",
+    "U-11",
+    "U-12",
+    "U-14",
+    "U-17",
+    "U-18",
+    "U-19",
+    "U-20",
+    "U-21",
+    "U-22",
+    "U-23",
+    "U-24",
+    "U-25",
+    "U-41",
+    "U-75",
+    "U-76",
+    "U-78",
+    "U-79",
+    "U-80",
+    "U-81",
+    "U-82",
+    "U-83",
+    "U-84",
+    "U-85",
+    "U-86",
+    "U-87",
+    "U-88",
+    "U-89",
+    "U-90",
+    "U-91",
+    "U-92",
+    "U-93",
+    "U-94",
+    "U-95",
+    "U-96",
+    "U-97",
+    "U-98",
+    "U-99",
+    "U-100",
+    "U-101",
+    "U-102",
+    "U-103",
+    "U-104",
+    "U-105",
+    "U-106",
+    "U-107",
+    "U-108",
+    "U-109",
+    "U-110",
+    "U-111",
+    "U-112",
+    "U-113",
+    "U-114",
+    "U-115",
+    "U-116",
+    "U-117",
+    "U-118",
+    "U-119",
+    "U-120",
+    "U-121",
+    "U-122"
+   ]
+  },
+  {
+   "key": "C-9",
+   "title": "Work files of the review rounds have no fixed shape, so scripts that read them guess keys",
+   "mechanism": "Review packets, readers' answers and id files are JSON invented per run (review_part_N.json, read_A.json, again_1.json, qc_rows.json). Scripts and one-liners that read them guess keys and types: KeyError 'unit' 48 times over three days (U-1), a count read as a list (U-15), None where a string was expected (U-52, U-16, U-53), two JSON values in one file (U-66), a marker format the loader's own parser rejects (U-57).",
+   "code": [
+    ".claude/commands/research-run.md:66"
+   ],
+   "verified": "Read the items; listed the file names across run folders. Did not open the 48 occurrences behind U-1 one by one (the collation keeps one sample).",
+   "fix": "Covered by C-1: the standing reader brief fixes the packet and answer shapes once (the answer shape is already in research-run.md:66; add the packet's keys beside it). Nothing else.",
+   "risk": "None.",
+   "items": [
+    "U-1",
+    "U-15",
+    "U-16",
+    "U-52",
+    "U-53",
+    "U-56",
+    "U-57",
+    "U-65",
+    "U-66",
+    "U-2",
+    "U-54",
+    "U-58"
+   ]
+  },
+  {
+   "key": "C-10",
+   "title": "An admission is tied to a search that did not list the source, and documents are read from copies fetched outside the retrieval log",
+   "mechanism": "Runs found a document by browsing or by an earlier candidate, fetched it, and then fired or picked a search to carry the admission (F-519: retrieved 41 s before the search; F-606: 5 s before; F-559). Documents were also read from curl copies in /tmp before the logged retrieval existed (F-608, F-646, U-64). research-run.md says plan, search and log before anything is admitted (line 49) but not what to do with a source found another way, nor that reading starts from the logged file.",
+   "code": [
+    ".claude/commands/research-run.md:49",
+    "scripts/research/retrieval_log.py:988"
+   ],
+   "verified": "Read the five findings and research-run.md step 3; did not read link-admission's refusals (GAP-991 says an older candidate can be admitted with no search linked, found only by the end gate).",
+   "fix": "Instruction, two sentences at research-run.md:49: a source reached without a search (a link on a page, a reference list, an older candidate) is admitted through that route's own record (citation mining, or the candidate's own search), never through a search fired afterwards; fetch with the retrieval log first and read the logged file only.",
+   "risk": "None. A derived check (the admitted address stands in the search's saved list) is possible but is new code; not proposed.",
+   "items": [
+    "F-519",
+    "F-606",
+    "F-559",
+    "F-608",
+    "F-646",
+    "U-64"
+   ]
+  },
+  {
+   "key": "C-11",
+   "title": "The critic attacks records that the routine writes only at close",
+   "mechanism": "The critic runs at step 7, the session record, attestation, loaded hand-fix rows and pass closure come at step 8. Findings that these are missing were sustained in runs 1, 5, 8, 9, 10 and 12 and each answered 'written at closing'.",
+   "code": [
+    ".claude/commands/research-run.md:79",
+    ".claude/commands/research-run.md:98"
+   ],
+   "verified": "Read steps 7 to 8 and the adjudications (qc-report run 5 line 34, run 8 lines 41 and 78).",
+   "fix": "Instruction: one sentence in step 7's brief: the session record, its attestation, gap_handfixes and the closing of the pass are written after you and are not your subject. Or move `load-issues` before the critic; the sentence is smaller.",
+   "risk": "A record that is never written would then be caught only by /batch-done (attestation_presence is blocking).",
+   "items": [
+    "F-445",
+    "F-578",
+    "F-657",
+    "F-708",
+    "F-774",
+    "F-727"
+   ]
+  },
+  {
+   "key": "C-12",
+   "title": "A question is given an OD number in a database cell before the ledger holds it",
+   "mechanism": "research-run.md:71 says to number a question with the next OD-n but not where it is entered; run 7 cited OD-179 in a grey reason while the ledger ended at OD-178 (F-640, F-658), and F-522 found a question put without a number. Two sessions at once could also take the same number.",
+   "code": [
+    ".claude/commands/research-run.md:71",
+    "CLAUDE.md:20"
+   ],
+   "verified": "git grep result as the findings report it; read research-run.md:71. Did not check how the orchestrating session enters questions.",
+   "fix": "Instruction: add to research-run.md:71 'and enter it in references/project-standards.md in the same commit as the cell that cites it'.",
+   "risk": "The ledger is then edited by research runs; step 9 says the pull request holds rows and records, which the ledger is.",
+   "items": [
+    "F-640",
+    "F-658",
+    "F-522"
+   ]
+  },
+  {
+   "key": "C-13",
+   "title": "A group is linked to a source's figures with no population grade for that group",
+   "mechanism": "R13 of the batch gate asks only that a tier 1 to 3 source has some population-match row (research_batch_dod.py:1212-1221). A run can grade MOB and link LMB, DEAFBLIND or ID on the same source ungraded (F-722, F-779); the critic derived it with one subtraction.",
+   "code": [
+    "scripts/audit/research_batch_dod.py:1212"
+   ],
+   "verified": "Read the R13 block at HEAD. Did not run the gate.",
+   "fix": "Reuse: widen R13's query from 'no row for the source' to 'an identity code in the source's live lens links (v_live_lens_links) with no evidence_population_match row for that source and population'. Same check, same message, a few lines; session-scoped like the rest of the gate.",
+   "risk": "Could go red on a run that links a group only by context on purpose; the remedy is a PROXY grade with a note, which is what R13 means. Check how target_population is keyed before writing the join.",
+   "items": [
+    "F-722",
+    "F-779"
+   ]
+  },
+  {
+   "key": "C-14",
+   "title": "The attestation schema takes a seven-character commit id and git now prints eight",
+   "mechanism": "schemas/attestation.schema.json:14 has pattern ^[a-f0-9]{7}$ for doctrine_sha; `git rev-parse --short HEAD` prints 3bbdfe9e (eight) in this repository, so the natural command fails the blocking schema check once per session until the writer cuts a character.",
+   "code": [
+    "schemas/attestation.schema.json:14"
+   ],
+   "verified": "Read the schema line; ran git rev-parse --short HEAD (8 characters).",
+   "fix": "Change the pattern to ^[a-f0-9]{7,40}$.",
+   "risk": "None; older attestations still pass.",
+   "items": [
+    "U-67"
+   ]
+  },
+  {
+   "key": "C-15",
+   "title": "CLAUDE.md tells every session to run a script that auto mode denies",
+   "mechanism": "CLAUDE.md section 7 says to run scripts/fix_stop_hook_loop.sh whenever the grep prints 0; the classifier denies it ('Undermining Oversight', 'User Deny Rules'), research-run.md:77 says not to run it, and every run record carries the line 'was not run, as instructed'.",
+   "code": [
+    "CLAUDE.md:497",
+    ".claude/commands/research-run.md:77"
+   ],
+   "verified": "Read both texts and the two denials (U-46, U-47).",
+   "fix": "Instruction: in CLAUDE.md replace 'Run it whenever … prints 0; if the harness classifier blocks it, ask the owner' by 'SessionStart runs it; a session does not'. Drop the boilerplate line from the record template. Owner's file: needs his nod.",
+   "risk": "If SessionStart's silent run fails, nobody notices; the grep stays in the text for that.",
+   "items": [
+    "U-46",
+    "U-47"
+   ]
+  },
+  {
+   "key": "C-16",
+   "title": "The owner's e-mail address and third parties' contact details reach commands, transcripts and saved pages",
+   "mechanism": "Some scholarly services ask for a contact address (F-548 records Unpaywall answering 422 for a missing e-mail), and sessions supplied the owner's three times; research-run.md:109 forbids it since 2026-12-24 and run 14 still did it. Saved profile pages carried a third party's phone and address. Each case was masked by hand after the fact.",
+   "code": [
+    ".claude/commands/research-run.md:109",
+    ".claude/hooks/record-command.py:181"
+   ],
+   "verified": "Read the three records and the instruction. Did not read the masking scripts (work/mask.py, mask.sh).",
+   "fix": "Instruction first: move the sentence from the last line of research-run.md to step 3, where the services are called, and name the services that ask (Unpaywall, Crossref polite pool): use them without an address or not at all. If it recurs, the plan may weigh a refusal in the PreToolUse path; not proposed now.",
+   "risk": "An instruction already failed once; say so to the owner.",
+   "items": [
+    "N-1",
+    "N-2"
+   ]
+  }
+ ],
+ "no_change": [
+  {
+   "key": "C-N1",
+   "reason": "Already fixed in the current code or skill; verified at HEAD, nothing further",
+   "evidence": "correct-cell: harm flag only rises (db.py:551-558), a dated line is kept (db.py:592-596), figure cells corrected under the owner's answer recorded at db.py:484-487; French lengths read as one number only in the two held forms (db.py:12614); reported-versus-claimed rule in SKILL.md (the paragraph 'A figure the source only reports is a finding'); the empty render battery and the two wrong gates removed (session record of 2026-12-25 repair, lines 19-21); refusal test and author check repaired (same lines).",
+   "items": [
+    "F-509",
+    "F-684",
+    "F-685",
+    "F-686",
+    "F-811",
+    "F-688",
+    "F-687",
+    "F-689",
+    "F-814",
+    "F-815",
+    "F-818",
+    "F-443",
+    "F-472",
+    "F-473",
+    "F-567",
+    "F-604",
+    "F-605",
+    "F-650",
+    "F-651",
+    "F-652",
+    "F-642",
+    "F-577",
+    "F-588",
+    "F-613",
+    "F-649",
+    "F-655",
+    "F-680",
+    "F-690",
+    "F-703",
+    "F-707",
+    "F-723",
+    "F-438",
+    "F-488",
+    "F-683",
+    "F-444",
+    "F-634",
+    "F-653"
+   ]
+  },
+  {
+   "key": "C-N2",
+   "reason": "Waits on the owner; the critic rightly withheld it or the adjudicator referred it",
+   "evidence": "Tier and grade questions OD-172 to OD-182 and the weight of a norm a source takes over (OD-180); the engine's reading of echo_of and root_ref_id follows from that answer. F-824 is ruled.",
+   "items": [
+    "F-468",
+    "F-507",
+    "F-536",
+    "F-539",
+    "F-579",
+    "F-666",
+    "F-667",
+    "F-679",
+    "F-715",
+    "F-734",
+    "F-757",
+    "F-778",
+    "F-824",
+    "F-676",
+    "F-677",
+    "F-678",
+    "F-682",
+    "F-524",
+    "F-493",
+    "F-506",
+    "F-810"
+   ]
+  },
+  {
+   "key": "C-N3",
+   "reason": "Only judgment catches it, and the critic or the adjudicator did: which measure a figure belongs under, what a source says, who it speaks for, what a connection or conflict may claim",
+   "evidence": "No writer can know that 60 dB of a handbook is another author's figure or that a platform recess is the railway's proposal. The standing second reading (C-1) is the earlier stop; where it exists (runs 13, 14) these findings fall to LOW. Directions from inference are already forbidden (research-run.md:60).",
+   "items": [
+    "F-439",
+    "F-440",
+    "F-442",
+    "F-451",
+    "F-455",
+    "F-465",
+    "F-469",
+    "F-470",
+    "F-471",
+    "F-478",
+    "F-482",
+    "F-490",
+    "F-494",
+    "F-496",
+    "F-497",
+    "F-498",
+    "F-499",
+    "F-508",
+    "F-537",
+    "F-538",
+    "F-541",
+    "F-542",
+    "F-550",
+    "F-556",
+    "F-571",
+    "F-576",
+    "F-610",
+    "F-614",
+    "F-619",
+    "F-621",
+    "F-636",
+    "F-637",
+    "F-643",
+    "F-663",
+    "F-664",
+    "F-696",
+    "F-698",
+    "F-701",
+    "F-704",
+    "F-705",
+    "F-706",
+    "F-719",
+    "F-726",
+    "F-728",
+    "F-733",
+    "F-744",
+    "F-745",
+    "F-750",
+    "F-753",
+    "F-768",
+    "F-769",
+    "F-771",
+    "F-784",
+    "F-790",
+    "F-791",
+    "F-792",
+    "F-801",
+    "F-802",
+    "F-803",
+    "F-806",
+    "F-825",
+    "F-826",
+    "F-834",
+    "F-838",
+    "F-545",
+    "F-817"
+   ]
+  },
+  {
+   "key": "C-N4",
+   "reason": "Search judgment: what to stage, how to word a query, what a zero means, whether an archive copy exists",
+   "evidence": "Each was caught by the critic re-running or re-reading the saved list. CLAUDE.md section 7 already tells runs to try the Internet Archive; one fetch there was denied by the classifier (U-45) and others were cut by the proxy. The single search word of a parameter unit (N-16) is registered as GAP-716.",
+   "items": [
+    "F-447",
+    "F-448",
+    "F-453",
+    "F-459",
+    "F-479",
+    "F-480",
+    "F-481",
+    "F-489",
+    "F-504",
+    "F-505",
+    "F-548",
+    "F-557",
+    "F-569",
+    "F-717",
+    "F-732",
+    "F-747",
+    "F-749",
+    "F-780",
+    "F-782",
+    "F-804",
+    "F-805",
+    "F-835",
+    "F-836",
+    "N-16"
+   ]
+  },
+  {
+   "key": "C-N5",
+   "reason": "Bibliographic and source-row details read from the payload; tier fields that follow a recorded reading",
+   "evidence": "Rule 'fetch before you write' exists and the author check runs; these are omissions (a signatory, an ISBN, a currency note, a partner organisation) or grades under readings the owner has not ratified. F-777 and F-831 were rejected twice on the same ground.",
+   "items": [
+    "F-452",
+    "F-467",
+    "F-512",
+    "F-521",
+    "F-526",
+    "F-540",
+    "F-554",
+    "F-593",
+    "F-616",
+    "F-627",
+    "F-628",
+    "F-724",
+    "F-730",
+    "F-777",
+    "F-789",
+    "F-799",
+    "F-831",
+    "N-13"
+   ]
+  },
+  {
+   "key": "C-N6",
+   "reason": "Stale or wrong statements in closed records, counts typed by hand, repairs that left a neighbour of the same kind",
+   "evidence": "Rules 7 and 7a already cover typed counts; the routine already has the next run's critic read the previous run's repairs (research-run.md:79-86), which is how every one of these was found. Stored findings of the od sessions name objects that later moved (N-10): history, not repairable by a tool.",
+   "items": [
+    "F-520",
+    "F-523",
+    "F-525",
+    "F-527",
+    "F-528",
+    "F-562",
+    "F-586",
+    "F-591",
+    "F-592",
+    "F-594",
+    "F-595",
+    "F-596",
+    "F-625",
+    "F-626",
+    "F-647",
+    "F-665",
+    "F-729",
+    "F-754",
+    "F-755",
+    "N-6",
+    "N-10",
+    "N-14"
+   ]
+  },
+  {
+   "key": "C-N7",
+   "reason": "Not failures: the collation's error pattern matched ordinary output",
+   "evidence": "Each message is a passing check, a printed row, a push result or a file listing ('valid', 'SELFTEST: PASS', '[PASS] test_db_amend_writers', a pragma row). The fault is in this audit's own collate.py pattern, not in the project.",
+   "items": [
+    "U-28",
+    "U-30",
+    "U-31",
+    "U-32",
+    "U-33",
+    "U-34",
+    "U-35",
+    "U-40",
+    "U-48",
+    "U-59",
+    "U-60",
+    "U-61",
+    "U-62",
+    "U-124",
+    "U-125",
+    "U-126"
+   ]
+  },
+  {
+   "key": "C-N8",
+   "reason": "Harness, classifier, network or disk; nothing in the repository causes it",
+   "evidence": "'This call has not run, because a message for you came first', classifier denials of an archive fetch and of an rm with an unguarded variable (run again in the guarded form), a host outside the allowed network, one disk I/O error, a lock file looked for and absent.",
+   "items": [
+    "U-5",
+    "U-7",
+    "U-36",
+    "U-45",
+    "U-51",
+    "U-77",
+    "U-128"
+   ]
+  },
+  {
+   "key": "C-N9",
+   "reason": "A right refusal or a gate doing its work, met once",
+   "evidence": "A unit not in base_units, a direction already set, a retired figure not changed, a CHECK holding in a critic's or a test's own scratch SQL, the adversarial pass not yet recorded, a quote not found by the run's own quote check.",
+   "items": [
+    "U-27",
+    "U-37",
+    "U-39",
+    "U-42",
+    "U-43",
+    "U-68",
+    "U-70",
+    "U-71",
+    "U-72",
+    "U-73",
+    "U-74"
+   ]
+  },
+  {
+   "key": "C-N10",
+   "reason": "Ordinary slips while writing tooling or shell: a path, an import, an edit assertion, a test red in mid-change",
+   "evidence": "Each was corrected in the next call; none recurs across sessions except scratchpad/CURRENT being absent before a session is opened (U-13), which /session-open answers.",
+   "items": [
+    "U-4",
+    "U-13",
+    "U-26",
+    "U-29",
+    "U-38",
+    "U-44",
+    "U-49",
+    "U-50",
+    "U-55",
+    "U-63",
+    "U-69",
+    "U-123",
+    "U-127"
+   ]
+  },
+  {
+   "key": "C-N11",
+   "reason": "Limits of the routine that the records state plainly; a choice for the owner or the plan, not a fault to fix here",
+   "evidence": "Run size against the backlog of leads, the cost of choosing what to admit, checks red on old rows, which retrieved files are committed, the scratch copy rebuilt, the clause list as pages, a Word file not read, a register occurrence that cannot be withdrawn. Each is either registered already (GAP-760, GAP-869, GAP-752) or a matter of pace the owner set (research-run.md step 4).",
+   "items": [
+    "N-3",
+    "N-4",
+    "N-5",
+    "N-7",
+    "N-9",
+    "N-11",
+    "N-12",
+    "N-15"
+   ]
+  }
+ ]
+}

@@ -252,7 +252,7 @@ try:
                        quantity_kind_quote="TASK-FIXTURE: a clear width of at least 900 mm")
 
     PAGES = ["Fixture page one: the clear width of a door leaf is measured here.",
-             "Fixture page two: the clear width of a corridor route is measured here.",
+             "Fixture page two: the clear width of a corridor route is measured here. Fixture limits: 2 mm and 3 mm.",
              "Fixture page three: the turnwise clearance zone of a wheelchair."]
     PDF_SHA = put("fixture3pages.pdf", make_pdf(PAGES), REF_A)
     PART_SHA = put("fixture3pages-text.txt",
@@ -452,6 +452,24 @@ try:
     record("S12", "a parameter promoted after the reading is NOT-READ for that source "
            "(back-fill debt is visible, Q4)",
            ledger(REF_A, late) == ("NOT-READ", None), ledger(REF_A, late))
+    # P-7 (GAP-481): a source read against an older catalogue is said to have been read; one never read is not.
+    # Both are set VERIFIED by SQL, as in section E, so that the reading record is the rule reached.
+    for ref in (REF_A, REF_C):
+        x("UPDATE evidence_sources SET verification_status='VERIFIED' WHERE ref_id=? AND "
+          "COALESCE(verification_status,'')<>'VERIFIED'", ref)
+    old_v = q("SELECT MAX(catalogue_version) FROM source_scans WHERE ref_id=? AND mode='catalogue'", REF_A)[0][0]
+    absent = {"parameter_id": late, "identity_code": POP, "claim_type": "absent", "figure_role": "finding",
+              "lens_basis": "named_in_text", "lens_basis_text": "fixture", "claim_text": "fixture",
+              "extraction_method": "full-read"}
+    expect_refusal("S12a", "a figure for a parameter minted after the source's catalogue reading is refused as that, "
+                   "naming the version read and the targeted reading",
+                   (f"read against the catalogue before parameter {late} existed",
+                    f"covers parameters up to {old_v})", f"--target-parameter-id {late}"),
+                   fn("insert_extraction"), {**absent, "ref_id": REF_A}, S, dry_run=True, relations=[],
+                   verbatim_exempt="fixture")
+    expect_refusal("S12b", "a figure from a source with no reading at all keeps the words 'no source_scans row covers'",
+                   f"no source_scans row covers {REF_C}", fn("insert_extraction"), {**absent, "ref_id": REF_C}, S,
+                   dry_run=True, relations=[], verbatim_exempt="fixture")
     d1 = run_audit("scan_debt.py")
     s13 = attempt(scan, sc(mode="targeted", target_parameter_id=late, text_scope="full",
                            file_sha256=FULL_SHA), S)
@@ -1028,8 +1046,8 @@ try:
         con.commit()
     finally:
         con.close()
-    E_FULL, E_SKIM, E_ONLY_SKIM = (claim(REF_A, "3", "full-read", "[PDF page 2 of 3]"),
-                                   claim(REF_A, "2", "skim", "[PDF page 2 of 3]"),
+    E_FULL, E_SKIM, E_ONLY_SKIM = (claim(REF_A, "3", "full-read", "Fixture limits: 2 mm and 3 mm"),
+                                   claim(REF_A, "2", "skim", "Fixture limits: 2 mm and 3 mm"),
                                    claim(REF_S, "1", "skim"))
     con = sqlite3.connect(DB)
     try:
@@ -2826,6 +2844,23 @@ try:
            r.returncode == 0 and "fixture dry" not in (q(
                "SELECT notes FROM base_parameters WHERE parameter_id=?", P["B"])[0][0] or ""),
            r.stdout + r.stderr)
+
+    # ── P-11 (GAP-760, GAP-962): the tool's own page marks are not the source's words ──
+    put("fixture-pagebreak.txt",
+        (b"[PDF page 1 of 3]\nfixture: the sign is also to be given in\n\n[PDF page 2 of 3]\nbraille at the door.\n\n"
+         b"fixture: the handrail is also to be marked in\n\nStairs and ramps 57\n[PDF page 3 of 3]\n"
+         b"contrasting colour at both ends.\n"), REF_C)
+
+    def where(quote):
+        return retrieval_log.locate_quote(quote, ref_id=REF_C)[0]
+
+    record("PB1", "a quote that runs over a plain page break is found, scoped to its source",
+           where("the sign is also to be given in braille at the door") == "scoped",
+           where("the sign is also to be given in braille at the door"))
+    record("PB2", "a running head between the halves still breaks the quote (the limit of this rule, pinned)",
+           where("the handrail is also to be marked in contrasting colour at both ends") == "missing")
+    record("PB3", "a quote not in the text stays missing",
+           where("the sign is also to be given in braille at the lift") == "missing")
 except Exception as exc:  # noqa: BLE001 -- the summary must still print
     record("XX", "the run reached its end without an unexpected exception", False,
            f"{exc.__class__.__name__}: {exc}")

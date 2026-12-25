@@ -59,7 +59,7 @@ glossary:
   evidence_sources: "Every source the project has admitted (paper, standard or report) with its tier, whether it could be retrieved, and how it was verified."
   external_root_registry: "Original studies that several sources merely repeat, so a repeated figure is not counted as independent."
   extraction_follow_ups: "A note that a figure read from a source needs another pass, with the reason."
-  extraction_lens_links: "Which groups, functions and needs a figure read from a source is stated for: one row for each code, with the words that warrant it. A link can be retired, never the last one."
+  extraction_lens_links: "Which groups, functions and needs a figure read from a source is stated for: one row for each code, with the words that warrant it. A link can be retired."
   extraction_relations: "How one extracted figure relates to another: confirms, qualifies, derived from, and so on."
   gap_mining: "Records of searches run specifically to close a recorded gap."
   gaps: "Known weaknesses in the evidence: what is missing, how much it matters, and whether it is still open."
