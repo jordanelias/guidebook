@@ -2928,5 +2928,23 @@
 "translation_id": 3597,
 "status": "reviewed",
 "dry_run": false
+},
+"v5029": {
+"extraction_id": 5029,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv3566": {
+"translation_id": 3566,
+"status": "reviewed",
+"dry_run": false
+},
+"rv3598": {
+"translation_id": 3598,
+"status": "reviewed",
+"dry_run": false
 }
 }

@@ -1,0 +1,32 @@
+{
+"g992": {
+"gap_id": "GAP-992",
+"appended": true,
+"status": "OPEN",
+"chars": 1852
+},
+"sq": {
+"exec_id": 572,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"n992": {
+"gap_id": "GAP-992",
+"appended": true,
+"status": "OPEN",
+"chars": 2003
+},
+"sq2": {
+"exec_id": 573,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+}
+}

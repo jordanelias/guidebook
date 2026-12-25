@@ -1,0 +1,79 @@
+{
+"d843": {
+"finding_id": 843,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225032645_2026-12-25-research-run-15-topics-fr.sql",
+"disposed_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"disposed_at": "2026-12-25 03:26"
+},
+"d844": {
+"finding_id": 844,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225032645_2026-12-25-research-run-15-topics-fr.sql",
+"disposed_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"disposed_at": "2026-12-25 03:26"
+},
+"d845": {
+"finding_id": 845,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225032645_2026-12-25-research-run-15-topics-fr.sql",
+"disposed_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"disposed_at": "2026-12-25 03:26"
+},
+"d846": {
+"finding_id": 846,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225032645_2026-12-25-research-run-15-topics-fr.sql",
+"disposed_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"disposed_at": "2026-12-25 03:26"
+},
+"d847": {
+"finding_id": 847,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225032645_2026-12-25-research-run-15-topics-fr.sql",
+"disposed_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"disposed_at": "2026-12-25 03:26"
+},
+"d848": {
+"finding_id": 848,
+"disposition": "REJECTED",
+"disposition_ref": "This is how the whole database holds them: contributors are numbered from 1 apart from authors, no source with only a corporate author carries the flag, and most sources read whole are still marked pending. Nothing particular to this source.",
+"disposed_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"disposed_at": "2026-12-25 03:26"
+},
+"d849": {
+"finding_id": 849,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225032645_2026-12-25-research-run-15-topics-fr.sql",
+"disposed_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"disposed_at": "2026-12-25 03:26"
+},
+"d850": {
+"finding_id": 850,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225032645_2026-12-25-research-run-15-topics-fr.sql",
+"disposed_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"disposed_at": "2026-12-25 03:26"
+},
+"d851": {
+"finding_id": 851,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225032645_2026-12-25-research-run-15-topics-fr.sql",
+"disposed_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"disposed_at": "2026-12-25 03:26"
+},
+"d853": {
+"finding_id": 853,
+"disposition": "REJECTED",
+"disposition_ref": "The two passages ask for two things: section 3.2.4 for even paving, section 2.3.6 for even paving that is also free of furniture. Each parameter holds one of them, no comparison mixes them, and both name the same source, so nothing is counted as independent.",
+"disposed_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"disposed_at": "2026-12-25 03:26"
+},
+"close": {
+"pass_id": 40,
+"closed_at": "2026-12-25 03:26",
+"findings": 19,
+"unresolved": {},
+"database_only": {}
+}
+}
