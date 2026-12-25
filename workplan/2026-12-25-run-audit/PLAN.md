@@ -821,8 +821,9 @@ P-14 already do.
 
 ## (b) Questions only the owner can answer
 
-Highest number registered: OD-183 (the pull-request audit, #327: does `multilingual-research` stay). The five below take OD-184 to OD-188 and
-are not registered until they are put to the owner. Looked up
+Highest number registered: OD-183 (the pull-request audit, #327: does `multilingual-research` stay). The five below are labelled OD-184 to OD-188
+here, are not registered, and take the next free numbers when put to the owner (the dashboard pull request, #329,
+registers OD-184). Looked up
 first in `governance/owner-rulings-guide.md` and in the restored answers of 2026-12-05 and 06: none is settled
 there. GAP-388 is not here: it was answered and is applied (P-14). OD-177 to OD-182 stand open and are not asked
 again.
