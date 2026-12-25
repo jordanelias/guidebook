@@ -7,6 +7,8 @@ rule holds; a Co-1 source held as a PDF cannot be admitted, or is admitted on a 
 
 Everything runs on a copy of the database and a temporary tree with its own scratchpad/ (rows marked TASK-FIXTURE).
 """
+import contextlib
+import io
 import json
 import os
 import shutil
@@ -113,6 +115,20 @@ db.close_gap(shape_gap, "CLOSED-INVALID", "TASK-FIXTURE the refusal was right", 
 hand("UPDATE gap_occurrences SET occurred_at='2999-01-01 00:00' WHERE occurred_in_session=?", C)
 record("IR-06", "a problem met again after it was closed says so",
        q("SELECT since_closed FROM v_issue_register WHERE gap_id=?", shape_gap) == [(1,)])
+with contextlib.redirect_stdout(io.StringIO()) as listed:
+    db.print_issues(open_only=True)
+record("IR-31", "issues --open lists a problem closed as invalid and met again since",
+       f"{shape_gap}  CLOSED-INVALID" in listed.getvalue(), listed.getvalue()[:600])
+G, H = "session_2026-01-08-ir-g", "session_2026-01-09-ir-h"
+seen = [{"issue_key": "ir-often", "ts": f"2026-01-08T0{i}:00:00Z", "message": "TASK-FIXTURE order: often"} for i in (1, 2, 3)]
+wide = {"issue_key": "ir-wide", "ts": "2026-01-08T04:00:00Z", "message": "TASK-FIXTURE order: wide"}
+db.load_issues(folder(G, (), [*seen, wide]), S)
+db.load_issues(folder(H, (), [{**wide, "ts": "2026-01-09T04:00:00Z"}]), S)
+with contextlib.redirect_stdout(io.StringIO()) as listed:
+    db.print_issues(match="TASK-FIXTURE order")
+text = listed.getvalue()
+record("IR-32", "a problem met in two sessions is printed before one met more often in one",
+       0 <= text.find("TASK-FIXTURE order: wide") < text.find("TASK-FIXTURE order: often") and "2 session(s), 2x" in text, text)
 D = "session_2026-01-04-ir-d"
 bad = folder(D)
 (bad / "issues.jsonl").write_text('{"issue_key": \n', encoding="utf-8")
@@ -270,6 +286,9 @@ second = db.insert_gap({**g, "gap_id": db.next_gap_id()}, S, distinct_from=[firs
 third = refusal(db.insert_gap, {**g, "gap_id": db.next_gap_id()}, S, distinct_from=[first])
 record("IR-17", "a second gap on one subject is refused until the held one is named as a different matter; a third must name both",
        first in (twin or "") and "--distinct-from" in twin and second != first and second in (third or ""), (twin, third))
+both = refusal(db.insert_gap, {**g, "gap_id": db.next_gap_id()}, S)
+record("IR-33", "one refusal names every open twin, and the flag that admits them all",
+       f"--distinct-from {first} {second}. " in (both or ""), both)
 into = q("SELECT parameter_id FROM base_parameters WHERE status='active' AND parameter_id <> ? AND parameter_id NOT IN "
          "(SELECT parameter_id FROM specifications) AND parameter_id NOT IN (SELECT parameter_id FROM determination_gates) "
          "LIMIT 1", par)[0][0]
@@ -282,6 +301,18 @@ record("IR-18", "merge-parameter moves the gaps of the folded parameter and name
 def cli(*args):
     return subprocess.run([sys.executable, "scripts/db.py", *args, "--session", S], cwd=REPO, capture_output=True, text=True)
 
+
+par2, = q("SELECT parameter_id FROM base_parameters WHERE status='active' AND parameter_id NOT IN (?, ?) AND parameter_id NOT IN "
+          "(SELECT parameter_id FROM gaps WHERE parameter_id IS NOT NULL) AND parameter_id NOT IN "
+          "(SELECT parameter_id FROM specifications) LIMIT 1", par, into)[0]
+g2 = {**g, "parameter_id": par2}
+one_ = db.insert_gap({**g2, "gap_id": db.next_gap_id()}, S)
+two_ = db.insert_gap({**g2, "gap_id": db.next_gap_id()}, S, distinct_from=[one_])
+n_gaps = q("SELECT COUNT(*) FROM gaps")[0][0]
+filed3 = cli("add-gap", "--category", "SW", "--priority", "P3", "--description", "TASK-FIXTURE third", "--parameter", str(par2),
+             "--distinct-from", one_, "--distinct-from", two_)
+record("IR-34", "add-gap takes each twin named with its own --distinct-from",
+       filed3.returncode == 0 and q("SELECT COUNT(*) FROM gaps")[0][0] == n_gaps + 1, filed3.stderr[-400:])
 
 plan = ["log-search", "--slug", other, "--language", "EN", "--engine", "web", "--depth-method", "scoping", "--query-text",
         "TASK-FIXTURE", "--prior-expectation", "none"]

@@ -34,8 +34,10 @@ older base is regenerated from the new `main`, never emitted as it stands. This 
 (`governance/research-contract.yaml`, rule ids `R1`…`R17`, rendered by the SessionStart hook), CLAUDE.md §2 and
 `governance/pipeline-contract.yaml` are the law. **`python3 scripts/db.py <verb> --help` is the one home of a verb's
 flags and vocabularies** (rule 8: every `choices=` is read from the column's own CHECK); this file names only the flags
-that carry a rule. If a verb or field you need does not exist, stop and file a GAP with `add-gap` (rule 10); never hand
-SQL. If two rulings conflict, stop, name both and ask; the later live owner statement wins (rule 0), recorded in the ledger.
+that carry a rule. If a verb or field you need does not exist, file the problem (`issues.jsonl`) and go on. A cell no verb
+can write is fixed by hand only as `.claude/commands/research-run.md` step 6 allows (OD-123, OD-129): logged, on the
+scratch copy, never a way past a refusal that was right. If two rulings conflict, stop, name both and ask; the later live
+owner statement wins (rule 0), recorded in the ledger.
 
 **Posture (DR-2026-07-21; owner 2026-10-30: "simply PRESENTING information without claiming correctness").** The
 guidebook is a thinking tool, not an authority. Describe and attribute; show derivation, strength and disagreement;
@@ -66,7 +68,9 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   alias, reached only through the chain `observe-term` (its `--context-quote` must be found byte-for-byte in a file
   saved for the source: a `scripts/research/full_text.py` derivation or the fetched page) → `adjudicate-term
   --outcome NAMES-EXISTING --term-id` → `add-alias --alias-type` (from the CHECK; it writes `attestation`, `other_source`
-  unless `--attestation instrument`). A form read where no observation exists takes the base route (`add-alias --alias
+  unless `--attestation instrument`). SYNONYM only if the phrase alone, without its sentence, names the term and nothing
+  wider; a general word used for it in context is BROADER. A definition says what the thing is, never why it is asked
+  for. A form read where no observation exists takes the base route (`add-alias --alias
   --language --jurisdiction --source-url --source-page|--source-clause --attestation`; the pair must be in `lang_jur_map`);
   a search aid with no locator takes `--seed owner_supplied --approval-ref '<ledger heading naming it>'` and is never vocabulary (`--seed model_seed` is refused, OR-17).
   A row of `term_aliases` is one OCCURRENCE (T-028): the same form in another source, jurisdiction or locator is a new
@@ -252,7 +256,8 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   `retrieval-log/<STEM>/`, which is tracked and committed — an R10 artefact, not scratch. Point `GUIDEBOOK_RETRIEVAL_LOG`
   at a scratch root only for a rehearsal, seed that root with the held session directories, and give the same variable to
   `record-scan`, `add-extraction` and `observe-term` alike (each reads its bytes from it); `log-search
-  --result-artefact` does not, as above. Read the derivation against **every** parameter and lens, then `record-scan
+  --result-artefact` does not, as above. Mint the terms and parameters the reading found before the catalogue `record-scan`.
+  Read the derivation against **every** parameter and lens, then `record-scan
   --mode catalogue --text-scope … --file-sha256 … --method …`; the other scopes are the column's CHECK (`record-scan
   --help`).
   `full` is refused over a fetched file (a landing page is a record about the document, not the document: derive the
@@ -352,16 +357,17 @@ with its own warrant on another basis retires the context link in the same call;
   provision whose only warrant is a heading that names no group keeps OD-31's answer: no identity, only its ICF and
   access-need lenses.
 - `adjudicate-term` for every observed phrase (`NOT-OURS` and `DEFERRED` are answers). `add-extraction` per stated
-  figure: parameter, at least one lens (`--identity`, `--icf` code and name, `--needs`; an extraction
-  is stated in at least one lens, D-0182). A statement about a provision (how to place or install it, that it be
+  figure: parameter, and each group the passage or its context warrants (`--identity`, `--icf` code and name, `--needs`).
+  A figure that settles no group is written with no lens flag (owner, 2026-12-06, GAP-388) and judgment adds the groups
+  with `add-lens-link`; `cell-status` lists under judgment those of a parameter still without one. A statement about a provision (how to place or install it, that it be
   present; owner 2026-12-09) is `add-extraction --provision-term-id <term>` in place of `--parameter-id`, with a lens
   as for a figure, `--claim-type` qualitative, framework or absent, and no unit or comparator: a number it states is a
   figure, written under its parameter. Its source needs a catalogue reading, and the row is not marked `verified` until a
   reading's coverage of a provision can be recorded. Each flag repeats, one link per code in `extraction_lens_links` (the
   figure's own lens columns are held NULL), and `--lens-basis` with `--lens-basis-text` (the figure's own words that
   name the group, or, for a code value's `context` basis, the words that state its context, with `--lens-basis-reason`)
-  are required; a code with a different warrant, or a judged one that replaces a carried link, is
-  `add-lens-link`, and `retire-lens-link` retires one (never the last). Value and unit (a number the source writes in words, or with an ambiguous
+  are required with any lens flag; a code with a different warrant, or a judged one that replaces a carried link, is
+  `add-lens-link`, and `retire-lens-link` retires one. Value and unit (a number the source writes in words, or with an ambiguous
   mark, is entered as a numeral in `--claimed-value` with the source's own wording in `--value-as-written`;
   `--comparator` for a numerical figure, `=` for a point; the comparator is read from what the wording says about direction, owner 2026-11-14: "at most" and "maximum" are a ceiling, `<=`; "minimum" and "at least" a floor, `>=`; "within" followed by two figures is both ends, `between`, and followed by one figure is a ceiling on that figure's own quantity, `<=` (a deviation: "within 5 mm"); this is a starting list, not a vocabulary, so map any other wording by the same test (a ceiling, a floor, both ends, a point, a deviation), and where the wording does not make the direction clear, keep it in `--value-as-written` and `--claim-text`, guess no comparator, and let the writer's refusal of a value-supplying numerical row without one stop it (raise the question as a gap); ledger: `grep -n -F "Owner statement 2026-11-14 — convergence means values coming together" references/project-standards.md`), `--claim-text`
   verbatim, locator, `--figure-role`,
@@ -371,7 +377,7 @@ with its own warrant on another basis retires the context link in the same call;
   `to_kind`, `stated` and `input_role` of `extraction_relations`. **The writer refuses:** a source not `VERIFIED`; a
   (source, parameter) no `source_scans` row covers (record the reading first); `--extraction-status verified`
   (its writer is its only reader; `amend-extraction` marks it, given a full-scope covering reading (OR-11a) and, in `--reason`, the path of
-  the second reader's report, `{"rows": [{"id": N, "ok": true}]}`; a figure read as wrong is corrected and read again, and a change of its value, unit,
+  the second reader's report, `{"packet": "scratchpad/<session>/<file>.json", "rows": [{"id": N, "ok": true}]}`, whose shape and whose packet's are in `.claude/agents/second-reader.md`; a figure read as wrong is corrected and read again, and a change of its value, unit,
   comparator, role or setting puts a verified one back to preliminary); an exemption that does not name the page render it was read from, when several are held; a numerical or range row with no locator —
   `--source-section` suffices below tier 4, the locator hierarchy (`--loc-division` … `--loc-subclause`) is
   required from tier 4 — unless `[UNVERIFIED-QUANT]` is in `--notes` (R3); `--verbatim-exempt` when a decodable body is held for the source (a fetched `text/*` page, a derived text, or a PDF
@@ -584,10 +590,11 @@ a completed unit of work. Finish: `scripts/preflight.sh` once, `run_checks.py --
 scratchpad and transcripts (rule 6), open the PR last and unsubscribe_pr_activity at once (rule 9); research rows
 and tooling ship in separate PRs (rule 10).
 
-**When a writer refuses** (Layer 2 protocol; the capture is Layer 1, the `/batch-done` rule Layer 0): acknowledge (correct the call and write the row, if the refusal was right), or refuse-and-park (keep the refused argv, file a gap naming what is held back and go on: the batch is not held up), then replay (the parked content is written through the sanctioned writer in a later research PR, after the tooling PR that closes the gap has merged, rule 10). Never write the row by hand: the content waits in the refusal record, not in the database (`CLAUDE.md` rules 3 and 10; OD-54 is open). Every refusal a writer makes under the running `--session` is kept, its sentence and its argv, in `scratchpad/<session>/refusals.jsonl` of the checkout the writer ran from (a writer run from a worktree records into that worktree's scratchpad, under that worktree's `scratchpad/CURRENT`): a refusal, a usage error (an unknown vocabulary term is one: park it) and a crash. `emit_batch_sql.py`, `migrate_db.py`, `page_image.py`, `full_text.py` and `retrieval_log.py` keep what they write to stderr when they fail there too. `python3 scripts/audit/refusal_register.py list` shows what the batch met (it exits 2, NOT RUN, when `scratchpad/CURRENT` names no existing `session_YYYY-MM-DD-...` folder) and `dispose` records what became of each by its id: retried (the corrected call succeeded), parked (with the gap's id, which `list` checks again each time: a closed gap puts the refusal back) or waived (with a reason of at least ten characters).
+**When a writer refuses** (Layer 2 protocol; the capture is Layer 1, the `/batch-done` rule Layer 0): acknowledge (correct the call and write the row, if the refusal was right), or refuse-and-park (keep the refused argv, file a gap naming what is held back and go on: the batch is not held up), then replay (the parked content is written through the sanctioned writer in a later research PR, after the tooling PR that closes the gap has merged, rule 10). A row a writer refused for breaking a rule is corrected at the call and never written by hand (OD-129); the content waits in the refusal record. For a cell no verb reaches, see research-run step 6. Every refusal a writer makes under the running `--session` is kept, its sentence and its argv, in `scratchpad/<session>/refusals.jsonl` of the checkout the writer ran from (a writer run from a worktree records into that worktree's scratchpad, under that worktree's `scratchpad/CURRENT`): a refusal, a usage error (an unknown vocabulary term is one: park it) and a crash. `emit_batch_sql.py`, `migrate_db.py`, `page_image.py`, `full_text.py` and `retrieval_log.py` keep what they write to stderr when they fail there too. `python3 scripts/audit/refusal_register.py list` shows what the batch met (it exits 2, NOT RUN, when `scratchpad/CURRENT` names no existing `session_YYYY-MM-DD-...` folder) and `dispose` records what became of each by its id: retried (the corrected call succeeded), parked (with the gap's id, which `list` checks again each time: a closed gap puts the refusal back) or waived (with a reason of at least ten characters).
 
 **The issue register** (owner, 2026-12-23; migration 180). At the start of a run, `python3 scripts/db.py issues --open
---match <tool>` lists the known problems of a tool with how often each occurred, and `issues --gap-id G` shows how it was
+--match <tool>` lists the known problems of a tool, those met in the most
+sessions first, with those closed and met again since, and `issues --gap-id G` shows how it was
 got round before. During the run, a problem no writer refused goes to `issues.jsonl` (a blocked retrieval does so by itself) and each cell changed by hand to
 `spot-repairs.jsonl`, in the session folder. At the end, `db.py load-issues --folder scratchpad/<session>` files both,
 with the refusals, under one row per problem; the count is computed. A label recorded wrongly (an alias type, a clause

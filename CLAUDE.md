@@ -71,6 +71,9 @@ untouched `main`.** `ensure-deps.sh` exits 0 on failure by design, so check befo
 red result. `governance/check-registry.yaml`'s `batteries:` is the one home of the dependency
 list; `ensure-deps.sh` installs it, here and in CI. PyYAML is already in the container.
 
+**Once your change is on `main`, run `/refresh-dashboard`** (owner, 2026-12-25: the dashboard is to be
+"automatically updated as things changed"). Nothing else updates it.
+
 **A bare `run_checks.py --changed-from` does not run `--selftest`, and the selftest is where a rename
 fails.** The registry encodes stage-qualified `basis: <stage>/<criterion>` refs; CI and
 `scripts/preflight.sh` run the selftest first.
@@ -491,11 +494,6 @@ open. Do not read `slug × population` as any part of the answer: `base_taxonomy
   construction teaches its reader to ignore it) arriving as a fresh imperative each
   turn, which is why it beats a remembered rule. Scope the question instead:
   `git diff --quiet -- :/ ':(exclude)transcripts/' ':(exclude)*commands.jsonl'`.
-  `scripts/fix_stop_hook_loop.sh` patches the harness hook
-  to read that exclusion from `git config stophook.ignorePath`. Run it whenever the
-  `grep -c` below prints 0 (owner, 2026-12-04); if the harness classifier blocks
-  it, ask the owner to run it. SessionStart also runs it silently
-  (`.claude/settings.json`); whether it took: `grep -c stophook.ignorePath ~/.claude/stop-hook-git-check.sh`.
 - **`run_checks.py --all` over `--changed-from origin/main` is the expensive
   default.** `--all` runs every battery and prints every subject; §1's gate is the
   diff-scoped form, and `--battery <name> --kinds <kinds>` answers a targeted question (§1 says what it selects). Reach for

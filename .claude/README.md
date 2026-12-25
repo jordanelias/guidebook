@@ -125,9 +125,6 @@ repository paid for:
    git diff --quiet -- :/ ':(exclude)transcripts/' ':(exclude)*commands.jsonl'
    ```
 
-   `scripts/fix_stop_hook_loop.sh` patches the harness-side hook to read that
-   exclusion from `git config stophook.ignorePath`. Run it once, locally.
-
 A check that is red by construction teaches its reader to ignore it. That is the
 most expensive failure available in this directory, because it discredits the
 hooks that are working.

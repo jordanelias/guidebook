@@ -1,0 +1,444 @@
+{
+ "causes": [
+  {
+   "key": "B-1",
+   "title": "add-gap names one twin gap per refusal, so one filing takes several tries; met in nearly every run",
+   "mechanism": "insert_gap takes the subject as (parameter_id, three lens codes, jurisdiction, language) only; section and category are not part of it. Any open gap with the same subject refuses the call, and the query ends in LIMIT 1, so the message names a single twin. A run that files 'DEU/DE' or 'language=EN' gaps meets GAP-954, then GAP-953 with the same command (GAP-473 samples), GAP-390 then GAP-918 (GAP-924). The refusal is right in principle and --distinct-from exists (commit 1ea60de), which is why every row was closed, but 16 register rows and about 50 occurrences in 12 sessions are this one refusal; 10 occurrences after GAP-473 was closed FIXED.",
+   "code": [
+    "scripts/db.py:655",
+    "scripts/db.py:669-680",
+    "scripts/db.py:4215"
+   ],
+   "verified": "Read insert_gap: the twin query is 'ORDER BY gap_id LIMIT 1' and the subject dict has six columns, no section. Samples of GAP-473 and GAP-924 show two successive refusals of one command, each naming another gap. Not run.",
+   "fix": "In insert_gap fetch every open twin (drop LIMIT 1) and name them all in the one refusal, with the ready flag text '--distinct-from GAP-a GAP-b'. No new rule. Optional and the owner's to say: whether --section belongs to the subject.",
+   "risk": "Low: message and query only; what is refused does not change. A long list where many gaps share a broad subject (language=EN): cap the print, keep the flag text whole.",
+   "items": [
+    "GAP-473",
+    "GAP-634",
+    "GAP-638",
+    "GAP-652",
+    "GAP-686",
+    "GAP-687",
+    "GAP-757",
+    "GAP-788",
+    "GAP-811",
+    "GAP-822",
+    "GAP-837",
+    "GAP-906",
+    "GAP-924",
+    "GAP-940",
+    "GAP-983",
+    "GAP-984"
+   ]
+  },
+  {
+   "key": "B-2",
+   "title": "add-candidate asks for --found-under-slug although the search named by --exec-id already holds the slug",
+   "mechanism": "insert_search_candidate refuses a missing found_under_slug whenever the search has a slug, and correct-cell states the rule itself: 'A candidate is found under the slug its search had'. So the flag retypes what the row's own exec_id reaches (rules 5 and 8), and the value given is only checked to exist in slugs, not to equal the search's slug, so a wrong one is accepted. 46 occurrences in 3 sessions, 34 after the row was closed INVALID (32 in one loop of run 4, again in run 10).",
+   "code": [
+    "scripts/db.py:15541-15556",
+    "scripts/db.py:566-569",
+    "scripts/db.py:2742"
+   ],
+   "verified": "Read the code: required-unless-slugless, existence check only. Counted in refusals.jsonl of runs 4 and 10. Not run.",
+   "fix": "When found_under_slug is not given and the search has a slug, take the search's slug; when given and different from it, refuse. Three or four lines in insert_search_candidate; the flag stays for a candidate with no exec_id.",
+   "risk": "Low. A caller that today passes a slug other than its search's (accepted now) would be refused: check live rows first with SELECT count(*) FROM search_candidates c JOIN search_executions e USING(exec_id) WHERE e.slug IS NOT NULL AND c.found_under_slug<>e.slug.",
+   "items": [
+    "GAP-635"
+   ]
+  },
+  {
+   "key": "B-3",
+   "title": "A source's form that the term holds as legacy TRANSLATION takes two calls every time (correct-cell, then add-alias); 985 such rows remain",
+   "mechanism": "add_alias refuses to promote a held row typed TRANSLATION and sends the caller to correct-cell to type it first, although the same add-alias call already carries --alias-type. Promotion otherwise keeps the held type. term_aliases holds 985 TRANSLATION rows, so every run in a language already seeded meets it: 8 register rows, 7 sessions (DE, FI, FR, NO, ES, KO), still after GAP-594 was closed FIXED (the fix only added the correct-cell route and the hint).",
+   "code": [
+    "scripts/db.py:10574-10581",
+    "scripts/db.py:10596-10603",
+    "scripts/db.py:532-534"
+   ],
+   "verified": "Read add_alias; counted alias_type in data/guidebook.db read-only (TRANSLATION 985). Recurrence read in the samples of GAP-594, 781, 782, 834, 904, 923.",
+   "fix": "In add_alias's promotion branch, when the held row is TRANSLATION and the route is an attested one (observation or base), set alias_type to the --alias-type given in the same UPDATE and say 'alias_type TRANSLATION -> X' in the dated note; keep the refusal for DEPRECATED and for the seed route. About six lines, reusing what correct-cell already allows.",
+   "risk": "Low to medium: T-107 wanted the legacy type typed 'first' as a deliberate act; the caller still types it, in one act. A loader that passes a default SYNONYM without judging would now retype in silence, so the result must print the change.",
+   "items": [
+    "GAP-594",
+    "GAP-651",
+    "GAP-683",
+    "GAP-781",
+    "GAP-782",
+    "GAP-834",
+    "GAP-904",
+    "GAP-923"
+   ]
+  },
+  {
+   "key": "B-4",
+   "title": "GAP-815 is half fixed: add-extraction reads 1m30 as 1.30, record-translation still refuses it",
+   "mechanism": "The French-length reading was added inside db._require_stated_numbers (a regex appended to the quote's tokens), not in the shared reader retrieval_log.number_tokens. translation_number_gaps calls number_tokens only, so an original '1m30' states 1 and 30 and an English '1.30 m' is refused as dropping both (the claimed value excuses the added 1.30, not the dropped pair). 11 values were set by hand for this before the fix; the translation half is GAP-809 and still stands.",
+   "code": [
+    "scripts/db.py:12614-12617",
+    "scripts/db.py:16081-16104",
+    "scripts/research/retrieval_log.py:762"
+   ],
+   "verified": "Ran db.translation_number_gaps('Un espace de 1m30 de long','A space 1.30 m long','1.30') on the current tree: (['1','30'], []), a refusal. number_tokens('3m30') gives two numbers. The Swedish recurrence after closing ('1.1 x 1.4', dropped '4') did not reproduce with any spacing I tried; its original text was not found.",
+   "fix": "Give the one regex one home: move it into number_tokens for quote_side=True (so both callers read it), or call the same small function from translation_number_gaps. No second copy.",
+   "risk": "Medium: number_tokens is read by every number rule; the pattern must stay as narrow as it is ('3 m 10 places' stays two numbers). Run scripts/tests that cover T-008 before and after.",
+   "items": [
+    "GAP-815",
+    "GAP-809"
+   ]
+  },
+  {
+   "key": "B-5",
+   "title": "A figure's only lens link cannot have its basis corrected: retire refuses the last link, add refuses the same code, correct-cell refuses basis",
+   "mechanism": "retire-lens-link refuses a figure's last live link and says 'add the replacing link first'. add-lens-link refuses a second live link for the same code unless the held one is 'carried', or 'context' replaced on another basis. So a single link held as named_in_text, heading or study_participants that should be context (or a context link whose words are wrong) can be neither retired nor replaced; correct-cell reaches basis_reason only. Runs met it 15 times at retire (4 sessions, 12 after closing INVALID) and 15 times at correct-cell --set basis in run 12; the way out was to retire and rewrite the figure or to add a link in another code first.",
+   "code": [
+    "scripts/db.py:14046-14054",
+    "scripts/db.py:14100-14104",
+    "scripts/db.py:480"
+   ],
+   "verified": "Read add_lens_link's condition: held is not None and not (held.basis=='carried' or (held.basis=='context' and basis!='context')). Samples of GAP-591 (links 10168, 11368, 5133) are exactly the stuck case. Not run on a scratch copy.",
+   "fix": "Widen the one-act replacement that already exists: add-lens-link replaces a live link of the same code whenever the new basis or basis text differs from the held one, retiring the old with 'superseded by link <id>' as it does today for carried and context. One condition changed; no new verb.",
+   "risk": "Medium: a loader that re-adds links by rote would now replace a stated warrant by a contextual one. Keep the refusal when basis and basis_text are both identical (the idempotent case), and print what was retired.",
+   "items": [
+    "GAP-591",
+    "GAP-943",
+    "GAP-588"
+   ]
+  },
+  {
+   "key": "B-6",
+   "title": "reattribute-candidate moves exec_id and leaves the first search's result list and topic on the row",
+   "mechanism": "On a true reattribution the UPDATE sets exec_id and notes only. surfaced_in can be set only from NULL: with --surfaced-in the verb refuses 'a value already set is a reattribution and needs a new exec' even when a new exec is the very thing given (GAP-839), and found_under_slug is never touched, so the row then contradicts the rule 'a candidate is found under the slug its search had'. Candidate 505 had both cells set by hand (GAP-841); correct-cell reaches notes, locator_status and harm_finding of a candidate, not these two.",
+   "code": [
+    "scripts/db.py:6807-6815",
+    "scripts/db.py:6869-6872",
+    "scripts/db.py:478"
+   ],
+   "verified": "Read reattribute_candidate whole. One occurrence in the window (run norway).",
+   "fix": "In the branch where exec_id changes: accept --surfaced-in as the new search's list (run _check_surfaced_in against the new exec, as now) and set found_under_slug to the new search's slug. Falls out of B-2 if the slug is derived.",
+   "risk": "Low; one occurrence so far. Do it with B-2 or leave it and say why.",
+   "items": [
+    "GAP-839",
+    "GAP-841"
+   ]
+  },
+  {
+   "key": "B-7",
+   "title": "The register files every expected refusal as a software problem, and 58 were closed FIXED with nothing fixed",
+   "mechanism": "load_issues turns each line of refusals.jsonl into an occurrence and opens a P3 SW gap for any new message shape. That includes trial calls made with --dry-run ('test of the tool', value 'x', column 'zzz'), and refusals that loaders use on purpose as an 'is it there already' test (run 10's load_rows.py pops a failure whose text holds 'already'): add-lens-link 142, record-translation 35, relate-extraction 4. A later session must then close each row. close_gap accepts CLOSED-FIXED with --resolution-kind reason, so rows whose reason is 'A right refusal' stand as FIXED, and print_issues --open lists every CLOSED-FIXED row with since_closed > 0 as a fault that came back.",
+   "code": [
+    "scripts/db.py:362-372",
+    "scripts/db.py:398-404",
+    "scripts/db.py:446-447",
+    "scripts/db.py:740-790",
+    "scratchpad/session_2026-12-24-research-run-10-australia/work/load_rows.py:75"
+   ],
+   "verified": "Read-only count on data/guidebook.db: SW gaps closed since 2026-12-23 with status CLOSED-FIXED and resolution_kind 'reason': 58, of which 48 say 'right refusal', 'writer is right' or 'Not a fault'. v_issue_register rows CLOSED-FIXED with since_closed > 0: 15. Loader line read.",
+   "fix": "1. close_gap: CLOSED-FIXED needs a resolution kind that points at a change (commit or task); a reason alone closes as CLOSED-INVALID. One refusal. 2. research-run.md step 8: a refusal that was right is closed INVALID in one sweep, not written up row by row. 3. Leave capture as it is (the counts of repeated right refusals are what showed B-1 to B-5). Not this work: the 58 rows already mis-statused are data.",
+   "risk": "Low. Rows such as GAP-684 and 768-774 were closed FIXED with a reason that names a commit in words; they would have to give the commit as the pointer, which is what the column is for.",
+   "items": [
+    "GAP-693",
+    "GAP-796",
+    "GAP-807",
+    "GAP-808",
+    "GAP-810",
+    "GAP-812",
+    "GAP-833",
+    "GAP-835",
+    "GAP-838",
+    "GAP-850",
+    "GAP-851",
+    "GAP-866",
+    "GAP-867",
+    "GAP-887",
+    "GAP-888",
+    "GAP-889",
+    "GAP-892",
+    "GAP-905",
+    "GAP-907",
+    "GAP-908",
+    "GAP-922",
+    "GAP-925",
+    "GAP-942",
+    "GAP-945",
+    "GAP-958",
+    "GAP-959",
+    "GAP-961",
+    "GAP-981",
+    "GAP-985",
+    "GAP-986"
+   ]
+  },
+  {
+   "key": "B-8",
+   "title": "Sibling verbs name the same argument differently (--value / --replacement), and log-search --harm-finding reads as taking words",
+   "mechanism": "amend-extraction takes --value; amend-source and amend-term take --replacement. Sessions cross them in both directions (GAP-721 three calls, GAP-891, GAP-813). log-search --harm-finding is type=int with the help 'R7: failure/harm/inadequacy is first-class evidence', and two sessions passed the finding's sentence to it (GAP-607).",
+   "code": [
+    "scripts/db.py:4330-4331",
+    "scripts/db.py:8119",
+    "scripts/db.py:14572"
+   ],
+   "verified": "Read the argparse line for --harm-finding and the two function signatures; the argparse definitions of the amend verbs were not opened.",
+   "fix": "Help text only for --harm-finding ('1 if the search surfaced a failure or harm; its words go in --findings-note', choices 0/1 as add-candidate has). For the amend verbs either accept both spellings in argparse (one extra option string each) or do nothing: three sessions, each corrected in one call.",
+   "risk": "Negligible; my recommendation is the help text and no alias.",
+   "items": [
+    "GAP-721",
+    "GAP-891",
+    "GAP-813",
+    "GAP-607"
+   ]
+  },
+  {
+   "key": "B-9",
+   "title": "Four right refusals are met by the hundred because loaders write every row before trying one, and the run instructions do not state the rules refused",
+   "mechanism": "Each run writes its own loading scripts under work/ (27 .py files in run 14) and calls a verb once per row. A wrong habit therefore fails once per row: --stated named with a paraphrased label (83 occurrences, 11 sessions, 79 after closing); a lens warrant that is not the words of the place its basis reads: study_participants against the study_population cell the recorder wrote (59, 58 after closing), heading against source_section (145 in one loop of run 4), context (GAP-596); an English name coined for a term in place of a phrase of the source (32 in 8 sessions, 30 after closing; OR-17), a name with min/max/than (GAP-480), a near match with no --distinct-from (13 in 8 sessions); a relation kind or a scope that the schema does not have (GAP-853, 543, 610, 595). The messages are exact; research-run.md step 5 says nothing of them and never says to try one row first.",
+   "code": [
+    ".claude/commands/research-run.md:57-71",
+    "scripts/db.py:13216",
+    "scripts/db.py:13268-13277",
+    ".claude/skills/run-pipeline/SKILL.md:88-91"
+   ],
+   "verified": "Grouped refusals.jsonl of every session of the window by verb and message shape (runs 4, 9, 10, 13, 14 read); read research-run.md whole. The writers' checks themselves were not tested and are taken as right.",
+   "fix": "Instruction only, in research-run.md step 5 (four lines): write the first row of each kind with --dry-run before the loop; a term's English name is a phrase of the observed words; --stated named only when the label stands letter for letter in the quote, else unnamed or inferred; a lens warrant is copied from the cell its basis reads (for study_participants, the study_population you recorded with add-population-match). No code.",
+   "risk": "The file is read every run, so each line costs; these four replace several hundred refused calls a day. If the top-down pass proposes one kept loader in place of per-run scripts, these lines belong there instead.",
+   "items": [
+    "GAP-479",
+    "GAP-480",
+    "GAP-577",
+    "GAP-581",
+    "GAP-526",
+    "GAP-783",
+    "GAP-596",
+    "GAP-595",
+    "GAP-853",
+    "GAP-543",
+    "GAP-610"
+   ]
+  },
+  {
+   "key": "B-10",
+   "title": "A mining search whose list was fetched without --ref-id is refused with a message about payloads 'fetched before 2026-09-13'",
+   "mechanism": "check_artefact_link raises 'carries no structured ref_id (a payload fetched before 2026-09-13)' whenever the manifest line has no ref_id. Today the cause is always that the OpenAlex cited-by list was fetched without the mined source's id; the message points at the wrong thing. Met in runs 4, 11 and 13, twice after the row was closed INVALID with the reason 'fetch it with the id'.",
+   "code": [
+    "scripts/research/retrieval_log.py:1418-1424"
+   ],
+   "verified": "Read the code and the three sessions' samples in GAP-787.",
+   "fix": "Reword the message: 'was fetched with no --ref-id; fetch the list again with --ref-id <mined_ref_id>'. One string.",
+   "risk": "None.",
+   "items": [
+    "GAP-787"
+   ]
+  },
+  {
+   "key": "B-11",
+   "title": "'No verb corrects X' was closed by adding columns to a typed list; it holds for the columns added, and the list is the thing that will miss the next one",
+   "mechanism": "Commits 7480d12 and 9ef5168 widened _CORRECTABLE_CELLS (correct-cell) table by table. Hand fixes fell from 30 to 77 a run to 5 in run 14. The list is curated, each entry added after cells had been set by hand, and run 14's five hand fixes are two more columns outside it (parameter_declinations.reason, source_locators.recovered_from). From this part one column is still outside: evidence_population_match.study_population, set by hand in runs 5 and 10 (GAP-798 covers mismatch_note and this cell; only sample_size and mismatch_note were added).",
+   "code": [
+    "scripts/db.py:471-492",
+    "scripts/db.py:483",
+    "scripts/db.py:7645-7684"
+   ],
+   "verified": "Read _CORRECTABLE_CELLS and amend_population_match; counted spot-repairs.jsonl by (table, column) over all sessions of the window and by session.",
+   "fix": "Add study_population to the evidence_population_match entry, with the refusal source_clauses already has: a live study_participants link whose words the new text drops blocks the change. Whether the list should be inverted as _NOT_AMENDABLE_SVE was (everything correctable but named exclusions) is the top-down pass's question, not a per-column one.",
+   "risk": "study_population is the text study_participants warrants are checked against (db.py:13268), so an unguarded rewrite can leave a link resting on words no longer held.",
+   "items": [
+    "GAP-798"
+   ]
+  },
+  {
+   "key": "B-12",
+   "title": "Closed as duplicates of gaps that are still open: the fault is in the code today",
+   "mechanism": "These rows are closed only as copies; their originals are OPEN (read from gaps): GAP-640 no verb clears a wrong direction (13 cells by hand: accessibility_direction, direction_ref_id; correct-cell reaches direction_rationale only); GAP-496 and GAP-964 journal_name, issue, pub_title of a source without DOI (4 cells by hand; correct-cell evidence_sources reaches edition, isbn, pub_year_note); GAP-734 no verb retires an alias whose observation was judged again (4 cells by hand); GAP-013 mixed local_ref_id schemes on a slug; GAP-501 --origin with a target flag; GAP-498 doubled session path in page_image; GAP-736 emit_batch_sql orders UPDATEs by key so two rows exchanging a unique value fail; GAP-795 a retired conflict blocks a new one; GAP-895 a parameter's kind warrant cannot be corrected; GAP-946 a kind quote must hold a digit; GAP-947 migrate_db applies to whatever GUIDEBOOK_DB_PATH names; GAP-752 artefacts_for_source returns another source's text.",
+   "code": [
+    "scripts/db.py:489",
+    "scripts/db.py:475",
+    "scripts/db.py:9734"
+   ],
+   "verified": "Status of each original read from data/guidebook.db (all OPEN). For GAP-640 and GAP-496/964 the missing column was confirmed in _CORRECTABLE_CELLS. The other originals were not traced in code: they belong to the pass that reads the open rows.",
+   "fix": "Decide each under its original in the open pass; nothing separate here. Count these rows' occurrences and hand fixes with the original when ranking.",
+   "risk": "If the open pass drops an original as rare, the hand fixes recorded under these copies (13, 4, 4) are the evidence against that.",
+   "items": [
+    "GAP-730",
+    "GAP-657",
+    "GAP-689",
+    "GAP-682",
+    "GAP-732",
+    "GAP-960",
+    "GAP-950",
+    "GAP-633",
+    "GAP-653",
+    "GAP-637",
+    "GAP-717",
+    "GAP-737",
+    "GAP-786",
+    "GAP-890",
+    "GAP-938",
+    "GAP-941",
+    "GAP-878"
+   ]
+  }
+ ],
+ "no_change": [
+  {
+   "key": "B-N1",
+   "reason": "fixed and holds",
+   "evidence": "Checked in the current code. correct-cell (_CORRECTABLE_CELLS, db.py:471-492) now holds: a figure's setting, notes, harm flag and place; clause labels; a search's slug, language, absence class; alias_type; a candidate's notes, locator status, harm flag; scan notes; basis_reason; observed_terms.locator; an edge's to_kind and to_label; sample_size; a connection's and a gap's description; direction_rationale; relevance_note; citation_mining.notes; pub_year_note. amend-extraction is open to every column not in _NOT_AMENDABLE_SVE (measurement_paradigm, echo_of, root_classification_basis, root_population_note, source_section) and --clear empties echo_of, root_id, root_ref_id (db.py:14405). log-search --dry-run asks for no absence class (db.py:1516). A redundant --value-as-written is caught, not refused (db.py:13734). base_units holds ms and min. The exemption marker names the render read (db.py _refuse_exempt_with_body). normalise_quote keeps both figures of 'Steigung < 6 % und Breite > 90 cm' (ran it). A new figure cannot be written verified and verified needs the reader's report (db.py:13676, 14647-14654). print_issues --open lists a fixed row met again (db.py:447). Run 14, the only run after the last repair, made 5 hand fixes, none in these columns.",
+   "items": [
+    "GAP-477",
+    "GAP-478",
+    "GAP-647",
+    "GAP-528",
+    "GAP-817",
+    "GAP-928",
+    "GAP-631",
+    "GAP-650",
+    "GAP-963",
+    "GAP-658",
+    "GAP-659",
+    "GAP-660",
+    "GAP-669",
+    "GAP-684",
+    "GAP-699",
+    "GAP-690",
+    "GAP-840",
+    "GAP-706",
+    "GAP-871",
+    "GAP-731",
+    "GAP-873",
+    "GAP-761",
+    "GAP-842",
+    "GAP-816",
+    "GAP-819",
+    "GAP-843",
+    "GAP-820",
+    "GAP-825",
+    "GAP-855",
+    "GAP-856",
+    "GAP-857",
+    "GAP-874",
+    "GAP-893",
+    "GAP-894",
+    "GAP-965",
+    "GAP-911",
+    "GAP-949",
+    "GAP-733",
+    "GAP-912",
+    "GAP-622",
+    "GAP-909",
+    "GAP-929",
+    "GAP-948",
+    "GAP-966",
+    "GAP-967",
+    "GAP-969",
+    "GAP-744",
+    "GAP-770",
+    "GAP-758",
+    "GAP-762",
+    "GAP-944",
+    "GAP-523"
+   ]
+  },
+  {
+   "key": "B-N2",
+   "reason": "fixed and holds",
+   "evidence": "Closed by a commit (1ea60de, b98bfe3, ec9fb46, 807ca62, 9ef5168) and not met again in any later session of the window (since_closed empty). Not re-run by me: tests, audits, queue and register repairs, and the slow quote search (GAP-648), whose speed I did not measure.",
+   "items": [
+    "GAP-626",
+    "GAP-627",
+    "GAP-628",
+    "GAP-646",
+    "GAP-632",
+    "GAP-649",
+    "GAP-648",
+    "GAP-654",
+    "GAP-661",
+    "GAP-703",
+    "GAP-772",
+    "GAP-729",
+    "GAP-738",
+    "GAP-739",
+    "GAP-751",
+    "GAP-768",
+    "GAP-769",
+    "GAP-773",
+    "GAP-774",
+    "GAP-869",
+    "GAP-896",
+    "GAP-915",
+    "GAP-926",
+    "GAP-970",
+    "GAP-971"
+   ]
+  },
+  {
+   "key": "B-N3",
+   "reason": "correct refusal, rare",
+   "evidence": "Each is a right refusal or a wrong call met in one or two sessions and corrected at once: a wrong flag or choice (636, 639, 641, 708-710, 720, 740, 741, 790, 854, 920, 921, 886), a trial with --dry-run (536, 688, 722, 784, 785), an exact copy or an already retired row (598, 718, 719, 792), a call order the run instructions now give (726, 727; research-run.md step 3), a search result that was not a list (742, 791), comparisons on throwaway copies (505, 748-750), and single cases (489, 544, 564, 587, 629, 630, 685, 691, 692, 743, 756, 789, 823, 824). GAP-506 (canonical database opened for writing, 5 sessions) is the variable not given inline, which CLAUDE.md section 4 and research-run step 1 both say. GAP-565 (untracked transcript as a candidate's source, 15) stopped once the harness saved WebSearch lists (ec9fb46): none after run 2. GAP-707: update-conflict writes the cell (db.py:2552). GAP-879: dBA is not a unit; a unit is added by migration, as ms was.",
+   "items": [
+    "GAP-489",
+    "GAP-505",
+    "GAP-506",
+    "GAP-536",
+    "GAP-544",
+    "GAP-564",
+    "GAP-565",
+    "GAP-587",
+    "GAP-598",
+    "GAP-629",
+    "GAP-630",
+    "GAP-636",
+    "GAP-639",
+    "GAP-641",
+    "GAP-685",
+    "GAP-688",
+    "GAP-691",
+    "GAP-692",
+    "GAP-707",
+    "GAP-708",
+    "GAP-709",
+    "GAP-710",
+    "GAP-718",
+    "GAP-719",
+    "GAP-720",
+    "GAP-722",
+    "GAP-726",
+    "GAP-727",
+    "GAP-740",
+    "GAP-741",
+    "GAP-742",
+    "GAP-743",
+    "GAP-748",
+    "GAP-749",
+    "GAP-750",
+    "GAP-756",
+    "GAP-784",
+    "GAP-785",
+    "GAP-789",
+    "GAP-790",
+    "GAP-791",
+    "GAP-792",
+    "GAP-823",
+    "GAP-824",
+    "GAP-854",
+    "GAP-879",
+    "GAP-886",
+    "GAP-920",
+    "GAP-921"
+   ]
+  },
+  {
+   "key": "B-N4",
+   "reason": "publisher or network",
+   "evidence": "HTTP 404, 403, 422 and curl exits 35 and 56 from publishers, the Wayback Machine and Unpaywall (which asks for a contact address the project does not give); GAP-702 is the auto-mode denial of fix_stop_hook_loop.sh, which research-run.md now says not to run. What could not be read stands as a gap or a candidate.",
+   "items": [
+    "GAP-645",
+    "GAP-694",
+    "GAP-695",
+    "GAP-696",
+    "GAP-697",
+    "GAP-793",
+    "GAP-702"
+   ]
+  }
+ ]
+}

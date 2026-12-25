@@ -22,7 +22,11 @@ and write nothing. Otherwise take your own branch, whatever branch the session w
 **1. Open.** `/session-open research-run-<what it takes>`. Copy the database to a scratch file and give `GUIDEBOOK_DB_PATH` on every
 call (`CLAUDE.md` section 4). **Claim the run before anything else:** commit the new session folder and `git push -u origin HEAD`;
 this is what step 0 of the next run sees. Push each later checkpoint too, so the claim stays fresh: one untouched for three
-hours is taken for abandoned. Read `db.py issues --open`, so that a problem met before is not met as new. Then run
+hours is taken for abandoned. Read `db.py issues --open --match <verb>` for the verbs the run will use (`add-extraction`, `add-lens-link`,
+`add-alias`, `add-candidate`, `log-search`, `relate-extraction`, `record-translation`), not the whole list. Look a table's columns up before
+the first SELECT on it:
+`python3 -c "import sqlite3,sys;print([r[1] for r in sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True).execute('select * from pragma_table_info(?)',(sys.argv[1],))])" <table>`.
+Then run
 `/refresh-dashboard`, so that the owner's page shows everything merged before this run.
 
 **2. Take the work.** `python3 scripts/db.py next-run`. It is derived from the search log; nobody keeps a list. In this order:
@@ -48,6 +52,15 @@ hours is taken for abandoned. Read `db.py issues --open`, so that a problem met 
   (result_artefact): pass that to `log-search --result-artefact`, with the query exactly as fired and `--results-found` the number of results in the file. Web engines fetched from the command line
   refuse or answer with unrelated pages.
 - Plan (`log-search --dry-run`), search, and log in separate commands, one search at a time, before anything is admitted from it.
+- A note on a search, a candidate or a gap says only what the saved result list or a fetched page shows. What the search tool's written
+  answer adds (a figure, a date, a description) is saved nowhere and is not written down until the page is fetched.
+- A source reached without a keyword search is admitted through the record of how it was reached: a list, an index or a source the owner
+  supplied is logged as one (`log-search --origin lead-index` or `owner-supplied`, R17); a reference list is citation mining; an older
+  candidate keeps its own search. Never through a keyword search fired after the source was found. Fetch it with `retrieval_log.py` first
+  and read the logged file only.
+- A search made to close a gap is logged with `log-search --gap-id`.
+- Never type the owner's e-mail address into a command, a query or a file, nor give one to a service that asks for contact details.
+  Unpaywall and Crossref's polite pool ask for one: use them without it or not at all.
 
 **4. Size.** The limits are run_size in what `next-run` prints: items of one kind, searches, and
 **sources read whole, the one from clear_first included**. The three runs by hand (2026-12-23 and 24) each admitted three sources with 20 to 25 searches
@@ -63,30 +76,69 @@ topic, not read.
   (`governance/glossary.md`, **grey**). A disability institute's report is tier 2, filed as other
   disability organisations' guidance is (`standard_eb`), with a note that it is a research report (OD-175). A disability organisation's letter, policy
   statement or method is tier 2 the same way, with a note saying what it is (OD-176).
-- Translations are reviewed by a second instance, and every figure is read by one against the source. Figures are written preliminary. The reader's
-  answer, `{"rows": [{"id": N, "ok": true}]}` with `"faults"` where one is wrong, is saved in the session folder; mark verified the figures it finds
-  right, giving that file in `--reason`. A corrected figure is read again as it stands, by someone who did not write the correction's words, before it is marked.
+- **Judged cells are written per row, by whoever read the passage, in the rows file**; never by a constant, a table of defaults or a
+  pattern in a loading script. They are: whose figure it is (`--figure-role`, `--root-type`, `--root-ref-id`, `--echo-of`), how it was
+  measured (`--measurement-paradigm`, `--device-class`), each group with its basis, its words and its reason, `--stated` of a relation,
+  an alias's type, and the harm mark. The owner's worked default for mounting heights and clearances (`run-pipeline` section 4) is written
+  on a row because its reader judged the row to be such a value.
+- **A figure whose passage and context settle no group is written with no lens flag** (owner, 2026-12-06: 'Yes, accept a figure with no
+  lens'); a group is never added to get a row past a tool. Judgment adds the groups: before the second reading, list the figures and
+  statements that have none
+  (`python3 -c "import sqlite3;print([r[0] for r in sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True).execute('select extraction_id from source_value_extractions x where retired_at is null and not exists (select 1 from v_live_lens_links k where k.extraction_id=x.extraction_id) order by 1')])"`,
+  with `GUIDEBOOK_DB_PATH`'s file in place of `data/guidebook.db` while on the scratch copy) and add each group the passage or its context
+  warrants (`add-lens-link`). The pull request text gives that list's length as left at the end, by the same command, not by hand.
+- A loading script passes cells through and calls the verbs unchanged. It never replaces, wraps or imports around a function under
+  `scripts/`. Where a verb refuses, the script stops; the call is corrected or the problem filed (step 6).
+- Write the first row of each source, and the first call of each kind, with `--dry-run`; stop a loading script at the first refusal of a
+  kind not yet met.
+- Refusals met most often, and what is right: a tier 4 to 6 source takes `--locator-scheme` and at least one `--loc-*` (a sheet that
+  numbers no clauses: its heading in `--loc-section`, its page in `--loc-paragraph`); a row that finds something inadequate is
+  `--figure-role finding`, not claim; `--stated named` only when the label stands letter for letter in the quote, otherwise `unnamed` or
+  `inferred`; a `study_participants` warrant is copied from the `study_population` recorded with `add-population-match`, a `heading`
+  warrant from the row's own `--source-section`; a term's English name is a phrase of the observed words; a condition row is related
+  (`relate-extraction --relation condition_on`) in the same step; a form the term holds as a legacy `TRANSLATION` is typed first with the
+  `correct-cell` call the refusal prints, then `add-alias`; a wrong group link is retired (`retire-lens-link`) and the right one added; a
+  length written `1m30` is rendered `1 m 30` in English, as the reviewed translations 1633 to 1644 do (`1.30 m` is refused by the number
+  check).
+- Mint the terms and parameters a reading found (`add-term`, `add-parameter`) before `record-scan --mode catalogue`: a catalogue reading
+  covers the parameters that existed when it was recorded.
+- A wrong quote, or a qualitative value that should be other words of the quote, is not corrected in place and not by hand:
+  `retire-extraction`, then write the row again.
+- Each identity group that figures of a tier 1 to 3 source are linked to has a grade for that source (`add-population-match`, which takes
+  identity codes); the grade says who was studied, whatever the link's basis.
+- A source whose grade waits on an open OD question is not regraded by a later run.
+- Translations are reviewed by a second instance. An English text the reviewer changed is recorded as a new translation in the reviewer's
+  name and reviewed by another instance; the script that applies a review copies verdicts and writes no wording or reason of its own.
+  Figures are written preliminary and every one is read against the source by the `second-reader` agent
+  (`.claude/agents/second-reader.md`), whose brief is passed unchanged with the packet's path and the list of files to read. Its packet and
+  its answer have the shape that file gives, both saved under `scratchpad/<session>/` and named by repository-relative path. Every entry
+  under `missing` becomes a row or a line of a named gap, and every fault is applied, or answered in
+  `scratchpad/<session>/reader-faults.md` (one line per fault not applied, with the reason), which the critic's brief names, before the
+  critic. Mark verified the figures found right, giving the answer's path in `--reason` (`amend-extraction` compares the packet with the
+  row as it stands). A corrected figure is read again as it stands, by someone who did not write the correction's words, before it is
+  marked.
 - A setting names every condition that decides when the figure holds: the scope of the article, the exceptions of the clause, the level (minimum or
   recommended), and whether the figure is an example. Read the clause's opening and its exceptions before writing it; this was by far the commonest fault of the readings of 2026-12-25.
 - "Absent" with no tested value takes `raise-follow-up`; what is thin or missing takes `add-gap`; a lead takes `add-candidate`.
-- A question only the owner can answer: take the more cautious choice that can be undone, tag it, number it with the next OD-n.
+- A question only the owner can answer: take the more cautious choice that can be undone, tag it, and number it with the next OD-n: the
+  highest in `git grep -ohE 'OD-[0-9]+' origin/main -- ':!transcripts' | sort -t- -k2 -n | tail -1`, plus one (fetch first).
 
-**6. When a tool fails.** Write the problem to `scratchpad/<session>/issues.jsonl` at once (`db.py load-issues --help` gives the shape). No code is changed
+**6. When a tool fails.** This step is the one home of the hand-fix rule for a research run. Write the problem to `scratchpad/<session>/issues.jsonl` at once (`db.py load-issues --help` gives the shape). No code is changed
 in a research run. A fix by hand is made only within `workplan/2026-12-23-research-routine/PLAN.md` section 4: the content is right and no verb can write it; on the
 scratch copy; one line per cell in `spot-repairs.jsonl`. Never by hand: a way past a rule correctly enforced, a source's tier, a new
 code or number, a critic's finding, any author, title or figure not in something fetched, a committed migration.
-Do not run `scripts/fix_stop_hook_loop.sh`. When the stop hook fires only for transcripts or command logs, do not commit for it.
+When the stop hook fires only for transcripts or command logs, do not commit for it.
 
 **7. One independent critic.** Emit and commit the first migration, then `/adversarial` (the `antagonist` agent, a different model from the author's where one is available). Its brief names this run's rows and
-hand fixes, **and the previous run's repairs, which nobody has read since they were made**: the migrations this names, with that session's
-`spot-repairs.jsonl`:
+hand fixes, **and everything written to main since the last research run's first migration, which no critic has read**: the migrations this
+names (leave out this run's own), with the `spot-repairs.jsonl` of each session named in them:
 
 ```
-python3 -c "import sqlite3; c=sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True); print(c.execute('''SELECT DISTINCT p.subject_session, f.disposition_ref
-FROM adversarial_findings f JOIN adversarial_passes p USING (pass_id) WHERE f.disposition='REPAIRED' AND p.pass_id=(SELECT max(pass_id) FROM adversarial_passes WHERE subject_session LIKE '%-research-run-%')''').fetchall())"
+python3 -c "import sqlite3; c=sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True); print(c.execute('''SELECT migration_id FROM data_migrations WHERE applied_at > (SELECT min(applied_at) FROM data_migrations WHERE migration_id LIKE '%' || replace((SELECT subject_session FROM adversarial_passes WHERE subject_session LIKE '%-research-run-%' ORDER BY pass_id DESC LIMIT 1), 'session_', '')) ORDER BY applied_at''').fetchall())"
 ```
 
-Run it before this run's own pass is recorded.
+Run it before this run's own pass is recorded. The critic's brief also hands over this run's `spot-repairs.jsonl` and names the cells no
+second reader was asked about (an alias's type, a relation's `--stated`), so that its sample starts there.
 
 **7b. Opus adjudication and quality control, before anything is merged** (owner, 2026-12-24). A further Opus instance
 (a subagent, `model: opus`) that wrote none of the rows decides each of the critic's findings, sustained or disputed with its
@@ -94,11 +146,16 @@ reason, and checks the run's rows itself: figures against the source text, the t
 grades, and every hand fix. It corrects what it finds wrong, through a verb where one exists and otherwise by hand within
 section 4 of the plan. Repairs go in a second migration. **Every correction is tied to the register:** the problem is a line
 in `issues.jsonl`, each cell changed by hand a line in `spot-repairs.jsonl` with the same `issue_key`, its `reason` saying
-what the solution is, and `load-issues` files both, so that `db.py issues` shows the fix under its row.
+what the solution is, and `load-issues` files both, so that `db.py issues` shows the fix under its row. Rows and English texts the
+adjudicator itself writes or changes are read by a `second-reader` before they are marked; those not read stay preliminary and are named
+in the pull request text.
 
 **8. Close.** `/batch-done`, with `load-issues` for this session's folder. Write `sessions/<session>.md` and its attestation as the last run did: what was admitted, the judgments the
 owner may want to look at, the critic's findings, what was not done and why, returns to an earlier stage. Commit transcripts and logs with the work. Run `scripts/preflight.sh`.
 Run `db.py next-run` once more on the migrated database: the item just done must be gone from it, or the record says what it still owes.
+A software row of the register (`gaps.category` SW) that this run opened for a refusal that was right is closed with
+`close-gap --status CLOSED-INVALID --resolution-kind reason --resolution-ref '<why the refusal was right>'`. A run closes no other
+software row. A research gap its own evidence answers is closed as before.
 
 **9. One pull request, merged by the session that started the run** (owner, 2026-12-24: "This session to orchestrate and
 handle all merging"). Titled `research run: <item>`, ready for review, opened last. Unsubscribe from it at once
@@ -107,5 +164,5 @@ what was admitted, the coverage reads `/batch-done` prints, the adjudication's o
 `next-run` names next. Then send a message (send_message) to the session your brief names with the pull request number and those points,
 and end. That session checks the tests, merges, and then runs `/refresh-dashboard`.
 
-**The repository is public.** Everything committed can be read by anyone, transcripts and command logs included. Never type the owner's e-mail address into a
-command, a query or a file, nor give one to a service that asks for contact details. Do not commit a large PDF or page: the retrieval log says where it came from.
+**The repository is public.** Everything committed can be read by anyone, transcripts and command logs included.
+Do not commit a large PDF or page: the retrieval log says where it came from.

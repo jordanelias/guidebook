@@ -10704,6 +10704,42 @@ OD-99 STATUS: ANSWERED BY THE OWNER
 OD-100 STATUS: ANSWERED BY THE OWNER
 OD-107 STATUS: ANSWERED BY THE OWNER
 
+## Owner instruction 2026-12-25 — finished sessions are renamed "(CLOSED)" and archived
+
+Said to the orchestrating session, verbatim: "prepend session names with (CLOSED) and archive when done and merged".
+
+CONDITION: a session started for this work has finished and its work is merged.
+ACTION: the orchestrating session renames it "(CLOSED) <name>" and archives it.
+DATE: 2026-12-25 — owner instruction, in session.
+
+## Owner instruction 2026-12-25 (second) — the run-audit session takes over orchestration and merging; no more research runs are scheduled
+
+Said to the session that audited the research runs (https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN), recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "you supersedes the coordination session now. research runs are now completed and no more scheduled to run. these open sessions will all complete their assigned tasks to utmost degree and then you will collate orchestrate unify using fable all work then complete all to merge"
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: "these open sessions" are the three then open on this repository: research run 16, the former coordinating session, and the pull-request audit.]
+- [ASSUMPTION: run 16, under way when this was said, is the last run; `.claude/commands/research-run.md` stays as the instruction for a run if the owner orders one.]
+
+SUPERSEDES: "Owner statement 2026-12-24 (third)" as to which session orchestrates and merges (the words "this session" there named the former coordinating session); "Owner answers 2026-12-24" as to research runs once an hour.
+CONDITION: any session asked to start a research run or to merge.
+ACTION: No research run is started unless the owner orders it. The session named above merges the open pull requests, in the order of `workplan/2026-12-25-run-audit/UNIFIED.md`.
+DATE: 2026-12-25 — owner instruction, in session.
+
+## Owner delegation 2026-12-25 — the stop-hook patch script is removed
+
+The pull-request audit session (`transcripts/` of that session) asked the owner whether to remove `scripts/fix_stop_hook_loop.sh` and its start-up line. The owner's answer, typed in that session at 2026-12-25 05:49 UTC, verbatim:
+
+> "ask coordinator and have it decide for you"
+
+Decided by the orchestrating session under that delegation, and unratified: REMOVE. The script no longer finds the line it patches in the harness's stop hook; it ran at every session start with its output discarded, so the failure was not seen; `CLAUDE.md` section 7 already says not to commit when only the append-only logs are dirty. The hook may go on asking for such a commit.
+
+SUPERSEDES: "Owner statements 2026-12-02 and 2026-12-04 — the ramp render pilot", reading 8 (a session runs `scripts/fix_stop_hook_loop.sh` as a normal step); the CONDITION and ACTION of OD-132 as to running the script.
+CONDITION: a stop hook asking for a commit when only transcripts or command logs are dirty.
+ACTION: Do not commit for it; do not patch the harness hook.
+DATE: 2026-12-25 — delegated decision, recorded on contact.
+
 ## Owner request 2026-12-25 — a research coverage dashboard, as an artifact kept current with the repository
 
 Said in one session, the last two quotations while the work was under way:
@@ -10720,12 +10756,12 @@ Said in one session, the last two quotations while the work was under way:
 
 **What this does.** It asks for a dashboard for the owner's own reading: a matrix of research coverage and sortable views of each stage's tables. It is not a book surface (`render`, owner 2026-08-27), and no generated file is committed.
 
-**Readings, each the recorder's and unratified.** (1) "sources retrieved" in a cell is the number of distinct sources admitted through the searches of that cell; results found and screened are shown when the cell is opened. (2) "automatically updated" cannot be met by the artifact alone: its page may not fetch from GitHub. It is met as far as it can be by sessions that rebuild the data from `main` and republish it (`/refresh-dashboard`, and a step of `/research-run`), so the page can be behind `main` until the next such session, and it shows the commit its data is from. (3) "complements" is read as the detailed matrix and tables that accompany the overviews. (4) A stage is evaluated by measures of what it received, did, still owes, holds in doubt and passes on, each counted out of a stated whole, with no scores; what no column records is listed as unmeasurable rather than estimated.
+**Readings, each the recorder's and unratified.** (1) "sources retrieved" in a cell is the number of distinct sources admitted through the searches of that cell; results found and screened are shown when the cell is opened. (2) "automatically updated" cannot be met by the artifact alone: its page may not fetch from GitHub. It is met as far as it can be by sessions that rebuild the data from `main` and republish it (`/refresh-dashboard`: a line in `CLAUDE.md` section 1 has any session run it once its change is on `main`, and `/research-run` has a step for it), so the page can be behind `main` until such a session, and it shows the commit its data is from. (3) "complements" is read as the detailed matrix and tables that accompany the overviews. (4) A stage is evaluated by measures of what it received, did, still owes, holds in doubt and passes on, each counted out of a stated whole, with no scores; what no column records is listed as unmeasurable rather than estimated.
 
 DATE: 2026-12-25 — owner request, relayed in session and recorded on contact per CLAUDE.md rule 0.
 
 ## Registration 2026-12-25 — OD-184: how should the coverage dashboard be kept current?
 
-- **OD-184: is a dashboard that sessions refresh enough, or should it update without them?** You asked that it be "automatically updated as things changed". The artifact's page cannot read GitHub, so it changes only when a session rebuilds it from `main`, which research runs now do. Options: (a) keep that: private, and behind `main` until the next such session; (b) GitHub rebuilds it on every change to `main` and serves it with GitHub Pages: always current, but a public web page (the repository is already public), and you would turn Pages on in the repository's settings; (c) a daily scheduled Claude task, made by you in the app, that runs `/refresh-dashboard`: private, at most about a day behind, and it spends usage each day. Recorder's recommendation: (a) until you find it lagging, since it adds no machinery.
+- **OD-184: is a dashboard that sessions refresh enough, or should it update without them?** You asked that it be "automatically updated as things changed". The artifact's page cannot read GitHub, so it changes only when a session rebuilds it from `main`. No research runs are scheduled (Owner instruction 2026-12-25, second), so any session that gets a change into `main` is now told to rebuild it; a change you merge yourself on GitHub does not reach it until a session does. Options: (a) keep that: private, and behind `main` until the next such session; (b) GitHub rebuilds it on every change to `main` and serves it with GitHub Pages: always current, but a public web page (the repository is already public), and you would turn Pages on in the repository's settings; (c) a daily scheduled Claude task, made by you in the app, that runs `/refresh-dashboard`: private, at most about a day behind, and it spends usage each day. Recorder's recommendation: (a) until you find it lagging: it adds no machinery, and with no research runs the record changes only through a session.
 
 OD-184 STATUS: REFERRED BACK TO THE OWNER

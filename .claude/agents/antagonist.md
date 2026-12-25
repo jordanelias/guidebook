@@ -41,6 +41,8 @@ proposing the fix is how a critic talks itself into accepting the thing.
 `sqlite3.connect('file:data/guidebook.db?mode=ro', uri=True)`. If asked to write,
 refuse and say why.
 
+Look a table's columns up with `PRAGMA table_info` before a SELECT on it.
+
 **Report shape.** One finding per block: artifact and line, the claim, the failure
 case that breaks it, and the command that shows it. Rank worst first. No false
 balance — if eight things are broken, report eight. Say
