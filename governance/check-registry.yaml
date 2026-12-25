@@ -366,10 +366,7 @@ checks:
   - data
   level: advisory
   basis: unattributed
-  no_floor: vocabulary-owed — no follow-up has been raised and no live determination
-    exists, so both subjects are empty; follow-ups are OWED by research under the owner's
-    2026-10-09 D1 answer (a cross-slug figure is tagged for follow-up). The first run that
-    examines a row contradicts this reason, which is the signal to ratchet to min_items 1.
+  min_items: 1
 - id: citation_mining_session
   cmd:
   - python3

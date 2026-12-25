@@ -369,8 +369,9 @@ with its own warrant on another basis retires the context link in the same call;
   vocabulary, each read from its own column: `claim_type`, `extraction_method`, `extraction_status`, `root_type`,
   `measurement_paradigm`, `device_class`, `figure_role` and `comparator` of `source_value_extractions`; `relation`,
   `to_kind`, `stated` and `input_role` of `extraction_relations`. **The writer refuses:** a source not `VERIFIED`; a
-  (source, parameter) no `source_scans` row covers (record the reading first); `--extraction-status verified` without a
-  full-scope covering reading (OR-11a; `amend-extraction` the same); an exemption that does not name the page render it was read from, when several are held; a numerical or range row with no locator —
+  (source, parameter) no `source_scans` row covers (record the reading first); `--extraction-status verified`
+  (its writer is its only reader; `amend-extraction` marks it, given a full-scope covering reading (OR-11a) and, in `--reason`, the path of
+  the second reader's report, which must name the figure); an exemption that does not name the page render it was read from, when several are held; a numerical or range row with no locator —
   `--source-section` suffices below tier 4, the locator hierarchy (`--loc-division` … `--loc-subclause`) is
   required from tier 4 — unless `[UNVERIFIED-QUANT]` is in `--notes` (R3); `--verbatim-exempt` when a decodable body is held for the source (a fetched `text/*` page, a derived text, or a PDF
   with a text layer) and no page render is persisted (`scripts/research/page_image.py`; the refusal names the files and the
@@ -589,6 +590,7 @@ and tooling ship in separate PRs (rule 10).
 got round before. During the run, a problem no writer refused goes to `issues.jsonl` (a blocked retrieval does so by itself) and each cell changed by hand to
 `spot-repairs.jsonl`, in the session folder. At the end, `db.py load-issues --folder scratchpad/<session>` files both,
 with the refusals, under one row per problem; the count is computed. A label recorded wrongly (an alias type, a clause
-label, a search's slug, language or absence class, an edition or ISBN, the note on a candidate, reading, lens link, population match or connection, a phrase's locator, a harm flag missed on a candidate)
+label, a search's slug, language or absence class, an edition or ISBN, the note on a candidate, reading, lens link, population match or connection, a phrase's locator, a harm flag missed on a candidate, the note on a year, a topic link, a
+citation mining or a gap, the reason for a direction, a figure's setting, notes or clause place)
 needs no hand fix: `db.py correct-cell`; nor does a figure's section or page, its root, `echo_of` or measurement paradigm:
 `db.py amend-extraction` (`--clear` empties a wrong root or `echo_of`).

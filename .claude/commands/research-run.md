@@ -62,7 +62,8 @@ topic, not read.
   (`governance/glossary.md`, **grey**). A disability institute's report is tier 2, filed as other
   disability organisations' guidance is (`standard_eb`), with a note that it is a research report (OD-175). A disability organisation's letter, policy
   statement or method is tier 2 the same way, with a note saying what it is (OD-176).
-- Translations are reviewed by a second instance.
+- Translations are reviewed by a second instance, and every figure is read by one against the source. Figures are written preliminary. The reader's
+  answer is saved in the session folder; mark verified only the figures it names with nothing left open, giving that file in `--reason`.
 - "Absent" with no tested value takes `raise-follow-up`; what is thin or missing takes `add-gap`; a lead takes `add-candidate`.
 - A question only the owner can answer: take the more cautious choice that can be undone, tag it, number it with the next OD-n.
 
@@ -99,7 +100,7 @@ Run `db.py next-run` once more on the migrated database: the item just done must
 handle all merging"). Titled `research run: <item>`, ready for review, opened last. Unsubscribe from it at once
 (unsubscribe_pr_activity) and schedule no check-in. It holds rows and records only. **Do not merge it.** In its text give
 what was admitted, the coverage reads `/batch-done` prints, the adjudication's outcome, open questions by OD-n, and what
-`next-run` names next. Then `send_message` to the session your brief names with the pull request number and those points,
+`next-run` names next. Then send a message (send_message) to the session your brief names with the pull request number and those points,
 and end. That session checks the tests and merges.
 
 **The repository is public.** Everything committed can be read by anyone, transcripts and command logs included. Never type the owner's e-mail address into a

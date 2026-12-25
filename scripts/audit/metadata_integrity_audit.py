@@ -10,7 +10,9 @@ Three checks:
      VERIFIED/UNVERIFIED) without metadata_integrity_status populated are
      legacy rows that pre-date DR-2026-05-20. Surfaced as 'NEEDS-CROSS-CHECK'.
   3. Owner queue surface: rows with metadata_integrity_status NOT IN
-     ('OK','RESOLVED', NULL) are the owner-review queue. Counted and bucketed.
+     ('OK','RESOLVED','CORRECTED', NULL) are the owner-review queue. Counted and bucketed.
+
+CORRECTED is what db.py writes on a row whose field was wrong and is right now: closed, not open.
 
 Exit code 0 = clean. Exit code 1 = check 1 inconsistency found (data corruption).
 Check 2 and 3 surface counts but do not fail (they describe rather than enforce).
@@ -30,6 +32,9 @@ DB_PATH = Path(os.environ.get(
 ))
 
 
+CLOSED = "('OK', 'RESOLVED', 'CORRECTED')"
+
+
 def audit():
     if not DB_PATH.exists():
         print(f"ERROR: DB not found at {DB_PATH}", file=sys.stderr)
@@ -46,13 +51,13 @@ def audit():
     exit_code = 0
 
     # Check 1: inconsistency — COMPLETE rows with open MISMATCH/DOI integrity status.
-    rows = c.execute("""
+    rows = c.execute(f"""
         SELECT ref_id, metadata_quality, verification_status,
                metadata_integrity_status, metadata_integrity_detail
         FROM evidence_sources
         WHERE metadata_quality IN ('COMPLETE', 'COMPLETE-STATUTORY')
           AND metadata_integrity_status IS NOT NULL
-          AND metadata_integrity_status NOT IN ('OK', 'RESOLVED')
+          AND metadata_integrity_status NOT IN {CLOSED}
         ORDER BY ref_id
     """).fetchall()
     if rows:
@@ -89,12 +94,12 @@ def audit():
 
     # Check 3: owner-review queue surface.
     print()
-    print("[3] INFO: Owner-review queue (metadata_integrity_status NOT IN ('OK','RESOLVED',NULL))")
-    queue = c.execute("""
+    print(f"[3] INFO: Owner-review queue (metadata_integrity_status set and not in {CLOSED})")
+    queue = c.execute(f"""
         SELECT metadata_integrity_status, COUNT(*)
         FROM evidence_sources
         WHERE metadata_integrity_status IS NOT NULL
-          AND metadata_integrity_status NOT IN ('OK', 'RESOLVED')
+          AND metadata_integrity_status NOT IN {CLOSED}
         GROUP BY metadata_integrity_status
         ORDER BY COUNT(*) DESC
     """).fetchall()

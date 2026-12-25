@@ -1499,7 +1499,7 @@ def main():
     _PIN = {"mm": Fraction(1), "cm": Fraction(10), "m": Fraction(1000), "in": Fraction(254, 10), "ft": Fraction(3048, 10),
             "%": Fraction(1), "rise:run ratio": Fraction(100),
             # migration 174 (F27): each the only unit, so the canonical one, of its kind
-            "N": Fraction(1), "s": Fraction(1), "dB": Fraction(1), "points": Fraction(1), "min": Fraction(60), "kelvin": Fraction(1)}
+            "N": Fraction(1), "s": Fraction(1), "dB": Fraction(1), "points": Fraction(1), "min": Fraction(60), "ms": Fraction(1, 1000), "kelvin": Fraction(1)}
     _PIN_READ = [("30", "in", Fraction(762)), ("1", "ft", Fraction(3048, 10)), ("1", "cm", Fraction(10)), ("1", "m", Fraction(1000)),
                  ("1:12", "rise:run ratio", Fraction(100, 12)), ("1:20", "rise:run ratio", Fraction(5)), ("5", "%", Fraction(5))]
 

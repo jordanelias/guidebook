@@ -219,7 +219,11 @@ record("IR-16", "an edition not in the text logged for the source is refused, on
 for table, pk, col, value in (("search_candidates", "candidate_id", "harm_finding", "1"), ("search_candidates", "candidate_id", "notes", "right"),
                               ("source_scans", "scan_id", "notes", "right"), ("extraction_lens_links", "link_id", "basis_reason", "right"),
                               ("observed_terms", "observation_id", "locator", "p. 9"), ("extraction_relations", "relation_id", "to_label", "right"),
-                              ("evidence_population_match", "match_id", "sample_size", "7"), ("connections", "con_id", "description", "right")):
+                              ("evidence_population_match", "match_id", "sample_size", "7"), ("connections", "con_id", "description", "right"),
+                              ("gaps", "gap_id", "description", "right"), ("base_parameters", "parameter_id", "direction_rationale", "right"),
+                              ("evidence_sources", "ref_id", "pub_year_note", "right"),
+                              ("source_slug_links", "ref_id || '/' || slug", "relevance_note", "right"),
+                              ("citation_mining", "slug || '/' || local_ref_id", "notes", "right")):
     was = "= 0" if col == "harm_finding" else "IS NOT NULL"
     key, trail = q(f"SELECT {pk} FROM {table} WHERE {col} {was} LIMIT 1")[0][0], db._CORRECTABLE_CELLS[table][0]
     db.correct_cell(table, key, {col: value}, "TASK-FIXTURE", S)
@@ -234,6 +238,17 @@ record("IR-26", "a cell corrected together with the note its trail goes to keeps
 key, = q("SELECT candidate_id FROM search_candidates WHERE harm_finding=1 LIMIT 1")[0]
 r = refusal(db.correct_cell, "search_candidates", key, {"harm_finding": "0"}, "r", S)
 record("IR-27", "a candidate's harm flag is not taken away", "never taken away" in (r or ""), r)
+key, was = q("SELECT extraction_id, setting FROM source_value_extractions WHERE setting <> '' AND retired_at IS NULL AND clause_id IS NULL AND harm_finding=0 "
+             "AND figure_role='finding' AND extraction_id NOT IN (SELECT from_extraction_id FROM extraction_relations) LIMIT 1")[0]
+db.correct_cell("source_value_extractions", key, {"setting": "right", "loc_section": "9"}, "TASK-FIXTURE", S)
+now = q("SELECT setting, loc_section, notes FROM source_value_extractions WHERE extraction_id=?", key)[0]
+gone, = q("SELECT extraction_id FROM source_value_extractions WHERE retired_at IS NOT NULL LIMIT 1")[0]
+said = [refusal(db.correct_cell, "source_value_extractions", *a, "r", S) for a in (
+    (gone, {"setting": "x"}), (key, {"setting": None}), (key, {"claimed_value": "1"}), (key, {"claim_text": "x"}),
+    (key, {"harm_finding": "0"}), (key, {"harm_finding": "1"}))]
+record("IR-28", "a figure's setting and place are corrected in place, the old words kept in its notes; refused: a retired figure, an "
+       "emptied cell, its value, its quote, a harm flag with nothing said to fall short", now[:2] == ("right", "9") and f"setting {was!r} -> 'right'" in now[2]
+       and all(w in (s or "") for w, s in zip(("was retired", "never emptied", "not correctable", "not correctable", "already", "what fell short"), said)), (now, said))
 
 # ---- the smaller writer repairs ---------------------------------------------------------------------------------------
 par, = q("SELECT parameter_id FROM base_parameters WHERE status='active' AND parameter_id NOT IN "
