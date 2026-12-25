@@ -1,0 +1,316 @@
+[
+{
+"id": 4611,
+"ref": "REF-01204",
+"subject": "ramp",
+"definition": "An inclined walking or wheeling surface, built as a discrete element, that bridges a level difference on a route. Excludes the running slope of paths, walkways and trails.",
+"value": "n’ont pas besoin d’être spécifiés, tels que la valeur des rampes",
+"role": "finding",
+"setting": "railway stations; the guide says that the regulation leaves the slope of ramps and the make of parking places open on purpose",
+"where": "2.3.1, PDF p. 7",
+"quote": "les paramètres fondamentaux dont les détails techniques n’ont pas besoin d’être spécifiés, tels que la valeur des rampes ou les caractéristiques des places de stationnement.",
+"english": "the basic parameters whose technical details do not need to be specified, such as the value of ramps or the characteristics of parking places.",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4612,
+"ref": "REF-01204",
+"subject": "accessibility expert who checks the plans",
+"definition": "A person certified in accessibility who examines the drawings of a building before it is permitted.",
+"value": "validées par un groupe représentatif d’utilisateurs",
+"role": "claim",
+"setting": "railway stations, where the regulation has words only",
+"where": "2.3.1, PDF p. 8",
+"quote": "Les règles d’entreprise peuvent être utilisées quand elles sont dérivées des normes susmentionnées ou quand elles ont été validées par un groupe représentatif d’utilisateurs.",
+"english": "Company rules may be used when they are derived from the standards mentioned above or when they have been validated by a representative group of users.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly"
+]
+},
+{
+"id": 4613,
+"ref": "REF-01204",
+"subject": "plain letterform",
+"definition": "Letters without serifs and of even stroke on a sign.",
+"value": "l’utilisation de polices «Sans serif»",
+"role": "finding",
+"setting": "signs and displays of railway stations; what standards in general recommend",
+"where": "2.3.4, PDF p. 10",
+"quote": "Les normes recommandent généralement l’utilisation de polices «Sans serif»",
+"english": "The standards generally recommend the use of «sans serif» typefaces",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4614,
+"ref": "REF-01204",
+"subject": "spoken guide to a place",
+"definition": "A device that tells by voice where a room or facility is or how a building is laid out.",
+"value": "utilisés comme moyens supplémentaires pour fournir des informations",
+"role": "claim",
+"setting": "barrier-free ways of a railway station, beside the tactile paving, not in its place",
+"where": "2.4.4, PDF p. 14",
+"quote": "Des dispositifs sonores et des inscriptions tactiles, des indications sonores ou des cartes Braille peuvent être utilisés comme moyens supplémentaires pour fournir des informations.",
+"english": "Sound devices and tactile inscriptions, sound indications or Braille maps can be used as additional means of giving information.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4615,
+"ref": "REF-01204",
+"subject": "contrasting mark on glass",
+"definition": "A mark on a glass door or wall that stands out from what is around and behind it.",
+"value": "n’est pas obligatoire si les voyageurs sont protégés des chocs par d’autres moyens",
+"role": "claim",
+"setting": "glass walls on the ways of a railway station",
+"where": "2.4.6, PDF p. 14",
+"quote": "La présence de ces marques n’est pas obligatoire si les voyageurs sont protégés des chocs par d’autres moyens – par exemple des mains courantes ou des bancs placés en continu.",
+"english": "These marks are not compulsory if passengers are protected from collisions by other means – for example handrails or benches placed continuously.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4616,
+"ref": "REF-01204",
+"subject": "glazing marking strip width",
+"definition": "Width of the strip that makes a transparent door leaf or wall visible.",
+"value": "100",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "glass balustrade in a railway station, handrail or frame that may count as the marking; height of the handrail or frame, in contrast with what is around it",
+"where": "2.4.6, PDF p. 15",
+"quote": "La main courante et l’encadrement des balustrades vitrées peuvent être pris en compte pour répondre aux exigences relatives à ces marquages quand ils sont suffisamment larges (100 mm de hauteur, contraste avec l’environnement dans lequel ils se trouvent).",
+"english": "The handrail and the frame of glazed balustrades may be taken into account to meet the requirements for these markings when they are wide enough (100 mm high, contrast with the surroundings in which they are).",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4617,
+"ref": "REF-01204",
+"subject": "protrusion of an object into a route",
+"definition": "Distance by which an object fixed to a wall or post stands out into the space where people walk.",
+"value": "150",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "object that juts out in a railway station, mounted lower than 2100 mm; without an obstacle beneath it that a cane finds",
+"where": "2.4.8, PDF p. 16",
+"quote": "les éléments en porte-à-faux montés à une hauteur inférieure à 2 100 mm, qui font saillie de plus de 150 mm, sont signalés par un obstacle placé à une hauteur maximale de 300 mm, détectable par une personne aveugle utilisant une canne.",
+"english": "overhanging elements mounted at a height of less than 2 100 mm, which project by more than 150 mm, are signalled by an obstacle placed at a maximum height of 300 mm, detectable by a blind person using a cane.",
+"groups": [
+"BLIND (named_in_text): personne aveugle"
+]
+},
+{
+"id": 4618,
+"ref": "REF-01204",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"value": "300",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "object that juts out in a railway station, mounted lower than 2100 mm; obstacle beneath an object that stands out more than 150 mm",
+"where": "2.4.8, PDF p. 16",
+"quote": "les éléments en porte-à-faux montés à une hauteur inférieure à 2 100 mm, qui font saillie de plus de 150 mm, sont signalés par un obstacle placé à une hauteur maximale de 300 mm, détectable par une personne aveugle utilisant une canne.",
+"english": "overhanging elements mounted at a height of less than 2 100 mm, which project by more than 150 mm, are signalled by an obstacle placed at a maximum height of 300 mm, detectable by a blind person using a cane.",
+"groups": [
+"BLIND (named_in_text): personne aveugle"
+]
+},
+{
+"id": 4619,
+"ref": "REF-01204",
+"subject": "object detectable with a white cane",
+"definition": "Furniture, barriers and other objects in or beside a route can be found with a white cane before a person walks into them.",
+"value": "il faut installer un dispositif de protection jusqu’à ce que la hauteur libre sous les escaliers soit suffisante",
+"role": "claim",
+"setting": "open space under stairs in a railway station",
+"where": "2.4.8, PDF p. 16",
+"quote": "Dans le cas des escaliers par exemple, lorsque l’espace en dessous des escaliers est ouvert, il faut installer un dispositif de protection jusqu’à ce que la hauteur libre sous les escaliers soit suffisante.",
+"english": "In the case of stairs for example, when the space beneath the stairs is open, a protective device must be installed until the free height under the stairs is sufficient.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4620,
+"ref": "REF-01204",
+"subject": "visual access to speech",
+"definition": "That a person who lip-reads or watches signing can see the face and hands of the person who speaks or signs.",
+"value": "clair et autorisant une transmission de la lumière de 50 % minimum",
+"role": "claim",
+"setting": "pane of glass at a ticket counter of a railway station",
+"where": "2.4.9, PDF p. 17",
+"quote": "le terme «transparent» doit être compris comme clair et autorisant une transmission de la lumière de 50 % minimum.",
+"english": "the term «transparent» must be understood as clear and allowing a light transmission of at least 50 %.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly"
+]
+},
+{
+"id": 4621,
+"ref": "REF-01204",
+"subject": "speaking through a glass partition",
+"definition": "That a person before a pane of glass at a counter can hear and be heard, by an intercom or because the pane can be taken away.",
+"value": "des trous permettant la propagation du son, un système d’interphone n’est pas nécessaire",
+"role": "claim",
+"setting": "pane of glass at a ticket counter of a railway station",
+"where": "2.4.9, PDF p. 17",
+"quote": "Si la paroi transparente comporte des trous permettant la propagation du son, un système d’interphone n’est pas nécessaire.",
+"english": "If the transparent partition has holes that let the sound pass, an intercom system is not necessary.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly"
+]
+},
+{
+"id": 4622,
+"ref": "REF-01204",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"value": "répéter la signalétique à intervalles réguliers (environ tous les 100 m maximum)",
+"role": "claim",
+"setting": "long way to a part of a railway station; recommended, not required",
+"where": "2.4.11, PDF p. 19",
+"quote": "Lorsqu’un cheminement conduisant à une zone spécifique est long, il est recommandé de répéter la signalétique à intervalles réguliers (environ tous les 100 m maximum) de manière à conforter les voyageurs.",
+"english": "When a route leading to a specific area is long, it is recommended to repeat the signs at regular intervals (about every 100 m at most) so as to reassure passengers.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"ID (context): Concerns people for whom much, fast or changing information at once is hard to take in"
+]
+},
+{
+"id": 4623,
+"ref": "REF-01204",
+"subject": "information readable at standing eye level",
+"definition": "Written information hangs or stands so that a person standing up can read it.",
+"value": "doivent pouvoir regarder de très près le message qui s’affiche",
+"role": "claim",
+"setting": "departure information of a railway station, in at least one place",
+"where": "2.4.11, PDF p. 19",
+"quote": "La fourniture d’informations visuelles à une hauteur maximale de 160 cm est destinée aux personnes malvoyantes pour lesquelles, en cas d’informations dynamiques, la formule définissant la zone d’utilisation des afficheurs (point 5.3.1.1 (3) de la STI) ne convient pas car ils ont une vision à très courte distance uniquement. Dès lors, ils doivent pouvoir regarder de très près le message qui s’affiche.",
+"english": "The provision of visual information at a maximum height of 160 cm is meant for visually impaired people for whom, in the case of dynamic information, the formula that defines the zone of use of the displays (point 5.3.1.1 (3) of the TSI) is not suitable because they have sight at a very short distance only. They must therefore be able to look at the displayed message from very close.",
+"groups": [
+"BLIND (named_in_text): personnes malvoyantes"
+]
+},
+{
+"id": 4624,
+"ref": "REF-01204",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "dirigées vers cet endroit au moyen d’un système de guidage approprié",
+"role": "claim",
+"setting": "place in a railway station where departures can be read from close by; recommended, not required",
+"where": "2.4.11, PDF p. 19",
+"quote": "Les personnes malvoyantes devraient être dirigées vers cet endroit au moyen d’un système de guidage approprié.",
+"english": "Visually impaired people should be directed to this place by means of a suitable guidance system.",
+"groups": [
+"BLIND (named_in_text): personnes malvoyantes"
+]
+},
+{
+"id": 4625,
+"ref": "REF-01204",
+"subject": "Platform lifts",
+"definition": "Whether a platform lift or stairlift may stand in place of a ramp or passenger lift, and where.",
+"value": "une longueur supplémentaire de 50 mm doit être disponible quand la distance entre les pieds et la surface de la plateforme est supérieure à une hauteur de 100 mm",
+"role": "claim",
+"setting": "lift that raises a wheelchair from a station platform into a train; room for the feet, at both ends",
+"where": "2.4.15, PDF p. 22",
+"quote": "une longueur supplémentaire de 50 mm doit être disponible quand la distance entre les pieds et la surface de la plateforme est supérieure à une hauteur de 100 mm en tenant compte d’une orientation aussi bien vers l’avant que vers l’arrière de l’utilisateur de fauteuil roulant.",
+"english": "an additional length of 50 mm must be available when the distance between the feet and the surface of the platform is greater than a height of 100 mm, taking into account both a forward and a backward facing position of the wheelchair user.",
+"groups": [
+"MOB (named_in_text): fauteuil roulant"
+]
+},
+{
+"id": 4626,
+"ref": "REF-01204",
+"subject": "edge protection height",
+"definition": "Height of the kerb, rail or barrier along the open side of a ramp or landing that stops a wheel running off.",
+"value": "100",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"echo_of": "EN 1756-2:2004+A1:2009",
+"setting": "lift that raises a wheelchair from a station platform into a train, barrier that keeps a powered wheelchair from rolling off; recommended, not required",
+"where": "2.4.15, PDF p. 23",
+"quote": "Afin d’empêcher qu’un fauteuil roulant électrique passe par-dessus la barrière, une hauteur de 100 mm est recommandée",
+"english": "In order to prevent a powered wheelchair from passing over the barrier, a height of 100 mm is recommended",
+"groups": [
+"MOB (named_in_text): fauteuil roulant"
+]
+},
+{
+"id": 4627,
+"ref": "REF-01204",
+"subject": "contrast with their background",
+"definition": "Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"value": "à condition que le contraste reste supérieur à 0,6",
+"role": "claim",
+"setting": "signs with a white symbol on dark blue in a railway station",
+"where": "2.7, PDF p. 35",
+"quote": "Le contraste entre le bleu foncé et le blanc est de 0,6. Un bleu foncé tendant vers le noir est acceptable à condition que le contraste reste supérieur à 0,6.",
+"english": "The contrast between dark blue and white is 0.6. A dark blue tending towards black is acceptable provided that the contrast remains greater than 0.6.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4628,
+"ref": "REF-01204",
+"subject": "accessibility expert who checks the plans",
+"definition": "A person certified in accessibility who examines the drawings of a building before it is permitted.",
+"value": "doivent impliquer des groupes représentatifs de PMR présentant différents degrés de mobilité réduite",
+"role": "claim",
+"setting": "solution for a railway station that follows no standard",
+"where": "3.1, PDF p. 36",
+"quote": "les essais doivent impliquer des groupes représentatifs de PMR présentant différents degrés de mobilité réduite.",
+"english": "the trials must involve representative groups of persons with reduced mobility with different degrees of reduced mobility.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly"
+]
+},
+{
+"id": 4629,
+"ref": "REF-01204",
+"subject": "slip-resistant surface",
+"definition": "A floor or paving that does not become slippery, wet or dry.",
+"value": "Une catégorie R9 et supérieure est acceptable, R10 et supérieure dans les toilettes",
+"role": "claim",
+"setting": "floors of railway stations, classes of DIN 51130 that the guide accepts",
+"where": "5, index G, PDF p. 42",
+"quote": "Une catégorie R9 et supérieure est acceptable, R10 et supérieure dans les toilettes, le cas échéant. Pour des zones protégées des intempéries en dehors d’un bâtiment (exemple: quais), la catégorie R10 s’applique au minimum. Pour des zones extérieures (exemple: quais) non protégées des intempéries, la catégorie R11 ou R10 / V4 s’applique.",
+"english": "A category R9 and above is acceptable, R10 and above in toilets, where applicable. For areas protected from the weather outside a building (example: platforms), category R10 applies as a minimum. For outdoor areas (example: platforms) not protected from the weather, category R11 or R10 / V4 applies.",
+"groups": [
+"MOB (context): Concerns people who stand unsteadily or move over from a wheelchair and may slip on a wet surface"
+]
+},
+{
+"id": 4630,
+"ref": "REF-01204",
+"subject": "low-reflection surface",
+"definition": "A floor, wall, furniture or glass surface that does not mirror images or throw back glare.",
+"value": "Un degré de brillance de 50 ou moins est acceptable",
+"role": "claim",
+"setting": "paints and varnishes on the floors of barrier-free ways of a railway station; measured as in ISO 2813:1999",
+"where": "5, index K, PDF p. 43",
+"quote": "Un degré de brillance de 50 ou moins est acceptable.",
+"english": "A degree of gloss of 50 or less is acceptable.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+}
+]

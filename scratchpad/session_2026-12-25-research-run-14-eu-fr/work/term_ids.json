@@ -1,0 +1,1960 @@
+{
+"dog.obs": {
+"observation_id": 1121,
+"created": true,
+"verbatim": "scoped"
+},
+"dog.term": {
+"term_id": "TERM-517",
+"canonical_en": "relief areas",
+"adjudication_id": 1141,
+"from_surface_form": "relief areas",
+"from_ref_id": "REF-01203",
+"form_id": 3270,
+"form": "relief areas",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dog.decl": {
+"term_id": "TERM-517",
+"canonical_en": "relief areas",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-14-eu-fr",
+"dry_run": false
+},
+"netd percurso acessível.obs": {
+"observation_id": 1122,
+"created": true,
+"verbatim": "scoped"
+},
+"netd percurso acessível.adj": {
+"adjudication_id": 1142,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"netd percurso acessível.alias": {
+"term_id": "TERM-048",
+"alias": "percurso acessível",
+"language": "pt",
+"route": "observation",
+"form_id": 1007,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"scw largura dos corredores.obs": {
+"observation_id": 1123,
+"created": true,
+"verbatim": "scoped"
+},
+"scw largura dos corredores.adj": {
+"adjudication_id": 1143,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"scw largura dos corredores.alias": {
+"term_id": "TERM-002",
+"alias": "largura dos corredores",
+"language": "pt",
+"route": "observation",
+"form_id": 3271,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"drw largura útil.obs": {
+"observation_id": 1124,
+"created": true,
+"verbatim": "scoped"
+},
+"drw largura útil.adj": {
+"adjudication_id": 1144,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"drw largura útil.alias": {
+"term_id": "TERM-021",
+"alias": "largura útil",
+"language": "pt",
+"route": "observation",
+"form_id": 3272,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rise6 inclinação.obs": {
+"observation_id": 1125,
+"created": true,
+"verbatim": "scoped"
+},
+"rise6 inclinação.adj": {
+"adjudication_id": 1145,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rise6 inclinação.alias": {
+"term_id": "TERM-001",
+"alias": "inclinação",
+"language": "pt",
+"route": "observation",
+"form_id": 3273,
+"alias_type": "BROADER",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rise6 desnível.obs": {
+"observation_id": 1126,
+"created": true,
+"verbatim": "scoped"
+},
+"rise6 desnível.adj": {
+"adjudication_id": 1146,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rise6 desnível.alias": {
+"term_id": "TERM-095",
+"alias": "desnível",
+"language": "pt",
+"route": "observation",
+"form_id": 3274,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rise6 projecção horizontal.obs": {
+"observation_id": 1127,
+"created": true,
+"verbatim": "scoped"
+},
+"rise6 projecção horizontal.adj": {
+"adjudication_id": 1147,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rise6 projecção horizontal.alias": {
+"term_id": "TERM-091",
+"alias": "projecção horizontal",
+"language": "pt",
+"route": "observation",
+"form_id": 3275,
+"alias_type": "BROADER",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rlen plataformas horizontais de descanso.obs": {
+"observation_id": 1128,
+"created": true,
+"verbatim": "scoped"
+},
+"rlen plataformas horizontais de descanso.adj": {
+"adjudication_id": 1148,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rlen plataformas horizontais de descanso.alias": {
+"term_id": "TERM-092",
+"alias": "plataformas horizontais de descanso",
+"language": "pt",
+"route": "observation",
+"form_id": 3276,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rhr corrimãos.obs": {
+"observation_id": 1129,
+"created": true,
+"verbatim": "scoped"
+},
+"rhr corrimãos.adj": {
+"adjudication_id": 1149,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rhr corrimãos.alias": {
+"term_id": "TERM-134",
+"alias": "corrimãos",
+"language": "pt",
+"route": "observation",
+"form_id": 3277,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sthh altura dos corrimãos.obs": {
+"observation_id": 1130,
+"created": true,
+"verbatim": "scoped"
+},
+"sthh altura dos corrimãos.adj": {
+"adjudication_id": 1150,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sthh altura dos corrimãos.alias": {
+"term_id": "TERM-115",
+"alias": "altura dos corrimãos",
+"language": "pt",
+"route": "observation",
+"form_id": 3278,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rdi diâmetro ou largura das superfícies de preensão.obs": {
+"observation_id": 1131,
+"created": true,
+"verbatim": "scoped"
+},
+"rdi diâmetro ou largura das superfícies de preensão.adj": {
+"adjudication_id": 1151,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rdi diâmetro ou largura das superfícies de preensão.alias": {
+"term_id": "TERM-174",
+"alias": "diâmetro ou largura das superfícies de preensão",
+"language": "pt",
+"route": "observation",
+"form_id": 3279,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hbr barras de apoio.obs": {
+"observation_id": 1132,
+"created": true,
+"verbatim": "scoped"
+},
+"hbr barras de apoio.adj": {
+"adjudication_id": 1152,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hbr barras de apoio.alias": {
+"term_id": "TERM-008",
+"alias": "barras de apoio",
+"language": "pt",
+"route": "observation",
+"form_id": 3280,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"stw escadas.obs": {
+"observation_id": 1133,
+"created": true,
+"verbatim": "scoped"
+},
+"stw escadas.adj": {
+"adjudication_id": 1153,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"stw escadas.alias": {
+"term_id": "TERM-198",
+"alias": "escadas",
+"language": "pt",
+"route": "observation",
+"form_id": 3281,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"stw largura dos lanços.obs": {
+"observation_id": 1134,
+"created": true,
+"verbatim": "scoped"
+},
+"stw largura dos lanços.adj": {
+"adjudication_id": 1154,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"stw largura dos lanços.alias": {
+"term_id": "TERM-208",
+"alias": "largura dos lanços",
+"language": "pt",
+"route": "observation",
+"form_id": 3282,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"stri espelho.obs": {
+"observation_id": 1135,
+"created": true,
+"verbatim": "scoped"
+},
+"stri espelho.adj": {
+"adjudication_id": 1155,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"stri espelho.alias": {
+"term_id": "TERM-207",
+"alias": "espelho",
+"language": "pt",
+"route": "observation",
+"form_id": 3283,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sttr cobertor.obs": {
+"observation_id": 1136,
+"created": true,
+"verbatim": "scoped"
+},
+"sttr cobertor.adj": {
+"adjudication_id": 1156,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sttr cobertor.alias": {
+"term_id": "TERM-206",
+"alias": "cobertor",
+"language": "pt",
+"route": "observation",
+"form_id": 3284,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ckey ascensores.obs": {
+"observation_id": 1137,
+"created": true,
+"verbatim": "scoped"
+},
+"ckey ascensores.adj": {
+"adjudication_id": 1157,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ckey ascensores.alias": {
+"term_id": "TERM-014",
+"alias": "ascensores",
+"language": "pt",
+"route": "observation",
+"form_id": 3285,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ckey plataformas elevatórias.obs": {
+"observation_id": 1138,
+"created": true,
+"verbatim": "scoped"
+},
+"ckey plataformas elevatórias.adj": {
+"adjudication_id": 1158,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ckey plataformas elevatórias.alias": {
+"term_id": "TERM-481",
+"alias": "plataformas elevatórias",
+"language": "pt",
+"route": "observation",
+"form_id": 3286,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sgn lugares de estacionamento reservados para pessoas com mobilidade condicionada.obs": {
+"observation_id": 1139,
+"created": true,
+"verbatim": "scoped"
+},
+"sgn lugares de estacionamento reservados para pessoas com mobilidade condicionada.adj": {
+"adjudication_id": 1159,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sgn lugares de estacionamento reservados para pessoas com mobilidade condicionada.alias": {
+"term_id": "TERM-027",
+"alias": "lugares de estacionamento reservados para pessoas com mobilidade condicionada",
+"language": "pt",
+"route": "observation",
+"form_id": 3287,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"pks faixa de acesso lateral.obs": {
+"observation_id": 1140,
+"created": true,
+"verbatim": "scoped"
+},
+"pks faixa de acesso lateral.adj": {
+"adjudication_id": 1160,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"pks faixa de acesso lateral.alias": {
+"term_id": "TERM-359",
+"alias": "faixa de acesso lateral",
+"language": "pt",
+"route": "observation",
+"form_id": 3288,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sgn instalações sanitárias de utilização geral acessíveis.obs": {
+"observation_id": 1141,
+"created": true,
+"verbatim": "scoped"
+},
+"sgn instalações sanitárias de utilização geral acessíveis.adj": {
+"adjudication_id": 1161,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sgn instalações sanitárias de utilização geral acessíveis.alias": {
+"term_id": "TERM-009",
+"alias": "instalações sanitárias de utilização geral acessíveis",
+"language": "pt",
+"route": "observation",
+"form_id": 3289,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"wch altura do piso ao bordo superior do assento da sanita.obs": {
+"observation_id": 1142,
+"created": true,
+"verbatim": "scoped"
+},
+"wch altura do piso ao bordo superior do assento da sanita.adj": {
+"adjudication_id": 1162,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"wch altura do piso ao bordo superior do assento da sanita.alias": {
+"term_id": "TERM-177",
+"alias": "altura do piso ao bordo superior do assento da sanita",
+"language": "pt",
+"route": "observation",
+"form_id": 3290,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"wbh altura do piso ao bordo superior do lavatório.obs": {
+"observation_id": 1143,
+"created": true,
+"verbatim": "scoped"
+},
+"wbh altura do piso ao bordo superior do lavatório.adj": {
+"adjudication_id": 1163,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"wbh altura do piso ao bordo superior do lavatório.alias": {
+"term_id": "TERM-365",
+"alias": "altura do piso ao bordo superior do lavatório",
+"language": "pt",
+"route": "observation",
+"form_id": 3291,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"shw bases de duche acessíveis.obs": {
+"observation_id": 1144,
+"created": true,
+"verbatim": "scoped"
+},
+"shw bases de duche acessíveis.adj": {
+"adjudication_id": 1164,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"shw bases de duche acessíveis.alias": {
+"term_id": "TERM-189",
+"alias": "bases de duche acessíveis",
+"language": "pt",
+"route": "observation",
+"form_id": 3292,
+"alias_type": "BROADER",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bts assento na banheira.obs": {
+"observation_id": 1145,
+"created": true,
+"verbatim": "scoped"
+},
+"bts assento na banheira.adj": {
+"adjudication_id": 1165,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"bts assento na banheira.alias": {
+"term_id": "TERM-445",
+"alias": "assento na banheira",
+"language": "pt",
+"route": "observation",
+"form_id": 3293,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"mrf base inferior da superfície reflectora.obs": {
+"observation_id": 1146,
+"created": true,
+"verbatim": "scoped"
+},
+"mrf base inferior da superfície reflectora.adj": {
+"adjudication_id": 1166,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"mrf base inferior da superfície reflectora.alias": {
+"term_id": "TERM-369",
+"alias": "base inferior da superfície reflectora",
+"language": "pt",
+"route": "observation",
+"form_id": 3294,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"alh sistema de aviso.obs": {
+"observation_id": 1147,
+"created": true,
+"verbatim": "scoped"
+},
+"alh sistema de aviso.adj": {
+"adjudication_id": 1167,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alh sistema de aviso.alias": {
+"term_id": "TERM-417",
+"alias": "sistema de aviso",
+"language": "pt",
+"route": "observation",
+"form_id": 3295,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tap monocomando.obs": {
+"observation_id": 1148,
+"created": true,
+"verbatim": "scoped"
+},
+"tap monocomando.adj": {
+"adjudication_id": 1168,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"tap monocomando.alias": {
+"term_id": "TERM-191",
+"alias": "monocomando",
+"language": "pt",
+"route": "observation",
+"form_id": 3296,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rf Alcance frontal.obs": {
+"observation_id": 1149,
+"created": true,
+"verbatim": "scoped"
+},
+"rf Alcance frontal.adj": {
+"adjudication_id": 1169,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rf Alcance frontal.alias": {
+"term_id": "TERM-108",
+"alias": "Alcance frontal",
+"language": "pt",
+"route": "observation",
+"form_id": 3297,
+"alias_type": "NARROWER",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rs Alcance lateral.obs": {
+"observation_id": 1150,
+"created": true,
+"verbatim": "scoped"
+},
+"rs Alcance lateral.adj": {
+"adjudication_id": 1170,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rs Alcance lateral.alias": {
+"term_id": "TERM-108",
+"alias": "Alcance lateral",
+"language": "pt",
+"route": "observation",
+"form_id": 3298,
+"alias_type": "NARROWER",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hd altura livre de obstruções.obs": {
+"observation_id": 1151,
+"created": true,
+"verbatim": "scoped"
+},
+"hd altura livre de obstruções.adj": {
+"adjudication_id": 1171,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hd altura livre de obstruções.alias": {
+"term_id": "TERM-061",
+"alias": "altura livre de obstruções",
+"language": "pt",
+"route": "observation",
+"form_id": 3299,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"grt grelhas.obs": {
+"observation_id": 1152,
+"created": true,
+"verbatim": "scoped"
+},
+"grt grelhas.adj": {
+"adjudication_id": 1172,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"grt grelhas.alias": {
+"term_id": "TERM-138",
+"alias": "grelhas",
+"language": "pt",
+"route": "observation",
+"form_id": 3300,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"drt ressaltos de piso.obs": {
+"observation_id": 1153,
+"created": true,
+"verbatim": "scoped"
+},
+"drt ressaltos de piso.adj": {
+"adjudication_id": 1173,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"drt ressaltos de piso.alias": {
+"term_id": "TERM-402",
+"alias": "ressaltos de piso",
+"language": "pt",
+"route": "observation",
+"form_id": 3301,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"drt soleiras.obs": {
+"observation_id": 1154,
+"created": true,
+"verbatim": "scoped"
+},
+"drt soleiras.adj": {
+"adjudication_id": 1174,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"drt soleiras.alias": {
+"term_id": "TERM-107",
+"alias": "soleiras",
+"language": "pt",
+"route": "observation",
+"form_id": 3302,
+"alias_type": "BROADER",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"drr portas giratórias.obs": {
+"observation_id": 1155,
+"created": true,
+"verbatim": "scoped"
+},
+"drr portas giratórias.adj": {
+"adjudication_id": 1175,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"drr portas giratórias.alias": {
+"term_id": "TERM-129",
+"alias": "portas giratórias",
+"language": "pt",
+"route": "observation",
+"form_id": 3303,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"drr torniquetes.obs": {
+"observation_id": 1156,
+"created": true,
+"verbatim": "scoped"
+},
+"drr torniquetes.adj": {
+"adjudication_id": 1176,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"drr torniquetes.alias": {
+"term_id": "TERM-136",
+"alias": "torniquetes",
+"language": "pt",
+"route": "observation",
+"form_id": 3304,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"drd portas com duas folhas.obs": {
+"observation_id": 1157,
+"created": true,
+"verbatim": "scoped"
+},
+"drd portas com duas folhas.adj": {
+"adjudication_id": 1177,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"drd portas com duas folhas.alias": {
+"term_id": "TERM-387",
+"alias": "portas com duas folhas",
+"language": "pt",
+"route": "observation",
+"form_id": 3305,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"drb barra horizontal fixa.obs": {
+"observation_id": 1158,
+"created": true,
+"verbatim": "scoped"
+},
+"drb barra horizontal fixa.adj": {
+"adjudication_id": 1178,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"drb barra horizontal fixa.alias": {
+"term_id": "TERM-131",
+"alias": "barra horizontal fixa",
+"language": "pt",
+"route": "observation",
+"form_id": 3306,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"drf força necessária para operar.obs": {
+"observation_id": 1159,
+"created": true,
+"verbatim": "scoped"
+},
+"drf força necessária para operar.adj": {
+"adjudication_id": 1179,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"drf força necessária para operar.alias": {
+"term_id": "TERM-005",
+"alias": "força necessária para operar",
+"language": "pt",
+"route": "observation",
+"form_id": 3307,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"gls marcas de segurança.obs": {
+"observation_id": 1160,
+"created": true,
+"verbatim": "scoped"
+},
+"gls marcas de segurança.adj": {
+"adjudication_id": 1180,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"gls marcas de segurança.alias": {
+"term_id": "TERM-253",
+"alias": "marcas de segurança",
+"language": "pt",
+"route": "observation",
+"form_id": 3308,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"cls dispositivos de fecho automático.obs": {
+"observation_id": 1161,
+"created": true,
+"verbatim": "scoped"
+},
+"cls dispositivos de fecho automático.adj": {
+"adjudication_id": 1181,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"cls dispositivos de fecho automático.alias": {
+"term_id": "TERM-132",
+"alias": "dispositivos de fecho automático",
+"language": "pt",
+"route": "observation",
+"form_id": 3309,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"aud portas de movimento automático.obs": {
+"observation_id": 1162,
+"created": true,
+"verbatim": "scoped"
+},
+"aud portas de movimento automático.adj": {
+"adjudication_id": 1182,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"aud portas de movimento automático.alias": {
+"term_id": "TERM-130",
+"alias": "portas de movimento automático",
+"language": "pt",
+"route": "observation",
+"form_id": 3310,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"lcur cortina de luz.obs": {
+"observation_id": 1163,
+"created": true,
+"verbatim": "scoped"
+},
+"lcur cortina de luz.adj": {
+"adjudication_id": 1183,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lcur cortina de luz.alias": {
+"term_id": "TERM-382",
+"alias": "cortina de luz",
+"language": "pt",
+"route": "observation",
+"form_id": 3311,
+"alias_type": "NARROWER",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"drg dispositivos de operação das portas.obs": {
+"observation_id": 1164,
+"created": true,
+"verbatim": "scoped"
+},
+"drg dispositivos de operação das portas.adj": {
+"adjudication_id": 1184,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"drg dispositivos de operação das portas.alias": {
+"term_id": "TERM-167",
+"alias": "dispositivos de operação das portas",
+"language": "pt",
+"route": "observation",
+"form_id": 3312,
+"alias_type": "NARROWER",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"xtac sinalização táctil.obs": {
+"observation_id": 1165,
+"created": true,
+"verbatim": "scoped"
+},
+"xtac sinalização táctil.adj": {
+"adjudication_id": 1185,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"xtac sinalização táctil.alias": {
+"term_id": "TERM-010",
+"alias": "sinalização táctil",
+"language": "pt",
+"route": "observation",
+"form_id": 3313,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"kerb altura do lancil.obs": {
+"observation_id": 1166,
+"created": true,
+"verbatim": "scoped"
+},
+"kerb altura do lancil.adj": {
+"adjudication_id": 1186,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"kerb altura do lancil.alias": {
+"term_id": "TERM-172",
+"alias": "altura do lancil",
+"language": "pt",
+"route": "observation",
+"form_id": 3314,
+"alias_type": "NARROWER",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"auc lugar especialmente destinado a pessoas em cadeiras de rodas.obs": {
+"observation_id": 1167,
+"created": true,
+"verbatim": "scoped"
+},
+"auc lugar especialmente destinado a pessoas em cadeiras de rodas.adj": {
+"adjudication_id": 1187,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"auc lugar especialmente destinado a pessoas em cadeiras de rodas.alias": {
+"term_id": "TERM-364",
+"alias": "lugar especialmente destinado a pessoas em cadeiras de rodas",
+"language": "pt",
+"route": "observation",
+"form_id": 3315,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"auc lugar para acompanhante.obs": {
+"observation_id": 1168,
+"created": true,
+"verbatim": "scoped"
+},
+"auc lugar para acompanhante.adj": {
+"adjudication_id": 1188,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"auc lugar para acompanhante.alias": {
+"term_id": "TERM-385",
+"alias": "lugar para acompanhante",
+"language": "pt",
+"route": "observation",
+"form_id": 3316,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hen zona de manobra para rotação de 360o.obs": {
+"observation_id": 1169,
+"created": true,
+"verbatim": "scoped"
+},
+"hen zona de manobra para rotação de 360o.adj": {
+"adjudication_id": 1189,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hen zona de manobra para rotação de 360o.alias": {
+"term_id": "TERM-003",
+"alias": "zona de manobra para rotação de 360o",
+"language": "pt",
+"route": "observation",
+"form_id": 3317,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"fz Zona livre.obs": {
+"observation_id": 1170,
+"created": true,
+"verbatim": "scoped"
+},
+"fz Zona livre.adj": {
+"adjudication_id": 1190,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"fz Zona livre.alias": {
+"term_id": "TERM-168",
+"alias": "Zona livre",
+"language": "pt",
+"route": "observation",
+"form_id": 3318,
+"alias_type": "BROADER",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"pool acesso à água.obs": {
+"observation_id": 1171,
+"created": true,
+"verbatim": "scoped"
+},
+"pool acesso à água.adj": {
+"adjudication_id": 1191,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"pool acesso à água.alias": {
+"term_id": "TERM-384",
+"alias": "acesso à água",
+"language": "pt",
+"route": "observation",
+"form_id": 3319,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"pools antiderrapante.obs": {
+"observation_id": 1172,
+"created": true,
+"verbatim": "scoped"
+},
+"pools antiderrapante.adj": {
+"adjudication_id": 1192,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"pools antiderrapante.alias": {
+"term_id": "TERM-263",
+"alias": "antiderrapante",
+"language": "pt",
+"route": "observation",
+"form_id": 3320,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"atk braille.obs": {
+"observation_id": 1173,
+"created": true,
+"verbatim": "scoped"
+},
+"atk braille.adj": {
+"adjudication_id": 1193,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"atk braille.alias": {
+"term_id": "TERM-221",
+"alias": "braille",
+"language": "pt",
+"route": "observation",
+"form_id": 3321,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sgn sinalização.obs": {
+"observation_id": 1174,
+"created": true,
+"verbatim": "scoped"
+},
+"sgn sinalização.adj": {
+"adjudication_id": 1194,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sgn sinalização.alias": {
+"term_id": "TERM-028",
+"alias": "sinalização",
+"language": "pt",
+"route": "observation",
+"form_id": 3322,
+"alias_type": "BROADER",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"flr reflectância.obs": {
+"observation_id": 1175,
+"created": true,
+"verbatim": "scoped"
+},
+"flr reflectância.adj": {
+"adjudication_id": 1195,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"flr reflectância.alias": {
+"term_id": "TERM-244",
+"alias": "reflectância",
+"language": "pt",
+"route": "observation",
+"form_id": 3323,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"upsa rampas alternativas.obs": {
+"observation_id": 1176,
+"created": true,
+"verbatim": "scoped"
+},
+"upsa rampas alternativas.adj": {
+"adjudication_id": 1196,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"upsa rampas alternativas.alias": {
+"term_id": "TERM-140",
+"alias": "rampas alternativas",
+"language": "pt",
+"route": "observation",
+"form_id": 3324,
+"alias_type": "NARROWER",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"shw pessoa em cadeira de rodas.obs": {
+"observation_id": 1177,
+"created": true,
+"verbatim": "scoped"
+},
+"shw pessoa em cadeira de rodas.adj": {
+"adjudication_id": 1197,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"shw pessoa em cadeira de rodas.alias": {
+"term_id": "TERM-016",
+"alias": "pessoa em cadeira de rodas",
+"language": "pt",
+"route": "observation",
+"form_id": 3325,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"g.cat valeur des rampes.obs": {
+"observation_id": 1178,
+"created": true,
+"verbatim": "scoped"
+},
+"g.cat valeur des rampes.adj": {
+"adjudication_id": 1198,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"g.cat valeur des rampes.alias": {
+"term_id": "TERM-001",
+"alias": "valeur des rampes",
+"language": "fr",
+"route": "observation",
+"form_id": 3326,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"g.gua inscriptions tactiles.obs": {
+"observation_id": 1179,
+"created": true,
+"verbatim": "scoped"
+},
+"g.gua inscriptions tactiles.adj": {
+"adjudication_id": 1199,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"g.gua inscriptions tactiles.alias": {
+"term_id": "TERM-499",
+"alias": "inscriptions tactiles",
+"language": "fr",
+"route": "observation",
+"form_id": 3327,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"g.gua cartes Braille.obs": {
+"observation_id": 1180,
+"created": true,
+"verbatim": "scoped"
+},
+"g.gua cartes Braille.adj": {
+"adjudication_id": 1200,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"g.gua cartes Braille.alias": {
+"term_id": "TERM-222",
+"alias": "cartes Braille",
+"language": "fr",
+"route": "observation",
+"form_id": 3328,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"g.gln mains courantes.obs": {
+"observation_id": 1181,
+"created": true,
+"verbatim": "scoped"
+},
+"g.gln mains courantes.adj": {
+"adjudication_id": 1201,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"g.gln mains courantes.alias": {
+"term_id": "TERM-134",
+"alias": "mains courantes",
+"language": "fr",
+"route": "observation",
+"form_id": 3329,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"g.hol système d’interphone.obs": {
+"observation_id": 1182,
+"created": true,
+"verbatim": "scoped"
+},
+"g.hol système d’interphone.adj": {
+"adjudication_id": 1202,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"g.hol système d’interphone.alias": {
+"term_id": "TERM-497",
+"alias": "système d’interphone",
+"language": "fr",
+"route": "observation",
+"form_id": 3330,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"g.glb balustrades vitrées.obs": {
+"observation_id": 1183,
+"created": true,
+"verbatim": "scoped"
+},
+"g.glb balustrades vitrées.adj": {
+"adjudication_id": 1203,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"g.glb balustrades vitrées.alias": {
+"term_id": "TERM-411",
+"alias": "balustrades vitrées",
+"language": "fr",
+"route": "observation",
+"form_id": 3331,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.bp bandes podotactiles d’éveil de vigilance.obs": {
+"observation_id": 1184,
+"created": true,
+"verbatim": "scoped"
+},
+"x.bp bandes podotactiles d’éveil de vigilance.adj": {
+"adjudication_id": 1204,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.bp bandes podotactiles d’éveil de vigilance.alias": {
+"term_id": "TERM-010",
+"alias": "bandes podotactiles d’éveil de vigilance",
+"language": "fr",
+"route": "observation",
+"form_id": 3332,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.gd bandes de guidage podotactiles.obs": {
+"observation_id": 1185,
+"created": true,
+"verbatim": "scoped"
+},
+"x.gd bandes de guidage podotactiles.adj": {
+"adjudication_id": 1205,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.gd bandes de guidage podotactiles.alias": {
+"term_id": "TERM-010",
+"alias": "bandes de guidage podotactiles",
+"language": "fr",
+"route": "observation",
+"form_id": 3333,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.dw largeur libre utile.obs": {
+"observation_id": 1186,
+"created": true,
+"verbatim": "scoped"
+},
+"x.dw largeur libre utile.adj": {
+"adjudication_id": 1206,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.dw largeur libre utile.alias": {
+"term_id": "TERM-021",
+"alias": "largeur libre utile",
+"language": "fr",
+"route": "observation",
+"form_id": 3334,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.ch cheminement libre d’obstacles.obs": {
+"observation_id": 1187,
+"created": true,
+"verbatim": "scoped"
+},
+"x.ch cheminement libre d’obstacles.adj": {
+"adjudication_id": 1207,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.ch cheminement libre d’obstacles.alias": {
+"term_id": "TERM-048",
+"alias": "cheminement libre d’obstacles",
+"language": "fr",
+"route": "observation",
+"form_id": 3335,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.sl antidérapant.obs": {
+"observation_id": 1188,
+"created": true,
+"verbatim": "scoped"
+},
+"x.sl antidérapant.adj": {
+"adjudication_id": 1208,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.sl antidérapant.alias": {
+"term_id": "TERM-263",
+"alias": "antidérapant",
+"language": "fr",
+"route": "observation",
+"form_id": 3336,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.hh hauteur des mains courantes.obs": {
+"observation_id": 1189,
+"created": true,
+"verbatim": "scoped"
+},
+"x.hh hauteur des mains courantes.adj": {
+"adjudication_id": 1209,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.hh hauteur des mains courantes.alias": {
+"term_id": "TERM-115",
+"alias": "hauteur des mains courantes",
+"language": "fr",
+"route": "observation",
+"form_id": 3337,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.li ascenseurs.obs": {
+"observation_id": 1190,
+"created": true,
+"verbatim": "scoped"
+},
+"x.li ascenseurs.adj": {
+"adjudication_id": 1210,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.li ascenseurs.alias": {
+"term_id": "TERM-014",
+"alias": "ascenseurs",
+"language": "fr",
+"route": "observation",
+"form_id": 3338,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.li rampes.obs": {
+"observation_id": 1191,
+"created": true,
+"verbatim": "scoped"
+},
+"x.li rampes.adj": {
+"adjudication_id": 1211,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.li rampes.alias": {
+"term_id": "TERM-089",
+"alias": "rampes",
+"language": "fr",
+"route": "observation",
+"form_id": 3339,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.st escaliers.obs": {
+"observation_id": 1192,
+"created": true,
+"verbatim": "scoped"
+},
+"x.st escaliers.adj": {
+"adjudication_id": 1212,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.st escaliers.alias": {
+"term_id": "TERM-198",
+"alias": "escaliers",
+"language": "fr",
+"route": "observation",
+"form_id": 3340,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.wc toilette accessible en fauteuil roulant.obs": {
+"observation_id": 1193,
+"created": true,
+"verbatim": "scoped"
+},
+"x.wc toilette accessible en fauteuil roulant.adj": {
+"adjudication_id": 1213,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.wc toilette accessible en fauteuil roulant.alias": {
+"term_id": "TERM-009",
+"alias": "toilette accessible en fauteuil roulant",
+"language": "fr",
+"route": "observation",
+"form_id": 3341,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.hl boucle inductive.obs": {
+"observation_id": 1194,
+"created": true,
+"verbatim": "scoped"
+},
+"x.hl boucle inductive.adj": {
+"adjudication_id": 1214,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.hl boucle inductive.alias": {
+"term_id": "TERM-006",
+"alias": "boucle inductive",
+"language": "fr",
+"route": "observation",
+"form_id": 3342,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.co bureau accessible.obs": {
+"observation_id": 1195,
+"created": true,
+"verbatim": "scoped"
+},
+"x.co bureau accessible.adj": {
+"adjudication_id": 1215,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.co bureau accessible.alias": {
+"term_id": "TERM-226",
+"alias": "bureau accessible",
+"language": "fr",
+"route": "observation",
+"form_id": 3343,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.lr contraste visuel.obs": {
+"observation_id": 1196,
+"created": true,
+"verbatim": "scoped"
+},
+"x.lr contraste visuel.adj": {
+"adjudication_id": 1216,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.lr contraste visuel.alias": {
+"term_id": "TERM-011",
+"alias": "contraste visuel",
+"language": "fr",
+"route": "observation",
+"form_id": 3344,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.gm repérages d’obstacles transparents.obs": {
+"observation_id": 1197,
+"created": true,
+"verbatim": "scoped"
+},
+"x.gm repérages d’obstacles transparents.adj": {
+"adjudication_id": 1217,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.gm repérages d’obstacles transparents.alias": {
+"term_id": "TERM-253",
+"alias": "repérages d’obstacles transparents",
+"language": "fr",
+"route": "observation",
+"form_id": 3345,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.lf faible pouvoir réfléchissant.obs": {
+"observation_id": 1198,
+"created": true,
+"verbatim": "scoped"
+},
+"x.lf faible pouvoir réfléchissant.adj": {
+"adjudication_id": 1218,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.lf faible pouvoir réfléchissant.alias": {
+"term_id": "TERM-139",
+"alias": "faible pouvoir réfléchissant",
+"language": "fr",
+"route": "observation",
+"form_id": 3346,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x.lt niveaux d’éclairage.obs": {
+"observation_id": 1199,
+"created": true,
+"verbatim": "scoped"
+},
+"x.lt niveaux d’éclairage.adj": {
+"adjudication_id": 1219,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"x.lt niveaux d’éclairage.alias": {
+"term_id": "TERM-213",
+"alias": "niveaux d’éclairage",
+"language": "fr",
+"route": "observation",
+"form_id": 3347,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"inf two-senses principle.obs": {
+"observation_id": 1200,
+"created": true,
+"verbatim": "scoped"
+},
+"inf two-senses principle.adj": {
+"adjudication_id": 1220,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"inf two-senses principle.alias": {
+"term_id": "TERM-128",
+"alias": "two-senses principle",
+"language": "en",
+"route": "observation",
+"form_id": 3348,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"qui quiet rooms.obs": {
+"observation_id": 1201,
+"created": true,
+"verbatim": "scoped"
+},
+"qui quiet rooms.adj": {
+"adjudication_id": 1221,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"qui quiet rooms.alias": {
+"term_id": "TERM-074",
+"alias": "quiet rooms",
+"language": "en",
+"route": "observation",
+"form_id": 3349,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"seap Ischiatic support bench.obs": {
+"observation_id": 1202,
+"created": true,
+"verbatim": "scoped"
+},
+"seap Ischiatic support bench.adj": {
+"adjudication_id": 1222,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"seap Ischiatic support bench.alias": {
+"term_id": "TERM-052",
+"alias": "Ischiatic support bench",
+"language": "en",
+"route": "observation",
+"form_id": 3350,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"lifz platform lift.obs": {
+"observation_id": 1203,
+"created": true,
+"verbatim": "scoped"
+},
+"lifz platform lift.adj": {
+"adjudication_id": 1223,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lifz platform lift.alias": {
+"term_id": "TERM-481",
+"alias": "platform lift",
+"language": "en",
+"route": "observation",
+"form_id": 3351,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"twp Tactile walking surface indicators.obs": {
+"observation_id": 1204,
+"created": true,
+"verbatim": "scoped"
+},
+"twp Tactile walking surface indicators.adj": {
+"adjudication_id": 1224,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"twp Tactile walking surface indicators.alias": {
+"term_id": "TERM-010",
+"alias": "Tactile walking surface indicators",
+"language": "en",
+"route": "observation",
+"form_id": 3352,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"trn non-turnstile access point.obs": {
+"observation_id": 1205,
+"created": true,
+"verbatim": "scoped"
+},
+"trn non-turnstile access point.adj": {
+"adjudication_id": 1225,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"trn non-turnstile access point.alias": {
+"term_id": "TERM-136",
+"alias": "non-turnstile access point",
+"language": "en",
+"route": "observation",
+"form_id": 3353,
+"alias_type": "BROADER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

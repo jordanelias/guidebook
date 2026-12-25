@@ -26,7 +26,7 @@ def rows(name):
 def targets(s):
     for x in re.split(r"; (?=[TNV\d])", s):
         x, _, suf = x.partition("@") if not re.match(r"[TV]", x) else (x, "", "")
-        m = re.match(r"(N:\w+|\d+)(>=|<=|<>|=)(\S+(?: to \S+)?) (.+)$", x)
+        m = re.match(r"(N:\w+|\d+)(>=|<=|<>|<|=)(\S+(?: to \S+)?) (.+)$", x)
         if m: yield (m[1], m[3], m[4], "between" if m[2] == "<>" else m[2], suf)
         else: t, _, w = x.partition(":") if x[0] == "T" else (x[:x.index(":", 2)], 0, x[x.index(":", 2) + 1:]); yield (t, w)
 def opts(s):
