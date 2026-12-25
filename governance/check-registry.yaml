@@ -908,6 +908,20 @@ checks:
     §5.5) — the stopping rule held to cases that go red if it is weakened.
   no_floor: selftest — subject is its own fixtures (a temp copy of the DB written through db.py's
     writers, a few fixture rows by hand); a floor would count the wrong thing
+- id: personal_address_audit
+  cmd:
+  - python3
+  - scripts/audit/personal_address_audit.py
+  - --base
+  - '@BASE@'
+  battery: governance
+  kinds:
+  - always
+  level: blocking
+  basis: hygiene
+  no_floor: 'changeset-scoped — the subject is the lines the diff adds; a changeset that only
+    removes lines examines none and passes. It fails outright when git history yields no personal
+    address to look for, so it cannot pass by having nothing to match.'
 - id: research_tooling_separation
   cmd:
   - python3
