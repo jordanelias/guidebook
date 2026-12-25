@@ -1755,6 +1755,13 @@ def page_render_artefacts(ref_id):
             if h["exists"] and h["derived"] and h["derivation_kind"] == PAGE_RENDER_KIND]
 
 
+def _payload_years(msg):
+    """Every year the payload gives the work: `issued` is the earliest, often the online date, and the printed issue may be
+    of a later year (REF-01186, GAP-926)."""
+    return {str(d[0]) for k in ("issued", "published-print", "published-online")
+            for d in ((msg.get(k) or {}).get("date-parts") or []) if d and d[0]}
+
+
 def _biblio_divergences(msg, row):
     """Return (mismatches, gaps) for one source against its payload.
 
@@ -1799,15 +1806,16 @@ def _biblio_divergences(msg, row):
             continue
         if have in (None, ""):
             gaps.append((col, want))
-        elif str(have).strip() != str(want).strip():
+        elif str(have).strip() != str(want).strip() and not (col == "pub_year" and str(have).strip() in _payload_years(msg)):
             mismatches.append((col, have, want))
 
     want_title = next((t for t in (msg.get("title") or []) if t), None)
+    with_sub = {_norm_title(f"{want_title} {t}") for t in ["", *(msg.get("subtitle") or [])]}
     if want_title:
         haves = [row[c] for c in _TITLE_COLS if c in row.keys() and row[c]]
         if not haves:
             gaps.append(("pub_title", want_title))
-        elif not any(_norm_title(h) == _norm_title(want_title) for h in haves):
+        elif not any(_norm_title(h) in with_sub for h in haves):
             mismatches.append(("pub_title", haves[0], want_title))
     return mismatches, gaps
 

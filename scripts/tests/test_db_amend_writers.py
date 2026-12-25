@@ -3206,7 +3206,7 @@ try:
         cur_st = q("SELECT extraction_status FROM source_value_extractions WHERE extraction_id=?",
                    GOV_X)[0][0]
         msg_st = refusal(db.amend_extraction, GOV_X, "extraction_status",
-                         "reviewed" if cur_st != "reviewed" else "verified", "fixture", S,
+                         "reviewed" if cur_st != "reviewed" else "preliminary", "fixture", S,
                          dry_run=True)
         record("G17", "...but not a provenance column the engine never reads (extraction_status)",
                not msg_st, f"{msg_st!r}")

@@ -14,8 +14,8 @@ Flags:
 Per DR-2026-05-09 (CHECK 1-6) and Stage B.5 audit findings 2026-05-10 (CHECK 7).
 Run before each session close.
 
-REPAIRED 2026-12-23: it was red by construction. It read closed software gaps as research because their text says
-"research"; it asked the regulatory stratum for a study population, which the gate (R13) does not; it counted the same missing admission edge under CHECK 7 and again
+REPAIRED 2026-12-23 and 25: it was red by construction. It read closed gaps as research because their text
+says "research", if only in a file's path (now: a gap of kind RP, or one a logged search was run to close); it asked the regulatory stratum for a study population, which the gate (R13) does not; it counted the same missing admission edge under CHECK 7 and again
 under CHECK 8 (query_text is NOT NULL, so a source lacks a query only when it lacks the edge; CHECK 8 is gone); and it
 counted two things no later act can change: a backfilled search, which is a sanctioned record, and an admission with
 no search behind it, which research_batch_dod R17 already holds to a baseline. Those two are still named, not counted.
@@ -40,8 +40,7 @@ def audit():
     research_closed = db.execute("""
         SELECT gap_id, category, section, status FROM gaps
         WHERE status IN ('CLOSED-FIXED', 'CLOSED-RESOLVED')
-        AND (category = 'RP' OR (category <> 'SW' AND (description LIKE '%research%'
-             OR description LIKE '%FDR%' OR description LIKE '%THIN-BASE%')))
+        AND (category = 'RP' OR gap_id IN (SELECT gap_id FROM search_executions))
     """).fetchall()
 
     deficient = []

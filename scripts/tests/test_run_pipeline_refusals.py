@@ -547,12 +547,9 @@ record("W08", "...and that coverage test can go red: a value absent from the hea
 OBSTACLE = min(obstacle) if obstacle else None
 
 print("Section A1/A2: extraction_status and the reading record (OR-11a, R16)")
-r = refusal(db.insert_extraction, extraction(ABSTRACT_REF, P_FULL, extraction_status="verified",
-                                             claim_text="fabricated sentence stating 1200 mm",
-                                             claimed_value="1200"),
-            session=S, dry_run=True, relations=[], verbatim_exempt="payload is an image")
-record("V01", "add-extraction refuses extraction_status=verified over an abstract-scope reading",
-       r and "full" in r, r)
+r = refusal(db.insert_extraction, extraction(FULL_REF, P_FULL, extraction_status="verified"), session=S, dry_run=True, relations=[])
+record("V01", "add-extraction refuses verified: a row just written has one reader, its writer (findings 697, 716)",
+       r and "its writer alone" in r, r)
 r = refusal(db.insert_extraction, extraction(UNVERIFIED_REF, P_FULL,
                                              claim_text="fabricated", claimed_value="12"),
             session=S, dry_run=True, relations=[], verbatim_exempt="unretrievable")
@@ -562,9 +559,8 @@ r = refusal(db.insert_extraction, extraction(NOSCAN_REF, P_FULL, claim_text="fab
             session=S, dry_run=True, relations=[], verbatim_exempt="no artefact")
 record("V03", "add-extraction refuses a source with no reading recorded (record-scan first)",
        r and "record-scan" in r, r)
-res, err = ok(db.insert_extraction, extraction(FULL_REF, P_FULL, extraction_status="verified"),
-              session=S, dry_run=True, relations=[])
-record("V04", "add-extraction accepts verified over a full-scope reading that covers the parameter",
+res, err = ok(db.insert_extraction, extraction(FULL_REF, P_FULL), session=S, dry_run=True, relations=[])
+record("V04", "...and accepts the same row as preliminary",
        res is not None, err)
 # A retired figure is history and is refused for that reason first (migration 158): the probes are live rows.
 ab_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND retired_at IS NULL LIMIT 1",
@@ -585,10 +581,20 @@ full_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_
 if full_row is None:
     skip("V06", "every extraction of the full-scope source is already verified")
 else:
-    res, err = ok(db.amend_extraction, full_row, "extraction_status", "verified", "probe",
-                  session=S, dry_run=True)
-    record("V06", "amend-extraction accepts verified over a full-scope covering reading",
-           res is not None, err)
+    _root = dbcore.REPO_ROOT
+    with tempfile.TemporaryDirectory() as _d:
+        dbcore.REPO_ROOT = pathlib.Path(_d)
+        (pathlib.Path(_d) / "scratchpad").mkdir()
+        _file = pathlib.Path(_d) / "scratchpad" / "read.json"
+        _say = lambda: refusal(db.amend_extraction, full_row, "extraction_status", "verified",  # noqa: E731
+                               "Second reader: scratchpad/read.json.", session=S, dry_run=True)
+        r = [refusal(db.amend_extraction, full_row, "extraction_status", "verified", "probe", session=S, dry_run=True), _say()]
+        for _rows in ([{"id": int(f"{full_row}0"), "ok": True}], [{"id": full_row, "ok": False}], [full_row], [{"id": full_row, "ok": True}]):
+            _file.write_text(json.dumps({"rows": _rows}))
+            r.append(_say())
+    dbcore.REPO_ROOT = _root
+    record("V06", "amend-extraction marks a figure verified when --reason names a report that finds it right; refused: no report, one that "
+           "does not exist, of another figure, that finds it wrong, that only names it", all("second reader" in (x or "") for x in r[:5]) and r[5] is None, r)
 any_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND parameter_id<=? AND "
                  "retired_at IS NULL LIMIT 1", FULL_REF, FULL_CV)
 held = scalar("SELECT extraction_method FROM source_value_extractions WHERE extraction_id=?", any_row)
@@ -4084,7 +4090,7 @@ try:
            _grain[0] == _grain[1] == _grain[2] and _grain[0] > 0, _grain)
     _pick = q(f"SELECT v.parameter_id, v.language, v.jurisdiction FROM {V67} v WHERE v.sources_admitted = 0 AND v.searches_reaching_parameter = 0 "
               "AND EXISTS (SELECT 1 FROM source_value_extractions x WHERE x.parameter_id = v.parameter_id "
-              "AND x.claim_type <> 'absent' AND COALESCE(x.extraction_method, '') <> 'skim' "
+              "AND x.claim_type <> 'absent' AND COALESCE(x.extraction_method, '') <> 'skim' AND x.retired_at IS NULL "
               "AND NOT EXISTS (SELECT 1 FROM evidence_sources e WHERE e.ref_id = x.ref_id AND e.superseded_by_ref_id IS NOT NULL) "
               "AND NOT EXISTS (SELECT 1 FROM search_admissions sa WHERE sa.ref_id = x.ref_id)) ORDER BY 1, 2, 3 LIMIT 1")
     _err67 = None
@@ -4105,7 +4111,7 @@ else:
     def seed(c, jurisdiction=J67, language=L67, deferred=None):
         """TASK-FIXTURE: a search in the pair that admits a source holding an extraction of the parameter (the source chosen by query)."""
         src = c.execute("SELECT x.ref_id FROM source_value_extractions x WHERE x.parameter_id=? AND x.claim_type <> 'absent' "
-                        "AND COALESCE(x.extraction_method, '') <> 'skim' AND NOT EXISTS "
+                        "AND COALESCE(x.extraction_method, '') <> 'skim' AND x.retired_at IS NULL AND NOT EXISTS "
                         "(SELECT 1 FROM evidence_sources e WHERE e.ref_id=x.ref_id AND e.superseded_by_ref_id IS NOT NULL) AND NOT EXISTS "
                         "(SELECT 1 FROM search_admissions sa WHERE sa.ref_id=x.ref_id) ORDER BY x.ref_id LIMIT 1", (P67,)).fetchone()[0]
         cur = c.execute("INSERT INTO search_executions (slug, jurisdiction, language, query_text, engine, depth_method, deferred_reason, "
@@ -4119,7 +4125,7 @@ else:
     def only_the_pair_moved(c, src, before, after, pair=(L67, J67)):
         """Exactly the rows of the pair for the ACTIVE parameters the admitted source holds moved, each to (naming 0, reaching 1, sources 1)."""
         held = {r[0] for r in c.execute("SELECT x.parameter_id FROM source_value_extractions x JOIN base_parameters p USING (parameter_id) "
-                                        "WHERE x.ref_id=? AND p.status='active' AND x.claim_type <> 'absent' AND COALESCE(x.extraction_method, '') <> 'skim'", (src,))}
+                                        "WHERE x.ref_id=? AND p.status='active' AND x.claim_type <> 'absent' AND COALESCE(x.extraction_method, '') <> 'skim' AND x.retired_at IS NULL", (src,))}
         moved = [(b, a) for b, a in zip(before, after) if b != a]
         ok_ = (len(before) == len(after) and P67 in held and {a[0] for _, a in moved} == held
                and all(a[1:3] == pair and a[4:] == (0, 1, 1) and b[4:] == (0, 0, 0) for b, a in moved))
@@ -4193,7 +4199,7 @@ else:
                    "(the roll-up is a LEFT join, so an unregistered jurisdiction is itself, not nothing)", same, moved[:3])
     with scratch() as c:        # one search admitting two sources that both hold the parameter: one search reached, two sources
         src = seed(c)
-        other = c.execute("SELECT x.ref_id FROM source_value_extractions x WHERE x.parameter_id=? AND x.ref_id<>? AND NOT EXISTS "
+        other = c.execute("SELECT x.ref_id FROM source_value_extractions x WHERE x.parameter_id=? AND x.ref_id<>? AND x.retired_at IS NULL AND NOT EXISTS "
                           "(SELECT 1 FROM search_admissions sa WHERE sa.ref_id=x.ref_id) ORDER BY x.ref_id LIMIT 1", (P67, src)).fetchone()
         if other is None:
             skip("T067-10", "no second source holding the parameter that no search admitted")

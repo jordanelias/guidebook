@@ -467,13 +467,13 @@ def print_issues(match: str = None, open_only: bool = False, gap_id: str = None)
 #: What correct-cell may correct: table -> (the column its dated line goes to, the correctable columns). Each is a label
 #: or a class a session recorded wrongly and no other verb could reach (the hand fixes of research run 1, 2026-12-23), or
 #: one of the four fields DR-2026-05-09 asks of a gap closed by research, which had no writer. A figure, a quote, a query
-#: and an attestation are not here: a second reading of those is a second row.
+#: and an attestation are not here: a second reading of those is a second row. A row of two keys is named KEY/KEY.
 _CORRECTABLE_CELLS = {
     "term_aliases": ("notes", ("alias_type",)),
     "source_clauses": ("notes", ("locator_scheme", "loc_*")),
     "search_executions": ("findings_note", ("slug", "language", "absence_class")),
-    "evidence_sources": ("metadata_integrity_detail", ("edition", "isbn")),
-    "gaps": ("description", ("falsification_condition", "confidence_interval", "shift_conditions", "named_dissenter")),
+    "evidence_sources": ("metadata_integrity_detail", ("edition", "isbn", "pub_year_note")),
+    "gaps": ("description", ("description", "falsification_condition", "confidence_interval", "shift_conditions", "named_dissenter")),
     # What a recorder wrote about a row, corrected by hand SQL until now (GAP-841, 818, 087, 842, 761, 669, 670, 856, 819, 843, 816, 874).
     "search_candidates": ("notes", ("notes", "locator_status", "harm_finding")),
     "source_scans": ("notes", ("notes",)),
@@ -482,6 +482,13 @@ _CORRECTABLE_CELLS = {
     "extraction_relations": ("notes", ("to_kind", "to_label")),
     "evidence_population_match": ("mismatch_note", ("sample_size", "mismatch_note")),
     "connections": ("description", ("description",)),
+    # A figure's setting is the recorder's description of its clause, not the source's words. OR-3 opened an empty one; for
+    # recorder's words that misstate the source the owner's answer is "Yes, you can correct in place" (2026-11-20, GAP-368), and by
+    # 2026-12-24 this was the cell most often completed by hand. A verified figure so changed is to be read again (_unread).
+    "source_value_extractions": ("notes", ("notes", "setting", "harm_finding", "locator_scheme", "loc_*")),
+    "base_parameters": ("notes", ("direction_rationale",)),
+    "source_slug_links": ("relevance_note", ("relevance_note",)),
+    "citation_mining": ("notes", ("notes",)),
 }
 
 
@@ -492,7 +499,7 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
     `sets` is {column: new value, or None to empty it}; several cells of one row move in one statement, since a clause's
     place is unique as a whole. The vocabulary is the column's own CHECK and foreign key. REFUSES: a table or column
     outside `_CORRECTABLE_CELLS`; an unknown row; no reason; a value already held; an alias type add-alias refuses; a
-    search's slug or language while candidates or fired forms rest on the old one; taking a candidate's harm flag away (R7:
+    search's slug or language while candidates or fired forms rest on the old one; taking a harm flag away (R7:
     this verb raises it only); an absence class on a search that was
     not run, or `genuine_absence` with no attested form fired; an edition or ISBN not in the text logged for the source,
     or one a DOI payload states (correct-source)."""
@@ -509,10 +516,11 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
         may = [r[1] for r in info if r[1] in allowed or ("loc_*" in allowed and r[1].startswith("loc_"))]
         if set(sets) - set(may):
             raise Refusal(f"{ctx}: {sorted(set(sets) - set(may))} is not correctable here; {may} are. Nothing was written.")
-        pk = next(r[1] for r in info if r[5])
-        row = conn.execute(f'SELECT * FROM "{table}" WHERE "{pk}" = ?', (row_key,)).fetchone()
+        pk = [r[1] for r in info if r[5]]
+        keys, where = str(row_key).split("/", len(pk) - 1), " AND ".join(f'"{k}" = ?' for k in pk)
+        row = conn.execute(f'SELECT * FROM "{table}" WHERE {where}', keys).fetchone() if len(keys) == len(pk) else None
         if row is None:
-            raise Refusal(f"{ctx}: no such row ({pk}). Nothing was written.")
+            raise Refusal(f"{ctx}: no such row ({'/'.join(pk)}). Nothing was written.")
         if sets.get("language"):
             sets["language"] = _check_language(conn, sets["language"], "search", "--set language")
         for col, value in sets.items():
@@ -533,8 +541,21 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
                     raise Refusal(f"{ctx}: extraction {ext} is stated in a group on the words {words!r} of this clause's "
                                   f"heading, which the new labels drop. Retire that link first (retire-lens-link). "
                                   f"Nothing was written.")
+        if table == "source_value_extractions":
+            _refuse_retired_figure(conn, row_key, "correct-cell")
+            if None in sets.values():
+                raise Refusal(f"{ctx}: a figure's cell is corrected here, never emptied. Nothing was written.")
+            if row["clause_id"] is not None and set(sets) - {"notes", "setting", "harm_finding"}:
+                raise Refusal(f"{ctx}: the figure is placed by its clause: --table source_clauses --row {row['clause_id']}. "
+                              f"Nothing was written.")
+            if sets.get("harm_finding") == "1" and not conn.execute(
+                    "SELECT 1 FROM extraction_relations WHERE from_extraction_id=? AND relation='insufficient'", (row_key,)).fetchone():
+                raise Refusal(f"{ctx}: a harm says what fell short: relate-extraction --relation insufficient first, as "
+                              f"add-extraction asks. Nothing was written.")
+            if "setting" in sets:
+                _refuse_copy_after_amend(conn, row, "setting", sets["setting"])
         if sets.get("harm_finding") == "0":
-            raise Refusal(f"{ctx}: a candidate's harm flag is raised here, never taken away (R7). Write what was misread in "
+            raise Refusal(f"{ctx}: a harm flag is raised here, never taken away (R7). Write what was misread in "
                           f"its notes. Nothing was written.")
         if sets.get("absence_class", "") is None:
             raise Refusal(f"{ctx}: a search that found nothing states why (R14): give the class that is true of it. "
@@ -559,6 +580,8 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
                     "SELECT form_id FROM search_execution_forms WHERE exec_id=?", (row_key,))], ctx)
         if table == "evidence_sources":
             for col, value in sets.items():
+                if col == "pub_year_note":
+                    continue                    # the recorder's word on what the year stands for, not the source's
                 if row["doi"] and col in _CORRECTABLE:
                     raise Refusal(f"{ctx}: {col} of a source with a DOI comes from its payload (db.py correct-source). "
                                   f"Nothing was written.")
@@ -566,17 +589,24 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
                     raise Refusal(f"{ctx}: {col} {value!r} is not in the text logged for this source, or is too short to be "
                                   f"found there for certain (copy it as printed: '2. Auflage', not '2'). A bibliographic field "
                                   f"is copied from the bytes, never from memory (CLAUDE.md 5(c)). Nothing was written.")
+        # A dated line is the row's history (OR-3: the old text is kept in the notes): only the note before it is rewritten.
+        gone = [x for x in (row[trail] or "").split("|| ") if re.match(r"(?:[A-Z]+ )?20\d\d-\d\d-\d\d\b", x)
+                and x.strip() not in (sets[trail] or "")] if trail in sets else []
+        if gone:
+            raise Refusal(f"{ctx}: the new {trail} drops the dated line {gone[0].strip()[:160]!r}. Give the whole text, its dated "
+                          f"lines as they stand. Nothing was written.")
         stamp = dbcore.now()
         # A note that is itself rewritten keeps the reason, not the wrong text beside the right one; the migration holds that.
         line = "; ".join("rewritten" if c == trail else f"{c} {row[c]!r} -> {v!r}" for c, v in sets.items()) + f": {reason}"
-        new = {**sets, trail: dbcore.append_dated_note(sets.get(trail, row[trail]), "CORRECTED", session, line, stamp),
+        status, said = _unread(row, sets) if table == "source_value_extractions" else ({}, "")
+        new = {**sets, **status, trail: dbcore.append_dated_note(sets.get(trail, row[trail]), "CORRECTED", session, line + said, stamp),
                **_updated(conn, table, session, stamp)}
         try:
-            conn.execute(f'UPDATE "{table}" SET ' + ", ".join(f'"{c}" = ?' for c in new) + f' WHERE "{pk}" = ?',
-                         [*new.values(), row_key])
+            conn.execute(f'UPDATE "{table}" SET ' + ", ".join(f'"{c}" = ?' for c in new) + f" WHERE {where}",
+                         [*new.values(), *keys])
         except sqlite3.IntegrityError as exc:
             raise Refusal(f"{ctx}: the schema refuses it ({exc}). Nothing was written.") from exc
-        return {"table": table, pk: row[pk], "was": {c: row[c] for c in sets}, "now": sets, "dry_run": dry_run}
+        return {"table": table, **{k: row[k] for k in pk}, "was": {c: row[c] for c in sets}, "now": sets, "dry_run": dry_run}
 
 
 # The open half of gaps.status. The column's CHECK is `status LIKE 'OPEN%' OR status LIKE 'CLOSED%'`, a
@@ -2930,7 +2960,7 @@ def main():
                                                "a candidate, reading, lens link, match or connection), keeping "
                                                "the replaced value in the row's dated notes")
     p_cc.add_argument("--table", required=True, choices=sorted(_CORRECTABLE_CELLS))
-    p_cc.add_argument("--row", required=True, help="the row's primary key")
+    p_cc.add_argument("--row", required=True, help="the row's primary key; KEY/KEY where it has two")
     p_cc.add_argument("--set", action="append", default=[], metavar="COLUMN=VALUE", help="repeatable")
     p_cc.add_argument("--clear", action="append", default=[], metavar="COLUMN", help="repeatable")
     p_cc.add_argument("--reason", required=True)
@@ -8375,8 +8405,7 @@ def amend_source(ref_id: str, field: str, replacement: str, reason: str,
         # paths never wrote it, and this writer put `reason` into BOTH the table and the
         # ledger below -- so the warrant had two homes and the unread one was the
         # structured copy. 095's header records what a reader would have to be for the
-        # register to be worth re-creating. Until then the warrant lives here, in the
-        # column `metadata_integrity_audit.py` actually reads.
+        # register to be worth re-creating. Until then the warrant lives here.
         ledger = (row["metadata_integrity_detail"] or "").rstrip()
         # A currency statement is not a metadata correction (the status below stays as it was), so the ledger says RECORDED.
         _verb = "RECORDED" if field in ("code_currency_status", "code_currency_notes") else "CORRECTED"
@@ -13645,7 +13674,10 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
                 f"catalogue{f' (or --mode targeted --target-parameter-id {pid})' if pid is not None else ' (a provision row needs a catalogue reading: a targeted one reads for a parameter)'} -- then "
                 f"write what it found. Nothing was written.")
         if row.get("extraction_status") == "verified":
-            _require_full_scan_for_verified(conn, ref, pid, "add-extraction")
+            # Runs 9 and 10 stamped every figure so in a loading script copied from the run before (findings 697, 716).
+            raise Refusal("add-extraction: a row just written has been read by its writer alone. Write it preliminary; once a "
+                          "second reader has checked it, mark it with amend-extraction --field extraction_status --value "
+                          "verified. Nothing was written.")
 
         # --- the lenses ------------------------------------------------------
         if not any(lens.values()):
@@ -14448,8 +14480,9 @@ def _refuse_unless_reformat(conn, row, field, value):
     ctx = f"amend-extraction --field {field}: extraction {row['extraction_id']}"
     if field == "setting":
         if (row["setting"] or "").strip():
-            raise Refusal(f"{ctx} already states setting {row['setting']!r}. Only an EMPTY setting is filled in "
-                          f"place (OR-3); a different applicability is a second row (db.py add-extraction). "
+            raise Refusal(f"{ctx} already states setting {row['setting']!r}. Only an EMPTY setting is filled here "
+                          f"(OR-3); a description of the clause that was wrong or incomplete is corrected with db.py "
+                          f"correct-cell, and a figure for another case is a second row (db.py add-extraction). "
                           f"Nothing was written.")
         return
     if field == "claimed_value":
@@ -14512,6 +14545,28 @@ def _refuse_copy_after_amend(conn, row, field, value):
                       f"byte-identical copy of extraction {dup[0]} (same source, parameter, claim, value, unit, "
                       f"text and locator). A copy is not a second reading; state the same figure in another lens "
                       f"code with add-lens-link on one of them, and retire the other. Nothing was written.")
+
+
+#: The cells a second reader holds against the source: a change to one makes a verified figure unread again.
+_READ_CELLS = {"claimed_value", "claimed_unit", "value_as_written", "comparator", "figure_role", "setting"}
+
+
+def _unread(row, fields):
+    """What a change to `fields` adds to a figure's UPDATE and to its dated line: a verified one is to be read again."""
+    if row["extraction_status"] == "verified" and _READ_CELLS & set(fields):
+        return {"extraction_status": "preliminary"}, "; extraction_status verified -> preliminary, to be read again"
+    return {}, ""
+
+
+def _read_as_right(reason, extraction_id):
+    """Does `reason` name a reader's report under scratchpad/ whose row for this figure says "ok": true?"""
+    for f in re.findall(r"scratchpad/[\w./-]+\.json\b", reason):
+        if ".." not in f and (dbcore.REPO_ROOT / f).is_file():
+            said = json.loads((dbcore.REPO_ROOT / f).read_text(encoding="utf-8"))
+            if any(r.get("id") == extraction_id and r.get("ok") is True
+                   for r in (said.get("rows") if isinstance(said, dict) else None) or [] if isinstance(r, dict)):
+                return True
+    return False
 
 
 def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
@@ -14592,6 +14647,11 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
         if field == "extraction_status" and value == "verified":
             _require_full_scan_for_verified(conn, row["ref_id"], row["parameter_id"],
                                             "amend-extraction")
+            if not _read_as_right(reason, extraction_id):
+                raise Refusal(f"amend-extraction: --reason must name the second reader's report (scratchpad/<session>/....json), "
+                              f'whose "rows" hold {{"id": {extraction_id}, "ok": true}}: a figure is verified when someone who did '
+                              f"not write it has read it against the source as it stands and found it right. One read as wrong is "
+                              f"corrected and read again. Nothing was written.")
         if field == "figure_role":
             if row["claim_type"] == "absent" and value != "finding":
                 raise Refusal(
@@ -14705,11 +14765,11 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
         stamp = dbcore.now()
         old_disp = "NULL" if old is None else old
         marker = f" || {stamp[:10]} {field} SET {old_disp} -> {'NULL' if value is None else value} ({reason})"
-        merged = (row["notes"] or "").rstrip() + marker
-        conn.execute(
-            f"UPDATE source_value_extractions SET {field}=?, notes=?, "
-            f"updated_at=?, updated_by_session=? WHERE extraction_id=?",
-            (value, merged, stamp, session, extraction_id))
+        status, said = _unread(row, [field])
+        new = {field: value, **status, "notes": (row["notes"] or "").rstrip() + marker + said, "updated_at": stamp,
+               "updated_by_session": session}
+        conn.execute("UPDATE source_value_extractions SET " + ", ".join(f"{c}=?" for c in new) + " WHERE extraction_id=?",
+                     [*new.values(), extraction_id])
         if field == "figure_role" and value == "derived":
             # Checked on the UPDATED row, so the view sees it: a base edge alone is accepted above (the delta
             # may come next), and relate-extraction runs this same check when the delta edge arrives.

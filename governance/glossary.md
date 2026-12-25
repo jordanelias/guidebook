@@ -682,7 +682,7 @@ A Status may add the standing of one part (`; the columns: DERIVED`) and, once, 
 - **Status:** RULED; the retrieved-but-unconfirmed sense: OWNER DECISION NEEDED, open: section 7 item 16
 
 ### verified
-- **Means:** Depends on the column. A source's `verification_status = 'VERIFIED'`: the document was obtained and its recorded metadata read from it. An extraction's `extraction_status = 'verified'`: the figure was checked against a recorded full-scope reading. The two are independent.
+- **Means:** Depends on the column. A source's `verification_status = 'VERIFIED'`: the document was obtained and its recorded metadata read from it. An extraction's `extraction_status = 'verified'`: the figure was checked against a recorded full-scope reading, by a second reader who did not write it (since 2026-12-25; findings 697 and 716). The two are independent.
 - **Authority:** D-0157 (ACTIVE, owner directive 2026-08-04); OR-11a ("Owner rulings 2026-10-29 (second) — OR-8, OR-1b, OR-4, OR-6b, OR-7, OR-9, OR-10, OR-11a, OR-11b, OR-12a, OR-12b, OR-13, OR-14, OR-15 and OR-16 answered"); schema `CHECK`s on `evidence_sources.verification_status` and `source_value_extractions.extraction_status`.
 - **Not:** existence only — DR-2026-05-13, `governance/project-instructions-v10_14.md:148` — superseded; numbered suffixes (`VERIFIED-1` and the rest) — retired (section 6); alias provenance VERIFIED-GLOSSARY / -NATIVE / -CROSS — a separate vocabulary (DR-2026-07-25); "reviewed" — see **reviewed**.
 - **Status:** RULED; the columns: DERIVED
