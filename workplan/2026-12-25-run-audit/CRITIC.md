@@ -262,3 +262,156 @@ I applied P-11, P-12 and P-13 literally to a copy at commit b36eac50 (`/tmp/clau
 - The audit's "fourteen findings were faults in earlier repairs", and the passes' "no change" groups read item by item, other than A-N7, A-N8 and C-N6 in part.
 - Whether the network refuses the Internet Archive today; I relied on logged failures.
 
+
+---
+
+# Second round: the revised plan re-checked
+
+## Critic 1, second check
+
+# Second check: revised P-4 to P-9, and P-14
+
+**Method.** I applied the revised text of P-14 and P-4 to P-9 to a fresh clone of HEAD (`0db05420`), abbreviating some refusal messages. P-5's function was copied verbatim.
+- I ran seven test files, and the whole data battery on a database with and without groupless figures.
+- One groupless figure sat on a parameter and one on a provision. I also ran the engine, the K01 check, and a capture replayed into a copy of the canonical database.
+- Nothing was written in the repository. The edit is `apply2.py` in `/tmp/claude-0/s/312787703196/scratchpad/opus_b/`; probes are `n2.py` and `m.py`, test logs are in `out/`.
+
+## Must be fixed before the implementer starts, worst first
+
+**1. P-6, test (e) refuses a candidate that has no search.**
+- The plan's code sets `search_slug = None` when no `--exec-id` is given. Test (e) then refuses any given slug, because the slug differs from `None`.
+- Run on both versions with `found_under_slug='mobility-built-environment'` and no `exec_id`: accepted today; after the edit, refused with "differs from the slug of exec None (None)".
+- `--exec-id` is optional (`scripts/db.py:2741`), and 40 live candidates have none. A user who omits the slug instead meets (b), so such a candidate cannot be filed at all.
+- No existing test goes red on this. Condition (e) must apply only when `search_slug is not None`, and it needs a test.
+
+**2. P-14 misses a test that goes red: T078-22.**
+- `scripts/tests/test_db_amend_writers.py:4640` runs `test_db_integrity.py` and requires the line `[✓] T018-05`, which P-14 change 4 deletes.
+- It is not among the five tests in change 5. The plan says to stop and report on any other red, so the implementer halts here.
+- The comment at line 4617 also names T018-05.
+
+**3. P-14, T018-09b as placed turns the next cases red.**
+- `nf, nl = n_figures(), n_links_now()` is set once at line 2086. T018-10 to T018-15 compare against it (lines 2095, 2106, 2137, 2148, 2158, 2168).
+- T018-09b writes one figure and then one link, so those comparisons fail. The plan tells the implementer to re-read a baseline only for T018-02.
+- The text must say: re-read `nf, nl` after T018-09b.
+
+**4. P-8, rewriting an alias's note can destroy or forge its provenance.**
+- For an alias with attestation `unrecorded` and no observation, `classify()` in `scripts/audit/alias_provenance_audit.py` reads the provenance from words inside the note: `VERIFIED-GLOSSARY`, `VERIFIED-NATIVE`, `curated`, `model-generated`.
+- 338 live aliases created since the cutoff are in that state.
+- **Run:** form 965's note ended `[VERIFIED-GLOSSARY]`. `correct-cell --set notes='a clearer note'` was accepted, the marker was lost, and the **blocking** audit went to exit 1 ("carry no provenance marker").
+- **The reverse is worse and silent (from reading `classify()`, not run):** typing `VERIFIED-NATIVE` into such a note makes the form count as verified by a native speaker.
+- The plan calls the note "the recorder's own words" and the risk low. Neither holds for these rows. Either refuse the edit when attestation is `unrecorded`, or drop P-8.
+
+**5. P-14, a groupless statement about a provision is listed nowhere, and the new NOTE says it is.**
+- `cell_status` takes a parameter, and `groups_unrecorded` filters on `e.parameter_id = ?`.
+- **Run:** groupless provision row 4701 was written, printed "cell-status lists it under groups_unrecorded", and is in no list.
+- Provision rows are 1,759 of the live rows. P-1's command counts them but gives no ids, so "they are listed" is false for them, and so is P-14's point (c).
+- At minimum the NOTE must differ for a provision row, and P-1 needs a command that prints ids.
+
+**6. P-7 puts its tests in another implementer's file.**
+- P-7 tells implementer 2 to add cases to `test_scan_contract.py`. The work table gives that file to implementer 3 only and says "No file is shared between implementers".
+
+**7. P-14 leaves one false sentence on the owner's page.**
+- `governance/owner-browser.yaml:62` describes the link table: "A link can be retired, never the last one." It is missing from the consumer table and from every implementer's file list.
+
+**8. P-9's `--distinct-from` test can pass without testing anything.**
+- `add-gap --dry-run` does not print what was kept, and a gap with no typed subject never reaches the twin query. As worded, the case passes on today's code.
+- It must use two open gaps on one typed subject, name each with its own flag, and assert exit 0. Today only the last flag is kept, so that call is refused.
+
+**Minor, no code consequence.** The P-14 table says `_print_identity_proposals` prints nothing without a link. It prints its header and a "(none: ...)" line for each such figure.
+
+## What P-14 gets right (run)
+- **Writer:** a figure and a provision row with no group are accepted. A warrant with no group is refused.
+- **Engine:** the groupless figure is linked `excluded` with the reason the plan quotes, and the cell is still determined.
+- **K01:** clean before the group is added, FAIL for that specification once it is added, clean again when the link is retired.
+- **Views and triggers:** the only view that reads the link table is `v_live_lens_links`. No trigger touches it, and nothing in the schema requires a link.
+- **Data battery:** the same checks pass and fail with and without the two groupless figures.
+- **Capture:** `emit_batch_sql` output replays into a copy of the canonical database with no foreign-key error, and both figures arrive without a group.
+- **Unaffected tests:** `test_assess_cell_pilot.py`, `test_db_integrity.py`, `test_scan_contract.py`, `test_translations.py` and `test_issue_register.py` stay green.
+- **Red as listed:** T018-02, T018-09, T018-16, T126-07, T078-27, N04 and V06, plus the two known reds (T126-29, T126-34). T078-22 is the only extra one.
+- **Skills and commands:** no skill or command other than those the plan lists states the old rule.
+
+## Per part
+
+| Part | Result |
+|---|---|
+| P-14 | **Not confirmed** until 2, 3, 5 and 7 are fixed. The `db.py` changes themselves are correct. |
+| P-4 | **Confirmed.** |
+| P-5 | **Confirmed.** Run with real packet files: a matching packet is accepted; a changed `setting`, a packet with no `rows`, and a row lacking the cells are each refused without a traceback. |
+| P-6 | **Not confirmed** (1). Part 2 (wording, the pointer refusal, `edge_owed`) is sound; L03 and L05 stay green. |
+| P-7 | **Confirmed** as to the code; the test's file assignment must be fixed (6). |
+| P-8 | **Not confirmed** (4). |
+| P-9 | **Confirmed** as to the code; the test must be specified (8). |
+| P-10 | Dropping it is right. |
+
+## Not checked
+- I did not write the rewritten tests themselves, only the code they test. Findings 3 and 8 come from reading the test code.
+- `edge_owed` was read, not implemented.
+- I did not run `preflight.sh`, `run_checks.py --selftest` or a full `migrate_db.py --rebuild` on the edited copy.
+- P-1 to P-3 were read only where they touch groups or the packet. P-11 and P-12 were not read.
+
+## Critic 2, second check
+
+# Confirmation of the revised PLAN.md: P-1, P-2, P-3, P-11, P-12, order and ownership
+
+I checked against the current tree (35f38ad7, which now includes run 15). Code changes were applied in my own copy, `/tmp/claude-0/s/312787703196/scratchpad/anta/r2`. Nothing was written in the repository.
+
+## What would make an implementer go wrong, worst first
+
+**1. P-2, check 5: the rule on origin is backwards and would damage correct rows (PLAN.md:200-202).**
+- **Says:** "`echo_of`, `root_type` and `root_ref_id` name the work the source takes the figure from, and are empty when it states the figure as its own. Report a wrong one as a fault."
+- **Actual:** a figure the source states as its own carries `root_ref_id` = the source's own number, and always a `root_type`, because `root_type` holds a kind (`committee_assertion`, `measurement_primary` and so on), not a work.
+  - Of the live rows written since 24 December, 2,907 claims alone have `committee_assertion` with their own source as root. No row in that group-by has an empty `root_type`.
+  - Run 14's script writes it so: `load_rows.py:48`, `["--echo-of", …] if … else ["--root-ref-id", ref]`.
+  - Command: `select figure_role, root_type, case when root_ref_id=ref_id then 'SELF' … end, count(*) … group by 1,2,3`.
+- **Failure case:** the reader faults nearly every correct row. P-1 item 4 orders every fault applied, so the author clears the roots (`amend-extraction --clear`). `v_value_independence` counts distinct `COALESCE(root_ref_id, root_id)` and its condition asks for a root to be present, so the source's own figures drop out of the count of independent origins.
+- Only `echo_of` is empty for a source's own figure. The skill's rule for figures taken from elsewhere is at `skills/run-pipeline_SKILL.md:397-405`.
+
+**2. P-11: the test rewrite, followed literally, stays red (PLAN.md:653-656).**
+- **Says:** replace both quotes "by four or more words that the fixture text holds on page 2 (add a sentence to the fixture text if page 2 holds none)".
+- **Actual:** page 2 does hold such words, so nothing is added. The two claims have the values 3 and 2, and the writer needs the number in the quote. The page mark was chosen because it "carries the digits" (docstring of `claim()`, about line 998 of `scripts/tests/test_scan_contract.py`).
+- **Run:** with "the clear width of a corridor route is measured here" the suite is still 108/112, with E01, E02, E03, XX and the TypeError. After adding `Fixture limits: 2 mm and 3 mm.` to the page-two text (line 254) and quoting `Fixture limits: 2 mm and 3 mm` in both claims, it is 238/238.
+- The text must say that the quote states both 2 and 3. "Same total" (line 657) is also wrong once the new cases are added: it is the old total plus the new cases.
+
+**3. The ownership table is wrong: `scripts/tests/test_scan_contract.py` is shared (PLAN.md:44, 46, 573-575).**
+- The table gives it to implementer 3 and says "No file is shared between implementers". P-7, implementer 2's part, tells him to add two cases to it and perhaps change assertions.
+- **Failure case:** two people edit one file at once, or implementer 2 skips P-7's test because the file is not on his list. While P-11's fixture is red, everything after line 1060 never runs, so P-7's result may not be seen.
+
+**4. P-1 item 3 (with P-14): the command given to find figures without a group misses statements about provisions (PLAN.md:98-103).**
+- **Says:** `cell-status --parameter-id N` "lists them".
+- **Actual:** P-14's query filters on `e.parameter_id = ?`. The refusal P-14 removes is common to figures and provision rows (`scripts/db.py:13681`), so a provision row with no group becomes writable. It has no parameter, so no `cell-status` call can list it.
+- There were 1,759 live provision rows before run 15. The count command does include them, so a run could report a number it cannot trace to rows.
+- P-1 needs a query that lists ids over the whole run. P-14's sentence "They are listed" is untrue for provisions.
+
+**5. P-1 item 4: an order that cannot be kept (PLAN.md:133-135).**
+- **Says:** every fault is "applied or answered in the pull request text, before the critic".
+- **Actual:** the pull request is opened last (step 9 of `research-run.md`), after critic, adjudication and close. At the time of the critic that text does not exist, so he cannot see an answer to a disputed fault. It needs a place that exists then, such as a file in the session folder.
+
+**6. P-1's proof no longer matches the database (PLAN.md:170-171).**
+- Run 15 has been merged. The step 7 command works and is right, but now prints run 15's five later migrations (`…032645`, `…032649`, `…032712`, `…032747`, `…032822`), not run 14's three.
+- An implementer told to follow literally would see a mismatch. State the expected result as "every migration applied after the first one of the last research run that has a recorded pass".
+
+**7. Small.**
+- P-1 item 2 says "add three bullets" and lists four; the fourth is the moved e-mail sentence.
+- P-3 and P-1 both add the word `groups_unrecorded`. `skill_vocabulary_audit` is already red with 42 words and goes to 44, one for the skill and one for `research-run.md`. P-3 foresees this for the skill only.
+
+## Checked and right
+- **Replacement texts.** Every old text I tested in P-3 items 1 to 6 and P-1 items 2, 5 and 7 occurs exactly once when line breaks are ignored. P-1's step 1 sentence is literal. P-3's two `grep -c` proofs print 1 today.
+- **Commands.** The step 1 column lookup, the count of figures without a group (0 today), the step 7 query and the OD-number command (checked earlier today) all run.
+- **`1 m 30`.** The number check accepts it for `1m30` and refuses `1.30 m`. Translations 1633 to 1644 are written so.
+- **P-2 and P-5.** The names `packet`, `rows`, `id`, `ok` and the six cells agree, and the path form is the same.
+- **P-11 code and the new mining message; P-12.** `test_issue_register` 42/42, emitter selftest 19/19, `migrate_db` selftest 14/14, `run_checks.py --selftest` pass. `test_db_amend_writers` was not run again; on the earlier copy it had only the two known failures.
+- **Dropped parts.** None of the drops in my scope (P-13, the stale-copy refusal, the Wayback sentences, the session-record sentence) is wrong. P-12 now says the hazard stays open, which is true.
+
+## Per part
+- **P-1:** not confirmed until 4, 5 and 6 are corrected. All else in it is confirmed.
+- **P-2:** not confirmed (1).
+- **P-3:** confirmed.
+- **P-11:** code confirmed; test instruction not confirmed (2).
+- **P-12:** confirmed.
+- **Order and ownership:** not confirmed (3).
+
+## Not checked
+- The substance of P-4 to P-9 and P-14, beyond where they touch these parts.
+- `preflight.sh`.
+- The three new P-11 cases as test code. I ran the same kind of case by hand earlier: a plain break is found, and the real German file with its running head is not.
+
