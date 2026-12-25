@@ -13,3 +13,4 @@ changes, then confirm accuracy and make the corrections.
 - A second critic attacked the corrections themselves. Sustained and repaired: the session derivation read a column
   most migrations leave empty; OD-183 omitted what was asked on 2026-12-14; the stranded listing could print nothing
   without having looked; two statements in the ledger and two documents still calling answered questions open.
+- Full reports: `audit-defects.md`, `audit-flow.md`, `audit-drift.md`, `critic-of-audits.md`, `critic-of-corrections.md`.
