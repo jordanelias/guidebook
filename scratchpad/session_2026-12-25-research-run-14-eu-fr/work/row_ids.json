@@ -27744,5 +27744,79 @@
 "status": "translated",
 "supersedes": null,
 "dry_run": false
+},
+"e.plh2": {
+"extraction_id": 4693,
+"ref_id": "REF-01203",
+"parameter_id": 112,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 15926,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 15927,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 15928,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "countries choose different heights between them",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"e.plv2": {
+"extraction_id": 4694,
+"ref_id": "REF-01203",
+"parameter_id": 112,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 15929,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 15930,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 15931,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "one single nominal value for platform heights",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
 }
 }

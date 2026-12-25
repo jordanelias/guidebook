@@ -1,0 +1,392 @@
+{
+ "rows": [
+  {
+   "id": 226,
+   "ok": true
+  },
+  {
+   "id": 227,
+   "ok": true
+  },
+  {
+   "id": 4285,
+   "ok": true
+  },
+  {
+   "id": 4288,
+   "ok": true
+  },
+  {
+   "id": 4292,
+   "ok": true
+  },
+  {
+   "id": 4293,
+   "ok": true
+  },
+  {
+   "id": 4294,
+   "ok": true
+  },
+  {
+   "id": 4295,
+   "ok": true
+  },
+  {
+   "id": 4296,
+   "ok": true
+  },
+  {
+   "id": 4297,
+   "ok": true
+  },
+  {
+   "id": 4298,
+   "ok": true
+  },
+  {
+   "id": 4299,
+   "ok": true
+  },
+  {
+   "id": 4300,
+   "ok": true
+  },
+  {
+   "id": 4301,
+   "ok": true
+  },
+  {
+   "id": 4302,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The words 'more rails on wide stairs in the street' misstate 1.3.1 3): on a stair in the street wider than 3 m one double rail in the middle may take the place of the rails on both sides; only above 6 m are there more rails (both sides and the middle).",
+     "correct": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, that climb more than 0.4 m; in the street, stairs wider than 3 m may have one double rail in the middle instead, and stairs wider than 6 m need rails on both sides and a double rail in the middle (1.3.1 3))"
+    }
+   ]
+  },
+  {
+   "id": 4303,
+   "ok": true
+  },
+  {
+   "id": 4304,
+   "ok": true
+  },
+  {
+   "id": 4305,
+   "ok": true
+  },
+  {
+   "id": 4306,
+   "ok": true
+  },
+  {
+   "id": 4307,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out stairs of bridges and underpasses for pedestrians, which 1.7.3 binds to the whole of section 2.4, as the sister rows 4292 to 4306 say.",
+     "correct": "buildings and, by 1.3.1 and 1.7.3, streets and bridges or underpasses for pedestrians; single steps and stairs of fewer than three steps, where they cannot be avoided"
+    }
+   ]
+  },
+  {
+   "id": 4308,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of 3.2.1: a block of homes of fewer than five storeys and not more than 11.5 m between floors in use may do without a lift or the like beside the stairs. Also leaves out bridges and underpasses for pedestrians (1.7.3).",
+     "correct": "buildings and, by 1.3.1 and 1.7.3, streets and bridges or underpasses for pedestrians, where a change of level cannot be avoided; a block of homes of fewer than five storeys and of not more than 11.5 m between floors in use may do without lifts or the like (3.2.1)"
+    }
+   ]
+  },
+  {
+   "id": 4312,
+   "ok": true
+  },
+  {
+   "id": 4319,
+   "ok": true
+  },
+  {
+   "id": 4320,
+   "ok": true
+  },
+  {
+   "id": 4326,
+   "ok": true
+  },
+  {
+   "id": 4334,
+   "ok": true
+  },
+  {
+   "id": 4335,
+   "ok": true
+  },
+  {
+   "id": 4346,
+   "ok": true
+  },
+  {
+   "id": 4363,
+   "ok": true
+  },
+  {
+   "id": 4366,
+   "ok": true
+  },
+  {
+   "id": 4367,
+   "ok": true
+  },
+  {
+   "id": 4368,
+   "ok": true
+  },
+  {
+   "id": 4369,
+   "ok": true
+  },
+  {
+   "id": 4371,
+   "ok": true
+  },
+  {
+   "id": 4373,
+   "ok": true
+  },
+  {
+   "id": 4374,
+   "ok": true
+  },
+  {
+   "id": 4375,
+   "ok": true
+  },
+  {
+   "id": 4381,
+   "ok": true
+  },
+  {
+   "id": 4382,
+   "ok": true
+  },
+  {
+   "id": 4383,
+   "ok": true
+  },
+  {
+   "id": 4384,
+   "ok": true
+  },
+  {
+   "id": 4385,
+   "ok": true
+  },
+  {
+   "id": 4386,
+   "ok": true
+  },
+  {
+   "id": 4387,
+   "ok": true
+  },
+  {
+   "id": 4392,
+   "ok": true
+  },
+  {
+   "id": 4393,
+   "ok": true
+  },
+  {
+   "id": 4394,
+   "ok": true
+  },
+  {
+   "id": 4401,
+   "ok": true
+  },
+  {
+   "id": 4402,
+   "ok": true
+  },
+  {
+   "id": 4403,
+   "ok": true
+  },
+  {
+   "id": 4411,
+   "ok": true
+  },
+  {
+   "id": 4412,
+   "ok": true
+  },
+  {
+   "id": 4420,
+   "ok": true
+  },
+  {
+   "id": 4423,
+   "ok": true
+  },
+  {
+   "id": 4431,
+   "ok": true
+  },
+  {
+   "id": 4448,
+   "ok": true
+  },
+  {
+   "id": 4453,
+   "ok": true
+  },
+  {
+   "id": 4467,
+   "ok": true
+  },
+  {
+   "id": 4469,
+   "ok": true
+  },
+  {
+   "id": 4482,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the other widths the decree sets for pedestrian ways: 1.5 m for pavements beside main and distributor roads (1.2.1) and 0.9 m for small paths in planted areas not longer than 7 m (1.2.2). The setting names 4.3.3 as the only relief, and the relief of 1.2.2 reaches much further (7 m against 1.5 m).",
+     "correct": "pedestrian routes along their whole length, free of street furniture, trees, signs and the like; short stretches may be narrower (4.3.3), and handrails and the like may stand up to 0.1 m into it (4.5.4); pavements beside main and distributor roads at least 1.5 m (1.2.1); small paths inside planted areas, not longer than 7 m in all, 0.9 m (1.2.2)"
+    }
+   ]
+  },
+  {
+   "id": 4494,
+   "ok": true
+  },
+  {
+   "id": 4496,
+   "ok": true
+  },
+  {
+   "id": 4504,
+   "ok": true
+  },
+  {
+   "id": 4509,
+   "ok": true
+  },
+  {
+   "id": 4514,
+   "ok": true
+  },
+  {
+   "id": 4515,
+   "ok": true
+  },
+  {
+   "id": 4516,
+   "ok": true
+  },
+  {
+   "id": 4517,
+   "ok": true
+  },
+  {
+   "id": 4518,
+   "ok": true
+  },
+  {
+   "id": 4519,
+   "ok": true
+  },
+  {
+   "id": 4523,
+   "ok": true
+  },
+  {
+   "id": 4524,
+   "ok": true
+  },
+  {
+   "id": 4534,
+   "ok": true
+  },
+  {
+   "id": 4535,
+   "ok": true
+  },
+  {
+   "id": 4536,
+   "ok": true
+  },
+  {
+   "id": 4537,
+   "ok": true
+  },
+  {
+   "id": 4542,
+   "ok": true
+  },
+  {
+   "id": 4543,
+   "ok": true
+  },
+  {
+   "id": 4556,
+   "ok": true
+  },
+  {
+   "id": 4565,
+   "ok": true
+  },
+  {
+   "id": 4571,
+   "ok": true
+  },
+  {
+   "id": 4579,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting says sills are included, but the same paper (Part 2, Horizontal circulation, PDF p. 14) lets sills on barrier-free ways be up to 1.5 cm, bevelled above 0.5 cm (row 4572). Without this the two rows contradict each other.",
+     "correct": "floors of a railway station, sills and drainage channels included; tactile walking surface indicators excepted; to be studied; recommended, not required; the same paper elsewhere allows sills on barrier-free ways up to 1.5 cm, bevelled above 0.5 cm (PDF p. 14)"
+    }
+   ]
+  },
+  {
+   "id": 4599,
+   "ok": true
+  },
+  {
+   "id": 4607,
+   "ok": true
+  },
+  {
+   "id": 4614,
+   "ok": true
+  },
+  {
+   "id": 4616,
+   "ok": true
+  },
+  {
+   "id": 4627,
+   "ok": true
+  },
+  {
+   "id": 4629,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

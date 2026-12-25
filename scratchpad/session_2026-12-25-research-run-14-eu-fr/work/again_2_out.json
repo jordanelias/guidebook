@@ -1,0 +1,302 @@
+{
+ "rows": [
+  {
+   "id": 4631,
+   "ok": true
+  },
+  {
+   "id": 4632,
+   "ok": true
+  },
+  {
+   "id": 4633,
+   "ok": true
+  },
+  {
+   "id": 4634,
+   "ok": true
+  },
+  {
+   "id": 4635,
+   "ok": true
+  },
+  {
+   "id": 4636,
+   "ok": true
+  },
+  {
+   "id": 4637,
+   "ok": true
+  },
+  {
+   "id": 4638,
+   "ok": true
+  },
+  {
+   "id": 4639,
+   "ok": true
+  },
+  {
+   "id": 4640,
+   "ok": true
+  },
+  {
+   "id": 4641,
+   "ok": true
+  },
+  {
+   "id": 4642,
+   "ok": true
+  },
+  {
+   "id": 4643,
+   "ok": true
+  },
+  {
+   "id": 4644,
+   "ok": true
+  },
+  {
+   "id": 4645,
+   "ok": true
+  },
+  {
+   "id": 4646,
+   "ok": true
+  },
+  {
+   "id": 4647,
+   "ok": true
+  },
+  {
+   "id": 4648,
+   "ok": true
+  },
+  {
+   "id": 4649,
+   "ok": true
+  },
+  {
+   "id": 4650,
+   "ok": true
+  },
+  {
+   "id": 4651,
+   "ok": true
+  },
+  {
+   "id": 4652,
+   "ok": true
+  },
+  {
+   "id": 4653,
+   "ok": true
+  },
+  {
+   "id": 4654,
+   "ok": true
+  },
+  {
+   "id": 4655,
+   "ok": true
+  },
+  {
+   "id": 4656,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out two clauses that change when it holds. 2.9.19 4): the zone may also overlap the shower tray if the floors differ by no more than 0.02 m. 2.9.5 3): in a cubicle with an accessible toilet not expected to be used often, a zone for 180° is enough.",
+     "correct": "room with accessible sanitary fixtures, after they are in, at least one bathroom of each home included (3.3.4); size as in 4.4.1; toilets, bidets and washbasins with room beneath may stand over the zone a little, and the zone may overlap a shower tray if the floors differ by no more than 0.02 m; in a cubicle with an accessible toilet not expected to be used often, 180° (2.9.5)"
+    }
+   ]
+  },
+  {
+   "id": 4657,
+   "ok": true
+  },
+  {
+   "id": 4658,
+   "ok": true
+  },
+  {
+   "id": 4659,
+   "ok": true
+  },
+  {
+   "id": 4660,
+   "ok": true
+  },
+  {
+   "id": 4661,
+   "ok": true
+  },
+  {
+   "id": 4662,
+   "ok": true
+  },
+  {
+   "id": 4663,
+   "ok": true
+  },
+  {
+   "id": 4664,
+   "ok": true
+  },
+  {
+   "id": 4665,
+   "ok": true
+  },
+  {
+   "id": 4666,
+   "ok": true
+  },
+  {
+   "id": 4667,
+   "ok": true
+  },
+  {
+   "id": 4668,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of 4.9.7: in buildings under alteration or conservation works the zones may be missing if the clear width of the door is increased. The rows on the sizes of the same zones (4514 to 4519) carry it.",
+     "correct": "both sides of doors on accessible routes and in homes; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7)"
+    }
+   ]
+  },
+  {
+   "id": 4669,
+   "ok": true
+  },
+  {
+   "id": 4670,
+   "ok": true
+  },
+  {
+   "id": 4671,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "DEAF is not fairly inferred: the light marks where the button or switch is; it does not stand in for a sound.",
+     "correct": "BLIND only"
+    }
+   ]
+  },
+  {
+   "id": 4672,
+   "ok": true
+  },
+  {
+   "id": 4673,
+   "ok": true
+  },
+  {
+   "id": 4674,
+   "ok": true
+  },
+  {
+   "id": 4675,
+   "ok": true
+  },
+  {
+   "id": 4676,
+   "ok": true
+  },
+  {
+   "id": 4677,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words are about the height of station platforms above the rail, not about a ramp, lift or the like beside a stair. Rows 4545, 4547 and 4549 hold the height difference between platform and train under 'Changes in level'.",
+     "correct": "Changes in level"
+    }
+   ]
+  },
+  {
+   "id": 4678,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words are about the height of station platforms above the rail, not about a ramp, lift or the like beside a stair. Rows 4545, 4547 and 4549 hold the height difference between platform and train under 'Changes in level'.",
+     "correct": "Changes in level"
+    }
+   ]
+  },
+  {
+   "id": 4679,
+   "ok": true
+  },
+  {
+   "id": 4680,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'to be studied; recommended, not required' belongs to the sentence before (slip resistance, the 0.5 cm limit). The sentence on the channels says 'the maximum allowed shall be 1cm'.",
+     "correct": "drainage channels in the floor of a railway station"
+    }
+   ]
+  },
+  {
+   "id": 4681,
+   "ok": true
+  },
+  {
+   "id": 4682,
+   "ok": true
+  },
+  {
+   "id": 4683,
+   "ok": true
+  },
+  {
+   "id": 4684,
+   "ok": true
+  },
+  {
+   "id": 4685,
+   "ok": true
+  },
+  {
+   "id": 4686,
+   "ok": true
+  },
+  {
+   "id": 4687,
+   "ok": true
+  },
+  {
+   "id": 4688,
+   "ok": true
+  },
+  {
+   "id": 4689,
+   "ok": true
+  },
+  {
+   "id": 4690,
+   "ok": true
+  },
+  {
+   "id": 4691,
+   "ok": true
+  },
+  {
+   "id": 4692,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "4.4.2",
+   "page": 18,
+   "quote": "Mudança de direcção de 180° em \"T\" A ≥ 0,60 m B ≥ 0,90 m C ≥ 0,90 m D ≥ 0,60 m",
+   "what": "D on the drawing: the side way of the T must be at least 0.60 m long. Row 4666 holds only A, the length of the main way on each side of it."
+  }
+ ]
+}
