@@ -41,7 +41,7 @@
     "P-5",
     "P-1"
    ],
-   "settled": "Same cause on both sides; three different fixes proposed (echo the cells, a time stamp, the value only, or nothing). Settled on the report naming the packet the reader was given, compared cell by cell: nothing is retyped and the setting is covered. A-18 (statements about provisions can never be verified) is real in the code and changes nothing shown today: no change, OD-186.",
+   "settled": "Same cause on both sides; three different fixes proposed (echo the cells, a time stamp, the value only, or nothing). Settled on the report naming the packet the reader was given, compared cell by cell: nothing is retyped and the setting is covered. A-18 (statements about provisions can never be verified) is real in the code and changes nothing shown today: no change, OD-187.",
    "revised_2026-12-25": "Unchanged in substance. P-5 gives the exact function; V06 is the test that goes red and is rewritten. source_section is named as not covered."
   },
   {
@@ -111,8 +111,8 @@
     "P-2",
     "P-3"
    ],
-   "settled": "Same on both sides. C-14's fix (widen the attestation schema's commit pattern) is rejected: the adherence audit looks the value up in a list of doctrine states by its exact text, so a longer id would validate and then match nothing; one occurrence, no change. The two CLAUDE.md sentences are the owner's (OD-187). Trimming run-pipeline's per-verb refusal lists (top-down) is not done now.",
-   "revised_2026-12-25": "The Internet Archive sentences are removed from the plan (CLAUDE.md section 7 is the owner's rule; OD-187). The rule on sources found without a search is reworded to agree with R17. No duty is added to the session record (owner answer 2026-12-05, item 2)."
+   "settled": "Same on both sides. C-14's fix (widen the attestation schema's commit pattern) is rejected: the adherence audit looks the value up in a list of doctrine states by its exact text, so a longer id would validate and then match nothing; one occurrence, no change. The two CLAUDE.md sentences are the owner's (OD-188). Trimming run-pipeline's per-verb refusal lists (top-down) is not done now.",
+   "revised_2026-12-25": "The Internet Archive sentences are removed from the plan (CLAUDE.md section 7 is the owner's rule; OD-188). The rule on sources found without a search is reworded to agree with R17. No duty is added to the session record (owner answer 2026-12-05, item 2)."
   },
   {
    "id": "RC-6",
@@ -196,7 +196,7 @@
    "plan": [
     "P-1"
    ],
-   "no_change": "No code. OD-177 to OD-182 stand open; OD-183 to OD-186 are new. P-1 adds one sentence (a grade that waits on an open question is not regraded). Top-down's remedy for T-6 (file a figure with no unit as a statement about a provision) is rejected: glossary section 7 item 58 leaves that open for the owner and says nothing is built until he answers.",
+   "no_change": "No code. OD-177 to OD-182 stand open; OD-184 to OD-187 are new. P-1 adds one sentence (a grade that waits on an open question is not regraded). Top-down's remedy for T-6 (file a figure with no unit as a statement about a provision) is rejected: glossary section 7 item 58 leaves that open for the owner and says nothing is built until he answers.",
    "revised_2026-12-25": "GAP-388 is moved out: the owner answered it on 2026-12-06 and it is applied by P-14 (RC-1). Its second and third halves (a mapping from domain to groups; a figure with no domain) are not ruled and not planned."
   },
   {

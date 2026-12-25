@@ -189,7 +189,7 @@ I applied P-11, P-12 and P-13 literally to a copy at commit b36eac50 (`/tmp/clau
 - `.claude/skills/run-pipeline/SKILL.md` is a symbolic link to `skills/run-pipeline_SKILL.md`. `grep -r .claude/skills` does not follow it, and P-7's `grep -n … .claude/skills` answers "Is a directory". The sweeps must name `skills/`. The PR will show the `skills/` file.
 
 **11. Wayback: P-1 item 2 and P-3 item 6 change an owner rule before he answers.**
-- `CLAUDE.md` section 7 says to retry once and try the other form before concluding. R10 says a block "is NOT a terminal answer". P-1 forbids the second form, while OD-187 is still to be asked.
+- `CLAUDE.md` section 7 says to retry once and try the other form before concluding. R10 says a block "is NOT a terminal answer". P-1 forbids the second form, while OD-188 is still to be asked.
 - The premise holds: the manifests of 23 to 25 December show 23 failed snapshot fetches and no success.
 - P-3 edits "both mentions" in section 3. A third, at line 582 ("A blocked source: Wayback, else admit UNVERIFIED"), is left.
 

@@ -102,12 +102,12 @@ record no longer required for every session; retiring the `multilingual-research
 OD-177 to OD-182, on how reports, position statements and surveys are graded, are still open. New (the cautious
 choice is taken meanwhile):
 
-- **OD-183** How many statements may one run record? Runs have grown to 616 while the critic's sample has not.
-- **OD-184** May a topic count as done while leads found for it are unread? 453 wait, against 62 admitted.
-- **OD-185** Figures in units the vocabulary lacks sit in the words of gaps. May a run add a unit, or will you
+- **OD-184** How many statements may one run record? Runs have grown to 616 while the critic's sample has not.
+- **OD-185** May a topic count as done while leads found for it are unread? 453 wait, against 62 admitted.
+- **OD-186** Figures in units the vocabulary lacks sit in the words of gaps. May a run add a unit, or will you
   approve lists?
-- **OD-186** May a statement about a provision be marked verified? None can today; 1,759 are preliminary.
-- **OD-187** Two sentences of `CLAUDE.md`: the stop-hook script the permission check always refuses, and the
+- **OD-187** May a statement about a provision be marked verified? None can today; 1,759 are preliminary.
+- **OD-188** Two sentences of `CLAUDE.md`: the stop-hook script the permission check always refuses, and the
   Internet Archive, where 23 fetches failed and none succeeded.
 
 ## What was not verified

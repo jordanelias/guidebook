@@ -237,7 +237,7 @@ statements in records, F-525 and F-665, and nothing else reads that prose.)
 
 **Callers.** `research-run.md` steps 5 and 7b (P-1 items 4 and 8). `amend-extraction` reads the answer (P-5): the
 key names here and in P-5 must be identical. CLAUDE.md section 1 lists the agents by name: the owner's file
-(OD-187).
+(OD-188).
 **Rules.** Doctrine-adjacent (what counts as a fault): edited only by an Opus-class session.
 **Shows it works.** P-5's test writes a packet and an answer of exactly this shape. No existing test goes red.
 **Makes deletable.** `reader_brief.md` and `export.py`'s key choices in each run folder.
@@ -719,7 +719,7 @@ reads `migrate_db`'s first line; re-run it). `python3 scripts/research/emit_batc
 | C2-8 record taken from the critic | **Taken; sentence dropped**, and no duty is put on the session record. |
 | C2-9 R17 | **Taken; reworded** with `lead-index` and `owner-supplied`. |
 | C2-10 wrapped text, the link | **Taken**; checked (`ls -l`, lines 37 to 38). |
-| C2-11 Wayback | **Taken; removed** from P-1 and P-3. It stays the owner's (OD-187). |
+| C2-11 Wayback | **Taken; removed** from P-1 and P-3. It stays the owner's (OD-188). |
 | C2-12, C2-13 P-13 | **Taken; P-13 dropped.** Checked besides: `assess_cell.population_match` returns no grade for a group with no match row, and the source is then NOT_ASSESSED and down-weighted, not read as exact; so the gate's premise ("shown with no note") was overstated. The instruction names identity groups. |
 | C2-14 closing | **Taken**: "software row" defined; refusal dropped. |
 | C2-15 the 847 | **Taken** in `AUDIT.md`: 744 in the window. |
@@ -752,7 +752,7 @@ findings 843 to 853, and two sections of `sessions/session_2026-12-25-research-r
 | GAP-501, 599, 631, 718, 722 | Right refusals met once | Nothing |
 | GAP-644, GAP-645 | Publisher blocks | Outside the repository |
 | GAP-964, GAP-496 | A title of a source without a DOI | Not done (see "Not done": titles) |
-| **GAP-1003** (new) | Slopes in per mille cannot be written as a value | Not done: a unit enters by a schema change; OD-185 |
+| **GAP-1003** (new) | Slopes in per mille cannot be written as a value | Not done: a unit enters by a schema change; OD-186 |
 | **GAP-1004** (new) | A wrong word in a search's note can only be followed by a dated remark | Not done: one occurrence; whether an audit reads words inside `findings_note`, as one does an alias's note, was not checked, so it is not safe to open |
 | **GAP-1005** (new) | `correct-cell` refused a new gap description that dropped a dated line | **No data was lost**: the call was refused and nothing written (GAP-992 holds both the line and the later line correcting it; read its description). The refusal is the design: a dated line is history. Close as a right refusal in the data work |
 | GAP-999 (4), GAP-832 (1) | An exemption must name the page image read; `add-source` has no `--isbn` | Not done: one run each; `correct-cell` sets an ISBN |
@@ -774,7 +774,7 @@ P-14 already do.
 | Top-down T-1 | One committed loading script in `scripts/research/` | The part every run shares is a 40-line caller; the constants are in each run's own `load_rows.py`. P-1 states the rule; its measure says when to revisit. |
 | Top-down T-4 | Critic before the first migration | Withdrawing and rewriting a row is possible after the first migration as before it. Hand fixes: `select fixed_in_session, count(*) from gap_handfixes group by 1`. Re-check after five runs. |
 | Top-down T-4, A-6 | Turn the list of correctable cells into a list of exclusions | Which cells are a recorder's own words is a judgment; a list of what may be corrected fails safe when a column is added. |
-| Top-down T-6 | File a figure with no unit as a statement about a provision | Glossary section 7 item 58: open for the owner. OD-185. |
+| Top-down T-6 | File a figure with no unit as a statement about a provision | Glossary section 7 item 58: open for the owner. OD-186. |
 | Top-down T-8 | Take the per-verb refusal lists out of the pipeline skill | Each sentence would have to be checked against the refusal that replaces it. Later. |
 | Top-down T-9, A-11 | Stop a stale copy from writing an old value back | P-12, "Dropped". Needs an UPDATE that carries its old value: a change of the migration format, to be designed on its own. |
 | Top-down T-11 | Derive a quote's page; count the result list | The page is correctable by `amend-extraction`; a new derivation for a cell a reader checks. |
@@ -787,8 +787,8 @@ P-14 already do.
 | A-14 | Exemption flag on `relate-extraction` | Two occurrences; it loosens the rule that a quote be in the bytes. |
 | A-15 | `REPAIRED` accepting a commit | No research run changes code. |
 | A-16 | Replace a parameter's direction or its kind's warrant | Instruction in force since 24 December; two runs. |
-| A-18 | Verified for statements about provisions | The owner's (OD-186). |
-| A-19 | A verb that adds a unit | A wrong factor corrupts every comparison; OD-185. |
+| A-18 | Verified for statements about provisions | The owner's (OD-187). |
+| A-19 | A verb that adds a unit | A wrong factor corrupts every comparison; OD-186. |
 | A-23 | Delete `gap_mining`, its verb and its audit (0 rows) | A schema migration while runs are live; next schema change. |
 | C-14 | Widen the attestation's commit pattern | `adherence_log_audit` matches the value by exact text. One occurrence. |
 | N-1 | A refusal of e-mail addresses in commands | The sentence is moved to where the services are called; weigh a hook if it fails again. |
@@ -812,7 +812,7 @@ P-14 already do.
 7. Files of eight sources of `session_2026-12-06-acoustics-research` logged under other sources' numbers (GAP-752,
    GAP-012; merge the two rows).
 8. Figures held in words in gaps for want of a unit or parameter (GAP-447, 882, 902, 903, 974, 980): refile when
-   OD-185 is answered.
+   OD-186 is answered.
 9. Rows and English texts the adjudicators of runs 8 and 10 to 14 left "to be read by another instance": read or
    name as preliminary.
 10. Repairs no critic has read: `repair-1-register`, `repair-2-queue`, `qc-adjudication` (76 cells by hand, no
@@ -821,25 +821,25 @@ P-14 already do.
 
 ## (b) Questions only the owner can answer
 
-Highest number in use: OD-182 (`git grep -ohE 'OD-[0-9]+' -- ':!transcripts' | sort -t- -k2 -n | tail -1`). Run
-15 was at work when this was written; if it has taken OD-183 since, renumber these before they are put. Looked up
+Highest number registered: OD-183 (the pull-request audit, #327: does `multilingual-research` stay). The five below take OD-184 to OD-188 and
+are not registered until they are put to the owner. Looked up
 first in `governance/owner-rulings-guide.md` and in the restored answers of 2026-12-05 and 06: none is settled
 there. GAP-388 is not here: it was answered and is applied (P-14). OD-177 to OD-182 stand open and are not asked
 again.
 
-- **OD-183. How many recorded statements may one run write?** The limit is three sources read whole; a whole code
+- **OD-184. How many recorded statements may one run write?** The limit is three sources read whole; a whole code
   gave 616 statements in one run and 443 in another in 48 minutes. The critic and the adjudicator read a sample of
   much the same size whatever the run's size. *Default meanwhile:* the limits stay; nothing is planned.
-- **OD-184. May a topic leave the queue while leads found for it are unread?** 453 leads wait unread against 62
+- **OD-185. May a topic leave the queue while leads found for it are unread?** 453 leads wait unread against 62
   admitted (`select disposition, count(*) from search_candidates group by 1`). *Default:* as now; a run's report
   says "searched", not "read".
-- **OD-185. Units the vocabulary lacks.** Figures in torque, speed, angle, frequency, gloss, area ratio and counts
+- **OD-186. Units the vocabulary lacks.** Figures in torque, speed, angle, frequency, gloss, area ratio and counts
   are kept in the words of gaps. Should a run be able to add a unit, or do you want the list to approve in
   batches? *Default:* figures stay in gaps, with their quotes.
-- **OD-186. May a statement about a provision be marked verified?** Today none can (1,759 are preliminary:
+- **OD-187. May a statement about a provision be marked verified?** Today none can (1,759 are preliminary:
   `select count(*) from source_value_extractions where provision_term_id is not null and retired_at is null`).
   *Default:* they stay preliminary.
-- **OD-187. Two sentences of `CLAUDE.md` section 7, yours to change.** (1) "Run it whenever the grep below prints
+- **OD-188. Two sentences of `CLAUDE.md` section 7, yours to change.** (1) "Run it whenever the grep below prints
   0 ...": the permission check refuses the script every time, and the run instruction says not to run it.
   Proposed: "SessionStart runs it; a session does not. If the grep prints 0, tell the owner." (2) The Internet
   Archive paragraph: 23 snapshot fetches failed and none succeeded on 23 to 25 December (critic 2's count from the
