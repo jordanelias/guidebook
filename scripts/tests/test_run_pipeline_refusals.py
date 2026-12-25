@@ -589,13 +589,12 @@ else:
         _say = lambda: refusal(db.amend_extraction, full_row, "extraction_status", "verified",  # noqa: E731
                                "Second reader: scratchpad/read.json.", session=S, dry_run=True)
         r = [refusal(db.amend_extraction, full_row, "extraction_status", "verified", "probe", session=S, dry_run=True), _say()]
-        _file.write_text(json.dumps({"rows": [int(f"{full_row}0")]}))
-        r.append(_say())
-        _file.write_text(json.dumps({"rows": [full_row]}))
-        r.append(_say())
+        for _rows in ([{"id": int(f"{full_row}0"), "ok": True}], [{"id": full_row, "ok": False}], [full_row], [{"id": full_row, "ok": True}]):
+            _file.write_text(json.dumps({"rows": _rows}))
+            r.append(_say())
     dbcore.REPO_ROOT = _root
-    record("V06", "amend-extraction marks a figure verified when --reason names a report that names it; refused: no report, one "
-           "that does not exist, one that names another figure", all("second reader" in (x or "") for x in r[:3]) and r[3] is None, r)
+    record("V06", "amend-extraction marks a figure verified when --reason names a report that finds it right; refused: no report, one that "
+           "does not exist, of another figure, that finds it wrong, that only names it", all("second reader" in (x or "") for x in r[:5]) and r[5] is None, r)
 any_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND parameter_id<=? AND "
                  "retired_at IS NULL LIMIT 1", FULL_REF, FULL_CV)
 held = scalar("SELECT extraction_method FROM source_value_extractions WHERE extraction_id=?", any_row)

@@ -63,7 +63,8 @@ topic, not read.
   disability organisations' guidance is (`standard_eb`), with a note that it is a research report (OD-175). A disability organisation's letter, policy
   statement or method is tier 2 the same way, with a note saying what it is (OD-176).
 - Translations are reviewed by a second instance, and every figure is read by one against the source. Figures are written preliminary. The reader's
-  answer is saved in the session folder; mark verified only the figures it names with nothing left open, giving that file in `--reason`.
+  answer, `{"rows": [{"id": N, "ok": true}]}` with `"faults"` where one is wrong, is saved in the session folder; mark verified the figures it finds
+  right, giving that file in `--reason`. A corrected figure is read again as it stands, by someone who did not write the correction's words, before it is marked.
 - "Absent" with no tested value takes `raise-follow-up`; what is thin or missing takes `add-gap`; a lead takes `add-candidate`.
 - A question only the owner can answer: take the more cautious choice that can be undone, tag it, number it with the next OD-n.
 
