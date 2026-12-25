@@ -10665,3 +10665,34 @@ Reading 6 of the 2026-12-04 pilot (is choosing one reading per cell "computing"?
 SUPERSEDES: the 2026-12-05 answer 3 ("Yes, with the DR's rules": REMEDIATION-PLAN sets the order of work), as to the order only; the 2026-12-06 answer 5 as to keeping `session-consolidator`; the definition of `base` in CLAUDE.md section 3 as "the vocabularies and registries every other stage points into", narrowed by "Our base is just used to set up our research phase" (the sentence is amended in the next tooling change).
 ACTION (pending): T1 and T2 of the plan, in tooling-only PRs from `main` after #258 merges; the three `mcp__claude-code-remote__` deny entries in `.claude/settings.json` are the owner's.
 DATE: 2026-12-06 — owner answers, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Restored 2026-12-25 (second) — an owner statement of 2026-12-14 that never reached main
+
+The entry below is copied word for word from branch `claude/awesome-maxwell-5fgbe2`, where it was recorded on contact and never merged. It is later than the answers of 2026-12-06 restored above, and where it differs from them it governs: in its item 2 the skills named are to be adjudicated (retired if superseded, otherwise rewritten or folded). Nothing it lists as an action has been carried out by this entry.
+
+## Owner statement 2026-12-14 — the scratchpad is exempt from retired_vocabulary; the six prior-workflow skills are adjudicated; the glossary is distilled
+
+Given in the harness session `73f85d33` (the review of PR 262's glossary and its follow-up; it has no `session_YYYY-MM-DD-<slug>` stem), in reply to a list of five items put to the owner after the advisory checks were worked, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim, by item:
+
+1. "Scratchpad is exempt. It is a surface to be used for auditing as required for provenance"
+2. "Adjudicate whether these have been superseded. If no, then rewrite or fold into a more relevant skill."
+3. "Yes, we will fix." (the retired terms in `governance/project-instructions-v10_14.md`, by a v10_15)
+4. "Correct them." (the retired status `VERIFIED-WITH-CORRECTION` in `references/*-verified-sources.json`)
+5. "Another session has touched Claude.md, I believe, so mark down your proposed changes to it. As for glossary, distil and refine it as much as possible so that it is lightweight, concise and definitive."
+
+Readings, each the recorder's and unratified:
+1. **`scratchpad/**` is exempt from `retired_vocabulary`**, as `governance/retired-vocabulary.yaml`'s `exempt_paths` now has it. This ratifies the widening from `scratchpad/**/commands.jsonl` and `scratchpad/**/baseline/**`, which had been made by the session without a ruling; the owner's reason is provenance: a committed scratchpad is a record of what was run and found, and editing it to go green would falsify it.
+2. **The six skills** are `citation-verifier`, `functional-deficit-researcher`, `gap-driven-mining`, `integrity-protocol`, `multilingual-research` and `session-consolidator`. For each: if a current mechanism supersedes it, it is retired; if not, it is rewritten against the live schema or folded into the skill that carries its method.
+3. **The glossary** keeps `Status: DRAFT, not ratified.` The instruction is about form (lightweight, concise, definitive); it ratifies no sense.
+4. **`CLAUDE.md` is not edited by this session**; the proposed changes are written down for the owner.
+CONDITION: any session reading `retired_vocabulary` output, a skill that names a retired workflow, or the glossary's size.
+ACTION: (1) Do not rewrite a scratchpad file to satisfy `retired_vocabulary`. (2) A skill that describes a workflow the pipeline has retired is retired or rewritten, not left red. (3) Treat every reading above as unratified.
+DATE: 2026-12-14 — owner statement, in session.
+
+## Owner instruction 2026-12-25 — finished sessions are renamed "(CLOSED)" and archived
+
+Said to the orchestrating session, verbatim: "prepend session names with (CLOSED) and archive when done and merged".
+
+CONDITION: a session started for this work has finished and its work is merged.
+ACTION: the orchestrating session renames it "(CLOSED) <name>" and archives it.
+DATE: 2026-12-25 — owner instruction, in session.
