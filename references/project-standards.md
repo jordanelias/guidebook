@@ -10665,3 +10665,21 @@ Reading 6 of the 2026-12-04 pilot (is choosing one reading per cell "computing"?
 SUPERSEDES: the 2026-12-05 answer 3 ("Yes, with the DR's rules": REMEDIATION-PLAN sets the order of work), as to the order only; the 2026-12-06 answer 5 as to keeping `session-consolidator`; the definition of `base` in CLAUDE.md section 3 as "the vocabularies and registries every other stage points into", narrowed by "Our base is just used to set up our research phase" (the sentence is amended in the next tooling change).
 ACTION (pending): T1 and T2 of the plan, in tooling-only PRs from `main` after #258 merges; the three `mcp__claude-code-remote__` deny entries in `.claude/settings.json` are the owner's.
 DATE: 2026-12-06 — owner answers, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner request 2026-12-25 — a research coverage dashboard, as an artifact kept current with the repository
+
+Said in one session, the second sentence while the work was under way:
+
+> "Have Opus design a research coverage dashboard that will allow me to see at a glance what research has been performed with slugs/topics/searches referenced against jurisdictions and languages."
+
+> "I want to be able to see a comprehensive table/matrix where I can see research coverage at a glance. Please ensure that you distinguish between a search that has yet to be performed from a search that yielded no results. Please include counts of sources retrieved in each cell as appropriate."
+
+> "I also want there to be a sortable dashboard that collates tables belonging to evidence logging, judgment, syntheses, and specification phases such that I can review the extent of content/work performed by pipeline andstage"
+
+> "This may work as an artifact, and we need to ensure that it is automatically updated as things changed and that it retrieves data current to repository"
+
+**What this does.** It asks for a dashboard for the owner's own reading: a matrix of research coverage and sortable views of each stage's tables. It is not a book surface (`render`, owner 2026-08-27), and no generated file is committed.
+
+**Readings, each the recorder's and unratified.** (1) "sources retrieved" in a cell is the number of distinct sources admitted through the searches of that cell; results found and screened are shown when the cell is opened. (2) "automatically updated" cannot be met by the artifact alone: its page may not fetch from GitHub. It is met as far as it can be by sessions that rebuild the data from `main` and republish it (`/refresh-dashboard`, and a step of `/research-run`), so the page can be behind `main` until the next such session, and it shows the commit its data is from.
+
+DATE: 2026-12-25 — owner request, relayed in session and recorded on contact per CLAUDE.md rule 0.
