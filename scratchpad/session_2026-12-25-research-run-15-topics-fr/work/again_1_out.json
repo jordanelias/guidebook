@@ -1,0 +1,326 @@
+{
+ "rows": [
+  {
+   "id": 4705,
+   "ok": true
+  },
+  {
+   "id": 4715,
+   "ok": true
+  },
+  {
+   "id": 4719,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The table of 3.1.1 (p. 20) names a second exception that is left out: 'Smalleste gangbane i delt sti' is also 1.0 m (3.1.6, p. 25: a walking area down to 1 m on a shared path).",
+     "correct": "narrowest walking zone recommended, where few people walk; with passing places of 1.8 by 2.0 m every 25 m; at single points, for example beside a sign or an entrance step, 1.0 m is the least; the walking part of a path shared with a cycle track may also be 1.0 m"
+    }
+   ]
+  },
+  {
+   "id": 4725,
+   "ok": true
+  },
+  {
+   "id": 4739,
+   "ok": true
+  },
+  {
+   "id": 4747,
+   "ok": true
+  },
+  {
+   "id": 4752,
+   "ok": true
+  },
+  {
+   "id": 4766,
+   "ok": true
+  },
+  {
+   "id": 4769,
+   "ok": true
+  },
+  {
+   "id": 4773,
+   "ok": true
+  },
+  {
+   "id": 4775,
+   "ok": true
+  },
+  {
+   "id": 4787,
+   "ok": true
+  },
+  {
+   "id": 4790,
+   "ok": true
+  },
+  {
+   "id": 4793,
+   "ok": true
+  },
+  {
+   "id": 4794,
+   "ok": true
+  },
+  {
+   "id": 4797,
+   "ok": true
+  },
+  {
+   "id": 4801,
+   "ok": true
+  },
+  {
+   "id": 4804,
+   "ok": true
+  },
+  {
+   "id": 4808,
+   "ok": true
+  },
+  {
+   "id": 4809,
+   "ok": true
+  },
+  {
+   "id": 4810,
+   "ok": true
+  },
+  {
+   "id": 4813,
+   "ok": true
+  },
+  {
+   "id": 4814,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The handbook's drawing of a stair (figure 3.41, p. 51) gives the same distance between field and topmost step as 'min. 300' mm, a least distance; the checklist gives a plain 30 cm. The row does not say so, though row 4810 does for its own drawing.",
+     "correct": "checklist for detailed projects: stairs outdoors on public ways; field that warns of the topmost step; the drawing 3.41 gives it as at least 300 mm"
+    }
+   ]
+  },
+  {
+   "id": 4817,
+   "ok": true
+  },
+  {
+   "id": 4825,
+   "ok": true
+  },
+  {
+   "id": 4826,
+   "ok": true
+  },
+  {
+   "id": 4827,
+   "ok": true
+  },
+  {
+   "id": 4828,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "An exception is left out that holds for every bay for disabled people (3.6.2, p. 53): where signs keep the bay for one given user who does not need the extra width, it may be narrower. Row 4831 has it, this row does not.",
+     "correct": "bay for a disabled person's van in a parking area, not along a kerb, with room for a lift at the side or the back; where the bay borders on an area that can be used for getting in and out it may by exception be 2.5 m wide; narrower if kept for one person who does not need the extra width; width"
+    }
+   ]
+  },
+  {
+   "id": 4829,
+   "ok": true
+  },
+  {
+   "id": 4831,
+   "ok": true
+  },
+  {
+   "id": 4832,
+   "ok": true
+  },
+  {
+   "id": 4838,
+   "ok": true
+  },
+  {
+   "id": 4840,
+   "ok": true
+  },
+  {
+   "id": 4841,
+   "ok": true
+  },
+  {
+   "id": 4854,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception in the same sentence is left out: at single objects such as tree crowns and branches 2.2 m is enough. The setting names plants, to which that exception applies.",
+     "correct": "plants over the walking area; along stretches; at single objects, for example under tree crowns and branches, at least 2.2 m"
+    }
+   ]
+  },
+  {
+   "id": 4860,
+   "ok": true
+  },
+  {
+   "id": 4868,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "A free height that is 'made sure of' (Der sikres en frihøjde) is a least height, not an exact one; the same reading was made for row 4854 (friholdes).",
+     "correct": ">="
+    }
+   ]
+  },
+  {
+   "id": 4883,
+   "ok": true
+  },
+  {
+   "id": 4885,
+   "ok": true
+  },
+  {
+   "id": 4886,
+   "ok": true
+  },
+  {
+   "id": 4887,
+   "ok": true
+  },
+  {
+   "id": 4892,
+   "ok": true
+  },
+  {
+   "id": 4896,
+   "ok": true
+  },
+  {
+   "id": 4898,
+   "ok": true
+  },
+  {
+   "id": 4899,
+   "ok": true
+  },
+  {
+   "id": 4901,
+   "ok": true
+  },
+  {
+   "id": 4903,
+   "ok": true
+  },
+  {
+   "id": 4910,
+   "ok": true
+  },
+  {
+   "id": 4919,
+   "ok": true
+  },
+  {
+   "id": 4921,
+   "ok": true
+  },
+  {
+   "id": 4922,
+   "ok": true
+  },
+  {
+   "id": 4924,
+   "ok": true
+  },
+  {
+   "id": 4926,
+   "ok": true
+  },
+  {
+   "id": 4928,
+   "ok": true
+  },
+  {
+   "id": 4929,
+   "ok": true
+  },
+  {
+   "id": 4930,
+   "ok": true
+  },
+  {
+   "id": 4933,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The level is left out: the source says 'devraient' (should). The other rows of this guide with 'devrait' (4899, 4919, 4921) say so.",
+     "correct": "corridors and lounges of homes for old people; a patio or garden seen from one side of the building only can serve as a landmark; recommended, not required"
+    }
+   ]
+  },
+  {
+   "id": 4942,
+   "ok": true
+  },
+  {
+   "id": 4943,
+   "ok": true
+  },
+  {
+   "id": 4949,
+   "ok": true
+  },
+  {
+   "id": 4964,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The level is left out: the source says 'devraient' (should). The other rows of this guide with 'devrait' (4899, 4919, 4921) say so.",
+     "correct": "homes for old people; recommended, not required"
+    }
+   ]
+  },
+  {
+   "id": 4978,
+   "ok": true
+  },
+  {
+   "id": 4981,
+   "ok": true
+  },
+  {
+   "id": 4982,
+   "ok": true
+  },
+  {
+   "id": 4983,
+   "ok": true
+  },
+  {
+   "id": 4986,
+   "ok": true
+  },
+  {
+   "id": 4987,
+   "ok": true
+  },
+  {
+   "id": 4988,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

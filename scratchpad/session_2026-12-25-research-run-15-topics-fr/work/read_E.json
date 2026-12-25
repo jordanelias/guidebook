@@ -1,0 +1,632 @@
+[
+{
+"id": 4891,
+"ref": "REF-01207",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"value": "varier les points de vue sur l’extérieur",
+"role": "claim",
+"setting": "homes for old people and people who see badly",
+"where": "Orientation du bâtiment, PDF p. 21",
+"quote": "Lors de l’alignement du bâtiment et des fenêtres, il convient également de prêter attention à varier les points de vue sur l’extérieur. Cela permet aux résidents de se repérer plus facilement dans le bâtiment (voir orientation, p. 45) et de reconnaître les saisons et l’heure de la journée.",
+"english": "When aligning the building and the windows, care should also be taken to vary the views to the outside. This lets residents find their way in the building more easily (see orientation, p. 45) and recognise the seasons and the time of day.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4892,
+"ref": "REF-01207",
+"subject": "daylight",
+"definition": "Natural light in a room.",
+"value": "lumière du jour reste relativement homogène tout au long de la journée",
+"role": "claim",
+"setting": "common rooms and bedrooms in homes for people who see badly; windows are then to be large and close to the ceiling",
+"where": "Orientation et forme des espaces communs et des chambres, PDF p. 22",
+"quote": "Dans les pièces orientées principalement au nord, la lumière lumière du jour reste relativement homogène tout au long de la journée, puisque la lumière directe du soleil ne pénètre directement dans la pièce. Pour que la luminosité de la pièce soit suffisante tout au long de la journée, les pièces orientées au nord ne doivent pas être trop profondes et le côté le plus long parallèle à la façade.",
+"english": "In rooms that face mainly north, daylight stays relatively even throughout the day, since direct sunlight does not enter the room directly. So that the brightness of the room is sufficient throughout the day, rooms facing north must not be too deep, and the longest side parallel to the façade.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4893,
+"ref": "REF-01207",
+"subject": "daylight",
+"definition": "Natural light in a room.",
+"value": "source de danger, notamment pour les personnes âgées et malvoyantes",
+"role": "finding",
+"setting": "rooms that face east, south or west",
+"where": "Orientation et forme des espaces communs et des chambres, PDF p. 22",
+"quote": "Le rayonnement solaire direct dans une pièce s’accompagne de fluctuations des niveaux d’éclairement au cours de la journée, d’éblouissements et de fortes ombres portées. Ces trois phénomènes représentent une source de danger, notamment pour les personnes âgées et malvoyantes.",
+"english": "Direct sunlight in a room comes with changes of light level in the course of the day, dazzle and strong cast shadows. These three phenomena are a source of danger, especially for old people and people who see badly.",
+"groups": [
+"BLIND (named_in_text): personnes âgées et malvoyantes",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4894,
+"ref": "REF-01207",
+"subject": "glare-free lighting",
+"definition": "Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "peut provoquer un éblouissement indésirable",
+"role": "finding",
+"setting": "corridor with a window at its end",
+"where": "Emplacement et taille des fenêtres, PDF p. 23",
+"quote": "Une fenêtre au bout d'un couloir peut provoquer un éblouissement indésirable. Lorsque l'œil s'adapte à cette luminance la plus élevée dans le champ de vision, le couloir apparaît sombre, ce qui augmente le risque d'accident.",
+"english": "A window at the end of a corridor can cause unwanted dazzle. When the eye adapts to this highest luminance in the field of view, the corridor appears dark, which increases the risk of accident.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4895,
+"ref": "REF-01207",
+"subject": "daylight",
+"definition": "Natural light in a room.",
+"value": "éclairé uniformément par une lumière du jour zénithale ou latérale",
+"role": "claim",
+"setting": "corridors in homes for old people; recommended, not required",
+"where": "Emplacement et taille des fenêtres, PDF p. 23",
+"quote": "Idéalement, le couloir doit être éclairé uniformément par une lumière du jour zénithale ou latérale avec de la lumière artificielle en complément.",
+"english": "Ideally the corridor should be lit evenly by daylight from above or from the side, with artificial light in addition.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4896,
+"ref": "REF-01207",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "doit rester allumé même les jours ensoleillés",
+"role": "claim",
+"setting": "corridors and deep rooms in homes for old people",
+"where": "Emplacement et taille des fenêtres, PDF p. 23",
+"quote": "En général, l’éclairage artificiel doit rester allumé même les jours ensoleillés",
+"english": "In general, artificial lighting must stay on even on sunny days",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4897,
+"ref": "REF-01207",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "deux à trois fois plus de lumière que les jeunes",
+"role": "finding",
+"setting": "old people; no light level is given",
+"where": "Lumière et âge, PDF p. 25",
+"quote": "Les personnes âgées ont besoin de deux à trois fois plus de lumière que les jeunes pour réaliser les mêmes performances visuelles. Mais elles doivent en même temps être mieux protégées contre l’éblouissement.",
+"english": "Old people need two to three times more light than the young to reach the same visual performance. But at the same time they must be better protected against dazzle.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4898,
+"ref": "REF-01207",
+"subject": "glare-free lighting",
+"definition": "Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "mieux protégées contre l’éblouissement",
+"role": "finding",
+"setting": "old people; no light level is given",
+"where": "Lumière et âge, PDF p. 25",
+"quote": "Les personnes âgées ont besoin de deux à trois fois plus de lumière que les jeunes pour réaliser les mêmes performances visuelles. Mais elles doivent en même temps être mieux protégées contre l’éblouissement.",
+"english": "Old people need two to three times more light than the young to reach the same visual performance. But at the same time they must be better protected against dazzle.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4899,
+"ref": "REF-01207",
+"subject": "daylight",
+"definition": "Natural light in a room.",
+"value": "bénéficier de la lumière du jour depuis un lieu sécurisé",
+"role": "claim",
+"setting": "people who do not leave the home they live in; at least thirty minutes of daylight at the start of each day are said to be needed",
+"where": "Rythme sommeil-éveil, PDF p. 26",
+"quote": "La conception architecturale devrait permettre aux personnes qui ne quittent pas l’enceinte de l’institution de bénéficier de la lumière du jour depuis un lieu sécurisé comme un patio, un jardin d’hiver ou une véranda.",
+"english": "The architectural design should let people who do not leave the grounds of the institution have daylight from a safe place such as a patio, a winter garden or a veranda.",
+"groups": [
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4900,
+"ref": "REF-01207",
+"subject": "colour temperature",
+"definition": "Warmth/coolness of light measured in Kelvin",
+"value": "3300",
+"unit": "kelvin",
+"comparator": "<=",
+"role": "claim",
+"setting": "lounges and places for evening activities in homes for old people; for rest",
+"where": "Température de couleur, PDF p. 28",
+"quote": "Blanc chaud Température de couleur en Kelvin (K) ≤ 3300 K Effet Confortable, préparation pour les périodes de repos Champ d’application Salons de repos et aires d’activité du soir",
+"english": "Warm white Colour temperature in Kelvin (K) ≤ 3300 K Effect Comfortable, preparation for periods of rest Field of use Lounges for rest and areas for evening activity",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4901,
+"ref": "REF-01207",
+"subject": "colour temperature",
+"definition": "Warmth/coolness of light measured in Kelvin",
+"value": "4000",
+"unit": "kelvin",
+"comparator": "=",
+"role": "claim",
+"setting": "light to work by, in homes for old people; about this value",
+"where": "Température de couleur, PDF p. 28",
+"quote": "Blanc standard ≈ 4000 K Objectif lumière pour le travail Lumière standard",
+"english": "Standard white ≈ 4000 K Neutral light for work Standard light",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4902,
+"ref": "REF-01207",
+"subject": "colour temperature",
+"definition": "Warmth/coolness of light measured in Kelvin",
+"value": "5300",
+"unit": "kelvin",
+"comparator": ">=",
+"role": "claim",
+"setting": "common rooms and corridors in the morning, in homes for old people",
+"where": "Température de couleur, PDF p. 28",
+"quote": "Blanc froid ≥ 5300 K Fraîcheur, stimule Salles communautaires et couloirs le matin",
+"english": "Cold white ≥ 5300 K Freshness, stimulates Common rooms and corridors in the morning",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4903,
+"ref": "REF-01207",
+"subject": "glare-free lighting",
+"definition": "Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "luminaires de grande superficie avec diffuseur",
+"role": "claim",
+"setting": "LED light with much blue in it",
+"where": "Défis de la lumière bleue, PDF p. 28",
+"quote": "Pour cette raison, les niveaux d’éclairement élevés doivent être générés par des luminaires de grande superficie avec diffuseur.",
+"english": "For this reason, high light levels must be produced by large luminaires with a diffuser.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4904,
+"ref": "REF-01207",
+"subject": "colour rendering of light",
+"definition": "How truly a lamp shows the colours of things, against sunlight.",
+"value": "aussi proche que possible de celui de la lumière du soleil",
+"role": "claim",
+"setting": "homes for old people; sunlight has an index of 100",
+"where": "Indice de rendu des couleurs, PDF p. 29",
+"quote": "Dans les établissements, l’indice de rendu des couleurs des sources lumineuses doit être aussi proche que possible de celui de la lumière du soleil afin de créer un environnement visuel optimal pour les personnes âgées et les personnes malvoyantes.",
+"english": "In institutions, the colour rendering index of the light sources must be as close as possible to that of sunlight, so as to create the best visual environment for old people and people who see badly.",
+"groups": [
+"BLIND (named_in_text): personnes malvoyantes"
+]
+},
+{
+"id": 4905,
+"ref": "REF-01207",
+"subject": "circadian lighting",
+"definition": "Lighting designed to support human circadian rhythm",
+"value": "influence positive sur la vie quotidienne et le sommeil des résidents",
+"role": "finding",
+"setting": "corridors and living rooms of homes for old people, light whose colour and strength follow the day; the guide names no study here",
+"where": "Éclairage biodynamique, PDF p. 29",
+"quote": "Il a été démontré qu’un tel éclairage, dans les couloirs et séjours, a une influence positive sur la vie quotidienne et le sommeil des résidents, sans remplacer toutefois l’exposition à l’extérieur.",
+"english": "It has been shown that such lighting, in corridors and living rooms, has a positive influence on the daily life and sleep of residents, without however replacing time spent outdoors.",
+"groups": [
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4906,
+"ref": "REF-01207",
+"subject": "colour temperature",
+"definition": "Warmth/coolness of light measured in Kelvin",
+"value": "5500",
+"unit": "kelvin",
+"comparator": "=",
+"role": "claim",
+"setting": "light that follows the day, in homes for old people: morning; about this value",
+"where": "Éclairage biodynamique, PDF p. 29",
+"quote": "Matin ≈ 5500 K lumière intense avec une forte proportion de bleu pour stimuler la vigilance et l’activité.",
+"english": "Morning ≈ 5500 K intense light with a strong share of blue to stimulate alertness and activity.",
+"groups": [
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4907,
+"ref": "REF-01207",
+"subject": "colour temperature",
+"definition": "Warmth/coolness of light measured in Kelvin",
+"value": "4000",
+"unit": "kelvin",
+"comparator": "=",
+"role": "claim",
+"setting": "light that follows the day, in homes for old people: afternoon; about this value",
+"where": "Éclairage biodynamique, PDF p. 29",
+"quote": "Après-midi ≈ 4000 K L’éclairement, l’intensité et la température de couleur sont réduits.",
+"english": "Afternoon ≈ 4000 K Light level, strength and colour temperature are reduced.",
+"groups": [
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4908,
+"ref": "REF-01207",
+"subject": "colour temperature",
+"definition": "Warmth/coolness of light measured in Kelvin",
+"value": "2700 to 3000",
+"unit": "kelvin",
+"comparator": "between",
+"role": "claim",
+"setting": "light that follows the day, in homes for old people: evening; about this range",
+"where": "Éclairage biodynamique, PDF p. 29",
+"quote": "Soir ≈ 2700 - 3000 K Utilisation d’une température de couleur plus chaude pour une atmosphère apaisante qui prépare au sommeil.",
+"english": "Evening ≈ 2700 - 3000 K Use of a warmer colour temperature for a calming atmosphere that prepares for sleep.",
+"groups": [
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4909,
+"ref": "REF-01207",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "Ni la vision des collaborateurs ni un label énergétique",
+"role": "claim",
+"setting": "homes for old people",
+"where": "Contrôle des niveaux d’éclairement et économies d’énergie, PDF p. 30",
+"quote": "Ni la vision des collaborateurs ni un label énergétique (par ex. Minergie) ne doivent influencer le niveau de l’éclairage.",
+"english": "Neither the sight of the staff nor an energy label (e.g. Minergie) must influence the level of the lighting.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4910,
+"ref": "REF-01207",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "maintenus tout au long de la journée et par tous les temps",
+"role": "claim",
+"setting": "rooms open to residents of homes for old people; the levels are those of the Swiss directive SLG 104, which the guide does not print",
+"where": "Contrôle des niveaux d’éclairement et économies d’énergie, PDF p. 30",
+"quote": "Les niveaux d’éclairement minimaux doivent être maintenus tout au long de la journée et par tous les temps.",
+"english": "The least light levels must be kept throughout the day and in all weathers.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4911,
+"ref": "REF-01207",
+"subject": "change between lighting conditions",
+"definition": "Difference in brightness or kind of light met in passing from one place or moment to another.",
+"value": "de 750 à 1000 lux",
+"role": "claim",
+"setting": "entrances of homes for old people, by day",
+"where": "Contrôle des niveaux d’éclairement et économies d’énergie, PDF p. 30",
+"quote": "Pendant la journée, des zones de transition entre l’extérieur et l’intérieur, de 750 à 1000 lux, doivent être créées aux entrées d’un bâtiment.",
+"english": "During the day, transition zones between outside and inside, of 750 to 1000 lux, must be created at the entrances of a building.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4912,
+"ref": "REF-01207",
+"subject": "automatic light switching",
+"definition": "Lights that go on by themselves when somebody is there.",
+"value": "enclenchent automatiquement une lumière au moment où quelqu’un entre dans la pièce",
+"role": "claim",
+"setting": "places seldom used in homes for old people",
+"where": "Contrôle des niveaux d’éclairement et économies d’énergie, PDF p. 30",
+"quote": "Dans les zones rarement utilisées, les détecteurs de présence enclenchent automatiquement une lumière au moment où quelqu’un entre dans la pièce.",
+"english": "In places seldom used, presence detectors switch on a light automatically the moment someone enters the room.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4913,
+"ref": "REF-01207",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "300 lux",
+"role": "finding",
+"echo_of": "SLG 104",
+"setting": "corridor of a home for old people, light measured at the floor; a photograph shown as an example",
+"where": "Contrôle des niveaux d’éclairement et économies d’énergie, PDF p. 30",
+"quote": "Couloir clair éclairé au sol avec 300 lux, respectant les recommandations de la directive SLG104.",
+"english": "Bright corridor lit at the floor with 300 lux, in keeping with the recommendations of directive SLG104.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4914,
+"ref": "REF-01207",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "d’une moyenne d’au moins 300 lux",
+"role": "claim",
+"setting": "light on upright surfaces at eye height, 1.20 m seated and 1.60 m standing, in homes for old people",
+"where": "Éclairement horizontal et éclairement vertical ou cylindrique, PDF p. 31",
+"quote": "L’éclairement vertical ou cylindrique Ev est l’éclairement sur les surfaces verticales à la hauteur des yeux : 1,20 m en position assise, 1,60 m lorsque l’on est debout. Il doit être d’une moyenne d’au moins 300 lux, une valeur déterminante pour pouvoir lire les panneaux ou déchiffrer les expressions du visage.",
+"english": "The vertical or cylindrical illuminance Ev is the light level on upright surfaces at eye height: 1.20 m seated, 1.60 m when standing. It must average at least 300 lux, a decisive value for being able to read signs or make out facial expressions.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly"
+]
+},
+{
+"id": 4915,
+"ref": "REF-01207",
+"subject": "sun shading",
+"definition": "Curtains, blinds, films or sails that keep direct sunlight out of a room or off a person.",
+"value": "store en tissu clair qui filtre la lumière du soleil",
+"role": "claim",
+"setting": "windows that let in direct sun, in homes for old people; recommended, not required",
+"where": "Uniformité de l’éclairage, PDF p. 31",
+"quote": "La solution idéale est un store en tissu clair qui filtre la lumière du soleil et la répartit sur toute la surface de la fenêtre.",
+"english": "The ideal solution is a blind of light-coloured fabric that filters the sunlight and spreads it over the whole surface of the window.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4916,
+"ref": "REF-01207",
+"subject": "glare-free lighting",
+"definition": "Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "d’une grande superficie (rectangulaires ou ronds, dont la surface est égale ou supérieure à 0,6 m2)",
+"role": "claim",
+"setting": "light from the ceiling in homes for old people; no spots or downlights; recommended, not required",
+"where": "Uniformité de l’éclairage, PDF p. 31",
+"quote": "Un éclairage avec des plafonniers ou des suspensions d’une grande superficie (rectangulaires ou ronds, dont la surface est égale ou supérieure à 0,6 m2) est le plus indiqué.",
+"english": "Lighting with large ceiling lights or pendants (rectangular or round, whose surface is equal to or greater than 0.6 m2) is the most suitable.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4917,
+"ref": "REF-01207",
+"subject": "glare-free lighting",
+"definition": "Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "augmente le risque de chute",
+"role": "finding",
+"setting": "buildings in general",
+"where": "Éblouissement, PDF p. 32",
+"quote": "Les personnes avec une déficience visuelle sont particulièrement sensibles à l’éblouissement. Il rend difficile l’orientation et la reconnaissance des visages, des obstacles et des panneaux d’information et augmente le risque de chute.",
+"english": "People with a visual impairment are particularly sensitive to dazzle. It makes orientation and the recognition of faces, obstacles and information signs difficult and increases the risk of falling.",
+"groups": [
+"BLIND (named_in_text): personnes avec une déficience visuelle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4918,
+"ref": "REF-01207",
+"subject": "glare-free lighting",
+"definition": "Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "l’UGR n’est pas un indice fiable",
+"role": "finding",
+"setting": "dazzle reckoned by the unified glare rating (UGR), in homes for old people",
+"where": "Éblouissement, PDF p. 32",
+"quote": "Dans le contexte des EMS, l’UGR n’est pas un indice fiable, car il est calculé pour une position fixe dans la pièce, ce qui ne correspond pas à l’utilisation des espaces de vie en EMS.",
+"english": "In the setting of nursing homes the UGR is not a reliable index, since it is calculated for a fixed position in the room, which does not match the way the living spaces of nursing homes are used.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4919,
+"ref": "REF-01207",
+"subject": "low-reflection surface",
+"definition": "A floor, wall, furniture or glass surface that does not mirror images or throw back glare.",
+"value": "ne devrait pas dépasser une valeur de 15 GU",
+"role": "claim",
+"setting": "floors, walls, signs and furniture in places where old people and people who see badly live; gloss is given in gloss units (GU)",
+"where": "Brillance, PDF p. 33",
+"quote": "Les surfaces des sols, des murs, des éléments de signalisation et du mobilier doivent donc être mates ou mates ternes. La brillance se mesure en unités de brillance (gloss units, GU) et ne devrait pas dépasser une valeur de 15 GU.",
+"english": "The surfaces of floors, walls, signs and furniture must therefore be matt or dull matt. Gloss is measured in gloss units (GU) and should not exceed a value of 15 GU.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4920,
+"ref": "REF-01207",
+"subject": "low-reflection surface",
+"definition": "A floor, wall, furniture or glass surface that does not mirror images or throw back glare.",
+"value": "les reflets peuvent créer des illusions et compliquer l’orientation",
+"role": "finding",
+"setting": "places for people with neurocognitive disorders",
+"where": "Brillance, PDF p. 33",
+"quote": "Dans les lieux qui accueillent des personnes avec des troubles neurocognitifs, les reflets peuvent créer des illusions et compliquer l’orientation. Des silhouettes se reflétant sur les surfaces ou le passage d’ombres risquent d’augmenter la confusion.",
+"english": "In places that receive people with neurocognitive disorders, reflections can create illusions and complicate orientation. Silhouettes mirrored on surfaces or the passing of shadows may increase confusion.",
+"groups": [
+"DEM (named_in_text): troubles neurocognitifs"
+]
+},
+{
+"id": 4921,
+"ref": "REF-01207",
+"subject": "trial by a representative group of users",
+"definition": "A solution or rule is tried or approved by a group of disabled people with different disabilities before it is used.",
+"value": "avec la participation de personnes malvoyantes, sensibles à l’éblouissement",
+"role": "claim",
+"setting": "lights tried in the place itself before they are chosen, in homes for old people",
+"where": "Essais de luminaires, PDF p. 35",
+"quote": "Ce test devrait être conduit avec la participation de personnes malvoyantes, sensibles à l’éblouissement, et des décideurs portant des lunettes de simulation.",
+"english": "This test should be conducted with the participation of people who see badly, who are sensitive to dazzle, and of decision-makers wearing simulation glasses.",
+"groups": [
+"BLIND (named_in_text): personnes malvoyantes"
+]
+},
+{
+"id": 4922,
+"ref": "REF-01207",
+"subject": "dimmable lighting",
+"definition": "Artificial lighting whose brightness the users of a room can adjust.",
+"value": "régler le niveau d’éclairement selon les occupations du résident",
+"role": "claim",
+"setting": "private rooms of people who see badly; they should try lamps of different strength and colour first",
+"where": "Essais de luminaires, PDF p. 35",
+"quote": "L’installation de variateurs permettra de régler le niveau d’éclairement selon les occupations du résident.",
+"english": "Fitting dimmers will make it possible to set the light level according to what the resident is doing.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4923,
+"ref": "REF-01207",
+"subject": "individual task lighting",
+"definition": "A lamp at a single workplace that its user controls.",
+"value": "un éclairage d’appoint, comme par exemple une lampe de travail",
+"role": "claim",
+"setting": "tasks that need much light, in homes for old people",
+"where": "Essais de luminaires, PDF p. 35",
+"quote": "Pour accomplir des tâches précises nécessitant un fort niveau d’éclairement, un éclairage d’appoint, comme par exemple une lampe de travail, constitue un complément indispensable à l’éclairage ambiant.",
+"english": "To carry out precise tasks that need a high light level, an extra light, for example a work lamp, is an indispensable complement to the ambient lighting.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4924,
+"ref": "REF-01207",
+"subject": "indirect lighting",
+"definition": "Lighting whose source is not seen directly.",
+"value": "Privilégier l’éclairage indirect",
+"role": "claim",
+"setting": "homes for old people; recommended, not required",
+"where": "Contrôler l’éblouissement et l’homogénéité, PDF p. 35",
+"quote": "Privilégier l’éclairage indirect ou des luminaires de grande superficie",
+"english": "Prefer indirect lighting or large luminaires",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4925,
+"ref": "REF-01207",
+"subject": "glare-free lighting",
+"definition": "Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "Pas de vue directe sur la source de lumière",
+"role": "claim",
+"setting": "homes for old people; above all with LED",
+"where": "Contrôler l’éblouissement et l’homogénéité, PDF p. 35",
+"quote": "Pas de vue directe sur la source de lumière, en particulier avec les LED, protéger de l’éblouissement avec des diffuseurs opalescents ou microprismatiques ; # Pas de sources lumineuses ponctuelles comme les spots ou les downlights",
+"english": "No direct view of the light source, especially with LEDs, protect against dazzle with opal or microprismatic diffusers ; # No point light sources such as spots or downlights",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4926,
+"ref": "REF-01207",
+"subject": "glare-free lighting",
+"definition": "Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "protéger de l’éblouissement les personnes alitées",
+"role": "claim",
+"setting": "people lying in bed, in therapy or in an armchair that tips back",
+"where": "Contrôler l’éblouissement et l’homogénéité, PDF p. 35",
+"quote": "Veiller à protéger de l’éblouissement les personnes alitées (par exemple dans leur chambre ou lors de bains thérapeutiques ou de traitements de physiothérapie ou en fauteuil relax) si les sources lumineuses se situent dans l’axe de leur regard.",
+"english": "Take care to protect from dazzle people who are lying down (for example in their room or during therapeutic baths or physiotherapy or in a reclining chair) if the light sources are in the line of their gaze.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4927,
+"ref": "REF-01207",
+"subject": "contrast of furniture and fittings with what is behind them",
+"definition": "Furniture, posts, buttons and other objects differ in colour or lightness from what is behind them, so that they are found by sight and not walked into.",
+"value": "un contraste de clarté fasse ressortir les différentes surfaces de couleur",
+"role": "claim",
+"setting": "coloured surfaces, in weak light or for people who tell colours apart badly",
+"where": "Pas de contraste de couleur sans contraste de clarté, PDF p. 38",
+"quote": "Dans les conditions de faible luminosité ou si une personne distingue mal les couleurs, il faut s’assurer qu’un contraste de clarté fasse ressortir les différentes surfaces de couleur.",
+"english": "In conditions of weak light or if a person tells colours apart badly, it must be made sure that a contrast of lightness makes the different coloured surfaces stand out.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4928,
+"ref": "REF-01207",
+"subject": "contrast with their background",
+"definition": "Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"value": "VRL de la couleur claire ≥ 6 fois VRL de la couleur foncée",
+"role": "claim",
+"setting": "lettering, written information, warnings of danger and marks on steps; light reflectance value of the light colour against the dark one; the guide says that the Swiss standard SIA 500 and directive SLG 104 ask for a least contrast",
+"where": "Déterminer les contrastes nécessaires, PDF p. 39",
+"quote": "Inscriptions et avertissements de danger VRL de la couleur claire ≥ 6 fois VRL de la couleur foncée Couleur claire : VRL ≥ 60 (0.6) Inscriptions, informations écrites, signalement des marches",
+"english": "Lettering and warnings of danger LRV of the light colour ≥ 6 times LRV of the dark colour Light colour: LRV ≥ 60 (0.6) Lettering, written information, marking of steps",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4929,
+"ref": "REF-01207",
+"subject": "light reflectance value of a surface",
+"definition": "Share of the light falling on one surface that it reflects.",
+"value": "60",
+"unit": "points",
+"comparator": ">=",
+"role": "claim",
+"setting": "lettering, written information, warnings of danger and marks on steps; light reflectance value of the light colour against the dark one; the guide says that the Swiss standard SIA 500 and directive SLG 104 ask for a least contrast; the lighter of the two colours",
+"where": "Déterminer les contrastes nécessaires, PDF p. 39",
+"quote": "Inscriptions et avertissements de danger VRL de la couleur claire ≥ 6 fois VRL de la couleur foncée Couleur claire : VRL ≥ 60 (0.6) Inscriptions, informations écrites, signalement des marches",
+"english": "Lettering and warnings of danger LRV of the light colour ≥ 6 times LRV of the dark colour Light colour: LRV ≥ 60 (0.6) Lettering, written information, marking of steps",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4930,
+"ref": "REF-01207",
+"subject": "contrast of furniture and fittings with what is behind them",
+"definition": "Furniture, posts, buttons and other objects differ in colour or lightness from what is behind them, so that they are found by sight and not walked into.",
+"value": "VRL de la couleur claire ≥ 4 fois VRL de la couleur foncée",
+"role": "claim",
+"setting": "door handles, door frames, switches, push buttons, handrails, the main entrance and guiding marks at the end of a corridor; the lighter colour has a value of at least 60",
+"where": "Déterminer les contrastes nécessaires, PDF p. 39",
+"quote": "Petits objets* ou marquages observés à distance VRL de la couleur claire ≥ 4 fois VRL de la couleur foncée Couleur claire : VRL ≥ 60 (0.6) Poignée de porte, embrasure de porte, interrupteur, bouton-poussoir, main courante, entrée principale d’un bâtiment, éléments de guidage au bout d’un couloir",
+"english": "Small objects* or markings seen from a distance LRV of the light colour ≥ 4 times LRV of the dark colour Light colour: LRV ≥ 60 (0.6) Door handle, door frame, switch, push button, handrail, main entrance of a building, guiding elements at the end of a corridor",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+}
+]

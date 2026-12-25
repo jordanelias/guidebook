@@ -1,0 +1,183 @@
+{
+"E": {
+"ref_id": "REF-01206",
+"linked_slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "FR-92",
+"dry_run": false
+},
+"V": {
+"ref_id": "REF-01207",
+"linked_slug": "visual-impairment-built-environment",
+"local_ref_id": "FR-91",
+"dry_run": false
+},
+"Ec": {
+"ref_id": "REF-01206",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "JAMMES, THIERRY"
+}
+],
+"dry_run": false
+},
+"Vn": {
+"ref_id": "REF-01207",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 721
+},
+"En": {
+"ref_id": "REF-01206",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 562
+},
+"V.c": {
+"candidate_id": "732",
+"dry_run": false
+},
+"V.r": {
+"candidate_id": 732,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01207",
+"suggested_slug": "visual-impairment-built-environment"
+},
+"V.l": {
+"exec_id": 568,
+"ref_id": "REF-01207",
+"changed": true,
+"edge_added": true,
+"candidates": [
+732
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"E.c": {
+"candidate_id": "733",
+"dry_run": false
+},
+"E.r": {
+"candidate_id": 733,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01206",
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"E.l": {
+"exec_id": 569,
+"ref_id": "REF-01206",
+"changed": true,
+"edge_added": true,
+"candidates": [
+733
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"uphf.c": {
+"candidate_id": "734",
+"dry_run": false
+},
+"ifop.c": {
+"candidate_id": "735",
+"dry_run": false
+},
+"apfnote.c": {
+"candidate_id": "736",
+"dry_run": false
+},
+"bpa.c": {
+"candidate_id": "737",
+"dry_run": false
+},
+"cchst.c": {
+"candidate_id": "738",
+"dry_run": false
+},
+"rhf.c": {
+"candidate_id": "739",
+"dry_run": false
+},
+"keroul.c": {
+"candidate_id": "740",
+"dry_run": false
+},
+"uhn.c": {
+"candidate_id": "741",
+"dry_run": false
+},
+"shq.c": {
+"candidate_id": "742",
+"dry_run": false
+},
+"isere.c": {
+"candidate_id": "743",
+"dry_run": false
+},
+"benk.c": {
+"candidate_id": "744",
+"dry_run": false
+},
+"boud.c": {
+"candidate_id": "745",
+"dry_run": false
+},
+"signa.c": {
+"candidate_id": "746",
+"dry_run": false
+},
+"wc.c": {
+"candidate_id": "747",
+"dry_run": false
+},
+"guid.c": {
+"candidate_id": "748",
+"dry_run": false
+},
+"irdpq.c": {
+"candidate_id": "749",
+"dry_run": false
+},
+"lieu.c": {
+"candidate_id": "750",
+"dry_run": false
+},
+"cher.c": {
+"candidate_id": "751",
+"dry_run": false
+},
+"n452": {
+"table": "search_candidates",
+"candidate_id": 452,
+"was": {
+"notes": "Its first slides read, the rest not. Slides of February 2026 on tactile edges for streets without kerbs in Montreal, by co-design. FIRST CANDIDATE for disabled people's own work: read who took part, and look for the full report."
+},
+"now": {
+"notes": "Retrieved again and read whole on 2026-12-25, 28 slides, not judged. A review of 26 papers and two workshops on edges to be felt in streets without kerbs, Montreal. Those who took part: urban designers, engineers, orientation instructors, and associations (among them the association of blind people of Montreal and a group of people with motor disabilities); it does not say how many of them are disabled. Result: none of 15 solutions fits Montreal as it stands; five are to be tested. No measure of its own; it repeats those of Cantin (2017): a kerb of 60 mm, bollards 1 m high at most 1.2 m apart. A report behind the slides is still to be looked for."
+},
+"dry_run": false
+},
+"n453": {
+"table": "search_candidates",
+"candidate_id": 453,
+"was": {
+"notes": "Not read. The companion of REF-01139 for footways, street corners and crossings, by the same two organisations."
+},
+"now": {
+"notes": "Retrieved on 2026-12-25 and not read: 191 pages, too long beside the other sources of that run. The companion of REF-01139 for footways, street corners and crossings, by the same two organisations. FIRST TO READ for streets and people who see badly, in French, as the one large source of a run."
+},
+"dry_run": false
+}
+}

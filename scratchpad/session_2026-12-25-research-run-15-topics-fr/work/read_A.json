@@ -1,0 +1,1005 @@
+[
+{
+"id": 413,
+"ref": "REF-01072",
+"subject": "tactile rib height",
+"definition": "Height of the raised ribs or bars of a directional tactile surface indicator above its base surface.",
+"value": "4",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "ribs of a special guide line laid in the paving: three or four long ribs in the direction of walking, flat, wave-shaped or rounded at the top; four wherever people could come to harm, as on platforms; one end of a recommended range of 4 to 5 mm",
+"where": "3.2 Særlige ledelinjer",
+"quote": "4-5 mm i højden",
+"english": "4-5 mm in height",
+"groups": [
+"BLIND (named_in_text): mennesker med synshandicap"
+]
+},
+{
+"id": 414,
+"ref": "REF-01072",
+"subject": "tactile rib height",
+"definition": "Height of the raised ribs or bars of a directional tactile surface indicator above its base surface.",
+"value": "5",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "ribs of a special guide line laid in the paving: three or four long ribs in the direction of walking, flat, wave-shaped or rounded at the top; four wherever people could come to harm, as on platforms; one end of a recommended range of 4 to 5 mm",
+"where": "3.2 Særlige ledelinjer",
+"quote": "4-5 mm i højden",
+"english": "4-5 mm in height",
+"groups": [
+"BLIND (named_in_text): mennesker med synshandicap"
+]
+},
+{
+"id": 415,
+"ref": "REF-01072",
+"subject": "tactile dome height",
+"definition": "Height of the raised truncated domes, buttons or dots of a warning tactile surface indicator above its base surface.",
+"value": "4",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "round domes of a warning field, 25 to 35 mm across; one end of a recommended range of 4 to 5 mm",
+"where": "3.2 Opmærksomhedsfelter",
+"quote": "4-5 mm i højden",
+"english": "4-5 mm in height",
+"groups": [
+"BLIND (named_in_text): mennesker med synshandicap"
+]
+},
+{
+"id": 416,
+"ref": "REF-01072",
+"subject": "tactile dome height",
+"definition": "Height of the raised truncated domes, buttons or dots of a warning tactile surface indicator above its base surface.",
+"value": "5",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "round domes of a warning field, 25 to 35 mm across; one end of a recommended range of 4 to 5 mm",
+"where": "3.2 Opmærksomhedsfelter",
+"quote": "4-5 mm i højden",
+"english": "4-5 mm in height",
+"groups": [
+"BLIND (named_in_text): mennesker med synshandicap"
+]
+},
+{
+"id": 417,
+"ref": "REF-01072",
+"subject": "Dome Spacing",
+"definition": "Centre-to-centre distance between adjacent truncated domes of a detectable warning surface.",
+"value": "45",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "domes of a warning field, from top to top; a diagonal pattern is preferred to a square one; one end of a recommended range of 45 to 61 mm",
+"where": "3.2 Opmærksomhedsfelter",
+"quote": "45-61 mm indbyrdes afstand fra toppunkt til toppunkt.",
+"english": "45-61 mm mutual distance from top point to top point.",
+"groups": [
+"BLIND (named_in_text): mennesker med synshandicap"
+]
+},
+{
+"id": 418,
+"ref": "REF-01072",
+"subject": "Dome Spacing",
+"definition": "Centre-to-centre distance between adjacent truncated domes of a detectable warning surface.",
+"value": "61",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "domes of a warning field, from top to top; a diagonal pattern is preferred to a square one; one end of a recommended range of 45 to 61 mm",
+"where": "3.2 Opmærksomhedsfelter",
+"quote": "45-61 mm indbyrdes afstand fra toppunkt til toppunkt.",
+"english": "45-61 mm mutual distance from top point to top point.",
+"groups": [
+"BLIND (named_in_text): mennesker med synshandicap"
+]
+},
+{
+"id": 4700,
+"ref": "REF-01072",
+"subject": "width of unbroken even paving",
+"definition": "Width of the band of a way that is paved evenly and without a break, on which wheels run, whatever the free width of the way.",
+"value": "80",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "walking zone of streets, for people who use aids on wheels; the room to meet others comes on top",
+"where": "2.3.1, PDF p. 12",
+"quote": "Gangbane med jævn, men ikke glat, sammenhængende belægning i en bredde på mindst en kørestolsbredde/80 cm + tilstrækkelig bredde til sandsynlige mødesituationer.",
+"english": "A walking zone with even but not slippery, unbroken paving, at least one wheelchair width/80 cm wide, plus enough width for the meetings that are likely.",
+"groups": [
+"MOB (named_in_text): kørestolsbredde"
+]
+},
+{
+"id": 4701,
+"ref": "REF-01072",
+"subject": "circulation route",
+"definition": "Continuous route through a building used for horizontal movement between spaces",
+"value": "Ingen niveauspring, trapper, eller trin",
+"role": "claim",
+"setting": "streets, squares and paths, for people who use aids on wheels",
+"where": "2.3.1, PDF p. 12",
+"quote": "Ingen niveauspring, trapper, eller trin",
+"english": "No jumps in level, stairs or steps",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4702,
+"ref": "REF-01072",
+"subject": "path slope along its length",
+"definition": "Slope of a path or other walking or wheeling surface in the direction of travel, where the path is not built as a ramp.",
+"value": "1:25",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "streets, squares and paths, for people who use aids on wheels",
+"where": "2.3.1, PDF p. 12",
+"quote": "Maksimalt længdefald 40 ‰ /1:25, dog 50 ‰ / 1:20 ved kortere ramper og 100 ‰ / 1:10 ved kantstensramper",
+"english": "Steepest slope along the way 40 ‰ /1:25, but 50 ‰ / 1:20 on shorter ramps and 100 ‰ / 1:10 on kerb ramps",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4703,
+"ref": "REF-01072",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:20",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "streets, squares and paths, for people who use aids on wheels; shorter ramps",
+"where": "2.3.1, PDF p. 12",
+"quote": "Maksimalt længdefald 40 ‰ /1:25, dog 50 ‰ / 1:20 ved kortere ramper og 100 ‰ / 1:10 ved kantstensramper",
+"english": "Steepest slope along the way 40 ‰ /1:25, but 50 ‰ / 1:20 on shorter ramps and 100 ‰ / 1:10 on kerb ramps",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4704,
+"ref": "REF-01072",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:10",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "streets, squares and paths, for people who use aids on wheels; short ramp up a kerb",
+"where": "2.3.1, PDF p. 12",
+"quote": "Maksimalt længdefald 40 ‰ /1:25, dog 50 ‰ / 1:20 ved kortere ramper og 100 ‰ / 1:10 ved kantstensramper",
+"english": "Steepest slope along the way 40 ‰ /1:25, but 50 ‰ / 1:20 on shorter ramps and 100 ‰ / 1:10 on kerb ramps",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4705,
+"ref": "REF-01072",
+"subject": "operable control",
+"definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "Greb og kontakter placeres inden for rækkevidde",
+"role": "claim",
+"setting": "streets and squares, for people who use aids on wheels and for people whose walking, arms or hands are impaired; no height is given",
+"where": "2.3.1, PDF p. 12",
+"quote": "Greb og kontakter placeres inden for rækkevidde",
+"english": "Handles and switches are placed within reach",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"LMB (context): Concerns people with limited use of their hands, who work a control or grip a rail with little force"
+]
+},
+{
+"id": 4706,
+"ref": "REF-01072",
+"subject": "lighting suited to what people need to see",
+"definition": "The light along a way is matched to what people must see there: steps, counters, machines and signs.",
+"value": "Tydelig, velbelyst skiltning",
+"role": "claim",
+"setting": "streets and squares, for people who hear badly",
+"where": "2.3.3, PDF p. 14",
+"quote": "Tydelig, velbelyst skiltning",
+"english": "Clear, well-lit signs",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly"
+]
+},
+{
+"id": 4707,
+"ref": "REF-01072",
+"subject": "visual access to speech",
+"definition": "That a person who lip-reads or watches signing can see the face and hands of the person who speaks or signs.",
+"value": "god belysning, så kommunikation med tegnsprog er muligt",
+"role": "claim",
+"setting": "streets and squares; no light level is given",
+"where": "2.3.3, PDF p. 14",
+"quote": "Generelt god belysning, så kommunikation med tegnsprog er muligt",
+"english": "Good lighting in general, so that people can talk in sign language",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly"
+]
+},
+{
+"id": 4708,
+"ref": "REF-01072",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "Information gives aldrig alene som lydinformation",
+"role": "claim",
+"setting": "streets and squares, for people who hear badly",
+"where": "2.3.3, PDF p. 14",
+"quote": "Information gives aldrig alene som lydinformation",
+"english": "Information is never given as sound alone",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly"
+]
+},
+{
+"id": 4709,
+"ref": "REF-01072",
+"subject": "predictable and legible layout",
+"definition": "Rooms and streets laid out in an order that can be understood and foreseen, each space with a clear use.",
+"value": "Overskuelig og let forståelig indretning",
+"role": "claim",
+"setting": "streets and squares, for people with impaired orientation and reaction, among them cognitive impairment and intellectual disability",
+"where": "2.3.4, PDF p. 14",
+"quote": "Overskuelig og let forståelig indretning af vej- og byrum • Ensartet og genkedelig udformning af trafikale løsninger",
+"english": "Streets and squares laid out so that they can be taken in and easily understood • Traffic solutions made alike and easy to recognise",
+"groups": [
+"ID (context): Concerns people for whom a place or sign that is hard to take in, or meeting fast traffic, is a barrier; the handbook speaks of impaired orientation and reaction, cognitive impairment and intellectual disability"
+]
+},
+{
+"id": 4710,
+"ref": "REF-01072",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"value": "Tydelig (visuel og taktil) adskillelse af fodgængere og kørende trafik",
+"role": "claim",
+"setting": "streets, for people with impaired orientation and reaction",
+"where": "2.3.4, PDF p. 14",
+"quote": "Tydelig (visuel og taktil) adskillelse af fodgængere og kørende trafik",
+"english": "Clear separation, to be seen and felt, of people on foot and moving traffic",
+"groups": [
+"ID (context): Concerns people for whom a place or sign that is hard to take in, or meeting fast traffic, is a barrier; the handbook speaks of impaired orientation and reaction, cognitive impairment and intellectual disability"
+]
+},
+{
+"id": 4711,
+"ref": "REF-01072",
+"subject": "pictogram signage",
+"definition": "Simplified graphic symbols for wayfinding",
+"value": "piktogrammer i stedet for tekst",
+"role": "claim",
+"setting": "streets, for people with impaired orientation and reaction, people who read badly and children",
+"where": "2.3.4, PDF p. 14",
+"quote": "Letforståelig skiltning, bl.a med piktogrammer i stedet for tekst",
+"english": "Signs that are easy to understand, among other things with pictograms instead of text",
+"groups": [
+"ID (context): Concerns people for whom a place or sign that is hard to take in, or meeting fast traffic, is a barrier; the handbook speaks of impaired orientation and reaction, cognitive impairment and intellectual disability"
+]
+},
+{
+"id": 4712,
+"ref": "REF-01072",
+"subject": "landscape greenery",
+"definition": "Trees, beds and other plants in the outdoor space of a site.",
+"value": "undgå eller reducere brugen af beplantning, der afgiver pollen",
+"role": "claim",
+"setting": "planting in streets and squares, for people with allergies",
+"where": "2.3.5, PDF p. 14",
+"quote": "I byrums- og vejdesign er det primære behov for denne gruppe at undgå eller reducere brugen af beplantning, der afgiver pollen.",
+"english": "In the design of streets and urban space the first need of this group is to avoid or reduce planting that gives off pollen."
+},
+{
+"id": 4713,
+"ref": "REF-01072",
+"subject": "controls that can be felt",
+"definition": "Knobs, keys and switches of an appliance or fitting that are found, told apart and worked by touch, and that answer when they are used.",
+"value": "så de kan bruges uden synssansen",
+"role": "claim",
+"setting": "streets and squares; said of people who have some sight left",
+"where": "2.3.6, PDF p. 14",
+"quote": "Greb og kontakter udformes og placeres, så de kan bruges uden synssansen.",
+"english": "Handles and switches are made and placed so that they can be used without sight.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4714,
+"ref": "REF-01072",
+"subject": "trial by a representative group of users",
+"definition": "A solution or rule is tried or approved by a group of disabled people with different disabilities before it is used.",
+"value": "mindst anvendes en gruppe på 10 og gerne 20-30 testpersoner",
+"role": "claim",
+"setting": "a solution in the street other than the one recommended, tried at full size before it is built",
+"where": "1.3, PDF p. 7",
+"quote": "Dette bør ske ved – før etablering – at foretage en afprøvning i 1:1 af den nye løsning med et passende antal testpersoner, der er repræsentative for brugergrupperne. For at skabe et anvendeligt grundlag for vurderingen, bør der mindst anvendes en gruppe på 10 og gerne 20-30 testpersoner, og gruppen bør omfatte mennesker med forskellige funktionsnedsættelser.",
+"english": "This should be done by trying the new solution at full size, 1:1, before it is laid out, with a fitting number of test persons who are representative of the groups of users. To give the judgment a usable ground, a group of at least 10 and preferably 20-30 test persons should be used, and the group should include people with different impairments.",
+"groups": [
+"MOB (context): Concerns disabled people as a whole: plans and works are to be checked for them or by them; people with mobility needs are among them",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"ID (context): Concerns people for whom a place or sign that is hard to take in, or meeting fast traffic, is a barrier; the handbook speaks of impaired orientation and reaction, cognitive impairment and intellectual disability"
+]
+},
+{
+"id": 4715,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "etableres særlige ledelinjer i form af taktile elementer",
+"role": "claim",
+"setting": "large open squares, pedestrian streets and transport terminals; platforms always",
+"where": "2.3.6, PDF p. 18",
+"quote": "Hvor der ikke forekommer naturlige ledelinjer, eller hvor de naturlige ledelinjer på stedet ikke kan benyttes til orientering (f.eks. fordi de ikke fører hen til de væsentlige mål på stedet) etableres særlige ledelinjer i form af taktile elementer. Dette kan f.eks. være nødvendigt på store åbne pladser, i gågader og i trafikterminaler. På perroner anbefales altid særlige ledelinjer.",
+"english": "Where there are no natural guide lines, or where the natural guide lines of the place cannot be used for orientation (for example because they do not lead to the main goals of the place), special guide lines are laid in the form of tactile elements. This may be needed, for example, on large open squares, in pedestrian streets and in transport terminals. On platforms special guide lines are always recommended.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4716,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "ikke være mange forskellige typer ledelinjer inden for et område",
+"role": "claim",
+"setting": "natural and special guide lines joined in one system",
+"where": "2.3.6, PDF p. 19",
+"quote": "Der bør dog ikke være mange forskellige typer ledelinjer inden for et område.",
+"english": "There should not, however, be many different types of guide lines within one area.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4717,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.8",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "walking zone of footways and other ways for people on foot; wider where very many people walk; all kinds of people on foot can meet and pass",
+"where": "3.1.1, PDF p. 20",
+"quote": "1,8 m Alle mødesituationer mellem forskellige typer fodgængere er mulige. 1,5 m Normal bredde af gangbane, der tillader de fleste almindelige mødesituationer",
+"english": "1.8 m All meetings between different types of people on foot are possible. 1.5 m Usual width of a walking zone, which allows most ordinary meetings",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4718,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "walking zone of footways and other ways for people on foot; wider where very many people walk; the usual width, for most meetings",
+"where": "3.1.1, PDF p. 20",
+"quote": "1,8 m Alle mødesituationer mellem forskellige typer fodgængere er mulige. 1,5 m Normal bredde af gangbane, der tillader de fleste almindelige mødesituationer",
+"english": "1.8 m All meetings between different types of people on foot are possible. 1.5 m Usual width of a walking zone, which allows most ordinary meetings",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4719,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.3",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"echo_of": "ISO 21542",
+"setting": "narrowest walking zone recommended, where few people walk; with passing places of 1.8 by 2.0 m",
+"where": "3.1.1, PDF p. 20",
+"quote": "1,3 m Smalleste anbefalede gangbane ved lav trafik. Der bør indlægges mødepladser på 1,8 X 2,0 m pr. 25 m (ISO 21542)",
+"english": "1.3 m Narrowest walking zone recommended where traffic is low. Passing places of 1.8 X 2.0 m should be put in every 25 m (ISO 21542)",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4720,
+"ref": "REF-01072",
+"subject": "interval between passing places",
+"definition": "Length of a path after which a space wide enough for two wheelchair users to pass is provided.",
+"value": "25",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"echo_of": "ISO 21542",
+"setting": "narrowest walking zone recommended, where few people walk; with passing places of 1.8 by 2.0 m; passing places, 1.8 by 2.0 m each, beside a walking zone of 1.3 m",
+"where": "3.1.1, PDF p. 20",
+"quote": "1,3 m Smalleste anbefalede gangbane ved lav trafik. Der bør indlægges mødepladser på 1,8 X 2,0 m pr. 25 m (ISO 21542)",
+"english": "1.3 m Narrowest walking zone recommended where traffic is low. Passing places of 1.8 X 2.0 m should be put in every 25 m (ISO 21542)",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 4719
+}
+]
+},
+{
+"id": 4721,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.0",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "walking zone at single points, for example beside a sign or an entrance step, and the walking part of a path shared with a cycle track",
+"where": "3.1.1, PDF p. 20",
+"quote": "1,0 m Smalleste gangbane i punkter, dvs ud for f.eks. et skilt eller en trappesten Smalleste gangbane i delt sti.",
+"english": "1.0 m Narrowest walking zone at single points, that is, beside for example a sign or an entrance step. Narrowest walking zone on a divided path.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4722,
+"ref": "REF-01072",
+"subject": "width of unbroken even paving",
+"definition": "Width of the band of a way that is paved evenly and without a break, on which wheels run, whatever the free width of the way.",
+"value": "0.8",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "walking zone; the free width between upright limits on both sides is at least 1.0 m all the same",
+"where": "3.1.1, PDF p. 20",
+"quote": "0,8 m Smalleste jævne areal. Der bør altid være mindst 1,0 m fri bredde. (Fri bredde = bredden mellem lodrette begrænsninger til begge sider)",
+"english": "0.8 m Narrowest even area. There should always be at least 1.0 m of free width. (Free width = the width between upright limits on both sides)",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4723,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.0",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "walking zone; the free width between upright limits on both sides is at least 1.0 m all the same; free width between upright limits on both sides, always",
+"where": "3.1.1, PDF p. 20",
+"quote": "0,8 m Smalleste jævne areal. Der bør altid være mindst 1,0 m fri bredde. (Fri bredde = bredden mellem lodrette begrænsninger til begge sider)",
+"english": "0.8 m Narrowest even area. There should always be at least 1.0 m of free width. (Free width = the width between upright limits on both sides)",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4724,
+"ref": "REF-01072",
+"subject": "width of unbroken even paving",
+"definition": "Width of the band of a way that is paved evenly and without a break, on which wheels run, whatever the free width of the way.",
+"value": "80",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "at least one band in the walking zone, not broken by rows of setts or other uneven paving",
+"where": "3.1.1, PDF p. 21",
+"quote": "Der bør i gangbanen være mindst ét sammenhængende jævnt belægningsbånd, ubrudt af chausséstensbånd eller andre ujævne belægninger, med en bredde på mindst 80 cm.",
+"english": "In the walking zone there should be at least one unbroken band of even paving, not interrupted by bands of setts or other uneven paving, at least 80 cm wide.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4725,
+"ref": "REF-01072",
+"subject": "path slope along its length",
+"definition": "Slope of a path or other walking or wheeling surface in the direction of travel, where the path is not built as a ramp.",
+"value": "1:25",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "ordinary footways and walking zones; in hilly places that exist already it cannot be reached everywhere, and other routes that keep it should then be considered and signed; built ramps have rules of their own",
+"where": "3.1.2, PDF p. 22",
+"quote": "Anbefalet maksimal længdehældning på almindelige fortove og gangbaner: 40‰ / 1:25.",
+"english": "Greatest slope recommended along ordinary footways and walking zones: 40‰ / 1:25.",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4726,
+"ref": "REF-01072",
+"subject": "cross slope",
+"definition": "Slope of a walking or wheeling surface at right angles to the direction of travel.",
+"value": "1:40",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "footways and walking zones; a fall to both sides is best but seldom possible in ordinary streets",
+"where": "3.1.2, PDF p. 22",
+"quote": "Maksimalt tværfald: 25‰ / 1:40",
+"english": "Greatest cross slope: 25‰ / 1:40",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4727,
+"ref": "REF-01072",
+"subject": "firm and even path surface",
+"definition": "The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"value": "For stort tværfald er til stor gene",
+"role": "finding",
+"setting": "footways; no figure is tied to the trouble",
+"where": "3.1.2, PDF p. 22",
+"quote": "For stort tværfald er til stor gene for bla. kørestolsbrugere og personer med barnevogne.",
+"english": "Too great a cross slope is a great nuisance to wheelchair users and people with prams, among others.",
+"groups": [
+"MOB (named_in_text): kørestolsbrugere"
+]
+},
+{
+"id": 4728,
+"ref": "REF-01072",
+"subject": "firm and even path surface",
+"definition": "The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"value": "Gangbanen bør være jævn",
+"role": "claim",
+"setting": "walking zone of footways; no value of friction is asked for",
+"where": "3.1.3, PDF p. 22",
+"quote": "Gangbanen bør være jævn, uden at blive glat i regnvejr.",
+"english": "The walking zone should be even, without becoming slippery in rain.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4729,
+"ref": "REF-01072",
+"subject": "slip-resistant surface",
+"definition": "A floor or paving that does not become slippery, wet or dry.",
+"value": "uden at blive glat i regnvejr",
+"role": "claim",
+"setting": "walking zone of footways; no value of friction is asked for",
+"where": "3.1.3, PDF p. 22",
+"quote": "Gangbanen bør være jævn, uden at blive glat i regnvejr.",
+"english": "The walking zone should be even, without becoming slippery in rain.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4730,
+"ref": "REF-01072",
+"subject": "firm and even path surface",
+"definition": "The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"value": "Almindelige kløvede sten er for ujævne",
+"role": "claim",
+"setting": "walking zone; setts that are bush-hammered or flamed will do",
+"where": "3.1.3, PDF p. 22",
+"quote": "Almindelige kløvede sten er for ujævne",
+"english": "Ordinary split stones are too uneven",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4731,
+"ref": "REF-01072",
+"subject": "firm and even path surface",
+"definition": "The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"value": "anbefales ikke på fortove der skal bruges hele året",
+"role": "claim",
+"setting": "paths for recreation; not footways in use all the year",
+"where": "3.1.3, PDF p. 22",
+"quote": "Leret grus eller stenmel til rekreative formål, anbefales ikke på fortove der skal bruges hele året.",
+"english": "Clay-bound gravel or stone dust for recreational purposes; not recommended on footways that are to be used all the year.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4732,
+"ref": "REF-01072",
+"subject": "continuous edge that can be followed",
+"definition": "A wall, border, floor edge or other continuous element that a person can follow with a cane or a foot along a route.",
+"value": "afgrænset i begge sider med en kant med tydelig taktil og farvekontrast",
+"role": "claim",
+"setting": "walking zone of footways",
+"where": "3.1.4, PDF p. 22",
+"quote": "Gangbanen bør være afgrænset i begge sider med en kant med tydelig taktil og farvekontrast.",
+"english": "The walking zone should be bounded on both sides by an edge with clear contrast, to be felt and in colour.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4733,
+"ref": "REF-01072",
+"subject": "continuous edge that can be followed",
+"definition": "A wall, border, floor edge or other continuous element that a person can follow with a cane or a foot along a route.",
+"value": "ikke i sig selv en tryg naturlig ledelinje",
+"role": "claim",
+"setting": "walking zone that runs up to the kerb of a cycle track or road, on less busy footways",
+"where": "3.1.4, PDF p. 22",
+"quote": "Kantstenen udgør dog ikke i sig selv en tryg naturlig ledelinje.",
+"english": "The kerb is not, however, by itself a safe natural guide line.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4734,
+"ref": "REF-01072",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "6",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "kerb between footway and cycle track or road, on less busy footways where the walking zone runs up to the kerb",
+"where": "3.1.4, PDF p. 22",
+"quote": "Kantstensopspring bør være mindst 6 cm.",
+"english": "The upstand of the kerb should be at least 6 cm.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4735,
+"ref": "REF-01072",
+"subject": "width of unbroken even paving",
+"definition": "Width of the band of a way that is paved evenly and without a break, on which wheels run, whatever the free width of the way.",
+"value": "62.5",
+"unit": "cm",
+"comparator": "=",
+"role": "finding",
+"harm": 1,
+"setting": "the Copenhagen footway: concrete slabs in rows between rows of setts, where the slabs lie along the way and setts bound both sides",
+"where": "3.1.5, PDF p. 23",
+"quote": "Den udformning af Københavnerfortovet, hvor fliserne ligger på langs af gangretningen, og den samlede gangbane er afgrænset af chaussésten på begge sider, kan imidlertid give udfordringer for kørestols- og rollatorbrugere, da bredden af det sammenhængende jævne areal i fortovet kun er 62,5 cm mod de anbefalede 80 cm.",
+"english": "That form of the Copenhagen footway in which the slabs lie along the direction of walking, and the whole walking zone is bounded by setts on both sides, can however give trouble to wheelchair and rollator users, since the width of the unbroken even area in the footway is only 62.5 cm against the 80 cm recommended.",
+"groups": [
+"MOB (named_in_text): kørestols- og rollatorbrugere"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": 4724
+}
+]
+},
+{
+"id": 4736,
+"ref": "REF-01072",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"value": "kun anvendes ved lille trafik eller meget snævre pladsforhold",
+"role": "claim",
+"setting": "path divided between people on foot and cyclists at one level",
+"where": "3.1.6, PDF p. 25",
+"quote": "Løsningen bør kun anvendes ved lille trafik eller meget snævre pladsforhold.",
+"english": "The solution should be used only where there is little traffic or very little room.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"ID (context): Concerns people for whom a place or sign that is hard to take in, or meeting fast traffic, is a barrier; the handbook speaks of impaired orientation and reaction, cognitive impairment and intellectual disability"
+]
+},
+{
+"id": 4737,
+"ref": "REF-01072",
+"subject": "width of a tactile dividing strip",
+"definition": "Width of the strip to be felt that divides a way for people on foot from a cycle track or road where there is no raised kerb.",
+"value": "30",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "between the walking and the cycling part of a divided path; for example three rows of split setts",
+"where": "3.1.6, PDF p. 25",
+"quote": "Afgrænsningen mellem gang- og cykeldel bør være mindst 30 cm bred og bestå i et tydeligt taktilt materiale som f.eks. 3 rækker kløvede chaussésten.",
+"english": "The boundary between the walking and the cycling part should be at least 30 cm wide and consist of a material clear to the touch, for example 3 rows of split setts.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4738,
+"ref": "REF-01072",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"value": "bør undgås i byområder",
+"role": "claim",
+"setting": "paths in towns where people on foot and cyclists use the same area with no division",
+"where": "3.1.6, PDF p. 25",
+"quote": "Fællesstier, hvor fodgængere og cyklister deler areal, bør undgås i byområder, da de er utrygge for bl.a. personer, der er blinde og svagsynede, børn, og personer med nedsat orienteringsevne.",
+"english": "Shared paths, where people on foot and cyclists share the area, should be avoided in urban areas, since they feel unsafe to, among others, people who are blind and partially sighted, children, and people with impaired sense of orientation.",
+"groups": [
+"BLIND (named_in_text): personer, der er blinde og svagsynede",
+"ID (named_in_text): personer med nedsat orienteringsevne"
+]
+},
+{
+"id": 4739,
+"ref": "REF-01072",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"value": "problemer for personer som er blinde eller stærkt svagsynede",
+"role": "finding",
+"setting": "shared space: streets where people on foot, those who stay there and drivers share one level with no right of way; drawn from the road directorate's guide of 2013",
+"where": "3.1.7, PDF p. 25",
+"quote": "Personer med bevægehandicap kan opleve forbedret tilgængelighed og profiterer af shared spacebyrummenes sammenhængende og niveaufrie overflader, mens de samme byrum kan give problemer for personer som er blinde eller stærkt svagsynede samt for personer med nedsat orienterings- og reaktionsevne.",
+"english": "People with mobility impairments may find access improved and gain from the unbroken surfaces without steps of shared space, while the same places may give trouble to people who are blind or have very low vision and to people with impaired orientation and reaction.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (named_in_text): personer som er blinde eller stærkt svagsynede",
+"ID (named_in_text): personer med nedsat orienterings- og reaktionsevne"
+]
+},
+{
+"id": 4740,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "tydelig, eventuelt særlig ledelinje i safe space",
+"role": "finding",
+"echo_of": "Dansk Blinde Samfund",
+"setting": "shared space, in the part kept safe for people on foot; the handbook reports what the Danish Association of the Blind recommends",
+"where": "3.1.7, PDF p. 26",
+"quote": "Dansk Blinde Samfund anbefaler en løsning, hvor en tydelig, eventuelt særlig ledelinje i safe space kombineres med steler og andet inventar, der tydeliggør, hvor kørende trafik må være.",
+"english": "The Danish Association of the Blind recommends a solution in which a clear, possibly special, guide line in the safe space is combined with bollards and other street furniture that make plain where moving traffic may be.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4741,
+"ref": "REF-01072",
+"subject": "width of unbroken even paving",
+"definition": "Width of the band of a way that is paved evenly and without a break, on which wheels run, whatever the free width of the way.",
+"value": "80",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "shared space, on one side at least of the guide line in the part kept safe for people on foot",
+"where": "3.1.7, PDF p. 26",
+"quote": "Der bør være et jævnt areal i 80 cms bredde i i hvert fald den ene side af ledelinjen.",
+"english": "There should be an even area 80 cm wide on one side at least of the guide line.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4742,
+"ref": "REF-01072",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"value": "kan nedsætte tilgængeligheden på et fortov",
+"role": "finding",
+"setting": "clothes rails, sandwich boards, chairs and tables put out by shopkeepers on a footway that is otherwise right",
+"where": "3.1.9, PDF p. 27",
+"quote": "Inventar der opstilles af butiksejere og andre private interessenter, f.eks. tøjstativer, sandwichskilte og stole og borde til udeservering, kan nedsætte tilgængeligheden på et fortov, som i øvrigt er korrekt udført.",
+"english": "Furniture put out by shopkeepers and other private parties, such as clothes rails, sandwich boards and chairs and tables for serving outdoors, can lower the accessibility of a footway that is otherwise correctly built.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4743,
+"ref": "REF-01072",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "5",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "kerb that rises beside the walking zone, for example towards a planted bed, used as a natural guide line",
+"where": "3.2.1, PDF p. 28",
+"quote": "En opadgående kantsten med et opspring på mindst 5 cm.",
+"english": "A kerb that rises, with an upstand of at least 5 cm.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4744,
+"ref": "REF-01072",
+"subject": "continuous edge that can be followed",
+"definition": "A wall, border, floor edge or other continuous element that a person can follow with a cane or a foot along a route.",
+"value": "En nedadgående kantsten anbefales ikke som ledelinje",
+"role": "claim",
+"setting": "kerb that falls towards the road",
+"where": "3.2.1, PDF p. 28",
+"quote": "En nedadgående kantsten anbefales ikke som ledelinje, da brug af denne forudsætter, at stokken føres ud over kantstenen, med risiko for at ramme kørende trafikanter.",
+"english": "A kerb that falls is not recommended as a guide line, since using it requires the cane to be moved out over the kerb, with a risk of striking moving traffic.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4745,
+"ref": "REF-01072",
+"subject": "width of unbroken even paving",
+"definition": "Width of the band of a way that is paved evenly and without a break, on which wheels run, whatever the free width of the way.",
+"value": "80",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "the Copenhagen footway (slabs between rows of setts) used as a natural guide line",
+"where": "3.2.1, PDF p. 28",
+"quote": "Københavnerfortovet bør altid udføres, så der er mindst ét sammenhængende langsgående bånd på 80 cm jævn belægning, se 3.1.1",
+"english": "The Copenhagen footway should always be laid so that there is at least one unbroken band along it of 80 cm of even paving, see 3.1.1",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4746,
+"ref": "REF-01072",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "i kontrastfarve til den omgivende belægning",
+"role": "claim",
+"setting": "guide lines, warning fields and direction fields",
+"where": "3.2.2, PDF p. 29",
+"quote": "Taktilelementer bør være i kontrastfarve til den omgivende belægning.",
+"english": "Tactile elements should be in a colour that contrasts with the paving around them.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4747,
+"ref": "REF-01072",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "metoden ikke særlig egnet",
+"role": "finding",
+"setting": "contrast reckoned as the difference of two light reflectance values, on dark outdoor paving",
+"where": "3.2.2, PDF p. 29",
+"quote": "Imidlertid er metoden ikke særlig egnet til at måle kontrast mellem forskellige flader, der ligger i den lave ende af skalaen, som udendørs belægninger typisk gør.",
+"english": "However, the method is not very well suited to measuring contrast between surfaces that lie at the low end of the scale, as outdoor pavings typically do.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4748,
+"ref": "REF-01072",
+"subject": "LRV contrast",
+"definition": "Light Reflectance Value difference between adjacent surfaces",
+"value": "30",
+"unit": "points",
+"comparator": ">=",
+"role": "finding",
+"echo_of": "ISO 21542:2012",
+"setting": "tactile paving against the paving around it, by the difference of two light reflectance values or by Michelson's formula (difference divided by sum, as a percentage), which suits dark outdoor paving better; the handbook lays down no contrast of its own and refers to ISO 21542, the European rail rule and EN 16584",
+"where": "3.2.2, PDF p. 29",
+"quote": "ISO 21542:2012 anbefaler denne metode, idet der anbefales en forskel på mindst 30 point. Imidlertid er metoden ikke særlig egnet til at måle kontrast mellem forskellige flader, der ligger i den lave ende af skalaen, som udendørs belægninger typisk gør. Her kan i stedet anvendes Michelsons metode, hvor tallene indsættes i flg. formel: LRV1 −LRV2 LRV1 + LRV2 X 100% I begge tilfælde anbefales en kontrast på mindst 30 point.",
+"english": "ISO 21542:2012 recommends this method, in that a difference of at least 30 points is recommended. However, the method is not very well suited to measuring contrast between different surfaces that lie at the low end of the scale, as outdoor pavings typically do. Here Michelson's method can be used instead, where the figures are put into the following formula: LRV1 −LRV2 LRV1 + LRV2 X 100% In both cases a contrast of at least 30 points is recommended.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4749,
+"ref": "REF-01072",
+"subject": "slip-resistant surface",
+"definition": "A floor or paving that does not become slippery, wet or dry.",
+"value": "skridsikre, også i fugtigt vejr eller snevejr",
+"role": "claim",
+"setting": "tactile elements made of metal",
+"where": "3.2.3, PDF p. 29",
+"quote": "At elementerne er skridsikre, også i fugtigt vejr eller snevejr.",
+"english": "That the elements are slip-resistant, in damp weather and in snow as well.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4750,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "altid anvendes 4 ribber på steder med høj risiko for personskade",
+"role": "claim",
+"setting": "special guide lines; three or four long ribs elsewhere",
+"where": "3.2.4, PDF p. 30",
+"quote": "Der bør altid anvendes 4 ribber på steder med høj risiko for personskade, som f.eks. togperroner.",
+"english": "4 ribs should always be used in places with a high risk of injury to persons, such as railway platforms.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4751,
+"ref": "REF-01072",
+"subject": "tactile guide strip width",
+"definition": "Width of a strip of ribbed paving that a blind person follows with cane or foot.",
+"value": "26",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "special guide line, measured to the outer side of the ribs; of four ribs",
+"where": "3.2.4, PDF p. 30",
+"quote": "Mindste bredde til yderside af ribberne 26 cm ved 4 ribber og 20 cm ved 3 ribber.",
+"english": "Least width to the outer side of the ribs 26 cm with 4 ribs and 20 cm with 3 ribs.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4752,
+"ref": "REF-01072",
+"subject": "tactile guide strip width",
+"definition": "Width of a strip of ribbed paving that a blind person follows with cane or foot.",
+"value": "20",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "special guide line, measured to the outer side of the ribs; of three ribs",
+"where": "3.2.4, PDF p. 30",
+"quote": "Mindste bredde til yderside af ribberne 26 cm ved 4 ribber og 20 cm ved 3 ribber.",
+"english": "Least width to the outer side of the ribs 26 cm with 4 ribs and 20 cm with 3 ribs.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4755,
+"ref": "REF-01072",
+"subject": "free space beside a tactile guide strip",
+"definition": "Distance on one side of a tactile guide strip within which no furniture, sign or other object stands.",
+"value": "80",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "special guide line in the walking zone: even paving free of furniture, signs and the like; on one side of the line",
+"where": "2.3.6, PDF p. 18",
+"quote": "Der bør være en fri bredde på mindst 80 cm på den ene side af ledelinjen og 50 cm på den anden side med jævn belægning og fri for inventar, skilte m.m.",
+"english": "There should be a free width of at least 80 cm on one side of the guide line and 50 cm on the other side with even paving and free of furniture, signs etc.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4756,
+"ref": "REF-01072",
+"subject": "free space beside a tactile guide strip",
+"definition": "Distance on one side of a tactile guide strip within which no furniture, sign or other object stands.",
+"value": "50",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "special guide line in the walking zone: even paving free of furniture, signs and the like; on the other side of the line",
+"where": "2.3.6, PDF p. 18",
+"quote": "Der bør være en fri bredde på mindst 80 cm på den ene side af ledelinjen og 50 cm på den anden side med jævn belægning og fri for inventar, skilte m.m.",
+"english": "There should be a free width of at least 80 cm on one side of the guide line and 50 cm on the other side with even paving and free of furniture, signs etc.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+}
+]

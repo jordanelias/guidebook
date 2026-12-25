@@ -1,0 +1,35 @@
+{
+ "rows": [
+  {
+   "id": 4978,
+   "ok": true
+  },
+  {
+   "id": 4986,
+   "ok": true
+  },
+  {
+   "id": 4987,
+   "ok": true
+  },
+  {
+   "id": 4989,
+   "ok": true
+  },
+  {
+   "id": 5050,
+   "ok": true
+  },
+  {
+   "id": 5053,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "Empty, but the order forbids the same thing by the same name in Art. 1, 5° Ressauts: « Les pentes comportant plusieurs ressauts successifs, dits « pas-d'âne », sont interdites. » The sheet lists this order as its first reference and says 'sont interdits' as of a standing ban, where its neighbouring demands say 'interdire' and 'doivent être proscrites'. The order's words are about slopes with successive ledges on public ways; the sheet itself does not cite 5°, so the link is inferred from the shared term and ban.",
+     "correct": "Arrêté du 15 janvier 2007"
+    }
+   ]
+  }
+ ]
+}

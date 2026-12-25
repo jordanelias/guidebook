@@ -1,0 +1,294 @@
+{
+ "rows": [
+  {
+   "id": 4753,
+   "ok": true
+  },
+  {
+   "id": 4754,
+   "ok": true
+  },
+  {
+   "id": 4759,
+   "ok": true
+  },
+  {
+   "id": 4760,
+   "ok": true
+  },
+  {
+   "id": 4761,
+   "ok": true
+  },
+  {
+   "id": 4762,
+   "ok": true
+  },
+  {
+   "id": 4763,
+   "ok": true
+  },
+  {
+   "id": 4764,
+   "ok": true
+  },
+  {
+   "id": 4765,
+   "ok": true
+  },
+  {
+   "id": 4766,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The 80-90 cm is the total width across the ribs (den samlede bredde), not a depth along the way the field points. It is a depth only for a person who walks along the footway and meets the field from the side (3.2.6, p. 33: the ribs point across the direction of walking). Filed under a depth 'in the direction of travel' without this, the figure reads as the wrong side of the field.",
+     "correct": "direction field: ribs side by side that show the way to a crossing or bus stop; the total width across the ribs, which a person walking along the footway crosses; the length depends on the place"
+    }
+   ]
+  },
+  {
+   "id": 4767,
+   "ok": true
+  },
+  {
+   "id": 4768,
+   "ok": true
+  },
+  {
+   "id": 4769,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The drawing gives 1.0 m as the least, but the text of the same section (p. 36) ties the reduction to 1.0 m to narrower crossings (3.0 m in place of the recommended 3.5 m). The condition is left out.",
+     "correct": "part of the kerb level with the road at a signalled crossing, for wheelchair and rollator users; the least, which the text allows at crossings 3.0 m wide in place of the recommended 3.5 m"
+    }
+   ]
+  },
+  {
+   "id": 4770,
+   "ok": true
+  },
+  {
+   "id": 4771,
+   "ok": true
+  },
+  {
+   "id": 4772,
+   "ok": true
+  },
+  {
+   "id": 4773,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The words are the caption of a photograph from Aarhus and describe what stands there; the handbook's own request is in drawing 3.19 (p. 35), a supplementary post for the push button at the level kerb (see missing).",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 4774,
+   "ok": true
+  },
+  {
+   "id": 4775,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Does not say which field (a warning field, not the direction field that also lies on the island), nor that the two ends are two levels: figure 3.15 (p. 32) gives 90 cm as recommended and 80 cm as minimum before a crossing.",
+     "correct": "warning field on the refuge island of a signalled crossing, on both sides of it; 90 cm recommended, 80 cm the least (figure 3.15)"
+    }
+   ]
+  },
+  {
+   "id": 4776,
+   "ok": true
+  },
+  {
+   "id": 4777,
+   "ok": true
+  },
+  {
+   "id": 4778,
+   "ok": true
+  },
+  {
+   "id": 4779,
+   "ok": true
+  },
+  {
+   "id": 4780,
+   "ok": true
+  },
+  {
+   "id": 4781,
+   "ok": true
+  },
+  {
+   "id": 4782,
+   "ok": true
+  },
+  {
+   "id": 4783,
+   "ok": true
+  },
+  {
+   "id": 4784,
+   "ok": true
+  },
+  {
+   "id": 4785,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The row is about a crossing laid on a raised part of the road, which spares wheelchair users two kerb ramps. The subject is by its definition a ramp, lift or similar beside a stair or step; there is no stair and no alternative beside one here.",
+     "correct": "a subject for a street crossing raised to the level of the footway (none in the files read has this meaning)"
+    }
+   ]
+  },
+  {
+   "id": 4786,
+   "ok": true
+  },
+  {
+   "id": 4787,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Does not say that the figure is the width of the direction fields. The next item of the same list gives a warning field of the same 80-90 cm at the lowered kerb, so the row cannot be told from it.",
+     "correct": "direction fields at a bypass for cyclists who turn right at a signalled junction: width of the field, which lies at right angles to the direction of walking on the footway and parallel with the crossings on the island"
+    }
+   ]
+  },
+  {
+   "id": 4788,
+   "ok": true
+  },
+  {
+   "id": 4789,
+   "ok": true
+  },
+  {
+   "id": 4790,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out where the kerb is to be 6 cm: only at the direction field. At the warning field of the same crossing the kerb is lowered to the level of the cycle path (rows 4788 and 4789).",
+     "correct": "bypass for cyclists who turn right at a signalled junction; at the direction field, beside the part of the kerb lowered to the level of the cycle path"
+    }
+   ]
+  },
+  {
+   "id": 4791,
+   "ok": true
+  },
+  {
+   "id": 4792,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "Section 3.3.11 is about a crossing without signals or marked crossing, where people on foot give way; it is laid with the whole crossing at road level and no direction field. The subject is by its definition a crossing with one level part and one part with a kerb a cane can find, which this one lacks.",
+     "correct": "a subject for a place to cross without a marked crossing, where people on foot give way (none in the files read has this meaning)"
+    }
+   ]
+  },
+  {
+   "id": 4798,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "3.3.1, Figur 3.19",
+   "page": 35,
+   "quote": "Supplerende stander for tvunget fodgængertryk, så kørestolsbrugere kan placere sig ud for 0-kantstenen.",
+   "what": "Supplementary post with push button at the level kerb, so that wheelchair users can wait there: the handbook's own request behind the Aarhus photograph of row 4773."
+  },
+  {
+   "clause": "3.3.1, Figur 3.19",
+   "page": 35,
+   "quote": "Opmærksomhedsfeltet etableres ud for den del af kantstenen, der har et opspring lavere end 6 cm.",
+   "what": "Warning field wherever the kerb rises less than 6 cm; it stands in for the kerb for people who are blind or have very low vision."
+  },
+  {
+   "clause": "3.3.1, Figur 3.19",
+   "page": 35,
+   "quote": "Retningsfeltet afsluttes ved facade eller bagkant af gangbane.",
+   "what": "The direction field runs on to the building front or the back edge of the walking zone, so that people who are blind find the sound signal (its width there, 80-90 cm, has only the general row 4766)."
+  },
+  {
+   "clause": "3.2.5, Figur 3.15",
+   "page": 32,
+   "quote": "Foran fodgængerfelt, se også 3.3.1 90 cm X 150 cm 80 cm X 100 cm",
+   "what": "Second measure of the warning field before a crossing: 150 cm recommended, 100 cm least, beside the depth of 90 and 80 cm."
+  },
+  {
+   "clause": "3.2.5, Figur 3.15",
+   "page": 32,
+   "quote": "Ved busstoppested, se også 3.4 90 X 90 cm 80 X 80 cm",
+   "what": "Warning field at a bus stop: 90 by 90 cm recommended, 80 by 80 cm least; drawing 3.37 (p. 47) asks for 90 by 90 cm at the front door of the first bus, with a direction field 90 cm wide."
+  },
+  {
+   "clause": "3.2.4",
+   "page": 31,
+   "quote": "C: Knæk med opmærksomhedsfelt hvis vinklen er større end 450.",
+   "what": "Where a guide line bends by more than 45 degrees a warning field is laid at the bend; below 45 degrees none. (The text layer prints the degree sign as 0.)"
+  },
+  {
+   "clause": "3.3.4",
+   "page": 38,
+   "quote": "I disse tilfælde skal der etableres helle mellem cykelsti og kørebane, og lydsignalet placeres på hellen.",
+   "what": "Duty: where cars have a signal and cyclists have none, an island is laid between cycle path and road and the sound signal stands on the island."
+  },
+  {
+   "clause": "3.3.5",
+   "page": 39,
+   "quote": "I denne løsning er en højt placeret lydgiver kombineret med en lavt placeret pilottone/orienteringslyd og ”trykknap for blinde”.",
+   "what": "The arrangement of a sound signal ranked best: sounder placed high, locating tone placed low and a push button for blind people; only the locating tone sounds all the time."
+  },
+  {
+   "clause": "3.3.7",
+   "page": 42,
+   "quote": "Hvis det ikke er muligt at etablere overkørsel, bør tilgængeligheden for kørestolsbrugere sikres ved at etablere ramper mellem fortovs- og kørebane/cykelstiniveau. Rampens længdefald bør højst være 100 ‰",
+   "what": "Side road that gives way, where the footway cannot be carried on: ramps for wheelchair users, slope at most 100 per mille (1:10)."
+  },
+  {
+   "clause": "3.3.7",
+   "page": 42,
+   "quote": "Der bør etableres en taktil markering langs kantstenen, f.eks. 3 rækker chaussésten, ud for 0-kantstenen.",
+   "what": "Side road that gives way: marking to be felt along the level kerb, for example three rows of setts."
+  },
+  {
+   "clause": "3.3.9",
+   "page": 44,
+   "quote": "Opmærksomhedsfeltet placeres i fodgængerfeltets fulde bredde, og retningsfeltet bag dette.",
+   "what": "Crossing on a raised part of the road: no raised kerb is possible at the direction field, so the warning field takes the full width of the crossing (row 4784 holds this for the divided path only)."
+  },
+  {
+   "clause": "3.3.10",
+   "page": 45,
+   "quote": "Fodgængerfelt på tværs af cykelstien",
+   "what": "Bypass for cyclists: a marked crossing over the cycle path; the same list asks for a sound beacon with direction indicator at the direction fields of the signalled part."
+  },
+  {
+   "clause": "3.3.11",
+   "page": 46,
+   "quote": "Løsningen kan imidlertid målrettes kørestols- og rollatorbrugere og udføres med hele krydsningen i kørebaneniveau. I siden etableres rampe og opmærksomhedsfelt men intet retningsfelt.",
+   "what": "Crossing without a marked crossing, meant for wheelchair and rollator users: whole crossing at road level, ramp and warning field at the side, no direction field."
+  },
+  {
+   "clause": "3.4, Figur 3.37 C",
+   "page": 47,
+   "quote": "Niveaufri adgang fra cykelsti til midterhelle, enten ved lokalt nedsænket kantsten, eller ved at adskille cykelsti og bushelle med en taktil kant, f.eks. 3 rækker chaussésten.",
+   "what": "Bus stop with an island beside a cycle path: step-free access from cycle path to island, by a lowered kerb or an edge to be felt."
+  }
+ ]
+}

@@ -1,0 +1,1088 @@
+[
+{
+"id": 4931,
+"ref": "REF-01207",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "VRL de la couleur claire ≥ 2 fois VRL de la couleur foncée",
+"role": "claim",
+"setting": "wall against floor, door leaf against wall, table top against floor; the lighter colour has a value of at least 60",
+"where": "Déterminer les contrastes nécessaires, PDF p. 39",
+"quote": "Contrastes entre des surfaces VRL de la couleur claire ≥ 2 fois VRL de la couleur foncée Couleur claire : VRL ≥ 60 (0.6) Contraste entre un mur et le sol, entre le battant d’une porte et le mur, entre le plateau d’une table et le sol",
+"english": "Contrasts between surfaces LRV of the light colour ≥ 2 times LRV of the dark colour Light colour: LRV ≥ 60 (0.6) Contrast between a wall and the floor, between the leaf of a door and the wall, between a table top and the floor",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4932,
+"ref": "REF-01207",
+"subject": "surface pattern",
+"definition": "A repeated visible figure on a floor, wall, grille, board or fabric.",
+"value": "Trop de contrastes créent de la confusion",
+"role": "claim",
+"setting": "homes for old people",
+"where": "Utilisation d’un Colorimètre, PDF p. 41",
+"quote": "Trop de contrastes créent de la confusion. N’utiliser les contrastes que comme supports d’information",
+"english": "Too many contrasts create confusion. Use contrasts only to carry information",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4933,
+"ref": "REF-01207",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"value": "préserver des références visuelles avec l’extérieur",
+"role": "claim",
+"setting": "corridors and lounges of homes for old people; best a garden or patio seen from one side of the building only",
+"where": "Relation de l’intérieur vers l’extérieur, PDF p. 44",
+"quote": "Les couloirs et les salons devraient préserver des références visuelles avec l’extérieur. Un patio ou un jardin visible depuis un seul côté du bâtiment, peut ainsi servir de point de repère lorsqu’on se déplace à l’intérieur",
+"english": "Corridors and lounges should keep visual references to the outside. A patio or garden visible from one side of the building only can thus serve as a landmark when moving about inside",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4934,
+"ref": "REF-01207",
+"subject": "contrast with the door frame",
+"definition": "A door, or its handle, differs in colour from what is around it, so that it is found by sight.",
+"value": "accentuées avec un contraste élevé et l’apport d’éclairage",
+"role": "claim",
+"setting": "bedroom doors, toilet doors and other important entrances in homes for old people",
+"where": "Couleur et contraste comme supports d’information, PDF p. 44",
+"quote": "Les portes des chambres, des toilettes et des autres accès importants seront accentuées avec un contraste élevé et l’apport d’éclairage.",
+"english": "The doors of bedrooms, toilets and other important entrances will be brought out with high contrast and added lighting.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4935,
+"ref": "REF-01207",
+"subject": "visual cue to the use of a space",
+"definition": "A picture, notice or label that shows what a space or device is for and how it is used.",
+"value": "Des codes de couleurs peuvent être utilisés pour différencier les étages",
+"role": "claim",
+"setting": "colours that tell the floors of a building apart; a theme with pictures for each floor helps further",
+"where": "Couleur et contraste comme supports d’information, PDF p. 44",
+"quote": "Des codes de couleurs peuvent être utilisés pour différencier les étages. Ils doivent pouvoir être distingués par des personnes malvoyantes ou daltoniennes",
+"english": "Colour codes can be used to tell the floors apart. It must be possible for people who see badly or are colour-blind to distinguish them",
+"groups": [
+"BLIND (named_in_text): personnes malvoyantes",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4936,
+"ref": "REF-01207",
+"subject": "contrast with the door frame",
+"definition": "A door, or its handle, differs in colour from what is around it, so that it is found by sight.",
+"value": "seules les portes importantes pour eux se distinguent",
+"role": "claim",
+"setting": "doors that residents do not need, in the colour of the wall (a home in Stuttgart)",
+"where": "Couleur et contraste comme supports d’information, PDF p. 45",
+"quote": "La porte de couleur attire l’attention tandis que la porte de service se confond avec le mur. Les résidents trouveront leur chambre plus facilement si seules les portes importantes pour eux se distinguent",
+"english": "The coloured door draws attention while the service door blends into the wall. Residents will find their room more easily if only the doors that matter to them stand out",
+"groups": [
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4937,
+"ref": "REF-01207",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "difficile d’estimer les dimensions de la pièce, de distinguer le sol du mur",
+"role": "finding",
+"setting": "bathroom with the same tiles on floor and walls",
+"where": "Couleur et contraste comme supports d’information, PDF p. 45",
+"quote": "Carrelage identique au sol et aux murs : difficile d’estimer les dimensions de la pièce, de distinguer le sol du mur et de repérer les installations.",
+"english": "The same tiles on floor and walls: hard to judge the size of the room, to tell the floor from the wall and to find the fittings.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4938,
+"ref": "REF-01207",
+"subject": "visual contrast on tread nosings",
+"definition": "The edge of each step stands out from the tread by its lightness or colour.",
+"value": "Les nez de marche des escaliers sont contrastés",
+"role": "claim",
+"setting": "stairs in homes for old people",
+"where": "Augmenter la sécurité, PDF p. 46",
+"quote": "Les nez de marche des escaliers sont contrastés, tout comme les mains courantes installées des deux côtés.",
+"english": "The nosings of the stairs are contrasted, as are the handrails fitted on both sides.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4939,
+"ref": "REF-01207",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "mains courantes installées des deux côtés",
+"role": "claim",
+"setting": "stairs in homes for old people",
+"where": "Augmenter la sécurité, PDF p. 46",
+"quote": "Les nez de marche des escaliers sont contrastés, tout comme les mains courantes installées des deux côtés.",
+"english": "The nosings of the stairs are contrasted, as are the handrails fitted on both sides.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4940,
+"ref": "REF-01207",
+"subject": "glazing marking height",
+"definition": "Height above the floor of the marking that makes a transparent door leaf or wall visible.",
+"value": "1.40 to 1.60",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "glass doors and transparent walls; marks in light and dark colours together, so that they are seen against any background; they cover at least half of the band",
+"where": "Augmenter la sécurité, PDF p. 46",
+"quote": "Leur visibilité doit être accentuée par un marquage opaque de couleurs claire et foncée qui couvrira au moins la moitié de la surface de la zone comprise entre 1,40 m et 1,60 m au-dessus du sol.",
+"english": "Their visibility must be increased by an opaque marking in light and dark colours that will cover at least half of the surface of the zone between 1.40 m and 1.60 m above the floor.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4941,
+"ref": "REF-01207",
+"subject": "contrasting mark on glass",
+"definition": "A mark on a glass door or wall that stands out from what is around and behind it.",
+"value": "un marquage opaque de couleurs claire et foncée",
+"role": "claim",
+"setting": "glass doors and transparent walls; marks in light and dark colours together, so that they are seen against any background; they cover at least half of the band",
+"where": "Augmenter la sécurité, PDF p. 46",
+"quote": "Leur visibilité doit être accentuée par un marquage opaque de couleurs claire et foncée qui couvrira au moins la moitié de la surface de la zone comprise entre 1,40 m et 1,60 m au-dessus du sol.",
+"english": "Their visibility must be increased by an opaque marking in light and dark colours that will cover at least half of the surface of the zone between 1.40 m and 1.60 m above the floor.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4942,
+"ref": "REF-01207",
+"subject": "surface pattern",
+"definition": "A repeated visible figure on a floor, wall, grille, board or fabric.",
+"value": "Les surfaces monochromes avec arêtes des marches contrastées",
+"role": "claim",
+"setting": "stairs indoors",
+"where": "Augmenter la sécurité, PDF p. 46",
+"quote": "Les surfaces monochromes avec arêtes des marches contrastées facilitent la reconnaissance des escaliers et leur utilisation.",
+"english": "Surfaces of one colour with contrasted step edges make stairs easier to recognise and to use.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4943,
+"ref": "REF-01207",
+"subject": "handrail extension",
+"definition": "Horizontal length by which a handrail runs on beyond the first and last step or the ends of a ramp.",
+"value": "30",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs in homes for old people",
+"where": "Augmenter la sécurité, PDF p. 46",
+"quote": "Les mains courantes commencent au moins à 30 cm avant les marches ; leur diamètre leur forme et leur installation permettent une bonne préhension.",
+"english": "The handrails begin at least 30 cm before the steps; their diameter, their shape and their fitting allow a good grip.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4944,
+"ref": "REF-01207",
+"subject": "lights placed in a line as a guide",
+"definition": "Lights set in a line along a route so that the row shows the way.",
+"value": "leur disposition en ligne forment un vecteur visuel qui montre le chemin",
+"role": "claim",
+"setting": "corridors of homes for old people",
+"where": "Les luminaires comme guide, PDF p. 47",
+"quote": "Le choix des luminaires et leur disposition en ligne forment un vecteur visuel qui montre le chemin et peut favoriser l’orientation.",
+"english": "The choice of luminaires and their placing in a line form a visual vector that shows the way and can favour orientation.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4945,
+"ref": "REF-01207",
+"subject": "sound cue for orientation",
+"definition": "A sound or an echo from which a person who does not see tells where they are and where a door, a wall or a counter is.",
+"value": "les odeurs et les bruits ambiants favorisent une prise de repères globale",
+"role": "claim",
+"setting": "homes for old people; not enough by itself for finding an exact place",
+"where": "Une approche multisensorielle, PDF p. 48",
+"quote": "Les informations qui concernent les différents sens comme le type d’éclairage, les revêtements du sol, les odeurs et les bruits ambiants favorisent une prise de repères globale pour les personnes qui se déplacent.",
+"english": "Information for the different senses, such as the type of lighting, the floor coverings, smells and ambient sounds, favours a general sense of place for people moving about.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4946,
+"ref": "REF-01207",
+"subject": "predictable and legible layout",
+"definition": "Rooms and streets laid out in an order that can be understood and foreseen, each space with a clear use.",
+"value": "plutôt que si la scène est identique des deux côtés",
+"role": "claim",
+"setting": "place in front of a lift, in homes for old people",
+"where": "Des repères précis, PDF p. 49",
+"quote": "Pour les personnes ayant une déficience visuelle ou cognitive, il est plus facile de s’orienter, en sortant de l’ascenseur, si le bureau des soignants fait face à une rangée de fauteuils plutôt que si la scène est identique des deux côtés.",
+"english": "For people with a visual or cognitive impairment it is easier to find one's way on leaving the lift if the carers' office faces a row of armchairs than if the scene is the same on both sides.",
+"groups": [
+"BLIND (named_in_text): personnes ayant une déficience visuelle",
+"DEM (named_in_text): déficience visuelle ou cognitive"
+]
+},
+{
+"id": 4947,
+"ref": "REF-01207",
+"subject": "constancy of room layout",
+"definition": "Keeping the arrangement, furniture and appearance of a room the same over time.",
+"value": "leur affectation est stable",
+"role": "claim",
+"setting": "rooms of homes for old people",
+"where": "Définir clairement la fonction des lieux, PDF p. 49",
+"quote": "L’orientation est facilitée si les lieux paraissent familiers et si leur affectation est stable.",
+"english": "Orientation is made easier if places seem familiar and if their use is stable.",
+"groups": [
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4948,
+"ref": "REF-01207",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"value": "trop d’informations risquent de créer de la confusion",
+"role": "claim",
+"setting": "signs in homes for old people",
+"where": "Utiliser les panneaux d’information avec parcimonie, PDF p. 50",
+"quote": "En matière d’orientation, trop d’informations risquent de créer de la confusion.",
+"english": "In matters of orientation, too much information risks creating confusion.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4949,
+"ref": "REF-01207",
+"subject": "surface pattern",
+"definition": "A repeated visible figure on a floor, wall, grille, board or fabric.",
+"value": "peuvent être perçus comme des trous",
+"role": "finding",
+"setting": "floors in homes for old people",
+"where": "Éviter les pièges et les distracteurs visuels, PDF p. 50",
+"quote": "Les tapis sombres et les grands motifs au sol peuvent être perçus comme des trous, les lignes en zigzag comme des objets en mouvement, et les sols à carreaux ou à rayures comme des marches ou des changements de niveau.",
+"english": "Dark carpets and large patterns on the floor can be perceived as holes, zigzag lines as moving objects, and checked or striped floors as steps or changes of level.",
+"groups": [
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4950,
+"ref": "REF-01207",
+"subject": "surface pattern",
+"definition": "A repeated visible figure on a floor, wall, grille, board or fabric.",
+"value": "un ralentissement de la marche qui augmentent le risque de chute",
+"role": "finding",
+"setting": "floors with dark carpets, large patterns, checks or stripes",
+"where": "Éviter les pièges et les distracteurs visuels, PDF p. 50",
+"quote": "Ces situations difficiles à analyser et à comprendre peuvent entraîner une insécurité et un ralentissement de la marche qui augmentent le risque de chute.",
+"english": "These situations, hard to analyse and to understand, can lead to insecurity and slower walking, which increase the risk of falling.",
+"groups": [
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4951,
+"ref": "REF-01207",
+"subject": "plain letterform",
+"definition": "Letters without serifs and of even stroke on a sign.",
+"value": "polices simples, sans empattement",
+"role": "claim",
+"setting": "printed matter and notices for people who see badly",
+"where": "La typographie au service de la lisibilité, PDF p. 54",
+"quote": "Utiliser des polices simples, sans empattement, comme : Arial, Calibri, Verdana ou Helvetica, qui sont libres de droits ; # Utiliser les majuscules",
+"english": "Use simple fonts, without serifs, such as: Arial, Calibri, Verdana or Helvetica, which are free of rights; # Use capitals and small letters; no titles and texts in capitals",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4952,
+"ref": "REF-01207",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"value": "dans l’axe du regard et aux intersections",
+"role": "claim",
+"setting": "signs in buildings",
+"where": "Signalétique, PDF p. 55",
+"quote": "Les informations doivent être placées là où elles sont intuitivement recherchées : dans l’axe du regard et aux intersections.",
+"english": "Information must be placed where it is intuitively looked for: in the line of the gaze and at intersections.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4953,
+"ref": "REF-01207",
+"subject": "lighting suited to what people need to see",
+"definition": "The light along a way is matched to what people must see there: steps, counters, machines and signs.",
+"value": "placé dans un lieu éclairé, à proximité de la zone de circulation",
+"role": "claim",
+"setting": "information panel in homes for old people; matt, in contrast with the wall",
+"where": "Positionnement des panneaux, PDF p. 56",
+"quote": "Le panneau qui regroupe les informations sera placé dans un lieu éclairé, à proximité de la zone de circulation.",
+"english": "The panel that brings the information together will be placed in a lit place, near the circulation area.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4954,
+"ref": "REF-01207",
+"subject": "proximity to display systems",
+"definition": "That a person can come close to a display with nothing in the way, so as to read it from near by.",
+"value": "Elle doit pouvoir se rapprocher très près",
+"role": "claim",
+"setting": "information panels in homes for old people; at the eye height of old people",
+"where": "Positionnement des panneaux, PDF p. 56",
+"quote": "Pour identifier ce qui a été repéré de loin, les panneaux d’affichage seront positionnés à hauteur des yeux de la personne âgée, dans un endroit libre d’obstacles. Elle doit pouvoir se rapprocher très près.",
+"english": "To identify what has been spotted from afar, the notice boards will be placed at the eye height of the old person, in a place free of obstacles. They must be able to come very close.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4955,
+"ref": "REF-01207",
+"subject": "headroom clearance",
+"definition": "Unobstructed vertical dimension above a route or usable floor area",
+"value": "2.10",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "signs in homes for old people, height above the floor; signs that hang over the way: the zone of safety begins above this height",
+"where": "Positionnement des panneaux, PDF p. 56",
+"quote": "Aire de sécurité : au-delà de 2.10 m Aire visuelle : entre 1.40 m et 1.60 m Aire tactile : entre 0.80 m et 1.40 m",
+"english": "Safety zone: above 2.10 m Visual zone: between 1.40 m and 1.60 m Tactile zone: between 0.80 m and 1.40 m",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4956,
+"ref": "REF-01207",
+"subject": "sign mounting height",
+"definition": "Height above the floor or ground at which a sign, name plate or bell plate is fixed.",
+"value": "1.40 to 1.60",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "signs in homes for old people, height above the floor; what is to be seen",
+"where": "Positionnement des panneaux, PDF p. 56",
+"quote": "Aire de sécurité : au-delà de 2.10 m Aire visuelle : entre 1.40 m et 1.60 m Aire tactile : entre 0.80 m et 1.40 m",
+"english": "Safety zone: above 2.10 m Visual zone: between 1.40 m and 1.60 m Tactile zone: between 0.80 m and 1.40 m",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4957,
+"ref": "REF-01207",
+"subject": "Height Above Finish Floor or Ground",
+"definition": "Vertical position above the finish floor or ground of the tactile characters on a sign.",
+"value": "0.80 to 1.40",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "signs in homes for old people, height above the floor; what is to be touched",
+"where": "Positionnement des panneaux, PDF p. 56",
+"quote": "Aire de sécurité : au-delà de 2.10 m Aire visuelle : entre 1.40 m et 1.60 m Aire tactile : entre 0.80 m et 1.40 m",
+"english": "Safety zone: above 2.10 m Visual zone: between 1.40 m and 1.60 m Tactile zone: between 0.80 m and 1.40 m",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4958,
+"ref": "REF-01207",
+"subject": "sign mounting height",
+"definition": "Height above the floor or ground at which a sign, name plate or bell plate is fixed.",
+"value": "0.80 to 1.60",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "signs in homes for old people, height above the floor; writing",
+"where": "Positionnement des panneaux, PDF p. 56",
+"quote": "Les supports d’écriture doivent être placés à une hauteur comprise entre 0.80 et 1,60 m. Afin de pouvoir être touchés, l’écriture en relief et les pictogrammes ne doivent pas être fixés à plus de 1,40 m.",
+"english": "Writing supports must be placed at a height between 0.80 and 1.60 m. So that they can be touched, raised writing and pictograms must not be fixed at more than 1.40 m.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4959,
+"ref": "REF-01207",
+"subject": "Height Above Finish Floor or Ground",
+"definition": "Vertical position above the finish floor or ground of the tactile characters on a sign.",
+"value": "1.40",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "signs in homes for old people, height above the floor; raised writing and pictograms, so that they can be touched",
+"where": "Positionnement des panneaux, PDF p. 56",
+"quote": "Les supports d’écriture doivent être placés à une hauteur comprise entre 0.80 et 1,60 m. Afin de pouvoir être touchés, l’écriture en relief et les pictogrammes ne doivent pas être fixés à plus de 1,40 m.",
+"english": "Writing supports must be placed at a height between 0.80 and 1.60 m. So that they can be touched, raised writing and pictograms must not be fixed at more than 1.40 m.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4960,
+"ref": "REF-01207",
+"subject": "legibility from seated or low eye level",
+"definition": "A sign, plan, marking or menu can be read from the eye height of a wheelchair user or a person of short stature.",
+"value": "en position debout comme en position assise",
+"role": "claim",
+"setting": "signs in homes for old people",
+"where": "Positionnement des panneaux, PDF p. 56",
+"quote": "Le positionnement des informations doit permettre une vision et une lecture en position debout comme en position assise.",
+"english": "The placing of the information must allow it to be seen and read standing as well as seated.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4961,
+"ref": "REF-01207",
+"subject": "visual character height",
+"definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+"value": "1.5",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "signs and notices of the day in homes for old people; 3 % of the reading distance; the source says size of the characters, not height of the capitals; read from 0.5 m",
+"where": "Taille des inscriptions selon la distance, PDF p. 57",
+"quote": "La taille des caractères de la signalétique et des informations temporaires (menus, activités du jour) doit correspondre à 3 % de la distance de lecture (1.5 cm pour une distance de lecture à 0.5 m, 3 cm pour une lecture à 1 m, 6cm pour une lecture à 2 m, etc.)",
+"english": "The size of the characters of signs and temporary information (menus, activities of the day) must correspond to 3 % of the reading distance (1.5 cm for a reading distance of 0.5 m, 3 cm for reading at 1 m, 6cm for reading at 2 m, etc.)",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4962,
+"ref": "REF-01207",
+"subject": "visual character height",
+"definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+"value": "3",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "signs and notices of the day in homes for old people; 3 % of the reading distance; the source says size of the characters, not height of the capitals; read from 1 m",
+"where": "Taille des inscriptions selon la distance, PDF p. 57",
+"quote": "La taille des caractères de la signalétique et des informations temporaires (menus, activités du jour) doit correspondre à 3 % de la distance de lecture (1.5 cm pour une distance de lecture à 0.5 m, 3 cm pour une lecture à 1 m, 6cm pour une lecture à 2 m, etc.)",
+"english": "The size of the characters of signs and temporary information (menus, activities of the day) must correspond to 3 % of the reading distance (1.5 cm for a reading distance of 0.5 m, 3 cm for reading at 1 m, 6cm for reading at 2 m, etc.)",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4963,
+"ref": "REF-01207",
+"subject": "visual character height",
+"definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+"value": "6",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "signs and notices of the day in homes for old people; 3 % of the reading distance; the source says size of the characters, not height of the capitals; read from 2 m",
+"where": "Taille des inscriptions selon la distance, PDF p. 57",
+"quote": "La taille des caractères de la signalétique et des informations temporaires (menus, activités du jour) doit correspondre à 3 % de la distance de lecture (1.5 cm pour une distance de lecture à 0.5 m, 3 cm pour une lecture à 1 m, 6cm pour une lecture à 2 m, etc.)",
+"english": "The size of the characters of signs and temporary information (menus, activities of the day) must correspond to 3 % of the reading distance (1.5 cm for a reading distance of 0.5 m, 3 cm for reading at 1 m, 6cm for reading at 2 m, etc.)",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4964,
+"ref": "REF-01207",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "disposer de dispositifs tactile et/ou sonores",
+"role": "claim",
+"setting": "homes for old people",
+"where": "Informations multisensorielles, PDF p. 57",
+"quote": "Pour accéder aux informations visuelles, les personnes ayant une déficience sensorielle devraient disposer de dispositifs tactile et/ou sonores.",
+"english": "To reach visual information, people with a sensory impairment should have tactile and/or sound devices.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly"
+]
+},
+{
+"id": 4965,
+"ref": "REF-01207",
+"subject": "controls that can be felt",
+"definition": "Knobs, keys and switches of an appliance or fitting that are found, told apart and worked by touch, and that answer when they are used.",
+"value": "les boutons en relief d’une couleur contrastée",
+"role": "claim",
+"setting": "lifts in homes for old people",
+"where": "Informations multisensorielles, PDF p. 57",
+"quote": "Dans les ascenseurs, il est important de privilégier les boutons en relief d’une couleur contrastée. Une information sonore peut apporter des indications complémentaires, tandis que les commandes digitales sont à éviter.",
+"english": "In lifts it is important to prefer raised buttons of a contrasting colour. Sound information can bring further indications, while digital controls are to be avoided.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4966,
+"ref": "REF-01207",
+"subject": "digital display",
+"definition": "A control or meter that shows its state only on a screen.",
+"value": "les commandes digitales sont à éviter",
+"role": "claim",
+"setting": "lifts in homes for old people",
+"where": "Informations multisensorielles, PDF p. 57",
+"quote": "Dans les ascenseurs, il est important de privilégier les boutons en relief d’une couleur contrastée. Une information sonore peut apporter des indications complémentaires, tandis que les commandes digitales sont à éviter.",
+"english": "In lifts it is important to prefer raised buttons of a contrasting colour. Sound information can bring further indications, while digital controls are to be avoided.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4967,
+"ref": "REF-01207",
+"subject": "tactile sign",
+"definition": "A sign to be read by touch, in raised pictograms, raised letters or braille.",
+"value": "Une écriture contrastée en relief",
+"role": "claim",
+"setting": "signs in buildings; braille where blind people live or come",
+"where": "Informations multisensorielles, PDF p. 58",
+"quote": "Une écriture contrastée en relief peut être perçue par un plus large public que l’écriture braille, qui se justifie dans un établissement accueillant des personnes aveugles.",
+"english": "Contrasted raised writing can be perceived by a wider public than braille, which is justified in an establishment that receives blind people.",
+"groups": [
+"BLIND (named_in_text): personnes aveugles"
+]
+},
+{
+"id": 4968,
+"ref": "REF-01207",
+"subject": "braille on signs and controls",
+"definition": "Braille beside or under the printed characters of a sign or button.",
+"value": "l’écriture braille, qui se justifie dans un établissement accueillant des personnes aveugles",
+"role": "claim",
+"setting": "signs in buildings; braille where blind people live or come",
+"where": "Informations multisensorielles, PDF p. 58",
+"quote": "Une écriture contrastée en relief peut être perçue par un plus large public que l’écriture braille, qui se justifie dans un établissement accueillant des personnes aveugles.",
+"english": "Contrasted raised writing can be perceived by a wider public than braille, which is justified in an establishment that receives blind people.",
+"groups": [
+"BLIND (named_in_text): personnes aveugles"
+]
+},
+{
+"id": 4969,
+"ref": "REF-01207",
+"subject": "pictogram signage",
+"definition": "Simplified graphic symbols for wayfinding",
+"value": "faciles à comprendre et aussi conventionnels que possible",
+"role": "claim",
+"setting": "homes for old people",
+"where": "Pictogrammes, PDF p. 58",
+"quote": "Dans les établissements pour personnes âgées, les pictogrammes doivent être faciles à comprendre et aussi conventionnels que possible.",
+"english": "In homes for old people, pictograms must be easy to understand and as conventional as possible.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4970,
+"ref": "REF-01207",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "uniforme, d’au moins 300 lux",
+"role": "claim",
+"setting": "light on an information panel",
+"where": "Améliorer la visibilité des panneaux, PDF p. 60",
+"quote": "L’éclairement vertical de l’ensemble du panneau informatif doit être uniforme, d’au moins 300 lux.",
+"english": "The vertical light level over the whole information panel must be even, of at least 300 lux.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4971,
+"ref": "REF-01207",
+"subject": "contrast with their background",
+"definition": "Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"value": "Les inscriptions sur des plaques transparentes sont à proscrire",
+"role": "claim",
+"setting": "signs in buildings",
+"where": "Améliorer la visibilité des panneaux, PDF p. 60",
+"quote": "Les inscriptions sur des plaques transparentes sont à proscrire.",
+"english": "Lettering on transparent plates is to be banned.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4972,
+"ref": "REF-01206",
+"subject": "stair flight width",
+"definition": "Clear width of a flight of steps, between walls or between handrails.",
+"value": "1.40",
+"unit": "m",
+"comparator": ">=",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs in public ways, in France; what the order of 15 January 2007 asks for; between two walls",
+"where": "I. Largeur minimale de l'escalier, PDF p. 1",
+"quote": "1,40 m si l'escalier est placé entre 2 murs - 1,30 m si l'escalier comporte un mur sur un seul côté - 1,20 m si l'escalier ne comporte aucun mur de chaque côté",
+"english": "1.40 m if the stair is placed between 2 walls - 1.30 m if the stair has a wall on one side only - 1.20 m if the stair has no wall on either side",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4973,
+"ref": "REF-01206",
+"subject": "stair flight width",
+"definition": "Clear width of a flight of steps, between walls or between handrails.",
+"value": "1.30",
+"unit": "m",
+"comparator": ">=",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs in public ways, in France; what the order of 15 January 2007 asks for; with a wall on one side",
+"where": "I. Largeur minimale de l'escalier, PDF p. 1",
+"quote": "1,40 m si l'escalier est placé entre 2 murs - 1,30 m si l'escalier comporte un mur sur un seul côté - 1,20 m si l'escalier ne comporte aucun mur de chaque côté",
+"english": "1.40 m if the stair is placed between 2 walls - 1.30 m if the stair has a wall on one side only - 1.20 m if the stair has no wall on either side",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4974,
+"ref": "REF-01206",
+"subject": "stair flight width",
+"definition": "Clear width of a flight of steps, between walls or between handrails.",
+"value": "1.20",
+"unit": "m",
+"comparator": ">=",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs in public ways, in France; what the order of 15 January 2007 asks for; with no wall on either side",
+"where": "I. Largeur minimale de l'escalier, PDF p. 1",
+"quote": "1,40 m si l'escalier est placé entre 2 murs - 1,30 m si l'escalier comporte un mur sur un seul côté - 1,20 m si l'escalier ne comporte aucun mur de chaque côté",
+"english": "1.40 m if the stair is placed between 2 walls - 1.30 m if the stair has a wall on one side only - 1.20 m if the stair has no wall on either side",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4975,
+"ref": "REF-01206",
+"subject": "stair riser height",
+"definition": "Height of one step, from tread to tread.",
+"value": "16",
+"unit": "cm",
+"comparator": "<=",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs in public ways, in France; what the order of 15 January 2007 asks for",
+"where": "II. Hauteur maximale de marche, PDF p. 1",
+"quote": "Hauteur maximale de marche : 16 cm",
+"english": "Greatest height of a step: 16 cm",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4976,
+"ref": "REF-01206",
+"subject": "stair tread depth",
+"definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+"value": "28",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs in public ways, in France; what the order of 15 January 2007 asks for",
+"where": "III. Largeur minimale du giron, PDF p. 1",
+"quote": "Largeur minimale du giron des marches (distance horizontale de nez de marche à nez de marche) : 28 cm",
+"english": "Least width of the tread of the steps (horizontal distance from nosing to nosing): 28 cm",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4977,
+"ref": "REF-01206",
+"subject": "step marking width",
+"definition": "Width of the contrasting strip that marks the edge of a step, on the tread or on the riser.",
+"value": "5",
+"unit": "cm",
+"comparator": ">=",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs in public ways, in France, first and last step, along the whole length of the step; what the order of 15 January 2007 asks for",
+"where": "IV. Traitements des nez de marches, PDF p. 1",
+"quote": "Par un contraste visuel du premier et du dernier nez de marche sur 5 cm de largeur minimum et sur toute la longueur de la marche.",
+"english": "By a visual contrast of the first and the last nosing over at least 5 cm of width and over the whole length of the step.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4978,
+"ref": "REF-01206",
+"subject": "slip-resistant surface",
+"definition": "A floor or paving that does not become slippery, wet or dry.",
+"value": "Etre non glissants",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs in public ways, in France; what the order of 15 January 2007 asks for",
+"where": "IV. Traitements des nez de marches, PDF p. 2",
+"quote": "Les nez de marches doivent répondre aux exigences suivantes : - Etre non glissants, - Ne pas présenter de débord par rapport à la contremarche.",
+"english": "The nosings must meet the following requirements: - Be non-slip, - Not project beyond the riser.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4979,
+"ref": "REF-01206",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "Ne pas présenter de débord par rapport à la contremarche",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs in public ways, in France; what the order of 15 January 2007 asks for",
+"where": "IV. Traitements des nez de marches, PDF p. 2",
+"quote": "Les nez de marches doivent répondre aux exigences suivantes : - Etre non glissants, - Ne pas présenter de débord par rapport à la contremarche.",
+"english": "The nosings must meet the following requirements: - Be non-slip, - Not project beyond the riser.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4980,
+"ref": "REF-01206",
+"subject": "visual contrast on tread nosings",
+"definition": "The edge of each step stands out from the tread by its lightness or colour.",
+"value": "Tous les nez de marche doivent être contrastés",
+"role": "claim",
+"setting": "stairs in public ways and in buildings open to the public; the confederation's own demand",
+"where": "IV. Traitements des nez de marches, PDF p. 2",
+"quote": "Tous les nez de marche doivent être contrastés et non glissants, peu importe que l’escalier soit en voirie ou dans un E.R.P.",
+"english": "All nosings must be contrasted and non-slip, no matter whether the stair is in a public way or in a building open to the public.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4981,
+"ref": "REF-01206",
+"subject": "slip-resistant surface",
+"definition": "A floor or paving that does not become slippery, wet or dry.",
+"value": "non glissants",
+"role": "claim",
+"setting": "stairs in public ways and in buildings open to the public; the confederation's own demand",
+"where": "IV. Traitements des nez de marches, PDF p. 2",
+"quote": "Tous les nez de marche doivent être contrastés et non glissants, peu importe que l’escalier soit en voirie ou dans un E.R.P.",
+"english": "All nosings must be contrasted and non-slip, no matter whether the stair is in a public way or in a building open to the public.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4982,
+"ref": "REF-01206",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "une main courante de chaque côté de l'escalier ou une main courante intermédiaire",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs of three steps or more in public ways, in France; what the order of 15 January 2007 asks for",
+"where": "V. Mains courantes, PDF p. 2",
+"quote": "Obligatoires à prévoir à partir de 3 marches et disposées comme suit : une main courante de chaque côté de l'escalier ou une main courante intermédiaire avec appui possible de part et d'autre.",
+"english": "Compulsory, to be provided from 3 steps on and placed as follows: a handrail on each side of the stair or an intermediate handrail that can be leant on from either side.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4983,
+"ref": "REF-01206",
+"subject": "stair flight width",
+"definition": "Clear width of a flight of steps, between walls or between handrails.",
+"value": "1.20",
+"unit": "m",
+"comparator": ">=",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs wider than 4.20 m in public ways, in France, with a double handrail between: free passage between two handrails; what the order of 15 January 2007 asks for",
+"where": "V. Mains courantes, PDF p. 2",
+"quote": "Pour les escaliers de plus de 4,20 m de largeur, prévoir, au moins une double main courante intermédiaire. • Laisser 1,20 m de passage libre minimum entre 2 mains courantes",
+"english": "For stairs more than 4.20 m wide, provide at least one double intermediate handrail. • Leave at least 1.20 m of free passage between 2 handrails",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4984,
+"ref": "REF-01206",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "dépassent à l’horizontale de la première et de la dernière marche de chaque volée d'une longueur au moins égale au giron des marches",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs in public ways, in France, beyond the first and last step of each flight; what the order of 15 January 2007 asks for",
+"where": "V. Mains courantes, PDF p. 2",
+"quote": "Les mains courantes dépassent à l’horizontale de la première et de la dernière marche de chaque volée d'une longueur au moins égale au giron des marches.",
+"english": "The handrails run on horizontally beyond the first and last step of each flight by a length at least equal to the tread of the steps.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4985,
+"ref": "REF-01206",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "Les crosses en bout de mains courantes sont à privilégiées",
+"role": "claim",
+"setting": "stairs in public ways; ends of handrails that turn back; the confederation's own demand; recommended, not required",
+"where": "V. Mains courantes, PDF p. 2",
+"quote": "Les crosses en bout de mains courantes sont à privilégiées",
+"english": "Turned ends of handrails are to be preferred",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4986,
+"ref": "REF-01206",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "0.80 to 1",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "handrails of stairs in public ways, measured upright above the nosings; at the least height of a guard where the rail is one; listed among the confederation's demands, and by its older sheet part of the order of 2007",
+"where": "V. Mains courantes, PDF p. 2",
+"quote": "À positionner entre 0,80 m et 1 m de hauteur, mesurée à la verticale des nez de marches",
+"english": "To be placed between 0.80 m and 1 m in height, measured upright above the nosings",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4987,
+"ref": "REF-01206",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "Ne doivent jamais être souples et/ou mobiles (cordes, chaînes...)",
+"role": "claim",
+"setting": "handrails of stairs in public ways, and barriers; contrast is called an advantage, not a duty",
+"where": "V. Mains courantes, PDF p. 3",
+"quote": "Doivent être contrastées par rapport à l’environnement serait un plus. • Ne doivent jamais être souples et/ou mobiles (cordes, chaînes...), idem pour les barrières de protection.",
+"english": "Must be contrasted against their surroundings would be an advantage. • Must never be soft and/or movable (ropes, chains...), likewise for protective barriers.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4988,
+"ref": "REF-01206",
+"subject": "contrast of furniture and fittings with what is behind them",
+"definition": "Furniture, posts, buttons and other objects differ in colour or lightness from what is behind them, so that they are found by sight and not walked into.",
+"value": "contrastées par rapport à l’environnement serait un plus",
+"role": "claim",
+"setting": "handrails of stairs in public ways, and barriers; contrast is called an advantage, not a duty",
+"where": "V. Mains courantes, PDF p. 3",
+"quote": "Doivent être contrastées par rapport à l’environnement serait un plus. • Ne doivent jamais être souples et/ou mobiles (cordes, chaînes...), idem pour les barrières de protection.",
+"english": "Must be contrasted against their surroundings would be an advantage. • Must never be soft and/or movable (ropes, chains...), likewise for protective barriers.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4989,
+"ref": "REF-01206",
+"subject": "closed stair risers",
+"definition": "Stair steps whose vertical face is filled in.",
+"value": "il faut proscrire ceux à claire-voie ou transparents",
+"role": "claim",
+"setting": "stairs in public ways; the confederation's own demand",
+"where": "V. Mains courantes, PDF p. 3",
+"quote": "Quant aux escaliers, il faut proscrire ceux à claire-voie ou transparents.",
+"english": "As for stairs, those with open risers or transparent ones must be banned.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4990,
+"ref": "REF-01206",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "une bande d'éveil de vigilance de largeur standard en haut d'un escalier de 3 marches et plus",
+"role": "finding",
+"echo_of": "NF P98-351",
+"setting": "top of stairs of three steps or more, across the whole width; what the French standard asks for",
+"where": "VI. Bandes d'éveil de vigilance, PDF p. 3",
+"quote": "La norme NF P98-351 exige une bande d'éveil de vigilance de largeur standard en haut d'un escalier de 3 marches et plus, et ce sur toute sa largeur.",
+"english": "The standard NF P98-351 requires a warning strip of standard width at the top of a stair of 3 steps and more, and this over its whole width.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4991,
+"ref": "REF-01206",
+"subject": "visual contrast on tread nosings",
+"definition": "The edge of each step stands out from the tread by its lightness or colour.",
+"value": "traiter visuellement les première et dernière contremarches d'une volée d'escalier de 3 marches et plus",
+"role": "claim",
+"setting": "stairs of three steps or more in public ways: first and last riser of a flight; the order of 2007 does not ask for it, the rules for buildings open to the public do; recommended, not required",
+"where": "VII. Contremarches, PDF p. 3",
+"quote": "L’arrêté ne fait pas mention de contraste pour les contremarches contrairement aux escaliers des établissements recevant du public. Il est toutefois vivement recommandé de traiter visuellement les première et dernière contremarches d'une volée d'escalier de 3 marches et plus, diminuant ainsi le risque de chute des personnes malvoyantes.",
+"english": "The order does not mention contrast for the risers, unlike for stairs in buildings open to the public. It is nevertheless strongly recommended to treat visually the first and last risers of a flight of stairs of 3 steps and more, thus lessening the risk of falls of people who see badly.",
+"groups": [
+"BLIND (named_in_text): personnes malvoyantes",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4992,
+"ref": "REF-01206",
+"subject": "step marking width",
+"definition": "Width of the contrasting strip that marks the edge of a step, on the tread or on the riser.",
+"value": "3",
+"unit": "cm",
+"comparator": "=",
+"role": "finding",
+"echo_of": "Arrêté du 8 décembre 2014",
+"setting": "stairs inside and outside buildings open to the public, in France, every step, by the order of 8 December 2014",
+"where": "VIII. Besoin d’harmoniser les escaliers, PDF p. 4",
+"quote": "Nez de marche Tous les nez de marche 3cm Tous les nez de marche 3cm Tous les nez de marche 3cm 1ère et dernière marche 5 cm",
+"english": "Nosing All nosings 3cm All nosings 3cm All nosings 3cm 1st and last step 5 cm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4993,
+"ref": "REF-01206",
+"subject": "setback of a tactile field from the step edge",
+"definition": "Distance between the edge of the first step down and the near edge of the field that warns of it.",
+"value": "50",
+"unit": "cm",
+"comparator": "=",
+"role": "finding",
+"echo_of": "Arrêté du 8 décembre 2014",
+"setting": "stairs inside and outside buildings open to the public, in France, by the order of 8 December 2014: warning strip 50 cm from the first step, or one tread",
+"where": "VIII. Besoin d’harmoniser les escaliers, PDF p. 4",
+"quote": "BEV à 50 cm ou un giron",
+"english": "Warning strip at 50 cm or one tread",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4994,
+"ref": "REF-01206",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "Interdire les marches isolées",
+"role": "claim",
+"setting": "single steps, in public ways and at buildings; the confederation's own demand",
+"where": "VIII. Besoin d’harmoniser les escaliers, PDF p. 5",
+"quote": "Interdire les marches isolées peu repérables et suffisantes pour provoquer la chute donc particulièrement dangereuses. Les remplacer par une pente.",
+"english": "Ban single steps, hard to notice and enough to cause a fall and therefore particularly dangerous. Replace them with a slope.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4995,
+"ref": "REF-01206",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "marches de hauteurs différentes doivent être proscrites",
+"role": "claim",
+"setting": "stairs in public ways and at buildings; the confederation's own demand",
+"where": "VIII. Besoin d’harmoniser les escaliers, PDF p. 5",
+"quote": "Les marches « en sifflet », marches de hauteurs différentes doivent être proscrites. • Les pas d’âne quant à eux sont interdits.",
+"english": "Tapering steps, steps of different heights, must be banned. • Long shallow steps, for their part, are forbidden.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4996,
+"ref": "REF-01206",
+"subject": "headroom clearance",
+"definition": "Unobstructed vertical dimension above a route or usable floor area",
+"value": "2.20",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "open space under a stair: closed off below this height; the confederation's own demand",
+"where": "VIII. Besoin d’harmoniser les escaliers, PDF p. 5",
+"quote": "Protection du dessous des escaliers : afin d’éviter tout risque de choc sous un escalier, il est nécessaire de neutraliser cet espace en dessous de 2,20 m.",
+"english": "Protection of the underside of stairs: to avoid any risk of knocking into something under a stair, it is necessary to close off this space below 2.20 m.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+}
+]

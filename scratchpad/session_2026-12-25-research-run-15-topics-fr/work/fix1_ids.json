@@ -1,0 +1,1053 @@
+{
+"out 4727": {
+"extraction_id": 4727,
+"retired": true,
+"retired_at": "2026-12-25 03:08",
+"dry_run": false
+},
+"out 4785": {
+"extraction_id": 4785,
+"retired": true,
+"retired_at": "2026-12-25 03:08",
+"dry_run": false
+},
+"out 4792": {
+"extraction_id": 4792,
+"retired": true,
+"retired_at": "2026-12-25 03:08",
+"dry_run": false
+},
+"out 4849": {
+"extraction_id": 4849,
+"retired": true,
+"retired_at": "2026-12-25 03:08",
+"dry_run": false
+},
+"out 4848": {
+"extraction_id": 4848,
+"retired": true,
+"retired_at": "2026-12-25 03:08",
+"dry_run": false
+},
+"out 4852": {
+"extraction_id": 4852,
+"retired": true,
+"retired_at": "2026-12-25 03:08",
+"dry_run": false
+},
+"out 4853": {
+"extraction_id": 4853,
+"retired": true,
+"retired_at": "2026-12-25 03:08",
+"dry_run": false
+},
+"out 4866": {
+"extraction_id": 4866,
+"retired": true,
+"retired_at": "2026-12-25 03:08",
+"dry_run": false
+},
+"out 4877": {
+"extraction_id": 4877,
+"retired": true,
+"retired_at": "2026-12-25 03:08",
+"dry_run": false
+},
+"out 4951": {
+"extraction_id": 4951,
+"retired": true,
+"retired_at": "2026-12-25 03:08",
+"dry_run": false
+},
+"out 4955": {
+"extraction_id": 4955,
+"retired": true,
+"retired_at": "2026-12-25 03:08",
+"dry_run": false
+},
+"out 4979": {
+"extraction_id": 4979,
+"retired": true,
+"retired_at": "2026-12-25 03:08",
+"dry_run": false
+},
+"out 4991": {
+"extraction_id": 4991,
+"retired": true,
+"retired_at": "2026-12-25 03:08",
+"dry_run": false
+},
+"w4705": {
+"extraction_id": 4705,
+"field": "source_section",
+"old": "2.3.1, PDF p. 12",
+"new": "2.3.1, PDF p. 12; 2.3.2, PDF p. 14",
+"changed": true,
+"dry_run": false
+},
+"s4715": {
+"table": "source_value_extractions",
+"extraction_id": 4715,
+"was": {
+"setting": "large open squares, pedestrian streets and transport terminals; platforms always"
+},
+"now": {
+"setting": "where there are no natural guide lines, or these cannot be used to find the way, for example because they do not lead to the main goals of the place; this may be so on large open squares, in pedestrian streets and in transport terminals; on platforms always"
+},
+"dry_run": false
+},
+"s4719": {
+"table": "source_value_extractions",
+"extraction_id": 4719,
+"was": {
+"setting": "narrowest walking zone recommended, where few people walk; with passing places of 1.8 by 2.0 m"
+},
+"now": {
+"setting": "narrowest walking zone recommended, where few people walk; with passing places of 1.8 by 2.0 m every 25 m; at single points, for example beside a sign or an entrance step, 1.0 m is the least"
+},
+"dry_run": false
+},
+"s4725": {
+"table": "source_value_extractions",
+"extraction_id": 4725,
+"was": {
+"setting": "ordinary footways and walking zones; in hilly places that exist already it cannot be reached everywhere, and other routes that keep it should then be considered and signed; built ramps have rules of their own"
+},
+"now": {
+"setting": "ordinary footways and walking zones; in hilly places that exist already it cannot be reached everywhere, and where the slope is very great, other routes that keep to it should be considered and signed; built ramps have rules of their own"
+},
+"dry_run": false
+},
+"s4739": {
+"table": "source_value_extractions",
+"extraction_id": 4739,
+"was": {
+"setting": "shared space: streets where people on foot, those who stay there and drivers share one level with no right of way; drawn from the road directorate's guide of 2013"
+},
+"now": {
+"setting": "shared space: streets where people on foot, those who stay there and drivers share one level with no right of way"
+},
+"dry_run": false
+},
+"en4747": {
+"translation_id": 3591,
+"status": "translated",
+"supersedes": 3282,
+"dry_run": false
+},
+"s4752": {
+"table": "source_value_extractions",
+"extraction_id": 4752,
+"was": {
+"setting": "special guide line, measured to the outer side of the ribs; of three ribs"
+},
+"now": {
+"setting": "special guide line, measured to the outer side of the ribs; of three ribs; not in places with a high risk of injury to persons, such as railway platforms, where four ribs (26 cm) should always be used"
+},
+"dry_run": false
+},
+"s4766": {
+"table": "source_value_extractions",
+"extraction_id": 4766,
+"was": {
+"setting": "direction field: ribs side by side that show the way to a crossing or bus stop; the length depends on the place"
+},
+"now": {
+"setting": "direction field: ribs side by side that show the way to a crossing or bus stop; the total width across the ribs, which a person walking along the footway crosses; the length depends on the place"
+},
+"dry_run": false
+},
+"s4769": {
+"table": "source_value_extractions",
+"extraction_id": 4769,
+"was": {
+"setting": "part of the kerb level with the road at a signalled crossing, for wheelchair and rollator users; the least"
+},
+"now": {
+"setting": "part of the kerb level with the road at a signalled crossing, for wheelchair and rollator users; the least, which the text allows at crossings 3.0 m wide in place of the recommended 3.5 m"
+},
+"dry_run": false
+},
+"r4773": {
+"extraction_id": 4773,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s4775": {
+"table": "source_value_extractions",
+"extraction_id": 4775,
+"was": {
+"setting": "refuge island of a signalled crossing, on both sides of it"
+},
+"now": {
+"setting": "warning field on the refuge island of a signalled crossing, on both sides of it; 90 cm recommended, 80 cm the least (figure 3.15)"
+},
+"dry_run": false
+},
+"s4787": {
+"table": "source_value_extractions",
+"extraction_id": 4787,
+"was": {
+"setting": "bypass for cyclists who turn right at a signalled junction"
+},
+"now": {
+"setting": "direction fields at a bypass for cyclists who turn right at a signalled junction: width of the field, which lies at right angles to the direction of walking on the footway and parallel with the crossings on the island"
+},
+"dry_run": false
+},
+"s4790": {
+"table": "source_value_extractions",
+"extraction_id": 4790,
+"was": {
+"setting": "bypass for cyclists who turn right at a signalled junction"
+},
+"now": {
+"setting": "bypass for cyclists who turn right at a signalled junction; at the direction field, beside the part of the kerb lowered to the level of the cycle path"
+},
+"dry_run": false
+},
+"s4793": {
+"table": "source_value_extractions",
+"extraction_id": 4793,
+"was": {
+"setting": "kerb at a bus stop where buses can drive straight in, in bus lanes, at terminals or on roads planned for at most 40 km/h"
+},
+"now": {
+"setting": "kerb at a bus stop, for the best comfort in getting on and off; the road-rule handbook for bus traffic and BRT recommends it only at places where buses can drive straight in to the stop, so that the body does not swing over the kerb, and where the stop is in a bus lane or at a terminal, or on a road planned for at most 40 km/h"
+},
+"dry_run": false
+},
+"r4794": {
+"extraction_id": 4794,
+"field": "figure_role",
+"old": "finding",
+"new": "claim",
+"changed": true,
+"dry_run": false
+},
+"s4797": {
+"table": "source_value_extractions",
+"extraction_id": 4797,
+"was": {
+"setting": "glass of a shelter at a bus stop"
+},
+"now": {
+"setting": "glass of a shelter at a bus stop; other solutions that keep partially sighted people from walking into the shelter will do as well"
+},
+"dry_run": false
+},
+"s4801": {
+"table": "source_value_extractions",
+"extraction_id": 4801,
+"was": {
+"setting": "ramps outdoors on public ways; the steepest allowed by the handbook"
+},
+"now": {
+"setting": "ramps outdoors on public ways; the greatest slope for a ramp proper, for shorter ramps by section 2.3.1; above 1:25 handrails and a landing for each rise of 50 cm are recommended; kerb ramps and ramps from a parking area may be 1:10"
+},
+"dry_run": false
+},
+"s4804": {
+"table": "source_value_extractions",
+"extraction_id": 4804,
+"was": {
+"setting": "ramps outdoors on public ways steeper than 1:25; the drawing 3.40 gives 1:3 and not 1:5; recommended, not required"
+},
+"now": {
+"setting": "ramps outdoors on public ways steeper than 1:25, where the ground falls away to the side more steeply than 1:5; the drawing 3.40 shows a guard where the drop is over 60 cm, and where it is under 60 cm a wheel guard if the side slope is steeper than 1:3; recommended, not required"
+},
+"dry_run": false
+},
+"s4809": {
+"table": "source_value_extractions",
+"extraction_id": 4809,
+"was": {
+"setting": "stairs outdoors on public ways; the width between the handrails; for the riser the drawing 3.41 gives 180 mm and not 15 cm; recommended"
+},
+"now": {
+"setting": "stairs outdoors on public ways, between the handrails; otherwise by how many people pass; recommended, not required"
+},
+"dry_run": false
+},
+"s4810": {
+"table": "source_value_extractions",
+"extraction_id": 4810,
+"was": {
+"setting": "stairs outdoors on public ways; the width between the handrails; for the riser the drawing 3.41 gives 180 mm and not 15 cm"
+},
+"now": {
+"setting": "stairs outdoors on public ways; the drawing 3.41 gives at most 180 mm and not 15 cm; recommended, not required"
+},
+"dry_run": false
+},
+"s4825": {
+"table": "source_value_extractions",
+"extraction_id": 4825,
+"was": {
+"setting": "bays for disabled people, as near as possible to the place people go to"
+},
+"now": {
+"setting": "bays for disabled people, as near as possible to the place people go to; at most 30 m if possible, to the entrance door or goal"
+},
+"dry_run": false
+},
+"s4826": {
+"table": "source_value_extractions",
+"extraction_id": 4826,
+"was": {
+"setting": "streets with parking along the kerb, such as shopping streets; no number is given for them; recommended, not required"
+},
+"now": {
+"setting": "bays for disabled people's vans, in streets with parking along the kerb, such as shopping streets; a suitable number for each 20 bays, no figure given; recommended, not required"
+},
+"dry_run": false
+},
+"s4828": {
+"table": "source_value_extractions",
+"extraction_id": 4828,
+"was": {
+"setting": "bay for a disabled person's van, with room for a lift at the side or the back; width"
+},
+"now": {
+"setting": "bay for a disabled person's van in a parking area, not along a kerb, with room for a lift at the side or the back; where the bay borders on an area that can be used for getting in and out it may by exception be 2.5 m wide; width"
+},
+"dry_run": false
+},
+"s4829": {
+"table": "source_value_extractions",
+"extraction_id": 4829,
+"was": {
+"setting": "bay for a disabled person's van, with room for a lift at the side or the back; length"
+},
+"now": {
+"setting": "bay for a disabled person's van in a parking area, with room for a lift at the side or the back; length"
+},
+"dry_run": false
+},
+"s4831": {
+"table": "source_value_extractions",
+"extraction_id": 4831,
+"was": {
+"setting": "bay for a disabled person's ordinary car; the width holds an extra 1 m to move over into a wheelchair or use a cane; narrower if kept for one person who does not need it; width"
+},
+"now": {
+"setting": "bay for a disabled person's ordinary car in a parking area, not along a kerb; the width holds an extra 1 m to move over into a wheelchair or use a cane; narrower if kept for one person who does not need it; where the bay borders on an area that can be used for getting in and out it may by exception be 2.5 m wide; width"
+},
+"dry_run": false
+},
+"s4832": {
+"table": "source_value_extractions",
+"extraction_id": 4832,
+"was": {
+"setting": "bay for a disabled person's ordinary car; the width holds an extra 1 m to move over into a wheelchair or use a cane; narrower if kept for one person who does not need it; length"
+},
+"now": {
+"setting": "bay for a disabled person's ordinary car in a parking area; length"
+},
+"dry_run": false
+},
+"s4838": {
+"table": "source_value_extractions",
+"extraction_id": 4838,
+"was": {
+"setting": "bays for disabled people, in any direction"
+},
+"now": {
+"setting": "bays for disabled people"
+},
+"dry_run": false
+},
+"s4840": {
+"table": "source_value_extractions",
+"extraction_id": 4840,
+"was": {
+"setting": "bay for a disabled person's van along a kerb, by the order on road markings, section 193(2); nobody should have to get out onto a cycle track; width"
+},
+"now": {
+"setting": "bay for a disabled person's van along a kerb, by the order on road markings, section 193(2); only if the footway is wide enough for a lift at the side, at least 2 m, and the kerb is lowered over 1.5 m at the rear part of the bay; nobody should have to get out onto a cycle track; width"
+},
+"dry_run": false
+},
+"s4841": {
+"table": "source_value_extractions",
+"extraction_id": 4841,
+"was": {
+"setting": "bay for a disabled person's van along a kerb, by the order on road markings, section 193(2); nobody should have to get out onto a cycle track; length"
+},
+"now": {
+"setting": "bay for a disabled person's van along a kerb, by the order on road markings, section 193(2); only if the footway is wide enough for a lift at the side, at least 2 m, and the kerb is lowered over 1.5 m at the rear part of the bay; nobody should have to get out onto a cycle track; length"
+},
+"dry_run": false
+},
+"s4813": {
+"table": "source_value_extractions",
+"extraction_id": 4813,
+"was": {
+"setting": "checklist for detailed projects: stairs outdoors on public ways"
+},
+"now": {
+"setting": "checklist for detailed projects: stairs outdoors on public ways; section 3.5.2 measures the 1.5 m between the handrails and lets it depend otherwise on how many people use the stair"
+},
+"dry_run": false
+},
+"c4854": {
+"extraction_id": 4854,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"s4860": {
+"table": "source_value_extractions",
+"extraction_id": 4860,
+"was": {
+"setting": "trees and other plants in streets; the handbook gives the Danish asthma and allergy association as its source"
+},
+"now": {
+"setting": "trees and other plants in streets; not kinds with strongly smelling flowers, such as the ash Fraxinus ornus, which can trouble people with asthma or sensitive airways; the handbook gives the Danish asthma and allergy association as its source"
+},
+"dry_run": false
+},
+"s4868": {
+"table": "source_value_extractions",
+"extraction_id": 4868,
+"was": {
+"setting": "scaffolding that takes up part of the walking zone; an even way past it is laid"
+},
+"now": {
+"setting": "scaffolding that takes up part of the walking zone; an even way past it is laid; how accessible the way past is may be fitted to the size and length of the works"
+},
+"dry_run": false
+},
+"s4883": {
+"table": "source_value_extractions",
+"extraction_id": 4883,
+"was": {
+"setting": "checklist for detailed projects"
+},
+"now": {
+"setting": "checklist for detailed projects; as far as possible"
+},
+"dry_run": false
+},
+"s4887": {
+"table": "source_value_extractions",
+"extraction_id": 4887,
+"was": {
+"setting": "checklist for transport terminals"
+},
+"now": {
+"setting": "checklist for transport terminals; larger terminals only; named as something that can help, not asked for"
+},
+"dry_run": false
+},
+"r4892": {
+"extraction_id": 4892,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s4892": {
+"table": "source_value_extractions",
+"extraction_id": 4892,
+"was": {
+"setting": "common rooms and bedrooms in homes for people who see badly; windows are then to be large and close to the ceiling"
+},
+"now": {
+"setting": "common rooms and bedrooms that face mainly north, in homes for people who see badly; such rooms are then not to be too deep, with the longest side along the façade, and the windows are to be large and close to the ceiling"
+},
+"dry_run": false
+},
+"s4896": {
+"table": "source_value_extractions",
+"extraction_id": 4896,
+"was": {
+"setting": "corridors and deep rooms in homes for old people"
+},
+"now": {
+"setting": "corridors, and in general inside homes for old people; sensors may lower the artificial light when daylight in the room is enough (PDF p. 30)"
+},
+"dry_run": false
+},
+"r4898": {
+"extraction_id": 4898,
+"field": "figure_role",
+"old": "finding",
+"new": "claim",
+"changed": true,
+"dry_run": false
+},
+"s4899": {
+"table": "source_value_extractions",
+"extraction_id": 4899,
+"was": {
+"setting": "people who do not leave the home they live in; at least thirty minutes of daylight at the start of each day are said to be needed"
+},
+"now": {
+"setting": "people who do not leave the home they live in; recommended, not required; at least thirty minutes of daylight at the start of each day are said to be needed"
+},
+"dry_run": false
+},
+"en4901": {
+"translation_id": 3592,
+"status": "translated",
+"supersedes": 3436,
+"dry_run": false
+},
+"s4901": {
+"table": "source_value_extractions",
+"extraction_id": 4901,
+"was": {
+"setting": "light to work by, in homes for old people; about this value"
+},
+"now": {
+"setting": "standard light, and light to work by, in homes for old people; about this value"
+},
+"dry_run": false
+},
+"s4903": {
+"table": "source_value_extractions",
+"extraction_id": 4903,
+"was": {
+"setting": "LED light with much blue in it"
+},
+"now": {
+"setting": "high light levels, in homes for old people; because the blue part of white light can harm the eye if one looks long at an unshielded point source; the guide adds that the CIE in 2019 ruled out risks in normal use of LED lighting"
+},
+"dry_run": false
+},
+"s4910": {
+"table": "source_value_extractions",
+"extraction_id": 4910,
+"was": {
+"setting": "rooms open to residents of homes for old people; the levels are those of the Swiss directive SLG 104, which the guide does not print"
+},
+"now": {
+"setting": "rooms open to residents of homes for old people; the levels are those of the Swiss directive SLG 104 or, where it gives none, the high requirements (Ēm,u) of the standard SN EN 12464-1; the guide gives no table of them"
+},
+"dry_run": false
+},
+"s4919": {
+"table": "source_value_extractions",
+"extraction_id": 4919,
+"was": {
+"setting": "floors, walls, signs and furniture in places where old people and people who see badly live; gloss is given in gloss units (GU)"
+},
+"now": {
+"setting": "floors, walls, signs and furniture in places where old people and people who see badly live; gloss is given in gloss units (GU); recommended, not required"
+},
+"dry_run": false
+},
+"s4921": {
+"table": "source_value_extractions",
+"extraction_id": 4921,
+"was": {
+"setting": "lights tried in the place itself before they are chosen, in homes for old people"
+},
+"now": {
+"setting": "lights tried in the place itself before they are chosen, in homes for old people; recommended, not required"
+},
+"dry_run": false
+},
+"s4922": {
+"table": "source_value_extractions",
+"extraction_id": 4922,
+"was": {
+"setting": "private rooms of people who see badly; they should try lamps of different strength and colour first"
+},
+"now": {
+"setting": "private rooms of people who see badly; they must be able to try lamps of different strength and colour first"
+},
+"dry_run": false
+},
+"s4924": {
+"table": "source_value_extractions",
+"extraction_id": 4924,
+"was": {
+"setting": "homes for old people; recommended, not required"
+},
+"now": {
+"setting": "homes for old people; or large luminaires instead; recommended, not required"
+},
+"dry_run": false
+},
+"s4926": {
+"table": "source_value_extractions",
+"extraction_id": 4926,
+"was": {
+"setting": "people lying in bed, in therapy or in an armchair that tips back"
+},
+"now": {
+"setting": "people lying in bed, in therapeutic baths or physiotherapy, or in an armchair that tips back, if the light sources are in the line of their gaze"
+},
+"dry_run": false
+},
+"s4928": {
+"table": "source_value_extractions",
+"extraction_id": 4928,
+"was": {
+"setting": "lettering, written information, warnings of danger and marks on steps; light reflectance value of the light colour against the dark one; the guide says that the Swiss standard SIA 500 and directive SLG 104 ask for a least contrast"
+},
+"now": {
+"setting": "lettering, written information, warnings of danger and marks on steps; light reflectance value of the light colour against the dark one; the lighter colour has a value of at least 60; the guide says that the Swiss standard SIA 500 and directive SLG 104 ask for a least contrast"
+},
+"dry_run": false
+},
+"s4929": {
+"table": "source_value_extractions",
+"extraction_id": 4929,
+"was": {
+"setting": "lettering, written information, warnings of danger and marks on steps; light reflectance value of the light colour against the dark one; the guide says that the Swiss standard SIA 500 and directive SLG 104 ask for a least contrast; the lighter of the two colours"
+},
+"now": {
+"setting": "the lighter of the two colours, wherever the guide asks for contrast: lettering, warnings of danger and marks on steps; small objects or markings seen from a distance; surfaces against each other, such as wall and floor; the guide says that the Swiss standard SIA 500 and directive SLG 104 ask for a least contrast"
+},
+"dry_run": false
+},
+"s4930": {
+"table": "source_value_extractions",
+"extraction_id": 4930,
+"was": {
+"setting": "door handles, door frames, switches, push buttons, handrails, the main entrance and guiding marks at the end of a corridor; the lighter colour has a value of at least 60"
+},
+"now": {
+"setting": "small objects or markings seen from a distance, such as door handles, door frames, switches, push buttons, handrails, the main entrance and guiding marks at the end of a corridor; for long objects the smallest dimension counts, such as the diameter of a handle; the lighter colour has a value of at least 60"
+},
+"dry_run": false
+},
+"s4933": {
+"table": "source_value_extractions",
+"extraction_id": 4933,
+"was": {
+"setting": "corridors and lounges of homes for old people; best a garden or patio seen from one side of the building only"
+},
+"now": {
+"setting": "corridors and lounges of homes for old people; a patio or garden seen from one side of the building only can serve as a landmark"
+},
+"dry_run": false
+},
+"s4942": {
+"table": "source_value_extractions",
+"extraction_id": 4942,
+"was": {
+"setting": "stairs indoors"
+},
+"now": {
+"setting": "stairs"
+},
+"dry_run": false
+},
+"s4943": {
+"table": "source_value_extractions",
+"extraction_id": 4943,
+"was": {
+"setting": "stairs in homes for old people"
+},
+"now": {
+"setting": "stairs; the start of the handrail, before the steps; caption of a photograph of an outdoor stair"
+},
+"dry_run": false
+},
+"s4949": {
+"table": "source_value_extractions",
+"extraction_id": 4949,
+"was": {
+"setting": "floors in homes for old people"
+},
+"now": {
+"setting": "dark carpets and large patterns on floors in homes for old people"
+},
+"dry_run": false
+},
+"s4978": {
+"table": "source_value_extractions",
+"extraction_id": 4978,
+"was": {
+"setting": "stairs in public ways, in France; what the order of 15 January 2007 asks for"
+},
+"now": {
+"setting": "nosings of stairs in public ways, in France; what the order of 15 January 2007 asks for"
+},
+"dry_run": false
+},
+"s4981": {
+"table": "source_value_extractions",
+"extraction_id": 4981,
+"was": {
+"setting": "stairs in public ways and in buildings open to the public; the confederation's own demand"
+},
+"now": {
+"setting": "all nosings of stairs in public ways and in buildings open to the public; the confederation's own demand"
+},
+"dry_run": false
+},
+"s4982": {
+"table": "source_value_extractions",
+"extraction_id": 4982,
+"was": {
+"setting": "stairs of three steps or more in public ways, in France; what the order of 15 January 2007 asks for"
+},
+"now": {
+"setting": "stairs of three steps or more in public ways, in France; above 4.20 m of width, at least one double intermediate handrail; what the order of 15 January 2007 asks for"
+},
+"dry_run": false
+},
+"s4983": {
+"table": "source_value_extractions",
+"extraction_id": 4983,
+"was": {
+"setting": "stairs wider than 4.20 m in public ways, in France, with a double handrail between: free passage between two handrails; what the order of 15 January 2007 asks for"
+},
+"now": {
+"setting": "stairs in public ways, in France, free passage between two handrails; what the order of 15 January 2007 asks for"
+},
+"dry_run": false
+},
+"s4986": {
+"table": "source_value_extractions",
+"extraction_id": 4986,
+"was": {
+"setting": "handrails of stairs in public ways, measured upright above the nosings; at the least height of a guard where the rail is one; listed among the confederation's demands, and by its older sheet part of the order of 2007"
+},
+"now": {
+"setting": "handrails of stairs in public ways, measured upright above the nosings; at the least height required of a guard where the rail is one; the confederation's own demand"
+},
+"dry_run": false
+},
+"en4987": {
+"translation_id": 3593,
+"status": "translated",
+"supersedes": 3522,
+"dry_run": false
+},
+"en4988": {
+"translation_id": 3594,
+"status": "translated",
+"supersedes": 3523,
+"dry_run": false
+},
+"s4988": {
+"table": "source_value_extractions",
+"extraction_id": 4988,
+"was": {
+"setting": "handrails of stairs in public ways, and barriers; contrast is called an advantage, not a duty"
+},
+"now": {
+"setting": "handrails of stairs in public ways; contrast is called an advantage, not a duty"
+},
+"dry_run": false
+},
+"e4840": {
+"extraction_id": 4840,
+"field": "echo_of",
+"old": null,
+"new": "Bekendtgørelse om anvendelse af vejafmærkning",
+"changed": true,
+"dry_run": false
+},
+"x4840": {
+"extraction_id": 4840,
+"field": "root_ref_id",
+"old": "REF-01072",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"e4719": {
+"extraction_id": 4719,
+"field": "echo_of",
+"old": "ISO 21542",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"x4719": {
+"extraction_id": 4719,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01072",
+"changed": true,
+"dry_run": false
+},
+"e4986": {
+"extraction_id": 4986,
+"field": "echo_of",
+"old": "Arrêté du 15 janvier 2007",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"x4986": {
+"extraction_id": 4986,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01206",
+"changed": true,
+"dry_run": false
+},
+"rl16375": {
+"link_id": 16375,
+"extraction_id": 4808,
+"retired": true,
+"dry_run": false
+},
+"rl16376": {
+"link_id": 16376,
+"extraction_id": 4808,
+"retired": true,
+"dry_run": false
+},
+"rl16377": {
+"link_id": 16377,
+"extraction_id": 4808,
+"retired": true,
+"dry_run": false
+},
+"rl16397": {
+"link_id": 16397,
+"extraction_id": 4813,
+"retired": true,
+"dry_run": false
+},
+"rl16398": {
+"link_id": 16398,
+"extraction_id": 4813,
+"retired": true,
+"dry_run": false
+},
+"rl16399": {
+"link_id": 16399,
+"extraction_id": 4813,
+"retired": true,
+"dry_run": false
+},
+"rl16400": {
+"link_id": 16400,
+"extraction_id": 4814,
+"retired": true,
+"dry_run": false
+},
+"rl16401": {
+"link_id": 16401,
+"extraction_id": 4814,
+"retired": true,
+"dry_run": false
+},
+"rl16402": {
+"link_id": 16402,
+"extraction_id": 4814,
+"retired": true,
+"dry_run": false
+},
+"rl16421": {
+"link_id": 16421,
+"extraction_id": 4817,
+"retired": true,
+"dry_run": false
+},
+"rl16422": {
+"link_id": 16422,
+"extraction_id": 4817,
+"retired": true,
+"dry_run": false
+},
+"rl16423": {
+"link_id": 16423,
+"extraction_id": 4817,
+"retired": true,
+"dry_run": false
+},
+"rl16617": {
+"link_id": 16617,
+"extraction_id": 4868,
+"retired": true,
+"dry_run": false
+},
+"rl16618": {
+"link_id": 16618,
+"extraction_id": 4868,
+"retired": true,
+"dry_run": false
+},
+"rl16619": {
+"link_id": 16619,
+"extraction_id": 4868,
+"retired": true,
+"dry_run": false
+},
+"rl16724": {
+"link_id": 16724,
+"extraction_id": 4885,
+"retired": true,
+"dry_run": false
+},
+"rl16725": {
+"link_id": 16725,
+"extraction_id": 4885,
+"retired": true,
+"dry_run": false
+},
+"rl16726": {
+"link_id": 16726,
+"extraction_id": 4885,
+"retired": true,
+"dry_run": false
+},
+"rl16730": {
+"link_id": 16730,
+"extraction_id": 4886,
+"retired": true,
+"dry_run": false
+},
+"rl16731": {
+"link_id": 16731,
+"extraction_id": 4886,
+"retired": true,
+"dry_run": false
+},
+"rl16732": {
+"link_id": 16732,
+"extraction_id": 4886,
+"retired": true,
+"dry_run": false
+},
+"rl16733": {
+"link_id": 16733,
+"extraction_id": 4887,
+"retired": true,
+"dry_run": false
+},
+"rl16734": {
+"link_id": 16734,
+"extraction_id": 4887,
+"retired": true,
+"dry_run": false
+},
+"rl16735": {
+"link_id": 16735,
+"extraction_id": 4887,
+"retired": true,
+"dry_run": false
+},
+"rl17086": {
+"link_id": 17086,
+"extraction_id": 4964,
+"retired": true,
+"dry_run": false
+},
+"rl17087": {
+"link_id": 17087,
+"extraction_id": 4964,
+"retired": true,
+"dry_run": false
+},
+"rl17088": {
+"link_id": 17088,
+"extraction_id": 4964,
+"retired": true,
+"dry_run": false
+},
+"gg2": {
+"table": "gaps",
+"gap_id": "GAP-993",
+"was": {
+"description": "The Danish handbook (REF-01072) disagrees with itself in three places. Riser: at most 15 cm in the text (3.5.2 and checklist 8.3), at most 180 mm in the drawing (3.41). Side slope beyond which a ramp needs a guard: 1:5 in the text, 1:3 in the drawing (3.40). Free room beside a guide line: 80 and 50 cm in the sections, 50 cm on each side in checklist 8.3, 150 cm on each side in checklist 8.7. The rows give what the text says and name the difference; which is meant is not known."
+},
+"now": {
+"description": "The Danish handbook (REF-01072) disagrees with itself in three places. Riser: at most 15 cm in the text (3.5.2 and checklist 8.3), at most 180 mm in the drawing (3.41). Width of a walking zone where few people walk: 1.3 m in section 3.1.1, 1.5 m in checklist 8.2. Free room beside a guide line: 80 and 50 cm in the sections, 50 cm on each side in checklist 8.3, 150 cm on each side in checklist 8.7. The rows give what the text says and name the difference; which is meant is not known."
+},
+"dry_run": false
+},
+"gg1": {
+"table": "gaps",
+"gap_id": "GAP-992",
+"was": {
+"description": "Measures of the Danish handbook on accessible streets (REF-01072), read whole on 2026-12-25, that no parameter or unit holds and that are in words or in the reading only: the island of a bus stop (2.0 m wide, at least 1.5; drawing 3.37); the gaps between the bars of a path barrier (drawing 3.48); the height and slope of the armrest and backrest of a bench (22 to 30 cm above the seat, 105 to 110 degrees); the numbers of parking bays by the size of the car park (figure 3.42); the sizes of people with a wheelchair, rollator or scooter (figures 2.3 and 2.4); the upper bar of a road-works barrier (70 to 80 cm) and its distance from the pit (1 m); lights 10 m apart or less; the size of a passing place (1.8 by 2.0 m)."
+},
+"now": {
+"description": "Measures of the Danish handbook on accessible streets (REF-01072), read whole on 2026-12-25, that no parameter or unit holds and that are in words or in the reading only: the island of a bus stop (2.0 m wide, at least 1.5; drawing 3.37); the gaps between the bars of a path barrier and its height (90 to 110 cm; drawing 3.48); the armrest of a bench (22 to 30 cm above the seat) and its backrest (75 to 79 cm high, from where is not said; 105 to 110 degrees); the slope of a stair tread (at most 1:40; drawing 3.41); the strip of at least 60 cm beside a ramp where the ground falls away gently (drawing 3.40); the distance of the post of a bus stop from the kerb (30 or 50 cm); the slope of 100 per mille for the ramp at a side road (3.3.7), since the table of units has no per mille; where a guide line bends by more than 45 degrees a warning field is laid; the numbers of parking bays by the size of the car park (figure 3.42); the sizes of people with a wheelchair, rollator or scooter (figures 2.3 and 2.4); the upper bar of a road-works barrier (70 to 80 cm) and its distance from the pit (1 m); lights 10 m apart or less; the size of a passing place (1.8 by 2.0 m)."
+},
+"dry_run": false
+},
+"od470": {
+"link_id": 16466,
+"extraction_id": 4827,
+"retired": true,
+"dry_run": false
+},
+"nd470": {
+"link_id": 17464,
+"extraction_id": 4827,
+"lens": "icf_code",
+"code": "d470",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"oA-REACH": {
+"link_id": 16467,
+"extraction_id": 4827,
+"retired": true,
+"dry_run": false
+},
+"nA-REACH": {
+"link_id": 17465,
+"extraction_id": 4827,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"oMOB": {
+"link_id": 16465,
+"extraction_id": 4827,
+"retired": true,
+"dry_run": false
+},
+"nMOB": {
+"link_id": 17466,
+"extraction_id": 4827,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+}
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "started": "2026-12-25T03:04:59",
+    "role": "other",
+    "bytes": 1591995,
+    "agent_id_prefix": "a379f396",
+    "file": "2026-12-25T03-04-59_other_a379f396.jsonl"
+  },
+  {
+    "started": "2026-12-25T03:04:59",
+    "role": "other",
+    "bytes": 1517457,
+    "agent_id_prefix": "a45cde3a",
+    "file": "2026-12-25T03-04-59_other_a45cde3a.jsonl"
+  },
+  {
+    "started": "2026-12-25T03:04:59",
+    "role": "other",
+    "bytes": 1531046,
+    "agent_id_prefix": "abca9c94",
+    "file": "2026-12-25T03-04-59_other_abca9c94.jsonl"
+  },
+  {
+    "started": "2026-12-25T03:04:59",
+    "role": "other",
+    "bytes": 915654,
+    "agent_id_prefix": "ace1c293",
+    "file": "2026-12-25T03-04-59_other_ace1c293.jsonl"
+  },
+  {
+    "started": "2026-12-25T03:04:59",
+    "role": "other",
+    "bytes": 884631,
+    "agent_id_prefix": "af37afa8",
+    "file": "2026-12-25T03-04-59_other_af37afa8.jsonl"
+  },
+  {
+    "started": "2026-12-25T03:04:59",
+    "role": "other",
+    "bytes": 650276,
+    "agent_id_prefix": "af469e3b",
+    "file": "2026-12-25T03-04-59_other_af469e3b.jsonl"
+  },
+  {
+    "started": "2026-12-25T03:09:27",
+    "role": "other",
+    "bytes": 2454623,
+    "agent_id_prefix": "a6b6f965",
+    "file": "2026-12-25T03-09-27_other_a6b6f965.jsonl"
+  },
+  {
+    "started": "2026-12-25T03:09:27",
+    "role": "other",
+    "bytes": 1769862,
+    "agent_id_prefix": "ac5491cb",
+    "file": "2026-12-25T03-09-27_other_ac5491cb.jsonl"
+  },
+  {
+    "started": "2026-12-25T03:11:37",
+    "role": "other",
+    "bytes": 973683,
+    "agent_id_prefix": "ad88d84c",
+    "file": "2026-12-25T03-11-37_other_ad88d84c.jsonl"
+  },
+  {
+    "started": "2026-12-25T03:14:46",
+    "role": "other",
+    "bytes": 634786,
+    "agent_id_prefix": "a6d0714c",
+    "file": "2026-12-25T03-14-46_other_a6d0714c.jsonl"
+  },
+  {
+    "started": "2026-12-25T03:21:08",
+    "role": "other",
+    "bytes": 1479411,
+    "agent_id_prefix": "acfeba55",
+    "file": "2026-12-25T03-21-08_other_acfeba55.jsonl"
+  },
+  {
+    "started": "2026-12-25T03:25:56",
+    "role": "other",
+    "bytes": 495207,
+    "agent_id_prefix": "a95ab336",
+    "file": "2026-12-25T03-25-56_other_a95ab336.jsonl"
+  }
+]

@@ -1,0 +1,42 @@
+{
+ "843": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted for two rows, disputed for the rest. The order of 15 January 2007 was opened (official journal copy; and the ministry's summary of the amended order, 2024). Slip and overhang at nosings are not in it: 4978 and 5050 no longer name it, and their settings say that the sheet does not name the rule. Widths, riser, tread, marking and handrail rows (4972-4977, 4982-4984, 5052) are in it and stand. GAP-1000 says what the order holds."
+ },
+ "844": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The tier stays 2: the owner's answers on institutes do not ask that a body be run by disabled people, and like guides (REF-01092, REF-01139) are graded so. The note no longer presents this as settled by the owner, and says that the association works for blind people and is not shown to be run by them."
+ },
+ "845": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. GAP-996 now names the unread theses, candidate 734 among them, and the hospital sheet's remark on slopes."
+ },
+ "846": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The order itself has the height of 0.80 to 1 m. 4986 stays the confederation's claim with the order named, and is preliminary again. The note on scan 229 says how the two editions differ."
+ },
+ "847": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The ISBN is in its cell. The subtitle is named in the notes: no source uses the subtitle cell and no verb writes it. The title stands: the cover image shows 'Voir+' as its first word."
+ },
+ "848": {
+  "disposition": "REJECTED",
+  "reason": "This is how the whole database holds them: contributors are numbered from 1 apart from authors, no source with only a corporate author carries the flag, and most sources read whole are still marked pending. Nothing particular to this source."
+ },
+ "849": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted for the settings of 4987, 4989 and 5053, rewritten. Disputed for 4836 and 4837: ramp width stands under corridor width in earlier sources too, decided in run 2 (GAP-709)."
+ },
+ "850": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. 4.20 m and three steps are conditions, not measures, and stand in the settings of the rows they govern (5052, 4982). The table cell on fewer than three steps is now named in GAP-1000."
+ },
+ "851": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. A dated remark on search 568 gives the right name; the note itself cannot be rewritten."
+ },
+ "853": {
+  "disposition": "REJECTED",
+  "reason": "The two passages ask for two things: section 3.2.4 for even paving, section 2.3.6 for even paving that is also free of furniture. Each parameter holds one of them, no comparison mixes them, and both name the same source, so nothing is counted as independent."
+ }
+}

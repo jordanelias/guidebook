@@ -1,0 +1,1718 @@
+{
+"evenw.obs": {
+"observation_id": 1213,
+"created": true,
+"verbatim": "scoped"
+},
+"evenw.term": {
+"term_id": "TERM-525",
+"canonical_en": "width of unbroken even paving",
+"adjudication_id": 1233,
+"from_surface_form": "sammenhængende jævnt belægningsbånd",
+"from_ref_id": "REF-01072",
+"form_id": 3362,
+"form": "sammenhængende jævnt belægningsbånd",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"evenw.par": {
+"parameter_id": 145,
+"term_id": "TERM-525",
+"canonical_en": "width of unbroken even paving",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1233,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://aarhus.dk:443/media/h4aacb1d/haandbog-i-tilgaengelighed2017_dh.pdf",
+"quantity_kind_source_page": "21",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01072",
+"quantity_kind_quote": "Der bør i gangbanen være mindst ét sammenhængende jævnt belægningsbånd, ubrudt af chausséstensbånd eller andre ujævne belægninger, med en bredde på mindst 80 cm.",
+"dry_run": false
+},
+"freeg.obs": {
+"observation_id": 1214,
+"created": true,
+"verbatim": "scoped"
+},
+"freeg.term": {
+"term_id": "TERM-526",
+"canonical_en": "free space beside a tactile guide strip",
+"adjudication_id": 1234,
+"from_surface_form": "friholdt for genstande",
+"from_ref_id": "REF-01072",
+"form_id": 3363,
+"form": "friholdt for genstande",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"freeg.par": {
+"parameter_id": 146,
+"term_id": "TERM-526",
+"canonical_en": "free space beside a tactile guide strip",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1234,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://aarhus.dk:443/media/h4aacb1d/haandbog-i-tilgaengelighed2017_dh.pdf",
+"quantity_kind_source_page": "87",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01072",
+"quantity_kind_quote": "Midten af gangbanen er god orientering for personer der er blinde og personer med nedsat syn og friholdt for genstande i en afstand af mindst 0,5 m til hver side",
+"dry_run": false
+},
+"tedge.obs": {
+"observation_id": 1215,
+"created": true,
+"verbatim": "scoped"
+},
+"tedge.term": {
+"term_id": "TERM-527",
+"canonical_en": "width of a tactile dividing strip",
+"adjudication_id": 1235,
+"from_surface_form": "taktil kant",
+"from_ref_id": "REF-01072",
+"form_id": 3364,
+"form": "taktil kant",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"tedge.par": {
+"parameter_id": 147,
+"term_id": "TERM-527",
+"canonical_en": "width of a tactile dividing strip",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1235,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://aarhus.dk:443/media/h4aacb1d/haandbog-i-tilgaengelighed2017_dh.pdf",
+"quantity_kind_source_page": "44",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01072",
+"quantity_kind_quote": "Kantstenen bør forbi den hævede flade erstattes eller suppleres med en taktil kant på mindst 30 cm, f.eks. 3 rækker chaussésten.",
+"dry_run": false
+},
+"pdist.obs": {
+"observation_id": 1216,
+"created": true,
+"verbatim": "scoped"
+},
+"pdist.term": {
+"term_id": "TERM-528",
+"canonical_en": "distance of a parking bay from its destination",
+"adjudication_id": 1236,
+"from_surface_form": "så tæt på rejsemålet som muligt",
+"from_ref_id": "REF-01072",
+"form_id": 3365,
+"form": "så tæt på rejsemålet som muligt",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"pdist.par": {
+"parameter_id": 148,
+"term_id": "TERM-528",
+"canonical_en": "distance of a parking bay from its destination",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1236,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://aarhus.dk:443/media/h4aacb1d/haandbog-i-tilgaengelighed2017_dh.pdf",
+"quantity_kind_source_page": "52",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01072",
+"quantity_kind_quote": "Handicappladserne placeres så tæt på rejsemålet som muligt, om muligt max. 30 m til indgangsdør/mål.",
+"dry_run": false
+},
+"ovk.obs": {
+"observation_id": 1217,
+"created": true,
+"verbatim": "scoped"
+},
+"ovk.term": {
+"term_id": "TERM-529",
+"canonical_en": "footway carried on across a side road",
+"adjudication_id": 1237,
+"from_surface_form": "Overkørsler",
+"from_ref_id": "REF-01072",
+"form_id": 3366,
+"form": "Overkørsler",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ovk.decl": {
+"term_id": "TERM-529",
+"canonical_en": "footway carried on across a side road",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"dry_run": false
+},
+"trike.obs": {
+"observation_id": 1218,
+"created": true,
+"verbatim": "scoped"
+},
+"trike.term": {
+"term_id": "TERM-530",
+"canonical_en": "parking place for three-wheeled cycles and scooters",
+"adjudication_id": 1238,
+"from_surface_form": "pladser reserveret til trehjulede cykler",
+"from_ref_id": "REF-01072",
+"form_id": 3367,
+"form": "pladser reserveret til trehjulede cykler",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"trike.decl": {
+"term_id": "TERM-530",
+"canonical_en": "parking place for three-wheeled cycles and scooters",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"dry_run": false
+},
+"cri.obs": {
+"observation_id": 1219,
+"created": true,
+"verbatim": "scoped"
+},
+"cri.term": {
+"term_id": "TERM-531",
+"canonical_en": "colour rendering of light",
+"adjudication_id": 1239,
+"from_surface_form": "indice de rendu des couleurs",
+"from_ref_id": "REF-01207",
+"form_id": 3368,
+"form": "indice de rendu des couleurs",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"cri.decl": {
+"term_id": "TERM-531",
+"canonical_en": "colour rendering of light",
+"declined": true,
+"reason": "The source gives no value it asks for, only 'as close as possible' to sunlight, whose index is 100; and no unit of colour rendering is held.",
+"created_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"dry_run": false
+},
+"ali530": {
+"table": "term_aliases",
+"form_id": 530,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "SYNONYM"
+},
+"dry_run": false
+},
+"a.wd gangbane.obs": {
+"observation_id": 1220,
+"created": true,
+"verbatim": "scoped"
+},
+"a.wd gangbane.adj": {
+"adjudication_id": 1240,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.wd gangbane.alias": {
+"term_id": "TERM-002",
+"alias": "gangbane",
+"language": "da",
+"route": "observation",
+"form_id": 3369,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.nd.step niveauspring.obs": {
+"observation_id": 1221,
+"created": true,
+"verbatim": "scoped"
+},
+"a.nd.step niveauspring.adj": {
+"adjudication_id": 1241,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.nd.step niveauspring.alias": {
+"term_id": "TERM-090",
+"alias": "niveauspring",
+"language": "da",
+"route": "observation",
+"form_id": 3370,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.nd.slope længdefald.obs": {
+"observation_id": 1222,
+"created": true,
+"verbatim": "scoped"
+},
+"a.nd.slope længdefald.adj": {
+"adjudication_id": 1242,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.nd.slope længdefald.alias": {
+"term_id": "TERM-199",
+"alias": "længdefald",
+"language": "da",
+"route": "observation",
+"form_id": 3371,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.slo længdehældning.obs": {
+"observation_id": 1223,
+"created": true,
+"verbatim": "scoped"
+},
+"a.slo længdehældning.adj": {
+"adjudication_id": 1243,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.slo længdehældning.alias": {
+"term_id": "TERM-199",
+"alias": "længdehældning",
+"language": "da",
+"route": "observation",
+"form_id": 3372,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.xsl tværfald.obs": {
+"observation_id": 1224,
+"created": true,
+"verbatim": "scoped"
+},
+"a.xsl tværfald.adj": {
+"adjudication_id": 1244,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.xsl tværfald.alias": {
+"term_id": "TERM-117",
+"alias": "tværfald",
+"language": "da",
+"route": "observation",
+"form_id": 3373,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.wd13 mødepladser.obs": {
+"observation_id": 1225,
+"created": true,
+"verbatim": "scoped"
+},
+"a.wd13 mødepladser.adj": {
+"adjudication_id": 1245,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.wd13 mødepladser.alias": {
+"term_id": "TERM-188",
+"alias": "mødepladser",
+"language": "da",
+"route": "observation",
+"form_id": 3374,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.edge taktil og farvekontrast.obs": {
+"observation_id": 1226,
+"created": true,
+"verbatim": "scoped"
+},
+"a.edge taktil og farvekontrast.adj": {
+"adjudication_id": 1246,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.edge taktil og farvekontrast.alias": {
+"term_id": "TERM-450",
+"alias": "taktil og farvekontrast",
+"language": "da",
+"route": "observation",
+"form_id": 3375,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.kerb6 Kantstensopspring.obs": {
+"observation_id": 1227,
+"created": true,
+"verbatim": "scoped"
+},
+"a.kerb6 Kantstensopspring.adj": {
+"adjudication_id": 1247,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.kerb6 Kantstensopspring.alias": {
+"term_id": "TERM-172",
+"alias": "Kantstensopspring",
+"language": "da",
+"route": "observation",
+"form_id": 3376,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.gl.when naturlige ledelinjer.obs": {
+"observation_id": 1228,
+"created": true,
+"verbatim": "scoped"
+},
+"a.gl.when naturlige ledelinjer.adj": {
+"adjudication_id": 1248,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.gl.when naturlige ledelinjer.alias": {
+"term_id": "TERM-217",
+"alias": "naturlige ledelinjer",
+"language": "da",
+"route": "observation",
+"form_id": 3377,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.gl.when særlige ledelinjer.obs": {
+"observation_id": 1229,
+"created": true,
+"verbatim": "scoped"
+},
+"a.gl.when særlige ledelinjer.adj": {
+"adjudication_id": 1249,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.gl.when særlige ledelinjer.alias": {
+"term_id": "TERM-010",
+"alias": "særlige ledelinjer",
+"language": "da",
+"route": "observation",
+"form_id": 3378,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.wfbr opmærksomhedsfelt.obs": {
+"observation_id": 1230,
+"created": true,
+"verbatim": "scoped"
+},
+"a.wfbr opmærksomhedsfelt.adj": {
+"adjudication_id": 1250,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.wfbr opmærksomhedsfelt.alias": {
+"term_id": "TERM-010",
+"alias": "opmærksomhedsfelt",
+"language": "da",
+"route": "observation",
+"form_id": 3379,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.dstf retningsfeltet.obs": {
+"observation_id": 1231,
+"created": true,
+"verbatim": "scoped"
+},
+"a.dstf retningsfeltet.adj": {
+"adjudication_id": 1251,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.dstf retningsfeltet.alias": {
+"term_id": "TERM-010",
+"alias": "retningsfeltet",
+"language": "da",
+"route": "observation",
+"form_id": 3380,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.shuk nedsænket kantsten.obs": {
+"observation_id": 1232,
+"created": true,
+"verbatim": "scoped"
+},
+"a.shuk nedsænket kantsten.adj": {
+"adjudication_id": 1252,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.shuk nedsænket kantsten.alias": {
+"term_id": "TERM-335",
+"alias": "nedsænket kantsten",
+"language": "da",
+"route": "observation",
+"form_id": 3381,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.isl 0-kantsten.obs": {
+"observation_id": 1233,
+"created": true,
+"verbatim": "scoped"
+},
+"a.isl 0-kantsten.adj": {
+"adjudication_id": 1253,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.isl 0-kantsten.alias": {
+"term_id": "TERM-335",
+"alias": "0-kantsten",
+"language": "da",
+"route": "observation",
+"form_id": 3382,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.islw midterheller.obs": {
+"observation_id": 1234,
+"created": true,
+"verbatim": "scoped"
+},
+"a.islw midterheller.adj": {
+"adjudication_id": 1254,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.islw midterheller.alias": {
+"term_id": "TERM-197",
+"alias": "midterheller",
+"language": "da",
+"route": "observation",
+"form_id": 3383,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.snd Lydsignaler.obs": {
+"observation_id": 1235,
+"created": true,
+"verbatim": "scoped"
+},
+"a.snd Lydsignaler.adj": {
+"adjudication_id": 1255,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.snd Lydsignaler.alias": {
+"term_id": "TERM-336",
+"alias": "Lydsignaler",
+"language": "da",
+"route": "observation",
+"form_id": 3384,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.arr retningspile.obs": {
+"observation_id": 1236,
+"created": true,
+"verbatim": "scoped"
+},
+"a.arr retningspile.adj": {
+"adjudication_id": 1256,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.arr retningspile.alias": {
+"term_id": "TERM-337",
+"alias": "retningspile",
+"language": "da",
+"route": "observation",
+"form_id": 3385,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.rma rampe.obs": {
+"observation_id": 1237,
+"created": true,
+"verbatim": "scoped"
+},
+"a.rma rampe.adj": {
+"adjudication_id": 1257,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.rma rampe.alias": {
+"term_id": "TERM-089",
+"alias": "rampe",
+"language": "da",
+"route": "observation",
+"form_id": 3386,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.rma trapper.obs": {
+"observation_id": 1238,
+"created": true,
+"verbatim": "scoped"
+},
+"a.rma trapper.adj": {
+"adjudication_id": 1258,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.rma trapper.alias": {
+"term_id": "TERM-198",
+"alias": "trapper",
+"language": "da",
+"route": "observation",
+"form_id": 3387,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.rml håndlister.obs": {
+"observation_id": 1239,
+"created": true,
+"verbatim": "scoped"
+},
+"a.rml håndlister.adj": {
+"adjudication_id": 1259,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.rml håndlister.alias": {
+"term_id": "TERM-134",
+"alias": "håndlister",
+"language": "da",
+"route": "observation",
+"form_id": 3388,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.rmg Værn.obs": {
+"observation_id": 1240,
+"created": true,
+"verbatim": "scoped"
+},
+"a.rmg Værn.adj": {
+"adjudication_id": 1260,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.rmg Værn.alias": {
+"term_id": "TERM-411",
+"alias": "Værn",
+"language": "da",
+"route": "observation",
+"form_id": 3389,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.rml repos’er.obs": {
+"observation_id": 1241,
+"created": true,
+"verbatim": "scoped"
+},
+"a.rml repos’er.adj": {
+"adjudication_id": 1261,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.rml repos’er.alias": {
+"term_id": "TERM-092",
+"alias": "repos’er",
+"language": "da",
+"route": "observation",
+"form_id": 3390,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.stw trinhøjde.obs": {
+"observation_id": 1242,
+"created": true,
+"verbatim": "scoped"
+},
+"a.stw trinhøjde.adj": {
+"adjudication_id": 1262,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.stw trinhøjde.alias": {
+"term_id": "TERM-207",
+"alias": "trinhøjde",
+"language": "da",
+"route": "observation",
+"form_id": 3391,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.stt grund.obs": {
+"observation_id": 1243,
+"created": true,
+"verbatim": "scoped"
+},
+"a.stt grund.adj": {
+"adjudication_id": 1263,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.stt grund.alias": {
+"term_id": "TERM-206",
+"alias": "grund",
+"language": "da",
+"route": "observation",
+"form_id": 3392,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.whg Hjulværn.obs": {
+"observation_id": 1244,
+"created": true,
+"verbatim": "scoped"
+},
+"a.whg Hjulværn.adj": {
+"adjudication_id": 1264,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.whg Hjulværn.alias": {
+"term_id": "TERM-119",
+"alias": "Hjulværn",
+"language": "da",
+"route": "observation",
+"form_id": 3393,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.pkc Pladser til almindelig bil.obs": {
+"observation_id": 1245,
+"created": true,
+"verbatim": "scoped"
+},
+"a.pkc Pladser til almindelig bil.adj": {
+"adjudication_id": 1265,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.pkc Pladser til almindelig bil.alias": {
+"term_id": "TERM-027",
+"alias": "Pladser til almindelig bil",
+"language": "da",
+"route": "observation",
+"form_id": 3394,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.pkh frihøjde.obs": {
+"observation_id": 1246,
+"created": true,
+"verbatim": "scoped"
+},
+"a.pkh frihøjde.adj": {
+"adjudication_id": 1266,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.pkh frihøjde.alias": {
+"term_id": "TERM-061",
+"alias": "frihøjde",
+"language": "da",
+"route": "observation",
+"form_id": 3395,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.bnh Siddehøjde.obs": {
+"observation_id": 1247,
+"created": true,
+"verbatim": "scoped"
+},
+"a.bnh Siddehøjde.adj": {
+"adjudication_id": 1267,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.bnh Siddehøjde.alias": {
+"term_id": "TERM-407",
+"alias": "Siddehøjde",
+"language": "da",
+"route": "observation",
+"form_id": 3396,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.bnh Ryglæn.obs": {
+"observation_id": 1248,
+"created": true,
+"verbatim": "scoped"
+},
+"a.bnh Ryglæn.adj": {
+"adjudication_id": 1268,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.bnh Ryglæn.alias": {
+"term_id": "TERM-383",
+"alias": "Ryglæn",
+"language": "da",
+"route": "observation",
+"form_id": 3397,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.bni siddemuligheder.obs": {
+"observation_id": 1249,
+"created": true,
+"verbatim": "scoped"
+},
+"a.bni siddemuligheder.adj": {
+"adjudication_id": 1269,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.bni siddemuligheder.alias": {
+"term_id": "TERM-052",
+"alias": "siddemuligheder",
+"language": "da",
+"route": "observation",
+"form_id": 3398,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.gut rist.obs": {
+"observation_id": 1250,
+"created": true,
+"verbatim": "scoped"
+},
+"a.gut rist.adj": {
+"adjudication_id": 1270,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.gut rist.alias": {
+"term_id": "TERM-138",
+"alias": "rist",
+"language": "da",
+"route": "observation",
+"form_id": 3399,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.loop teleslynge.obs": {
+"observation_id": 1251,
+"created": true,
+"verbatim": "scoped"
+},
+"a.loop teleslynge.adj": {
+"adjudication_id": 1271,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.loop teleslynge.alias": {
+"term_id": "TERM-006",
+"alias": "teleslynge",
+"language": "da",
+"route": "observation",
+"form_id": 530,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.wch reliefkort.obs": {
+"observation_id": 1252,
+"created": true,
+"verbatim": "scoped"
+},
+"a.wch reliefkort.adj": {
+"adjudication_id": 1272,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.wch reliefkort.alias": {
+"term_id": "TERM-222",
+"alias": "reliefkort",
+"language": "da",
+"route": "observation",
+"form_id": 3400,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.lgg blændende.obs": {
+"observation_id": 1253,
+"created": true,
+"verbatim": "scoped"
+},
+"a.lgg blændende.adj": {
+"adjudication_id": 1273,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.lgg blændende.alias": {
+"term_id": "TERM-195",
+"alias": "blændende",
+"language": "da",
+"route": "observation",
+"form_id": 3401,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.aud tilgængelighedsrevision.obs": {
+"observation_id": 1254,
+"created": true,
+"verbatim": "scoped"
+},
+"a.aud tilgængelighedsrevision.adj": {
+"adjudication_id": 1274,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.aud tilgængelighedsrevision.alias": {
+"term_id": "TERM-094",
+"alias": "tilgængelighedsrevision",
+"language": "da",
+"route": "observation",
+"form_id": 3402,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.inf punktskrift.obs": {
+"observation_id": 1255,
+"created": true,
+"verbatim": "scoped"
+},
+"a.inf punktskrift.adj": {
+"adjudication_id": 1275,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.inf punktskrift.alias": {
+"term_id": "TERM-221",
+"alias": "punktskrift",
+"language": "da",
+"route": "observation",
+"form_id": 3403,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a.frn2 friholdes for forhindringer.obs": {
+"observation_id": 1256,
+"created": true,
+"verbatim": "scoped"
+},
+"a.frn2 friholdes for forhindringer.adj": {
+"adjudication_id": 1276,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a.frn2 friholdes for forhindringer.alias": {
+"term_id": "TERM-237",
+"alias": "friholdes for forhindringer",
+"language": "da",
+"route": "observation",
+"form_id": 3404,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.cor lumière du jour.obs": {
+"observation_id": 1257,
+"created": true,
+"verbatim": "scoped"
+},
+"v.cor lumière du jour.adj": {
+"adjudication_id": 1277,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.cor lumière du jour.alias": {
+"term_id": "TERM-161",
+"alias": "lumière du jour",
+"language": "fr",
+"route": "observation",
+"form_id": 3405,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.vrt éclairement.obs": {
+"observation_id": 1258,
+"created": true,
+"verbatim": "scoped"
+},
+"v.vrt éclairement.adj": {
+"adjudication_id": 1278,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.vrt éclairement.alias": {
+"term_id": "TERM-213",
+"alias": "éclairement",
+"language": "fr",
+"route": "observation",
+"form_id": 3406,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.shd store en tissu clair.obs": {
+"observation_id": 1259,
+"created": true,
+"verbatim": "scoped"
+},
+"v.shd store en tissu clair.adj": {
+"adjudication_id": 1279,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.shd store en tissu clair.alias": {
+"term_id": "TERM-163",
+"alias": "store en tissu clair",
+"language": "fr",
+"route": "observation",
+"form_id": 3407,
+"alias_type": "NARROWER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.dim variateurs.obs": {
+"observation_id": 1260,
+"created": true,
+"verbatim": "scoped"
+},
+"v.dim variateurs.adj": {
+"adjudication_id": 1280,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.dim variateurs.alias": {
+"term_id": "TERM-159",
+"alias": "variateurs",
+"language": "fr",
+"route": "observation",
+"form_id": 3408,
+"alias_type": "NARROWER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.tsk éclairage d’appoint.obs": {
+"observation_id": 1261,
+"created": true,
+"verbatim": "scoped"
+},
+"v.tsk éclairage d’appoint.adj": {
+"adjudication_id": 1281,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.tsk éclairage d’appoint.alias": {
+"term_id": "TERM-160",
+"alias": "éclairage d’appoint",
+"language": "fr",
+"route": "observation",
+"form_id": 3409,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.ind éclairage indirect.obs": {
+"observation_id": 1262,
+"created": true,
+"verbatim": "scoped"
+},
+"v.ind éclairage indirect.adj": {
+"adjudication_id": 1282,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.ind éclairage indirect.alias": {
+"term_id": "TERM-280",
+"alias": "éclairage indirect",
+"language": "fr",
+"route": "observation",
+"form_id": 3410,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.nos nez de marche des escaliers sont contrastés.obs": {
+"observation_id": 1263,
+"created": true,
+"verbatim": "scoped"
+},
+"v.nos nez de marche des escaliers sont contrastés.adj": {
+"adjudication_id": 1283,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.nos nez de marche des escaliers sont contrastés.alias": {
+"term_id": "TERM-381",
+"alias": "nez de marche des escaliers sont contrastés",
+"language": "fr",
+"route": "observation",
+"form_id": 3411,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.bio éclairage.obs": {
+"observation_id": 1264,
+"created": true,
+"verbatim": "scoped"
+},
+"v.bio éclairage.adj": {
+"adjudication_id": 1284,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.bio éclairage.alias": {
+"term_id": "TERM-018",
+"alias": "éclairage",
+"language": "fr",
+"route": "observation",
+"form_id": 3412,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.c6 VRL.obs": {
+"observation_id": 1265,
+"created": true,
+"verbatim": "scoped"
+},
+"v.c6 VRL.adj": {
+"adjudication_id": 1285,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.c6 VRL.alias": {
+"term_id": "TERM-244",
+"alias": "VRL",
+"language": "fr",
+"route": "observation",
+"form_id": 3413,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.wri écriture en relief.obs": {
+"observation_id": 1266,
+"created": true,
+"verbatim": "scoped"
+},
+"v.wri écriture en relief.adj": {
+"adjudication_id": 1286,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.wri écriture en relief.alias": {
+"term_id": "TERM-499",
+"alias": "écriture en relief",
+"language": "fr",
+"route": "observation",
+"form_id": 3414,
+"alias_type": "NARROWER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.rel écriture braille.obs": {
+"observation_id": 1267,
+"created": true,
+"verbatim": "scoped"
+},
+"v.rel écriture braille.adj": {
+"adjudication_id": 1287,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.rel écriture braille.alias": {
+"term_id": "TERM-221",
+"alias": "écriture braille",
+"language": "fr",
+"route": "observation",
+"form_id": 3415,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.pic pictogrammes.obs": {
+"observation_id": 1268,
+"created": true,
+"verbatim": "scoped"
+},
+"v.pic pictogrammes.adj": {
+"adjudication_id": 1288,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.pic pictogrammes.alias": {
+"term_id": "TERM-019",
+"alias": "pictogrammes",
+"language": "fr",
+"route": "observation",
+"form_id": 3416,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.let taille des caractères.obs": {
+"observation_id": 1269,
+"created": true,
+"verbatim": "scoped"
+},
+"v.let taille des caractères.adj": {
+"adjudication_id": 1289,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.let taille des caractères.alias": {
+"term_id": "TERM-098",
+"alias": "taille des caractères",
+"language": "fr",
+"route": "observation",
+"form_id": 3417,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.det détecteurs de présence.obs": {
+"observation_id": 1270,
+"created": true,
+"verbatim": "scoped"
+},
+"v.det détecteurs de présence.adj": {
+"adjudication_id": 1290,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.det détecteurs de présence.alias": {
+"term_id": "TERM-269",
+"alias": "détecteurs de présence",
+"language": "fr",
+"route": "observation",
+"form_id": 3418,
+"alias_type": "NARROWER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"v.fnt polices simples, sans empattement.obs": {
+"observation_id": 1271,
+"created": true,
+"verbatim": "scoped"
+},
+"v.fnt polices simples, sans empattement.adj": {
+"adjudication_id": 1291,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"v.fnt polices simples, sans empattement.alias": {
+"term_id": "TERM-225",
+"alias": "polices simples, sans empattement",
+"language": "fr",
+"route": "observation",
+"form_id": 3419,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"e.nzo nez de marche.obs": {
+"observation_id": 1272,
+"created": true,
+"verbatim": "scoped"
+},
+"e.nzo nez de marche.adj": {
+"adjudication_id": 1292,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"e.nzo nez de marche.alias": {
+"term_id": "TERM-381",
+"alias": "nez de marche",
+"language": "fr",
+"route": "observation",
+"form_id": 3420,
+"alias_type": "BROADER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"e.trd giron des marches.obs": {
+"observation_id": 1273,
+"created": true,
+"verbatim": "scoped"
+},
+"e.trd giron des marches.adj": {
+"adjudication_id": 1293,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"e.trd giron des marches.alias": {
+"term_id": "TERM-206",
+"alias": "giron des marches",
+"language": "fr",
+"route": "observation",
+"form_id": 3421,
+"alias_type": "SYNONYM",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"e.ris Hauteur maximale de marche.obs": {
+"observation_id": 1274,
+"created": true,
+"verbatim": "scoped"
+},
+"e.ris Hauteur maximale de marche.adj": {
+"adjudication_id": 1294,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"e.ris Hauteur maximale de marche.alias": {
+"term_id": "TERM-207",
+"alias": "Hauteur maximale de marche",
+"language": "fr",
+"route": "observation",
+"form_id": 3422,
+"alias_type": "NARROWER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"e.crm contremarches.obs": {
+"observation_id": 1275,
+"created": true,
+"verbatim": "scoped"
+},
+"e.crm contremarches.adj": {
+"adjudication_id": 1295,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"e.crm contremarches.alias": {
+"term_id": "TERM-207",
+"alias": "contremarches",
+"language": "fr",
+"route": "observation",
+"form_id": 3423,
+"alias_type": "BROADER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"e.hrc crosses en bout de mains courantes.obs": {
+"observation_id": 1276,
+"created": true,
+"verbatim": "scoped"
+},
+"e.hrc crosses en bout de mains courantes.adj": {
+"adjudication_id": 1296,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"e.hrc crosses en bout de mains courantes.alias": {
+"term_id": "TERM-173",
+"alias": "crosses en bout de mains courantes",
+"language": "fr",
+"route": "observation",
+"form_id": 3424,
+"alias_type": "NARROWER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"e.bev bande d'éveil de vigilance.obs": {
+"observation_id": 1277,
+"created": true,
+"verbatim": "scoped"
+},
+"e.bev bande d'éveil de vigilance.adj": {
+"adjudication_id": 1297,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"e.bev bande d'éveil de vigilance.alias": {
+"term_id": "TERM-010",
+"alias": "bande d'éveil de vigilance",
+"language": "fr",
+"route": "observation",
+"form_id": 3425,
+"alias_type": "NARROWER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"e.opn claire-voie.obs": {
+"observation_id": 1278,
+"created": true,
+"verbatim": "scoped"
+},
+"e.opn claire-voie.adj": {
+"adjudication_id": 1298,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"e.opn claire-voie.alias": {
+"term_id": "TERM-135",
+"alias": "claire-voie",
+"language": "fr",
+"route": "observation",
+"form_id": 3426,
+"alias_type": "BROADER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rcro.obs": {
+"observation_id": 1279,
+"created": true,
+"verbatim": "scoped"
+},
+"rcro.term": {
+"term_id": "TERM-532",
+"canonical_en": "crossing raised to the footway",
+"adjudication_id": 1299,
+"from_surface_form": "hævet flade",
+"from_ref_id": "REF-01072",
+"form_id": 3427,
+"form": "hævet flade",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"rcro.decl": {
+"term_id": "TERM-532",
+"canonical_en": "crossing raised to the footway",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"dry_run": false
+},
+"unrg.obs": {
+"observation_id": 1280,
+"created": true,
+"verbatim": "scoped"
+},
+"unrg.term": {
+"term_id": "TERM-533",
+"canonical_en": "place to cross without a marked crossing",
+"adjudication_id": 1300,
+"from_surface_form": "ikke-reguleret krydsning",
+"from_ref_id": "REF-01072",
+"form_id": 3428,
+"form": "ikke-reguleret krydsning",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"unrg.decl": {
+"term_id": "TERM-533",
+"canonical_en": "place to cross without a marked crossing",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"dry_run": false
+},
+"pbar.obs": {
+"observation_id": 1281,
+"created": true,
+"verbatim": "scoped"
+},
+"pbar.term": {
+"term_id": "TERM-534",
+"canonical_en": "barrier across a path",
+"adjudication_id": 1301,
+"from_surface_form": "Stibomme",
+"from_ref_id": "REF-01072",
+"form_id": 3429,
+"form": "Stibomme",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"pbar.decl": {
+"term_id": "TERM-534",
+"canonical_en": "barrier across a path",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"dry_run": false
+},
+"outq.obs": {
+"observation_id": 1282,
+"created": true,
+"verbatim": "scoped"
+},
+"outq.term": {
+"term_id": "TERM-535",
+"canonical_en": "quiet place to stay outdoors",
+"adjudication_id": 1302,
+"from_surface_form": "Opholdsarealer",
+"from_ref_id": "REF-01072",
+"form_id": 3430,
+"form": "Opholdsarealer",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"outq.decl": {
+"term_id": "TERM-535",
+"canonical_en": "quiet place to stay outdoors",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"dry_run": false
+},
+"risc.obs": {
+"observation_id": 1283,
+"created": true,
+"verbatim": "scoped"
+},
+"risc.term": {
+"term_id": "TERM-536",
+"canonical_en": "visual contrast on stair risers",
+"adjudication_id": 1303,
+"from_surface_form": "contraste pour les contremarches",
+"from_ref_id": "REF-01206",
+"form_id": 3431,
+"form": "contraste pour les contremarches",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"risc.decl": {
+"term_id": "TERM-536",
+"canonical_en": "visual contrast on stair risers",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"dry_run": false
+}
+}

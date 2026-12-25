@@ -1,0 +1,318 @@
+{
+"am413": {
+"extraction_id": 413,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am414": {
+"extraction_id": 414,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am415": {
+"extraction_id": 415,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am416": {
+"extraction_id": 416,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am417": {
+"extraction_id": 417,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am418": {
+"extraction_id": 418,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"out422": {
+"extraction_id": 422,
+"retired": true,
+"retired_at": "2026-12-25 03:04",
+"dry_run": false
+},
+"set413": {
+"table": "source_value_extractions",
+"extraction_id": 413,
+"was": {
+"setting": "Særlige ledelinjer (special guide lines) of 3 to 4 elongated ribs in the walking direction; flat or rounded top; the handbook recommends this range"
+},
+"now": {
+"setting": "ribs of a special guide line laid in the paving: three or four long ribs in the direction of walking, flat, wave-shaped or rounded at the top; four wherever people could come to harm, as on platforms; one end of a recommended range of 4 to 5 mm"
+},
+"dry_run": false
+},
+"set414": {
+"table": "source_value_extractions",
+"extraction_id": 414,
+"was": {
+"setting": "Særlige ledelinjer (special guide lines) of 3 to 4 elongated ribs in the walking direction; flat or rounded top; the handbook recommends this range"
+},
+"now": {
+"setting": "ribs of a special guide line laid in the paving: three or four long ribs in the direction of walking, flat, wave-shaped or rounded at the top; four wherever people could come to harm, as on platforms; one end of a recommended range of 4 to 5 mm"
+},
+"dry_run": false
+},
+"set415": {
+"table": "source_value_extractions",
+"extraction_id": 415,
+"was": {
+"setting": "Opmærksomhedsfelt (warning field) of raised round knopper (domes), 25-35 mm in diameter; the handbook recommends this range"
+},
+"now": {
+"setting": "round domes of a warning field, 25 to 35 mm across; one end of a recommended range of 4 to 5 mm"
+},
+"dry_run": false
+},
+"set416": {
+"table": "source_value_extractions",
+"extraction_id": 416,
+"was": {
+"setting": "Opmærksomhedsfelt (warning field) of raised round knopper (domes), 25-35 mm in diameter; the handbook recommends this range"
+},
+"now": {
+"setting": "round domes of a warning field, 25 to 35 mm across; one end of a recommended range of 4 to 5 mm"
+},
+"dry_run": false
+},
+"set417": {
+"table": "source_value_extractions",
+"extraction_id": 417,
+"was": {
+"setting": "Knopper of a warning field, spacing from top point to top point (centre to centre); the handbook recommends this range; a diagonal pattern is preferred"
+},
+"now": {
+"setting": "domes of a warning field, from top to top; a diagonal pattern is preferred to a square one; one end of a recommended range of 45 to 61 mm"
+},
+"dry_run": false
+},
+"set418": {
+"table": "source_value_extractions",
+"extraction_id": 418,
+"was": {
+"setting": "Knopper of a warning field, spacing from top point to top point (centre to centre); the handbook recommends this range; a diagonal pattern is preferred"
+},
+"now": {
+"setting": "domes of a warning field, from top to top; a diagonal pattern is preferred to a square one; one end of a recommended range of 45 to 61 mm"
+},
+"dry_run": false
+},
+"tiREF-01207": {
+"translation_id": 3532,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tiREF-01206": {
+"translation_id": 3533,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"dirp": {
+"parameter_id": 148,
+"canonical_en": "distance of a parking bay from its destination",
+"accessibility_direction": "lower_is_better",
+"direction_rationale": "The handbook says so itself (3.6.1, PDF p. 52): 'Handicappladserne placeres så tæt på rejsemålet som muligt' (the bays for disabled people are placed as close to the destination as possible), if possible at most 30 m from the door.",
+"direction_ref_id": "REF-01072",
+"dry_run": false
+},
+"ls REF-01072 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01072",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "DK-72",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Ramps, stairs, handrails, guards and kerbs outdoors (sections 3.1 to 3.5).",
+"dry_run": false
+},
+"ls REF-01072 visual-impairment-built-environment": {
+"ref_id": "REF-01072",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "DK-72",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Guide lines, warning fields, contrast, kerbs a cane can find, sound signals, light.",
+"dry_run": false
+},
+"ls REF-01072 accessible-circulation-geometry": {
+"ref_id": "REF-01072",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "DK-72",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Width of the walking zone, even paving, slope along and across, headroom, passing places.",
+"dry_run": false
+},
+"ls REF-01072 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01072",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "DK-72",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The Danish road directorate's handbook on accessible streets, read whole.",
+"dry_run": false
+},
+"ls REF-01207 visual-alerting-and-wayfinding-light": {
+"ref_id": "REF-01207",
+"slug": "visual-alerting-and-wayfinding-light",
+"local_ref_id": "FR-91",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Light by day and by night, dazzle, colour of light, mat surfaces.",
+"dry_run": false
+},
+"ls REF-01207 wayfinding-dementia-spatial-design": {
+"ref_id": "REF-01207",
+"slug": "wayfinding-dementia-spatial-design",
+"local_ref_id": "FR-91",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Landmarks, patterns on floors, reflections and signs for old people with failing orientation.",
+"dry_run": false
+},
+"ls REF-01207 ot-built-environment-interface": {
+"ref_id": "REF-01207",
+"slug": "ot-built-environment-interface",
+"local_ref_id": "FR-91",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "An occupational therapist's guide to light, contrast and signs.",
+"dry_run": false
+},
+"ls REF-01206 visual-impairment-built-environment": {
+"ref_id": "REF-01206",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "FR-92",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What blind and partially sighted people ask of stairs: contrast on every step, no single steps, the space under a stair closed off.",
+"dry_run": false
+},
+"ls72": {
+"ref_id": "REF-01072",
+"slug": "protactile-tactile-wayfinding",
+"local_ref_id": "3",
+"slug_status": "STUB",
+"action": "backfilled",
+"relevance_note": "Ribs, domes, warning and direction fields: heights, widths, spacing and where they are laid (section 3.2).",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01208",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01209",
+"dry_run": false
+},
+"l3": {
+"ref_id": "REF-01210",
+"dry_run": false
+},
+"l4": {
+"ref_id": "REF-01211",
+"dry_run": false
+},
+"l5": {
+"ref_id": "REF-01212",
+"dry_run": false
+},
+"mVb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mEb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mVf": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"mEf": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0065",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0066",
+"dry_run": false
+},
+"con3": {
+"con_id": "CON-0067",
+"dry_run": false
+},
+"con4": {
+"con_id": "CON-0068",
+"dry_run": false
+},
+"c3": {
+"updated": "CONF-0003"
+},
+"g422": {
+"gap_id": "GAP-422",
+"appended": true,
+"status": "OPEN",
+"chars": 1168
+},
+"g1": {
+"gap_id": "GAP-992",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-993",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-994",
+"dry_run": false
+},
+"g6": {
+"gap_id": "GAP-995",
+"dry_run": false
+},
+"cwd": {
+"relation_id": 573,
+"from_extraction_id": 4720,
+"relation": "condition_on",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-996",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-997",
+"dry_run": false
+}
+}

@@ -1,0 +1,101 @@
+[
+{
+"id": 4978,
+"ref": "REF-01206",
+"subject": "slip-resistant surface",
+"definition": "A floor or paving that does not become slippery, wet or dry.",
+"value": "Etre non glissants",
+"role": "finding",
+"setting": "nosings of stairs in public ways, in France; from the sheet's summary of the rules, which does not say which rule asks for it",
+"where": "IV. Traitements des nez de marches, PDF p. 2",
+"quote": "Les nez de marches doivent répondre aux exigences suivantes : - Etre non glissants, - Ne pas présenter de débord par rapport à la contremarche.",
+"english": "The nosings must meet the following requirements: - Be non-slip, - Not project beyond the riser.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4986,
+"ref": "REF-01206",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "0.80 to 1",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "handrails of stairs in public ways, measured upright above the nosings; at the least height required of a guard where the rail is one; the confederation recommends it, and the order of 15 January 2007 asks for the same",
+"where": "V. Mains courantes, PDF p. 2",
+"quote": "À positionner entre 0,80 m et 1 m de hauteur, mesurée à la verticale des nez de marches",
+"english": "To be placed between 0.80 m and 1 m in height, measured upright above the nosings",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4987,
+"ref": "REF-01206",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "Ne doivent jamais être souples et/ou mobiles (cordes, chaînes...)",
+"role": "claim",
+"setting": "handrails of stairs in public ways, and protective barriers; the confederation's own demand",
+"where": "V. Mains courantes, PDF p. 3",
+"quote": "Doivent être contrastées par rapport à l’environnement serait un plus. • Ne doivent jamais être souples et/ou mobiles (cordes, chaînes...), idem pour les barrières de protection.",
+"english": "Must be contrasted against their surroundings would be an advantage. • Must never be flexible and/or movable (ropes, chains...), likewise for protective barriers.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4989,
+"ref": "REF-01206",
+"subject": "closed stair risers",
+"definition": "Stair steps whose vertical face is filled in.",
+"value": "il faut proscrire ceux à claire-voie ou transparents",
+"role": "claim",
+"setting": "stairs in public ways; transparent stairs are barred as well as open ones; the confederation's own demand",
+"where": "V. Mains courantes, PDF p. 3",
+"quote": "Quant aux escaliers, il faut proscrire ceux à claire-voie ou transparents.",
+"english": "As for stairs, those with open risers or transparent ones must be banned.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 5050,
+"ref": "REF-01206",
+"subject": "stair nosing undercut",
+"definition": "Horizontal depth by which a stair tread overhangs, or a sloping riser runs back beneath, the edge of the step above.",
+"value": "Ne pas présenter de débord par rapport à la contremarche",
+"role": "finding",
+"setting": "nosings of stairs in public ways, in France; from the sheet's summary of the rules, which does not say which rule asks for it",
+"where": "IV. Traitements des nez de marches, PDF p. 2",
+"quote": "Les nez de marches doivent répondre aux exigences suivantes : - Etre non glissants, - Ne pas présenter de débord par rapport à la contremarche.",
+"english": "The nosings must meet the following requirements: - Be non-slip, - Not project beyond the riser.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 5053,
+"ref": "REF-01206",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "Les pas d’âne quant à eux sont interdits",
+"role": "claim",
+"setting": "stairs in public ways and at buildings; long shallow steps; listed among the confederation's demands in the words 'are forbidden', with no rule named",
+"where": "VIII. Besoin d’harmoniser les escaliers, PDF p. 5",
+"quote": "Les pas d’âne quant à eux sont interdits.",
+"english": "Long shallow steps, for their part, are forbidden.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+}
+]

@@ -1,0 +1,191 @@
+{
+"e4978": {
+"extraction_id": 4978,
+"field": "echo_of",
+"old": "Arrêté du 15 janvier 2007",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"t4978": {
+"extraction_id": 4978,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01206",
+"changed": true,
+"dry_run": false
+},
+"s4978": {
+"table": "source_value_extractions",
+"extraction_id": 4978,
+"was": {
+"setting": "nosings of stairs in public ways, in France; what the order of 15 January 2007 asks for"
+},
+"now": {
+"setting": "nosings of stairs in public ways, in France; from the sheet's summary of the rules, which does not say which rule asks for it"
+},
+"dry_run": false
+},
+"e5050": {
+"extraction_id": 5050,
+"field": "echo_of",
+"old": "Arrêté du 15 janvier 2007",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"t5050": {
+"extraction_id": 5050,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01206",
+"changed": true,
+"dry_run": false
+},
+"s5050": {
+"table": "source_value_extractions",
+"extraction_id": 5050,
+"was": {
+"setting": "nosings of stairs in public ways, in France; what the order of 15 January 2007 asks for"
+},
+"now": {
+"setting": "nosings of stairs in public ways, in France; from the sheet's summary of the rules, which does not say which rule asks for it"
+},
+"dry_run": false
+},
+"e4986": {
+"extraction_id": 4986,
+"field": "echo_of",
+"old": null,
+"new": "Arrêté du 15 janvier 2007",
+"changed": true,
+"dry_run": false
+},
+"t4986": {
+"extraction_id": 4986,
+"field": "root_ref_id",
+"old": "REF-01206",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"s4986": {
+"table": "source_value_extractions",
+"extraction_id": 4986,
+"was": {
+"setting": "handrails of stairs in public ways, measured upright above the nosings; at the least height required of a guard where the rail is one; the confederation's own demand"
+},
+"now": {
+"setting": "handrails of stairs in public ways, measured upright above the nosings; at the least height required of a guard where the rail is one; the confederation recommends it, and the order of 15 January 2007 asks for the same"
+},
+"dry_run": false
+},
+"sc229": {
+"table": "source_scans",
+"scan_id": 229,
+"was": {
+"notes": "Read whole, 5 pages, on 2026-12-25, beside the older edition of the same sheet (2 pages), which has the same figures."
+},
+"now": {
+"notes": "Read whole, 5 pages, on 2026-12-25, beside the older edition of the same sheet (2 pages). The figures are the same in both. Two things differ: the older one lists the height of the handrail (0.80 to 1 m) under the order of 2007, this one under what the confederation recommends; and for stairs wider than 4.20 m the older one speaks of an intermediate handrail, this one of at least one double one. The order has the height and the double handrail."
+},
+"dry_run": false
+},
+"lead": {
+"ref_id": "REF-01213",
+"dry_run": false
+},
+"gap": {
+"gap_id": "GAP-1000",
+"dry_run": false
+},
+"n01207": {
+"ref_id": "REF-01207",
+"field": "notes",
+"changed": true,
+"was_chars": 721,
+"now_chars": 1171
+},
+"isbn": {
+"table": "evidence_sources",
+"ref_id": "REF-01207",
+"was": {
+"isbn": null
+},
+"now": {
+"isbn": "978-2-8399-3064-2"
+},
+"dry_run": false
+},
+"n01206": {
+"ref_id": "REF-01206",
+"field": "notes",
+"changed": true,
+"was_chars": 562,
+"now_chars": 761
+},
+"g996": {
+"table": "gaps",
+"gap_id": "GAP-996",
+"was": {
+"description": "Stairs, ramps and sills in French: five searches on 2026-12-25 listed no review of stair dimensions, no trial of a ramp or sill of a building, and nothing with measures by people who use wheelchairs. What there is: the sheet of the confederation of blind people (REF-01206), a survey of 529 Swiss public stairs, one-page advice of a Canadian foundation, a hospital sheet and a prescription form (candidates of this run). Judged from titles, one search each: thin, not proven absent."
+},
+"now": {
+"description": "Stairs, ramps and sills in French: five searches on 2026-12-25 listed no review of stair dimensions and no trial of a ramp or sill of a building. On wheelchair users they listed theses, none of them read: most on the force of the hands at the wheel, and one on a powered hand rim tried by 13 users on slopes and cross slopes (candidate 734), which may say what a slope costs in effort. A hospital sheet says that some people with a spinal cord injury find 1:12 hard and use 1:16 or 1:20; it gives no measurement (candidate 741). What else there is: the sheet of the confederation of blind people (REF-01206), a survey of 529 Swiss public stairs, one-page advice of a Canadian foundation and a prescription form. Judged from titles, one search each: thin, not proven absent."
+},
+"dry_run": false
+},
+"s4987": {
+"table": "source_value_extractions",
+"extraction_id": 4987,
+"was": {
+"setting": "handrails of stairs in public ways, and barriers; contrast is called an advantage, not a duty"
+},
+"now": {
+"setting": "handrails of stairs in public ways, and protective barriers; the confederation's own demand"
+},
+"dry_run": false
+},
+"s4989": {
+"table": "source_value_extractions",
+"extraction_id": 4989,
+"was": {
+"setting": "stairs in public ways; the confederation's own demand"
+},
+"now": {
+"setting": "stairs in public ways; transparent stairs are barred as well as open ones; the confederation's own demand"
+},
+"dry_run": false
+},
+"s5053": {
+"table": "source_value_extractions",
+"extraction_id": 5053,
+"was": {
+"setting": "stairs in public ways and at buildings; long shallow steps"
+},
+"now": {
+"setting": "stairs in public ways and at buildings; long shallow steps; listed among the confederation's demands in the words 'are forbidden', with no rule named"
+},
+"dry_run": false
+},
+"s568": {
+"exec_id": 568,
+"appended": true,
+"chars": 976,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"g992": {
+"gap_id": "GAP-992",
+"appended": true,
+"status": "OPEN",
+"chars": 1597
+}
+}

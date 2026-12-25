@@ -1,0 +1,365 @@
+{
+ "rows": [
+  {
+   "id": 4793,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source lists two bullets under 'places where': (1) buses can drive straight in, so that the body does not swing over the kerb; (2) the stop is in a bus lane, at a terminal or on a road planned for at most 40 km/h. The setting runs them together as four alternatives joined by 'or', and does not say that the limit is the bus handbook's (it applies the 17 cm as good comfort without limit).",
+     "correct": "kerb at a bus stop, for the best comfort in getting on and off; the road-rule handbook for bus traffic and BRT recommends it only at places where buses can drive straight in to the stop, so that the body does not swing over the kerb, and where the stop is in a bus lane or at a terminal, or on a road planned for at most 40 km/h"
+    }
+   ]
+  },
+  {
+   "id": 4794,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The handbook asks for this itself: drawing 3.37 A (PDF p. 47), its own central guidance, says '17 cm høj kantsten, hvor der er muligt, for lettere indstigning, ellers 8 cm kantsten'. A figure taken from a rule and asked for as its own is a claim, with the rule kept in echo_of.",
+     "correct": "claim"
+    }
+   ]
+  },
+  {
+   "id": 4795,
+   "ok": true
+  },
+  {
+   "id": 4796,
+   "ok": true
+  },
+  {
+   "id": 4797,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source allows 'eller andre løsninger' (or other solutions) that keep partially sighted people from walking into the shelter; the row reads as if bands were the only way.",
+     "correct": "glass of a shelter at a bus stop; other solutions that keep partially sighted people from walking into the shelter will do as well"
+    }
+   ]
+  },
+  {
+   "id": 4799,
+   "ok": true
+  },
+  {
+   "id": 4800,
+   "ok": true
+  },
+  {
+   "id": 4801,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'the steepest allowed by the handbook' is false: the handbook allows 1:10 for kerb ramps (2.3.1, 3.3) and for the ramp from a parking area (3.6.2, row 4835). It also leaves out that 1:20 is meant for shorter ramps (2.3.1, PDF p. 12: 'dog 50 ‰ / 1:20 ved kortere ramper') and that above 1:25 handrails and landings are recommended.",
+     "correct": "ramps outdoors on public ways; the greatest slope for a ramp proper, for shorter ramps by section 2.3.1; above 1:25 handrails and a landing for each rise of 50 cm are recommended; kerb ramps and ramps from a parking area may be 1:10"
+    }
+   ]
+  },
+  {
+   "id": 4802,
+   "ok": true
+  },
+  {
+   "id": 4803,
+   "ok": true
+  },
+  {
+   "id": 4804,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "It never says when the guard is recommended (ground falling away to the side more steeply than 1:5), and misreads the drawing: in 3.40 the 1:3 goes with a drop under 60 cm and calls for a wheel guard, not a guard; the guard is drawn where the drop is over 60 cm. The gap g2 in post.py repeats this misreading.",
+     "correct": "ramps outdoors on public ways steeper than 1:25, where the ground falls away to the side more steeply than 1:5; the drawing 3.40 shows a guard where the drop is over 60 cm, and where it is under 60 cm a wheel guard if the side slope is steeper than 1:3; recommended, not required"
+    }
+   ]
+  },
+  {
+   "id": 4805,
+   "ok": true
+  },
+  {
+   "id": 4806,
+   "ok": true
+  },
+  {
+   "id": 4809,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Holds a remark on the riser that has nothing to do with the width, and leaves out that the width otherwise depends on the amount of traffic at the place.",
+     "correct": "stairs outdoors on public ways, between the handrails; otherwise by how many people pass; recommended, not required"
+    }
+   ]
+  },
+  {
+   "id": 4810,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'the width between the handrails' belongs to the row on width, not to the riser.",
+     "correct": "stairs outdoors on public ways; the drawing 3.41 gives at most 180 mm and not 15 cm; recommended, not required"
+    }
+   ]
+  },
+  {
+   "id": 4811,
+   "ok": true
+  },
+  {
+   "id": 4812,
+   "ok": true
+  },
+  {
+   "id": 4817,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The upper rail (80-90 cm) is tied to people of short stature ('who reach less high'). Nothing in the source says so, and it can be inferred only for the lower rail.",
+     "correct": "MOB only; LPA stays on the lower rail (row 4818)"
+    }
+   ]
+  },
+  {
+   "id": 4818,
+   "ok": true
+  },
+  {
+   "id": 4819,
+   "ok": true
+  },
+  {
+   "id": 4820,
+   "ok": true
+  },
+  {
+   "id": 4821,
+   "ok": true
+  },
+  {
+   "id": 4822,
+   "ok": true
+  },
+  {
+   "id": 4823,
+   "ok": true
+  },
+  {
+   "id": 4824,
+   "ok": true
+  },
+  {
+   "id": 4825,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 'om muligt' (if possible), which stands before the 30 m.",
+     "correct": "bays for disabled people, as near as possible to the place people go to; at most 30 m if possible, to the entrance door or goal"
+    }
+   ]
+  },
+  {
+   "id": 4826,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the sentence is about bays for vans: 'handicapparkeringspladser til kassevogn pr. 20 P-pladser'. A suitable number per 20 bays is asked for.",
+     "correct": "bays for disabled people's vans, in streets with parking along the kerb, such as shopping streets; a suitable number for each 20 bays, no figure given; recommended, not required"
+    }
+   ]
+  },
+  {
+   "id": 4827,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "'handicappede' is disabled people in general and does not name this group. The section's opening does: 'personer med bevægehandicaps pladsbehov ved ind- og udstigning'.",
+     "correct": "MOB (named_in_text): personer med bevægehandicap"
+    }
+   ]
+  },
+  {
+   "id": 4828,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "the heading 'På parkeringspladser' (in parking areas) is left out. Along a kerb another size holds (2.5 m x 8.0 m, row 4840), and the handbook allows 2.5 m by exception (row 4839).",
+     "correct": "bay for a disabled person's van in a parking area, not along a kerb, with room for a lift at the side or the back; where the bay borders on an area that can be used for getting in and out it may by exception be 2.5 m wide; width"
+    }
+   ]
+  },
+  {
+   "id": 4829,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "the heading 'På parkeringspladser' (in parking areas) is left out. Along a kerb another size holds (2.5 m x 8.0 m, row 4840).",
+     "correct": "bay for a disabled person's van in a parking area, with room for a lift at the side or the back; length"
+    }
+   ]
+  },
+  {
+   "id": 4830,
+   "ok": true
+  },
+  {
+   "id": 4831,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "the heading 'På parkeringspladser' (in parking areas) is left out. Along a kerb another size holds (2.5 m x 8.0 m, row 4840), and the handbook allows 2.5 m by exception (row 4839).",
+     "correct": "bay for a disabled person's ordinary car in a parking area, not along a kerb; the width holds an extra 1 m to move over into a wheelchair or use a cane; narrower if kept for one person who does not need it; where the bay borders on an area that can be used for getting in and out it may by exception be 2.5 m wide; width"
+    }
+   ]
+  },
+  {
+   "id": 4832,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "the heading 'På parkeringspladser' (in parking areas) is left out. Along a kerb another size holds (2.5 m x 8.0 m, row 4840); the clauses on the width say nothing of the length.",
+     "correct": "bay for a disabled person's ordinary car in a parking area; length"
+    }
+   ]
+  },
+  {
+   "id": 4833,
+   "ok": true
+  },
+  {
+   "id": 4834,
+   "ok": true
+  },
+  {
+   "id": 4835,
+   "ok": true
+  },
+  {
+   "id": 4836,
+   "ok": true
+  },
+  {
+   "id": 4837,
+   "ok": true
+  },
+  {
+   "id": 4838,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'in any direction' is not in the source, which says only 'Maks. hældning på parkeringspladser'.",
+     "correct": "bays for disabled people"
+    }
+   ]
+  },
+  {
+   "id": 4839,
+   "ok": true
+  },
+  {
+   "id": 4840,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The bay may be used only if ('benyttes, hvis') two conditions are met: a footway of at least 2 m and a kerb lowered over 1.5 m at the rear part. Neither stands in the setting.",
+     "correct": "bay for a disabled person's van along a kerb, by the order on road markings, section 193(2); only if the footway is wide enough for a lift at the side, at least 2 m, and the kerb is lowered over 1.5 m at the rear part of the bay; nobody should have to get out onto a cycle track; width"
+    },
+    {
+     "field": "echo_of",
+     "problem": "The source takes the width from the order ('i hht Bekendtgørelse om anvendelse af Vejafmærkning §193 stk. 2'): the cell is empty. (The order quoted on p. 53 sets no length, so row 4841 needs none.)",
+     "correct": "Bekendtgørelse om anvendelse af vejafmærkning"
+    }
+   ]
+  },
+  {
+   "id": 4841,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The bay may be used only if ('benyttes, hvis') two conditions are met: a footway of at least 2 m and a kerb lowered over 1.5 m at the rear part. Neither stands in the setting.",
+     "correct": "bay for a disabled person's van along a kerb, by the order on road markings, section 193(2); only if the footway is wide enough for a lift at the side, at least 2 m, and the kerb is lowered over 1.5 m at the rear part of the bay; nobody should have to get out onto a cycle track; length"
+    }
+   ]
+  },
+  {
+   "id": 4842,
+   "ok": true
+  },
+  {
+   "id": 4843,
+   "ok": true
+  },
+  {
+   "id": 4844,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "3.4.2",
+   "page": 49,
+   "quote": "en langsgående ledelinje på busperronen, hvis gangzonen er minimum 1,60 m bred, således at der kan etableres et 80 cm bredt jævnt areal på den ene side af den og 50 cm på den anden",
+   "what": "BRT stops: a mark to be felt along the safety zone by the kerb, and a guide line along the platform if the walking zone is at least 1.60 m wide, with 80 cm of even surface on one side and 50 cm on the other"
+  },
+  {
+   "clause": "3.4.1",
+   "page": 48,
+   "quote": "Standeren placeres ud mod kantstenen 30 cm/50 cm fra denne, afhængig af om der er cykelsti eller ikke.",
+   "what": "Distance of the bus stop post from the kerb: 30 or 50 cm. The post marks the place of boarding for blind people"
+  },
+  {
+   "clause": "3.4.1",
+   "page": 48,
+   "quote": "Læskærmens gavl i retning mod bussens ankomst udføres af glas, der når til jorden",
+   "what": "Shelter: the end towards the coming bus is of glass that reaches the ground"
+  },
+  {
+   "clause": "3.4.3",
+   "page": 49,
+   "quote": "Der er retningsfelt både ved forreste og bagerste indgangsdør.",
+   "what": "Light rail stop: a direction field at both the front and the rear door"
+  },
+  {
+   "clause": "3.6.2",
+   "page": 54,
+   "quote": "handicapparkeringspladser med en bredde på 2,5 m plus 1 m, hvis disse placeres med direkte adgang til et tilstødende fodgængerareal på mindst 1 m.",
+   "what": "The second exception: a bay of 2.5 m plus an adjoining area for people on foot of at least 1 m, which must be free of all fixed objects and level with the bay, without a kerb upstand"
+  },
+  {
+   "clause": "Figur 3.41",
+   "page": 51,
+   "quote": "Fald max. 1:40",
+   "what": "Drawing only (page image): slope of a stair tread at most 1:40"
+  },
+  {
+   "clause": "Figur 3.41",
+   "page": 51,
+   "quote": "Håndlister i begge sider",
+   "what": "Drawing only (page image): handrails on both sides of the stair"
+  },
+  {
+   "clause": "Figur 3.40",
+   "page": 50,
+   "quote": "Min. 60 cm",
+   "what": "Drawing only (page image): beside the walking surface a strip of at least 60 cm before a side slope under 1:3 with a drop under 60 cm; no wheel guard is drawn there"
+  }
+ ]
+}
