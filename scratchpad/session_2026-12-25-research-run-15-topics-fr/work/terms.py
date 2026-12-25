@@ -1,7 +1,7 @@
 """Vocabulary of this run through db.py: new terms (four of them quantities with a parameter), and phrases of the three sources that name a held term. Quotes come from the rows, by tag. Resumable: term_ids.json."""
 from lib import *
 from quotes import *
-RS = {p + "." + x[0]: (ref, x[2], x[1]) for n, ref, p in (("rows_a", DA, "a"), ("rows_v", VO, "v"), ("rows_e", ES, "e")) for x in rows(n)}
+RS = {p + "." + x[0]: (ref, x[2], x[1]) for n, ref, p in (("rows_a", DA, "a"), ("rows_v", VO, "v"), ("rows_e", ES, "e"), ("rows_b", DA, "b"), ("rows_w", VO, "w"), ("rows_f", ES, "f")) for x in rows(n)}
 LG = {DA: "DA", VO: "FR", ES: "FR"}
 URL = {DA: "https://aarhus.dk:443/media/h4aacb1d/haandbog-i-tilgaengelighed2017_dh.pdf"}
 D0 = "A provision, present or absent or described by how it is made; it is not one quantity."
@@ -12,6 +12,11 @@ NEW = [ # key, row tag, phrase, label, kind (V provision, L length), definition,
  ("pdist", "a.pkd", "så tæt på rejsemålet som muligt", "distance of a parking bay from its destination", "L", "Distance between a parking bay for disabled people and the entrance or place it serves.", "circulation", "The size of the bay (TERM-358) and the zone beside it (TERM-359) are other measures; accessible parking (TERM-027) is the provision as a whole.", ["TERM-358", "TERM-359", "TERM-027"]),
  ("ovk", "a.ovk", "Overkørsler", "footway carried on across a side road", "V", "At a junction the footway runs on at its own level across the side road, and vehicles from there give way.", "circulation", "The crossing with a level part and a raised kerb (TERM-196) goes down to the road; the refuge island (TERM-197) lies in it.", ["TERM-196", "TERM-197"]),
  ("trike", "a.trk", "pladser reserveret til trehjulede cykler", "parking place for three-wheeled cycles and scooters", "V", "A place without racks, wide enough, kept for three-wheeled cycles or for the electric scooters of disabled people.", "circulation", "Accessible parking (TERM-027) is for cars.", ["TERM-027"]),
+ ("rcro", "b.rai", "hævet flade", "crossing raised to the footway", "V", "A street crossing on a part of the road raised to the height of the footway, so that nobody goes down a kerb.", "circulation", "The crossing with a level part and a raised kerb (TERM-196) brings the footway down to the road; the footway carried on across a side road is no crossing.", ["TERM-196"]),
+ ("unrg", "b.unr", "ikke-reguleret krydsning", "place to cross without a marked crossing", "V", "A place to cross a road where neither signals nor a marked crossing make vehicles stop, and people on foot give way.", "circulation", "The crossings held (TERM-196, TERM-336) are those with a marked crossing or signals.", ["TERM-196", "TERM-336"]),
+ ("pbar", "b.bar", "Stibomme", "barrier across a path", "V", "Bars across a path that keep cyclists and vehicles out, by whether a wheelchair can pass them.", "circulation", "A bollard (TERM-416) is a single post held for its size; the barrier before a stair (TERM-390) keeps a wheelchair from falling.", ["TERM-416", "TERM-390"]),
+ ("outq", "b.nse", "Opholdsarealer", "quiet place to stay outdoors", "V", "An outdoor place to sit or stay, laid out so that little noise reaches it.", "acoustic", "The room position away from noise (TERM-171) is about rooms of a building; green space near a home (TERM-230) about plants.", ["TERM-171", "TERM-230"]),
+ ("risc", "f.crm", "contraste pour les contremarches", "visual contrast on stair risers", "V", "The upright face of a step stands out from the tread by its lightness or colour.", "circulation", "The contrast on tread nosings (TERM-381) is on the edge of the step and not on its upright face.", ["TERM-381"]),
  ("cri", "v.cri", "indice de rendu des couleurs", "colour rendering of light", "V", "How truly a lamp shows the colours of things, against sunlight.", "lighting", "The colour temperature (TERM-024) is the warmth of the light and not how truly it shows colours; the light level (TERM-213) is its amount.", ["TERM-024", "TERM-213"])]
 S1, NW, BR = "SYNONYM", "NARROWER", "BROADER"
 EX = [ # tag, phrase, term, type

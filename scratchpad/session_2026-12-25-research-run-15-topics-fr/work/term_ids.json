@@ -1584,5 +1584,135 @@
 "also_an_alias_of": [],
 "seed_matches": [],
 "dry_run": false
+},
+"rcro.obs": {
+"observation_id": 1279,
+"created": true,
+"verbatim": "scoped"
+},
+"rcro.term": {
+"term_id": "TERM-532",
+"canonical_en": "crossing raised to the footway",
+"adjudication_id": 1299,
+"from_surface_form": "hævet flade",
+"from_ref_id": "REF-01072",
+"form_id": 3427,
+"form": "hævet flade",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"rcro.decl": {
+"term_id": "TERM-532",
+"canonical_en": "crossing raised to the footway",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"dry_run": false
+},
+"unrg.obs": {
+"observation_id": 1280,
+"created": true,
+"verbatim": "scoped"
+},
+"unrg.term": {
+"term_id": "TERM-533",
+"canonical_en": "place to cross without a marked crossing",
+"adjudication_id": 1300,
+"from_surface_form": "ikke-reguleret krydsning",
+"from_ref_id": "REF-01072",
+"form_id": 3428,
+"form": "ikke-reguleret krydsning",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"unrg.decl": {
+"term_id": "TERM-533",
+"canonical_en": "place to cross without a marked crossing",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"dry_run": false
+},
+"pbar.obs": {
+"observation_id": 1281,
+"created": true,
+"verbatim": "scoped"
+},
+"pbar.term": {
+"term_id": "TERM-534",
+"canonical_en": "barrier across a path",
+"adjudication_id": 1301,
+"from_surface_form": "Stibomme",
+"from_ref_id": "REF-01072",
+"form_id": 3429,
+"form": "Stibomme",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"pbar.decl": {
+"term_id": "TERM-534",
+"canonical_en": "barrier across a path",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"dry_run": false
+},
+"outq.obs": {
+"observation_id": 1282,
+"created": true,
+"verbatim": "scoped"
+},
+"outq.term": {
+"term_id": "TERM-535",
+"canonical_en": "quiet place to stay outdoors",
+"adjudication_id": 1302,
+"from_surface_form": "Opholdsarealer",
+"from_ref_id": "REF-01072",
+"form_id": 3430,
+"form": "Opholdsarealer",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"outq.decl": {
+"term_id": "TERM-535",
+"canonical_en": "quiet place to stay outdoors",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"dry_run": false
+},
+"risc.obs": {
+"observation_id": 1283,
+"created": true,
+"verbatim": "scoped"
+},
+"risc.term": {
+"term_id": "TERM-536",
+"canonical_en": "visual contrast on stair risers",
+"adjudication_id": 1303,
+"from_surface_form": "contraste pour les contremarches",
+"from_ref_id": "REF-01206",
+"form_id": 3431,
+"form": "contraste pour les contremarches",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"risc.decl": {
+"term_id": "TERM-536",
+"canonical_en": "visual contrast on stair risers",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-15-topics-fr",
+"dry_run": false
 }
 }

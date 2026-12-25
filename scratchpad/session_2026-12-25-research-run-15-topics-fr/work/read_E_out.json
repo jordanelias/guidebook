@@ -1,0 +1,299 @@
+{
+ "rows": [
+  {
+   "id": 4891,
+   "ok": true
+  },
+  {
+   "id": 4892,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The value is an observation about light in north-facing rooms, not something the guide asks for (compare row 4893, the same section, recorded as a finding).",
+     "correct": "finding"
+    },
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition on which the value rests: the room faces mainly north. The demand on depth and shape in the quote is also left out.",
+     "correct": "common rooms and bedrooms that face mainly north, in homes for people who see badly; such rooms are then not to be too deep, with the longest side along the façade, and the windows are to be large and close to the ceiling"
+    }
+   ]
+  },
+  {
+   "id": 4893,
+   "ok": true
+  },
+  {
+   "id": 4894,
+   "ok": true
+  },
+  {
+   "id": 4895,
+   "ok": true
+  },
+  {
+   "id": 4896,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'Deep rooms' is not in the source: depth comes only in the next sentence, on light shafts. The passage points to PDF p. 30 (printed p. 28), where sensors lower the artificial light when there is enough daylight; that limit is left out.",
+     "correct": "corridors, and in general inside homes for old people; sensors may lower the artificial light when daylight in the room is enough (PDF p. 30)"
+    }
+   ]
+  },
+  {
+   "id": 4897,
+   "ok": true
+  },
+  {
+   "id": 4898,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The source says old people MUST be better protected ('elles doivent ... être mieux protégées') and that suitable lighting must be installed for it: it asks for this itself.",
+     "correct": "claim"
+    }
+   ]
+  },
+  {
+   "id": 4899,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Level left out: 'devrait permettre' is a recommendation. Minor.",
+     "correct": "people who do not leave the home they live in; recommended, not required; at least thirty minutes of daylight at the start of each day are said to be needed"
+    }
+   ]
+  },
+  {
+   "id": 4900,
+   "ok": true
+  },
+  {
+   "id": 4901,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "'Objectif' stands in the column 'Effet' and means objective or matter-of-fact; 'neutral' is not in the source.",
+     "correct": "Standard white ≈ 4000 K Objective, light for work Standard light"
+    },
+    {
+     "field": "setting",
+     "problem": "The field of use the table gives is 'Lumière standard' (standard light); 'light for work' is the effect. The setting narrows the value to work light.",
+     "correct": "standard light, and light to work by, in homes for old people; about this value"
+    }
+   ]
+  },
+  {
+   "id": 4902,
+   "ok": true
+  },
+  {
+   "id": 4903,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source does not speak of LED light with much blue: it speaks of the blue part of white light. The condition (high light levels) is left out, as is the reason, harm to the eye from staring at an unshielded point source, which the CIE discounted in 2019 for normal use of LED lighting.",
+     "correct": "high light levels, in homes for old people; because the blue part of white light can harm the eye if one looks long at an unshielded point source; the guide adds that the CIE in 2019 ruled out risks in normal use of LED lighting"
+    }
+   ]
+  },
+  {
+   "id": 4904,
+   "ok": true
+  },
+  {
+   "id": 4905,
+   "ok": true
+  },
+  {
+   "id": 4906,
+   "ok": true
+  },
+  {
+   "id": 4907,
+   "ok": true
+  },
+  {
+   "id": 4908,
+   "ok": true
+  },
+  {
+   "id": 4909,
+   "ok": true
+  },
+  {
+   "id": 4910,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the fallback: where SLG 104 gives no value, the high requirements (Ēm,u) of SN EN 12464-1 apply. 'Does not print' is also too strong: the photograph on the same page gives 300 lux at a corridor floor as in keeping with SLG 104.",
+     "correct": "rooms open to residents of homes for old people; the levels are those of the Swiss directive SLG 104 or, where it gives none, the high requirements (Ēm,u) of the standard SN EN 12464-1; the guide gives no table of them"
+    }
+   ]
+  },
+  {
+   "id": 4911,
+   "ok": true
+  },
+  {
+   "id": 4912,
+   "ok": true
+  },
+  {
+   "id": 4913,
+   "ok": true
+  },
+  {
+   "id": 4914,
+   "ok": true
+  },
+  {
+   "id": 4915,
+   "ok": true
+  },
+  {
+   "id": 4916,
+   "ok": true
+  },
+  {
+   "id": 4917,
+   "ok": true
+  },
+  {
+   "id": 4918,
+   "ok": true
+  },
+  {
+   "id": 4919,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Level left out: surfaces MUST be matt, but the 15 GU 'ne devrait pas dépasser' is a recommendation. Minor.",
+     "correct": "floors, walls, signs and furniture in places where old people and people who see badly live; gloss is given in gloss units (GU); recommended, not required"
+    }
+   ]
+  },
+  {
+   "id": 4920,
+   "ok": true
+  },
+  {
+   "id": 4921,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Level left out: 'devrait être conduit' is a recommendation. Minor.",
+     "correct": "lights tried in the place itself before they are chosen, in homes for old people; recommended, not required"
+    }
+   ]
+  },
+  {
+   "id": 4922,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says the person MUST BE ABLE to try the lamps ('doit pouvoir tester'), a duty on the home; 'they should try' puts it on the resident. Minor.",
+     "correct": "private rooms of people who see badly; they must be able to try lamps of different strength and colour first"
+    }
+   ]
+  },
+  {
+   "id": 4923,
+   "ok": true
+  },
+  {
+   "id": 4924,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source prefers indirect lighting OR large luminaires; the value gives only the first and the setting does not say there is a second.",
+     "correct": "homes for old people; or large luminaires instead; recommended, not required"
+    }
+   ]
+  },
+  {
+   "id": 4925,
+   "ok": true
+  },
+  {
+   "id": 4926,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition: only if the light sources are in the line of their gaze.",
+     "correct": "people lying in bed, in therapeutic baths or physiotherapy, or in an armchair that tips back, if the light sources are in the line of their gaze"
+    }
+   ]
+  },
+  {
+   "id": 4927,
+   "ok": true
+  },
+  {
+   "id": 4928,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the second condition of the same cell: the lighter colour must have a value of at least 60 (row 4930 says it).",
+     "correct": "lettering, written information, warnings of danger and marks on steps; light reflectance value of the light colour against the dark one; the lighter colour has a value of at least 60; the guide says that the Swiss standard SIA 500 and directive SLG 104 ask for a least contrast"
+    }
+   ]
+  },
+  {
+   "id": 4929,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The figure is the value of the lighter colour alone, not 'the light colour against the dark one'; and the table asks the same 60 for all three of its uses, not only for lettering, warnings and steps.",
+     "correct": "the lighter of the two colours, wherever the guide asks for contrast: lettering, warnings of danger and marks on steps; small objects or markings seen from a distance; surfaces against each other, such as wall and floor; the guide says that the Swiss standard SIA 500 and directive SLG 104 ask for a least contrast"
+    }
+   ]
+  },
+  {
+   "id": 4930,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Gives the examples only and leaves out the class they stand for (small objects or markings seen from a distance), and the footnote that for long objects the smallest dimension counts.",
+     "correct": "small objects or markings seen from a distance, such as door handles, door frames, switches, push buttons, handrails, the main entrance and guiding marks at the end of a corridor; for long objects the smallest dimension counts, such as the diameter of a handle; the lighter colour has a value of at least 60"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Brillance",
+   "page": 33,
+   "quote": "La combinaison d’une forte proportion de sources de lumière directes et de surfaces réfléchissantes en verre ou en revêtement brillant doit être évitée.",
+   "what": "Many direct light sources together with reflecting glass or glossy surfaces must be avoided."
+  },
+  {
+   "clause": "Contrôle des niveaux d’éclairement et économies d’énergie",
+   "page": 30,
+   "quote": "L’éclairage diurne et nocturne du bâtiment sera contrôlé par une automatisation, désactivable pour des activités spéciales.",
+   "what": "Day and night lighting is run by an automatic control that can be switched off for special activities."
+  },
+  {
+   "clause": "Éblouissement",
+   "page": 32,
+   "quote": "De plus, l’UGR n’est applicable ni aux luminaires de grande superficie ni à la lumière indirecte, techniques d’éclairage qui devraient être privilégiées.",
+   "what": "Second reason against the UGR (row 4918 holds only the first): it does not apply to large luminaires or indirect light, the very kinds the guide prefers."
+  }
+ ]
+}

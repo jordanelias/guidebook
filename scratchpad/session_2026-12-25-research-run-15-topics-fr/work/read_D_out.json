@@ -1,0 +1,422 @@
+{
+ "rows": [
+  {
+   "id": 4757,
+   "ok": true
+  },
+  {
+   "id": 4758,
+   "ok": true
+  },
+  {
+   "id": 4807,
+   "ok": true
+  },
+  {
+   "id": 4808,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The mobility group rests on people who must rest; that belongs to the landing (row 4807). Paving to be felt in a contrasting colour is for people who are blind or see little.",
+     "correct": [
+      "BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4813,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The checklist (8.2, p. 86) refers to section 3.5 for stairs; 3.5.2 measures this 1.5 m between the handrails and lets it vary with the traffic. The cell leaves both out, while the subject leaves open 'between walls or between handrails'.",
+     "correct": "checklist for detailed projects: stairs outdoors on public ways; section 3.5.2 measures the 1.5 m between the handrails and lets it depend otherwise on how many people use the stair"
+    },
+    {
+     "field": "groups",
+     "problem": "Nothing in the words links the width of the stair to people who are blind; that group belongs to the warning field in the same sentence (row 4814).",
+     "correct": [
+      "MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4814,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The place of a warning field before the top step is for people who are blind or see little; the mobility group belongs to the width in the same sentence (row 4813).",
+     "correct": [
+      "BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4815,
+   "ok": true
+  },
+  {
+   "id": 4816,
+   "ok": true
+  },
+  {
+   "id": 4845,
+   "ok": true
+  },
+  {
+   "id": 4846,
+   "ok": true
+  },
+  {
+   "id": 4847,
+   "ok": true
+  },
+  {
+   "id": 4848,
+   "ok": true
+  },
+  {
+   "id": 4849,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The entry is defined as height above the seat. The source says 'over sæde' (above the seat) for the armrest only, not for the backrest, and the row's own setting says 'probably above the ground and not above the seat'. A figure filed here is read as 75-79 cm above the seat, which the source does not say.",
+     "correct": "height of the top of a bench's backrest, reference level not stated (no existing entry fits: 'bench backrest height' is defined as above the seat)"
+    }
+   ]
+  },
+  {
+   "id": 4850,
+   "ok": true
+  },
+  {
+   "id": 4851,
+   "ok": true
+  },
+  {
+   "id": 4852,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The entry is defined as a route through a building; the row is about bars set across an outdoor path against cyclists, which a wheelchair user must be able to pass.",
+     "correct": "path barrier against cyclists that a wheelchair user can pass (no existing entry fits)"
+    }
+   ]
+  },
+  {
+   "id": 4853,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The 15-20 cm is the height above ground of the low horizontal bar (drawing 3.48, page image), not a share of light reflected. Wrong entry: parameter 79 taken for 78.",
+     "correct": "height of the lowest edge of a protruding object"
+    }
+   ]
+  },
+  {
+   "id": 4854,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "A height 'kept clear' (friholdes) is a least height; the handbook's checklist says so of the same figure: 'frihøjde over fodgængerområder på min. 2,5 m' (8.2, p. 84).",
+     "correct": ">="
+    }
+   ]
+  },
+  {
+   "id": 4855,
+   "ok": true
+  },
+  {
+   "id": 4856,
+   "ok": true
+  },
+  {
+   "id": 4857,
+   "ok": true
+  },
+  {
+   "id": 4858,
+   "ok": true
+  },
+  {
+   "id": 4859,
+   "ok": true
+  },
+  {
+   "id": 4860,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The next sentences limit the advice: some insect-pollinated ash trees, e.g. Fraxinus ornus, have very strongly smelling flowers that can trouble people with asthma or sensitive airways; one without such flowers is to be chosen.",
+     "correct": "trees and other plants in streets; not kinds with strongly smelling flowers, such as the ash Fraxinus ornus, which can trouble people with asthma or sensitive airways; the handbook gives the Danish asthma and allergy association as its source"
+    }
+   ]
+  },
+  {
+   "id": 4861,
+   "ok": true
+  },
+  {
+   "id": 4862,
+   "ok": true
+  },
+  {
+   "id": 4863,
+   "ok": true
+  },
+  {
+   "id": 4864,
+   "ok": true
+  },
+  {
+   "id": 4865,
+   "ok": true
+  },
+  {
+   "id": 4866,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The 10-20 cm is the height above ground of the lower bar of the barrier, not a share of light reflected. Wrong entry: parameter 79 taken for 78.",
+     "correct": "height of the lowest edge of a protruding object"
+    }
+   ]
+  },
+  {
+   "id": 4867,
+   "ok": true
+  },
+  {
+   "id": 4868,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The same paragraph makes an exception: 'Graden af tilgængelighed kan dog tilpasses til projektets størrelse og varighed.'",
+     "correct": "scaffolding that takes up part of the walking zone; an even way past it is laid; how accessible the way past is may be fitted to the size and length of the works"
+    },
+    {
+     "field": "groups",
+     "problem": "The value is free height under or beside a scaffold; wheelchair users are drawn from the even way past it, which is not what the row records.",
+     "correct": [
+      "BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4869,
+   "ok": true
+  },
+  {
+   "id": 4870,
+   "ok": true
+  },
+  {
+   "id": 4871,
+   "ok": true
+  },
+  {
+   "id": 4872,
+   "ok": true
+  },
+  {
+   "id": 4873,
+   "ok": true
+  },
+  {
+   "id": 4874,
+   "ok": true
+  },
+  {
+   "id": 4875,
+   "ok": true
+  },
+  {
+   "id": 4876,
+   "ok": true
+  },
+  {
+   "id": 4877,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The entry is defined by where a room lies and what it opens to; the row is about outdoor areas for staying, designed so that noise is kept down.",
+     "correct": "outdoor place to stay shaped so that less noise reaches it (no existing entry fits)"
+    }
+   ]
+  },
+  {
+   "id": 4878,
+   "ok": true
+  },
+  {
+   "id": 4879,
+   "ok": true
+  },
+  {
+   "id": 4880,
+   "ok": true
+  },
+  {
+   "id": 4881,
+   "ok": true
+  },
+  {
+   "id": 4882,
+   "ok": true
+  },
+  {
+   "id": 4883,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'så vidt muligt' (as far as possible) is left out of both value and setting, so the row reads as asked for without reserve; rows 4816, 4877, 4885 and 4888 carry it.",
+     "correct": "checklist for detailed projects; as far as possible"
+    }
+   ]
+  },
+  {
+   "id": 4884,
+   "ok": true
+  },
+  {
+   "id": 4885,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A hearing loop serves people who hear badly; the blind group belongs to the sound information in the same sentence, which is not this row's subject.",
+     "correct": [
+      "DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4886,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "Information at wheelchair height concerns wheelchair users; 'synshandicappede' is named in the source for the relief map only (row 4887).",
+     "correct": [
+      "MOB (named_in_text): kørestolshøjde"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4887,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The relief map is named for larger terminals only ('ved større terminaler'), and as something that can help.",
+     "correct": "checklist for transport terminals; larger terminals only; named as something that can help, not asked for"
+    },
+    {
+     "field": "groups",
+     "problem": "The relief map is said to help people with visual impairment; 'kørestolshøjde' belongs to the height of other information (row 4886).",
+     "correct": [
+      "BLIND (named_in_text): synshandicappede"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4888,
+   "ok": true
+  },
+  {
+   "id": 4889,
+   "ok": true
+  },
+  {
+   "id": 4890,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "8.2",
+   "page": 84,
+   "quote": "Der bør være en frihøjde over fodgængerområder på min. 2,5 m. Ved faste genstande af begrænset udstrækning bør frihøjden være 2,2 m.",
+   "what": "headroom over all pedestrian areas: at least 2.5 m, 2.2 m at fixed objects of limited extent. The rows hold it only for plants (4854, 4855) and scaffolding (4868)"
+  },
+  {
+   "clause": "8.2",
+   "page": 84,
+   "quote": "Alle fodgængerområder skal anlægges med et længdefald på maks. 50 ‰ Niveauforskelle, der medfører et større længdefald, skal udlignes ved hjælp af ramper, alternativt elevatorer",
+   "what": "slope along all pedestrian areas at most 50 per thousand (1:20), worded as a duty (skal); anything steeper to be taken up by ramps or lifts. The path-slope rows hold 1:25 only"
+  },
+  {
+   "clause": "8.2",
+   "page": 86,
+   "quote": "Der bør være hvilemulighed i form af f.eks. bænke med regelmæssige mellemrum (100 m)",
+   "what": "rest places every 100 m without the limit to busier walking streets of 3.7.1 (row 4847)"
+  },
+  {
+   "clause": "8.7",
+   "page": 97,
+   "quote": "Opmærksomhedsfelter anlægges før og efter ramper og trapper",
+   "what": "warning fields before AND after ramps and stairs; sections 3.2.5 and 3.5.2 ask for one at the top of stairs only"
+  },
+  {
+   "clause": "3.8",
+   "page": 59,
+   "quote": "Erstatningsvejen må ikke forringe tilgængeligheden i forhold til forholdene før. Erstatningsvejen etableres så den er tilgængelig. Graden af tilgængelighed kan dog tilpasses til projektets størrelse og varighed.",
+   "what": "the way past road works must be accessible and no worse than the way before; may be fitted to size and length of the works"
+  },
+  {
+   "clause": "8.3",
+   "page": 89,
+   "quote": "Er signalregulerede overgange, som jævnligt benyttes af mennesker som er blinde eller stærkt svagsynede, suppleret med akustiske signaler",
+   "what": "sound signals at signal-controlled crossings regularly used by blind people; at terminals (8.9, p. 101) and at signals generally (8.8, p. 99) without that limit"
+  },
+  {
+   "clause": "8.3",
+   "page": 89,
+   "quote": "Skiltning bør være tydelig og visuelle informationer suppleres med billeder og symboler",
+   "what": "signs clear, visual information supplemented with pictures and symbols"
+  },
+  {
+   "clause": "8.3",
+   "page": 90,
+   "quote": "Har beplantning ved fodgængerområder lavt pollental, ingen kogler, nødder, torne etc.?",
+   "what": "planting by pedestrian areas: low pollen, no cones, nuts or thorns"
+  },
+  {
+   "clause": "3.7.4",
+   "page": 58,
+   "quote": "Ved fodgængerfelter og stikrydsninger kan belysningsstandere benyttes som markering af retningsændringer for personer der er blinde og personer med nedsat syn",
+   "what": "lamp posts as a mark of a change of direction for people who are blind or see little; otherwise posts stand outside the walking zone"
+  },
+  {
+   "clause": "8.9",
+   "page": 102,
+   "quote": "Der bør være niveaufrit (\"0\"-kant) i alle krydsningspunkter mod kørebanearealer, cykelstier og andre områder, der ikke er forbeholdt gående.",
+   "what": "transport terminals: no level difference at any crossing point towards road, cycle path and other areas not kept for people on foot"
+  },
+  {
+   "clause": "Figur 3.48",
+   "page": 56,
+   "quote": "Samlet højde 90-110 cm",
+   "what": "drawing only: whole height of a path barrier 90-110 cm; gap g1 names only the gaps between the bars"
+  }
+ ]
+}

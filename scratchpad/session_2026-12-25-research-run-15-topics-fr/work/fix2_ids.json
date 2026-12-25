@@ -1,0 +1,258 @@
+{
+"out 5054": {
+"extraction_id": 5054,
+"retired": true,
+"retired_at": "2026-12-25 03:11",
+"dry_run": false
+},
+"out 5049": {
+"extraction_id": 5049,
+"retired": true,
+"retired_at": "2026-12-25 03:11",
+"dry_run": false
+},
+"s4719": {
+"table": "source_value_extractions",
+"extraction_id": 4719,
+"was": {
+"setting": "narrowest walking zone recommended, where few people walk; with passing places of 1.8 by 2.0 m every 25 m; at single points, for example beside a sign or an entrance step, 1.0 m is the least"
+},
+"now": {
+"setting": "narrowest walking zone recommended, where few people walk; with passing places of 1.8 by 2.0 m every 25 m; at single points, for example beside a sign or an entrance step, 1.0 m is the least; the walking part of a path shared with a cycle track may also be 1.0 m"
+},
+"dry_run": false
+},
+"s4814": {
+"table": "source_value_extractions",
+"extraction_id": 4814,
+"was": {
+"setting": "checklist for detailed projects: stairs outdoors on public ways; field that warns of the topmost step"
+},
+"now": {
+"setting": "checklist for detailed projects: stairs outdoors on public ways; field that warns of the topmost step; the drawing 3.41 gives it as at least 300 mm"
+},
+"dry_run": false
+},
+"s4828": {
+"table": "source_value_extractions",
+"extraction_id": 4828,
+"was": {
+"setting": "bay for a disabled person's van in a parking area, not along a kerb, with room for a lift at the side or the back; where the bay borders on an area that can be used for getting in and out it may by exception be 2.5 m wide; width"
+},
+"now": {
+"setting": "bay for a disabled person's van in a parking area, not along a kerb, with room for a lift at the side or the back; where the bay borders on an area that can be used for getting in and out it may by exception be 2.5 m wide; narrower if kept for one person who does not need the extra width; width"
+},
+"dry_run": false
+},
+"s4854": {
+"table": "source_value_extractions",
+"extraction_id": 4854,
+"was": {
+"setting": "plants over the walking area; along stretches"
+},
+"now": {
+"setting": "plants over the walking area; along stretches; at single objects, for example under tree crowns and branches, at least 2.2 m"
+},
+"dry_run": false
+},
+"a4868": {
+"extraction_id": 4868,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"s4933": {
+"table": "source_value_extractions",
+"extraction_id": 4933,
+"was": {
+"setting": "corridors and lounges of homes for old people; a patio or garden seen from one side of the building only can serve as a landmark"
+},
+"now": {
+"setting": "corridors and lounges of homes for old people; a patio or garden seen from one side of the building only can serve as a landmark; recommended, not required"
+},
+"dry_run": false
+},
+"s4964": {
+"table": "source_value_extractions",
+"extraction_id": 4964,
+"was": {
+"setting": "homes for old people"
+},
+"now": {
+"setting": "homes for old people; recommended, not required"
+},
+"dry_run": false
+},
+"s5001": {
+"table": "source_value_extractions",
+"extraction_id": 5001,
+"was": {
+"setting": "place to cross with no marked crossing, where people on foot must give way; only beside marked crossings"
+},
+"now": {
+"setting": "place to cross with no marked crossing, where people on foot must give way; a form it may take where it is aimed at wheelchair and rollator users; only beside marked crossings"
+},
+"dry_run": false
+},
+"s5013": {
+"table": "source_value_extractions",
+"extraction_id": 5013,
+"was": {
+"setting": "checklist for sketch projects; section 3.1.1 allows 1.3 m where few people walk"
+},
+"now": {
+"setting": "checklist for sketch projects; except at single critical points, where 1.0 m; section 3.1.1 allows 1.3 m where few people walk, with passing places of 1.8 x 2.0 m every 25 m"
+},
+"dry_run": false
+},
+"s5015": {
+"table": "source_value_extractions",
+"extraction_id": 5015,
+"was": {
+"setting": "checklist for sketch projects: above all areas for people on foot"
+},
+"now": {
+"setting": "checklist for sketch projects: above areas for people on foot; except under fixed objects of limited extent, where 2.2 m"
+},
+"dry_run": false
+},
+"a5024": {
+"extraction_id": 5024,
+"field": "echo_of",
+"old": null,
+"new": "Vejregelhåndbog for projektering af trafiksignaler",
+"changed": true,
+"dry_run": false
+},
+"s5029": {
+"table": "source_value_extractions",
+"extraction_id": 5029,
+"was": {
+"setting": "bays for disabled people, as an exception, with direct access to an area for people on foot at the same level and free of fixed objects; width of the bay"
+},
+"now": {
+"setting": "bays for disabled people, as an exception where the physical conditions make it suitable: 2.5 m plus 1 m, with direct access to an adjoining area for people on foot at least 1 m wide, at the same level and free of fixed objects; width of the bay"
+},
+"dry_run": false
+},
+"s5033": {
+"table": "source_value_extractions",
+"extraction_id": 5033,
+"was": {
+"setting": "checklist for pedestrian areas; the sections on stairs ask for a field at the top only"
+},
+"now": {
+"setting": "checklist for pedestrian areas; the text of section 3.5.2 asks for a field at the top of stairs only, though its Figur 3.41 draws one at the foot too"
+},
+"dry_run": false
+},
+"s5035": {
+"table": "source_value_extractions",
+"extraction_id": 5035,
+"was": {
+"setting": "checklist for detailed projects"
+},
+"now": {
+"setting": "checklist for detailed projects: planting by pedestrian areas"
+},
+"dry_run": false
+},
+"s5036": {
+"table": "source_value_extractions",
+"extraction_id": 5036,
+"was": {
+"setting": "lamp posts, which otherwise stand outside the walking zone"
+},
+"now": {
+"setting": "lamp posts at pedestrian crossings and path crossings, where they may be used so; otherwise they stand outside the walking zone"
+},
+"dry_run": false
+},
+"a5042": {
+"extraction_id": 5042,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s5046": {
+"table": "source_value_extractions",
+"extraction_id": 5046,
+"was": {
+"setting": "signs in buildings"
+},
+"now": {
+"setting": "signs in buildings: where a pictogram is very large, for example a life-size silhouette on a toilet door"
+},
+"dry_run": false
+},
+"s5048": {
+"table": "source_value_extractions",
+"extraction_id": 5048,
+"was": {
+"setting": "signs in buildings"
+},
+"now": {
+"setting": "signs in buildings; the caption on the same page finds high-contrast writing behind non-reflecting panes easy to read"
+},
+"dry_run": false
+},
+"s5052": {
+"table": "source_value_extractions",
+"extraction_id": 5052,
+"was": {
+"setting": "stairs wider than 4.20 m in public ways, in France; what the order of 15 January 2007 asks for"
+},
+"now": {
+"setting": "stairs of 3 steps or more and wider than 4.20 m in public ways, in France; what the order of 15 January 2007 asks for"
+},
+"dry_run": false
+},
+"x5024": {
+"extraction_id": 5024,
+"field": "root_ref_id",
+"old": "REF-01072",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"rl17344": {
+"link_id": 17344,
+"extraction_id": 5028,
+"retired": true,
+"dry_run": false
+},
+"rl17345": {
+"link_id": 17345,
+"extraction_id": 5028,
+"retired": true,
+"dry_run": false
+},
+"rl17346": {
+"link_id": 17346,
+"extraction_id": 5028,
+"retired": true,
+"dry_run": false
+},
+"rl17446": {
+"link_id": 17446,
+"extraction_id": 5051,
+"retired": true,
+"dry_run": false
+},
+"rl17447": {
+"link_id": 17447,
+"extraction_id": 5051,
+"retired": true,
+"dry_run": false
+},
+"rl17448": {
+"link_id": 17448,
+"extraction_id": 5051,
+"retired": true,
+"dry_run": false
+}
+}

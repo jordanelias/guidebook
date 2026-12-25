@@ -14,6 +14,7 @@ G = { # identity, ICF, needs, words that name the group, reason when the clause 
  "D": ("DEAF", ["b230"], ["A-NOSOUND"], r"$^", "Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly"),
  "H": ("LMB", ["d440"], ["A-PRECISION"], r"brugere, der ikke har tilstrækkelig håndfunktion", "Concerns people with limited use of their hands, who work a control or grip a rail with little force"),
  "PK": ("MOB", ["d470"], ["A-REACH"], r"personer med handicap|handicappede", "Typically concerns people who get out of a car into a wheelchair or with a cane"),
+ "PB": ("MOB", ["d470"], ["A-REACH"], r"$^", "Concerns people who get out of a car into a wheelchair or with a cane: the section opens with the room that people with mobility impairments need for getting in and out"),
  "HL": ("LPA", ["d445"], ["A-SIZE"], r"$^", "Concerns people of short stature, who reach less high"),
  "C": ("ID", ["b164"], ["A-PLAIN"], r"personer med nedsat orienterings(?:evne|- og reaktionsevne)", "Concerns people for whom a place or sign that is hard to take in, or meeting fast traffic, is a barrier; the handbook speaks of impaired orientation and reaction, cognitive impairment and intellectual disability"),
  "DM": ("DEM", ["b164"], ["A-PLAIN"], r"troubles neurocognitifs|déficience visuelle ou cognitive", "Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"),
@@ -44,7 +45,7 @@ def write(ref, pre, x):
         a += ["--jurisdiction", cn, "--source-section", f"{sec}, PDF p. {page}"]
         if ref == DA: a += ["--locator-scheme", "section", "--loc-section", cl.split(",")[0], "--loc-paragraph", f"PDF p. {page}"]
         if q[0] == "=": a += ["--verbatim-exempt", f"{EX} File: e27faca0837052a9.p{page - 1:04d}.png"]
-        for f, v in (("--claimed-unit", unit), ("--comparator", comp), ("--value-as-written", o.get("as"))):
+        for f, v in (("--claimed-unit", unit), ("--comparator", comp), ("--value-as-written", (o.get("as") or "").replace("_", " "))):
             if v: a += [f, v]
         gs = grp.split(); idn, icf, nd, _, _ = G[gs[0]]; b, bt, br = warrant(gs[0], q0)
         a += (["--identity", idn] if idn else []) + [w for c in icf for w in ("--icf", c)] + [w for c in nd for w in ("--needs", c)] + ["--lens-basis", b, "--lens-basis-text", bt] + (["--lens-basis-reason", br] if br else [])
@@ -59,7 +60,7 @@ def write(ref, pre, x):
                     r(f"{key}.{g}.{c}", "add-lens-link", "--extraction-id", eid(key), f, c, "--basis", b, "--basis-text", bt, *(["--basis-reason", br] if br else []))
         if en: r(key + ".tr", "record-translation", "--source-table", "source_value_extractions", "--source-column", "claim_text", "--source-row-id", eid(key), "--target-language", "EN", "--stage", "judgment", "--text", en, "--translator-kind", "model", "--translator-name", "claude-opus-5-6")
 def main():
-    for name, ref, pre in (("rows_a", DA, "a"), ("rows_v", VO, "v"), ("rows_e", ES, "e")):
+    for name, ref, pre in (("rows_a", DA, "a"), ("rows_v", VO, "v"), ("rows_e", ES, "e"), ("rows_b", DA, "b"), ("rows_w", VO, "w"), ("rows_f", ES, "f")):
         for x in rows(name): write(ref, pre, x)
     r.end()
 if __name__ == "__main__": main()

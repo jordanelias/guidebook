@@ -1,0 +1,481 @@
+{
+ "rows": [
+  {
+   "id": 4931,
+   "ok": true
+  },
+  {
+   "id": 4932,
+   "ok": true
+  },
+  {
+   "id": 4933,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"best a garden or patio seen from one side\" ranks what the source does not rank: it says a patio or garden visible from one side only \"peut ainsi servir\" (can thus serve) as a landmark.",
+     "correct": "corridors and lounges of homes for old people; a patio or garden seen from one side of the building only can serve as a landmark"
+    }
+   ]
+  },
+  {
+   "id": 4934,
+   "ok": true
+  },
+  {
+   "id": 4935,
+   "ok": true
+  },
+  {
+   "id": 4936,
+   "ok": true
+  },
+  {
+   "id": 4937,
+   "ok": true
+  },
+  {
+   "id": 4938,
+   "ok": true
+  },
+  {
+   "id": 4939,
+   "ok": true
+  },
+  {
+   "id": 4940,
+   "ok": true
+  },
+  {
+   "id": 4941,
+   "ok": true
+  },
+  {
+   "id": 4942,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"indoors\" is not in the source. The words are the caption of a photograph and speak of stairs without limit.",
+     "correct": "stairs"
+    }
+   ]
+  },
+  {
+   "id": 4943,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The caption (under a photograph of an outdoor public stair) does not limit the figure to homes for old people, and it speaks only of the start of the rail before the steps, not of its far end.",
+     "correct": "stairs; the start of the handrail, before the steps; caption of a photograph of an outdoor stair"
+    }
+   ]
+  },
+  {
+   "id": 4944,
+   "ok": true
+  },
+  {
+   "id": 4945,
+   "ok": true
+  },
+  {
+   "id": 4946,
+   "ok": true
+  },
+  {
+   "id": 4947,
+   "ok": true
+  },
+  {
+   "id": 4948,
+   "ok": true
+  },
+  {
+   "id": 4949,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The value says \"can be perceived as holes\" but the row nowhere names what is: only dark carpets and large patterns. Zigzag lines are said to look like moving objects, checks and stripes like steps.",
+     "correct": "dark carpets and large patterns on floors in homes for old people"
+    }
+   ]
+  },
+  {
+   "id": 4950,
+   "ok": true
+  },
+  {
+   "id": 4951,
+   "ok": false,
+   "faults": [
+    {
+     "field": "quote",
+     "problem": "Cut off in the middle of a line: it ends \"Utiliser les majuscules\" (use capitals), the opposite of what the source says. The English gives the whole line.",
+     "correct": "Utiliser des polices simples, sans empattement, comme : Arial, Calibri, Verdana ou Helvetica, qui sont libres de droits ; # Utiliser les majuscules et les minuscules ; pas de titres et de textes en majuscules"
+    }
+   ]
+  },
+  {
+   "id": 4952,
+   "ok": true
+  },
+  {
+   "id": 4953,
+   "ok": true
+  },
+  {
+   "id": 4954,
+   "ok": true
+  },
+  {
+   "id": 4955,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "Not headroom. The drawing on the page shows an emergency exit sign hung in this zone: \"aire de sécurité\" is the zone for safety signs, beside the zones for what is seen and what is touched. Nothing is said of free height under a sign.",
+     "correct": "sign mounting height"
+    },
+    {
+     "field": "setting",
+     "problem": "\"signs that hang over the way: the zone of safety begins above this height\" is a reading the source does not give; the drawing shows an emergency exit sign.",
+     "correct": "signs in homes for old people, height above the floor; safety signs, such as the emergency exit sign shown in the drawing; above this height"
+    }
+   ]
+  },
+  {
+   "id": 4956,
+   "ok": true
+  },
+  {
+   "id": 4957,
+   "ok": true
+  },
+  {
+   "id": 4958,
+   "ok": true
+  },
+  {
+   "id": 4959,
+   "ok": true
+  },
+  {
+   "id": 4960,
+   "ok": true
+  },
+  {
+   "id": 4961,
+   "ok": true
+  },
+  {
+   "id": 4962,
+   "ok": true
+  },
+  {
+   "id": 4963,
+   "ok": true
+  },
+  {
+   "id": 4964,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The sentence is about reaching visual information by touch or sound. That serves people who do not see it; nothing in it speaks for people who hear badly.",
+     "correct": "BLIND only; take DEAF out"
+    }
+   ]
+  },
+  {
+   "id": 4965,
+   "ok": true
+  },
+  {
+   "id": 4966,
+   "ok": true
+  },
+  {
+   "id": 4967,
+   "ok": true
+  },
+  {
+   "id": 4968,
+   "ok": true
+  },
+  {
+   "id": 4969,
+   "ok": true
+  },
+  {
+   "id": 4970,
+   "ok": true
+  },
+  {
+   "id": 4971,
+   "ok": true
+  },
+  {
+   "id": 4972,
+   "ok": true
+  },
+  {
+   "id": 4973,
+   "ok": true
+  },
+  {
+   "id": 4974,
+   "ok": true
+  },
+  {
+   "id": 4975,
+   "ok": true
+  },
+  {
+   "id": 4976,
+   "ok": true
+  },
+  {
+   "id": 4977,
+   "ok": true
+  },
+  {
+   "id": 4978,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The demand is on the nosings, not on the whole stair; neither value nor setting says so.",
+     "correct": "nosings of stairs in public ways, in France; what the order of 15 January 2007 asks for"
+    }
+   ]
+  },
+  {
+   "id": 4979,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The row is about the tread overhanging the riser; the term \"stair nosing undercut\" (depth by which a tread overhangs) holds it, \"stair\" does not.",
+     "correct": "stair nosing undercut"
+    }
+   ]
+  },
+  {
+   "id": 4980,
+   "ok": true
+  },
+  {
+   "id": 4981,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The demand is on the nosings, not on the whole stair; neither value nor setting says so.",
+     "correct": "all nosings of stairs in public ways and in buildings open to the public; the confederation's own demand"
+    }
+   ]
+  },
+  {
+   "id": 4982,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the next sentence: one intermediate rail is not enough on a stair wider than 4.20 m.",
+     "correct": "stairs of three steps or more in public ways, in France; above 4.20 m of width, at least one double intermediate handrail; what the order of 15 January 2007 asks for"
+    }
+   ]
+  },
+  {
+   "id": 4983,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The 1.20 m is a separate bullet for the free passage between any two handrails. The sheet does not tie it to stairs wider than 4.20 m or to a double handrail.",
+     "correct": "stairs in public ways, in France, free passage between two handrails; what the order of 15 January 2007 asks for"
+    }
+   ]
+  },
+  {
+   "id": 4984,
+   "ok": true
+  },
+  {
+   "id": 4985,
+   "ok": true
+  },
+  {
+   "id": 4986,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"by its older sheet part of the order of 2007\" is not in this source (an older sheet is not named in it). Here the height stands only under \"Préconisation CFPSAA\".",
+     "correct": "handrails of stairs in public ways, measured upright above the nosings; at the least height required of a guard where the rail is one; the confederation's own demand"
+    },
+    {
+     "field": "echo_of",
+     "problem": "The sheet names no rule as the origin of this height. It lists it under the confederation's own recommendation. If the older sheet is the warrant, it must be cited as such, not from here.",
+     "correct": "(empty)"
+    }
+   ]
+  },
+  {
+   "id": 4987,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "\"souples\" of ropes and chains means flexible, not soft.",
+     "correct": "Must be contrasted against their surroundings would be an advantage. • Must never be flexible and/or movable (ropes, chains...), likewise for protective barriers."
+    }
+   ]
+  },
+  {
+   "id": 4988,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "\"souples\" of ropes and chains means flexible, not soft.",
+     "correct": "Must be contrasted against their surroundings would be an advantage. • Must never be flexible and/or movable (ropes, chains...), likewise for protective barriers."
+    },
+    {
+     "field": "setting",
+     "problem": "Contrast is said of handrails only. \"idem pour les barrières de protection\" belongs to the ban on flexible or movable rails.",
+     "correct": "handrails of stairs in public ways; contrast is called an advantage, not a duty"
+    }
+   ]
+  },
+  {
+   "id": 4989,
+   "ok": true
+  },
+  {
+   "id": 4990,
+   "ok": true
+  },
+  {
+   "id": 4991,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The row is about contrast on the risers; \"visual contrast on tread nosings\" is the edge of the step, which the sheet treats apart (section IV). No term held seems to fit: a new one is needed.",
+     "correct": "visual contrast on stair risers"
+    }
+   ]
+  },
+  {
+   "id": 4992,
+   "ok": true
+  },
+  {
+   "id": 4993,
+   "ok": true
+  },
+  {
+   "id": 4994,
+   "ok": true
+  },
+  {
+   "id": 4995,
+   "ok": true
+  },
+  {
+   "id": 4996,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "REF-01207, Couleur et contraste comme supports d’information",
+   "page": 44,
+   "quote": "La couleur du mobilier et des objets décoratifs doit contraster avec la celle de l’arrière-plan.",
+   "what": "Furniture and decorative objects must contrast with what is behind them (p. 45 adds: do not match the armchair to the wall). The rows on fittings hold handles, frames, switches and rails, not furniture."
+  },
+  {
+   "clause": "REF-01207, Des repères précis",
+   "page": 48,
+   "quote": "Les personnes avec une déficience visuelle, une déficience cognitive ou peu familières des lieux trouvent plus facilement leur chemin si elles peuvent utiliser une série de repères successifs.",
+   "what": "A series of landmarks one after another along the way, for people with a visual or cognitive impairment, both named in the text."
+  },
+  {
+   "clause": "REF-01207, Éviter les pièges et les distracteurs visuels",
+   "page": 50,
+   "quote": "Les revêtements comme les papiers peints à gros motifs ou les peintures surchargées de couleurs peuvent créer de la confusion.",
+   "what": "Large patterns and crowded colours on walls; the rows hold floors only."
+  },
+  {
+   "clause": "REF-01207, Éviter les pièges et les distracteurs visuels",
+   "page": 50,
+   "quote": "L’utilisation irréfléchie de couleurs, de contrastes ou d’éléments décoratifs sur ou à proximité d’éléments structurels, tels que des colonnes ou des escaliers, peut provoquer des accidents.",
+   "what": "Misplaced contrast or decoration on or near columns and stairs can cause accidents."
+  },
+  {
+   "clause": "REF-01207, Visibilité et orientation (photograph)",
+   "page": 51,
+   "quote": "les rayures sombres sur le sol sans fonction d’orientation, ainsi que la matière brillante des colonnes et l’éclairage linéaire sous l’escalier mécanique, dirigent les personnes malvoyantes vers des zones dangereuses.",
+   "what": "Dark stripes on a station floor and a line of light under an escalator lead people who see badly into danger (Zurich)."
+  },
+  {
+   "clause": "REF-01207, La typographie au service de la lisibilité",
+   "page": 54,
+   "quote": "Utiliser les majuscules et les minuscules ; pas de titres et de textes en majuscules",
+   "what": "No titles or texts all in capitals (p. 55: hard to read for people who see badly). Stands only in the English of row 4951, whose value is about serifs."
+  },
+  {
+   "clause": "REF-01207, Signalétique",
+   "page": 55,
+   "quote": "un panneau d’information doit uniquement indiquer les endroits à proximité et la sortie.",
+   "what": "What an information panel may show: only places near by and the exit, besides the main points (entrance, reception, lift)."
+  },
+  {
+   "clause": "REF-01207, Positionnement des panneaux",
+   "page": 56,
+   "quote": "Les informations doivent être concises et claires. Les termes employés, pour désigner un lieu, sont identiques sur tout le site.",
+   "what": "The same word for the same place on the whole site."
+  },
+  {
+   "clause": "REF-01207, Informations multisensorielles",
+   "page": 57,
+   "quote": "Les dispositifs sonores, intégrés dans les systèmes d’information ou commandés par smartphone, permettent de compléter l’information et facilitent l’orientation.",
+   "what": "Sound devices in information systems or worked by a smartphone."
+  },
+  {
+   "clause": "REF-01207, Pictogrammes",
+   "page": 58,
+   "quote": "Si un pictogramme est très grand, par exemple une silhouette grandeur nature sur une porte de WC, un second pictogramme répondant aux exigences doit être mis en place.",
+   "what": "A second, standard pictogram is needed beside a very large one."
+  },
+  {
+   "clause": "REF-01207, Améliorer la visibilité des panneaux",
+   "page": 60,
+   "quote": "Les surfaces doivent être mates pour éviter les reflets dans la zone de marquage. Le marquage sur ou derrière une paroi transparente doit être évité.",
+   "what": "Mat sign surfaces; no marking on or behind a transparent wall (row 4971 holds plates only)."
+  },
+  {
+   "clause": "REF-01206, V. Mains courantes",
+   "page": 2,
+   "quote": "Pour les escaliers de plus de 4,20 m de largeur, prévoir, au moins une double main courante intermédiaire.",
+   "what": "Stairs wider than 4.20 m: at least one double intermediate handrail. It stands only in the quote and setting of row 4983, with no row of its own."
+  },
+  {
+   "clause": "REF-01206, VIII. Besoin d’harmoniser les escaliers",
+   "page": 4,
+   "quote": "Main courante de chaque côté de chaque côté Pas de main courante 3 marches et plus, de chaque côté ou au milieu",
+   "what": "Handrails in and around buildings open to the public: on each side; none asked for outside where there are fewer than three steps. The public-way column is held by row 4982."
+  },
+  {
+   "clause": "REF-01206, VIII. Préconisations CFPSAA",
+   "page": 5,
+   "quote": "Les pas d’âne quant à eux sont interdits.",
+   "what": "Long shallow steps are forbidden; it stands only in the quote of row 4995."
+  }
+ ]
+}
