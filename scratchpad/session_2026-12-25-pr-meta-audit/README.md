@@ -10,3 +10,6 @@ changes, then confirm accuracy and make the corrections.
   2026-12-23; "four stranded branches" are three; the address is on thousands of commits, so masking files would not
   remove it; required status checks should not require an up-to-date branch.
 - Corrections made: see the pull request.
+- A second critic attacked the corrections themselves. Sustained and repaired: the session derivation read a column
+  most migrations leave empty; OD-183 omitted what was asked on 2026-12-14; the stranded listing could print nothing
+  without having looked; two statements in the ledger and two documents still calling answered questions open.
