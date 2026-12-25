@@ -125,7 +125,10 @@ def replay_state():
 def emit(scratch_path, canonical_path, out_path, allow_delete=(), replay_path=None):
     if scratch_path == canonical_path:
         sys.exit("ERROR: --scratch and --canonical are the same file. The scratch "
-                 "must be a copy; the canonical DB is never written outside migrate_db.py.")
+                 "must be a copy; the canonical DB is never written outside migrate_db.py."
+                 + (" GUIDEBOOK_DB_PATH is set to the scratch copy and --canonical defaults to it: "
+                    "name the canonical database with --canonical data/guidebook.db."
+                    if os.environ.get("GUIDEBOOK_DB_PATH") == scratch_path else ""))
     sc, ca = ro(scratch_path), ro(canonical_path)
 
     sv = sc.execute("PRAGMA user_version").fetchone()[0]

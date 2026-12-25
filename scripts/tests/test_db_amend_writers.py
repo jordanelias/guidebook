@@ -1815,12 +1815,18 @@ try:
 
     (ex_bare,) = q("SELECT exec_id FROM search_executions WHERE query_text=?", "fixture N: parameter only")[0]
     (ex_slug,) = q("SELECT exec_id FROM search_executions WHERE query_text=?", "fixture M: live codes")[0]
+    (slug_of,) = q("SELECT slug FROM search_executions WHERE exec_id=?", ex_slug)[0]
+    (slug_other,) = q("SELECT slug FROM slugs WHERE slug<>? AND status='ACTIVE' ORDER BY slug LIMIT 1", slug_of)[0]
     c_before = counts("search_candidates")
     r_no = ls_cand(ex_slug)
+    taken = q("SELECT found_under_slug FROM search_candidates WHERE exec_id=? AND title=?", ex_slug, "fixture N candidate")
     r_bad = ls_cand(ex_slug, "--found-under-slug", "NOT-A-SLUG")
-    refused_ok = (r_no.returncode != 0 and "found_under_slug is required" in (r_no.stdout + r_no.stderr)
+    r_other = ls_cand(ex_slug, "--found-under-slug", slug_other)
+    refused_ok = (r_no.returncode == 0 and taken == [(slug_of,)]
                   and r_bad.returncode != 0 and "is not in `slugs`" in (r_bad.stdout + r_bad.stderr)
-                  and counts("search_candidates") == c_before)
+                  and r_other.returncode != 0 and "differs from the slug" in (r_other.stdout + r_other.stderr)
+                  and counts("search_candidates") == (c_before[0] + 1,))
+    c_before = counts("search_candidates")
     r_slug_on_bare = ls_cand(ex_bare, "--found-under-slug", A)
     refused_ok = (refused_ok and r_slug_on_bare.returncode != 0
                   and "searched no slug" in (r_slug_on_bare.stdout + r_slug_on_bare.stderr)
@@ -1828,10 +1834,39 @@ try:
     r_ok = ls_cand(ex_bare)
     stored = q("SELECT found_under_slug FROM search_candidates WHERE exec_id=? AND title=?",
                ex_bare, "fixture N candidate")
-    record("N04", "a candidate needs --found-under-slug unless its search has no slug, and then refuses one; an unknown slug is still refused",
+    record("N04", "a candidate takes its search's slug when --found-under-slug is omitted, refuses another slug and an unknown "
+           "one, and takes none where its search has none",
            refused_ok and r_ok.returncode == 0 and stored == [(None,)],
-           f"slugged-no-flag rc={r_no.returncode} bad-slug rc={r_bad.returncode} slugless rc={r_ok.returncode} "
-           f"{r_ok.stderr[-200:]} {stored}")
+           f"slugged-no-flag rc={r_no.returncode} {taken} bad-slug rc={r_bad.returncode} other-slug rc={r_other.returncode} "
+           f"{r_other.stderr[-200:]} slugless rc={r_ok.returncode} {r_ok.stderr[-200:]} {stored}")
+    r_noexec = run_cli("add-candidate", "--disposition", "PENDING-VERIFICATION", "--title", "fixture N no search",
+                       "--surfaced-in", "transcripts/README.md", "--surfaced-quote",
+                       "single home for what the agents actually did", "--found-under-slug", A, "--session", S)
+    record("N04b", "a real slug on a candidate of no search is accepted",
+           r_noexec.returncode == 0 and q("SELECT found_under_slug, exec_id FROM search_candidates WHERE title=?",
+                                          "fixture N no search") == [(A, None)], r_noexec.stderr[-300:])
+
+    # P-6: a candidate set aside is not said to have been read, points at no source, and an admission owes its edge.
+    E_P6 = search("candidate resolutions")
+    c_aside = candidate(E_P6, "p6 set aside")
+    said_aside = refusal(db.resolve_candidate, c_aside, "EXHAUSTED", "fixture re-description", S, admitted_ref_id=REF,
+                         why_not_admitted="fixture: nothing new")
+    record("N04c", "resolve-candidate refuses --admitted-ref-id beside a disposition other than ADMITTED, writing nothing",
+           said_aside and "did not become" in said_aside and q("SELECT disposition, resolved_ref_id FROM search_candidates "
+                                                             "WHERE candidate_id=?", c_aside) == [("PENDING-VERIFICATION", None)],
+           said_aside)
+    c_set = candidate(E_P6, "p6 set aside unread")
+    db.resolve_candidate(c_set, "EXHAUSTED", "fixture re-description", S, why_not_admitted="fixture: nothing new")
+    note_set = q("SELECT notes FROM search_candidates WHERE candidate_id=?", c_set)[0][0] or ""
+    record("N04d", "the RESOLVED line of a candidate set aside names its disposition and does not say it was re-described "
+           "from the source", "R15, resolved EXHAUSTED" in note_set and "re-described from the source" not in note_set,
+           note_set)
+    owes = db.resolve_candidate(candidate(E_P6, "p6 admitted"), "ADMITTED", "fixture re-description", S,
+                                admitted_ref_id=REF)
+    record("N04e", "resolving ADMITTED a candidate whose search holds no edge to the source names the link-admission owed, "
+           "and writes no edge",
+           f"link-admission --exec-id {E_P6} --ref-id {REF}" in owes.get("edge_owed", "")
+           and q("SELECT COUNT(*) FROM search_admissions WHERE exec_id=?", E_P6) == [(0,)], owes)
     try:
         emit_mod.emit(DB, str(REPO / "data" / "guidebook.db"), sql_out)
         captured = open(sql_out, encoding="utf-8").read()
@@ -1988,11 +2023,15 @@ try:
     r02 = run_cli("retire-lens-link", "--link-id", str(only_id[0][0] if only_id else 0),
                   "--reason", "TASK-FIXTURE: retiring a figure's last link", "--session", S)
     out02 = r02.stdout + r02.stderr
-    record("T018-02", "retire-lens-link refuses a figure's last live link, names add-lens-link, and writes nothing",
-           r02.returncode != 0 and "add-lens-link" in out02 and only is not None and len(only) == 1
-           and t018_read("SELECT COUNT(*) FROM v_live_lens_links WHERE extraction_id=?", fig_b)[0] == [(1,)]
+    record("T018-02", "retire-lens-link retires a figure's last live link",
+           r02.returncode == 0 and only is not None and len(only) == 1
+           and t018_read("SELECT COUNT(*) FROM v_live_lens_links WHERE extraction_id=?", fig_b)[0] == [(0,)]
            and t018_read("SELECT COUNT(*) FROM extraction_lens_links")[0] == n_links,
            f"rc={r02.returncode} {out02[-250:]!r} probe={only} {err_b}")
+    # fig_b is given its link again, as the fixture gave it: the cases below expect one.
+    run_cli("add-lens-link", "--extraction-id", str(fig_b or 0), "--identity", POP, "--basis", "named_in_text",
+            "--basis-text", "TASK-FIXTURE", "--session", S)
+    n_links = t018_read("SELECT COUNT(*) FROM extraction_lens_links")[0]
 
     # T018-03: a warrant that is nowhere in the figure's words is refused, naming where it looked.
     r03 = run_cli("add-lens-link", "--extraction-id", str(fig_b or 0), "--icf", T18_D2,
@@ -2082,12 +2121,28 @@ try:
     ref09, _ = add_o("T018 refusals", "--evidence-type", "grey")
     readable(ref09)
 
-    # T018-09: a figure with no lens at all is refused (D-0182), whatever else is right with it.
+    # T018-09: a lens warrant with no lens is refused; T018-09b: a figure with no lens and no warrant is accepted and
+    # listed as owing its groups (owner 2026-12-06, GAP-388).
     nf, nl = n_figures(), n_links_now()
     r09 = run_cli(*t018_cmd(ref09, "no lens", *BASIS))
-    record("T018-09", "add-extraction with no lens flag is refused in the D-0182 words, and writes no figure and no link",
-           r09.returncode != 0 and "at least one lens" in out_of(r09) and n_figures() == nf and n_links_now() == nl,
-           f"rc={r09.returncode} {out_of(r09)[-250:]!r}")
+    record("T018-09", "add-extraction with a lens warrant and no lens flag is refused (it links nothing), and writes no "
+           "figure and no link", r09.returncode != 0 and "links nothing" in out_of(r09) and n_figures() == nf
+           and n_links_now() == nl, f"rc={r09.returncode} {out_of(r09)[-250:]!r}")
+
+    def owed09():
+        return db.cell_status(PARAM)["stages"]["judgment"]["owed"].get("groups_unrecorded", [])
+
+    r09b = run_cli(*t018_cmd(ref09, "no lens"))
+    got09 = q("SELECT extraction_id FROM source_value_extractions WHERE ref_id=?", ref09)
+    fig09 = got09[0][0] if got09 else None
+    listed09, nf09, nl09 = fig09 in owed09(), n_figures(), n_links_now()
+    run_cli("add-lens-link", "--extraction-id", str(fig09 or 0), "--identity", POP, "--basis", "named_in_text",
+            "--basis-text", "TASK-FIXTURE", "--session", S)
+    record("T018-09b", "add-extraction with no lens flag and no warrant writes the figure and no link, cell-status lists "
+           "it under groups_unrecorded, and add-lens-link takes it off that list",
+           r09b.returncode == 0 and "states no group" in r09b.stderr and nf09 == nf + 1 and nl09 == nl and listed09
+           and fig09 not in owed09(), f"rc={r09b.returncode} {out_of(r09b)[-250:]!r} fig={fig09} listed={listed09}")
+    nf, nl = n_figures(), n_links_now()
 
     # T018-10: one code twice in a call is refused by name, before any write.
     r10 = run_cli(*t018_cmd(ref09, "twice", "--icf", T18_D1, "--icf", T18_D1, *BASIS))
@@ -2181,14 +2236,14 @@ try:
         total01 = q("SELECT COUNT(*) FROM extraction_lens_links WHERE extraction_id=?", fig01)[0][0]
         ok16 = (rb.returncode != 0 and "blank" in out_of(rb) and r1.returncode == 0
                 and r1b.returncode != 0 and "was retired" in out_of(r1b)
-                and r2.returncode != 0 and "last live link" in out_of(r2)
+                and r2.returncode == 0
                 and r0.returncode != 0 and "no such link" in out_of(r0)
-                and live01 == [(l01[1],)] and total01 == 2)
+                and live01 == [] and total01 == 2)
         detail16 = f"{[out_of(x)[-90:] for x in (rb, r1, r1b, r2, r0)]} live={live01} total={total01}"
     else:
         ok16, detail16 = False, f"no figure with two live links to retire from: {l01}"
-    record("T018-16", "retire-lens-link refuses a blank reason, an already-retired link, no such link and the last LIVE link "
-           "(counted over live links, though the figure holds two rows)", ok16, detail16)
+    record("T018-16", "retire-lens-link refuses a blank reason, an already-retired link and no such link, and retires both "
+           "links one by one, the two rows kept", ok16, detail16)
 
     # T018-17: the warrant is looked for where its basis says, on word boundaries.
     ref17, _ = add_o("T018 warrants", "--evidence-type", "grey")
@@ -2449,11 +2504,11 @@ try:
            and r06c.returncode == 0 and r06d.returncode == 0,
            f"{out_of(r06a)[-120:]!r} | {out_of(r06b)[-160:]!r} | {out_of(r06c)[-160:]!r} | {out_of(r06d)[-160:]!r}")
 
-    # T126-07: a code row with no lens flag at all is refused (D-0182), as before.
+    # T126-07: a code row with a warrant and no group is refused (owner 2026-12-06, GAP-388: no group alone is not).
     nf7, nl7 = n_figures(), n_links_now()
     r07_, _, _ = t126_add(code126, T126_CLAUSE + " (no lens)", *CTX("mounted at a height"))
-    record("T126-07", "a code row with no lens flag is refused in the D-0182 words and writes nothing",
-           r07_.returncode != 0 and "at least one lens" in out_of(r07_) and n_figures() == nf7 and n_links_now() == nl7,
+    record("T126-07", "a code row with a warrant and no group is refused and writes nothing",
+           r07_.returncode != 0 and "links nothing" in out_of(r07_) and n_figures() == nf7 and n_links_now() == nl7,
            f"rc={r07_.returncode} {out_of(r07_)[-200:]!r}")
 
     # T126-08: a stored code figure holding only carried links takes a context link, then its carried link is retired
@@ -4614,7 +4669,7 @@ try:
         record("T078-20", "v_coverage_parameter_via_admission reaches a parameter through a live figure only",
                bool(cov) and m_cov - b_cov == 1 and q(CV, cov[0][4], cov[0][2], cov[0][3])[0][0] == b_cov, (cov, b_cov, m_cov))
 
-        # R15 K02 and T018-05, read by test_db_integrity on the copy: a live TASK-FIXTURE determination of PR links every
+        # R15 K02, read by test_db_integrity on the copy: a live TASK-FIXTURE determination of PR links every
         # live figure of PR; a retired figure of PR is not linked and has no live link in the view.
         code_k = q("SELECT identity_code FROM base_taxonomy_identity WHERE identity_code NOT IN (SELECT identity_code FROM "
                    "specifications WHERE retired_at IS NULL AND parameter_id=? AND identity_code IS NOT NULL) ORDER BY 1 LIMIT 1", PR)[0][0]
@@ -4637,8 +4692,6 @@ try:
                "owed a link; the check names no defect of the fixture determination)",
                "K02" in integ and f"spec {sk} " not in integ and f"spec {sk}:" not in integ,
                [l for l in integ.splitlines() if f"spec {sk}" in l][:3])
-        record("T078-22", "test_db_integrity T018-05 asks a live lens link of live figures only",
-               "[✓] T018-05" in integ, [l for l in integ.splitlines() if "T018-05" in l][:2])
 
         # R16 the three retirement columns are not amendable.
         live = q("SELECT MIN(extraction_id) FROM source_value_extractions WHERE retired_at IS NULL")[0][0]
@@ -4688,9 +4741,10 @@ try:
         n_live = q("SELECT COUNT(*) FROM extraction_lens_links WHERE extraction_id=? AND retired_at IS NULL", d24)[0][0]
         link_d = q("SELECT link_id FROM extraction_lens_links WHERE extraction_id=? AND retired_at IS NULL", d24)[0][0]
         r27b = refusal(db.retire_lens_link, link_d, WHY, S)
-        record("T078-27", "add-lens-link refuses a retired figure, and retire-lens-link still refuses a retired figure's last "
-               "live link (counted on the link table, not the view)",
-               r27a and "was retired" in r27a and n_live == 1 and r27b and "last live link" in r27b, (r27a, r27b))
+        record("T078-27", "add-lens-link refuses a retired figure; retire-lens-link retires its last link",
+               r27a and "was retired" in r27a and n_live == 1 and r27b is None and q(
+                   "SELECT COUNT(*) FROM extraction_lens_links WHERE extraction_id=? AND retired_at IS NULL", d24) == [(0,)],
+               (r27a, r27b))
         reasons = sorted(dbcore.check_values(ro(), "extraction_follow_ups", "reason"))
         r28 = [refusal(db.raise_follow_up, d24, r, WHY, S) for r in reasons]
         w("INSERT INTO extraction_follow_ups (extraction_id, reason, warrant, raised_at, raised_by_session) VALUES (?, ?, ?, 't', ?)",

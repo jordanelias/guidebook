@@ -367,6 +367,7 @@ def run_migrations(dry_run: bool = False, applied_by_session: str = None):
     conn = sqlite3.connect(str(DB_PATH), isolation_level=None)
     conn.execute("PRAGMA foreign_keys=ON")
     current = get_user_version(conn)
+    print(f"Database: {DB_PATH}")
     print(f"Current schema version: {current}")
 
     # Walk the same plan the rebuild walks, so a DB that is behind catches up in

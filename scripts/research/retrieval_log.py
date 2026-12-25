@@ -951,7 +951,8 @@ class _Artefact:
                 self._body, self._enc = None, "unreadable: %s" % type(exc).__name__
             else:
                 text, self._enc = decode_artefact(raw, self.content_type)
-                self._body = normalise_quote(text) if text is not None else None
+                # The tool's own page marks are not the source's words: a quote may run over a page break.
+                self._body = normalise_quote(PAGE_MARKER.sub("", text)) if text is not None else None
             self._done = True
         return self._body, self._enc
 
@@ -1419,9 +1420,8 @@ def check_artefact_link(rel_path, *, mined_ref_id=None, query_text=None):
                 candidate_ref = leaf_rec.get("ref_id") or root_rec.get("ref_id")
                 if not candidate_ref:
                     raise ValueError(
-                        f"{rel_path!r}: carries no structured ref_id (a payload "
-                        f"fetched before 2026-09-13) and cannot be linked to a "
-                        f"mining search.")
+                        f"{rel_path!r}: was fetched with no --ref-id, so it cannot be linked to a mining search; "
+                        f"fetch the list again with --ref-id {mined_ref_id}.")
                 if candidate_ref != mined_ref_id:
                     raise ValueError(
                         f"{rel_path!r}: ref_id {candidate_ref!r} does not match "

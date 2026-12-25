@@ -848,6 +848,13 @@ again.
 
 ## (c) Owner answers of 2026-12-05 and 06 (restored by 529b71ce) not yet applied in code
 
+**Do not apply this list as it stands** (added after the pull-request audit; `INTEGRATION.md`). The branch
+`claude/awesome-maxwell-5fgbe2`, never merged, holds an owner statement of 2026-12-14, later than these answers,
+on six skills including `multilingual-research` and `session-consolidator`: "Adjudicate whether these have been
+superseded. If no, then rewrite or fold into a more relevant skill." The coordination session is adding it to the
+ledger (#325). It, and the work done under it on that branch, are to be read against these answers before any of
+them is applied.
+
 Listed, not planned. Checked on 3ea6452a by whether the file or text they retire still exists. **No part of this
 plan adds a duty one of them removed**: nothing is added to the session record (2026-12-05, item 2), and nothing
 new rests on `multilingual-research`, `sessions/LATEST-RESEARCH` or `session-consolidator`.
