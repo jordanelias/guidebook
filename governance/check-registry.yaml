@@ -903,6 +903,7 @@ checks:
   - tooling
   level: advisory
   basis: hygiene
+  min_items: 1
   cost: fast
 - id: test_saturation
   cmd:
