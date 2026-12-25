@@ -41,6 +41,21 @@ To do: enter the instruction in `references/project-standards.md` after #325 mer
 - Stale: the rulings guide still shows OD-92 as open, though the answers restored by #323 settle it.
 - Still the owner's: OD-177 to OD-182, and whether to remove the address already on `main`.
 
+## Lessons the coordination session sent (2026-12-25 04:50 UTC), for the Fable pass to check
+
+Its logs are on `claude/sweet-pasteur-hcwmnz` at `0e25e80b` (part of #325):
+`transcripts/harness_e6189494/` and `scratchpad/session_2026-12-23-research-routine-plan/commands.jsonl`.
+
+1. Restoring a ruling, search every branch for later statements (#323 did not).
+2. A claim carried across a context compaction was false; re-check such claims.
+3. Standing items were hand-copied into each run's brief; they belong in `research-run.md`.
+4. The before-merge database comparison has no home in the repository.
+5. A mechanical check works for the owner's address where an instruction did not (#325).
+6. Waste: the stop hook asking for log commits; automatic pull-request subscription; session calls returning whole
+   records.
+7. After a merge GitHub removes the branch and the next force-with-lease push is refused as stale.
+8. Before archiving a session that reports unpushed work, check its last commit is on `main`.
+
 ## From the meta-audit's critic (read from its event history)
 
 | Point | Effect on this work |
