@@ -65,6 +65,8 @@ topic, not read.
 - Translations are reviewed by a second instance, and every figure is read by one against the source. Figures are written preliminary. The reader's
   answer, `{"rows": [{"id": N, "ok": true}]}` with `"faults"` where one is wrong, is saved in the session folder; mark verified the figures it finds
   right, giving that file in `--reason`. A corrected figure is read again as it stands, by someone who did not write the correction's words, before it is marked.
+- A setting names every condition that decides when the figure holds: the scope of the article, the exceptions of the clause, the level (minimum or
+  recommended), and whether the figure is an example. Read the clause's opening and its exceptions before writing it; this was by far the commonest fault of the readings of 2026-12-25.
 - "Absent" with no tested value takes `raise-follow-up`; what is thin or missing takes `add-gap`; a lead takes `add-candidate`.
 - A question only the owner can answer: take the more cautious choice that can be undone, tag it, number it with the next OD-n.
 
