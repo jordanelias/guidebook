@@ -670,5 +670,21 @@
 "new": "verified",
 "changed": true,
 "dry_run": false
+},
+"v5329": {
+"extraction_id": 5329,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5333": {
+"extraction_id": 5333,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
 }
 }

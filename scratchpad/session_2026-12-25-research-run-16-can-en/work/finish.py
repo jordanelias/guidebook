@@ -3,5 +3,5 @@ from lib import *
 r = Run("finish_ids")
 for f, d in json.load(open(W + "/qc_dispositions.json")).items():
     r("d" + f, "dispose-adversarial-finding", "--finding-id", f, "--disposition", d["disposition"], *(["--ref", sys.argv[1]] if d["disposition"] == "REPAIRED" else ["--reason", d["reason"]]))
-r("close", "close-adversarial-pass", "--pass-id", 40)
+r("close", "close-adversarial-pass", "--pass-id", 41)
 r.end()
