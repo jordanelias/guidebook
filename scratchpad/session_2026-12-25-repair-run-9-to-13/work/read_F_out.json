@@ -1,0 +1,545 @@
+{
+ "rows": [
+  {
+   "id": 2737,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 284-284 (PDF p. 7)"
+  },
+  {
+   "id": 2738,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 286-286 (PDF p. 7)"
+  },
+  {
+   "id": 2739,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 288-288 (PDF p. 7)"
+  },
+  {
+   "id": 2740,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 300-300 (PDF p. 7)"
+  },
+  {
+   "id": 2741,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 310-310 (PDF p. 7)"
+  },
+  {
+   "id": 2742,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 310-310 (PDF p. 7)",
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The 9 m is the 'aggregate length of ramping (excluding landings)', all ramps of the path added up. The subject is defined as one flight between landings, so the row says a single flight may be 9 m, which the clause does not. No live term holds the total.",
+     "correct": "total length of the ramps on a route, landings left out"
+    }
+   ]
+  },
+  {
+   "id": 2743,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 312-312 (PDF p. 7)"
+  },
+  {
+   "id": 2744,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 312-312 (PDF p. 7)",
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The 15 m is the 'aggregate length of ramping (excluding landings)', all ramps of the path added up. The subject is defined as one flight between landings, so the row says a single flight may be 15 m, which the clause does not. No live term holds the total.",
+     "correct": "total length of the ramps on a route, landings left out"
+    }
+   ]
+  },
+  {
+   "id": 2745,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 316-316 (PDF p. 7)"
+  },
+  {
+   "id": 2746,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 321-321 (PDF p. 7)"
+  },
+  {
+   "id": 2747,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 325-325 (PDF p. 7)"
+  },
+  {
+   "id": 2748,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 331-331 (PDF p. 7)"
+  },
+  {
+   "id": 2749,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 333-333 (PDF p. 7)"
+  },
+  {
+   "id": 2750,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 335-335 (PDF p. 7)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 'or equivalent to that of the access path, whichever is the greater': on a path wider than 1000 mm the ramp must be as wide as the path.",
+     "correct": "one short ramp in place of a step, on the path to a house; as wide as the path where the path is wider"
+    }
+   ]
+  },
+  {
+   "id": 2751,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 337-337 (PDF p. 7)"
+  },
+  {
+   "id": 2752,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 362-362 (PDF p. 8)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause 1.2(1) asks this of 'at least one of the car parking spaces' joined to or part of the required path; the setting reads as every space on the path, and leaves out spaces only connected to it.",
+     "correct": "at least one parking space of a house that joins or is part of the path to its entrance; width"
+    }
+   ]
+  },
+  {
+   "id": 2753,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 362-362 (PDF p. 8)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause 1.2(1) asks this of 'at least one of the car parking spaces' joined to or part of the required path; the setting reads as every space on the path, and leaves out spaces only connected to it.",
+     "correct": "at least one parking space of a house that joins or is part of the path to its entrance; length"
+    }
+   ]
+  },
+  {
+   "id": 2754,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 364-364 (PDF p. 8)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause 1.2(1) asks this of 'at least one of the car parking spaces' joined to or part of the required path; the setting leaves out both limits.",
+     "correct": "at least one parking space of a house that joins or is part of the path to its entrance; bitumen surface"
+    }
+   ]
+  },
+  {
+   "id": 2755,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 364-364 (PDF p. 8)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause 1.2(1) asks this of 'at least one of the car parking spaces' joined to or part of the required path; the setting leaves out both limits.",
+     "correct": "at least one parking space of a house that joins or is part of the path to its entrance; any surface but bitumen"
+    }
+   ]
+  },
+  {
+   "id": 2756,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 386-386 (PDF p. 9)"
+  },
+  {
+   "id": 2758,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 412-412 (PDF p. 9)"
+  },
+  {
+   "id": 2759,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 418-418 (PDF p. 9)"
+  },
+  {
+   "id": 2760,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 442-442 (PDF p. 10)"
+  },
+  {
+   "id": 2761,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 444-444 (PDF p. 10)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.2(d) holds only where (a), (b) or (c) cannot meet the weatherproofing requirements. Row 2760, of the same clause, says so; this one does not.",
+     "correct": "between the raised sill of an outside entrance door of a home and the finished surface beside it, only where the other ways would let water in"
+    }
+   ]
+  },
+  {
+   "id": 2762,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 462-462 (PDF p. 10)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.3 Applications (2) and (3), p. 10: the clause does not apply to a dwelling exempt from 1.1, nor to an entrance door that serves an attached garage or carport. The setting leaves this out.",
+     "correct": "outside the entrance door of a house, clear of all but a gate or screen door; not a door from an attached garage or carport, nor a house exempt from the step-free path; width and depth"
+    }
+   ]
+  },
+  {
+   "id": 2763,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 466-466 (PDF p. 10)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.3 Applications (2) and (3), p. 10: the clause does not apply to a dwelling exempt from 1.1, nor to an entrance door that serves an attached garage or carport. The setting leaves this out.",
+     "correct": "space outside the entrance door of a house, where the water must run off; not a door from an attached garage or carport, nor a house exempt from the step-free path"
+    }
+   ]
+  },
+  {
+   "id": 2764,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 490-490 (PDF p. 10)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'more may be allowed where bushfires are a danger' is not in the source. 2.4(b)(ii), p. 11, says only 'in a designated bushfire prone area, that permitted by AS 3959'; whether that is more or less than 8 mm is not said.",
+     "correct": "gaps between the boards of a deck at a step-free entrance; in a designated bushfire prone area the gap is what AS 3959 permits instead"
+    }
+   ]
+  },
+  {
+   "id": 2770,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 585-585 (PDF p. 13)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "4.1 puts this Part on one toilet room at the ground or entry level only ('only one needs to ... comply'); the setting reads as every toilet of a home.",
+     "correct": "one toilet room of a home, on the ground or entry level, where the toilet has a room of its own; between the walls either side of the pan"
+    }
+   ]
+  },
+  {
+   "id": 2771,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 590-590 (PDF p. 13)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "4.1 puts this Part on one toilet room at the ground or entry level only ('only one needs to ... comply'); the setting reads as every toilet of a home.",
+     "correct": "one toilet room of a home, on the ground or entry level; from the middle of the toilet to a basin, vanity unit or other fixed thing"
+    }
+   ]
+  },
+  {
+   "id": 2772,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 591-591 (PDF p. 13)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "4.1 puts this Part on one toilet room at the ground or entry level only ('only one needs to ... comply'); the setting reads as every toilet of a home.",
+     "correct": "in front of the toilet in one toilet room of a home, on the ground or entry level, clear of the door swing; length"
+    }
+   ]
+  },
+  {
+   "id": 2773,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 591-591 (PDF p. 13)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "4.1 puts this Part on one toilet room at the ground or entry level only ('only one needs to ... comply'); the setting reads as every toilet of a home.",
+     "correct": "in front of the toilet in one toilet room of a home, on the ground or entry level, clear of the door swing; width"
+    }
+   ]
+  },
+  {
+   "id": 2775,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 640-640 (PDF p. 15)"
+  },
+  {
+   "id": 2778,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 746-757 (PDF p. 17); labels read in the saved text only: the PDF is not held, so which line each label measures could not be seen (the run 10 critic report says it compared these rows with rendered pages 17 to 20)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "6.1(2), p. 16: no reinforcing is needed where the walls are of concrete, masonry or another material that can hold grab rails without it. The setting leaves this out.",
+     "correct": "upright nogging at the side of a bath; its top above the floor, its foot at 600 mm; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2779,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 746-757 (PDF p. 17); labels read in the saved text only: the PDF is not held, so which line each label measures could not be seen (the run 10 critic report says it compared these rows with rendered pages 17 to 20)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "6.1(2), p. 16: no reinforcing is needed where the walls are of concrete, masonry or another material that can hold grab rails without it. The setting leaves this out.",
+     "correct": "level nogging along a bath, 600 mm long; its middle above the rim of the bath; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2780,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 761-771 (PDF p. 17); labels read in the saved text only: the PDF is not held, so which line each label measures could not be seen (the run 10 critic report says it compared these rows with rendered pages 17 to 20)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "6.1(2), p. 16: no reinforcing is needed where the walls are of concrete, masonry or another material that can hold grab rails without it. The setting leaves this out.",
+     "correct": "sheet along the side of a bath, 900 mm long; height above the rim of the bath; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2781,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 792-799 (PDF p. 18); labels read in the saved text only: the PDF is not held, so which line each label measures could not be seen (the run 10 critic report says it compared these rows with rendered pages 17 to 20)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "6.1(2), p. 16: no reinforcing is needed where the walls are of concrete, masonry or another material that can hold grab rails without it. The setting leaves this out.",
+     "correct": "level nogging in both walls of a shower, 600 mm long; its middle above the floor; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2782,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 812-816 (PDF p. 18); labels read in the saved text only: the PDF is not held, so which line each label measures could not be seen (the run 10 critic report says it compared these rows with rendered pages 17 to 20)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "6.1(2), p. 16: no reinforcing is needed where the walls are of concrete, masonry or another material that can hold grab rails without it. The setting leaves this out.",
+     "correct": "sheet in both walls of a shower, 900 mm wide, from 600 mm above the floor; its top above the floor; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2783,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 825-832 (PDF p. 19); labels read in the saved text only: the PDF is not held, so which line each label measures could not be seen (the run 10 critic report says it compared these rows with rendered pages 17 to 20)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "6.1(2), p. 16: no reinforcing is needed where the walls are of concrete, masonry or another material that can hold grab rails without it. The setting leaves this out. 6.2(1)(c) also limits Figure 6.2e to a wall within 460 mm of the centre line of the pan.",
+     "correct": "sheet in a wall beside a toilet, within 460 mm of its centre line, over the 600 mm in front of the pan; its top above the floor, its foot at 600 mm; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2784,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 825-832 (PDF p. 19); labels read in the saved text only: the PDF is not held, so which line each label measures could not be seen (the run 10 critic report says it compared these rows with rendered pages 17 to 20)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "6.1(2), p. 16: no reinforcing is needed where the walls are of concrete, masonry or another material that can hold grab rails without it. The setting leaves this out. 6.2(1)(c) also limits Figure 6.2e to a wall within 460 mm of the centre line of the pan.",
+     "correct": "sheet in a wall beside a toilet, within 460 mm of its centre line, from the wall behind it to the front of the pan; its top above the floor, its foot at 600 mm; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2785,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 825-832 (PDF p. 19); labels read in the saved text only: the PDF is not held, so which line each label measures could not be seen (the run 10 critic report says it compared these rows with rendered pages 17 to 20)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "6.1(2), p. 16: no reinforcing is needed where the walls are of concrete, masonry or another material that can hold grab rails without it. The setting leaves this out. 6.2(1)(c) also limits Figure 6.2e to a wall within 460 mm of the centre line of the pan.",
+     "correct": "sheet in a wall beside a toilet, within 460 mm of its centre line; how far its higher part runs on in front of the pan; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2786,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 844-853 (PDF p. 20); labels read in the saved text only: the PDF is not held, so which line each label measures could not be seen (the run 10 critic report says it compared these rows with rendered pages 17 to 20)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "6.2(1)(d), p. 16: the wall behind the toilet needs this only where there is no side wall within 460 mm of the pan's centre line, or a window sill or door encroaches on the area to be reinforced, or the toilet is not in a corner. The setting reads as always. 6.1(2), p. 16: no reinforcing is needed where the walls are of concrete, masonry or another material that can hold grab rails without it. The setting leaves this out.",
+     "correct": "level nogging in the wall behind a toilet, 1000 mm long; its middle above the floor; only where no side wall is within 460 mm of the centre line of the pan, or a window sill or door takes up part of the area, or the toilet is not in a corner; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2787,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 854-860 (PDF p. 20); labels read in the saved text only: the PDF is not held, so which line each label measures could not be seen (the run 10 critic report says it compared these rows with rendered pages 17 to 20)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "6.2(1)(d), p. 16: the wall behind the toilet needs this only where there is no side wall within 460 mm of the pan's centre line, or a window sill or door encroaches on the area to be reinforced, or the toilet is not in a corner. The setting reads as always. 6.1(2), p. 16: no reinforcing is needed where the walls are of concrete, masonry or another material that can hold grab rails without it. The setting leaves this out.",
+     "correct": "sheet in the wall behind a toilet, 1000 mm wide, from the floor; its top above the floor; only where no side wall is within 460 mm of the centre line of the pan, or a window sill or door takes up part of the area, or the toilet is not in a corner; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2804,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/a6c0daf8c1fdb9c7-full-text.txt lines 507-508 (PDF p. 12)"
+  },
+  {
+   "id": 2810,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/a6c0daf8c1fdb9c7-full-text.txt lines 560-562 (PDF p. 14)"
+  },
+  {
+   "id": 3032,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1283-1284 (PDF p. 23)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Art. 46.2 b) speaks of lifts 'vinculados a un itinerario peatonal accesible'; the setting reads as any lift.",
+     "correct": "in front of the door of a lift that belongs to an accessible pedestrian route, on every level"
+    }
+   ]
+  },
+  {
+   "id": 3033,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1295-1296 (PDF p. 24)"
+  },
+  {
+   "id": 3034,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1298-1300 (PDF p. 24)"
+  },
+  {
+   "id": 3035,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1314-1315 (PDF p. 24)"
+  },
+  {
+   "id": 3036,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1318-1319 (PDF p. 24)"
+  },
+  {
+   "id": 3037,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1323-1324 (PDF p. 24)"
+  },
+  {
+   "id": 3402,
+   "ok": true,
+   "seen": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt lines 670-670 (PDF p. 20)"
+  },
+  {
+   "id": 3405,
+   "ok": true,
+   "seen": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt lines 676-677 (PDF p. 20)"
+  },
+  {
+   "id": 3406,
+   "ok": true,
+   "seen": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt lines 691-692 (PDF p. 21)"
+  },
+  {
+   "id": 3407,
+   "ok": true,
+   "seen": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt lines 692-694 (PDF p. 21)"
+  },
+  {
+   "id": 3408,
+   "ok": true,
+   "seen": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt lines 692-694 (PDF p. 21)"
+  },
+  {
+   "id": 3409,
+   "ok": true,
+   "seen": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt lines 692-694 (PDF p. 21)"
+  },
+  {
+   "id": 3410,
+   "ok": true,
+   "seen": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt lines 702-703 (PDF p. 21); also the drawing on PDF p. 21"
+  },
+  {
+   "id": 3411,
+   "ok": true,
+   "seen": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt lines 702-703 (PDF p. 21); also the drawing on PDF p. 21"
+  },
+  {
+   "id": 3413,
+   "ok": true,
+   "seen": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt lines 707-708 (PDF p. 21); also the drawing on PDF p. 21"
+  },
+  {
+   "id": 3416,
+   "ok": true,
+   "seen": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt lines 716-716 (PDF p. 21)"
+  },
+  {
+   "id": 3417,
+   "ok": true,
+   "seen": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt lines 6-7 (PDF p. 1)"
+  },
+  {
+   "id": 3418,
+   "ok": true,
+   "seen": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt lines 132-133 (PDF p. 4)"
+  },
+  {
+   "id": 3970,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-12-eu-de/a4b8d4839e003479-full-text.txt lines 1575-1580 (PDF p. 25)",
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The source itself asks for at least 90 cm here ('nicht weniger als 90 cm betragen'): a lower minimum for its own case, not merely a limit on the 120 cm figure.",
+     "correct": "claim"
+    },
+    {
+     "field": "setting",
+     "problem": "The 90 cm holds 'auf dem Übergang und in der Umlaufsperre', on the crossing as well as in the barrier; the setting names the barriers only.",
+     "correct": "crossing over the tracks in a railway station with staggered barriers before it; on the crossing and in the barrier"
+    }
+   ]
+  },
+  {
+   "id": 3973,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-12-eu-de/a4b8d4839e003479-full-text.txt lines 3084-3088 (PDF p. 48)"
+  },
+  {
+   "id": 3978,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-12-eu-de/a4b8d4839e003479-full-text.txt lines 3201-3204 (PDF p. 50)"
+  },
+  {
+   "id": 4229,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-13-topics-de/e5979ec7edce6ec5-full-text.txt lines 37-39 (PDF p. 2)",
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The text says noise is worse for people with a hearing disability because their devices shield them less, straight after 'Lärm stresst!' and before 'Sie müssen sich aktiv gegen Störlärm stemmen'. Harm is not marked.",
+     "correct": 1
+    }
+   ]
+  },
+  {
+   "id": 4230,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-13-topics-de/e5979ec7edce6ec5-full-text.txt lines 85-86 (PDF p. 3)"
+  },
+  {
+   "id": 4231,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-13-topics-de/e5979ec7edce6ec5-full-text.txt lines 86-88 (PDF p. 3)"
+  }
+ ]
+}

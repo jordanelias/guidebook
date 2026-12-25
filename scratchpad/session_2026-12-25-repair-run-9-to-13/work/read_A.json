@@ -1,0 +1,796 @@
+{
+ "sources": {
+  "REF-01139": {
+   "title": "Critères d'accessibilité répondant aux besoins des personnes ayant une déficience visuelle",
+   "url": "https://santemonteregie.qc.ca/sites/default/files/2022/04/amenagements_interieurs.pdf",
+   "saved": [
+    "retrieval-log/session_2026-12-24-research-run-4-can-fr/4fccbe8307e89b59.json",
+    "retrieval-log/session_2026-12-24-research-run-4-can-fr/878c0764e3517fdb.json",
+    "retrieval-log/session_2026-12-24-research-run-4-can-fr/936465afb154a5f9.json",
+    "retrieval-log/session_2026-12-24-research-run-4-can-fr/e2df1d1e5a392082.json",
+    "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt",
+    "retrieval-log/session_2026-12-24-research-run-4-can-fr/fa665c3355876e26.json"
+   ]
+  },
+  "REF-01133": {
+   "title": "Untersuchungsbericht zur Sicherheit Rollstuhlzugang bei Bahnperrons mit Längsneigungen > 6% bis ≤ 18%",
+   "url": "https://www.bav.admin.ch/dam/en/sd-web/60Ul4p899fkg/rollstuhlsicherheit_bahnperrons_laengsneigung.pdf",
+   "saved": [
+    "retrieval-log/session_2026-12-24-research-run-3-parameter/21b00e9c47232047-full-text.txt",
+    "retrieval-log/session_2026-12-24-research-run-3-parameter/21b00e9c47232047.pdf"
+   ]
+  },
+  "REF-01140": {
+   "title": "Un milieu de vie adapté aux besoins spécifiques d’adultes autistes : Que propose la littérature et qu’en pensent les adultes autistes ?",
+   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/org/ophq/Administration/PEPH/Rapports_recherche/Milieu-vie-adapte-adultes-autistes.pdf",
+   "saved": [
+    "retrieval-log/session_2026-12-24-research-run-4-can-fr/28320bc5294a8658-full-text.txt",
+    "retrieval-log/session_2026-12-24-research-run-4-can-fr/ed8fb7f7714e090a.json"
+   ]
+  }
+ },
+ "rows": [
+  {
+   "id": 1252,
+   "ref": "REF-01139",
+   "subject": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "value": "50 to 100",
+   "unit": "mm",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "signs in a corridor; the source gives the figure as an example and lets the reading distance decide; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 6, 6.2 Signalisation visuelle, page 2 (PDF p. 36)",
+   "quote": "un corridor: entre 50 et 100 mm",
+   "english": "a corridor: between 50 and 100 mm",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1253,
+   "ref": "REF-01139",
+   "subject": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "value": "15 to 25",
+   "unit": "mm",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "directory of a floor; the source gives the figure as an example and lets the reading distance decide; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 6, 6.2 Signalisation visuelle, page 2 (PDF p. 36)",
+   "quote": "un répertoire d’étage: entre 15 et 25 mm",
+   "english": "a floor directory: between 15 and 25 mm",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1254,
+   "ref": "REF-01139",
+   "subject": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "value": "150",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "main entrance of a building; the source gives the figure as an example and lets the reading distance decide; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 6, 6.2 Signalisation visuelle, page 2 (PDF p. 36)",
+   "quote": "l’entrée principale du bâtiment: au moins 150 mm",
+   "english": "the main entrance of the building: at least 150 mm",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1255,
+   "ref": "REF-01139",
+   "subject": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "value": "300",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "sign read from up to 9.00 m; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 6, 6.2 Signalisation visuelle, tableau 1, page 2 (PDF p. 36)",
+   "quote": "9,00 m (30') 300 mm (12\")",
+   "english": "9.00 m (30') 300 mm (12\")",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1256,
+   "ref": "REF-01139",
+   "subject": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "value": "200",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "sign read from up to 6.00 m; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 6, 6.2 Signalisation visuelle, tableau 1, page 2 (PDF p. 36)",
+   "quote": "6,00 m (20') 200 mm (8\")",
+   "english": "6.00 m (20') 200 mm (8\")",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1257,
+   "ref": "REF-01139",
+   "subject": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "value": "150",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "sign read from up to 4.60 m; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 6, 6.2 Signalisation visuelle, tableau 1, page 2 (PDF p. 36)",
+   "quote": "4,60 m (15') 150 mm (6\")",
+   "english": "4.60 m (15') 150 mm (6\")",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1258,
+   "ref": "REF-01139",
+   "subject": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "value": "100",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "sign read from up to 3.00 m; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 6, 6.2 Signalisation visuelle, tableau 1, page 2 (PDF p. 36)",
+   "quote": "3,00 m (10') 100 mm (4\")",
+   "english": "3.00 m (10') 100 mm (4\")",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1259,
+   "ref": "REF-01139",
+   "subject": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "value": "75",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "sign read from up to 2.30 m; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 6, 6.2 Signalisation visuelle, tableau 1, page 2 (PDF p. 36)",
+   "quote": "2,30 m (7'6\") 75 mm (3\")",
+   "english": "2.30 m (7'6\") 75 mm (3\")",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1260,
+   "ref": "REF-01139",
+   "subject": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "value": "50",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "sign read from up to 1.50 m; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 6, 6.2 Signalisation visuelle, tableau 1, page 2 (PDF p. 36)",
+   "quote": "1,50 m (5') 50 mm (2\")",
+   "english": "1.50 m (5') 50 mm (2\")",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1261,
+   "ref": "REF-01139",
+   "subject": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "value": "25",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "sign read from up to 0.76 m; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 6, 6.2 Signalisation visuelle, tableau 1, page 2 (PDF p. 36)",
+   "quote": "0,76 m (30\") 25 mm (1\")",
+   "english": "0.76 m (30\") 25 mm (1\")",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1262,
+   "ref": "REF-01139",
+   "subject": "mounting height of a lift arrival signal",
+   "definition": "Height above the floor of the light at a lift door that tells that the lift arrives and which way it will go.",
+   "value": "1830",
+   "unit": "mm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "light signal of a lift's arrival, on the jamb of the door; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 5, 5.2 Au palier, devant l’ascenseur (suite), page 2 (PDF p. 30)",
+   "quote": "être placées sur le jambage de la porte, à une hauteur de 1830 mm ou être centrées au-dessus de la porte, entre 2000 et 2400 mm de hauteur",
+   "english": "be placed on the jamb of the door at a height of 1830 mm, or be centred above the door, between 2000 and 2400 mm high",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1263,
+   "ref": "REF-01139",
+   "subject": "mounting height of a lift arrival signal",
+   "definition": "Height above the floor of the light at a lift door that tells that the lift arrives and which way it will go.",
+   "value": "2000 to 2400",
+   "unit": "mm",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "light signal of a lift's arrival, centred above the door; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 5, 5.2 Au palier, devant l’ascenseur (suite), page 2 (PDF p. 30)",
+   "quote": "être placées sur le jambage de la porte, à une hauteur de 1830 mm ou être centrées au-dessus de la porte, entre 2000 et 2400 mm de hauteur",
+   "english": "be placed on the jamb of the door at a height of 1830 mm, or be centred above the door, between 2000 and 2400 mm high",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1264,
+   "ref": "REF-01139",
+   "subject": "protrusion of an object into a route",
+   "definition": "Distance by which an object fixed to a wall or post stands out into the space where people walk.",
+   "value": "100",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "objects on a wall beside a route; one that stands out further must be detectable with a white cane; the sheet prints no level beside this sentence, which is worded as advice (should)",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 3, 3.4 Objets en saillie, obstacles, page 3 (PDF p. 21)",
+   "quote": "Les objets devraient être placés en alcôve et ne pas faire saillie de plus de 100 mm dans la zone de déplacement.",
+   "english": "Objects should be placed in an alcove and not stand out more than 100 mm into the area of movement.",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1265,
+   "ref": "REF-01139",
+   "subject": "corridor width",
+   "definition": "Clear width of accessible circulation route",
+   "value": "Une zone de déplacement très large peut nuire à l’orientation",
+   "role": "finding",
+   "harm": 1,
+   "setting": "space in which people walk inside a building: more width is not always better for a person who cannot see its edges; no figure is given; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 3, 3.1 Concept de base, page 1 (PDF p. 19)",
+   "quote": "Une zone de déplacement très large peut nuire à l’orientation.",
+   "english": "A very wide area of movement can hinder orientation.",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ],
+   "relations": [
+    {
+     "relation": "insufficient",
+     "to_extraction_id": null,
+     "to_label": "a very wide area of movement, as a place in which a person finds the way",
+     "to_kind": "unnamed"
+    }
+   ]
+  },
+  {
+   "id": 1269,
+   "ref": "REF-01133",
+   "subject": "path slope along its length",
+   "definition": "Slope of a path or other walking or wheeling surface in the direction of travel, where the path is not built as a ramp.",
+   "value": "12 to 18",
+   "unit": "%",
+   "comparator": "between",
+   "role": "finding",
+   "harm": 1,
+   "setting": "railway platform sloping along its length, electric wheelchairs driven by the user: the range in which a sharp turn while going downhill forwards may tip the wheelchair; a condition, not a recommended slope",
+   "where": "3, S. 5",
+   "quote": "Bei allfälligen Vorwärtsfahrten abwärts in Perronbereichen mit Längsneigung zwischen 12 % ≤ 18 % sind abrupte Richtungswechsel von 90° infolge Kippgefahr* zu vermeiden.",
+   "english": "If travelling forwards downhill in platform areas with a longitudinal slope between 12 % ≤ 18 %, abrupt changes of direction of 90° are to be avoided because of the danger of tipping.",
+   "groups": [
+    "MOB (context): Rollstuhlzugang bei Bahnperrons",
+    "d465 (context): Rollstuhlzugang bei Bahnperrons",
+    "A-REACH (context): Rollstuhlzugang bei Bahnperrons"
+   ],
+   "relations": [
+    {
+     "relation": "insufficient",
+     "to_extraction_id": null,
+     "to_label": "platforms sloping 12 to 18 percent along their length, for an electric wheelchair that turns sharply while going downhill forwards",
+     "to_kind": "own_sample"
+    }
+   ]
+  },
+  {
+   "id": 1270,
+   "ref": "REF-01133",
+   "subject": "path slope along its length",
+   "definition": "Slope of a path or other walking or wheeling surface in the direction of travel, where the path is not built as a ramp.",
+   "value": "nicht bewegt oder gesichert werden",
+   "role": "finding",
+   "harm": 1,
+   "setting": "platforms sloping more than 6 and up to 18 % along their length",
+   "where": "16, S. 32",
+   "quote": "Das Gesamtgewicht von max. 300 kg für Elektrorollstühle kann durch die Kraft von Hilfspersonen auf den zur Diskussion stehenden Perronlängsneigungen nicht bewegt oder gesichert werden.",
+   "english": "The total weight of max. 300 kg for electric wheelchairs cannot be moved or secured by the strength of helpers on the longitudinal platform slopes under discussion.",
+   "groups": [
+    "MOB (named_in_text): Elektrorollstühle",
+    "d465 (named_in_text): Elektrorollstühle",
+    "A-REACH (named_in_text): Elektrorollstühle"
+   ],
+   "relations": [
+    {
+     "relation": "insufficient",
+     "to_extraction_id": null,
+     "to_label": "the strength of helpers, for an electric wheelchair of up to 300 kg on platforms sloping more than 6 and up to 18 percent",
+     "to_kind": "own_sample"
+    }
+   ]
+  },
+  {
+   "id": 1326,
+   "ref": "REF-01139",
+   "subject": "edge protection height",
+   "definition": "Height of the kerb, rail or barrier along the open side of a ramp or landing that stops a wheel running off.",
+   "value": "être sécurisé par un garde-corps ou un élément détectable par la canne blanche, sur tout le pourtour",
+   "role": "claim",
+   "setting": "landing of an outdoor stair; no height is given; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 1, 1.3 Escalier extérieur, page 3 (PDF p. 11)",
+   "quote": "être sécurisé par un garde-corps ou un élément détectable par la canne blanche, sur tout le pourtour",
+   "english": "be made safe by a guard or an element that can be detected with a white cane, around the whole perimeter",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1327,
+   "ref": "REF-01139",
+   "subject": "stair tread depth",
+   "definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+   "value": "Des marches profondes offrent un meilleur confort dans des conditions hivernales.",
+   "role": "claim",
+   "setting": "outdoor stair in winter; the source adds that the ratio of riser to tread is still to be kept, and gives no depth here; minimum criterion in new buildings, recommended in renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 1, 1.3 Escalier extérieur, page 3 (PDF p. 11)",
+   "quote": "Des marches profondes offrent un meilleur confort dans des conditions hivernales.",
+   "english": "Deep steps are more comfortable in winter conditions.",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1329,
+   "ref": "REF-01139",
+   "subject": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces",
+   "value": "contraste d’au moins 70%",
+   "role": "claim",
+   "setting": "nosing of the first and last step of an outdoor stair against a covering, such as a mat, laid on it for winter; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 1, 1.3 Escalier extérieur, page 3 (PDF p. 11)",
+   "quote": "être d’une couleur permettant un contraste d’au moins 70% avec la couleur du revêtement",
+   "english": "be of a colour that gives a contrast of at least 70% with the colour of the covering",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1350,
+   "ref": "REF-01139",
+   "subject": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces",
+   "value": "une couleur contrastante",
+   "role": "claim",
+   "setting": "edge of each pane in a set of glazed doors; sheet 8 (8.2) says the same of glazed surfaces; no figure is given for the contrast; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 3, 3.3 Surface vitrée, page 2 (PDF p. 20)",
+   "quote": "Dans le cas d’un ensemble de portes vitrées, le pourtour de chaque élément vitré doit être rendu visuellement détectable par une couleur contrastante.",
+   "english": "In the case of a set of glazed doors, the edge of each glazed element must be made visually detectable by a contrasting colour.",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1361,
+   "ref": "REF-01139",
+   "subject": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces",
+   "value": "contraste d’au moins 70%",
+   "role": "claim",
+   "setting": "nosing of a new stair, and of an existing one where possible, against treads and risers; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion in new buildings, recommended in renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 4, 4.3 Élément perceptible d'avertissement de danger, page 2 (PDF p. 25)",
+   "quote": "être d’une couleur permettant un contraste d’au moins 70% avec la couleur des marches et des contremarches.",
+   "english": "be of a colour that gives a contrast of at least 70% with the colour of the steps and of the risers.",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1362,
+   "ref": "REF-01139",
+   "subject": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces",
+   "value": "contraste d’au moins 70%",
+   "role": "claim",
+   "setting": "warning strip on the steps of an existing stair, a means of escape included; safety yellow is preferred; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion in existing buildings",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 4, 4.3 Élément perceptible d'avertissement de danger, page 2 (PDF p. 25)",
+   "quote": "être d’une couleur permettant un contraste d’au moins 70% avec la couleur des marches; - de préférence, être de couleur « jaune sécurité »",
+   "english": "be of a colour that gives a contrast of at least 70% with the colour of the steps; - preferably, be “safety yellow” in colour",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1365,
+   "ref": "REF-01139",
+   "subject": "handrail clearance from the wall",
+   "definition": "Clear distance between a handrail and the wall beside it, in which the hand moves.",
+   "value": "de plus de 100 mm",
+   "role": "claim",
+   "setting": "handrail of a stair beside a gutter: the gap beyond which access to it is to be barred; a dividing line, not a recommended clearance; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 4, 4.4 Mains courantes, page 3 (PDF p. 26)",
+   "quote": "Si l’espace entre la main courante et le mur est de plus de 100 mm (présence d’une rigole), bloquer l’accès à cet espace",
+   "english": "If the space between the handrail and the wall is more than 100 mm (where there is a gutter), block access to this space",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1373,
+   "ref": "REF-01139",
+   "subject": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces",
+   "value": "d’une couleur contrastant avec celle des murs adjacents",
+   "role": "claim",
+   "setting": "lift door against the walls beside it; no figure is given for the contrast here; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 5, 5.2 Au palier, devant l’ascenseur, page 1 (PDF p. 29)",
+   "quote": "La porte de l’ascenseur doit être d’une couleur contrastant avec celle des murs adjacents",
+   "english": "The door of the lift must be of a colour that contrasts with that of the walls beside it",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1384,
+   "ref": "REF-01139",
+   "subject": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces",
+   "value": "d’une couleur contrastant d’au moins 70%",
+   "role": "claim",
+   "setting": "characters of the floor display in a lift car; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion in new buildings, recommended in renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 5, 5.3 Cabine de l’ascenseur (suite), page 4 (PDF p. 33)",
+   "quote": "avoir des caractères d’une couleur contrastant d’au moins 70% avec la couleur de l’indicateur. Les caractères blancs ou pâles sur fond foncé offrent une meilleure visibilité.",
+   "english": "have characters of a colour that contrasts by at least 70% with the colour of the indicator. White or pale characters on a dark background are easier to see.",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1392,
+   "ref": "REF-01139",
+   "subject": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "value": "La hauteur des caractères doit être déterminée en fonction de la distance prévue entre le lecteur et la signalisation (distance de lecture).",
+   "role": "claim",
+   "setting": "signs in a building; table 1 and the examples give the figures; sheets 2 and 5 repeat it for a reception counter and for the floor display of a lift; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 6, 6.2 Signalisation visuelle, page 2 (PDF p. 36)",
+   "quote": "La hauteur des caractères doit être déterminée en fonction de la distance prévue entre le lecteur et la signalisation (distance de lecture).",
+   "english": "The height of the characters must be determined according to the expected distance between the reader and the sign (reading distance).",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1393,
+   "ref": "REF-01139",
+   "subject": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "value": "augmentée d’au moins 35%",
+   "role": "claim",
+   "setting": "electronic signs; an addition to the heights of table 1; sheet 5 repeats it for the floor display of a lift; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 6, 6.2 Signalisation visuelle, page 2 (PDF p. 36)",
+   "quote": "Lorsque l’affichage est électronique, la hauteur minimale des caractères doit être augmentée d’au moins 35%.",
+   "english": "When the display is electronic, the minimum height of the characters must be increased by at least 35%.",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1403,
+   "ref": "REF-01139",
+   "subject": "colour temperature",
+   "definition": "Warmth/coolness of light measured in Kelvin",
+   "value": "« daylight » et « cool white »",
+   "role": "claim",
+   "setting": "fluorescent lamps for the general lighting of a building; trade names of lamp colours, no colour temperature is given; recommended criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 7, 7.2 Types d’éclairage, page 2 (PDF p. 41)",
+   "quote": "les types « daylight » et « cool white » sont suggérés",
+   "english": "the “daylight” and “cool white” types are suggested",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1405,
+   "ref": "REF-01139",
+   "subject": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces",
+   "value": "Un contraste entre la couleur des murs et celle du plafond",
+   "role": "claim",
+   "setting": "walls against ceiling; no figure is given for the contrast; recommended criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 8, 8.2 Utilisation de couleur/contraste, page 1 (PDF p. 45)",
+   "quote": "Un contraste entre la couleur des murs et celle du plafond favorise une meilleure perception des dimensions d’une pièce.",
+   "english": "A contrast between the colour of the walls and that of the ceiling helps in perceiving the dimensions of a room better.",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1407,
+   "ref": "REF-01139",
+   "subject": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces",
+   "value": "contraste d’au moins 70%",
+   "role": "claim",
+   "setting": "wall in two colours: its lower part against the floor; the upper part is to have sufficient contrast with the ceiling; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; recommended criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 8, 8.2 Utilisation de couleur/contraste, page 1 (PDF p. 45)",
+   "quote": "un contraste d’au moins 70% entre la partie inférieure et le sol",
+   "english": "a contrast of at least 70% between the lower part and the floor",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1408,
+   "ref": "REF-01139",
+   "subject": "light reflectance value of a surface",
+   "definition": "Share of the light falling on one surface that it reflects.",
+   "value": "Les couleurs à indice élevé de réflexion de la lumière",
+   "role": "claim",
+   "setting": "walls and ceilings inside a building; table 1 of the sheet gives the index of twelve named colours and the source sets no limit; minimum criterion in new buildings, recommended in renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 8, 8.2 Utilisation de couleur/contraste (suite), page 2 (PDF p. 46)",
+   "quote": "Les couleurs à indice élevé de réflexion de la lumière doivent être utilisées pour les murs et les plafonds",
+   "english": "Colours with a high light reflectance index must be used for the walls and the ceilings",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1409,
+   "ref": "REF-01139",
+   "subject": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces",
+   "value": "doit contraster avec la couleur de l’environnement",
+   "role": "claim",
+   "setting": "furniture and decoration against what surrounds them; no figure is given for the contrast; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 8, 8.2 Utilisation de couleur/contraste (suite), page 2 (PDF p. 46)",
+   "quote": "La couleur du mobilier et des objets décoratifs doit contraster avec la couleur de l’environnement (fauteuils foncés contre un mur pâle).",
+   "english": "The colour of the furniture and the decorative objects must contrast with the colour of the surroundings (dark armchairs against a pale wall).",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1410,
+   "ref": "REF-01139",
+   "subject": "height of the lowest edge of a protruding object",
+   "definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+   "value": "680",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "end of a stair handrail that turns down along a post; it reaches down to this height; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 4, 4.4 Mains courantes, page 3 (PDF p. 26)",
+   "quote": "S’il s’agit d’un poteau, l’extrémité recourbée doit également se prolonger verticalement : . jusqu’à 680 mm du sol",
+   "english": "If it is a post, the curved end must also extend vertically: . down to 680 mm from the floor",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1411,
+   "ref": "REF-01139",
+   "subject": "height of the lowest edge of a protruding object",
+   "definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+   "value": "300",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "end of a stair handrail that turns down along a post; it reaches down to this height; recommended criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 4, 4.4 Mains courantes, page 3 (PDF p. 26)",
+   "quote": "de préférence, jusqu’à 300 mm du sol",
+   "english": "preferably, down to 300 mm from the floor",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1412,
+   "ref": "REF-01139",
+   "subject": "height of the lowest edge of a protruding object",
+   "definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+   "value": "300",
+   "unit": "mm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "tube along a stair whose handrail stands more than 100 mm from the wall, to bar the gap; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 4, 4.4 Mains courantes, page 3 (PDF p. 26)",
+   "quote": "ajouter un tubulaire, tout le long de l’escalier, à 300 mm du sol, recourbé aux extrémités comme la main courante",
+   "english": "add a tube, along the whole length of the stair, at 300 mm from the floor, curved back at the ends like the handrail",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1413,
+   "ref": "REF-01139",
+   "subject": "height of the lowest edge of a protruding object",
+   "definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+   "value": "40",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "lower bar of a barrier that closes a stair during repairs, where the barrier is made of two horizontal bars; minimum criterion, new buildings and renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 4, 4.8 Réparation, entretien, page 4 (PDF p. 27)",
+   "quote": "la barre inférieure étant au plus à 40 mm du sol",
+   "english": "the lower bar being at most 40 mm from the floor",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1414,
+   "ref": "REF-01139",
+   "subject": "height of the lowest edge of a protruding object",
+   "definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+   "value": "680",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "horizontal bars at the base of a sloping panel that carries the plan of a building; minimum criterion in new buildings, recommended in renovation",
+   "where": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 6, 6.5 Emplacement (suite), page 4 (PDF p. 38)",
+   "quote": "avoir une base repérable par la canne blanche (barres horizontales à au plus 680 mm du sol)",
+   "english": "have a base that can be located with a white cane (horizontal bars at no more than 680 mm from the floor)",
+   "groups": [
+    "BLIND (heading): personnes ayant une déficience visuelle",
+    "b210 (heading): personnes ayant une déficience visuelle",
+    "d460 (heading): personnes ayant une déficience visuelle",
+    "A-NOSIGHT (heading): personnes ayant une déficience visuelle"
+   ]
+  },
+  {
+   "id": 1415,
+   "ref": "REF-01140",
+   "subject": "indoor ambient noise level",
+   "value": "bruits forts et/ou non contrôlés et/ou répétitifs et/ou intermittents",
+   "role": "finding",
+   "setting": "homes; no sound level is given; interviews with 42 autistic adults in Quebec",
+   "where": "3.3.1 a, p. 34 (PDF p. 35)",
+   "quote": "une large proportion de participants font valoir l’inconfort lié aux bruits forts et/ou non contrôlés et/ou répétitifs et/ou intermittents (ex. trafic, voisinage, appareil ménager, système de ventilation)",
+   "english": "a large share of participants point to the discomfort linked to noises that are loud and/or not controlled and/or repetitive and/or intermittent (e.g. traffic, neighbourhood, household appliance, ventilation system)",
+   "groups": [
+    "AUT (study_participants): 42 autistic adults",
+    "b156 (study_participants): 42 autistic adults",
+    "A-STIMULUS (study_participants): 42 autistic adults"
+   ]
+  },
+  {
+   "id": 1416,
+   "ref": "REF-01140",
+   "subject": "airborne sound insulation",
+   "definition": "How far a wall, door or window reduces airborne sound passing between two spaces, as a weighted sound reduction index.",
+   "value": "C’est vraiment important que les maisons soient isolées du bruit",
+   "role": "finding",
+   "setting": "homes; words of one autistic man, quoted in the report",
+   "where": "3.3.1 a, p. 34 (PDF p. 35)",
+   "quote": "C’est vraiment important que les maisons soient isolées du bruit, parce que si je suis en train de lire, regarder la télé ou même travailler, un simple petit tic tic tic va me rendre complètement fou.",
+   "english": "It is really important that houses are insulated from noise, because if I am reading, watching television or even working, one simple little tick tick tick will drive me completely mad.",
+   "groups": [
+    "AUT (study_participants): 42 autistic adults",
+    "b156 (study_participants): 42 autistic adults",
+    "A-STIMULUS (study_participants): 42 autistic adults"
+   ]
+  }
+ ]
+}

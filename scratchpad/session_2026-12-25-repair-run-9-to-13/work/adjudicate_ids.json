@@ -1,0 +1,518 @@
+{
+"role18": {
+"extraction_id": 18,
+"field": "figure_role",
+"old": "finding",
+"new": "claim",
+"changed": true,
+"dry_run": false
+},
+"role26": {
+"extraction_id": 26,
+"field": "figure_role",
+"old": "finding",
+"new": "claim",
+"changed": true,
+"dry_run": false
+},
+"role29": {
+"extraction_id": 29,
+"field": "figure_role",
+"old": "finding",
+"new": "claim",
+"changed": true,
+"dry_run": false
+},
+"role33": {
+"extraction_id": 33,
+"field": "figure_role",
+"old": "finding",
+"new": "claim",
+"changed": true,
+"dry_run": false
+},
+"role35": {
+"extraction_id": 35,
+"field": "figure_role",
+"old": "finding",
+"new": "claim",
+"changed": true,
+"dry_run": false
+},
+"role458": {
+"extraction_id": 458,
+"field": "figure_role",
+"old": "finding",
+"new": "claim",
+"changed": true,
+"dry_run": false
+},
+"short39": {
+"relation_id": 555,
+"from_extraction_id": 39,
+"relation": "insufficient",
+"dry_run": false
+},
+"harm39": {
+"table": "source_value_extractions",
+"extraction_id": 39,
+"was": {
+"harm_finding": 0
+},
+"now": {
+"harm_finding": "1"
+},
+"dry_run": false
+},
+"short43": {
+"relation_id": 556,
+"from_extraction_id": 43,
+"relation": "insufficient",
+"dry_run": false
+},
+"harm43": {
+"table": "source_value_extractions",
+"extraction_id": 43,
+"was": {
+"harm_finding": 0
+},
+"now": {
+"harm_finding": "1"
+},
+"dry_run": false
+},
+"short456": {
+"relation_id": 557,
+"from_extraction_id": 456,
+"relation": "insufficient",
+"dry_run": false
+},
+"harm456": {
+"table": "source_value_extractions",
+"extraction_id": 456,
+"was": {
+"harm_finding": 0
+},
+"now": {
+"harm_finding": "1"
+},
+"dry_run": false
+},
+"set2714": {
+"table": "source_value_extractions",
+"extraction_id": 2714,
+"was": {
+"setting": "free floor in front of a shower into which a wheelchair rolls, of the standard type (open along its whole long side); width"
+},
+"now": {
+"setting": "free floor in front of a shower into which a wheelchair rolls, of the standard type (open along its whole long side); width; an accessible washbasin may stand on one 760 mm side of it, not on the side of the controls or the seat"
+},
+"dry_run": false
+},
+"set2715": {
+"table": "source_value_extractions",
+"extraction_id": 2715,
+"was": {
+"setting": "free floor in front of a shower into which a wheelchair rolls, of the standard type (open along its whole long side); length"
+},
+"now": {
+"setting": "free floor in front of a shower into which a wheelchair rolls, of the standard type (open along its whole long side); length; an accessible washbasin may stand on one 760 mm side of it, not on the side of the controls or the seat"
+},
+"dry_run": false
+},
+"gap969": {
+"table": "gaps",
+"gap_id": "GAP-969",
+"was": {
+"description": "scratchpad loaders, scripts/db.py add-extraction: Figures were marked verified as they were written, by a loading script each run copied from the last (adversarial findings 697 and 716); what the adjudicators of runs 4 to 9 wrote, and 32 rows older than the routine, stood so with no second reading: 180 figures, listed in work/unread.json"
+},
+"now": {
+"description": "scratchpad loaders, scripts/db.py add-extraction: Figures were marked verified as they were written, by a loading script each run copied from the last (adversarial findings 697 and 716); what the adjudicators of runs 4 to 9 wrote, and 32 rows older than the routine, stood so with no second reading: listed in work/unread.json and given to four readers. That list missed the figures of runs 10 to 13 that no reader's file names and those the adjudicator of runs 1 to 3 wrote; two more readers have them (work/read_E.json, read_F.json)"
+},
+"dry_run": false
+},
+"noteGAP-528": {
+"gap_id": "GAP-528",
+"appended": true,
+"status": "CLOSED-FIXED",
+"chars": 853
+},
+"noteGAP-970": {
+"gap_id": "GAP-970",
+"appended": true,
+"status": "CLOSED-FIXED",
+"chars": 288
+},
+"noteGAP-971": {
+"gap_id": "GAP-971",
+"appended": true,
+"status": "CLOSED-FIXED",
+"chars": 266
+},
+"noteGAP-968": {
+"gap_id": "GAP-968",
+"appended": true,
+"status": "OPEN",
+"chars": 1031
+},
+"st17": {
+"extraction_id": 17,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st18": {
+"extraction_id": 18,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"st25": {
+"extraction_id": 25,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st26": {
+"extraction_id": 26,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"st454": {
+"extraction_id": 454,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st455": {
+"extraction_id": 455,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st458": {
+"extraction_id": 458,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"st1265": {
+"extraction_id": 1265,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1269": {
+"extraction_id": 1269,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1270": {
+"extraction_id": 1270,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1365": {
+"extraction_id": 1365,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1415": {
+"extraction_id": 1415,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1609": {
+"extraction_id": 1609,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1622": {
+"extraction_id": 1622,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1797": {
+"extraction_id": 1797,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1798": {
+"extraction_id": 1798,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1799": {
+"extraction_id": 1799,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1800": {
+"extraction_id": 1800,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1801": {
+"extraction_id": 1801,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1802": {
+"extraction_id": 1802,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1803": {
+"extraction_id": 1803,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1804": {
+"extraction_id": 1804,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1826": {
+"extraction_id": 1826,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1828": {
+"extraction_id": 1828,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1830": {
+"extraction_id": 1830,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1835": {
+"extraction_id": 1835,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1955": {
+"extraction_id": 1955,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1956": {
+"extraction_id": 1956,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1961": {
+"extraction_id": 1961,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1962": {
+"extraction_id": 1962,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1963": {
+"extraction_id": 1963,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1964": {
+"extraction_id": 1964,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1965": {
+"extraction_id": 1965,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1966": {
+"extraction_id": 1966,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st1976": {
+"extraction_id": 1976,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2124": {
+"extraction_id": 2124,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2267": {
+"extraction_id": 2267,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2271": {
+"extraction_id": 2271,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2368": {
+"extraction_id": 2368,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2371": {
+"extraction_id": 2371,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2373": {
+"extraction_id": 2373,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2376": {
+"extraction_id": 2376,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2378": {
+"extraction_id": 2378,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2691": {
+"extraction_id": 2691,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2700": {
+"extraction_id": 2700,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2703": {
+"extraction_id": 2703,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2707": {
+"extraction_id": 2707,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2708": {
+"extraction_id": 2708,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2718": {
+"extraction_id": 2718,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2727": {
+"extraction_id": 2727,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"st2729": {
+"extraction_id": 2729,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+}
+}

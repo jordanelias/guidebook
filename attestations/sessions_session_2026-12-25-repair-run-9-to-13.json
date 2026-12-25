@@ -1,0 +1,37 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-25-repair-run-9-to-13",
+ "artifact": "sessions/session_2026-12-25-repair-run-9-to-13.md",
+ "doctrine_sha": "9c8fa98",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-25-repair-run-9-to-13.md",
+   "reason": "The record covers one repair session: a new rule for marking figures verified, five gates repaired or deleted, a second reading of 318 figures by instances that had not written them, one independent critic (adversarial pass 38) and an adjudication by an instance that wrote none of the work."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first list of unread figures missed 138, although the script's own output named 94 of them; the critic found it."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first form of the rule for verified accepted any file that held the figure's number."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "A command held part of the owner's e-mail address, which the brief forbids; it was masked before anything was pushed."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The adjudicator's repairs, and sixteen settings completed a second time, were not read again."
+  }
+ ],
+ "bias_direction": "The readers looked for conditions left out, so settings have grown long and a few may now state more than decides the figure.",
+ "independent_reviewer_counterclaim": "The strongest objection is that a command which rewrites a filled setting goes past the owner's ruling on reformatting; the adjudicator answered it with the owner's later words on correcting in place, given for worded values.",
+ "verdict": "DEVIATION-LOGGED"
+}

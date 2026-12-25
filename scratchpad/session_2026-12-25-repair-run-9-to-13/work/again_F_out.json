@@ -1,0 +1,127 @@
+{
+ "rows": [
+  {
+   "id": 1038,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69-full-text.txt lines 5540-5540 (PDF p. 172)"
+  },
+  {
+   "id": 1039,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69-full-text.txt lines 6070-6070 (PDF p. 181)"
+  },
+  {
+   "id": 1060,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-3-parameter/b00b847dba17bba0-full-text.txt, 6. Fazit and its second point (PDF p. 8); trial and testers in 4 and 5 (PDF p. 7-8)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out what the same conclusion adds (S. 3/6, second point): 'Der niveaugleiche Einstieg muss jedoch in einem rechten Winkel (gerade) angefahren werden.' The finding of no problem holds only for a straight approach.",
+     "correct": "level boarding, with a height difference of at most 50 mm and a platform slope of at most 6 % along its length, approached straight, at a right angle to the platform edge, for people with some experience of such boarding; conclusion of the Swiss Federal Office of Transport from its trial of 29 June 2017 with two testers who were not practised wheelchair users; no rollator was tried"
+    }
+   ]
+  },
+  {
+   "id": 1064,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-3-parameter/21b00e9c47232047-full-text.txt lines 1985-1989 (PDF p. 30)"
+  },
+  {
+   "id": 3039,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 706-707 (PDF p. 13)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the length of the island: art. 22.2 ends 'En todo caso la longitud mínima de la isleta en el sentido de la marcha será de 1,80 m', and art. 22.3 says a shorter island may not be raised but must lie at carriageway level. For a low island the 1.50 m between the slopes does not ensure the 1.80 m.",
+     "correct": "sloped part between the carriageway and a refuge island raised up to 4 cm above it, provided at least 1.50 m remains between the sloped parts in the direction of walking, and the island is at least 1.80 m long in that direction"
+    }
+   ]
+  },
+  {
+   "id": 3040,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 704-706 (PDF p. 13)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the length of the island: art. 22.2 ends 'En todo caso la longitud mínima de la isleta en el sentido de la marcha será de 1,80 m', and art. 22.3 says a shorter island may not be raised but must lie at carriageway level. For a low island the 1.50 m between the slopes does not ensure the 1.80 m.",
+     "correct": "refuge island raised above the carriageway and joined to it by sloped parts, provided at least 1.50 m remains between them in the direction of walking, and the island is at least 1.80 m long in that direction"
+    }
+   ]
+  },
+  {
+   "id": 3044,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1011-1012 (PDF p. 18); the article also says 'sin perjuicio' of limits in state coastal law, a general saving that sets no other figure"
+  },
+  {
+   "id": 3045,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1028-1028 (PDF p. 19); the article also says 'sin perjuicio' of limits in state coastal law, a general saving that sets no other figure"
+  },
+  {
+   "id": 3046,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1011-1012 (PDF p. 18); the article also says 'sin perjuicio' of limits in state coastal law, a general saving that sets no other figure"
+  },
+  {
+   "id": 3047,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1028-1028 (PDF p. 19); the article also says 'sin perjuicio' of limits in state coastal law, a general saving that sets no other figure"
+  },
+  {
+   "id": 3051,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 523-524 (PDF p. 10)"
+  },
+  {
+   "id": 3057,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 462-463 (PDF p. 9)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Art. 14.1 confines the article to ramps 'vinculadas a un itinerario peatonal accesible'; the setting reads as any ramp. The stair row 3058 names its limit.",
+     "correct": "handrail of a ramp that belongs to an accessible pedestrian route, on each side, if the clear width of 1.80 m is to be measured from wall to wall"
+    }
+   ]
+  },
+  {
+   "id": 3058,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 499-501 (PDF p. 9)"
+  },
+  {
+   "id": 3081,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 522-522 (PDF p. 12)"
+  },
+  {
+   "id": 3082,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 544-544 (PDF p. 12)"
+  },
+  {
+   "id": 3083,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 557-557 (PDF p. 12)"
+  },
+  {
+   "id": 3085,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 546-553, with the applications of 3.1 at lines 523-532 (PDF p. 12)"
+  },
+  {
+   "id": 2714,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt lines 7189-7190 (PDF p. 179)"
+  },
+  {
+   "id": 2715,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt lines 7189-7190 (PDF p. 179)"
+  }
+ ]
+}

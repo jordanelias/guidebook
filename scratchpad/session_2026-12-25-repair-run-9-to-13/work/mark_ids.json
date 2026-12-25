@@ -1,0 +1,410 @@
+{
+"m2750": {
+"extraction_id": 2750,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m2752": {
+"extraction_id": 2752,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m2753": {
+"extraction_id": 2753,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m2754": {
+"extraction_id": 2754,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m2755": {
+"extraction_id": 2755,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m2761": {
+"extraction_id": 2761,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m2762": {
+"extraction_id": 2762,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m2763": {
+"extraction_id": 2763,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"again2764": {
+"table": "source_value_extractions",
+"extraction_id": 2764,
+"was": {
+"setting": "gaps between the boards of a deck at a step-free entrance; in a designated bushfire prone area the gap is what AS 3959 permits instead"
+},
+"now": {
+"setting": "gaps between the boards of a deck at a step-free entrance; one of three ways to keep water out; in a designated bushfire prone area the gap is what AS 3959 permits instead"
+},
+"dry_run": false
+},
+"m2770": {
+"extraction_id": 2770,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m2771": {
+"extraction_id": 2771,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m2772": {
+"extraction_id": 2772,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m2773": {
+"extraction_id": 2773,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"again2778": {
+"table": "source_value_extractions",
+"extraction_id": 2778,
+"was": {
+"setting": "upright nogging at the side of a bath; its top above the floor, its foot at 600 mm; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"now": {
+"setting": "upright nogging at the side of a bath; its top above the floor, its foot at 600 mm; less where the wall is narrower than this area or ends at a lower window sill; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"again2779": {
+"table": "source_value_extractions",
+"extraction_id": 2779,
+"was": {
+"setting": "level nogging along a bath, 600 mm long; its middle above the rim of the bath; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"now": {
+"setting": "level nogging along a bath, 600 mm long; its middle above the rim of the bath; less where the wall is narrower than this area or ends at a lower window sill; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"again2780": {
+"table": "source_value_extractions",
+"extraction_id": 2780,
+"was": {
+"setting": "sheet along the side of a bath, 900 mm long; height above the rim of the bath; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"now": {
+"setting": "sheet along the side of a bath, 900 mm long; height above the rim of the bath; less where the wall is narrower than this area or ends at a lower window sill; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"again2781": {
+"table": "source_value_extractions",
+"extraction_id": 2781,
+"was": {
+"setting": "level nogging in both walls of a shower, 600 mm long; its middle above the floor; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"now": {
+"setting": "level nogging in both walls of the one step-free shower a home must have, on any floor, 600 mm long; its middle above the floor; less where the wall is narrower than this area or ends at a lower window sill; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"again2782": {
+"table": "source_value_extractions",
+"extraction_id": 2782,
+"was": {
+"setting": "sheet in both walls of a shower, 900 mm wide, from 600 mm above the floor; its top above the floor; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"now": {
+"setting": "sheet in both walls of the one step-free shower a home must have, on any floor, 900 mm wide, from 600 mm above the floor; its top above the floor; less where the wall is narrower than this area or ends at a lower window sill; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"again2783": {
+"table": "source_value_extractions",
+"extraction_id": 2783,
+"was": {
+"setting": "sheet in a wall beside a toilet, within 460 mm of its centre line, over the 600 mm in front of the pan; its top above the floor, its foot at 600 mm; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"now": {
+"setting": "sheet in a wall beside the toilet in one toilet room of a home, on the ground or entry level, within 460 mm of its centre line, over the 600 mm in front of the pan; its top above the floor, its foot at 600 mm; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"again2784": {
+"table": "source_value_extractions",
+"extraction_id": 2784,
+"was": {
+"setting": "sheet in a wall beside a toilet, within 460 mm of its centre line, from the wall behind it to the front of the pan; its top above the floor, its foot at 600 mm; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"now": {
+"setting": "sheet in a wall beside the toilet in one toilet room of a home, on the ground or entry level, within 460 mm of its centre line, from the wall behind it to the front of the pan; its top above the floor, its foot at 600 mm; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"again2785": {
+"table": "source_value_extractions",
+"extraction_id": 2785,
+"was": {
+"setting": "sheet in a wall beside a toilet, within 460 mm of its centre line; how far its higher part runs on in front of the pan; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"now": {
+"setting": "sheet in a wall beside the toilet in one toilet room of a home, on the ground or entry level, within 460 mm of its centre line; how far its higher part runs on in front of the pan; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"again2786": {
+"table": "source_value_extractions",
+"extraction_id": 2786,
+"was": {
+"setting": "level nogging in the wall behind a toilet, 1000 mm long; its middle above the floor; only where no side wall is within 460 mm of the centre line of the pan, or a window sill or door takes up part of the area, or the toilet is not in a corner; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"now": {
+"setting": "level nogging in the wall behind the toilet in one toilet room of a home, on the ground or entry level, 1000 mm long; its middle above the floor; only where no side wall is within 460 mm of the centre line of the pan, or a window sill or door takes up part of the area, or the toilet is not in a corner; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"again2787": {
+"table": "source_value_extractions",
+"extraction_id": 2787,
+"was": {
+"setting": "sheet in the wall behind a toilet, 1000 mm wide, from the floor; its top above the floor; only where no side wall is within 460 mm of the centre line of the pan, or a window sill or door takes up part of the area, or the toilet is not in a corner; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"now": {
+"setting": "sheet in the wall behind the toilet in one toilet room of a home, on the ground or entry level, 1000 mm wide, from the floor; its top above the floor; only where no side wall is within 460 mm of the centre line of the pan, or a window sill or door takes up part of the area, or the toilet is not in a corner; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"m3032": {
+"extraction_id": 3032,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"again3970": {
+"table": "source_value_extractions",
+"extraction_id": 3970,
+"was": {
+"setting": "crossing over the tracks in a railway station with staggered barriers before it; on the crossing and in the barrier"
+},
+"now": {
+"setting": "crossing over the tracks in a railway station that is part of a step-free route, with staggered barriers before it that stop unintended crossing; on the crossing and in the barrier; an exception to the usual 120 cm (160 cm from 10 m length), and only if wheelchair users can manoeuvre unhindered"
+},
+"dry_run": false
+},
+"m4229": {
+"extraction_id": 4229,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m1038": {
+"extraction_id": 1038,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m1039": {
+"extraction_id": 1039,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"again1060": {
+"table": "source_value_extractions",
+"extraction_id": 1060,
+"was": {
+"setting": "level boarding, with a height difference of at most 50 mm and a platform slope of at most 6 % along its length, for people with some experience of such boarding; conclusion of the Swiss Federal Office of Transport from its trial of 29 June 2017 with two testers who were not practised wheelchair users; no rollator was tried"
+},
+"now": {
+"setting": "level boarding, with a height difference of at most 50 mm and a platform slope of at most 6 % along its length, approached straight, at a right angle to the platform edge, for people with some experience of such boarding; conclusion of the Swiss Federal Office of Transport from its trial of 29 June 2017 with two testers who were not practised wheelchair users; no rollator was tried"
+},
+"dry_run": false
+},
+"m1064": {
+"extraction_id": 1064,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"again3039": {
+"table": "source_value_extractions",
+"extraction_id": 3039,
+"was": {
+"setting": "sloped part between the carriageway and a refuge island raised up to 4 cm above it, provided at least 1.50 m remains between the sloped parts in the direction of walking"
+},
+"now": {
+"setting": "sloped part between the carriageway and a refuge island raised up to 4 cm above it, provided at least 1.50 m remains between the sloped parts in the direction of walking, and the island is at least 1.80 m long in that direction"
+},
+"dry_run": false
+},
+"again3040": {
+"table": "source_value_extractions",
+"extraction_id": 3040,
+"was": {
+"setting": "refuge island raised above the carriageway and joined to it by sloped parts, provided at least 1.50 m remains between them in the direction of walking"
+},
+"now": {
+"setting": "refuge island raised above the carriageway and joined to it by sloped parts, provided at least 1.50 m remains between them in the direction of walking, and the island is at least 1.80 m long in that direction"
+},
+"dry_run": false
+},
+"m3044": {
+"extraction_id": 3044,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m3045": {
+"extraction_id": 3045,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m3046": {
+"extraction_id": 3046,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m3047": {
+"extraction_id": 3047,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m3051": {
+"extraction_id": 3051,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"again3057": {
+"table": "source_value_extractions",
+"extraction_id": 3057,
+"was": {
+"setting": "handrail of a ramp, on each side, if the clear width of 1.80 m is to be measured from wall to wall"
+},
+"now": {
+"setting": "handrail of a ramp that belongs to an accessible pedestrian route, on each side, if the clear width of 1.80 m is to be measured from wall to wall"
+},
+"dry_run": false
+},
+"m3058": {
+"extraction_id": 3058,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m3081": {
+"extraction_id": 3081,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m3082": {
+"extraction_id": 3082,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m3083": {
+"extraction_id": 3083,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m3085": {
+"extraction_id": 3085,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m2714": {
+"extraction_id": 2714,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"m2715": {
+"extraction_id": 2715,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+}
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "Accepted; repaired in code, commit bb79b11: the report must hold the figure's row with ok: true, and the path may not leave scratchpad/."
+ },
+ {
+  "n": 2,
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Roles of 18, 26, 29, 33, 35 and 458 set to claim; harms of 39, 43 and 456 marked; every live figure a reader had faulted read again as it stands (work/read_G_out.json) before it stays verified; 2714 and 2715 set back to preliminary. Not taken: the comparator of 2727, and the change of 1622's d310 link, whose recorded reason already names the purpose of the test."
+ },
+ {
+  "n": 3,
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "Accepted in part; commit bb79b11. The verb stays: the owner answered on 2026-11-20, after OR-3, that recorder's words that misstate the source are corrected in place (GAP-368). The missing guard is added: a verified figure whose setting changes goes back to preliminary."
+ },
+ {
+  "n": 4,
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "Accepted; repaired in code, commit bb79b11: a note cannot be rewritten without its dated lines."
+ },
+ {
+  "n": 5,
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The 94 figures went to readers E and F; the session applies their answers in the coming migration. The false sentence in work/unread.py and in GAP-969 is corrected."
+ },
+ {
+  "n": 6,
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The 44 figures went to readers E and F, as under 5."
+ },
+ {
+  "n": 7,
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "Accepted in part; commit bb79b11: the check now also covers a gap of any kind that a logged search was run to close. GAP-084 was closed by reading a held source, with no search, so it owes no search record."
+ },
+ {
+  "n": 8,
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "Accepted; commit bb79b11 deletes the audit, which nothing could fail."
+ },
+ {
+  "n": 9,
+  "disposition": "REJECTED",
+  "reason": "The five texts were the recorder's words and said more than their own quotes. The owner's answer for that case is 'Yes, you can correct in place' (2026-11-20, GAP-368). Each was held against its quote again and is right; the missing verb stays open as GAP-759."
+ },
+ {
+  "n": 10,
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "True, and already on record as GAP-968: the rows are preliminary and none is a claim, so none supplies a value. They are filed anew when their sources are read whole. 39, 43 and 456 are now marked as harms."
+ },
+ {
+  "n": 11,
+  "disposition": "REJECTED",
+  "reason": "The floor of 1 is the project's rule for a table that is no longer empty; the run says itself that its second half has no subject. The outdated paragraph in the script is removed (commit bb79b11)."
+ },
+ {
+  "n": 12,
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The typed count and the wrong coverage are taken out of GAP-969, and the script's text is corrected."
+ }
+]

@@ -1,0 +1,93 @@
+{
+"d1": {
+"finding_id": 808,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted; repaired in code, commit bb79b11: the report must hold the figure's row with ok: true, and the path may not leave scratchpad/.",
+"disposed_by_session": "session_2026-12-25-repair-run-9-to-13",
+"disposed_at": "2026-12-25 00:58"
+},
+"d2": {
+"finding_id": 809,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225005818_2026-12-25-repair-run-9-to-13.sql",
+"disposed_by_session": "session_2026-12-25-repair-run-9-to-13",
+"disposed_at": "2026-12-25 00:58"
+},
+"d3": {
+"finding_id": 810,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted in part; commit bb79b11. The verb stays: the owner answered on 2026-11-20, after OR-3, that recorder's words that misstate the source are corrected in place (GAP-368). The missing guard is added: a verified figure whose setting changes goes back to preliminary.",
+"disposed_by_session": "session_2026-12-25-repair-run-9-to-13",
+"disposed_at": "2026-12-25 00:58"
+},
+"d4": {
+"finding_id": 811,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted; repaired in code, commit bb79b11: a note cannot be rewritten without its dated lines.",
+"disposed_by_session": "session_2026-12-25-repair-run-9-to-13",
+"disposed_at": "2026-12-25 00:58"
+},
+"d5": {
+"finding_id": 812,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225005818_2026-12-25-repair-run-9-to-13.sql",
+"disposed_by_session": "session_2026-12-25-repair-run-9-to-13",
+"disposed_at": "2026-12-25 00:58"
+},
+"d6": {
+"finding_id": 813,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225005818_2026-12-25-repair-run-9-to-13.sql",
+"disposed_by_session": "session_2026-12-25-repair-run-9-to-13",
+"disposed_at": "2026-12-25 00:58"
+},
+"d7": {
+"finding_id": 814,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted in part; commit bb79b11: the check now also covers a gap of any kind that a logged search was run to close. GAP-084 was closed by reading a held source, with no search, so it owes no search record.",
+"disposed_by_session": "session_2026-12-25-repair-run-9-to-13",
+"disposed_at": "2026-12-25 00:58"
+},
+"d8": {
+"finding_id": 815,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted; commit bb79b11 deletes the audit, which nothing could fail.",
+"disposed_by_session": "session_2026-12-25-repair-run-9-to-13",
+"disposed_at": "2026-12-25 00:58"
+},
+"d9": {
+"finding_id": 816,
+"disposition": "REJECTED",
+"disposition_ref": "The five texts were the recorder's words and said more than their own quotes. The owner's answer for that case is 'Yes, you can correct in place' (2026-11-20, GAP-368). Each was held against its quote again and is right; the missing verb stays open as GAP-759.",
+"disposed_by_session": "session_2026-12-25-repair-run-9-to-13",
+"disposed_at": "2026-12-25 00:58"
+},
+"d10": {
+"finding_id": 817,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "True, and already on record as GAP-968: the rows are preliminary and none is a claim, so none supplies a value. They are filed anew when their sources are read whole. 39, 43 and 456 are now marked as harms.",
+"disposed_by_session": "session_2026-12-25-repair-run-9-to-13",
+"disposed_at": "2026-12-25 00:58"
+},
+"d11": {
+"finding_id": 818,
+"disposition": "REJECTED",
+"disposition_ref": "The floor of 1 is the project's rule for a table that is no longer empty; the run says itself that its second half has no subject. The outdated paragraph in the script is removed (commit bb79b11).",
+"disposed_by_session": "session_2026-12-25-repair-run-9-to-13",
+"disposed_at": "2026-12-25 00:58"
+},
+"d13": {
+"finding_id": 824,
+"disposition": "OWNER-RULED",
+"disposition_ref": "references/project-standards.md :: \"GAP-368: Yes, you can correct in place.\"",
+"disposed_by_session": "session_2026-12-25-repair-run-9-to-13",
+"disposed_at": "2026-12-25 00:58"
+},
+"close": {
+"pass_id": 38,
+"closed_at": "2026-12-25 00:58",
+"findings": 17,
+"unresolved": {},
+"database_only": {}
+}
+}

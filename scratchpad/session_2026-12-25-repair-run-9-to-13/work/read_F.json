@@ -1,0 +1,1358 @@
+{
+ "sources": {
+  "REF-01178": {
+   "title": "Livable Housing Design Standard 2022",
+   "url": "https://www.abcb.gov.au/sites/default/files/resources/2023/Livable-Housing-Design-Standard-2022-1.3.pdf",
+   "saved": [
+    "retrieval-log/session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt"
+   ]
+  },
+  "REF-01179": {
+   "title": "Public toilets for accessible and inclusive cities: disability, design and maintenance from the perspective of wheelchair users",
+   "url": "https://opus.lib.uts.edu.au/bitstream/10453/181241/3/Public%20toilets%20for%20accessible%20and%20inclusive%20cities%20disability%2c%20design%20and%20maintenance%20from%20the%20perspective%20of%20wheelchair%20users.pdf",
+   "saved": [
+    "retrieval-log/session_2026-12-24-research-run-10-australia/a6c0daf8c1fdb9c7-full-text.txt",
+    "retrieval-log/session_2026-12-24-research-run-10-australia/e410883d9063cff4.json"
+   ]
+  },
+  "REF-01028": {
+   "title": "Orden TMA/851/2021, de 23 de julio, por la que se desarrolla el documento técnico de condiciones básicas de accesibilidad y no discriminación para el acceso y la utilización de los espacios públicos urbanizados",
+   "url": "https://www.boe.es/eli/es/o/2021/07/23/tma851/con",
+   "saved": [
+    "retrieval-log/session_2026-10-01-research-batch-23/9f561626b2028bed-text.txt",
+    "retrieval-log/session_2026-10-01-research-batch-23/9f561626b2028bed.html",
+    "retrieval-log/session_2026-12-02-ccr-ca753641-j4c63c/d3a11fd3b687a168-full-text.txt",
+    "retrieval-log/session_2026-12-02-ccr-ca753641-j4c63c/d3a11fd3b687a168.html",
+    "retrieval-log/session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt",
+    "retrieval-log/session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1.pdf"
+   ]
+  },
+  "REF-01031": {
+   "title": "장애인ㆍ노인ㆍ임산부 등의 편의증진 보장에 관한 법률 시행규칙 [별표 1] <개정 2023. 12. 11.> 편의시설의 구조·재질등에 관한 세부기준(제2조제1항관련)",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162983711",
+   "saved": [
+    "retrieval-log/session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt",
+    "retrieval-log/session_2026-10-01-research-batch-23/b71c64f1a9b3125f.pdf"
+   ]
+  },
+  "REF-01192": {
+   "title": "Verordnung (EU) Nr. 1300/2014 der Kommission vom 18. November 2014 über die technischen Spezifikationen für die Interoperabilität bezüglich der Zugänglichkeit des Eisenbahnsystems der Union für Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität",
+   "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX:02014R1300-20230928",
+   "saved": [
+    "retrieval-log/session_2026-12-24-research-run-12-eu-de/a4b8d4839e003479-full-text.txt"
+   ]
+  },
+  "REF-01195": {
+   "title": "Öffentliche Räume hörgerecht gestalten",
+   "url": "https://dcig.de/wp-content/uploads/2025/12/dcig-broschuere-oeffentliche-raume-hoergerecht-gestalten_2025.pdf",
+   "saved": [
+    "retrieval-log/session_2026-12-24-research-run-13-topics-de/e5979ec7edce6ec5-full-text.txt"
+   ]
+  }
+ },
+ "rows": [
+  {
+   "id": 2737,
+   "ref": "REF-01178",
+   "subject": "path slope along its length",
+   "definition": "Slope of a path or other walking or wheeling surface in the direction of travel, where the path is not built as a ramp.",
+   "value": "1:14",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "path to the entrance of a house",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(2)(a)(ii), p. 7",
+   "quote": "has a maximum gradient of 1:14 in the direction of travel; and",
+   "groups": [
+    "MOB (context): has a maximum gradient of 1:14 in the direction of",
+    "d465 (context): has a maximum gradient of 1:14 in the direction of",
+    "A-EFFORT (context): has a maximum gradient of 1:14 in the direction of"
+   ]
+  },
+  {
+   "id": 2738,
+   "ref": "REF-01178",
+   "subject": "cross slope",
+   "definition": "Slope of a walking or wheeling surface at right angles to the direction of travel.",
+   "value": "1:40",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "path to the entrance of a house",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(2)(a)(iii), p. 7",
+   "quote": "if crossfall is provided, has a crossfall not more than 1:40; and",
+   "groups": [
+    "MOB (context): if crossfall is provided, has a crossfall not more than",
+    "d465 (context): if crossfall is provided, has a crossfall not more than",
+    "A-EFFORT (context): if crossfall is provided, has a crossfall not more than"
+   ]
+  },
+  {
+   "id": 2739,
+   "ref": "REF-01178",
+   "subject": "corridor width",
+   "definition": "Clear width of accessible circulation route",
+   "value": "1000",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "path to the entrance of a house",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(2)(a)(iv), p. 7",
+   "quote": "has a minimum width of 1000 mm; and",
+   "groups": [
+    "MOB (context): has a minimum width of 1000 mm; and",
+    "d465 (context): has a minimum width of 1000 mm; and",
+    "A-REACH (context): has a minimum width of 1000 mm; and"
+   ]
+  },
+  {
+   "id": 2740,
+   "ref": "REF-01178",
+   "subject": "door width",
+   "definition": "Clear opening width of accessible door",
+   "value": "820",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "gate on the path to the entrance of a house",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(3)(a), p. 7",
+   "quote": "Any gates along the access path must have a minimum clear opening width of 820 mm, measured as if the gate",
+   "groups": [
+    "MOB (context): Any gates along the access path must have a minimum",
+    "d465 (context): Any gates along the access path must have a minimum",
+    "A-REACH (context): Any gates along the access path must have a minimum"
+   ]
+  },
+  {
+   "id": 2741,
+   "ref": "REF-01178",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:14",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "ramps on the path to a house, together not more than 9 m long without the landings",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(4)(a)(i), p. 7",
+   "quote": "9 m for a 1:14 gradient; or",
+   "groups": [
+    "MOB (context): 9 m for a 1:14 gradient; or",
+    "d465 (context): 9 m for a 1:14 gradient; or",
+    "A-EFFORT (context): 9 m for a 1:14 gradient; or"
+   ],
+   "relations": [
+    {
+     "relation": "condition_on",
+     "to_extraction_id": 2742,
+     "to_label": null,
+     "to_kind": null
+    }
+   ]
+  },
+  {
+   "id": 2742,
+   "ref": "REF-01178",
+   "subject": "ramp run length",
+   "definition": "The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+   "value": "9",
+   "unit": "m",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "all ramps at 1:14 on the path to a house taken together, landings left out",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(4)(a)(i), p. 7",
+   "quote": "9 m for a 1:14 gradient; or",
+   "groups": [
+    "MOB (context): 9 m for a 1:14 gradient; or",
+    "d465 (context): 9 m for a 1:14 gradient; or",
+    "A-EFFORT (context): 9 m for a 1:14 gradient; or"
+   ]
+  },
+  {
+   "id": 2743,
+   "ref": "REF-01178",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:20",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "ramps on the path to a house, together not more than 15 m long without the landings",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(4)(a)(ii), p. 7",
+   "quote": "15 m for a 1:20 gradient; or",
+   "groups": [
+    "MOB (context): 15 m for a 1:20 gradient; or",
+    "d465 (context): 15 m for a 1:20 gradient; or",
+    "A-EFFORT (context): 15 m for a 1:20 gradient; or"
+   ],
+   "relations": [
+    {
+     "relation": "condition_on",
+     "to_extraction_id": 2744,
+     "to_label": null,
+     "to_kind": null
+    }
+   ]
+  },
+  {
+   "id": 2744,
+   "ref": "REF-01178",
+   "subject": "ramp run length",
+   "definition": "The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+   "value": "15",
+   "unit": "m",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "all ramps at 1:20 on the path to a house taken together, landings left out",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(4)(a)(ii), p. 7",
+   "quote": "15 m for a 1:20 gradient; or",
+   "groups": [
+    "MOB (context): 15 m for a 1:20 gradient; or",
+    "d465 (context): 15 m for a 1:20 gradient; or",
+    "A-EFFORT (context): 15 m for a 1:20 gradient; or"
+   ]
+  },
+  {
+   "id": 2745,
+   "ref": "REF-01178",
+   "subject": "corridor width",
+   "definition": "Clear width of accessible circulation route",
+   "value": "1000",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "ramp to a house, between handrails or kerbs",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(4)(b), p. 7",
+   "quote": "The minimum width of the ramp must be maintained at 1000 mm between any handrails and/or kerbs (if provided)",
+   "groups": [
+    "MOB (context): The minimum width of the ramp must be maintained at",
+    "d465 (context): The minimum width of the ramp must be maintained at",
+    "A-REACH (context): The minimum width of the ramp must be maintained at"
+   ]
+  },
+  {
+   "id": 2746,
+   "ref": "REF-01178",
+   "subject": "landing length",
+   "definition": "Usable length of a level landing, measured in the direction of travel.",
+   "value": "1200",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "landing at each end of a ramp to a house",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(4)(c)(i), p. 7",
+   "quote": "not less than 1200 mm long; and",
+   "groups": [
+    "MOB (context): not less than 1200 mm long; and",
+    "d465 (context): not less than 1200 mm long; and",
+    "A-REACH (context): not less than 1200 mm long; and"
+   ]
+  },
+  {
+   "id": 2747,
+   "ref": "REF-01178",
+   "subject": "slope of a level floor area",
+   "definition": "Slope, in any direction, of a floor area that is to be level, on which a wheelchair stands, turns or works a door.",
+   "value": "1:40",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "landing at each end of a ramp to a house, where the water must run off",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(4)(c)(iii), p. 7",
+   "quote": "level, or has a gradient not more than 1:40 if a gradient is necessary for drainage.",
+   "groups": [
+    "MOB (context): level, or has a gradient not more than 1:40 if",
+    "d465 (context): level, or has a gradient not more than 1:40 if",
+    "A-REACH (context): level, or has a gradient not more than 1:40 if"
+   ]
+  },
+  {
+   "id": 2748,
+   "ref": "REF-01178",
+   "subject": "rise",
+   "definition": "The vertical height a single ramp flight gains between successive landings, as a code's table or clause limits it.",
+   "value": "190",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "one short ramp in place of a step, on the path to a house",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(5)(a), p. 7",
+   "quote": "height of not more than 190 mm; and",
+   "groups": [
+    "MOB (context): height of not more than 190 mm; and",
+    "d465 (context): height of not more than 190 mm; and",
+    "A-EFFORT (context): height of not more than 190 mm; and"
+   ]
+  },
+  {
+   "id": 2749,
+   "ref": "REF-01178",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:10",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "one short ramp in place of a step, on the path to a house, not more than 190 mm high and 1900 mm long",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(5)(b), p. 7",
+   "quote": "gradient not more than 1:10; and",
+   "groups": [
+    "MOB (context): gradient not more than 1:10; and",
+    "d465 (context): gradient not more than 1:10; and",
+    "A-EFFORT (context): gradient not more than 1:10; and"
+   ]
+  },
+  {
+   "id": 2750,
+   "ref": "REF-01178",
+   "subject": "corridor width",
+   "definition": "Clear width of accessible circulation route",
+   "value": "1000",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "one short ramp in place of a step, on the path to a house",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(5)(c), p. 7",
+   "quote": "width of at least 1000 mm or equivalent to that of the access path, whichever is the greater; and",
+   "groups": [
+    "MOB (context): width of at least 1000 mm or equivalent to that",
+    "d465 (context): width of at least 1000 mm or equivalent to that",
+    "A-REACH (context): width of at least 1000 mm or equivalent to that"
+   ]
+  },
+  {
+   "id": 2751,
+   "ref": "REF-01178",
+   "subject": "ramp run length",
+   "definition": "The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+   "value": "1900",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "one short ramp in place of a step, on the path to a house",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.1(5)(d), p. 7",
+   "quote": "maximum length of 1900 mm.",
+   "groups": [
+    "MOB (context): maximum length of 1900 mm.",
+    "d465 (context): maximum length of 1900 mm.",
+    "A-EFFORT (context): maximum length of 1900 mm."
+   ]
+  },
+  {
+   "id": 2752,
+   "ref": "REF-01178",
+   "subject": "dimensions of the designated parking bays",
+   "definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+   "value": "3200",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "parking space of a house that is part of the path to its entrance; width",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.2(1)(a), p. 8",
+   "quote": "a minimum unobstructed car parking space of 3200 mm wide x 5400 mm long; and",
+   "groups": [
+    "MOB (context): a minimum unobstructed car parking space of 3200 mm wide",
+    "d470 (context): a minimum unobstructed car parking space of 3200 mm wide",
+    "A-REACH (context): a minimum unobstructed car parking space of 3200 mm wide"
+   ]
+  },
+  {
+   "id": 2753,
+   "ref": "REF-01178",
+   "subject": "dimensions of the designated parking bays",
+   "definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+   "value": "5400",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "parking space of a house that is part of the path to its entrance; length",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.2(1)(a), p. 8",
+   "quote": "a minimum unobstructed car parking space of 3200 mm wide x 5400 mm long; and",
+   "groups": [
+    "MOB (context): a minimum unobstructed car parking space of 3200 mm wide",
+    "d470 (context): a minimum unobstructed car parking space of 3200 mm wide",
+    "A-REACH (context): a minimum unobstructed car parking space of 3200 mm wide"
+   ]
+  },
+  {
+   "id": 2754,
+   "ref": "REF-01178",
+   "subject": "slope of a level floor area",
+   "definition": "Slope, in any direction, of a floor area that is to be level, on which a wheelchair stands, turns or works a door.",
+   "value": "1:33",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "parking space of a house, bitumen surface",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.2(1)(b), p. 8",
+   "quote": "a gradient not more than 1:33 for bitumen, or 1:40 for any other surface material.",
+   "groups": [
+    "MOB (context): a gradient not more than 1:33 for bitumen, or 1:40",
+    "d470 (context): a gradient not more than 1:33 for bitumen, or 1:40",
+    "A-REACH (context): a gradient not more than 1:33 for bitumen, or 1:40"
+   ]
+  },
+  {
+   "id": 2755,
+   "ref": "REF-01178",
+   "subject": "slope of a level floor area",
+   "definition": "Slope, in any direction, of a floor area that is to be level, on which a wheelchair stands, turns or works a door.",
+   "value": "1:40",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "parking space of a house, any surface but bitumen",
+   "where": "Livable Housing Design Standard 2022 v1.3, 1.2(1)(b), p. 8",
+   "quote": "a gradient not more than 1:33 for bitumen, or 1:40 for any other surface material.",
+   "groups": [
+    "MOB (context): a gradient not more than 1:33 for bitumen, or 1:40",
+    "d470 (context): a gradient not more than 1:33 for bitumen, or 1:40",
+    "A-REACH (context): a gradient not more than 1:33 for bitumen, or 1:40"
+   ]
+  },
+  {
+   "id": 2756,
+   "ref": "REF-01178",
+   "subject": "door width",
+   "definition": "Clear opening width of accessible door",
+   "value": "820",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "one entrance door of a home; clear of leaf and frame, the handle not counted",
+   "where": "Livable Housing Design Standard 2022 v1.3, 2.1(1), p. 9",
+   "quote": "At least one entrance door to the dwelling must have a minimum clear opening width of 820 mm.",
+   "groups": [
+    "MOB (context): At least one entrance door to the dwelling must have",
+    "d465 (context): At least one entrance door to the dwelling must have",
+    "A-REACH (context): At least one entrance door to the dwelling must have"
+   ]
+  },
+  {
+   "id": 2758,
+   "ref": "REF-01178",
+   "subject": "threshold height",
+   "definition": "Vertical height of a raised threshold or lower door stop above the floor it crosses.",
+   "value": "5",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "entrance door of a home, rounded or bevelled lip",
+   "where": "Livable Housing Design Standard 2022 v1.3, 2.2(b), p. 9",
+   "quote": "have a sill height not more than 5 mm if the lip is rounded or bevelled; or",
+   "groups": [
+    "MOB (context): have a sill height not more than 5 mm if",
+    "d465 (context): have a sill height not more than 5 mm if",
+    "A-REACH (context): have a sill height not more than 5 mm if",
+    "d450 (context): have a sill height not more than 5 mm if",
+    "A-STABLE (context): have a sill height not more than 5 mm if"
+   ]
+  },
+  {
+   "id": 2759,
+   "ref": "REF-01178",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:8",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "ramped threshold of an entrance door of a home, no deeper than the door jamb",
+   "where": "Livable Housing Design Standard 2022 v1.3, 2.2(c)(ii), p. 9",
+   "quote": "has a gradient not steeper than 1:8; and",
+   "groups": [
+    "MOB (context): has a gradient not steeper than 1:8; and",
+    "d465 (context): has a gradient not steeper than 1:8; and",
+    "A-EFFORT (context): has a gradient not steeper than 1:8; and"
+   ]
+  },
+  {
+   "id": 2760,
+   "ref": "REF-01178",
+   "subject": "threshold height",
+   "definition": "Vertical height of a raised threshold or lower door stop above the floor it crosses.",
+   "value": "15",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "outside entrance door of a home with a raised sill, only where the other ways would let water in",
+   "where": "Livable Housing Design Standard 2022 v1.3, 2.2(d)(i), p. 10",
+   "quote": "have no lip or upstand greater than 15 mm within the sill profile; and",
+   "groups": [
+    "MOB (context): have no lip or upstand greater than 15 mm within",
+    "d465 (context): have no lip or upstand greater than 15 mm within",
+    "A-REACH (context): have no lip or upstand greater than 15 mm within",
+    "d450 (context): have no lip or upstand greater than 15 mm within",
+    "A-STABLE (context): have no lip or upstand greater than 15 mm within"
+   ]
+  },
+  {
+   "id": 2761,
+   "ref": "REF-01178",
+   "subject": "Changes in level",
+   "definition": "Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+   "value": "5",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "between the raised sill of an outside entrance door and the floor beside it",
+   "where": "Livable Housing Design Standard 2022 v1.3, 2.2(d)(ii), p. 10",
+   "quote": "have no more than 5 mm height difference between the edge of the top surface of the sill and the adjoining",
+   "groups": [
+    "MOB (context): have no more than 5 mm height difference between the",
+    "d465 (context): have no more than 5 mm height difference between the",
+    "A-REACH (context): have no more than 5 mm height difference between the",
+    "d450 (context): have no more than 5 mm height difference between the",
+    "A-STABLE (context): have no more than 5 mm height difference between the"
+   ]
+  },
+  {
+   "id": 2762,
+   "ref": "REF-01178",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "1200",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "outside the entrance door of a house, clear of all but a gate or screen door; width and depth",
+   "where": "Livable Housing Design Standard 2022 v1.3, 2.3, p. 10",
+   "quote": "must have a space of at least 1200 mm x 1200 mm on the external (arrival)",
+   "groups": [
+    "MOB (context): must have a space of at least 1200 mm x",
+    "d465 (context): must have a space of at least 1200 mm x",
+    "A-REACH (context): must have a space of at least 1200 mm x"
+   ]
+  },
+  {
+   "id": 2763,
+   "ref": "REF-01178",
+   "subject": "slope of a level floor area",
+   "definition": "Slope, in any direction, of a floor area that is to be level, on which a wheelchair stands, turns or works a door.",
+   "value": "1:40",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "space outside the entrance door of a house, where the water must run off",
+   "where": "Livable Housing Design Standard 2022 v1.3, 2.3(b), p. 10",
+   "quote": "level, or has a gradient not more than 1:40 if a gradient is necessary to allow for drainage.",
+   "groups": [
+    "MOB (context): level, or has a gradient not more than 1:40 if",
+    "d465 (context): level, or has a gradient not more than 1:40 if",
+    "A-REACH (context): level, or has a gradient not more than 1:40 if"
+   ]
+  },
+  {
+   "id": 2764,
+   "ref": "REF-01178",
+   "subject": "grating opening width",
+   "definition": "Clear width of the openings of a floor grating, measured in one direction.",
+   "value": "8",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "gaps between the boards of a deck at a step-free entrance; more may be allowed where bushfires are a danger",
+   "where": "Livable Housing Design Standard 2022 v1.3, 2.4(b)(i), p. 10",
+   "quote": "8 mm: or",
+   "groups": [
+    "MOB (context): 8 mm: or",
+    "d465 (context): 8 mm: or",
+    "A-REACH (context): 8 mm: or"
+   ]
+  },
+  {
+   "id": 2770,
+   "ref": "REF-01178",
+   "subject": "dimensions of a bathroom or toilet room",
+   "definition": "Length or width of a bathroom or toilet room between its walls.",
+   "value": "900",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "separate toilet room of a home, between the walls either side of the pan",
+   "where": "Livable Housing Design Standard 2022 v1.3, 4.2(a), p. 13",
+   "quote": "there must be a clear width of not less than 900 mm",
+   "groups": [
+    "MOB (context): there must be a clear width of not less than",
+    "d530 (context): there must be a clear width of not less than",
+    "A-SELFCARE (context): there must be a clear width of not less than"
+   ]
+  },
+  {
+   "id": 2771,
+   "ref": "REF-01178",
+   "subject": "distance of the toilet axis from the side wall",
+   "definition": "The distance from the centre line of a toilet to the wall, washbasin, cupboard or other fixed thing beside it.",
+   "value": "450",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "from the middle of the toilet to a basin, vanity unit or other fixed thing",
+   "where": "Livable Housing Design Standard 2022 v1.3, 4.2(b), p. 13",
+   "quote": "450 mm from the centreline of the toilet pan normal to the front face of the cistern.",
+   "groups": [
+    "MOB (context): 450 mm from the centreline of the toilet pan normal",
+    "d530 (context): 450 mm from the centreline of the toilet pan normal",
+    "A-SELFCARE (context): 450 mm from the centreline of the toilet pan normal"
+   ]
+  },
+  {
+   "id": 2772,
+   "ref": "REF-01178",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "1200",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "in front of a toilet in a home, clear of the door swing; length",
+   "where": "Livable Housing Design Standard 2022 v1.3, 4.2(c), p. 13",
+   "quote": "A clear minimum circulation space of 1200 mm by 900 mm must be provided from the front edge of the toilet pan.",
+   "groups": [
+    "MOB (context): A clear minimum circulation space of 1200 mm by 900",
+    "d530 (context): A clear minimum circulation space of 1200 mm by 900",
+    "A-SELFCARE (context): A clear minimum circulation space of 1200 mm by 900"
+   ]
+  },
+  {
+   "id": 2773,
+   "ref": "REF-01178",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "900",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "in front of a toilet in a home, clear of the door swing; width",
+   "where": "Livable Housing Design Standard 2022 v1.3, 4.2(c), p. 13",
+   "quote": "A clear minimum circulation space of 1200 mm by 900 mm must be provided from the front edge of the toilet pan.",
+   "groups": [
+    "MOB (context): A clear minimum circulation space of 1200 mm by 900",
+    "d530 (context): A clear minimum circulation space of 1200 mm by 900",
+    "A-SELFCARE (context): A clear minimum circulation space of 1200 mm by 900"
+   ]
+  },
+  {
+   "id": 2775,
+   "ref": "REF-01178",
+   "subject": "threshold height",
+   "definition": "Vertical height of a raised threshold or lower door stop above the floor it crosses.",
+   "value": "5",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "entry of the step-free shower of a home",
+   "where": "Livable Housing Design Standard 2022 v1.3, 5.2(2), p. 15",
+   "quote": "A lip not more than 5 mm in height may be provided for water retention purposes.",
+   "groups": [
+    "MOB (context): A lip not more than 5 mm in height may",
+    "d510 (context): A lip not more than 5 mm in height may",
+    "A-SELFCARE (context): A lip not more than 5 mm in height may"
+   ]
+  },
+  {
+   "id": 2778,
+   "ref": "REF-01178",
+   "subject": "area required to be provided with reinforcing",
+   "definition": "Height, width or place of the part of a wall made strong enough, when it is built, to take a grab rail later.",
+   "value": "1600",
+   "unit": "mm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "upright nogging at the side of a bath; its top above the floor, its foot at 600 mm",
+   "where": "Livable Housing Design Standard 2022 v1.3, Figure 6.2a, p. 17",
+   "quote": "150 mm side of bath 600 mm Section Section 1600 mm Centre line of bath 300 mm 300 mm 175 mm 150 mm Top of bath",
+   "groups": [
+    "MOB (context): 150 mm side of bath 600 mm Section Section 1600",
+    "d510 (context): 150 mm side of bath 600 mm Section Section 1600",
+    "A-SELFCARE (context): 150 mm side of bath 600 mm Section Section 1600"
+   ]
+  },
+  {
+   "id": 2779,
+   "ref": "REF-01178",
+   "subject": "area required to be provided with reinforcing",
+   "definition": "Height, width or place of the part of a wall made strong enough, when it is built, to take a grab rail later.",
+   "value": "175",
+   "unit": "mm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "level nogging along a bath, 600 mm long; its middle above the rim of the bath",
+   "where": "Livable Housing Design Standard 2022 v1.3, Figure 6.2a, p. 17",
+   "quote": "150 mm side of bath 600 mm Section Section 1600 mm Centre line of bath 300 mm 300 mm 175 mm 150 mm Top of bath",
+   "groups": [
+    "MOB (context): 150 mm side of bath 600 mm Section Section 1600",
+    "d510 (context): 150 mm side of bath 600 mm Section Section 1600",
+    "A-SELFCARE (context): 150 mm side of bath 600 mm Section Section 1600"
+   ]
+  },
+  {
+   "id": 2780,
+   "ref": "REF-01178",
+   "subject": "area required to be provided with reinforcing",
+   "definition": "Height, width or place of the part of a wall made strong enough, when it is built, to take a grab rail later.",
+   "value": "600",
+   "unit": "mm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "sheet along the side of a bath, 900 mm long; height above the rim of the bath",
+   "where": "Livable Housing Design Standard 2022 v1.3, Figure 6.2b, p. 17",
+   "quote": "Centre line of bath 450 mm 450 mm CL To internal corner Width of bath 225 mm min. 900 mm Top of bath 600 mm Side of bath",
+   "groups": [
+    "MOB (context): Centre line of bath 450 mm 450 mm CL To",
+    "d510 (context): Centre line of bath 450 mm 450 mm CL To",
+    "A-SELFCARE (context): Centre line of bath 450 mm 450 mm CL To"
+   ]
+  },
+  {
+   "id": 2781,
+   "ref": "REF-01178",
+   "subject": "area required to be provided with reinforcing",
+   "definition": "Height, width or place of the part of a wall made strong enough, when it is built, to take a grab rail later.",
+   "value": "800 to 810",
+   "unit": "mm",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "level nogging in both walls of a shower, 600 mm long; its middle above the floor",
+   "where": "Livable Housing Design Standard 2022 v1.3, Figure 6.2c, p. 18",
+   "quote": "150 mm 800 to 810 mm 800 to 810 mm 600 mm 600 mm 300 mm 300 mm Reinforcement Reinforcement",
+   "groups": [
+    "MOB (context): 150 mm 800 to 810 mm 800 to 810 mm",
+    "d510 (context): 150 mm 800 to 810 mm 800 to 810 mm",
+    "A-SELFCARE (context): 150 mm 800 to 810 mm 800 to 810 mm"
+   ]
+  },
+  {
+   "id": 2782,
+   "ref": "REF-01178",
+   "subject": "area required to be provided with reinforcing",
+   "definition": "Height, width or place of the part of a wall made strong enough, when it is built, to take a grab rail later.",
+   "value": "1850",
+   "unit": "mm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "sheet in both walls of a shower, 900 mm wide, from 600 mm above the floor; its top above the floor",
+   "where": "Livable Housing Design Standard 2022 v1.3, Figure 6.2d, p. 18",
+   "quote": "1850 mm 900 mm 600 mm 1850 mm 900 mm",
+   "groups": [
+    "MOB (context): 1850 mm 900 mm 600 mm 1850 mm 900 mm",
+    "d510 (context): 1850 mm 900 mm 600 mm 1850 mm 900 mm",
+    "A-SELFCARE (context): 1850 mm 900 mm 600 mm 1850 mm 900 mm"
+   ]
+  },
+  {
+   "id": 2783,
+   "ref": "REF-01178",
+   "subject": "area required to be provided with reinforcing",
+   "definition": "Height, width or place of the part of a wall made strong enough, when it is built, to take a grab rail later.",
+   "value": "1500",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "sheet in the wall beside a toilet, over the 600 mm in front of the pan; its top above the floor, its foot at 600 mm",
+   "where": "Livable Housing Design Standard 2022 v1.3, Figure 6.2e, p. 19",
+   "quote": "1000 mm min. 1500 mm min. 900 mm min. 600 mm 600 mm min. Minimum extent of structural sheeting clear of any door frame, window frame or wall opening",
+   "groups": [
+    "MOB (context): 1000 mm min. 1500 mm min. 900 mm min. 600",
+    "d530 (context): 1000 mm min. 1500 mm min. 900 mm min. 600",
+    "A-SELFCARE (context): 1000 mm min. 1500 mm min. 900 mm min. 600"
+   ]
+  },
+  {
+   "id": 2784,
+   "ref": "REF-01178",
+   "subject": "area required to be provided with reinforcing",
+   "definition": "Height, width or place of the part of a wall made strong enough, when it is built, to take a grab rail later.",
+   "value": "1000",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "sheet in the wall beside a toilet, from the wall behind it to the front of the pan; its top above the floor, its foot at 600 mm",
+   "where": "Livable Housing Design Standard 2022 v1.3, Figure 6.2e, p. 19",
+   "quote": "1000 mm min. 1500 mm min. 900 mm min. 600 mm 600 mm min. Minimum extent of structural sheeting clear of any door frame, window frame or wall opening",
+   "groups": [
+    "MOB (context): 1000 mm min. 1500 mm min. 900 mm min. 600",
+    "d530 (context): 1000 mm min. 1500 mm min. 900 mm min. 600",
+    "A-SELFCARE (context): 1000 mm min. 1500 mm min. 900 mm min. 600"
+   ]
+  },
+  {
+   "id": 2785,
+   "ref": "REF-01178",
+   "subject": "area required to be provided with reinforcing",
+   "definition": "Height, width or place of the part of a wall made strong enough, when it is built, to take a grab rail later.",
+   "value": "600",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "sheet in the wall beside a toilet; how far its higher part runs on in front of the pan",
+   "where": "Livable Housing Design Standard 2022 v1.3, Figure 6.2e, p. 19",
+   "quote": "1000 mm min. 1500 mm min. 900 mm min. 600 mm 600 mm min. Minimum extent of structural sheeting clear of any door frame, window frame or wall opening",
+   "groups": [
+    "MOB (context): 1000 mm min. 1500 mm min. 900 mm min. 600",
+    "d530 (context): 1000 mm min. 1500 mm min. 900 mm min. 600",
+    "A-SELFCARE (context): 1000 mm min. 1500 mm min. 900 mm min. 600"
+   ]
+  },
+  {
+   "id": 2786,
+   "ref": "REF-01178",
+   "subject": "area required to be provided with reinforcing",
+   "definition": "Height, width or place of the part of a wall made strong enough, when it is built, to take a grab rail later.",
+   "value": "800 to 810",
+   "unit": "mm",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "level nogging in the wall behind a toilet, 1000 mm long; its middle above the floor",
+   "where": "Livable Housing Design Standard 2022 v1.3, Figure 6.2f, p. 20",
+   "quote": "1000 mm 500 mm 500 mm 800 to 810 mm Structural sheet WC pan CL CL 150 mm",
+   "groups": [
+    "MOB (context): 1000 mm 500 mm 500 mm 800 to 810 mm",
+    "d530 (context): 1000 mm 500 mm 500 mm 800 to 810 mm",
+    "A-SELFCARE (context): 1000 mm 500 mm 500 mm 800 to 810 mm"
+   ]
+  },
+  {
+   "id": 2787,
+   "ref": "REF-01178",
+   "subject": "area required to be provided with reinforcing",
+   "definition": "Height, width or place of the part of a wall made strong enough, when it is built, to take a grab rail later.",
+   "value": "1200",
+   "unit": "mm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "sheet in the wall behind a toilet, 1000 mm wide, from the floor; its top above the floor",
+   "where": "Livable Housing Design Standard 2022 v1.3, Figure 6.2g, p. 20",
+   "quote": "1000 mm 500 mm 500 mm 1200 mm Structural sheet CL WC pan",
+   "groups": [
+    "MOB (context): 1000 mm 500 mm 500 mm 1200 mm Structural sheet",
+    "d530 (context): 1000 mm 500 mm 500 mm 1200 mm Structural sheet",
+    "A-SELFCARE (context): 1000 mm 500 mm 500 mm 1200 mm Structural sheet"
+   ]
+  },
+  {
+   "id": 2804,
+   "ref": "REF-01179",
+   "subject": "operating force",
+   "definition": "Force required to operate hardware",
+   "value": "heavy manual doors they could not open",
+   "role": "finding",
+   "harm": 1,
+   "setting": "door of a public toilet",
+   "where": "Results, 5, manuscript p. 12",
+   "quote": "Some participants spoke of public bathrooms having heavy manual doors they could not open.",
+   "groups": [
+    "MOB (context): Some participants spoke of public bathrooms having heavy manual doors",
+    "d445 (context): Some participants spoke of public bathrooms having heavy manual doors",
+    "A-REACH (context): Some participants spoke of public bathrooms having heavy manual doors"
+   ],
+   "relations": [
+    {
+     "relation": "insufficient",
+     "to_extraction_id": null,
+     "to_label": "heavy doors opened by hand",
+     "to_kind": "unnamed"
+    }
+   ]
+  },
+  {
+   "id": 2810,
+   "ref": "REF-01179",
+   "subject": "washbasin rim height",
+   "definition": "Height of the rim of a washbasin above the floor.",
+   "value": "the standard heights for sinks remain too high",
+   "role": "finding",
+   "harm": 1,
+   "setting": "public toilet built to the Australian standard; height not measured",
+   "where": "Results, 6, manuscript p. 14",
+   "quote": "For some wheelchair users, the standard heights for sinks remain too high, and their structural stability is critical because many people have to lean on sinks to use the taps:",
+   "groups": [
+    "MOB (named_in_text): some wheelchair users",
+    "d510 (named_in_text): some wheelchair users",
+    "A-REACH (named_in_text): some wheelchair users"
+   ],
+   "relations": [
+    {
+     "relation": "insufficient",
+     "to_extraction_id": null,
+     "to_label": "the washbasin height of the Australian standard",
+     "to_kind": "standard"
+    }
+   ]
+  },
+  {
+   "id": 3032,
+   "ref": "REF-01028",
+   "subject": "depth of tactile paving",
+   "definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+   "value": "80 to 120",
+   "unit": "cm",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "in front of a lift door",
+   "where": "Orden TMA/851/2021, art. 46.2 b), p. 23",
+   "quote": "El ancho de las franjas coincidirá con el de la puerta de acceso y su fondo será de entre 80 y 120 cm.",
+   "english": "The width of the strips shall match that of the door and their depth shall be between 80 and 120 cm.",
+   "groups": [
+    "BLIND (context): El ancho de las franjas coincidirá con el de la",
+    "b210 (context): El ancho de las franjas coincidirá con el de la",
+    "A-NOSIGHT (context): El ancho de las franjas coincidirá con el de la"
+   ]
+  },
+  {
+   "id": 3033,
+   "ref": "REF-01028",
+   "subject": "depth of tactile paving",
+   "definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+   "value": "60 to 120",
+   "unit": "cm",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "dropped kerb, along the edge of the carriageway",
+   "where": "Orden TMA/851/2021, art. 46.3 a), p. 24",
+   "quote": "una franja de entre 60 y 120 cm de fondo de pavimento táctil indicador de advertencia a lo largo de la línea de encuentro entre el vado y la calzada.",
+   "english": "a strip between 60 and 120 cm deep of warning tactile paving along the line where the dropped kerb meets the carriageway.",
+   "groups": [
+    "BLIND (context): una franja de entre 60 y 120 cm de fondo",
+    "b210 (context): una franja de entre 60 y 120 cm de fondo",
+    "A-NOSIGHT (context): una franja de entre 60 y 120 cm de fondo"
+   ]
+  },
+  {
+   "id": 3034,
+   "ref": "REF-01028",
+   "subject": "tactile guide strip width",
+   "definition": "Width of a strip of ribbed paving that a blind person follows with cane or foot.",
+   "value": "80 to 120",
+   "unit": "cm",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "strip across the pavement from the façade to a street crossing",
+   "where": "Orden TMA/851/2021, art. 46.3 b), p. 24",
+   "quote": "se dispondrá una franja-guía de pavimento táctil indicador direccional, de una anchura comprendida entre 80 y 120 cm entre la línea de fachada",
+   "english": "a guide strip of directional tactile paving shall be laid, between 80 and 120 cm wide, between the façade line",
+   "groups": [
+    "BLIND (context): se dispondrá una franja-guía de pavimento táctil indicador direccional, de",
+    "b210 (context): se dispondrá una franja-guía de pavimento táctil indicador direccional, de",
+    "A-NOSIGHT (context): se dispondrá una franja-guía de pavimento táctil indicador direccional, de"
+   ]
+  },
+  {
+   "id": 3035,
+   "ref": "REF-01028",
+   "subject": "tactile guide strip width",
+   "definition": "Width of a strip of ribbed paving that a blind person follows with cane or foot.",
+   "value": "20 to 40",
+   "unit": "cm",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "crossing that is not at right angles to the pavement and is longer than 8.00 m",
+   "where": "Orden TMA/851/2021, art. 46.5, p. 24",
+   "quote": "se señalizarán mediante franjas-guía de pavimento táctil indicador de entre 20 y 40 cm de ancho,",
+   "english": "they shall be marked by guide strips of tactile paving between 20 and 40 cm wide,",
+   "groups": [
+    "BLIND (context): se señalizarán mediante franjas-guía de pavimento táctil indicador de entre",
+    "b210 (context): se señalizarán mediante franjas-guía de pavimento táctil indicador de entre",
+    "A-NOSIGHT (context): se señalizarán mediante franjas-guía de pavimento táctil indicador de entre"
+   ]
+  },
+  {
+   "id": 3036,
+   "ref": "REF-01028",
+   "subject": "tactile guide strip width",
+   "definition": "Width of a strip of ribbed paving that a blind person follows with cane or foot.",
+   "value": "40",
+   "unit": "cm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "temporary route round building works",
+   "where": "Orden TMA/851/2021, art. 46.6, p. 24",
+   "quote": "conformará una franja-guía longitudinal de 40 cm de ancho.",
+   "english": "shall form a longitudinal guide strip 40 cm wide.",
+   "groups": [
+    "BLIND (context): conformará una franja-guía longitudinal de 40 cm de ancho.",
+    "b210 (context): conformará una franja-guía longitudinal de 40 cm de ancho.",
+    "A-NOSIGHT (context): conformará una franja-guía longitudinal de 40 cm de ancho."
+   ]
+  },
+  {
+   "id": 3037,
+   "ref": "REF-01028",
+   "subject": "depth of tactile paving",
+   "definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+   "value": "80 to 120",
+   "unit": "cm",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "where guide strips meet or turn by 45 degrees or more; side",
+   "where": "Orden TMA/851/2021, art. 46.7 a), p. 24",
+   "quote": "Piezas de pavimento táctil indicador de advertencia que conformen un paralelogramo de entre 80 y 120 cm de lado,",
+   "english": "Pieces of warning tactile paving that form a parallelogram with sides of between 80 and 120 cm,",
+   "groups": [
+    "BLIND (context): Piezas de pavimento táctil indicador de advertencia que conformen un",
+    "b210 (context): Piezas de pavimento táctil indicador de advertencia que conformen un",
+    "A-NOSIGHT (context): Piezas de pavimento táctil indicador de advertencia que conformen un"
+   ]
+  },
+  {
+   "id": 3402,
+   "ref": "REF-01031",
+   "subject": "reach height",
+   "definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+   "value": "0.7 to 0.8",
+   "unit": "m",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "spout of a drinking fountain",
+   "where": "별표 1, 22.나.(3), PDF p. 20",
+   "quote": "음료대의 분출구의 높이는 0.7미터 이상 0.8미터 이하로 하여야 한다.",
+   "english": "The spout of the drinking fountain shall be at a height of at least 0.7 m and at most 0.8 m.",
+   "groups": [
+    "MOB (context): 음료대의 분출구의 높이는 0.7미터 이상 0.8미터 이하로 하여야 한다.",
+    "d445 (context): 음료대의 분출구의 높이는 0.7미터 이상 0.8미터 이하로 하여야 한다.",
+    "A-REACH (context): 음료대의 분출구의 높이는 0.7미터 이상 0.8미터 이하로 하여야 한다."
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3405,
+   "ref": "REF-01031",
+   "subject": "distance of a tactile field from a door, lift or machine",
+   "definition": "Distance between a door, lift button, toilet room, ticket machine or like place, or the edge of a road or foot of a kerb ramp, and the tactile field laid on the floor before it.",
+   "value": "0.3",
+   "unit": "m",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "before a ticket office or ticket machine",
+   "where": "별표 1, 22.다.(3), PDF p. 20",
+   "quote": "매표소 또는 자동발매기의 0.3미터 전면에는 점형블록을 설치하거나 시각장애인이 감지할 수 있도록 바닥재의 질감등을 달리하여야 한다.",
+   "english": "Dot blocks shall be laid 0.3 m in front of the ticket office or ticket machine, or the texture of the floor or the like shall be made different so that people with visual disabilities can detect it.",
+   "groups": [
+    "BLIND (named_in_text): 시각장애인",
+    "b210 (named_in_text): 시각장애인",
+    "A-NOSIGHT (named_in_text): 시각장애인"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3406,
+   "ref": "REF-01031",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "1.4",
+   "unit": "m",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "in front of the changing table and washbasin in the rest room for pregnant women and others; side of the square",
+   "where": "별표 1, 27.나.(2), PDF p. 21",
+   "quote": "기저귀교환대, 세면대 등은 휠체어사용자가 접근 가능하도록 가로 1.4미터, 세로 1.4미터의 공간을 확보하고,",
+   "english": "A space of 1.4 m by 1.4 m shall be kept so that a wheelchair user can come up to the changing table, the washbasin and the like,",
+   "groups": [
+    "MOB (named_in_text): 휠체어사용자",
+    "d465 (named_in_text): 휠체어사용자",
+    "A-REACH (named_in_text): 휠체어사용자"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3407,
+   "ref": "REF-01031",
+   "subject": "washbasin rim height",
+   "definition": "Height of the rim of a washbasin above the floor.",
+   "value": "0.85",
+   "unit": "m",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "changing table and washbasin in the rest room for pregnant women and others; washbasin",
+   "where": "별표 1, 27.나.(2), PDF p. 21",
+   "quote": "기저귀교환대 및 세면대의 상단 높이는 바닥면으로부터 0.85미터 이하, 하단 높이는 0.65미터 이상으로 하여야 하며,",
+   "english": "the top of the changing table and of the washbasin shall be at most 0.85 m and the underside at least 0.65 m above the floor,",
+   "groups": [
+    "MOB (context): 기저귀교환대 및 세면대의 상단 높이는 바닥면으로부터 0.85미터 이하, 하단 높이는",
+    "d465 (context): 기저귀교환대 및 세면대의 상단 높이는 바닥면으로부터 0.85미터 이하, 하단 높이는",
+    "A-REACH (context): 기저귀교환대 및 세면대의 상단 높이는 바닥면으로부터 0.85미터 이하, 하단 높이는"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3408,
+   "ref": "REF-01031",
+   "subject": "work surface height",
+   "definition": "Height of the top of a table, counter or work surface above the floor.",
+   "value": "0.85",
+   "unit": "m",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "changing table and washbasin in the rest room for pregnant women and others; changing table",
+   "where": "별표 1, 27.나.(2), PDF p. 21",
+   "quote": "기저귀교환대 및 세면대의 상단 높이는 바닥면으로부터 0.85미터 이하, 하단 높이는 0.65미터 이상으로 하여야 하며,",
+   "english": "the top of the changing table and of the washbasin shall be at most 0.85 m and the underside at least 0.65 m above the floor,",
+   "groups": [
+    "MOB (context): 기저귀교환대 및 세면대의 상단 높이는 바닥면으로부터 0.85미터 이하, 하단 높이는",
+    "d465 (context): 기저귀교환대 및 세면대의 상단 높이는 바닥면으로부터 0.85미터 이하, 하단 높이는",
+    "A-REACH (context): 기저귀교환대 및 세면대의 상단 높이는 바닥면으로부터 0.85미터 이하, 하단 높이는"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3409,
+   "ref": "REF-01031",
+   "subject": "knee and toe clearance height",
+   "definition": "Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+   "value": "0.65",
+   "unit": "m",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "changing table and washbasin in the rest room for pregnant women and others",
+   "where": "별표 1, 27.나.(2), PDF p. 21",
+   "quote": "기저귀교환대 및 세면대의 상단 높이는 바닥면으로부터 0.85미터 이하, 하단 높이는 0.65미터 이상으로 하여야 하며,",
+   "english": "the top of the changing table and of the washbasin shall be at most 0.85 m and the underside at least 0.65 m above the floor,",
+   "groups": [
+    "MOB (context): 기저귀교환대 및 세면대의 상단 높이는 바닥면으로부터 0.85미터 이하, 하단 높이는",
+    "d465 (context): 기저귀교환대 및 세면대의 상단 높이는 바닥면으로부터 0.85미터 이하, 하단 높이는",
+    "A-REACH (context): 기저귀교환대 및 세면대의 상단 높이는 바닥면으로부터 0.85미터 이하, 하단 높이는"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3410,
+   "ref": "REF-01031",
+   "subject": "knee and toe clearance height",
+   "definition": "Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+   "value": "0.65",
+   "unit": "m",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "beneath the shelf of a public telephone",
+   "where": "별표 1, 28.나.(1), PDF p. 21",
+   "quote": "전화대의 하부에는 무릎 및 휠체어의 발판이 들어갈 수 있도록 바닥면으로부터 높이 0.65미터 이상, 깊이 0.25미터 이상의 공간을 확보하여야 한다.",
+   "english": "Beneath the telephone shelf a space of at least 0.65 m in height above the floor and at least 0.25 m in depth shall be kept so that knees and the footrest of a wheelchair fit.",
+   "groups": [
+    "MOB (named_in_text): 휠체어",
+    "d465 (named_in_text): 휠체어",
+    "A-REACH (named_in_text): 휠체어"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3411,
+   "ref": "REF-01031",
+   "subject": "knee and toe clearance depth",
+   "definition": "Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+   "value": "0.25",
+   "unit": "m",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "beneath the shelf of a public telephone",
+   "where": "별표 1, 28.나.(1), PDF p. 21",
+   "quote": "전화대의 하부에는 무릎 및 휠체어의 발판이 들어갈 수 있도록 바닥면으로부터 높이 0.65미터 이상, 깊이 0.25미터 이상의 공간을 확보하여야 한다.",
+   "english": "Beneath the telephone shelf a space of at least 0.65 m in height above the floor and at least 0.25 m in depth shall be kept so that knees and the footrest of a wheelchair fit.",
+   "groups": [
+    "MOB (named_in_text): 휠체어",
+    "d465 (named_in_text): 휠체어",
+    "A-REACH (named_in_text): 휠체어"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3413,
+   "ref": "REF-01031",
+   "subject": "reach height",
+   "definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+   "value": "0.9 to 1.4",
+   "unit": "m",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "coin or card slot, dial and buttons of a public telephone",
+   "where": "별표 1, 28.다, PDF p. 21",
+   "quote": "아래의 그림과 같이 동전 또는 전화카드투입구, 전화다이얼 및 누름버튼 등의 높이는 바닥면으로부터 0.9미터 이상 1.4미터 이하로 하여야 한다.",
+   "english": "As in the figure below, the slot for coins or telephone cards, the dial, the push buttons and the like shall be at least 0.9 m and at most 1.4 m above the floor.",
+   "groups": [
+    "MOB (context): 아래의 그림과 같이 동전 또는 전화카드투입구, 전화다이얼 및 누름버튼 등의",
+    "d445 (context): 아래의 그림과 같이 동전 또는 전화카드투입구, 전화다이얼 및 누름버튼 등의",
+    "A-REACH (context): 아래의 그림과 같이 동전 또는 전화카드투입구, 전화다이얼 및 누름버튼 등의"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3416,
+   "ref": "REF-01031",
+   "subject": "reach height",
+   "definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+   "value": "0.9 to 1.2",
+   "unit": "m",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "slot of a post box",
+   "where": "별표 1, 29.나, PDF p. 21",
+   "quote": "우체통투입구의 높이는 0.9미터 이상 1.2미터 이하로 하여야 한다.",
+   "english": "The slot of the post box shall be at a height of at least 0.9 m and at most 1.2 m.",
+   "groups": [
+    "MOB (context): 우체통투입구의 높이는 0.9미터 이상 1.2미터 이하로 하여야 한다.",
+    "d445 (context): 우체통투입구의 높이는 0.9미터 이상 1.2미터 이하로 하여야 한다.",
+    "A-REACH (context): 우체통투입구의 높이는 0.9미터 이상 1.2미터 이하로 하여야 한다."
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3417,
+   "ref": "REF-01031",
+   "subject": "corridor width",
+   "definition": "Clear width of accessible circulation route",
+   "value": "1.2",
+   "unit": "m",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "approach path on a site",
+   "where": "별표 1, 1.가.(1), PDF p. 1",
+   "quote": "휠체어사용자가 통행할 수 있도록 접근로의 유효폭은 1.2미터 이상으로 하여야 한다.",
+   "english": "The effective width of the approach path shall be at least 1.2 m so that wheelchair users can pass.",
+   "groups": [
+    "MOB (named_in_text): 휠체어사용자",
+    "d465 (named_in_text): 휠체어사용자",
+    "A-REACH (named_in_text): 휠체어사용자"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3418,
+   "ref": "REF-01031",
+   "subject": "corridor width",
+   "definition": "Clear width of accessible circulation route",
+   "value": "1.5",
+   "unit": "m",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "corridor with rooms on both sides; recommended, not required",
+   "where": "별표 1, 7.가, PDF p. 4",
+   "quote": "복도의 양옆에 거실이 있는 경우에는 1.5미터 이상으로 할 수 있다.",
+   "english": "where there are rooms on both sides of the corridor, it may be at least 1.5 m.",
+   "groups": [
+    "MOB (context): 복도의 양옆에 거실이 있는 경우에는 1.5미터 이상으로 할 수 있다.",
+    "d465 (context): 복도의 양옆에 거실이 있는 경우에는 1.5미터 이상으로 할 수 있다.",
+    "A-REACH (context): 복도의 양옆에 거실이 있는 경우에는 1.5미터 이상으로 할 수 있다."
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3970,
+   "ref": "REF-01192",
+   "subject": "corridor width",
+   "definition": "Clear width of accessible circulation route",
+   "value": "90",
+   "unit": "cm",
+   "comparator": ">=",
+   "role": "condition",
+   "setting": "staggered barriers before a crossing over the tracks in a railway station",
+   "where": "Anhang, 4.2.1.15 (2), PDF p. 25",
+   "quote": "sind vor schienengleichen Bahnübergängen Umlaufsperren aufgestellt, um unbeabsichtigtes oder unkontrolliertes Überqueren der Gleise zu verhindern, so darf die Mindestbreite auf dem Übergang und in der Umlaufsperre weniger als 120 cm, aber nicht weniger als 90 cm betragen; Rollstuhlfahrer müssen ungehindert manövrieren können.",
+   "english": "if staggered barriers are set up before level crossings to prevent unintended or uncontrolled crossing of the tracks, the minimum width on the crossing and in the barrier may be less than 120 cm but not less than 90 cm; wheelchair users must be able to manoeuvre without hindrance.",
+   "groups": [
+    "MOB (named_in_text): Rollstuhlfahrer",
+    "d465 (named_in_text): Rollstuhlfahrer",
+    "A-REACH (named_in_text): Rollstuhlfahrer"
+   ],
+   "relations": [
+    {
+     "relation": "condition_on",
+     "to_extraction_id": 3967,
+     "to_label": null,
+     "to_kind": null
+    }
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3973,
+   "ref": "REF-01192",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "150",
+   "unit": "cm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "platform of a railway station, between the edge of a boarding aid and the place where wheelchairs board or alight; to be laid down in the agreement between station operator and railway undertaking",
+   "where": "Anhang, 4.4.3 e), PDF p. 48",
+   "quote": "ein freier Bereich (ohne Hindernisse) von mindestens 150 cm für Einstiegshilfen auf dem Bahnsteig zwischen dem Rand der Einstiegshilfe und der Einstiegs- bzw. Ausstiegsstelle für Rollstühle auf dem Bahnsteig an derjenigen Stelle, an der diese Einrichtungen voraussichtlich genutzt werden;",
+   "english": "a free area (without obstacles) of at least 150 cm for boarding aids on the platform, between the edge of the boarding aid and the place on the platform where wheelchairs board or alight, at the spot where this equipment is expected to be used;",
+   "groups": [
+    "MOB (context): ein freier Bereich (ohne Hindernisse) von mindestens 150 cm für",
+    "d465 (context): ein freier Bereich (ohne Hindernisse) von mindestens 150 cm für",
+    "A-REACH (context): ein freier Bereich (ohne Hindernisse) von mindestens 150 cm für"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 3978,
+   "ref": "REF-01192",
+   "subject": "Changes in level",
+   "definition": "Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+   "value": "20",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "lips at both ends of a movable ramp from a platform into a train",
+   "where": "Anhang, 5.3.1.2 (7), PDF p. 50",
+   "quote": "Die Aufkantungen an beiden Enden der Rampe müssen abgeschrägt und dürfen nicht höher als 20 mm sein. Außerdem müssen sie mit deutlich in Kontrast stehenden Warnbändern versehen sein.",
+   "english": "The lips at both ends of the ramp must be bevelled and may not be higher than 20 mm. They must also be provided with clearly contrasting warning strips.",
+   "groups": [
+    "MOB (context): Die Aufkantungen an beiden Enden der Rampe müssen abgeschrägt und",
+    "d465 (context): Die Aufkantungen an beiden Enden der Rampe müssen abgeschrägt und",
+    "A-REACH (context): Die Aufkantungen an beiden Enden der Rampe müssen abgeschrägt und"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 4229,
+   "ref": "REF-01195",
+   "subject": "indoor ambient noise level",
+   "value": "können sich mit ihren technischen Hörhilfen schlechter gegen Geräusche abschirmen",
+   "role": "finding",
+   "setting": "public rooms",
+   "where": "Hörgerechte Behörden, PDF p. 2",
+   "quote": "Menschen mit Hörbehinderung können sich mit ihren technischen Hörhilfen schlechter gegen Geräusche abschirmen.",
+   "english": "People with a hearing disability are less able to shield themselves from noise with their hearing devices.",
+   "groups": [
+    "DEAF (named_in_text): Menschen mit Hörbehinderung",
+    "b230 (named_in_text): Menschen mit Hörbehinderung",
+    "A-NOSOUND (named_in_text): Menschen mit Hörbehinderung"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 4230,
+   "ref": "REF-01195",
+   "subject": "airborne sound insulation",
+   "definition": "How far a wall, door or window reduces airborne sound passing between two spaces, as a weighted sound reduction index.",
+   "value": "Reduzieren Sie Störlärm, etwa durch schalldämmende Fenster und Türen",
+   "role": "claim",
+   "setting": "public offices, workplaces where visitors are served",
+   "where": "Was kann ich für Sie tun?, PDF p. 3",
+   "quote": "Reduzieren Sie Störlärm, etwa durch schalldämmende Fenster und Türen.",
+   "english": "Reduce disturbing noise, for instance by sound-insulating windows and doors.",
+   "groups": [
+    "DEAF (context): Reduzieren Sie Störlärm, etwa durch schalldämmende Fenster und",
+    "b230 (context): Reduzieren Sie Störlärm, etwa durch schalldämmende Fenster und",
+    "A-NOSOUND (context): Reduzieren Sie Störlärm, etwa durch schalldämmende Fenster und"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  },
+  {
+   "id": 4231,
+   "ref": "REF-01195",
+   "subject": "airborne sound insulation",
+   "definition": "How far a wall, door or window reduces airborne sound passing between two spaces, as a weighted sound reduction index.",
+   "value": "müssen mit ausreichendem Schallschutz versehen sein",
+   "role": "claim",
+   "setting": "public offices, workplaces where visitors are served; walls to the next rooms and to corridors",
+   "where": "Was kann ich für Sie tun?, PDF p. 3",
+   "quote": "Auch Wände zu Nachbarräumen und Fluren müssen mit ausreichendem Schallschutz versehen sein.",
+   "english": "Walls to neighbouring rooms and corridors must also be provided with sufficient sound insulation.",
+   "groups": [
+    "DEAF (context): Auch Wände zu Nachbarräumen und Fluren müssen mit",
+    "b230 (context): Auch Wände zu Nachbarräumen und Fluren müssen mit",
+    "A-NOSOUND (context): Auch Wände zu Nachbarräumen und Fluren müssen mit"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (Checked against the source text by a second instance that had not written it.)"
+  }
+ ]
+}
