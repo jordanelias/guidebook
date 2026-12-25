@@ -1,0 +1,1218 @@
+{
+ "sources": {
+  "REF-00992": {
+   "title": "The Building Regulations 2010 — Approved Document M: Access to and use of buildings, Volume 2: Buildings other than dwellings (2015 edition incorporating 2020 and 2024 amendments)",
+   "url": "https://assets.publishing.service.gov.uk/media/66f6c5eec71e42688b65ee11/ADM__V2_with_2024_amendments.pdf",
+   "saved": [
+    "retrieval-log/session_2026-09-17-research-batch-10-ramp-gradient-threshold/0e5d4dee25b341f4.pdf",
+    "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4-full-text.txt",
+    "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf",
+    "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt",
+    "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4.pdf",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0019.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0022.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0024.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0026.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0029.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0035.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0043.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0045.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0052.png"
+   ]
+  },
+  "REF-01172": {
+   "title": "Inventering av övergångsställen Rapport om SRF:s undersökning av 318 övergångsställen 2014",
+   "url": "https://www.srf.nu/media/nbqlvs0w/inventering-av-overgangsstallen-2014_januari-2015.pdf",
+   "saved": [
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/c02bbacd03f4ae45-full-text.txt"
+   ]
+  },
+  "REF-01173": {
+   "title": "REMISSVAR gällande ”Modernare byggregler – förutsägbart, flexibelt och förenklat, SOU2019:68",
+   "url": "https://www.regeringen.se/contentassets/a1c8dc33b2a34db5aa56a88c1622d24f/forbundet-for-delaktighet-och-jamlikhet.pdf",
+   "saved": [
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/9dbbb4b9a6c78141-full-text.txt"
+   ]
+  },
+  "REF-00987": {
+   "title": "2010 ADA Standards for Accessible Design",
+   "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+   "saved": [
+    "retrieval-log/session_2026-09-16-research-batch-08-ramp-gradient/a2f0dc7adef43a4a.html",
+    "retrieval-log/session_2026-10-30-rest-landing-parameter/a2f0dc7adef43a4a.html",
+    "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt",
+    "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555.pdf",
+    "retrieval-log/session_2026-12-06-visual-aids-wayfinding/a2f0dc7adef43a4a.html"
+   ]
+  },
+  "REF-01176": {
+   "title": "Tillgängliga dörrar - Handisams fördjupningsblad",
+   "url": "https://www.kristinehamn.se/contentassets/3d30cab0cc164cbc8c2153edb04f2d71/dorrbredd.pdf",
+   "saved": [
+    "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb-full-text.txt",
+    "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb.p0002.png",
+    "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb.p0003.png",
+    "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb.p0004.png",
+    "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb.p0005.png"
+   ]
+  },
+  "REF-01175": {
+   "title": "Minska bullret! Hur man skapar en god ljudmiljö anpassad för barn med hörselnedsättning",
+   "url": "https://spsm.se/globalassets/funktionsnedsattning/dov-eller-nedsatt-horsel/ljudmiljo/minska-bullret.pdf",
+   "saved": [
+    "retrieval-log/session_2026-12-24-research-run-9-topics-sv/e4cf2c2b4bcb825e-full-text.txt"
+   ]
+  }
+ },
+ "rows": [
+  {
+   "id": 2267,
+   "ref": "REF-00992",
+   "subject": "turning circle",
+   "definition": "Space for wheelchair 360° rotation",
+   "value": "1500",
+   "unit": "mm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "shared place to make tea; drawn as a square, partly under the worktop",
+   "where": "Approved Document M Volume 2, para 4.16 Diagram 16, printed p. 42 (PDF p. 44)",
+   "quote": "Diagram 16 An example of a shared refreshment facility 1500mm x 1500mm wheelchair turning space",
+   "groups": [
+    "MOB (named_in_text): wheelchair",
+    "d465 (named_in_text): wheelchair",
+    "A-REACH (named_in_text): wheelchair"
+   ],
+   "notes": "[VERBATIM-EXEMPT: Read on the page render of Diagram 16; the drawing's figures are in no text layer] (page render held: session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0043.png)"
+  },
+  {
+   "id": 2268,
+   "ref": "REF-00992",
+   "subject": "turning circle",
+   "definition": "Space for wheelchair 360° rotation",
+   "value": "1500",
+   "unit": "mm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "shower room for one person; drawn as a square; the changing room of Diagram 22 has the same",
+   "where": "Approved Document M Volume 2, para 5.18 Diagram 23, printed p. 56 (PDF p. 58)",
+   "quote": "Diagram 23 An example of a self-contained shower room for individual use 1500mm x 1500mm wheelchair turning space",
+   "groups": [
+    "MOB (context): Diagram 23 An example of a self-contained shower room for",
+    "d510 (context): Diagram 23 An example of a self-contained shower room for",
+    "A-SELFCARE (context): Diagram 23 An example of a self-contained shower room for"
+   ],
+   "notes": "[VERBATIM-EXEMPT: Read on the page render of Diagram 23; the drawing's figures are in no text layer] (page render held: session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0057.png)"
+  },
+  {
+   "id": 2269,
+   "ref": "REF-00992",
+   "subject": "turning circle",
+   "definition": "Space for wheelchair 360° rotation",
+   "value": "1500",
+   "unit": "mm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "shower room with a toilet; drawn as a square",
+   "where": "Approved Document M Volume 2, para 5.18 Diagram 24, printed p. 57 (PDF p. 59)",
+   "quote": "Diagram 24 An example of a shower room incorporating a corner WC for individual use 1500mm x 1500mm wheelchair turning space",
+   "groups": [
+    "MOB (context): Diagram 24 An example of a shower room incorporating a",
+    "d510 (context): Diagram 24 An example of a shower room incorporating a",
+    "A-SELFCARE (context): Diagram 24 An example of a shower room incorporating a"
+   ],
+   "notes": "[VERBATIM-EXEMPT: Read on the page render of Diagram 24; the drawing's figures are in no text layer] (page render held: session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0058.png)"
+  },
+  {
+   "id": 2270,
+   "ref": "REF-00992",
+   "subject": "turning circle",
+   "definition": "Space for wheelchair 360° rotation",
+   "value": "1500",
+   "unit": "mm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "bathroom with a bath and a toilet; drawn as a square",
+   "where": "Approved Document M Volume 2, para 5.21 Diagram 25, printed p. 58 (PDF p. 60)",
+   "quote": "Diagram 25 An example of a bathroom incorporating a corner WC 1500mm x 1500mm wheelchair turning space",
+   "groups": [
+    "MOB (context): Diagram 25 An example of a bathroom incorporating a corner",
+    "d530 (context): Diagram 25 An example of a bathroom incorporating a corner",
+    "A-SELFCARE (context): Diagram 25 An example of a bathroom incorporating a corner"
+   ],
+   "notes": "[VERBATIM-EXEMPT: Read on the page render of Diagram 25; the drawing's figures are in no text layer] (page render held: session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0059.png)"
+  },
+  {
+   "id": 2271,
+   "ref": "REF-00992",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "1500",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "hotel or student bedroom for wheelchair users: free floor between a bed and the wall, on one side",
+   "where": "Approved Document M Volume 2, para 4.24 Diagram 17, printed p. 44 (PDF p. 46)",
+   "quote": "Diagram 17 One example of a wheelchair-accessible hotel bedroom with en-suite sanitary facilities 1500mm min.",
+   "groups": [
+    "MOB (named_in_text): wheelchair",
+    "d465 (named_in_text): wheelchair",
+    "A-REACH (named_in_text): wheelchair"
+   ],
+   "notes": "[VERBATIM-EXEMPT: Read on the page render of Diagram 17; the drawing's figures are in no text layer] (page render held: session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0045.png)"
+  },
+  {
+   "id": 2272,
+   "ref": "REF-00992",
+   "subject": "toilet seat height",
+   "definition": "Height of the top of a toilet seat above the floor.",
+   "value": "480",
+   "unit": "mm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "toilet cubicle for disabled people who walk",
+   "where": "Approved Document M Volume 2, para 5.14 Diagram 21, printed p. 53 (PDF p. 55)",
+   "quote": "480mm 680mm 1465mm minimum",
+   "groups": [
+    "MOB (context): 480mm 680mm 1465mm minimum",
+    "d530 (context): 480mm 680mm 1465mm minimum",
+    "d450 (context): 480mm 680mm 1465mm minimum",
+    "A-SELFCARE (context): 480mm 680mm 1465mm minimum"
+   ]
+  },
+  {
+   "id": 2273,
+   "ref": "REF-00992",
+   "subject": "grab bar height",
+   "definition": "The height above the floor at which a support rail beside a toilet or urinal, or in a shower or bath, is fixed. Of an upright rail it is the height of the lower end, unless the row says otherwise; how far up such a rail reaches is not filed here.",
+   "value": "680",
+   "unit": "mm",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "toilet cubicle for disabled people who walk; horizontal rail",
+   "where": "Approved Document M Volume 2, para 5.14 Diagram 21, printed p. 53 (PDF p. 55)",
+   "quote": "480mm 680mm 1465mm minimum",
+   "groups": [
+    "MOB (context): 480mm 680mm 1465mm minimum",
+    "d530 (context): 480mm 680mm 1465mm minimum",
+    "d450 (context): 480mm 680mm 1465mm minimum",
+    "A-SELFCARE (context): 480mm 680mm 1465mm minimum"
+   ]
+  },
+  {
+   "id": 2274,
+   "ref": "REF-00992",
+   "subject": "landing length",
+   "definition": "Usable length of a level landing, measured in the direction of travel.",
+   "value": "the risk of rolling back down slopes",
+   "role": "finding",
+   "harm": 1,
+   "setting": "ramped approach to a building; no length is given here",
+   "where": "Approved Document M Volume 2, para 1.23, printed p. 19 (PDF p. 21)",
+   "quote": "Wheelchair users need adequate space to stop on landings, to open and pass through doors without having to reverse into circulation routes or to face the risk of rolling back down slopes.",
+   "groups": [
+    "MOB (named_in_text): Wheelchair users",
+    "d465 (named_in_text): Wheelchair users",
+    "A-REACH (named_in_text): Wheelchair users"
+   ],
+   "relations": [
+    {
+     "relation": "insufficient",
+     "to_extraction_id": null,
+     "to_label": "a landing without space to stop",
+     "to_kind": "unnamed"
+    }
+   ]
+  },
+  {
+   "id": 2275,
+   "ref": "REF-00992",
+   "subject": "handle-side door clearance",
+   "definition": "Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+   "value": "without the footrest colliding with the return wall",
+   "role": "finding",
+   "harm": 1,
+   "setting": "entrance door worked by hand; the reason for the 300 mm of 2.17(b)",
+   "where": "Approved Document M Volume 2, para 2.15, printed p. 26 (PDF p. 28)",
+   "quote": "A space alongside the leading edge of a door should be provided to enable a wheelchair user to reach and grip the door handle, then open the door without releasing hold on the handle and without the footrest colliding with the return wall.",
+   "groups": [
+    "MOB (named_in_text): wheelchair user",
+    "d465 (named_in_text): wheelchair user",
+    "A-REACH (named_in_text): wheelchair user"
+   ],
+   "relations": [
+    {
+     "relation": "insufficient",
+     "to_extraction_id": null,
+     "to_label": "a door without space beside its leading edge",
+     "to_kind": "unnamed"
+    }
+   ]
+  },
+  {
+   "id": 2284,
+   "ref": "REF-00992",
+   "subject": "toilet seat height",
+   "definition": "Height of the top of a toilet seat above the floor.",
+   "value": "difficult to use a standard height WC seat",
+   "role": "finding",
+   "harm": 1,
+   "setting": "wheelchair-accessible unisex toilet; the document asks for a pan that takes a seat riser; no height given",
+   "where": "Approved Document M Volume 2, para 5.9, printed p. 50 (PDF p. 52)",
+   "quote": "Some wheelchair users find it difficult to use a standard height WC seat",
+   "groups": [
+    "MOB (named_in_text): wheelchair users",
+    "d530 (named_in_text): wheelchair users",
+    "A-SELFCARE (named_in_text): wheelchair users"
+   ],
+   "relations": [
+    {
+     "relation": "insufficient",
+     "to_extraction_id": null,
+     "to_label": "a toilet seat of standard height",
+     "to_kind": "unnamed"
+    }
+   ]
+  },
+  {
+   "id": 2285,
+   "ref": "REF-00992",
+   "subject": "toilet seat height",
+   "definition": "Height of the top of a toilet seat above the floor.",
+   "value": "difficult to use a standard height WC seat",
+   "role": "finding",
+   "harm": 1,
+   "setting": "toilet cubicle for disabled people who walk; the document asks for a pan that takes a seat riser; no height given",
+   "where": "Approved Document M Volume 2, para 5.11, printed p. 52 (PDF p. 54)",
+   "quote": "Some ambulant disabled people find it difficult to use a standard height WC seat",
+   "groups": [
+    "MOB (named_in_text): ambulant disabled people",
+    "d530 (named_in_text): ambulant disabled people",
+    "d450 (named_in_text): ambulant disabled people",
+    "A-SELFCARE (named_in_text): ambulant disabled people"
+   ],
+   "relations": [
+    {
+     "relation": "insufficient",
+     "to_extraction_id": null,
+     "to_label": "a toilet seat of standard height",
+     "to_kind": "unnamed"
+    }
+   ]
+  },
+  {
+   "id": 2292,
+   "ref": "REF-01172",
+   "subject": "dropped kerb width",
+   "definition": "Width of the part of a kerb that is lowered so that a wheelchair can roll over it.",
+   "value": "Omkring tre femtedelar av de inventerade övergångsställena",
+   "role": "finding",
+   "setting": "318 street crossings in at least 24 municipalities in the southern half of Sweden, autumn 2014, looked at by local groups of the association; not a representative choice; whether it was the 90 cm for wheelchairs or the whole width of the crossing is unclear",
+   "where": "Title: Inventering av övergångsställen; 2.5 Kantstenar och beläggning på trottoaren, PDF p. 9",
+   "quote": "Omkring tre femtedelar av de inventerade övergångsställena hade en nedfasad kant.",
+   "english": "About three fifths of the crossings surveyed had a bevelled edge.",
+   "groups": [
+    "MOB (context): försedda med en nedfasad kant på 90 cm för rullstolar",
+    "d465 (context): försedda med en nedfasad kant på 90 cm för rullstolar",
+    "A-REACH (context): försedda med en nedfasad kant på 90 cm för rullstolar"
+   ]
+  },
+  {
+   "id": 2294,
+   "ref": "REF-01173",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "1.3",
+   "unit": "m",
+   "comparator": ">=",
+   "role": "finding",
+   "setting": "diameter of the free floor at the entrance door, home of a proposal of 2019 that the federation opposes",
+   "where": "Title: REMISSVAR gällande ”Modernare byggregler”; Dörröppningar och passager, p. 15",
+   "quote": "I bostaden ska det finnas plats för rörelseutrymme 1. vid entrédörr om minst 1,3 meter i diameter, 2. i korridorer om minst 1,1 meter i bredd, 3. för att öppna och stänga dörr från rullstol enligt illustration 1, och 4. vid 90-gradig sväng om 1,2 meter",
+   "english": "In the dwelling there shall be room for movement space 1. at the entrance door of at least 1.3 metres in diameter, 2. in corridors of at least 1.1 metres in width, 3. for opening and closing a door from a wheelchair according to illustration 1, and 4. at a 90-degree turn of 1.2 metres",
+   "groups": [
+    "MOB (named_in_text): rullstol",
+    "d465 (named_in_text): rullstol",
+    "A-REACH (named_in_text): rullstol"
+   ],
+   "notes": " || 2026-12-24 root_type SET untraced -> committee_assertion (GAP-872: the figure is a building rule's or a standard's, as echo_of names it)"
+  },
+  {
+   "id": 2295,
+   "ref": "REF-01173",
+   "subject": "corridor width",
+   "definition": "Clear width of accessible circulation route",
+   "value": "1.1",
+   "unit": "m",
+   "comparator": ">=",
+   "role": "finding",
+   "setting": "corridor, home of a proposal of 2019 that the federation opposes",
+   "where": "Title: REMISSVAR gällande ”Modernare byggregler”; Dörröppningar och passager, p. 15",
+   "quote": "I bostaden ska det finnas plats för rörelseutrymme 1. vid entrédörr om minst 1,3 meter i diameter, 2. i korridorer om minst 1,1 meter i bredd, 3. för att öppna och stänga dörr från rullstol enligt illustration 1, och 4. vid 90-gradig sväng om 1,2 meter",
+   "english": "In the dwelling there shall be room for movement space 1. at the entrance door of at least 1.3 metres in diameter, 2. in corridors of at least 1.1 metres in width, 3. for opening and closing a door from a wheelchair according to illustration 1, and 4. at a 90-degree turn of 1.2 metres",
+   "groups": [
+    "MOB (named_in_text): rullstol",
+    "d465 (named_in_text): rullstol",
+    "A-REACH (named_in_text): rullstol"
+   ],
+   "notes": " || 2026-12-24 root_type SET untraced -> committee_assertion (GAP-872: the figure is a building rule's or a standard's, as echo_of names it)"
+  },
+  {
+   "id": 2296,
+   "ref": "REF-01173",
+   "subject": "corridor width",
+   "definition": "Clear width of accessible circulation route",
+   "value": "1.2",
+   "unit": "m",
+   "comparator": "=",
+   "role": "finding",
+   "setting": "at a turn of 90 degrees, home of a proposal of 2019 that the federation opposes",
+   "where": "Title: REMISSVAR gällande ”Modernare byggregler”; Dörröppningar och passager, p. 15",
+   "quote": "I bostaden ska det finnas plats för rörelseutrymme 1. vid entrédörr om minst 1,3 meter i diameter, 2. i korridorer om minst 1,1 meter i bredd, 3. för att öppna och stänga dörr från rullstol enligt illustration 1, och 4. vid 90-gradig sväng om 1,2 meter",
+   "english": "In the dwelling there shall be room for movement space 1. at the entrance door of at least 1.3 metres in diameter, 2. in corridors of at least 1.1 metres in width, 3. for opening and closing a door from a wheelchair according to illustration 1, and 4. at a 90-degree turn of 1.2 metres",
+   "groups": [
+    "MOB (named_in_text): rullstol",
+    "d465 (named_in_text): rullstol",
+    "A-REACH (named_in_text): rullstol"
+   ],
+   "notes": " || 2026-12-24 root_type SET untraced -> committee_assertion (GAP-872: the figure is a building rule's or a standard's, as echo_of names it)"
+  },
+  {
+   "id": 2297,
+   "ref": "REF-01173",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "0.7",
+   "unit": "m",
+   "comparator": "=",
+   "role": "finding",
+   "setting": "at the foot of a bed, only in a bedroom with walls and a single door, in homes larger than 35 m2 and for at least one sleeping place there, home of a proposal of 2019 that the federation opposes",
+   "where": "Title: REMISSVAR gällande ”Modernare byggregler”; Utrymme för sömn och vila, p. 16",
+   "quote": "Om utrymmet för sömn och vila är avskilt med väggar och enbart har en dörr ska det finnas rörelseutrymme vid sängplatsens kortsida om 0,7 meter.",
+   "english": "If the space for sleep and rest is closed off with walls and has only one door, there shall be a movement space at the short side of the sleeping place of 0.7 metres.",
+   "groups": [
+    "MOB (context): Med de nya föreslagna föreskrifterna i BBR 3:2 kommer bostäderna inte att bli användbara för personer som använder rullstol eller rollator.",
+    "d465 (context): Med de nya föreslagna föreskrifterna i BBR 3:2 kommer bostäderna inte att bli användbara för personer som använder rullstol eller rollator.",
+    "A-REACH (context): Med de nya föreslagna föreskrifterna i BBR 3:2 kommer bostäderna inte att bli användbara för personer som använder rullstol eller rollator."
+   ],
+   "notes": " || 2026-12-24 root_type SET untraced -> committee_assertion (GAP-872: the figure is a building rule's or a standard's, as echo_of names it)"
+  },
+  {
+   "id": 2298,
+   "ref": "REF-01173",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "1.2",
+   "unit": "m",
+   "comparator": "=",
+   "role": "finding",
+   "setting": "kitchen: floor for passing and moving, home of a proposal of 2019 that the federation opposes",
+   "where": "Title: REMISSVAR gällande ”Modernare byggregler”; Utrymme, inredning och utrustning för matlagning, p. 18",
+   "quote": "I utrymme för matlagning ska det finnas plats för inredning och utrustning till ett djup om minst 0,6 meter och passage- och rörelseyta om 1,2 meter.",
+   "english": "In a space for cooking there shall be room for fittings and equipment to a depth of at least 0.6 metres and a passage and movement area of 1.2 metres.",
+   "groups": [
+    "MOB (context): Med de nya föreslagna föreskrifterna i BBR 3:2 kommer bostäderna inte att bli användbara för personer som använder rullstol eller rollator.",
+    "d630 (context): Med de nya föreslagna föreskrifterna i BBR 3:2 kommer bostäderna inte att bli användbara för personer som använder rullstol eller rollator.",
+    "d465 (context): Med de nya föreslagna föreskrifterna i BBR 3:2 kommer bostäderna inte att bli användbara för personer som använder rullstol eller rollator.",
+    "A-REACH (context): Med de nya föreslagna föreskrifterna i BBR 3:2 kommer bostäderna inte att bli användbara för personer som använder rullstol eller rollator."
+   ],
+   "notes": " || 2026-12-24 root_type SET untraced -> committee_assertion (GAP-872: the figure is a building rule's or a standard's, as echo_of names it)"
+  },
+  {
+   "id": 2299,
+   "ref": "REF-01173",
+   "subject": "turning circle",
+   "definition": "Space for wheelchair 360° rotation",
+   "value": "ha en vändradie om 1,3 meter för en rullstol",
+   "role": "finding",
+   "setting": "bathroom, home of a proposal of 2019 that the federation opposes; it says radius, where the standard has a diameter of 130 cm (extraction 2237); not corrected here",
+   "where": "Title: REMISSVAR gällande ”Modernare byggregler”; Utrymme för personhygien, p. 19",
+   "quote": "Minst ett utrymme för personhygien ska vara XX1 kvadratmeter och med inredning och utrustning ha en vändradie om 1,3 meter för en rullstol.",
+   "english": "At least one space for personal hygiene shall be XX1 square metres and, with fittings and equipment, have a turning radius of 1.3 metres for a wheelchair.",
+   "groups": [
+    "MOB (named_in_text): rullstol",
+    "d530 (named_in_text): rullstol",
+    "d465 (named_in_text): rullstol",
+    "A-SELFCARE (named_in_text): rullstol",
+    "A-REACH (named_in_text): rullstol"
+   ],
+   "notes": " || 2026-12-24 root_type SET untraced -> committee_assertion (GAP-872: the figure is a building rule's or a standard's, as echo_of names it)"
+  },
+  {
+   "id": 2302,
+   "ref": "REF-01173",
+   "subject": "worktop length between cooker and sink",
+   "definition": "Length of the worktop between the cooker and the sink of a kitchen.",
+   "value": "80",
+   "unit": "cm",
+   "comparator": "=",
+   "role": "finding",
+   "setting": "kitchen of 3.4 m in a drawn flat of 56 m2 that the federation examined; bought at the price of a set-down surface of 20 cm beside the cooker",
+   "where": "Title: REMISSVAR gällande ”Modernare byggregler”; Planlösning sid 520, 56 kvm, p. 24",
+   "quote": "Man har dock här valt att göra arbetsytan mellan vask och spis 80 cm för anpassning till rullstolsburnas behov",
+   "english": "Here, however, it was chosen to make the worktop between sink and cooker 80 cm, to suit the needs of wheelchair users",
+   "groups": [
+    "MOB (named_in_text): rullstolsburnas",
+    "d630 (named_in_text): rullstolsburnas",
+    "d465 (named_in_text): rullstolsburnas",
+    "A-REACH (named_in_text): rullstolsburnas"
+   ]
+  },
+  {
+   "id": 2307,
+   "ref": "REF-00992",
+   "subject": "washbasin rim height",
+   "definition": "Height of the rim of a washbasin above the floor.",
+   "value": "720 to 740",
+   "unit": "mm",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "rim of a washbasin used from the toilet",
+   "where": "Approved Document M Volume 2, para 5.10 Diagram 20, printed p. 52 (PDF p. 54)",
+   "quote": "Diagram 20 Height of various fittings in toilet accommodation height to rim of basin A. 780–800mm B. 720–740mm A. For people standing B. For use from WC",
+   "groups": [
+    "MOB (context): Diagram 20 Height of various fittings in toilet accommodation height",
+    "d530 (context): Diagram 20 Height of various fittings in toilet accommodation height",
+    "A-SELFCARE (context): Diagram 20 Height of various fittings in toilet accommodation height"
+   ],
+   "notes": "[VERBATIM-EXEMPT: Read on the page render of Diagram 20; the drawing's figures are in no text layer] (page render held: session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0053.png)"
+  },
+  {
+   "id": 2308,
+   "ref": "REF-00992",
+   "subject": "washbasin rim height",
+   "definition": "Height of the rim of a washbasin above the floor.",
+   "value": "780 to 800",
+   "unit": "mm",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "rim of a washbasin used standing",
+   "where": "Approved Document M Volume 2, para 5.10 Diagram 20, printed p. 52 (PDF p. 54)",
+   "quote": "Diagram 20 Height of various fittings in toilet accommodation height to rim of basin A. 780–800mm B. 720–740mm A. For people standing B. For use from WC",
+   "groups": [
+    "MOB (context): Diagram 20 Height of various fittings in toilet accommodation height",
+    "d450 (context): Diagram 20 Height of various fittings in toilet accommodation height",
+    "A-STABLE (context): Diagram 20 Height of various fittings in toilet accommodation height"
+   ],
+   "notes": "[VERBATIM-EXEMPT: Read on the page render of Diagram 20; the drawing's figures are in no text layer] (page render held: session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0053.png)"
+  },
+  {
+   "id": 2690,
+   "ref": "REF-00987",
+   "subject": "internally generated noise",
+   "definition": "How far the sound that a listening system delivers lies above the noise the system itself makes.",
+   "value": "18",
+   "unit": "dB",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "noise that a listening system makes itself, not the noise of the room",
+   "where": "2010 ADA Standards for Accessible Design, 706.5, printed p. 198 (PDF p. 202)",
+   "quote": "The signal-to-noise ratio for internally generated noise in assistive listening systems shall be 18 dB minimum.",
+   "groups": [
+    "DEAF (context): The signal-to-noise ratio for internally generated noise in assistive listening",
+    "b230 (context): The signal-to-noise ratio for internally generated noise in assistive listening",
+    "A-NOSOUND (context): The signal-to-noise ratio for internally generated noise in assistive listening"
+   ]
+  },
+  {
+   "id": 2691,
+   "ref": "REF-00987",
+   "subject": "signal-to-noise ratio",
+   "definition": "How far the level of speech or another wanted sound lies above the level of the noise around it.",
+   "value": "10",
+   "unit": "dB",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "arrival signal or voice of a lift above the noise around, at the call button; not more than 80 dB; lifts that stand already are exempt",
+   "where": "2010 ADA Standards for Accessible Design, 407.2.2.3, printed p. 135 (PDF p. 139)",
+   "quote": "The audible signal and verbal annunciator shall be 10 dB minimum above ambient, but shall not exceed 80 dB, measured at the hall call button.",
+   "groups": [
+    "BLIND (context): The audible signal and verbal annunciator shall be 10 dB",
+    "b210 (context): The audible signal and verbal annunciator shall be 10 dB",
+    "A-NOSIGHT (context): The audible signal and verbal annunciator shall be 10 dB",
+    "DEAF (context): The audible signal and verbal annunciator shall be 10 dB",
+    "b230 (context): The audible signal and verbal annunciator shall be 10 dB",
+    "A-NOSOUND (context): The audible signal and verbal annunciator shall be 10 dB"
+   ]
+  },
+  {
+   "id": 2692,
+   "ref": "REF-00987",
+   "subject": "signal-to-noise ratio",
+   "definition": "How far the level of speech or another wanted sound lies above the level of the noise around it.",
+   "value": "10",
+   "unit": "dB",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "spoken floor announcement in a lift above the noise around; not more than 80 dB",
+   "where": "2010 ADA Standards for Accessible Design, 407.4.8.2.2, printed p. 142 (PDF p. 146)",
+   "quote": "The verbal annunciator shall be 10 dB minimum above ambient, but shall not exceed 80 dB, measured at the annunciator.",
+   "groups": [
+    "BLIND (context): The verbal annunciator shall be 10 dB minimum above ambient,",
+    "b210 (context): The verbal annunciator shall be 10 dB minimum above ambient,",
+    "A-NOSIGHT (context): The verbal annunciator shall be 10 dB minimum above ambient,",
+    "DEAF (context): The verbal annunciator shall be 10 dB minimum above ambient,",
+    "b230 (context): The verbal annunciator shall be 10 dB minimum above ambient,",
+    "A-NOSOUND (context): The verbal annunciator shall be 10 dB minimum above ambient,"
+   ]
+  },
+  {
+   "id": 2693,
+   "ref": "REF-00987",
+   "subject": "slope of a level floor area",
+   "definition": "Slope, in any direction, of a floor area that is to be level, on which a wheelchair stands, turns or works a door.",
+   "value": "1:48",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "turning space, clear floor space, parking bay, access aisle or landing; slope in any direction",
+   "where": "2010 ADA Standards for Accessible Design, 304.2, printed p. 106 (PDF p. 110)",
+   "quote": "Slopes not steeper than 1:48 shall be permitted.",
+   "groups": [
+    "MOB (context): Slopes not steeper than 1:48 shall be permitted.",
+    "d465 (context): Slopes not steeper than 1:48 shall be permitted.",
+    "A-REACH (context): Slopes not steeper than 1:48 shall be permitted."
+   ]
+  },
+  {
+   "id": 2694,
+   "ref": "REF-01176",
+   "subject": "slope of a level floor area",
+   "definition": "Slope, in any direction, of a floor area that is to be level, on which a wheelchair stands, turns or works a door.",
+   "value": "1:50",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "floor on both sides of a door",
+   "where": "Title: Tillgängliga dörrar; Manöverutrymme för person i rullstol, p. 2",
+   "quote": "På båda sidor om dörren behövs en plan yta (lutning högst 1:50) som är tillräckligt stor för att en person som använder rullstol ska kunna öppna, passera och stänga dörren.",
+   "english": "On both sides of the door a level surface (slope at most 1:50) is needed that is large enough for a person who uses a wheelchair to be able to open, pass and close the door.",
+   "groups": [
+    "MOB (named_in_text): rullstol",
+    "d445 (named_in_text): rullstol",
+    "d465 (named_in_text): rullstol",
+    "A-REACH (named_in_text): rullstol"
+   ]
+  },
+  {
+   "id": 2695,
+   "ref": "REF-00987",
+   "subject": "Changes in level",
+   "definition": "Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+   "value": "6.4",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "floor of an accessible route, the step left vertical; none is allowed where a wheelchair stands or turns (304.2, 305.2)",
+   "where": "2010 ADA Standards for Accessible Design, 303.2, printed p. 105 (PDF p. 109)",
+   "quote": "Changes in level of ¼ inch (6.4 mm) high maximum shall be permitted to be vertical.",
+   "groups": [
+    "MOB (context): Changes in level of ¼ inch (6.4 mm) high maximum",
+    "d465 (context): Changes in level of ¼ inch (6.4 mm) high maximum",
+    "A-REACH (context): Changes in level of ¼ inch (6.4 mm) high maximum",
+    "d450 (context): Changes in level of ¼ inch (6.4 mm) high maximum",
+    "A-STABLE (context): Changes in level of ¼ inch (6.4 mm) high maximum"
+   ]
+  },
+  {
+   "id": 2696,
+   "ref": "REF-00987",
+   "subject": "Changes in level",
+   "definition": "Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+   "value": "13",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "floor of an accessible route, the step beveled no steeper than 1:2 above the first 6.4 mm; a higher one is made a ramp; none is allowed where a wheelchair stands or turns (304.2, 305.2)",
+   "where": "2010 ADA Standards for Accessible Design, 303.3, printed p. 106 (PDF p. 110)",
+   "quote": "Changes in level between ¼ inch (6.4 mm) high minimum and ½ inch (13 mm) high maximum shall be beveled with a slope not steeper than 1:2.",
+   "groups": [
+    "MOB (context): Changes in level between ¼ inch (6.4 mm) high minimum",
+    "d465 (context): Changes in level between ¼ inch (6.4 mm) high minimum",
+    "A-REACH (context): Changes in level between ¼ inch (6.4 mm) high minimum",
+    "d450 (context): Changes in level between ¼ inch (6.4 mm) high minimum",
+    "A-STABLE (context): Changes in level between ¼ inch (6.4 mm) high minimum"
+   ]
+  },
+  {
+   "id": 2697,
+   "ref": "REF-00987",
+   "subject": "Changes in level",
+   "definition": "Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+   "value": "13",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "step between the floor of a lift car and the landing, loaded or empty",
+   "where": "2010 ADA Standards for Accessible Design, 407.4.4, printed p. 140 (PDF p. 144)",
+   "quote": "Each car shall be equipped with a self-leveling feature that will automatically bring and maintain the car at floor landings within a tolerance of ½ inch (13 mm) under rated loading to zero loading conditions.",
+   "groups": [
+    "MOB (context): Each car shall be equipped with a self-leveling feature that",
+    "d465 (context): Each car shall be equipped with a self-leveling feature that",
+    "A-REACH (context): Each car shall be equipped with a self-leveling feature that",
+    "d450 (context): Each car shall be equipped with a self-leveling feature that",
+    "A-STABLE (context): Each car shall be equipped with a self-leveling feature that"
+   ]
+  },
+  {
+   "id": 2698,
+   "ref": "REF-00987",
+   "subject": "vehicular pull-up space",
+   "definition": "Width or length of the place at which a vehicle stops to let people get in or out.",
+   "value": "2440",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "place where a vehicle sets people down; width",
+   "where": "2010 ADA Standards for Accessible Design, 503.2, printed p. 152 (PDF p. 156)",
+   "quote": "Passenger loading zones shall provide a vehicular pull-up space 96 inches (2440 mm) wide minimum and 20 feet (6100 mm) long minimum.",
+   "groups": [
+    "MOB (context): Passenger loading zones shall provide a vehicular pull-up space 96",
+    "d470 (context): Passenger loading zones shall provide a vehicular pull-up space 96",
+    "A-REACH (context): Passenger loading zones shall provide a vehicular pull-up space 96"
+   ]
+  },
+  {
+   "id": 2699,
+   "ref": "REF-00987",
+   "subject": "vehicular pull-up space",
+   "definition": "Width or length of the place at which a vehicle stops to let people get in or out.",
+   "value": "6100",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "place where a vehicle sets people down; length",
+   "where": "2010 ADA Standards for Accessible Design, 503.2, printed p. 152 (PDF p. 156)",
+   "quote": "Passenger loading zones shall provide a vehicular pull-up space 96 inches (2440 mm) wide minimum and 20 feet (6100 mm) long minimum.",
+   "groups": [
+    "MOB (context): Passenger loading zones shall provide a vehicular pull-up space 96",
+    "d470 (context): Passenger loading zones shall provide a vehicular pull-up space 96",
+    "A-REACH (context): Passenger loading zones shall provide a vehicular pull-up space 96"
+   ]
+  },
+  {
+   "id": 2700,
+   "ref": "REF-00987",
+   "subject": "washbasin rim height",
+   "definition": "Height of the rim of a washbasin above the floor.",
+   "value": "785",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "washbasin or sink used mostly by children of 6 to 12; the rim at which knee clearance may be as low as 610 mm",
+   "where": "2010 ADA Standards for Accessible Design, 606.2, printed p. 171 (PDF p. 175)",
+   "quote": "A knee clearance of 24 inches (610 mm) minimum above the finish floor or ground shall be permitted at lavatories and sinks used primarily by children 6 through 12 years where the rim or counter surface is 31 inches (785 mm) maximum above the finish floor or ground.",
+   "groups": [
+    "MOB (context): A knee clearance of 24 inches (610 mm) minimum above",
+    "d510 (context): A knee clearance of 24 inches (610 mm) minimum above",
+    "A-REACH (context): A knee clearance of 24 inches (610 mm) minimum above"
+   ]
+  },
+  {
+   "id": 2701,
+   "ref": "REF-00987",
+   "subject": "door reveal depth",
+   "definition": "Depth of the wall opening in which a door is set back, measured from the wall face to the door.",
+   "value": "205",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "door set back, or with an obstacle within 455 mm of its latch side; where the depth is greater, the free floor for coming at the door from the front is asked for",
+   "where": "2010 ADA Standards for Accessible Design, 404.2.4.3, printed p. 124 (PDF p. 128)",
+   "quote": "Maneuvering clearances for forward approach shall be provided when any obstruction within 18 inches (455 mm) of the latch side of a doorway projects more than 8 inches (205 mm) beyond the face of the door, measured perpendicular to the face of the door or gate.",
+   "groups": [
+    "MOB (context): Maneuvering clearances for forward approach shall be provided when any",
+    "d465 (context): Maneuvering clearances for forward approach shall be provided when any",
+    "A-REACH (context): Maneuvering clearances for forward approach shall be provided when any"
+   ]
+  },
+  {
+   "id": 2702,
+   "ref": "REF-00987",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "840",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "place for a wheelchair in an audience, two side by side; width of each",
+   "where": "2010 ADA Standards for Accessible Design, 802.1.2, printed p. 202 (PDF p. 206)",
+   "quote": "Where two adjacent wheelchair spaces are provided, each wheelchair space shall be 33 inches (840 mm) wide minimum.",
+   "groups": [
+    "MOB (named_in_text): wheelchair spaces",
+    "d465 (named_in_text): wheelchair spaces",
+    "A-REACH (named_in_text): wheelchair spaces"
+   ]
+  },
+  {
+   "id": 2703,
+   "ref": "REF-00987",
+   "subject": "handle-side door clearance",
+   "definition": "Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+   "value": "305",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "hinged door with a closer and a latch, reached from the front and pushed; free wall beside the door on the latch side; without them none is asked for",
+   "where": "2010 ADA Standards for Accessible Design, 404.2.4.1, printed p. 120 (PDF p. 124)",
+   "quote": "Add 12 inches (305 mm) if closer and latch are provided.",
+   "groups": [
+    "MOB (context): Add 12 inches (305 mm) if closer and latch are",
+    "d465 (context): Add 12 inches (305 mm) if closer and latch are",
+    "A-REACH (context): Add 12 inches (305 mm) if closer and latch are"
+   ]
+  },
+  {
+   "id": 2704,
+   "ref": "REF-00987",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "1220",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "doorway without a door and under 915 mm wide, or a sliding or folding door worked by hand, reached from the front; depth of the free floor",
+   "where": "2010 ADA Standards for Accessible Design, Table 404.2.4.2, printed p. 123 (PDF p. 127)",
+   "quote": "(beyond stop/latch side unless noted) From Front 48 inches (1220 mm) 0 inches (0 mm)",
+   "groups": [
+    "MOB (context): (beyond stop/latch side unless noted) From Front 48 inches (1220",
+    "d465 (context): (beyond stop/latch side unless noted) From Front 48 inches (1220",
+    "A-REACH (context): (beyond stop/latch side unless noted) From Front 48 inches (1220"
+   ]
+  },
+  {
+   "id": 2705,
+   "ref": "REF-00987",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "1065",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "doorway without a door and under 915 mm wide, reached from the side; depth of the free floor",
+   "where": "2010 ADA Standards for Accessible Design, Table 404.2.4.2, printed p. 123 (PDF p. 127)",
+   "quote": "From side1 42 inches (1065 mm) 0 inches (0 mm)",
+   "groups": [
+    "MOB (context): From side1 42 inches (1065 mm) 0 inches (0 mm)",
+    "d465 (context): From side1 42 inches (1065 mm) 0 inches (0 mm)",
+    "A-REACH (context): From side1 42 inches (1065 mm) 0 inches (0 mm)"
+   ]
+  },
+  {
+   "id": 2706,
+   "ref": "REF-00987",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "1065",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "sliding or folding door worked by hand, reached from the side on which it latches; depth of the free floor",
+   "where": "2010 ADA Standards for Accessible Design, Table 404.2.4.2, printed p. 123 (PDF p. 127)",
+   "quote": "From stop/latch side 42 inches (1065 mm) 24 inches (610 mm)",
+   "groups": [
+    "MOB (context): From stop/latch side 42 inches (1065 mm) 24 inches (610",
+    "d465 (context): From stop/latch side 42 inches (1065 mm) 24 inches (610",
+    "A-REACH (context): From stop/latch side 42 inches (1065 mm) 24 inches (610"
+   ]
+  },
+  {
+   "id": 2707,
+   "ref": "REF-00987",
+   "subject": "handle-side door clearance",
+   "definition": "Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+   "value": "610",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "sliding or folding door worked by hand, reached from the side on which it latches; free wall beside the door",
+   "where": "2010 ADA Standards for Accessible Design, Table 404.2.4.2, printed p. 123 (PDF p. 127)",
+   "quote": "From stop/latch side 42 inches (1065 mm) 24 inches (610 mm)",
+   "groups": [
+    "MOB (context): From stop/latch side 42 inches (1065 mm) 24 inches (610",
+    "d465 (context): From stop/latch side 42 inches (1065 mm) 24 inches (610",
+    "A-REACH (context): From stop/latch side 42 inches (1065 mm) 24 inches (610"
+   ]
+  },
+  {
+   "id": 2708,
+   "ref": "REF-00987",
+   "subject": "protrusion of an object into a route",
+   "definition": "Distance by which an object fixed to a wall or post stands out into the space where people walk.",
+   "value": "100",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "fitting on a door or frame, 865 to 2030 mm above the floor, that stands into the clear opening; lower down none is allowed",
+   "where": "2010 ADA Standards for Accessible Design, 404.2.3, printed p. 119 (PDF p. 123)",
+   "quote": "Projections into the clear opening width between 34 inches (865 mm) and 80 inches (2030 mm) above the finish floor or ground shall not exceed 4 inches (100 mm).",
+   "groups": [
+    "MOB (context): Projections into the clear opening width between 34 inches (865",
+    "d465 (context): Projections into the clear opening width between 34 inches (865",
+    "A-REACH (context): Projections into the clear opening width between 34 inches (865"
+   ]
+  },
+  {
+   "id": 2709,
+   "ref": "REF-00987",
+   "subject": "reach height",
+   "definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+   "value": "1370",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "latch of a gate in the fence of a pool, allowed higher than other door handles; only if the latch does not also lock by key or code",
+   "where": "2010 ADA Standards for Accessible Design, 404.2.7, printed p. 125 (PDF p. 129)",
+   "quote": "Access gates in barrier walls and fences protecting pools, spas, and hot tubs shall be permitted to have operable parts of the release of latch on self-latching devices at 54 inches (1370 mm) maximum above the finish floor or ground",
+   "groups": [
+    "MOB (context): Access gates in barrier walls and fences protecting pools, spas,",
+    "d445 (context): Access gates in barrier walls and fences protecting pools, spas,",
+    "A-REACH (context): Access gates in barrier walls and fences protecting pools, spas,"
+   ]
+  },
+  {
+   "id": 2710,
+   "ref": "REF-00987",
+   "subject": "reach height",
+   "definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+   "value": "760",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "outlet of a drinking fountain for children's use, the height at which it may be reached from the side; only where the outlet is also no more than 90 mm from the front edge",
+   "where": "2010 ADA Standards for Accessible Design, 602.2, printed p. 159 (PDF p. 163)",
+   "quote": "units for children's use where the spout is 30 inches (760 mm) maximum above the finish floor or ground",
+   "groups": [
+    "MOB (context): units for children's use where the spout is 30 inches",
+    "d445 (context): units for children's use where the spout is 30 inches",
+    "A-REACH (context): units for children's use where the spout is 30 inches"
+   ]
+  },
+  {
+   "id": 2711,
+   "ref": "REF-00987",
+   "subject": "knee and toe clearance height",
+   "definition": "Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+   "value": "305",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "under the partitions of a toilet compartment for children's use, unless the compartment is larger than asked for",
+   "where": "2010 ADA Standards for Accessible Design, 604.8.1.4, printed p. 167 (PDF p. 171)",
+   "quote": "Compartments for children’s use shall provide a toe clearance of 12 inches (305 mm) minimum above the finish floor.",
+   "groups": [
+    "MOB (context): Compartments for children’s use shall provide a toe clearance of",
+    "d465 (context): Compartments for children’s use shall provide a toe clearance of",
+    "A-REACH (context): Compartments for children’s use shall provide a toe clearance of"
+   ]
+  },
+  {
+   "id": 2712,
+   "ref": "REF-00987",
+   "subject": "reach height",
+   "definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+   "value": "355 to 485",
+   "unit": "mm",
+   "comparator": "between",
+   "role": "claim",
+   "setting": "toilet paper at a toilet for children's use",
+   "where": "2010 ADA Standards for Accessible Design, 604.9.6, printed p. 169 (PDF p. 173)",
+   "quote": "The outlet of the dispenser shall be 14 inches (355 mm) minimum and 19 inches (485 mm) maximum above the finish floor.",
+   "groups": [
+    "MOB (context): The outlet of the dispenser shall be 14 inches (355",
+    "d530 (context): The outlet of the dispenser shall be 14 inches (355",
+    "A-SELFCARE (context): The outlet of the dispenser shall be 14 inches (355"
+   ]
+  },
+  {
+   "id": 2713,
+   "ref": "REF-00987",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "915",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "free floor in front of a shower into which one moves over from a wheelchair; width",
+   "where": "2010 ADA Standards for Accessible Design, 608.2.1, printed p. 175 (PDF p. 179)",
+   "quote": "Clearance of 36 inches (915 mm) wide minimum by 48 inches (1220 mm) long minimum measured from the control wall shall be provided.",
+   "groups": [
+    "MOB (context): Clearance of 36 inches (915 mm) wide minimum by 48",
+    "d510 (context): Clearance of 36 inches (915 mm) wide minimum by 48",
+    "A-SELFCARE (context): Clearance of 36 inches (915 mm) wide minimum by 48"
+   ]
+  },
+  {
+   "id": 2714,
+   "ref": "REF-00987",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "760",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "free floor in front of a shower into which a wheelchair rolls; width",
+   "where": "2010 ADA Standards for Accessible Design, 608.2.2.1, printed p. 175 (PDF p. 179)",
+   "quote": "A 30 inch (760 mm) wide minimum by 60 inch (1525 mm) long minimum clearance shall be provided adjacent to the open face of the shower compartment.",
+   "groups": [
+    "MOB (context): A 30 inch (760 mm) wide minimum by 60 inch",
+    "d510 (context): A 30 inch (760 mm) wide minimum by 60 inch",
+    "d465 (context): A 30 inch (760 mm) wide minimum by 60 inch",
+    "A-SELFCARE (context): A 30 inch (760 mm) wide minimum by 60 inch"
+   ]
+  },
+  {
+   "id": 2715,
+   "ref": "REF-00987",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "1525",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "free floor in front of a shower into which a wheelchair rolls; length",
+   "where": "2010 ADA Standards for Accessible Design, 608.2.2.1, printed p. 175 (PDF p. 179)",
+   "quote": "A 30 inch (760 mm) wide minimum by 60 inch (1525 mm) long minimum clearance shall be provided adjacent to the open face of the shower compartment.",
+   "groups": [
+    "MOB (context): A 30 inch (760 mm) wide minimum by 60 inch",
+    "d510 (context): A 30 inch (760 mm) wide minimum by 60 inch",
+    "d465 (context): A 30 inch (760 mm) wide minimum by 60 inch",
+    "A-SELFCARE (context): A 30 inch (760 mm) wide minimum by 60 inch"
+   ]
+  },
+  {
+   "id": 2716,
+   "ref": "REF-00987",
+   "subject": "threshold height",
+   "definition": "Vertical height of a raised threshold or lower door stop above the floor it crosses.",
+   "value": "13",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "edge of a shower into which one moves over from a wheelchair",
+   "where": "2010 ADA Standards for Accessible Design, 608.7, printed p. 180 (PDF p. 184)",
+   "quote": "In transfer type shower compartments, thresholds ½ inch (13 mm) high maximum shall be beveled, rounded, or vertical.",
+   "groups": [
+    "MOB (context): In transfer type shower compartments, thresholds ½ inch (13 mm)",
+    "d510 (context): In transfer type shower compartments, thresholds ½ inch (13 mm)",
+    "A-SELFCARE (context): In transfer type shower compartments, thresholds ½ inch (13 mm)"
+   ]
+  },
+  {
+   "id": 2717,
+   "ref": "REF-00987",
+   "subject": "threshold height",
+   "definition": "Vertical height of a raised threshold or lower door stop above the floor it crosses.",
+   "value": "51",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "edge of a shower into which one moves over from a wheelchair, in an existing building whose floor slab would be harmed by a lower one",
+   "where": "2010 ADA Standards for Accessible Design, 608.7, printed p. 180 (PDF p. 184)",
+   "quote": "A threshold 2 inches (51 mm) high maximum shall be permitted in transfer type shower compartments in existing facilities where provision of a ½ inch (13 mm) high threshold would disturb the structural reinforcement of the floor slab.",
+   "groups": [
+    "MOB (context): A threshold 2 inches (51 mm) high maximum shall be",
+    "d510 (context): A threshold 2 inches (51 mm) high maximum shall be",
+    "A-SELFCARE (context): A threshold 2 inches (51 mm) high maximum shall be"
+   ]
+  },
+  {
+   "id": 2718,
+   "ref": "REF-00987",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "455",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "free floor before a sign to be read by touch, clear of the door's swing; width and depth",
+   "where": "2010 ADA Standards for Accessible Design, 703.4.2, printed p. 190 (PDF p. 194)",
+   "quote": "Signs containing tactile characters shall be located so that a clear floor space of 18 inches (455 mm) minimum by 18 inches (455 mm) minimum, centered on the tactile characters, is provided beyond the arc of any door swing between the closed position and 45 degree open position.",
+   "groups": [
+    "BLIND (context): Signs containing tactile characters shall be located so that a",
+    "b210 (context): Signs containing tactile characters shall be located so that a",
+    "A-NOSIGHT (context): Signs containing tactile characters shall be located so that a"
+   ]
+  },
+  {
+   "id": 2719,
+   "ref": "REF-00987",
+   "subject": "corridor width",
+   "definition": "Clear width of accessible circulation route",
+   "value": "1120",
+   "unit": "mm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "play area under 93 m2, on the ground; with a turning space where the route is longer than 9145 mm",
+   "where": "2010 ADA Standards for Accessible Design, 1008.2.4.1, printed p. 238 (PDF p. 242)",
+   "quote": "In play areas less than 1000 square feet (93 m2), the clear width of accessible routes shall be permitted to be 44 inches (1120 mm) minimum",
+   "groups": [
+    "MOB (context): In play areas less than 1000 square feet (93 m2),",
+    "d465 (context): In play areas less than 1000 square feet (93 m2),",
+    "A-REACH (context): In play areas less than 1000 square feet (93 m2),"
+   ]
+  },
+  {
+   "id": 2721,
+   "ref": "REF-00987",
+   "subject": "Vision Lights",
+   "definition": "Height above the floor of the lower edge of a panel in or beside a door through which one can see.",
+   "value": "1090",
+   "unit": "mm",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "door or window beside a door that one can see through; not asked for where the lowest glass is above 1675 mm",
+   "where": "2010 ADA Standards for Accessible Design, 404.2.11, printed p. 126 (PDF p. 130)",
+   "quote": "Doors, gates, and side lights adjacent to doors or gates, containing one or more glazing panels that permit viewing through the panels shall have the bottom of at least one glazed panel located 43 inches (1090 mm) maximum above the finish floor.",
+   "groups": [
+    "MOB (context): Doors, gates, and side lights adjacent to doors or gates,",
+    "d465 (context): Doors, gates, and side lights adjacent to doors or gates,",
+    "A-REACH (context): Doors, gates, and side lights adjacent to doors or gates,"
+   ]
+  },
+  {
+   "id": 2726,
+   "ref": "REF-00987",
+   "subject": "reach height",
+   "definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+   "value": "cannot also be a wheelchair accessible telephone",
+   "role": "finding",
+   "harm": 1,
+   "setting": "public telephone with a text telephone beneath it",
+   "where": "2010 ADA Standards for Accessible Design, Advisory 704.4.1, printed p. 196 (PDF p. 200)",
+   "quote": "A telephone with a TTY installed underneath cannot also be a wheelchair accessible telephone because the required 34 inches (865 mm) minimum keypad height can causes the highest operable part of the telephone, usually the coin slot, to exceed the maximum permitted side and forward reach ranges.",
+   "groups": [
+    "MOB (named_in_text): wheelchair accessible telephone",
+    "d445 (named_in_text): wheelchair accessible telephone",
+    "A-REACH (named_in_text): wheelchair accessible telephone",
+    "DEAF (context): A telephone with a TTY installed underneath cannot also be",
+    "d450 (context): A telephone with a TTY installed underneath cannot also be",
+    "A-NOSOUND (context): A telephone with a TTY installed underneath cannot also be"
+   ],
+   "relations": [
+    {
+     "relation": "insufficient",
+     "to_extraction_id": null,
+     "to_label": "one public telephone for both a text telephone and a wheelchair user",
+     "to_kind": "unnamed"
+    }
+   ]
+  },
+  {
+   "id": 2727,
+   "ref": "REF-01175",
+   "subject": "signal-to-noise ratio",
+   "definition": "How far the level of speech or another wanted sound lies above the level of the noise around it.",
+   "value": "5",
+   "unit": "dB",
+   "comparator": "=",
+   "role": "finding",
+   "setting": "children of any hearing: how much more they need, at the most, than adults; as much again with another language at home",
+   "where": "Title: Minska bullret!; Bilaga 2 Normer och mätenheter, PDF p. 13",
+   "quote": "Forskning visar att barn bör ha upp till 5 dB bättre SNR jämfört med vuxna, om barnet/ungdomen har annat hemspråk skall man lägga till 5 dB.",
+   "english": "Research shows that children should have up to 5 dB better SNR compared with adults; if the child/young person has another home language, 5 dB is to be added.",
+   "groups": [
+    "DEAF (context): Har man en hörselnedsättning blir det extra viktigt då man vet att talförståelsen försämras i en bullrig miljö.",
+    "b230 (context): Har man en hörselnedsättning blir det extra viktigt då man vet att talförståelsen försämras i en bullrig miljö.",
+    "A-NOSOUND (context): Har man en hörselnedsättning blir det extra viktigt då man vet att talförståelsen försämras i en bullrig miljö."
+   ],
+   "relations": [
+    {
+     "relation": "delta_over",
+     "to_extraction_id": 2636,
+     "to_label": null,
+     "to_kind": null
+    }
+   ]
+  },
+  {
+   "id": 2728,
+   "ref": "REF-01175",
+   "subject": "signal-to-noise ratio",
+   "definition": "How far the level of speech or another wanted sound lies above the level of the noise around it.",
+   "value": "10",
+   "unit": "dB",
+   "comparator": "=",
+   "role": "finding",
+   "setting": "children with hearing loss: what is to be added for the hearing loss itself, on top of what children need",
+   "where": "Title: Minska bullret!; Bilaga 2 Normer och mätenheter, PDF p. 13",
+   "quote": "Ytterligare 10 dB skall läggas till om barnet har en hörselnedsättning, alltså totalt upp till 20 dB bättre SNR jämfört med vuxna normalhörande.",
+   "english": "A further 10 dB is to be added if the child has a hearing loss, that is in all up to 20 dB better SNR compared with adults with normal hearing.",
+   "groups": [
+    "DEAF (named_in_text): hörselnedsättning",
+    "b230 (named_in_text): hörselnedsättning",
+    "A-NOSOUND (named_in_text): hörselnedsättning"
+   ],
+   "relations": [
+    {
+     "relation": "delta_over",
+     "to_extraction_id": 2727,
+     "to_label": null,
+     "to_kind": null
+    }
+   ]
+  },
+  {
+   "id": 2729,
+   "ref": "REF-01176",
+   "subject": "distance of a control from an inside corner",
+   "definition": "The horizontal distance from a corner of a room to a control such as a door opener.",
+   "value": "70",
+   "unit": "cm",
+   "comparator": ">=",
+   "role": "claim",
+   "setting": "any other control at a door, from a corner or obstacle",
+   "where": "Title: Tillgängliga dörrar; Ytan som behövs vid ett MANÖVERDON, p. 5",
+   "quote": "Andra manöverdon vid dörrar placeras också minst 70 centimeter och helst 1 meter från hörn eller annat hinder.",
+   "english": "Other controls at doors are also placed at least 70 centimetres and preferably 1 metre from a corner or other obstacle.",
+   "groups": [
+    "MOB (context): En tillgänglig och användbar dörr ska vara så bred att en rullstol kan passera.",
+    "d445 (context): En tillgänglig och användbar dörr ska vara så bred att en rullstol kan passera.",
+    "d465 (context): En tillgänglig och användbar dörr ska vara så bred att en rullstol kan passera.",
+    "A-REACH (context): En tillgänglig och användbar dörr ska vara så bred att en rullstol kan passera."
+   ],
+   "notes": "[VERBATIM-EXEMPT: The text layer misreads the word manöverdon as manöverdan; read on the page render 3fd7bef476415ceb.p0004.png] (page renders held: session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb.p0004.png)"
+  },
+  {
+   "id": 2730,
+   "ref": "REF-01176",
+   "subject": "distance of a control from an inside corner",
+   "definition": "The horizontal distance from a corner of a room to a control such as a door opener.",
+   "value": "1",
+   "unit": "m",
+   "comparator": "=",
+   "role": "claim",
+   "setting": "any other control at a door, from a corner or obstacle; preferred",
+   "where": "Title: Tillgängliga dörrar; Ytan som behövs vid ett MANÖVERDON, p. 5",
+   "quote": "Andra manöverdon vid dörrar placeras också minst 70 centimeter och helst 1 meter från hörn eller annat hinder.",
+   "english": "Other controls at doors are also placed at least 70 centimetres and preferably 1 metre from a corner or other obstacle.",
+   "groups": [
+    "MOB (context): En tillgänglig och användbar dörr ska vara så bred att en rullstol kan passera.",
+    "d445 (context): En tillgänglig och användbar dörr ska vara så bred att en rullstol kan passera.",
+    "d465 (context): En tillgänglig och användbar dörr ska vara så bred att en rullstol kan passera.",
+    "A-REACH (context): En tillgänglig och användbar dörr ska vara så bred att en rullstol kan passera."
+   ],
+   "notes": "[VERBATIM-EXEMPT: The text layer misreads the word manöverdon as manöverdan; read on the page render 3fd7bef476415ceb.p0004.png] (page renders held: session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb.p0004.png)"
+  },
+  {
+   "id": 2733,
+   "ref": "REF-01176",
+   "subject": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "value": "1.3",
+   "unit": "m",
+   "comparator": "=",
+   "as_written": "1,3",
+   "role": "claim",
+   "setting": "narrow existing corridor: length of floor along the wall before a side door, where the wheelchair stands before it turns in; corridor 1.1 m and door 1.0 m wide; example",
+   "where": "Title: Tillgängliga dörrar; Ytan som behövs för att PASSERA dörren, p. 4",
+   "quote": "Bild 6: 1,0; 1,3; 1,1",
+   "english": "Figure 6: 1.0; 1.3; 1.1",
+   "groups": [
+    "MOB (context): En tillgänglig och användbar dörr ska vara så bred att en rullstol kan passera.",
+    "d465 (context): En tillgänglig och användbar dörr ska vara så bred att en rullstol kan passera.",
+    "A-REACH (context): En tillgänglig och användbar dörr ska vara så bred att en rullstol kan passera."
+   ],
+   "notes": "[VERBATIM-EXEMPT: The figure is read in the drawing, page render 3fd7bef476415ceb.p0003.png; the text layer does not carry it] (page renders held: session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb.p0003.png)"
+  }
+ ]
+}

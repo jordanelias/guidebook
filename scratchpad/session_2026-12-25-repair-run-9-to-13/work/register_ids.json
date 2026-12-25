@@ -1,0 +1,194 @@
+{
+"refile": {
+"gap_id": "GAP-968",
+"dry_run": false
+},
+"load": {
+"session": "session_2026-12-25-repair-run-9-to-13",
+"occurrences_added": 5,
+"gaps_opened": [
+"GAP-969",
+"GAP-970",
+"GAP-971"
+],
+"handfixes_added": 5,
+"read": {
+"refusals": 0,
+"issues": 5,
+"spot_repairs": 5
+},
+"problems": [],
+"dry_run": false
+},
+"closeGAP-528": {
+"closed": "GAP-528",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-668": {
+"closed": "GAP-668",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-893": {
+"closed": "GAP-893",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-894": {
+"closed": "GAP-894",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-896": {
+"closed": "GAP-896",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-911": {
+"closed": "GAP-911",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-912": {
+"closed": "GAP-912",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-915": {
+"closed": "GAP-915",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-926": {
+"closed": "GAP-926",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-929": {
+"closed": "GAP-929",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-948": {
+"closed": "GAP-948",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-949": {
+"closed": "GAP-949",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-963": {
+"closed": "GAP-963",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-965": {
+"closed": "GAP-965",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-966": {
+"closed": "GAP-966",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-967": {
+"closed": "GAP-967",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-969": {
+"closed": "GAP-969",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-970": {
+"closed": "GAP-970",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+},
+"closeGAP-971": {
+"closed": "GAP-971",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 00:32",
+"resolved_by_session": "session_2026-12-25-repair-run-9-to-13",
+"resolution_kind": "commit",
+"resolution_ref": "9ef5168afe264052ebbfee2b038f22bdacc17e37",
+"dry_run": false
+}
+}

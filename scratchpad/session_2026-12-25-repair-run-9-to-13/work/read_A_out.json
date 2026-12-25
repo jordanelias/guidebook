@@ -1,0 +1,239 @@
+{
+ "rows": [
+  {
+   "id": 1252,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 36 (page starts at line 4684)"
+  },
+  {
+   "id": 1253,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 36 (page starts at line 4684)"
+  },
+  {
+   "id": 1254,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 36 (page starts at line 4684)"
+  },
+  {
+   "id": 1255,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 36 (page starts at line 4684)"
+  },
+  {
+   "id": 1256,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 36 (page starts at line 4684)"
+  },
+  {
+   "id": 1257,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 36 (page starts at line 4684)"
+  },
+  {
+   "id": 1258,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 36 (page starts at line 4684)"
+  },
+  {
+   "id": 1259,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 36 (page starts at line 4684)"
+  },
+  {
+   "id": 1260,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 36 (page starts at line 4684)"
+  },
+  {
+   "id": 1261,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 36 (page starts at line 4684)"
+  },
+  {
+   "id": 1262,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 30 (page starts at line 3837)"
+  },
+  {
+   "id": 1263,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 30 (page starts at line 3837)"
+  },
+  {
+   "id": 1264,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 21 (page starts at line 2373)"
+  },
+  {
+   "id": 1265,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 19 (page starts at line 1963)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"more width is not always better for a person who cannot see its edges\" is not said: the sheet says only that a very wide area can hinder orientation and gives no reason. The sentence before it asks for a free width of 1200 mm in the same area, which the setting leaves out.",
+     "correct": "space in which people walk inside a building, for which the same item asks a free width of 1200 mm; no figure is given for what is very wide; minimum criterion, new buildings and renovation"
+    }
+   ]
+  },
+  {
+   "id": 1269,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-24-research-run-3-parameter/21b00e9c47232047-full-text.txt, PDF p. 5 (page starts at line 219), and the page picture rendered from the PDF",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Minor. \"driven by the user\" is not said: the electric-wheelchair column makes the person in the wheelchair or an accompanying person responsible for safe driving. The turn named is an abrupt change of direction of 90 degrees.",
+     "correct": "railway platform sloping along its length, electric wheelchairs: the range in which an abrupt 90 degree change of direction while going downhill forwards may tip the wheelchair; a condition, not a recommended slope"
+    }
+   ]
+  },
+  {
+   "id": 1270,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-24-research-run-3-parameter/21b00e9c47232047-full-text.txt, PDF p. 32 (page starts at line 2077)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out what the statement is limited to: electric wheelchairs with a total weight of up to 300 kg, moved or held by the strength of helpers. As it stands it reads as true of any wheelchair.",
+     "correct": "railway platforms sloping more than 6 and up to 18 % along their length; electric wheelchairs with a total weight of up to 300 kg, moved or secured by the strength of helpers"
+    }
+   ]
+  },
+  {
+   "id": 1326,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 11 (page starts at line 772)"
+  },
+  {
+   "id": 1327,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 11 (page starts at line 772)"
+  },
+  {
+   "id": 1329,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 11 (page starts at line 772)"
+  },
+  {
+   "id": 1350,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 20 (page starts at line 2167)"
+  },
+  {
+   "id": 1361,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 25 (page starts at line 2982)"
+  },
+  {
+   "id": 1362,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 25 (page starts at line 2982)"
+  },
+  {
+   "id": 1365,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 26 (page starts at line 3193)",
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The source does not ask for a gap of more than 100 mm; it is the \"if\" that sets when access to the gap must be blocked (and when the tube at 300 mm, row 1412, is needed). The row's own setting calls it a dividing line, not a recommended clearance.",
+     "correct": "condition"
+    }
+   ]
+  },
+  {
+   "id": 1373,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 29 (page starts at line 3626)"
+  },
+  {
+   "id": 1384,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 33 (page starts at line 4307)"
+  },
+  {
+   "id": 1392,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 36 (page starts at line 4684)"
+  },
+  {
+   "id": 1393,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 36 (page starts at line 4684)"
+  },
+  {
+   "id": 1403,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 41 (page starts at line 5580)"
+  },
+  {
+   "id": 1405,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 45 (page starts at line 6033)"
+  },
+  {
+   "id": 1407,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 45 (page starts at line 6033)"
+  },
+  {
+   "id": 1408,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 46 (page starts at line 6227)"
+  },
+  {
+   "id": 1409,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 46 (page starts at line 6227)"
+  },
+  {
+   "id": 1410,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 26 (page starts at line 3193)"
+  },
+  {
+   "id": 1411,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 26 (page starts at line 3193)"
+  },
+  {
+   "id": 1412,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 26 (page starts at line 3193)"
+  },
+  {
+   "id": 1413,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 27 (page starts at line 3415)"
+  },
+  {
+   "id": 1414,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 38 (page starts at line 5149)"
+  },
+  {
+   "id": 1415,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/28320bc5294a8658-full-text.txt, PDF p. 35 (page starts at line 2675)",
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "Not marked, though the quote reports discomfort from these noises, and the same paragraph says an unsuitable sensory environment is an important source of discomfort and anxiety that can lead to distress, autistic crises or breakdown of functioning. (The writer needs an `insufficient` relation with the flag.)",
+     "correct": "1"
+    },
+    {
+     "field": "setting",
+     "problem": "Minor. The passage is about the living space, which it defines as dwelling and neighbourhood (\"logement et quartier\"), not homes alone.",
+     "correct": "living space (dwelling and neighbourhood); no sound level is given; interviews with 42 autistic adults in Quebec"
+    }
+   ]
+  },
+  {
+   "id": 1416,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/28320bc5294a8658-full-text.txt, PDF p. 35 (page starts at line 2675)"
+  }
+ ]
+}

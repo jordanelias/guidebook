@@ -1,0 +1,392 @@
+{
+ "rows": [
+  {
+   "id": 2267,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf, PDF page 44, rendered and looked at (Diagram 16 also at 300 dpi); 4.16(c) in the full text, PDF page 42",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Diagram 16 draws the dotted 1500 x 1500 square wholly in front of the two worktops (its top and left sides run just clear of their front edges); no part lies under a worktop. The diagram is titled an example, and 4.16(c) points to it only for the worktop height and the clear space beneath, which the setting does not say.",
+     "correct": "shared place to make tea; drawn as a square, in front of the worktops; an example"
+    }
+   ]
+  },
+  {
+   "id": 2268,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf, PDF page 58, rendered and looked at; Diagram 22 on 0e5d4dee25b341f4.p0056.png"
+  },
+  {
+   "id": 2269,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf, PDF page 59, rendered and looked at"
+  },
+  {
+   "id": 2270,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf, PDF page 60, rendered and looked at"
+  },
+  {
+   "id": 2271,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf, PDF page 46, rendered and looked at; 4.24(l) in the full text, PDF page 45",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The figure stands only in a drawing titled \"One example\"; the provision, 4.24(l), asks that the size of the room allow a wheelchair user to manoeuvre at the side of a bed and transfer, and gives no figure. The setting reads as if 1500 mm were asked for.",
+     "correct": "hotel or student bedroom for wheelchair users: free floor between a bed and the wall, on one side; an example"
+    }
+   ]
+  },
+  {
+   "id": 2272,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf, PDF page 55, rendered and looked at"
+  },
+  {
+   "id": 2273,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf, PDF page 55, rendered and looked at"
+  },
+  {
+   "id": 2274,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4-full-text.txt, PDF page 21"
+  },
+  {
+   "id": 2275,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4-full-text.txt, PDF page 28"
+  },
+  {
+   "id": 2284,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4-full-text.txt, PDF page 52"
+  },
+  {
+   "id": 2285,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4-full-text.txt, PDF page 54"
+  },
+  {
+   "id": 2292,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-8-sweden/c02bbacd03f4ae45-full-text.txt, PDF page 9"
+  },
+  {
+   "id": 2294,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-8-sweden/9dbbb4b9a6c78141-full-text.txt, PDF page 15"
+  },
+  {
+   "id": 2295,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-8-sweden/9dbbb4b9a6c78141-full-text.txt, PDF page 15"
+  },
+  {
+   "id": 2296,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-8-sweden/9dbbb4b9a6c78141-full-text.txt, PDF page 15"
+  },
+  {
+   "id": 2297,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-8-sweden/9dbbb4b9a6c78141-full-text.txt, PDF page 16"
+  },
+  {
+   "id": 2298,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-8-sweden/9dbbb4b9a6c78141-full-text.txt, PDF page 18"
+  },
+  {
+   "id": 2299,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-8-sweden/9dbbb4b9a6c78141-full-text.txt, PDF page 19"
+  },
+  {
+   "id": 2302,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-8-sweden/9dbbb4b9a6c78141-full-text.txt, PDF page 24"
+  },
+  {
+   "id": 2307,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf, PDF page 54, rendered and looked at"
+  },
+  {
+   "id": 2308,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf, PDF page 54, rendered and looked at"
+  },
+  {
+   "id": 2690,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 202"
+  },
+  {
+   "id": 2691,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 139",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Exception 1 of the clause is left out: destination-oriented elevators need not comply where the tone and announcement are the same as those at the call button or keypad. Only exception 2 (existing lifts) is given.",
+     "correct": "arrival signal or voice of a lift above the noise around, at the call button; not more than 80 dB; lifts that stand already are exempt, and so are lifts for which one chooses the floor before entering, if they give the same tone and announcement as at the call button"
+    }
+   ]
+  },
+  {
+   "id": 2692,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 146"
+  },
+  {
+   "id": 2693,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 110"
+  },
+  {
+   "id": 2694,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb-full-text.txt, PDF page 2"
+  },
+  {
+   "id": 2695,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 109"
+  },
+  {
+   "id": 2696,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 110"
+  },
+  {
+   "id": 2697,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 144"
+  },
+  {
+   "id": 2698,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 156"
+  },
+  {
+   "id": 2699,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 156"
+  },
+  {
+   "id": 2700,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 175",
+   "faults": [
+    {
+     "field": "role",
+     "problem": "785 mm is not asked for here: it is the rim height that limits when the 610 mm knee clearance is permitted (606.2 exception 4). The height the standard asks for is in 606.3 (865 mm).",
+     "correct": "condition"
+    }
+   ]
+  },
+  {
+   "id": 2701,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 128",
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The clause sets no greatest depth of reveal: 205 mm is the point beyond which the forward-approach clearances are required. It only limits those figures.",
+     "correct": "condition"
+    }
+   ]
+  },
+  {
+   "id": 2702,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 206"
+  },
+  {
+   "id": 2703,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 124",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception in 404.2.4 is left out: entry doors to hospital patient rooms need not have the clearance beyond the latch side.",
+     "correct": "hinged door with a closer and a latch, reached from the front and pushed; free wall beside the door on the latch side; without them none is asked for; not asked for at the entry door of a hospital patient room"
+    }
+   ]
+  },
+  {
+   "id": 2704,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 127"
+  },
+  {
+   "id": 2705,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 127"
+  },
+  {
+   "id": 2706,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 127"
+  },
+  {
+   "id": 2707,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 127",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception in 404.2.4 is left out: entry doors to hospital patient rooms need not have the clearance beyond the latch side.",
+     "correct": "sliding or folding door worked by hand, reached from the side on which it latches; free wall beside the door; not asked for at the entry door of a hospital patient room"
+    }
+   ]
+  },
+  {
+   "id": 2708,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 123",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Exceptions 1 and 2 of the clause are left out. Door closers and door stops are permitted from 1980 mm up, within the 865 to 2030 mm band, and in alterations a latch-side stop may project 16 mm into the required width, so \"lower down none is allowed\" is not without exception.",
+     "correct": "fitting on a door or frame, 865 to 2030 mm above the floor, that stands into the clear opening; door closers and door stops are exempt from 1980 mm up; lower down none is allowed, except 16 mm for the stop on the latch side in alterations"
+    }
+   ]
+  },
+  {
+   "id": 2709,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 129"
+  },
+  {
+   "id": 2710,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 163",
+   "faults": [
+    {
+     "field": "role",
+     "problem": "760 mm is not asked for here: it is the spout height that limits when a parallel approach is permitted (602.2 exception). The spout height the standard asks for is in 602.4 (915 mm).",
+     "correct": "condition"
+    }
+   ]
+  },
+  {
+   "id": 2711,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 171"
+  },
+  {
+   "id": 2712,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 173"
+  },
+  {
+   "id": 2713,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 179"
+  },
+  {
+   "id": 2714,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 179; figures 608.2.2 and 608.2.3 on PDF page 180, rendered",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "608.2.2.1 is for the standard roll-in type only. The alternate roll-in type (608.2.3), into which a wheelchair also rolls, has no such clearance in its text or figure.",
+     "correct": "free floor in front of a shower into which a wheelchair rolls, of the standard type (open along its whole long side); width"
+    }
+   ]
+  },
+  {
+   "id": 2715,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 179; figures 608.2.2 and 608.2.3 on PDF page 180, rendered",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "608.2.2.1 is for the standard roll-in type only. The alternate roll-in type (608.2.3), into which a wheelchair also rolls, has no such clearance in its text or figure.",
+     "correct": "free floor in front of a shower into which a wheelchair rolls, of the standard type (open along its whole long side); length"
+    }
+   ]
+  },
+  {
+   "id": 2716,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 184"
+  },
+  {
+   "id": 2717,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 184"
+  },
+  {
+   "id": 2718,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 194",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception of the clause is left out: signs with tactile characters may be on the push side of doors with closers and without hold-open devices.",
+     "correct": "free floor before a sign to be read by touch, clear of the door's swing; width and depth; a sign may instead be on the push side of a door that has a closer and no hold-open device"
+    }
+   ]
+  },
+  {
+   "id": 2719,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 242"
+  },
+  {
+   "id": 2721,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 130"
+  },
+  {
+   "id": 2726,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF page 200"
+  },
+  {
+   "id": 2727,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/e4cf2c2b4bcb825e-full-text.txt, PDF page 13",
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The source says \"upp till 5 dB\" (up to 5 dB), and the setting itself says \"at the most\"; \"=\" makes it a plain point.",
+     "correct": "<="
+    }
+   ]
+  },
+  {
+   "id": 2728,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/e4cf2c2b4bcb825e-full-text.txt, PDF page 13"
+  },
+  {
+   "id": 2729,
+   "ok": false,
+   "seen": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb.p0004.png (page numbered 5)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The same paragraph accepts an existing lift call button 50 cm from a corner; the setting leaves this out.",
+     "correct": "any other control at a door, from a corner or obstacle; an existing call button of a lift 50 cm from a corner is accepted"
+    }
+   ]
+  },
+  {
+   "id": 2730,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb.p0004.png (page numbered 5)"
+  },
+  {
+   "id": 2733,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb.p0003.png (page numbered 4)"
+  }
+ ]
+}

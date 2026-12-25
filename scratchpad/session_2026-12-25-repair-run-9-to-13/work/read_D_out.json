@@ -1,0 +1,480 @@
+{
+ "rows": [
+  {
+   "id": 17,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt lines 5700-5718 (PDF p.131-132)",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Empty, but 405.2 has an exception on the next line: existing sites, buildings and facilities short of space may go steeper by Table 405.2 (to 1:8). 405.1 also leaves out aisle ramps in assembly areas beside seating that serve nothing on an accessible route.",
+     "correct": "ramp on an accessible route; not where an existing site or building is short of space, which may be steeper (Table 405.2), nor aisle ramps beside seating in assembly areas that serve nothing required to be on an accessible route"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt lines 5719-5722 (PDF p.132), Advisory 405.2",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The advisory asks for it itself ('provide ramps with the least possible running slope'); it does not report a result or another document's figure.",
+     "correct": "claim"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "ok": true,
+   "seen": "session_2026-10-30-rest-landing-parameter/7f53490bc8a43838-full-text.txt, PDF p.2 of 4 (section begun on p.1 'Anforderungen an Rampen'). The sentence has no condition; the whole leaflet is about workplaces, as minimum requirements.",
+   "text_held": "full"
+  },
+  {
+   "id": 22,
+   "ok": false,
+   "seen": "session_2026-11-20-core-work/a4390f9b6c346623.xml, Art. 19(2)(iv) ro; the same words stand in (vii) ni (2)",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Empty, but the clause covers only ramps on the accessible route that replace a stair or stand beside one, and the next sentence lets a ramp rising 16 cm or less be steeper (1/8).",
+     "correct": "ramp on the accessible route of a building, in place of a stair or beside one; a ramp rising 16 cm or less may be steeper (1:8)"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "ok": false,
+   "seen": "session_2026-11-20-core-work/a4390f9b6c346623.xml, Art. 19(2)(iv) ro, proviso; the same words stand in (vii) ni (2)",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Empty, though the figure holds only for a rise of 16 cm or less.",
+     "correct": "ramp on the accessible route of a building, in place of a stair or beside one, rising 16 cm or less"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "ok": false,
+   "seen": "session_2026-11-20-core-work/f181ff86846ef53b.xml, Art. 11(1)(vi) ro, with 11(2) and 11(3)",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Empty, but the clause covers only ramps on paths within the site used by many people, at the higher, encouraged level (誘導基準, not the binding minimum), and Art. 11(2)-(3) lifts it where the terrain makes it difficult (then it holds only from the drop-off point to the entrance) and for parts the minister names.",
+     "correct": "ramp on a path within the site of a building, used by many people; the higher level a building may choose to meet, not the binding minimum; where the terrain makes it difficult, only from the drop-off point to the entrance; not for path parts the minister exempts as no obstacle to wheelchair users"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "ok": false,
+   "seen": "session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt lines 2171-2199; Table 1 also seen on the rendered page, PDF p.21 (printed p.19)",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Empty, but 1:20 is the limit only for a flight with a going of 10 m; shorter flights may be steeper.",
+     "correct": "ramped approach to a building other than a dwelling; flight with a going of 10 m, rising no more than 500 mm; for goings between 2 m and 10 m the limit is interpolated"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "ok": false,
+   "seen": "session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt lines 2171-2199; Table 1 also seen on the rendered page, PDF p.21 (printed p.19)",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Empty, though 1:12 holds only for a flight with a going of 2 m and a rise of no more than 166 mm.",
+     "correct": "ramped approach to a building other than a dwelling; flight with a going of 2 m, rising no more than 166 mm"
+    },
+    {
+     "field": "role",
+     "problem": "The document sets this limit itself, in the same table as the 1:20 of row 25; it reports nothing. The row's own note says it was filed as finding for a mechanical reason.",
+     "correct": "claim"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "ok": false,
+   "seen": "session_2026-11-20-core-work/b1e81d4770d19d9b-full-text.txt lines 1140-1163, and the rendered page p.27; Table 4 at lines 3018-3062 (section 4.4.1). The table prints 'min. grade'; the comments beside it and Table 4 say maximum, so <= is right",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Empty, but the source ties 1:20 to a level (best practice) and to places: primary entrances, busy facilities, long or crowded walkways, more than 3000 mm of height.",
+     "correct": "best practice; the most allowed for ramps at primary entrances or busy facilities, on long or crowded walkways, or covering more than 3000 mm of height"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "ok": false,
+   "seen": "session_2026-11-20-core-work/b1e81d4770d19d9b-full-text.txt lines 1140-1163, and the rendered page p.27; Table 4 at lines 3018-3062 (section 4.4.1). The table prints 'min. grade'; the comments beside it and Table 4 say maximum, so <= is right",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Empty, though 1:14 holds only for a height up to 3000 mm and is acceptable for secondary or ancillary facilities.",
+     "correct": "ramp at a secondary or ancillary facility, height up to 3000 mm; best practice is 1:20"
+    },
+    {
+     "field": "role",
+     "problem": "The guide sets this limit itself; it reports nothing. The row's own note gives a mechanical reason for finding.",
+     "correct": "claim"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "ok": false,
+   "seen": "session_2026-12-02-ramp-render-pilot/e798af6d9a90f764-full-text.txt lines 482-486 ('hoogstens' stands in the lead-in of Art. 19 § 1)",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Empty, though 5% holds only for level differences of 50 cm or more; smaller ones may be steeper (6.25%, 8.3%, 10%).",
+     "correct": "ramp over a level difference of 50 cm or more"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "ok": false,
+   "seen": "session_2026-09-18-research-batch-13-co2-occupational-therapy/1d4ebe3dd57422e2.doc (read as cp1252), heading 'Ramp gradient'. This file is not in the source's list of saved files in read_D.json: every file listed there is a browser-check page or empty",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "value",
+     "problem": "'some require gentler' is firmer than the source ('some clients may require'), and the carer who pushes is left out.",
+     "correct": "the prescriber must assess whether the client or carer can propel the wheelchair over the recommended gradient; some clients may require a less steep one"
+    },
+    {
+     "field": "role",
+     "problem": "The document asks the prescriber to do this itself ('Assess …'); it reports no result.",
+     "correct": "claim"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "ok": false,
+   "seen": "session_2026-09-18-research-batch-13-co2-occupational-therapy/1d4ebe3dd57422e2.doc (read as cp1252), heading 'Ramp gradient'. This file is not in the source's list of saved files in read_D.json: every file listed there is a browser-check page or empty. <= is borne out by 'some clients may require a less steep gradient'.",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the figure is for long ramps rising more than 190 mm.",
+     "correct": "long ramp rising more than 190 mm, at a client's home (guidance for those who prescribe home ramps); some clients may need a gentler one"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "ok": false,
+   "seen": "session_2026-09-18-research-batch-13-co2-occupational-therapy/1d4ebe3dd57422e2.doc (read as cp1252), heading 'Ramp gradient'. This file is not in the source's list of saved files in read_D.json: every file listed there is a browser-check page or empty",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the figure is for step ramps rising less than 190 mm.",
+     "correct": "step ramp rising less than 190 mm, at a client's home (guidance for those who prescribe home ramps); some clients may need a gentler one"
+    },
+    {
+     "field": "role",
+     "problem": "The document recommends this itself, in the same words as the 1:14 of row 34, which is a claim.",
+     "correct": "claim"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "ok": false,
+   "seen": "session_2026-12-02-ramp-render-pilot/194fe960e4e5247b-full-text.txt lines 36-40. The page contradicts itself: Class 2-9 are covered, yet Class 1 and 2 are not; the row repeats both without saying so.",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words say which buildings AS 1428.1 covers; they say nothing about ramps or their gradient.",
+     "correct": "not ramp gradient: a statement on the reach of AS 1428.1, naming no measured thing"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "ok": false,
+   "seen": "session_2026-09-18-research-batch-15-t2-synthesis-threshold/0a736cf776b60f68.xml (PubMed record; not in the source's list of saved files). Only the abstract is held; the listed files are a Crossref record without abstract and a cookie page",
+   "text_held": "abstract",
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The source does not say the ramps complied with the ADA, nor that compliance fails to deliver usability. It says that despite ADA guidelines steep ramps remain the main factor; its implications speak of a discrepancy between ADA maximum slopes for the built environment and for transit buses, whose ramps may be steeper.",
+     "correct": "steep ramps remain the primary factor contributing to incidents and difficulty when using ramps to access transit buses, despite ADA guidelines"
+    },
+    {
+     "field": "setting",
+     "problem": "Empty: the words are about the boarding ramps of transit buses, not ramps of buildings.",
+     "correct": "boarding ramps of transit buses in the United States; internet survey of 384 wheelchair users"
+    },
+    {
+     "field": "harm",
+     "problem": "The source says steep ramps cause incidents and difficulty; the harm mark is not set.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "ok": false,
+   "seen": "session_2026-09-18-research-batch-15-t2-synthesis-threshold/0a736cf776b60f68.xml (PubMed record; not in the source's list of saved files). Only the abstract is held; the listed files are a Crossref record without abstract and a cookie page",
+   "text_held": "abstract",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Empty: bus boarding ramps, and the shares are of those who had an incident.",
+     "correct": "boarding ramps of transit buses in the United States; internet survey of 384 wheelchair users, of those who had at least one ramp incident in the past 3 years"
+    },
+    {
+     "field": "harm",
+     "problem": "Injury and damaged wheelchairs are reported; the harm mark is not set.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "ok": false,
+   "seen": "session_2026-12-02-ramp-render-pilot/606bb76822ab97f6.json, abstractText, Results and Conclusions; only the abstract is held",
+   "text_held": "abstract",
+   "faults": [
+    {
+     "field": "quote",
+     "problem": "The quote bears only the second half of the value. The first half rests on the Conclusions ('this review outlines the critical role of the design of the built environment as a factor of disablement for MobAD users'), which are not quoted.",
+     "correct": "either quote that sentence in a row of its own, or cut the value to: boarding ramps are among the least accessible elements of public spaces"
+    },
+    {
+     "field": "subject",
+     "problem": "No gradient is spoken of; the words are about boarding ramps as such.",
+     "correct": "ramp (TERM-089), as a provision"
+    },
+    {
+     "field": "setting",
+     "problem": "Empty: a review, mostly of studies on wheelchair users in high-income countries.",
+     "correct": "public spaces; review of 48 studies, mostly of wheelchair users in high-income countries"
+    },
+    {
+     "field": "harm",
+     "problem": "These are elements the review calls barriers that harm users' health, mobility and use of public transport; the harm mark is not set.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "ok": false,
+   "seen": "session_2026-12-02-ramp-render-pilot/946588b157e4588b-full-text.txt lines 25-29 (abstract), with 4.2 and 4.2.1 on printed p.27-28",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Empty, though the load is tied to two inclines and a small group: over 2 times body weight at 6.5%, over 3 times at 12%.",
+     "correct": "seven men with a spinal cord injury pushing a manual wheelchair up inclines of 6.5% (over 2 times body weight) and 12% (over 3 times), the latter chosen to match a London bus ramp; laboratory"
+    },
+    {
+     "field": "value",
+     "problem": "'directly linked' is firmer than the source: the forces 'can be directly linked' to shoulder injury.",
+     "correct": "pushing up a ramp transfers a load of 2 to 3 times body weight through the shoulders, forces which can be directly linked to shoulder injury"
+    },
+    {
+     "field": "harm",
+     "problem": "The source ties the load to shoulder injury that could disable the user further; the harm mark is not set.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "ok": false,
+   "seen": "session_2026-12-02-ramp-render-pilot/946588b157e4588b-full-text.txt lines 31-33 (abstract)",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "value",
+     "problem": "Drops 'often'.",
+     "correct": "ramps, proposed as a solution to accessibility, often generate problems of their own"
+    },
+    {
+     "field": "subject",
+     "problem": "No gradient is spoken of; the words are about ramps as such (the interviews are about broken and noisy bus ramps as well as steep ones).",
+     "correct": "ramp (TERM-089), as a provision"
+    },
+    {
+     "field": "setting",
+     "problem": "Empty: the paper is about London public transport.",
+     "correct": "public transport in London, boarding ramps of buses; interviews with wheelchair users"
+    },
+    {
+     "field": "harm",
+     "problem": "The source says these problems affect wheelchair users' lives, confidence and social isolation; the harm mark is not set.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "ok": false,
+   "seen": "session_2026-12-02-ramp-render-pilot/ba3ec6654ee82d38-full-text.txt lines 40-46 (abstract, PDF p.1), borne out at lines 744-749 and 796-800",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The figure is the slope of park trails, not of a ramp.",
+     "correct": "path slope along its length (parameter 66)"
+    },
+    {
+     "field": "setting",
+     "problem": "Empty, though the source ties the figure to a macadam surface and to independent movement.",
+     "correct": "macadam (gravel) trails in a city park in Zagreb; independent movement of eight wheelchair users with spinal injuries"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "ok": false,
+   "seen": "session_2026-12-02-ramp-render-pilot/ba3ec6654ee82d38-full-text.txt lines 40-46 (abstract, PDF p.1), borne out at lines 744-749 and 796-800",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The figure is the slope of park trails, not of a ramp.",
+     "correct": "path slope along its length (parameter 66)"
+    },
+    {
+     "field": "setting",
+     "problem": "Empty, though the quote itself limits the figure to the gravel trails examined.",
+     "correct": "macadam (gravel) trails in a city park in Zagreb; independent movement of eight wheelchair users with spinal injuries"
+    },
+    {
+     "field": "harm",
+     "problem": "The source says wheelchair users could hardly pass; the harm mark is not set.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "ok": true,
+   "seen": "session_2026-11-20-core-work/db21e48738335d82-full-text.txt line 6771 (PDF p.53, printed p.33); rises and runs from Tables 17-18 on PDF p.51-52",
+   "text_held": "full"
+  },
+  {
+   "id": 64,
+   "ok": false,
+   "seen": "session_2026-11-20-core-work/db21e48738335d82-full-text.txt lines 2289-2315 (PDF p.24, printed p.4)",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The source gives a plain recommended slope ('a slope of … 1:16 for the 20 foot ramp'), with no 'at most'; 1:16 was also the gentlest slope Walter tried over 20 ft.",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "ok": true,
+   "seen": "session_2026-11-20-core-work/db21e48738335d82-full-text.txt PDF p.224-225 (printed p.204-205); Sioux City from PDF p.214. An observer's judgment ('appeared').",
+   "text_held": "full"
+  },
+  {
+   "id": 69,
+   "ok": false,
+   "seen": "session_2026-11-20-core-work/db21e48738335d82-full-text.txt lines 27190-27202 (PDF p.247, printed p.227); slope on p.225, place on p.207",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "quote",
+     "problem": "The quote bears only the first half of the value; that the surface gave difficulty stands in the next sentence, which is not quoted.",
+     "correct": "The ramp slopes themselves appeared to give no difficulty to the wheelchair users. However, the pebble textured surface did cause substantial problems, because of its roughness and because of some loose material on the ramp surface."
+    }
+   ]
+  },
+  {
+   "id": 368,
+   "ok": true,
+   "seen": "session_2026-12-06-acoustics-research/0c1239350d1e01db-full-text.txt lines 1126-1140 (PDF p.25, printed p.22), section 4.4",
+   "text_held": "full"
+  },
+  {
+   "id": 454,
+   "ok": false,
+   "seen": "session_2026-12-15-data-repairs-after-premise-check/b4e65ce7d75b028f-full-text.txt line 47",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The quote stands under heading 1.1, not under 1.2 (スロープの勾配の基準は車椅子ユーザー目線で), which begins further down.",
+     "correct": "法律でスロープの勾配基準は1/12（1/8）"
+    }
+   ]
+  },
+  {
+   "id": 455,
+   "ok": false,
+   "seen": "session_2026-12-15-data-repairs-after-premise-check/b4e65ce7d75b028f-full-text.txt line 48. 'where' names the parent heading 1; the nearer heading is 1.1 法律でスロープの勾配基準は1/12（1/8）.",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The source says a wheelchair user can hardly get up such a ramp alone; the harm mark is not set.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 456,
+   "ok": false,
+   "seen": "session_2026-12-15-data-repairs-after-premise-check/21d853bd858f33f6-full-text.txt lines 389-390",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words judge the mandatory building standards as a whole; the row's own note says ramps and gradient do not occur in the document.",
+     "correct": "not ramp gradient: a statement on the mandatory standards (移動等円滑化基準) as a whole, naming no measured thing"
+    },
+    {
+     "field": "harm",
+     "problem": "The source says the mandatory standards alone do not allow smooth use; the harm mark is not set.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 457,
+   "ok": true,
+   "seen": "session_2026-12-02-ramp-render-pilot/7badab959ec26264-full-text.txt, heading 'Verhouding percentage - hoogteoverbrugging - lengte'",
+   "text_held": "full"
+  },
+  {
+   "id": 458,
+   "ok": false,
+   "seen": "session_2026-12-02-ramp-render-pilot/7badab959ec26264-full-text.txt, heading 'Verhouding percentage - hoogteoverbrugging - lengte'",
+   "text_held": "full",
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The handbook asks for this itself ('moet zijn': the ramp must be gentler as the height grows); it reports no result.",
+     "correct": "claim"
+    }
+   ]
+  }
+ ]
+}

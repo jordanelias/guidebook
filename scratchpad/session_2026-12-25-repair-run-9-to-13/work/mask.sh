@@ -1,0 +1,2 @@
+# After preserve_transcripts.py and before a commit: masks addresses at a mail provider, and the argument this session typed by mistake, in the copies to be committed.
+for f in $(git ls-files -m -o --exclude-standard transcripts scratchpad; git diff --name-only origin/main -- transcripts scratchpad); do [ -f "$f" ] && sed -i -E "s/[A-Za-z0-9._%+-]+@(gmail|outlook|hotmail|yahoo)\.[a-z]+/<masked>/g; s/(EM=.\(printf '%s@%s' )'[^']*'/\1'<masked>'/g" "$f"; done

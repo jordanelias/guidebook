@@ -1,0 +1,797 @@
+{
+ "sources": {
+  "REF-00987": {
+   "title": "2010 ADA Standards for Accessible Design",
+   "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+   "saved": [
+    "retrieval-log/session_2026-09-16-research-batch-08-ramp-gradient/a2f0dc7adef43a4a.html",
+    "retrieval-log/session_2026-10-30-rest-landing-parameter/a2f0dc7adef43a4a.html",
+    "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt",
+    "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555.pdf",
+    "retrieval-log/session_2026-12-06-visual-aids-wayfinding/a2f0dc7adef43a4a.html"
+   ]
+  },
+  "REF-00988": {
+   "title": "Barrierefreie Arbeitsgestaltung – Kapitel 4.3: Rampen (Auszug aus DGUV Information 215-112 „Barrierefreie Arbeitsgestaltung – Teil 2: Grundsätzliche Anforderungen\")",
+   "url": "https://www.dguv.de/medien/barrierefrei/anforderungen/bau_gestaltung/gebaeude/rampen/kapitel4-3.pdf",
+   "saved": [
+    "retrieval-log/session_2026-09-16-research-batch-09-ramp-gradient-co1/0d5fab557e3f1959.html",
+    "retrieval-log/session_2026-09-16-research-batch-09-ramp-gradient-co1/7f53490bc8a43838.pdf",
+    "retrieval-log/session_2026-10-30-rest-landing-parameter/7f53490bc8a43838-full-text.txt",
+    "retrieval-log/session_2026-10-30-rest-landing-parameter/7f53490bc8a43838.pdf"
+   ]
+  },
+  "REF-00990": {
+   "title": "高齢者、障害者等の移動等の円滑化の促進に関する法律施行令（平成十八年政令第三百七十九号）",
+   "url": "https://laws.e-gov.go.jp/law/418CO0000000379",
+   "saved": [
+    "retrieval-log/session_2026-11-20-core-work/a4390f9b6c346623.xml",
+    "retrieval-log/session_2026-11-20-core-work/d984761fd993755a.html"
+   ]
+  },
+  "REF-00991": {
+   "title": "高齢者、障害者等が円滑に利用できるようにするために誘導すべき建築物特定施設の構造及び配置に関する基準を定める省令（平成十八年国土交通省令第百十四号）",
+   "url": "https://laws.e-gov.go.jp/law/418M60000800114",
+   "saved": [
+    "retrieval-log/session_2026-11-20-core-work/d984761fd993755a.html",
+    "retrieval-log/session_2026-11-20-core-work/f181ff86846ef53b.xml",
+    "retrieval-log/session_2026-12-02-ramp-render-pilot/f181ff86846ef53b-text-v2.txt",
+    "retrieval-log/session_2026-12-02-ramp-render-pilot/f181ff86846ef53b-text.txt"
+   ]
+  },
+  "REF-00992": {
+   "title": "The Building Regulations 2010 — Approved Document M: Access to and use of buildings, Volume 2: Buildings other than dwellings (2015 edition incorporating 2020 and 2024 amendments)",
+   "url": "https://assets.publishing.service.gov.uk/media/66f6c5eec71e42688b65ee11/ADM__V2_with_2024_amendments.pdf",
+   "saved": [
+    "retrieval-log/session_2026-09-17-research-batch-10-ramp-gradient-threshold/0e5d4dee25b341f4.pdf",
+    "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4-full-text.txt",
+    "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf",
+    "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt",
+    "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4.pdf",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0019.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0022.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0024.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0026.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0029.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0035.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0043.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0045.png",
+    "retrieval-log/session_2026-12-24-research-run-8-sweden/0e5d4dee25b341f4.p0052.png"
+   ]
+  },
+  "REF-00994": {
+   "title": "IPC Accessibility Guide, 4th edition",
+   "url": "https://www.paralympic.org/sites/default/files/2020-11/IPC%20Accessibility%20Guide%20-%204th%20edition%20-%20October%202020_0.pdf",
+   "saved": [
+    "retrieval-log/session_2026-09-17-research-batch-11-threshold-legs-bcd/b1e81d4770d19d9b.pdf",
+    "retrieval-log/session_2026-11-20-core-work/b1e81d4770d19d9b-full-text.txt",
+    "retrieval-log/session_2026-11-20-core-work/b1e81d4770d19d9b.p0000.png",
+    "retrieval-log/session_2026-12-02-ramp-render-pilot/b1e81d4770d19d9b.pdf"
+   ]
+  },
+  "REF-00995": {
+   "title": "Besluit van de Vlaamse Regering van 5 juni 2009 tot vaststelling van een gewestelijke stedenbouwkundige verordening betreffende toegankelijkheid (artikel 19, versie in werking vanaf 31/03/2011)",
+   "url": "https://codex.vlaanderen.be/portals/codex/documenten/1018282.html",
+   "saved": [
+    "retrieval-log/session_2026-09-17-research-batch-11-threshold-legs-bcd/087cbf622da7e34b.html",
+    "retrieval-log/session_2026-10-30-rest-landing-parameter/e798af6d9a90f764.html",
+    "retrieval-log/session_2026-12-02-ramp-render-pilot/e798af6d9a90f764-full-text.txt"
+   ]
+  },
+  "REF-00997": {
+   "title": "Equipment Program Clinical Considerations for Prescribers — Home Modifications: Ramps",
+   "url": "https://des.sa.gov.au/__data/assets/word_doc/0011/21044/ramps-clinical-considerations-for-prescribers.doc",
+   "saved": [
+    "retrieval-log/session_2026-09-18-research-batch-13-co2-occupational-therapy/c1d809ea9b5d625a.html",
+    "retrieval-log/session_2026-11-20-core-work/5a899db1e22d9c7c.html",
+    "retrieval-log/session_2026-11-20-core-work/e3b0c44298fc1c14.txt",
+    "retrieval-log/session_2026-11-28-research-lang-jur-first-run/ad2e3008ccfc7a15.html",
+    "retrieval-log/session_2026-11-28-research-lang-jur-first-run/e3b0c44298fc1c14.txt",
+    "retrieval-log/session_2026-12-02-ccr-ca753641-j4c63c/8c10c964060d619e.html",
+    "retrieval-log/session_2026-12-02-ccr-ca753641-j4c63c/e3b0c44298fc1c14.txt",
+    "retrieval-log/session_2026-12-02-ramp-render-pilot/ca5c8eae63819aa9.html",
+    "retrieval-log/session_2026-12-02-ramp-render-pilot/e3b0c44298fc1c14.txt"
+   ]
+  },
+  "REF-00998": {
+   "title": "FAQ: Environmental and Home Modifications",
+   "url": "https://otaus.com.au/resources/faq-environmental-and-home-modifications",
+   "saved": [
+    "retrieval-log/session_2026-09-18-research-batch-14-co2-professional-bodies/194fe960e4e5247b.html",
+    "retrieval-log/session_2026-12-02-ccr-ca753641-j4c63c/ba976114c5d4a1c9.html",
+    "retrieval-log/session_2026-12-02-ramp-render-pilot/194fe960e4e5247b-full-text.txt"
+   ]
+  },
+  "REF-00999": {
+   "title": "Ramps remain a barrier to safe wheelchair user transit bus ingress/egress",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32364033/",
+   "saved": [
+    "retrieval-log/session_2026-11-20-core-work/b72f6f989da0805f.json",
+    "retrieval-log/session_2026-11-20-core-work/c251d2f22a303a84.html"
+   ]
+  },
+  "REF-00977": {
+   "title": "Disabled-by-design: effects of inaccessible urban public spaces on users of mobility assistive devices - a systematic review",
+   "url": "https://doi.org/10.1080/17483107.2022.2111723",
+   "saved": [
+    "retrieval-log/session_2026-09-18-research-batch-16-backward-mining-t2-anchors/97df3e4bd28d57e0.json",
+    "retrieval-log/session_2026-12-02-ramp-render-pilot/606bb76822ab97f6.json"
+   ]
+  },
+  "REF-01000": {
+   "title": "The Effect of Transport Accessibility on the Social Inclusion of Wheelchair Users: A Mixed Method Analysis",
+   "url": "https://doi.org/10.17645/si.v4i3.484",
+   "saved": [
+    "retrieval-log/session_2026-12-02-ramp-render-pilot/946588b157e4588b-full-text.txt",
+    "retrieval-log/session_2026-12-02-ramp-render-pilot/946588b157e4588b.pdf"
+   ]
+  },
+  "REF-01001": {
+   "title": "Accessibility of Urban Forests and Parks for People with Disabilities in Wheelchairs, Considering the Surface and Longitudinal Slope of the Trails",
+   "url": "https://doi.org/10.3390/su15107741",
+   "saved": [
+    "retrieval-log/session_2026-09-18-research-batch-15-t2-synthesis-threshold/ba3ec6654ee82d38.pdf",
+    "retrieval-log/session_2026-12-02-ramp-render-pilot/ba3ec6654ee82d38-full-text.txt"
+   ]
+  },
+  "REF-01008": {
+   "title": "Provisions for Elderly and Handicapped Pedestrians. Volume 3: The Development and Evaluation of Countermeasures",
+   "url": "https://archive.org/details/provisionsforeld00temp_0",
+   "saved": [
+    "retrieval-log/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa/75c991f61483c1ac.json",
+    "retrieval-log/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa/db21e48738335d82.p0002.png",
+    "retrieval-log/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa/db21e48738335d82.p0023.png",
+    "retrieval-log/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa/db21e48738335d82.p0024.png",
+    "retrieval-log/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa/db21e48738335d82.p0028.png",
+    "retrieval-log/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa/db21e48738335d82.p0036.png",
+    "retrieval-log/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa/db21e48738335d82.p0223.png",
+    "retrieval-log/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa/db21e48738335d82.p0224.png",
+    "retrieval-log/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa/db21e48738335d82.p0246.png",
+    "retrieval-log/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa/db21e48738335d82.p0318.png",
+    "retrieval-log/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa/db21e48738335d82.pdf",
+    "retrieval-log/session_2026-11-20-core-work/db21e48738335d82-full-text.txt"
+   ]
+  },
+  "REF-01060": {
+   "title": "Établir des normes relatives à l’acoustique de l’environnement bâti : Rapport de recherche final",
+   "url": "https://carleton.scholaris.ca/bitstreams/5ce2e5dc-35f1-4ce5-a8ff-17db360605ac/download",
+   "saved": [
+    "retrieval-log/session_2026-12-06-acoustics-research/0c1239350d1e01db-full-text.txt",
+    "retrieval-log/session_2026-12-06-acoustics-research/0c1239350d1e01db.pdf",
+    "retrieval-log/session_2026-12-24-research-run-5-topics-fr/0586594ffd9df6c5.json",
+    "retrieval-log/session_2026-12-24-research-run-5-topics-fr/0c1239350d1e01db-full-text.txt",
+    "retrieval-log/session_2026-12-24-research-run-5-topics-fr/34424451dabeb9e3.json"
+   ]
+  },
+  "REF-00989": {
+   "title": "車椅子の勾配基準は法律で決まってる！スロープがあれば大丈夫と思ってませんか？",
+   "url": "https://welserch.com/disability/wheelchair/wheelchair-koubai",
+   "saved": [
+    "retrieval-log/session_2026-09-16-research-batch-09-ramp-gradient-co1/b4e65ce7d75b028f.html",
+    "retrieval-log/session_2026-09-16-research-batch-09-ramp-gradient-co1/b7cfaf2ec1c3c4d2.html",
+    "retrieval-log/session_2026-12-15-data-repairs-after-premise-check/b4e65ce7d75b028f-full-text.txt"
+   ]
+  },
+  "REF-00993": {
+   "title": "【バリアフリー】DPI日本会議 総括所見の分析と行動計画②",
+   "url": "https://dpi-japan.org/blog/workinggroup/traffic/barrier-free-crpd/",
+   "saved": [
+    "retrieval-log/session_2026-09-17-research-batch-10-ramp-gradient-threshold/21d853bd858f33f6.html",
+    "retrieval-log/session_2026-12-15-data-repairs-after-premise-check/21d853bd858f33f6-full-text.txt"
+   ]
+  },
+  "REF-00996": {
+   "title": "Handboek Toegankelijkheid Publieke Gebouwen — Niveauverschillen: Helling",
+   "url": "https://www.toegankelijkgebouw.be/Handboek/Niveauverschillen/Helling/tabid/256/Default.aspx",
+   "saved": [
+    "retrieval-log/session_2026-09-16-research-batch-09-ramp-gradient-co1/c77657c644bd1fac.html",
+    "retrieval-log/session_2026-09-17-research-batch-12-acceptability-criterion/e36b9695b8efeaf1.html",
+    "retrieval-log/session_2026-10-30-rest-landing-parameter/7badab959ec26264.html",
+    "retrieval-log/session_2026-12-02-ramp-render-pilot/7badab959ec26264-full-text.txt"
+   ]
+  }
+ },
+ "rows": [
+  {
+   "id": 17,
+   "ref": "REF-00987",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:12",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "where": "405.2",
+   "quote": "Ramp runs shall have a running slope not steeper than 1:12.",
+   "groups": [
+    "MOB (carried): None",
+    "d465 (context): running slope not steeper than 1:12",
+    "A-EFFORT (context): running slope not steeper than 1:12"
+   ],
+   "relations": [
+    {
+     "relation": "exceeds",
+     "to_extraction_id": null,
+     "to_label": "1:12",
+     "to_kind": "standard"
+    }
+   ],
+   "notes": "THE MAXIMUM, NOT A RECOMMENDED VALUE, and the code says so itself in its own advisory (see the sibling finding extraction). Stored as the source states it — a rise:run ratio, not degrees — because converting would write a value the source does not state. 1:12 = 4.76 deg for reconciliation against the degree-denominated research rows; that conversion is NOT stored. root_type=committee_assertion and measurement_paradigm=stated_unmeasured: a standard asserts, it does not measure. T6, the regulatory stratum, walled off from full-strength anchoring per CLAUDE.md section 6. || 2026-09-17 comparator SET NULL -> <= (RECORDING WHAT THE SOURCE ALREADY SAYS, not changing a judgment. The row carried NO comparator while its own verified claim_text reads \"Ramp runs shall have a running slope not steeper than 1:12\" — unambiguously a ceiling, and every other governing row for this parameter carries <=. "
+  },
+  {
+   "id": 18,
+   "ref": "REF-00987",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "least possible running slope",
+   "role": "finding",
+   "where": "Advisory 405.2",
+   "quote": "To accommodate the widest range of users, provide ramps with the least possible running slope",
+   "groups": [
+    "MOB (carried): None",
+    "d465 (context): To accommodate the widest range of users",
+    "A-EFFORT (context): To accommodate the widest range of users"
+   ],
+   "relations": [
+    {
+     "relation": "condition_on",
+     "to_extraction_id": 17,
+     "to_label": null,
+     "to_kind": null
+    }
+   ],
+   "notes": "THE CODE ITSELF SAYS ITS MAXIMUM IS NOT THE TARGET. This is the standard's own advisory to 405.2, and it points the same direction the dose-response research measures: less slope accommodates more users. It is the reason 1:12 must not be read as a recommended gradient."
+  },
+  {
+   "id": 19,
+   "ref": "REF-00988",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "6",
+   "unit": "%",
+   "comparator": "<=",
+   "role": "claim",
+   "where": "Kapitel 4.3, Anforderungen an Rampen",
+   "quote": "Rampenläufe dürfen maximal eine Neigung von 6 % aufweisen; dies wird auch von Fußgängern als angenehm empfunden.",
+   "english": "Ramp flights may have a gradient of at most 6%; this is also felt to be comfortable by pedestrians.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "GERMAN CEILING IS MATERIALLY SHALLOWER THAN THE ADA CEILING ALREADY IN THIS CORPUS: 6% against REF-00987 1:12 (8.33%). Both are committee assertions in the regulatory stratum, neither anchors at full strength (CLAUDE.md §6), and they disagree by about a factor of 1.4 on the same parameter. relation=none is literal, not a default: the document states 6% absolutely and names no reference for it. It lists ArbStättV, ASR V 3a.2, Landesbauordnungen and DIN 18040-1 as Weiterfuehrende Informationen but attributes the figure to none of them, so nothing is guessed at DIN. [VERBATIM-EXEMPT: The persisted artefact is a FlateDecode-compressed PDF (874,252 bytes, sha256 7f53490bc8a43838...), so no substring of its rendered text occurs in its bytes. Read off sheet 2 of that exact artefact via pypdf and reproduced character for character. The DGUV HTML surface was retrieved specifically to obtain a byt"
+  },
+  {
+   "id": 22,
+   "ref": "REF-00990",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:12",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "where": "第十九条第二項第四号ロ（移動等円滑化経路を構成する傾斜路）",
+   "quote": "勾配は、十二分の一を超えないこと。",
+   "english": "The gradient shall not exceed 1/12.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "THE MANDATORY JAPANESE CEILING, and the instrument that actually carries it. Cabinet Order 379/2006 is the 建築物移動等円滑化基準, the binding minimum. The identical sentence appears twice in Art.19(2) — item (iv)ro for ramps on an accessible route replacing or beside stairs, and item (vii)ni(2) for ramps on 敷地内の通路 — so ONE extraction is filed, because it is one figure stated twice and not two figures. Numerically identical to REF-00987 (ADA 1:12) from a wholly separate legal lineage, so this is convergence, not the convergence-by-descent the plan flagged for CA/US. relation=none is literal: the Order names no reference and states no warrant for 1/12. Stored as the source states it, a fraction; 1:12 = 8.33 percent = 4.76 degrees for reconciliation against the degree-denominated research rows, and that conversion is NOT stored."
+  },
+  {
+   "id": 23,
+   "ref": "REF-00990",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:8",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "condition",
+   "where": "第十九条第二項第四号ロただし書（移動等円滑化経路を構成する傾斜路）",
+   "quote": "ただし、高さが十六センチメートル以下のものにあっては、八分の一を超えないこと。",
+   "english": "However, for one with a height of 16 centimetres or less, it shall not exceed 1/8.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "relations": [
+    {
+     "relation": "condition_on",
+     "to_extraction_id": 22,
+     "to_label": null,
+     "to_kind": null
+    }
+   ],
+   "notes": "A RELAXATION, NOT A SECOND CEILING — filed as `condition` so the determination engine does not gather it as a governing claim. 1:8 (12.5 percent) applies ONLY where the rise is 16 cm or less, and it is materially steeper than every other figure in this corpus including the German 6 percent. It is the shape the owner statement of 2026-09-16 warns about: a short rise buys a steeper gradient, which is a trade the code permits and the dose-response evidence does not endorse. Recording it as a condition keeps both facts — the permission is real, and it is not what the jurisdiction requires of ramps generally."
+  },
+  {
+   "id": 24,
+   "ref": "REF-00991",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:15",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "where": "第十一条第一項第六号ロ（敷地内の通路の傾斜路）",
+   "quote": "勾配は、十五分の一を超えないこと。",
+   "english": "The gradient shall not exceed 1/15.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "THE FIGURE THE CORPUS HELD SECOND-HAND AND MISATTRIBUTED. REF-00989 (Co-1) attributes 1/15 to the Barrier-Free Law as the OUTDOOR figure. It is not in that law: 十五分の一 occurs ZERO times in Cabinet Order 379/2006. It is here, in MLIT Ordinance 114/2006 — the 誘導基準, the ENHANCED standard a building meets voluntarily to be certified, not the mandatory minimum. The domain is roughly what REF-00989 says (敷地内の通路, paths within the site, typically outdoors) but the legal force is not: nothing requires 1/15 of anyone. So the three figures REF-00989 presents as one law are two instruments at two different strengths. This matters beyond bookkeeping — a reader taking the Co-1 source at face value believes Japan requires 1/15 outdoors, and a determination built on that would overstate the regulatory floor. relation=none: the Ordinance states 1/15 absolutely and names no warrant for it."
+  },
+  {
+   "id": 25,
+   "ref": "REF-00992",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:20",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "where": "Section 1, para 1.26(b)-(c), Table 1",
+   "quote": "Table 1 Limits for ramp gradients Going of a flight Maximum gradient Maximum rise 10m 1:20 500mm 5m 1:15 333mm 2m 1:12 166mm",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "THE GOVERNING UK FIGURE IS 1:20, NOT 1:12, AND THE DIFFERENCE IS STRUCTURAL. AD M does not state a single ceiling: it conditions gradient on the GOING of the flight. 1:12 is permitted only for a 2 m going, which buys 166 mm of rise; a full 10 m flight is capped at 1:20. Filed at 1:20 because that is the limit for the longest flight the table admits and therefore the governing value for a ramp of any length; the 1:12 and 1:15 rows are filed as conditions. THIS BREAKS NUMERIC COMPARISON ACROSS THE CORPUS: REF-00987 (ADA) and REF-00990 (JP) both state a flat 1:12 with no length term in the same clause, so a table reading 1:12 = 1:12 = 1:12 across US/JP/GB would be false three ways. relation=none: AD M states Table 1 on its own authority. It cites BS 8300 in its standards list but attributes no figure in Table 1 to it, so nothing is inferred about BS 8300 from here — which is what Leg B row "
+  },
+  {
+   "id": 26,
+   "ref": "REF-00992",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:12",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "finding",
+   "where": "Section 1, Table 1, row: going 2m",
+   "quote": "Table 1 Limits for ramp gradients Going of a flight Maximum gradient Maximum rise 10m 1:20 500mm 5m 1:15 333mm 2m 1:12 166mm",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "FILED AS finding, NOT condition, AND THE REASON IS MECHANICAL. extraction_relations_integrity holds that a condition qualifying nothing is not a condition: it must be the target of an edge or the source of a condition_on edge. No edge from or to any AD M row can exist, because _write_relation_edge requires --quote with NO exemption (unlike --claim-text) and REF-00992 is a FlateDecode-compressed PDF whose rendered text is not a substring of its bytes under any normalisation. The batch-10 plan predicted this casualty for AD M by name. finding is accurate rather than a demotion of convenience — like extraction 18, the ADA advisory, it records something the source states that is NOT its governing ceiling — and it preserves the protection condition was chosen for, since gather_sources takes claim and derived only. THE UK 1:12 IS NOT THE US OR JAPANESE 1:12. It is admissible only for a going o"
+  },
+  {
+   "id": 28,
+   "ref": "REF-00994",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:20",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "where": "Section 2.1 Key Measurement Reference Table, p.27 (Pathways and circulation areas / Ramps)",
+   "quote": "Ramps Slope 1:20 (5%) min. grade best practice 1:14 (7.14%) min. grade for height up to 3000mm 1:50 (2%) maximum cross slope",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "THE FIGURE THAT MAKES THE CO-1 COMPLAINT QUANTITATIVE. REF-00993 (DPI Japan) holds that Japan mandatory standard is LOW compared with the IPC Accessibility Guide. This is that guide, and the gap is now measurable rather than rhetorical: IPC best practice is 1:20 (5%) where the Japanese mandatory ceiling (REF-00990) and the ADA (REF-00987) both sit at 1:12 (8.33%) — a factor of 1.67 on the same parameter. The guide qualifies 1:20 as the MAX grade for ramps serving primary entrances, busy facilities, long or crowded walkways, or covering more than 3000mm of height; 1:14 (7.14%) is acceptable only for secondary or ancillary facilities. GENUINE CONVERGENCE, UNLIKE THE 1:12 CASE: 1:20 is exactly AD M (REF-00992) limit for a 10 m flight, reached by a different body for a different purpose — which is what convergence looks like when it is real, against the three-way false 1:12 agreement batch 1"
+  },
+  {
+   "id": 29,
+   "ref": "REF-00994",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:14",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "finding",
+   "where": "Section 2.1 Key Measurement Reference Table, p.27 — secondary/ancillary facilities",
+   "quote": "Ramps Slope 1:20 (5%) min. grade best practice 1:14 (7.14%) min. grade for height up to 3000mm 1:50 (2%) maximum cross slope",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "THE IPC CONCESSION, AND IT IS STILL SHALLOWER THAN EVERY CODE IN THIS CORPUS. 1:14 (7.14%) is what the guide accepts for SECONDARY OR ANCILLARY facilities only, and for height up to 3000mm — not for primary entrances or busy routes, which stay at 1:20. Even this relaxed figure is shallower than the ADA and Japanese mandatory 1:12 (8.33%) and than the UK 1:12-at-2m, so the corpus now holds an international body treating as a grudging exception a gradient that three jurisdictions treat as their legal maximum. Filed figure_role=finding rather than condition, for the same mechanical reason as the AD M row: an extraction_relations edge needs --quote with no exemption, and a compressed PDF can carry none, so a condition here would qualify nothing and fail extraction_relations_integrity. finding keeps it out of gather_sources, which is correct — it is not the governing IPC figure. [VERBATIM-EXE"
+  },
+  {
+   "id": 30,
+   "ref": "REF-00995",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "5",
+   "unit": "%",
+   "comparator": "<=",
+   "role": "claim",
+   "where": "Artikel 19 §1, 4°",
+   "quote": "vijf procent bij niveauverschillen van 50 cm of groter",
+   "english": "five per cent for level differences of 50 cm or greater",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "A THIRD RULE SHAPE, AND THE THIRD INDEPENDENT ARRIVAL AT 5%. Flanders conditions gradient on the HEIGHT DIFFERENCE BRIDGED (niveauverschil), and the decree own explanatory memorandum says so in as many words: dit is een volledig ander vertrekpunt dan in het koninklijk besluit van 1977, dat maximale hellingspercentages vastlegde in functie van de LENGTE van de helling. So the corpus now holds three structurally different rules — US/JP a flat ceiling with no length or height term, GB conditioned on the GOING of a flight, BE-VL conditioned on the RISE — and they cannot be compared as bare numbers. Filed at 5% because that is the band for niveauverschillen van 50 cm of groter, i.e. any ramp of real height, and therefore the governing value. THAT FIGURE IS 1:20. It equals IPC best practice (REF-00994) and AD M limit for a 10 m flight (REF-00992), reached by a regional planning regulator, a sp"
+  },
+  {
+   "id": 33,
+   "ref": "REF-00997",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "the prescriber must assess whether this client can propel over the recommended gradient; some require gentler",
+   "role": "finding",
+   "setting": "home environment (domiciliary equipment prescription)",
+   "where": "Ramp gradient",
+   "quote": "Assess the client’s/carer’s ability to propel the wheelchair over this gradient as some clients may require a less steep gradient.",
+   "groups": [
+    "MOB (carried): None",
+    "A-EFFORT (carried): None"
+   ],
+   "notes": "THE SECOND CRITERION-OF-ACCEPTABILITY STATEMENT IN THE CORPUS, AND THE FIRST PLACING THE DUTY ON A NAMED CLINICIAN. REF-00996 (Flemish handbook) states the criterion as a design principle -- physical feasibility for the independently self-propelling wheelchair user is the starting point. This states it as an OPERATIONAL DUTY: the tabulated gradient is a default and the prescriber must test it against this client. It names no number, so it is a finding and reaches a determination only through the proxy branch (086). SECOND LENS DELIBERATE: A-EFFORT (\"cost little energy... rest points\", absorbing fatigue, pain, cardiac/respiratory) is what an ability-to-propel assessment is about, and every other parameter-3 extraction carries identity_code MOB and nothing else. R4 asks for the combinatorial dimension; this is one honest step, not a backfill of the other 22 rows. VERBATIM NOTE: claim_text "
+  },
+  {
+   "id": 34,
+   "ref": "REF-00997",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:14",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "claim",
+   "setting": "home environment (domiciliary equipment prescription)",
+   "where": "Ramp gradient",
+   "quote": "For long ramps with rise >190mm, the recommended gradient is 1:14.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "COMPARATOR IS <=, NOT A POINT, AND THE SOURCE WARRANTS IT. The sentence carries no comparator of its own; read as a POINT it would contribute a floor as well as a ceiling and produce exactly the incoherent interval assess_cell now refuses (the REF-00987 defect). Two sentences in the same document make <= honest: 'some clients may require a less steep gradient' (gentler is expressly in scope) and 'wherever possible, any ramp complies with AS 1428.1' (the figure is a compliance ceiling). CONTEXT, RECORDED HERE BECAUSE IT IS NOT AN EDGE. The document opens \"Refer to the Australian Standard for Design for Access and Mobility (AS 1428.1) section on walkways, ramps and landings\" and says \"wherever possible, any ramp complies with AS 1428.1\", adding that where space or a client disability-related need prevents compliance \"the clinical reasoning for this should be thoroughly documented by the pr"
+  },
+  {
+   "id": 35,
+   "ref": "REF-00997",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:8",
+   "unit": "rise:run ratio",
+   "comparator": "<=",
+   "role": "finding",
+   "setting": "home environment (domiciliary equipment prescription)",
+   "where": "Ramp gradient",
+   "quote": "For step ramps with rise <190mm, the recommended gradient is 1:8.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "FIGURE_ROLE IS finding, FOLLOWING REF-00992 EXTRACTION 26 AND REF-00994 EXTRACTION 29 -- NOT condition. The first pass filed this as a condition by analogy to REF-00990 extraction 23, the Japanese 8-fold proviso, and that analogy was wrong twice over. Substantively: 00990's row is a ただし書 proviso EXCEPTING a stated ceiling, whereas these two sentences are PARALLEL BRANCHES of one rule split at a rise threshold, which is the shape Approved Document M's gradient table and the IPC's two grades already have -- and both of those are filed finding, with no edges. Procedurally: extraction_relations_integrity requires a condition to qualify a row, relate-extraction requires a --quote, and the quote byte-check cannot read this CP1252 artefact, so a condition here was unwritable-with-edge and failed the blocking check. The precedent and the toolchain point the same way, and the precedent is the rea"
+  },
+  {
+   "id": 36,
+   "ref": "REF-00998",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "AS 1428.1 does not apply to private dwellings; it governs Class 2-9 buildings",
+   "role": "finding",
+   "setting": "private dwellings (Class 1 and 2)",
+   "where": "How should AS1428.1 be applied?",
+   "quote": "AS 1428.1:2021 provides the minimum design requirements for building work to enable access for people with disabilities in Class 2-9 buildings. As such, it does not apply to Class 1 and 2 buildings, which are single dwellings (like houses) and those with multiple units (like apartments), respectively.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "THIS QUALIFIES THE THRESHOLD REF-00997 APPLIES, AND IT IS WHY THIS PAGE WAS ADMITTED AT ALL. REF-00997 (SA prescriber guidance) recommends 1:14 and 1:8 for ramps at private homes and grounds those figures in AS 1428.1. The Australian professional body states that AS 1428.1 DOES NOT APPLY to Class 1 and 2 buildings -- houses and apartments. So the figure governing home ramps in that document is borrowed from a standard that formally excludes homes. REF-00997 half-acknowledges this in its own words (\"As ramps are generally on the outside of a building, even a ramp at a private home is likely to be accessed by members of the public at times\"), which is a rationale for borrowing it, not a claim that it applies. Recorded as a finding, not a claim: it states no gradient and supplies no value. It reaches a determination only through the proxy branch (086), and REF-00998 is T5 so it is not an an"
+  },
+  {
+   "id": 37,
+   "ref": "REF-00999",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "ADA-compliant ramp slopes remain the primary factor in incidents and difficulty; compliance does not deliver usability",
+   "role": "finding",
+   "where": "Abstract, Conclusion",
+   "quote": "Despite ADA guidelines, steep ramps remain the primary factor contributing to incidents and difficulty when using ramps to access transit buses.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "relations": [
+    {
+     "relation": "insufficient",
+     "to_extraction_id": null,
+     "to_label": "ADA guidelines",
+     "to_kind": "standard"
+    }
+   ],
+   "notes": "R7 code-insufficiency finding and the FIRST row in the corpus to use the insufficient relation: the vocabulary existed and the 2026-09-13 owner ruling made such findings first-class evidence, yet no extraction had expressed one. The referent ADA 2010 is held as REF-00987; to_label carries the words the source itself uses, per the named-referent check. Supplies NO value -- it says the code-permitted gradient is not sufficient, not what it should be."
+  },
+  {
+   "id": 38,
+   "ref": "REF-00999",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "over 60% of wheelchair users who had a ramp incident identified steep ramp slope as the contributing factor; 22% of those with an incident were injured or had wheelchair damage",
+   "role": "finding",
+   "where": "Abstract, Results",
+   "quote": "Of those who had an incident, 22% were injured or had damage to their wheelchair. Over 60% of those who had an incident identified steep ramp slope as being the contributing factor.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "relations": [
+    {
+     "relation": "audited_against",
+     "to_extraction_id": null,
+     "to_label": "incident",
+     "to_kind": "own_sample"
+    }
+   ],
+   "notes": "R7 HARM evidence, first-class per the contract. Survey of 384 wheelchair users; 78% had at least one ramp incident in three years (that figure is stated in a separate sentence and is therefore NOT carried in claimed_value here -- the verbatim guard refused an earlier attempt that mixed figures from two sentences, which is the correct behaviour). Steep slope is the user-attributed cause, which is the half a biomechanics study cannot supply."
+  },
+  {
+   "id": 39,
+   "ref": "REF-00977",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "the design of the built environment is itself a factor of disablement; boarding ramps are among the least accessible elements of public space",
+   "role": "finding",
+   "where": "Abstract, Results and Conclusions",
+   "quote": "Pathway characteristics, boarding ramps, entrance features, confined spaces, and service surfaces were deemed to be the least accessible elements.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "relations": [
+    {
+     "relation": "audited_against",
+     "to_extraction_id": null,
+     "to_label": "least accessible elements",
+     "to_kind": "prior_source"
+    }
+   ],
+   "notes": "T2 SYNTHESIS, 48 peer-reviewed studies appraised with the Mixed Methods Appraisal Tool. Filed claim_type=framework because the contribution is an ARGUMENT about causation -- the built environment as a cause of disablement -- rather than a measured quantity. This is the kind of evidence the owner directive of 2026-09-18 requires be captured: highly relevant to ramps, states no value, and carries the reasoning. Its conclusion names the critical role of the design of the built environment as a factor of disablement for MobAD users."
+  },
+  {
+   "id": 40,
+   "ref": "REF-01000",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "ramp ascent transfers a load of 2 to 3 times body weight through the shoulders, directly linked to shoulder injury",
+   "role": "finding",
+   "where": "Abstract",
+   "quote": "push forces which resulted in a load of 2 to 3 times body weight being transferred through people’s shoulders, forces which can be directly linked to shoulder injury",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "relations": [
+    {
+     "relation": "audited_against",
+     "to_extraction_id": null,
+     "to_label": "push forces",
+     "to_kind": "own_sample"
+    }
+   ],
+   "notes": "WHEELCHAIR BIOMECHANICS EVIDENCE ARRIVING FROM A RAMP SEARCH, logged in its own right per the owner directive of 2026-09-18 rather than discarded as context. The harm is iatrogenic to the accommodation: the ramp is the thing being ascended, and the load it imposes can further disable the user by injuring the shoulders they propel with."
+  },
+  {
+   "id": 41,
+   "ref": "REF-01000",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "ramps provided as an accessibility solution generate problems of their own",
+   "role": "finding",
+   "where": "Abstract",
+   "quote": "proposed ‘solutions’ to accessibility, such as ramps, often generate problems of their own",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "relations": [
+    {
+     "relation": "insufficient",
+     "to_extraction_id": null,
+     "to_label": "solutions",
+     "to_kind": "unnamed"
+    }
+   ],
+   "notes": "THE ARGUMENT, not a measurement. A mitigation that creates a second impairment pathway is not a partial success but a design failure, and this is the corpus first row stating that as a thesis rather than as an incidental observation. The referent is deliberately unnamed: the paper indicts accessibility solutions as a class, not one named standard. Mixed-methods paper; the companion row (extraction 40) carries its quantified shoulder-load finding. Second use of the insufficient relation."
+  },
+  {
+   "id": 42,
+   "ref": "REF-01001",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "5.50",
+   "unit": "%",
+   "comparator": ">",
+   "role": "finding",
+   "where": "Abstract (Crossref-deposited)",
+   "quote": "The results indicate that a slope of 5.50% was the tipping point, after which all respondents experienced some uncertainty.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "relations": [
+    {
+     "relation": "audited_against",
+     "to_extraction_id": null,
+     "to_label": "respondents",
+     "to_kind": "own_sample"
+    }
+   ],
+   "notes": "DERIVED FROM MEASUREMENT, NOT RESTATED FROM A CODE -- the distinction that matters for parameter 3, whose determination is a PROXY precisely because every governing claim it holds is regulatory. Eight wheelchair-using subjects over six gravel trails, instrumented with GNSS/geodetic survey and heart-rate telemetry. Filed as finding rather than claim: a tipping point above which uncertainty begins is not a stated design ceiling. extraction_method=skim and status=preliminary because MDPI is Akamai-blocked and this rests on the Crossref-deposited abstract; the full text must be read before this is promoted or cited. || 2026-09-18 extraction_method SET skim -> full-read (Full text retrieved 2026-09-18 via the MDPI CDN host (mdpi-res.com) after www.mdpi.com returned Akamai 403 to the DOI, the versioned PDF URL and WebFetch; artefact persisted, ref_id-scoped. The VALUE IS UNCHANGED and is now c"
+  },
+  {
+   "id": 43,
+   "ref": "REF-01001",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "9.01",
+   "unit": "%",
+   "comparator": ">",
+   "role": "finding",
+   "where": "Abstract (Crossref-deposited)",
+   "quote": "In addition, a gradient of more than 9.01% was almost impassable for people in wheelchairs, with respect to the gravel trails examined in this study.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "relations": [
+    {
+     "relation": "audited_against",
+     "to_extraction_id": null,
+     "to_label": "gravel trails",
+     "to_kind": "own_sample"
+    }
+   ],
+   "notes": "The impassability bound from the same study. CONDITIONED ON SURFACE, which no other row in this corpus is: the source scopes it explicitly to the gravel trails examined, so it must NOT be read as a bound for a bound/paved ramp. Note the direction of the evidence against the codes: 9.01% is GENTLER than the 1:8 (12.5%) that Japanese law and SA prescriber guidance both permit as a small-rise exception, and 5.50% sits just above the 5% ceiling that specification 7 currently determines. || 2026-09-18 extraction_method SET skim -> full-read (Full text retrieved 2026-09-18 via the MDPI CDN host (mdpi-res.com) after www.mdpi.com returned Akamai 403 to the DOI, the versioned PDF URL and WebFetch; artefact persisted, ref_id-scoped. The VALUE IS UNCHANGED and is now confirmed in the Results rather than the abstract, in a stronger form: 'the maximum longitudinal slope for Category 1 trails allowing"
+  },
+  {
+   "id": 63,
+   "ref": "REF-01008",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "a steeper gradient is acceptable over a shorter rise and run",
+   "role": "finding",
+   "setting": "curb ramps, rises 3-9 in, runs 2-10 ft",
+   "where": "A Study of Short Ramps -- Conclusions (after Table 19)",
+   "quote": "Secondly, it is clear that steeper ramps are acceptable if they are short.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "The conclusion Table 20 is built on, and the fourth independent statement of length-conditioning on parameter 3 in this corpus: REF-01002's 7 percent up to 20 ft, REF-01003's short-distance acceptability, REF-00996's mechanism (the greater the rise, the gentler the ramp, because the effort is sustained longer), and this. It is what a single maximum gradient without a length or rise cannot express, and it is why the 1:12 rows in this corpus do not contradict each other. || 2026-09-25 extraction_status CONFIRMED verified (WITHDRAWN (independent adversarial pass, finding #8): 'the fourth independent statement of length-conditioning on parameter 3 in this corpus'. The count was typed by hand and took two sources as support whose bearing open records call unknown. Listed honestly instead of counted: MEASURED on ramps -- REF-01008 alone, curb ramps with rises of 3-9 in (this row, 65, 66); STAT"
+  },
+  {
+   "id": 64,
+   "ref": "REF-01008",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "1:16",
+   "unit": "ratio",
+   "comparator": "<=",
+   "role": "finding",
+   "setting": "20 ft (6.1 m) indoor laboratory ramp; self-propelled wheelchairs (Walter 1971, reported at second hand)",
+   "where": "A Study of Short Ramps -- Previous Studies (Walter, reference 3)",
+   "quote": "Gradients that were rated by a high percentage of the subjects to be 'easy' or 'comfortable' were recommended—for self-propelled wheelchairs, a slope of 1:9 for the 10 foot (3.05 m) ramp, and 1:16 for the 20 foot (6.1 m) ramp",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "WALTER'S RAMP AT SECOND HAND, FROM A SECOND INDEPENDENT READER. As printed: an adjustable indoor laboratory ramp, 20 ft at 1:8.6 to 1:16 and 10 ft at 1:5.5 to 1:10, rated on a four-point scale (easy, comfortable, difficult, impossible); recommended for SELF-PROPELLED wheelchairs 1:9 over 10 ft and 1:16 over 20 ft; for ASSISTANT-PROPELLED 1:9 over 10 ft and 1:12 over 20 ft. The page prints '10 foot (6.1 m)' in the assistant-propelled clause -- a unit slip in the source (10 ft is 3.05 m), recorded as printed. WHAT IT CORROBORATES: REF-01005 (extraction 54) reports that Walter and Steinfeld both found 1:16 over 20 ft accessible. Templer, writing independently, gives the same 1:16-over-20-ft figure for Walter. That corroborates the REPORT OF Walter by a second reader; it does NOT make Walter a second root, and v_value_independence must still count Walter once, and only when Walter itself is "
+  },
+  {
+   "id": 68,
+   "ref": "REF-01008",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "no difficulty with the slope, in either direction",
+   "role": "finding",
+   "setting": "field-built single conventional curb ramp, slope approximately 1 in 12 (8.33 percent), with a lip of about 1/4 in at the street; Sioux City, Iowa; wheelchair users in the special-group evaluation",
+   "where": "Part II, Countermeasure No. 8 (Single Conventional Ramp) -- Evaluation Results; Wheelchair Group",
+   "quote": "Eleven test subjects used the ramp to enter and leave the street. None appeared to have difficulty with the slope of the ramp, in either direction.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "FIELD DATA THE BATCH-20 ADMISSION LEFT OUT (independent adversarial pass, finding #20). REF-01008 is not only a laboratory study: Part II built countermeasures in real cities and had special groups use them. At a single conventional curb ramp in Sioux City with 'a slope of approximately 1 in 12 (8.33 percent)', eleven wheelchair users used it in both directions and 'None appeared to have difficulty with the slope of the ramp'. WHAT LIMITS IT: the judgment is an observer's ('appeared'); the curb height and run are not given in this passage; the chair types are not given. WHAT ELSE THE SAME TEST FOUND: a construction lip of about a quarter inch 'caused difficulty to three of the 11 subjects'; one subject chose not to use the ramp at all; on 14 of 20 entries into the street the wheelchair users' path took them beyond the limits of the crosswalk, which the report attributes to the speed gain"
+  },
+  {
+   "id": 69,
+   "ref": "REF-01008",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "the slopes gave no difficulty; the surface did",
+   "role": "finding",
+   "setting": "field-built double conventional curb ramps 'sloped, at a 1:12 ratio (8.33 percent)', exposed pebble-aggregate surface; Baltimore, Maryland, beside a community and recreation center for the elderly",
+   "where": "Part II, Countermeasure No. 9 (Double Conventional Ramp) -- Evaluation Results; Wheelchair Group; Table 124",
+   "quote": "The ramp slopes themselves appeared to give no difficulty to the wheelchair users.",
+   "groups": [
+    "MOB (carried): None"
+   ],
+   "notes": "FIELD DATA, SECOND SITE (independent adversarial pass, finding #20). Table 124 gives each of thirteen wheelchair users' difficulty factor entering and leaving the street by each ramp; the four means are 2.08 to 2.84, on the four-point scale the report defines for its wheelchair evaluations (1 'equivalent to maneuvering a level surface with no perceptible change in speed', 4 'could negotiate only with the greatest difficulty, if at all'). The report attributes the difficulty to the SURFACE, not the slope: 'the pebble textured surface did cause substantial problems, because of its roughness and because of some loose material on the ramp surface'; three narratives describe chairs jamming on it, one user needing assistance to complete the ascent. Summary finding 15: 'The wheelchair users had no difficulty in using the ramps except for the surface finish.' WHAT LIMITS IT: observer-judged; cur"
+  },
+  {
+   "id": 368,
+   "ref": "REF-01060",
+   "subject": "reverberation time",
+   "definition": "Time for sound to decay 60 dB (RT60)",
+   "value": "0.6",
+   "unit": "s",
+   "comparator": "=",
+   "role": "finding",
+   "setting": "meeting rooms of the Danish disability organisations' headquarters; specified, per Ryhl 2016b as restated by the report",
+   "where": "4.4 Acoustique inclusive et accessible",
+   "quote": "Concernant les salles de réunion, la spécification prévoyait un temps de réverbération de 0,6 seconde et l’installation de boucles auditives.",
+   "english": "Regarding the meeting rooms, the specification called for a reverberation time of 0.6 seconds and the installation of hearing loops.",
+   "groups": [
+    "DEAF (named_in_text): personnes malentendantes"
+   ],
+   "notes": " || 2026-12-24 extraction_status SET preliminary -> verified (REF-01060 was read whole on 2026-12-24 (scan 187); the row was compared with the French again and agrees.) || 2026-12-24 figure_role SET claim -> finding (GAP-864, checked against the held text: the specification of one building, told from Ryhl's case study) || 2026-12-24 echo_of SET NULL -> Ryhl 2016b (GAP-864: the work the figure is repeated from) || 2026-12-24 root_type SET committee_assertion -> untraced (GAP-864: the origin is the named work, whose own basis is not traced)"
+  },
+  {
+   "id": 454,
+   "ref": "REF-00989",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "一般の乗りなれている車椅子ユーザーであれば、1/12は大丈夫かと思います。1/8となると、助走があればいけると思います",
+   "role": "finding",
+   "where": "スロープの勾配の基準は車椅子ユーザー目線で",
+   "quote": "実際に、一般の乗りなれている車椅子ユーザーであれば、1/12は大丈夫かと思います。1/8となると、助走があればいけると思います。",
+   "english": "In practice, for an ordinary wheelchair user who is used to their chair, I think 1/12 is fine. At 1/8, I think it can be managed with a run-up.",
+   "groups": [
+    "MOB (named_in_text): 車椅子ユーザー"
+   ],
+   "relations": [
+    {
+     "relation": "audited_against",
+     "to_extraction_id": null,
+     "to_label": "1/12",
+     "to_kind": "standard"
+    }
+   ],
+   "notes": "REFILED 2026-12-15 from extraction 20, retired in place (premise check F11): its claimed_value was an English gloss of this passage, which is not English. The value is now the passage's own words, and its English reading is this row's translations record (claimed_value). Every other field is carried from 20 unchanged. The reading notes written with 20 stand on that row. || 2026-12-15 figure_role CONFIRMED finding (CARRIED 2026-12-15 FROM RETIRED 20 (adversarial pass finding 3), its warning: the author does not derive 1/12; he judges the Barrier-Free Law figure against what he can do, qualified by user experience ('乗りなれている') and by a run-up ('助走があれば'); a finding, not a value.)"
+  },
+  {
+   "id": 455,
+   "ref": "REF-00989",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "8分の１より勾配がある場合は、いくらスロープがあっても車椅子を自走で上るのは不可能に近いです",
+   "role": "finding",
+   "where": "スロープ＝車椅子で利用可能と決めつけてはいけない",
+   "quote": "8分の１より勾配がある場合は、いくらスロープがあっても車椅子を自走で上るのは不可能に近いです。",
+   "english": "Where the gradient is steeper than 1/8, even with a ramp, climbing it in a self-propelled wheelchair is close to impossible.",
+   "groups": [
+    "MOB (named_in_text): 車椅子を自走で上る"
+   ],
+   "relations": [
+    {
+     "relation": "audited_against",
+     "to_extraction_id": null,
+     "to_label": "8分の１",
+     "to_kind": "standard"
+    }
+   ],
+   "notes": "REFILED 2026-12-15 from extraction 21, retired in place (premise check F11): its claimed_value was an English gloss of this passage, which is not English. The value is now the passage's own words, and its English reading is this row's translations record (claimed_value). Every other field is carried from 21 unchanged. The reading notes written with 21 stand on that row. || 2026-12-15 figure_role CONFIRMED finding (CARRIED 2026-12-15 FROM RETIRED 21 (adversarial pass finding 3), its warning: it is a BOUNDARY, not a recommended value: it says where self-propelled use fails, not what should be built, and must not be read as asserting that one-in-eight is acceptable.)"
+  },
+  {
+   "id": 456,
+   "ref": "REF-00993",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "移動等円滑化基準（義務基準）だけでは円滑な利用ができない",
+   "role": "finding",
+   "where": "2．法律・制度・施策の改善ポイント（2）／義務基準が不十分",
+   "quote": "国際パラリンピック委員会が策定したバリアフリー整備基準「IPCアクセシビリティガイド」に比べて、特に建物関係はバリアフリー法の義務基準が低く、移動等円滑化基準（義務基準）だけでは円滑な利用ができない。",
+   "english": "Compared with the barrier-free design standard drawn up by the International Paralympic Committee, the 'IPC Accessibility Guide', the mandatory standards of the Barrier-Free Act are low, particularly for buildings, and the standards for smooth movement (the mandatory standards) alone do not allow smooth use.",
+   "groups": [
+    "MOB (context): 車いす使用者"
+   ],
+   "notes": "REFILED 2026-12-15 from extraction 27, retired in place (premise check F11): its claimed_value was an English gloss of this passage, which is not English. The value is now the passage's own words, and its English reading is this row's translations record (claimed_value). Every other field is carried from 27 unchanged. The reading notes written with 27 stand on that row. || 2026-12-15 figure_role CONFIRMED finding (CARRIED 2026-12-15 FROM RETIRED 27 (adversarial pass finding 3), its warning: SCOPE: this document does NOT discuss ramp gradient (勾配, スロープ and 傾斜 occur zero times in the retrieved bytes; its examples are toilets and parking bays). It is evidence that the mandatory standard as a whole is judged inadequate by the people it governs, NOT evidence about the gradient figure; anyone citing this row for a gradient claim is over-reading it.)"
+  },
+  {
+   "id": 457,
+   "ref": "REF-00996",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "Bij hellingen vormt de fysieke haalbaarheid van de (zelfstandige) rolstoelgebruiker het uitgangspunt",
+   "role": "finding",
+   "where": "Handboek › Niveauverschillen › Helling — Verhouding percentage-hoogteoverbrugging-lengte",
+   "quote": "Bij hellingen vormt de fysieke haalbaarheid van de (zelfstandige) rolstoelgebruiker het uitgangspunt.",
+   "english": "For ramps, the physical feasibility for the (independent) wheelchair user is the starting point.",
+   "groups": [
+    "MOB (named_in_text): (zelfstandige) rolstoelgebruiker"
+   ],
+   "notes": "REFILED 2026-12-15 from extraction 31, retired in place (premise check F11): its claimed_value was an English gloss of this passage, which is not English. The value is now the passage's own words, and its English reading is this row's translations record (claimed_value). Every other field is carried from 31 unchanged, and a structured locator added from the page's own headings (the writer asks one of the regulatory stratum). The reading notes written with 31 stand on that row. || 2026-12-15 figure_role CONFIRMED finding (CARRIED 2026-12-15 FROM RETIRED 31 (adversarial pass finding 3), its warning: THE CRITERION IS RULED BY A GOVERNMENT AGENCY, NOT BY DISABLED PEOPLE (Inter and Gelijke Kansen in Vlaanderen are Flemish public bodies): a regulator stating what wheelchair users can manage, still not Co-1. It supplies no value.)"
+  },
+  {
+   "id": 458,
+   "ref": "REF-00996",
+   "subject": "ramp gradient",
+   "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+   "value": "Hoe groter het hoogteverschil, hoe zachter (kleiner hellingspercentage) de helling moet zijn, omdat men gedurende een langere tijd een inspanning moet leveren",
+   "role": "finding",
+   "where": "Handboek › Niveauverschillen › Helling — Verhouding percentage-hoogteoverbrugging-lengte",
+   "quote": "Hoe groter het hoogteverschil, hoe zachter (kleiner hellingspercentage) de helling moet zijn, omdat men gedurende een langere tijd een inspanning moet leveren, en het dus voor iedereen haalbaar moet blijven de volledige helling te nemen.",
+   "english": "The greater the height difference, the gentler (the smaller the gradient percentage) the ramp must be, because effort has to be sustained for a longer time, and so it must remain feasible for everyone to take the whole ramp.",
+   "groups": [
+    "MOB (context): Bij hellingen vormt de fysieke haalbaarheid van de (zelfstandige) rolstoelgebruiker het uitgangspunt"
+   ],
+   "notes": "REFILED 2026-12-15 from extraction 32, retired in place (premise check F11): its claimed_value was an English gloss of this passage, which is not English. The value is now the passage's own words, and its English reading is this row's translations record (claimed_value). Every other field is carried from 32 unchanged, and a structured locator added from the page's own headings (the writer asks one of the regulatory stratum). The reading notes written with 32 stand on that row. || 2026-12-15 figure_role CONFIRMED finding (CARRIED 2026-12-15 FROM RETIRED 32 (adversarial pass finding 3), its warning: still an assertion: no measurement, no citation, no participants (root_type committee_assertion); a dose-response argument in prose, not a measured one.)"
+  }
+ ]
+}

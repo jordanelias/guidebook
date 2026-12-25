@@ -1,0 +1,381 @@
+{
+ "rows": [
+  {
+   "id": 1808,
+   "ok": true,
+   "seen": "00950201a9d5d0aa-full-text.txt, PDF p. 3"
+  },
+  {
+   "id": 1809,
+   "ok": true,
+   "seen": "00950201a9d5d0aa-full-text.txt, PDF p. 3"
+  },
+  {
+   "id": 1810,
+   "ok": true,
+   "seen": "00950201a9d5d0aa-full-text.txt, PDF p. 3; drawing 00950201a9d5d0aa.p0005.png (PDF p. 6) has 1,5 m x 1,8 m too"
+  },
+  {
+   "id": 1814,
+   "ok": true,
+   "seen": "623448d55bcdd3e3-full-text.txt, PDF p. 13"
+  },
+  {
+   "id": 1815,
+   "ok": true,
+   "seen": "623448d55bcdd3e3-full-text.txt, PDF p. 13"
+  },
+  {
+   "id": 1816,
+   "ok": true,
+   "seen": "0c1239350d1e01db-full-text.txt, PDF p. 55, lines 2561-2563"
+  },
+  {
+   "id": 1819,
+   "ok": true,
+   "seen": "00950201a9d5d0aa-full-text.txt, PDF p. 3"
+  },
+  {
+   "id": 1820,
+   "ok": true,
+   "seen": "00950201a9d5d0aa-full-text.txt, PDF p. 5 and 00950201a9d5d0aa.p0004.png"
+  },
+  {
+   "id": 1821,
+   "ok": true,
+   "seen": "00950201a9d5d0aa-full-text.txt, PDF p. 7"
+  },
+  {
+   "id": 1822,
+   "ok": true,
+   "seen": "00950201a9d5d0aa-full-text.txt, PDF p. 3"
+  },
+  {
+   "id": 1826,
+   "ok": false,
+   "seen": "00950201a9d5d0aa-full-text.txt, PDF p. 2",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The excerpt opens with its scope: on floors that have a bath and toilet, one in ten and at least one must be of universal design (and where there is only one toilet, that one). The rule does not hold for every toilet. The sibling rows from the same excerpt (1797 to 1804) read the same way.",
+     "correct": "toilet and bathroom in a building for the public or a workplace, in those that must be of universal design (one in ten and at least one on a floor that has them; the only one where there is only one); the building rules as the booklet quotes them in 2012: washbasin"
+    }
+   ]
+  },
+  {
+   "id": 1828,
+   "ok": false,
+   "seen": "00950201a9d5d0aa-full-text.txt, PDF p. 2",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The excerpt opens with its scope: on floors that have a bath and toilet, one in ten and at least one must be of universal design (and where there is only one toilet, that one). The rule does not hold for every toilet. The sibling rows from the same excerpt (1797 to 1804) read the same way.",
+     "correct": "toilet and bathroom in a building for the public or a workplace, in those that must be of universal design (one in ten and at least one on a floor that has them; the only one where there is only one); the building rules as the booklet quotes them in 2012: floor, wall and fittings; no figure is given"
+    }
+   ]
+  },
+  {
+   "id": 1829,
+   "ok": true,
+   "seen": "00950201a9d5d0aa-full-text.txt, PDF p. 5 and 00950201a9d5d0aa.p0004.png"
+  },
+  {
+   "id": 1830,
+   "ok": false,
+   "seen": "00950201a9d5d0aa-full-text.txt, PDF p. 5 and 00950201a9d5d0aa.p0004.png",
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "b210 (seeing functions) is neither named by nor to be inferred from \"Speil helt ned til vask\"; a mirror reaching down serves those who sit or are short, as MOB and A-SIZE say.",
+     "correct": "remove the b210 link"
+    }
+   ]
+  },
+  {
+   "id": 1835,
+   "ok": false,
+   "seen": "857495d89c2c4c1a-full-text.txt, PDF p. 12, lines 646-647; line 798 for the physical impairment",
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d445 (hand and arm use) and A-REACH rest on the heading \"visual impairment\", which does not bear them; the man's physical impairment, already the basis for MOB, does.",
+     "correct": "d445 and A-REACH (context): He also had a physical impairment that inﬂuenced his decisions on adapting his home"
+    }
+   ]
+  },
+  {
+   "id": 1598,
+   "ok": true,
+   "seen": "623448d55bcdd3e3-full-text.txt, PDF p. 6"
+  },
+  {
+   "id": 1599,
+   "ok": true,
+   "seen": "623448d55bcdd3e3-full-text.txt, PDF p. 9"
+  },
+  {
+   "id": 1604,
+   "ok": true,
+   "seen": "623448d55bcdd3e3-full-text.txt, PDF p. 13"
+  },
+  {
+   "id": 1605,
+   "ok": true,
+   "seen": "623448d55bcdd3e3-full-text.txt, PDF p. 13"
+  },
+  {
+   "id": 1608,
+   "ok": true,
+   "seen": "0c1239350d1e01db-full-text.txt, PDF p. 19, lines 849-851; 212 answers on PDF p. 18"
+  },
+  {
+   "id": 1609,
+   "ok": false,
+   "seen": "0c1239350d1e01db-full-text.txt, PDF p. 30-31, lines 1391-1409",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The next lines (lines 1398-1409) say the difficulties went both ways: some could not concentrate because of the extreme calm, others were overloaded even in quiet surroundings. Without this the row reads as if the level were only too high. The levels were measured in one library, while the respondents speak of the study areas of the campus.",
+     "correct": "study areas of a university campus; disabled students; 42 to 55 dBA was measured in the study areas of one library, levels that the report calls in line with ISO 22955; some could not concentrate because it was too quiet, others were overloaded even in quiet surroundings"
+    }
+   ]
+  },
+  {
+   "id": 1614,
+   "ok": true,
+   "seen": "21b00e9c47232047-full-text.txt, PDF p. 3, lines 142-143"
+  },
+  {
+   "id": 1615,
+   "ok": true,
+   "seen": "21b00e9c47232047-full-text.txt, PDF p. 23, lines 1256-1259; table 6 on PDF p. 22"
+  },
+  {
+   "id": 1616,
+   "ok": true,
+   "seen": "21b00e9c47232047-full-text.txt, PDF p. 20, lines 1061-1063; figure 3 seen on the rendered PDF p. 21 (C faces uphill)"
+  },
+  {
+   "id": 1618,
+   "ok": true,
+   "seen": "0c1239350d1e01db-full-text.txt, PDF p. 32, lines 1479-1481"
+  },
+  {
+   "id": 1619,
+   "ok": true,
+   "seen": "0c1239350d1e01db-full-text.txt, PDF p. 31, lines 1413-1416"
+  },
+  {
+   "id": 1621,
+   "ok": true,
+   "seen": "0c1239350d1e01db-full-text.txt, PDF p. 33, line 1526 onward"
+  },
+  {
+   "id": 1622,
+   "ok": false,
+   "seen": "0c1239350d1e01db-full-text.txt, PDF p. 49, line 2288",
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-NOSOUND rests on \"Le bruit ambiant de base dans la pièce\", which names no one and says nothing of hearing; no person took part, a loudspeaker and a telephone did. d310 can be inferred only from the purpose of the test, not from these words.",
+     "correct": "remove the A-NOSOUND link; d310 (context): intelligibilité de la parole"
+    }
+   ]
+  },
+  {
+   "id": 1627,
+   "ok": true,
+   "seen": "ecf9d5598a07a766-full-text.txt, PDF p. 26, lines 3325-3332; 3.4 at lines 2446-2449"
+  },
+  {
+   "id": 1949,
+   "ok": true,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 68"
+  },
+  {
+   "id": 1950,
+   "ok": true,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 68 (4+2+14+1 = 21; the mean of these is 49,6 as in the summary table)"
+  },
+  {
+   "id": 1951,
+   "ok": true,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 7"
+  },
+  {
+   "id": 1952,
+   "ok": true,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 7"
+  },
+  {
+   "id": 1953,
+   "ok": true,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 7"
+  },
+  {
+   "id": 1954,
+   "ok": true,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 7"
+  },
+  {
+   "id": 1955,
+   "ok": false,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 7; PDF p. 25 for who did not start",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "At this slope one rollator user chose not to take part (PDF p. 25), so 20 drove, not the full group listed; the source does not say whether the mean counts that person as 0 m.",
+     "correct": "a sloped way outdoors, tried on a ramp 12 m long set at five slopes; five active manual chairs, two all-round manual chairs, five chairs pushed by staff, nine rollators; no powered chair; at a slope of 1:8.57, which one of the rollator users chose not to try; the mean distance driven without a rest, of 60 m at most; what people managed, not a length to build"
+    }
+   ]
+  },
+  {
+   "id": 1956,
+   "ok": false,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 32",
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "b280 (pain) rests on \"rullestol\", which does not bear it; the quote names the pain. The source says \"en person\", not which aid was used.",
+     "correct": "b280 (named_in_text): spasmesmerter"
+    }
+   ]
+  },
+  {
+   "id": 1961,
+   "ok": false,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 42",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The passage is about going through against the swing of the door (the door opens towards the person; figure 3.2.2-6); the setting does not say so, though 1963 does.",
+     "correct": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; a corridor of 100 cm and narrower, where the wheelchair cannot be turned to close the door; the door is opened towards the person"
+    },
+    {
+     "field": "groups",
+     "problem": "b280 (pain) rests on \"rullestol\", which does not bear it; the quote does.",
+     "correct": "b280 (named_in_text): svært smertefullt"
+    }
+   ]
+  },
+  {
+   "id": 1962,
+   "ok": false,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 42",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The passage is about going through against the swing of the door (the door opens towards the person; figure 3.2.2-6); the setting does not say so, though 1963 does.",
+     "correct": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; a corridor of 100 cm and narrower, where the wheelchair cannot be turned to close the door; the door is opened towards the person"
+    }
+   ]
+  },
+  {
+   "id": 1963,
+   "ok": false,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 42",
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d450 (walking) and A-STABLE rest on \"rullestol\"; the finding is about rollator users who walk backwards with poor balance.",
+     "correct": "d450 (context): To rullatorbrukere; A-STABLE (named_in_text): dårlig balanse"
+    }
+   ]
+  },
+  {
+   "id": 1964,
+   "ok": false,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 68",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The next sentence says who the further test persons were: \"Det var rullatorbrukere.\" The setting leaves it out, so the finding reads as one about wheelchair users.",
+     "correct": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; opening the door towards oneself; down to there only one person, with little reach and strength in arms and hands, could not open it; those who had difficulty at 5 cm were rollator users"
+    }
+   ]
+  },
+  {
+   "id": 1965,
+   "ok": false,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 69",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source makes an exception for the test person with extensive disability in upper body, arms and hands; neither the value nor the setting carries it. It also says the trouble lay in closing the door, which needs room to turn the wheelchair.",
+     "correct": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; going through in the direction in which the door swings; not so for the test person with extensive disability in upper body, arms and hands"
+    }
+   ]
+  },
+  {
+   "id": 1966,
+   "ok": false,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 58; table D-5 on PDF pp. 102-103",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Table D-5 shows two of the five in this group at \"Stor\" (great) risk at 160 cm, not one at considerable or great.",
+     "correct": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; powered chairs steered by staff not trained as attendants; the widest corridor at which any of them felt at considerable or great risk: two of five felt great risk"
+    }
+   ]
+  },
+  {
+   "id": 1967,
+   "ok": true,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 58; table D-5 on PDF pp. 102-103"
+  },
+  {
+   "id": 1968,
+   "ok": true,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 70-71; table F-1"
+  },
+  {
+   "id": 1969,
+   "ok": true,
+   "seen": "a3da4a3d308e380c-full-text.txt, PDF p. 70-71; table F-1"
+  },
+  {
+   "id": 1974,
+   "ok": false,
+   "seen": "62d860caf9d9d014-full-text.txt, PDF p. 30",
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The figure measures how often people with a hearing loss are tired by having company at home \"på grunn av hørselsproblemer\" (figure 5.7). The source does not tie it to a noise level or to background noise.",
+     "correct": "not indoor ambient noise level: tiredness from following speech in company at home, which is no value of a parameter"
+    },
+    {
+     "field": "groups",
+     "problem": "A-EFFORT rests on \"hørselsproblemer\", which does not bear it; the quote names the tiredness.",
+     "correct": "A-EFFORT (named_in_text): sliten"
+    }
+   ]
+  },
+  {
+   "id": 1975,
+   "ok": true,
+   "seen": "62d860caf9d9d014-full-text.txt, PDF p. 35"
+  },
+  {
+   "id": 1976,
+   "ok": false,
+   "seen": "62d860caf9d9d014-full-text.txt, PDF p. 24",
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The words join two kinds of sound. Footsteps from above (trinnlyd) are impact sound, which the subject, airborne sound insulation, does not cover.",
+     "correct": "noe mindre av høy musikk med bass og trommer gjennom vegg/gulv/tak"
+    }
+   ]
+  },
+  {
+   "id": 1977,
+   "ok": true,
+   "seen": "62d860caf9d9d014-full-text.txt, PDF p. 14"
+  },
+  {
+   "id": 1978,
+   "ok": true,
+   "seen": "62d860caf9d9d014-full-text.txt, PDF p. 38"
+  }
+ ]
+}
