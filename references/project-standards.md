@@ -10765,3 +10765,20 @@ DATE: 2026-12-25 — owner request, relayed in session and recorded on contact p
 - **OD-184: is a dashboard that sessions refresh enough, or should it update without them?** You asked that it be "automatically updated as things changed". The artifact's page cannot read GitHub, so it changes only when a session rebuilds it from `main`. No research runs are scheduled (Owner instruction 2026-12-25, second), so any session that gets a change into `main` is now told to rebuild it; a change you merge yourself on GitHub does not reach it until a session does. Options: (a) keep that: private, and behind `main` until the next such session; (b) GitHub rebuilds it on every change to `main` and serves it with GitHub Pages: always current, but a public web page (the repository is already public), and you would turn Pages on in the repository's settings; (c) a daily scheduled Claude task, made by you in the app, that runs `/refresh-dashboard`: private, at most about a day behind, and it spends usage each day. Recorder's recommendation: (a) until you find it lagging: it adds no machinery, and with no research runs the record changes only through a session.
 
 OD-184 STATUS: REFERRED BACK TO THE OWNER
+
+## Owner instruction 2026-12-25 (third) — merge the dashboard; Opus reviews the repository, names the next steps and the work goes on; research resumes
+
+Said to the orchestrating session (https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN), in answer to its question OD-185 ("should I merge #329, the research coverage dashboard? It also adds a standing instruction that any session whose change reaches main refreshes the dashboard."), recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "Yes, you can do all that. Have Opus review current state of repository as per the recent sessions, identify next steps and pursue working. This will involve resuming research"
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: "Yes, you can do all that" answers OD-185: merge #329 with its standing instruction. Merged as `a2c6d77e`.]
+- [ASSUMPTION: "resuming research" lifts "no more research runs are scheduled"; no interval is named, so no scheduled task is made, and runs are started by the orchestrating session.]
+
+OD-185 STATUS: ANSWERED (yes).
+
+SUPERSEDES: "Owner instruction 2026-12-25 (second)" as to research: its CONDITION and ACTION that no research run is started unless the owner orders it are met by this order.
+CONDITION: the orchestrating session after the review it was told to commission.
+ACTION: Commission the Opus review, act on it, resume research runs.
+DATE: 2026-12-25 — owner instruction, in session.
