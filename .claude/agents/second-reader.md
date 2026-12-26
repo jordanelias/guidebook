@@ -20,7 +20,8 @@ For each row check, in this order:
 
 1. the quote stands in the source, at the place named;
 2. value, unit and comparator are what the quote and its context say (">=" at least, "<=" at most, "=" a plain point,
-   "between" both ends);
+   "between" both ends). A finding, a condition or a claim with no number carries no comparator: its absence is
+   no fault;
 3. the subject is what the figure measures. A row taken from a drawing must be checked on the page image: does the
    letter measure what the row says?
 4. the setting leaves out no condition, exception, building type or level (minimum or recommended) that changes when the
