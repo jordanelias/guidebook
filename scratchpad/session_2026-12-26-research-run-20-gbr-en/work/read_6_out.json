@@ -1,0 +1,550 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-20-gbr-en/work/read_6.json",
+ "rows": [
+  {
+   "id": 7015,
+   "ok": true
+  },
+  {
+   "id": 7016,
+   "ok": true
+  },
+  {
+   "id": 7017,
+   "ok": true
+  },
+  {
+   "id": 7018,
+   "ok": true
+  },
+  {
+   "id": 7019,
+   "ok": true
+  },
+  {
+   "id": 7020,
+   "ok": true
+  },
+  {
+   "id": 7021,
+   "ok": true
+  },
+  {
+   "id": 7022,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The figure is the height range of the bench; the subject 'height-adjustable bench or bed' is defined as its length or width.",
+     "correct": "changing bench for adults (or a term for the height of the bench)"
+    }
+   ]
+  },
+  {
+   "id": 7023,
+   "ok": true
+  },
+  {
+   "id": 7024,
+   "ok": true
+  },
+  {
+   "id": 7025,
+   "ok": true
+  },
+  {
+   "id": 7026,
+   "ok": true
+  },
+  {
+   "id": 7027,
+   "ok": true
+  },
+  {
+   "id": 7028,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "BAR and A-SIZE rest on 'safe working load', which is item (iii), the load. This row is item (iv), the side safety rails.",
+     "correct": "MOB, d540, A-SELFCARE only"
+    }
+   ]
+  },
+  {
+   "id": 7029,
+   "ok": true
+  },
+  {
+   "id": 7030,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The row is about how the dryer is set off (sensor or easy push button), but AUT, b230 and A-STIMULUS rest on 'low-noise hand dryer', which is another figure of the clause.",
+     "correct": "LMB, d440, A-PRECISION (context): 'easily operated push button'"
+    }
+   ]
+  },
+  {
+   "id": 7031,
+   "ok": true
+  },
+  {
+   "id": 7032,
+   "ok": true
+  },
+  {
+   "id": 7033,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the second condition of (k)(iii): the load must also be not less than that of the bench and basin, and the room structure must bear it too.",
+     "correct": "hoist of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; the structure of the room alike; and not less than the load of the changing bench and the height-adjustable basin"
+    }
+   ]
+  },
+  {
+   "id": 7034,
+   "ok": true
+  },
+  {
+   "id": 7035,
+   "ok": true
+  },
+  {
+   "id": 7036,
+   "ok": true
+  },
+  {
+   "id": 7037,
+   "ok": true
+  },
+  {
+   "id": 7038,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "'automatic light switching' is defined as lights that go on by themselves when somebody is there; the clause forbids lights on a timer, which go off.",
+     "correct": "illumination timers"
+    }
+   ]
+  },
+  {
+   "id": 7039,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence is the reason given: it says what goes wrong with timed lighting. It is not a demand.",
+     "correct": "finding"
+    },
+    {
+     "field": "harm",
+     "problem": "It says that a disabled person would be left unattended because of timed lighting; the favourable row beside it is 7038.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 7040,
+   "ok": true
+  },
+  {
+   "id": 7041,
+   "ok": true
+  },
+  {
+   "id": 7042,
+   "ok": true
+  },
+  {
+   "id": 7043,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The note on Diagram 26 says that the overall dimensions exclude heat emitters, skirting boards, tiles and boxed-in pipes, and that the room must be larger to take them. Rows 6925 to 6928 carry the same condition.",
+     "correct": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; one side; heaters, skirting boards, tiles and boxed-in pipes come on top (note to Diagram 26)"
+    }
+   ]
+  },
+  {
+   "id": 7044,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The note on Diagram 26 says that the overall dimensions exclude heat emitters, skirting boards, tiles and boxed-in pipes, and that the room must be larger to take them. Rows 6925 to 6928 carry the same condition.",
+     "correct": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; other side; heaters, skirting boards, tiles and boxed-in pipes come on top (note to Diagram 26)"
+    }
+   ]
+  },
+  {
+   "id": 7045,
+   "ok": true
+  },
+  {
+   "id": 7046,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The subject means clear of the rails unless the row says otherwise. On the drawing the arrows end on the middle of each drop-down rail (320 + 320 mm in the plan), so it is not a clear distance.",
+     "correct": "toilet of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; the two drop-down rails; measured from the middle of one rail to the middle of the other"
+    }
+   ]
+  },
+  {
+   "id": 7047,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The subject means clear of the rails unless the row says otherwise. On the drawing the arrows end on the middle of each upright rail, so it is not a clear distance.",
+     "correct": "toilet of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; the two upright rails on the wall behind; measured from the middle of one rail to the middle of the other"
+    }
+   ]
+  },
+  {
+   "id": 7048,
+   "ok": true
+  },
+  {
+   "id": 7049,
+   "ok": true
+  },
+  {
+   "id": 7050,
+   "ok": true
+  },
+  {
+   "id": 7051,
+   "ok": true
+  },
+  {
+   "id": 7052,
+   "ok": true
+  },
+  {
+   "id": 7053,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The drawn floor is 1350 mm wide only over its outer 800 mm; from there it narrows to the sides of the basin at the wall (picture, and note ** of Diagram 27(b)).",
+     "correct": "washbasin of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; free floor at the basin, width over the outer 800 mm; towards the wall it narrows to the sides of the basin"
+    }
+   ]
+  },
+  {
+   "id": 7054,
+   "ok": true
+  },
+  {
+   "id": 7055,
+   "ok": true
+  },
+  {
+   "id": 7056,
+   "ok": true
+  },
+  {
+   "id": 7057,
+   "ok": true
+  },
+  {
+   "id": 7058,
+   "ok": true
+  },
+  {
+   "id": 7059,
+   "ok": true
+  },
+  {
+   "id": 7060,
+   "ok": true
+  },
+  {
+   "id": 7061,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell breaks off before the number ('to make a total') and runs the table's columns together.",
+     "correct": "Up to 600: 1% of total seating capacity, remainder to make a total of 6; more than 600 but less than 10,000: 1% of total seating capacity"
+    },
+    {
+     "field": "setting",
+     "problem": "The second band is 'More than 600 but less than 10,000', not from 600; 600 itself falls in the first band. More removable places may be added there if desired.",
+     "correct": "wheelchair spaces by the number of seats, for each hall of a building other than a home, or the common parts of a block of flats, Ireland, rounded up: up to 600 seats, permanent spaces for 1 percent and removable seats to make at least 6 in all; more than 600 but less than 10,000 seats, permanent spaces for 1 percent, removable ones besides if desired"
+    }
+   ]
+  },
+  {
+   "id": 7062,
+   "ok": true
+  },
+  {
+   "id": 7063,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The rationale also names 'those with difficulty hearing or seeing on one side'; people who see badly have no link.",
+     "correct": "add BLIND and b210 (named_in_text): 'difficulty hearing or seeing on one side'"
+    }
+   ]
+  },
+  {
+   "id": 7064,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The rationale also names 'those with difficulty hearing or seeing on one side'; people who see badly have no link.",
+     "correct": "add BLIND and b210 (named_in_text): 'difficulty hearing or seeing on one side'"
+    }
+   ]
+  },
+  {
+   "id": 7065,
+   "ok": true
+  },
+  {
+   "id": 7066,
+   "ok": true
+  },
+  {
+   "id": 7067,
+   "ok": true
+  },
+  {
+   "id": 7068,
+   "ok": true
+  },
+  {
+   "id": 7069,
+   "ok": true
+  },
+  {
+   "id": 7070,
+   "ok": true
+  },
+  {
+   "id": 7071,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "In Diagram 29 the spaces are not behind the last row: they stand in it, where seats have been removed. The clause it serves, 1.5.3 (h), is for the back of a stepped terraced floor, which is not said.",
+     "correct": "wheelchair spaces in the place of seats taken out of the last row, at the back of a stepped floor of a hall, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; from the seats in front to the rear wall: the wheelchair space and the aisle behind it"
+    }
+   ]
+  },
+  {
+   "id": 7072,
+   "ok": true
+  },
+  {
+   "id": 7073,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The figure is the length of the accessible part of a bar or serving counter in bars and restaurants. 'reception counter' is the counter near an entrance where a visitor is received.",
+     "correct": "a term for a bar or serving counter; or withdraw the row, since counter lengths are left out under GAP-1078"
+    }
+   ]
+  },
+  {
+   "id": 7074,
+   "ok": true
+  },
+  {
+   "id": 7075,
+   "ok": true
+  },
+  {
+   "id": 7076,
+   "ok": true
+  },
+  {
+   "id": 7077,
+   "ok": true
+  },
+  {
+   "id": 7078,
+   "ok": true
+  },
+  {
+   "id": 7079,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause speaks of the entrance door only (balcony doors go by Table 3) and also asks for Section 1.3, whose Table 3 asks for 825 mm where the door is at right angles to a route only 1200 mm wide.",
+     "correct": "entrance door of an accessible bedroom, a building other than a home, or the common parts of a block of flats, Ireland; 825 mm where it is reached at right angles from a route less than 1500 mm but at least 1200 mm wide (Table 3)"
+    }
+   ]
+  },
+  {
+   "id": 7080,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The degree sign is cut off, so the cell has a number with no measure; the page has '180°'.",
+     "correct": "should open through 180°"
+    }
+   ]
+  },
+  {
+   "id": 7081,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Item (c) says 'hinged and sliding doors', not only those of cupboards; that limit belongs to item (b).",
+     "correct": "hinged and sliding doors of an accessible bedroom, a building other than a home, or the common parts of a block of flats, Ireland"
+    },
+    {
+     "field": "groups",
+     "problem": "The links rest on 'open through 180', which is item (b). Handles 'easy to grip and operate' concern people with little use of their hands.",
+     "correct": "LMB, d440, A-PRECISION (context): 'easy to grip and operate'"
+    }
+   ]
+  },
+  {
+   "id": 7082,
+   "ok": true
+  },
+  {
+   "id": 7083,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The row is about working the window with one hand. The people it plainly concerns, those with the use of one hand, are not linked; 'must reach it' supports only the height (7082).",
+     "correct": "LMB, d445 (context): 'without using both hands simultaneously'"
+    }
+   ]
+  },
+  {
+   "id": 7084,
+   "ok": true
+  },
+  {
+   "id": 7085,
+   "ok": true
+  },
+  {
+   "id": 7086,
+   "ok": true
+  },
+  {
+   "id": 7087,
+   "ok": true
+  },
+  {
+   "id": 7088,
+   "ok": true
+  },
+  {
+   "id": 7089,
+   "ok": true
+  },
+  {
+   "id": 7090,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "1.4.10 (f)",
+   "page": 113,
+   "quote": "A power-operated, height adjustable wash hand basin19 should be provided",
+   "what": "The duty to provide a power-operated adjustable basin, for seated and standing users; the rows hold only its range."
+  },
+  {
+   "clause": "1.4.10 (f)(i)",
+   "page": 113,
+   "quote": "The height-adjustment mechanism should include a pressure sensitive safety override that will prevent the washbasin from lowering if there is any obstruction underneath.",
+   "what": "Safety stop of the basin; held for the bench only (7026)."
+  },
+  {
+   "clause": "1.4.10 (f)(iii)",
+   "page": 113,
+   "quote": "The knee space under the basin should be free of obstructions.",
+   "what": "Free knee space under the basin, so that a wheelchair user can pull up close."
+  },
+  {
+   "clause": "1.4.10 (f)(iv) and Diagram 27(b)",
+   "page": 113,
+   "quote": "Vertical grab rails should be provided on both sides of the wash-hand basin. The top fixings for both handrails should be 1400 mm above floor level",
+   "what": "Rails at the basin: both sides, top 1400 mm; on the drawing 600 mm long, middle 1100 mm, 100 mm from the basin."
+  },
+  {
+   "clause": "1.4.10 (g)(vi) and Diagram 27(c)",
+   "page": 114,
+   "quote": "A vertical grab rail should be provided 150 mm from the front edge of the changing bench at the available wall side",
+   "what": "Upright rail at the bench; on the drawing its middle is 1100 mm high."
+  },
+  {
+   "clause": "1.4.10 (h)",
+   "page": 114,
+   "quote": "Hand dryers that require the user to insert their hands into the top of the dryer should not be provided.",
+   "what": "Kind of dryer ruled out; in the quote of 7030 but no row holds it."
+  },
+  {
+   "clause": "1.4.10 (q)",
+   "page": 115,
+   "quote": "An emergency assistance alarm system with two pull cords should be provided",
+   "what": "Two alarm cords in the Changing Places toilet."
+  },
+  {
+   "clause": "Diagram 27(a)",
+   "page": 118,
+   "quote": "Outline of circulation space around WC 2350 mm.",
+   "what": "Depth of the free floor at the toilet, 2350 mm from the wall behind it; the matching depths at basin and bench are rows."
+  },
+  {
+   "clause": "Diagram 27(b)",
+   "page": 119,
+   "quote": "Mirror above basin 900 mm (max), 1800 mm (min). Long mirror 600 mm, 1800 mm (min).",
+   "what": "Mirror heights in the Changing Places toilet: lower edge above the basin at most 900 mm, long mirror from 600 mm, upper edges at least 1800 mm."
+  },
+  {
+   "clause": "1.5.3 (a)-(b)",
+   "page": 123,
+   "quote": "The route to the wheelchair spaces should be accessible by wheelchair users, in accordance with Section 1.1;",
+   "what": "Accessible and clearly signed route to the wheelchair spaces."
+  },
+  {
+   "clause": "1.5.3 (j)",
+   "page": 124,
+   "quote": "Stepped access routes to raked seating areas should have handrails where there is an adjacent wall.",
+   "what": "Handrails on stepped ways to raked seats, on the wall side."
+  },
+  {
+   "clause": "1.5.5 (a)",
+   "page": 127,
+   "quote": "All users should have access to all parts of the facility. If there is a change in level, the different levels should be accessible (refer to 1.3);",
+   "what": "Every part and level of a refreshment place accessible."
+  },
+  {
+   "clause": "1.5.6 (c)",
+   "page": 128,
+   "quote": "contrast visually with the surface of the door (refer to 1.6.4);",
+   "what": "Contrast of handles with the door in the accessible bedroom, for people who see badly; in the quote of 7081 but no row holds it."
+  },
+  {
+   "clause": "1.5.6 (h)",
+   "page": 129,
+   "quote": "Accessible bedrooms should be located on accessible routes that lead to all other relevant facilities within the building;",
+   "what": "Place of the accessible bedroom on accessible routes."
+  }
+ ]
+}

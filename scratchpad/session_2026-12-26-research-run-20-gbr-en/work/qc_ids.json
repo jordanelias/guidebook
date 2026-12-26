@@ -1,0 +1,810 @@
+{
+"d70": {
+"table": "base_parameters",
+"parameter_id": 70,
+"was": {
+"direction_rationale": "The source says that a greater going lets people with mobility difficulties or vision impairment place their feet square on a step, and that a larger going helps avoid accidents on a stair, above all going down (1.1.3.5 (g) and (l), 1.3.4.3 (i)). It asks for 300 to 450 mm outside. A second reader confirmed the sentences."
+},
+"now": {
+"direction_rationale": "The source says that a greater going lets people with mobility difficulties or vision impairment place their feet square on a step, and that a larger going helps avoid accidents on a stair, above all going down (1.1.3.5 (g) and (l), 1.3.4.3 (i)). A second reader confirmed the sentences. The better direction holds up to an upper end: outside, the source asks for 300 to 450 mm (1.1.3.5 (l)) and gives no reason for the 450 mm. It says nothing in favour of a step deeper than that."
+},
+"dry_run": false
+},
+"scan": {
+"table": "source_scans",
+"scan_id": 242,
+"was": {
+"notes": "Read whole on 2026-12-26, 180 pages. In the held PDF the lettered lists, the headings and most of the reasons are pictures, so the text saved before lacked them; this text was put together from the text layer, from OCR of the pictures checked against the pages, and from the labels of the drawings read by eye. The document is guidance on the least provision that meets the requirements of Part M; it may be met in other ways. It applies to works from 1 January 2024. Section 1 is for buildings other than homes and the common parts of blocks of flats, new and existing; section 2 gives smaller measures for existing ones where the full measure is not practicable; section 3 is for homes, so that visitors can use them, and for the common parts of duplex buildings. Extensions and alterations of existing homes are not bound. Parts used only to inspect, repair or maintain a building are not bound. What it leaves to other documents (BS 8300:2009, TGD B and K, the guide on streetscapes) was not read. Lists of standards and publications (pages 171 to 180) are not in the inventory. Two labels typed by eye in the saved text are wrong: in Diagram 16 the 800 to 1000 mm belong to the hand dryer and the dispensers, not to the shelf; in Diagram 19 the 1400 mm belong to the clothes hook, and the upright rail is marked at its lower end only. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-20-gbr-en: rewritten: Found by the second readers on the page pictures."
+},
+"now": {
+"notes": "Read whole on 2026-12-26, 180 pages. In the held PDF the lettered lists, the headings and most of the reasons are pictures, so the text saved before lacked them; this text was put together from the text layer, from OCR of the pictures checked against the pages, and from the labels of the drawings read by eye. The document is guidance on the least provision that meets the requirements of Part M; it may be met in other ways. It applies to works from 1 January 2024. Section 1 is for buildings other than homes and the common parts of blocks of flats, new and existing; section 2 gives smaller measures for existing ones where the full measure is not practicable; section 3 is for homes, so that visitors can use them, and for the common parts of duplex buildings. Extensions and alterations of existing homes are not bound. Parts used only to inspect, repair or maintain a building are not bound. What it leaves to other documents (BS 8300:2009, TGD B and K, the guide on streetscapes) was not read. Lists of standards and publications (pages 171 to 180) are not in the inventory. Two labels typed by eye in the saved text are wrong: in Diagram 16 the 800 to 1000 mm belong to the hand dryer and the dispensers, not to the shelf; in Diagram 19 the mark of 1400 mm stands at the clothes hook, and the upright rail is marked at its lower end, 800 mm; it is 600 mm long, so it does end at 1400 mm, as Diagram 33 marks it. The typed labels are not complete: those of Diagram 19 leave out, on the plans, the clothes hooks (1050 and 1400 mm), the level pull rail on the door and, for the enlarged cubicle, the 200 mm by which the rail passes the toilet; those of Diagrams 21, 24, 27(a), 27(b) and 36 leave out some distances between fittings. Look at the page before a figure is taken from a drawing. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-20-gbr-en: rewritten: Found by the second readers on the page pictures."
+},
+"dry_run": false
+},
+"rel848": {
+"relation_id": 848,
+"repointed_from_label": "the turning space of 1800 mm x 1800 mm",
+"to_extraction_id": 6883,
+"dry_run": false
+},
+"g1081": {
+"table": "gaps",
+"gap_id": "GAP-1081",
+"was": {
+"description": "No report by an organisation of disabled people on the British building rules was listed by two searches on 2026-12-26 (searches 616 and 617); the lists hold research for the ministry, a charity's press release and a motion of the disabled members of a union (staged). Not proven absent: no organisation was searched for by its own name."
+},
+"now": {
+"description": "Two searches on 2026-12-26 (616 and 617) listed no report that shows by its title or address that an organisation of disabled people wrote it on the British building rules. The lists hold research for the ministry, a charity's press release and a motion of the disabled members of a union (staged). Not proven absent: nothing was opened, some entries have no title (one of them, a report in the disability studies archive at Leeds, is staged as candidate 823), and only Aspire and Habinteg were named in a search. Inclusion London, Disability Rights UK and Transport for All are still to be searched for by name."
+},
+"dry_run": false
+},
+"al254": {
+"term_id": "TERM-254",
+"alias": "Tip-up seat",
+"language": "en",
+"route": "base",
+"form_id": 3571,
+"alias_type": "BROADER",
+"jurisdiction": "IRL",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"x7366": {
+"extraction_id": 7366,
+"retired": true,
+"retired_at": "2026-12-26 05:53",
+"dry_run": false
+},
+"g1078": {
+"table": "gaps",
+"gap_id": "GAP-1078",
+"was": {
+"description": "Measures of the Irish guidance (REF-01018), read whole on 2026-12-26, that stand in words or in a setting only, because no unit or quantity holds them. No unit: light (20 and 100 lux on outside routes, 100 lux in corridors and on stairs, 200 to 300 lux in toilets), the load of a changing bench and a hoist (200 kg), the surface of a heater (43 degrees). No quantity: ribs of the corduroy surface (20 mm wide, 30 mm apart), how far it runs beyond a stair at each side (400 mm), the depth of an oval handrail (38 mm), the length of the low part of a counter (1800, 1500 and 900 mm) and its depth (700 mm), the width of a viewing panel (100 mm), the gap between panels (350 mm), the strip round a glass door (25 mm), the colostomy shelf (125 to 150 by 400 mm), clothes hooks (1050 and 1400 mm), towel rails (800 mm), the space between seat rails and seat (320 mm), the shower hose (2 m), the privacy screen (1750 mm), the hand dryer's place, the spreader bar of a hoist (300 mm), the ceiling (2400 mm), the sink bowl (150 mm deep), the ring on a cord (50 mm), the access symbol on the ground (2500 by 1200 mm), the width of a driveway (3600 mm), the length of corridor before a door (1200 mm), the wall recess at a basin (200 mm). Also: the gap between a handrail's underside and its support (50 mm, existing rails 30 mm), from the front of a toilet to the washbasin (140 to 160 mm), between the two rails at a washbasin (500 to 700 mm in a toilet, 600 to 700 mm in a bathroom), the upper edge of a mirror (1800 mm), where a level rail begins (200 to 250 mm from the wall behind the toilet) and an upright one stands (150 mm beyond the folding rail), the middle of a shower or changing seat (500 mm from the side wall, 320 mm from the folding rail), the bottom of a bath above the floor (150 mm), the angle of a projecting nosing (60 degrees). || CORRECTED 2026-12-26 by session_2026-12-26-research-run-20-gbr-en: rewritten: Second reading: these figures were withdrawn from quantities they do not measure, or were named as missing."
+},
+"now": {
+"description": "Measures of the Irish guidance (REF-01018), read whole on 2026-12-26, that stand in words or in a setting only, because no unit or quantity holds them. No unit: light (20 and 100 lux on outside routes, 100 lux in corridors and on stairs, 200 to 300 lux in toilets), the load of a changing bench and a hoist (200 kg), the surface of a heater (43 degrees). No quantity: ribs of the corduroy surface (20 mm wide, 30 mm apart), how far it runs beyond a stair at each side (400 mm), the depth of an oval handrail (38 mm), the length of the low part of a counter (1800, 1500 and 900 mm) and its depth (700 mm), the width of a viewing panel (100 mm), the gap between panels (350 mm), the strip round a glass door (25 mm), the colostomy shelf (125 to 150 by 400 mm), clothes hooks (1050 and 1400 mm), towel rails (800 mm), the space between seat rails and seat (320 mm), the shower hose (2 m), the privacy screen (1750 mm), the hand dryer's place, the spreader bar of a hoist (300 mm), the ceiling (2400 mm), the sink bowl (150 mm deep), the ring on a cord (50 mm), the access symbol on the ground (2500 by 1200 mm), the width of a driveway (3600 mm), the length of corridor before a door (1200 mm), the wall recess at a basin (200 mm). Also: the gap between a handrail's underside and its support (50 mm, existing rails 30 mm), from the front of a toilet to the washbasin (140 to 160 mm), between the two rails at a washbasin (500 to 700 mm in a toilet, 600 to 700 mm in a bathroom), the upper edge of a mirror (1800 mm), where a level rail begins (200 to 250 mm from the wall behind the toilet) and an upright one stands (150 mm beyond the folding rail), the middle of a shower or changing seat (500 mm from the side wall, 320 mm from the folding rail), the bottom of a bath above the floor (150 mm), the angle of a projecting nosing (60 degrees). Also: from the middle line of a toilet to the edge of the washbasin before it, in a small home (at least 200 mm, Diagram 37). || CORRECTED 2026-12-26 by session_2026-12-26-research-run-20-gbr-en: rewritten: Second reading: these figures were withdrawn from quantities they do not measure, or were named as missing."
+},
+"dry_run": false
+},
+"g6946-MOB": {
+"link_id": 23696,
+"extraction_id": 6946,
+"retired": true,
+"dry_run": false
+},
+"g6946-d465": {
+"link_id": 23697,
+"extraction_id": 6946,
+"retired": true,
+"dry_run": false
+},
+"g6946-A-REACH": {
+"link_id": 23698,
+"extraction_id": 6946,
+"retired": true,
+"dry_run": false
+},
+"g6946+MOB": {
+"link_id": 25059,
+"extraction_id": 6946,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6946+d465": {
+"link_id": 25060,
+"extraction_id": 6946,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6946+A-REACH": {
+"link_id": 25061,
+"extraction_id": 6946,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6946": {},
+"p6946": {
+"extraction_id": 6946,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"g7050-MOB": {
+"link_id": 24011,
+"extraction_id": 7050,
+"retired": true,
+"dry_run": false
+},
+"g7050-d530": {
+"link_id": 24012,
+"extraction_id": 7050,
+"retired": true,
+"dry_run": false
+},
+"g7050-A-STABLE": {
+"link_id": 24013,
+"extraction_id": 7050,
+"retired": true,
+"dry_run": false
+},
+"g7050+MOB": {
+"link_id": 25062,
+"extraction_id": 7050,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7050+d530": {
+"link_id": 25063,
+"extraction_id": 7050,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7050+A-SELFCARE": {
+"link_id": 25064,
+"extraction_id": 7050,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7050": {},
+"p7050": {
+"extraction_id": 7050,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"g7182-MOB": {
+"link_id": 24430,
+"extraction_id": 7182,
+"retired": true,
+"dry_run": false
+},
+"g7182-d530": {
+"link_id": 24431,
+"extraction_id": 7182,
+"retired": true,
+"dry_run": false
+},
+"g7182-A-STABLE": {
+"link_id": 24432,
+"extraction_id": 7182,
+"retired": true,
+"dry_run": false
+},
+"g7182+MOB": {
+"link_id": 25065,
+"extraction_id": 7182,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7182+d530": {
+"link_id": 25066,
+"extraction_id": 7182,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7182+A-SELFCARE": {
+"link_id": 25067,
+"extraction_id": 7182,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7182": {},
+"p7182": {
+"extraction_id": 7182,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"g7183-MOB": {
+"link_id": 24433,
+"extraction_id": 7183,
+"retired": true,
+"dry_run": false
+},
+"g7183-d530": {
+"link_id": 24434,
+"extraction_id": 7183,
+"retired": true,
+"dry_run": false
+},
+"g7183-A-STABLE": {
+"link_id": 24435,
+"extraction_id": 7183,
+"retired": true,
+"dry_run": false
+},
+"g7183+MOB": {
+"link_id": 25068,
+"extraction_id": 7183,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7183+d530": {
+"link_id": 25069,
+"extraction_id": 7183,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7183+A-SELFCARE": {
+"link_id": 25070,
+"extraction_id": 7183,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7183": {},
+"p7183": {
+"extraction_id": 7183,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"g7186-MOB": {
+"link_id": 24442,
+"extraction_id": 7186,
+"retired": true,
+"dry_run": false
+},
+"g7186-d530": {
+"link_id": 24443,
+"extraction_id": 7186,
+"retired": true,
+"dry_run": false
+},
+"g7186-A-STABLE": {
+"link_id": 24444,
+"extraction_id": 7186,
+"retired": true,
+"dry_run": false
+},
+"g7186+MOB": {
+"link_id": 25071,
+"extraction_id": 7186,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7186+d530": {
+"link_id": 25072,
+"extraction_id": 7186,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7186": {},
+"p7186": {
+"extraction_id": 7186,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"g7358+MOB": {
+"link_id": 25073,
+"extraction_id": 7358,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7358+d530": {
+"link_id": 25074,
+"extraction_id": 7358,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7358": {},
+"p7358": {
+"extraction_id": 7358,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"g7185-MOB": {
+"link_id": 24439,
+"extraction_id": 7185,
+"retired": true,
+"dry_run": false
+},
+"g7185-d530": {
+"link_id": 24440,
+"extraction_id": 7185,
+"retired": true,
+"dry_run": false
+},
+"g7185-A-STABLE": {
+"link_id": 24441,
+"extraction_id": 7185,
+"retired": true,
+"dry_run": false
+},
+"g7185+MOB": {
+"link_id": 25075,
+"extraction_id": 7185,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7185+d530": {
+"link_id": 25076,
+"extraction_id": 7185,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7185+A-SELFCARE": {
+"link_id": 25077,
+"extraction_id": 7185,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7185": {},
+"p7185": {
+"extraction_id": 7185,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"g7238-MOB": {
+"link_id": 24596,
+"extraction_id": 7238,
+"retired": true,
+"dry_run": false
+},
+"g7238-d530": {
+"link_id": 24597,
+"extraction_id": 7238,
+"retired": true,
+"dry_run": false
+},
+"g7238-A-SELFCARE": {
+"link_id": 24598,
+"extraction_id": 7238,
+"retired": true,
+"dry_run": false
+},
+"g7238+MOB": {
+"link_id": 25078,
+"extraction_id": 7238,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7238+d530": {
+"link_id": 25079,
+"extraction_id": 7238,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7238+A-SELFCARE": {
+"link_id": 25080,
+"extraction_id": 7238,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7238": {},
+"p7238": {
+"extraction_id": 7238,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"g7239-MOB": {
+"link_id": 24599,
+"extraction_id": 7239,
+"retired": true,
+"dry_run": false
+},
+"g7239-d530": {
+"link_id": 24600,
+"extraction_id": 7239,
+"retired": true,
+"dry_run": false
+},
+"g7239-A-SELFCARE": {
+"link_id": 24601,
+"extraction_id": 7239,
+"retired": true,
+"dry_run": false
+},
+"g7239+MOB": {
+"link_id": 25081,
+"extraction_id": 7239,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7239+d530": {
+"link_id": 25082,
+"extraction_id": 7239,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7239+A-SELFCARE": {
+"link_id": 25083,
+"extraction_id": 7239,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7239": {},
+"p7239": {
+"extraction_id": 7239,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p6884": {
+"extraction_id": 6884,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7263": {
+"extraction_id": 7263,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"c822": {
+"table": "search_candidates",
+"candidate_id": 822,
+"was": {
+"notes": "Not read. Disabled members' own words, by the address."
+},
+"now": {
+"notes": "Not read. Disabled members' own words, by the address. The tier guessed, 2, is wrong: a motion is no synthesis of research. If disabled members wrote it, it may count as their own work once it is read."
+},
+"dry_run": false
+},
+"c827": {
+"table": "search_candidates",
+"candidate_id": 827,
+"was": {
+"notes": "Not read. FIRST TO READ of the occupational therapists' documents for the United Kingdom."
+},
+"now": {
+"notes": "Not read. FIRST TO READ of the occupational therapists' documents for the United Kingdom. The tier guessed, 5, is that of national guidance; this is a document of the occupational therapists' professional body, Co-2 if it is a guideline."
+},
+"dry_run": false
+},
+"c828": {
+"table": "search_candidates",
+"candidate_id": 828,
+"was": {
+"notes": "Not read."
+},
+"now": {
+"notes": "Not read. The tier guessed, 5, is that of national guidance; this is a document of the occupational therapists' professional body, Co-2 if it is a guideline."
+},
+"dry_run": false
+},
+"g1081b": {
+"table": "gaps",
+"gap_id": "GAP-1081",
+"was": {
+"description": "Two searches on 2026-12-26 (616 and 617) listed no report that shows by its title or address that an organisation of disabled people wrote it on the British building rules. The lists hold research for the ministry, a charity's press release and a motion of the disabled members of a union (staged). Not proven absent: nothing was opened, some entries have no title (one of them, a report in the disability studies archive at Leeds, is staged as candidate 823), and only Aspire and Habinteg were named in a search. Inclusion London, Disability Rights UK and Transport for All are still to be searched for by name. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-20-gbr-en: rewritten: Adjudication, finding 972: two organisations were named in search 617, and the lists were judged by title and address only."
+},
+"now": {
+"description": "Two searches on 2026-12-26 (616 and 617) listed no report that shows by its title or address that an organisation of disabled people wrote it on the British building rules. The lists hold research for the ministry, a charity's press release and a motion of the disabled members of a union (staged). Not proven absent: nothing was opened, some entries do not tell their subject (one of them, a report in the disability studies archive at Leeds, is staged as candidate 823), and only Aspire and Habinteg were named in a search. Inclusion London, Disability Rights UK and Transport for All are still to be searched for by name. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-20-gbr-en: rewritten: Adjudication, finding 972: two organisations were named in search 617, and the lists were judged by title and address only."
+},
+"dry_run": false
+}
+}

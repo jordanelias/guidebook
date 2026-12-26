@@ -1,0 +1,38 @@
+{
+ "967": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The six expectations stand as they were typed before the searches; all six were checked against the commands of 05:19:57 and 05:19:58."
+ },
+ "968": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The direction stands: both reasons in the source speak for more depth, and the 450 mm have none. A source's upper end does not vanish: the engine keeps it as the upper end of the interval. The rationale now says that the better direction holds only up to it."
+ },
+ "969": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The note of the reading now names what the typed labels leave out. The 800 to 1400 mm are not a figure the drawing denies: the rail starts at 800 mm and is 600 mm long, and Diagram 33 marks its end at 1400 mm. The saved file stays, because the log holds its checksum."
+ },
+ "970": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Relation 848 points at the row of the 1800 mm and says that the source names it; relation 858 says that the source gives no height."
+ },
+ "971": {
+  "disposition": "REJECTED",
+  "reason": "Disputed for these rows. The table has no kind for a thing the source names without a figure, and stated=named is refused beside an unnamed kind, so no truer value can be written. The label and the words name the thing. The missing kind is entered in issues.jsonl."
+ },
+ "972": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. GAP-1081 now says that Aspire and Habinteg were named in a search, that the lists were judged by title and address only, and which organisations are still to be searched for."
+ },
+ "973": {
+  "disposition": "REJECTED",
+  "reason": "The relation hangs on a withdrawn row and is not shown, as with finding 953. No verb withdraws a relation; that is entered in the issues of run 19."
+ },
+ "974": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The guesses are wrong, but no verb corrects them and a tier is never changed by hand. The notes of candidates 822, 827 and 828 now say so; the missing verb is entered in issues.jsonl."
+ },
+ "975": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. 'Tip-up seat' is an alias of the fold-down shower seat, from the labels of Diagram 21, as a wider word: the source uses it for a changing seat too."
+ }
+}

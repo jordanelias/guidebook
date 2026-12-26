@@ -1,0 +1,28 @@
+# Brief for the adjudicator of research run 20
+
+You wrote none of the run's rows. Decide each of the critic's points (`scratchpad/session_2026-12-26-research-run-20-gbr-en/critic-report.md`), and check the run yourself. Nothing is merged before you have done it (`.claude/commands/research-run.md`, step 7b). The owner decides doctrine; his rulings are in `governance/owner-rulings-guide.md` and, the latest, in `references/project-standards.md` under the headings of 2026-12-26. When facing a presumed conflict, ask first what accessible design is for (his ruling of that day).
+
+**Where to work.** The scratch copy `/tmp/claude-0/s/270341089238/scratchpad/g.db` only (`. scratchpad/session_2026-12-26-research-run-20-gbr-en/work/env.sh` sets GUIDEBOOK_DB_PATH, S, W, Q). It equals the real database plus the recorded critic's pass and six priors put right by hand (`work/priors.py`, `spot-repairs.jsonl`): check those six against `commands.jsonl` of 05:19:57 and 05:19:58. Never write `data/guidebook.db`, never emit a migration, commit or push. No code of the project is changed. Put throw-away scripts in your own new directory under /tmp, never in $Q. Never type anyone's e-mail address or any part of one, not even in a search.
+
+**How to correct.** Through `scripts/db.py` verbs where one exists (`correct-cell` corrects settings, notes, connections, gaps, search notes, locators; `--help` lists tables). By hand only within `workplan/2026-12-23-research-routine/PLAN.md` section 4 (the content is right and no verb can write it; never a tier, a code, an author, title or figure not in something fetched), with `hand()` of `work/hand.py`, which logs each cell to `spot-repairs.jsonl`; its issue_key must have a line in `issues.jsonl` (`work/issue.py KEY TOOL MESSAGE COMMAND HELD_BACK`), and its reason says what the solution is. Put all corrections in one resumable script `work/qc_apply.py` (new), built on `Run` of `work/lib.py` (ids in `work/qc_ids.json`); `work/fix1.py` is a worked example, `relens()` in it changes groups. New rows go in `work/rows_Q.txt`, written as `rows_F.txt` is, and `python3 work/load.py Q REF-01018` loads them; never fill a judged cell by a table or pattern in a script. A wrong row is withdrawn (`retire-extraction`) and written again when no verb corrects it. New or rewritten figures stay `preliminary`, and a verified figure whose read cells you change goes back to it: another instance reads them after you.
+
+**What to decide.**
+1. Each point: accepted, accepted in part, or disputed, with the reason, and what was done. No unit is added in a research run. Faults of code: an entry in `issues.jsonl`, no code.
+2. Your own checks: at least 40 rows of REF-01018 against the pages (text and pictures: paths in `work/critic_brief.md`), above all those read from drawings and their groups; the two directions set (parameters 8 and 70); the gaps GAP-1078 and the four after it (table gaps, this session); aliases; the notes on the searches against the saved lists; every hand fix; and what of the critic's scope on run 19's repairs the critic did not reach.
+3. Best is to need no web search; if one, plan it first with `python3 scripts/db.py log-search ... --dry-run` in a command of its own, then log it.
+
+**What to hand back.**
+- `scratchpad/session_2026-12-26-research-run-20-gbr-en/qc-report.md`, like `scratchpad/session_2026-12-26-research-run-19-reading/qc-report.md`: verdict, a table of decisions by finding number, your own findings, questions left open.
+- `work/qc_dispositions.json`: {"<finding_id>": {"disposition": "REPAIRED|REJECTED|PROVISIONAL-DISPUTED", "reason": "..."}} for every finding of the pass whose verdict is SUSTAINED (REPAIRED where any cell of the database was changed for it).
+- `work/qc_rows.json`: {"rows": [...]} of the rows you wrote or whose words you changed, made with `one(id)` of `work/export.py`, for the last reader. Put into it as well the rows 6791, 6992, 7104, 7250, 7273, 7290, 7291, 7301, 7333, 7339 and the row of tag au4c in `work/row_ids_G.json`, corrected after their last reading.
+- The run of `qc_apply.py` with no failures.
+Final message, under 150 words: decisions by count, the gravest thing you corrected, anything only the owner can answer. Plain language in every text a reader may see. You have about 15 minutes; leave out what does not matter to a reader of the guidebook.
+
+**The pass** is number 46; its sustained findings are 967 to 975, in the order of the critic's points 1 to 9.
+
+**Notes from the author of the rows, for you to weigh, not to follow.**
+- 967: done by hand before you came (`work/priors.py`); it only has to be checked and disposed.
+- 968: no verb changes a direction once set (`set-parameter-direction --help`), and the rationale can be corrected with `correct-cell --table base_parameters`. The limit of 450 mm is the document's, given without a reason; both sentences that give a reason speak for more depth. Other quantities with a direction have figures with an upper end too. `contested` is for groups that differ. Judge it by what the direction is used for (`governance/glossary.md`, `run-pipeline` section 6).
+- 969: the saved file is named in the retrieval log with its checksum and in the reading; rewriting it breaks both. The note of the reading can name what else is missing from the labels of Diagram 19.
+- 970, 971: `correct-cell --table extraction_relations` exists; see `--help` and the definitions in the table's own DDL, and how rows of earlier runs were judged (358 of the same shape; run 19's critic and adjudicator let them stand).
+- 975: 'tip- up seat' is broken by a line end in the source. "Tip-up seat 480 mm" stands whole in the labels of Diagram 21 (PDF p. 106).

@@ -1,0 +1,406 @@
+@au1 121 1.5.2
+Q While ambulant disabled people should have access|good viewing conditions.
+S T364 q § should have independent access to sufficient wheelchair spaces in areas which afford good viewing conditions
+C places with fixed seats for audiences or spectators, {nd}
+R own
+L MOB d920 A-REACH § n § people using wheelchairs
+
+@au2 122 1.5.2
+Q Wheelchair seating should be designed so that|spectators are standing.
+S T482 q § the spectators in wheelchairs can still see the event when other spectators are standing
+C places with fixed seats for audiences or spectators, {nd}
+R own
+L MOB d920 A-REACH § n § spectators in wheelchairs
+
+@au3 122 1.5.2
+Q One guest bedroom out of every twenty,|with 1.5.6.
+S T455 q § One guest bedroom out of every twenty, or a minimum of one guest bedroom if less than twenty guest bedrooms are provided
+C {nd} with rooms to sleep in; as many of them have a bathroom of their own as of the other rooms
+R own
+L MOB d465 A-REACH § c § independent use § By 1.5.6 the room lets a wheelchair user turn and move over to the bed
+
+@au4 123 1.5.2 Table-4
+Q Up to 600 1% of total seating Remainder to make a total|if desired
+S T364 q § Up to 600 1% of total seating Remainder to make a total
+C wheelchair spaces by the number of seats, for each hall of {nd}, rounded up: up to 600 seats, permanent spaces for 1 percent and removable seats to make at least 6 in all; from 600 to 10,000 seats, permanent spaces for 1 percent
+R own
+L MOB d920 A-REACH § c § total seating § The table is of spaces for wheelchair users
+
+@au5 123 1.5.3 (c)
+Q (c) At least one set of wheelchair spaces should be provided|avoid segregation.
+S T364 q § At least one set of wheelchair spaces should be provided in pairs with standard seating on at least one side, to facilitate a friend or assistant and to avoid segregation
+C places with fixed seats, {nd}
+R own
+L MOB d920 A-REACH § n § wheelchair spaces
+
+@au6 124 1.5.3 (d)
+Q (d) Where more than two wheelchair spaces are provided,|sign interpreters;
+S T364 q § located to give a range of un-obstructed views for the duration of the event
+S T482 q § accommodate those with difficulty hearing or seeing on one side and those who need to be near lip readers or sign interpreters
+C places with fixed seats and more than two wheelchair spaces, {nd}; at each side, at the front and at the back
+R own
+L MOB d920 A-REACH § n § wheelchair spaces
+L DEAF d315 A-NOSOUND § n § those who need to be near lip readers or sign interpreters
+
+@au7 124 1.5.3 (e)
+Q (e) The clear space allowance for an occupied wheelchair|1400 mm deep;
+S P48 n § 900 § mm § = § 900 mm x 1400 mm deep § width of a wheelchair space
+S P48 n § 1400 § mm § = § 900 mm x 1400 mm deep § depth of a wheelchair space
+C places with fixed seats, {nd}; its floor is level
+R own
+L MOB d465 A-REACH § n § occupied wheelchair
+
+@au8 124 1.5.3 (g)
+Q (g) Standard seats at the ends of rows|lift-up arms;
+S T556 q § should have detachable or lift-up arms
+C seats at the ends of rows and next to wheelchair spaces, {nd}
+R own
+L MOB d420 A-STABLE § c § lift-up arms § Without the arm a person can sit down from the side
+
+@au9 124 1.5.3 (i)
+Q (i) Where a raised podium or stage is provided|lifting platform.
+S T304 q § wheelchair users should have access to it by means of a ramp or lifting platform
+C lecture or conference hall of {nd}, with or without fixed seats (1.5.4 (a)); a sign shows the way
+R own
+L MOB d465 A-REACH § n § wheelchair users
+
+@au10 124 1.5.3 (k)
+Q (k) A hearing enhancement system in accordance|spectator facilities;
+S T006 q § A hearing enhancement system in accordance with Section 1.6 should be provided for people with hearing impairment
+C places for audiences or spectators, {nd}; without fixed seats, not in classrooms nor in ordinary meeting rooms of offices (1.5.4 (b))
+R own
+L DEAF b230 A-AT § n § people with hearing impairment
+
+@au11 124 1.5.3 (l)
+Q (l) Rows and seats should be clearly numbered|vision impairment.
+S T233 q § Rows and seats should be clearly numbered and well lit to assist people with vision impairment
+C places with fixed seats, {nd}
+R own
+L BLIND b210 - § n § people with vision impairment
+
+@au12 126 1.5.3 (h) Diagram-29
+Q 2000 mm (min). aisle dimension*.|wheelchair spaces.
+S P48 n § 2000 § mm § >= § 2000 mm (min) § from the seats in front to the rear wall: the wheelchair space and the aisle behind it
+C wheelchair spaces behind the last row of a hall, {nd}, an example; read from the drawing
+R own
+L MOB d465 A-REACH § n § nominal wheelchair spaces
+
+@rf1 127 1.5.5 (b)
+Q (b) In bars and restaurants a section of the working surface|850 mm above the floor;
+S P29 n § 850 § mm § <=
+S T226 q § 1500 mm long (min) should be permanently accessible to wheelchair users
+C part of a bar or serving counter, {nd}
+R own
+L MOB d465 A-REACH § n § wheelchair users
+
+@rf2 127 1.5.5 (c)
+Q (c) A minimum clear manoeuvring space of 1800 mm|circulation route;
+S P48 n § 1800 § mm § >= § 1800 mm x 1800 mm § each side
+C before a counter or bar, outside the ways through, {nd}
+R own
+L MOB d465 A-REACH § c § manoeuvring space § {ty}
+
+@rf3 127 1.5.5 (d)
+Q (d) The worktop of a shared refreshment facility|above the floor.
+S P29 n § 850 § mm § <=
+S P28 n § 700 § mm § >= § to least 700 mm above the floor
+C worktop where people make their own drinks or meals, {nd}
+R own
+L MOB d465 A-REACH § c § knee recess § {ty}
+
+@rf4 127 1.5.5 (d)
+Q The water taps should be accessible and either|closed fist.
+S T191 q § either controlled automatically or capable of being operated with a closed fist
+C where people make their own drinks or meals, {nd}
+R own
+L LMB d440 A-PRECISION § c § closed fist § {gr}
+
+@rf5 128 1.5.5 (d) Diagram-30
+Q Work surface not more than 850 mm above floor level.|chair turning space.
+S P5 n § 1800 § mm § >= § 1800 mm x 1800 mm (min) § drawn as a square; each side
+C where people make their own drinks or meals, {nd}, an example; read from the drawing
+R own
+L MOB d465 A-REACH § n § wheel chair turning space
+
+@sl1 128 1.5.6 (a)
+Q (a) The entrance door to the guest bedroom,|800 mm;
+S P9 n § 800 § mm § >=
+C door of an accessible bedroom, {nd}
+R own
+L MOB d465 A-REACH § c § clear opening width § {ty}
+
+@sl2 128 1.5.6 (b)-(c)
+Q (b) Swing doors where provided for built in wardrobes|(refer to 1.6.4);
+S T406 q § should open through 180
+S T167 q § Handles on hinged and sliding doors should be easy to grip and operate
+C cupboards of an accessible bedroom, {nd}
+R own
+L MOB d465 A-REACH § c § open through 180 § {re}
+
+@sl3 129 1.5.6 (d)
+Q (d) Openable windows and window controls should be located|both hands simultaneously;
+S P25 r § 800 to 1000 § mm § between § between 800 mm and 1000 mm
+S T167 q § easy to operate without using both hands simultaneously
+C window and its handle in an accessible bedroom, {nd}
+R own
+L MOB d465 A-REACH § c § window controls § {re}
+
+@sl4 129 1.5.6 (e)-(f)
+Q (e) It should have a visual fire alarm signal,|someone at the door;
+S T013 q § It should have a visual fire alarm signal
+S T169 q § A visual indicator should be provided within the accessible bedroom to alert an occupier with a hearing impairment that there is someone at the door
+C accessible bedroom, {nd}
+R own
+L DEAF b230 A-NOSOUND § n § an occupier with a hearing impairment
+
+@sl5 129 1.5.6 (g)
+Q (g) Bedroom numbers should be indicated in embossed|finished floor level;
+S P64 r § 1200 to 1600 § mm § between § between 1200 mm and 1600 mm (max)
+S T499 q § Bedroom numbers should be indicated in embossed characters
+C number at the door of a bedroom, {nd}
+R own
+L BLIND b210 A-TACTILE § c § embossed characters § {touch}
+
+@sl6 129 1.5.6 (i)
+Q (i) The size of accessible bedrooms should allow|independently to it.
+S P48 q § allow for a wheelchair user to manoeuvre at the side of a bed and transfer independently to it
+C accessible bedroom, {nd}
+R own
+L MOB d420 A-REACH § n § a wheelchair user
+
+@sl7 129 1.5.6 (k)
+Q (k) Wide angle viewers, where provided in the entrance|seated or standing;
+S T363 q § located at both 1050 mm and 1500 mm above floor level, to enable viewing by people who are seated or standing
+C entrance door of an accessible bedroom, {nd}
+R own
+L MOB d465 A-REACH § c § people who are seated or standing § {seat}
+
+@sl8 129 1.5.6 (l)-(m)
+Q (l) A balcony, where provided, should have a door|width of the door(s);
+S T022 q § have a level threshold
+S P48 n § 1800 § mm § >= § a zone 1800 mm back from any balcony door(s) § free floor before the door, over its whole width; nothing fixed stands there
+C balcony of an accessible bedroom, {nd}
+R own
+L MOB d465 A-REACH § c § level threshold § {ty}
+
+@sl9 129 1.5.6 (n)
+Q (n) An emergency assistance alarm (plus reset button)|adjacent floor area.
+S T515 q § activated by a pull cord, sited so that it can be operated both from the bed and from an adjacent floor area
+C accessible bedroom, {nd}; its signal is seen and heard outside the room and at a central point (o)
+R own
+L MOB d420 A-SELFCARE § c § emergency assistance alarm § {help}
+
+@sl10 130 1.5.6 (i) Diagram-31
+Q Beside the bed 1800 mm (min) by 1800 mm (min).|1200 mm (min).
+S P48 n § 1800 § mm § >= § 1800 mm (min) by 1800 mm (min) § beside the bed; each side
+S P48 n § 700 § mm § >= § 700 mm (min) § between two beds
+S P4 n § 1200 § mm § >= § 1200 mm (min) § way past the bathroom into the room
+C accessible bedroom, {nd}, an example; read from the drawing
+R own
+L MOB d465 A-REACH § c § Beside the bed § By 1.5.6 (i) the size lets a wheelchair user manoeuvre at the side of the bed
+
+@so1 130 1.5.7 (a)
+Q (a) Socket outlets should be located between|lower end of the range.
+S P25 r § 400 to 1200 § mm § between § between 400 mm and 1200 mm § the lower end is preferred
+C socket, telephone and television outlets for general use, {nd}; not floor sockets in open-plan rooms, nor outlets of appliances that stay connected
+R own
+L MOB d465 A-REACH § c § Socket outlets § {re}
+
+@so2 130 1.5.7 (b)
+Q (b) Switches for lighting and permanently wired appliances|(refer to Diagram 32).
+S P25 r § 400 to 1200 § mm § between § between 400 mm and 1200 mm
+C switches of lights and fixed appliances, {nd}, unless the appliance or its maker needs another height; light switches for the public 900 to 1200 mm (h)
+R own
+L MOB d465 A-REACH § c § Switches § {re}
+
+@so3 131 1.5.7 (c)
+Q (c) All switches and controls that require precise|(refer to Diagram 32);
+S P25 r § 750 to 1200 § mm § between § between 750 mm and 1200 mm
+C switches and controls that need precise movements of the hand, for example of the heating, {nd}
+R own
+L MOB d465 A-REACH § c § controls § {re}
+L LMB d440 A-PRECISION § c § precise hand movements § {gr}
+
+@so4 131 1.5.7 (d)
+Q (d) Simple push button controls that require limited|above the floor;
+S P25 n § 1200 § mm § <=
+S T167 q § Simple push button controls that require limited dexterity should be provided
+C push buttons, {nd}
+R own
+L LMB d440 A-PRECISION § c § limited dexterity § {gr}
+L MOB d465 A-REACH § c § above the floor § {re}
+
+@so5 131 1.5.7 (e)
+Q (e) Pull cords for emergency alarm systems should be coloured red,|above the floor;
+S P25 n § 100 § mm § = § one set at 100 mm § lower ring
+S P25 r § 800 to 1000 § mm § between § between 800 mm and 1000 mm § upper ring
+S T417 q § coloured red, located as close to a wall as possible and have two red 50 mm diameter bangles
+C pull cord of an emergency alarm, {nd}
+R own
+L MOB d530 A-REACH § c § emergency alarm § {help}
+
+@so6 131 1.5.7 (f)
+Q (f) Controls that need close vision, e.g. meters|sitting or standing
+S P25 r § 1200 to 1400 § mm § between § between 1200 mm and 1400 mm § thermostats at the top of the range
+C meters, heating controls and others that are read from near, {nd}; not electricity meters and fuse boards
+R own
+L MOB d465 A-REACH § c § a person sitting or standing § {seat}
+
+@so7 131 1.5.7 (g)
+Q (g) Socket-outlets should be located consistently|room corners;
+S P89 n § 350 § mm § >= § no nearer than 350 mm from room corners
+C socket outlets, {nd}, placed alike in relation to doors and corners
+R own
+L MOB d465 A-REACH § c § Socket-outlets § {re}
+
+@so8 131 1.5.7 (h)
+Q (h) Light switches for use by the general public|entering a room;
+S P25 r § 900 to 1200 § mm § between § 900 mm to 1200 mm § level with the door handle
+S T284 q § should have large push pads
+C light switch for the public, {nd}
+R own
+L MOB d465 A-REACH § c § Light switches § {re}
+L LMB d440 A-PRECISION § c § large push pads § {gr}
+
+@so9 131 1.5.7 (i)
+Q (i) Where switches described in (h) cannot be provided,|assistance pull cord
+S P25 r § 900 to 1200 § mm § between § between 900 mm and 1200 mm
+S T284 q § a 50 mm diameter bangle visually contrasting with its background and distinguishable visually from any emergency assistance pull cord
+C pull cord of a light, {nd}, where there can be no switch with a large pad
+R own
+L MOB d465 A-REACH § c § lighting pull cords § {re}
+
+@so10 131 1.5.7 (j)
+Q (j) The operation of switches, socket- outlets and controls|safety reasons;
+S T167 q § should not require the simultaneous use of both hands
+C switches, outlets and controls, {nd}, unless safety asks for it
+R own
+L LMB d445 A-REACH § c § simultaneous use of both hands § A person may have the use of one hand only
+
+@so11 131 1.5.7 (k)
+Q (k) Switched socket-outlets should indicate visually|on or off;
+S T284 q § Switched socket-outlets should indicate visually whether they are on or off
+C socket outlets with a switch, {nd}, and main switches (l)
+R own
+L DEAF b230 A-NOSOUND § c § indicate visually § A person who does not hear cannot tell by the sound of a machine that it is on
+
+@so12 131 1.5.7 (m)
+Q (m) Controls should visually contrast with their backgrounds|(refer to 1.6.4);
+S T378 q § Controls should visually contrast with their backgrounds
+C switches, outlets and controls, {nd}
+R own
+L BLIND b210 A-NOSIGHT § n § people with vision impairment
+
+@so13 132 1.5.7 (n)
+Q (n) Switches on controls e.g. switched sockets|adjacent switches.
+S T167 q § adequately separated to allow selection of one at a time and avoid the unintended selection of adjacent switches
+C switches, outlets and controls, {nd}
+R own
+L LMB d440 A-PRECISION § c § unintended selection § {gr}
+
+@cm1 133 1.6.2
+Q Therefore, to effectively communicate information,|delivering the same message.
+S T128 q § visual signs, tactile signs and audible aids delivering the same message
+C finding the way in {nd}
+R own
+L BLIND b210 A-NOSIGHT § c § tactile signs and audible aids § {touch}
+L DEAF b230 A-NOSOUND § c § visual signs § {hear}
+
+@cm2 133 1.6.2
+Q The larger the difference between the LRV|perceive the difference.
+S P8 q § The larger the difference between the LRV of each surface the greater the visual contrast is and the easier it is for someone with a low visual contrast sensitivity to perceive the difference
+C surfaces in {nd}
+R f ca self - su nd
+L BLIND b210 A-NOSIGHT § n § someone with a low visual contrast sensitivity
+
+@cm3 134 1.6.2 (a)
+Q (a) Public address systems: These should be coupled|visual information;
+S T273 q § These should be coupled with audio frequency induction loops and should be supplemented with visual information
+C public address system in {nd}
+R own
+L DEAF b230 A-NOSOUND § c § supplemented with visual information § {hear}
+
+@sn1 134 1.6.3 (a)-(b)
+Q (a) Signs should be as clear, short and concise|to read;
+S T028 q § Signs should be as clear, short and concise as practicable
+S T500 q § Text on signs should not be set entirely in capital letters
+C signs in {nd}
+R own
+L ID d166 A-PLAIN § c § clear, short and concise § Short, plain signs are for people who read with difficulty
+L BLIND d166 - § c § word shape is easier to recognize § The shape of a word helps people who see badly
+
+@sn2 135 1.6.3 (d)
+Q (d) All key location information, such as sign directories|and/or Braille.
+S T499 q § should be visual and in tactile form when low enough to be touched. Tactile signs should be designed using embossed text, symbols and/or Braille
+C directories and signs that show where one is, {nd}; for their design the clause names BS 8300:2009
+R own
+L BLIND b210 A-TACTILE § c § tactile form § {touch}
+
+@sn3 135 1.6.3 (g)
+Q (g) The position of the signage should not create|passage of other people.
+S T028 q § signs which require a significant period of time to read should be located where users will not obstruct the passage of other people
+C signs in {nd}
+R own
+L BLIND b210 - § c § hazard within a circulation route § {fall}
+
+@vc1 135 1.6.4 (a)
+Q (a) The difference in the LRV of the surfaces|background is acceptable;
+S P8 n § 30 § points § >= § 30 points or more § in general
+S P8 n § 20 § points § >= § 20 points or more § large areas such as walls and floors, lit with at least 200 lux
+S P8 n § 15 § points § = § 15 points § door handles and the like against what is behind them
+C visual contrast in {nd}, wherever the document asks for it; a difference of light reflectance values measured by BS 8300:2009 Annex B or BS 8493:2008
+R own
+L BLIND b210 A-NOSIGHT § c § difference in the LRV § {lv}
+
+@vc2 135 1.6.4 (c)
+Q (c) Shadows and glare should be avoided|gloss surfaces;
+S T195 q § Shadows and glare should be avoided e.g. from changing daylight or high gloss surfaces
+C where visual contrast is given, {nd}
+R own
+L BLIND b210 - § c § Shadows and glare § {lv}
+
+@vc3 136 1.6.4 (d)
+Q (d) Large repeating patterns should be avoided|in lecture halls.
+S T153 q § they will hamper communication for people who are partially sighted and those who lip-read or use sign language
+C places in {nd} where people must see well, such as reception and the speaker's place in a lecture hall
+R f ca self - su nd
+L BLIND b210 A-STIMULUS § n § people who are partially sighted
+L DEAF d315 A-NOSOUND § n § those who lip-read or use sign language
+H large repeating patterns § Large repeating patterns should be avoided in spaces where visual acuity is critical as they will hamper communication § unnamed § unnamed
+
+@lg1 136 1.6.5
+Q Where artificial lighting is provided, it should give|up-lighters may create.
+S T531 q § good colour rendering of all surfaces
+S T195 q § should not create glare or pools of bright light and strong shadows, which poorly located up-lighters may create
+C artificial light in {nd}
+R own
+L BLIND b210 - § c § glare or pools of bright light § {lv}
+
+@aa1 136 1.6.6 (b)
+Q (b) It should preserve the characteristics of the source,|electrical installations;
+S T399 q § preserve the characteristics of the source, whilst suppressing reverberation and extraneous noise
+C hearing enhancement system in {nd}; not disturbed by lights or other electrical equipment
+R own
+L DEAF b230 A-AT § c § personal hearing aid § {loop}
+
+@aa2 136 1.6.6 (c)-(d)
+Q (c) The presence and type of hearing enhancement system|visual information;
+S T006 q § The presence and type of hearing enhancement system installed should be indicated with clear signage
+S T128 q § A clearly audible public address system should be supplemented by visual information
+C {nd}
+R own
+L DEAF b230 A-NOSOUND § c § hearing enhancement system § {hear}
+
+@aa3 136 1.6.6 (e)
+Q (e) An inductive coupler and additional volume control|emergency phones in lifts;
+S T379 q § An inductive coupler and additional volume control to adjust amplification should be fitted into the circuitry of all public or visitor payphones, entry phones and emergency phones in lifts
+C telephones in {nd}
+R own
+L DEAF b230 A-AT § c § inductive coupler § {loop}
+
+@aa4 136 1.6.6 (f)
+Q (f) Induction loops should be designed, installed|IEC 60118-4
+S T006 q § designed, installed and commissioned to comply with the International Standard IEC 60118-4
+C induction loop in {nd}
+R c § ca § self § IEC 60118-4 § su § nd
+L DEAF b230 A-AT § c § Induction loops § {loop}

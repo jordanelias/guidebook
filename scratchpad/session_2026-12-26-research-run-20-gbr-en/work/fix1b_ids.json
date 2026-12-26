@@ -1,0 +1,29 @@
+{
+"g1": {
+"table": "gaps",
+"gap_id": "GAP-1078",
+"was": {
+"description": "Measures of the Irish guidance (REF-01018), read whole on 2026-12-26, that stand in words or in a setting only, because no unit or quantity holds them. No unit: light (20 and 100 lux on outside routes, 100 lux in corridors and on stairs, 200 to 300 lux in toilets), the load of a changing bench and a hoist (200 kg), the surface of a heater (43 degrees). No quantity: ribs of the corduroy surface (20 mm wide, 30 mm apart), how far it runs beyond a stair at each side (400 mm), the depth of an oval handrail (38 mm), the length of the low part of a counter (1800, 1500 and 900 mm) and its depth (700 mm), the width of a viewing panel (100 mm), the gap between panels (350 mm), the strip round a glass door (25 mm), the colostomy shelf (125 to 150 by 400 mm), clothes hooks (1050 and 1400 mm), towel rails (800 mm), the space between seat rails and seat (320 mm), the shower hose (2 m), the privacy screen (1750 mm), the hand dryer's place, the spreader bar of a hoist (300 mm), the ceiling (2400 mm), the sink bowl (150 mm deep), the ring on a cord (50 mm), the access symbol on the ground (2500 by 1200 mm), the width of a driveway (3600 mm), the length of corridor before a door (1200 mm), the wall recess at a basin (200 mm)."
+},
+"now": {
+"description": "Measures of the Irish guidance (REF-01018), read whole on 2026-12-26, that stand in words or in a setting only, because no unit or quantity holds them. No unit: light (20 and 100 lux on outside routes, 100 lux in corridors and on stairs, 200 to 300 lux in toilets), the load of a changing bench and a hoist (200 kg), the surface of a heater (43 degrees). No quantity: ribs of the corduroy surface (20 mm wide, 30 mm apart), how far it runs beyond a stair at each side (400 mm), the depth of an oval handrail (38 mm), the length of the low part of a counter (1800, 1500 and 900 mm) and its depth (700 mm), the width of a viewing panel (100 mm), the gap between panels (350 mm), the strip round a glass door (25 mm), the colostomy shelf (125 to 150 by 400 mm), clothes hooks (1050 and 1400 mm), towel rails (800 mm), the space between seat rails and seat (320 mm), the shower hose (2 m), the privacy screen (1750 mm), the hand dryer's place, the spreader bar of a hoist (300 mm), the ceiling (2400 mm), the sink bowl (150 mm deep), the ring on a cord (50 mm), the access symbol on the ground (2500 by 1200 mm), the width of a driveway (3600 mm), the length of corridor before a door (1200 mm), the wall recess at a basin (200 mm). Also: the gap between a handrail's underside and its support (50 mm, existing rails 30 mm), from the front of a toilet to the washbasin (140 to 160 mm), between the two rails at a washbasin (500 to 700 mm in a toilet, 600 to 700 mm in a bathroom), the upper edge of a mirror (1800 mm), where a level rail begins (200 to 250 mm from the wall behind the toilet) and an upright one stands (150 mm beyond the folding rail), the middle of a shower or changing seat (500 mm from the side wall, 320 mm from the folding rail), the bottom of a bath above the floor (150 mm), the angle of a projecting nosing (60 degrees)."
+},
+"dry_run": false
+},
+"d70": {
+"parameter_id": 70,
+"canonical_en": "stair tread depth",
+"accessibility_direction": "higher_is_better",
+"direction_rationale": "The source says that a greater going lets people with mobility difficulties or vision impairment place their feet square on a step, and that a larger going helps avoid accidents on a stair, above all going down (1.1.3.5 (g) and (l), 1.3.4.3 (i)). It asks for 300 to 450 mm outside. A second reader confirmed the sentences.",
+"direction_ref_id": "REF-01018",
+"dry_run": false
+},
+"d8": {
+"parameter_id": 8,
+"canonical_en": "LRV contrast",
+"accessibility_direction": "higher_is_better",
+"direction_rationale": "The source says that the larger the difference between the light reflectance values of two surfaces, the easier it is for someone with low contrast sensitivity to perceive it (1.6.2). A second reader confirmed the sentence. It speaks of the contrast between surfaces that are to be told apart, on the scale by which the quantity is defined; strong patterns are another matter.",
+"direction_ref_id": "REF-01018",
+"dry_run": false
+}
+}

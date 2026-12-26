@@ -1,0 +1,253 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-20-gbr-en/work/again_2.json",
+ "rows": [
+  {
+   "id": 6862,
+   "ok": true
+  },
+  {
+   "id": 6863,
+   "ok": true
+  },
+  {
+   "id": 6864,
+   "ok": true
+  },
+  {
+   "id": 6865,
+   "ok": true
+  },
+  {
+   "id": 6866,
+   "ok": true
+  },
+  {
+   "id": 6867,
+   "ok": true
+  },
+  {
+   "id": 6868,
+   "ok": true
+  },
+  {
+   "id": 6869,
+   "ok": true
+  },
+  {
+   "id": 6870,
+   "ok": true
+  },
+  {
+   "id": 6872,
+   "ok": true
+  },
+  {
+   "id": 6873,
+   "ok": true
+  },
+  {
+   "id": 6874,
+   "ok": true
+  },
+  {
+   "id": 6875,
+   "ok": true
+  },
+  {
+   "id": 6876,
+   "ok": true
+  },
+  {
+   "id": 6877,
+   "ok": true
+  },
+  {
+   "id": 6878,
+   "ok": true
+  },
+  {
+   "id": 6879,
+   "ok": true
+  },
+  {
+   "id": 6883,
+   "ok": true
+  },
+  {
+   "id": 6889,
+   "ok": true
+  },
+  {
+   "id": 6894,
+   "ok": true
+  },
+  {
+   "id": 6896,
+   "ok": true
+  },
+  {
+   "id": 6898,
+   "ok": true
+  },
+  {
+   "id": 6900,
+   "ok": true
+  },
+  {
+   "id": 6907,
+   "ok": true
+  },
+  {
+   "id": 6908,
+   "ok": true
+  },
+  {
+   "id": 6909,
+   "ok": true
+  },
+  {
+   "id": 6916,
+   "ok": true
+  },
+  {
+   "id": 6925,
+   "ok": true
+  },
+  {
+   "id": 6927,
+   "ok": true
+  },
+  {
+   "id": 6929,
+   "ok": true
+  },
+  {
+   "id": 6930,
+   "ok": true
+  },
+  {
+   "id": 6943,
+   "ok": true
+  },
+  {
+   "id": 6950,
+   "ok": true
+  },
+  {
+   "id": 6952,
+   "ok": true
+  },
+  {
+   "id": 6955,
+   "ok": true
+  },
+  {
+   "id": 6956,
+   "ok": true
+  },
+  {
+   "id": 6958,
+   "ok": true
+  },
+  {
+   "id": 6960,
+   "ok": true
+  },
+  {
+   "id": 6964,
+   "ok": true
+  },
+  {
+   "id": 6965,
+   "ok": true
+  },
+  {
+   "id": 6966,
+   "ok": true
+  },
+  {
+   "id": 6969,
+   "ok": true
+  },
+  {
+   "id": 6972,
+   "ok": true
+  },
+  {
+   "id": 6977,
+   "ok": true
+  },
+  {
+   "id": 6978,
+   "ok": true
+  },
+  {
+   "id": 6981,
+   "ok": true
+  },
+  {
+   "id": 6986,
+   "ok": true
+  },
+  {
+   "id": 6992,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting contradicts itself: it opens with 'shower of a room with a toilet' but ends with 'fall of the floor of the room, outside the shower curtain'. In Diagrams 21 and 25 the arrow points to the room floor outside the curtain; a reader would take 1:50 for the floor of the shower.",
+     "correct": "room with a shower and a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, and shower room for one person (Diagram 25), examples; read from the drawing; fall of the floor of the room, outside the shower curtain"
+    }
+   ]
+  },
+  {
+   "id": 6995,
+   "ok": true
+  },
+  {
+   "id": 6996,
+   "ok": true
+  },
+  {
+   "id": 6998,
+   "ok": true
+  },
+  {
+   "id": 7007,
+   "ok": true
+  },
+  {
+   "id": 7008,
+   "ok": true
+  },
+  {
+   "id": 7011,
+   "ok": true
+  },
+  {
+   "id": 7012,
+   "ok": true
+  },
+  {
+   "id": 7013,
+   "ok": true
+  },
+  {
+   "id": 7028,
+   "ok": true
+  },
+  {
+   "id": 7030,
+   "ok": true
+  },
+  {
+   "id": 7033,
+   "ok": true
+  },
+  {
+   "id": 7043,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

@@ -1,0 +1,3729 @@
+{
+"x6677": {
+"extraction_id": 6677,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6731": {
+"extraction_id": 6731,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6739": {
+"extraction_id": 6739,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6756": {
+"extraction_id": 6756,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6759": {
+"extraction_id": 6759,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6806": {
+"extraction_id": 6806,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6813": {
+"extraction_id": 6813,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6842": {
+"extraction_id": 6842,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6851": {
+"extraction_id": 6851,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6856": {
+"extraction_id": 6856,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6871": {
+"extraction_id": 6871,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6885": {
+"extraction_id": 6885,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6892": {
+"extraction_id": 6892,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6913": {
+"extraction_id": 6913,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6919": {
+"extraction_id": 6919,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6922": {
+"extraction_id": 6922,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6923": {
+"extraction_id": 6923,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6932": {
+"extraction_id": 6932,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6934": {
+"extraction_id": 6934,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6937": {
+"extraction_id": 6937,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6949": {
+"extraction_id": 6949,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6951": {
+"extraction_id": 6951,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6963": {
+"extraction_id": 6963,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x7022": {
+"extraction_id": 7022,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x7038": {
+"extraction_id": 7038,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x7039": {
+"extraction_id": 7039,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x7061": {
+"extraction_id": 7061,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x7073": {
+"extraction_id": 7073,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x7080": {
+"extraction_id": 7080,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x7103": {
+"extraction_id": 7103,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x7111": {
+"extraction_id": 7111,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x7153": {
+"extraction_id": 7153,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x7156": {
+"extraction_id": 7156,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x7237": {
+"extraction_id": 7237,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6947": {
+"extraction_id": 6947,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"x6948": {
+"extraction_id": 6948,
+"retired": true,
+"retired_at": "2026-12-26 05:36",
+"dry_run": false
+},
+"a6642figure_role": {
+"extraction_id": 6642,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a6690figure_role": {
+"extraction_id": 6690,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a6707figure_role": {
+"extraction_id": 6707,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a6763figure_role": {
+"extraction_id": 6763,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a6870figure_role": {
+"extraction_id": 6870,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a6896figure_role": {
+"extraction_id": 6896,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a7197figure_role": {
+"extraction_id": 7197,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a6666comparator": {
+"extraction_id": 6666,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"a6667comparator": {
+"extraction_id": 6667,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"a6929comparator": {
+"extraction_id": 6929,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"a6930comparator": {
+"extraction_id": 6930,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"s126": {
+"table": "source_value_extractions",
+"extraction_id": 126,
+"was": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; at up to 1:15, where the going of the flight is up to 5 m; between 2 and 10 m the gradient may be interpolated"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; at up to 1:15, where the going of the flight is up to 5 m; between 2 and 10 m the gradient may be interpolated; only where site constraints rule out 1:20, the preferred maximum"
+},
+"dry_run": false
+},
+"s127": {
+"table": "source_value_extractions",
+"extraction_id": 127,
+"was": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; at up to 1:12, where the going of the flight is up to 2 m; between 2 and 10 m the gradient may be interpolated"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; at up to 1:12, where the going of the flight is up to 2 m; between 2 and 10 m the gradient may be interpolated; only where site constraints rule out 1:20, the preferred maximum"
+},
+"dry_run": false
+},
+"s133": {
+"table": "source_value_extractions",
+"extraction_id": 133,
+"was": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight at up to 1:15; between 2 and 10 m the gradient may be interpolated"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight at up to 1:15; between 2 and 10 m the gradient may be interpolated; only where site constraints rule out 1:20, the preferred maximum"
+},
+"dry_run": false
+},
+"s134": {
+"table": "source_value_extractions",
+"extraction_id": 134,
+"was": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight at up to 1:12; between 2 and 10 m the gradient may be interpolated"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight at up to 1:12; between 2 and 10 m the gradient may be interpolated; only where site constraints rule out 1:20, the preferred maximum"
+},
+"dry_run": false
+},
+"s230": {
+"table": "source_value_extractions",
+"extraction_id": 230,
+"was": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight with a going of up to 5 m, at up to 1:15"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight with a going of up to 5 m, at up to 1:15; only where site constraints rule out 1:20, the preferred maximum"
+},
+"dry_run": false
+},
+"s231": {
+"table": "source_value_extractions",
+"extraction_id": 231,
+"was": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight with a going of up to 2 m, at up to 1:12"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight with a going of up to 2 m, at up to 1:12; only where site constraints rule out 1:20, the preferred maximum"
+},
+"dry_run": false
+},
+"s6641": {
+"table": "source_value_extractions",
+"extraction_id": 6641,
+"was": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, rising more than 300 mm"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, rising more than 300 mm; a platform lift beside one of the two may stand in for the other where the site demands it"
+},
+"dry_run": false
+},
+"s6643": {
+"table": "source_value_extractions",
+"extraction_id": 6643,
+"was": {
+"setting": "route to and around a building other than a home, or the common parts of a block of flats, Ireland; object that stands out into the route without protection"
+},
+"now": {
+"setting": "route to and around a building other than a home, or the common parts of a block of flats, Ireland; object that stands out into the route without protection, its lower front edge more than 300 mm above the ground"
+},
+"dry_run": false
+},
+"s6645": {
+"table": "source_value_extractions",
+"extraction_id": 6645,
+"was": {
+"setting": "route to and around a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "route to and around a building other than a home, or the common parts of a block of flats, Ireland; where a projecting object cannot be avoided, stands out more than 100 mm and has its lower front edge more than 300 mm above the ground"
+},
+"dry_run": false
+},
+"s6647": {
+"table": "source_value_extractions",
+"extraction_id": 6647,
+"was": {
+"setting": "route to and around a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "route to and around a building other than a home, or the common parts of a block of flats, Ireland; where a window or door in general use that opens over the route below 2100 mm cannot be avoided"
+},
+"dry_run": false
+},
+"s6649": {
+"table": "source_value_extractions",
+"extraction_id": 6649,
+"was": {
+"setting": "route to and around a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "route to and around a building other than a home, or the common parts of a block of flats, Ireland; where the headroom is less than 2100 mm"
+},
+"dry_run": false
+},
+"s6669": {
+"table": "source_value_extractions",
+"extraction_id": 6669,
+"was": {
+"setting": "level route to a building other than a home, or the common parts of a block of flats, Ireland narrower than 1800 mm, if not said otherwise; width from which no passing places are needed: two wheelchair users pass each other"
+},
+"now": {
+"setting": "level route to a building other than a home, or the common parts of a block of flats, Ireland; width from which no passing places are needed: two wheelchair users pass each other"
+},
+"dry_run": false
+},
+"s6674": {
+"table": "source_value_extractions",
+"extraction_id": 6674,
+"was": {
+"setting": "gently sloped route to a building other than a home, or the common parts of a block of flats, Ireland; landing on the way, clear of door swings"
+},
+"now": {
+"setting": "gently sloped route to a building other than a home, or the common parts of a block of flats, Ireland; landing on the way, clear of door swings; not where one end of the slope cannot be seen from the other or there are three flights or more: then 1800 mm"
+},
+"dry_run": false
+},
+"s6681": {
+"table": "source_value_extractions",
+"extraction_id": 6681,
+"was": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland; landing between flights, clear of door swings"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland; landing between flights, clear of door swings; not where one end of the ramp cannot be seen from the other or there are three flights or more: then 1800 mm"
+},
+"dry_run": false
+},
+"s6686": {
+"table": "source_value_extractions",
+"extraction_id": 6686,
+"was": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland; upstand of at least 100 mm on the open side of the ramp or landing"
+},
+"dry_run": false
+},
+"w6721": {
+"extraction_id": 6721,
+"field": "source_section",
+"old": "1.1.3.6 (a), The vertical height to the top of an existing handrail should be, PDF p. 47",
+"new": "1.1.3.6 (a), Handrails, PDF p. 47",
+"changed": true,
+"dry_run": false
+},
+"w6722": {
+"extraction_id": 6722,
+"field": "source_section",
+"old": "1.1.3.6 (a), The vertical height to the top of an existing handrail should be, PDF p. 47",
+"new": "1.1.3.6 (a), Handrails, PDF p. 47",
+"changed": true,
+"dry_run": false
+},
+"w6723": {
+"extraction_id": 6723,
+"field": "source_section",
+"old": "1.1.3.6 (a), The vertical height to the top of an existing handrail should be, PDF p. 47",
+"new": "1.1.3.6 (a), Handrails, PDF p. 47",
+"changed": true,
+"dry_run": false
+},
+"w6724": {
+"extraction_id": 6724,
+"field": "source_section",
+"old": "1.1.3.6 (b), The vertical height to the top of an existing handrail should be, PDF p. 47",
+"new": "1.1.3.6 (b), Handrails, PDF p. 47",
+"changed": true,
+"dry_run": false
+},
+"w6725": {
+"extraction_id": 6725,
+"field": "source_section",
+"old": "1.1.3.6 (c), The vertical height to the top of an existing handrail should be, PDF p. 48",
+"new": "1.1.3.6 (c), Handrails, PDF p. 48",
+"changed": true,
+"dry_run": false
+},
+"w6726": {
+"extraction_id": 6726,
+"field": "source_section",
+"old": "1.1.3.6 (c), The vertical height to the top of an existing handrail should be, PDF p. 48",
+"new": "1.1.3.6 (c), Handrails, PDF p. 48",
+"changed": true,
+"dry_run": false
+},
+"s6726": {
+"table": "source_value_extractions",
+"extraction_id": 6726,
+"was": {
+"setting": "handrail of ramps and steps at a building other than a home, or the common parts of a block of flats, Ireland, inside and outside"
+},
+"now": {
+"setting": "handrail of ramps and steps at a building other than a home, or the common parts of a block of flats, Ireland, inside and outside; where the rail is not continuous"
+},
+"dry_run": false
+},
+"w6727": {
+"extraction_id": 6727,
+"field": "source_section",
+"old": "1.1.3.6 (d), The vertical height to the top of an existing handrail should be, PDF p. 48",
+"new": "1.1.3.6 (d), Handrails, PDF p. 48",
+"changed": true,
+"dry_run": false
+},
+"w6728": {
+"extraction_id": 6728,
+"field": "source_section",
+"old": "1.1.3.6 (e), The vertical height to the top of an existing handrail should be, PDF p. 48",
+"new": "1.1.3.6 (e), Handrails, PDF p. 48",
+"changed": true,
+"dry_run": false
+},
+"w6729": {
+"extraction_id": 6729,
+"field": "source_section",
+"old": "1.1.3.6 (e), The vertical height to the top of an existing handrail should be, PDF p. 48",
+"new": "1.1.3.6 (e), Handrails, PDF p. 48",
+"changed": true,
+"dry_run": false
+},
+"w6730": {
+"extraction_id": 6730,
+"field": "source_section",
+"old": "1.1.3.6 (g), The vertical height to the top of an existing handrail should be, PDF p. 48",
+"new": "1.1.3.6 (g), Handrails, PDF p. 48",
+"changed": true,
+"dry_run": false
+},
+"s6737": {
+"table": "source_value_extractions",
+"extraction_id": 6737,
+"was": {
+"setting": "way to and from the designated parking bays at a building other than a home, or the common parts of a block of flats, Ireland, from the edge of the site; for high vehicles; otherwise drivers are warned and sent to other spaces"
+},
+"now": {
+"setting": "way to and from the designated parking bays at a building other than a home, or the common parts of a block of flats, Ireland, from the edge of the site; measured on level ground; for high vehicles; otherwise drivers are warned and sent to other spaces or to a setting-down area that takes such vehicles"
+},
+"dry_run": false
+},
+"s6746": {
+"table": "source_value_extractions",
+"extraction_id": 6746,
+"was": {
+"setting": "ticket machine of a car park at a building other than a home, or the common parts of a block of flats, Ireland; at least one machine is so made"
+},
+"now": {
+"setting": "ticket machines of a car park, where used, at a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"dry_run": false
+},
+"s6751": {
+"table": "source_value_extractions",
+"extraction_id": 6751,
+"was": {
+"setting": "designated parking bay along the kerb at a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; length"
+},
+"now": {
+"setting": "designated parking bay along the kerb at a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; length; may be 5800 mm where bays stand in a row or among other bays and a zone of 2000 mm lies behind it"
+},
+"dry_run": false
+},
+"s6757": {
+"table": "source_value_extractions",
+"extraction_id": 6757,
+"was": {
+"setting": "entrances of a building other than a home, or the common parts of a block of flats, Ireland; also the entrances nearest to the parking and to the setting-down area"
+},
+"now": {
+"setting": "entrances of a building other than a home, or the common parts of a block of flats, Ireland; also the entrances nearest to the parking and to the setting-down area; only where a steep or restricted site or planning requirements make this impracticable may another accessible entrance serve instead"
+},
+"dry_run": false
+},
+"s6763": {
+"table": "source_value_extractions",
+"extraction_id": 6763,
+"was": {
+"setting": "accessible entrance of a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "accessible entrance of a building other than a home, or the common parts of a block of flats, Ireland; level here means a threshold of at most 15 mm with exposed edges chamfered or pencil rounded"
+},
+"dry_run": false
+},
+"s6777": {
+"table": "source_value_extractions",
+"extraction_id": 6777,
+"was": {
+"setting": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; straight on, without a turn"
+},
+"now": {
+"setting": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; straight on, without a turn; not for outside and entrance-lobby doors of buildings used by the general public, nor the door of a changing places toilet (1000 mm)"
+},
+"dry_run": false
+},
+"s6778": {
+"table": "source_value_extractions",
+"extraction_id": 6778,
+"was": {
+"setting": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; at a right angle from a route at least 1500 mm wide"
+},
+"now": {
+"setting": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; at a right angle from a route at least 1500 mm wide; not for outside and entrance-lobby doors of buildings used by the general public, nor the door of a changing places toilet (1000 mm)"
+},
+"dry_run": false
+},
+"s6779": {
+"table": "source_value_extractions",
+"extraction_id": 6779,
+"was": {
+"setting": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; at a right angle from a route at least 1200 mm wide"
+},
+"now": {
+"setting": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; at a right angle from a route at least 1200 mm wide; not for outside and entrance-lobby doors of buildings used by the general public, nor the door of a changing places toilet (1000 mm)"
+},
+"dry_run": false
+},
+"s6780": {
+"table": "source_value_extractions",
+"extraction_id": 6780,
+"was": {
+"setting": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; outside doors, and lobby doors at the entrance, of buildings used by the general public"
+},
+"now": {
+"setting": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; outside doors, and lobby doors at the entrance, of buildings used by the general public (among them day centres, hotels, institutional buildings, places of assembly, shops, shopping centres, and office buildings with a net floor area per floor above 200 m2)"
+},
+"dry_run": false
+},
+"s6789": {
+"table": "source_value_extractions",
+"extraction_id": 6789,
+"was": {
+"setting": "entrance door worked by hand, a building other than a home, or the common parts of a block of flats, Ireland; the same for doors inside (1.3.3.2 (a)); from closed to 30 degrees open"
+},
+"now": {
+"setting": "entrance door worked by hand, a building other than a home, or the common parts of a block of flats, Ireland; the same for doors inside (1.3.3.2 (a)); from closed to 30 degrees open; measured at the leading edge of the door"
+},
+"dry_run": false
+},
+"s6790": {
+"table": "source_value_extractions",
+"extraction_id": 6790,
+"was": {
+"setting": "entrance door worked by hand, a building other than a home, or the common parts of a block of flats, Ireland; the same for doors inside (1.3.3.2 (a)); from 30 to 60 degrees open"
+},
+"now": {
+"setting": "entrance door worked by hand, a building other than a home, or the common parts of a block of flats, Ireland; the same for doors inside (1.3.3.2 (a)); from 30 to 60 degrees open; measured at the leading edge of the door"
+},
+"dry_run": false
+},
+"s6791": {
+"table": "source_value_extractions",
+"extraction_id": 6791,
+"was": {
+"setting": "entrance door worked by hand, a building other than a home, or the common parts of a block of flats, Ireland; the same for doors inside (1.3.3.2 (c)) but for hotel bedrooms, toilet cubicles and stores; door that opens towards the user, unless opened by remote control"
+},
+"now": {
+"setting": "entrance door worked by hand, a building other than a home, or the common parts of a block of flats, Ireland; the same for doors inside (1.3.3.2 (c)) but for standard hotel bedrooms and their ensuites, toilet cubicles, Changing Places toilets (600 mm), stores and maintenance areas; door that opens towards the user, unless opened by remote control"
+},
+"dry_run": false
+},
+"s6792": {
+"table": "source_value_extractions",
+"extraction_id": 6792,
+"was": {
+"setting": "door of a building other than a home, or the common parts of a block of flats, Ireland, at the entrance and inside (1.3.3.2 (d))"
+},
+"now": {
+"setting": "door fitted with a latch, of a building other than a home, or the common parts of a block of flats, Ireland, at the entrance and inside (1.3.3.2 (d))"
+},
+"dry_run": false
+},
+"s6803": {
+"table": "source_value_extractions",
+"extraction_id": 6803,
+"was": {
+"setting": "lobby at the entrance of a building other than a home, or the common parts of a block of flats, Ireland, and inside (1.3.3.4): width"
+},
+"now": {
+"setting": "lobby at the entrance of a building other than a home, or the common parts of a block of flats, Ireland, and inside (1.3.3.4): width; DL1 and DL2 are the leaf sizes of the two doors (Diagram 11); projections into the space not counted"
+},
+"dry_run": false
+},
+"s6804": {
+"table": "source_value_extractions",
+"extraction_id": 6804,
+"was": {
+"setting": "lobby at the entrance of a building other than a home, or the common parts of a block of flats, Ireland, and inside (1.3.3.4): width; with double-leaf doors"
+},
+"now": {
+"setting": "lobby at the entrance of a building other than a home, or the common parts of a block of flats, Ireland, and inside (1.3.3.4): width; with double-leaf doors; projections into the space not counted"
+},
+"dry_run": false
+},
+"s6805": {
+"table": "source_value_extractions",
+"extraction_id": 6805,
+"was": {
+"setting": "lobby at the entrance of a building other than a home, or the common parts of a block of flats, Ireland, and inside (1.3.3.4); what stands out further has a guard rail in contrast"
+},
+"now": {
+"setting": "lobby at the entrance of a building other than a home, or the common parts of a block of flats, Ireland, and inside (1.3.3.4); columns, ducts and like full-height elements; what stands out further has a guard rail in contrast"
+},
+"dry_run": false
+},
+"s6807": {
+"table": "source_value_extractions",
+"extraction_id": 6807,
+"was": {
+"setting": "a building other than a home, or the common parts of a block of flats, Ireland; not required (1.3.4.1.1) under 200 m2 net a floor with no entrance level more than 4500 mm from the main one, in flats with four homes or fewer a storey within the same height, and in duplex buildings with two or fewer within 6500 mm"
+},
+"now": {
+"setting": "a building other than a home, or the common parts of a block of flats, Ireland; not required (1.3.4.1.1) in non-residential or mixed-use buildings under 200 m2 net a floor with no entrance level more than 4500 mm from the main one, in flats with four homes or fewer on any storey but the entrance storey within the same height, and in duplex buildings with two or fewer on any such storey within 6500 mm"
+},
+"dry_run": false
+},
+"s6829": {
+"table": "source_value_extractions",
+"extraction_id": 6829,
+"was": {
+"setting": "corridor in a building other than a home, or the common parts of a block of flats, Ireland with a slope between 1:50 and 1:20; level place to rest"
+},
+"now": {
+"setting": "corridor in a building other than a home, or the common parts of a block of flats, Ireland with a slope between 1:50 and 1:20; level place to rest; where this is not possible, the rules for ramps inside apply (1.3.4.4)"
+},
+"dry_run": false
+},
+"s6830": {
+"table": "source_value_extractions",
+"extraction_id": 6830,
+"was": {
+"setting": "corridor in a building other than a home, or the common parts of a block of flats, Ireland with a slope between 1:50 and 1:20; rise after which the level place comes"
+},
+"now": {
+"setting": "corridor in a building other than a home, or the common parts of a block of flats, Ireland with a slope between 1:50 and 1:20; rise after which the level place comes; where this is not possible, the rules for ramps inside apply (1.3.4.4)"
+},
+"dry_run": false
+},
+"s6843": {
+"table": "source_value_extractions",
+"extraction_id": 6843,
+"was": {
+"setting": "passenger lift, a building other than a home, or the common parts of a block of flats, Ireland; holds a manual or electric wheelchair and one other person; width"
+},
+"now": {
+"setting": "passenger lift, a building other than a home, or the common parts of a block of flats, Ireland; holds a manual or electric wheelchair and one other person; width; in public areas of public facilities with more than 200 m2 net a floor a larger car is asked for (j)"
+},
+"dry_run": false
+},
+"s6844": {
+"table": "source_value_extractions",
+"extraction_id": 6844,
+"was": {
+"setting": "passenger lift, a building other than a home, or the common parts of a block of flats, Ireland; holds a manual or electric wheelchair and one other person; depth"
+},
+"now": {
+"setting": "passenger lift, a building other than a home, or the common parts of a block of flats, Ireland; holds a manual or electric wheelchair and one other person; depth; in public areas of public facilities with more than 200 m2 net a floor a larger car is asked for (j)"
+},
+"dry_run": false
+},
+"s6845": {
+"table": "source_value_extractions",
+"extraction_id": 6845,
+"was": {
+"setting": "passenger lift, public parts of hotels, cinemas, theatres, shopping centres and public libraries in Ireland with more than 200 m2 net a floor; holds most wheelchairs and scooters; width"
+},
+"now": {
+"setting": "passenger lift, public areas of public facilities such as hotels, cinemas, theatres, shopping centres and public libraries, Ireland, where the public area has more than 200 m2 net a floor; holds most wheelchairs and scooters; width"
+},
+"dry_run": false
+},
+"s6846": {
+"table": "source_value_extractions",
+"extraction_id": 6846,
+"was": {
+"setting": "passenger lift, public parts of hotels, cinemas, theatres, shopping centres and public libraries in Ireland with more than 200 m2 net a floor; holds most wheelchairs and scooters; depth"
+},
+"now": {
+"setting": "passenger lift, public areas of public facilities such as hotels, cinemas, theatres, shopping centres and public libraries, Ireland, where the public area has more than 200 m2 net a floor; holds most wheelchairs and scooters; depth"
+},
+"dry_run": false
+},
+"s6861": {
+"table": "source_value_extractions",
+"extraction_id": 6861,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland, between walls, strings or upstands"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland, between walls, strings or upstands"
+},
+"dry_run": false
+},
+"s6862": {
+"table": "source_value_extractions",
+"extraction_id": 6862,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland, landing at the top and bottom of each flight; or the width of the flight if that is more; clear of door swings"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland, landing at the top and bottom of each flight; or the width of the flight if that is more; clear of door swings"
+},
+"dry_run": false
+},
+"s6863": {
+"table": "source_value_extractions",
+"extraction_id": 6863,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"dry_run": false
+},
+"s6864": {
+"table": "source_value_extractions",
+"extraction_id": 6864,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"dry_run": false
+},
+"s6865": {
+"table": "source_value_extractions",
+"extraction_id": 6865,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland; on the tread"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; on the tread"
+},
+"dry_run": false
+},
+"s6866": {
+"table": "source_value_extractions",
+"extraction_id": 6866,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"dry_run": false
+},
+"s6867": {
+"table": "source_value_extractions",
+"extraction_id": 6867,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"dry_run": false
+},
+"s6868": {
+"table": "source_value_extractions",
+"extraction_id": 6868,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland; rise and going the same throughout a flight"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; rise and going the same throughout a flight"
+},
+"dry_run": false
+},
+"s6869": {
+"table": "source_value_extractions",
+"extraction_id": 6869,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland; rise and going the same throughout a flight"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; rise and going the same throughout a flight"
+},
+"dry_run": false
+},
+"s6870": {
+"table": "source_value_extractions",
+"extraction_id": 6870,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland; rise and going the same throughout a flight"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; rise and going the same throughout a flight"
+},
+"dry_run": false
+},
+"s6872": {
+"table": "source_value_extractions",
+"extraction_id": 6872,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; unbroken across flights and landings, except where a side access route on a landing breaks it (1.1.3.6 (b))"
+},
+"dry_run": false
+},
+"s6873": {
+"table": "source_value_extractions",
+"extraction_id": 6873,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland; between the handrails"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; between the handrails"
+},
+"dry_run": false
+},
+"s6874": {
+"table": "source_value_extractions",
+"extraction_id": 6874,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland wider than 2000 mm between handrails, divided by further handrails; between handrails"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland wider than 2000 mm between handrails, divided by further handrails; between handrails"
+},
+"dry_run": false
+},
+"s6875": {
+"table": "source_value_extractions",
+"extraction_id": 6875,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland, at the level of the treads"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland, at the level of the treads"
+},
+"dry_run": false
+},
+"s6876": {
+"table": "source_value_extractions",
+"extraction_id": 6876,
+"was": {
+"setting": "at the head of stairs inside a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "at the head of stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; where the surface is used alongside flooring with a different frictional resistance"
+},
+"dry_run": false
+},
+"s6877": {
+"table": "source_value_extractions",
+"extraction_id": 6877,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland, where possible"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland, where possible"
+},
+"dry_run": false
+},
+"s6878": {
+"table": "source_value_extractions",
+"extraction_id": 6878,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland; lower places under the stairs are closed off"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; lower places under the stairs are closed off"
+},
+"dry_run": false
+},
+"s6879": {
+"table": "source_value_extractions",
+"extraction_id": 6879,
+"was": {
+"setting": "stairs inside a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"dry_run": false
+},
+"s6883": {
+"table": "source_value_extractions",
+"extraction_id": 6883,
+"was": {
+"setting": "accessible toilets, bathrooms and changing rooms of a building other than a home, or the common parts of a block of flats, Ireland; drawn as a square; each side"
+},
+"now": {
+"setting": "accessible toilets, bathrooms and changing rooms of a building other than a home, or the common parts of a block of flats, Ireland; drawn as a square; each side; in buildings of 200 m2 net a floor or less a wheelchair-accessible toilet may have 1500 by 1500 mm"
+},
+"dry_run": false
+},
+"s6889": {
+"table": "source_value_extractions",
+"extraction_id": 6889,
+"was": {
+"setting": "a building other than a home, or the common parts of a block of flats, Ireland with toilets in several places; where a storey is reached by stairs only, the accessible toilet stands on the entrance storey"
+},
+"now": {
+"setting": "a building other than a home, or the common parts of a block of flats, Ireland with toilets in several places; where a storey is reached by stairs only, the accessible toilet stands on the entrance storey, unless that storey holds only the entrance, stairs and lifts"
+},
+"dry_run": false
+},
+"s6898": {
+"table": "source_value_extractions",
+"extraction_id": 6898,
+"was": {
+"setting": "sports buildings in Ireland, besides the shared rooms"
+},
+"now": {
+"setting": "sports buildings in Ireland, besides the shared rooms; where both are not practicable, the individual room alone"
+},
+"dry_run": false
+},
+"s6925": {
+"table": "source_value_extractions",
+"extraction_id": 6925,
+"was": {
+"setting": "wheelchair-accessible toilet of a building other than a home, or the common parts of a block of flats, Ireland; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 15a); width; with a turning space of 1800 mm"
+},
+"now": {
+"setting": "wheelchair-accessible toilet of a building other than a home, or the common parts of a block of flats, Ireland; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 15a); width; with a turning space of 1800 mm, asked for in buildings of more than 200 m2 net a floor; 2300 mm where it is the only toilet of the building"
+},
+"dry_run": false
+},
+"s6927": {
+"table": "source_value_extractions",
+"extraction_id": 6927,
+"was": {
+"setting": "wheelchair-accessible toilet of a building other than a home, or the common parts of a block of flats, Ireland; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 15a); width; in a building of 200 m2 net a floor or less, with a turning space of 1500 mm"
+},
+"now": {
+"setting": "wheelchair-accessible toilet of a building other than a home, or the common parts of a block of flats, Ireland; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 15a); width; in a building of 200 m2 net a floor or less, with a turning space of 1500 mm; 2000 mm where it is the only toilet of the building"
+},
+"dry_run": false
+},
+"s6950": {
+"table": "source_value_extractions",
+"extraction_id": 6950,
+"was": {
+"setting": "washbasin in an accessible bathroom or shower room of a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; middle of the upright rails at the basin"
+},
+"now": {
+"setting": "independent washbasin, not one that belongs to a corner toilet, in an accessible bathroom or shower room of a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; middle of the upright rails at the basin"
+},
+"dry_run": false
+},
+"s6952": {
+"table": "source_value_extractions",
+"extraction_id": 6952,
+"was": {
+"setting": "washbasin in an accessible bathroom or shower room of a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; hand dryer and shaver socket"
+},
+"now": {
+"setting": "independent washbasin, not one that belongs to a corner toilet, in an accessible bathroom or shower room of a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; hand dryer and shaver socket"
+},
+"dry_run": false
+},
+"s6955": {
+"table": "source_value_extractions",
+"extraction_id": 6955,
+"was": {
+"setting": "toilet cubicle for disabled people who walk, a building other than a home, or the common parts of a block of flats, Ireland; the toilet stands in the middle of the back wall; width"
+},
+"now": {
+"setting": "toilet cubicle for disabled people who walk, a building other than a home, or the common parts of a block of flats, Ireland; the toilet stands in the middle of the back wall; width; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 19)"
+},
+"dry_run": false
+},
+"s6956": {
+"table": "source_value_extractions",
+"extraction_id": 6956,
+"was": {
+"setting": "toilet cubicle for disabled people who walk, a building other than a home, or the common parts of a block of flats, Ireland; the toilet stands in the middle of the back wall; free floor before the toilet"
+},
+"now": {
+"setting": "toilet cubicle for disabled people who walk, a building other than a home, or the common parts of a block of flats, Ireland; the toilet stands in the middle of the back wall; free floor before the toilet; clear of the door swing; the drawing makes it the least (Diagram 19 b))"
+},
+"dry_run": false
+},
+"s6958": {
+"table": "source_value_extractions",
+"extraction_id": 6958,
+"was": {
+"setting": "enlarged toilet cubicle, a building other than a home, or the common parts of a block of flats, Ireland; width"
+},
+"now": {
+"setting": "enlarged toilet cubicle, a building other than a home, or the common parts of a block of flats, Ireland; width; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 19)"
+},
+"dry_run": false
+},
+"s6960": {
+"table": "source_value_extractions",
+"extraction_id": 6960,
+"was": {
+"setting": "enlarged toilet cubicle, a building other than a home, or the common parts of a block of flats, Ireland; free floor before the toilet"
+},
+"now": {
+"setting": "enlarged toilet cubicle, a building other than a home, or the common parts of a block of flats, Ireland; free floor before the toilet; clear of the door swing; the drawing makes it the least (Diagram 19 c))"
+},
+"dry_run": false
+},
+"s6966": {
+"table": "source_value_extractions",
+"extraction_id": 6966,
+"was": {
+"setting": "toilet cubicle for disabled people who walk, a building other than a home, or the common parts of a block of flats, Ireland, and the enlarged cubicle alike; read from the drawing; length, the door opening outward"
+},
+"now": {
+"setting": "toilet cubicle for disabled people who walk, a building other than a home, or the common parts of a block of flats, Ireland, and the enlarged cubicle alike; read from the drawing; length, the door opening outward; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 19)"
+},
+"dry_run": false
+},
+"s6969": {
+"table": "source_value_extractions",
+"extraction_id": 6969,
+"was": {
+"setting": "accessible urinal of a building other than a home, or the common parts of a block of flats, Ireland; level floor before the urinal, depth; for wheelchair users"
+},
+"now": {
+"setting": "accessible urinal of a building other than a home, or the common parts of a block of flats, Ireland; level floor before the urinal, depth; for wheelchair users; measured from the front face of the outlet, so that it runs in under the urinal (Diagram 20)"
+},
+"dry_run": false
+},
+"s6977": {
+"table": "source_value_extractions",
+"extraction_id": 6977,
+"was": {
+"setting": "urinal for disabled people who walk, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing. The pan stands at least 360 mm out from the wall; at a urinal, not at a toilet"
+},
+"now": {
+"setting": "urinal for disabled people who walk, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing. The pan stands at least 360 mm out from the wall; at a urinal, not at a toilet; measured from the middle of one rail to the middle of the other"
+},
+"dry_run": false
+},
+"s6978": {
+"table": "source_value_extractions",
+"extraction_id": 6978,
+"was": {
+"setting": "urinal for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing. The pan stands at least 360 mm out from the wall; at a urinal, not at a toilet"
+},
+"now": {
+"setting": "urinal for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing. The pan stands at least 360 mm out from the wall; at a urinal, not at a toilet; measured from the middle of one rail to the middle of the other"
+},
+"dry_run": false
+},
+"s6981": {
+"table": "source_value_extractions",
+"extraction_id": 6981,
+"was": {
+"setting": "bath in an accessible bathroom, a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "bath in an accessible bathroom, a building other than a home, or the common parts of a block of flats, Ireland; the drawings make the depth the least (Diagrams 22 and 23)"
+},
+"dry_run": false
+},
+"s6986": {
+"table": "source_value_extractions",
+"extraction_id": 6986,
+"was": {
+"setting": "shower room with a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; each side"
+},
+"now": {
+"setting": "shower room with a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; each side; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 21)"
+},
+"dry_run": false
+},
+"s6992": {
+"table": "source_value_extractions",
+"extraction_id": 6992,
+"was": {
+"setting": "shower of a room with a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, and of a shower room for one person (Diagram 25), examples; read from the drawing; fall of the shower floor"
+},
+"now": {
+"setting": "shower of a room with a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, and of a shower room for one person (Diagram 25), examples; read from the drawing; fall of the floor of the room, outside the shower curtain"
+},
+"dry_run": false
+},
+"s6995": {
+"table": "source_value_extractions",
+"extraction_id": 6995,
+"was": {
+"setting": "bathroom with a bath and a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; one side"
+},
+"now": {
+"setting": "bathroom with a bath and a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; one side; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 22)"
+},
+"dry_run": false
+},
+"s6996": {
+"table": "source_value_extractions",
+"extraction_id": 6996,
+"was": {
+"setting": "bathroom with a bath and a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; other side"
+},
+"now": {
+"setting": "bathroom with a bath and a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; other side; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 22)"
+},
+"dry_run": false
+},
+"s7007": {
+"table": "source_value_extractions",
+"extraction_id": 7007,
+"was": {
+"setting": "changing room for one person, a building other than a home, or the common parts of a block of flats, Ireland, and shower room for one person of the same size (Diagram 25), examples; read from the drawing; one side"
+},
+"now": {
+"setting": "changing room for one person, a building other than a home, or the common parts of a block of flats, Ireland, and shower room for one person of the same size (Diagram 25), examples; read from the drawing; one side; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 24 and 25)"
+},
+"dry_run": false
+},
+"s7008": {
+"table": "source_value_extractions",
+"extraction_id": 7008,
+"was": {
+"setting": "changing room for one person, a building other than a home, or the common parts of a block of flats, Ireland, and shower room for one person of the same size (Diagram 25), examples; read from the drawing; other side"
+},
+"now": {
+"setting": "changing room for one person, a building other than a home, or the common parts of a block of flats, Ireland, and shower room for one person of the same size (Diagram 25), examples; read from the drawing; other side; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 24 and 25)"
+},
+"dry_run": false
+},
+"s7011": {
+"table": "source_value_extractions",
+"extraction_id": 7011,
+"was": {
+"setting": "changing room for one person, a building other than a home, or the common parts of a block of flats, Ireland, and shower room for one person of the same size (Diagram 25), examples; read from the drawing; upright rail"
+},
+"now": {
+"setting": "changing room for one person, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; upright rail"
+},
+"dry_run": false
+},
+"s7012": {
+"table": "source_value_extractions",
+"extraction_id": 7012,
+"was": {
+"setting": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland, just inside the door; drawn as a rectangle; short side"
+},
+"now": {
+"setting": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland, just inside the door; drawn as a rectangle; short side; the drawing makes it the least (Diagram 26)"
+},
+"dry_run": false
+},
+"s7013": {
+"table": "source_value_extractions",
+"extraction_id": 7013,
+"was": {
+"setting": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland, just inside the door; drawn as a rectangle; long side"
+},
+"now": {
+"setting": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland, just inside the door; drawn as a rectangle; long side; the drawing makes it the least (Diagram 26)"
+},
+"dry_run": false
+},
+"s7033": {
+"table": "source_value_extractions",
+"extraction_id": 7033,
+"was": {
+"setting": "hoist of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "hoist of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; the structure of the room alike; and not less than the load of the changing bench and the height-adjustable basin"
+},
+"dry_run": false
+},
+"s7043": {
+"table": "source_value_extractions",
+"extraction_id": 7043,
+"was": {
+"setting": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; one side"
+},
+"now": {
+"setting": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; one side; heaters, skirting boards, tiles and boxed-in pipes come on top (note to Diagram 26)"
+},
+"dry_run": false
+},
+"s7044": {
+"table": "source_value_extractions",
+"extraction_id": 7044,
+"was": {
+"setting": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; other side"
+},
+"now": {
+"setting": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; other side; heaters, skirting boards, tiles and boxed-in pipes come on top (note to Diagram 26)"
+},
+"dry_run": false
+},
+"s7046": {
+"table": "source_value_extractions",
+"extraction_id": 7046,
+"was": {
+"setting": "toilet of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; the two drop-down rails"
+},
+"now": {
+"setting": "toilet of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; the two drop-down rails; measured from the middle of one rail to the middle of the other"
+},
+"dry_run": false
+},
+"s7047": {
+"table": "source_value_extractions",
+"extraction_id": 7047,
+"was": {
+"setting": "toilet of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; the two upright rails on the wall behind"
+},
+"now": {
+"setting": "toilet of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; the two upright rails on the wall behind; measured from the middle of one rail to the middle of the other"
+},
+"dry_run": false
+},
+"s7053": {
+"table": "source_value_extractions",
+"extraction_id": 7053,
+"was": {
+"setting": "washbasin of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; free floor at the basin, width"
+},
+"now": {
+"setting": "washbasin of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; free floor at the basin, width over the outer 800 mm; towards the wall it narrows to the sides of the basin"
+},
+"dry_run": false
+},
+"s7071": {
+"table": "source_value_extractions",
+"extraction_id": 7071,
+"was": {
+"setting": "wheelchair spaces behind the last row of a hall, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; from the seats in front to the rear wall: the wheelchair space and the aisle behind it"
+},
+"now": {
+"setting": "wheelchair spaces in the place of seats taken out of the last row, at the back of a stepped floor of a hall, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; from the seats in front to the rear wall: the wheelchair space and the aisle behind it"
+},
+"dry_run": false
+},
+"s7079": {
+"table": "source_value_extractions",
+"extraction_id": 7079,
+"was": {
+"setting": "door of an accessible bedroom, a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "entrance door of an accessible bedroom, a building other than a home, or the common parts of a block of flats, Ireland; 825 mm where it is reached at right angles from a route less than 1500 mm but at least 1200 mm wide (Table 3)"
+},
+"dry_run": false
+},
+"s7081": {
+"table": "source_value_extractions",
+"extraction_id": 7081,
+"was": {
+"setting": "cupboards of an accessible bedroom, a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "hinged and sliding doors of an accessible bedroom, a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"dry_run": false
+},
+"s7096": {
+"table": "source_value_extractions",
+"extraction_id": 7096,
+"was": {
+"setting": "socket, telephone and television outlets for general use, a building other than a home, or the common parts of a block of flats, Ireland; not floor sockets in open-plan rooms, nor outlets of appliances that stay connected; the lower end is preferred"
+},
+"now": {
+"setting": "socket, telephone and television outlets for general use, a building other than a home, or the common parts of a block of flats, Ireland, measured to the centre (Diagram 32); not floor sockets in open-plan rooms, nor where skirting or dado trunking is needed, for example for safety, nor outlets of appliances that stay connected; the lower end is preferred"
+},
+"dry_run": false
+},
+"s7097": {
+"table": "source_value_extractions",
+"extraction_id": 7097,
+"was": {
+"setting": "switches of lights and fixed appliances, a building other than a home, or the common parts of a block of flats, Ireland, unless the appliance or its maker needs another height; light switches for the public 900 to 1200 mm (h)"
+},
+"now": {
+"setting": "switches of lights and fixed appliances, a building other than a home, or the common parts of a block of flats, Ireland, measured to the centre (Diagram 32), unless the appliance or its maker needs another height; light switches for the public 900 to 1200 mm (h)"
+},
+"dry_run": false
+},
+"s7098": {
+"table": "source_value_extractions",
+"extraction_id": 7098,
+"was": {
+"setting": "switches and controls that need precise movements of the hand, for example of the heating, a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "switches and controls that need precise movements of the hand, for example of the heating, a building other than a home, or the common parts of a block of flats, Ireland, measured to the centre (Diagram 32), unless the maker's instructions say otherwise (b)"
+},
+"dry_run": false
+},
+"s7099": {
+"table": "source_value_extractions",
+"extraction_id": 7099,
+"was": {
+"setting": "push buttons, a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "push buttons, a building other than a home, or the common parts of a block of flats, Ireland, unless the maker's instructions say otherwise (b)"
+},
+"dry_run": false
+},
+"s7104": {
+"table": "source_value_extractions",
+"extraction_id": 7104,
+"was": {
+"setting": "meters, heating controls and others that are read from near, a building other than a home, or the common parts of a block of flats, Ireland; not electricity meters and fuse boards; thermostats at the top of the range"
+},
+"now": {
+"setting": "meters, heating controls and others that are read from near, a building other than a home, or the common parts of a block of flats, Ireland, measured to the centre (Diagram 32), unless the maker's instructions say otherwise (b); not electricity meters and fuse boards; thermostats at the top of the range"
+},
+"dry_run": false
+},
+"s7106": {
+"table": "source_value_extractions",
+"extraction_id": 7106,
+"was": {
+"setting": "light switch for the public, a building other than a home, or the common parts of a block of flats, Ireland; level with the door handle"
+},
+"now": {
+"setting": "light switch for the public, a building other than a home, or the common parts of a block of flats, Ireland, measured to the centre (Diagram 32); level with the door handle"
+},
+"dry_run": false
+},
+"s7114": {
+"table": "source_value_extractions",
+"extraction_id": 7114,
+"was": {
+"setting": "finding the way in a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "finding the way in a building other than a home, or the common parts of a block of flats, Ireland; said as what may be needed, not asked for outright"
+},
+"dry_run": false
+},
+"s7136": {
+"table": "source_value_extractions",
+"extraction_id": 7136,
+"was": {
+"setting": "gently sloped route to an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; also where the landing cannot serve as a passing place (f); landing on the way"
+},
+"now": {
+"setting": "gently sloped route to an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; landing on the way; probably also where the landing cannot serve as a passing place ((f), which as printed points to (c), a clause without dimensions)"
+},
+"dry_run": false
+},
+"s7137": {
+"table": "source_value_extractions",
+"extraction_id": 7137,
+"was": {
+"setting": "gently sloped route to an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; also where the landing cannot serve as a passing place (f); landing onto which a door opens"
+},
+"now": {
+"setting": "gently sloped route to an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; landing on the way onto which a door opens, clear of its swing; probably also where the landing cannot serve as a passing place ((f), which as printed points to (c), a clause without dimensions)"
+},
+"dry_run": false
+},
+"s7145": {
+"table": "source_value_extractions",
+"extraction_id": 7145,
+"was": {
+"setting": "ramp outside an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; also where the landing cannot serve as a passing place (e); landing onto which a door opens"
+},
+"now": {
+"setting": "ramp outside an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; also where the landing cannot serve as a passing place (e); landing between flights onto which a door opens, clear of its swing"
+},
+"dry_run": false
+},
+"s7159": {
+"table": "source_value_extractions",
+"extraction_id": 7159,
+"was": {
+"setting": "door of an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; lower edge of the zone one can see through; it reaches to 1500 mm"
+},
+"now": {
+"setting": "entrance and lobby doors of an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable, leaf or side panel wider than 450 mm, unless security forbids; lower edge of the zone one can see through; it reaches to at least 1500 mm"
+},
+"dry_run": false
+},
+"s7164": {
+"table": "source_value_extractions",
+"extraction_id": 7164,
+"was": {
+"setting": "an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable without room for a passenger lift; otherwise the same services stand on the accessible level"
+},
+"now": {
+"setting": "an existing building other than a home, or common parts of existing flats, Ireland, where a passenger lift is not practicable; otherwise the same services stand on the entry or accessible level"
+},
+"dry_run": false
+},
+"s7165": {
+"table": "source_value_extractions",
+"extraction_id": 7165,
+"was": {
+"setting": "lifting platform in an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; width"
+},
+"now": {
+"setting": "lifting platform in a building other than a home, or the common parts of a block of flats, Ireland, existing or (by 1.3.4.1.1) new; width"
+},
+"dry_run": false
+},
+"s7166": {
+"table": "source_value_extractions",
+"extraction_id": 7166,
+"was": {
+"setting": "lifting platform in an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; depth"
+},
+"now": {
+"setting": "lifting platform in a building other than a home, or the common parts of a block of flats, Ireland, existing or (by 1.3.4.1.1) new; depth"
+},
+"dry_run": false
+},
+"s7167": {
+"table": "source_value_extractions",
+"extraction_id": 7167,
+"was": {
+"setting": "lifting platform in an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; door or opening"
+},
+"now": {
+"setting": "lifting platform in a building other than a home, or the common parts of a block of flats, Ireland, new (1.3.4.1.1) or existing; in an existing one a platform is used where a passenger lift is not practicable; door or opening"
+},
+"dry_run": false
+},
+"s7168": {
+"table": "source_value_extractions",
+"extraction_id": 7168,
+"was": {
+"setting": "controls of a lifting platform in an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; on the platform"
+},
+"now": {
+"setting": "controls of a lifting platform in a building other than a home, or the common parts of a block of flats, Ireland, new (1.3.4.1.1) or existing; in an existing one a platform is used where a passenger lift is not practicable; on the platform"
+},
+"dry_run": false
+},
+"s7169": {
+"table": "source_value_extractions",
+"extraction_id": 7169,
+"was": {
+"setting": "controls of a lifting platform in an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; on the platform"
+},
+"now": {
+"setting": "controls of a lifting platform in a building other than a home, or the common parts of a block of flats, Ireland, new (1.3.4.1.1) or existing; in an existing one a platform is used where a passenger lift is not practicable; on the platform"
+},
+"dry_run": false
+},
+"s7170": {
+"table": "source_value_extractions",
+"extraction_id": 7170,
+"was": {
+"setting": "controls of a lifting platform in an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; on the landing"
+},
+"now": {
+"setting": "controls of a lifting platform in a building other than a home, or the common parts of a block of flats, Ireland, new (1.3.4.1.1) or existing; in an existing one a platform is used where a passenger lift is not practicable; on the landing"
+},
+"dry_run": false
+},
+"s7171": {
+"table": "source_value_extractions",
+"extraction_id": 7171,
+"was": {
+"setting": "controls of a lifting platform in an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; on the landing"
+},
+"now": {
+"setting": "controls of a lifting platform in a building other than a home, or the common parts of a block of flats, Ireland, new (1.3.4.1.1) or existing; in an existing one a platform is used where a passenger lift is not practicable; on the landing"
+},
+"dry_run": false
+},
+"s7173": {
+"table": "source_value_extractions",
+"extraction_id": 7173,
+"was": {
+"setting": "passenger lift in public parts of an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable, in place of the larger car; width"
+},
+"now": {
+"setting": "passenger lift in the public parts of an existing public facility such as a hotel, cinema, theatre, shopping centre or library, Ireland, with more than 200 m2 net of public area a floor, where the larger car (2000 by 1400 mm) is not practicable; width"
+},
+"dry_run": false
+},
+"s7174": {
+"table": "source_value_extractions",
+"extraction_id": 7174,
+"was": {
+"setting": "passenger lift in public parts of an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable, in place of the larger car; depth"
+},
+"now": {
+"setting": "passenger lift in the public parts of an existing public facility such as a hotel, cinema, theatre, shopping centre or library, Ireland, with more than 200 m2 net of public area a floor, where the larger car (2000 by 1400 mm) is not practicable; depth"
+},
+"dry_run": false
+},
+"s7179": {
+"table": "source_value_extractions",
+"extraction_id": 7179,
+"was": {
+"setting": "existing buildings other than homes, Ireland, with toilets in several places"
+},
+"now": {
+"setting": "existing buildings other than homes, or common parts of existing flats, Ireland, with toilets in several places"
+},
+"dry_run": false
+},
+"s7182": {
+"table": "source_value_extractions",
+"extraction_id": 7182,
+"was": {
+"setting": "toilet cubicle for disabled people who walk, an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; read from the drawing; width"
+},
+"now": {
+"setting": "toilet cubicle for disabled people who walk, an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; read from the drawing; heaters, skirting boards, tiles and boxed-in pipes come on top; width"
+},
+"dry_run": false
+},
+"s7190": {
+"table": "source_value_extractions",
+"extraction_id": 7190,
+"was": {
+"setting": "route to a new home, Ireland, so that visitors can use it; opening at the edge of the plot"
+},
+"now": {
+"setting": "route to a new home, Ireland, so that visitors can use it; at least one opening at the point of access"
+},
+"dry_run": false
+},
+"s7193": {
+"table": "source_value_extractions",
+"extraction_id": 7193,
+"was": {
+"setting": "route to a new home, Ireland, so that visitors can use it, where it runs along a driveway or has an open side"
+},
+"now": {
+"setting": "route to a new home, Ireland, so that visitors can use it, where it runs wholly or partly along a driveway on the plot"
+},
+"dry_run": false
+},
+"s7199": {
+"table": "source_value_extractions",
+"extraction_id": 7199,
+"was": {
+"setting": "ramp to a new home, Ireland, so that visitors can use it; the shallowest that can be had"
+},
+"now": {
+"setting": "ramp to a new home, Ireland, so that visitors can use it; where the site makes a ramp necessary; the shallowest that can be had"
+},
+"dry_run": false
+},
+"s7203": {
+"table": "source_value_extractions",
+"extraction_id": 7203,
+"was": {
+"setting": "steps to a new home, Ireland, so that visitors can use it, where the site allows no level, sloped or ramped way; between handrails"
+},
+"now": {
+"setting": "steps to a new home, Ireland, so that visitors can use it, where a level, sloped or ramped way is not practicable (site, planning requirements, or an entrance above the ground floor as in a duplex); between handrails"
+},
+"dry_run": false
+},
+"s7204": {
+"table": "source_value_extractions",
+"extraction_id": 7204,
+"was": {
+"setting": "steps to a new home, Ireland, so that visitors can use it, where the site allows no level, sloped or ramped way"
+},
+"now": {
+"setting": "steps to a new home, Ireland, so that visitors can use it, where a level, sloped or ramped way is not practicable (site, planning requirements, or an entrance above the ground floor as in a duplex)"
+},
+"dry_run": false
+},
+"s7205": {
+"table": "source_value_extractions",
+"extraction_id": 7205,
+"was": {
+"setting": "steps to a new home, Ireland, so that visitors can use it, where the site allows no level, sloped or ramped way; landing, clear of door swings"
+},
+"now": {
+"setting": "steps to a new home, Ireland, so that visitors can use it, where a level, sloped or ramped way is not practicable (site, planning requirements, or an entrance above the ground floor as in a duplex); landing, clear of door swings"
+},
+"dry_run": false
+},
+"s7212": {
+"table": "source_value_extractions",
+"extraction_id": 7212,
+"was": {
+"setting": "accessible entrance of a new home, Ireland, so that visitors can use it; exposed edges chamfered or rounded; the document calls this level"
+},
+"now": {
+"setting": "accessible entrance of a new home, Ireland, so that visitors can use it; exposed edges chamfered or rounded; the document calls this level; in exceptional circumstances, where it is not practicable, one or more steps may be used (3.2.2 (d))"
+},
+"dry_run": false
+},
+"s7215": {
+"table": "source_value_extractions",
+"extraction_id": 7215,
+"was": {
+"setting": "doors and corridors to the living rooms on the entrance storey of a new home, Ireland, so that visitors can use it, or on the storey of the main living room; with a corridor of 1050 mm, or 900 mm where the door is met head on"
+},
+"now": {
+"setting": "doors and corridors to the habitable rooms on the entrance storey of a new home, Ireland, so that visitors can use it, or, where that has no habitable room, on the storey of the main living room; with a corridor of 1050 mm, or 900 mm where the door is met head on"
+},
+"dry_run": false
+},
+"s7216": {
+"table": "source_value_extractions",
+"extraction_id": 7216,
+"was": {
+"setting": "doors and corridors to the living rooms on the entrance storey of a new home, Ireland, so that visitors can use it, or on the storey of the main living room; with a corridor of 900 mm"
+},
+"now": {
+"setting": "doors and corridors to the habitable rooms on the entrance storey of a new home, Ireland, so that visitors can use it, or, where that has no habitable room, on the storey of the main living room; with a corridor of 900 mm"
+},
+"dry_run": false
+},
+"s7217": {
+"table": "source_value_extractions",
+"extraction_id": 7217,
+"was": {
+"setting": "doors and corridors to the living rooms on the entrance storey of a new home, Ireland, so that visitors can use it, or on the storey of the main living room; corridor"
+},
+"now": {
+"setting": "doors and corridors to the habitable rooms on the entrance storey of a new home, Ireland, so that visitors can use it, or, where that has no habitable room, on the storey of the main living room; corridor; 1050 mm where a door of 775 mm is not met head on; 800 mm beside a short obstruction"
+},
+"dry_run": false
+},
+"s7218": {
+"table": "source_value_extractions",
+"extraction_id": 7218,
+"was": {
+"setting": "corridor on the entrance storey of a new home, Ireland, so that visitors can use it; beside a short obstruction that does not stand opposite a door"
+},
+"now": {
+"setting": "corridor on the entrance storey of a new home, Ireland, so that visitors can use it, or, where that has no habitable room, on the storey of the main living room; beside a short obstruction that does not stand opposite a door"
+},
+"dry_run": false
+},
+"s7220": {
+"table": "source_value_extractions",
+"extraction_id": 7220,
+"was": {
+"setting": "doors to rooms of a new home, Ireland, so that visitors can use it that are reached by steps or stairs only"
+},
+"now": {
+"setting": "doors to rooms of a new home, Ireland, so that visitors can use it that are reached by steps or stairs only; not cloakrooms, hot presses and the like"
+},
+"dry_run": false
+},
+"s7222": {
+"table": "source_value_extractions",
+"extraction_id": 7222,
+"was": {
+"setting": "entrance storey of a new home, Ireland, so that visitors can use it"
+},
+"now": {
+"setting": "entrance storey of a new home, Ireland, so that visitors can use it, where there is a step within the storey, e.g. because the site slopes"
+},
+"dry_run": false
+},
+"s7223": {
+"table": "source_value_extractions",
+"extraction_id": 7223,
+"was": {
+"setting": "stairs of a new home, Ireland, so that visitors can use it that lead to the main living room, where the entrance storey has no living room; between handrails"
+},
+"now": {
+"setting": "stairs of a new home, Ireland, so that visitors can use it that lead to the main living room, where the entrance storey has no habitable room; between handrails"
+},
+"dry_run": false
+},
+"s7224": {
+"table": "source_value_extractions",
+"extraction_id": 7224,
+"was": {
+"setting": "stairs of a new home, Ireland, so that visitors can use it that lead to the main living room, where the entrance storey has no living room"
+},
+"now": {
+"setting": "stairs of a new home, Ireland, so that visitors can use it that lead to the main living room, where the entrance storey has no habitable room"
+},
+"dry_run": false
+},
+"s7225": {
+"table": "source_value_extractions",
+"extraction_id": 7225,
+"was": {
+"setting": "stairs of a new home, Ireland, so that visitors can use it that lead to the main living room, where the entrance storey has no living room; landing"
+},
+"now": {
+"setting": "stairs of a new home, Ireland, so that visitors can use it that lead to the main living room, where the entrance storey has no habitable room; landing"
+},
+"dry_run": false
+},
+"s7226": {
+"table": "source_value_extractions",
+"extraction_id": 7226,
+"was": {
+"setting": "stairs of a new home, Ireland, so that visitors can use it that lead to the main living room, where the entrance storey has no living room"
+},
+"now": {
+"setting": "stairs of a new home, Ireland, so that visitors can use it that lead to the main living room, where the entrance storey has no habitable room"
+},
+"dry_run": false
+},
+"s7227": {
+"table": "source_value_extractions",
+"extraction_id": 7227,
+"was": {
+"setting": "stairs of a new home, Ireland, so that visitors can use it that lead to the main living room, where the entrance storey has no living room"
+},
+"now": {
+"setting": "stairs of a new home, Ireland, so that visitors can use it that lead to the main living room, where the entrance storey has no habitable room"
+},
+"dry_run": false
+},
+"s7228": {
+"table": "source_value_extractions",
+"extraction_id": 7228,
+"was": {
+"setting": "free floor beside the toilet on the entrance storey, or on that of the main living room, a new home, Ireland, so that visitors can use it; one side"
+},
+"now": {
+"setting": "free floor beside the toilet on the entrance storey, or on that of the main living room, a new home, Ireland, so that visitors can use it; one side; not where that storey is under 45 m2 (3.4.3)"
+},
+"dry_run": false
+},
+"s7229": {
+"table": "source_value_extractions",
+"extraction_id": 7229,
+"was": {
+"setting": "free floor beside the toilet on the entrance storey, or on that of the main living room, a new home, Ireland, so that visitors can use it; other side"
+},
+"now": {
+"setting": "free floor beside the toilet on the entrance storey, or on that of the main living room, a new home, Ireland, so that visitors can use it; other side; not where that storey is under 45 m2 (3.4.3)"
+},
+"dry_run": false
+},
+"s7230": {
+"table": "source_value_extractions",
+"extraction_id": 7230,
+"was": {
+"setting": "toilet on the entrance storey, or on that of the main living room, a new home, Ireland, so that visitors can use it"
+},
+"now": {
+"setting": "toilet on the entrance storey, or on that of the main living room, a new home, Ireland, so that visitors can use it; not where that storey is under 45 m2 (3.4.3)"
+},
+"dry_run": false
+},
+"s7233": {
+"table": "source_value_extractions",
+"extraction_id": 7233,
+"was": {
+"setting": "toilet for visitors in a new home, Ireland, so that visitors can use it, option A of two examples, the free floor beside the toilet; read from the drawing; each side"
+},
+"now": {
+"setting": "toilet for visitors in a new home, Ireland, so that visitors can use it, option A of two examples, the free floor beside the toilet; read from the drawing; heaters, skirting boards, tiles and boxed-in pipes come on top; each side"
+},
+"dry_run": false
+},
+"s7235": {
+"table": "source_value_extractions",
+"extraction_id": 7235,
+"was": {
+"setting": "toilet for visitors in a new home, Ireland, so that visitors can use it, option B of two examples, the free floor before the toilet; read from the drawing; one side"
+},
+"now": {
+"setting": "toilet for visitors in a new home, Ireland, so that visitors can use it, option B of two examples, the free floor before the toilet; read from the drawing; heaters, skirting boards, tiles and boxed-in pipes come on top; one side"
+},
+"dry_run": false
+},
+"s7236": {
+"table": "source_value_extractions",
+"extraction_id": 7236,
+"was": {
+"setting": "toilet for visitors in a new home, Ireland, so that visitors can use it, option B of two examples, the free floor before the toilet; read from the drawing; other side"
+},
+"now": {
+"setting": "toilet for visitors in a new home, Ireland, so that visitors can use it, option B of two examples, the free floor before the toilet; read from the drawing; heaters, skirting boards, tiles and boxed-in pipes come on top; other side"
+},
+"dry_run": false
+},
+"s7240": {
+"table": "source_value_extractions",
+"extraction_id": 7240,
+"was": {
+"setting": "a new home, Ireland, so that visitors can use it, parts that visitors use; light switches, and doorbells, entry phones and intercoms at the entrance"
+},
+"now": {
+"setting": "a new home, Ireland, so that visitors can use it, parts that visitors use; light switches, and doorbells, entry phones and intercoms at the entrance; unless the maker's instructions say otherwise"
+},
+"dry_run": false
+},
+"s7241": {
+"table": "source_value_extractions",
+"extraction_id": 7241,
+"was": {
+"setting": "switches and socket outlets in the parts of a new home, Ireland, so that visitors can use it that visitors use; not outlets of appliances that stay connected"
+},
+"now": {
+"setting": "switches and socket outlets in the parts of a new home, Ireland, so that visitors can use it that visitors use; not outlets of appliances that stay connected; unless the maker's instructions say otherwise"
+},
+"dry_run": false
+},
+"g6662+d450": {
+"link_id": 24608,
+"extraction_id": 6662,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6662+A-STABLE": {
+"link_id": 24609,
+"extraction_id": 6662,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6662-d465": {
+"link_id": 22794,
+"extraction_id": 6662,
+"retired": true,
+"dry_run": false
+},
+"g6662+d465": {
+"link_id": 24610,
+"extraction_id": 6662,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6662-A-REACH": {
+"link_id": 22795,
+"extraction_id": 6662,
+"retired": true,
+"dry_run": false
+},
+"g6662+A-REACH": {
+"link_id": 24611,
+"extraction_id": 6662,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6662": {},
+"g6663+d450": {
+"link_id": 24612,
+"extraction_id": 6663,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6663+A-STABLE": {
+"link_id": 24613,
+"extraction_id": 6663,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6663-d465": {
+"link_id": 22797,
+"extraction_id": 6663,
+"retired": true,
+"dry_run": false
+},
+"g6663+d465": {
+"link_id": 24614,
+"extraction_id": 6663,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6663-A-REACH": {
+"link_id": 22798,
+"extraction_id": 6663,
+"retired": true,
+"dry_run": false
+},
+"g6663+A-REACH": {
+"link_id": 24615,
+"extraction_id": 6663,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6663": {},
+"g6723+LPA": {
+"link_id": 24616,
+"extraction_id": 6723,
+"lens": "identity_code",
+"code": "LPA",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LPA"
+],
+"dry_run": false
+},
+"g6723+A-SIZE": {
+"link_id": 24617,
+"extraction_id": 6723,
+"lens": "needs_code",
+"code": "A-SIZE",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB",
+"LPA"
+],
+"dry_run": false
+},
+"g6723": {},
+"g6755+A-EFFORT": {
+"link_id": 24618,
+"extraction_id": 6755,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6755-A-REACH": {
+"link_id": 23089,
+"extraction_id": 6755,
+"retired": true,
+"dry_run": false
+},
+"g6755": {},
+"g6764+A-NOSPEECH": {
+"link_id": 24619,
+"extraction_id": 6764,
+"lens": "needs_code",
+"code": "A-NOSPEECH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAF",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"DEAF",
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"g6764": {},
+"g6774+LPA": {
+"link_id": 24620,
+"extraction_id": 6774,
+"lens": "identity_code",
+"code": "LPA",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LPA"
+],
+"dry_run": false
+},
+"g6774+A-SIZE": {
+"link_id": 24621,
+"extraction_id": 6774,
+"lens": "needs_code",
+"code": "A-SIZE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB",
+"LPA"
+],
+"dry_run": false
+},
+"g6774": {},
+"g6797+LMB": {
+"link_id": 24622,
+"extraction_id": 6797,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"g6797+d440": {
+"link_id": 24623,
+"extraction_id": 6797,
+"lens": "icf_code",
+"code": "d440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"g6797+A-PRECISION": {
+"link_id": 24624,
+"extraction_id": 6797,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"g6797-MOB": {
+"link_id": 23235,
+"extraction_id": 6797,
+"retired": true,
+"dry_run": false
+},
+"g6797-d465": {
+"link_id": 23236,
+"extraction_id": 6797,
+"retired": true,
+"dry_run": false
+},
+"g6797-A-REACH": {
+"link_id": 23237,
+"extraction_id": 6797,
+"retired": true,
+"dry_run": false
+},
+"g6797": {},
+"g6863+A-STABLE": {
+"link_id": 24625,
+"extraction_id": 6863,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6863+BLIND": {
+"link_id": 24626,
+"extraction_id": 6863,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"g6863+b210": {
+"link_id": 24627,
+"extraction_id": 6863,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"g6863-A-EFFORT": {
+"link_id": 23440,
+"extraction_id": 6863,
+"retired": true,
+"dry_run": false
+},
+"g6863": {},
+"g6894-MOB": {
+"link_id": 23530,
+"extraction_id": 6894,
+"retired": true,
+"dry_run": false
+},
+"g6894+MOB": {
+"link_id": 24628,
+"extraction_id": 6894,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6894-d530": {
+"link_id": 23531,
+"extraction_id": 6894,
+"retired": true,
+"dry_run": false
+},
+"g6894+d530": {
+"link_id": 24629,
+"extraction_id": 6894,
+"lens": "icf_code",
+"code": "d530",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6894-A-SELFCARE": {
+"link_id": 23532,
+"extraction_id": 6894,
+"retired": true,
+"dry_run": false
+},
+"g6894+A-SELFCARE": {
+"link_id": 24630,
+"extraction_id": 6894,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6894": {},
+"g6900-ID": {
+"link_id": 23548,
+"extraction_id": 6900,
+"retired": true,
+"dry_run": false
+},
+"g6900-d350": {
+"link_id": 23549,
+"extraction_id": 6900,
+"retired": true,
+"dry_run": false
+},
+"g6900+d350": {
+"link_id": 24631,
+"extraction_id": 6900,
+"lens": "icf_code",
+"code": "d350",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN"
+],
+"identities_written": [],
+"dry_run": false
+},
+"g6900-A-NOSPEECH": {
+"link_id": 23550,
+"extraction_id": 6900,
+"retired": true,
+"dry_run": false
+},
+"g6900+A-NOSPEECH": {
+"link_id": 24632,
+"extraction_id": 6900,
+"lens": "needs_code",
+"code": "A-NOSPEECH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN"
+],
+"identities_written": [],
+"dry_run": false
+},
+"g6900": {},
+"g6907-DEAF": {
+"link_id": 23575,
+"extraction_id": 6907,
+"retired": true,
+"dry_run": false
+},
+"g6907-b230": {
+"link_id": 23576,
+"extraction_id": 6907,
+"retired": true,
+"dry_run": false
+},
+"g6907-A-NOSOUND": {
+"link_id": 23577,
+"extraction_id": 6907,
+"retired": true,
+"dry_run": false
+},
+"g6907": {},
+"g6908-DEAF": {
+"link_id": 23581,
+"extraction_id": 6908,
+"retired": true,
+"dry_run": false
+},
+"g6908-b230": {
+"link_id": 23582,
+"extraction_id": 6908,
+"retired": true,
+"dry_run": false
+},
+"g6908-A-NOSOUND": {
+"link_id": 23583,
+"extraction_id": 6908,
+"retired": true,
+"dry_run": false
+},
+"g6908": {},
+"g6909+BLIND": {
+"link_id": 24633,
+"extraction_id": 6909,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"g6909+b210": {
+"link_id": 24634,
+"extraction_id": 6909,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"g6909+A-NOSIGHT": {
+"link_id": 24635,
+"extraction_id": 6909,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"g6909-MOB": {
+"link_id": 23584,
+"extraction_id": 6909,
+"retired": true,
+"dry_run": false
+},
+"g6909-d530": {
+"link_id": 23585,
+"extraction_id": 6909,
+"retired": true,
+"dry_run": false
+},
+"g6909-A-SELFCARE": {
+"link_id": 23586,
+"extraction_id": 6909,
+"retired": true,
+"dry_run": false
+},
+"g6909": {},
+"g6916-MOB": {
+"link_id": 23608,
+"extraction_id": 6916,
+"retired": true,
+"dry_run": false
+},
+"g6916+MOB": {
+"link_id": 24636,
+"extraction_id": 6916,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6916-d465": {
+"link_id": 23609,
+"extraction_id": 6916,
+"retired": true,
+"dry_run": false
+},
+"g6916+d465": {
+"link_id": 24637,
+"extraction_id": 6916,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6916-A-REACH": {
+"link_id": 23610,
+"extraction_id": 6916,
+"retired": true,
+"dry_run": false
+},
+"g6916+A-REACH": {
+"link_id": 24638,
+"extraction_id": 6916,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6916": {},
+"g6943+A-SELFCARE": {
+"link_id": 24639,
+"extraction_id": 6943,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6943-MOB": {
+"link_id": 23687,
+"extraction_id": 6943,
+"retired": true,
+"dry_run": false
+},
+"g6943+MOB": {
+"link_id": 24640,
+"extraction_id": 6943,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6943-d530": {
+"link_id": 23688,
+"extraction_id": 6943,
+"retired": true,
+"dry_run": false
+},
+"g6943+d530": {
+"link_id": 24641,
+"extraction_id": 6943,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6943-A-STABLE": {
+"link_id": 23689,
+"extraction_id": 6943,
+"retired": true,
+"dry_run": false
+},
+"g6943": {},
+"g6952+d465": {
+"link_id": 24642,
+"extraction_id": 6952,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6952+A-REACH": {
+"link_id": 24643,
+"extraction_id": 6952,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6952-MOB": {
+"link_id": 23714,
+"extraction_id": 6952,
+"retired": true,
+"dry_run": false
+},
+"g6952+MOB": {
+"link_id": 24644,
+"extraction_id": 6952,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6952-d510": {
+"link_id": 23715,
+"extraction_id": 6952,
+"retired": true,
+"dry_run": false
+},
+"g6952-A-STABLE": {
+"link_id": 23716,
+"extraction_id": 6952,
+"retired": true,
+"dry_run": false
+},
+"g6952": {},
+"g6964+A-SELFCARE": {
+"link_id": 24645,
+"extraction_id": 6964,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6964-MOB": {
+"link_id": 23750,
+"extraction_id": 6964,
+"retired": true,
+"dry_run": false
+},
+"g6964+MOB": {
+"link_id": 24646,
+"extraction_id": 6964,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6964-d530": {
+"link_id": 23751,
+"extraction_id": 6964,
+"retired": true,
+"dry_run": false
+},
+"g6964+d530": {
+"link_id": 24647,
+"extraction_id": 6964,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6964-A-STABLE": {
+"link_id": 23752,
+"extraction_id": 6964,
+"retired": true,
+"dry_run": false
+},
+"g6964": {},
+"g6965-MOB": {
+"link_id": 23753,
+"extraction_id": 6965,
+"retired": true,
+"dry_run": false
+},
+"g6965+MOB": {
+"link_id": 24648,
+"extraction_id": 6965,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6965-d530": {
+"link_id": 23754,
+"extraction_id": 6965,
+"retired": true,
+"dry_run": false
+},
+"g6965+d530": {
+"link_id": 24649,
+"extraction_id": 6965,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6965-A-STABLE": {
+"link_id": 23755,
+"extraction_id": 6965,
+"retired": true,
+"dry_run": false
+},
+"g6965": {},
+"g6972-MOB": {
+"link_id": 23774,
+"extraction_id": 6972,
+"retired": true,
+"dry_run": false
+},
+"g6972+MOB": {
+"link_id": 24650,
+"extraction_id": 6972,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6972-d530": {
+"link_id": 23775,
+"extraction_id": 6972,
+"retired": true,
+"dry_run": false
+},
+"g6972+d530": {
+"link_id": 24651,
+"extraction_id": 6972,
+"lens": "icf_code",
+"code": "d530",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6972-A-STABLE": {
+"link_id": 23776,
+"extraction_id": 6972,
+"retired": true,
+"dry_run": false
+},
+"g6972+A-STABLE": {
+"link_id": 24652,
+"extraction_id": 6972,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6972": {},
+"g6992+d465": {
+"link_id": 24653,
+"extraction_id": 6992,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6992-MOB": {
+"link_id": 23834,
+"extraction_id": 6992,
+"retired": true,
+"dry_run": false
+},
+"g6992+MOB": {
+"link_id": 24654,
+"extraction_id": 6992,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6992-d510": {
+"link_id": 23835,
+"extraction_id": 6992,
+"retired": true,
+"dry_run": false
+},
+"g6992-A-STABLE": {
+"link_id": 23836,
+"extraction_id": 6992,
+"retired": true,
+"dry_run": false
+},
+"g6992": {},
+"g6998+A-SELFCARE": {
+"link_id": 24655,
+"extraction_id": 6998,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6998-MOB": {
+"link_id": 23852,
+"extraction_id": 6998,
+"retired": true,
+"dry_run": false
+},
+"g6998+MOB": {
+"link_id": 24656,
+"extraction_id": 6998,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6998-d420": {
+"link_id": 23853,
+"extraction_id": 6998,
+"retired": true,
+"dry_run": false
+},
+"g6998+d420": {
+"link_id": 24657,
+"extraction_id": 6998,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g6998-A-STABLE": {
+"link_id": 23854,
+"extraction_id": 6998,
+"retired": true,
+"dry_run": false
+},
+"g6998": {},
+"g7028-BAR": {
+"link_id": 23946,
+"extraction_id": 7028,
+"retired": true,
+"dry_run": false
+},
+"g7028-A-SIZE": {
+"link_id": 23947,
+"extraction_id": 7028,
+"retired": true,
+"dry_run": false
+},
+"g7028": {},
+"g7030+LMB": {
+"link_id": 24658,
+"extraction_id": 7030,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT",
+"LMB"
+],
+"dry_run": false
+},
+"g7030+d440": {
+"link_id": 24659,
+"extraction_id": 7030,
+"lens": "icf_code",
+"code": "d440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"LMB",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT",
+"LMB"
+],
+"dry_run": false
+},
+"g7030+A-PRECISION": {
+"link_id": 24660,
+"extraction_id": 7030,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"LMB",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT",
+"LMB"
+],
+"dry_run": false
+},
+"g7030-AUT": {
+"link_id": 23951,
+"extraction_id": 7030,
+"retired": true,
+"dry_run": false
+},
+"g7030-b230": {
+"link_id": 23952,
+"extraction_id": 7030,
+"retired": true,
+"dry_run": false
+},
+"g7030-A-STIMULUS": {
+"link_id": 23953,
+"extraction_id": 7030,
+"retired": true,
+"dry_run": false
+},
+"g7030": {},
+"g7063+BLIND": {
+"link_id": 24661,
+"extraction_id": 7063,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"DEAF"
+],
+"identities_written": [
+"MOB",
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"g7063+b210": {
+"link_id": 24662,
+"extraction_id": 7063,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"COM",
+"DEAF"
+],
+"identities_written": [
+"MOB",
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"g7063": {},
+"g7064+BLIND": {
+"link_id": 24663,
+"extraction_id": 7064,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"DEAF"
+],
+"identities_written": [
+"MOB",
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"g7064+b210": {
+"link_id": 24664,
+"extraction_id": 7064,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"COM",
+"DEAF"
+],
+"identities_written": [
+"MOB",
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"g7064": {},
+"g7081+LMB": {
+"link_id": 24665,
+"extraction_id": 7081,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"g7081+d440": {
+"link_id": 24666,
+"extraction_id": 7081,
+"lens": "icf_code",
+"code": "d440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"g7081+A-PRECISION": {
+"link_id": 24667,
+"extraction_id": 7081,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"g7081-MOB": {
+"link_id": 24109,
+"extraction_id": 7081,
+"retired": true,
+"dry_run": false
+},
+"g7081-d465": {
+"link_id": 24110,
+"extraction_id": 7081,
+"retired": true,
+"dry_run": false
+},
+"g7081-A-REACH": {
+"link_id": 24111,
+"extraction_id": 7081,
+"retired": true,
+"dry_run": false
+},
+"g7081": {},
+"g7083+LMB": {
+"link_id": 24668,
+"extraction_id": 7083,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"g7083+d445": {
+"link_id": 24669,
+"extraction_id": 7083,
+"lens": "icf_code",
+"code": "d445",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"g7083-MOB": {
+"link_id": 24115,
+"extraction_id": 7083,
+"retired": true,
+"dry_run": false
+},
+"g7083-d465": {
+"link_id": 24116,
+"extraction_id": 7083,
+"retired": true,
+"dry_run": false
+},
+"g7083-A-REACH": {
+"link_id": 24117,
+"extraction_id": 7083,
+"retired": true,
+"dry_run": false
+},
+"g7083+A-REACH": {
+"link_id": 24670,
+"extraction_id": 7083,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"LMB"
+],
+"dry_run": false
+},
+"g7083": {},
+"g7104": {},
+"g7109+BLIND": {
+"link_id": 24671,
+"extraction_id": 7109,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"g7109+b210": {
+"link_id": 24672,
+"extraction_id": 7109,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"g7109+A-NOSIGHT": {
+"link_id": 24673,
+"extraction_id": 7109,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"g7109-MOB": {
+"link_id": 24208,
+"extraction_id": 7109,
+"retired": true,
+"dry_run": false
+},
+"g7109-d465": {
+"link_id": 24209,
+"extraction_id": 7109,
+"retired": true,
+"dry_run": false
+},
+"g7109-A-REACH": {
+"link_id": 24210,
+"extraction_id": 7109,
+"retired": true,
+"dry_run": false
+},
+"g7109": {}
+}

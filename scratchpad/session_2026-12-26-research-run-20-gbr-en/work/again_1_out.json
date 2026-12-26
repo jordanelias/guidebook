@@ -1,0 +1,253 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-20-gbr-en/work/again_1.json",
+ "rows": [
+  {
+   "id": 126,
+   "ok": true
+  },
+  {
+   "id": 127,
+   "ok": true
+  },
+  {
+   "id": 133,
+   "ok": true
+  },
+  {
+   "id": 134,
+   "ok": true
+  },
+  {
+   "id": 230,
+   "ok": true
+  },
+  {
+   "id": 231,
+   "ok": true
+  },
+  {
+   "id": 6641,
+   "ok": true
+  },
+  {
+   "id": 6642,
+   "ok": true
+  },
+  {
+   "id": 6643,
+   "ok": true
+  },
+  {
+   "id": 6645,
+   "ok": true
+  },
+  {
+   "id": 6647,
+   "ok": true
+  },
+  {
+   "id": 6649,
+   "ok": true
+  },
+  {
+   "id": 6662,
+   "ok": true
+  },
+  {
+   "id": 6663,
+   "ok": true
+  },
+  {
+   "id": 6666,
+   "ok": true
+  },
+  {
+   "id": 6667,
+   "ok": true
+  },
+  {
+   "id": 6669,
+   "ok": true
+  },
+  {
+   "id": 6674,
+   "ok": true
+  },
+  {
+   "id": 6681,
+   "ok": true
+  },
+  {
+   "id": 6686,
+   "ok": true
+  },
+  {
+   "id": 6690,
+   "ok": true
+  },
+  {
+   "id": 6707,
+   "ok": true
+  },
+  {
+   "id": 6721,
+   "ok": true
+  },
+  {
+   "id": 6722,
+   "ok": true
+  },
+  {
+   "id": 6723,
+   "ok": true
+  },
+  {
+   "id": 6724,
+   "ok": true
+  },
+  {
+   "id": 6725,
+   "ok": true
+  },
+  {
+   "id": 6726,
+   "ok": true
+  },
+  {
+   "id": 6727,
+   "ok": true
+  },
+  {
+   "id": 6728,
+   "ok": true
+  },
+  {
+   "id": 6729,
+   "ok": true
+  },
+  {
+   "id": 6730,
+   "ok": true
+  },
+  {
+   "id": 6737,
+   "ok": true
+  },
+  {
+   "id": 6746,
+   "ok": true
+  },
+  {
+   "id": 6751,
+   "ok": true
+  },
+  {
+   "id": 6755,
+   "ok": true
+  },
+  {
+   "id": 6757,
+   "ok": true
+  },
+  {
+   "id": 6763,
+   "ok": true
+  },
+  {
+   "id": 6764,
+   "ok": true
+  },
+  {
+   "id": 6774,
+   "ok": true
+  },
+  {
+   "id": 6777,
+   "ok": true
+  },
+  {
+   "id": 6778,
+   "ok": true
+  },
+  {
+   "id": 6779,
+   "ok": true
+  },
+  {
+   "id": 6780,
+   "ok": true
+  },
+  {
+   "id": 6789,
+   "ok": true
+  },
+  {
+   "id": 6790,
+   "ok": true
+  },
+  {
+   "id": 6791,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "1.2.4.2 (b) limits the 300 mm at entrance doors to a single leaf door; the setting leaves this out, so it reads as holding for double doors too. (1.3.3.2 (c), for doors inside, has no such limit.)",
+     "correct": "entrance door worked by hand, with a single leaf, a building other than a home, or the common parts of a block of flats, Ireland; the same for doors inside (1.3.3.2 (c)), there not limited to a single leaf, but for standard hotel bedrooms and their ensuites, toilet cubicles, Changing Places toilets (600 mm), stores and maintenance areas; door that opens towards the user, unless opened by remote control"
+    }
+   ]
+  },
+  {
+   "id": 6792,
+   "ok": true
+  },
+  {
+   "id": 6797,
+   "ok": true
+  },
+  {
+   "id": 6803,
+   "ok": true
+  },
+  {
+   "id": 6804,
+   "ok": true
+  },
+  {
+   "id": 6805,
+   "ok": true
+  },
+  {
+   "id": 6807,
+   "ok": true
+  },
+  {
+   "id": 6829,
+   "ok": true
+  },
+  {
+   "id": 6830,
+   "ok": true
+  },
+  {
+   "id": 6843,
+   "ok": true
+  },
+  {
+   "id": 6844,
+   "ok": true
+  },
+  {
+   "id": 6845,
+   "ok": true
+  },
+  {
+   "id": 6846,
+   "ok": true
+  },
+  {
+   "id": 6861,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

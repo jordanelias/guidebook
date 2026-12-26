@@ -1,0 +1,599 @@
+@gen1 32 1.1.2
+Q Changes in level are difficult for many people|should be avoided.
+S T090 q § Changes in level are difficult for many people to negotiate
+C routes to and around {nd}
+R f ca self - su nd
+L MOB d465 A-REACH § n § wheelchair users
+L BLIND b210 - § n § people with vision impairment
+H changes in level § Changes in level are difficult for many people to negotiate § unnamed § unnamed
+
+@gen2 32 1.1.2
+Q Level access routes accommodate the widest range of abilities|considered to be level.
+S P66 n § 1:50 § rise:run ratio § <= § § steepest slope still called level
+S T048 q § Level access routes accommodate the widest range of abilities and should be provided
+C route to and around {nd}
+R own
+L MOB d465 A-REACH § c § Level access routes § {ty}
+
+@gen3 33 1.1.2
+Q For the purpose of this guidance a gradient steeper than 1:50|are preferred.
+S P66 n § 1:20 § rise:run ratio § <= § § gently sloped route, preferred; a steeper one is a ramp
+C route to and around {nd}, where it cannot be level
+R own
+L MOB d465 A-REACH § c § gently sloped § {ty}
+
+@gen4 33 1.1.2
+Q Where the ramp has a rise greater than 300 mm|people with vision impairment.
+S T198 q § a stepped access route should be provided in addition to a ramped access route
+S T089 q § Some people find it easier to use a flight of steps rather than to travel on a ramp
+C ramp at {nd}, rising more than 300 mm
+R own
+L MOB d450 A-STABLE § n § people with mobility difficulties who use certain walking aids
+L BLIND b210 - § n § people with vision impairment
+
+@haz1 34 1.1.3.1 (a)
+Q Projecting features, which may present hazards,|300 mm above the ground.
+S P77 n § 100 § mm § <= § project more than 100 mm § object that stands out into the route without protection
+S P78 n § 300 § mm § <= § more than 300 mm above the ground § lower front edge of an object that stands out more than 100 mm; higher, it needs protection
+S T246 q § hazard protection should be provided
+C route to and around {nd}
+R own
+L BLIND b210 A-NOSIGHT § n § people with vision impairment
+
+@haz2 34 1.1.3.1 (a)
+Q A window or door in general use should not open out|detection (refer to Diagrams 1 and 2);
+S P11 n § 2100 § mm § >= § § below this height no window or door in general use opens over the route, unless the place is guarded
+S T246 q § the area should be protected by guarding, planting or other suitable barrier incorporating low level cane detection
+C route to and around {nd}
+R own
+L BLIND b210 A-NOSIGHT § c § low level cane detection § A cane finds the barrier
+
+@haz3 34 1.1.3.1 (b)
+Q The minimum headroom provided should be 2100 mm.|colliding with the edge of these features;
+S P11 n § 2100 § mm § >=
+S T547 q § The underside of stairs, ramps or similar features that restrict headroom below this level should be enclosed
+C route to and around {nd}
+R own
+L BLIND b210 A-NOSIGHT § n § people especially those with vision impairment
+
+@haz4 34 1.1.3.1 (c)
+Q Tapping rails or low level kerbs should be avoided|tripping hazard;
+S T246 q § they can be a tripping hazard
+C route to and around {nd}; under free-standing stairs, where the document asks to do without them
+R f ca self - su nd
+L BLIND b210 A-NOSIGHT § c § Tapping rails § A tapping rail is made for people who use a cane
+H tapping rails under free-standing stairs § they can be a tripping hazard § unnamed § unnamed
+
+@haz5 34 1.1.3.1 (d)
+Q Street furniture, such as lighting columns,|boundaries of the access route;
+S T237 q § should be located at or beyond the boundaries of the access route
+C route to and around {nd}; posts, bins, seats
+R own
+L BLIND b210 A-NOSIGHT § c § Street furniture § {fall}
+
+@haz6 34 1.1.3.1 (e)
+Q Low level posts e.g. bollards should not be located|people with vision impairment;
+S P123 n § 1000 § mm § >= § at least 1000 mm § height of the bollard
+S P123 q § should not be linked with chains
+S P8 q § should contrast visually with their background
+C bollards outside the routes to {nd}; none stands within a route
+R own
+L BLIND b210 A-NOSIGHT § n § people with vision impairment
+
+@haz6h 34 1.1.3.1 (e)
+Q Low level posts e.g. bollards should not be located|people with vision impairment;
+S P123 q § These can be hazardous to people with vision impairment
+C bollards on or beside the routes to {nd}
+R f ca self - su nd
+L BLIND b210 A-NOSIGHT § n § people with vision impairment
+H bollards § These can be hazardous to people with vision impairment § unnamed § unnamed
+
+@haz7 35 1.1.3.1 (f)
+Q The danger of inadvertently walking into a vehicular route|vision impairment (refer to 1.1.4);
+S T332 q § providing a separate pedestrian route
+S T010 q § tactile paving should be used to provide warning and guidance
+C route to and around {nd}; tactile paving where there is no separate way for pedestrians
+R own
+L BLIND b210 A-TACTILE § n § people with vision impairment
+
+@lit1 35 1.1.3.1 (g)
+Q The access route should be clearly identifiable and well lit.|tread and landing level.
+S T213 q § a minimum illuminance of 20 lux on level and gently sloped access routes, with a minimum illuminance of 100 lux on ramps or steps
+C route to and around {nd}, lit by artificial light
+R own
+L BLIND b210 - § c § illuminance § {lv}
+
+@gra 35 1.1.3.1 (h)
+Q Drainage gratings should be positioned beyond|wheelchair wheels;
+S T138 q § should be positioned beyond the boundaries of the access route. Where this is not feasible they should be flush with the surrounding surface
+C route to and around {nd}
+R own
+L MOB d465 A-REACH § n § trapping canes or wheelchair wheels
+L BLIND b210 A-NOSIGHT § c § trapping canes § A blind person's cane may be caught in it
+
+@tap 36 1.1.3.1 (a) Diagram-2
+Q Hazard such as a building projection|to provide cane detection.
+S P78 n § 150 § mm § <= § 150 mm (max) above floor/ ground level § underside of the tapping rail
+S P77 n § 100 § mm § <= § 100 mm (max) between the front face of an object and the tapping rail § from the face of the object back to the tapping rail
+C object beside a route to {nd} that stands out more than 100 mm between 300 and 2100 mm above the ground
+R own
+L BLIND b210 A-NOSIGHT § c § cane detection § A cane finds the rail
+
+@sur 36 1.1.3.1 (i)-(l)
+Q Dished channels should not be incorporated|interfaces between different materials.
+S T194 q § The surface should be firm, reasonably smooth and durable
+S T263 q § slip resistant, especially when wet
+C route to and around {nd}; no drainage channel lies across it and no loose pebbles; materials that meet are alike in grip
+R own
+L MOB d465 A-REACH § c § risk of tripping § {walk}
+
+@lev0 37 1.1.3.2
+Q For the purpose of this guidance, a gradient of 1:50 or less|effective surface drainage.
+S P34 n § 1:40 § rise:run ratio § <= § § slope across the route, for drainage
+C level route to and around {nd}
+R own
+L MOB d465 A-REACH § c § cross-fall gradient § {ty}
+
+@lev1 37 1.1.3.2 (a)
+Q The minimum clear width (between walls, upstands or kerbs) should be 1500 mm;|
+S P4 n § 1500 § mm § >=
+C level route to {nd}, between walls, upstands or kerbs
+R own
+L MOB d465 A-REACH § c § clear width § {ty}
+
+@lev2 37 1.1.3.2 (b)
+Q Passing places for wheelchair users should be provided.|pass one another.
+S P48 n § 2000 § mm § >= § 2000 mm long § length of a passing place
+S P48 n § 1800 § mm § >= § 1800 mm wide § width of a passing place, the route included
+S P65 n § 25 § m § <= § § unless the next one is in direct sight nearer than this
+S P4 n § 1800 § mm § >= § § width from which no passing places are needed: two wheelchair users pass each other
+C level route to {nd} narrower than 1800 mm, if not said otherwise
+R own
+L MOB d465 A-REACH § n § wheelchair users
+
+@slo1 37 1.1.3.3 (a)
+Q Where a gently sloped access route is provided:|1500 mm;
+S P4 n § 1500 § mm § >=
+C gently sloped route (between 1:50 and 1:20) to {nd}, between walls, upstands or kerbs
+R own
+L MOB d465 A-REACH § c § clear width § {ty}
+
+@slo2 38 1.1.3.3 (b)
+Q Passing places are not required if the access route|pass one another;
+S P65 q § Passing places are not required if the access route is a minimum width of 1800 mm or if the access route is less than 25 m long
+C gently sloped route to {nd}; otherwise passing places as on a level route, at most 25 m apart
+R own
+L MOB d465 A-REACH § n § wheelchairs users
+
+@slo3 38 1.1.3.3 (c)
+Q Where the gradient or part of the gradient is steeper than 1:50|each rise of 500 mm;
+S P13 n § 500 § mm § <= § § rise after which a level landing comes
+C gently sloped route (between 1:50 and 1:20) to {nd}
+R own
+L MOB d465 A-EFFORT § c § level landings § {rest}
+
+@slo4 38 1.1.3.3 (d)
+Q A landing should be provided at the top and bottom of the slope.|other obstructions;
+S P35 n § 1800 § mm § >= § § top and bottom landing, clear of door swings; as wide as long
+C gently sloped route to {nd}
+R own
+L MOB d465 A-REACH § c § landing § {ty}
+
+@slo5 38 1.1.3.3 (e)
+Q Intermediate landings should be at least 1500 mm long|three flights or more;
+S P35 n § 1500 § mm § >= § § landing on the way, clear of door swings
+S P35 n § 1800 § mm § >= § § landing on the way that serves as passing place, as wide as long: where one end of the slope cannot be seen from the other or there are three flights or more
+C gently sloped route to {nd}
+R own
+L MOB d465 A-REACH § n § wheelchair user
+
+@ram0 38 1.1.3.4
+Q If the gradient is too steep or an individual flight too long,|too steep.
+S P3 q § a person using or pushing a wheelchair may not have sufficient strength to travel up the ramp
+S P3 q § danger of falling forwards going downhill or backwards when going uphill if the gradient is too steep
+C ramp at {nd}
+R f ca self - su nd
+L MOB d465 A-EFFORT § n § person using or pushing a wheelchair
+H a ramp too steep or a flight too long § If the gradient is too steep or an individual flight too long § unnamed § unnamed
+
+@ram1 39 1.1.3.4 (a)
+Q The minimum clear width (between walls, upstands or kerbs) should be 1500 mm;|
+S P4 n § 1500 § mm § >=
+C ramp at {nd}, between walls, upstands or kerbs
+R own
+L MOB d465 A-REACH § c § clear width § {ty}
+
+@ram2 39 1.1.3.4 (c)
+Q A level landing should be provided at the top and bottom of the ramp.|other obstructions;
+S P35 n § 1800 § mm § >= § § top and bottom landing, clear of door swings; as wide as long
+C ramp at {nd}
+R own
+L MOB d465 A-REACH § c § landing § {ty}
+
+@ram2b 39 1.1.3.4 (b)
+Q Level landings should be provided between ramp flights|less steep;
+S P66 n § 1:50 § rise:run ratio § <= § § slope of a landing, still called level
+C ramp at {nd}; landings between flights and wherever the direction changes
+R own
+L MOB d465 A-EFFORT § c § Level landings § {rest}
+
+@ram3 39 1.1.3.4 (d)
+Q Intermediate landings should be at least 1500 mm long|three flights or more;
+S P35 n § 1500 § mm § >= § § landing between flights, clear of door swings
+S P35 n § 1800 § mm § >= § § landing between flights that serves as passing place, as wide as long: where one end of the ramp cannot be seen from the other or there are three flights or more
+C ramp at {nd}
+R own
+L MOB d465 A-REACH § n § wheelchair user
+
+@ram4 39 1.1.3.4 (e)
+Q The minimum unobstructed width between handrails|ascending and descending ramps;
+S P4 n § 1200 § mm § >= § § between the handrails
+S T134 q § should be provided on both sides
+C ramp at {nd}
+R own
+L MOB d450 A-STABLE § n § People with restricted mobility may be weaker on one side
+
+@ram5 39 1.1.3.4 (f)
+Q Edge protection in the form of a 100 mm high (minimum)|(refer to 1.6.4).
+S P36 n § 100 § mm § >= § § upstand on the open side
+S P8 q § It should contrast visually with the surface of the ramp and landing
+C ramp at {nd}
+R own
+L MOB d465 A-STABLE § c § Edge protection § It keeps wheels and feet from going over the edge
+L BLIND b210 - § c § contrast visually § {lv}
+
+@ram6 40 1.1.3.4 (g)
+Q Additional handrails should be used to divide|easy reach of support;
+S P4 r § 1200 to 2500 § mm § between § not less than 1200 mm and not greater than 2500 mm § between handrails
+C wide ramp at {nd}, divided by further handrails
+R own
+L MOB d450 A-STABLE § n § a person with less strength on one side
+
+@ram7 40 1.1.3.4 (i)
+Q An alternative means of access for wheelchair users should be|beyond this height.
+S T140 q § An alternative means of access for wheelchair users should be provided e.g. a platform lift, where the ramp is 1:20 or greater and the total rise of the ramp is greater than 2000 mm
+C ramp at {nd}
+R own
+L MOB d465 A-EFFORT § n § wheelchair users
+
+@ram7h 40 1.1.3.4 (i)
+Q An alternative means of access for wheelchair users should be|beyond this height.
+S T090 q § Ramps simply become too tiring for wheelchair users
+C ramp at {nd} that rises more than 2000 mm in all
+R f ca self - su nd
+L MOB d465 A-EFFORT § n § wheelchair users
+H a ramp rising more than 2000 mm § Ramps simply become too tiring for wheelchair users beyond this height § unnamed § unnamed
+
+@ram8 40 1.1.3.4 (h)
+Q A stepped access route should be provided in addition|people with vision impairment;
+S T089 q § Some people find it easier to use a flight of steps rather than to travel on a ramp
+C ramp at {nd} that rises more than 300 mm; steps are to stand beside it
+R own
+L MOB d450 A-STABLE § n § people with mobility difficulties who use certain walking-aids
+L BLIND b210 - § n § people with vision impairment
+
+@st1 42 1.1.3.5 (a)
+Q The minimum clear width (between enclosing walls, strings or upstands) should be 1200 mm;|
+S P72 n § 1200 § mm § >=
+C steps outside {nd}, between walls, strings or upstands
+R own
+L MOB d450 A-STABLE § c § stairs suitable for ambulant disabled people § {walk}
+
+@st2 42 1.1.3.5 (c)
+Q The landings should be level and have an unobstructed length|1200 mm;
+S P35 n § 1200 § mm § >= § § at the top and bottom of each flight, clear of door and gate swings
+C steps outside {nd}
+R own
+L MOB d450 A-STABLE § c § stairs suitable for ambulant disabled people § {walk}
+
+@st3 42 1.1.3.5 (d)
+Q Tactile hazard warning surfaces should be incorporated|is descending;
+S T010 q § Tactile hazard warning surfaces should be incorporated at both the top and bottom landings
+C steps outside {nd}; a corduroy surface
+R own
+L BLIND b210 A-TACTILE § n § People with vision impairment
+
+@st3h 42 1.1.3.5 (d)
+Q Tactile hazard warning surfaces should be incorporated|is descending;
+S T010 q § People with vision impairment risk tripping or losing their balance if there is no warning that steps provide a change in level
+C steps outside {nd} without a warning; the greatest risk is at the top of a flight
+R f ca self - su nd
+L BLIND b210 A-TACTILE § n § People with vision impairment
+H steps without a warning § if there is no warning that steps provide a change in level § unnamed § unnamed
+
+@st4 42 1.1.3.5 (e)
+Q An intermediate landing with side access should have|opposite the side access;
+S P53 n § 400 § mm § = § 400 mm deep § landing on the way that people can enter from the side
+S P73 n § 400 § mm § = § 400 mm from both upper and lower flights § landing on the way that people can enter from the side
+C steps outside {nd}; where the landing is too short, the field lies in the side access, 400 mm from the landing, if a handrail runs on opposite it
+R own
+L BLIND b210 A-TACTILE § c § tactile hazard warning surface § {feet}
+
+@st5 42 1.1.3.5 (f)
+Q There should be no single steps;|
+S T198 q § There should be no single steps
+C steps outside {nd}
+R own
+L BLIND b210 - § c § change in level § {fall}
+L MOB d450 A-STABLE § c § stairs suitable for ambulant disabled people § {walk}
+
+@st6 42 1.1.3.5 (g)
+Q The rise of a flight between landings should not exceed 1500 mm.|mm or greater.
+S P126 n § 1500 § mm § <= § § unless the flight has 18 risers or fewer and a going of 350 mm or more
+S P70 n § 350 § mm § >= § the going is 350 mm or greater § in a flight of up to 18 risers that rises more than 1500 mm
+C steps outside {nd}
+R own
+L MOB d450 A-EFFORT § c § stairs suitable for ambulant disabled people § {walk}
+
+@st6b 43 1.1.3.5 (g)
+Q A greater going allows people with mobility difficulties|greater heights;
+S P70 q § A greater going allows people with mobility difficulties or vision impairment to place their feet square on a step
+C steps outside {nd}
+R f ca self - su nd
+L MOB d450 A-STABLE § n § people with mobility difficulties
+L BLIND b210 - § n § vision impairment
+
+@st7 43 1.1.3.5 (h)
+Q All step nosings should incorporate a permanently contrasting|individual treads;
+S P52 r § 50 to 65 § mm § between § between 50 mm and 65 mm wide § on the tread
+S T381 q § should contrast visually with the remainder of the tread
+C steps outside {nd}
+R own
+L BLIND b210 A-NOSIGHT § n § people with vision impairment
+
+@st8 43 1.1.3.5 (i)
+Q Projecting or overhanging step nosings should be avoided|tread and riser profiles;
+S P33 q § Projecting step nosings can cause people to trip or catch their feet
+C steps outside {nd}
+R f ca self - su nd
+L MOB d450 A-STABLE § c § trip or catch their feet § {walk}
+H projecting step nosings § Projecting step nosings can cause people to trip or catch their feet § unnamed § unnamed
+
+@st9 43 1.1.3.5 (k)
+Q The rise of each step should be between 150 mm and 180 mm.|thus be avoided;
+S P71 r § 150 to 180 § mm § between § between 150 mm and 180 mm
+C steps outside {nd}; the same rise throughout a flight
+R own
+L MOB d450 A-EFFORT § c § strain being placed on knee and/or hip joints § {walk}
+
+@st9h 43 1.1.3.5 (k)
+Q The rise of each step should be between 150 mm and 180 mm.|thus be avoided;
+S P71 q § Excessively high risers may result in strain being placed on knee and/or hip joints when descending
+C steps outside {nd}
+R f ca self - su nd
+L MOB d450 A-EFFORT § c § strain being placed on knee and/or hip joints § {walk}
+H excessively high risers § Excessively high risers may result in strain being placed on knee and/or hip joints § unnamed § unnamed
+
+@st10 43 1.1.3.5 (l)
+Q The going of each step should be between 300 mm and 450 mm.|on the step;
+S P70 r § 300 to 450 § mm § between § between 300 mm and 450 mm
+S P70 q § A larger going helps avoid accidents on a stair particularly on descent
+C steps outside {nd}; the same going throughout a flight
+R own
+L MOB d450 A-STABLE § n § people with mobility difficulties
+
+@st11 43 1.1.3.5 (m)
+Q Tapered treads and open risers should not be used.|vision impairment;
+S T135 q § Tapered treads and open risers should not be used
+C steps outside {nd}
+R own
+L BLIND b210 A-NOSIGHT § n § people with vision impairment
+
+@st12 43 1.1.3.5 (n)
+Q There should be a continuous handrail on each side|1000 mm;
+S T134 q § a continuous handrail on each side of flights and landings
+S P72 n § 1000 § mm § >= § § between the handrails
+C steps outside {nd}
+R own
+L MOB d450 A-STABLE § c § stairs suitable for ambulant disabled people § {hr}
+
+@st13 44 1.1.3.5 (o)
+Q Additional handrails should be used to divide|easy reach of support;
+S P72 r § 1000 to 2000 § mm § between § not less than 1000 mm and not greater than 2000 mm § between handrails
+C wide steps outside {nd}, divided by further handrails
+R own
+L MOB d450 A-STABLE § n § a person with less strength on one side
+
+@st14 44 1.1.3.5 (p)
+Q The surface of the treads should be slip resistant,|Annex E.
+S T263 q § slip resistant, especially when wet
+C treads of steps outside {nd}
+R own
+L MOB d450 A-STABLE § c § slip resistant § {walk}
+
+@st15 44 1.1.3.5 Diagram-4a
+Q 'Corduroy' hazard warning surface at top and bottom of stairs|1200 mm (min) bottom landing.
+S P73 n § 400 § mm § = § to stop 400mm from nosing § top and bottom
+S P53 n § 800 § mm § = § 800 mm when the approach is straight on § at the top, where people come straight at the steps
+S P53 n § 400 § mm § = § 400 mm when a conscious turn is needed § at the top, where people must turn to reach the steps
+S P53 n § 800 § mm § >= § 800 mm (min) tactile warning surface § at the bottom
+S T010 q § to extend at least 400 mm at each side of stairs
+C steps outside {nd}; read from the drawing
+R own
+L BLIND b210 A-TACTILE § c § hazard warning surface § {feet}
+
+@st16 44 1.1.3.5 Diagram-4a
+Q 1100 mm high guarding on open sides of landings|top of the guarding).
+S P117 n § 1100 § mm § = § § open side of a landing
+C steps outside {nd}; read from the drawing
+R own
+L MOB d450 A-STABLE § c § guarding § It keeps a person who walks unsteadily from falling over the edge
+
+@st17 45 1.1.3.5 Diagram-4b
+Q 20 mm rib. 30 mm gap.|(with 8 ribs).
+S P19 n § 6 § mm § = § § rib of the corduroy surface that warns of steps; ribs 20 mm wide, 30 mm apart
+C steps outside {nd}; read from the drawing
+R own
+L BLIND b210 A-TACTILE § c § hazard warning surface § {feet}
+
+@st18 46 1.1.3.5 Diagram-5
+Q Steps without projecting or overhanging nosings are preferred.|(max) overlap.
+S P33 n § 25 § mm § <= § 25 mm (max) overlap § where a nosing projects at all
+C steps outside {nd}, and stairs inside it (1.3.4.3 (g)); read from the drawing
+R own
+L MOB d450 A-STABLE § c § projecting or overhanging nosings § {walk}
+
+@hr1 47 1.1.3.6 (a)
+Q The vertical height to the top of the upper handrail|700 mm;
+S P32 r § 900 to 1000 § mm § between § between 900 mm and 1000 mm § above the slope or the pitch line of the steps
+S P32 r § 900 to 1100 § mm § between § between 900 mm and 1100 mm § above a landing
+S P32 r § 600 to 700 § mm § between § between 600 mm and 700 mm § second, lower handrail on stairs, where there is one, for children and people of short stature
+C handrail of ramps and steps at {nd}, inside (1.3.4.5) and outside
+R own
+L MOB d450 A-STABLE § c § handrail § {hr}
+
+@hr2 47 1.1.3.6 (b)
+Q Where there are two or more flights separated|on landings;
+S T134 q § the handrails should be continuous across flights and landings, except where broken by side access routes on landings
+C handrail of ramps and steps at {nd}, inside and outside
+R own
+L MOB d450 A-STABLE § c § handrails § {hr}
+
+@hr3 48 1.1.3.6 (c)
+Q Where the handrail is not continuous the handrail should|clothing being caught;
+S P50 n § 300 § mm § >= § § beyond the top and bottom, where the rail is not continuous
+S T134 q § terminate in a closed end which does not project into a route of travel
+C handrail of ramps and steps at {nd}, inside and outside
+R own
+L MOB d450 A-STABLE § c § handrail § {hr}
+
+@hr4 48 1.1.3.6 (d)
+Q The background against which the handrails are seen|(refer to 1.6.4);
+S P8 q § should contrast visually without being highly reflective
+C handrail of ramps and steps at {nd}, inside and outside; contrast is a difference of 30 points of light reflectance (1.6.4)
+R own
+L BLIND b210 - § c § contrast visually § {lv}
+
+@hr5 48 1.1.3.6 (e)
+Q The profile should be either circular|Diagram 7);
+S P51 r § 40 to 50 § mm § between § between 40 mm to 50 mm § round rail
+S P51 n § 50 § mm § = § oval with a width of 50 mm § oval rail, its width
+C handrail of ramps and steps at {nd}, inside and outside
+R own
+L MOB d440 A-STABLE § c § handrail § {hr}
+
+@hr6 48 1.1.3.6 (g)
+Q There should be a clearance of at least 50 mm to 60 mm|Diagram 7);
+S P69 r § 50 to 60 § mm § between § at least 50 mm to 60 mm
+C handrail of ramps and steps at {nd}, inside and outside
+R own
+L MOB d440 A-STABLE § c § handrail § {hr}
+
+@hr7 48 1.1.3.6 (h)
+Q There should be a clearance of at least 50 mm between a cranked|along the rail;
+S P69 n § 50 § mm § >= § § between a cranked support and the underside of the rail
+C handrail of ramps and steps at {nd}, inside and outside; the hand is not to meet the support
+R own
+L MOB d440 A-STABLE § c § smooth running of a person’s hand along the rail § {hr}
+
+@pc1 50 1.1.4
+Q Where pedestrian crossings are provided, tactile paving|Accessibility of Streetscapes’.
+S T010 q § tactile paving and dropped kerbs should be provided at controlled and uncontrolled pedestrian crossings
+C crossings on the site of {nd}; by the guide on streetscapes that the clause names
+R c ca self ‘Good_Practice_Guidelines_on_Accessibility_of_Streetscapes’ su nd
+L BLIND b210 A-TACTILE § c § tactile paving § {feet}
+L MOB d465 A-REACH § c § dropped kerbs § {ty}
+
+@pk1 50 1.1.5
+Q For buildings (including apartment buildings), at least 5%|one such space.
+S T027 q § at least 5% of the total number of spaces should be designated car parking spaces, with a minimum provision of at least one such space
+C parking at {nd}, where the local authority or the planning permission sets no number
+R own
+L MOB d470 A-REACH § c § designated car parking spaces § The spaces are for holders of a disabled person's parking permit
+
+@pk2 50 1.1.5 (c)
+Q It should be possible for all motorists to activate|for further guidance).
+S T167 q § can be difficult to reach and manipulate by some drivers
+C barrier of a car park at {nd}, worked by ticket, card or key
+R f ca self - su nd
+L LMB d440 A-PRECISION § c § difficult to reach and manipulate § {gr}
+L MOB d470 A-REACH § c § difficult to reach and manipulate § {re}
+H barriers worked by ticket, card or key § Ticket, swipe card or key activated controls can be difficult to reach and manipulate by some drivers § unnamed § unnamed
+
+@pk3 51 1.1.5 (e)
+Q A 1200 mm wide access zone should be provided|access route;
+S P97 n § 1200 § mm § = § 1200 mm wide access zone § on both sides and at the rear, clear of the roadway
+S P8 q § should contrast visually with the adjoining surfaces to ensure it is kept clear
+C designated parking bay at {nd}, outside or inside
+R own
+L MOB d470 A-REACH § c § enter and leave the vehicle § {ty}
+
+@pk4 51 1.1.5 (f)
+Q A minimum clear vertical clearance of 2600 mm|high top conversion vehicles;
+S P11 n § 2600 § mm § >= § § for high vehicles; otherwise drivers are warned and sent to other spaces
+C way to and from the designated parking bays at {nd}, from the edge of the site
+R own
+L MOB d470 A-REACH § c § high top conversion vehicles § Such a vehicle carries a person who stays in the wheelchair
+
+@pk5 51 1.1.5 (h)
+Q The designated parking bay should be on firm, level|is associated;
+S P148 q § the parking bay(s) located closest to the accessible entrance(s)
+S T204 q § should be on firm, level13 ground
+C designated parking bay at {nd}
+R own
+L MOB d470 A-EFFORT § c § closest to the accessible entrance § {short}
+
+@pk6 51 1.1.5 (j)
+Q Dropped kerbs should be provided in accordance|effort or barrier;
+S P49 q § Dropped kerbs should be provided
+C from the designated parking bay to the route, at {nd}
+R own
+L MOB d465 A-REACH § c § Dropped kerbs § {ty}
+
+@pk7 52 1.1.5 (k)
+Q mm and 1200 mm above ground.|return to the vehicle.
+S P48 n § 1850 § mm § = § 1850 mm deep § clear floor before the machine, its depth
+S P48 n § 2100 § mm § = § 2100 mm long § clear floor before the machine, its length
+S T468 q § The supporting plinth should not project in front of the face of the machine in a way that prevents its convenient use
+S P25 n § 1200 § mm § <= § § highest control
+C ticket machine of a car park at {nd}; at least one machine is so made; the lowest control stands at 750 mm (page before)
+R own
+L MOB d465 A-REACH § n § wheelchair user
+
+@pk7a 51 1.1.5 (k)
+Q Ticket machines, where used, should be situated adjacent|controls between 750
+S P25 n § 750 § mm § >= § controls between 750 § lowest control; the highest at 1200 mm (next page)
+S T468 q § situated adjacent to the designated parking bays
+C ticket machine of a car park at {nd}; at least one machine is so made
+R own
+L MOB d465 A-REACH § c § Ticket machines § {re}
+
+@pk8 52 1.1.5 (d) Diagram-8
+Q 1200 mm (min) wide dropped kerb to access route.|clear of driving aisle.
+S P96 n § 4800 § mm § >= § 4800 mm (min) § length
+S P96 n § 2400 § mm § >= § 2400 mm (min) § width
+S P90 n § 1200 § mm § >= § 1200 mm (min) wide dropped kerb § at the head of the zone beside the bay
+S P97 n § 1200 § mm § >= § 1200 mm (min) marked access zone § behind and beside the bay
+C designated parking bay at {nd}, cars side by side; read from the drawing
+R own
+L MOB d470 A-REACH § c § designated parking space § {ty}
+
+@pk9 53 1.1.5 (d) Diagram-9
+Q 7000 mm (min) (See Note).|driving aisle side).
+S P96 n § 7000 § mm § >= § 7000 mm (min) § length
+S P128 n § 3600 § mm § >= § 3600 mm (min) § width with the safety zone
+C designated parking bay along the kerb at {nd}, an example; read from the drawing
+R own
+L MOB d470 A-REACH § c § safety zone § {ty}
+
+@pk10 53 1.1.5 (d) Diagram-9
+Q NOTE: Where designated parallel parking bays|in this instance.
+S P96 n § 5800 § mm § >= § reduced to 5800 mm long § length, where a zone of 2000 mm lies behind it
+S P97 n § 2000 § mm § = § 2000 mm buffer zone § behind the bay
+C designated parking bays along the kerb at {nd}, in a row or among other bays; read from the drawing
+R own
+L MOB d470 A-REACH § c § designated parallel parking bays § {ty}
+
+@sd1 53 1.1.6
+Q Where there is a road on site leading to the building,|safely and conveniently.
+S P113 q § a setting down area provided at, or adjacent to, at least one accessible entrance
+C road on the site of {nd}
+R own
+L MOB d470 A-REACH § c § alight from the vehicle § {short}
+
+@sd2 54 1.1.6 (d)
+Q The surface of the access route alongside the setting down|should be provided.
+S P49 q § should be level14 with the carriageway at that point to facilitate wheelchair users. Otherwise dropped kerbs should be provided
+C setting-down area at {nd}
+R own
+L MOB d465 A-REACH § n § wheelchair users

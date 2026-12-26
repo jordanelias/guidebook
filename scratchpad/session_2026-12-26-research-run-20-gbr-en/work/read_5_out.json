@@ -1,0 +1,614 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-20-gbr-en/work/read_5.json",
+ "rows": [
+  {
+   "id": 6939,
+   "ok": true
+  },
+  {
+   "id": 6940,
+   "ok": true
+  },
+  {
+   "id": 6941,
+   "ok": true
+  },
+  {
+   "id": 6942,
+   "ok": true
+  },
+  {
+   "id": 6943,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis \"grab rail - a support to hold\" does not fit the height of the seat. MOB and d530 are right, on another basis; A-STABLE is not warranted by it.",
+     "correct": "MOB and d530 on the basis 'toilet seat / WC' -- a person moves over from a wheelchair, or sits down and rises with difficulty; A-SELFCARE (as row 6919) in place of A-STABLE"
+    }
+   ]
+  },
+  {
+   "id": 6944,
+   "ok": true
+  },
+  {
+   "id": 6945,
+   "ok": true
+  },
+  {
+   "id": 6946,
+   "ok": true
+  },
+  {
+   "id": 6947,
+   "ok": true
+  },
+  {
+   "id": 6948,
+   "ok": true
+  },
+  {
+   "id": 6949,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Diagram 17 a) limits these fittings to an independent washbasin, \"not associated with a corner WC\", for wheelchair users and ambulant disabled people; the setting drops the condition. At the basin beside the toilet Diagram 16 gives other figures (rails 500-700 mm apart).",
+     "correct": "independent washbasin, not one that belongs to a corner toilet, in an accessible bathroom or shower room of a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; between the two upright rails at the basin, not at a toilet; measured from the middle of one rail to the middle of the other"
+    },
+    {
+     "field": "setting",
+     "problem": "In Diagram 17 the dimension lines run from the middle of one rail to the middle of the other. The definition of this subject says \"clear of the rails, unless the row says that it is measured from centre to centre\"; the row does not say so.",
+     "correct": "independent washbasin, not one that belongs to a corner toilet, in an accessible bathroom or shower room of a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; between the two upright rails at the basin, not at a toilet; measured from the middle of one rail to the middle of the other"
+    }
+   ]
+  },
+  {
+   "id": 6950,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Diagram 17 a) limits these fittings to an independent washbasin, \"not associated with a corner WC\", for wheelchair users and ambulant disabled people; the setting drops the condition. At the basin beside the toilet Diagram 16 gives other figures (rails 500-700 mm apart).",
+     "correct": "independent washbasin, not one that belongs to a corner toilet, in an accessible bathroom or shower room of a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; middle of the upright rails at the basin"
+    }
+   ]
+  },
+  {
+   "id": 6951,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Diagram 17 a) limits these fittings to an independent washbasin, \"not associated with a corner WC\", for wheelchair users and ambulant disabled people; the setting drops the condition. At the basin beside the toilet Diagram 16 gives other figures (rails 500-700 mm apart).",
+     "correct": "independent washbasin, not one that belongs to a corner toilet, in an accessible bathroom or shower room of a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; upper edge; the lower edge stands at the top of the basin"
+    },
+    {
+     "field": "groups",
+     "problem": "The basis \"grab rail - a support to hold\" does not fit the upper edge of a mirror; A-STABLE is not warranted by it. Diagram 17 a) names the people.",
+     "correct": "MOB (named_in_text): 'for wheel chair users and ambulant disabled people'; A-REACH in place of A-STABLE"
+    }
+   ]
+  },
+  {
+   "id": 6952,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Diagram 17 a) limits these fittings to an independent washbasin, \"not associated with a corner WC\", for wheelchair users and ambulant disabled people; the setting drops the condition. At the basin beside the toilet Diagram 16 gives other figures (rails 500-700 mm apart).",
+     "correct": "independent washbasin, not one that belongs to a corner toilet, in an accessible bathroom or shower room of a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; hand dryer and shaver socket"
+    },
+    {
+     "field": "groups",
+     "problem": "The basis \"grab rail - a support to hold\" does not fit the height of a hand dryer and shaver point; A-STABLE is not warranted by it. Diagram 17 a) names the people.",
+     "correct": "MOB (named_in_text): 'for wheel chair users and ambulant disabled people'; A-REACH in place of A-STABLE"
+    }
+   ]
+  },
+  {
+   "id": 6953,
+   "ok": true
+  },
+  {
+   "id": 6954,
+   "ok": true
+  },
+  {
+   "id": 6955,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The NOTE of Diagram 19 is left out (it is also missing from the typed labels): \"The overall dimensions should exclude such items as heat emitters, skirting boards, tiles and boxing in of pipework. Adjustments in room sizes will be needed to accommodate these items.\" The rows of Diagram 15a (6925-6928) carry it.",
+     "correct": "toilet cubicle for disabled people who walk, a building other than a home, or the common parts of a block of flats, Ireland; the toilet stands in the middle of the back wall; width; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 19)"
+    }
+   ]
+  },
+  {
+   "id": 6956,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "(1) The clause says \"clear of the door swing\"; the setting leaves it out. (2) The clause points to Diagram 19 b), which says \"750 mm (min) activity space\"; the row gives a plain \"=\" and does not say so (row 6970 does so for its drawing).",
+     "correct": "toilet cubicle for disabled people who walk, a building other than a home, or the common parts of a block of flats, Ireland; the toilet stands in the middle of the back wall; free floor before the toilet; clear of the door swing; the drawing makes it the least (Diagram 19 b))"
+    }
+   ]
+  },
+  {
+   "id": 6957,
+   "ok": true
+  },
+  {
+   "id": 6958,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The NOTE of Diagram 19 is left out (it is also missing from the typed labels): \"The overall dimensions should exclude such items as heat emitters, skirting boards, tiles and boxing in of pipework. Adjustments in room sizes will be needed to accommodate these items.\" The rows of Diagram 15a (6925-6928) carry it.",
+     "correct": "enlarged toilet cubicle, a building other than a home, or the common parts of a block of flats, Ireland; width; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 19)"
+    }
+   ]
+  },
+  {
+   "id": 6959,
+   "ok": true
+  },
+  {
+   "id": 6960,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "(1) The clause says \"clear of the door swing\"; the setting leaves it out. (2) The clause points to Diagram 19 c), which says \"750 mm (min) activity space\"; the row gives a plain \"=\" and does not say so (row 6970 does so for its drawing).",
+     "correct": "enlarged toilet cubicle, a building other than a home, or the common parts of a block of flats, Ireland; free floor before the toilet; clear of the door swing; the drawing makes it the least (Diagram 19 c))"
+    }
+   ]
+  },
+  {
+   "id": 6961,
+   "ok": true
+  },
+  {
+   "id": 6962,
+   "ok": true
+  },
+  {
+   "id": 6963,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "On the page picture the line of 1400 mm goes to the upper clothes hook, not to the rail. The rail is marked at its lower end only, 800 mm; its top at 1400 mm is reckoned from its length of 600 mm. The typed label \"Vertical grab rail 800 mm to 1400 mm\" is not on the drawing. The definition of the subject also takes the lower end only.",
+     "correct": "800"
+    },
+    {
+     "field": "comparator",
+     "problem": "A plain measure of the lower end, no range.",
+     "correct": "="
+    },
+    {
+     "field": "quote",
+     "problem": "The typed label joins the 1400 mm of the clothes hook to the rail; correct the saved label as well.",
+     "correct": "Vertical grab rail 800 mm."
+    },
+    {
+     "field": "setting",
+     "problem": "See value: the drawing marks the lower end only.",
+     "correct": "toilet cubicle for disabled people who walk, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; lower end of the upright rail, which is 600 mm long"
+    }
+   ]
+  },
+  {
+   "id": 6964,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis \"grab rail - a support to hold\" does not fit the height of the seat. MOB and d530 are right, on another basis; A-STABLE is not warranted by it.",
+     "correct": "MOB and d530 on the basis 'toilet seat / WC' -- a person moves over from a wheelchair, or sits down and rises with difficulty; A-SELFCARE (as row 6919) in place of A-STABLE"
+    }
+   ]
+  },
+  {
+   "id": 6965,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis \"grab rail - a support to hold\" does not fit clear height; A-STABLE is not warranted by it.",
+     "correct": "MOB (named_in_text): 'Cubicle for ambulant disabled people'; no A-STABLE"
+    }
+   ]
+  },
+  {
+   "id": 6966,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The NOTE of Diagram 19 is left out (it is also missing from the typed labels): \"The overall dimensions should exclude such items as heat emitters, skirting boards, tiles and boxing in of pipework. Adjustments in room sizes will be needed to accommodate these items.\" The rows of Diagram 15a (6925-6928) carry it.",
+     "correct": "toilet cubicle for disabled people who walk, a building other than a home, or the common parts of a block of flats, Ireland, and the enlarged cubicle alike; read from the drawing; length, the door opening outward; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 19)"
+    }
+   ]
+  },
+  {
+   "id": 6967,
+   "ok": true
+  },
+  {
+   "id": 6968,
+   "ok": true
+  },
+  {
+   "id": 6969,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Diagram 20 b) says the space is \"measured from front face of outlet\"; on the drawing it starts under the urinal near the wall, not before its front edge. \"Level floor before the urinal, depth\" reads as 1400 mm clear of the pan.",
+     "correct": "accessible urinal of a building other than a home, or the common parts of a block of flats, Ireland; level floor before the urinal, depth; for wheelchair users; measured from the front face of the outlet, so that it runs in under the urinal (Diagram 20)"
+    }
+   ]
+  },
+  {
+   "id": 6970,
+   "ok": true
+  },
+  {
+   "id": 6971,
+   "ok": true
+  },
+  {
+   "id": 6972,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis quotes 'for a wheelchair user', but the 600 mm rail is the one for a person who stands; the wheelchair user gets the 900 mm rail (row 6973).",
+     "correct": "MOB, d530, A-STABLE (named_in_text): 'To support a person who is standing'"
+    }
+   ]
+  },
+  {
+   "id": 6973,
+   "ok": true
+  },
+  {
+   "id": 6974,
+   "ok": true
+  },
+  {
+   "id": 6975,
+   "ok": true
+  },
+  {
+   "id": 6976,
+   "ok": true
+  },
+  {
+   "id": 6977,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "In Diagram 20 the dimension lines run from the middle of one rail to the middle of the other. The definition of this subject says \"clear of the rails, unless the row says that it is measured from centre to centre\"; the row does not say so.",
+     "correct": "urinal for disabled people who walk, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing. The pan stands at least 360 mm out from the wall; at a urinal, not at a toilet; measured from the middle of one rail to the middle of the other"
+    }
+   ]
+  },
+  {
+   "id": 6978,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "In Diagram 20 the dimension lines run from the middle of one rail to the middle of the other. The definition of this subject says \"clear of the rails, unless the row says that it is measured from centre to centre\"; the row does not say so.",
+     "correct": "urinal for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing. The pan stands at least 360 mm out from the wall; at a urinal, not at a toilet; measured from the middle of one rail to the middle of the other"
+    }
+   ]
+  },
+  {
+   "id": 6979,
+   "ok": true
+  },
+  {
+   "id": 6980,
+   "ok": true
+  },
+  {
+   "id": 6981,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause (c) sends to Diagrams 22 and 23, which both give the seat \"400 mm (min)\" depth; the setting does not say that the drawings make it the least.",
+     "correct": "bath in an accessible bathroom, a building other than a home, or the common parts of a block of flats, Ireland; the drawings make the depth the least (Diagrams 22 and 23)"
+    }
+   ]
+  },
+  {
+   "id": 6982,
+   "ok": true
+  },
+  {
+   "id": 6983,
+   "ok": true
+  },
+  {
+   "id": 6984,
+   "ok": true
+  },
+  {
+   "id": 6985,
+   "ok": true
+  },
+  {
+   "id": 6986,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The NOTE of Diagram 21 is left out (it is also missing from the typed labels): \"The overall dimensions should exclude such items as heat emitters, skirting boards, tiles and boxing in of pipework. Adjustments in room sizes will be needed to accommodate these items.\" The rows of Diagram 15a (6925-6928) carry it.",
+     "correct": "shower room with a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; each side; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 21)"
+    }
+   ]
+  },
+  {
+   "id": 6987,
+   "ok": true
+  },
+  {
+   "id": 6988,
+   "ok": true
+  },
+  {
+   "id": 6989,
+   "ok": true
+  },
+  {
+   "id": 6990,
+   "ok": true
+  },
+  {
+   "id": 6991,
+   "ok": true
+  },
+  {
+   "id": 6992,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "In both drawings the arrow of \"Fall of floor\" points to the floor of the room outside the curtain (in Diagram 21 inside the wheelchair turning space), not to the floor of the shower.",
+     "correct": "shower of a room with a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, and of a shower room for one person (Diagram 25), examples; read from the drawing; fall of the floor of the room, outside the shower curtain"
+    },
+    {
+     "field": "groups",
+     "problem": "The basis \"Tip-up seat - a person moves over from a wheelchair\" does not fit the fall of the room floor; A-STABLE is not warranted by it.",
+     "correct": "MOB (named_in_text): 'wheelchair turning space'; d465"
+    }
+   ]
+  },
+  {
+   "id": 6993,
+   "ok": true
+  },
+  {
+   "id": 6994,
+   "ok": true
+  },
+  {
+   "id": 6995,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The NOTE of Diagram 22 is left out (it is also missing from the typed labels): \"The overall dimensions should exclude such items as heat emitters, skirting boards, tiles and boxing in of pipework. Adjustments in room sizes will be needed to accommodate these items.\" The rows of Diagram 15a (6925-6928) carry it.",
+     "correct": "bathroom with a bath and a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; one side; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 22)"
+    }
+   ]
+  },
+  {
+   "id": 6996,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The NOTE of Diagram 22 is left out (it is also missing from the typed labels): \"The overall dimensions should exclude such items as heat emitters, skirting boards, tiles and boxing in of pipework. Adjustments in room sizes will be needed to accommodate these items.\" The rows of Diagram 15a (6925-6928) carry it.",
+     "correct": "bathroom with a bath and a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; other side; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 22)"
+    }
+   ]
+  },
+  {
+   "id": 6997,
+   "ok": true
+  },
+  {
+   "id": 6998,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis \"grab rail - a support to hold\" does not fit the height of the bath rim. MOB and d420 are right, on the transfer seat.",
+     "correct": "MOB, d420, A-SELFCARE (context): 'transfer seat' -- A person moves over from a wheelchair (as row 6981)"
+    }
+   ]
+  },
+  {
+   "id": 6999,
+   "ok": true
+  },
+  {
+   "id": 7000,
+   "ok": true
+  },
+  {
+   "id": 7001,
+   "ok": true
+  },
+  {
+   "id": 7002,
+   "ok": true
+  },
+  {
+   "id": 7003,
+   "ok": true
+  },
+  {
+   "id": 7004,
+   "ok": true
+  },
+  {
+   "id": 7005,
+   "ok": true
+  },
+  {
+   "id": 7006,
+   "ok": true
+  },
+  {
+   "id": 7007,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The NOTE of Diagram 24 and 25 is left out (it is also missing from the typed labels): \"The overall dimensions should exclude such items as heat emitters, skirting boards, tiles and boxing in of pipework. Adjustments in room sizes will be needed to accommodate these items.\" The rows of Diagram 15a (6925-6928) carry it.",
+     "correct": "changing room for one person, a building other than a home, or the common parts of a block of flats, Ireland, and shower room for one person of the same size (Diagram 25), examples; read from the drawing; one side; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 24 and 25)"
+    }
+   ]
+  },
+  {
+   "id": 7008,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The NOTE of Diagram 24 and 25 is left out (it is also missing from the typed labels): \"The overall dimensions should exclude such items as heat emitters, skirting boards, tiles and boxing in of pipework. Adjustments in room sizes will be needed to accommodate these items.\" The rows of Diagram 15a (6925-6928) carry it.",
+     "correct": "changing room for one person, a building other than a home, or the common parts of a block of flats, Ireland, and shower room for one person of the same size (Diagram 25), examples; read from the drawing; other side; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 24 and 25)"
+    }
+   ]
+  },
+  {
+   "id": 7009,
+   "ok": true
+  },
+  {
+   "id": 7010,
+   "ok": true
+  },
+  {
+   "id": 7011,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Diagram 25 gives no upright rail and no length for one; its NOTE says \"horizontal and vertical grab rails ... not shown for clarity\". The 600 mm (min) stands in Diagram 24 only.",
+     "correct": "changing room for one person, a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; upright rail"
+    }
+   ]
+  },
+  {
+   "id": 7012,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause (a) sends to Diagram 26, which says \"2000 mm x 1800 mm (min) wheel chair turning space\"; the row gives a plain \"=\" and does not say that the drawing makes it the least.",
+     "correct": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland, just inside the door; drawn as a rectangle; short side; the drawing makes it the least (Diagram 26)"
+    }
+   ]
+  },
+  {
+   "id": 7013,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause (a) sends to Diagram 26, which says \"2000 mm x 1800 mm (min) wheel chair turning space\"; the row gives a plain \"=\" and does not say that the drawing makes it the least.",
+     "correct": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland, just inside the door; drawn as a rectangle; long side; the drawing makes it the least (Diagram 26)"
+    }
+   ]
+  },
+  {
+   "id": 7014,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "1.4.5 (a) Diagram 15b",
+   "page": 96,
+   "quote": "Centre of WC to the wall on the open side 1000 mm (min).",
+   "what": "Room on the transfer side of the toilet in the small wheelchair-accessible toilet: at least 1000 mm from the middle of the toilet to the wall."
+  },
+  {
+   "clause": "1.4.5 (a) Diagram 16",
+   "page": 97,
+   "quote": "Grab rails each side of the basin 500 -700 mm.",
+   "what": "Distance between the two upright rails at the finger rinse basin, 500 to 700 mm, centre to centre, the same on either side of the basin. Quoted in rows 6942-6944 but held by none."
+  },
+  {
+   "clause": "1.4.5 (a) Diagram 15a",
+   "page": 95,
+   "quote": "Horizontal grab rail 600 mm, 200 to 250 mm from the wall behind the WC",
+   "what": "Where the level rail starts: 200 to 250 mm from the wall behind the toilet. Likewise the upright rail 150 mm beyond the drop-down rail."
+  },
+  {
+   "clause": "1.4.5 (a) Diagram 16",
+   "page": 97,
+   "quote": "Shelf 800 -1000 mm.",
+   "what": "Height of the shelf in the accessible toilet."
+  },
+  {
+   "clause": "1.4.8 (a) Diagram 21; 1.4.9 Diagrams 24, 25",
+   "page": 106,
+   "quote": "Centre of the seat to the wall 500 mm, to the drop-down rail 320 mm.",
+   "what": "Place of the shower or changing seat: middle 500 mm from the side wall, 320 mm from the drop-down rail."
+  },
+  {
+   "clause": "1.4.8 (c) Diagram 23",
+   "page": 108,
+   "quote": "Purpose made transfer seat at head of bath 400 mm (min) depth.",
+   "what": "Depth of the transfer seat as a figure, at least 400 mm; row 6981 holds it in words only."
+  },
+  {
+   "clause": "1.4.8 (c) Diagram 23",
+   "page": 108,
+   "quote": "150 mm (min)*. NOTE: * To meet both these criteria, a shallower than normal bath may be necessary.",
+   "what": "The bottom of the bath stands at least 150 mm above the floor."
+  },
+  {
+   "clause": "1.4.8 (g)",
+   "page": 105,
+   "quote": "as the taps may be out of reach for some from the WC",
+   "what": "Washbasin with a waste plug, because some people cannot reach the taps from the toilet: a reach barrier with its remedy."
+  },
+  {
+   "clause": "1.4.6.3 (d)-(e)",
+   "page": 100,
+   "quote": "A vertical grab rail should be provided on the rear wall adjacent to the side of the cistern furthest away from the wall with the horizontal grab rail",
+   "what": "Rails of the enlarged cubicle; row 6957 holds those of the cubicle for ambulant disabled people only."
+  },
+  {
+   "clause": "1.4.9.1 (c)",
+   "page": 109,
+   "quote": "A choice of layouts suitable for left-hand and right-hand transfer should be provided when more than one changing and or showering facility is provided.",
+   "what": "Handed layouts of changing and shower rooms; row 6890 covers toilets only."
+  },
+  {
+   "clause": "1.4.9 Diagrams 24, 25",
+   "page": 110,
+   "quote": "2100 mm (min) unobstructed height.",
+   "what": "Clear height in the changing room and the shower room for one person; row 6988 names Diagram 21 only."
+  },
+  {
+   "clause": "1.4.8 Diagram 21, 1.4.9.2 Diagram 25",
+   "page": 106,
+   "quote": "*A shower enclosure should be easy to use and not impinge on the transfer or turning space when fully open.",
+   "what": "Duty on the shower enclosure."
+  }
+ ]
+}

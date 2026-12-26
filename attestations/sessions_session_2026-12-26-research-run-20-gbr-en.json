@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-20-gbr-en",
+ "artifact": "sessions/session_2026-12-26-research-run-20-gbr-en.md",
+ "doctrine_sha": "8550484",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-20-gbr-en.md",
+   "reason": "The record covers one run: one held source of 180 pages read whole and judged, six web searches, every row read by another instance, one independent critic (adversarial pass 46), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The six searches were fired together after their six plans, not one at a time; the plans were fired through a shell function whose name the check of plans does not know, so that check says no plan came first. The ledger holds them, seconds before the searches."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The logging script stored the word None in place of the six expectations; they were put back by hand from the ledger, each cell logged."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first reading faulted 217 of 615 rows in some cell, above all settings that left out a condition, an exception or a level."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The labels of the drawings were typed by eye by the author of the rows; two were wrong and stand so in the saved text, with a note. The second readers checked the rows from drawings on the page pictures."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The repairs were read by other instances but not by a second critic."
+  }
+ ],
+ "bias_direction": "The one source is a building code: what it holds is the least that a government asks for, drawn mostly from the figure of a wheelchair user, and it names no study for its measures.",
+ "independent_reviewer_counterclaim": "The strongest objection is that a deeper stair tread is recorded as better without limit on a source that asks for no more than 450 mm.",
+ "verdict": "DEVIATION-LOGGED"
+}

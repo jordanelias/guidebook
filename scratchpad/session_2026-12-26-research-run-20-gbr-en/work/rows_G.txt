@@ -1,0 +1,6 @@
+@au4c 123 1.5.2 Table-4
+Q More than 600 1% of total seating Additional provision,|if desired
+S T364 q § More than 600 1% of total seating Additional provision,
+C wheelchair spaces by the number of seats, for each hall of {nd}, rounded up: more than 600 but less than 10,000 seats, permanent spaces for 1 percent, removable ones only if desired
+R own
+L MOB d920 A-REACH § c § total seating § The table is of spaces for wheelchair users

@@ -1,0 +1,751 @@
+@wt0 85 1.4.3
+Q The guidance is based on providing a minimum clear turning space|larger turning spaces.
+S P5 n § 1800 § mm § >= § minimum clear turning space of 1800 mm x 1800 mm § drawn as a square; each side
+C accessible toilets, bathrooms and changing rooms of {nd}
+R own
+L MOB d465 A-REACH § n § wheelchair
+
+@wt0h 85 1.4.3
+Q This space provision will be adequate for many|larger turning spaces.
+S P5 q § some powered wheelchairs and scooters may require larger turning spaces
+C turning space of 1800 by 1800 mm in accessible toilets of {nd}
+R f ca self - su nd
+L MOB d465 A-REACH § n § powered wheelchairs and scooters
+H the turning space of 1800 mm x 1800 mm § some powered wheelchairs and scooters may require larger turning spaces § own_sample § inferred
+
+@wt1 86 1.4.3
+Q A unisex facility enables assistants of either sex|with a disability.
+S T142 q § enables assistants of either sex to assist a person with a disability
+C wheelchair-accessible toilet for all sexes, {nd}
+R own
+L MOB d530 A-SELFCARE § c § assist a person with a disability § The toilet is made for wheelchair users, some of whom are helped
+
+@wt2 86 1.4.3
+Q In primary school buildings where WCs are provided|within the classroom.
+S T072 q § a minimum provision of one wheelchair accessible unisex WC should be made, either as part of the classroom environment or in the common areas of the building
+C primary schools in Ireland with toilets in the classroom, which are also to suit disabled pupils who walk
+R own
+L MOB d530 A-SELFCARE § n § wheelchair accessible unisex WC
+
+@wt3 86 1.4.3.1 (a)
+Q (a) Buildings with a nett floor area per floor greater than|should be considered.
+S P5 n § 1500 § mm § >= § minimum turning space of 1500 mm x 1500 mm § drawn as a square; each side; more where there is room
+C wheelchair-accessible toilet of {nd}, in buildings of 200 m2 net a floor or less; in larger ones 1800 by 1800 mm
+R own
+L MOB d465 A-REACH § n § wheelchair
+
+@wt4 87 1.4.3.1 (b)
+Q (b) Where there is only one WC facility provided in the building,|range of users;
+S T009 q § it should be unisex, wheelchair accessible and incorporate a standing-user height washbasin, in addition to the finger rinse basin associated with the WC pan
+C {nd} with one toilet only
+R own
+L MOB d530 A-SELFCARE § n § wheelchair accessible
+
+@wt5 87 1.4.3.1 (c)-(d)
+Q (c) Where there is more than one WC facility|should still be made;
+S T072 q § at least one wheelchair accessible unisex WC should be provided at each location
+C {nd} with toilets in several places; where a storey is reached by stairs only, the accessible toilet stands on the entrance storey
+R own
+L MOB d530 A-SELFCARE § n § wheelchair accessible
+
+@wt6 87 1.4.3.1 (e)
+Q (e) Where more than one wheelchair accessible unisex WC|techniques onto the WC.
+S T433 q § the layouts should be handed
+C {nd} with several wheelchair-accessible toilets
+R own
+L MOB d420 A-SELFCARE § c § left and right handed transfer techniques § {tr}
+
+@wt7 87 1.4.3.2 (a)-(b)
+Q (a) Where WC cubicles are provided in a washroom,|requirement in (a) above.
+S T072 q § at least one WC cubicle should be provided for ambulant disabled people amongst the standard cubicles in each washroom
+S T308 q § Where four or more WC cubicles are provided in a washroom, one WC cubicle should be an enlarged cubicle for use by people who need extra space
+C washroom of {nd}
+R own
+L MOB d530 A-SELFCARE § n § ambulant disabled people
+
+@wt8 88 1.4.3.3 (a)-(b)
+Q (a) Where one or more urinals are provided in a washroom,|requirements in (a) above;
+S T446 q § at least one urinal should be suitable for use by ambulant disabled people
+S T446 q § Where six or more urinals are provided in a washroom at least one accessible urinal and one low wash hand basin should be provided for wheelchair users
+C washroom of {nd}
+R own
+L MOB d530 A-SELFCARE § n § ambulant disabled people
+
+@wt9 88 1.4.3.4 (b)
+Q (b) A balanced combination of ensuite bathrooms|use a shower;
+S T189 q § If only one accessible ensuite facility is provided, it should include an accessible shower, rather than a bath
+S T557 q § Many people with disabilities and elderly people may find it easier to use a shower
+C accessible rooms with a bathroom of their own in {nd}
+R own
+L MOB d510 A-SELFCARE § c § people with disabilities § {tr}
+
+@wt10 89 1.4.3.4 (d)
+Q (d) Where a sanitary facility combining showers/baths and WCs|accessible WC in the building;
+S T009 q § an accessible shower room or bathroom as per 1.4.8 should be provided
+C hotels, hospitals, student homes, sports buildings and others in Ireland with rooms that hold a shower or bath and a toilet; it is not to be the only accessible toilet
+R own
+L MOB d510 A-SELFCARE § c § accessible shower room or bathroom § {ty}
+
+@wt11 89 1.4.3.5 (b)
+Q (b) In sport facilities, accessible individual unisex|communal separate-sex facilities.
+S T496 q § accessible individual unisex self-contained showering and/or changing facilities should be provided
+C sports buildings in Ireland, besides the shared rooms
+R own
+L MOB d510 A-SELFCARE § c § accessible individual unisex self-contained § {ty}
+
+@wt12 89 1.4.3.6 (a)
+Q (a) At least one changing places toilet should be provided|size of the building.
+S T058 q § At least one changing places toilet should be provided in the buildings listed in Table 1
+C {nd} with toilets for the public, by use and size (Table 1), for example hospitals over 500 m2, schools over 1,000 m2 and shops over 2,500 m2 of floor open to the public
+R own
+L MOB d530 A-SELFCARE § c § changing places toilet § It is for people who may need another person's help, a hoist and a bench
+
+@sg1 90 1.4.4 (b)
+Q (b) Accessible sanitary facilities should be clearly identifiable.|(refer to 1.6.3);
+S T028 q § People with difficulty communicating may prefer not to ask directions and should therefore be able to rely on signage
+C accessible toilets of {nd}
+R own
+L ID d350 A-NOSPEECH § c § People with difficulty communicating § The words name people for whom asking the way is hard
+
+@sg2 90 1.4.4 (c)
+Q (c) Any bath, shower or washbasin tap|by lever action;
+S T191 q § either controlled automatically or be capable of being operated using a closed fist e.g. by lever action
+C accessible toilets and bathrooms of {nd}
+R own
+L LMB d440 A-PRECISION § c § operated using a closed fist § {gr}
+
+@sg3 90 1.4.4 (e)
+Q (e) Doors to accessible sanitary facilities should be fitted|limited dexterity.
+S T167 q § light action privacy bolts so that they can be operated by people with limited dexterity
+C door of an accessible toilet of {nd}
+R own
+L LMB d440 A-PRECISION § n § people with limited dexterity
+
+@sg4 91 1.4.4 (f)
+Q (f) It is preferable to have outward opening doors|or transfer area;
+S T192 q § It is preferable to have outward opening doors (or sliding doors) to accessible sanitary facilities
+C door of an accessible toilet of {nd}; a door that opens inward needs a larger room
+R own
+L MOB d465 A-REACH § n § wheelchair turning space
+
+@sg5 91 1.4.4 (g)
+Q (g) Outward opening doors should be fitted with a horizontal|inside face
+S T131 q § a horizontal pull rail fixed to the inside face
+C door of an accessible toilet of {nd} that opens outward
+R own
+L MOB d465 A-REACH § c § pull rail § With it a person in a wheelchair draws the door shut behind them
+
+@sg6 91 1.4.4 (h)
+Q (h) Doors to accessible sanitary facilities should have an emergency|unable to get up;
+S T192 q § So that the doors are capable of being opened outwards from outside the room, in case of emergency, in the case where someone has fallen against the door and is unable to get up
+C door of an accessible toilet of {nd}, with an emergency release
+R own
+L MOB d530 A-SELFCARE § c § someone has fallen against the door § {help}
+
+@sg7 91 1.4.4 (j)
+Q (j) The fire alarm should emit a visual and audible signal.|hearing impairment;
+S T013 q § The fire alarm should emit a visual and audible signal
+C accessible toilets of {nd}
+R own
+L DEAF b230 A-NOSOUND § n § occupants with vision or hearing impairment
+L BLIND b210 A-NOSIGHT § n § occupants with vision or hearing impairment
+
+@sg8 91 1.4.4 (k)
+Q (k) the emergency assistance alarm system|audibly from the fire alarm;
+S T417 q § A pull cord reachable from a wheelchair and the WC, the shower or bath, or from the floor if someone has fallen
+S T417 q § A reset control reachable from a wheelchair and the WC, in case a false alarm is raised
+S T128 q § Visual and audible indicators to confirm that an emergency call has been activated
+C help call in the accessible toilets, bathrooms and changing rooms of {nd}
+R own
+L MOB d530 A-SELFCARE § n § reachable from a wheelchair
+L DEAF b230 A-NOSOUND § c § Visual and audible indicators § A sign to be seen serves people who do not hear it
+
+@sg9 92 1.4.4 (m)
+Q (m) The general lighting level in sanitary facilities|(refer to 1.6.5);
+S T213 q § between 200 to 300 lux measured at floor level
+C accessible toilets and bathrooms of {nd}
+R own
+L BLIND b210 - § c § lighting level § {lv}
+
+@sg10 92 1.4.4 (n)
+Q (n) Any heat emitters should either be screened|43° Celsius;
+S T362 q § either be screened or have their exposed surfaces kept at a temperature below 43° Celsius
+C accessible toilets and bathrooms of {nd}
+R own
+L SCI - - § c § heat emitters § People with a spinal cord injury may not feel a burn
+L MOB d530 A-SELFCARE § c § heat emitters § A person who moves over from a wheelchair may touch them
+
+@sg11 92 1.4.4 (o)
+Q (o) The floor surfaces should be firm, level|wet and dry.
+S T263 q § firm, level and slip resistant when wet and dry
+C accessible toilets and bathrooms of {nd}
+R own
+L MOB d420 A-STABLE § c § slip resistant § {tr}
+
+@sg12 92 1.4.4 (p)
+Q (p) The surface finish of sanitary fittings, grab rails|(refer to 1.6.4);
+S T378 q § The surface finish of sanitary fittings, grab rails and doors, should contrast visually with their background
+S T450 q § There should also be a visual contrast between wall and floor finishes
+C accessible toilets and bathrooms of {nd}
+R own
+L BLIND b210 A-NOSIGHT § c § contrast visually § {lv}
+
+@sg13 92 1.4.4 (q)
+Q (q) A shelf should be provided for a bag,|belongings on the floor;
+S T514 q § Two clothes hooks should be provided, one at a level of 1050 mm and 1400 mm above floor level
+S T158 q § A shelf should be provided for a bag, a briefcase or other personal belongings
+C accessible toilets and bathrooms of {nd}
+R own
+L MOB d465 A-REACH § c § clothes hooks § The lower one is in reach of a person who sits
+
+@sg14 92 1.4.4 (r)
+Q (r) Accessible sanitary facilities should not be located|barriers to easy movement;
+S T009 q § the provision of lobbies to accessible sanitary facilities should be avoided where possible as lobby doors may create barriers to easy movement
+C accessible toilets of {nd}
+R own
+L MOB d465 A-REACH § c § barriers to easy movement § {ty}
+
+@sg15 92 1.4.4 (s)
+Q (s) The WC pan should conform to I.S. EN 997:2003|the standard seat height;
+S T239 q § in order to accommodate the use of variable height toilet seat risers
+S P54 q § people who find it difficult to use the standard seat height
+C accessible toilets of {nd}
+R own
+L MOB d530 A-SELFCARE § c § difficult to use the standard seat height § {tr}
+
+@sg16 92 1.4.4 (t)
+Q (t) A colostomy changing surface should be provided|be provided.
+S T425 q § A colostomy changing surface should be provided in all accessible WCs
+S P25 n § 950 § mm § <= § 950 mm (max) above floor level § surface of a separate shelf, where the cistern has no flat top; 125 to 150 mm deep and at least 400 mm wide
+C accessible toilets of {nd}, cubicles for disabled people who walk and enlarged cubicles included
+R own
+L - b525 A-SELFCARE § c § colostomy changing surface § A colostomy is an opening through which the bowel is emptied
+
+@sg17 93 1.4.4 (u)
+Q (u) The activation of a manual flush mechanism|an elbow or fist;
+S T405 q § easy to use and require little strength and no fine hand movements
+C toilets of {nd} that are to be accessible; a flat, broad handle suits most people
+R own
+L LMB d440 A-PRECISION § c § no fine hand movements § {gr}
+
+@sg18 93 1.4.4 (w)
+Q (w) Where the activator for the flush mechanism|into a wheelchair;
+S T405 q § positioned on the open or transfer side of the WC, ensuring it can be reached by a person who has transferred back into a wheelchair
+C accessible toilets of {nd}
+R own
+L MOB d420 A-REACH § n § a person who has transferred back into a wheelchair
+
+@sg19 93 1.4.4 (x)
+Q (x) The wall construction and fixings used to support|upright position.
+S T008 q § capable of resisting the load exerted by users when pulling themselves to a standing or upright position
+C accessible toilets and bathrooms of {nd}
+R own
+L MOB d410 A-STABLE § c § pulling themselves to a standing or upright position § {hr}
+
+@un1 93 1.4.5 (a)
+Q (a) The minimum overall dimensions and arrangement|defined in 1.4.3.1;
+S P91 n § 1800 § mm § >= § 1800 mm x 2500 mm § width; with a turning space of 1800 mm
+S P91 n § 2500 § mm § >= § 1800 mm x 2500 mm § length; with a turning space of 1800 mm
+S P91 n § 1500 § mm § >= § 1500 mm x 2200 mm § width; in a building of 200 m2 net a floor or less, with a turning space of 1500 mm
+S P91 n § 2200 § mm § >= § 1500 mm x 2200 mm § length; in a building of 200 m2 net a floor or less, with a turning space of 1500 mm
+C wheelchair-accessible toilet of {nd}; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 15a)
+R own
+L MOB d465 A-REACH § n § wheelchair accessible
+
+@un2 93 1.4.5 (b)
+Q (b) Where there is only one WC provided in a building,|1500 mm turning space).
+S P91 n § 2300 § mm § = § increased from 1800 mm to 2300 mm § width; with a turning space of 1800 mm
+S P91 n § 2000 § mm § = § from 1500 mm to 2000 mm § width; with a turning space of 1500 mm
+C wheelchair-accessible toilet that is the only toilet of the building, {nd}; it has a second washbasin at standing height
+R own
+L MOB d450 A-SELFCARE § c § standing user height wash basin § It serves disabled people who stand at a basin, beside the low one
+
+@un3 93 1.4.5 (b)
+Q The washbasin should not impinge on the wheelchair turning space|Diagram 17).
+S P98 r § 780 to 800 § mm § between § between 780 mm to 800 mm § washbasin used standing
+C wheelchair-accessible toilet that is the only toilet of the building, and bathrooms and shower rooms for disabled people who walk (Diagram 17), {nd}
+R own
+L MOB d450 A-SELFCARE § c § rim of the washbasin § By Diagram 17 this height is for ambulant disabled people only
+
+@un4 94 1.4.5 (c)
+Q (c) The door should be on the wall opposite the WC,|in Diagram 15a;
+S T251 q § on the wall opposite the WC, on the same side of the room as the transfer space
+C wheelchair-accessible toilet of {nd}
+R own
+L MOB d420 A-SELFCARE § c § transfer space § {tr}
+
+@un5 94 1.4.5 (d)
+Q (d) A distance of 750 mm should be provided|from the WC pan;
+S P55 n § 750 § mm § =
+C wheelchair-accessible toilet of {nd}, from the wall behind to the front of the pan
+R own
+L MOB d420 A-SELFCARE § n § the wheelchair can be reversed against the wall
+
+@un6 94 1.4.5 (e)
+Q (e) The distance between the front of the WC pan|back to the wheelchair;
+S P81 r § 140 to 160 § mm § between § between 140 mm and 160 mm § from the front of the pan to the nearest edge of the finger rinse basin, not from the middle line
+S T009 q § from a sitting position on the WC, lean forward, wash hands in the finger rinse basin
+C wheelchair-accessible toilet of {nd}
+R own
+L MOB d530 A-SELFCARE § n § transferring back to the wheelchair
+
+@un7 94 1.4.5 (f)
+Q (f) Grab rails should be a minimum of 600 mm|(refer to 1.6.4);
+S P127 n § 600 § mm § >=
+S T378 q § should contrast visually with the supporting background surface
+C grab rail in a wheelchair-accessible toilet of {nd}
+R own
+L MOB d530 A-STABLE § c § Grab rails § {hr}
+
+@un8 94 1.4.5 (h)
+Q (h) Heat emitters, casings and shelves should be located|to the WC.
+S T362 q § do not project into or restrict the minimum clear wheelchair manoeuvring space, nor the space beside the WC used for transfer
+C wheelchair-accessible toilet of {nd}
+R own
+L MOB d420 A-REACH § n § transfer from the wheelchair to the WC
+
+@un9 95 1.4.5 (a) Diagram-15a
+Q Horizontal grab rail 600 mm, 200 to 250 mm|vertical grab rail 150 mm.
+S P81 n § 500 § mm § = § Centre of WC to the wall 500 mm § to the side wall
+S P134 n § 320 § mm § = § Centre of WC to the drop-down rail 320 mm § drop-down rail on the open side
+S P105 r § 50 to 60 § mm § between § 50 to 60 mm § horizontal rail on the side wall
+C wheelchair-accessible toilet of {nd}; read from the drawing, an example laid out for right-hand transfer
+R own
+L MOB d420 A-STABLE § c § Drop-down rail § {hr}
+
+@un10 97 1.4.5 (a) Diagram-16
+Q Grab rails each side of the basin 500 -700 mm.|100 mm (max).
+S P87 n § 680 § mm § = § Horizontal grab rail 680 mm § rail on the wall, and drop-down rails alike
+S P54 n § 480 § mm § = § WC 480 mm § subject to the tolerance of the maker of the pan
+S P87 n § 1100 § mm § = § centre 1100 mm § middle of the upright rail behind the toilet; it reaches 300 mm up and down
+C wheelchair-accessible toilet of {nd}; read from the drawing
+R own
+L MOB d530 A-STABLE § c § grab rail § {hr}
+
+@un11 97 1.4.5 (a) Diagram-16
+Q Alarm pull cord with two red bangles|basin 720 - 740 mm.
+S P98 r § 720 to 740 § mm § between § 720 - 740 mm § basin used from the toilet
+S P25 r § 750 to 1000 § mm § between § between 750 mm and 1000 mm § coin slot of a dispenser
+C wheelchair-accessible toilet of {nd}; read from the drawing
+R own
+L MOB d465 A-REACH § c § Hand rinse basin § {re}
+
+@un12 98 1.4.5 (a) Diagram-17
+Q b) In a unisex accessible WC. Long mirror 600 mm, 1800 mm (min).|ambulant disabled people
+S P62 n § 600 § mm § = § Long mirror 600 mm § lower edge
+S P62 n § 1800 § mm § >= § 1800 mm (min) § upper edge
+C long mirror away from the basin in an accessible toilet of {nd}; read from the drawing
+R own
+L MOB d465 A-REACH § n § wheelchair users and ambulant disabled people
+
+@un13 98 1.4.8 Diagram-17
+Q Mirror above basin, with base corresponding|B. 720-740 mm
+S P56 r § 600 to 700 § mm § between § 600 - 700 mm § between the two upright rails at the basin, not at a toilet
+S P87 n § 1100 § mm § = § Centre of vertical grab rail 1100 mm § middle of the upright rails at the basin
+S P62 n § 1800 § mm § >= § 1800 mm (min) § upper edge; the lower edge stands at the top of the basin
+S P25 r § 800 to 1000 § mm § between § 800-1000mm § hand dryer and shaver socket
+C washbasin in an accessible bathroom or shower room of {nd}; read from the drawing
+R own
+L MOB d510 A-STABLE § c § grab rail § {hr}
+
+@cu1 99 1.4.6.1
+Q Where standard cubicles have inward opening doors|side wall of the compartment
+S P48 n § 450 § mm § >= § § diameter of the floor left free between the door swing, the pan and the wall
+C ordinary toilet cubicle of {nd} whose door opens inward
+R own
+
+@cu2 99 1.4.6.2
+Q For people using crutches or with other mobility impairment|more accessible.
+S T009 q § cubicles with a larger than standard clear activity or manoeuvring space and grab rails will be more accessible
+C toilet cubicles of {nd}
+R own
+L MOB d530 A-SELFCARE § n § people using crutches or with other mobility impairment
+
+@cu3 99 1.4.6.2 (a)-(c)
+Q (a) The width of the cubicle should be between|Diagram 19b);
+S P91 r § 800 to 900 § mm § between § between 800 mm and 900 mm § width
+S P48 n § 750 § mm § = § activity space of 750 mm (clear of the door swing) § free floor before the toilet
+C toilet cubicle for disabled people who walk, {nd}; the toilet stands in the middle of the back wall
+R own
+L MOB d530 A-SELFCARE § c § cubicles for ambulant disabled people § {walk}
+
+@cu4 100 1.4.6.2 (d)
+Q (d) A horizontal and vertical grab rail should be provided either side|pan,
+S T008 q § A horizontal and vertical grab rail should be provided either side to the WC pan
+C toilet cubicle for disabled people who walk, {nd}
+R own
+L MOB d530 A-STABLE § c § grab rail § {hr}
+
+@cu5 100 1.4.6.3 (a)-(c)
+Q Cubicles with extra space will be more accessible|Diagram 19 c);
+S P91 n § 1200 § mm § >= § minimum width of the cubicle should be 1200 mm § width
+S P81 r § 450 to 500 § mm § between § between 450 mm and 500 mm § to one wall
+S P48 n § 750 § mm § = § activity space of 750 mm (clear of the door swing) § free floor before the toilet
+C enlarged toilet cubicle, {nd}
+R own
+L MOB d530 A-SELFCARE § n § ambulant disabled people
+L BLIND - - § n § people with assistance dogs
+
+@cu6 102 1.4.6.2 (f) Diagram-19
+Q a) Elevation. 600 mm long vertical grab rail|unobstructed height.
+S P127 n § 600 § mm § = § 600 mm horizontal grab rail § the level rail, or set at 15 degrees, and the upright one alike
+S P87 n § 680 § mm § = § Horizontal grab rail 680 mm § level rail
+S P87 r § 800 to 1400 § mm § between § 800 mm to 1400 mm § lower and upper end of the upright rail
+S P54 n § 480 § mm § = § 480 mm § subject to the tolerance of the maker of the pan
+S P11 n § 2100 § mm § >= § 2100 mm (min) unobstructed height
+C toilet cubicle for disabled people who walk, {nd}; read from the drawing
+R own
+L MOB d530 A-STABLE § c § grab rail § {hr}
+
+@cu7 102 1.4.6.2 (f) Diagram-19
+Q b) Cubicle for ambulant disabled people (See 1.4.6.2).|circulation route.
+S P91 n § 1500 § mm § >= § 1500 mm (min) § length, the door opening outward
+S P57 n § 200 § mm § = § Grab rail past the front of the WC 200 mm
+C toilet cubicle for disabled people who walk, {nd}, and the enlarged cubicle alike; read from the drawing
+R own
+L MOB d530 A-SELFCARE § n § ambulant disabled people
+
+@ur1 103 1.4.7 (a)-(b)
+Q (a) A clear area of 900 mm x 1400 mm in front|Diagram 20;
+S P48 n § 900 § mm § = § 900 mm x 1400 mm § level floor before the urinal, width; for wheelchair users
+S P48 n § 1400 § mm § = § 900 mm x 1400 mm § level floor before the urinal, depth; for wheelchair users
+S P136 n § 380 § mm § = § 380 mm above floor level § for wheelchair users; the drawing makes it the most (Diagram 20)
+S P136 n § 500 § mm § = § 500 mm is adequate § for disabled people who walk
+C accessible urinal of {nd}
+R own
+L MOB d530 A-REACH § n § wheelchair accessible urinal
+
+@ur2 103 1.4.7 (c)
+Q (c) Vertical grab rails should be provided on both sides|as per Diagram 20;
+S P127 n § 600 § mm § = § 600 mm long § for a person who stands
+S P127 n § 900 § mm § = § 900 mm long § for a wheelchair user, sitting or standing
+S P87 n § 1400 § mm § = § 1400 mm above floor level § upper fixing of the upright rails
+C urinal of {nd}, on both sides
+R own
+L MOB d530 A-STABLE § n § for a wheelchair user
+
+@ur3 103 1.4.7 (e)
+Q (e) Where wash basins are provided, at least one|close to the basin.
+S P98 r § 720 to 740 § mm § between § between 720 mm and 740 mm § at least one basin
+S P28 q § Knee space under the basin should be free of obstructions
+C washbasin in a room with urinals, {nd}
+R own
+L MOB d465 A-REACH § n § a wheelchair user
+
+@ur4 104 1.4.7 Diagram-20
+Q A = Suitable for ambulant disabled people. 600 mm long|360 mm (min).
+S P56 n § 760 § mm § = § 760 mm between the grab rails § at a urinal, not at a toilet
+C urinal for disabled people who walk, {nd}; read from the drawing. The pan stands at least 360 mm out from the wall
+R own
+L MOB d530 A-STABLE § n § ambulant disabled people
+
+@ur5 104 1.4.7 Diagram-20
+Q B = Suitable for wheelchair users. 900 mm long|front face of outlet).
+S P56 n § 900 § mm § = § 900 mm between the grab rails § at a urinal, not at a toilet
+C urinal for wheelchair users, {nd}; read from the drawing. The pan stands at least 360 mm out from the wall
+R own
+L MOB d530 A-STABLE § n § wheelchair users
+
+@ba1 105 1.4.8 (b)
+Q (b) Wall mounted drop down support rails|the shower area;
+S T254 q § a wall mounted slip resistant tip- up seat should be provided in the shower area
+S T008 q § Wall mounted drop down support rails
+C shower of a room with toilet for wheelchair users, {nd}
+R own
+L MOB d510 A-STABLE § c § tip-up seat § {tr}
+
+@ba2 105 1.4.8 (d)
+Q (d) The bath should be provided with a transfer seat,|width of the bath;
+S T445 q § The bath should be provided with a transfer seat, 400 mm deep and equal to the width of the bath
+C bath in an accessible bathroom, {nd}
+R own
+L MOB d420 A-SELFCARE § c § transfer seat § {tr}
+
+@ba3 105 1.4.8 (f)-(h)
+Q (f) The washbasin should be approximately 500 mm wide|close to the basin;
+S P98 r § 720 to 740 § mm § between § between 720 mm and 740 mm
+S P28 q § Knee space under the basin should be free of obstructions
+S T009 q § enables people to have a full body-wash or to wash personal care equipment
+C washbasin, about 500 mm wide and 450 mm deep, in an accessible bathroom or shower room of {nd}
+R own
+L MOB d510 A-SELFCARE § n § This allows a wheelchair to pull up close to the basin
+
+@ba4 105 1.4.8 (i)
+Q (i) The shower controls should be easy to use|lever handle operation.
+S T167 q § capable of being operated with a closed fist e.g. with a lever handle operation
+C shower in {nd} for disabled people, shared and Changing Places rooms included (1.4.9.2 (f), 1.4.10 (s))
+R own
+L LMB d440 A-PRECISION § c § operated with a closed fist § {gr}
+
+@ba5 106 1.4.8 (a) Diagram-21
+Q 2500 mm (min) by 2500 mm (min).|unobstructed height.
+S P91 n § 2500 § mm § >= § 2500 mm (min) by 2500 mm (min) § each side
+S P5 n § 1800 § mm § >= § 1800 mm x 1800 mm (min) § drawn as a square; each side
+S P11 n § 2100 § mm § >=
+C shower room with a toilet for wheelchair users, {nd}, an example; read from the drawing
+R own
+L MOB d465 A-REACH § n § wheelchair turning space
+
+@ba6 106 1.4.8 (a) Diagram-21
+Q Tip-up seat 480 mm. Drop-down rail 680 mm.|(not greater than 1:50).
+S P88 n § 480 § mm § = § Tip-up seat 480 mm
+S P87 n § 680 § mm § = § Drop-down rail 680 mm § drop-down rail beside the seat, and level rails alike
+S P115 n § 650 § mm § = § Tip-up seat 650 mm deep § depth of the seat from the wall
+S P111 n § 1:50 § rise:run ratio § <= § not greater than 1:50 § fall of the shower floor
+C shower of a room with a toilet for wheelchair users, {nd}, and of a shower room for one person (Diagram 25), examples; read from the drawing
+R own
+L MOB d510 A-STABLE § c § Tip-up seat § {tr}
+
+@ba7 106 1.4.8 (a) Diagram-21
+Q Detachable shower head should have an adjustable range|1000 mm above floor level.
+S P25 r § 1050 to 1850 § mm § between § 1050 to 1850 mm § shower head that can be set and taken off
+S P25 r § 750 to 1000 § mm § between § 750 mm to 1000 mm § shower control
+C shower of a room with a toilet for wheelchair users, of a shower room for one person (Diagram 25) and of a Changing Places toilet (Diagram 27(c)), {nd}; read from the drawing
+R own
+L MOB d510 A-REACH § c § shower controls § {re}
+
+@ba8 107 1.4.8 (c) Diagram-22
+Q 2700 mm (min) by 2600 mm (min).|wheelchair turning space.
+S P91 n § 2700 § mm § >= § 2700 mm (min) § one side
+S P91 n § 2600 § mm § >= § 2600 mm (min) § other side
+S P5 n § 1800 § mm § >= § 1800 mm x 1800 mm (min) § drawn as a square; each side
+C bathroom with a bath and a toilet for wheelchair users, {nd}, an example; read from the drawing
+R own
+L MOB d465 A-REACH § n § wheelchair turning space
+
+@ba9 108 1.4.8 (c) Diagram-23
+Q Bath rim 480 mm*. 150 mm (min)*.|13° to horizontal.
+S P104 n § 480 § mm § = § Bath rim 480 mm § rim of the bath
+S P135 r § 75 to 100 § mm § between § 75 -100 mm above the bath § level rail on the wall
+S P127 n § 500 § mm § >= § 500mm (min) length § upright rail
+S P135 n § 200 § mm § = § 200 mm above the bath § lower end of the upright rail
+C bath in an accessible bathroom of {nd}; read from the drawing
+R own
+L MOB d420 A-STABLE § c § grab rail § {hr}
+
+@ba10 108 1.4.8 (c) Diagram-23
+Q 50-60 mm clearance between wall and handrail.|bath rim.
+S P105 r § 50 to 60 § mm § between § 50-60 mm clearance
+C level rail on the wall beside a bath, {nd}; read from the drawing
+R own
+L MOB d440 A-STABLE § c § handrail § {hr}
+
+@ch1 109 1.4.9.1 (b)
+Q (b) The floor should be level, and a manoeuvring space|communal areas;
+S P48 n § 1500 § mm § = § 1500 mm deep
+C in front of lockers in a shared changing room, {nd}
+R own
+L MOB d465 A-REACH § c § manoeuvring space § {ty}
+
+@ch2 109 1.4.9.2 (b)-(c)
+Q (b) The shower curtain/enclosure should be operable|after transfer;
+S T291 q § operable from the shower seat. This should enclose the seat (when in a horizontal position) and grab rails
+S T158 q § A shelf for toiletries etc. should be positioned so that it can be reached from the shower seat or from the wheelchair before or after transfer
+C shower for disabled people in {nd}
+R own
+L MOB d510 A-REACH § n § reached from the shower seat or from the wheelchair
+
+@ch3 109 1.4.9.2 (e)
+Q (e) The markings on the shower control should be logical and clear;|
+S T167 q § The markings on the shower control should be logical and clear
+C shower for disabled people in {nd}, also in a Changing Places toilet (1.4.10 (s))
+R own
+L ID b117 A-PLAIN § c § logical and clear § Plain marks are for people who find controls hard to understand
+
+@ch4 110 1.4.9.1 (a) Diagram-24
+Q 2200 mm (min) by 2000 mm (min).|(min). Tip-up seat 650 mm deep.
+S P91 n § 2200 § mm § >= § 2200 mm (min) § one side
+S P91 n § 2000 § mm § >= § 2000 mm (min) § other side
+S P88 n § 480 § mm § = § Tip-up seat 480 mm § seat for changing or showering
+S P87 n § 680 § mm § = § Drop-down rail 680 mm § drop-down rail
+S P127 n § 600 § mm § >= § length 600 mm (min) § upright rail
+C changing room for one person, {nd}, and shower room for one person of the same size (Diagram 25), examples; read from the drawing
+R own
+L MOB d540 A-STABLE § c § Tip-up seat § {tr}
+
+@cp1 112 1.4.10 (b)
+Q (b) An 1800 mm x 2000 mm wheelchair turning space,|places toilet;
+S P5 n § 1800 § mm § = § 1800 mm x 2000 mm § drawn as a rectangle; short side
+S P5 n § 2000 § mm § = § 1800 mm x 2000 mm § drawn as a rectangle; long side
+C Changing Places toilet, {nd}, just inside the door
+R own
+L MOB d465 A-REACH § n § wheelchair turning space
+
+@cp2 112 1.4.10 (c)-(d)
+Q (c) Unless the door is an accessible power-operated door|occupied or vacant;
+S T132 q § it should not be fitted with a self-closing device
+S T294 q § a visual indicator to display when the changing places toilet is occupied or vacant
+C door of a Changing Places toilet, {nd}; a powered door or a fire door may close by itself
+R own
+L MOB d465 A-REACH § c § changing places toilet § The user is in a wheelchair and an assistant comes along
+
+@cp3 112 1.4.10 (e)
+Q (e) A peninsular WC layout should be provided|both sides of the WC.
+S T142 q § This allows for assistance to be provided from both sides of the WC
+C Changing Places toilet, {nd}
+R own
+L MOB d530 A-SELFCARE § c § assistance to be provided from both sides § A person who is helped has an assistant on either side
+
+@cp4 112 1.4.10 (e)
+Q (i) A distance of 750 mm should be provided|a minimum of 600 mm in length.
+S P55 n § 750 § mm § = § 750 mm should be provided from the back wall to the front of the WC pan
+S P127 n § 600 § mm § >= § minimum of 600 mm in length § upright rail
+S T008 q § Wall mounted drop down support rails and vertical grab rails should be provided on both sides of the WC pan
+C Changing Places toilet, {nd}
+R own
+L MOB d420 A-STABLE § n § the wheelchair can be reversed against the wall
+
+@cp5 112 1.4.10 (a)
+Q A changing places toilet is not suitable for Bariatric use|considerably more onerous.
+S T058 q § A changing places toilet is not suitable for Bariatric use where the turning space and load- bearing capabilities are required to be considerably more onerous
+C Changing Places toilet, {nd}; for such use specialist advice is to be had
+R f ca self - su nd
+L BAR - A-SIZE § n § Bariatric use
+H a changing places toilet § A changing places toilet is not suitable for Bariatric use § unnamed § unnamed
+
+@cp6 113 1.4.10 (f)
+Q (ii) The washbasin should be approximately 500 mm wide|personal care equipment.
+S P98 r § 600 to 850 § mm § between § 600 mm to 850 mm above floor level § the least range over which the basin can be raised
+C washbasin of a Changing Places toilet, {nd}, driven by power, about 500 mm wide and 450 mm deep
+R own
+L MOB d510 A-SELFCARE § c § height adjustment § The text above says that it is for people who sit and people who stand
+
+@cp7 113 1.4.10 (g)
+Q (ii) It should have a changing surface that is at least|900 mm above floor level.
+S P133 r § 450 to 900 § mm § between § from 450 mm to 900 mm § the least range over which the bench can be raised
+S P133 n § 1800 § mm § >= § at least 1800 mm long § length
+S P133 n § 800 § mm § >= § 800 mm wide § width
+C changing bench of a Changing Places toilet, {nd}
+R own
+L MOB d540 A-SELFCARE § c § changing surface § A person is moved onto it from a wheelchair
+
+@cp8 113 1.4.10 (g)
+Q (g) A wall-mounted adult-sized, height adjustable, changing bench|there is any obstruction underneath.
+S T289 q § A wall-mounted adult-sized, height adjustable, changing bench19 should be provided
+S T289 q § include a pressure sensitive safety override that will prevent the changing bench from lowering if there is any obstruction underneath
+C Changing Places toilet, {nd}
+R own
+L MOB d540 A-SELFCARE § c § changing bench § A person is moved onto it from a wheelchair
+
+@cp9 114 1.4.10 (g)
+Q (iii) It should be certified to operate at a safe working load|folded up or down.
+S T289 q § a safe working load of not less than 200 kg
+S T289 q § retractable side safety rails along the long edge(s) that can be folded up or down
+C changing bench of a Changing Places toilet, {nd}
+R own
+L MOB d540 A-SELFCARE § c § side safety rails § They keep a person who lies on the bench from falling
+L BAR - A-SIZE § c § safe working load § The load decides how heavy a person the bench holds
+
+@cp10 114 1.4.10 (h)
+Q (h) Where a hand dryer is provided it should be a low-noise|not be provided.
+S P85 n § 70 § dB § <= § maximum noise level of 70 Db
+S T429 q § operated by either a movement sensor or an easily operated push button
+C hand dryer of a Changing Places toilet, {nd}
+R own
+L AUT b230 A-STIMULUS § c § low-noise hand dryer § Loud hand dryers drive people who are sensitive to sound out of toilets
+
+@cp11 114 1.4.10 (k)
+Q (k) A continuous charging full room cover|height adjustable basin.
+S T474 q § full room cover overhead tracked hoist system should be provided
+S T474 q § no more than 300 mm from the floor level to facilitate a person being lifted from ground level if required in an emergency
+S T550 q § a safe working load of not less than 200 kg
+S P11 n § 2100 § mm § >= § § under the rails of the hoist
+C hoist of a Changing Places toilet, {nd}
+R own
+L MOB d420 A-SELFCARE § c § hoist § {tr}
+
+@cp12 115 1.4.10 (m)
+Q It should have an extended length of not less than|when it’s retracted;
+S T009 q § provide privacy to the person using the WC, while not obstructing the space to the side of the WC when it’s retracted
+C foldable screen, at least 1750 mm long, in a Changing Places toilet, {nd}
+R own
+L MOB d530 A-SELFCARE § c § privacy to the person using the WC § An assistant is in the room
+
+@cp13 115 1.4.10 (n)
+Q (n) Down lighters should not be installed within 600 mm|on the changing bench.
+S T195 q § Down lighters should not be installed within 600 mm of the ends of the changing bench
+C ceiling over the changing bench of a Changing Places toilet, {nd}
+R own
+L MOB b210 A-STIMULUS § c § source of discomfort for the person on the changing bench § A person who lies there looks into the light
+
+@cp13h 115 1.4.10 (n)
+Q (n) Down lighters should not be installed within 600 mm|on the changing bench.
+S T195 q § Bright lights in these locations that shine directly downwards may be a source of discomfort for the person on the changing bench
+C ceiling over the changing bench of a Changing Places toilet, {nd}
+R f ca self - su nd
+L MOB b210 A-STIMULUS § c § source of discomfort for the person on the changing bench § A person who lies there looks into the light
+H bright downlights over the bench § Bright lights in these locations that shine directly downwards may be a source of discomfort § unnamed § unnamed
+
+@cp14 115 1.4.10 (o)
+Q (o) Timed lighting should not be used.|re-activate the lighting;
+S T269 q § Timed lighting should not be used
+S P132 q § the assistant would have to leave the disabled person unattended to re-activate the lighting
+C Changing Places toilet, {nd}
+R own
+L MOB d530 A-SELFCARE § n § disabled person
+
+@cp15 115 1.4.10 (p)
+Q (p) Signage that includes instructions on how to safely|with 1.6.3;
+S T058 q § Signage that includes instructions on how to safely operate the changing bench, overhead hoist and height-adjustable washbasin
+C Changing Places toilet, {nd}
+R own
+L MOB d530 A-SELFCARE § c § overhead hoist § The equipment is for people who are helped to move over
+
+@cp16 115 1.4.10 (r)
+Q (r) Heat emitters, casings and shelves should be located|using the changing bench;
+S T362 q § nor should they be located where they may cause injury to a person using the changing bench
+C Changing Places toilet, {nd}
+R own
+L MOB d465 A-REACH § n § wheelchair turning space
+
+@cp17 116 1.4.10 (s)
+Q (iv) The hose should be at least 2 m long|changing bench.
+S T290 q § The hose should be at least 2 m long to allow for use on the changing bench
+C shower of a Changing Places toilet, {nd}, where the building has rooms with shower and toilet for the public
+R own
+L MOB d510 A-SELFCARE § c § for use on the changing bench § The person is washed lying on the bench
+
+@cp18 117 1.4.10 (a) Diagram-26
+Q 4200 mm (min) by 3000 mm (min).|edge of WC pan and wall.
+S P91 n § 4200 § mm § >= § 4200 mm (min) § one side
+S P91 n § 3000 § mm § >= § 3000 mm (min) § other side
+S P48 n § 900 § mm § >= § 900 mm (min) clear space to each side of WC pan § free floor on either side of the toilet
+C Changing Places toilet, {nd}; read from the drawing
+R own
+L MOB d465 A-SELFCARE § n § wheel chair turning space
+
+@cp19 118 1.4.10 (e) Diagram-27(a)
+Q Drop-down rails 640 mm apart.|WC 480 mm
+S P56 n § 640 § mm § = § Drop-down rails 640 mm apart § the two drop-down rails
+S P56 n § 940 § mm § = § Vertical grab rails 940 mm apart § the two upright rails on the wall behind
+S P87 n § 680 § mm § = § Drop-down rail 680 mm § drop-down rails
+S P87 n § 1100 § mm § = § centre 1100 mm § middle of the upright rails
+S P54 n § 480 § mm § = § WC 480 mm § subject to the tolerance of the maker of the pan
+C toilet of a Changing Places toilet, {nd}; read from the drawing
+R own
+L MOB d530 A-STABLE § c § Drop-down rail § {hr}
+
+@cp20 118 1.4.10 (e) Diagram-27(a)
+Q Drop-down rail past the front of the WC 50-100 mm.|toilet roll holder).
+S P57 r § 50 to 100 § mm § between § 50-100 mm
+S T309 q § Drop-down rail (one of which incorporates a toilet roll holder)
+C toilet of a Changing Places toilet, {nd}; read from the drawing
+R own
+L MOB d530 A-STABLE § c § Drop-down rail § {hr}
+
+@cp21 119 1.4.10 (f) Diagram-27(b)
+Q 600 mm long grab rail 100 mm to each side|Min 1000 mm.
+S P48 n § 1350 § mm § = § 1350 mm, 1550 mm § free floor at the basin, width
+S P48 n § 1550 § mm § = § 1350 mm, 1550 mm § free floor at the basin, depth from the wall
+S P141 n § 1000 § mm § >= § Min 1000 mm § middle of the basin to the side wall
+C washbasin of a Changing Places toilet, {nd}; read from the drawing
+R own
+L MOB d465 A-REACH § c § circulation space § {ty}
+
+@cp22 120 1.4.10 (g) Diagram-27(c)
+Q 2400 mm (min) ceiling height. Outline of circulation space|bench 1100 mm.
+S T544 q § 2400 mm (min) ceiling height
+S P48 n § 1100 § mm § = § in front of changing bench 1100 mm § free floor before the bench, depth
+C Changing Places toilet, {nd}; read from the drawing
+R own
+L MOB d420 A-SELFCARE § c § changing bench § {tr}
