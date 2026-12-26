@@ -10810,3 +10810,65 @@ OD-190 STATUS: REFERRED BACK TO THE OWNER
 - **OD-191. May a statement about what a building must provide be marked verified, as a figure can?** Today none can: every such statement stays preliminary even where its source was read whole and a second reader checked it, so a source holding only such statements never counts as covered. Recommendation: yes, once the second reader is shown the statement's words and the provision it is filed under (today the check compares neither). Default: they stay preliminary.
 
 OD-191 STATUS: REFERRED BACK TO THE OWNER
+
+## Owner rulings 2026-12-26 — yes to all recommendations (OD-177 to OD-184, OD-186 to OD-191)
+
+Said to the orchestrating session (https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN), after it listed the open questions and said that "Yes to all recommendations" would settle them, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "yes to all recommendations"
+
+Each answer below is the recommendation registered under that number, as it stood.
+
+- OD-177: REF-01140 stays grey. Two disabled members of a team of eight is participation, not work led by autistic people.
+- OD-178: REF-01147 stays tier 2 until there is proof that disabled members wrote it.
+- OD-179: REF-01162 stays grey. A review inside the publishing house is not an outside review.
+- OD-180: option (b). A figure a source takes from a rule or standard carries the rule's grade unless a study confirms the figure. This replaces the default (a) that runs were told to follow, and changes computed answers once the engine reads it.
+- OD-181: option (c). A professional body's statement is tier 2 where it names its studies or gives its results, tier 5 where it does not.
+- OD-182: an unreviewed conference paper is grey, tier 3.
+- OD-183: option (b). `multilingual-research` is kept as rewritten by the session of 14 December.
+- OD-184: option (a). Sessions refresh the dashboard.
+- OD-186: after every five research runs, one session takes the parameters with most evidence, door width first, through to a value for the owner to look at.
+- OD-187: where no source says which way is better, it may be said by the project: only where every rule found sets the limit on the same side and no source says the opposite, with the reason written and marked as our judgment. Where a source says the opposite for some people, record that the groups differ and show no single value.
+- OD-188: every third run reads what was found and searches almost nothing, national codes and disabled people's own work first.
+- OD-189: the owner's e-mail address is removed from today's files; the history is left as it is.
+- OD-190: GitHub is to refuse a merge whose tests fail. Only the owner can set it.
+- OD-191: a statement on a provision may be marked verified, once the second reader is shown the statement's words and the provision it is filed under.
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: OD-186 counts five runs already made, so a first values session is due once the directions held sources state are recorded and the engine reads OD-180 and OD-187; then one after every five runs.]
+- [ASSUMPTION: OD-188 makes runs 19, 22, 25 and so on the reading runs, as the resume plan had run 19.]
+
+OD-177 STATUS: ANSWERED (yes).
+OD-178 STATUS: ANSWERED (yes).
+OD-179 STATUS: ANSWERED (yes).
+OD-180 STATUS: ANSWERED (b).
+OD-181 STATUS: ANSWERED (c).
+OD-182 STATUS: ANSWERED (yes).
+OD-183 STATUS: ANSWERED (b).
+OD-184 STATUS: ANSWERED (a).
+OD-186 STATUS: ANSWERED (yes).
+OD-187 STATUS: ANSWERED (yes).
+OD-188 STATUS: ANSWERED (yes).
+OD-189 STATUS: ANSWERED (yes).
+OD-190 STATUS: ANSWERED (yes); the setting is the owner's to make.
+OD-191 STATUS: ANSWERED (yes).
+
+CONDITION: any session applying one of these, admitting or grading a source, or writing a direction, a determination or a verified mark.
+ACTION: apply the answers; carry OD-180, OD-187 and OD-191 into the tools before a value is written.
+DATE: 2026-12-26 — owner ruling, in session.
+
+## Owner instruction 2026-12-26 — a research session every hour for the next day, with issue logging; hand edits allowed and logged
+
+Said to the orchestrating session (https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN), recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "Spawn new research sessions every hour for the next day, and include the error logging/registry/etc that we use to identify and resolve issues that crop up. Hand editing allowed but logged."
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: "the next day" is the 24 hours from 2026-12-26 03:00 UTC.]
+- [ASSUMPTION: "every hour" is met by starting each session as soon as the one before reports, a run taking about an hour. Two runs at once would mint the same ids, and `.claude/settings.json` denies `create_trigger` and `send_later`, which is not worked around.]
+- [ASSUMPTION: the next session starts from the finished one's branch, so that it need not wait for that pull request's tests; the pull requests are merged in order as their tests pass.]
+- [ASSUMPTION: "hand editing allowed but logged" is the rule of `research-run.md` step 6 and its limits on what is never edited by hand; it widens nothing.]
+
+CONDITION: any session started under this instruction, and the orchestrating session.
+ACTION: keep runs going one at a time for the 24 hours; each logs its problems in the issue register and each hand edit cell by cell; software faults found are fixed by separate tooling pull requests between runs.
+DATE: 2026-12-26 — owner instruction, in session.
