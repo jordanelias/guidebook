@@ -20,3 +20,16 @@ Figures of ramp slope (quantity 3) and door width (quantity 9) are locked by the
 - `work/qc_rows.json`: {"rows": [...]}, made with `one(id)` of `work/export.py`: every live row of this run still preliminary at the end, and every older figure whose read cells you changed.
 - `qc_apply.py` run with no failures.
 Final message, under 150 words: decisions by count, the gravest thing you corrected, anything only the owner can answer. Plain language in every text a reader may see. You have about 15 minutes; leave out what does not matter to a reader of the guidebook.
+
+**What the critic left unread, and you read, in this order:** part B whole (run 25's three later migrations with its `spot-repairs.jsonl`, `qc-report.md`, `work/qc_apply.py`); then of this run the alias types and adjudications, `stated` and `to_kind` of the relations, terms TERM-585 to TERM-588, the two new gaps, the note on GAP-1217, candidate notes, population grades, reasons of context links. Part A is read in full by the critic. Say what you read whole and what you sampled.
+
+**What the author found after the critic (to weigh, not to follow).** Findings 1096 to 1102 are open.
+- 1096 (door width stored as 900 at least and at most): the figure is one drawn dimension with the comparator `=`, and the engine turns a point into both ends. Look at the drawing's source (REF-01156, extraction 7509, page image if one is saved) and at how the page shows the answer. If the fault is the engine's, register it (`work/issue.py`); no code is patched here. If the comparator itself is wrong by the source, correct it (the figure is locked: open the answers first).
+- 1097: the reason is a fixed sentence of the engine; the three causes are not told apart. Software, to register, unless a held issue already says it. Which tiers may govern is doctrine.
+- 1098: the owner's OD-180 says how a figure taken from a rule is marked. Check whether the four rows' origin cells are typed so that the engine can apply it (`echo_of`, `root_type`, `root_ref_id`); the glossary and the owner's guide say that repairs of such rows are made by reading. 7502 and 101 name the Spanish order: does each source put the figure forward as its own demand? Say whether a mark would change.
+- 1099: open the Swedish text (REF-01025) and say whether the sentence concerns people for whom a slope is an effort.
+- 1100: as 1050, 1063 and 1078, all rejected before: the mark is about the sources that govern.
+- 1101: 4552 is a movable ramp into a train; is it a ramp slope as defined in TERM-001? If not, it wants a condition or another place.
+- 1102: volume, issue, pages, journal, publisher and ISSN were filled from the Crossref record after the critic's commit (`work/bib.py`); the name stands in that record as `Jörg M.`; `pmcid` and the year in search 668's note ("a study of 2016", it is 2015) are open: `amend-search --append-note`.
+- Two rows on lifts (8151, 8418) were corrected in the reader's words after their last reading and are preliminary.
+- Article 18 of REF-00991 narrows paragraph 3 of article 7 for certain buildings to lifts used mainly by old or disabled people; the note on the reading says that article 18 is not recorded. Say if a row needs it.
