@@ -1,0 +1,337 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-32-circulation-and-stairs-it/work/b2.json",
+ "rows": [
+  {
+   "id": 10191,
+   "ok": true
+  },
+  {
+   "id": 10192,
+   "ok": true
+  },
+  {
+   "id": 10193,
+   "ok": true
+  },
+  {
+   "id": 10194,
+   "ok": true
+  },
+  {
+   "id": 10195,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Building types left out: Figura 3, p. 7 sends intergenerational housing and care and assistance buildings to these directives too, not only flats for older people.",
+     "correct": "homes for older people, intergenerational housing and buildings for care and assistance, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+    }
+   ]
+  },
+  {
+   "id": 10196,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Building types left out: Figura 3, p. 7 sends intergenerational housing and care and assistance buildings to these directives too, not only flats for older people.",
+     "correct": "homes for older people, intergenerational housing and buildings for care and assistance, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+    }
+   ]
+  },
+  {
+   "id": 10197,
+   "ok": true
+  },
+  {
+   "id": 10198,
+   "ok": true
+  },
+  {
+   "id": 10199,
+   "ok": true
+  },
+  {
+   "id": 10200,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Building types left out: Figura 3, p. 7 sends intergenerational housing and care and assistance buildings to these directives too, not only flats for older people.",
+     "correct": "homes for older people, intergenerational housing and buildings for care and assistance, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read; light on a stair; natural light, daylight sensors and a presence detector are named with it"
+    }
+   ]
+  },
+  {
+   "id": 10201,
+   "ok": true
+  },
+  {
+   "id": 10202,
+   "ok": true
+  },
+  {
+   "id": 10203,
+   "ok": true
+  },
+  {
+   "id": 10204,
+   "ok": true
+  },
+  {
+   "id": 10205,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The statement holds only for railings with vertical bars (\"Le ringhiere con aste verticali\"); the setting says railings of stairs in general.",
+     "correct": "railings of stairs with vertical bars, Switzerland"
+    },
+    {
+     "field": "groups",
+     "problem": "The link basis \"finds the step or the rail by contrast and light\" is not in the passage, which speaks of holding on tight, seeing to the sides and orientation.",
+     "correct": "MOB, d450, A-STABLE (context: \"tenersi stretti\"; \"problemi di orientamento o mobilità\") and b114 (context: \"orientamento\"); drop BLIND and b210 or give them a basis that rests on seeing to the sides"
+    }
+   ]
+  },
+  {
+   "id": 10206,
+   "ok": true
+  },
+  {
+   "id": 10207,
+   "ok": true
+  },
+  {
+   "id": 10208,
+   "ok": true
+  },
+  {
+   "id": 10209,
+   "ok": true
+  },
+  {
+   "id": 10210,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Building types left out: Figura 3, p. 7 sends intergenerational housing and care and assistance buildings to these directives too, not only flats for older people.",
+     "correct": "homes for older people, intergenerational housing and buildings for care and assistance, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+    }
+   ]
+  },
+  {
+   "id": 10211,
+   "ok": true
+  },
+  {
+   "id": 10212,
+   "ok": true
+  },
+  {
+   "id": 10213,
+   "ok": true
+  },
+  {
+   "id": 10214,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Building types left out: Figura 3, p. 7 sends intergenerational housing and care and assistance buildings to these directives too, not only flats for older people.",
+     "correct": "homes for older people, intergenerational housing and buildings for care and assistance, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read; give or take 0.5 cm"
+    }
+   ]
+  },
+  {
+   "id": 10215,
+   "ok": true
+  },
+  {
+   "id": 10216,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The 10 cm is the condition from which ends must be turned, not an extension asked for: ends that project freely by more than 10 cm must point down or be curved to the side. As stored under \"handrail extension, > 10 cm\" it reads as a demand to run on by more than 10 cm.",
+     "correct": "stairs in buildings open to the public and in blocks of flats, Switzerland, by the standard on building without obstacles; a summary, for whose scope the standard itself is to be read; the projection above which the free end of a handrail must point down or be curved to the side; not an extension that is asked for"
+    }
+   ]
+  },
+  {
+   "id": 10217,
+   "ok": true
+  },
+  {
+   "id": 10218,
+   "ok": true
+  },
+  {
+   "id": 10219,
+   "ok": true
+  },
+  {
+   "id": 10220,
+   "ok": true
+  },
+  {
+   "id": 10221,
+   "ok": true
+  },
+  {
+   "id": 10222,
+   "ok": true
+  },
+  {
+   "id": 10223,
+   "ok": true
+  },
+  {
+   "id": 10224,
+   "ok": true
+  },
+  {
+   "id": 10225,
+   "ok": true
+  },
+  {
+   "id": 10226,
+   "ok": true
+  },
+  {
+   "id": 10227,
+   "ok": true
+  },
+  {
+   "id": 10228,
+   "ok": true
+  },
+  {
+   "id": 10229,
+   "ok": true
+  },
+  {
+   "id": 10230,
+   "ok": true
+  },
+  {
+   "id": 10231,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"how long or how steep is not said\" belongs to the next sentence, on landings; the handrail sentence speaks of ramps without that condition.",
+     "correct": "ramp outdoors, Switzerland"
+    }
+   ]
+  },
+  {
+   "id": 10232,
+   "ok": true
+  },
+  {
+   "id": 10235,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Building types left out: Figura 3, p. 7 sends intergenerational housing and care and assistance buildings to these directives too, not only flats for older people.",
+     "correct": "homes for older people, intergenerational housing and buildings for care and assistance, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read; depth of a landing"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "III, Figura 17",
+   "page": 16,
+   "quote": "min. 30 cm",
+   "what": "UPI drawing: handrail runs on level at least 30 cm beyond the top and bottom step (handrail extension, claim). The only extension the source asks for."
+  },
+  {
+   "clause": "III, Figure 16 e 17",
+   "page": 16,
+   "quote": "min. 5 cm",
+   "what": "UPI drawing: at least 5 cm clear between handrail and wall, and at least 5 cm between the rail and its bracket arm below (claim)."
+  },
+  {
+   "clause": "III, Figura 17",
+   "page": 16,
+   "quote": "65 cm",
+   "what": "UPI drawing: second, lower handrail at 65 cm (claim)."
+  },
+  {
+   "clause": "III, Tabella 7, Estremità del corrimano",
+   "page": 16,
+   "quote": "Sporgenti liberamente nello spazio, devono puntare in basso o essere curvate di lato",
+   "what": "UPI's own advice: free ends of the handrail point down or are curved to the side; SN 640 075: ends must be safe and clearly visible."
+  },
+  {
+   "clause": "III, Tabella 7, Corrimani intermedi",
+   "page": 16,
+   "quote": "Da una larghezza di scala min. pari a 5 m",
+   "what": "Intermediate handrail from a stair width of at least 5 m (UPI; SN 640 075, in the middle)."
+  },
+  {
+   "clause": "III, Tabella 7, Corrimano bilaterale",
+   "page": 16,
+   "quote": "Sempre",
+   "what": "Handrails on both sides always: \"Altersgerechte Wohnbauten\" and SN 640 075 are not held; SN 640 075 allows one side only beside channels and pram ramps."
+  },
+  {
+   "clause": "III, Montaggio",
+   "page": 16,
+   "quote": "Con staffe che permettono di impugnare saldamente il corrimano in qualsiasi momento",
+   "what": "Brackets that let the hand grip the rail at every moment; ends on which users do not get caught."
+  },
+  {
+   "clause": "III, Tabella 5, Illuminazione",
+   "page": 14,
+   "quote": "Rilevatore di presenza da 200 lx; rilevatore di movimento o interruttore per accendere la luce all’altezza del gradino di invito o del pianerottolo",
+   "what": "UPI's own 200 lx for private stairs, with presence detector or switch at the first step or landing; only the SIA 500 and directives cells are held."
+  },
+  {
+   "clause": "III, Tabella 5, Gradino di invito e pianerottolo",
+   "page": 14,
+   "quote": "Demarcazione con strisce della pedata dell’ultimo gradino e dell’alzata del primo gradino di ogni rampa",
+   "what": "SN 640 075: which steps are marked (tread of the last, riser of the first step of each flight, first step or landing); SIA 500: strong contrast of first step and landing."
+  },
+  {
+   "clause": "III, Tabella 5, Rampe sotto cui è possibile passare",
+   "page": 14,
+   "quote": "Prevedere delle transenne",
+   "what": "Underside of stairs: directives ask for barriers; SN 640 075: flights must be signalled as obstacles."
+  },
+  {
+   "clause": "III, Tabella 4",
+   "page": 13,
+   "quote": "A partire da 16 alzate, realizzare con pianerottoli; A partire da 10 alzate",
+   "what": "Landing from 16 risers (SIA 500) and from 10 risers (directives); only the UPI and SN 640 075 cells are held."
+  },
+  {
+   "clause": "III, Pianerottoli all’inizio e alla fine di una scala, Figura 10",
+   "page": 13,
+   "quote": "devono essere privi di pendenze e larghi almeno quanto la porta + 60 cm",
+   "what": "UPI: free level space at the start of a stair at least the door width plus 60 cm (claim)."
+  },
+  {
+   "clause": "III, Ringhiera",
+   "page": 15,
+   "quote": "Sulla rampa sono permesse soltanto ringhiere alte massimo 90 cm.",
+   "what": "The text contradicts Tabella 6 (≥ 0,90 m, row 10203) and Figura 14 (min. 90 cm); the contradiction inside the source should be noted beside row 10203."
+  },
+  {
+   "clause": "IV.1 Pavimento",
+   "page": 19,
+   "quote": "i pavimenti danneggiati possono presentare punti in cui si rischia di inciampare e durante l’inverno in questi punti può formarsi del ghiaccio",
+   "what": "Finding with harm mark: damaged surfaces of outdoor stairs make people trip, and ice forms there."
+  },
+  {
+   "clause": "IV.3 Rampa",
+   "page": 19,
+   "quote": "Se non è possibile realizzare una rampa, bisogna costruire un accesso privo di gradini che sia il più diretto possibile.",
+   "what": "Where no ramp is possible, a step-free access as direct as possible (claim)."
+  }
+ ]
+}

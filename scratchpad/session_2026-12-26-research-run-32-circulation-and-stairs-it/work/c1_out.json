@@ -1,0 +1,203 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-32-circulation-and-stairs-it/work/c1.json",
+ "rows": [
+  {
+   "id": 9973,
+   "ok": true
+  },
+  {
+   "id": 9990,
+   "ok": true
+  },
+  {
+   "id": 10011,
+   "ok": true
+  },
+  {
+   "id": 10045,
+   "ok": true
+  },
+  {
+   "id": 10047,
+   "ok": true
+  },
+  {
+   "id": 10048,
+   "ok": true
+  },
+  {
+   "id": 10049,
+   "ok": true
+  },
+  {
+   "id": 10050,
+   "ok": true
+  },
+  {
+   "id": 10051,
+   "ok": true
+  },
+  {
+   "id": 10057,
+   "ok": true
+  },
+  {
+   "id": 10059,
+   "ok": true
+  },
+  {
+   "id": 10060,
+   "ok": true
+  },
+  {
+   "id": 10079,
+   "ok": true
+  },
+  {
+   "id": 10080,
+   "ok": true
+  },
+  {
+   "id": 10081,
+   "ok": true
+  },
+  {
+   "id": 10082,
+   "ok": true
+  },
+  {
+   "id": 10097,
+   "ok": true
+  },
+  {
+   "id": 10099,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis of MOB and d465 ('comes close and reaches it only so') is about reach; the row is about scalding. The passage's own warrant is the next bullet: poor feeling for heat and touch.",
+     "correct": "context: 'persone con scarsa sensibilità termica e tattile' -- A person who does not feel the heat is scalded by water that comes too hot"
+    }
+   ]
+  },
+  {
+   "id": 10108,
+   "ok": true
+  },
+  {
+   "id": 10109,
+   "ok": true
+  },
+  {
+   "id": 10110,
+   "ok": true
+  },
+  {
+   "id": 10111,
+   "ok": true
+  },
+  {
+   "id": 10123,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis of MOB and A-REACH ('moves over from the wheelchair to the toilet with it') is about transfer; a flush button is pressed, not used to move over. The passage says 'ad altezza raggiungibile'.",
+     "correct": "context: 'ad altezza raggiungibile' -- A person reaches the flush button from the toilet at that height"
+    }
+   ]
+  },
+  {
+   "id": 10133,
+   "ok": true
+  },
+  {
+   "id": 10144,
+   "ok": true
+  },
+  {
+   "id": 10145,
+   "ok": true
+  },
+  {
+   "id": 10266,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sentence goes on with an exception ('se ciò non dovesse essere possibile'): the furniture is then protected at its start by something the cane finds.",
+     "correct": "streets and squares, Italy; outdoor seating of bars and restaurants beside a wall that is followed; where it is not possible, the tables must be protected at their start by an object the cane can find"
+    }
+   ]
+  },
+  {
+   "id": 10267,
+   "ok": true
+  },
+  {
+   "id": 10268,
+   "ok": true
+  },
+  {
+   "id": 10269,
+   "ok": true
+  },
+  {
+   "id": 10270,
+   "ok": true
+  },
+  {
+   "id": 10271,
+   "ok": true
+  },
+  {
+   "id": 10272,
+   "ok": true
+  },
+  {
+   "id": 10273,
+   "ok": true
+  },
+  {
+   "id": 10274,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The source asks for nothing here: it reports that all tracks, of whatever material, 'garantiscono il perfetto inserimento, o ancoraggio ... in modo da non essere di inciampo'.",
+     "correct": "finding"
+    },
+    {
+     "field": "groups",
+     "problem": "Not stumbling is steady footing, not saved energy; A-EFFORT is not warranted.",
+     "correct": "A-STABLE in place of A-EFFORT"
+    }
+   ]
+  },
+  {
+   "id": 10275,
+   "ok": true
+  },
+  {
+   "id": 10276,
+   "ok": true
+  },
+  {
+   "id": 10277,
+   "ok": true
+  },
+  {
+   "id": 10278,
+   "ok": true
+  },
+  {
+   "id": 10279,
+   "ok": true
+  },
+  {
+   "id": 10280,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

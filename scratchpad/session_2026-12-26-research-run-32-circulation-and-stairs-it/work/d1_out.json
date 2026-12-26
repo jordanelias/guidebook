@@ -1,0 +1,65 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-32-circulation-and-stairs-it/work/d1.json",
+ "rows": [
+  {
+   "id": 10099,
+   "ok": true
+  },
+  {
+   "id": 10123,
+   "ok": true
+  },
+  {
+   "id": 10266,
+   "ok": true
+  },
+  {
+   "id": 10274,
+   "ok": true
+  },
+  {
+   "id": 10287,
+   "ok": true
+  },
+  {
+   "id": 10292,
+   "ok": true
+  },
+  {
+   "id": 10293,
+   "ok": true
+  },
+  {
+   "id": 10294,
+   "ok": true
+  },
+  {
+   "id": 10205,
+   "ok": true
+  },
+  {
+   "id": 10231,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d465 and A-EFFORT rest on 'A long slope tires a person who uses a wheelchair': that belongs to the next sentence, on landings (row 10232). This row says only that handrails make a ramp safer.",
+     "correct": "remove d465 and A-EFFORT; keep MOB, d450 and A-STABLE"
+    }
+   ]
+  },
+  {
+   "id": 10237,
+   "ok": true
+  },
+  {
+   "id": 10243,
+   "ok": true
+  },
+  {
+   "id": 10255,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

@@ -1,0 +1,167 @@
+[
+ {
+  "value_min": null,
+  "value_max": 2.0,
+  "value_unit": "%",
+  "value_note": "composed from 1 of 2 governing claims: 1 state no parsable numeric bound ('Er mogen geen dwarshellingen aanwezig zijn') and contribute to the cell's STATE but not to this interval",
+  "value_notations": [
+   {
+    "notation": "%",
+    "min": null,
+    "max": "2",
+    "min_mark": null,
+    "max_mark": "stated",
+    "stated": true,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": "REF-01255",
+  "direction_is_our_judgment": false,
+  "direction_lapsed": null,
+  "direction_lapsed_why": null,
+  "rule_graded": [],
+  "parameter_id": 34,
+  "lens": {
+   "identity_code": null,
+   "icf_code": "d450",
+   "needs_code": null
+  },
+  "lens_key": "d450",
+  "slug": "accessible-circulation-geometry",
+  "note": "",
+  "state": "stated",
+  "design_scale": "universal",
+  "tier_basis": "T2",
+  "governing_refs": [
+   "REF-01254"
+  ],
+  "supporting_refs": [
+   "REF-01126"
+  ],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25cf",
+  "excluded_not_publishable": [],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "thin_extractions": [
+   4726,
+   6171
+  ],
+  "n_findings_left_out": 0,
+  "excluded_unusable": [],
+  "pending_for_direction": false,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "cad90fbea65783dab29723c9ec40102ff618f81e085456fa5b7f2a8554531df8",
+  "n_sources": 4,
+  "n_extractions_in_lens": 6,
+  "n_extractions_outside_lens": 44,
+  "unkeyed_models": [
+   "identity_code",
+   "needs_code"
+  ],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-01072",
+   "REF-01126",
+   "REF-01234",
+   "REF-01254"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
+  "gates": [
+   {
+    "gate_id": 38,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors. On a ramp it allows none at all, because going up and being tilted sideways at the same time asks too much effort and strength of a person who walks with difficulty. No study held tries slopes to the side with people who walk."
+   },
+   {
+    "gate_id": 44,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors, and on a ramp it allows none at all. Rules in Spain and the United States allow about 2 percent on ramps too. A handbook of the Brussels region says that a pavement sloping more than 2 percent to the side is tiring and can tip a wheelchair over, and that more than 5 percent makes it unusable; it names no study. A review of studies found that people in wheelchairs need more force on ground that slopes to the side. American rules for streets allow 5 percent on some crossings, and an American study of 2009, of which only the summary could be had and which is not counted, gives 5 percent as the most for a ramp over up to 6 m."
+   }
+  ],
+  "convergence": {
+   "status": "single_axis",
+   "clinical": [
+    "REF-01254",
+    "REF-01126"
+   ],
+   "co1": [],
+   "co2": [],
+   "downw": [
+    "REF-01126",
+    "REF-01254"
+   ],
+   "disc": [
+    "REF-01072",
+    "REF-01234"
+   ],
+   "rationale": "single evidence axis: clinical; supporting (non-governing) T3: REF-01126",
+   "synth": null
+  },
+  "confidence": null,
+  "gap_register_id": null,
+  "specification_id": 345,
+  "convergence_id": 345,
+  "source_records": [
+   {
+    "ref_id": "REF-01072",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01126",
+    "tier": 3,
+    "evidence_type": "clinical",
+    "grain": "specific",
+    "grain_why": "default map",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01234",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01254",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   }
+  ]
+ }
+]

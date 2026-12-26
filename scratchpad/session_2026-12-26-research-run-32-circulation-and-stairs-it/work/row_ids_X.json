@@ -1,0 +1,1708 @@
+{
+"x1": {
+"extraction_id": 10236,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 35003,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35004,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35005,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Non permesso all’accesso della casa",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"x1.d465": {
+"link_id": 35006,
+"extraction_id": 10236,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x1.A-REACH": {
+"link_id": 35007,
+"extraction_id": 10236,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x1.en": {
+"translation_id": 5754,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x2": {
+"extraction_id": 10237,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 35008,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35009,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 35010,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "le vie alternative vanno segna- late",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"x2.en": {
+"translation_id": 5755,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x3": {
+"extraction_id": 10238,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-090",
+"lens": [
+{
+"link_id": 35011,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35012,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35013,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "non de- vono essere inter- rotti da pianerottoli o singoli gradini",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"x3.en": {
+"translation_id": 5756,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x4": {
+"extraction_id": 10239,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 35014,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35015,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35016,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Rampe diritte, non a chiocciola",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"x4.en": {
+"translation_id": 5757,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x5.1": {
+"extraction_id": 10240,
+"ref_id": "REF-01265",
+"parameter_id": 70,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 35017,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35018,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35019,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "12",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"x5.1.en": {
+"translation_id": 5758,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x5.2": {
+"extraction_id": 10241,
+"ref_id": "REF-01265",
+"parameter_id": 70,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 35020,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35021,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35022,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "26",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"x5.2.en": {
+"translation_id": 5759,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x6": {
+"extraction_id": 10242,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 35023,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35024,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35025,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "un rapporto di salita uniforme",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"x6.en": {
+"translation_id": 5760,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x7": {
+"extraction_id": 10243,
+"ref_id": "REF-01265",
+"parameter_id": 70,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 35026,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35027,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35028,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "26",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"x7.en": {
+"translation_id": 5761,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x8": {
+"extraction_id": 10244,
+"ref_id": "REF-01265",
+"parameter_id": 33,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 35029,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35030,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35031,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "3",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"x8.en": {
+"translation_id": 5762,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x9": {
+"extraction_id": 10245,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 35032,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 35033,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Opaco, monocroma- tico o motivo a debole contrasto",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"x9.en": {
+"translation_id": 5763,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x10": {
+"extraction_id": 10246,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 35034,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35035,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35036,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Più l’angolo d’inclinazione è basso, meno forza occorre per salire",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"x10.en": {
+"translation_id": 5764,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x11": {
+"extraction_id": 10247,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-562",
+"lens": [
+{
+"link_id": 35037,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35038,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35039,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "A partire da 16 alzate",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"x11.en": {
+"translation_id": 5765,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x12": {
+"extraction_id": 10248,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-562",
+"lens": [
+{
+"link_id": 35040,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35041,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35042,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "A partire da 10 alzate",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"x12.en": {
+"translation_id": 5766,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x13": {
+"extraction_id": 10249,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-562",
+"lens": [
+{
+"link_id": 35043,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35044,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35045,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "privi di pen- denze",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"x13.en": {
+"translation_id": 5767,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x14": {
+"extraction_id": 10250,
+"ref_id": "REF-01265",
+"parameter_id": 72,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 35046,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35047,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35048,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "solo poco più della metà è calpestabile",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1380
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"x14.en": {
+"translation_id": 5768,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x15": {
+"extraction_id": 10251,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 35049,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35050,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35051,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "sufficientemente anti- sdrucciolevoli",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"x15.en": {
+"translation_id": 5769,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"x16": {
+"extraction_id": 10252,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 35052,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35053,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35054,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "non devono essere deposi- tati oggetti di alcun tipo",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"x16.BLIND": {
+"link_id": 35055,
+"extraction_id": 10252,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"x16.b210": {
+"link_id": 35056,
+"extraction_id": 10252,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"x16.A-NOSIGHT": {
+"link_id": 35057,
+"extraction_id": 10252,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"x16.en": {
+"translation_id": 5770,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y4": {
+"extraction_id": 10253,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 35058,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35059,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35060,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "devono puntare in basso o essere cur- vate di lato",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"y4.en": {
+"translation_id": 5771,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y5": {
+"extraction_id": 10254,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 35061,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35062,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35063,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Devono essere sicure e ben visibili",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"y5.BLIND": {
+"link_id": 35064,
+"extraction_id": 10254,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"y5.b210": {
+"link_id": 35065,
+"extraction_id": 10254,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"y5.en": {
+"translation_id": 5772,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y6": {
+"extraction_id": 10255,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 35066,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35067,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35068,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Da una larghezza di scala min. pari a 5 m",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"y6.en": {
+"translation_id": 5773,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y7": {
+"extraction_id": 10256,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 35069,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35070,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35071,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "sempre su en- trambi i lati",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"y7.en": {
+"translation_id": 5774,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y8": {
+"extraction_id": 10257,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 35072,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35073,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35074,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Possibile accanto a canaline antiscivolo, rampe per passeggini",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"y8.en": {
+"translation_id": 5775,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y9": {
+"extraction_id": 10258,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 35075,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35076,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35077,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "impugnare salda- mente il corrimano in qualsiasi momento",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"y9.en": {
+"translation_id": 5776,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y10": {
+"extraction_id": 10259,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 35078,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 35079,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Rilevatore di pre- senza da 200 lx",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"y10.en": {
+"translation_id": 5777,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y11": {
+"extraction_id": 10260,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-381",
+"lens": [
+{
+"link_id": 35080,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 35081,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "strisce della pedata dell’ultimo gradino e dell’alzata del primo gradino di ogni rampa",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"y11.en": {
+"translation_id": 5778,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y12": {
+"extraction_id": 10261,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 35082,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 35083,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "a forte contrasto rispetto al restante pavimento",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"y12.en": {
+"translation_id": 5779,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y13": {
+"extraction_id": 10262,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-547",
+"lens": [
+{
+"link_id": 35084,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 35085,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 35086,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Prevedere delle tran- senne",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"y13.en": {
+"translation_id": 5780,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y14": {
+"extraction_id": 10263,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-547",
+"lens": [
+{
+"link_id": 35087,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 35088,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 35089,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "segnalate come ostacoli",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"y14.en": {
+"translation_id": 5781,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y15": {
+"extraction_id": 10264,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 35090,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35091,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35092,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "punti in cui si rischia di inciam- pare",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1381
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"y15.en": {
+"translation_id": 5782,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y16": {
+"extraction_id": 10265,
+"ref_id": "REF-01265",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 35093,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35094,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 35095,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "un ac- cesso privo di gradini che sia il più diretto possibile",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"y16.en": {
+"translation_id": 5783,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y1": {
+"extraction_id": 10314,
+"ref_id": "REF-01265",
+"parameter_id": 50,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 35235,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35236,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35237,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "30",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"y1.BLIND": {
+"link_id": 35238,
+"extraction_id": 10314,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"y1.b210": {
+"link_id": 35239,
+"extraction_id": 10314,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"y1.A-NOSIGHT": {
+"link_id": 35240,
+"extraction_id": 10314,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"y1.en": {
+"translation_id": 5833,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y2": {
+"extraction_id": 10315,
+"ref_id": "REF-01265",
+"parameter_id": 69,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 35241,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35242,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35243,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"y2.en": {
+"translation_id": 5834,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y3": {
+"extraction_id": 10316,
+"ref_id": "REF-01265",
+"parameter_id": 32,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 35244,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 35245,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 35246,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "65",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"y3.en": {
+"translation_id": 5835,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

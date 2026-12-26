@@ -20,7 +20,7 @@ PH = {'st': 'streets and squares, Italy', 'mu': 'museums and other places of cul
  'uz': 'homes and the private outdoor area of homes, Switzerland; also public buildings where no standard says anything',
  'SI': 'f § ca § - § SIA 500 (SN 521 500) § su § nd', 'AW': 'f § ca § - § Altersgerechte Wohnbauten, planning directives (Switzerland) § su § nd', 'SN': 'f § ca § - § SN 640 075 § su § nd',
  'si': 'stairs in buildings open to the public and in blocks of flats, Switzerland, by the standard on building without obstacles; a summary, for whose scope the standard itself is to be read',
- 'aw': 'homes for older people, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read',
+ 'aw': 'homes for older people, intergenerational housing and care buildings, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read',
  'sn': 'stairs in streets, ways and squares, Switzerland, by the standard on pedestrian space without obstacles; a summary, for whose scope the standard itself is to be read',
  'Ca': 'L MOB d450 A-STABLE § c § problemi di orientamento o mobilità § A person who walks with difficulty climbs safely only by steps, landings and rails that suit them',
  'Cr': 'L MOB d465 A-EFFORT § c § problemi di orientamento o mobilità § A slope costs a person who uses a wheelchair effort and is hard to control § REF-01161',

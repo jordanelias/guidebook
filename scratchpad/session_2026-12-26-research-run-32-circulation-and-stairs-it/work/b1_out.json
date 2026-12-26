@@ -1,0 +1,340 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-32-circulation-and-stairs-it/work/b1.json",
+ "rows": [
+  {
+   "id": 10147,
+   "ok": true
+  },
+  {
+   "id": 10148,
+   "ok": true
+  },
+  {
+   "id": 10149,
+   "ok": true
+  },
+  {
+   "id": 10150,
+   "ok": true
+  },
+  {
+   "id": 10151,
+   "ok": true
+  },
+  {
+   "id": 10152,
+   "ok": true
+  },
+  {
+   "id": 10153,
+   "ok": true
+  },
+  {
+   "id": 10154,
+   "ok": true
+  },
+  {
+   "id": 10155,
+   "ok": true
+  },
+  {
+   "id": 10156,
+   "ok": true
+  },
+  {
+   "id": 10157,
+   "ok": true
+  },
+  {
+   "id": 10158,
+   "ok": true
+  },
+  {
+   "id": 10159,
+   "ok": true
+  },
+  {
+   "id": 10160,
+   "ok": true
+  },
+  {
+   "id": 10161,
+   "ok": true
+  },
+  {
+   "id": 10162,
+   "ok": true
+  },
+  {
+   "id": 10163,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Building types left out: Figura 3 (p. 7) sends intergenerational housing and care buildings (\"Costruzioni per la cura e l'assistenza\") to these directives too, not only flats for older people.",
+     "correct": "homes for older people, intergenerational housing and care buildings, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read; between a stair that leads down and the side edge of a door"
+    }
+   ]
+  },
+  {
+   "id": 10164,
+   "ok": true
+  },
+  {
+   "id": 10165,
+   "ok": true
+  },
+  {
+   "id": 10166,
+   "ok": true
+  },
+  {
+   "id": 10167,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The table says only \"Bordo scale ... ≥ 20 mm\"; neither \"at the side\" nor that 20 mm is a height is stated, and no drawing or text explains it. The setting claims the first as said.",
+     "correct": "stairs in streets, ways and squares, Switzerland, by the standard on pedestrian space without obstacles; a summary, for whose scope the standard itself is to be read; the table names only the \"edge of stairs\"; that it is the raised edge at the side is the reader's inference"
+    }
+   ]
+  },
+  {
+   "id": 10168,
+   "ok": true
+  },
+  {
+   "id": 10169,
+   "ok": true
+  },
+  {
+   "id": 10170,
+   "ok": true
+  },
+  {
+   "id": 10171,
+   "ok": true
+  },
+  {
+   "id": 10172,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Building types left out: Figura 3 (p. 7) sends intergenerational housing and care buildings (\"Costruzioni per la cura e l'assistenza\") to these directives too, not only flats for older people.",
+     "correct": "homes for older people, intergenerational housing and care buildings, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+    }
+   ]
+  },
+  {
+   "id": 10173,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Building types left out: Figura 3 (p. 7) sends intergenerational housing and care buildings (\"Costruzioni per la cura e l'assistenza\") to these directives too, not only flats for older people.",
+     "correct": "homes for older people, intergenerational housing and care buildings, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+    }
+   ]
+  },
+  {
+   "id": 10174,
+   "ok": true
+  },
+  {
+   "id": 10175,
+   "ok": true
+  },
+  {
+   "id": 10176,
+   "ok": true
+  },
+  {
+   "id": 10177,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Building types left out: Figura 3 (p. 7) sends intergenerational housing and care buildings (\"Costruzioni per la cura e l'assistenza\") to these directives too, not only flats for older people.",
+     "correct": "homes for older people, intergenerational housing and care buildings, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+    }
+   ]
+  },
+  {
+   "id": 10178,
+   "ok": true
+  },
+  {
+   "id": 10179,
+   "ok": true
+  },
+  {
+   "id": 10180,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The condition is dropped: closed risers are called among the safest only with a projection of at most 3 cm.",
+     "correct": "stairs of every kind, Switzerland; closed risers with a projection of at most 3 cm"
+    }
+   ]
+  },
+  {
+   "id": 10181,
+   "ok": true
+  },
+  {
+   "id": 10182,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Building types left out: Figura 3 (p. 7) sends intergenerational housing and care buildings (\"Costruzioni per la cura e l'assistenza\") to these directives too, not only flats for older people.",
+     "correct": "homes for older people, intergenerational housing and care buildings, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+    }
+   ]
+  },
+  {
+   "id": 10183,
+   "ok": true
+  },
+  {
+   "id": 10184,
+   "ok": true
+  },
+  {
+   "id": 10185,
+   "ok": true
+  },
+  {
+   "id": 10186,
+   "ok": true
+  },
+  {
+   "id": 10187,
+   "ok": true
+  },
+  {
+   "id": 10188,
+   "ok": true
+  },
+  {
+   "id": 10189,
+   "ok": true
+  },
+  {
+   "id": 10190,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "III, Tabella 1, Principio",
+   "page": 10,
+   "quote": "Non permesso all’accesso della casa; nell’edificio deve essere sempre realizzata in modo ottimale; nessuna scala all’interno dell’abitazione",
+   "what": "Altersgerechte Wohnbauten: no stair at the entrance of the house and none inside the flat"
+  },
+  {
+   "clause": "III, Tabella 1, Principio",
+   "page": 10,
+   "quote": "Se non visibili dalla scala, le vie alternative vanno segnalate",
+   "what": "SN 640 075: signpost the alternative route where it cannot be seen from the stair"
+  },
+  {
+   "clause": "III, Tabella 1, Numero minimo di alzate",
+   "page": 10,
+   "quote": "I pavimenti non devono essere interrotti da pianerottoli o singoli gradini",
+   "what": "SIA 500: floors not interrupted by landings or single steps"
+  },
+  {
+   "clause": "III, Tabella 1, Forma della scala",
+   "page": 10,
+   "quote": "Rampe diritte, non a chiocciola",
+   "what": "Altersgerechte Wohnbauten: straight flights, no spiral stair (SIA 500: preferably straight)"
+  },
+  {
+   "clause": "III, Linea di passo",
+   "page": 10,
+   "quote": "Per le scale comuni dell’edilizia residenziale ci si dovrebbe attenere a x ≥ 12 cm.",
+   "what": "UPI: narrowest tread of winding stairs at least 12 cm in common stairs of housing; may be less inside a home, but at least 26 cm on the walking line"
+  },
+  {
+   "clause": "III, Rapporto di salita",
+   "page": 11,
+   "quote": "Idealmente tutte le scale dell’edificio devono essere realizzate con un rapporto di salita uniforme. Ad ogni modo questo aspetto deve essere garantito per le singole rampe.",
+   "what": "Uniform riser and tread through the building, at least within each flight"
+  },
+  {
+   "clause": "III, Forma dei gradini 2",
+   "page": 11,
+   "quote": "Pedata p ≥ 26 cm",
+   "what": "The favourable figure beside the harm finding 10183: tread at least 26 cm with vertical closed risers"
+  },
+  {
+   "clause": "III, Forma dei gradini 3",
+   "page": 11,
+   "quote": "Nel caso di alzate aperte: sporgenza ≥ 3 cm e aperture < Ø 12 cm",
+   "what": "Open risers: projection at least 3 cm, openings under 12 cm"
+  },
+  {
+   "clause": "III, Forme, bordi e aperture dei gradini",
+   "page": 11,
+   "quote": "1 sporgenza smussata ≤ 10 mm 2 sporgenza arrotondata; 2 mm ≤ r ≤ 5 mm",
+   "what": "Nosing bevel at most 10 mm, rounding radius 2 to 5 mm, against tripping and injury in a fall"
+  },
+  {
+   "clause": "III, Tabella 2, Colore dei gradini",
+   "page": 11,
+   "quote": "Opaco, monocromatico o motivo a debole contrasto; contrasto sufficiente tra pavimento risp. gradini e pareti",
+   "what": "The same words stand in the Altersgerechte Wohnbauten column; only the UPI cell has rows (10184, 10185)"
+  },
+  {
+   "clause": "III, Angolo d’inclinazione",
+   "page": 12,
+   "quote": "Più l’angolo d’inclinazione è basso, meno forza occorre per salire. Di conseguenza la scala è anche più sicura.",
+   "what": "A gentler stair costs less strength and is safer (A-EFFORT)"
+  },
+  {
+   "clause": "III, Tabella 4, Pianerottolo",
+   "page": 13,
+   "quote": "A partire da 16 alzate, realizzare con pianerottoli | A partire da 10 alzate",
+   "what": "Landing from 16 risers (SIA 500) and from 10 risers (Altersgerechte Wohnbauten); only the UPI and SN cells have rows (10187, 10188)"
+  },
+  {
+   "clause": "III, Tabella 4, Lunghezza",
+   "page": 13,
+   "quote": "tuttavia, min. larghezza della rampa",
+   "what": "UPI: landing at least as long as the flight is wide"
+  },
+  {
+   "clause": "III, Pianerottoli all’inizio e alla fine di una scala",
+   "page": 13,
+   "quote": "i pianerottoli ovvero gli spazi liberi all’inizio di una scala devono essere privi di pendenze e larghi almeno quanto la porta + 60 cm.",
+   "what": "Landing at the start of a stair: without slope, at least door width plus 60 cm"
+  },
+  {
+   "clause": "II.1 Montascale",
+   "page": 9,
+   "quote": "Per poter installare un montascale in un secondo momento, la scala deve essere sufficientemente larga e i pianerottoli devono essere privi di pendenze.",
+   "what": "Later fitting of a stairlift needs landings without slope"
+  },
+  {
+   "clause": "II.7 Scala a chiocciola con anima chiusa",
+   "page": 9,
+   "quote": "con una rampa larga 90 cm, solo poco più della metà è calpestabile e di conseguenza salire o scendere con oggetti ingombranti risulta difficoltoso",
+   "what": "Finding: a closed-core spiral stair 90 cm wide leaves little more than half to walk on; only as an extra stair in a home"
+  },
+  {
+   "clause": "I.5 Manutenzione, Nota",
+   "page": 6,
+   "quote": "Eventuali danni alle scale devono essere immediatamente riparati. Sulle scale non devono essere depositati oggetti di alcun tipo.",
+   "what": "Repair damage at once; keep stairs free of objects"
+  },
+  {
+   "clause": "I.6 Resistenza allo scivolamento",
+   "page": 6,
+   "quote": "Le pedate devono essere sufficientemente antisdrucciolevoli.",
+   "what": "Treads sufficiently slip-resistant, all stairs (row 10223 covers outdoor stairs only)"
+  }
+ ]
+}

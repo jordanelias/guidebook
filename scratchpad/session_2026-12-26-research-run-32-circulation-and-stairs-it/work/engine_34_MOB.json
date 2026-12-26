@@ -1,0 +1,389 @@
+[
+ {
+  "value_min": 1.0,
+  "value_max": 1.0,
+  "value_unit": "%",
+  "value_note": "composed from 4 of 5 governing claims: 1 state no parsable numeric bound ('Er mogen geen dwarshellingen aanwezig zijn') and contribute to the cell's STATE but not to this interval; the figure is taken from a building rule or standard, and no study is recorded as confirming it",
+  "value_notations": [
+   {
+    "notation": "%",
+    "min": "1",
+    "max": "1",
+    "min_mark": "stated",
+    "max_mark": "stated",
+    "stated": true,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": "REF-01255",
+  "direction_is_our_judgment": false,
+  "direction_lapsed": null,
+  "direction_lapsed_why": null,
+  "rule_graded": [
+   9471,
+   9478,
+   10007
+  ],
+  "parameter_id": 34,
+  "lens": {
+   "identity_code": "MOB",
+   "icf_code": null,
+   "needs_code": null
+  },
+  "lens_key": "MOB",
+  "slug": "accessible-circulation-geometry",
+  "note": "",
+  "state": "stated",
+  "design_scale": "population",
+  "tier_basis": "CO1+T2",
+  "governing_refs": [
+   "REF-01254",
+   "REF-01261",
+   "REF-01264"
+  ],
+  "supporting_refs": [
+   "REF-01126"
+  ],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25cb",
+  "excluded_not_publishable": [],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "thin_extractions": [
+   1986,
+   2006,
+   2358,
+   2395,
+   2738,
+   2824,
+   2848,
+   2898,
+   3523,
+   4038,
+   4504,
+   4726,
+   6171,
+   6207,
+   6664,
+   7818,
+   7819,
+   7820,
+   7821,
+   7822,
+   7837,
+   7844,
+   7934,
+   8450,
+   9246,
+   9332
+  ],
+  "n_findings_left_out": 1,
+  "excluded_unusable": [],
+  "pending_for_direction": false,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "340c7c222de60e8345ae24ccd28716c6895c7c42db6d0f6662a5d3ef880eb887",
+  "n_sources": 18,
+  "n_extractions_in_lens": 47,
+  "n_extractions_outside_lens": 3,
+  "unkeyed_models": [
+   "icf_code",
+   "needs_code"
+  ],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-01234",
+   "REF-01248",
+   "REF-01263"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
+  "gates": [
+   {
+    "gate_id": 38,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors. On a ramp it allows none at all, because going up and being tilted sideways at the same time asks too much effort and strength of a person who walks with difficulty. No study held tries slopes to the side with people who walk."
+   },
+   {
+    "gate_id": 43,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors, and on a ramp it allows none at all. Rules in Spain and the United States allow about 2 percent on ramps too. A handbook of the Brussels region says that a pavement sloping more than 2 percent to the side is tiring and can tip a wheelchair over, and that more than 5 percent makes it unusable; it names no study. A review of studies found that people in wheelchairs need more force on ground that slopes to the side. American rules for streets allow 5 percent on some crossings, and an American study of 2009, of which only the summary could be had and which is not counted, gives 5 percent as the most for a ramp over up to 6 m."
+   },
+   {
+    "gate_id": 44,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors, and on a ramp it allows none at all. Rules in Spain and the United States allow about 2 percent on ramps too. A handbook of the Brussels region says that a pavement sloping more than 2 percent to the side is tiring and can tip a wheelchair over, and that more than 5 percent makes it unusable; it names no study. A review of studies found that people in wheelchairs need more force on ground that slopes to the side. American rules for streets allow 5 percent on some crossings, and an American study of 2009, of which only the summary could be had and which is not counted, gives 5 percent as the most for a ramp over up to 6 m."
+   }
+  ],
+  "convergence": {
+   "status": "pending_assessment",
+   "clinical": [
+    "REF-01254",
+    "REF-01261",
+    "REF-01126"
+   ],
+   "co1": [
+    "REF-01264"
+   ],
+   "co2": [],
+   "downw": [
+    "REF-01126",
+    "REF-01254",
+    "REF-01261",
+    "REF-01264"
+   ],
+   "disc": [
+    "REF-00139",
+    "REF-00987",
+    "REF-00992",
+    "REF-00995",
+    "REF-01018",
+    "REF-01028",
+    "REF-01032",
+    "REF-01072",
+    "REF-01120",
+    "REF-01178",
+    "REF-01234",
+    "REF-01248",
+    "REF-01255",
+    "REF-01263"
+   ],
+   "rationale": "2 evidence axes present (clinical/co1). Value-level convergence not yet assessable: no rule exists for grading agreement between extracted values; assessment queued, not assumed. Supporting (non-governing) T3: REF-01126.",
+   "synth": null
+  },
+  "confidence": null,
+  "gap_register_id": null,
+  "specification_id": 341,
+  "convergence_id": 341,
+  "source_records": [
+   {
+    "ref_id": "REF-00139",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-00987",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-00992",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-00995",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01018",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01028",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01032",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01072",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01120",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01126",
+    "tier": 3,
+    "evidence_type": "clinical",
+    "grain": "specific",
+    "grain_why": "default map",
+    "scale_directness": "DIRECT",
+    "population_directness": "PARTIAL",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01178",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01234",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01248",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01254",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "PROXY",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01255",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01261",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "PROXY",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01263",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01264",
+    "tier": 1,
+    "evidence_type": "co1",
+    "grain": "specific",
+    "grain_why": "G3:individual-grain co1",
+    "scale_directness": "DIRECT",
+    "population_directness": "PARTIAL",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   }
+  ]
+ }
+]

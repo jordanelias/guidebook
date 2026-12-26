@@ -1,0 +1,162 @@
+[
+ {
+  "value_min": 1.0,
+  "value_max": 1.0,
+  "value_unit": "%",
+  "value_note": "value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in %, the canonical unit of its kind, converted from the stated '%', 'rise:run ratio'; the figure is taken from a building rule or standard, and no study is recorded as confirming it",
+  "value_notations": [
+   {
+    "notation": "%",
+    "min": "1",
+    "max": "1",
+    "min_mark": "stated",
+    "max_mark": "stated",
+    "stated": true,
+    "exact": true
+   },
+   {
+    "notation": "rise:run ratio",
+    "min": "1:100",
+    "max": "1:100",
+    "min_mark": "converted",
+    "max_mark": "converted",
+    "stated": false,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": "REF-01255",
+  "direction_is_our_judgment": false,
+  "direction_lapsed": null,
+  "direction_lapsed_why": null,
+  "rule_graded": [
+   10007
+  ],
+  "parameter_id": 34,
+  "lens": {
+   "identity_code": null,
+   "icf_code": null,
+   "needs_code": "A-NOSIGHT"
+  },
+  "lens_key": "A-NOSIGHT",
+  "slug": "accessible-circulation-geometry",
+  "note": "",
+  "state": "stated",
+  "design_scale": "universal",
+  "tier_basis": "CO1+T2",
+  "governing_refs": [
+   "REF-01223",
+   "REF-01254",
+   "REF-01264"
+  ],
+  "supporting_refs": [],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25cb",
+  "excluded_not_publishable": [],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "thin_extractions": [],
+  "n_findings_left_out": 0,
+  "excluded_unusable": [],
+  "pending_for_direction": false,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "3623b885738960b8c676eb1324d68894128b083436e8f1ca3462b77e8bbb94d8",
+  "n_sources": 3,
+  "n_extractions_in_lens": 5,
+  "n_extractions_outside_lens": 45,
+  "unkeyed_models": [
+   "identity_code",
+   "icf_code"
+  ],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-01223",
+   "REF-01254",
+   "REF-01264"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
+  "gates": [
+   {
+    "gate_id": 38,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors. On a ramp it allows none at all, because going up and being tilted sideways at the same time asks too much effort and strength of a person who walks with difficulty. No study held tries slopes to the side with people who walk."
+   },
+   {
+    "gate_id": 45,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "The 2 percent (1:50) is from the handbook of the British organisation RNIB, for ways to and around a building. A guide by five Belgian associations gives the same. RNIB says that a greater slope to the side may lead a blind person off the right way. In a Scottish study people who see badly said that they can sometimes use the slope of the pavement towards the road to keep their direction; it gives no figure."
+   }
+  ],
+  "convergence": {
+   "status": "pending_assessment",
+   "clinical": [
+    "REF-01223",
+    "REF-01254"
+   ],
+   "co1": [
+    "REF-01264"
+   ],
+   "co2": [],
+   "downw": [
+    "REF-01223",
+    "REF-01254",
+    "REF-01264"
+   ],
+   "disc": [],
+   "rationale": "2 evidence axes present (clinical/co1). Value-level convergence not yet assessable: no rule exists for grading agreement between extracted values; assessment queued, not assumed.",
+   "synth": null
+  },
+  "confidence": null,
+  "gap_register_id": null,
+  "specification_id": 347,
+  "convergence_id": 347,
+  "source_records": [
+   {
+    "ref_id": "REF-01223",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01254",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01264",
+    "tier": 1,
+    "evidence_type": "co1",
+    "grain": "specific",
+    "grain_why": "G3:individual-grain co1",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   }
+  ]
+ }
+]
