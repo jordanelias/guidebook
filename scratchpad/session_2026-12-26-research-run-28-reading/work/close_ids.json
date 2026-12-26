@@ -1,0 +1,65 @@
+{
+"c1260": {
+"closed": "GAP-1260",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 16:33",
+"resolved_by_session": "session_2026-12-26-research-run-28-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The verb has no such flag; the edition was set with correct-cell.",
+"dry_run": false
+},
+"c1261": {
+"closed": "GAP-1261",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 16:33",
+"resolved_by_session": "session_2026-12-26-research-run-28-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The scope was given and the call succeeded.",
+"dry_run": false
+},
+"c1262": {
+"closed": "GAP-1262",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 16:33",
+"resolved_by_session": "session_2026-12-26-research-run-28-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The source had not been admitted yet; the call ran once it was.",
+"dry_run": false
+},
+"c1263": {
+"closed": "GAP-1263",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 16:33",
+"resolved_by_session": "session_2026-12-26-research-run-28-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The edition was copied as printed and the call succeeded.",
+"dry_run": false
+},
+"c1264": {
+"closed": "GAP-1264",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 16:33",
+"resolved_by_session": "session_2026-12-26-research-run-28-reading",
+"resolution_kind": "reason",
+"resolution_ref": "No such method; the reading was recorded with the one that holds.",
+"dry_run": false
+},
+"c1265": {
+"closed": "GAP-1265",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 16:33",
+"resolved_by_session": "session_2026-12-26-research-run-28-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The saved file was logged under the source and the reading was recorded.",
+"dry_run": false
+},
+"c1266": {
+"closed": "GAP-1266",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 16:33",
+"resolved_by_session": "session_2026-12-26-research-run-28-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The link rested on no source; it was written again on the words of the passage, and the answer was worked out.",
+"dry_run": false
+}
+}
