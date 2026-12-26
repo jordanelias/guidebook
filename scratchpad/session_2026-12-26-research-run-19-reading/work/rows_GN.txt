@@ -1,0 +1,28 @@
+@sl7c 3.8.3.25 (1) j iii
+Q has door viewers installed at a height between 1050 mm|finished floor.
+S T363 q § between 1050 mm and 1150 mm above the finished floor and between 1450 mm and 1550 mm above the finished floor
+C two viewers in the entrance door of a barrier-free sleeping unit in a hotel or other lodging in {bf}
+R own
+L MOB d465 A-REACH § c § between 1050 mm and 1150 mm above the finished floor § The lower viewer is at the eyes of a person who sits
+
+@m16b 3.8.3.3 (1) c
+Q have a level area conforming to Clause 3.8.3.5.(1)(c) adjacent to each entrance doorway|
+S P48 q § have a level area conforming to Clause 3.8.3.5.(1)(c) adjacent to each entrance doorway
+C walk outdoors on a barrier-free path of travel to {bf}; the clause it names asks for at least 1700 mm by 1700 mm, reaching on the latch side at least 600 mm beyond the door opening where the door opens towards the ramp, 300 mm where it opens away
+R own
+L MOB d465 A-REACH § c § level area § {lim}
+
+@m35b 3.8.3.23 (1) a
+Q be located along the barrier-free path of travel|
+S T048 q § be located along the barrier-free path of travel
+C stations for washing the eyes, and emergency showers by sentence (2) a, in {b2}, in an area where a barrier-free path is required; also where the standard CSA B651 is followed
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § {ty}
+
+@ad9b 3.8.4.5 (7)
+Q A clear floor space in front of the lavatory of not less than|centred on the lavatory
+S P48 n § 800 § mm § >= § § one side
+S P48 n § 1350 § mm § >= § § the other side
+C clear floor before the washbasin and centred on it, in the bathroom on the entry level of homes that must be adaptable in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; it may overlap the floor kept free of the swing of the door
+R own
+L MOB d465 A-REACH § c § clear floor space § {lim}

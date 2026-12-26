@@ -1,0 +1,6 @@
+@m26b 3.8.3.11 (2) a
+Q be located along the barrier-free path of travel|
+S T048 q § be located along the barrier-free path of travel
+C station for filling water bottles, at least one at each place that has any, on a barrier-free storey of {b2}, also where the standard CSA B651 is followed for the rest
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § {ty}

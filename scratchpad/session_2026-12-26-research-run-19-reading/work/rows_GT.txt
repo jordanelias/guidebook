@@ -1,0 +1,23 @@
+@tr5c 12-14 (1) e
+Q Repos skal ha tilstrekkelig størrelse til å|3,3 m.
+S V:landing q § tilstrekkelig størrelse til å hindre og stanse fall
+C any stair in Norway; no size is given; {noserv}
+R own
+L MOB d450 A-STABLE § c § hindre og stanse fall § {walk}
+E Landings shall be of sufficient size to prevent and stop falls. There shall be a landing at height differences of more than 3.3 m.
+
+@do6c 12-13 (3) b
+Q Den skal være godt synlig|over gulvet.
+S T130 q § Den skal være godt synlig
+C control of an automatic door opener in {tb}, and in {uu}
+R own
+L BLIND b210 A-NOSIGHT § c § godt synlig § {lv}
+E It shall be clearly visible and be placed with an operating height between 0.8 m and 1.2 m above the floor.
+
+@sg2d 12-18 (2)
+Q Informasjon skal være lett å lese og oppfatte.|
+S T086 q § lett å lese og oppfatte
+C information on signs and panels in {by}
+R own
+L BLIND b210 A-NOSIGHT § c § lett å lese § Lettering that is easy to read serves people who see badly
+E Information shall be easy to read and perceive.

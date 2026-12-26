@@ -1,0 +1,48 @@
+{
+"g2c": {
+"extraction_id": 6623,
+"ref_id": "REF-01235",
+"parameter_id": 56,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22590,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22591,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22592,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "finding",
+"comparator": "approx",
+"relation_ids": [
+826
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"g2c.en": {
+"translation_id": 3998,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

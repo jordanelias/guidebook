@@ -1,0 +1,374 @@
+{
+"landing.o": {
+"observation_id": 1420,
+"created": true,
+"verbatim": "scoped"
+},
+"repos": {
+"table": "term_aliases",
+"form_id": 3535,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"x6027": {
+"extraction_id": 6027,
+"retired": true,
+"retired_at": "2026-12-26 04:40",
+"dry_run": false
+},
+"x6532": {
+"extraction_id": 6532,
+"retired": true,
+"retired_at": "2026-12-26 04:40",
+"dry_run": false
+},
+"x6527": {
+"extraction_id": 6527,
+"retired": true,
+"retired_at": "2026-12-26 04:40",
+"dry_run": false
+},
+"x6540": {
+"extraction_id": 6540,
+"retired": true,
+"retired_at": "2026-12-26 04:40",
+"dry_run": false
+},
+"x6466": {
+"extraction_id": 6466,
+"retired": true,
+"retired_at": "2026-12-26 04:40",
+"dry_run": false
+},
+"x6579": {
+"extraction_id": 6579,
+"retired": true,
+"retired_at": "2026-12-26 04:40",
+"dry_run": false
+},
+"x6603": {
+"extraction_id": 6603,
+"retired": true,
+"retired_at": "2026-12-26 04:40",
+"dry_run": false
+},
+"x6621": {
+"extraction_id": 6621,
+"retired": true,
+"retired_at": "2026-12-26 04:40",
+"dry_run": false
+},
+"x6515": {
+"extraction_id": 6515,
+"retired": true,
+"retired_at": "2026-12-26 04:40",
+"dry_run": false
+},
+"x6516": {
+"extraction_id": 6516,
+"retired": true,
+"retired_at": "2026-12-26 04:40",
+"dry_run": false
+},
+"s6565": {
+"table": "source_value_extractions",
+"extraction_id": 6565,
+"was": {
+"setting": "free floor on both sides of an accessible toilet; the guide to the Norwegian rules of 2010, as the tribunal quotes it"
+},
+"now": {
+"setting": "free floor on both sides of an accessible toilet; the guide to the Norwegian rules of 2010, as the tribunal quotes it; where several toilets lie near each other on one storey, 0.9 m on one side is enough if another toilet is laid out as its mirror image"
+},
+"dry_run": false
+},
+"s6558": {
+"table": "source_value_extractions",
+"extraction_id": 6558,
+"was": {
+"setting": "share of the bathrooms and toilets on each storey, by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017"
+},
+"now": {
+"setting": "buildings that must be of universal design: share of the bathrooms and toilets on each storey that has them, by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017"
+},
+"dry_run": false
+},
+"s6559": {
+"table": "source_value_extractions",
+"extraction_id": 6559,
+"was": {
+"setting": "bathroom that must be of universal design by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; no figure is given"
+},
+"now": {
+"setting": "bathroom or toilet that must be of universal design by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; no figure is given"
+},
+"dry_run": false
+},
+"s6560": {
+"table": "source_value_extractions",
+"extraction_id": 6560,
+"was": {
+"setting": "bathroom that must be of universal design by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; no figure is given"
+},
+"now": {
+"setting": "bathroom or toilet that must be of universal design by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; no figure is given"
+},
+"dry_run": false
+},
+"s6561": {
+"table": "source_value_extractions",
+"extraction_id": 6561,
+"was": {
+"setting": "bathroom that must be of universal design by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; no measure is given"
+},
+"now": {
+"setting": "bathroom or toilet that must be of universal design by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; no measure is given"
+},
+"dry_run": false
+},
+"s6589": {
+"table": "source_value_extractions",
+"extraction_id": 6589,
+"was": {
+"setting": "barrier-free entrances of buildings that must be barrier-free in Nova Scotia, places of detention excepted"
+},
+"now": {
+"setting": "barrier-free entrances of buildings that must be barrier-free in Nova Scotia, places of detention excepted, unless the Code forbids it elsewhere"
+},
+"dry_run": false
+},
+"s6590": {
+"table": "source_value_extractions",
+"extraction_id": 6590,
+"was": {
+"setting": "buildings that must be barrier-free in Nova Scotia; not to rooms for services and machines, nor to a storey above or below without a lift unless it is 600 m2 or more, holds what the entrance storey lacks, or has a hall of more than 100 m2, nor within homes unless they must be barrier-free"
+},
+"now": {
+"setting": "buildings that must be barrier-free in Nova Scotia; not to rooms for services and machines, crawl spaces or attics, nor to a storey above or below without a lift, escalator or inclined moving walk unless it is 600 m2 or more, holds what the entrance storey lacks, or has a hall of more than 100 m2, nor in a parking level without barrier-free spaces, high-hazard industrial premises, or fixed seating off the way to the wheelchair places, nor on levels of a home other than its entry level, nor within homes or suites of care unless they must be barrier-free or adaptable"
+},
+"dry_run": false
+},
+"s6593": {
+"table": "source_value_extractions",
+"extraction_id": 6593,
+"was": {
+"setting": "garages of buildings that must be barrier-free in Nova Scotia"
+},
+"now": {
+"setting": "garages of buildings that must be barrier-free in Nova Scotia; only to the parts of the building that must have barrier-free access and that the garage serves"
+},
+"dry_run": false
+},
+"s6611": {
+"table": "source_value_extractions",
+"extraction_id": 6611,
+"was": {
+"setting": "station for filling water bottles in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; by the clause it names, worked with one closed fist and at most 22 N"
+},
+"now": {
+"setting": "station for filling water bottles in buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest; by the clause it names, worked with one closed fist and at most 22 N"
+},
+"dry_run": false
+},
+"s6612": {
+"table": "source_value_extractions",
+"extraction_id": 6612,
+"was": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest"
+},
+"dry_run": false
+},
+"s6308": {
+"table": "source_value_extractions",
+"extraction_id": 6308,
+"was": {
+"setting": "universal washroom with a place to change an adult, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "universal washroom that must have a place to change an adult (at least one on the main entrance storey where halls, places of treatment or shops are planned for more than 500 people), in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6309": {
+"table": "source_value_extractions",
+"extraction_id": 6309,
+"was": {
+"setting": "universal washroom with a place to change an adult, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor for the table, width; it must not overlap the clear spaces for the washbasin, beside the toilet and for turning"
+},
+"now": {
+"setting": "universal washroom that must have a place to change an adult (at least one on the main entrance storey where halls, places of treatment or shops are planned for more than 500 people), in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor for the table, width; it must not overlap the clear spaces for the washbasin, beside the toilet and for turning"
+},
+"dry_run": false
+},
+"s6310": {
+"table": "source_value_extractions",
+"extraction_id": 6310,
+"was": {
+"setting": "universal washroom with a place to change an adult, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor for the table, length; it must not overlap the clear spaces for the washbasin, beside the toilet and for turning"
+},
+"now": {
+"setting": "universal washroom that must have a place to change an adult (at least one on the main entrance storey where halls, places of treatment or shops are planned for more than 500 people), in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor for the table, length; it must not overlap the clear spaces for the washbasin, beside the toilet and for turning"
+},
+"dry_run": false
+},
+"s6311": {
+"table": "source_value_extractions",
+"extraction_id": 6311,
+"was": {
+"setting": "universal washroom with a place to change an adult, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear space beside the long side of the table for moving over, width"
+},
+"now": {
+"setting": "universal washroom that must have a place to change an adult (at least one on the main entrance storey where halls, places of treatment or shops are planned for more than 500 people), in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear space beside the long side of the table for moving over, width"
+},
+"dry_run": false
+},
+"s6312": {
+"table": "source_value_extractions",
+"extraction_id": 6312,
+"was": {
+"setting": "universal washroom with a place to change an adult, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear space beside the long side of the table for moving over, length"
+},
+"now": {
+"setting": "universal washroom that must have a place to change an adult (at least one on the main entrance storey where halls, places of treatment or shops are planned for more than 500 people), in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear space beside the long side of the table for moving over, length"
+},
+"dry_run": false
+},
+"s6615": {
+"table": "source_value_extractions",
+"extraction_id": 6615,
+"was": {
+"setting": "showers of residents and patients in buildings of care and treatment that must be barrier-free in Nova Scotia"
+},
+"now": {
+"setting": "showers of residents and patients in buildings of care and treatment that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6616": {
+"table": "source_value_extractions",
+"extraction_id": 6616,
+"was": {
+"setting": "listening system or adaptive technology at a service counter in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "listening system or adaptive technology at a service counter for the public in halls and other places of assembly among buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6582": {
+"table": "source_value_extractions",
+"extraction_id": 6582,
+"was": {
+"setting": "entrance door of detached, semi-detached, row and other small houses in Nova Scotia, new or altered; the threshold rule of 13 mm does not bind it"
+},
+"now": {
+"setting": "entrance door of detached, semi-detached, row and other small houses in Nova Scotia that must be adaptable, new or altered, tiny houses under Section 9.39 excepted; the threshold rule of 13 mm does not bind it"
+},
+"dry_run": false
+},
+"s6512": {
+"table": "source_value_extractions",
+"extraction_id": 6512,
+"was": {
+"setting": "toilet in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; to any wall or other fixture"
+},
+"now": {
+"setting": "toilet in the bathroom on the entry level of homes that must be adaptable in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; to any wall or other fixture"
+},
+"dry_run": false
+},
+"s6513": {
+"table": "source_value_extractions",
+"extraction_id": 6513,
+"was": {
+"setting": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; free of the swing of the door, one side"
+},
+"now": {
+"setting": "clear floor in the bathroom on the entry level of homes that must be adaptable in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; free of the swing of the door, one side"
+},
+"dry_run": false
+},
+"s6514": {
+"table": "source_value_extractions",
+"extraction_id": 6514,
+"was": {
+"setting": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; free of the swing of the door, the other side"
+},
+"now": {
+"setting": "clear floor in the bathroom on the entry level of homes that must be adaptable in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; free of the swing of the door, the other side"
+},
+"dry_run": false
+},
+"s6264": {
+"table": "source_value_extractions",
+"extraction_id": 6264,
+"was": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor in front, one side"
+},
+"now": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest; clear floor in front, one side"
+},
+"dry_run": false
+},
+"s6265": {
+"table": "source_value_extractions",
+"extraction_id": 6265,
+"was": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor in front, the other side"
+},
+"now": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest; clear floor in front, the other side"
+},
+"dry_run": false
+},
+"s6266": {
+"table": "source_value_extractions",
+"extraction_id": 6266,
+"was": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest"
+},
+"dry_run": false
+},
+"s6267": {
+"table": "source_value_extractions",
+"extraction_id": 6267,
+"was": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; height at which it is worked, above the floor"
+},
+"now": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest; height at which it is worked, above the floor"
+},
+"dry_run": false
+},
+"landing": {
+"term_id": "TERM-562",
+"canonical_en": "stair landing",
+"adjudication_id": 1443,
+"from_surface_form": "mellomrepos",
+"from_ref_id": "REF-01233",
+"form_id": 3558,
+"form": "mellomrepos",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"landing.d": {
+"term_id": "TERM-562",
+"canonical_en": "stair landing",
+"declined": true,
+"reason": "A provision; its length and the height between two landings have entries of their own.",
+"created_by_session": "session_2026-12-26-research-run-19-reading",
+"dry_run": false
+}
+}

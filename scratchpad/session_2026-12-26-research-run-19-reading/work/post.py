@@ -44,3 +44,8 @@ r = Run("post2_ids")
 for ref, t in ((T, "Building regulation (TEK17) — Chapter 12. Layout and building elements in buildings"), (X, "Consultation response to the Proposal for a new building regulation (TEK17) § 12-9. Bath and toilet")):
     r("t" + ref, "record-translation", "--source-table", "evidence_sources", "--source-column", "pub_title", "--source-row-id", ref, "--target-language", "EN", "--stage", "judgment", "--text", t, "--translator-kind", "model", "--translator-name", "Claude, author instance of run 19")
 r.end()
+r = Run("post3_ids")
+r("lb", "add-locator", "--title", "Byggforskserien 879.201 (sheet of SINTEF Byggforsk on accessible toilets)", "--recovered-from", f"{X}, PDF p. 1, 5 and 10", "--tier-claimed", 3, "--notes", "Not read; the sheets are sold. The tribunal's decision quotes it: rails 0.6 m apart between centres, 800 mm high, reaching to the front of the bowl. Its title is not given there; the words in brackets describe it.", "--status", "REFERENCE-ONLY")
+r("mb", "log-mining", "--slug", BA, "--ref", X, "--direction", "backward", "--notes", "No reference list. Named in the text: the guide to the rules of 1997 (REN), NS 11001-1:2009 (its successor of 2018 is candidate 524, sold), sheet 879.201 of Byggforsk (now a lead), the guide on toilets of the Norwegian association of disabled people (held, REF-01156), the building rules of 2010 and their guide H-2/2011, and case 41/2012 of the equality tribunal, which is attached and was read.")
+r("mf", "log-mining", "--slug", BA, "--ref", X, "--direction", "forward", "--status", "deferred", "--deferred-reason", "A submission without DOI; no index lists what cites it.")
+r.end()

@@ -1,0 +1,16 @@
+{
+"lb": {
+"ref_id": "REF-01236",
+"dry_run": false
+},
+"mb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mf": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+}
+}

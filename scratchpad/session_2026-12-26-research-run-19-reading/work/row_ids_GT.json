@@ -1,0 +1,132 @@
+{
+"tr5c": {
+"extraction_id": 6629,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-562",
+"lens": [
+{
+"link_id": 22608,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22609,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22610,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "tilstrekkelig størrelse til å hindre og stanse fall",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"tr5c.en": {
+"translation_id": 3999,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"do6c": {
+"extraction_id": 6630,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 22611,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22612,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22613,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Den skal være godt synlig",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"do6c.en": {
+"translation_id": 4000,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"sg2d": {
+"extraction_id": 6631,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-086",
+"lens": [
+{
+"link_id": 22614,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22615,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22616,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "lett å lese og oppfatte",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"sg2d.en": {
+"translation_id": 4001,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

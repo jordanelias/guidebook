@@ -1,0 +1,203 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/last.json",
+ "rows": [
+  {
+   "id": 6264,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that not every station is bound: Article 3.8.3.11 speaks of the stations required by 3.8.2.8.(11), which is at least one at each location where one or more are provided.",
+     "correct": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, at least one at each place that has any, also where the standard CSA B651 is followed for the rest; clear floor in front, one side"
+    }
+   ]
+  },
+  {
+   "id": 6265,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that not every station is bound: Article 3.8.3.11 speaks of the stations required by 3.8.2.8.(11), which is at least one at each location where one or more are provided.",
+     "correct": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, at least one at each place that has any, also where the standard CSA B651 is followed for the rest; clear floor in front, the other side"
+    }
+   ]
+  },
+  {
+   "id": 6266,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that not every station is bound: Article 3.8.3.11 speaks of the stations required by 3.8.2.8.(11), which is at least one at each location where one or more are provided.",
+     "correct": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, at least one at each place that has any, also where the standard CSA B651 is followed for the rest"
+    }
+   ]
+  },
+  {
+   "id": 6267,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that not every station is bound: Article 3.8.3.11 speaks of the stations required by 3.8.2.8.(11), which is at least one at each location where one or more are provided.",
+     "correct": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, at least one at each place that has any, also where the standard CSA B651 is followed for the rest; height at which it is worked, above the floor"
+    }
+   ]
+  },
+  {
+   "id": 6308,
+   "ok": true
+  },
+  {
+   "id": 6309,
+   "ok": true
+  },
+  {
+   "id": 6310,
+   "ok": true
+  },
+  {
+   "id": 6311,
+   "ok": true
+  },
+  {
+   "id": 6312,
+   "ok": true
+  },
+  {
+   "id": 6512,
+   "ok": true
+  },
+  {
+   "id": 6513,
+   "ok": true
+  },
+  {
+   "id": 6514,
+   "ok": true
+  },
+  {
+   "id": 6558,
+   "ok": true
+  },
+  {
+   "id": 6559,
+   "ok": true
+  },
+  {
+   "id": 6560,
+   "ok": true
+  },
+  {
+   "id": 6561,
+   "ok": true
+  },
+  {
+   "id": 6565,
+   "ok": true
+  },
+  {
+   "id": 6582,
+   "ok": true
+  },
+  {
+   "id": 6589,
+   "ok": true
+  },
+  {
+   "id": 6590,
+   "ok": true
+  },
+  {
+   "id": 6593,
+   "ok": true
+  },
+  {
+   "id": 6611,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that not every station is bound: Article 3.8.3.11 speaks of the stations required by 3.8.2.8.(11), which is at least one at each location where one or more are provided.",
+     "correct": "station for filling water bottles in buildings that must be barrier-free in Nova Scotia, at least one at each place that has any, also where the standard CSA B651 is followed for the rest; by the clause it names, worked with one closed fist and at most 22 N"
+    }
+   ]
+  },
+  {
+   "id": 6612,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that not every station is bound: Article 3.8.3.11 speaks of the stations required by 3.8.2.8.(11), which is at least one at each location where one or more are provided.",
+     "correct": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, at least one at each place that has any, also where the standard CSA B651 is followed for the rest"
+    },
+    {
+     "field": "subject",
+     "problem": "The definition is of a part by which a person works a door, window or device; the clause is on where the station stands. The same words for eye-wash stations (6626) are filed under the route.",
+     "correct": "circulation route"
+    }
+   ]
+  },
+  {
+   "id": 6615,
+   "ok": true
+  },
+  {
+   "id": 6616,
+   "ok": true
+  },
+  {
+   "id": 6623,
+   "ok": true
+  },
+  {
+   "id": 6624,
+   "ok": true
+  },
+  {
+   "id": 6625,
+   "ok": true
+  },
+  {
+   "id": 6626,
+   "ok": true
+  },
+  {
+   "id": 6627,
+   "ok": true
+  },
+  {
+   "id": 6628,
+   "ok": true
+  },
+  {
+   "id": 6629,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'any stair in Norway' claims too much: § 1-2 (2) d applies only letters a to d of § 12-14 (1) to holiday homes with one home and to detached one-storey homes of up to 30 m2, so letter e does not bind them.",
+     "correct": "any stair in Norway; no size is given; not stairs used only to run the building, unless they are part of the escape route; not in holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+    }
+   ]
+  },
+  {
+   "id": 6630,
+   "ok": true
+  },
+  {
+   "id": 6631,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'buildings in Norway' claims too much: § 1-2 (2) d does not list § 12-18 for holiday homes with one home and detached one-storey homes of up to 30 m2.",
+     "correct": "information on signs and panels in buildings in Norway; not in holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}
