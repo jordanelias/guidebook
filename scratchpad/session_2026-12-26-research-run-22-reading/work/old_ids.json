@@ -1,0 +1,146 @@
+{
+"80s": {
+"table": "source_value_extractions",
+"extraction_id": 80,
+"was": {
+"setting": null
+},
+"now": {
+"setting": "ramp beside a step on the way to a building; the same ramp may join levels inside buildings other than homes; up to 8 % where the whole difference in height is at most 1000 mm (a row of its own); buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"dry_run": false
+},
+"80m": {
+"extraction_id": 80,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"80d": {
+"extraction_id": 80,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"250s": {
+"table": "source_value_extractions",
+"extraction_id": 250,
+"was": {
+"setting": null
+},
+"now": {
+"setting": "ramp steeper than 5 and up to 8 %, which is allowed only where the whole difference in height is at most 1000 mm; after it a level landing of at least 2000 mm; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"dry_run": false
+},
+"250m": {
+"extraction_id": 250,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"l80MOB": {
+"link_id": 26067,
+"extraction_id": 80,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": 70,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"l80d465": {
+"link_id": 26068,
+"extraction_id": 80,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"l80A-EFFORT": {
+"link_id": 26069,
+"extraction_id": 80,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"l250d465": {
+"link_id": 26070,
+"extraction_id": 250,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"l250A-EFFORT": {
+"link_id": 26071,
+"extraction_id": 250,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+}
+}

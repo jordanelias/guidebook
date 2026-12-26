@@ -1,0 +1,98 @@
+{
+"ls REF-01017 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01017",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "FI-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Finland's decree on the accessibility of buildings, read whole.",
+"dry_run": false
+},
+"ls REF-01017 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01017",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "FI-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Free space, side space and helpers of any gender in toilets and wash rooms.",
+"dry_run": false
+},
+"ls REF-01017 threshold-and-level-access": {
+"ref_id": "REF-01017",
+"slug": "threshold-and-level-access",
+"local_ref_id": "FI-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Thresholds of at most 20 mm, and only where they are needed.",
+"dry_run": false
+},
+"ls REF-01240 deaf-spatial-design": {
+"ref_id": "REF-01240",
+"slug": "deaf-spatial-design",
+"local_ref_id": "CA-302",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Corners, windows, mirrors and floors that let Deaf people see and reach each other.",
+"dry_run": false
+},
+"ls REF-01240 visual-fire-alarm-seizure-safety": {
+"ref_id": "REF-01240",
+"slug": "visual-fire-alarm-seizure-safety",
+"local_ref_id": "CA-302",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Fire alarms in hotels that can be seen.",
+"dry_run": false
+},
+"ls REF-01241 deaf-acoustic-built-environment": {
+"ref_id": "REF-01241",
+"slug": "deaf-acoustic-built-environment",
+"local_ref_id": "CA-303",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Alarms by sound alone leave Deaf people in danger.",
+"dry_run": false
+},
+"m1": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"m2": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1146",
+"dry_run": false
+},
+"f1": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"f2": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1147",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1148",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-1149",
+"dry_run": false
+},
+"e294": {
+"relation_id": 955,
+"from_extraction_id": 294,
+"relation": "derived_from",
+"dry_run": false
+}
+}

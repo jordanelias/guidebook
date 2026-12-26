@@ -1,0 +1,58 @@
+{
+"rows": [
+{
+"id": 7625,
+"ref": "REF-01017",
+"subject": "level difference",
+"definition": "The vertical height to be bridged between two floor or ground levels -- the rise a ramp, step or lift must overcome.",
+"claimed_value": "enintään 1 000 millimetriä",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "condition",
+"setting": "whole difference in height up to which a ramp may slope by up to 8 percent instead of 5; outdoors only if the ramp can also be kept in a state like that of a ramp indoors; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)",
+"quote": "Jos korkeusero on enintään 1 000 millimetriä",
+"where": "2 § 2 mom., Rakennukseen johtava kulkuväylä",
+"english": "If the difference in height is at most 1 000 millimetres",
+"groups": [
+"MOB (context): 'luiskan kaltevuus' -- Concerns the effort of moving a wheelchair or of walking with difficulty over a slope",
+"d465 (context): 'luiskan kaltevuus' -- Concerns the effort of moving a wheelchair or of walking with difficulty over a slope",
+"A-EFFORT (context): 'luiskan kaltevuus' -- Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01017",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 7626,
+"ref": "REF-01017",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"claimed_value": "1500",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "<",
+"figure_role": "condition",
+"setting": "way inside a building other than a home, or in the common rooms of a residential building; not small houses; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); the width below which the way must have a turning place at least every 15 m; not a width the decree asks for",
+"quote": "Jos 1 momentissa tarkoitettu kulkuväylä on leveydeltään alle 1 500 millimetriä",
+"where": "5 § 2 mom., Rakennuksen sisäinen kulkuväylä",
+"english": "If the way meant in paragraph 1 is less than 1 500 millimetres wide",
+"groups": [
+"MOB (context): 'kääntymistila' -- Said of the way of a person who uses a wheelchair or a walking frame with wheels",
+"d465 (context): 'kääntymistila' -- Said of the way of a person who uses a wheelchair or a walking frame with wheels",
+"A-REACH (context): 'kääntymistila' -- Said of the way of a person who uses a wheelchair or a walking frame with wheels"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01017",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}
