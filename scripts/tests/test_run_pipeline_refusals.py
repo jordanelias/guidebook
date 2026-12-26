@@ -1019,6 +1019,11 @@ record("B01", "log-search refuses an unknown slug by name (not a FOREIGN KEY tra
        r and "slugs" in r, r)
 r = refusal(db.log_search, **search(language="ZZ"))
 record("J01", "log-search refuses a language lang_jur_map does not hold", r and "lang_jur_map" in r, r)
+_none = {w: refusal(db.log_search, **search(prior_expectation=w)) for w in ("None", " null ", "NaN", "n/a", "-", "  ")}
+record("J01b", "log-search refuses a word a script passes for no value as the prior expectation (GAP-1089), and accepts a "
+               "sentence that expects nothing",
+       all(x and "--prior-expectation is required" in x for x in _none.values())
+       and refusal(db.log_search, **search(prior_expectation="None expected: no such study is known")) is None, _none)
 
 
 def scope_flag(lang):
@@ -2904,10 +2909,20 @@ else:
                                         shown.get("needs_code"), shown.get("subject_home")) == (P_ENG, CELL_IDENT, ICF, A_NEED, "specifications")
                    and "description" in shown and "status" in shown,
                    (in_pending, {k_: shown.get(k_) for k_ in ("parameter_id", "identity_code", "subject_home")}))
-            # (add-gap A, the legitimate shape) a retired cell holds nothing: the subject may be typed.
+            # (add-gap A, the legitimate shape) a retired cell holds nothing: the subject may be typed. The case is about
+            # the cell, so it first closes every open gap typed with this subject (the engine files its own research gaps,
+            # a thin lens link for one, which add-gap rightly calls a twin): which the sample parameter carries moves with
+            # the data (GAP-1094).
+            twins = [t_[0] for t_ in c.execute(
+                "SELECT gap_id FROM gaps WHERE status LIKE 'OPEN%' AND parameter_id=? AND identity_code=? AND icf_code=? "
+                "AND needs_code=? AND jurisdiction IS NULL AND language IS NULL", (P_ENG, CELL_IDENT, ICF, A_NEED))]
+            shut = [cli("close-gap", "--gap-id", t_, "--status", "CLOSED-FIXED", "--resolution-kind", "reason",
+                        "--resolution-ref", "TASK-FIXTURE: T013-15 clears the subject it files", "--session", S)
+                    for t_ in twins]
             rr = gap_cli_(*subj_flags)
             record("T013-15", "...and once that cell is retired the same subject may be typed on a cell-less gap",
-                   rr.returncode == 0, (rr.stderr + rr.stdout)[-300:])
+                   all(x.returncode == 0 for x in shut) and rr.returncode == 0,
+                   "".join(x.stderr for x in shut)[-200:] + (rr.stderr + rr.stdout)[-300:])
             # A search for the engine gap must agree with the cell's subject (its subject comes from v_gap_subject).
             other_p = scalar("SELECT parameter_id FROM base_parameters WHERE status='active' AND parameter_id<>? "
                              "ORDER BY 1 LIMIT 1", P_ENG)
