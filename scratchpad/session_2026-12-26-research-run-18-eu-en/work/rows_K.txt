@@ -1,0 +1,640 @@
+@col 6 1 Grundlagen
+Q Farbkontraste ersetzen dabei|nicht unterscheidbar.
+S P8 qualitative § Farbkontraste ersetzen dabei keine Leuchtdichtekontraste (Helligkeitskontraste)
+R c § ca § self § - § su § nd
+C planning of contrasts in buildings open to the public; two colours of the same lightness, red and green for instance, cannot be told apart by lightness
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Colour contrasts do not replace luminance contrasts (lightness contrasts). For where two colours have the same luminance, as with the complementary colours green and red, they cannot be told apart by lightness.
+
+@ref5 7 1.1.4 Leuchtdichtekontrast (K)
+Q Die hellere der beiden|von mindestens 0,5 haben.
+S P79 qualitative § Die hellere der beiden kontrastgebenden Flächen muss einen Reflexionsgrad von mindestens 0,5 haben
+R c § ca § self § DIN 32975 § su § nd
+C the lighter of two surfaces that make a contrast, in signs, warnings and guidance alike; on a scale of 0 to 1
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E The lighter of the two surfaces that make the contrast must have a reflectance of at least 0.5.
+
+@flo 7 1.1.4 Leuchtdichtekontrast (K)
+Q Hinweis: Sämtliche Markierungen|Mindestkontrast von 0,4.
+S P8 qualitative § benötigen einen Mindestkontrast von 0,4
+R c § ca § self § DIN 32975 § su § nd
+C all markings on the floor, safety markings such as those on the edges of steps included; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Note: all markings on the floor, including safety markings such as those on the front edges of steps, need a minimum contrast of 0.4.
+
+@bw 26 3.4 Informationen
+Q Für Schwarz-Weiß-Darstellungen|anzustreben.
+S P8 qualitative § K ≥ 0,8
+R c § ca § self § DIN 32975 § su § nd
+C black on white or white on black, for lettering and symbols needed to use a building open to the public; to be aimed at; contrast K by Michelson's formula, on a scale of 0 to 1
+L BLIND b210 A-NOSIGHT § c § für sehbehinderte Menschen § The section is on information that people who see badly can read
+E For black-and-white presentations, K ≥ 0.8 is to be aimed at according to DIN 32975.
+
+@info 26 3.4 Informationen
+Q Informationen aus Schrift- und Bildzeichen|mit K ≥ 0,7.
+S P8 qualitative § K ≥ 0,7
+R c § ca § self § - § su § nd
+C lettering and symbols that people need to find their way in a building open to the public and use it; they must also be freely accessible; contrast K by Michelson's formula, on a scale of 0 to 1
+L BLIND b210 A-NOSIGHT § n § sehbehinderte Menschen
+E Information in lettering and symbols that is indispensable for getting about in and using public buildings must, to be usable without barriers, stand out in strong contrast from its surroundings, be freely accessible and be easy to read for people with low vision too. This is done by a high-contrast design with K ≥ 0.7.
+
+@fine 8 1.2.2 Größe und Struktureigenschaften
+Q Feine Objekte|Markierungen.
+S P8 qualitative § Feine Objekte, wie z. B. Schriften, müssen höhere Kontraste aufweisen als großflächige Informationen und Markierungen
+R c § ca § self § - § su § nd
+C contrast by the size of the thing to be seen
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Fine objects, such as lettering, must have higher contrasts than information and markings of large area.
+
+@lite 8 1.2.3 Beleuchtung
+Q Eine ausreichende, blendfreie|Kontrasten.
+S T195 qualitative § Eine ausreichende, blendfreie (natürliche oder künstliche) Beleuchtung ist darum entscheidend für die Wahrnehmung von Kontrasten
+R c § ca § self § - § su § nd
+C buildings open to the public; no level of light is given
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Sufficient, glare-free (natural or artificial) lighting is therefore decisive for perceiving contrasts.
+
+@indir 8 1.2.3 Beleuchtung
+Q Indirektes Licht|vorteilhaft.
+S T280 qualitative § Indirektes Licht oder großflächige Leuchten sind vorteilhaft
+R c § ca § self § - § su § nd
+C lighting by which contrasts are to be seen
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Indirect light or lamps of large area are advantageous.
+
+@dim 8 1.2.3 Beleuchtung
+Q Bei einem sehr tiefen|dadurch reduziert.
+S T511 qualitative § Die Wahrnehmung von Kontrasten wird dadurch reduziert
+R f § un § - § - § su § nd
+C very low level of light, where even light surfaces have a low luminance
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+H very_low_light § Die Wahrnehmung von Kontrasten wird dadurch reduziert § unnamed § unnamed
+E At a very low level of lighting even light surfaces have low luminances. The perception of contrasts is reduced by this.
+
+@refl 9 1.3.1 Reflexionen
+Q Laut DIN 18040-1|zu rechnen ist“.
+S T139 qualitative § sind reflektierende (glänzende) Oberflächen zu vermeiden
+R f § ca § REF-01040 § DIN 18040-1 § su § nd
+C buildings open to the public; section 5.3 of the standard as the brochure reports it, because considerable loss of contrast or glare is to be expected
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E According to DIN 18040-1 (Accessible building – planning principles – part 1: publicly accessible buildings), 5.3, reflecting (shiny) surfaces are to be avoided, because "considerable reductions of contrast or glare effects are to be expected".
+
+@rev 9 1.3.1 Reflexionen
+Q Bei reflektierenden Oberflächen kann|Kontrastumkehr eintritt.
+S T139 qualitative § dass eine Kontrastumkehr eintritt
+R f § un § - § - § su § nd
+C reflecting surfaces seen against the light
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+H reflecting_surfaces_against_the_light § dass eine Kontrastumkehr eintritt § unnamed § unnamed
+E With reflecting surfaces seen against the light, reflection can brighten them so strongly that the contrast is reversed.
+
+@mir 9 1.3.1 Reflexionen
+Q Spiegelungen und Reflexe|verursachen.
+S T139 qualitative § wichtige Informationen überlagern oder Täuschungen verursachen
+R f § un § - § - § su § nd
+C mirrorings, reflections and confusing shadows in buildings
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+H mirrorings_reflections_and_shadows § wichtige Informationen überlagern oder Täuschungen verursachen § unnamed § unnamed
+E Mirrorings and reflections, like confusing shadows, can cover important information or cause illusions.
+
+@steel 9 1.3.1 Reflexionen
+Q Flache Edelstahlelemente|nicht geeignet.
+S T381 qualitative § Flache Edelstahlelemente sind für Markierungen mit Sicherheitsfunktion (z. B. an Stufenvorderkanten) nicht geeignet
+R c § ca § self § - § su § nd
+C flat elements of reflecting stainless steel as markings for safety, on the edges of steps for example
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Flat stainless-steel elements are not suitable for markings with a safety function (e.g. on the front edges of steps).
+
+@tube 9 1.3.1 Reflexionen
+Q Edelstahlrohre, poliert|dunkle Seite aufweisen.
+S T134 qualitative § Edelstahlrohre, poliert oder gebürstet, sind für Elemente mit Orientierungsfunktion eingeschränkt möglich (z. B. Handläufe, Haltestangen)
+R c § ca § self § - § su § nd
+C handrails and holding bars of polished or brushed stainless-steel tube, to be used with limits
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Stainless-steel tubes, polished or brushed, are possible to a limited extent for elements with an orientation function (e.g. handrails, holding bars), since these elements act like convex mirrors and show a contrasting light side and dark side.
+
+@matt 9 1.3.1 Reflexionen
+Q Es ist zu beachten, dass Markierungen|Niveauwechseln.
+S T139 qualitative § mit möglichst matten, diffus reflektierenden Oberflächen ausgeführt
+R c § ca § self § - § su § nd
+C markings that warn: barriers, obstacles and places of danger, changes of level included
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E It is to be noted that markings with a warning function are made with surfaces that are as matt and diffusely reflecting as possible. This applies to the marking of barriers, obstacles and danger points, including changes of level.
+
+@pat 9 1.3.2 Störende Kontraste im Umfeld
+Q Die Wahrnehmung darf nicht durch kontrastreiche Muster|Fehlinterpretationen.
+S T153 qualitative § Die Wahrnehmung darf nicht durch kontrastreiche Muster oder Werbung gestört werden
+R c § ca § self § - § su § nd
+C around important information such as the marks on steps
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Perception must not be disturbed by high-contrast patterns or advertising; these lead to misinterpretations.
+
+@pat2 9 1.3.2 Störende Kontraste im Umfeld
+Q Die Wahrnehmung darf nicht durch kontrastreiche Muster|Fehlinterpretationen.
+S T153 qualitative § diese führen zu Fehlinterpretationen
+R f § un § - § - § su § nd
+C high-contrast patterns or advertising near important information such as the marks on steps
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+H patterns_and_advertising_near_markings § diese führen zu Fehlinterpretationen § unnamed § unnamed
+E Perception must not be disturbed by high-contrast patterns or advertising; these lead to misinterpretations.
+
+@shad 9 1.3.2 Störende Kontraste im Umfeld
+Q Auch starke Schlagschatten|stören.
+S T195 qualitative § Auch starke Schlagschatten können die Wahrnehmung stören
+R f § un § - § - § su § nd
+C strong cast shadows near important information such as the marks on steps
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+H strong_cast_shadows § können die Wahrnehmung stören § unnamed § unnamed
+E Strong cast shadows too can disturb perception.
+
+@main 16 2.2.1 Wartungswerte
+Q Die in den Normen aufgeführten|höher sein.
+S P8 qualitative § sind Wartungswerte, die dauerhaft erfüllt sein sollten
+R c § ca § self § - § su § nd
+C the least contrasts of the German standards, which hold for the whole life of a building; the contrast when new should be higher
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E The minimum contrast values given in the standards are maintenance values that should be met permanently. The contrast when new should therefore be higher in every case.
+
+@wet 9 1.3.4 Witterungseinflüsse
+Q Die Kontrastwerte sind aus diesen|zu bestimmen.
+S P8 qualitative § sowohl im trockenen als auch im nassen Zustand zu bestimmen
+R c § ca § self § - § su § nd
+C outdoors and in wet rooms; the least favourable combination is to be reckoned with
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E For these reasons the contrast values for uses outdoors or in wet areas are to be determined both in the dry and in the wet state.
+
+@only 10 1.4.2 Farbe und Helligkeitskontrast
+Q Sollen Informationen mit Farbe|Umfeld aufweisen.
+S T378 qualitative § müssen sie immer auch einen Helligkeitsunterschied zu ihrem Umfeld aufweisen
+R c § ca § self § - § su § nd
+C information set off by colour, so that people who confuse colours see it too
+L BLIND b210 A-NOSIGHT § c § Personen mit Farbenfehlsichtigkeit § The passage is on people with a colour vision deficiency and people whose sight is limited
+E If information is to be emphasised by colour, it must always also show a difference in lightness from its surroundings.
+
+@red 10 1.4.2 Farbe und Helligkeitskontrast
+Q Beispielsweise wird bei einer|kombiniert werden.
+S T378 qualitative § Rot darf daher nicht mit dunklen Farben kombiniert werden
+R c § ca § self § - § su § nd
+C choice of colours for information; red is seen as dark grey by people who confuse red and green
+L BLIND b210 A-NOSIGHT § n § Rot-Grün-Fehlsichtigkeit
+E With red-green colour deficiency, for example, the colour red is seen as dark grey. Red must therefore not be combined with dark colours.
+
+@spec 12 1.4.5 Farbwahl
+Q Werden farbige Markierungen|kombiniert werden
+S T378 qualitative § sollen helle Farben aus der Mitte des Spektrums (Gelb, Grün) mit dunklen Farben aus den beiden Randbereichen (Blau, Violett oder Rot) kombiniert werden
+R c § ca § self § - § su § nd
+C coloured markings
+L BLIND b210 A-NOSIGHT § c § sehbehinderten Personen § The section says that people who see badly may see colours very differently
+E Where coloured markings are applied, light colours from the middle of the spectrum (yellow, green) are to be combined with dark colours from the two outer ranges (blue, violet or red).
+
+@yel 13 1.5.1 Wiedererkennungswert
+Q Die Farbe Gelb ist zur|in diesem Bereich
+S T223 qualitative § Die Farbe Gelb ist zur barrierefreien Gestaltung besonders gut geeignet
+R c § ca § self § - § su § nd
+C markings in buildings; for its lightness and because the eye is most sensitive to it
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E The colour yellow is particularly well suited to accessible design, because of its lightness and the special colour sensitivity of the retina in this range
+
+@comp 13 1.5.1 Wiedererkennungswert
+Q Wenn eine helle kontrastgebende|Kontrast herstellen.
+S T450 qualitative § können dunkle Begleitstreifen den geforderten Kontrast herstellen
+R c § ca § self § - § su § nd
+C light marking on a light floor that does not reach the contrast needed
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E If a light contrasting surface (ρ > 0.5) does not reach the necessary contrast value against a light floor covering, dark accompanying strips can produce the required contrast.
+
+@reg 13 1.5.1 Wiedererkennungswert, Beispiel
+Q Die Nutzer haben sich|erzielt hätte.
+S T216 qualitative § für einen gelben Leitstreifen entschieden, obwohl weißes oder schwarzes Klebeband höhere Leuchtdichtekontraste erzielt hätte
+R f § participatory_finding § - § - § participatory_spatial § nd
+C corridors of an institute for blind people in Regensburg, glazed along one side; its users chose among several strips added later; how many people chose is not said
+L BLIND b210 A-NOSIGHT § c § Blindeninstitut § The people who chose use an institute for blind people
+E After evaluating various alternatives, the users decided on a yellow guide strip, although white or black adhesive tape would have achieved higher luminance contrasts.
+
+@regw 13 1.5.1 Wiedererkennungswert, Beispiel
+Q Zur besseren Orientierung in den|gewünscht.
+S T216 qualitative § wurde von den Nutzern das nachträgliche Auftragen eines visuell kontrastreichen Leitstreifens gewünscht
+R f § participatory_finding § - § - § participatory_spatial § nd
+C corridors of an institute for blind people in Regensburg, bright as day and glazed along one side
+L BLIND b210 A-NOSIGHT § c § Blindeninstitut § The people who asked for it use an institute for blind people
+E For better orientation in the corridor areas, the users asked for a visually high-contrast guide strip to be applied afterwards.
+
+@rel 13 1.5.1 Wiedererkennungswert
+Q Strukturhöhen taktil und visuell|die Erkennbarkeit.
+S T010 qualitative § unterstützen durch Schattenbildung die Erkennbarkeit
+R c § ca § self § - § su § nd
+C raised profile of safety or guiding lines that can be felt and seen
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E The raised structure of safety lines or guiding lines that can be recognised by touch and sight supports recognisability by forming shadows.
+
+@deco 13 1.5.1 Wiedererkennungswert
+Q Damit Markierungen eine Warnfunktion|unterscheidbar sein.
+S T153 qualitative § müssen sie von dekorativen Form- und Farbwechseln eindeutig unterscheidbar sein
+R c § ca § self § - § su § nd
+C markings that warn, on floors with decorative changes of shape and colour
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E For markings to fulfil a warning function, they must be clearly distinguishable from decorative changes of shape and colour.
+
+@lod 15 2.1.3 Weitere Anforderungen nach Norm
+Q Warnfunktionen im Bodenbereich|dunklem Grund ausgebildet werden.
+S T450 qualitative § Es hat sich als Vorteil erwiesen, wenn sie hell auf dunklem Grund ausgebildet werden
+R c § ca § self § - § su § nd
+C warnings on the floor, which should also be matt
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Warning functions in the floor area should be formed with matt, diffusely reflecting surfaces. It has proved an advantage if they are made light on a dark ground.
+
+@haz 16 2.1.3 Weitere Anforderungen nach Norm, Tabelle
+Q u. a. Glaswände|K ≥ 0,7
+S P8 qualitative § K ≥ 0,7
+R c § ca § self § DIN 32975 § su § nd
+C warning of all places of danger and obstacles, and what must be found in an emergency: glass walls beside ways, bollards, fire-fighting equipment, controls for emergencies, emergency calls; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Among others glass walls or walls with large glazed areas beside circulation areas, bollards, fire protection equipment, controls for emergencies, emergency call systems. 1st condition: K ≥ 0.7
+
+@tol 17 2.2.2 Planung mit Farbsystemen
+Q Deshalb sollte das o. g.|angewendet werden
+S P8 qualitative § immer mit einer einkalkulierten Fehlertoleranz von 0,1
+R c § un § - § Dietmar Böhringer: Barrierefreie Gestaltung von Kontrasten und Beschriftungen § su § nd
+C contrast K reckoned from the makers' light reflectance values and not measured; measurements at the Technical University of Dresden found that the two differ by up to 0.1 for traffic colours
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E The alternative procedure mentioned above should therefore always be used with an error tolerance of 0.1 allowed for
+
+@dead 23 3.1 Kennzeichnung von Treppen
+Q Treppen bergen ein hohes|(siehe Böhringer).
+S T198 qualitative § die hohe Zahl von Unfalltoten – höher als die vergleichbare Zahl der Opfer im Straßenverkehr
+R f § un § - § Böhringer § su § nd
+C stairs, in general; the brochure gives neither the number nor country or year
+L BLIND b210 A-STABLE § c § Menschen mit Sehbehinderung § The passage says that people who see badly depend above all on stairs they can see
+H stairs § Treppen bergen ein hohes Gefahrenpotenzial § unnamed § unnamed
+E Stairs hold a high potential for danger, as is impressively shown by the high number of accidental deaths – higher than the comparable number of victims in road traffic (see Böhringer).
+
+@st4 23 3.1 Kennzeichnung von Treppen
+Q Die Erkennbarkeit ist nach Norm|Umfeld abheben.
+S P8 qualitative § K ≥ 0,4
+R c § ca § self § DIN 18040-1 § su § nd
+C handrails and the edge marks of steps against what is around them, in buildings open to the public; contrast K by Michelson's formula, on a scale of 0 to 1
+L BLIND b210 A-NOSIGHT § n § Menschen mit Sehbehinderung
+E According to the standard, recognisability is given if the handrails, and the steps by means of step edge markings, stand out from their surroundings in visual contrast (K ≥ 0.4).
+
+@stW 23 3.1 Kennzeichnung von Treppen
+Q Forschungsergebnisse haben gezeigt|Stufenvorderkante
+S T381 qualitative § reichen über die ganze Stufenbreite beginnen jeweils an der Stufenvorderkante
+R c § un § - § - § su § nd
+C safety marks on steps that people who see badly recognise best; the brochure names no study for it
+L BLIND b210 A-NOSIGHT § n § sehbehinderte Menschen
+E Research results have shown that, for people with low vision, safety markings on steps with the following features are the easiest to recognise: they run across the whole width of the step; they each begin at the front edge of the step
+
+@stT 23 3.1 Kennzeichnung von Treppen
+Q Breite des Streifens an der Trittstufe|5 cm
+S P52 range § 4 to 5 § cm § between § 4 bis 5
+R c § un § - § - § su § nd
+C strip on the tread, from the front edge of the step, that people who see badly recognise best; the brochure speaks of research results and names no study
+L BLIND b210 A-NOSIGHT § n § sehbehinderte Menschen
+E Width of the strip on the tread: 4 to 5 cm
+
+@stR 23 3.1 Kennzeichnung von Treppen
+Q Breite des Streifens beträgt an der Setzstufe|2 cm
+S P52 range § 1 to 2 § cm § between § 1 bis vorzugsweise 2
+R c § un § - § - § su § nd
+C strip on the riser, 2 cm being preferred, that people who see badly recognise best; the brochure speaks of research results and names no study
+L BLIND b210 A-NOSIGHT § n § sehbehinderte Menschen
+E Width of the strip on the riser: 1 to preferably 2 cm
+
+@stL 23 3.1 Kennzeichnung von Treppen
+Q visueller Kontrast (0,4)|Podesten
+S P8 qualitative § visueller Kontrast (0,4) zu den anschließenden Podesten
+R c § un § - § - § su § nd
+C marks on steps against the landings beside them; the brochure speaks of research results and names no study; contrast by Michelson's formula, on a scale of 0 to 1
+L BLIND b210 A-NOSIGHT § n § sehbehinderte Menschen
+E visual contrast (0.4) to the adjoining landings
+
+@stG 23 3.1 Kennzeichnung von Treppen
+Q Bei gewendelten Treppen|Stufe nötig.
+S T381 qualitative § Bei gewendelten Treppen bzw. Stufen mit unterschiedlich tiefen Trittstufen ist eine Markierung jeder Stufe nötig
+R c § un § - § - § su § nd
+C winding stairs, and stairs whose treads differ in depth
+L BLIND b210 A-NOSIGHT § n § sehbehinderte Menschen
+E On winding stairs, or steps with treads of differing depth, every step needs to be marked.
+
+@stP 23 3.1 Kennzeichnung von Treppen
+Q Stufenbelag vorzugsweise|Musterung
+S T153 qualitative § Stufenbelag vorzugsweise einfarbig, ohne irritierende Musterung
+R c § un § - § - § su § nd
+C covering of steps
+L BLIND b210 A-NOSIGHT § n § sehbehinderte Menschen
+E Step covering preferably of one colour, without confusing patterning
+
+@stD 23 3.1 Kennzeichnung von Treppen
+Q „Bei bis zu drei Einzelstufen|versehen werden.“
+S T381 qualitative § muss jede Stufe mit einer Markierung versehen werden
+R f § ca § REF-01040 § DIN 18040-1 § su § nd
+C flights of up to three steps and stairs that begin or end freely in a room: every step; in stairwells the first and last step must be marked, preferably all; section 4.3.6.4 of the standard as the brochure quotes it
+L BLIND b210 A-NOSIGHT § c § Menschen mit Sehbehinderung § The section is on people who see badly on stairs
+E "With up to three single steps, and with stairs that begin or end freely in a room, every step must be given a marking. In stairwells the first and last step, preferably all steps, must be given a marking."
+
+@fake 23 3.1 Kennzeichnung von Treppen
+Q Scheinstufen, die sich|zu vermeiden.
+S T153 qualitative § Scheinstufen, die sich durch Schattenbildung oder Belagsgestaltung ergeben können, sind zu vermeiden
+R c § ca § self § - § su § nd
+C floors on which shadow or the pattern of the covering looks like a step
+L BLIND b210 A-NOSIGHT § c § Menschen mit Sehbehinderung § The section is on people who see badly on stairs
+E Apparent steps, which can arise from shadows or from the design of the covering, are to be avoided.
+
+@und 23 3.1 Kennzeichnung von Treppen
+Q Frei im Raum stehende|zu verhindern.
+S T547 qualitative § ist durch geeignete Maßnahmen wie z. B. durch Abschrankungen, Bepflanzungen oder Möblierung ein Unterlaufen komplett zu verhindern
+R c § ca § self § - § su § nd
+C stairs that stand free in a room and under which people can walk; marking the underside for the eye alone does not serve blind people
+L BLIND b210 A-NOSIGHT § n § blinden Personen
+E Stairs that stand free in a room and can be walked under are a particular hazard. But since a purely visual marking of the underside of the flight cannot be perceived by blind people, walking underneath is to be prevented completely by suitable measures, e.g. barriers, planting or furniture.
+
+@undh 23 3.1 Kennzeichnung von Treppen
+Q Frei im Raum stehende|Gefährdung dar.
+S T547 qualitative § Frei im Raum stehende und unterlaufbare Treppen stellen eine besondere Gefährdung dar
+R f § un § - § - § su § nd
+C stairs that stand free in a room and under which people can walk
+L BLIND b210 A-NOSIGHT § c § blinden Personen § The next sentence is on blind people under such stairs
+H stairs_one_can_walk_under § stellen eine besondere Gefährdung dar § unnamed § unnamed
+E Stairs that stand free in a room and can be walked under are a particular hazard.
+
+@stLi 24 3.1 Kennzeichnung von Treppen
+Q konturierende Beleuchtung der Treppen|gerichteter Beleuchtung
+S T511 qualitative § konturierende Beleuchtung der Treppen mit heller Betonung der An- und Austritte
+R c § ca § self § - § su § nd
+C stairs; a further measure beside the marks on the steps, with light set into the handrails and turned down
+L BLIND b210 A-NOSIGHT § c § Menschen mit Sehbehinderung § The section is on people who see badly on stairs
+E lighting that brings out the outline of the stairs, with bright emphasis on the first and last step; handrails with integrated lighting directed downwards
+
+@mon 24 3.1 Kennzeichnung von Treppen
+Q Das bedeutet, dass auch die|einbezogen werden müssen.
+S T539 qualitative § dass auch die in den örtlichen/regionalen Blinden- und Sehbehindertenorganisationen fachlich mit dem Thema Barrierefreiheit betrauten Personen einbezogen werden müssen
+R c § ca § self § - § su § nd
+C marks added later to the steps of a protected monument
+L BLIND b210 A-NOSIGHT § n § Blinden- und Sehbehindertenorganisationen
+E This means that the people who deal professionally with accessibility in the local/regional organisations of blind and partially sighted people must be involved too.
+
+@glh 24 3.2 Markierung von Glasflächen
+Q Insbesondere Glastüren in Fluren|der Tür weitergeht.
+S T253 qualitative § Insbesondere Glastüren in Fluren stellen eine Gefahrenquelle dar
+R f § un § - § - § su § nd
+C glass doors in corridors, behind which the way is seen to go on
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+H glass_doors_in_corridors § stellen eine Gefahrenquelle dar § unnamed § unnamed
+E Glass doors in corridors in particular are a source of danger, because the route on which one is moving visibly continues behind the door.
+
+@glm 24 3.2 Markierung von Glasflächen
+Q Markierungen müssen deshalb jeweils|werden kann.
+S T253 qualitative § Markierungen müssen deshalb jeweils helle und dunkle Anteile enthalten (Wechselkontrast)
+R c § ca § self § - § su § nd
+C glass doors, glass walls and large glazed walls beside the ways inside a building, whose background and light change
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Markings must therefore each contain light and dark parts (alternating contrast), since the effect of changing light conditions can as a rule hardly be influenced.
+
+@glk 24 3.2 Markierung von Glasflächen
+Q Diese müssen visuell stark|K ≥ 0,7.
+S P8 qualitative § K ≥ 0,7
+R c § ca § self § - § su § nd
+C safety marks across the whole width of all-glass doors and doors with large glazed areas; contrast K by Michelson's formula, on a scale of 0 to 1
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E These must be in strong visual contrast, with K ≥ 0.7.
+
+@glk1 24 3.2 Markierung von Glasflächen
+Q Die Norm fordert diese|(„Augenhöhe“)
+S P38 range § 40 to 70 § cm § between § 40 cm bis 70 cm
+R f § ca § REF-01040 § DIN 18040-1 § su § nd
+C the lower of two bands of opaque marks on all-glass doors and doors with large glazed areas, at the height of the knee; the upper band is at 120 to 160 cm and both are required; the standard as the brochure reports it
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E The standard requires these non-transparent markings both at a height of 40 cm to 70 cm ("knee height") and of 120 cm to 160 cm ("eye height")
+
+@glk2 24 3.2 Markierung von Glasflächen
+Q Die Norm fordert diese|(„Augenhöhe“)
+S P38 range § 120 to 160 § cm § between § 120 cm bis 160 cm
+R f § ca § REF-01040 § DIN 18040-1 § su § nd
+C the upper of two bands of opaque marks on all-glass doors and doors with large glazed areas, at the height of the eyes; the lower band is at 40 to 70 cm and both are required; the standard as the brochure reports it
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E The standard requires these non-transparent markings both at a height of 40 cm to 70 cm ("knee height") and of 120 cm to 160 cm ("eye height")
+
+@gl8 24 3.2 Markierung von Glasflächen
+Q sie sollten mindestens 8 cm|ausgeführt werden.
+S P37 numerical § 8 § cm § >=
+R c § ca § self § DIN 18040-1 § su § nd
+C height of the strip of marks on all-glass doors and doors with large glazed areas; recommended
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E they should be made at least 8 cm high, in the form of a strip.
+
+@gl50 24 3.2 Markierung von Glasflächen
+Q Der Flächenanteil|50 % betragen.
+S T253 qualitative § Der Flächenanteil der Elemente in diesem Streifen sollte mindestens 50 % betragen
+R c § ca § self § DIN 18040-1 § su § nd
+C strip of marks on all-glass doors and doors with large glazed areas; recommended
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E The share of the area taken by the elements in this strip should be at least 50 %.
+
+@glo 24 3.2 Markierung von Glasflächen
+Q Das kann auch auf andere|Ausstattungen.
+S T253 qualitative § durch dauerhaft vorhandene Bepflanzung, deutlich erkennbare Absperrungen oder Ausstattungen
+R c § ca § self § - § su § nd
+C glass walls and doors made recognisable in a way other than the one the standard lays down
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E This can also be done in a way other than that laid down in the standard, e.g. by permanent planting, clearly recognisable barriers or fittings.
+
+@ent 24 3.2 Markierung von Glasflächen
+Q Der Zugangs- und Eingangsbereich|Beleuchtung.
+S T469 qualitative § durch eine visuell kontrastreiche Gestaltung und eine entsprechende Beleuchtung
+R c § ca § self § - § su § nd
+C approach and entrance of buildings open to the public, which must be easy to find
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E The approach and entrance area of publicly accessible buildings must be easy to find. This is achieved by a design with strong visual contrast and suitable lighting.
+
+@glt 25 3.2 Markierung von Glasflächen
+Q Halbtransparente Markierungen|ungeeignet.
+S T253 qualitative § Halbtransparente Markierungen (geätzt, Siebdruck, Punktfolien) sind ungeeignet
+R c § ca § self § - § su § nd
+C marks on glass that are etched, screen-printed or of dotted film
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Semi-transparent markings (etched, screen-printed, dotted films) are unsuitable.
+
+@gls 25 3.2 Markierung von Glasflächen
+Q Bei Schiebetüren sind vertikale|erkennbar machen.
+S T253 qualitative § Bei Schiebetüren sind vertikale Markierungselemente besonders geeignet, da sie die Bewegung der Tür erkennbar machen
+R c § ca § self § - § su § nd
+C sliding doors of glass
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E On sliding doors, vertical marking elements are particularly suitable, since they make the movement of the door recognisable.
+
+@glf 25 3.2 Markierung von Glasflächen
+Q Das Schutzziel (Warnfunktion)|eingeengte Gesichtsfeld.
+S T253 qualitative § wenn in Augen- und Kniehöhe starke visuelle Wechselkontraste deutlich erkennbar sind, auch für das eingeengte Gesichtsfeld
+R c § ca § self § - § su § nd
+C glass doors and walls; the aim is a warning, which pictograms and logos may also give if they meet the requirements
+L BLIND b210 A-NOSIGHT § n § das eingeengte Gesichtsfeld
+E The protective aim (warning function) is met if strong visual alternating contrasts can be clearly recognised at eye height and knee height, for a narrowed field of vision too.
+
+@gui 25 3.3 Bauliche Wegeführung und Orientierung
+Q In komplexen Anlagen|nutzbar zu gestalten.
+S T010 qualitative § kann ein durchgängiges taktil-visuelles Leitsystem (geschlossene Wegekette) erforderlich sein
+R c § ca § self § - § su § nd
+C complex buildings and wide halls
+L BLIND b210 A-NOSIGHT § c § taktil-visuelles Leitsystem § A guiding system for touch and sight serves blind people and people who see badly
+E In complex facilities and in spacious halls a continuous tactile-visual guidance system (closed chain of routes) may be necessary in order to make particular routes usable.
+
+@gfr 25 3.3 Bauliche Wegeführung und Orientierung
+Q Diese Leitlinien sind frei|zu kennzeichnen
+S T237 qualitative § Diese Leitlinien sind frei von Einbauten zu halten
+R c § ca § self § - § su § nd
+C guiding lines in complex buildings and wide halls; obstacles that cannot be avoided, such as columns and glass doors, are to be marked clearly
+L BLIND b210 A-NOSIGHT § c § Leitlinien § A guiding system for touch and sight serves blind people and people who see badly
+E These guiding lines are to be kept free of built-in elements. Obstacles that cannot be avoided, such as columns and glass doors, are to be marked clearly
+
+@wall 25 3.3 Bauliche Wegeführung und Orientierung
+Q Die Längsleitung in Fluren|beträgt hier 0,4.
+S P8 qualitative § Der einzuhaltende Kontrastwert beträgt hier 0,4
+R c § ca § self § - § su § nd
+C walls against the floor covering in corridors and other ways on one level, by skirting boards or dark strips at the edge where the surfaces are light; contrast by Michelson's formula, on a scale of 0 to 1
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Guidance along corridors and horizontal circulation areas is helped by a clear demarcation of the walls from the floor coverings. With light surfaces this can also be done by visually contrasting skirting boards or dark edge strips. The contrast value to be observed here is 0.4.
+
+@fur 25 3.3 Bauliche Wegeführung und Orientierung
+Q deutlich erkennbare Bauelemente|Sitzmöbel
+S T466 qualitative § deutlich erkennbare Bauelemente und Ausstattungen wie Türen, Geländer, Schränke oder Sitzmöbel
+R c § ca § self § - § su § nd
+C buildings open to the public
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E clearly recognisable building elements and fittings such as doors, railings, cupboards or seating
+
+@plan 25 3.3 Bauliche Wegeführung und Orientierung
+Q Klar strukturierte, rechtwinklige|im Raum.
+S T232 qualitative § Klar strukturierte, rechtwinklige Grundrisse erleichtern die Orientierung im Raum
+R c § ca § self § - § su § nd
+C layout of buildings open to the public
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Clearly structured, right-angled floor plans make orientation in space easier.
+
+@same 25 3.3 Bauliche Wegeführung und Orientierung
+Q Informationen und Beschilderungen zur|Anordnung im Gebäude.
+S T218 qualitative § so anzubringen, dass sie ohne langes Suchen gefunden werden können
+R c § ca § self § - § su § nd
+C lettering of floors, rooms and lifts, lift buttons and light switches; arranged in one way throughout the building
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Information and signs on the route, e.g. the lettering of floors, rooms and lifts, are, like lift buttons and light switches, to be placed so that they can be found without long searching. What matters is a continuous, uniform arrangement in the building.
+
+@door 26 3.3 Bauliche Wegeführung und Orientierung
+Q Das Auffinden und Erkennen|K ≥ 0,4
+S P8 qualitative § K ≥ 0,4
+R c § ca § self § - § su § nd
+C door and its controls: frame against wall, leaf against frame, handle against leaf, button of an automatic door against wall; contrast K by Michelson's formula, on a scale of 0 to 1
+L BLIND b210 A-NOSIGHT § n § sehbehinderte Menschen
+E Finding and recognising doors and their function is made possible for people with low vision by a high-contrast design of the door and its controls with K ≥ 0.4
+
+@dfr 26 3.3 Bauliche Wegeführung und Orientierung
+Q Bei verbauten Türen im Bestand|hinterlegt werden.
+S T465 qualitative § durch farbige Umrahmungen auf der Wand
+R c § ca § self § - § su § nd
+C doors of existing buildings; dark stickers or paint behind stainless-steel handles on a white leaf
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The passage is on how people who see badly find doors
+E With doors already built into existing buildings, the recognisability of the door frames can be achieved by coloured surrounds on the wall. The handle sets of stainless steel on a white door leaf that are usual in practice can be backed with dark stickers or coats of paint.
+
+@thr 26 3.3 Bauliche Wegeführung und Orientierung
+Q Eventuell vorhandene Schwellen|zu markieren.
+S T450 qualitative § Eventuell vorhandene Schwellen sind zum Bodenbelag kontrastreich zu markieren
+R c § ca § self § - § su § nd
+C door sills, where there are any
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The passage is on how people who see badly find doors
+E Any thresholds that are present are to be marked in strong contrast to the floor covering.
+
+@gla 26 3.4 Informationen
+Q Beeinträchtigungen durch Blendung|(beispielsweise entspiegeltes Glas).
+S T139 qualitative § durch die Wahl geeigneter Materialeigenschaften und matte Oberflächen (beispielsweise entspiegeltes Glas)
+R c § ca § self § - § su § nd
+C lettering and symbols in buildings, against glare, mirroring and shadow
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The section is on information that people who see badly can read
+E Impairments by glare, mirroring and the forming of shadows are to be avoided, e.g. by the choice of suitable material properties and matt surfaces (for example anti-reflective glass).
+
+@big 26 3.4 Informationen
+Q Bei niedrigeren Beleuchtungsstärken|größer sein
+S P15 qualitative § Bei niedrigeren Beleuchtungsstärken z. B. im Außenraum muss die Schrift größer sein
+R c § ca § self § - § su § nd
+C lettering in light of less than about 100 lux, outdoors for example
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The section is on information that people who see badly can read
+E At lower illuminances, e.g. outdoors, the lettering must be larger
+
+@far 26 3.4 Informationen
+Q Beschriftungen, die als|lesbar sein.
+S P15 qualitative § müssen aus einer angemessenen Entfernung gut lesbar sein
+R c § ca § self § - § su § nd
+C lettering that helps people find their way; the distance is not given
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The section is on information that people who see badly can read
+E Lettering that serves as an aid to orientation must be easy to read from an appropriate distance.
+
+@sans 27 3.4 Informationen
+Q Für Texte, die der Orientierung|zulässig.
+S T225 qualitative § sind keine Serifenschriften zulässig
+R c § ca § self § - § su § nd
+C texts that help people find their way
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The section is on information that people who see badly can read
+E For texts that serve orientation, no serif typefaces are permitted.
+
+@face 27 3.4 Informationen
+Q Verwendung gut lesbarer|Frutiger 1450.
+S T500 qualitative § Diese sind z. B. Verdana, Calibri und Neue Frutiger 1450
+R c § ca § self § DIN 1450 § su § nd
+C lettering in buildings: a sans-serif roman of group 6 of DIN 16518
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The section is on information that people who see badly can read
+E Use of easily legible typefaces according to DIN 1450 (sans-serif linear roman with a Renaissance character, DIN 16518, group 6). These are, for example, Verdana, Calibri and Neue Frutiger 1450.
+
+@case 27 3.4 Informationen
+Q Verwendung von Groß-klein-Schreibweise|nach DIN 32986)
+S T500 qualitative § Verwendung von Groß-klein-Schreibweise
+R c § ca § self § - § su § nd
+C lettering in buildings, except raised lettering by DIN 32986
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The section is on information that people who see badly can read
+E Use of upper and lower case (with the exception of raised profile lettering according to DIN 32986)
+
+@ital 27 3.4 Informationen
+Q keine Kursivdarstellung|keine Kursivdarstellung
+S T500 qualitative § keine Kursivdarstellung
+R c § ca § self § - § su § nd
+C lettering in buildings
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The section is on information that people who see badly can read
+E no italics
+
+@sym 27 3.4 Informationen
+Q Als Bildzeichen sind grafische|unterscheiden müssen.
+S T019 qualitative § grafische Symbole mit hohem Wiedererkennungswert zu verwenden, die sich deutlich voneinander unterscheiden müssen
+R c § ca § self § - § su § nd
+C pictograms in buildings
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The section is on information that people who see badly can read
+E Graphic symbols with high recognition value are to be used as pictograms, and they must differ clearly from one another.
+
+@more 28 3.4 Informationen
+Q Je höher der Leuchtdichtekontrast|Erkennbarkeit.
+S P8 qualitative § Je höher der Leuchtdichtekontrast, desto besser ist die Erkennbarkeit
+R c § ca § self § - § su § nd
+C information in buildings, the controls of machines, door openers, toilets and lifts included
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The section is on information that people who see badly can read
+E The higher the luminance contrast, the better the recognisability.
+
+@lift5 28 3.4 Informationen
+Q Der Mindestreflexionsgrad der helleren|einzuhalten.
+S P79 qualitative § Der Mindestreflexionsgrad der helleren Fläche von 0,5
+R c § ca § self § - § su § nd
+C lifts: the active part of the button and the cover plate of the control panel; on a scale of 0 to 1
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The section is on information that people who see badly can read
+E In lifts, the minimum reflectance of 0.5 of the lighter surface is to be observed both for the recognisability of the active part of the button and for that of the cover plate of the control panel.
+
+@wob 28 3.4 Informationen
+Q Weiße Schrift auf schwarzem|Helligkeitskontrast.
+S T378 qualitative § Weiße Schrift auf schwarzem Grund ergibt auch bei ungünstigen Belichtungs- und Beleuchtungsverhältnissen einen optimalen Helligkeitskontrast
+R c § ca § self § - § su § nd
+C lettering, small lettering above all, in poor light too
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The section is on information that people who see badly can read
+E White lettering on a black ground gives an optimal lightness contrast even in unfavourable daylight and artificial lighting conditions.
+
+@neg 28 3.4 Informationen, Negativbeispiel
+Q Die Chromstahlplatte erscheint|schwarze Beschriftung.
+S T378 qualitative § Die Chromstahlplatte erscheint zu dunkel als Hintergrund für die schwarze Beschriftung
+R f § measurement_primary § - § - § instrumented_physical_measurement § nd
+C one keypad with black lettering on a plate of chromium steel, measured at a luminance of 2 cd/m²; it throws the light down and not to the reader
+L BLIND b210 A-NOSIGHT § c § sehbehinderte Menschen § The section is on information that people who see badly can read
+H Mindestreflexionsgrad von 0,5 § auch weil der Mindestreflexionsgrad von 0,5 der helleren Fläche nicht erfüllt ist § standard § named
+E The chromium-steel plate appears too dark as a background for the black lettering.

@@ -1,0 +1,280 @@
+{
+"am403": {
+"extraction_id": 403,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am404": {
+"extraction_id": 404,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am405": {
+"extraction_id": 405,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am406": {
+"extraction_id": 406,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"ec405": {
+"extraction_id": 405,
+"field": "echo_of",
+"old": null,
+"new": "DIN 32975",
+"changed": true,
+"dry_run": false
+},
+"ec406": {
+"extraction_id": 406,
+"field": "echo_of",
+"old": null,
+"new": "DIN 32975",
+"changed": true,
+"dry_run": false
+},
+"co1": {
+"relation_id": 775,
+"from_extraction_id": 5694,
+"relation": "condition_on",
+"dry_run": false
+},
+"co2": {
+"relation_id": 776,
+"from_extraction_id": 5695,
+"relation": "condition_on",
+"dry_run": false
+},
+"ls REF-01229 accessible-circulation-geometry": {
+"ref_id": "REF-01229",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "EU-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Widths of walkways and doors, turning spaces, headroom, lifts, room beside a car.",
+"dry_run": false
+},
+"ls REF-01229 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01229",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "EU-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Gradient of ramps by height, steps, handrails, small differences of level.",
+"dry_run": false
+},
+"ls REF-01229 reach-range-and-accessible-controls": {
+"ref_id": "REF-01229",
+"slug": "reach-range-and-accessible-controls",
+"local_ref_id": "EU-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Heights at which things are worked and taken hold of, and the space beside a corner.",
+"dry_run": false
+},
+"ls REF-01229 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01229",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "EU-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Space to move over to a toilet and to turn in a cubicle.",
+"dry_run": false
+},
+"ls REF-01230 assistive-listening-systems": {
+"ref_id": "REF-01230",
+"slug": "assistive-listening-systems",
+"local_ref_id": "EU-302",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Where a listening system is wanted, and why the federation prefers the loop.",
+"dry_run": false
+},
+"ls REF-01230 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01230",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "EU-302",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What EN 17210 asks for people who hear badly, as their federation reports it.",
+"dry_run": false
+},
+"ls REF-01069 visual-impairment-built-environment": {
+"ref_id": "REF-01069",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "DE-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Contrast, glare, stairs, glass, doors, ways and lettering for people who see badly.",
+"dry_run": false
+},
+"lm REF-01229": {
+"ref_id": "REF-01229",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "EU-301",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "The one European set of measures found that is free to read; a concept of experts of 1996, not a law.",
+"dry_run": false
+},
+"lm REF-01230": {
+"ref_id": "REF-01230",
+"slug": "acoustics-speech-intelligibility-disability",
+"local_ref_id": "EU-302",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "What the European standard on the built environment asks for acoustics, listening systems and alarms, by the federation of hard-of-hearing people.",
+"dry_run": false
+},
+"c726": {
+"candidate_id": 726,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "residential-dar-provisions-priority-register"
+},
+"c727": {
+"candidate_id": 727,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "residential-dar-provisions-priority-register"
+},
+"c721": {
+"candidate_id": 721,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "intellectual-disability-built-environment-design"
+},
+"n1": {
+"candidate_id": "795",
+"dry_run": false
+},
+"n2": {
+"candidate_id": "796",
+"dry_run": false
+},
+"n3": {
+"candidate_id": "797",
+"dry_run": false
+},
+"n4": {
+"candidate_id": "798",
+"dry_run": false
+},
+"n5": {
+"candidate_id": "799",
+"dry_run": false
+},
+"n6": {
+"candidate_id": "800",
+"dry_run": false
+},
+"n7": {
+"candidate_id": "801",
+"dry_run": false
+},
+"n8": {
+"candidate_id": "802",
+"dry_run": false
+},
+"n9": {
+"candidate_id": "803",
+"dry_run": false
+},
+"n10": {
+"candidate_id": "804",
+"dry_run": false
+},
+"n11": {
+"candidate_id": "805",
+"dry_run": false
+},
+"n12": {
+"candidate_id": "806",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01231",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01232",
+"dry_run": false
+},
+"mKb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mKf": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"mFb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mFf": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0074",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0075",
+"dry_run": false
+},
+"con3": {
+"con_id": "CON-0076",
+"dry_run": false
+},
+"con4": {
+"con_id": "CON-0077",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1038",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-1039",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1040",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1041",
+"dry_run": false
+},
+"g6": {
+"gap_id": "GAP-1042",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-1043",
+"dry_run": false
+}
+}

@@ -1,0 +1,90 @@
+@iec 0 Assistive listening
+Q As Induction loops is the only technology|best solution.
+S T006 qualitative § often recommended as the best solution
+R c § ca § self § - § su § nd
+C choice among wire, induction loop, infrared, radio and Wi-Fi for assistive listening; because it has a worldwide standard for its installation (IEC 60118-4) and reaches hearing aids with a telecoil directly
+L DEAF b230 A-AT § n § hearing aids
+
+@tech 0 Assistive listening
+Q The standard says that which technology|the conditions.
+S T399 qualitative § which technology to use depends on the type of application and the conditions
+R f § ca § - § EN 17210:2021 § su § nd
+C choice among a direct wire, induction loop, infrared, radio and Wi-Fi for assistive listening, as the federation reports the standard
+L DEAF b230 A-NOSOUND § c § Hard of Hearing § The page is on hearing access for people who are hard of hearing
+
+@als 0 Assistive listening
+Q The Standard lists examples for locations|door entry systems.
+S T399 qualitative § meeting rooms, lecture halls, classrooms, performances halls, spectator venues for sport or films, reception counters, service desks, courts, museums, religious buildings, lifts, PA systems, payphones, HAC phones and door entry systems
+R f § ca § - § EN 17210:2021 § su § nd
+C places where the standard would have listening systems installed, given as examples, as the federation reports it
+L DEAF b230 A-NOSOUND § c § Hard of Hearing § The page is on hearing access for people who are hard of hearing
+
+@sign 0 Assistive listening
+Q Signage showing the presence|important.
+S T516 qualitative § Signage showing the presence of ALS is important
+R c § ca § self § - § su § nd
+C places with an assistive listening system
+L DEAF b230 A-AT § c § Hard of Hearing § The page is on hearing access for people who are hard of hearing
+
+@sti 0 Acoustics
+Q On acoustics the EN 17210 underlines|(STI).
+S T050 qualitative § environments should allow information with a high speech transmission index (STI)
+R f § ca § - § EN 17210:2021 § su § nd
+C buildings under the standard; no value of the index is given; as the federation reports it
+L DEAF b230 A-NOSOUND § c § Hard of Hearing § The page is on hearing access for people who are hard of hearing
+
+@abs 0 Acoustics
+Q Where the acoustic environment is regarded|all building users.
+S T049 qualitative § sound absorption, suitable lighting, color and visual contrast should be provided in order to benefit all building users
+R f § ca § - § EN 17210:2021 § su § nd
+C rooms where the acoustic environment is regarded as particularly important; as the federation reports the standard
+L DEAF b230 A-NOSOUND § c § Hard of Hearing § The page is on hearing access for people who are hard of hearing
+
+@emi 0 Acoustics
+Q The functionality of the acoustic|such as ALS.
+S T398 qualitative § The functionality of the acoustic and electromagnetic environment shall also support the use of assistive devices
+R f § ca § - § EN 17210:2021 § su § nd
+C buildings under the standard; as the federation reports it
+L DEAF b230 A-AT § c § Hard of Hearing § The page is on hearing access for people who are hard of hearing
+
+@alarm 0 Alarm equipment
+Q Visual alarms shall be provided|noisy environments.
+S T013 qualitative § Visual alarms shall be provided in all public premises that are equipped with sound alarms
+R f § ca § - § EN 17210:2021 § su § nd
+C public premises with sound alarms; also in washrooms and other places where people are alone, and in noisy places; as the federation reports the standard
+L DEAF b230 A-NOSOUND § c § Hard of Hearing § The page is on hearing access for people who are hard of hearing
+
+@two 0 Alarm equipment
+Q That means that clearly visible light|noisy environments.
+S T128 qualitative § according to the principle of multiple sense
+R f § ca § - § EN 17210:2021 § su § nd
+C alarms in public premises with sound alarms, washrooms, places where people are alone and noisy places; as the federation reports the standard
+L DEAF b230 A-NOSOUND § c § Hard of Hearing § The page is on hearing access for people who are hard of hearing
+
+@hotel 0 Alarm equipment
+Q For hotels the standard says|fire alarm system.
+S T026 qualitative § vibrating/flashing alarm clock, vibration pads, etc. that shall be compatible with the telephone and fire alarm system
+R f § ca § - § EN 17210:2021 § su § nd
+C hotels, which are to provide such devices for guests who are hard of hearing; as the federation reports the standard
+L DEAF b230 A-NOSOUND § n § Hard of Hearing persons
+
+@lip 0 Other useful requirements
+Q When it comes to lightning|sign language users.
+S T302 qualitative § good artificial lighting is important for lip reading and also for sign language users
+R f § ca § - § EN 17210:2021 § su § nd
+C buildings under the standard; no level of light is given; as the federation reports it
+L DEAF b230 A-NOSOUND § n § persons who are Hard of Hearing
+
+@intercom 0 Other useful requirements
+Q Where speech communication is needed|multiple-sense principle.
+S T128 qualitative § alternative access modes shall be provided following the multiple-sense principle
+R f § ca § - § EN 17210:2021 § su § nd
+C wherever speech is needed, an intercom for example; as the federation reports the standard
+L DEAF b230 A-NOSPEECH § c § Hard of Hearing § The page is on hearing access for people who are hard of hearing
+
+@staff 0 Other useful requirements
+Q A helpful annex points out|listening systems.
+S T399 qualitative § giving staff relevant education on the handling of assistive listening systems
+R f § ca § - § EN 17210:2021 § su § nd
+C management and maintenance of a building, in an annex of the standard; as the federation reports it
+L DEAF b230 A-AT § c § Hard of Hearing § The page is on hearing access for people who are hard of hearing
