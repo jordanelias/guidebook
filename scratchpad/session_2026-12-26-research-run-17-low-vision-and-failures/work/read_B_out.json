@@ -1,0 +1,457 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-17-low-vision-and-failures/work/read_B.json",
+ "rows": [
+  {
+   "id": 5420,
+   "ok": true
+  },
+  {
+   "id": 5421,
+   "ok": true
+  },
+  {
+   "id": 5422,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The row cites the same passage as 5421, in a book written for people with sight loss, but links only walking groups; 5421 links the sight groups for the same threshold.",
+     "correct": "add BLIND, b210, A-NOSIGHT (context), as on 5421"
+    }
+   ]
+  },
+  {
+   "id": 5423,
+   "ok": true
+  },
+  {
+   "id": 5424,
+   "ok": true
+  },
+  {
+   "id": 5425,
+   "ok": true
+  },
+  {
+   "id": 5426,
+   "ok": true
+  },
+  {
+   "id": 5427,
+   "ok": true
+  },
+  {
+   "id": 5428,
+   "ok": true
+  },
+  {
+   "id": 5429,
+   "ok": true
+  },
+  {
+   "id": 5430,
+   "ok": true
+  },
+  {
+   "id": 5431,
+   "ok": true
+  },
+  {
+   "id": 5432,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The drawing on p. 42 settles it: the arrows marked 400 lie on the plain floor between the edge of the step and the near edge of the tactile surface, at top and bottom. The depth of the field is marked 800. 400 mm is the setback, not the depth.",
+     "correct": "setback of a tactile field from the step edge"
+    },
+    {
+     "field": "setting",
+     "problem": "The setting says the page does not tell which is meant; the drawing on the same page does.",
+     "correct": "tactile warning at the top and bottom of an external staircase; the drawing on p. 42 shows 400 mm of plain floor left between the step edge and the tactile surface, which is itself 800 mm deep"
+    }
+   ]
+  },
+  {
+   "id": 5433,
+   "ok": true
+  },
+  {
+   "id": 5434,
+   "ok": true
+  },
+  {
+   "id": 5435,
+   "ok": true
+  },
+  {
+   "id": 5436,
+   "ok": true
+  },
+  {
+   "id": 5437,
+   "ok": true
+  },
+  {
+   "id": 5438,
+   "ok": true
+  },
+  {
+   "id": 5439,
+   "ok": true
+  },
+  {
+   "id": 5440,
+   "ok": true
+  },
+  {
+   "id": 5441,
+   "ok": true
+  },
+  {
+   "id": 5442,
+   "ok": true
+  },
+  {
+   "id": 5443,
+   "ok": true
+  },
+  {
+   "id": 5444,
+   "ok": true
+  },
+  {
+   "id": 5445,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The passage concerns sharp cut-off and strong shadows ('extreme brightness differences must be avoided'), not glare.",
+     "correct": "change between lighting conditions"
+    }
+   ]
+  },
+  {
+   "id": 5446,
+   "ok": true
+  },
+  {
+   "id": 5447,
+   "ok": true
+  },
+  {
+   "id": 5448,
+   "ok": true
+  },
+  {
+   "id": 5449,
+   "ok": true
+  },
+  {
+   "id": 5450,
+   "ok": true
+  },
+  {
+   "id": 5451,
+   "ok": true
+  },
+  {
+   "id": 5452,
+   "ok": true
+  },
+  {
+   "id": 5453,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out how far the lamp raises the light at the task, which is what is called acceptable.",
+     "correct": "adjustable reading lamp that raises the task area to 1,000 or 1,500 lux in an office lit to around 500 lux; the same lamp in an area lit to 50 lux will probably cause problems"
+    }
+   ]
+  },
+  {
+   "id": 5454,
+   "ok": true
+  },
+  {
+   "id": 5455,
+   "ok": true
+  },
+  {
+   "id": 5456,
+   "ok": true
+  },
+  {
+   "id": 5457,
+   "ok": true
+  },
+  {
+   "id": 5458,
+   "ok": true
+  },
+  {
+   "id": 5459,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of the sentence: 'when it becomes more of a hindrance than a help'.",
+     "correct": "daylight inside buildings, when it becomes more of a hindrance than a help; the book names film, tinted glass, shields and blinds as means"
+    }
+   ]
+  },
+  {
+   "id": 5460,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in the next paragraph: 'A soft sheen finish is satisfactory, but a matt finish is preferable where glare may cause problems'; small-patterned wallpaper is also allowed in given areas.",
+     "correct": "walls inside buildings; pale for walls and ceilings, so that light is spread; a soft sheen finish is satisfactory, but matt is preferable where glare may cause problems; small-patterned wallpaper may be used in given areas"
+    }
+   ]
+  },
+  {
+   "id": 5461,
+   "ok": true
+  },
+  {
+   "id": 5462,
+   "ok": true
+  },
+  {
+   "id": 5463,
+   "ok": true
+  },
+  {
+   "id": 5464,
+   "ok": true
+  },
+  {
+   "id": 5465,
+   "ok": true
+  },
+  {
+   "id": 5466,
+   "ok": true
+  },
+  {
+   "id": 5467,
+   "ok": true
+  },
+  {
+   "id": 5468,
+   "ok": true
+  },
+  {
+   "id": 5469,
+   "ok": true
+  },
+  {
+   "id": 5470,
+   "ok": true
+  },
+  {
+   "id": 5471,
+   "ok": true
+  },
+  {
+   "id": 5472,
+   "ok": true
+  },
+  {
+   "id": 5473,
+   "ok": true
+  },
+  {
+   "id": 5474,
+   "ok": true
+  },
+  {
+   "id": 5475,
+   "ok": true
+  },
+  {
+   "id": 5476,
+   "ok": true
+  },
+  {
+   "id": 5477,
+   "ok": true
+  },
+  {
+   "id": 5478,
+   "ok": true
+  },
+  {
+   "id": 5479,
+   "ok": true
+  },
+  {
+   "id": 5480,
+   "ok": true
+  },
+  {
+   "id": 5481,
+   "ok": true
+  },
+  {
+   "id": 5482,
+   "ok": true
+  },
+  {
+   "id": 5483,
+   "ok": true
+  },
+  {
+   "id": 5484,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 'in general' and the exceptions in the chart the clause leads to (p. 68): a white sign board with black, dark green or dark blue lettering against red brick, dark stone or green vegetation.",
+     "correct": "signs in and outside buildings, in general; the chart on p. 68 asks instead for dark lettering on a white board where the sign stands against red brick, dark stone or green vegetation"
+    }
+   ]
+  },
+  {
+   "id": 5485,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "External staircases, drawing",
+   "page": 42,
+   "quote": "800",
+   "what": "Depth of the tactile surface at top and bottom of an external stair: 800 mm (read from the drawing)"
+  },
+  {
+   "clause": "External staircases, drawing",
+   "page": 42,
+   "quote": "Surface to extend at least 400mm beyond step width",
+   "what": "Tactile surface extends >= 400 mm beyond the width of the steps on each side"
+  },
+  {
+   "clause": "External staircases",
+   "page": 42,
+   "quote": "There should also be a handrail on each side",
+   "what": "Handrail on both sides of an external staircase"
+  },
+  {
+   "clause": "External staircases",
+   "page": 42,
+   "quote": "A tactile warning surface should be incorporated at the top and bottom of the stairs.",
+   "what": "The duty to have a tactile warning at an external stair; rows hold only its distance and contrast"
+  },
+  {
+   "clause": "External staircases",
+   "page": 42,
+   "quote": "The staircase should be adequately and uniformly illuminated during the day and similarly lit at night if it is likely to be used then.",
+   "what": "Even lighting of external stairs"
+  },
+  {
+   "clause": "The key issues",
+   "page": 45,
+   "quote": "People with sight loss generally require up to double the quantity of light needed by sighted people, although in some cases, this may lead to glare problems.",
+   "what": "Illuminance finding with its adverse half (glare); differs from p. 19 and p. 56"
+  },
+  {
+   "clause": "General lighting",
+   "page": 46,
+   "quote": "Fall-off at the edges of the illuminated area should be gradual rather than sharply defined.",
+   "what": "The favourable counterpart of 5445"
+  },
+  {
+   "clause": "General lighting",
+   "page": 47,
+   "quote": "The moral is that extreme brightness differences must be avoided: they are more likely to confuse than enlighten.",
+   "what": "The claim that goes with 5441 and 5445"
+  },
+  {
+   "clause": "Lighting a stairway, caption",
+   "page": 49,
+   "quote": "A badly lit stairwell, with no contrasting features, can lead to a trip or fall.",
+   "what": "Harm finding: badly lit stair without contrast"
+  },
+  {
+   "clause": "Lighting a stairway",
+   "page": 49,
+   "quote": "Changes in direction should be clearly visible, particularly if this involves a change in tread depth which destroys the climbing rhythm.",
+   "what": "Visible change of direction on stairs"
+  },
+  {
+   "clause": "Spotlighting",
+   "page": 51,
+   "quote": "Using the same reading lamp in an area lit to 50 lux will probably cause problems.",
+   "what": "Harm finding: the adverse half of 5453, held only in that row's setting"
+  },
+  {
+   "clause": "Spotlighting",
+   "page": 51,
+   "quote": "flat illumination can give rise to problems due to the lack of visual clues",
+   "what": "Harm finding: flat light"
+  },
+  {
+   "clause": "Evaluating lighting proposals",
+   "page": 56,
+   "quote": "Light should be evenly distributed with no dramatic changes when moving from one area to another, for example from a work area to a corridor.",
+   "what": "Claim: no sudden change of light between areas"
+  },
+  {
+   "clause": "Evaluating lighting proposals",
+   "page": 56,
+   "quote": "Task lighting should be an essential part of the lighting system for people with sight loss, as well as an aid to everyone else.",
+   "what": "Claim: task lighting, naming people with sight loss"
+  },
+  {
+   "clause": "Wall finishes",
+   "page": 61,
+   "quote": "wallpapers with bold or large-scale patterns cause general visual confusion and may make objects on shelves difficult to locate.",
+   "what": "Harm finding: bold wall patterns; no row on wall pattern"
+  },
+  {
+   "clause": "Floor patterns",
+   "page": 62,
+   "quote": "they could result in people with poor sight colliding with chairs and settees.",
+   "what": "Harm finding: patterned floors lead to collisions; graver than the discomfort in 5476"
+  },
+  {
+   "clause": "Door details",
+   "page": 63,
+   "quote": "It is also useful to highlight the edges of doors, windows and so on in order to minimise the risk of collision if they are inadvertently left in a half-open position.",
+   "what": "Contrast on the edge of a door or window"
+  },
+  {
+   "clause": "Door details",
+   "page": 63,
+   "quote": "It can be highly frustrating to someone with poor sight to have to search for a door handle.",
+   "what": "Harm finding: door handle that does not stand out"
+  },
+  {
+   "clause": "Signs on doors",
+   "page": 64,
+   "quote": "Signs mounted on doors should be designed in accordance with recommended practice: pale lower-case letters on a matt dark coloured background.",
+   "what": "Lettering of door signs"
+  },
+  {
+   "clause": "Key principles",
+   "page": 67,
+   "quote": "Signs are difficult to identify and read if they are positioned against a background of low-level sunlight or artificial light.",
+   "what": "Harm finding: sign placed against the light"
+  },
+  {
+   "clause": "Signs, caption",
+   "page": 69,
+   "quote": "Sign boards can be dangerous obstructions on the pavement",
+   "what": "Harm finding: free-standing sign boards (p. 37 has a similar row, 5410, on obstructions)"
+  },
+  {
+   "clause": "Braille",
+   "page": 70,
+   "quote": "For multi-word signs, contracted braille (Grade 2) must be used.",
+   "what": "Grade of braille on signs; grade 1 is allowed for single-word signs"
+  }
+ ]
+}

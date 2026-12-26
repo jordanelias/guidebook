@@ -1,0 +1,7 @@
+@stud5 29 Street-level aids: blister paving, drawing
+Q 400(450)mm; 66.8mm; 33mm; 5; 25dia; 50mm
+X Read in the drawing of page 29, whose numbers the text layer does not hold together: retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6.p0028.png
+S P20 numerical § 5 § mm § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C height of the studs of blister paving at a crossing with a dropped kerb or raised road, by the drawing; studs 25 mm across on a slab of 400 or 450 mm
+L BLIND b210 A-NOSIGHT § c § for the surface to be useful to people with vision loss § The studs are there to be felt by people who do not see the kerb end

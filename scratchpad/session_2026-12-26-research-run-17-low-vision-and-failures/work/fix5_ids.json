@@ -1,0 +1,46 @@
+{
+"s5581": {
+"table": "source_value_extractions",
+"extraction_id": 5581,
+"was": {
+"setting": "communication routes in buildings under the regulation, farm buildings and those for animals included; not small detached dwellings of one unit on one storey up to 30 m2, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3))"
+},
+"now": {
+"setting": "communication routes in buildings under the regulation, farm buildings and those for animals included; not detached dwellings of one unit on one storey up to 30 m2 without a basement and nowhere higher than 4.5 m above the ground, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3))"
+},
+"dry_run": false
+},
+"s5582": {
+"table": "source_value_extractions",
+"extraction_id": 5582,
+"was": {
+"setting": "communication routes in buildings under the regulation, farm buildings and those for animals included; not small detached dwellings of one unit on one storey up to 30 m2, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3))"
+},
+"now": {
+"setting": "communication routes in buildings under the regulation, farm buildings and those for animals included; not detached dwellings of one unit on one storey up to 30 m2 without a basement and nowhere higher than 4.5 m above the ground, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3))"
+},
+"dry_run": false
+},
+"s5652": {
+"table": "source_value_extractions",
+"extraction_id": 5652,
+"was": {
+"setting": "differences of level on communication routes, in buildings under the regulation, farm buildings and those for animals included; not small detached dwellings of one unit on one storey up to 30 m2, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3)); they are to be marked as well as lit"
+},
+"now": {
+"setting": "differences of level on communication routes, in buildings under the regulation, farm buildings and those for animals included; not detached dwellings of one unit on one storey up to 30 m2 without a basement and nowhere higher than 4.5 m above the ground, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3)); they are to be marked as well as lit"
+},
+"dry_run": false
+},
+"s5653": {
+"table": "source_value_extractions",
+"extraction_id": 5653,
+"was": {
+"setting": "openings in floors on communication routes, in buildings under the regulation, farm buildings and those for animals included; not small detached dwellings of one unit on one storey up to 30 m2, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3)); the clause does not say how they are secured"
+},
+"now": {
+"setting": "openings in floors on communication routes, in buildings under the regulation, farm buildings and those for animals included; not detached dwellings of one unit on one storey up to 30 m2 without a basement and nowhere higher than 4.5 m above the ground, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3)); the clause does not say how they are secured"
+},
+"dry_run": false
+}
+}

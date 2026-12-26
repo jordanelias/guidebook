@@ -3,7 +3,7 @@ Row: @tag page place | Q quote start|end | S subject type § value § unit § co
 | C setting | L identity icf need § basis (n named, c context) § words § reason | H harm label § quote | E English. Usage: load.py FILE REF [--dry N]"""
 from lib import *
 F = {"REF-01223": f"{S}/e299effc1aad41d6-full-text.txt", "REF-01224": f"{S}/0a3f639e8fa8b085-full-text.txt", "REF-01083": "session_2026-12-07-visual-aids-wayfinding-3/2837906ff0b1b8c1-full-text.txt"}
-sp = lambda s: re.sub(r"\s+", " ", re.sub("\xad\\s*", "", s)).strip()
+sp = lambda s: re.sub(r"\s+", " ", re.sub("\xad", "", s)).strip()
 name, ref = sys.argv[1:3]; ctxonly = sys.argv[3:] == ["ctx"]; dry = int(sys.argv[4]) if sys.argv[3:4] == ["--dry"] else 0
 raw = open(f"{R}/retrieval-log/{F[ref]}", encoding="utf8").read()
 if ref == "REF-01083": PG = {0: sp(raw[raw.rindex("§ 12-6. Kommunikasjonsvei"):raw.rindex("§ 12-7. Krav til utforming av rom")])}
@@ -23,8 +23,10 @@ for blk in re.split(r"\n\s*\n", open(f"{W}/rows_{name}.txt", encoding="utf8").re
     ls = blk.split("\n"); tag, rest = ls[0][1:].split(" ", 1); pg = 0
     if ref != "REF-01083": pg, rest = rest.split(" ", 1); pg = int(pg)
     c = {}; [c.setdefault(l[0], []).append([x.strip() for x in l[2:].split("§")] if l[0] in "SRLH" else l[2:].strip()) for l in ls[1:]]
-    try: q = quote(c["Q"][0], pg)
-    except LookupError as e: miss.append(f"{tag}: {e}"); continue
+    if "X" in c: q = c["Q"][0]
+    else:
+     try: q = quote(c["Q"][0], pg)
+     except LookupError as e: miss.append(f"{tag}: {e}"); continue
     if dry < 0: ctx[tag] = [0, q, rest if ref == "REF-01083" else f"{rest}, PDF p. {pg}"]; continue
     if ctxonly: ctx[tag] = [0, q, rest if ref == "REF-01083" else f"{rest}, PDF p. {pg}"]; continue
     s = c["S"][0]; subj, typ = s[0].rsplit(" ", 1); s = s[1:] + [""] * 4; role, root, rr, echo, par, dev = c["R"][0]
@@ -37,6 +39,7 @@ for blk in re.split(r"\n\s*\n", open(f"{W}/rows_{name}.txt", encoding="utf8").re
     warr = lambda x: ["--basis", B[x[1]], "--basis-text", x[2], *(["--basis-reason", x[3]] if x[1] == "c" else [])]
     if L: (i, f, d), *_ = L[0]; a += ["--identity", i, "--icf", f, "--needs", d, *[w.replace("--basis", "--lens-basis") for w in warr(L[0])]]
     a += ["--harm-finding", "--relation", "insufficient", "--to-label", c["H"][0][0].replace("_", " "), "--to-kind", "unnamed", "--stated", "unnamed", "--quote", c["H"][0][1]] if "H" in c else ["--relation", "none"]
+    if "X" in c: a += ["--verbatim-exempt", c["X"][0]]
     n += 1
     if dry:
         if n <= dry: rc, o, e = call([*map(str, a), "--session", S, "--dry-run"]); print(tag, rc, (e or o)[-900 if rc else -200:])

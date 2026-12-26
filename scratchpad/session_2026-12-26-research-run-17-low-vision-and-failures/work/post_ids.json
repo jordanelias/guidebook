@@ -383,19 +383,6 @@
 "gap_id": "GAP-1019",
 "dry_run": false
 },
-"tek": {
-"exec_id": 597,
-"slug": "jurisdiction-matrix-accessibility-standards",
-"forms": 0,
-"in_research_scope": true,
-"admitted": 0,
-"linked_artefacts": 1,
-"dry_run": false
-},
-"tekc": {
-"candidate_id": "793",
-"dry_run": false
-},
 "g2": {
 "gap_id": "GAP-1020",
 "dry_run": false
@@ -410,6 +397,19 @@
 },
 "g6": {
 "gap_id": "GAP-1023",
+"dry_run": false
+},
+"tek": {
+"exec_id": 597,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"tekc": {
+"candidate_id": "793",
 "dry_run": false
 }
 }

@@ -1,0 +1,24 @@
+{
+"scan": {
+"table": "source_scans",
+"scan_id": 235,
+"was": {
+"notes": "Section 12-6 read whole on 2026-12-26, subsections (1) to (6), subsection (5) on dwellings included. The source is this one paragraph; the saved page also holds paragraphs 12-1 to 12-5 and 12-7 to 12-12, which are not this source and were not read. They are staged as a lead."
+},
+"now": {
+"notes": "Section 12-6 read whole on 2026-12-26, subsections (1) to (6), subsection (5) on dwellings included. The source is this one paragraph; the saved page also holds paragraphs 12-1 to 12-5 and 12-7 to 12-18, which are not this source and were not read. They are staged as a lead."
+},
+"dry_run": false
+},
+"cand": {
+"table": "search_candidates",
+"candidate_id": 793,
+"was": {
+"notes": "Norway's national rule on plan, access and universal design in buildings: located and not read. The page saved in retrieval-log/session_2026-12-07-visual-aids-wayfinding-3 holds paragraphs 12-1 to 12-12; the rest of the chapter (its other sections list paragraphs up to 12-18) is to be fetched. Paragraph 12-6 is REF-01083, read whole on 2026-12-26."
+},
+"now": {
+"notes": "Norway's national rule on plan, access and universal design in buildings: located and not read. The page saved in retrieval-log/session_2026-12-07-visual-aids-wayfinding-3 holds paragraphs 12-1 to 12-18, among them doors (12-13), stairs (12-14), railings (12-15), ramps (12-16), glass (12-17), signs and controls (12-18), bathrooms and toilets (12-9) and lifts (12-3). Paragraph 12-6 is REF-01083, read whole on 2026-12-26."
+},
+"dry_run": false
+}
+}

@@ -1,0 +1,293 @@
+@grid2 28 Access routes: drainage grilles
+Q The gap between grille|a long cane.
+S P39 numerical § 13 § mm § <=
+R claim § committee_assertion § self § - § stated_unmeasured § cane
+C drainage grilles, to be set off the pedestrian route and flush with the surface; bars at right angles to the direction of travel
+L BLIND b210 A-NOSIGHT § n § tip of a long cane
+
+@tac400b 42 External staircases
+Q The tactile surface extends|first step.
+S P73 numerical § 400 § mm § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C tactile warning at the top and bottom of an external staircase; the drawing on the page shows 400 mm of plain floor between the edge of the step and the tactile surface, which is itself 800 mm deep
+L BLIND b210 A-NOSIGHT § c § tactile warning § The surface warns people who do not see the steps, in time to stop
+
+@tac800 42 External staircases, drawing
+Q 800 All dimensions in mm
+X Read in the drawing of page 42, which the text layer does not hold: retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6.p0041.png
+S P53 numerical § 800 § mm § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C depth of the tactile warning at the top and bottom of an external staircase, by the drawing ("All dimensions in mm"); it is to run at least 400 mm beyond the width of the steps
+L BLIND b210 A-NOSIGHT § c § tactile warning § The surface warns people who do not see the steps
+
+@tacuse 42 External staircases
+Q A tactile warning surface|bottom of the stairs.
+S T010 qualitative § at the top and bottom of the stairs
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C external staircases
+L BLIND b210 A-NOSIGHT § c § tactile warning § The surface warns people who do not see the steps
+
+@exhr 42 External staircases
+Q There should also be|of 60 points.
+S T134 qualitative § a handrail on each side
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C external staircases
+L MOB d450 A-STABLE § c § handrail on each side § A rail on both sides serves people who can hold on with one hand only
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The handrail is a guide for people with sight loss
+
+@exli 42 External staircases
+Q The staircase should be|be used then.
+S T511 qualitative § adequately and uniformly illuminated during the day and similarly lit at night if it is likely to be used then
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C external staircases; no level of light is given
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Even light shows the steps to people who see badly
+
+@shad2 47 General lighting
+Q Railway platform lighting with|walk into walls.
+S T170 qualitative § can cause travellers with sight loss to ‘see’ an illusory gap between platform and train
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C platform lights with a sharp cut-off, and strong shadows in buildings
+L BLIND b210 A-NOSIGHT § n § travellers with sight loss
+H strong_shadows_and_sharp_cut-off_of_light § can cause blind and partially sighted people to walk into walls
+
+@extr 47 General lighting
+Q extreme brightness differences must|than enlighten.
+S T170 qualitative § extreme brightness differences must be avoided
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lighting of buildings and platforms
+L BLIND b210 A-NOSIGHT § c § blind and partially sighted people to walk into walls § The sentence before it says what shadows do to them
+
+@even 56 Evaluating lighting proposals
+Q Light should be evenly|to a corridor.
+S T170 qualitative § evenly distributed with no dramatic changes when moving from one area to another
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lighting inside buildings, for example between a work area and a corridor
+L BLIND b210 A-NOSIGHT § c § needs of people with sight loss § Eyes that adapt slowly are lost at a sudden change of light
+
+@taskm 56 Evaluating lighting proposals
+Q Task lighting should be|to everyone else.
+S T160 qualitative § an essential part of the lighting system for people with sight loss
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lighting inside buildings
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+
+@glup 45 The key issues
+Q People with sight loss generally|glare problems.
+S T213 qualitative § up to double the quantity of light needed by sighted people
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C in general; in some cases so much light may lead to glare; no study is named; p. 19 gives 50 to 100 per cent more
+L BLIND b210 A-NOSIGHT § n § People with sight loss
+
+@lamp50 51 Spotlighting
+Q Using the same reading|cause problems.
+S T170 qualitative § will probably cause problems
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C reading lamp that lights a task to 1,000 or 1,500 lux in an area lit to 50 lux
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The chapter is on light for people with sight loss, whose eyes adapt with difficulty
+H bright_task_lamp_in_a_dark_room § Using the same reading lamp in an area lit to 50 lux will probably cause problems
+
+@badst 49 Lighting a stairway, caption
+Q A badly lit stairwell|trip or fall.
+S T511 qualitative § can lead to a trip or fall
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C stairwell that is badly lit and has nothing in contrast
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Steps without light and contrast are not seen by people who see badly
+H badly_lit_stairwell_without_contrast § can lead to a trip or fall
+
+@carpc 62 Floor patterns
+Q Also, they could result|and settees.
+S T153 qualitative § could result in people with poor sight colliding with chairs and settees
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C strongly patterned floors on which furniture is hard to make out
+L BLIND b210 A-NOSIGHT § n § people with poor sight
+H strongly_patterned_floors_under_furniture § could result in people with poor sight colliding with chairs and settees
+
+@wallp 61 Wall finishes
+Q wallpapers with bold or|difficult to locate.
+S T153 qualitative § cause general visual confusion
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C wallpaper with bold or large patterns; small patterns are called acceptable in given areas
+L BLIND b210 A-NOSIGHT § c § people with sight loss § A bold pattern hides what stands before it from people who see badly
+H wallpaper_with_bold_or_large_patterns § cause general visual confusion and may make objects on shelves difficult to locate
+
+@dedge 63 Door details
+Q It is also useful|half-open position.
+S T465 qualitative § useful to highlight the edges of doors, windows and so on
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C edges of doors and windows inside buildings, in case they are left half open
+L BLIND b210 A-NOSIGHT § c § minimise the risk of collision § The edge of a half-open door is hard to see for people who see badly
+
+@dhand 63 Door details
+Q It can be highly|a door handle.
+S T465 qualitative § highly frustrating to someone with poor sight to have to search for a door handle
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C door handles that do not stand out from the door
+L BLIND b210 A-NOSIGHT § n § someone with poor sight
+H door_handle_that_does_not_stand_out § It can be highly frustrating to someone with poor sight to have to search for a door handle
+
+@dsign 64 Door details
+Q Signs mounted on doors|dark coloured background.
+S T378 qualitative § pale lower-case letters on a matt dark coloured background
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C signs on doors inside buildings, at about eye level
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Light letters on dark are read by people who see badly
+
+@sgsun 67 Key principles
+Q Signs are difficult to|or artificial light.
+S T028 qualitative § difficult to identify and read
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C signs placed against low sunlight or artificial light
+L BLIND b210 A-NOSIGHT § c § needs of people with sight loss § A sign with light behind it is lost to people who see badly
+H signs_placed_against_the_light § difficult to identify and read if they are positioned against a background of low-level sunlight or artificial light
+
+@sgpav 69 Signs and Notices, caption
+Q Sign boards can be|on the pavement
+S T237 qualitative § dangerous obstructions
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C sign boards standing on the pavement
+L BLIND b210 A-NOSIGHT § c § people with sight loss § A board on the pavement is not looked for and is walked into
+H sign_boards_on_the_pavement § Sign boards can be dangerous obstructions on the pavement
+
+@brg2 70 Braille
+Q For single word signs|be used.
+S T221 qualitative § For multi-word signs, contracted braille (Grade 2) must be used
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C signs with braille; grade 1 is allowed for a single word
+L BLIND b210 A-NOSIGHT § c § Braille is useful on appropriate signs § Braille is read by touch
+
+@pathw 21 Mobility aids
+Q If pathways are to|from adjacent walls.
+S T450 qualitative § must be differentiated from adjacent walls
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C pathways, for people who find their way with the edge of their sight
+L BLIND b210 A-NOSIGHT § c § identified with peripheral vision § People who have lost the middle of their sight see the way with its edge
+
+@restd 28 Access routes: resting places
+Q Where footpaths lie on|frequent intervals.
+S T052 qualitative § horizontal resting places with a level surface should be provided at frequent intervals
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C footpaths with a significant gradient
+L MOB d450 A-EFFORT § c § older or with mobility impairments § People who tire on a slope need level ground to rest
+
+@redp 29 Street-level aids: blister paving
+Q A red paving surface|place to cross.
+S T010 qualitative § A red paving surface should be used at controlled crossings
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C controlled crossings; a stem of blister paving to the back of the footway goes with it
+L BLIND b210 A-NOSIGHT § c § Blind person using a cane whilst walking on a tactile paving area § Colour and stem tell a person with sight loss where to cross
+
+@cordu 31 Street-level aids: hazard warning paving
+Q A pattern of half|rapid transport system.
+S T010 qualitative § to give warning of a hazard which requires caution
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C corduroy paving at the top and bottom of steps, before a level crossing and before the ramp to an on-street tram platform
+L BLIND b210 A-NOSIGHT § c § people with vision loss § The bars are there to be felt by people who do not see the danger
+
+@raisec 33 Traffic-calming features
+Q The change of footway|the carriageway surface.
+S T010 qualitative § must be indicated by appropriate tactile paving
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C where the road is raised to the level of the footway and the kerb is gone; a different colour and texture should go with it
+L BLIND b210 A-NOSIGHT § c § pedestrians with sight loss § The paving takes the place of the kerb that told them where the road begins
+
+@orient 35 Open spaces
+Q The strategic use of|aid orientation.
+S T010 qualitative § can aid orientation
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C guidance paths and landmarks in large open spaces
+L BLIND b210 A-NOSIGHT § c § cause wayfinding problems to people with sight loss § The paragraph is on people with sight loss in large open spaces
+
+@sigs 37 Seeing Streets Differently (2021)
+Q There must be a|community facilities such as parks.
+S T336 qualitative § a sufficient number of accessible signal-controlled pedestrian crossings over roads and cycleways in the right places
+R claim § committee_assertion § self § RNIB, Seeing Streets Differently (2021) § stated_unmeasured § not_device_scoped
+C streets, above all on the way to essential services; also where there is less traffic, for the sake of quiet vehicles; no number is given
+L BLIND b210 A-NOSIGHT § c § people with sight loss § They cannot see whether the traffic stops
+
+@cable 37 Seeing Streets Differently (2021)
+Q charging points must be|pedestrian paths.
+S T237 qualitative § ensure that cables do not obstruct pedestrian paths
+R claim § committee_assertion § self § RNIB, Seeing Streets Differently (2021) § stated_unmeasured § not_device_scoped
+C charging points for electric vehicles in the street, which must be accessible too
+L BLIND b210 A-NOSIGHT § c § issues for streets and external environments § A cable across the footway is not seen
+
+@canop 39 Entrance canopies
+Q any supporting columns must|the entrance approach.
+S T259 qualitative § any supporting columns must not present an obstruction on the entrance approach
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C canopy over the entrance of a building; the area under it should be lit in the dark
+L BLIND b210 A-NOSIGHT § c § people with sight loss § A column on the approach is walked into
+
+@panlc 83 Lifts
+Q Control panels set close|be inaccessible.
+S P89 qualitative § can be inaccessible
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C control panel close to the corner of a lift car; at least 400 mm from the front wall is asked for
+L MOB d465 A-REACH § c § This improves access for people in wheelchairs § The sentence before it says for whom the distance is kept
+H control_panel_close_to_the_corner_of_a_lift § Control panels set close to the corner of a lift can be inaccessible
+
+@callb 83 Lifts: Location
+Q The lift call button|tonal contrasting.
+S T466 qualitative § should be highlighted by the use of colour / tonal contrasting
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C call button of a lift, more visible on the wall beside the lift than in the door frame
+L BLIND b210 A-NOSIGHT § c § people with sight loss § A button that stands out is found by people who see badly
+
+@backl 86 Escalators and travelators
+Q The side panels of|very disorientating.
+S T418 qualitative § very disorientating
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C side panels of an escalator lit from behind; a non-reflective surface is asked for
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Light from the side misleads people who see badly
+H side_panels_of_an_escalator_lit_from_behind § Back illuminated side panels can be very disorientating
+
+@escdir 86 Escalators and travelators
+Q it would be helpful|up or down.
+S T418 qualitative § a high visibility and tactile sign whether the escalator is moving up or down
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C right-hand side of the entry of an escalator, where most people step on; called helpful
+L BLIND b210 A-NOSIGHT § c § high visibility and tactile sign § Which way it runs is not seen by people with sight loss
+
+@esclr 86 Escalators and travelators
+Q The area at the|display racks.
+S T418 qualitative § unrestricted and free from unnecessary obstructions
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C floor at the top and bottom of an escalator, free of signboards on feet and display racks
+L BLIND b210 A-NOSIGHT § c § people with sight loss § What stands there is met unseen on stepping off
+
+@scale 87 Heating and air-conditioning controls
+Q The main problem people|control knobs.
+S T471 qualitative § reading the instructions or scales on switches and control knobs
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C controls of heating and air conditioning
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+H heating_controls_that_must_be_read § The main problem people with sight loss face in operating such controls is reading the instructions or scales on switches and control knobs
+
+@pushb 81 Door entry and exit systems
+Q buttons should not be|manual dexterity.
+S P74 qualitative § should not be so small that they are difficult to operate by people with limited manual dexterity
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C buttons of a keypad at a door; no size is given
+L LMB d440 A-PRECISION § n § people with limited manual dexterity
+
+@ctrlp 87 Heating and air-conditioning controls
+Q If a control panel|bump into it.
+S P77 qualitative § an unsuspecting person walking close to the wall will not bump into it
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C control panel mounted on the surface of a wall; no measure is given
+L BLIND b210 A-NOSIGHT § c § people with sight loss § What stands out from the wall is not found before it is walked into
+
+@boxes 92 Good housekeeping
+Q boxes should not be|entrances and corridors;
+S T237 qualitative § boxes should not be left in entrances and corridors
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C entrances and corridors of buildings in use
+L BLIND b210 A-NOSIGHT § c § people with sight loss § What stands in the way is met unseen
+
+@notice 91 Organisational culture
+Q This is of no|sight loss
+S T128 qualitative § of no use to a person with sight loss
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C printed notice behind a hotel desk that asks guests who need help in an emergency to say so
+L BLIND b210 A-NOSIGHT § n § person with sight loss
+H printed_notice_as_the_only_way_to_ask_for_help_in_an_emergency § This is of no use to a person with sight loss

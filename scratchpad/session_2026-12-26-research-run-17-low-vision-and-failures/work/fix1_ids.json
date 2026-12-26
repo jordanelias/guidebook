@@ -1,0 +1,531 @@
+{
+"opn.o": {
+"observation_id": 1352,
+"created": true,
+"verbatim": "scoped"
+},
+"opn": {
+"term_id": "TERM-548",
+"canonical_en": "opening in a floor",
+"adjudication_id": 1372,
+"from_surface_form": "Åpninger i gulv",
+"from_ref_id": "REF-01083",
+"form_id": 3497,
+"form": "Åpninger i gulv",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"opn.d": {
+"term_id": "TERM-548",
+"canonical_en": "opening in a floor",
+"declined": true,
+"reason": "A provision, described by how it is made safe; it is not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-17-low-vision-and-failures",
+"dry_run": false
+},
+"s5355": {
+"table": "source_value_extractions",
+"extraction_id": 5355,
+"was": {
+"setting": "height above the ground up to which a long cane swept from side to side finds an object; what hangs above it is missed"
+},
+"now": {
+"setting": "approximate height above the ground up to which a long cane swept from side to side finds an object; what hangs above it is missed"
+},
+"dry_run": false
+},
+"s423": {
+"table": "source_value_extractions",
+"extraction_id": 423,
+"was": {
+"setting": "Columns and similar marked at two heights as an alternative to 0.4 to the surroundings (12-6 (6) f). Scale of 0 to 1 as written (decimal comma); no formula named"
+},
+"now": {
+"setting": "Columns and similar, in buildings required to meet universal design, marked at two heights as an alternative to 0.4 to the surroundings (12-6 (6) f). Scale of 0 to 1 as written (decimal comma); no formula named"
+},
+"dry_run": false
+},
+"s5371": {
+"table": "source_value_extractions",
+"extraction_id": 5371,
+"was": {
+"setting": "longest distance comfortably covered at a stretch by many people, on paths with a significant gradient"
+},
+"now": {
+"setting": "longest distance comfortably covered at a stretch by many people, above all those who are older or have mobility impairments; not given for a slope: on a sloped path the handbook suggests a shorter interval"
+},
+"dry_run": false
+},
+"s5412": {
+"table": "source_value_extractions",
+"extraction_id": 5412,
+"was": {
+"setting": "width that a blind person with a guide dog takes up at an external door, beside the 1.2 m asked for with a sighted guide"
+},
+"now": {
+"setting": "opening of an external door needed for a blind person with a guide dog; 1.2 m with a sighted guide; a caption on the same page recommends at least 1.2 m for either"
+},
+"dry_run": false
+},
+"s5453": {
+"table": "source_value_extractions",
+"extraction_id": 5453,
+"was": {
+"setting": "adjustable reading lamp in an office lit to around 500 lux; the same lamp in an area lit to 50 lux will probably cause problems"
+},
+"now": {
+"setting": "adjustable reading lamp that raises the task area to 1,000 or 1,500 lux in an office lit to around 500 lux; the same lamp in an area lit to 50 lux will probably cause problems"
+},
+"dry_run": false
+},
+"s5459": {
+"table": "source_value_extractions",
+"extraction_id": 5459,
+"was": {
+"setting": "daylight inside buildings, by film, tinted glass, shields or blinds"
+},
+"now": {
+"setting": "daylight inside buildings, when it becomes more of a hindrance than a help; the handbook names film, tinted glass, shields and blinds as means"
+},
+"dry_run": false
+},
+"s5460": {
+"table": "source_value_extractions",
+"extraction_id": 5460,
+"was": {
+"setting": "walls inside buildings; pale for walls and ceilings, so that light is spread"
+},
+"now": {
+"setting": "walls inside buildings; pale for walls and ceilings, so that light is spread; a soft sheen finish is satisfactory, but matt is preferable where glare may cause problems; small-patterned wallpaper may be used in given areas"
+},
+"dry_run": false
+},
+"s5484": {
+"table": "source_value_extractions",
+"extraction_id": 5484,
+"was": {
+"setting": "signs in and outside buildings"
+},
+"now": {
+"setting": "signs in and outside buildings, in general; the chart on p. 68 asks instead for dark lettering on a white board where the sign stands against red brick, dark stone or green vegetation"
+},
+"dry_run": false
+},
+"s5497": {
+"table": "source_value_extractions",
+"extraction_id": 5497,
+"was": {
+"setting": "signs hung from the ceiling or standing out from walls, where a wall sign may be hidden by a crowd; in addition to wall signs"
+},
+"now": {
+"setting": "signs likely to be obstructed, such as in a crowd, or signs fixed to the ceiling or standing out from walls; in addition to wall signs"
+},
+"dry_run": false
+},
+"s5504": {
+"table": "source_value_extractions",
+"extraction_id": 5504,
+"was": {
+"setting": "buildings in general; a suggestion (\"could\"); many people with sight loss are older and also hear badly"
+},
+"now": {
+"setting": "buildings in general; a suggestion (\"could\"); many people with sight loss are older and may also hear badly"
+},
+"dry_run": false
+},
+"s5520": {
+"table": "source_value_extractions",
+"extraction_id": 5520,
+"was": {
+"setting": "walls of a lift car, in a colour that contrasts with the floor"
+},
+"now": {
+"setting": "walls of a lift car, preferably in a colour that contrasts with the floor, which should also be matt"
+},
+"dry_run": false
+},
+"s5535": {
+"table": "source_value_extractions",
+"extraction_id": 5535,
+"was": {
+"setting": "escalators, whose entry and exit should also be clearly visible and well lit"
+},
+"now": {
+"setting": "escalators, whose entry and exit must also be clearly visible and well lit"
+},
+"dry_run": false
+},
+"s5539": {
+"table": "source_value_extractions",
+"extraction_id": 5539,
+"was": {
+"setting": "isolation valves, switches and fuse panels, in housing above all; the words as printed lack a \"limited\" before \"physical agility\""
+},
+"now": {
+"setting": "isolation valves, switches and fuse panels; the words as printed lack a \"limited\" before \"physical agility\""
+},
+"dry_run": false
+},
+"s5572": {
+"table": "source_value_extractions",
+"extraction_id": 5572,
+"was": {
+"setting": "seats in theatres, cinemas and other assembly buildings (Class 9b), in the same ratio as wheelchair seating"
+},
+"now": {
+"setting": "seats in theatres, cinemas and other assembly buildings (Class 9b); the source suggests that they could be provided in the same ratio as wheelchair seating"
+},
+"dry_run": false
+},
+"s5573": {
+"table": "source_value_extractions",
+"extraction_id": 5573,
+"was": {
+"setting": "braille and raised sign on a door, where it cannot stand on the wall beside it; given as an example of a place stated precisely"
+},
+"now": {
+"setting": "braille and raised sign on a door, where it cannot stand on the wall beside it; given as an example of a place stated precisely; a distance that no parameter holds, so it stands in words"
+},
+"dry_run": false
+},
+"a5355comparator": {
+"extraction_id": 5355,
+"field": "comparator",
+"old": null,
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"a5371comparator": {
+"extraction_id": 5371,
+"field": "comparator",
+"old": null,
+"new": "<=",
+"changed": true,
+"dry_run": false
+},
+"a5372comparator": {
+"extraction_id": 5372,
+"field": "comparator",
+"old": "<=",
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"a5493comparator": {
+"extraction_id": 5493,
+"field": "comparator",
+"old": null,
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"a5506figure_role": {
+"extraction_id": 5506,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5506root_type": {
+"extraction_id": 5506,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rr5506": {
+"extraction_id": 5506,
+"field": "root_ref_id",
+"old": "REF-01223",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"a5508figure_role": {
+"extraction_id": 5508,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5508root_type": {
+"extraction_id": 5508,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rr5508": {
+"extraction_id": 5508,
+"field": "root_ref_id",
+"old": "REF-01223",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"a5549figure_role": {
+"extraction_id": 5549,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5549root_type": {
+"extraction_id": 5549,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rr5549": {
+"extraction_id": 5549,
+"field": "root_ref_id",
+"old": "REF-01223",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"a5570figure_role": {
+"extraction_id": 5570,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5570root_type": {
+"extraction_id": 5570,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rr5570": {
+"extraction_id": 5570,
+"field": "root_ref_id",
+"old": "REF-01224",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"a5574figure_role": {
+"extraction_id": 5574,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5574root_type": {
+"extraction_id": 5574,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rr5574": {
+"extraction_id": 5574,
+"field": "root_ref_id",
+"old": "REF-01224",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"a5406echo_of": {
+"extraction_id": 5406,
+"field": "echo_of",
+"old": null,
+"new": "RNIB, Seeing Streets Differently (2021)",
+"changed": true,
+"dry_run": false
+},
+"a5409echo_of": {
+"extraction_id": 5409,
+"field": "echo_of",
+"old": null,
+"new": "RNIB, Seeing Streets Differently (2021)",
+"changed": true,
+"dry_run": false
+},
+"a5574echo_of": {
+"extraction_id": 5574,
+"field": "echo_of",
+"old": null,
+"new": "AS1428.1",
+"changed": true,
+"dry_run": false
+},
+"l5365d450": {
+"link_id": 19379,
+"extraction_id": 5365,
+"lens": "icf_code",
+"code": "d450",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"l5365A-STABLE": {
+"link_id": 19380,
+"extraction_id": 5365,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"l5422BLIND": {
+"link_id": 19381,
+"extraction_id": 5422,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"l5422b210": {
+"link_id": 19382,
+"extraction_id": 5422,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"l5422A-NOSIGHT": {
+"link_id": 19383,
+"extraction_id": 5422,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"x5373": {
+"extraction_id": 5373,
+"retired": true,
+"retired_at": "2026-12-26 01:13",
+"dry_run": false
+},
+"x5432": {
+"extraction_id": 5432,
+"retired": true,
+"retired_at": "2026-12-26 01:13",
+"dry_run": false
+},
+"x5445": {
+"extraction_id": 5445,
+"retired": true,
+"retired_at": "2026-12-26 01:13",
+"dry_run": false
+},
+"x5583": {
+"extraction_id": 5583,
+"retired": true,
+"retired_at": "2026-12-26 01:13",
+"dry_run": false
+},
+"x5584": {
+"extraction_id": 5584,
+"retired": true,
+"retired_at": "2026-12-26 01:13",
+"dry_run": false
+},
+"gap2": {
+"table": "gaps",
+"gap_id": "GAP-1020",
+"was": {
+"description": "RNIB's handbook Building Sight (REF-01223) disagrees with itself or is unclear in five places. Light: around twice what the code gives for circulation (p. 48 and 55), or 25 to 50 per cent more (p. 56). Height of signs on a wall: 1.4 to 1.6 m (p. 67), or 1400 to 1700 mm (p. 73). Raised characters: 15 to 60 mm (p. 68), or 25 to 60 mm for numbers on doors (p. 64). Tactile warning at an outside stair: 'extends 400 mm before the front edge of the first step' (p. 42), which may be its depth or the space left before the step; the British guidance (REF-01070) gives 400 mm for the space and 800 mm for the depth. Contrast of that surface: 50 points (p. 42), a level that its own table on p. 60 does not have."
+},
+"now": {
+"description": "RNIB's handbook Building Sight (REF-01223) disagrees with itself in four places. Light: around twice what the code gives for circulation (p. 48 and 55), or 25 to 50 per cent more (p. 56). Height of signs on a wall: 1.4 to 1.6 m (p. 67), or 1400 to 1700 mm (p. 73). Raised characters: 15 to 60 mm (p. 68), or 25 to 60 mm for numbers on doors (p. 64). Contrast of the tactile warning at an outside stair: 50 points (p. 42), a level that its own table on p. 60 does not have."
+},
+"dry_run": false
+},
+"gap1": {
+"gap_id": "GAP-1018",
+"appended": true,
+"status": "OPEN",
+"chars": 1409
+}
+}

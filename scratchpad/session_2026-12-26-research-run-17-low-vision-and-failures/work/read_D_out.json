@@ -1,0 +1,353 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-17-low-vision-and-failures/work/read_D.json",
+ "rows": [
+  {
+   "id": 420,
+   "ok": true
+  },
+  {
+   "id": 421,
+   "ok": true
+  },
+  {
+   "id": 423,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The building type is left out: the clause (6) applies only to construction works that must meet universal design, as rows 421, 424 and 425 say.",
+     "correct": "Columns and similar, in buildings required to meet universal design, marked at two heights as an alternative to 0.4 to the surroundings (12-6 (6) f). Scale of 0 to 1 as written (decimal comma); no formula named"
+    }
+   ]
+  },
+  {
+   "id": 424,
+   "ok": true
+  },
+  {
+   "id": 425,
+   "ok": true
+  },
+  {
+   "id": 5552,
+   "ok": true
+  },
+  {
+   "id": 5553,
+   "ok": true
+  },
+  {
+   "id": 5554,
+   "ok": true
+  },
+  {
+   "id": 5555,
+   "ok": true
+  },
+  {
+   "id": 5556,
+   "ok": true
+  },
+  {
+   "id": 5557,
+   "ok": true
+  },
+  {
+   "id": 5558,
+   "ok": true
+  },
+  {
+   "id": 5559,
+   "ok": true
+  },
+  {
+   "id": 5560,
+   "ok": true
+  },
+  {
+   "id": 5561,
+   "ok": true
+  },
+  {
+   "id": 5562,
+   "ok": true
+  },
+  {
+   "id": 5563,
+   "ok": true
+  },
+  {
+   "id": 5564,
+   "ok": true
+  },
+  {
+   "id": 5565,
+   "ok": true
+  },
+  {
+   "id": 5566,
+   "ok": true
+  },
+  {
+   "id": 5567,
+   "ok": true
+  },
+  {
+   "id": 5568,
+   "ok": true
+  },
+  {
+   "id": 5569,
+   "ok": true
+  },
+  {
+   "id": 5570,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The value reports that adequate lighting is a key access feature; it asks for nothing. The request is a later sentence (put under missing).",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5571,
+   "ok": true
+  },
+  {
+   "id": 5572,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source only says the seating 'could be provided in the same ratio as for wheelchair seating'; the setting gives the ratio as part of what is asked.",
+     "correct": "seats in theatres, cinemas and other assembly buildings (Class 9b); the source suggests that they could be provided in the same ratio as wheelchair seating"
+    }
+   ]
+  },
+  {
+   "id": 5573,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "A measured range is stored as words.",
+     "correct": "50 to 100"
+    },
+    {
+     "field": "unit",
+     "problem": "The unit is missing.",
+     "correct": "mm"
+    },
+    {
+     "field": "comparator",
+     "problem": "A range with both ends has no comparator.",
+     "correct": "between"
+    }
+   ]
+  },
+  {
+   "id": 5574,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The value says that the open arrow is much more distinguishable: a report of what works, the favourable side of 5575, not a request.",
+     "correct": "finding"
+    },
+    {
+     "field": "echo_of",
+     "problem": "The open arrow is taken from AS1428.1 ('the arrow therein described').",
+     "correct": "AS1428.1"
+    }
+   ]
+  },
+  {
+   "id": 5575,
+   "ok": true
+  },
+  {
+   "id": 5576,
+   "ok": true
+  },
+  {
+   "id": 5577,
+   "ok": true
+  },
+  {
+   "id": 5578,
+   "ok": true
+  },
+  {
+   "id": 5579,
+   "ok": true
+  },
+  {
+   "id": 5580,
+   "ok": true
+  },
+  {
+   "id": 5581,
+   "ok": true
+  },
+  {
+   "id": 5582,
+   "ok": true
+  },
+  {
+   "id": 5583,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is defined as light outdoors; the clause covers communication routes in buildings, corridors included, and asks for marking as well as light.",
+     "correct": "lighting suited to what people need to see (with the marking of the level difference kept in the setting), or a subject not limited to outdoors"
+    }
+   ]
+  },
+  {
+   "id": 5584,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is a railing beside a ramp, stair or path where the ground falls away; the clause is on openings in floors and names no railing.",
+     "correct": "securing of openings in a floor"
+    }
+   ]
+  },
+  {
+   "id": 5585,
+   "ok": true
+  },
+  {
+   "id": 5586,
+   "ok": true
+  },
+  {
+   "id": 5587,
+   "ok": true
+  },
+  {
+   "id": 5588,
+   "ok": true
+  },
+  {
+   "id": 5589,
+   "ok": true
+  },
+  {
+   "id": 5590,
+   "ok": true
+  },
+  {
+   "id": 5591,
+   "ok": true
+  },
+  {
+   "id": 5592,
+   "ok": true
+  },
+  {
+   "id": 5593,
+   "ok": true
+  },
+  {
+   "id": 5594,
+   "ok": true
+  },
+  {
+   "id": 5595,
+   "ok": true
+  },
+  {
+   "id": 5596,
+   "ok": true
+  },
+  {
+   "id": 5597,
+   "ok": true
+  },
+  {
+   "id": 5598,
+   "ok": true
+  },
+  {
+   "id": 5599,
+   "ok": true
+  },
+  {
+   "id": 5600,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "2.3",
+   "page": 5,
+   "quote": "At the very least, these access and safety features should be installed in all public areas within Class 2 buildings, such as laundries, swimming pools, and common rooms.",
+   "what": "Claim: braille and tactile signage and tactile indicators in the shared areas of blocks of flats, which the draft exempts. No row."
+  },
+  {
+   "clause": "2.3",
+   "page": 5,
+   "quote": "This will result in inconsistency and uncertainty.",
+   "what": "Finding of harm: tactile indicators and luminance contrast not required, or only in certain areas, in Class 3 buildings; 3.1 (p. 6) adds that this will create confusion and uncertainty for people who are blind or have low vision, and that they will be safe in one part of a building but not in another. The claim beside it: 'There should not be a limitation on the provision of TGSIs in Class 3 buildings.'"
+  },
+  {
+   "clause": "3.1",
+   "page": 6,
+   "quote": "failure to provide TGSIs and sufficient luminance contrast (including contrast strips on stair nosings) compromises the safety of people who are blind or have low vision.",
+   "what": "Finding of harm for contrast on stair nosings: row 5554 holds it for tactile indicators only, though the claim (5555, 5556) is held for both."
+  },
+  {
+   "clause": "3.1",
+   "page": 7,
+   "quote": "There should not be an exemption for swimming pool ramps,",
+   "what": "Claim: tactile indicators at pool ramps. Row 5558 holds only the finding."
+  },
+  {
+   "clause": "3.2",
+   "page": 7,
+   "quote": "People who have low vision are generally much more likely than the rest of the community to mistake glazed surfaces for doorways and other openings.",
+   "what": "Finding of harm, with the reasons given: low reflected light and a limited field of vision."
+  },
+  {
+   "clause": "3.2",
+   "page": 8,
+   "quote": "people with low vision will often encounter glazed surfaces that are not on accessways; their safety is just as important in these circumstances.",
+   "what": "Finding: marking glass on accessways only falls short."
+  },
+  {
+   "clause": "3.5",
+   "page": 10,
+   "quote": "Without adequate consideration to the need for safe and accessible premises entry via carparks, an increasing number of Australians will be effectively excluded from visiting shopping centres and other public buildings.",
+   "what": "Finding of harm: people shut out by car park entrances."
+  },
+  {
+   "clause": "3.6",
+   "page": 11,
+   "quote": "Vision Australia therefore recommends that the Draft Premises Standards include provision similar to those in H2.12.",
+   "what": "Claim: lighting levels in the other classes of building like those for public transport buildings."
+  },
+  {
+   "clause": "4, D3.4 (f) (ii)",
+   "page": 11,
+   "quote": "The provision of TGSIs and luminance contrast features is primarily a safety issue, and for them to be effective, their use must be predictable.",
+   "what": "Claim: tactile indicators and luminance contrast also in areas under 200 m2, which the draft exempts; p. 12 asks that the exemption be modified to require them."
+  },
+  {
+   "clause": "5.3",
+   "page": 15,
+   "quote": "Adequate lighting of emergency egress routes",
+   "what": "Claim: only mentioned in the setting of row 5580 on braille signs."
+  },
+  {
+   "clause": "5.3",
+   "page": 15,
+   "quote": "The need for wayfinding features such as directional TGSIs to provide an accessible path of travel from emergency exits to designated assembly points.",
+   "what": "Claim: only mentioned in the setting of row 5580 on braille signs."
+  }
+ ]
+}

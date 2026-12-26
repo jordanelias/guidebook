@@ -1,0 +1,194 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-17-low-vision-and-failures/work/again_2.json",
+ "rows": [
+  {
+   "id": 5615,
+   "ok": true
+  },
+  {
+   "id": 5616,
+   "ok": true
+  },
+  {
+   "id": 5617,
+   "ok": true
+  },
+  {
+   "id": 5618,
+   "ok": true
+  },
+  {
+   "id": 5619,
+   "ok": true
+  },
+  {
+   "id": 5620,
+   "ok": true
+  },
+  {
+   "id": 5621,
+   "ok": true
+  },
+  {
+   "id": 5622,
+   "ok": true
+  },
+  {
+   "id": 5623,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is seating at intervals, but the passage asks for level, horizontal places on a sloped footpath and names no seat.",
+     "correct": "length of a sloped path section between landings (TERM-200), or another subject for level resting places without seats"
+    }
+   ]
+  },
+  {
+   "id": 5624,
+   "ok": true
+  },
+  {
+   "id": 5625,
+   "ok": true
+  },
+  {
+   "id": 5626,
+   "ok": true
+  },
+  {
+   "id": 5627,
+   "ok": true
+  },
+  {
+   "id": 5628,
+   "ok": true
+  },
+  {
+   "id": 5629,
+   "ok": true
+  },
+  {
+   "id": 5630,
+   "ok": true
+  },
+  {
+   "id": 5631,
+   "ok": true
+  },
+  {
+   "id": 5632,
+   "ok": true
+  },
+  {
+   "id": 5633,
+   "ok": true
+  },
+  {
+   "id": 5634,
+   "ok": true
+  },
+  {
+   "id": 5635,
+   "ok": true
+  },
+  {
+   "id": 5636,
+   "ok": true
+  },
+  {
+   "id": 5637,
+   "ok": true
+  },
+  {
+   "id": 5638,
+   "ok": true
+  },
+  {
+   "id": 5639,
+   "ok": true
+  },
+  {
+   "id": 5640,
+   "ok": true
+  },
+  {
+   "id": 5641,
+   "ok": true
+  },
+  {
+   "id": 5642,
+   "ok": true
+  },
+  {
+   "id": 5643,
+   "ok": true
+  },
+  {
+   "id": 5644,
+   "ok": true
+  },
+  {
+   "id": 5645,
+   "ok": true
+  },
+  {
+   "id": 5646,
+   "ok": true
+  },
+  {
+   "id": 5647,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exclusion is stated only on a condition: 'Without adequate consideration to the need for safe and accessible premises entry via carparks'. The setting leaves the condition out, so the row says that car-park entrances as such shut people out.",
+     "correct": "buildings that are entered through a car park, if no adequate thought is given to a safe and accessible way in through it; an expectation, not a count"
+    }
+   ]
+  },
+  {
+   "id": 5648,
+   "ok": true
+  },
+  {
+   "id": 5649,
+   "ok": true
+  },
+  {
+   "id": 5650,
+   "ok": true
+  },
+  {
+   "id": 5651,
+   "ok": true
+  },
+  {
+   "id": 5652,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 1-2 (2) lists what small detached one-unit dwellings (up to 30 m2, one storey, no cellar, at most 4,5 m high) and one-unit holiday homes must meet, and § 12-6 is not in the list; § 1-2 (3) says the same for lodgings for mountain farming, reindeer herding and forestry. So 'every building the regulation reaches' claims too much.",
+     "correct": "differences of level on communication routes, in buildings under the regulation, farm buildings and those for animals included; not small detached dwellings of one unit on one storey up to 30 m2, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3)); they are to be marked as well as lit"
+    }
+   ]
+  },
+  {
+   "id": 5653,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 1-2 (2) lists what small detached one-unit dwellings (up to 30 m2, one storey, no cellar, at most 4,5 m high) and one-unit holiday homes must meet, and § 12-6 is not in the list; § 1-2 (3) says the same for lodgings for mountain farming, reindeer herding and forestry. So 'every building the regulation reaches' claims too much.",
+     "correct": "openings in floors on communication routes, in buildings under the regulation, farm buildings and those for animals included; not small detached dwellings of one unit on one storey up to 30 m2, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3)); the clause does not say how they are secured"
+    }
+   ]
+  },
+  {
+   "id": 5654,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

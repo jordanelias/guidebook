@@ -1,0 +1,460 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-17-low-vision-and-failures/work/read_C.json",
+ "rows": [
+  {
+   "id": 5486,
+   "ok": true
+  },
+  {
+   "id": 5487,
+   "ok": true
+  },
+  {
+   "id": 5488,
+   "ok": true
+  },
+  {
+   "id": 5489,
+   "ok": true
+  },
+  {
+   "id": 5490,
+   "ok": true
+  },
+  {
+   "id": 5491,
+   "ok": true
+  },
+  {
+   "id": 5492,
+   "ok": true
+  },
+  {
+   "id": 5493,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The source says 'approximately 1m above the floor'; the comparator is empty.",
+     "correct": "approx"
+    }
+   ]
+  },
+  {
+   "id": 5494,
+   "ok": true
+  },
+  {
+   "id": 5495,
+   "ok": true
+  },
+  {
+   "id": 5496,
+   "ok": true
+  },
+  {
+   "id": 5497,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source names two separate cases joined by 'or': a sign likely to be obstructed, as in a crowd, OR a sign fixed to the ceiling or projecting from a wall. The setting makes the crowd a condition of the second case.",
+     "correct": "signs likely to be obstructed, such as in a crowd, or signs fixed to the ceiling or standing out from walls; in addition to wall signs"
+    }
+   ]
+  },
+  {
+   "id": 5498,
+   "ok": true
+  },
+  {
+   "id": 5499,
+   "ok": true
+  },
+  {
+   "id": 5500,
+   "ok": true
+  },
+  {
+   "id": 5501,
+   "ok": true
+  },
+  {
+   "id": 5502,
+   "ok": true
+  },
+  {
+   "id": 5503,
+   "ok": true
+  },
+  {
+   "id": 5504,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says that because many people with sight loss are older they 'may also have some sort of hearing impairment'; the setting states it as a fact.",
+     "correct": "buildings in general; a suggestion (\"could\"); many people with sight loss are older and may also hear badly"
+    }
+   ]
+  },
+  {
+   "id": 5505,
+   "ok": true
+  },
+  {
+   "id": 5506,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence reports what technology now offers deafblind people; it asks for nothing. Row 5493 (braille bar) is of the same kind and is a finding.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5507,
+   "ok": true
+  },
+  {
+   "id": 5508,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence reports what fragrant plants 'can' do; it asks for nothing. Row 5493 (braille bar) is of the same kind and is a finding.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5509,
+   "ok": true
+  },
+  {
+   "id": 5510,
+   "ok": true
+  },
+  {
+   "id": 5511,
+   "ok": true
+  },
+  {
+   "id": 5512,
+   "ok": true
+  },
+  {
+   "id": 5513,
+   "ok": true
+  },
+  {
+   "id": 5514,
+   "ok": true
+  },
+  {
+   "id": 5515,
+   "ok": true
+  },
+  {
+   "id": 5516,
+   "ok": true
+  },
+  {
+   "id": 5517,
+   "ok": true
+  },
+  {
+   "id": 5518,
+   "ok": true
+  },
+  {
+   "id": 5519,
+   "ok": true
+  },
+  {
+   "id": 5520,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The contrast with the floor is only preferred ('preferably in a colour which contrasts'); the setting drops 'preferably'.",
+     "correct": "walls of a lift car, preferably in a colour that contrasts with the floor, which should also be matt"
+    }
+   ]
+  },
+  {
+   "id": 5521,
+   "ok": true
+  },
+  {
+   "id": 5522,
+   "ok": true
+  },
+  {
+   "id": 5523,
+   "ok": true
+  },
+  {
+   "id": 5524,
+   "ok": true
+  },
+  {
+   "id": 5525,
+   "ok": true
+  },
+  {
+   "id": 5526,
+   "ok": true
+  },
+  {
+   "id": 5527,
+   "ok": true
+  },
+  {
+   "id": 5528,
+   "ok": true
+  },
+  {
+   "id": 5529,
+   "ok": true
+  },
+  {
+   "id": 5530,
+   "ok": true
+  },
+  {
+   "id": 5531,
+   "ok": true
+  },
+  {
+   "id": 5532,
+   "ok": true
+  },
+  {
+   "id": 5533,
+   "ok": true
+  },
+  {
+   "id": 5534,
+   "ok": true
+  },
+  {
+   "id": 5535,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says the entry and exit 'must be clearly visible and well illuminated'; the setting lowers it to 'should'.",
+     "correct": "escalators, whose entry and exit must also be clearly visible and well lit"
+    }
+   ]
+  },
+  {
+   "id": 5536,
+   "ok": true
+  },
+  {
+   "id": 5537,
+   "ok": true
+  },
+  {
+   "id": 5538,
+   "ok": true
+  },
+  {
+   "id": 5539,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'in housing above all' is not said: the duty is general, and housing is named only as where the water stopcock is commonly badly placed.",
+     "correct": "isolation valves, switches and fuse panels; the words as printed lack a \"limited\" before \"physical agility\""
+    }
+   ]
+  },
+  {
+   "id": 5540,
+   "ok": true
+  },
+  {
+   "id": 5541,
+   "ok": true
+  },
+  {
+   "id": 5542,
+   "ok": true
+  },
+  {
+   "id": 5543,
+   "ok": true
+  },
+  {
+   "id": 5544,
+   "ok": true
+  },
+  {
+   "id": 5545,
+   "ok": true
+  },
+  {
+   "id": 5546,
+   "ok": true
+  },
+  {
+   "id": 5547,
+   "ok": true
+  },
+  {
+   "id": 5548,
+   "ok": true
+  },
+  {
+   "id": 5549,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence reports what a pager and visual alarms 'can' do; it asks for nothing. Row 5493 (braille bar) is of the same kind and is a finding.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5550,
+   "ok": true
+  },
+  {
+   "id": 5551,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Banding / border",
+   "page": 72,
+   "quote": "a bright coloured band down the left-hand side of a notice or a page may be helpful.",
+   "what": "Coloured band at the left edge of a notice for people with loss of the left field of vision; at the right edge for loss on the right"
+  },
+  {
+   "clause": "Height / location",
+   "page": 73,
+   "quote": "Care must be taken to ensure that signs are located so that people are able to stand and read the sign without impeding the pedestrian flow and possibly being bumped.",
+   "what": "Standing room in front of a sign, out of the flow of people"
+  },
+  {
+   "clause": "Sound",
+   "page": 75,
+   "quote": "in factory regulations state the upper limit is 85 db. Designers will be well advised, therefore, to ensure that ambient noise level is kept to well below the statutory limits.",
+   "what": "Ambient noise in factories: well below the 85 dB limit of the regulations"
+  },
+  {
+   "clause": "Sound",
+   "page": 75,
+   "quote": "There could also be a spoken message to give the name of the building or occupier and some brief instructions on how to enter the building.",
+   "what": "Spoken message at a building entrance; p. 76 adds receivers set off by a user's phone"
+  },
+  {
+   "clause": "Other sensory input",
+   "page": 77,
+   "quote": "If you come through a swing door the waft of current from both sides would give you quite a clue to width and lengths.",
+   "what": "A blind person's own words on air movement as a clue; a second quotation, on mental mapping, stands on p. 78"
+  },
+  {
+   "clause": "Building Services: General",
+   "page": 81,
+   "quote": "Equipment controls to which people require access should be logically planned and positioned, colour and tone contrasted, adequately illuminated and, where appropriate, include tactile symbols.",
+   "what": "General duty for all controls of building services"
+  },
+  {
+   "clause": "Door entry and exit systems",
+   "page": 81,
+   "quote": "Door entry systems need to be adequately illuminated.",
+   "what": "Light on door entry systems"
+  },
+  {
+   "clause": "Door entry and exit systems",
+   "page": 81,
+   "quote": "the push- buttons should not be so small that they are difficult to operate by people with limited manual dexterity.",
+   "what": "Size of keypad buttons, for people with limited manual dexterity"
+  },
+  {
+   "clause": "Lifts",
+   "page": 83,
+   "quote": "Control panels set close to the corner of a lift can be inaccessible.",
+   "what": "Finding with harm mark beside the 400 mm of row 5527"
+  },
+  {
+   "clause": "Lifts: Location",
+   "page": 83,
+   "quote": "The lift call button will be more visible if it is mounted on the wall adjacent to the lift rather than in the lift door frame. The call button should be highlighted by the use of colour / tonal contrasting.",
+   "what": "Place and contrast of the lift call button"
+  },
+  {
+   "clause": "Lifts, caption",
+   "page": 84,
+   "quote": "Confusion is caused by the lack of contrast, the shadows cast by the single overhead spotlight, no guide rail and the inaccessibility of the entry call buttons",
+   "what": "Finding with harm mark: a lift lobby that confuses"
+  },
+  {
+   "clause": "Lifts, caption",
+   "page": 86,
+   "quote": "Horizontal lift controls are more accessible for everyone",
+   "what": "Finding: horizontal control panel in a lift"
+  },
+  {
+   "clause": "Escalators",
+   "page": 86,
+   "quote": "Back illuminated side panels can be very disorientating.",
+   "what": "Finding with harm mark; the sentence before it asks for a non-reflective surface on the side panels"
+  },
+  {
+   "clause": "Escalators",
+   "page": 86,
+   "quote": "it would be helpful to indicate with a high visibility and tactile sign whether the escalator is moving up or down.",
+   "what": "Tactile and highly visible sign of the direction of an escalator, on the right-hand side; p. 84 asks for a red or green light"
+  },
+  {
+   "clause": "Escalators",
+   "page": 86,
+   "quote": "The area at the top and bottom of the escalator should be unrestricted and free from unnecessary obstructions such as portable pedestal-type signboards and display racks.",
+   "what": "Clear area at both ends of an escalator"
+  },
+  {
+   "clause": "Escalators",
+   "page": 86,
+   "quote": "It is useful if the surface of the escalator contrasts visually with the approach and if audible signals or pre-recorded messages indicate the start and finish of the escalator.",
+   "what": "Contrast and audible signals at an escalator (only the travelator has a row)"
+  },
+  {
+   "clause": "Heating and air-conditioning controls",
+   "page": 87,
+   "quote": "The main problem people with sight loss face in operating such controls is reading the instructions or scales on switches and control knobs.",
+   "what": "Finding with harm mark behind the claim of row 5541"
+  },
+  {
+   "clause": "Heating and air-conditioning controls",
+   "page": 87,
+   "quote": "If a control panel is surface mounted, care should be taken to ensure that an unsuspecting person walking close to the wall will not bump into it.",
+   "what": "Surface-mounted control panel as a protruding object"
+  },
+  {
+   "clause": "Organisational culture",
+   "page": 91,
+   "quote": "This is of no use to a person with sight loss",
+   "what": "Finding with harm mark: a printed notice at a hotel desk as the only way to ask for help in an emergency"
+  },
+  {
+   "clause": "Good housekeeping",
+   "page": 92,
+   "quote": "boxes should not be left in entrances and corridors;",
+   "what": "Entrances and corridors kept free of obstacles; the list also has fire escapes never blocked and cabinet drawers not left open"
+  },
+  {
+   "clause": "Good housekeeping, caption",
+   "page": 93,
+   "quote": "A cluttered toilet area used for storage is bad practice.",
+   "what": "Finding: toilet space used for storage"
+  }
+ ]
+}

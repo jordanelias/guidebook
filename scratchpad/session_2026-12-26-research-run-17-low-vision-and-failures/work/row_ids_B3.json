@@ -1,0 +1,38 @@
+{
+"stud5": {
+"extraction_id": 5654,
+"ref_id": "REF-01223",
+"parameter_id": 20,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 19546,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19547,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19548,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+}
+}
