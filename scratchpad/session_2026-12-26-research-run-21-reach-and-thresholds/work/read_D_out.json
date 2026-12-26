@@ -1,0 +1,69 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-21-reach-and-thresholds/work/read_D.json",
+ "rows": [
+  {
+   "id": 218,
+   "ok": true,
+   "why": "The work named is a rule: the report speaks of 'the standards' and of the limit being 'retained' (p. 113), and calls ADA-ABA guidelines adopted by the Department of Justice in 2010."
+  },
+  {
+   "id": 4155,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in the very next sentence of 4.3.9 (PDF p. 114): 'In historic preservation, some allowances should be made for difficult renovation issues like the recess in Door 3'. The figure is asked for at recessed doors, and the report would relax it there.",
+     "correct": "door set back in a wall, beside the latch on the side towards which it opens; some allowance should be made in historic buildings where the recess is difficult to change; whether the 305 mm asked for at other doors is enough the report cannot say"
+    }
+   ],
+   "why": "root_type is right: 'clearance required in recessed doors' is a requirement of the ADA-ABA standards the section discusses, a rule and not a study."
+  },
+  {
+   "id": 4177,
+   "ok": true,
+   "why": "Source says so: the lack of difference at 800 mm and 406 mm 'demonstrate[s] that an 457 mm (18 in.) clearance required in recessed doors is acceptable' (p. 114). Door 2 was 1040 mm, no closer, 406 mm on the pull side (table 2-3, p. 29). 457 mm itself was not tested."
+  },
+  {
+   "id": 1108,
+   "ok": true,
+   "why": "(C) is defined on p. 4 as 'Exigences tirées du Code de construction du Québec, entré en vigueur le 7 novembre 2000': a rule."
+  },
+  {
+   "id": 1109,
+   "ok": true,
+   "why": "(C) is defined on p. 4 as 'Exigences tirées du Code de construction du Québec, entré en vigueur le 7 novembre 2000': a rule."
+  },
+  {
+   "id": 1115,
+   "ok": true,
+   "why": "(C) is defined on p. 4 as 'Exigences tirées du Code de construction du Québec, entré en vigueur le 7 novembre 2000': a rule."
+  },
+  {
+   "id": 18,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The MOB link has the basis 'carried' and no words of the source, so nothing stated warrants it. The group itself is a fair inference from the same words that carry d465 and A-EFFORT; only the basis is wanting.",
+     "correct": "MOB, basis context: 'To accommodate the widest range of users' -- typically concerns wheelchair users: the slope of a ramp is what they must climb"
+    }
+   ]
+  },
+  {
+   "id": 457,
+   "ok": true
+  },
+  {
+   "id": 458,
+   "ok": true
+  }
+ ],
+ "missing": [],
+ "direction": {
+  "row": 18,
+  "quote": "To accommodate the widest range of users, provide ramps with the least possible running slope and, wherever possible, accompany ramps with stairs for use by those individuals for whom distance presents a greater barrier than steps, e.g., people with heart disease or limited stamina.",
+  "where": "REF-00987, Advisory 405.2 Slope, PDF p. 132 (printed p. 128), saved text from line 5719",
+  "opposite": "No source says a steeper ramp is better for any group. The same sentence of REF-00987 gives a counterweight: for people for whom distance is a greater barrier than steps, e.g. with heart disease or limited stamina, it asks for stairs beside the ramp. That a gentler ramp is a longer one is an inference, not stated there. REF-00996 says only that short ramps may be steeper because they ask limited effort.",
+  "why": "Row 18 states the direction without a limit: the least possible slope serves the widest range of users. It says 'users', not 'disabled people'; the document is an accessibility standard. Row 458 makes the slope depend on the height difference (the greater the rise, the gentler the ramp must be, because effort lasts longer), which supports the direction but does not state it generally. Row 457 names only the design user."
+ }
+}
