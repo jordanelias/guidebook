@@ -2,7 +2,7 @@
  "schema_version": "1.0",
  "session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
  "artifact": "sessions/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl.md",
- "doctrine_sha": "38e40efd",
+ "doctrine_sha": "0aa5b63",
  "rules_in_scope": [
   "adherence-logging-and-attestation"
  ],
@@ -28,7 +28,7 @@
   },
   {
    "rule": "adherence-logging-and-attestation",
-   "reason": "Two words remain filed under a wrong provision, because no verb withdraws one; a later adjudication says what holds."
+   "reason": "Two rows of the list of words were changed by hand (21 logged cells), because no verb moves a word whose judgment has changed. The first fix put untrue values in them to satisfy a check; the adjudicator rejected it and accepted the second."
   },
   {
    "rule": "adherence-logging-and-attestation",

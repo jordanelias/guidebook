@@ -138,5 +138,15 @@
 "pages_total": 13,
 "text_scope": "full",
 "dry_run": false
+},
+"REF-01256c": {
+"scan_id": 284,
+"ref_id": "REF-01256",
+"catalogue_version": 160,
+"file": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/85c5a2ead7c3d47d-full-text.txt",
+"pages_read": 13,
+"pages_total": 13,
+"text_scope": "full",
+"dry_run": false
 }
 }

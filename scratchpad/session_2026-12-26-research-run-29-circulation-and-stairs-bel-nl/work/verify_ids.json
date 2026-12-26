@@ -2452,5 +2452,18 @@
 "translation_id": 5302,
 "status": "reviewed",
 "dry_run": false
+},
+"v9425.zrow": {
+"extraction_id": 9425,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv5303": {
+"translation_id": 5303,
+"status": "reviewed",
+"dry_run": false
 }
 }

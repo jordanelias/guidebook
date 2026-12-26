@@ -20,7 +20,7 @@ Twelve web searches in Dutch for Belgium, for two topics: room to move along way
 - **Kerbs of 2 cm.** The handbook allows them and says on the same page that a wheelchair riding forward cannot take 2 cm (GAP-1271).
 - **Room to pass:** 90 cm for a blind person with a cane, 110 cm with a guide dog, 150 cm of free pavement, 150 cm to turn.
 - **Advice that takes control away from a person.** The Flemish guide advises to lock windows, to put switches and the flush outside the room, and to let a carer decide who goes in and out. It does not speak of the person's own wishes or rights. The rows say what the guide says; the gap (GAP-1272) asks what people with an intellectual disability themselves say of it.
-- **Four new provisions**, all from that guide: padding on walls and floors, a fence round a garden, control of who goes in or out of a home, and an alarm that tells a helper that a person gets up.
+- **Five new provisions**, all from that guide: padding on walls and floors, a fence round a garden, control of who goes in or out of a home, an alarm that tells a helper that a person gets up, and a cushion on which an older child or adult is cared for lying down (ordinary ones are too small, the guide says).
 
 ## The answers worked out again
 
@@ -32,7 +32,7 @@ No new judgment that two figures are about the same thing was recorded.
 
 Every row was read by an instance that had not written it. The first reading faulted 36 of 173 rows, mostly conditions left out; the second 6 of 53; the third none.
 
-The last changes, by the adjudicator, were read too: seven of seven right. All rows of the run are marked as checked.
+The last changes were read too: seven rows changed by the adjudicator and one written after it, all right. All rows of the run are marked as checked.
 
 **The critic, another model (adversarial pass 57),** read run 27's rows, a part of run 28's repairs and this run. It sustained seven points. The adjudicator
 
@@ -51,6 +51,10 @@ The last changes, by the adjudicator, were read too: seven of seven right. All r
 - Measures that no quantity holds stand in GAP-1270.
 - No page was rendered. Economics was not searched or recorded.
 
+## By hand
+
+**Two rows, twenty-one logged cells, all in the list of words** (forms 3859 and 3862). Two words had been judged again, and a blocking check then rightly refused the rows that still held them under their former provisions; no verb moves such a row. My first fix marked them as given up and as the model's own; the check accepted that, and **the adjudicator rejected it, because it said something untrue of words that stand in the source**. In its place each row now follows its word to the provision it names, as was done once before. The adjudicator accepted that.
+
 ## What is in the repository
 
 No file over 500 kB was committed but the database, the migrations and the transcripts. The handbook (5 MB) and the other large PDFs are logged by address and checksum. **The extracted text of the handbook (109 kB) is committed**, because the checks look for the quotes in it; so are that of the 13-page guide, of the article, and four images of pages with drawings.
@@ -64,7 +68,7 @@ In the register (`python3 scripts/db.py issues --open`). New:
 - Files of the Flemish publication site are gone (GAP-1286).
 - The migration tool can be aimed at the working copy by a variable that is still set (GAP-1287); it rolled back whole.
 - No verb sets the PubMed Central number of a source (GAP-1288).
-- Met again: no verb moves or withdraws a word filed under the wrong term (GAP-1269); two such words remain, corrected by a later judgment.
+- Met again: no verb moves a word filed under the wrong term (GAP-1269).
 
 ## Questions for the owner
 
@@ -72,7 +76,7 @@ None.
 
 ## Returns to an earlier stage
 
-- Judgment to base: four provisions, two of them after the second reader found that two rows stood under provisions they were not about.
+- Judgment to base: five provisions, three of them after the second reader found that rows stood under provisions they were not about.
 - Judgment to research: three leads from the reference list of REF-01035.
 
 ## Next

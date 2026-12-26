@@ -63,9 +63,11 @@
 (3) GROUP WORDS WITH NO PARAMETER: observations whose latest adjudication is DEFERRED, NOT-OURS or none
   query: SELECT o.ref_id, o.observation_id, o.surface_form, o.locator, COALESCE(a.outcome, 'none') FROM observed_terms o LEFT JOIN term_adjudications a ON a.adjudication_id = (SELECT MAX(adjudication_id) FROM term_adjudications WHERE observation_id = o.observation_id) WHERE COALESCE(a.outcome, 'none') IN ('DEFERRED', 'NOT-OURS', 'none')  (sources: this batch, session 'session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl': 3)
     REF-01035: 1 observation(s)
-      #94 [DEFERRED] 'uphill and downhill slopes' @ abstract, aim
+      #94 [NOT-OURS] 'uphill and downhill slopes' @ abstract, aim
     REF-01255: 3 observation(s)
       #1729 [NOT-OURS] 'maximale hellingspercentage' @ 2.4 Stoepranden, p. 2.2 (PDF page 6)
       #1737 [NOT-OURS] 'voegen' @ 4.4 De hindernissen, p. 4.4 (PDF page 24)
       #1752 [NOT-OURS] 'stok' @ 3.4 Hoe verplaatsen personen met een visuele handicap zich?, p. 3.4 (PDF page 16)
+    REF-01256: 1 observation(s)
+      #1758 [NOT-OURS] 'verzorgingskussens' @ 3.2 Hygiëne, p. 8
 

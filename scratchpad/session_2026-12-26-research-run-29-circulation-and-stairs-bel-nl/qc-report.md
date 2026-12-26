@@ -2,14 +2,14 @@
 
 By an instance that wrote none of the rows, 2026-12-26, on the scratch copy.
 
-**Verdict: the run may merge once the seven rows of `work/qc_rows.json` have been read by another instance.** No figure was wrong. What was wrong stood in notes, settings, two word lists and one English sentence. No answer was worked out again and none needs to be. No cell was changed by hand. `work/qc_apply.py` ran with 31 steps done and none failed.
+**Verdict: the run may merge once row 9425 (the care cushion) has been read by another instance.** The seven rows of `work/qc_rows.json` were read by another instance and found right. The blocking check on aliases is green. No figure was wrong. What was wrong stood in notes, settings, two word lists and one English sentence. No answer was worked out again and none needs to be. My script changed no cell by hand; the author changed cells of two aliases afterwards, see the end. `work/qc_apply.py` ran with 31 steps done and none failed.
 
 ## The critic's points
 
 | Finding | Decision | What was done |
 |---|---|---|
 | 1169, advice that takes control from the person | Accepted in part | The recorder's judgment stood in the setting, which should describe the source's case. Settings 9391, 9393, 9398 and 9423 now say what the measure does and what the text leaves out; the judgment stands in the note, marked as ours. No harm mark, since the guide reports no harm. GAP-1272 now also names the strap on the stairlift, the camera that watches day and night and the device worn on the body. The critic is wrong that 9402 and 9403 had carried the mark: both stand at 0. Only 9389 had it. |
-| 1170, two words under the wrong term | Accepted | Later adjudications govern: "toegangscontrole" names TERM-595 and has an alias there; the care cushion is not ours. The old aliases 3859 and 3862 remain, because no verb withdraws one (GAP-1269). |
+| 1170, two words under the wrong term | Accepted | "Toegangscontrole" now names TERM-595, the control of who goes in or out. The care cushion has a provision of its own, TERM-597; my first judgment that it is not ours was wrong, since the catalogue holds other loose furnishings. The alias rows 3859 and 3862 follow their words to these terms, see "The two retired aliases" at the end. |
 | 1171, credit | Accepted in substance | The note on REF-01255 gives the page foot, everyone thanked, the drawings' marks and the running title. The regional mobility commission is added as contributor. That "Ruimten-Mobiliteit" is Espace Mobilité is written as a possibility only. |
 | 1172, tier of REF-01255 | Settled: tier 5. Not a question for the owner | See below. The tool takes no disposition for a finding withheld for the owner, so it is not in `qc_dispositions.json`. |
 | 1173, direction of cross slope | Accepted in part | The direction stands. The reason now names the measurements held and the risk for blind people. |
@@ -53,6 +53,18 @@ I read every live row held on the quantity (about 45). Every limit is a greatest
 ## Left open
 
 - Nothing for the owner.
-- A verb that withdraws an alias (GAP-1269).
+- A verb that moves or withdraws an alias (GAP-1269).
+- The definition of TERM-597 says "big and firm enough for an older child or an adult". Row 9425, filed under it, speaks of ordinary cushions that are too small. The size is what the guide asks for, not what the thing is. Better: "A loose cushion on which a person lies while another cares for them." This holds up nothing.
 - `pmcid` of REF-01035 is empty and no verb sets it; the number stands in the note on its reading.
-- `refusals.jsonl` holds new refusals from my trials: verbs tried on a throwaway copy or in a dry run, each followed by a call that worked or by a decision above. They still need disposing.
+- The refusals from my trials are disposed, as the author reports.
+
+## The two retired aliases
+
+Checked on 2026-12-26, read-only. **Accepted as it now stands.** The two rows were moved, not retired.
+
+- **Rejected before.** The author's first hand fix kept the rows under the old terms and marked them DEPRECATED, with their origin first as "unrecorded" and then as made by a model. I rejected it because those values were untrue, and the tools refuse to write DEPRECATED and the model mark for that reason.
+- **3859, "verzorgingskussens",** stands under TERM-597 with its own observation 1758. That observation was judged to the term by verb, and the term was made by verb from the caption on page 8 of the guide.
+- **3862, "toegangscontrole",** stands under TERM-595 by its place, page 13 of the guide. Form 3866 holds the same occurrence, and the note says that it is one and not two.
+- **Checked.** Every cell of the two rows agrees with `spot-repairs.jsonl` (21 lines), and each before-value follows from the line before it. TERM-289 and TERM-360 no longer have either word. `alias_provenance_audit.py` ends green, and no value in the rows is untrue.
+- **No rule is got past.** No verb moves an alias, so this is a hand fix that section 4 of the plan allows. Earlier runs moved forms to the term they name in the same way.
+- **The harm is a row again.** 9425 says that ordinary cushions are mostly too small for bigger children and adults, with its harm mark. GAP-1270 says that the cushion has its place.
