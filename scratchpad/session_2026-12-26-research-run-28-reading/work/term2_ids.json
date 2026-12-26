@@ -1,0 +1,1330 @@
+{
+"G b16 draairuimte.obs": {
+"observation_id": 1663,
+"created": true,
+"verbatim": "scoped"
+},
+"G b16 draairuimte.adj": {
+"adjudication_id": 1686,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G b16 draairuimte.al": {
+"term_id": "TERM-003",
+"alias": "draairuimte",
+"language": "nl",
+"route": "observation",
+"form_id": 3773,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G b18 transferruimte.obs": {
+"observation_id": 1664,
+"created": true,
+"verbatim": "scoped"
+},
+"G b18 transferruimte.adj": {
+"adjudication_id": 1687,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G b18 transferruimte.al": {
+"term_id": "TERM-168",
+"alias": "transferruimte",
+"language": "nl",
+"route": "observation",
+"form_id": 3774,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G b18 toegangsruimte.obs": {
+"observation_id": 1665,
+"created": true,
+"verbatim": "scoped"
+},
+"G b18 toegangsruimte.adj": {
+"adjudication_id": 1688,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G b18 toegangsruimte.al": {
+"term_id": "TERM-168",
+"alias": "toegangsruimte",
+"language": "nl",
+"route": "observation",
+"form_id": 3775,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G b13 vrije doorgangshoogte.obs": {
+"observation_id": 1666,
+"created": true,
+"verbatim": "scoped"
+},
+"G b13 vrije doorgangshoogte.adj": {
+"adjudication_id": 1689,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G b13 vrije doorgangshoogte.al": {
+"term_id": "TERM-061",
+"alias": "vrije doorgangshoogte",
+"language": "nl",
+"route": "observation",
+"form_id": 3776,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G b2 geluidsbakens.obs": {
+"observation_id": 1667,
+"created": true,
+"verbatim": "scoped"
+},
+"G b2 geluidsbakens.adj": {
+"adjudication_id": 1690,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G b2 geluidsbakens.al": {
+"term_id": "TERM-272",
+"alias": "geluidsbakens",
+"language": "nl",
+"route": "observation",
+"form_id": 3777,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G b26 Rustzones.obs": {
+"observation_id": 1668,
+"created": true,
+"verbatim": "scoped"
+},
+"G b26 Rustzones.adj": {
+"adjudication_id": 1691,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G b26 Rustzones.al": {
+"term_id": "TERM-052",
+"alias": "Rustzones",
+"language": "nl",
+"route": "observation",
+"form_id": 3778,
+"alias_type": "BROADER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G b14 blindenstok.obs": {
+"observation_id": 1669,
+"created": true,
+"verbatim": "scoped"
+},
+"G b14 blindenstok.adj": {
+"adjudication_id": 1692,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"G b32 evacuatieroute.obs": {
+"observation_id": 1670,
+"created": true,
+"verbatim": "scoped"
+},
+"G b32 evacuatieroute.adj": {
+"adjudication_id": 1693,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G b32 evacuatieroute.al": {
+"term_id": "TERM-074",
+"alias": "evacuatieroute",
+"language": "nl",
+"route": "observation",
+"form_id": 3779,
+"alias_type": "BROADER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H c5 voorbehouden parkeerplaats.obs": {
+"observation_id": 1671,
+"created": true,
+"verbatim": "scoped"
+},
+"H c5 voorbehouden parkeerplaats.adj": {
+"adjudication_id": 1694,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H c5 voorbehouden parkeerplaats.al": {
+"term_id": "TERM-027",
+"alias": "voorbehouden parkeerplaats",
+"language": "nl",
+"route": "observation",
+"form_id": 3780,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H d4 vrije doorgangsbreedte.obs": {
+"observation_id": 1672,
+"created": true,
+"verbatim": "scoped"
+},
+"H d4 vrije doorgangsbreedte.adj": {
+"adjudication_id": 1695,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H d4 vrije doorgangsbreedte.al": {
+"term_id": "TERM-002",
+"alias": "vrije doorgangsbreedte",
+"language": "nl",
+"route": "observation",
+"form_id": 3781,
+"alias_type": "BROADER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H d9 deurblad.obs": {
+"observation_id": 1673,
+"created": true,
+"verbatim": "scoped"
+},
+"H d9 deurblad.adj": {
+"adjudication_id": 1696,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H d9 deurblad.al": {
+"term_id": "TERM-563",
+"alias": "deurblad",
+"language": "nl",
+"route": "observation",
+"form_id": 3782,
+"alias_type": "BROADER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H d12 uitsteekdiepte van de muur.obs": {
+"observation_id": 1674,
+"created": true,
+"verbatim": "scoped"
+},
+"H d12 uitsteekdiepte van de muur.adj": {
+"adjudication_id": 1697,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H d12 uitsteekdiepte van de muur.al": {
+"term_id": "TERM-127",
+"alias": "uitsteekdiepte van de muur",
+"language": "nl",
+"route": "observation",
+"form_id": 3783,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H d13 Draaideur.obs": {
+"observation_id": 1675,
+"created": true,
+"verbatim": "scoped"
+},
+"H d13 Draaideur.adj": {
+"adjudication_id": 1698,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H d13 Draaideur.al": {
+"term_id": "TERM-129",
+"alias": "Draaideur",
+"language": "nl",
+"route": "observation",
+"form_id": 3784,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H d20 schuifdeuren.obs": {
+"observation_id": 1676,
+"created": true,
+"verbatim": "scoped"
+},
+"H d20 schuifdeuren.adj": {
+"adjudication_id": 1699,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H d20 schuifdeuren.al": {
+"term_id": "TERM-250",
+"alias": "schuifdeuren",
+"language": "nl",
+"route": "observation",
+"form_id": 3785,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H e4 trapleuningen.obs": {
+"observation_id": 1677,
+"created": true,
+"verbatim": "scoped"
+},
+"H e4 trapleuningen.adj": {
+"adjudication_id": 1700,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H e4 trapleuningen.al": {
+"term_id": "TERM-134",
+"alias": "trapleuningen",
+"language": "nl",
+"route": "observation",
+"form_id": 3786,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H e5 rustbordes.obs": {
+"observation_id": 1678,
+"created": true,
+"verbatim": "scoped"
+},
+"H e5 rustbordes.adj": {
+"adjudication_id": 1701,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H e5 rustbordes.al": {
+"term_id": "TERM-562",
+"alias": "rustbordes",
+"language": "nl",
+"route": "observation",
+"form_id": 3787,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H e7 waarschuwingsstroken.obs": {
+"observation_id": 1679,
+"created": true,
+"verbatim": "scoped"
+},
+"H e7 waarschuwingsstroken.adj": {
+"adjudication_id": 1702,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H e7 waarschuwingsstroken.al": {
+"term_id": "TERM-010",
+"alias": "waarschuwingsstroken",
+"language": "nl",
+"route": "observation",
+"form_id": 3788,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H e8 optrede.obs": {
+"observation_id": 1680,
+"created": true,
+"verbatim": "scoped"
+},
+"H e8 optrede.adj": {
+"adjudication_id": 1703,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H e8 optrede.al": {
+"term_id": "TERM-207",
+"alias": "optrede",
+"language": "nl",
+"route": "observation",
+"form_id": 3789,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H e9 aantrede.obs": {
+"observation_id": 1681,
+"created": true,
+"verbatim": "scoped"
+},
+"H e9 aantrede.adj": {
+"adjudication_id": 1704,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H e9 aantrede.al": {
+"term_id": "TERM-206",
+"alias": "aantrede",
+"language": "nl",
+"route": "observation",
+"form_id": 3790,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H e15 stootbord.obs": {
+"observation_id": 1682,
+"created": true,
+"verbatim": "scoped"
+},
+"H e15 stootbord.adj": {
+"adjudication_id": 1705,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H e15 stootbord.al": {
+"term_id": "TERM-135",
+"alias": "stootbord",
+"language": "nl",
+"route": "observation",
+"form_id": 3791,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H e17 roltrappen met dubbele richting.obs": {
+"observation_id": 1683,
+"created": true,
+"verbatim": "scoped"
+},
+"H e17 roltrappen met dubbele richting.adj": {
+"adjudication_id": 1706,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H e17 roltrappen met dubbele richting.al": {
+"term_id": "TERM-418",
+"alias": "roltrappen met dubbele richting",
+"language": "nl",
+"route": "observation",
+"form_id": 3792,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tr23": {
+"table": "term_aliases",
+"form_id": 23,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "SYNONYM"
+},
+"dry_run": false
+},
+"H e20 hellingspercentage.obs": {
+"observation_id": 1684,
+"created": true,
+"verbatim": "scoped"
+},
+"H e20 hellingspercentage.adj": {
+"adjudication_id": 1707,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H e20 hellingspercentage.al": {
+"term_id": "TERM-001",
+"alias": "hellingspercentage",
+"language": "nl",
+"route": "observation",
+"form_id": 3793,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H e20 toegangshelling.obs": {
+"observation_id": 1685,
+"created": true,
+"verbatim": "scoped"
+},
+"H e20 toegangshelling.adj": {
+"adjudication_id": 1708,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H e20 toegangshelling.al": {
+"term_id": "TERM-089",
+"alias": "toegangshelling",
+"language": "nl",
+"route": "observation",
+"form_id": 3794,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H e20 hellend vlak.obs": {
+"observation_id": 1686,
+"created": true,
+"verbatim": "scoped"
+},
+"H e20 hellend vlak.adj": {
+"adjudication_id": 1709,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H e20 hellend vlak.al": {
+"term_id": "TERM-089",
+"alias": "hellend vlak",
+"language": "nl",
+"route": "observation",
+"form_id": 3795,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H e29 dwarshellingen.obs": {
+"observation_id": 1687,
+"created": true,
+"verbatim": "scoped"
+},
+"H e29 dwarshellingen.adj": {
+"adjudication_id": 1710,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H e29 dwarshellingen.al": {
+"term_id": "TERM-117",
+"alias": "dwarshellingen",
+"language": "nl",
+"route": "observation",
+"form_id": 3796,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H e31 liftkooi.obs": {
+"observation_id": 1688,
+"created": true,
+"verbatim": "scoped"
+},
+"H e31 liftkooi.adj": {
+"adjudication_id": 1711,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H e31 liftkooi.al": {
+"term_id": "TERM-356",
+"alias": "liftkooi",
+"language": "nl",
+"route": "observation",
+"form_id": 3797,
+"alias_type": "BROADER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H e32 contactgevoelige randen.obs": {
+"observation_id": 1689,
+"created": true,
+"verbatim": "scoped"
+},
+"H e32 contactgevoelige randen.adj": {
+"adjudication_id": 1712,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H e32 contactgevoelige randen.al": {
+"term_id": "TERM-382",
+"alias": "contactgevoelige randen",
+"language": "nl",
+"route": "observation",
+"form_id": 3798,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H h5 aangepaste toiletten.obs": {
+"observation_id": 1690,
+"created": true,
+"verbatim": "scoped"
+},
+"H h5 aangepaste toiletten.adj": {
+"adjudication_id": 1713,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H h5 aangepaste toiletten.al": {
+"term_id": "TERM-009",
+"alias": "aangepaste toiletten",
+"language": "nl",
+"route": "observation",
+"form_id": 3799,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H h17 hygiëneruimten.obs": {
+"observation_id": 1691,
+"created": true,
+"verbatim": "scoped"
+},
+"H h17 hygiëneruimten.adj": {
+"adjudication_id": 1714,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H h17 hygiëneruimten.al": {
+"term_id": "TERM-058",
+"alias": "hygiëneruimten",
+"language": "nl",
+"route": "observation",
+"form_id": 3800,
+"alias_type": "BROADER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H i1 aangepast loket.obs": {
+"observation_id": 1692,
+"created": true,
+"verbatim": "scoped"
+},
+"H i1 aangepast loket.adj": {
+"adjudication_id": 1715,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H i1 aangepast loket.al": {
+"term_id": "TERM-226",
+"alias": "aangepast loket",
+"language": "nl",
+"route": "observation",
+"form_id": 3801,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H i13 kleedruimte.obs": {
+"observation_id": 1693,
+"created": true,
+"verbatim": "scoped"
+},
+"H i13 kleedruimte.adj": {
+"adjudication_id": 1716,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H i13 kleedruimte.al": {
+"term_id": "TERM-565",
+"alias": "kleedruimte",
+"language": "nl",
+"route": "observation",
+"form_id": 3802,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H j2 vluchtzone.obs": {
+"observation_id": 1694,
+"created": true,
+"verbatim": "scoped"
+},
+"H j2 vluchtzone.adj": {
+"adjudication_id": 1717,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H j2 vluchtzone.al": {
+"term_id": "TERM-554",
+"alias": "vluchtzone",
+"language": "nl",
+"route": "observation",
+"form_id": 3803,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H j1 brandweerliften.obs": {
+"observation_id": 1695,
+"created": true,
+"verbatim": "scoped"
+},
+"H j1 brandweerliften.adj": {
+"adjudication_id": 1718,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"H j1 brandweerliften.al": {
+"term_id": "TERM-549",
+"alias": "brandweerliften",
+"language": "nl",
+"route": "observation",
+"form_id": 3804,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"I k8 aanwezigheidsdetector.obs": {
+"observation_id": 1696,
+"created": true,
+"verbatim": "scoped"
+},
+"I k8 aanwezigheidsdetector.adj": {
+"adjudication_id": 1719,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"I k8 aanwezigheidsdetector.al": {
+"term_id": "TERM-133",
+"alias": "aanwezigheidsdetector",
+"language": "nl",
+"route": "observation",
+"form_id": 3805,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"I k12 deurraampjes.obs": {
+"observation_id": 1697,
+"created": true,
+"verbatim": "scoped"
+},
+"I k12 deurraampjes.adj": {
+"adjudication_id": 1720,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"I k12 deurraampjes.al": {
+"term_id": "TERM-149",
+"alias": "deurraampjes",
+"language": "nl",
+"route": "observation",
+"form_id": 3806,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"I k16 tourniquets.obs": {
+"observation_id": 1698,
+"created": true,
+"verbatim": "scoped"
+},
+"I k16 tourniquets.adj": {
+"adjudication_id": 1721,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"I k16 tourniquets.al": {
+"term_id": "TERM-136",
+"alias": "tourniquets",
+"language": "nl",
+"route": "observation",
+"form_id": 3807,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"I m1 Deurkrukken.obs": {
+"observation_id": 1699,
+"created": true,
+"verbatim": "scoped"
+},
+"I m1 Deurkrukken.adj": {
+"adjudication_id": 1722,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"I m1 Deurkrukken.al": {
+"term_id": "TERM-004",
+"alias": "Deurkrukken",
+"language": "nl",
+"route": "observation",
+"form_id": 3808,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"I m3 Horizontale stang.obs": {
+"observation_id": 1700,
+"created": true,
+"verbatim": "scoped"
+},
+"I m3 Horizontale stang.adj": {
+"adjudication_id": 1723,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"I m3 Horizontale stang.al": {
+"term_id": "TERM-131",
+"alias": "Horizontale stang",
+"language": "nl",
+"route": "observation",
+"form_id": 3809,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"I m6 vergrendelknoppen.obs": {
+"observation_id": 1701,
+"created": true,
+"verbatim": "scoped"
+},
+"I m6 vergrendelknoppen.adj": {
+"adjudication_id": 1724,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"I n6 aanraakschermen.obs": {
+"observation_id": 1702,
+"created": true,
+"verbatim": "scoped"
+},
+"I n6 aanraakschermen.adj": {
+"adjudication_id": 1725,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"I n6 aanraakschermen.al": {
+"term_id": "TERM-311",
+"alias": "aanraakschermen",
+"language": "nl",
+"route": "observation",
+"form_id": 3810,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"I o9 strapontijnen.obs": {
+"observation_id": 1703,
+"created": true,
+"verbatim": "scoped"
+},
+"I o9 strapontijnen.adj": {
+"adjudication_id": 1726,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"I o9 strapontijnen.al": {
+"term_id": "TERM-493",
+"alias": "strapontijnen",
+"language": "nl",
+"route": "observation",
+"form_id": 3811,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"I q3 Veiligheidsruiten.obs": {
+"observation_id": 1704,
+"created": true,
+"verbatim": "scoped"
+},
+"I q3 Veiligheidsruiten.adj": {
+"adjudication_id": 1727,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"I t1 natuurlijke geleidelijnen.obs": {
+"observation_id": 1705,
+"created": true,
+"verbatim": "scoped"
+},
+"I t1 natuurlijke geleidelijnen.adj": {
+"adjudication_id": 1728,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"I t1 natuurlijke geleidelijnen.al": {
+"term_id": "TERM-217",
+"alias": "natuurlijke geleidelijnen",
+"language": "nl",
+"route": "observation",
+"form_id": 3812,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"I t1 kunstmatige geleidelijnen.obs": {
+"observation_id": 1706,
+"created": true,
+"verbatim": "scoped"
+},
+"I t1 kunstmatige geleidelijnen.adj": {
+"adjudication_id": 1729,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"I t1 kunstmatige geleidelijnen.al": {
+"term_id": "TERM-010",
+"alias": "kunstmatige geleidelijnen",
+"language": "nl",
+"route": "observation",
+"form_id": 3813,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"I t5 noppen.obs": {
+"observation_id": 1707,
+"created": true,
+"verbatim": "scoped"
+},
+"I t5 noppen.adj": {
+"adjudication_id": 1730,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"I t5 noppen.al": {
+"term_id": "TERM-103",
+"alias": "noppen",
+"language": "nl",
+"route": "observation",
+"form_id": 3814,
+"alias_type": "BROADER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tr690": {
+"table": "term_aliases",
+"form_id": 690,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "SYNONYM"
+},
+"dry_run": false
+},
+"I w2 ringleiding.obs": {
+"observation_id": 1708,
+"created": true,
+"verbatim": "scoped"
+},
+"I w2 ringleiding.adj": {
+"adjudication_id": 1731,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"I w2 ringleiding.al": {
+"term_id": "TERM-006",
+"alias": "ringleiding",
+"language": "nl",
+"route": "observation",
+"form_id": 690,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"I w4 bakens.obs": {
+"observation_id": 1709,
+"created": true,
+"verbatim": "scoped"
+},
+"I w4 bakens.adj": {
+"adjudication_id": 1732,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"I w4 bakens.al": {
+"term_id": "TERM-272",
+"alias": "bakens",
+"language": "nl",
+"route": "observation",
+"form_id": 3815,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J a1 hangtoilet.obs": {
+"observation_id": 1710,
+"created": true,
+"verbatim": "scoped"
+},
+"J a1 hangtoilet.adj": {
+"adjudication_id": 1733,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J a1 hangtoilet.al": {
+"term_id": "TERM-307",
+"alias": "hangtoilet",
+"language": "nl",
+"route": "observation",
+"form_id": 3816,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J c1 inloopdouche.obs": {
+"observation_id": 1711,
+"created": true,
+"verbatim": "scoped"
+},
+"J c1 inloopdouche.adj": {
+"adjudication_id": 1734,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J c1 inloopdouche.al": {
+"term_id": "TERM-189",
+"alias": "inloopdouche",
+"language": "nl",
+"route": "observation",
+"form_id": 3817,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J c3 douchegordijn.obs": {
+"observation_id": 1712,
+"created": true,
+"verbatim": "scoped"
+},
+"J c3 douchegordijn.adj": {
+"adjudication_id": 1735,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J c3 douchegordijn.al": {
+"term_id": "TERM-291",
+"alias": "douchegordijn",
+"language": "nl",
+"route": "observation",
+"form_id": 3818,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J d1 badkuip.obs": {
+"observation_id": 1713,
+"created": true,
+"verbatim": "scoped"
+},
+"J d1 badkuip.adj": {
+"adjudication_id": 1736,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J d1 badkuip.al": {
+"term_id": "TERM-557",
+"alias": "badkuip",
+"language": "nl",
+"route": "observation",
+"form_id": 3819,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tr333": {
+"table": "term_aliases",
+"form_id": 333,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "SYNONYM"
+},
+"dry_run": false
+},
+"J e2 Thermostaatmengkraan.obs": {
+"observation_id": 1714,
+"created": true,
+"verbatim": "scoped"
+},
+"J e2 Thermostaatmengkraan.adj": {
+"adjudication_id": 1737,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J e2 Thermostaatmengkraan.al": {
+"term_id": "TERM-023",
+"alias": "Thermostaatmengkraan",
+"language": "nl",
+"route": "observation",
+"form_id": 3820,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J f1 wandbeugels.obs": {
+"observation_id": 1715,
+"created": true,
+"verbatim": "scoped"
+},
+"J f1 wandbeugels.adj": {
+"adjudication_id": 1738,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J f1 wandbeugels.al": {
+"term_id": "TERM-008",
+"alias": "wandbeugels",
+"language": "nl",
+"route": "observation",
+"form_id": 3821,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J i1 omkleedtafel.obs": {
+"observation_id": 1716,
+"created": true,
+"verbatim": "scoped"
+},
+"J i1 omkleedtafel.adj": {
+"adjudication_id": 1739,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J i1 omkleedtafel.al": {
+"term_id": "TERM-289",
+"alias": "omkleedtafel",
+"language": "nl",
+"route": "observation",
+"form_id": 3822,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J l3 stopcontacten.obs": {
+"observation_id": 1717,
+"created": true,
+"verbatim": "scoped"
+},
+"J l3 stopcontacten.adj": {
+"adjudication_id": 1740,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J l3 stopcontacten.al": {
+"term_id": "TERM-268",
+"alias": "stopcontacten",
+"language": "nl",
+"route": "observation",
+"form_id": 3823,
+"alias_type": "BROADER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J m7 verlichtingsschommelingen.obs": {
+"observation_id": 1718,
+"created": true,
+"verbatim": "scoped"
+},
+"J m7 verlichtingsschommelingen.adj": {
+"adjudication_id": 1741,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J m7 verlichtingsschommelingen.al": {
+"term_id": "TERM-170",
+"alias": "verlichtingsschommelingen",
+"language": "nl",
+"route": "observation",
+"form_id": 3824,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J n1 treksysteem.obs": {
+"observation_id": 1719,
+"created": true,
+"verbatim": "scoped"
+},
+"J n1 treksysteem.adj": {
+"adjudication_id": 1742,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J n1 treksysteem.al": {
+"term_id": "TERM-417",
+"alias": "treksysteem",
+"language": "nl",
+"route": "observation",
+"form_id": 3825,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J o1 lichtflits.obs": {
+"observation_id": 1720,
+"created": true,
+"verbatim": "scoped"
+},
+"J o1 lichtflits.adj": {
+"adjudication_id": 1743,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J o1 lichtflits.al": {
+"term_id": "TERM-013",
+"alias": "lichtflits",
+"language": "nl",
+"route": "observation",
+"form_id": 3826,
+"alias_type": "NARROWER",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

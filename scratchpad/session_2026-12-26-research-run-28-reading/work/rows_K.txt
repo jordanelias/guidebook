@@ -1,0 +1,23 @@
+@n1 40 Criterium 6 - Voldoende vrije doorgang
+Q VD toegangsdeur en deur van een nooduitgang: minimum 95 cm
+S T462 q § toegangsdeur en deur van een nooduitgang
+C entrance doors and emergency exits; the doors inside the building have 85 cm; {bo}
+R d § ca § - § - § su § nd
+{Lr}
+E CP [clear passage] entrance door and door of an emergency exit: minimum 95 cm
+
+@n2 40 Criterium 6 - Voldoende vrije doorgang
+Q VD liftdeur: minimum 90 cm
+S T014 q § liftdeur
+C door of a lift; the doors inside the building have 85 cm; {bo}
+R d § ca § - § - § su § nd
+{Lr}
+E CP [clear passage] lift door: minimum 90 cm
+
+@n3 66 Toegangshelling
+Q indien 5% niet kan worden toegepast, dan mag|hellingspercentage worden geopteerd
+S T089 q § indien 5% niet kan worden toegepast
+C ramps steeper than 5 %, which the guide allows only as an exception and only when short; {bo}
+R d § ca § - § - § su § nd
+{Ls}
+E if 5% cannot be applied, then an access ramp with a greater gradient may be chosen

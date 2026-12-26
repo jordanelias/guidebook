@@ -1,0 +1,50 @@
+{
+"95": {
+"relation_id": 1163,
+"from_extraction_id": 8810,
+"relation": "condition_on",
+"dry_run": false
+},
+"90": {
+"relation_id": 1164,
+"from_extraction_id": 8866,
+"relation": "condition_on",
+"dry_run": false
+},
+"7l": {
+"relation_id": 1165,
+"from_extraction_id": 8852,
+"relation": "condition_on",
+"dry_run": false
+},
+"8l": {
+"relation_id": 1166,
+"from_extraction_id": 8854,
+"relation": "condition_on",
+"dry_run": false
+},
+"12l": {
+"relation_id": 1167,
+"from_extraction_id": 8856,
+"relation": "condition_on",
+"dry_run": false
+},
+"7x": {
+"relation_id": 1168,
+"from_extraction_id": 8852,
+"relation": "condition_on",
+"dry_run": false
+},
+"8x": {
+"relation_id": 1169,
+"from_extraction_id": 8854,
+"relation": "condition_on",
+"dry_run": false
+},
+"12x": {
+"relation_id": 1170,
+"from_extraction_id": 8856,
+"relation": "condition_on",
+"dry_run": false
+}
+}

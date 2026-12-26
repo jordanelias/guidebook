@@ -1,0 +1,1 @@
+{"issue_key": "retrieval: HTTP 403", "ts": "2026-12-26T15:54:38.387406Z", "session": "session_2026-12-26-research-run-28-reading", "tool": "scripts/research/retrieval_log.py", "message": "HTTP 403 for https://journals.sagepub.com/doi/pdf/10.1177/154193121005400903", "command": "fetch https://journals.sagepub.com/doi/pdf/10.1177/154193121005400903", "held_back": null}

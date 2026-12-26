@@ -1,0 +1,50 @@
+{
+"MOB": {
+"match_id": "session_2026-12-26-resea-REF-01254-MOB",
+"dry_run": false
+},
+"BLIND": {
+"match_id": "session_2026-12-26-resea-REF-01254-BLIND",
+"dry_run": false
+},
+"DEAF": {
+"match_id": "session_2026-12-26-resea-REF-01254-DEAF",
+"dry_run": false
+},
+"ID": {
+"match_id": "session_2026-12-26-resea-REF-01254-ID",
+"dry_run": false
+},
+"LMB": {
+"match_id": "session_2026-12-26-resea-REF-01254-LMB",
+"dry_run": false
+},
+"LPA": {
+"match_id": "session_2026-12-26-resea-REF-01254-LPA",
+"dry_run": false
+},
+"COM": {
+"match_id": "session_2026-12-26-resea-REF-01254-COM",
+"dry_run": false
+},
+"SCI": {
+"match_id": "session_2026-12-26-resea-REF-01254-SCI",
+"dry_run": false
+},
+"EPI": {
+"match_id": "session_2026-12-26-resea-REF-01254-EPI",
+"dry_run": false
+},
+"PAIN": {
+"match_id": "session_2026-12-26-resea-REF-01254-PAIN",
+"dry_run": false
+},
+"BAR": {
+"match_id": "session_2026-12-26-resea-REF-01254-BAR",
+"dry_run": false
+},
+"VES": {
+"match_id": "session_2026-12-26-resea-REF-01254-VES",
+"dry_run": false
+}
+}
