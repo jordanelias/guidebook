@@ -12,3 +12,5 @@ Groups: MOB people with reduced mobility, wheelchair users among them; BLIND bli
 For a statement about a provision ("subject" is the provision's name) a number inside the words is no fault. Quotes join lines and blanks of the text: no fault. English sources have no translation: no fault. Search nothing on the web and type no e-mail address. Write only your answer file, with one Bash command. You have about ten minutes; keep `problem` short, and put the exact corrected cell in `correct`.
 - Second reading (packets k1, k2): rows changed after the first reading, and new ones for what it found missing. Settings are mostly the first reader's words. Nothing is missing unless you find it wrong; put nothing under `missing` but what a changed row now loses.
 - Third reading (packet m1): rows changed after the second.
+- Packet qc_rows: rows the adjudicator changed or wrote after the critic, mostly the reasons of their group links; and the row on a door leaf or window frame that opens across a way.
+- Packet g1: rows whose setting now says 'simulation goggles', the review's own words.

@@ -1,0 +1,7 @@
+@q1 461 4.2.2_Corridors
+Q Where not extending across the full width of a room or corridor, guarding|Standard 4.4.
+C {sc}; gently sloping floor inside that does not take up the whole width of the room or corridor
+R own
+S T411 q § guarding should be provided to any exposed edge of such an area as for a ramp flight
+L BLIND b210 A-NOSIGHT § c § person with a visual impairment § A person who sees little or nothing steps over an edge that nothing guards
+L MOB d465 A-REACH § c § wheelchair user § The guarding keeps a wheelchair from rolling over the edge

@@ -1,0 +1,112 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-31-reading/work/qc_rows.json",
+ "rows": [
+  {
+   "id": 9591,
+   "ok": true
+  },
+  {
+   "id": 9597,
+   "ok": true
+  },
+  {
+   "id": 9598,
+   "ok": true
+  },
+  {
+   "id": 9600,
+   "ok": true
+  },
+  {
+   "id": 9615,
+   "ok": true
+  },
+  {
+   "id": 9618,
+   "ok": true
+  },
+  {
+   "id": 9636,
+   "ok": true
+  },
+  {
+   "id": 9644,
+   "ok": true
+  },
+  {
+   "id": 9683,
+   "ok": true
+  },
+  {
+   "id": 9717,
+   "ok": true
+  },
+  {
+   "id": 9727,
+   "ok": true
+  },
+  {
+   "id": 9728,
+   "ok": true
+  },
+  {
+   "id": 9742,
+   "ok": true
+  },
+  {
+   "id": 9770,
+   "ok": true
+  },
+  {
+   "id": 9772,
+   "ok": true
+  },
+  {
+   "id": 9773,
+   "ok": true
+  },
+  {
+   "id": 9792,
+   "ok": true
+  },
+  {
+   "id": 9793,
+   "ok": true
+  },
+  {
+   "id": 9794,
+   "ok": true
+  },
+  {
+   "id": 9884,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'goggles that blur the sight' is not in the source: Table 1 says only 'Simulated VI (healthy adults wearing simulation goggles)' (Rousek & Hallbeck 2011b).",
+     "correct": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the four studies healthy adults wore goggles that simulate a visual impairment; no level is given"
+    }
+   ]
+  },
+  {
+   "id": 9923,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The 100 mm here is the growth of the projection with height, not how far the thing stands out. Read as stored, a thing 80 mm out at the foot and 120 mm at the top would need guarding; the source asks for it only when the projection increases by more than 100 mm.",
+     "correct": "ways and spaces in and around non-domestic buildings, Scotland; any part of the obstruction less than 2.0 m above the ground; fixed thing that stands out further the higher it goes; the figure is how much further it stands out higher up than lower down; more than this is guarded"
+    }
+   ]
+  },
+  {
+   "id": 9958,
+   "ok": true
+  },
+  {
+   "id": 9959,
+   "ok": true
+  }
+ ],
+ "missing": []
+}
