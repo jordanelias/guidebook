@@ -1,0 +1,90 @@
+{
+"x390": {
+"extraction_id": 390,
+"retired": true,
+"retired_at": "2026-12-26 18:57",
+"dry_run": false
+},
+"n390": {
+"extraction_id": 9902,
+"ref_id": "REF-00522",
+"parameter_id": 16,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 33730,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33731,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "may not sufficiently accommodate the needs of older adults",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1303
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"gMOB": {
+"match_id": "session_2026-12-26-resea-REF-01262-MOB",
+"dry_run": false
+},
+"gBLIND": {
+"match_id": "session_2026-12-26-resea-REF-01262-BLIND",
+"dry_run": false
+},
+"gDEAF": {
+"match_id": "session_2026-12-26-resea-REF-01262-DEAF",
+"dry_run": false
+},
+"gID": {
+"match_id": "session_2026-12-26-resea-REF-01262-ID",
+"dry_run": false
+},
+"mP": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mP2": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"k1": {
+"lead_id": 126,
+"dry_run": false
+},
+"c831": {
+"candidate_id": 831,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "jurisdiction-matrix-accessibility-standards"
+},
+"g1": {
+"gap_id": "GAP-1299",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1300",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1301",
+"dry_run": false
+}
+}

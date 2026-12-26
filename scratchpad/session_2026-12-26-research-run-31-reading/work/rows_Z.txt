@@ -1,0 +1,281 @@
+@a1 0 Results,_Architectural_Elements
+Q Symmetrical layouts were found to be confusing|Belir & Onder, 2013 ).
+C {rv}; a shopping mall and a trial; in one of the two studies sighted people were blindfolded
+R f § un § - § Belir 2021; Belir and Onder 2013 § su § nd
+S T232 q § Symmetrical layouts were found to be confusing because their uniformity made it difficult to distinguish one area from another
+H Symmetrical layouts § were found to be confusing § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § n § individuals with sight loss
+
+@a2 0 Results,_Architectural_Elements
+Q circular layouts and those with curved hallways posed challenges|Rousek & Hallbeck, 2011b ).
+C {rv}; a hospital; sighted people wearing goggles that blur the sight
+R f § un § - § Rousek and Hallbeck 2011b § su § nd
+S T232 q § circular layouts and those with curved hallways posed challenges for users to maintain their orientation and navigate effectively
+H circular layouts and those with curved hallways § posed challenges for users to maintain their orientation § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § c § people with VI § The study imitates low vision
+
+@a3 0 Results,_Architectural_Elements
+Q Several participants in a study, including people with VI|Gupta et al., 2020 ).
+C {rv}; interviews with 27 people: older, with visual, hearing, mobility or cognitive impairments
+R f § un § - § Gupta and others 2020 § su § nd
+S T232 q § preferred grid layouts over curved ones as grid layouts were easier to understand and more intuitive to navigate for them
+L BLIND b114 A-PLAIN § n § people with VI
+
+@a4 0 Results,_Architectural_Elements
+Q Wide-open spaces such as lobbies and open plazas were problematic|Rousek & Hallbeck, 2011b ).
+C {rv}; public buildings and a hospital; in one of the two studies sighted people wore goggles that blur the sight
+R f § un § - § Jeamwatthanachai and others 2019b; Rousek and Hallbeck 2011b § su § nd
+S T232 q § Wide-open spaces such as lobbies and open plazas were problematic, as they lacked sufficient landmarks or sensory cues
+H Wide-open spaces such as lobbies and open plazas § were problematic § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § c § orientation with SI § A person who sees little finds no edge or sign to go by
+
+@a5 0 Results,_Architectural_Elements
+Q features like intermediate or half-floors were perceived|Müller et al., 2022 ).
+C {rv}; survey of 125 people with low vision, blindness or mobility impairments
+R f § un § - § Müller and others 2022 § su § nd
+S T232 q § intermediate or half-floors were perceived as highly challenging for users with VI, often leading to confusion and increased disorientation
+H intermediate or half-floors § were perceived as highly challenging for users with VI § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § n § users with VI
+
+@a6 0 Results,_Architectural_Elements
+Q A common barrier found was the lack of a disabled parking area|McIntyre & Hanson, 2014 ).
+C {rv}; music venues and public buildings
+R f § un § - § Castle and others 2022; McIntyre and Hanson 2014 § su § nd
+S T027 q § the lack of a disabled parking area and a clearly defined route from the parking area or drop-off point to the entrance
+H the lack of a disabled parking area and a clearly defined route § can make locating the entry point challenging § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § c § wayfinding, particularly for people with VI § Both studies asked people who see little or nothing
+
+@a7 0 Results,_Architectural_Elements
+Q the use of glazed facades or doors without adequate markings|improve their visibility.
+C {rv}; access audit of transport buildings in Slovakia; no person is said to have tried it
+R f § un § - § Korček and Rollova 2014 § fo § nd
+S T253 q § the use of glazed facades or doors without adequate markings poses barriers for people with VI
+S T253 q § suggested using a colored line to frame the glazed door or eye-level graphical markings to improve their visibility
+H glazed facades or doors without adequate markings § poses barriers for people with VI § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § people with VI
+
+@a8 0 Results,_Architectural_Elements
+Q revolving doors and malfunctioning automatic doors were perceived as unsafe|McIntyre & Hanson, 2014 ).
+C {rv}
+R f § un § - § Han and others 2020; Jeamwatthanachai and others 2019b; McIntyre and Hanson 2014 § su § nd
+S T129 q § revolving doors and malfunctioning automatic doors were perceived as unsafe or difficult to use
+H revolving doors and malfunctioning automatic doors § were perceived as unsafe or difficult to use § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § users with VI
+
+@a9 0 Results,_Architectural_Elements
+Q Automatic doors were preferred and generally seen|McIntyre & Hanson, 2014 ).
+C {rv}
+R f § un § - § Han and others 2020; Jeamwatthanachai and others 2019b; McIntyre and Hanson 2014 § su § nd
+S T130 q § Automatic doors were preferred and generally seen as more accessible for users with VI
+L BLIND b210 A-NOSIGHT § n § users with VI
+
+@a10 0 Results,_Architectural_Elements
+Q A significant barrier was the low visibility of the stairs|Zhao et al., 2018 ).
+C {rv}; interviews and trials with people who see badly, and a survey
+R f § un § - § Müller and others 2022; Zhao and others 2018 § su § nd
+S T571 q § the low visibility of the stairs, particularly glass staircases, where the stair edges can be difficult to detect
+S T511 q § insufficient lighting and misleading shadows that may be perceived as steps
+H the low visibility of the stairs § A significant barrier § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § individuals with VI § A person who sees badly misses the edge of the step
+
+@a11 0 Results,_Architectural_Elements
+Q The inconsistent dimensions of stairs, lack of color contrast|Korček & Rollova, 2014 ).
+C {rv}; public buildings and transport buildings
+R f § un § - § Jeamwatthanachai and others 2019b; Korček and Rollova 2014 § su § nd
+S T198 q § The inconsistent dimensions of stairs
+S T536 q § lack of color contrast between risers and treads
+S T381 q § absence of markings on the first and last steps
+H inconsistent dimensions of stairs, lack of color contrast between risers and treads, and absence of markings § further contribute to uncertainty and safety concerns § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § individuals with VI § A person who sees badly or not at all misjudges the step
+
+@a12 0 Results,_Architectural_Elements
+Q Functional issues, such as a limited number of operational lifts|Gupta et al., 2020 ).
+C {rv}; interviews with 27 people: older, with visual, hearing, mobility or cognitive impairments; which of them said it is not told
+R f § un § - § Gupta and others 2020 § su § nd
+S T014 q § a limited number of operational lifts and anxiety related to stair use, also hindered accessibility and resulted in a preference for ramps
+H a limited number of operational lifts § also hindered accessibility § unnamed § unnamed
+
+@a13 0 Results,_Architectural_Elements
+Q This included high-contrast stripes on step nosing|Zhao et al., 2018 ).
+C {rv}; interviews and trials with 14 people who see badly
+R f § un § - § Zhao and others 2018 § su § nd
+S T381 q § high-contrast stripes on step nosing
+S T511 q § consistent lighting to improve the visibility of stairs
+S T198 q § avoiding curved stairs
+L BLIND b210 A-NOSIGHT § c § individuals with VI § What helps a person who sees badly find the steps
+
+@a14 0 Results,_Architectural_Elements
+Q Braille signs on handrails could communicate|Müller et al., 2022 ).
+C {rv}
+R f § un § - § Han and others 2020; Müller and others 2022 § su § nd
+S T221 q § Braille signs on handrails could communicate the floor numbers
+S T134 q § the bend at the end of the handrail signified the end of the staircase
+S T219 q § voice output systems in lifts increased the accessibility and safety for VI users
+L BLIND b210 A-TACTILE § n § VI users
+
+@a15 0 Results,_Architectural_Elements
+Q visually impaired users reported problems with locating key facilities|engaged with multiple senses.
+C {rv}; music venues, asked of blind and low-vision visitors; on landmarks no single study is named in this sentence
+R f § un § - § Castle and others 2022 § su § nd
+S T028 q § problems with locating key facilities (e.g., service desks, toilets, and bars) in public music venues
+S T028 q § the presence of predictable and strategically located landmarks enhanced the spatial legibility, especially those that engaged with multiple senses
+L BLIND b114 A-NOSIGHT § n § visually impaired users
+
+@a16 0 Results,_Architectural_Elements
+Q Barriers included static obstacles (such as pillars|Rousek & Hallbeck, 2011b ).
+C {rv}; in one of the three studies sighted people wore goggles that blur the sight, in another experts were asked
+R f § un § - § Jeamwatthanachai and others 2019a; Müller and others 2022; Rousek and Hallbeck 2011b § su § nd
+S T246 q § objects at body or head level (such as overhanging signs or furniture), which are often undetectable by a white cane
+S T237 q § static obstacles (such as pillars or information boards)
+H objects at body or head level § often undetectable by a white cane § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § white cane
+
+@b1 0 Results,_Information_and_Graphical_Elements
+Q A recurring barrier identified was the inconsistency in signage|Thapar et al., 2004 ).
+C {rv}; public buildings
+R f § un § - § Afshary and others 2019; Thapar and others 2004 § su § nd
+S T028 q § some public buildings lacking adequate directions
+S T020 q § an overwhelming abundance of signs, leading to visual overload
+H inconsistency in signage availability § A recurring barrier § unnamed § unnamed
+L BLIND b210 A-LOWLOAD § c § people with VI § Too many signs hide the one that is needed
+
+@b2 0 Results,_Information_and_Graphical_Elements
+Q In terms of signage design, barriers included improper illumination|Rousek & Hallbeck, 2011b ).
+C {rv}; in one of the two studies sighted people wore goggles that blur the sight; no measure is given
+R f § un § - § Müller and others 2022; Rousek and Hallbeck 2011b § su § nd
+S P64 q § high placement
+S P15 q § small lettering
+S T378 q § limited tonal contrast
+S T511 q § improper illumination
+H improper illumination, unexpected placement, limited tonal contrast, high placement, and small lettering § reduce the legibility of the signs § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § people with VI § A person who sees badly cannot read the sign
+
+@b3 0 Results,_Information_and_Graphical_Elements
+Q Han et al. (2020) found that the use of pictograms|low literacy levels.
+C {rv}; 18 people with mobility, visual or hearing impairments in South Korea; how many are Deaf is not told
+R f § un § - § Han and others 2020 § su § nd
+S T019 q § the use of pictograms on signs is beneficial for Deaf individuals who rely on sign language services and might have low literacy levels
+L DEAF b230 A-PLAIN § n § Deaf individuals
+
+@b4 0 Results,_Information_and_Graphical_Elements
+Q Rousek and Hallbeck (2011a) recommended consistency|maximize color contrast.
+C {rv}; health care; 50 people of 18 to 30 years
+R f § un § - § Rousek and Hallbeck 2011a § su § nd
+S T019 q § the use of human-based figures to enhance comprehension, minimize complexity, and maximize color contrast
+L BLIND b210 A-PLAIN § c § people with VI § The signs were tried for people who see badly
+
+@b5 0 Results,_Information_and_Graphical_Elements
+Q Tactile maps and 3D models of buildings were found to be effective|Toyoda et al., 2020 ).
+C {rv}; 9 and 20 people with visual impairments, before a visit
+R f § un § - § Nagassa and others 2023; Toyoda and others 2020 § su § nd
+S T222 q § were found to be effective for enhancing the cognitive mapping of users with VI
+L BLIND b114 A-TACTILE § n § users with VI
+
+@c1 0 Results,_Sensory_Elements
+Q Studies found that low lighting levels reduced the visibility|Zhao et al., 2018 ).
+C {rv}; no level is given
+R f § un § - § Morag and others 2016; Rousek and Hallbeck 2011b; Thapar and others 2004; Zhao and others 2018 § su § nd
+S T213 q § low lighting levels reduced the visibility of obstacles and signage and impeded communication for individuals with HI who relied on lip-reading
+H low lighting levels § reduced the visibility of obstacles and signage and impeded communication § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § people with VI § A person who sees badly needs light to find the way
+L DEAF b230 A-NOSOUND § n § individuals with HI who relied on lip-reading
+
+@c2 0 Results,_Sensory_Elements
+Q inconsistencies in lighting, such as sudden transitions|especially for users with impaired vision.
+C {rv}; table 2 of the review names the two studies
+R f § un § - § Castle and others 2022; Han and others 2020 § su § nd
+S T170 q § sudden transitions from bright to dark areas or glare from windows, can disorient users and disrupt the continuity of their navigation
+H inconsistencies in lighting § can disorient users § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § users with impaired vision
+
+@c3 0 Results,_Sensory_Elements
+Q targeted lighting interventions, such as strobe lighting|Han et al., 2020 ).
+C {rv}; the review says that this might help, not that it was tried
+R f § un § - § Castle and others 2022; Han and others 2020 § su § nd
+S T028 q § strobe lighting, might help people with HI by providing nonverbal directional signals
+L DEAF b230 A-NOSOUND § n § people with HI
+
+@c4 0 Results,_Sensory_Elements
+Q sudden or purely decorative changes on floors|Zhao et al., 2018 ).
+C {rv}
+R f § un § - § Afshary and others 2019; Müller and others 2022; Zhao and others 2018 § su § nd
+S T153 q § sudden or purely decorative changes on floors could create confusion and be misinterpreted as level changes and increase the risk of falls and trips, especially in older adults
+H sudden or purely decorative changes on floors § increase the risk of falls and trips § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § users with VI § A person who sees badly takes a change of colour for a step
+
+@c5 0 Results,_Sensory_Elements
+Q They emphasized the need to increase the luminance contrast|those with severe VI.
+C {rv}; trial of four building elements with 13 people with and 15 without a visual impairment; percent of luminance contrast, not points of light reflectance
+R f § mp § REF-00530 § Manandhar and others 2022 § ip § nd
+S P8 q § going beyond the current 30% requirement to around 65% for better visibility for those with severe VI
+L BLIND b210 A-NOSIGHT § n § those with severe VI
+
+@c6 0 Results,_Sensory_Elements
+Q Facilitators included the presence of auditory cues|Huang & Yu, 2013 ).
+C {rv}
+R f § un § - § Afshary and others 2019; Huang and Yu 2013 § su § nd
+S T272 q § audio feedback in lifts, acoustic navigation systems, and ambient sounds that help users perceive spatial depth and movement
+L BLIND b210 A-NOSIGHT § c § people with VI § A person who does not see hears where they are
+
+@c7 0 Results,_Sensory_Elements
+Q While overly quiet environments may fail|Jeamwatthanachai et al., 2019b ).
+C {rv}; public buildings; no sound level is given
+R f § un § - § Jeamwatthanachai and others 2019b § su § nd
+S P14 q § excessive ambient noise in crowded areas can be overwhelming and disorienting for people with SI
+S T272 q § overly quiet environments may fail to provide necessary auditory feedback
+H overly quiet environments; excessive ambient noise in crowded areas § can be overwhelming and disorienting for people with SI § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § c § people with SI § A person who does not see goes by sound
+
+@c8 0 Results,_Sensory_Elements
+Q tactile paving could be used to guide users|Korček & Rollova, 2014 ).
+C {rv}; access audit of transport buildings in Slovakia
+R f § un § - § Korček and Rollova 2014 § fo § nd
+S T010 q § tactile paving could be used to guide users towards key features like staircases
+L BLIND b210 A-TACTILE § c § users with severe sight loss § A person who does not see feels the way underfoot
+
+@c9 0 Results,_Sensory_Elements
+Q A lack of tactile contrast—such as doors blending|Korček & Rollova, 2014 ).
+C {rv}; access audit of transport buildings in Slovakia
+R f § un § - § Korček and Rollova 2014 § fo § nd
+S T553 q § doors blending into walls or floors that do not differ in texture from surrounding areas—impairs spatial perception
+H A lack of tactile contrast § impairs spatial perception § unnamed § unnamed
+L BLIND b210 A-TACTILE § c § users with severe sight loss § A person who does not see tells the door from the wall by touch
+
+@c10 0 Results,_Sensory_Elements
+Q Improper selection of surface materials poses barriers|Zhao et al., 2018 ).
+C {rv}
+R f § un § - § Gupta and others 2020; McIntyre and Hanson 2014; Zhao and others 2018 § su § nd
+S T137 q § carpets can dampen the auditory feedback from mobility aids
+S T139 q § shiny surfaces can cause visual disorientation or glare
+H Improper selection of surface materials § poses barriers § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § users with severe sight loss § A person who does not see hears the cane on the floor; one who sees badly is dazzled
+
+@c11 0 Results,_Sensory_Elements
+Q Familiar and distinct smells (e.g., the scent of coffee near a café)|McIntyre & Hanson, 2014 ).
+C {rv}; public buildings; 10 people with visual impairments
+R f § un § - § McIntyre and Hanson 2014 § su § nd
+S T231 q § can serve as effective spatial markers for people with VI
+L BLIND b114 A-NOSIGHT § n § people with VI
+
+@d1 0 Discussion
+Q To mitigate the disorientation caused by uniform and symmetrical spaces|crucial orientation cues.
+C buildings; what the authors of the review recommend from the studies they read
+R c § ca § self § - § su § nd
+S T028 q § designers should incorporate distinct identifying features, such as high-contrast colors, clear graphics, or tactile markers
+S T232 q § wide-open spaces require the integration of sensory landmarks to provide crucial orientation cues
+L BLIND b114 A-NOSIGHT § c § people with VI § A person who sees little needs something to go by
+
+@d2 0 Discussion
+Q while the high placement and small lettering were recognized as barriers|people with reduced vision.
+C signs; what the review found missing in the 25 studies on buildings
+R f § ca § self § - § su § nd
+S P64 q § no empirical evidence was provided to determine the optimal lettering size and location of signs for people with reduced vision
+S P15 q § no empirical evidence was provided to determine the optimal lettering size and location of signs for people with reduced vision
+L BLIND b210 A-NOSIGHT § n § people with reduced vision
+
+@d3 0 Discussion
+Q Reliance on color contrast alone is not sufficient|braille and embossed features.
+C buildings; what the authors of the review recommend; they name the European standard EN 17210 for the part on light
+R c § ca § self § - § su § nd
+S P8 q § tonal contrast—often defined by the LRV of the surfaces—should be prioritized and complemented with tactile elements such as braille and embossed features
+L BLIND b210 A-TACTILE § n § individuals with color vision deficiency or severe VI

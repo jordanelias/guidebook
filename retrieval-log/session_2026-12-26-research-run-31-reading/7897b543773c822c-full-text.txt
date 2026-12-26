@@ -1,0 +1,3428 @@
+[PDF page 1 of 72]
+Section 4 Safety 
+ 
+4.0 
+Introduction 
+4.1 
+Access to buildings 
+4.2 
+Access within buildings 
+4.3 
+Stairs and ramps 
+4.4 
+Pedestrian protective barriers 
+4.5 
+Electrical safety 
+4.6 
+Electrical fixtures 
+4.7 
+Aids to communication 
+4.8 
+Danger from accidents 
+4.9 
+Danger from heat 
+4.10 Fixed seating 
+4.11 Liquefied petroleum gas storage 
+4.12 Vehicle protective barriers 
+4.13 Security 
+4.14 Gigabit-ready physical infrastructure for electronic communications 
+networks 
+ 
+ 
+ 
+
+[PDF page 2 of 72]
+447 
+ 
+4.0 Introduction 
+ 
+ 
+4.0.1 Background 
+ 
+Safety has been defined by the International Standards Organisation as ‘a state of 
+freedom from unacceptable risks of personal harm’. This recognises that no activity 
+is absolutely safe or free from risk. No building can be absolutely safe and some risk 
+of harm to users may exist in every building. Building standards seek to limit risk to 
+an acceptable level by identifying hazards in and around buildings that can be 
+addressed through the Building (Scotland) Regulations. 
+ 
+Deaths and serious injury to people in and around buildings occur in significant 
+numbers from accidents involving falls, collisions, entrapment, scalding, electrocution 
+or malfunction of fittings. Designers need to consider carefully all aspects of design 
+to minimise risks inherent in any building. 
+ 
+Safety - good practice - not all issues relating to good practice are covered in this 
+Technical Handbook. Publications by organisations including the Health and Safety 
+Executive (HSE) and the Royal Society for Prevention of Accidents (RoSPA) offer 
+further information relevant safety of occupants of, and visitors to, buildings. 
+ 
+Accessibility - buildings should be designed to address safety and the welfare and 
+convenience of building users. An inclusive environment is one within which 
+everyone, regardless of age, disability or circumstance, can make use of facilities 
+safely, conveniently and without assistance to the best of their ability. In this respect, 
+other legislation also has a bearing on access in buildings. 
+ 
+The Equality Act 2010 came into force on 1 October 2010. The Act simplified and 
+strengthened over 116 separate pieces of legislation (including the Disability 
+Discrimination Act 1995 and Disability Equality Duty 2006) into one single Act. 
+Combined, they provide a legal framework to protect the rights of individuals and 
+advance equality of opportunity for all. 
+ 
+It has a much wider remit than the building regulations, applying as it does to owners 
+and operators of all buildings, new and existing, that lie within its scope. To assist 
+parties who have a duty under this Act to familiarise themselves with its 
+requirements, the Equality and Human Rights Commission has produced a range of 
+guidance literature. Designers, clients and developers should consider the duties 
+imposed under the Equality Act and are recommended to study the legislation and 
+guidance. 
+ 
+With respect to providing suitable access and facilities for people with a disability, 
+consideration should be given to equality requirements including: 
+ 
+• 
+Equality law recognises that bringing about equality for disabled people may 
+mean changing the way in which services are delivered, providing extra 
+equipment and/or the removal of physical barriers. This is the ‘duty to make 
+reasonable adjustments’. 
+
+[PDF page 3 of 72]
+448 
+ 
+• 
+The duty to make reasonable adjustments aims to make sure that a disabled 
+person can use an organisation’s services as close as it is reasonably possible to 
+the standard usually offered to non-disabled people. 
+• 
+If an organisation providing goods, facilities or services to the public or carrying 
+out public functions, or running an association identifies barriers to disabled 
+people in how it does things, it must consider making adjustments. If those 
+adjustments are reasonable for that organisation to make, then it must make 
+them. 
+• 
+The duty is ‘anticipatory’. An organisation cannot wait until a disabled person 
+wants to use its services, but must think in advance (and on an ongoing basis) 
+about what disabled people might reasonably need. 
+ 
+Access statements - many designers and developers are familiar with the use of an 
+access statement as a means of assisting in the delivery of more inclusive buildings. 
+This records how access issues have been considered and developed from project 
+inception, through all stages of development, to the operation and management of a 
+building. 
+ 
+Where design proposals vary from guidance within this Handbook or, in the case of a 
+conversion where a standard is to be met as far as is reasonably practicable, 
+relevant information extracted from a project access statement may assist in 
+determining compliance. 
+ 
+4.0.2 Aims 
+ 
+The intention of this section is to give recommendations for the design of buildings 
+that will ensure access and usability and reduce the risk of accident. The standards 
+within this section: 
+ 
+• 
+ensure accessibility to and within buildings and that areas presenting risk through 
+access are correctly guarded, and 
+• 
+reduce the incidence of slips, trips and falls, particularly for those users most at 
+risk, and 
+• 
+ensure that electrical installations are safe in terms of the hazards likely to arise 
+from defective installations, namely fire and loss of life or injury from electric 
+shock or burns, and 
+• 
+prevent the creation of dangerous obstructions, ensure that glazing can be 
+cleaned and operated safely and to reduce the risk of injury caused by collision 
+with glazing or unsafe access to, and on, roofs, and 
+• 
+safely locate hot water and steam vent pipe outlets, and minimise the risk of 
+explosion through malfunction of unvented hot water storage systems and 
+prevent scalding by hot water from sanitary fittings, and 
+• 
+ensure the appropriate location and construction of storage tanks for liquefied 
+petroleum gas. 
+ 
+4.0.3 Latest changes 
+ 
+The following is a summary of the main changes that have been introduced from 1 
+January 2025: 
+
+[PDF page 4 of 72]
+449 
+ 
+ 
+• 
+Standard 4.14 – title of standard amended to reflect ambition for gigabit-ready 
+connectivity; standard amended to require on-site infrastructure and ‘best 
+available connection’ form new domestic buildings. 
+• 
+Clause 4.14.0 updated to reflect amended scope of standard and current 
+industry references; additional definitions set out. 
+• 
+Clause 4.14.1 guidance updated to reflect and reference the amended standard. 
+• 
+Previous clause 4.14.2 on satellite and wireless communications incorporated 
+into updated clauses. 
+ 
+4.0.4 Relevant legislation 
+ 
+Listed below are some pieces of legislation that may be relevant and/or helpful to 
+those using the guidance in this particular section. 
+ 
+The Equality Act 2010 sets out measures intended to end discrimination against 
+people with disabilities in the areas of employment, access to goods, facilities and 
+services, in the management, buying or renting of land or property, in education and 
+in public transport. 
+ 
+The Workplace, (Health, Safety and Welfare) Regulations 1992 cover the key issues 
+for inspection and enforcement by local authorities on matters relating to the physical 
+characteristics of the workplace such as temperature, lighting, cleanliness and 
+sanitary conveniences. 
+ 
+The Electricity Safety, Quality and Continuity Regulations 2002 defines the duties of 
+any party supplying electricity to premises with regard to matters such as supply, 
+equipment, protection and provision of earthing. 
+ 
+The Electricity at Work Regulations 1989 defines the duties of an employer to ensure 
+and maintain a safe working environment with respect to any electrical installation 
+within a building. 
+ 
+The Gas Safety (Installations and Use) Regulations 1998 require that any person 
+who installs, services, maintains, removes, or repairs gas fittings must be competent. 
+It covers not only materials, workmanship, safety precautions and testing of gas 
+fittings but also the safe installation of all aspects of gas-fired combustion appliance 
+installations. 
+ 
+The Work at Height Regulations 2005 apply to all work at height where there is a risk 
+of a fall liable to cause personal injury. They place duties on employers, the self-
+employed, and any person who controls the work of others, such as facilities 
+managers or building owners who may contract others to work at height. 
+ 
+4.0.5 Certification 
+ 
+Scottish Ministers can, under Section 7 of the Building (Scotland) Act 2003, approve 
+schemes for the certification of design or construction for compliance with the 
+mandatory functional standards. Such schemes are approved on the basis that the 
+procedures adopted by the scheme will take account of the need to co-ordinate the 
+
+[PDF page 5 of 72]
+450 
+ 
+work of various designers and specialist contractors. Individuals approved to provide 
+certification services under the scheme are assessed to ensure that they have the 
+qualifications, skills and experience required to certify compliance for the work 
+covered by the scope of the scheme. Checking procedures adopted by Approved 
+Certifiers will deliver design or installation reliability in accordance with legislation. 
+ 
+The certification of construction (electrical installations to BS 7671) scheme has 
+been approved by Scottish Ministers to confirm compliance with relevant standards 
+in Section 4 - Building approval - Building standards - gov.scot. 
+ 
+ 
+
+[PDF page 6 of 72]
+451 
+ 
+4.1 Access to buildings 
+ 
+Mandatory Standard 
+ 
+Standard 4.1 
+ 
+Every building must be designed and constructed in such a way that all occupants 
+and visitors are provided with safe, convenient and unassisted means of access to 
+the building. 
+ 
+Limitation: 
+ 
+There is no requirement to provide access for a wheelchair user to: 
+ 
+a) a house, between either the point of access to or from any car parking within the 
+curtilage of a building and an entrance to the house where it is not reasonably 
+practicable to do so, or 
+b) a common entrance of a domestic building not served by a lift, where there are 
+no dwellings entered from a common area on the entrance storey. 
+ 
+ 
+4.1.0 Introduction 
+ 
+An inclusive approach to design should be taken to ensure that buildings are as 
+accessible to as wide a range of people as possible. Solutions should be integral to a 
+design rather than an afterthought added in order to meet duties under building 
+standards or other legislation. 
+ 
+Inclusive design is not just relevant to buildings. It applies throughout any internal or 
+external environment, wherever people go about everyday activities. It should be a 
+continuous process, through all stages of the development of a building and involve 
+potential users. Advice on this topic is available in the joint BSD/Scottish Executive 
+Planning Division Planning Advice Note PAN 78: ‘Inclusive Design’ which promotes 
+the merits of an inclusive approach to the design of the built environment. 
+ 
+All those that are involved in the design of buildings should be aware of their 
+responsibilities under the Equality Act 2010, further details of which can be found in 
+clause 4.0.1. 
+ 
+Whilst the guidance to this standard reflects general good practice, certain issues 
+remain outwith the scope of the building regulations. There are numerous 
+publications offering additional guidance on accessibility and inclusive design, 
+including those listed below: 
+ 
+• 
+BS 8300: 2009 – ‘Design of buildings and their approaches to meet the needs of 
+disabled people – code of practice’ 
+• 
+'Inclusive Mobility' – Department of Transport, 2002 
+
+[PDF page 7 of 72]
+452 
+ 
+• 
+‘Guidance on the Use of Tactile Paving Surfaces’, published jointly by The 
+Scottish Office and the Department for the Environment, Transport and the 
+Regions (DETR). 
+ 
+Conversions - in the case of conversions, as specified in regulation 4, the building 
+as converted shall meet the requirements of this standard in so far as is reasonably 
+practicable, and in no case be worse than before the conversions (regulation 12, 
+schedule 6). 
+ 
+4.1.1 Car parking 
+ 
+The need for car parking serving a building will commonly be determined by a 
+developer and may also be a condition of planning permission. Where car parking is 
+provided within the curtilage of a building, it should include accessible spaces. 
+ 
+A proportion of car parking spaces should be designed to be accessible to a person 
+with mobility impairment, including a wheelchair user, and designated for use as 
+such. These parking spaces should be: 
+ 
+a. provided on a ratio of at least 1 per 20 parking spaces, or part thereof, and 
+b. located on a road surface that is level (with a gradient of not more than 1 in 50), 
+and 
+c. not more than 45 m from a common entrance, and 
+d. clearly marked with the international symbol of access, and 
+e. provided with a dropped kerb access to an accessible route, and 
+f. 
+where perpendicular or at an angle to a road, at least 4.8 m long x 2.4 m wide, 
+outwith which a delineated access zone at least 1.2 m wide to each long side 
+and between the end of the bay and any road is shown, or 
+g. where parallel to a road, at least 6.6 m long by 3.6 m wide, as shown below. 
+ 
+Planning legislation - reference should also be made to SPP 17: ‘Planning for 
+Transport’ where a more onerous provision than noted in sub-clause (a) above may 
+be recommended for certain building types. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 8 of 72]
+453 
+ 
+Figure 4.1 Off- and on-street accessible car parking 
+ 
+ 
+ 
+To allow operation by a person who uses a wheelchair, equipment such as ticket 
+dispensers, located in pedestrian areas where there are accessible car parking 
+spaces, should have any controls at a height of between 750 mm and 1.2 m above 
+ground level. 
+ 
+4.1.2 Setting-down points 
+ 
+For the convenience of a person arriving at a building in a vehicle driven by another, 
+where a road is provided within the curtilage of a building, there should be a setting-
+down point close to a principal entrance of each building. 
+ 
+This should be on a level surface, where the road gradient or camber is less than 1 
+in 50, with a dropped kerb between the road and an accessible route to the building. 
+ 
+On a busy vehicular route, such as a public highway, a setting-down point should be 
+positioned outwith the road carriageway. As a person may require assistance in 
+alighting from a vehicle, the size of the setting-down point should follow the 
+recommendations for an on-street parking bay given in clause 4.1.1. 
+ 
+4.1.3 Accessible routes 
+ 
+Regardless of how they arrive within the curtilage of a building, a person should then 
+be able to travel conveniently and without assistance to the entrance of a building. 
+Routes to a building that are too steep, too narrow or poorly surfaced, or that contain 
+steps or other obstructions, will make access difficult or impossible for many people. 
+
+[PDF page 9 of 72]
+454 
+ 
+To prevent this, a route to an entrance should be provided that is accessible to 
+everyone. 
+ 
+An accessible route should contain no barriers, such as kerbs, steps or similar 
+obstructions that may restrict access. Street furniture can present a hazard, 
+particularly to a wheelchair user or a person with a visual impairment and should be 
+located outwith the width of an accessible route. Use of low-level bollards or chain-
+linked posts, for example, can be particularly hazardous. 
+ 
+There should be an accessible route to the principal entrance to a building, and to 
+any other entrance that provides access for a particular group of people (for 
+example, a staff or visitor entrance), from: 
+ 
+a. a road, and 
+b. any accessible car parking provided within the curtilage of the building. 
+ 
+There should also be an accessible route between accessible entrances of different 
+buildings within the same curtilage. 
+ 
+Gradient of accessible route - as steeper gradients are more difficult to negotiate, 
+level or gently sloping routes should be used where possible, in preference to ramps. 
+An accessible route should be: 
+ 
+• 
+level, which for the purpose of this guidance is a gradient of not more than 1 in 
+50,or 
+• 
+gently sloping, which for the purpose of this guidance is a gradient of more than 
+1 in 50 and not more than 1 in 20, or 
+• 
+ramped, with a gradient of more than 1 in 20 and not more than 1 in 12 the 
+cross-fall on any part of an accessible route should not exceed 1 in 40. 
+ 
+Gently sloping gradients should be provided with level rest points of not less than 1.5 
+m in length, at intervals dependent on the gradient of the sloping surface. This 
+should follow the same relationship given for ramp flights, e.g. up to 20 m apart for a 
+slope of 1 in 30, 30 m for a slope of 1 in 40 and so on. 
+ 
+Recommendations for ramps are provided in the guidance to Standard 4.3. 
+ 
+Complementary steps - ramps are not necessarily safe or convenient for an 
+ambulant person with mobility impairment, and can be more difficult and dangerous 
+to negotiate than steps. Therefore, any ramped access, having a rise of more than 
+300 mm, should be complemented by an alternate, stepped means of access. 
+ 
+4.1.4 Surface of an accessible route 
+ 
+For safety and convenience in use, the surface of an accessible route should be firm, 
+uniform and of a material and finish that will permit ease in manoeuvring. It should 
+provide a degree of traction that will minimise the possibility of slipping. This should 
+take into account both anticipated use and environmental conditions. 
+ 
+
+[PDF page 10 of 72]
+455 
+ 
+The surface of an accessible route, whether composed of modular paving units, 
+formless materials such as tarmac, or another durable material, should have a profile 
+that will not offer a trip hazard or result in standing water. It should be installed in 
+accordance with a code of practice relevant to the material, where such exists. 
+ 
+Surface elements such as drainage gratings and manhole covers should be of a type 
+that will not create a trip or entrapment hazard. Uneven surfaces, such as cobbles, 
+or looselaid materials, such as gravel, will present difficulties to many people and 
+should not be used. 
+ 
+Tactile paving - at a location where the footpath is level with a road surface, such as 
+at a dropped kerb, tactile paving should be used to provide warning to a person with 
+a visual impairment of the presence of a vehicular route. Information on use of tactile 
+paving on footpaths is given in 'Guidance on the Use of Tactile Paving Surfaces'. 
+ 
+4.1.5 Length of accessible routes 
+ 
+The longer a pedestrian route, the greater difficulty it can present to many people. 
+Therefore, in addition to minimising gradients where possible, as recommended in 
+clause 4.1.3, the length of an accessible route to an accessible entrance of a 
+building should be limited to 45 m. 
+ 
+In some projects, such as sports stadia or retail developments, a large number of 
+accessible parking spaces may be provided. In such a case, it may not be 
+reasonably practicable for every such space to be within 45 m of a principal 
+entrance. Where this is the case, resting points with seating positioned outwith the 
+width of the accessible route should be provided at not more than 50 m intervals on 
+the route from the furthest spaces. 
+ 
+4.1.6 Width of accessible routes 
+ 
+The width of a pedestrian route to a building should reflect how it will be used. For 
+example, most public footpaths are at least 1.8 m wide, which allows two-way traffic 
+under most circumstances. 
+ 
+Any part of an accessible route to a building from accessible parking spaces or a 
+settingdown point should have a minimum surface width of 1.8 m. 
+ 
+Elsewhere, the clear and unobstructed surface width of an accessible route should 
+be not less than 1.2 m, which will accommodate any person where traffic is in a 
+single direction of travel. To allow for passing, localised widening of any route 
+narrower than 1.8 m wide to not less than 1.8 m should be made at any junction and 
+change of direction and, where the whole length of the route is not visible, also at not 
+more than 10 m intervals along the route. 
+ 
+On an accessible route, a level footpath of not less than 1.0 m in width should be 
+maintained to the rear of the slope to any dropped kerb. 
+ 
+Any gate across an accessible route should offer a clear opening width of at least 
+850 mm. 
+
+[PDF page 11 of 72]
+456 
+ 
+ 
+Guidance to Standard 2.9 may further affect minimum width where an accessible 
+route forms part of an escape route. 
+ 
+4.1.7 Accessible entrance 
+ 
+An entrance to a building that will be used as a principal means of access, including 
+an entrance that provides access for a particular group of people, e.g. staff; or that 
+offers a direct means of access between buildings, should be an accessible 
+entrance, designed to present as little restriction to passage as possible. 
+ 
+An accessible entrance to a building should: 
+ 
+a. be readily identifiable from the general features of the building, and 
+b. have an unobstructed entrance platt, measuring at least 1.5 m by 1.5 m, with a 
+crossfall of not more than 1 in 50, if required to prevent standing water, and 
+c. where secured by a lock or other access control system as part of the normal 
+operation of the building, have a canopy, recessed entrance or similar means of 
+protecting people entering the building from the elements, and 
+d. have an accessible threshold (see clause 4.1.9), and 
+e. have a door leaf which provides a clear opening width of at least 800 mm in 
+accordance with the diagram below, and 
+f. 
+have a glazed vision panel, as described below, and 
+g. be provided with a securely fixed internal floor finish that will reduce tracking of 
+dirt and moisture into the building that may cause a slip hazard and which should 
+offer a firm surface for wheelchair traffic. Where reasonably practicable, this 
+should be provided for a length of at least 1.8 m, to allow for drying of both foot 
+and wheeled traffic, and 
+h. if not a powered door, have an unobstructed space to the opening face of the 
+door, next to the leading edge, of at least 300 mm, and 
+i. 
+if fitted with a door closing device, follows the recommendations in clause 4.2.6, 
+and 
+j. 
+where it includes a revolving door, also have an adjacent side hinged door in 
+accordance with the points noted above. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 12 of 72]
+457 
+ 
+Figure 4.2 Accessible entrance door 
+ 
+ 
+ 
+Weather protection - the form that weather protection should take will vary with 
+location and exposure of the building. However an example of minimum provision 
+might be a canopy or recess, 750 mm deep, across the width of the entrance platt, 
+with an underside not more than 2.3 m above entrance level. It is recognised that 
+there are circumstances where provision of weather protection may not be 
+practicable or may be constrained by other permissions. 
+ 
+Clear opening width - the projection of ironmongery which extends across the width 
+of a door leaf, such as an emergency push bar for escape or a horizontal grab rail, 
+should be subtracted when calculating the clear opening width. 
+ 
+Glazed vision panels - to assist in preventing collisions, a clear glazed vision panel 
+or panels to a door should give a zone of visibility from a height of not more than 500 
+mm to at least 1.5 m above finished floor level. This may be interrupted by a solid 
+element between 800 mm and 1.15 m above floor level. A vision panel is not needed 
+to a powered door controlled by automatic sensors or where adjacent glazing offers 
+an equivalent clear view to the other side of a door. 
+ 
+Door entry systems - where an intercom or entry control system is provided, it 
+should be positioned between 900 mm and 1.2 m above floor level. It should include 
+an inductive coupler compatible with the ‘T’ setting on a personal hearing aid, 
+together with a visual indicator that a call made has been received. Controls should 
+contrast visually with surrounding surfaces and any numeric keypad should follow 
+the 12-button telephone convention, with an embossed locater to the central ‘5’ digit. 
+ 
+4.1.8 Powered doors 
+ 
+Use of a powered door will improve accessibility at an entrance to a building. 
+However care should be taken to ensure that the form of such a door does not 
+present any additional hazard or barrier to use. 
+ 
+
+[PDF page 13 of 72]
+458 
+ 
+Powered doors should be controlled by either an automatic sensor, such as a motion 
+detector, or by a manual activation device, such as push-pad. Any manual control 
+should be located at a height of between 750 mm and 1.0 m above ground level and 
+at least 1.4 m from the plane of the door or, where the door opens towards the 
+direction of approach, 1.4 m from the front edge of the open door leaf. A manual 
+control should contrast visually with the surface on which it is mounted. 
+ 
+In addition to the general recommendations for accessible entrances given in clause 
+4.1.7, a powered door should have: 
+ 
+• 
+signage to identify means of activation and warn of operation, and 
+• 
+sensors to ensure doors open swiftly enough and remain open long enough to 
+permit safe passage in normal use and to avoid the door striking a person 
+passing through, and 
+• 
+if a swing door, identification of any opening vertical edge using visual contrast, 
+and 
+• 
+if on an escape route, or forming a lobby arrangement where the inner door is 
+also powered or lockable, doors that, on failure of supply will either fail ‘open’ or 
+have a break-out facility permitting doors to be opened in direction of escape, 
+and 
+• 
+guarding to prevent collision with, or entrapment by a door leaf, except where 
+such guarding would prevent access to the door. 
+ 
+Guidance on safety aspects of automatic doors are given in BS 7036-1 to 5: 1996 – 
+‘Code of practice for safety at powered doors for pedestrian use’. 
+ 
+Large powered revolving doors can be more convenient to use than small revolving 
+doors but may still present a hazard to some people. They should therefore always 
+be complemented by an adjacent powered swing or sliding door. 
+ 
+4.1.9 Accessible thresholds 
+ 
+To be accessible, a door should not present unnecessary barriers to use, such as a 
+step or raised profile at a threshold, that might present difficulties to a wheelchair 
+user or be an entrapment or trip hazard to an ambulant person, whether or not using 
+a walking aid. 
+ 
+An accessible threshold should be designed to prevent the ingress of rain and 
+should be level where this is reasonably practicable. 
+ 
+Where, an upstand is proposed, any projection should have a height of not more 
+than 15 mm, with any vertical element of more than 5 mm height being pencil-
+rounded or chamfered to an angle of not more than 45º to the horizontal. 
+ 
+ 
+
+[PDF page 14 of 72]
+459 
+ 
+4.2 Access within buildings 
+ 
+Mandatory Standard 
+ 
+Standard 4.2 
+ 
+Every building must be designed and constructed in such a way that: 
+ 
+a) in non-domestic buildings, safe, unassisted and convenient means of access is 
+provided throughout the building 
+b) in residential buildings, a proportion of the rooms intended to be used as 
+bedrooms must be accessible to a wheelchair user 
+c) in domestic buildings, safe and convenient means of access is provided within 
+common areas and to each dwelling 
+d) in dwellings, safe and convenient means of access is provided throughout the 
+dwelling, and 
+e) in dwellings, unassisted means of access is provided to, and throughout, at least 
+one level. 
+ 
+Limitation: 
+ 
+There is no requirement to provide access for a wheelchair user: 
+ 
+a) in a non-domestic building not served by a lift, to a room, intended to be used as 
+a bedroom, that is not on an entrance storey, or 
+b) in a domestic building not served by a lift, within common areas and to each 
+dwelling, other than on an entrance storey. 
+ 
+ 
+4.2.0 Introduction 
+ 
+Circulation areas within a building should allow occupants to move around freely and 
+without difficulty, to the best of their ability. Lack of space can make movement 
+around a building difficult for many people and hamper activities such as carrying or 
+moving large items. 
+ 
+It is important to consider space provision and the form of access, both within and 
+between storeys and particular elements of a building that may otherwise make use 
+of a building difficult for many people. 
+ 
+All those involved in the design of buildings should also be aware of their 
+responsibilities under the Equality Act 2010, further details of which can be found in 
+clause 4.0.1. 
+ 
+Whilst the guidance to this standard reflects general good practice, certain issues 
+remain outwith the scope of the building regulations. There are numerous 
+publications offering additional guidance on accessibility and inclusive design, 
+including those listed below: 
+ 
+
+[PDF page 15 of 72]
+460 
+ 
+• 
+BS 8300: 2009 – ‘Design of buildings and their approaches to meet the needs of 
+disabled people – code of practice’ 
+• 
+'Accessible Stadia' (Football Licensing Authority, 2003). This document provides 
+useful guidance on accessibility issues relating specifically to assembly buildings 
+such as sports stadia and arenas. 
+ 
+Conversions - in the case of conversions, as specified in regulation 4, the building 
+as converted shall meet the requirements of this standard in so far as is reasonably 
+practicable, and in no case be worse than before the conversion (regulation 12, 
+schedule 6). 
+ 
+4.2.1 Access within buildings 
+ 
+A building should be accessible to everyone. It should be possible for a person to 
+move throughout a building and use the facilities present to the best of their ability, 
+without assistance and without the need to overcome unnecessary barriers. 
+ 
+Every storey and level of a building should be accessible. However it is recognised 
+that it may not be necessary or, in some cases, reasonably practicable to provide full 
+access to all parts of a building. Consequently, the following exceptions are noted. 
+ 
+Limited access - level access, or access by stair, ramp or lifting device need not be 
+provided to any storey, or part of a storey: 
+ 
+• 
+containing only fixed plant or machinery, the only normal visits to which are 
+intermittent, for inspection or maintenance purposes, or 
+• 
+where access must be restricted to suitably trained persons for health and safety 
+reasons, such as walkways providing access only to process machinery or 
+catwalks and working platforms reached by industrial ladder. 
+ 
+Stepped access - level or ramped access or access by a lift need not be provided: 
+ 
+• 
+in a residential building, such as a hotel, to an upper storey or level containing 
+neither communal facilities or accommodation, including bedrooms, designed to 
+be accessible to a wheelchair user, or 
+• 
+to a raised area, other than a gallery, within a storey of a restaurant, bar or 
+similar building, which amounts to not more than half the public area, if all 
+serving and other facilities are located on the accessible portion of the storey, or 
+• 
+in a car parking structure, to a storey within which accessible parking spaces are 
+not provided, unless that storey also contains facilities that are not available on 
+another, accessible, storey, or 
+• 
+within an area of fixed seating, other than to spaces provided for wheelchair 
+users as recommended in guidance to Standard 4.10. 
+ 
+Small buildings - in small 2 storey buildings, ramped access or access by a lift need 
+not be provided where: 
+ 
+• 
+the total floor area of each storey is not more than 100 m2 and the full range of 
+goods, services and facilities are available on the accessible storey, and 
+
+[PDF page 16 of 72]
+461 
+ 
+• 
+the greater proportion of the service provision should be on the accessible 
+storey, unless it can be shown that a lesser provision would be appropriate for 
+the use of the building, such as ‘one to one’ consultancy, for example a dental 
+surgery or beauty salon. However, where the service provision could mean a 
+group of several customers gather together in the building for a period of time 
+(for example, a restaurant) then the floor area of the room(s) used for providing 
+that service should be greatest on the accessible storey. 
+ 
+Access between areas in buildings such as places of lawful detention may need to 
+be restricted for security purposes. Where proposed, any such restrictions should be 
+clearly identified. 
+ 
+4.2.2 Corridors 
+ 
+Corridors within a building should be wide enough to allow two-way traffic and 
+manoeuvring at junctions or when passing through doorways. For example, a clear 
+width of 1.8 m is the minimum that will allow two wheelchair users to pass safely. 
+ 
+All corridors therefore should have an unobstructed width of at least 1.2 m wide. This 
+is the minimum width for escape recommended in Section 2, (Fire). 
+ 
+However where corridors are less than 1.8 m in width, manoeuvring or passing 
+spaces of not less than 1.8 m in length and width and free of obstructions should be 
+provided. These can be more easily incorporated at any change of direction and at 
+junctions. 
+ 
+Obstructions - other than on a wall opposite a doorway, or in the areas noted 
+above, an obstruction such as a radiator may project up to 100 mm, reducing a 
+corridor width to 1.1 m, over a maximum length of 900 mm. 
+ 
+Gently sloping surfaces - within a building, unidentified gradients may disorient 
+building users and the need for gently sloping surfaces in rooms and on circulation 
+routes should be considered carefully before use. Level rest points on gently sloping 
+routes should be provided as recommended in clause 4.1.3. Where not extending 
+across the full width of a room or corridor, guarding should be provided to any 
+exposed edge of such an area as for a ramp flight, as noted in the guidance to 
+Standard 4.4. 
+ 
+4.2.3 Floor surfaces 
+ 
+Floor surfaces to corridors and circulation areas within a building should be uniform, 
+permit ease in manoeuvring and be of a material and finish that, when clean and dry, 
+provides a level of traction that will minimise the possibility of slipping. 
+ 
+Where there is a change in the characteristics of materials on a circulation route, 
+such as from a tile to carpet finish, transition should be level and, where reasonably 
+practicable, differing surfaces should contrast visually to identify the change in 
+material and reduce the potential for trips. 
+ 
+ 
+
+[PDF page 17 of 72]
+462 
+ 
+4.2.4 Lobbies 
+ 
+Use of a lobby can reduce the effect of external conditions on the interior of a 
+building and may also contribute to fire safety. However where two sets of doors are 
+located in close proximity, this can present a hazard and a potential barrier to 
+access. 
+ 
+Any lobby provided at the entrance to or within a building should allow a person to 
+pass through whilst remaining clear of the swing of doors. A rectangular area, of at 
+least 1.6 m long by 750 mm wide, outwith any door swing, would permit safe 
+passage of, for example, a person in a wheelchair and a companion. 
+ 
+Figure 4.3 Examples of accessible lobby dimensions 
+ 
+ 
+ 
+Where either door can be secured by a locking device, the lobby should be not less 
+than 1.5 m wide. This will permit a wheelchair or pram to be turned around should 
+passage be denied. 
+ 
+However the above recommendations need not be applied to a lobby leading solely 
+to sanitary accommodation which does not contain an enlarged WC cubicle or an 
+accessible sanitary facility. 
+ 
+4.2.5 Internal doors 
+ 
+Within a building, doors should present as little restriction to passage as possible 
+and be constructed in a manner that does not present a hazard or a potential barrier 
+to access. 
+ 
+An internal door within a building should: 
+ 
+
+[PDF page 18 of 72]
+463 
+ 
+a. if fitted with a threshold, have an accessible threshold, and 
+b. have a door leaf which provides a clear opening width in accordance with the 
+table below, and 
+c. if across a circulation route or in other specified locations, have a clear glazed 
+panel in any openable leaf, as noted below, and 
+d. if not a powered door, have an unobstructed space next to the leading edge of 
+the opening face of the door of at least 300 mm, and 
+e. if fitted with a closing device, meet the recommendations given in clause 4.2.6. 
+ 
+Table 4.1 Width of doors 
+ 
+Minimum corridor width at door (mm) 
+Minimum clear opening width (mm) [1] 
+1500 
+800 
+1200 
+825 [2] 
+900 [3] 
+850 [2] 
+ 
+Additional information: 
+ 
+1. The projection of any ironmongery that extends across the width of a door leaf, 
+such as an emergency push bar to a fire exit or horizontal pull handle to 
+accessible sanitary accommodation, should be subtracted when calculating the 
+clear opening width. 
+2. The clear opening width may reduce to 800 mm where a door is approached 
+head-on. 
+3. A corridor width of less than 1.2 m should not be present within new buildings but 
+may be found within some existing buildings. 
+ 
+However the above provisions need not apply to a door within part of a building to 
+which access by stair, ramp or lifting device need not be provided, as set out in 
+clause 4.2.1. In addition, within sanitary accommodation, sub-clauses (b) & (d) need 
+only apply to a door giving access to an enlarged WC cubicle or to an accessible 
+sanitary facility. 
+ 
+A door should not open onto a corridor in a manner that might create an obstruction, 
+other than a door to a cupboard or duct enclosure that is normally locked in a closed 
+position. 
+ 
+A clear glazed vision panel, as described in clause 4.1.7, should be provided to any 
+door across a corridor and: 
+ 
+• 
+to a door between a circulation space and a room with an occupant capacity of 
+more than 60, and 
+• 
+to the outer door of a lobby leading solely to sanitary accommodation. 
+ 
+Vision panels may be omitted for security reasons, within places of lawful detention, 
+or where light or noise control is essential, such as to a cinema or theatre auditorium, 
+provided doors with a double swing action are not used. 
+ 
+
+[PDF page 19 of 72]
+464 
+ 
+4.2.6 Door closing devices 
+ 
+Heavy door leafs and strong closing devices can make an otherwise accessible door 
+impassable to many building users. The force needed to open and pass through a 
+door, against a closing device, therefore should be limited. 
+ 
+A door should be capable of operating with an opening force of not more than 30 N 
+(for first 30º of opening) and 22.5 N (for remainder of swing) when measured at the 
+leading edge of the leaf. Within this limit, a closing device should close the door leaf 
+from any opening angle, against the resistance of any latch and seals, under normal 
+operating conditions. 
+ 
+Where a door across a corridor requires to be retained in a closed position, in normal 
+use or under fire conditions, and this cannot be achieved by use of a closer alone 
+without exceeding these opening forces, a latch should be used to retain the door in 
+a closed position and the door fitted with operating ironmongery. 
+ 
+A free swing device, which only has a closing action when activated by an alarm 
+system, should not be fitted to a door across a circulation route as this permits the 
+door to be left open at any angle, creating a collision hazard. 
+ 
+4.2.7 Vertical circulation between storeys 
+ 
+Stairs within a building should be designed to be accessible to a person with reduced 
+mobility, as described in guidance to Standard 4.3. There should be an accessible 
+stair between each level of a building. 
+ 
+In addition to such a stair, a means of unassisted access, other than a ramp, should 
+be provided between storeys except to specific areas where access by a lift need not 
+be provided, as described in clause 4.2.1. 
+ 
+Generally, unassisted access between storeys should be provided by a passenger 
+lift, with the installation meeting the recommendations of BS EN 81-70: 2003. 
+ 
+In some circumstances, when altering existing buildings or within new buildings with 
+a small storey area, it may not always be reasonably practicable to install a 
+passenger lift. In such cases, where vertical travel is not more than 4.0 m, the 
+installation of a powered lifting platform meeting the recommendations of BS 6440: 
+1999, may be considered. 
+ 
+General provisions for lifting devices - any lifting device should be designed and 
+installed to include the following general provisions: 
+ 
+• 
+a clear landing at least 1.5 m x 1.5 m in front of any lift entrance door, and 
+• 
+controls on each level served, between 900 mm and 1.1 m above the landing, 
+and within the lift car on a side wall between 900 mm and 1.1 m above the car 
+floor and at least 400 mm from any corner, and 
+• 
+on the landing of each level served, tactile call buttons and visual and tactile 
+indication of the storey level, and 
+
+[PDF page 20 of 72]
+465 
+ 
+• 
+lift doors, handrails and controls that contrast visually with surrounding surfaces, 
+and 
+• 
+a signalling system which gives notification that the lift is answering a call made 
+from a landing, and 
+• 
+a means of two way communication, operable by a person with a hearing 
+impairment, that allows contact with the lift if an alarm is activated, together with 
+visual indicators that alarm has been sounded and received. 
+ 
+In addition to general provisions for lifting devices, a passenger lift should be 
+provided with: 
+ 
+• 
+automatic lift door(s), with a clear opening width of at least 800 mm, fitted with 
+sensors that will prevent injury from contact with closing doors, and 
+• 
+a lift car at least 1.1 m wide by 1.4 m deep, and 
+• 
+within the overall dimensions of the lift car, a horizontal handrail, of a size and 
+section that is easily gripped, located 900 mm above the floor on any wall not 
+containing a door, and 
+• 
+within a lift car not offering through passage, a mirror on the wall facing the 
+doors, above handrail height, to assist a wheelchair user in reversing out, and 
+• 
+within the lift car, tactile storey selector buttons and, in a lift serving more than 2 
+storeys, visual and voice indicators of the storey reached, and 
+• 
+a system which permits adjustment of the dwell time after which the lift doors 
+close, once fully opened, to suit the level of use. 
+ 
+In addition to general provisions for lifting devices, a powered lifting platform should: 
+ 
+• 
+if serving a storey to which the public have access, have a platform size of 1100 
+mm wide by 1400 mm deep and a clear opening width to any door of 850 mm, or 
+• 
+if serving any other storey, have a platform size of at least 1050 mm wide by 
+1250 mm deep and a clear opening width to any door of 800 mm, and 
+• 
+be fully contained within a liftway enclosure, and 
+• 
+have a operational speed of not more than 0.15 metres per second, and 
+• 
+be operated by a continuous pressure type control, of a form operable by a 
+person with limited manual dexterity, and 
+• 
+be provided with a horizontal handrail, of a size and section that is easily gripped, 
+900 mm above the floor fitted to at least one side of the platform, and 
+• 
+be provided with permanent and clear operating instructions located adjacent to 
+or within the platform. 
+ 
+4.2.8 Vertical circulation within storeys 
+ 
+In addition to a stair, as described in guidance to Standard 4.3, a ramp or lifting 
+device should be provided to every change of level within a storey, except to specific 
+areas where access by a lift or ramp need not be provided, as described in clause 
+4.2.1. 
+ 
+Access between levels within a storey provided by a lifting device should be in 
+accordance with the recommendation given in clause 4.2.7. However where a 
+
+[PDF page 21 of 72]
+466 
+ 
+powered lifting platform is used, this may be without a liftway enclosure where 
+vertical travel is not more than 2.0 m. 
+ 
+4.2.9 Sleeping accommodation within residential buildings 
+ 
+Within residential buildings, such as hotels and halls of residence, sleeping 
+accommodation which is accessible to a wheelchair user should be provided. At 
+least 1 bedroom in 20, or part thereof, should: 
+ 
+• 
+be provided with accessible sanitary accommodation, as noted in clause 3.12.3, 
+and 
+• 
+have an effective clear width of not less than 1.2 m between walls, fixed furniture 
+or other permanent obstructions within the room, and 
+• 
+contain a manoeuvring space of at least 1.5 m by 1.5 m, clear of obstructions, 
+including furniture and any door swing, and 
+• 
+have a clear space around at least one bed of at least 700 mm wide to the foot 
+and one side and at least 1.5 m wide to the other side, which may overlap with 
+the manoeuvring space noted above, and 
+• 
+include an assistance alarm that can be operated or reset from a bed space, and 
+is also operable from floor level. The alarm should have an audible tone 
+distinguishable from 
+• 
+a fire alarm and a visual indicator provided both within and outside the bedroom 
+and should also give alert at a location where staff will be on duty. 
+ 
+However in a place of lawful detention, the ratio may be increased to not more than 1 
+in 100. 
+ 
+4.2.10 Fixed counter installations at service points 
+ 
+Fixed counter installations such as a reception desk or a serving counter in a bar or 
+restaurant should be accessible to a person who is standing, regardless of stature, 
+or seated in a wheelchair. 
+ 
+To allow this, surfaces should be provided at two levels. For standing users, this 
+should be within a range of 950 mm to 1.1 m in height. For seated users, this should 
+be approximately 750 mm above floor level, with a knee recess below of at least 500 
+mm deep and at least 700 mm high and a clear manoeuvring space in front of the 
+surface of at least 1.2 m deep. The knee recess is particularly important where 
+activities such as writing may take place, such as at a bank counter. Where depth of 
+the surface will permit, the knee recess should be provided to both sides of the 
+counter. 
+ 
+Where only one such counter is proposed a portion of the surface, not less than 900 
+mm wide or, where practical in larger installations, 1.5 m wide, should be installed at 
+lower height. Where a number of similar counters are proposed, at least one counter 
+should be installed at the lower height. 
+ 
+ 
+
+[PDF page 22 of 72]
+467 
+ 
+4.3 Stairs and ramps 
+ 
+Mandatory Standard 
+ 
+Standard 4.3 
+ 
+Every building must be designed and constructed in such a way that every level can 
+be reached safely by stairs or ramps. 
+ 
+ 
+4.3.0 Introduction 
+ 
+Half of all accidents involving falls within and around buildings occur on stairways, 
+with young children and elderly people being particularly at risk. This risk can be 
+greatly reduced by ensuring that any change in level incorporates basic precautions 
+to guard against accident and falls. 
+ 
+Stairs and ramps should be constructed to be within limits recognised as offering 
+safe and convenient passage and designed so that any person who is likely to use 
+them can do so comfortably and safely, with the minimum amount of difficulty. 
+Design should also address the issue of appropriate guarding, where a level change 
+is made, and seek to eliminate any possible trip hazards. 
+ 
+Explanation of terms - The following terms are explained to provide clarity to their 
+meaning in the Technical Handbooks. 
+ 
+Tapered tread means a stair tread in which the nosing is not parallel to the nosing of 
+the tread or landing next above. 
+ 
+Conversions - in the case of conversions, as specified in regulation 4, the building 
+as converted shall meet the requirements of this standard in so far as is reasonably 
+practicable, and in no case be worse than before the conversion (regulation 12, 
+schedule 6). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 23 of 72]
+468 
+ 
+4.3.1 Measurement for stairs 
+ 
+Figure 4.4 Measurement for stairs 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 24 of 72]
+469 
+ 
+4.3.2 Rise, going, tread and pitch of stairs 
+ 
+The geometry of a stair flight can have a significant effect on the ability of people to 
+use a stair safely and conveniently and limits should be placed on the rise and going 
+of a stair, and steepness of pitch. 
+ 
+To provide safe and convenient access, the rise, going, tread and pitch of a flight in a 
+stair should be in accordance with the following table: 
+Table 4.2 Stair geometry – stairs to or within a building 
+ 
+ 
+Minimum rise 
+(mm) 
+Maximum rise 
+(mm) 
+Minimum going 
+(mm) 
+Tread 
+Maximum pitch 
+100 
+170 
+250 
+Not less than 
+going 
+34° 
+ 
+Additional information: 
+ 
+1. All rises in a flight should be of uniform height. 
+2. In a straight flight, or in a part of a flight that is straight, measurement should be 
+uniform along the centreline of the flight. 
+3. Where a flight consists partly of straight and partly of tapered treads, the going of 
+the tapered treads should be uniform and should not be less than the going of 
+the straight treads. 
+4. The going measured at the narrow end of a tapered tread should be at least 50 
+mm (see diagram to clause 4.3.2). 
+5. The aggregate of the going and twice the rise should be at least 550 mm and not 
+more than 700 mm. For example, stairs provided with the minimum going of 250 
+mm would result in rises of at least 150 mm. 
+6. In a stair, wholly within shared residential accommodation, maximum rise may be 
+220 mm, minimum going may be 225 mm and maximum pitch may be 42º. 
+ 
+The most comfortable combination of rise and going varies between individuals but 
+in general, a going in excess of the minimum, resulting in a figure in the upper end of 
+the range in note 5 above, will increase both safety and amenity. 
+ 
+4.3.3 Width of stair flights and landings 
+ 
+The clear, or effective, width of a stair should allow users to move up and down 
+unhindered and permit people to pass on a flight. 
+ 
+The effective width should be measured between handrails or, where there is no 
+handrail present, between any walls or protective barriers. It should be clear of 
+obstructions, as described in the diagram to clause 4.3.2. The effective width of a 
+stair should be not less than 1.0 m, or otherwise in accordance with the 
+recommendations of the following table: 
+ 
+ 
+ 
+
+[PDF page 25 of 72]
+470 
+ 
+Table 4.3 Effective widths of flights and landings 
+ 
+Stair wholly within shared residential 
+accommodation 
+Escape stairs 
+Any other 
+stair 
+900 mm [1], such as from one storey to another 
+or between levels within a storey, or 
+ 
+600 mm where it serves only sanitary 
+accommodation and/or one room other than 
+accessible sanitary accommodation, a kitchen or 
+an accessible bedroom. 
+Refer to 
+recommendations in 
+guidance to Standard 2.9 
+Not less 
+than 1.0 m 
+ 
+Additional information: 
+ 
+a. The effective width of the stair within shared residential accommodation may be 
+800 mm where a handrail is fitted to both sides of the flight. 
+ 
+The projection of any stringer or newel post into this width should be not more than 
+30 mm. 
+ 
+4.3.4 Number of rises in a flight 
+ 
+The act of climbing stairs can be tiring to many people. Whilst landings can provide a 
+safe resting point, the flight itself is not intended to do so. The maximum number of 
+rises between landings should therefore be limited. 
+ 
+Generally, a flight should have not more than 16 rises. 
+ 
+Below a minimum number of steps, it becomes difficult to signal a change of level, 
+which can contribute significantly to a trip hazard. 
+ 
+Generally, a flight should have at least 3 rises. 
+ 
+However people tend to take greater care at certain locations, such as at an external 
+door, and a single step or 2 steps may be appropriate under certain circumstances. 
+There may be less than 3 rises: 
+ 
+a. other than at an accessible entrance, between an external door of a building and 
+the ground, or 
+b. between a landing and an adjoining level where the route of travel from the 
+adjoining level to the next flight changes direction through 90º (i.e. a quarter 
+landing). 
+ 
+4.3.5 Risers and treads 
+ 
+All stairs providing access to and within buildings should be designed to be 
+accessible by most persons with reduced mobility. 
+ 
+
+[PDF page 26 of 72]
+471 
+ 
+Open risers on a flight can be a hazard. When ascending a stair, people may be at 
+risk of trapping the toes of shoes beneath projecting nosings, and of tripping as a 
+result. 
+ 
+In addition, many may feel a sense of insecurity when looking through spaces 
+present between treads. 
+ 
+A stair should have contrasting nosings to assist in identifying the position of treads 
+and risers should be profiled to minimise tripping as shown below. Open rises should 
+not be used unless a stair is intended for descent only, such as in a dedicated 
+escape stair on an escape route. 
+ 
+Figure 4.5 Step profile examples 
+ 
+ 
+ 
+However a stair within shared residential accommodation may be constructed with 
+open risers and without contrasting nosings as occupants will be more familiar with 
+the stair through frequent use. 
+ 
+Small children can climb or fall through gaps in stair treads and the size of such gaps 
+should be limited to prevent this. In a flight with open rises, the treads should overlap 
+by at least 15 mm. Any opening between adjacent treads in a flight should be small 
+enough to prevent the passage of a 100 mm sphere. 
+ 
+4.3.6 Stair landings 
+ 
+Clear space is needed to the head and foot of any stair flight to allow people to move 
+between a flight and an adjacent level surface safely. People may also wish to pause 
+on stairs, particularly during ascent, and any intermediate landing should provide a 
+temporary respite and be of a size to allow this whilst still permitting others to pass 
+safely. 
+ 
+A stair landing should: 
+ 
+• 
+be provided at the top and bottom of every flight. A single landing may be 
+common to 2 or more flights, and 
+• 
+be level except, in external locations, for any minimal crossfall necessary to 
+prevent standing water, and 
+
+[PDF page 27 of 72]
+472 
+ 
+• 
+have an effective width of not less than the effective width of the stair flight it 
+serves, and 
+• 
+be clear of any door swing or other obstruction. 
+ 
+The minimum length of a stair landing, measured on the centreline of travel, should 
+be either 1.2 m or the effective width of the stair, whichever is less. However, where 
+on an intermediate landing, a change of direction of 90º or more occurs, the 
+centreline length need not be measured if the effective width of the stair is 
+maintained across the landing. 
+ 
+On landings to external stair flights, where tactile paving is used, the minimum length 
+of landing should be 1.2 m. 
+ 
+A landing need not be provided to a flight of steps between the external door of a 
+building and the ground where: 
+ 
+• 
+the door is not an accessible entrance, and 
+• 
+the door slides or opens in a direction away from the flight, and 
+• 
+the rise of the flight is not more than 600 mm. 
+ 
+4.3.7 Warning surfaces to landings of external steps 
+ 
+A sudden and unguarded change of level on an access route can present a hazard 
+to a person with a visual impairment. Therefore, on external access routes, tactile 
+paving should be used to alert people to the presence of a flight of steps. 
+ 
+The use of ‘corduroy’ tactile paving identifies this hazard and advises users to 
+‘proceed with caution’. It should be provided at the head and foot of any flight of 
+external steps, forming a strip 800 mm deep, positioned 400 mm from the first step 
+edge, as noted below. 
+ 
+On any landing mutual to a flight of steps and a ramp, tactile paving should lie 
+outwith the landing area of any ramp flight, to prevent possible confusion which 
+might lead to injury. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 28 of 72]
+473 
+ 
+Figure 4.6 Use of corduroy tactile paving 
+ 
+ 
+General information on use of tactile paving, including options on intermediate 
+landings, is given in 'Guidance on the Use of Tactile Paving Surfaces'. 
+ 
+4.3.8 Stair flights consisting of both straight and tapered treads 
+ 
+On that part of a flight consisting of tapered treads, the going of the tapered treads 
+should be uniform and should not be less than the going of the straight treads. At the 
+inner end of the tread, the going should be at least 50 mm. Tapered treads on a stair 
+should be constructed in accordance with BS 585: Part 1: 1989, Appendices B1 and 
+B3, irrespective of material or whether it contains open rises. However guarding 
+should be in accordance with the guidance in clause 4.4.3. 
+ 
+In a flight less than 1 m wide the going should be measured at the centre line of the 
+flight as described in clause 4.3.1. In a flight 1 m wide or more the going should be 
+measured at 2 points, 270 mm from each end of the tread, as described in clause 
+4.3.1 and the minimum going should be at least the going of the straight treads. 
+ 
+4.3.9 Stair flights consisting wholly of tapered treads 
+ 
+Stairs formed from tapering treads, particularly where forming a spiral, can present 
+greater difficulties in use for many people than straight flights. There should be an 
+appropriate level of safety and amenity on such stairs, particularly where used as a 
+primary means of access. 
+ 
+A flight consisting wholly of tapered treads, forming a helix or spiral, should be 
+constructed to give safe passage. To achieve this, it should be constructed in 
+accordance with the guidance in BS 5395: Part 2: 1984, but account should be taken 
+of the following guidance clauses:  
+ 
+
+[PDF page 29 of 72]
+474 
+ 
+• 
+minimum and maximum rise should be as recommended in clause 4.3.2, and 
+• 
+the effective width should be as recommended in clause 4.3.3, and 
+• 
+the maximum number of rises on a flight should be as recommended in clause 
+4.3.4, and 
+• 
+other than on a stair within shared residential accommodation, risers and treads 
+should be as recommended in clause 4.3.5, and 
+• 
+handrails should be as recommended in clauses 4.3.13 and 4.3.14, and 
+• 
+protective barriers should be as recommended in clause 4.4.2. 
+ 
+4.2.10 Pedestrian ramps 
+ 
+Surfaces with a gradient of 1 in 20 to not more than 1 in 12 are considered to be 
+ramps and recommendations are made on such surfaces to ensure the safety and 
+amenity of users. Gradients of more than 1 in 12 are considered too steep to 
+negotiate safely and are not recommended. 
+ 
+Steep gradients require both greater effort to ascend and more care when 
+descending. As a general principle, the steeper the gradient of a ramp, the shorter 
+the flight should be. A pedestrian ramp should be constructed in accordance with the 
+following table: 
+ 
+Table 4.4 Gradient, length and rise of a flight in a pedestrian ramp 
+ 
+Maximum gradient of a 
+flight 
+Maximum length of a 
+flight 
+Maximum rise 
+1 in 20 
+10 m 
+500 mm 
+1 in 15 
+5 m 
+333 mm 
+1 in 12 
+2 m 
+166 mm 
+More than 1 in 12 
+Not recommended 
+Not recommended 
+ 
+Additional information: 
+ 
+1. The maximum flight length for a particular gradient can be interpolated as 
+follows: 3 m long for a gradient of 1 in 13, 4 m long for a gradient of 1 in 14, and 
+so on. 
+ 
+4.3.11 Width of ramps flights 
+ 
+The width of a ramp should relate to the intensity of use. For example, an 
+unobstructed width of 1.8 m is the minimum that will allow two wheelchair users to 
+pass safely. As a ramp flight will normally be enclosed between flanking handrails or 
+guarding, it is important that this width still offers safe and convenient passage. 
+ 
+The effective width of a ramp flight should be at least 1.0 m. Effective width is 
+measured between handrails, or where there are no handrails, the protective barrier 
+or inside face of any wall or guarding kerb, and should be clear of any obstructions. 
+ 
+
+[PDF page 30 of 72]
+475 
+ 
+A ramp which forms part of an escape route should have an effective width of not 
+less than 1.2 m and follow the general guidance for escape route corridors given in 
+the guidance to Standard 2.9. 
+ 
+4.3.12 Ramp landings 
+ 
+Clear space is needed to the head and foot of any ramp flight to allow people to 
+move between a flight and an adjacent level surface safely. This should permit 
+manoeuvring of a wheelchair without obstructing passage or the need to encroach 
+into circulation routes or onto a ramp flight. 
+ 
+A ramp landing should: 
+ 
+• 
+be provided at the top and bottom of every flight. A single landing may be 
+common to 2 or more flights, and 
+• 
+be level except, in external locations, for any minimal crossfall necessary to 
+prevent standing water, and 
+• 
+have an effective width not less than the effective width of the flight it serves, and 
+• 
+be clear of any door swing or other obstruction. 
+ 
+The unobstructed length of a landing should be not less than 1.5 m, to allow space 
+for wheelchairs or prams to stop after travelling down a flight and to provide 
+manoeuvring space. 
+ 
+Where the entire length of a series of ramp flights is not visible from either the top or 
+bottom landing, intermediate landings should have an effective width of not less than 
+1.8 m, to provide passing places during ascent or descent. 
+ 
+4.3.13 Handrails to stairs and ramps 
+ 
+Handrails to stair and ramp flights will provide support and assist safe passage. As 
+the full width of a flight may be used, either by people passing or by a person who 
+favours one side, a handrail should generally be provided to both sides of a stair or 
+ramp flight. 
+ 
+A handrail should be provided to both sides of any flight where there is a change of 
+level of more than 600 mm, or where the flight on a ramp is longer than 2 m. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 31 of 72]
+476 
+ 
+Figure 4.7 Handrails to stairs and ramps 
+ 
+ 
+ 
+The extension of a handrail at landings allows an individual to steady themselves 
+before ascending or descending. For a person with impaired vision, the change in 
+slope of the handrail and its return into a wall can also signal the start or finish of a 
+flight. 
+ 
+A handrail on a stair or ramp flight should: 
+ 
+a. extend at least 300 mm beyond the top and bottom of the flight as shown in the 
+diagram above. However the 300 mm extension may be omitted where the 
+handrail abuts a newel post, and 
+b. have a profile and projection that will allow a firm grip, and 
+c. end in a manner, such as a scrolled or wreathed end, that will not present a risk 
+of entrapment to users, and 
+d. contrast visually with any adjacent wall surface. 
+ 
+A stair or ramp that is more than 2.3 m wide should be divided by a handrail, or 
+handrails, in such a way that each section is at least 1.1 m and not more than 1.8 m 
+wide. This does not apply to a stair between an entrance door to a building and 
+ground level, unless forming part of an escape route. 
+ 
+4.3.14 Height of handrails 
+ 
+A handrail should be fixed at a height of at least 840 mm and not more than 1.0 m, 
+measured vertically above the pitch line of a flight on a stair or ramp and on a 
+landing where a handrail is provided. 
+ 
+4.3.15 Headroom on stairs and ramps 
+ 
+A flight or landing on a stair or ramp should have clear headroom of at least 2.0 m 
+extending over the whole of the effective width. Height should be measured vertically 
+from the pitch line of the flight or from the surface of the landing. 
+
+[PDF page 32 of 72]
+477 
+ 
+ 
+Figure 4.8 Headroom on stairs and ramps 
+ 
+ 
+ 
+4.3.16 Industrial stairs and fixed ladders 
+ 
+An industrial stair or fixed ladder serving an area in any building to which only limited 
+access is provided should be constructed so as to offer safe passage. This method 
+of access is not for public use and would only be expected to be provided in places 
+such as plant-rooms. A stair or ladder should be constructed in accordance with: 
+ 
+a. BS 5395: Part 3: 1985 or BS 4211: 2005, as appropriate, or 
+b. BS 5395: Part 2: 1984 where the stair is a spiral or helical stair. 
+ 
+4.3.17 Stairs and fixed ladders in agricultural buildings 
+ 
+A stair or fixed ladder in an agricultural building should offer safe passage. Such a 
+stair or fixed ladder should be constructed in accordance with BS 5502: Part 80: 
+1990. 
+ 
+4.3.18 Stepped or ramped gangways within areas of fixed seating 
+ 
+In buildings designed for assembly and entertainment, where areas of fixed seating 
+are provided to accommodate spectators, access is commonly provided by 
+gangways separating areas of seating. 
+ 
+To maintain sight lines for spectators, it is common for seating areas to be formed on 
+a rake, either as a continuous gradient or following a rising parabolic curve. In the 
+latter, steps following the curve may be provided if the variation in step rises is 
+uniform within a flight. 
+ 
+
+[PDF page 33 of 72]
+478 
+ 
+The design of radial gangways – those running ‘at right angles’ to seating rows – 
+should allow safe access and minimise possible hazards to users. 
+ 
+Where a stepped or ramped gangway provides access within an area of fixed 
+seating, it should be in accordance with the general guidance set out in this 
+standard. However it is not necessary to provide: 
+ 
+a. a handrail where the edge of a stepped or ramped gangway is adjacent to fixed 
+seating or an appropriate barrier. Where the side of a gangway is remote from 
+seating, appropriate guarding should be provided as described in clauses 4.4.1 
+and 4.4.2 
+b. a landing in accordance with clause 4.3.6 at the foot of a stepped gangway 
+where this gives direct access only to fixed seating, e.g. at a balcony, and where 
+a protective barrier is provided as described in clauses 4.4.1 and 4.4.2. 
+ 
+Where fixed seating is installed, intermediate steps between tiers of seating should 
+be positioned to minimise projection of any riser into the clearway zone at the end of 
+each row. This may result in treads of differing lengths. A regular step rhythm should 
+be maintained in all cases. 
+ 
+ 
+
+[PDF page 34 of 72]
+479 
+ 
+4.4 Pedestrian protective barriers 
+ 
+Mandatory Standard 
+ 
+Standard 4.4 
+ 
+Every building must be designed and constructed in such a way that every sudden 
+change of level that is accessible in, or around, the building is guarded by the 
+provision of pedestrian protective barriers. 
+ 
+Limitation: 
+ 
+This standard does not apply where the provision of pedestrian protective barriers 
+would obstruct the use of areas so guarded. 
+ 
+ 
+4.4.0 Introduction 
+ 
+Protective barriers are necessary to prevent people in and around buildings from an 
+accidental fall at an unguarded change of level. 
+ 
+In assessing the type of barrier to be used, the likely hazards, the use of the building 
+and the risks to the people that may be present should all be considered. Any barrier 
+should minimise the risk of persons falling or slipping through gaps in the barrier. 
+ 
+Young children are often adept at climbing anything within their reach. It is important 
+that the design of protective barriers restrict the ability of young children to climb 
+them, thereby reducing the possibility of injury from falls. 
+ 
+Existing Buildings - it is acknowledged that some existing non-domestic buildings 
+have protective barriers that were designed or constructed with gaps large enough 
+that a child could pass through or that can be easily climbed. Those responsible for 
+these buildings may wish to consider assessing the suitability of these barriers. 
+Where children could be in the building the assessment should consider what risk 
+reduction measures are required. Further information on the assessment of existing 
+protective barriers is provided in the guidance leaflet 'Are Your Barriers Safe' which 
+is available to view or download at www.scotland.gov.uk/bsd.  
+ 
+Conversions - in the case of conversions, as specified in regulation 4, the building 
+as converted shall meet the requirements of this standard in so far as is reasonably 
+practicable, and in no case be worse than before the conversion (regulation 12, 
+schedule 6). 
+ 
+4.4.1 Location of pedestrian protective barriers 
+ 
+In the interests of safety, protective barriers should be provided where there is a 
+sudden change in level and the possibility of severe injury from a fall. 
+ 
+
+[PDF page 35 of 72]
+480 
+ 
+At a change of direction on an access route, a drop of any height can be a hazard, 
+particularly to a wheelchair user or a person with a visual impairment. A protective 
+barrier should be provided both where a significant drop occurs and in locations 
+where a smaller change of level may increase the risk of injury. 
+ 
+It is not practical to provide a barrier at every change in level, but a protective barrier 
+for pedestrians should be provided at the edge of: 
+ 
+a. every floor, stair, ramp, landing, raised floor or other raised area to which people 
+have access, where there is a difference in level of 600 mm or more, and 
+b. any change in direction on an access or circulation route which is raised above 
+the level of the surrounding surfaces. 
+ 
+However there is no need to provide a protective barrier in a location which would 
+block an intended access route or be incompatible with the normal use of an area, 
+such as to the edge of a loading bay or theatre stage. 
+ 
+A wall, partition or area of fixed glazing, constructed in accordance with the 
+recommendations of clause 4.4.2, may act as an appropriate barrier. 
+ 
+To ensure a person can be aware of the presence of a protective barrier it should, 
+unless forming part of a wall or partition, contrast visually with surrounding surfaces. 
+If a barrier is principally glazed, the recommendations for marking given in clause 
+4.8.2 should be followed. 
+ 
+4.4.2 Design of pedestrian protective barriers 
+ 
+In and around non-domestic buildings gaps in any protective barrier should not be 
+large enough to permit a child to pass through. To ensure this, openings in a 
+protective barrier should prevent the passage of a 100 mm diameter sphere. 
+ 
+A protective barrier should be designed and constructed so that it cannot be easily 
+climbed by young children. The provision of potential hand and footholds should be 
+minimised. 
+ 
+The likelihood of children being present should be accepted for all non-domestic 
+buildings other than where their presence within the building, or part thereof, is 
+precluded for valid reasons such as health and safety restrictions. In these buildings, 
+where there are valid reasons for the preclusion of children, the above guidance on 
+openings and potential hand and footholds within the protective barriers need not 
+apply. 
+ 
+Typical examples of buildings where access for children may be precluded are within 
+agricultural, industrial and warehouse buildings. Children may also only be precluded 
+from specific parts of buildings, for example, where access is solely to or within a 
+plant room forming part of an office building. 
+ 
+In all buildings, openings may be more than 100 mm between a rise in a stair and 
+the lowest edge of a protective barrier, provided the lowest edge of the barrier is not 
+more than 50 mm above, and parallel to the pitch line of the stair. 
+
+[PDF page 36 of 72]
+481 
+ 
+ 
+Historic Buildings - in certain cases, buildings may be of historic interest, listed 
+(under planning legislation) or may be located in a conservation area. Alterations to 
+these buildings may impact on the architecture or character of the building. In these 
+circumstances, where a protective barrier has to be altered to protect children, it may 
+be necessary to adopt a solution that is sympathetic to the character of the building. 
+Guidance on this matter is contained within the 'Guide for practitioners 6 - 
+Conversion of traditional buildings' issued by Historic Scotland. 
+ 
+A protective barrier, and any wall, partition or fixed glazing accepted instead of a 
+barrier should be secure, capable of resisting loads calculated in accordance with BS 
+EN 1991-1-1 and the associated PD 6688-1-1 and be a height as follows: 
+ 
+Table 4.5 Height of pedestrian protective barriers 
+ 
+Location 
+Minimum heigh (mm) [1] 
+At the edge of a floor in front of walls, partitions and fixed 
+glazing incapable of withstanding the loads specified in 
+BS EN 1991-1-1/PD 6688-1-1 
+800 
+In front of an openable window 
+800 [2] 
+On a stair or ramp flight 
+900 [3] 
+Directly in front of, or behind fixed seating 
+800 [4] 
+All other locations 
+1100 
+ 
+Additional information: 
+ 
+1. A handrail provided in accordance with clauses 4.3.13 and 4.3.14 may form the 
+top of a protective barrier if the heights in this table are met. 
+2. Protective barriers should be installed where the opening window has: 
+a. a sill that is less than 800 mm above finished floor level, and 
+b. an operation that will allow the possibility of falling out, and 
+c. a difference in level between the floor level and the ground level of more than 
+600 mm. 
+At 2 storeys or more above ground level, reference should be made to clause 
+4.8.4 where external glazing is cleanable from within the building. 
+3. Where a handrail forming the top of a protective barrier to a flight meets a 
+protective barrier to a landing, the height of the latter may be reduced for a 
+distance not more than 300 mm to permit a smooth junction. 
+4. Barrier height may be reduced to 750 mm where it has an overall width at the top 
+of at least 250 mm. At the foot of a gangway leading to fixed seating, the height 
+of a protective barrier should be 1.1 m. 
+ 
+4.4.3 Guarding to the edge of ramps 
+ 
+Where there is not a continuous pedestrian protective barrier to the edge of a ramp 
+flight, a kerb upstand of at least 100 mm high should be provided to any open side of 
+the flight where there is a drop of any height. However the use of an upstand kerb 
+
+[PDF page 37 of 72]
+482 
+ 
+alone in open landscaping is not recommended as it may present a potential trip 
+hazard. 
+ 
+Alternatively, an external ramp flight may be provided with a landscaped margin, 
+level with the edge or the ramp for a distance of 600 mm before any grading. 
+ 
+ 
+
+[PDF page 38 of 72]
+483 
+ 
+4.5 Electrical safety 
+ 
+Mandatory Standard 
+ 
+Standard 4.5 
+ 
+Every building must be designed and constructed in such a way that the electrical 
+installation does not: 
+ 
+a) threaten the health and safety of the people in, and around, the building, and 
+b) become a source of fire. 
+ 
+Limitation: 
+ 
+This standard does not apply to an electrical installation: 
+ 
+a) serving a building or any part of a building to which the Mines and Quarries Act 
+1954 or the Factories Act 1961 applies, or 
+b) forming part of the works of an undertaker to which regulations for the supply and 
+distribution of electricity made under the Electricity Act 1989. 
+ 
+ 
+4.5.0 Introduction 
+ 
+The hazards posed by unsafe electrical installation are injuries caused by contact 
+with electricity (shocks and burns) and injuries arising from fires in buildings ignited 
+through malfunctioning or incorrect installations. 
+ 
+Concern has been expressed that risks have been increasing in recent years due to: 
+ 
+• 
+the increasing prevalence and variety of electrical systems in buildings and the 
+demands being made on them 
+• 
+the reduction in subscription to voluntary industry self-regulation schemes. 
+ 
+The intention of this standard is to ensure that electrical installations are safe in 
+terms of the hazards likely to arise from defective installations, namely fire, electric 
+shock and burns or other personal injury. Installations should: 
+ 
+• 
+safely accommodate any likely maximum demand, and 
+• 
+incorporate appropriate automatic devices for protection against overcurrent or 
+leakage, and 
+• 
+provide means of isolating parts of the installation or equipment connected to it, 
+as are necessary for safe working and maintenance. 
+ 
+The standard applies to fixed installations in buildings. An installation consists of the 
+electrical wiring and associated components and fittings, including all permanently 
+secured equipment, but excluding portable equipment and appliances. 
+ 
+
+[PDF page 39 of 72]
+484 
+ 
+Appendix 6 of BS 7671: 2018 (The Wiring Regulations) provides specimen 
+certificates that may be completed by the person responsible for the installation. 
+These can be issued to the person ordering the works as evidence of compliance 
+with the recommendations of the British Standards. 
+ 
+‘Socket outlet’ means a fixed device containing contacts for the purpose of 
+connecting to a supply of electricity the corresponding contacts of a plug attached to 
+any current-using appliance. 
+ 
+Conversions - in the case of conversions, as specified in regulation 4, the building 
+as converted shall meet the requirement of this standard (regulation 12, schedule 6). 
+ 
+4.5.1 Electrical installations 
+ 
+Electricity, when properly used, is a safe and convenient source of energy for heat, 
+light and power within buildings. However misuse may lead to significant harm to 
+individuals and buildings alike. 
+ 
+Risk of fire from an electrical installation should be minimised. In normal operation, 
+taking into account the surroundings, it should not create the risk of fire, burns, shock 
+or other injury to people. 
+ 
+An electrical installation should be designed, constructed, installed and tested such 
+that it is in accordance with the recommendations of BS 7671: 2018. 
+ 
+Professional expertise - electrical installation work should be inspected and tested 
+by persons who possess sufficient technical knowledge, relevant practical skills and 
+experience for the nature of the electrical work undertaken. 
+ 
+An approved certifier of construction who has been assessed to have the 
+professional skills and relevant experience, can certify compliance of an electrical 
+installation (see clause 4.0.5). 
+ 
+4.5.2 Extra-low voltage installations 
+ 
+To avoid the risk of harm, any circuit which is designed to operate at or below extra-
+low voltage should be protected against both direct and indirect contact with any 
+other circuit operating at higher than extra-low voltage. 
+ 
+Extra-low voltage is defined as not more than 50 volts alternating current or 120 volts 
+direct current, measured between conductors or to earth. This might include 
+installations for alarm or detection purposes, or for transmission of sound, vision, 
+data or power. 
+ 
+Any such installation should be designed, constructed, installed and tested such that 
+it is in accordance with the recommendations of BS 7671: 2018. 
+ 
+ 
+ 
+ 
+
+[PDF page 40 of 72]
+485 
+ 
+4.5.3 Installations operating above low voltage 
+ 
+To avoid the risk of harm, any circuit which is designed to operate at a voltage higher 
+than low voltage should be provided with a cut-off switch for use in emergency in 
+accordance with the recommendations of BS 7671: 2018. 
+ 
+Low voltage is defined as not more than 1000 volts alternating current or 1500 volts 
+direct current, measured between conductors or not more than 600 volts alternating 
+current or 900 volts direct current between conductors and earth. 
+ 
+A fireman’s switch, in a conspicuous position, should be provided to any circuit 
+supplying exterior electrical installations or internal discharge lighting installations 
+(including luminous tube signage) operating at a voltage exceeding low voltage. 
+ 
+ 
+
+[PDF page 41 of 72]
+486 
+ 
+4.6 Electrical fixtures 
+ 
+Mandatory Standard 
+ 
+Standard 4.6 
+ 
+Every building must be designed and constructed in such a way that electric lighting 
+points and socket outlets are provided to ensure the health, safety and convenience 
+of occupants and visitors. 
+ 
+Limitation: 
+ 
+This standard applies only to domestic buildings where a supply of electricity is 
+available. 
+ 
+ 
+4.6.0 Introduction 
+ 
+This standard does not apply to non-domestic buildings. 
+ 
+ 
+
+[PDF page 42 of 72]
+487 
+ 
+4.7 Aids to communication 
+ 
+Mandatory Standard 
+ 
+Standard 4.7 
+ 
+Every building must be designed and constructed in such a way that it is provided 
+with aids to assist those with a hearing impairment. 
+ 
+Limitation: 
+ 
+This standard does not apply to domestic buildings. 
+ 
+ 
+4.7.0 Introduction 
+ 
+There are many situations within a building, where a means of clear communication 
+needs to be ensured. 
+ 
+A variety of hearing enhancement systems are commonly used within buildings 
+including induction loops, infrared and radio transmission systems. The type of 
+system and performance sought should be considered at an early stage in the 
+design process. 
+ 
+Hearing enhancement systems are important in locations where an audience will 
+normally be present, where intelligibility of a sound source can be compromised by 
+distance or reverberation, in locations where a physical barrier exists between 
+speaker and listener and where information will be sought. 
+ 
+Designers and building operators should also be aware of the benefits that the use of 
+temporary and portable hearing enhancement solutions can offer to a wider range of 
+situations, outwith those listed in guidance. 
+ 
+Conversions - in the case of conversions, as specified in regulation 4, the building 
+as converted must meet the requirements of this standard (regulation 12, schedule 
+6). 
+ 
+4.7.1 Hearing enhancement systems 
+ 
+People with hearing loss should be able to access facilities in a building and to 
+participate fully in activities such as conferences, meetings and entertainment. 
+ 
+To enable this, a hearing enhancement system or similar device to assist a person 
+with hearing loss should form part of a building installation and be provided to: 
+ 
+a. any auditorium or other space, with fixed seating, where an audience or 
+spectators will be present, and 
+b. any room with a floor area more than 60 m2 that is intended to include uses such 
+as meetings, lectures, classes or presentations, and 
+
+[PDF page 43 of 72]
+488 
+ 
+c. any location where a person is separated from a vendor or service provider by a 
+physical barrier such as a glazed screen, and 
+d. the principal reception desk, public counter or information point in any building to 
+which the public have access. In larger buildings, with multiple entrances, there 
+may be a number of these in different locations. 
+ 
+The installation of such a system should enhance sound communicated to the user, 
+whether received directly through a personal hearing aid, or through additional 
+equipment supplied as part of the system. It should preserve the characteristics of 
+the source whilst suppressing reverberation and extraneous noise and should not be 
+affected by environmental interference such as from lighting or other electrical 
+installations. 
+ 
+The presence and type of hearing enhancement system installed should be indicated 
+with clear signage at the entrance to any such room or at a service point. 
+ 
+Types of system - three forms of hearing enhancement system are in common use: 
+ 
+• 
+audio frequency induction loop systems can provide assistance to users of 
+personal hearing aids incorporating an induction pick-up facility (T setting) 
+without the need for additional equipment and are common in both counter and 
+larger room situations. They may not be suitable where a signal must be 
+contained within a designated area or privacy of communication is required or in 
+areas where interfering magnetic fields may be present 
+• 
+infra red systems are popular in auditorium applications, offering line-of-sight 
+wireless communication, providing flexibility and, within a room, privacy of 
+transmission. They are not readily affected by electrical interference, though do 
+require the use of additional personal receiver units. They can, however be 
+adversely affected by strong sunlight 
+• 
+radio systems offer benefits similar to infra-red, with the added advantage that 
+line of sight is not required. However they can potentially offer less privacy as 
+signals may pass through obstructions such as walls and be picked up on other 
+receiving equipment. 
+ 
+Location and anticipated use are key factors in determining the most appropriate 
+system for a given situation. General advice on provision and installation of listening 
+equipment and selection of systems is available on the Action on Hearing Loss 
+website, formally the RNID http://www.actiononhearingloss.org.uk/. 
+ 
+ 
+
+[PDF page 44 of 72]
+489 
+ 
+4.8 Danger from accidents 
+ 
+Mandatory Standard 
+ 
+Standard 4.8 
+ 
+Every building must be designed and constructed in such a way that: 
+ 
+a) people in and around the building are protected from injury that could result from 
+fixed glazing, projections or moving elements on the building 
+b) fixed glazing in the building is not vulnerable to breakage where there is the 
+possibility of impact by people in and around the building 
+c) both faces of a window and rooflight in a building are capable of being cleaned 
+such that there will not be a threat to the cleaner from a fall resulting in severe 
+injury 
+d) a safe and secure means of access is provided to a roof, and 
+e) manual controls for ventilation and for electrical fixtures can be operated safely. 
+ 
+Limitation: 
+ 
+Standard 4.8(d) does not apply to domestic buildings. 
+ 
+ 
+4.8.0 Introduction 
+ 
+This standard covers several unrelated safety issues that do not lend themselves to 
+inclusion in other standards although glass and glazing do figure prominently. 
+ 
+Collision or entrapment accidents result in a significant numbers of deaths and 
+injuries to people in and around buildings every year. The majority of these accidents 
+occur during normal use and involve building features such as doors, windows and 
+areas of fixed glazing, with the risk of injury increased where vulnerable glass is 
+involved. Collisions with glazing are very common as it can, if transparent, be difficult 
+to see and may create confusing lighting effects, presenting particular difficulties for 
+a person with a visual or cognitive impairment. 
+ 
+Falls still result in deaths and serious injury to people while cleaning windows. 
+Whether windows are cleaned professionally or by the building owner, provision 
+should be made to permit glazing to be cleaned safely. 
+ 
+Where ventilation is provided by openable windows or rooflights, people may 
+encounter difficulty and a hazard may arise in using these items where controls are 
+poorly sited. 
+ 
+Similarly, location of electrical sockets, switches and other controls can, if not 
+considered, affect safe and convenient use. 
+ 
+Roof work continues to be an activity with a high accident rate. Almost 1 in 5 
+construction deaths occur in this sphere of work. Roof work therefore should be 
+recognised as a highrisk activity and high safety standards should be actively 
+
+[PDF page 45 of 72]
+490 
+ 
+promoted by all those who are involved. Casual roof access should be discouraged 
+but where access is provided, such as for inspection and maintenance, this should 
+ensure safe access, giving protection against falls. Use of fragile roof materials 
+should be discouraged wherever possible. 
+ 
+Conversions - in the case of conversions, as specified in regulation 4, the building 
+as converted shall meet the requirements of this standard in so far as is reasonably 
+practicable, and in no case be worse than before the conversion (regulation 12, 
+schedule 6). 
+ 
+4.8.1 Collision with projections 
+ 
+Fixtures that project into, or open onto any place to which people have access can 
+be a hazard. Any element of a building capable of projecting into a circulation route 
+or space should be positioned, secured or guarded so that it does not present a risk 
+to building users. 
+ 
+The simple way to avoid risk is to ensure that obstructions do not encroach into such 
+spaces. However where a building element does project into a circulation route or 
+space, and any part of the obstruction is less than 2.0 m above the ground, guarding 
+should be provided to both highlight the hazard and prevent collision with the 
+building element. 
+ 
+Guarding should be provided to: 
+ 
+• 
+any moveable projection, such as a door leaf or window frame, that opens across 
+a circulation route or into a circulation space, or 
+• 
+any permanent projection of more than 100 mm into a circulation route or space 
+that begins at a height of more than 300 mm above the ground, or the projection 
+of which increases with height by more than 100 mm, or 
+• 
+any accessible area where headroom reduces to less than 2.0 m, such as 
+beneath a stair flight. 
+ 
+Guarding should comprise of a continuous horizontal rail, at a height of between 900 
+mm and 1.1 m above ground level and a solid element, such as kerb upstand or rail, 
+positioned approximately 100 mm above ground level, to assist in detection by a 
+visually impaired person using a cane. 
+ 
+There should be visual contrast between guarding rails and surrounding surfaces.  
+Consideration should be given to positioning of guarding to direct a person away 
+from the hazard, further reducing the risk of a collision. 
+ 
+Additional guarding may be needed to prevent collision with, or entrapment by, a 
+powered door leaf (see clause 4.1.8). 
+ 
+4.8.2 Collision with glazing 
+ 
+Glazing in certain locations is more vulnerable to human impact. Care should be 
+taken in the selection of glazing at low level in screens, walls and partitions or in 
+areas surrounding  
+
+[PDF page 46 of 72]
+491 
+ 
+doors, particularly where glazed side panels may be mistaken for doors. 
+ 
+To reduce the risk of injuries from accidental human impact in these locations, 
+designers should either: 
+ 
+• 
+fit glazing of a type, thickness and pane size that will be resistant to impact, 
+which either does not break or breaks safely, or 
+• 
+provide protection in the form of guarding to vulnerable glazing. 
+ 
+Glazing should be designed to resist human impact as set out in BS 6262-4: 2018, 
+where all, or part, of a pane is: 
+ 
+• 
+within 800 mm of floor level, or 
+• 
+part of a door leaf, or 
+• 
+within 300 mm of a door leaf and within 1.5 m of floor level. 
+ 
+Glazing manifestation - large areas of transparent glazing, in fixed screens or 
+partitions or where forming doors, can be difficult to identify and may be a particular 
+hazard toa person with a visual impairment. Glazing in a building, positioned where 
+accidental collision may be likely, should be made apparent by some form of 
+manifestation (marking). Differences in the design of manifestation used can also 
+assist in identifying the position of doors within a glazed screen.  
+ 
+Manifestation should be of a size and form that is immediately obvious. It should, as 
+far as is reasonably practicable, contrast visually with backgrounds viewed through 
+the glazing by a person approaching from either side. Forms might include broken or 
+solid lines, patterns or logos and may be a continuous element or at appropriate 
+horizontal intervals. Manifestation should be present within 2 height ranges, between 
+850 mm and 1.0 m, and between 1.4 m and 1.6 m above floor level. It should be 
+permanent, e.g. screen printed or opaque etching or a durable applied material 
+which is not easily removed. 
+ 
+In addition, any unframed glazed door which operates on a pivot action should have 
+any exposed vertical edge highlighted to contrast visually with surroundings, to assist 
+inidentifying the door edge when opening or in an open position. This is particularly 
+important on powered doors. 
+ 
+4.8.3 Cleaning of windows and rooflights 
+ 
+Falls account for most window cleaning accidents, and generally occur from loss of 
+balance through over-extension of reach or due to breakage of part of the building 
+fabric through improper use or access. It is therefore important that all transparent or 
+translucent glazing should be designed so that it may be cleaned safely. 
+ 
+There is, however no need to provide for the safe cleaning of any glazed element 
+that is opaque and does not allow the passage of light. 
+ 
+Any window or rooflight, all or part of which is more than 4m above the adjacent 
+ground or internal floor level, should be constructed so that any external and internal 
+glazed surfaces can be cleaned safely from: 
+
+[PDF page 47 of 72]
+492 
+ 
+ 
+a. inside the building in accordance with the recommendations of Clause 8 of BS 
+8213: Part 1: 2004, or 
+b. a loadbearing surface, such as a balcony or catwalk, large enough to prevent a 
+person falling further, or 
+c. a window access system, such as a cradle or travelling ladder, mounted on the 
+building, as described in Annex C3 of BS 8213: Part 1: 2004, or 
+d. a ladder sited on adjacent ground or from an adjacent loadbearing surface which 
+has unobstructed space large enough to allow the safe use of a ladder and which 
+will contain a person from falling further. However a ladder should not be used to 
+access any external or internal glazed surface more than 9 m above the surface 
+on which the ladder is sited. General guidance on the safe use of ladders may be 
+found in HSE information sheet MISC613 'Safety in window cleaning using 
+portable ladders'. 
+ 
+Glazing within a roof access hatch, located within a roof space, need not be 
+constructed so that it may be safely cleaned. 
+ 
+When cleaning a window from inside, a person should not have to sit or stand on 
+a window sill or use other aids to reach the external face of a window. The criterion 
+of safety is the ability to reach all points on the surface of the external glazing with 
+only the arm projecting outside the line of the window whilst remaining standing on 
+the floor. 
+ 
+Safe reach - ergonomic statistics on reach capabilities for the UK adult population 
+are given in Annex A of BS 8213: Part 1: 2004. As reach may safely be increased to 
+some degree by use of cleaning implements, it would still be considered reasonable 
+to apply a safe limit to downward reach of 610 mm and a safe limit to lateral and 
+vertical reach as an arc with a radius of 850 mm measured from a point not more 
+than 1.3 m above floor level. 
+ 
+Cleaning from a loadbearing surface - where the window is to be cleaned from a 
+loadbearing surface noted in subclause (b) to this clause, there should be provided: 
+ 
+• 
+a means of safe access, and 
+• 
+a protective barrier not less than 1.1 m high to any edge of the surface or access 
+which is likely to be dangerous. 
+ 
+This method of cleaning is only appropriate where no part of the glazing is more than 
+4 m above the loadbearing surface. 
+ 
+Alternative methods - where there is a need for safe cleaning of glazing, it may be  
+appropriate to consider alternate methods of cleaning, in addition to those listed in 
+the guidance, where an equivalent level of safety can be demonstrated. 
+ 
+4.8.4 Guarding of windows for cleaning 
+ 
+For openable windows on the ground and first floor of a building, or where the 
+outside face of the glazing will not be cleaned from inside the building, no guarding 
+
+[PDF page 48 of 72]
+493 
+ 
+need be provided for the purpose of cleaning glazing. However the general guidance 
+for provision of protective barriers given in clause 4.4.2 should be followed. 
+ 
+At greater heights, 2 storeys or more above ground level, where it is intended to 
+clean the outside face of the glazing from inside the building, the increased risk from 
+a fall should be recognised and guarding provided to a height of at least 1.1 m above 
+floor level. 
+ 
+Where guarding is provided, it should be designed to conform to BS 6180: 2011. All 
+guarding should be permanently fixed and should not be detachable to permit 
+windows to open. Guarding should be designed so that it is not easily climbable by 
+young children unless their presence of within the building is precluded. 
+ 
+Guarding to a window is not needed where the open window gives access to a fully 
+guarded balcony. 
+ 
+4.8.5 Emergency stopping of escalators and passenger conveyors 
+ 
+Escalators and passenger conveyors should be provided with devices capable of 
+being readily operated that, when activated, can bring the equipment to a controlled 
+halt in such a way that passengers will be able to maintain their balance. 
+ 
+The location of the devices and the stopping of the equipment should meet the  
+recommendations of BS EN 115: 1995. 
+ 
+4.8.6 Access to manual controls 
+ 
+The location of a manual control device can have a significant effect on both the 
+ease of operation of the device and safety in use. Positions that are inaccessible 
+present a greater risk of accident when bending or reaching. Any control that is 
+intended for operation by the occupants of a building should be installed in position 
+that allows safe and convenient use. 
+ 
+This guidance is applicable to manual controls to openable ventilators, including 
+windows and rooflights and to controls and outlets of electrical fixtures located on a 
+wall or other vertical surface. Unless incorporating a restrictor or other protective 
+device for safety reasons, controls should be operable with one hand. 
+ 
+An openable window, rooflight or other ventilator, intended to be operable by building 
+occupants to provide natural ventilation, should have controls for opening, positioned 
+at least 350 mm from any internal corner, projecting wall or similar obstruction and at 
+a height of: 
+ 
+• 
+not more than 1.7 m above floor level, where access to controls is unobstructed, 
+and 
+• 
+not more than 1.5 m above floor level, where access to controls is limited by a 
+fixed obstruction, not more than 900 mm high which projects not more than 600 
+mm in front of the position of the controls. Where obstruction is greater, a remote 
+means of opening, in an unobstructed location, should be provided, and 
+
+[PDF page 49 of 72]
+494 
+ 
+• 
+not more than 1.0 m above floor level, in an unobstructed location, in any room 
+intended specifically for use by a wheelchair user, such as an accessible 
+bedroom. 
+ 
+The above guidance does not apply to windows or rooflights openable only for 
+cleaning or maintenance purposes or that are controlled by an automatic system, or 
+to trickle ventilators. 
+ 
+Outlets and controls of electrical fixtures and systems should be positioned at 
+least 350 mm from any internal corner, projecting wall or similar obstruction and, 
+unless the need for a higher location can be demonstrated, not more than 1.2 m 
+above floor level. This would include fixtures such as sockets, switches, fire alarm 
+call points and timer controls or programmers. Within this height range: 
+ 
+• 
+light switches should be positioned at a height of between 900 mm and 1.1 m 
+above floor level 
+• 
+standard switched or unswitched socket outlets and outlets for other services 
+such as telephone or television should be positioned at least 400 mm above floor 
+level. Above an obstruction, such as a worktop, fixtures should be at least 150 
+mm above the projecting surface 
+• 
+in accommodation specifically intended for wheelchair users, such as accessible 
+bedrooms, operable controls should be located at a height of not more than 1.0 
+m above floor level. 
+ 
+Where sockets are concealed, such as to the rear of built-in appliances, or 
+obstructed by built-in furniture, separate switching should be provided in an 
+accessible position, to allow appliances to be isolated. 
+ 
+4.8.7 Roof access 
+ 
+Working on roofs can be dangerous. Falls account for more deaths and serious 
+injuries in the construction industry that any other cause. Any fall from a roof 
+inevitably involves, at least, serious injury - the risks are substantial. 
+ 
+A means of safe and secure access should be provided to a roof of a building. One 
+method of providing such access would be the installation of a stair, ladder or 
+walkway meeting BS 5395: Part 3: 1985. 
+ 
+Access as described above need not be provided to a roof having eaves that, at any 
+part, are at a height of less than 4.5 m above the adjacent ground. 
+ 
+Alternative access - where access may occur on a very infrequent basis, it may not 
+be appropriate to provide permanent access. In such cases, alternative access 
+options might include a mobile platform or zip-up scaffolding in accordance with the 
+guidance in HSE publications. 
+ 
+Unauthorised access - where fixed ladders are provided and could be accessible to 
+the public, it would be appropriate to make the lowest section of the ladder (up to 4.5 
+m) demountable to prevent unauthorised access. 
+ 
+
+[PDF page 50 of 72]
+495 
+ 
+4.8.8 Working on roofs 
+ 
+Where access to roofs is provided, precautions should be taken to limit the hazards 
+presented by fragile roof surfaces. 
+ 
+There should be a clear visible warning identifying any part of a roof that is not 
+capable of bearing a concentrated load of 0.9 kN on a 130 mm by 130 mm square. 
+The visible warning should include the relevant hazard sign from BS 5499: Part 5: 
+2002. 
+ 
+ 
+
+[PDF page 51 of 72]
+496 
+ 
+4.9 Danger from heat 
+ 
+Mandatory Standard 
+ 
+Standard 4.9 
+ 
+Every building must be designed and constructed in such a way that protection is 
+provided for people in, and around, the building from the danger of severe burns or 
+scalds from the discharge of steam or hot water. 
+ 
+ 
+4.9.0 Introduction 
+ 
+Guidance is given under this standard on a number of issues relating to hot water 
+safety. 
+ 
+Guidance is given to minimise the risk of explosion due to malfunction of an 
+unvented hot water vessel by: 
+ 
+• 
+ensuring that such installations are carried out by appropriately qualified 
+personnel, and 
+• 
+requiring a minimum range of safety devices be fitted to any such installation to 
+prevent the temperature of the stored water exceeding 100 °C. 
+ 
+It is not intended that this guidance should be applied to storage systems with a 
+capacity of less than 15 litres, to systems used solely for space heating or to any 
+system used for an industrial or commercial process. 
+ 
+Hot water overflows - guidance is given on provisions for the safe removal of the 
+discharge created by the normal operation of safety devices in such an installation to 
+a safe and visible location. 
+ 
+Sanitary facilities - measures to prevent scalding from hot water are now 
+addressed for certain sanitary facilities used for personal hygiene. Provisions and 
+specific temperature limits, additional to recommendations in this guidance, may be 
+applicable to certain building types or uses under other legislation, particularly 
+through duties under Health and Safety legislation. 
+ 
+Maintaining safety devices - safety devices installed to protect from hazards such 
+as scalding or the risk of explosion of unvented systems should be maintained to 
+ensure correct operation. This forms part of an operator’s duty of care under Health 
+and Safety legislation. Guidance on maintenance can be provided by both 
+manufacturers and installers of such devices. 
+ 
+Conversions - in the case of conversions, as specified in regulation 4, the building 
+as converted shall meet the requirement of this standard (regulation 12, schedule 6). 
+ 
+ 
+ 
+
+[PDF page 52 of 72]
+497 
+ 
+4.9.1 Installation of unvented hot water storage systems 
+ 
+Installation of an unvented hot water storage system should be carried out by a 
+person with appropriate training and practical experience. 
+ 
+Competence of installers - this might include current membership of a registration 
+scheme operated by a recognised professional body. This could include those 
+administered by the Scottish and Northern Ireland Plumbing Employers Federation 
+(SNIPEF) and the Construction Industry Training Board (CITB) or an equivalent 
+body. 
+ 
+The following points should be noted in relation to installation of an unvented hot 
+water storage system: 
+ 
+• 
+the installer should be a competent person and, on completion, the labelling of 
+the installation should identify the installer 
+• 
+the installed system should meet the recommendations of BS 7206: 1990 or be 
+the subject of an approval by a notified body and incorporate the safety devices 
+outlined in clause 4.9.2 
+• 
+certification of the unit or package should be recorded by permanent marking 
+and a warning label which should be visible after installation. A comprehensive 
+installation/user manual should be supplied 
+• 
+the tundish and discharge pipework should be correctly located and fitted by the 
+installer and the final discharge point should be visible and safely positioned 
+where there is no risk from hot water discharge. 
+ 
+The operation of the system under discharge conditions should be tested to ensure 
+provision is adequate. 
+ 
+4.9.2 Specification of small unvented hot water storage systems 
+ 
+An unvented hot water storage system should be designed and installed to prevent 
+the temperature of the stored water at any time exceeding 100 ºC and to provide 
+protection from malfunctions of the system. 
+ 
+An unvented hot water storage system should be in the form of a proprietary unit or 
+package which is in accordance with the recommendations of a relevant standard 
+such as BS 12897: 2006, BS 6700: 2009 as appropriate or the subject of approval by 
+a notified body to an equivalent level of safety and performance. 
+ 
+Pressure controls for a unit or package could include: 
+ 
+• 
+a check valve to prevent backflow, and 
+• 
+a pressure control valve to suit the operating pressure of the system, and 
+• 
+an expansion valve to relieve excess pressure, and 
+• 
+an external expansion vessel or other means of accommodating expanded 
+heated water. 
+ 
+
+[PDF page 53 of 72]
+498 
+ 
+These devices are generally factory-fitted (unit) or supplied for fitting by the installer 
+(package). 
+ 
+Independent safety devices - unit or package should have a minimum of 2 
+independent safety devices. An acceptable approach could be: 
+ 
+• 
+a non self-resetting thermal cut-out, and 
+• 
+a temperature relief valve or pressure relief valve (or combined temperature 
+pressure relief valves). 
+ 
+These devices should be in additional to any thermostatic control that is fitted to 
+maintain the temperature of the stored water at around 60 ºC. 
+ 
+Figure 4.9 Unvented hot water storage system – indirect example 
+ 
+ 
+ 
+Thermal cut-out - a temperature-operated, non self-resetting, energy cut-out should 
+be fitted to the vessel. In the event of thermostat failure, heating to the water in the 
+vessel should stop before the temperature rises to the critical level required for 
+operation of the temperature relief valve. 
+ 
+In indirectly heated vessels, the non self-resetting thermal cut-out should operate a 
+motorised valve, or other similar device, to shut off the flow from the heat source. 
+ 
+On directly heated vessels or where an indirectly heated vessel has an alternative 
+direct method of water heating fitted, a non self-resetting thermal cut-out device 
+should be provided for each direct source. 
+ 
+The safety relief valve should be located directly on the storage vessel. The relief 
+valve should conform to the relevant national standards such as BS 6283 Part 2: 
+1991 for temperature relief valves or BS EN 1490: 2000 for combined temperature 
+
+[PDF page 54 of 72]
+499 
+ 
+and pressure relief valves which are set to open at temperatures not normally 
+exceeding 90 ºC. 
+ 
+The relief valve should have a discharge capacity rating at least equal to the rate of 
+energy (power in kilowatts) input to the heat source. In the case of an indirectly 
+heated unit or package, the valve should be tested to discharge water at a rate not 
+less than 500 kg/h for systems up to 45 kW. The discharge pipework should 
+accommodate this flow rate. 
+ 
+4.9.3 Specification of large unvented hot water storage systems 
+ 
+An unvented hot water storage system should be designed and installed to prevent 
+the temperature of the stored water at any time exceeding 100 ºC and to provide 
+protection from malfunctions of the system. 
+ 
+Installations of this size will generally be specified to individual designs rather than 
+supplied as proprietary units. The provision of evidence of compliance with safety 
+requirements equivalent to the level set out in clause 4.9.2 should be the 
+responsibility of the designer of the system. 
+ 
+Where the system has a power input of less than 45 kW, safety devices should be 
+provided in accordance with the recommendations of a relevant standard such as BS 
+EN 12897:2006 or BS 6700:2009 as appropriate. 
+ 
+Where the system has a power input greater than 45 kW, safety devices should 
+include an appropriate number of temperature or combined temperature/pressure 
+relief valves: 
+ 
+• 
+to BS 6283: Part 2: 1991 or BS EN 1490: 2000, or 
+• 
+of equivalent suitability marked with the activation temperature (in ºC), pressure 
+(if relevant) and the discharge rating (in kW), measured in accordance with 
+Appendix F of BS 6283 Part 2: 1991 or BS EN 1490: 2000. 
+ 
+Relief valves should provide a combined discharge rating at least equal to the power 
+input of the system. 
+ 
+Provision of thermal cut-outs appropriate to the installation heat source(s) should be 
+provided as noted in clause 4.9.2. 
+ 
+Discharge pipework should be provided as noted in clause 4.9.4, noting that the size 
+of piping should be designed to accommodate the required discharge capacity and 
+may exceed the guidance given in the table to clause 4.9.4. 
+ 
+4.9.4 Discharge from unvented hot water storage systems 
+ 
+The removal of discharges of water from the system can be considered in three 
+parts. 
+ 
+Relief valve to tundish - each valve should discharge into a metal pipe not less 
+than the nominal outlet size of the valve. The discharge pipe should have an air-
+
+[PDF page 55 of 72]
+500 
+ 
+break, such as a tundish, not more than 500 mm from the vessel relief valve and 
+located in an easily visible location within the same enclosure. Discharge pipes from 
+more than one relief valve may be taken through the same tundish. 
+ 
+Pipework should be installed so that any discharge will be directed away from 
+electrical components should the discharge outlet become blocked. 
+ 
+Tundish to final discharge point - the presence of this air break results in the 
+pressure of the final discharge being no higher than that of a vented system. 
+ 
+The discharge pipe from the tundish to final discharge point should be of a material, 
+usually copper, capable of withstanding water temperatures of up to 95 ºC and be at 
+least one pipe size larger than the outlet pipe to the relief valve. 
+ 
+A vertical section of pipe, at least 300 mm long, should be provided beneath the 
+tundish before any bends to the discharge pipe; thereafter the pipe should be 
+appropriately supported to maintain a continuous fall of at least 1 in 200 to the 
+discharge point. 
+ 
+The pipework should have a resistance to the flow of water no greater than that of a 
+straight pipe 9 m long unless the pipe bore is increased accordingly. Guidance on 
+sizing of pipework from the tundish to the final discharge point is shown in the 
+following table: 
+ 
+Table 4.6 Size of discharge pipework 
+ 
+Valve outlet 
+size 
+Minimum size 
+of discharge 
+pipe to tundish 
+Minimum size 
+of discharge 
+pipe from 
+tundish 
+Maximum 
+resistance 
+allowed, 
+expressed as a 
+length of 
+straight pipe – 
+i.e. no elbows 
+or bends 
+Equivalent 
+resistance 
+created by the 
+addition of each 
+elbow or bend 
+G ½  
+15 mm 
+22 mm 
+28 mm 
+35 mm 
+Up to 9 m 
+Up to 18 m 
+Up to 27 m 
+0.8 m 
+1.0 m 
+1.4 m 
+G ¾  
+22 mm 
+28 mm 
+35 mm 
+42 mm 
+Up to 9 m 
+Up to 18 m 
+Up to 27 m 
+1.0 m 
+1.4 m 
+1.7 m 
+G 1 
+28 mm 
+35 mm 
+42 mm 
+54 mm 
+Up to 9 m 
+Up to 18 m 
+Up to 27 m 
+1.4 m 
+1.7 m 
+2.3 m 
+ 
+Annex D to BS 6700: 1997 "Specification for design, installation, testing and 
+maintenance of services supplying water for domestic use within buildings and their 
+curtilages” also gives guidance on pipe sizing for water distribution systems. 
+ 
+ 
+ 
+
+[PDF page 56 of 72]
+501 
+ 
+Discharge pipe termination 
+ 
+The pipe termination should be in a visible location and installed so that discharge 
+will not endanger anyone inside or outside the building. 
+ 
+Ideally, the final discharge point should be above the water seal to an external gully 
+and below a fixed grating. Other methods for terminating the final discharge point 
+would include: 
+ 
+a. up to 100 mm above external surfaces such as car parks, grassed areas, or hard 
+standings; a wire cage or similar guard should be provided to both prevent 
+contact with discharge and protect the outlet from damage, whilst maintaining 
+visibility 
+b. at high level into a hopper and downpipe of a material, such as cast iron, 
+appropriate for a hot water discharge with the end of the discharge pipe clearly 
+visible 
+c. onto a flat roof or pitched roof clad in a material capable of withstanding high 
+temperature discharges of water, such as slate/clay/concrete tiles or metal sheet, 
+with the discharge point a minimum of 3 m from any plastic guttering system that 
+would collect such discharges. 
+ 
+Discharge at high level may be possible if the discharge outlet is terminated in such 
+a way as to direct the flow of water against the external face of a wall. However 
+evidence of the minimum height of the outlet above any surface to which people 
+have access and the distance needed to reduce the discharge to a non-scalding 
+level should be established by test or otherwise. 
+ 
+4.9.5 Hot water discharge from sanitary fittings 
+ 
+Guidance to the Water Byelaws recommends that, to prevent the development of 
+Legionella or similar pathogens, hot water within a storage vessel should be stored 
+at a temperature of not less than 60 ºC and distributed at a temperature of not less 
+than 55 ºC. 
+ 
+Detailed guidance on the control of Legionella may be found in HSE Approved Code 
+of Practice L8 – ‘Legionnaires’ Disease – Control of Legionella Bacteria in Water 
+Systems’. 
+ 
+If water is supplied at high temperature from any source, there is a danger of 
+scalding to building users. Risk of severe injury increases proportionally with 
+increase in temperature and with extent of contact. 
+ 
+Facilities used for personal hygiene - to prevent scalding, the temperature of hot 
+water, at point of delivery to a bath, shower or bidet, should be limited. 
+ 
+A device or system limiting water temperature should not compromise the principal 
+means of providing protection from the risk of Legionella. It should allow flexibility in 
+setting of a delivery temperature, up to a maximum of 48 ºC, in a form that is not 
+easily altered by building users. 
+ 
+
+[PDF page 57 of 72]
+502 
+ 
+Delivery temperature of hot water to a facility should relate to the vulnerability of 
+people who may use the facility, particularly elderly people or unsupervised children, 
+who are more at risk from injury. Reference should be made to existing 
+recommendations on duty of care and risk assessment made under Health and 
+Safety legislation and, in addition, to the following guidance available for specific 
+building types: 
+ 
+• 
+for residential care buildings, to recommendations in HSE publication HSG220 -
+‘Health & Safety in Care Homes’ 
+• 
+for healthcare buildings, to recommendations in NHS Scotland Scottish Health 
+Guidance Note ‘Safe Hot Water and Surface Temperatures’ 
+• 
+for schools, public buildings and buildings open to the public, to 
+recommendations in 'Guidance to the Water Byelaws’, issued by Defra. 
+ 
+Where both hot and cold water are supplied to a facility, the above may be achieved, 
+for single or limited outlet applications, by use of a thermostatic mixing valve (TMV) 
+or fitting complying with BS EN 1111: 1999 or BS EN 1287: 1999, fitted as close to 
+the point of delivery as practicable. Guidance on the installation, use and 
+maintenance of thermostatic mixing valves and fittings for domestic-scale 
+applications may be found in BRE information Paper IP 14/03 or from the 
+Thermostatic Mixing Valve Association (TMVA). 
+ 
+ 
+
+[PDF page 58 of 72]
+503 
+ 
+4.10 Fixed seating 
+ 
+Mandatory Standard 
+ 
+Standard 4.10 
+ 
+Every building, which contains fixed seating accommodation for an audience or 
+spectators, must be designed and constructed in such a way that a number of level 
+spaces for wheelchairs are provided proportionate to the potential audience or 
+spectators. 
+ 
+Limitation: 
+ 
+This standard does not apply to domestic buildings. 
+ 
+ 
+4.10.0 Introduction 
+ 
+All people should have access to, and use of, facilities provided within buildings and 
+should be able to participate in the proceedings at lecture/conference facilities and at 
+entertainment or leisure and social venues. 
+ 
+The provision of flexible seating solutions, including spaces assigned for occupation 
+by wheelchair users, will offer a greater level of general amenity. Consideration of a 
+range of seat types and aisle widths, as well as the presence of removable seating 
+will also offer greater choice for those using such facilities. 
+ 
+Conversions - in the case of conversions, as specified in regulation 4, the building 
+as converted shall meet the requirements of this standard in so far as is reasonably 
+practicable, and in no case be worse than before the conversions (regulation 12, 
+schedule 6). 
+ 
+4.10.1 Variety in provision of fixed seating 
+ 
+Within any area of fixed seating, such as in a lecture room or auditorium or at a 
+sporting venue, the layout should identify space for the seating of wheelchair users. 
+These provisions may also benefit a person with mobility impairment or who may 
+travel with an assistance dog. 
+ 
+Where arm rests are provided, seats at the end of a row or adjacent to a wheelchair 
+space should have a removable or lift-up arm rest, to offer easier access to a 
+proportion of seating. 
+ 
+A choice in seating location for wheelchair users should be available. Spaces should 
+not be provided as a single area but dispersed through the seated area, as single 
+spaces or pairs. Spaces should be next to standard seating to allow a spectator who 
+uses a wheelchair to sit with family or friends. 
+ 
+
+[PDF page 59 of 72]
+504 
+ 
+In a level or raked auditorium, accessible spaces should be provided in a variety of 
+locations. In a stepped auditorium, distribution of accessible spaces should be made 
+on any level to which there is level or ramped access for the audience from another 
+part of the building. The number of spaces should be in accordance with the 
+following table: 
+ 
+Table 4.7 Wheelchair spaces to areas of fixed seating 
+ 
+Seated capacity 
+Number of wheelchair spaces 
+Up to 600 
+1 per 100 or part thereof [1] 
+601 – 10,000 
+1 per 100 or part thereof 
+10,001 – 20,000 
+100 + 5 per 1,000 above 10,000 
+20,001 – 40,000 
+150 + 3 per 1,000 above 20,000 
+More than 40,000 
+210 + 2 per 1,000 above 40,000 
+ 
+Additional information: 
+ 
+1. In smaller auditoria, the presence of removable seating will offer increased 
+flexibility and should be provided in addition to permanent wheelchair spaces. 
+For each space noted above, removable seating providing one additional space 
+should be present, up to a maximum of 6 spaces in total. For example, a 150 
+seat auditorium will have 2 wheelchair spaces and removable seating for a 
+further 2 spaces. 
+ 
+Spaces should be level and not less than 1.4 m long by 900 mm wide, with an 
+adjacent access width of at least 900 mm. Within a raked or stepped auditorium, 
+spaces should be provided with guarding to any edge where there is a change of 
+level. Guarding, as recommended in clause 4.4.2, should include a rail or upstand to 
+100 mm above floor level.  
+ 
+Spaces should be designed so that they neither obstruct nor are obstructed by other 
+spectators and sight lines to any performance area or stage are maintained. This 
+should take into account the potential obstruction from both a standing and seated 
+audience. 
+ 
+ 
+
+[PDF page 60 of 72]
+505 
+ 
+4.11 Liquefied petroleum gas storage 
+ 
+Mandatory Standard 
+ 
+Standard 4.11 
+ 
+Every building must be designed and constructed in such a way that each liquefied 
+petroleum gas storage installation, used solely to serve a combustion appliance 
+providing space heating, water heating, or cooking facilities, will: 
+ 
+be protected from fire spreading to any liquefied petroleum gas container, and 
+not permit the contents of any such container to form explosive gas pockets in the 
+vicinity of any container. 
+ 
+Limitation: 
+ 
+This standard does not apply to a liquefied petroleum gas storage container, or 
+containers, for use with portable appliances. 
+ 
+ 
+4.11.0 Introduction 
+ 
+This guidance deals with non-domestic supply installations where liquefied 
+petroleum gas (LPG) is stored under pressure at ambient temperatures in fixed 
+vessels larger than 75 kg LPG capacity. 
+ 
+Guidance is also given on the storage of LPG within grouped cylinders, when 
+connected to a supply installation. 
+ 
+The intention of the guidance to this standard is to minimise both the risk of fire 
+spreading to the tank and of the contents of the tank forming explosive gas pockets 
+in the vicinity of any LPG storage container. 
+ 
+All persons concerned with the storage and use of LPG should be aware of the 
+following characteristics and potential hazards: 
+ 
+• 
+the two forms of liquefied petroleum gases that are generally available in the UK 
+are commercial butane and commercial propane 
+• 
+LPG is stored as a liquid under pressure. It is colourless and its weight as a liquid 
+is approximately half that of the equivalent volume of water 
+• 
+LPG vapour is denser than air, commercial butane being about twice as heavy 
+as air.  
+ 
+Therefore the vapour may flow along the ground and into drains, sinking to the 
+lowest level of the surroundings and may therefore be ignited at a considerable 
+distance fromthe source of the leakage. In still air, vapour will disperse slowly 
+ 
+• 
+when mixed with air, LPG can form a flammable mixture 
+
+[PDF page 61 of 72]
+506 
+ 
+• 
+leakage of small quantities of the liquefied gas can give rise to large volumes of 
+vapour/ air mixture and thus cause considerable hazard 
+• 
+owing to its rapid vaporisation and consequent lowering of temperature, LPG, 
+particularly in liquid form, can cause severe frost burns if brought into contact 
+with the skin 
+• 
+a container that has held LPG and is ‘empty’ may still contain LPG in vapour 
+form and is thus potentially dangerous. 
+ 
+Conversions - in the case of conversions, as specified in regulation 4, the building 
+as converted shall meet the requirement of this standard (regulation 12, schedule 6). 
+ 
+4.11.1 LPG storage installations 
+ 
+The type, size and location of an LPG storage installation will determine the factors 
+that should be addressed in the construction of the facility, to comply with health and 
+safety requirements. 
+ 
+The UKLPG produces and maintains Codes of Practice which give guidance on 
+achieving levels of risk appropriate to compliance with health and safety legislation 
+for the design, construction and operation of LPG installations. These Codes have 
+been produced in consultation with the Health and Safety Executive (HSE). 
+ 
+The operation of properties where LPG is stored or is in use are subject to legislation 
+enforced by both the HSE and by the Local Authority. 
+ 
+4.11.2 LPG storage – fixed tanks 
+ 
+A liquefied petroleum gas storage tank, together with any associated pipework 
+connecting the system to a combustion appliance providing space or water heating, 
+or cooking facilities, should be designed, constructed and installed in accordancewith 
+the requirements set out in the UKLPG Code of Practice 1: 'Bulk LPG Storage at 
+Fixed Installations'. 
+ 
+Above-ground tanks should be in accordance with Part 1 – ‘Design, Installation and 
+Operation of Vessels Located Above Ground’, as amended. 
+ 
+Below-ground tanks should be in accordance with Part 4 – ‘Buried/Mounded LPG 
+Storage Vessels’, as amended. 
+ 
+For propane installations, above or below-ground, of not more than 2 tonnes (4500 
+litres) overall capacity, reference may be made to the simplified guidance given in 
+the UKLPG Code of Practice 1: ‘Bulk LPG Storage at Fixed Installations’: Part 2 – 
+‘Small Bulk Propane Installations for Domestic and Similar Purposes’, as amended. 
+ 
+Guidance given in this clause is relevant for all tanks, though specific criteria are 
+noted for tanks below 4 tonnes LPG capacity (9000 litres). For guidance for larger 
+installations, in excess of 4 tonnes LPG capacity, reference should be made to the 
+relevant Part of the Code of Practice. 
+ 
+
+[PDF page 62 of 72]
+507 
+ 
+Every tank should be separated from a building, boundary, or fixed source of ignition, 
+to: 
+ 
+a. in the event of fire, reduce the risk of fire spreading to the tank, and 
+b. enable safe dispersal in the event of venting or leaks. 
+ 
+Tanks should be situated outdoors, in a position that will not allow accumulation of 
+vapour at ground level. Ground features such as open drains, manholes, gullies and 
+cellar hatches, within the separation distances given in column (A) of the table 
+overleaf should be sealed or trapped to prevent the passage of LPG vapour. 
+ 
+Tanks should be separated from buildings, boundaries or fixed sources of ignition in 
+accordance with the table overleaf: 
+ 
+Table 4.8 Separation distances for liquefied petroleum gas storage tanks 
+ 
+Maximum capacity (in tonnes) 
+Minimum separation distance for above ground 
+tanks (in metres) 
+Of any single 
+tank 
+Of any group of 
+tanks 
+From a building, boundary or 
+fixed source of ignition to the 
+tank 
+Between tanks 
+A – no fire wall 
+[1] 
+B – with fire 
+wall [1] 
+0.25 
+0.8 
+2.5 
+0.3 [2] 
+1.0 
+1.1 
+3.5 
+3.0 
+1.5 [2] 
+1.0 
+4.0 
+12.5 
+7.5 
+4.0 
+1.0 
+ 
+Additional information: 
+ 
+1. Fire wall means a wall or screen meeting the guidance for an external wall with a 
+fire resistance of short duration (Section 2, Fire) within 1 m of the boundary, and 
+located between 1 m and 1.5 m from the tank and extending: 
+a. longitudinally: so that the distance specified above without the fire wall is 
+maintained when measured around the ends of the fire wall, and 
+b. vertically: 2 m or the height to the top of the pressure relief valve, whichever is 
+greater. 
+2. For vessels up to 1.1 tonnes capacity, the fire wall need be no higher than the top 
+of the pressure relief valve and may form part of the site boundary. 
+ 
+For vessels up to 1.1 tonnes capacity located closer to a building than the 
+separation distance in column (A) of the above table, the fire wall should form 
+part of the wall of the building in accordance with the diagram below. Where part 
+of the building is used for residential accommodation (or as a dwelling), such a 
+fire wall should meet the guidance for an external wall with a fire resistance of 
+medium duration (Section 2, Fire). 
+ 
+ 
+
+[PDF page 63 of 72]
+508 
+ 
+Figure 4.10 Separation or shielding of a LPG tank from a building, boundary or fixed 
+source of ignition 
+ 
+ 
+ 
+Where a group of tanks are sited together, the number of tanks in a group should not 
+exceed 6 and the total storage capacity of the group should not be more than that 
+given for any group of tanks in the table above. 
+ 
+Figure 4.11 Small LPG tank close to a building 
+ 
+ 
+
+[PDF page 64 of 72]
+509 
+ 
+ 
+Vehicular parking areas - motor vehicles under the control of a site occupier should 
+be parked at least 6 m from LPG tanks or the separation distance in column (A) of 
+the table to this clause, whichever is the smaller. This does not apply to the 
+loading/unloading of vehicles. Motor vehicles not under site control (e.g. those 
+belonging to members of the public) should be parked no closer than the separation 
+distance in column (A) of the table to this clause. 
+ 
+4.11.3 LPG storage - cylinders 
+ 
+Where an LPG storage installation consists of a set of cylinders, the installation 
+should be in accordance with the UKLPG Code of Practice 24: 'Use of LPG 
+cylinders': Part 1 - 'The Use of Propane in Cylinders at Residential Premises' and 
+Part 6 - ‘The Use of Propane in Cylinders at Commercial and Industrial Premises’. 
+ 
+Use of cylinders in such an installation commonly takes the form of 2 sets of paired 
+cylinders connected to a manifold, with supply provided from one pair of cylinders at 
+any one time. This allows continuous supply to be maintained when changing empty 
+cylinders. 
+ 
+Any installation should enable cylinders to stand upright, secured by straps or chains 
+against a wall outside the building. 
+ 
+Cylinders should be positioned on a firm, level base such as concrete at least 50 mm 
+thick or paving slabs bedded on mortar, and located in a well ventilated position at 
+ground level, so that the cylinder valves will be: 
+ 
+a. at least 1 m horizontally and 300 mm vertically from openings in the buildings or 
+from heat source such as flue terminals or tumble dryer vents 
+b. at least 2 m horizontally from untrapped drains, unsealed gullies or cellar hatches 
+unless an intervening wall not less that 250 mm high is present. 
+ 
+Cylinders should be readily accessible, reasonably protected from physical damage 
+and located where they do not obstruct exit routes from the building. 
+ 
+ 
+
+[PDF page 65 of 72]
+510 
+ 
+4.12 Vehicle protective barriers 
+ 
+Mandatory Standard 
+ 
+Standard 4.12 
+ 
+Every building accessible to vehicular traffic must be designed and constructed in 
+such a way that every change in level is guarded. 
+ 
+ 
+4.12.0 Introduction 
+ 
+Where vehicles are introduced into a building, measures should be taken to protect 
+people from any additional risks presented. Where areas subject to vehicular traffic 
+are at a level higher than adjacent areas, such as on ramps or platforms, precautions 
+should be taken to ensure that vehicles can not fall to a lower level. 
+ 
+In the assessment of the type of barrier to be provided, the designer should give 
+consideration to the likely hazards, the building use and the risks to building users. 
+ 
+Conversions - in the case of conversions, as specified in regulation 4, the building 
+as converted shall meet the requirement of this standard (regulation 12, schedule 6). 
+ 
+4.12.1 Vehicle protective barriers 
+ 
+If vehicles have access to a floor, roof or ramp that forms part of a building, a vehicle 
+protective barrier should be provided to the edge of any such area that is above the 
+level of any adjoining floor, ground or any other route for vehicles. 
+ 
+When designing barriers to resist vehicular impact, an estimate of the characteristic 
+mass of the vehicle should be made. Ideally, this should be determined statistically. 
+If this is not possible, the characteristic mass should be taken to be equal to the 
+maximum mass anticipated. Further information on estimation of equivalent static 
+forces for a given characteristic mass and displacement can be obtained in Annex A 
+to BS 6180: 2011. 
+ 
+The designer should, wherever possible, avoid introducing projections on the 
+vehicular face of the barrier and should also consider methods of redirecting vehicles 
+in such a way as to cause minimum damage after impact. 
+ 
+A vehicle protective barrier should be: 
+ 
+a. capable of resisting loads calculated in accordance with BS EN 1991-1-1 and the 
+associated PD 6688-1-1, and 
+b. of a height at least that given in the table below: 
+ 
+ 
+ 
+ 
+
+[PDF page 66 of 72]
+511 
+ 
+Table 4.9 Height of vehicle protective barriers 
+ 
+Location 
+Minimum height in mm 
+Floor or roof edge 
+375 
+Ramp edge 
+610 
+ 
+The minimum height for these barriers relates to the height at which imposed load is 
+applied as described in BS EN 1991-1-1. 
+ 
+In locations used by both vehicles and pedestrians, such as parking areas, additional 
+barrier criteria may apply to edges and changes in level as described in clauses 
+4.4.1 and 4.4.2. 
+ 
+ 
+
+[PDF page 67 of 72]
+512 
+ 
+4.13 Security 
+ 
+Mandatory Standard 
+ 
+Standard 4.13 
+ 
+Every building must be designed and constructed in such a way that doors and 
+windows, vulnerable to unlawful entry, can be secured to deter housebreaking and 
+protect the safety and welfare of occupants. 
+ 
+Limitation: 
+ 
+This standard applies only to domestic buildings. 
+ 
+ 
+4.13.0 Introduction 
+ 
+This standard does not apply to non-domestic buildings. 
+ 
+ 
+
+[PDF page 68 of 72]
+513 
+ 
+4.14 Gigabit-ready physical infrastructure for electronic 
+communications networks 
+ 
+Mandatory Standard 
+ 
+Standard 4.14 
+ 
+Every building and building unit must be designed and constructed in such a way 
+that - 
+ 
+a) gigabit-ready in-building physical infrastructure up to a network termination point 
+for gigabit-capable public electronic communications network is provided, 
+b) in the case of a building which contains more than one building unit, a common 
+access point for gigabit-capable public electronic communications networks is 
+provided, 
+c) to the extent that it is reasonably practicable to do so: 
+i. 
+gigabit-capable onsite physical infrastructure is provided, 
+ii. 
+each network termination point is connected to a gigabit-capable electronic 
+communications network. 
+ 
+Limitation: 
+ 
+This standard does not apply to – 
+ 
+a) alterations or extensions to buildings that do not include major renovation works; 
+or 
+b) buildings having an area not exceeding 30 square metres, ancillary to and within 
+the curtilage of a dwellings. 
+ 
+Standard 4.14(c) does not apply to non-domestic buildings. 
+ 
+ 
+4.14.0 Introduction 
+ 
+Digital connectivity has quickly become an essential tool for businesses of all sizes, 
+not just for communications but also in providing access to sources or advice, 
+information, and services across domestic and international markets. With increasing 
+use and demand for digital services, ensuring Scotland’s buildings are able to 
+connect to electronic communications networks has never been so important. 
+Further information on digital technology, including the roll-out of gigabit broadband 
+in Scotland can be found on the Digital Scotland website. 
+ 
+Telecommunications is a reserved matter under the Scotland Act 1998 and the UK 
+Government has taken steps to reduce barriers to the deployment of 
+telecommunications infrastructure. Reforms to the Electronic Communications Code 
+(Section 3A of the Communications Act 2003) are making it easier to access 
+agreements to install infrastructure on private land and in multi-occupancy buildings. 
+ 
+
+[PDF page 69 of 72]
+514 
+ 
+The intention of this standard is to ensure all new buildings and building units are 
+provided with the physical infrastructure to support connection to a gigabit-capable 
+electronic communications network from the outset. Where a connection is not 
+available at the time of construction, the passive infrastructure provided will help 
+facilitate the retrospective deployment of electronic communications networking to a 
+building. 
+ 
+Use of Ofcom’s mobile and broadband checker can assist in identifying network 
+operators who are operating in the vicinity of a development site (visit Mobile and 
+broadband checker). 
+ 
+Further information about public electronic communications networks and network 
+operators can be found by visiting the Independent Networks Cooperative 
+Association (INCA) and the Internet Services Providers’ Association (ISPA UK). 
+ 
+Definitions 
+ 
+In this standard— 
+ 
+“access point” means a physical point, located inside or outside the building, 
+accessible to undertakings providing or authorised to provide public electronic 
+communications networks, where connection to the gigabit-ready in-building physical 
+infrastructure is made available. 
+ 
+“building unit” means a part of a building which is designed or altered to be used 
+separately. 
+ 
+“gigabit-capable public electronic communications network” means a public 
+electronic communications network which is capable of delivering broadband access 
+services at speeds of at least 1000 Mbps. 
+ 
+“gigabit-ready onsite physical infrastructure” means physical infrastructure or 
+installations, outwith the building, including elements under joint ownership, intended 
+to host wired gigabit-capable public electronic communications networks so as to 
+enable delivery of gigabit-capable public electronic communications networks to the 
+building. 
+ 
+“gigabit-ready in-building physical infrastructure” means in-building physical 
+infrastructure intended to host elements, or enable delivery, of gigabit-capable public 
+electronic communications networks. 
+ 
+“in-building physical infrastructure” means physical infrastructure or installations at 
+the end-user’s location, including elements under joint ownership, intended to host 
+wired or wireless access networks, where such access networks are capable of 
+delivering electronic communications services and connecting the access point with 
+the network termination point. 
+ 
+“major renovation works” means works at the end-user’s location encompassing 
+structural modifications of the entire in-building physical infrastructure, or of a 
+significant part of it. 
+
+[PDF page 70 of 72]
+515 
+ 
+ 
+“network termination point” means a physical point located inside the building, or in 
+the case of a building which contains more than one building unit, the building unit, at 
+which an occupier is provided with access to public electronic communications 
+networks. 
+ 
+“public electronic communications network” has the meaning given by Section 151(1) 
+of the Communications Act 2003. 
+ 
+Conversions - in the case of conversions, as specified in regulation 4, the building 
+as converted shall meet the requirements of this standard in so far as is reasonably 
+practicable, and in no case be worse than before the conversion (regulation 12, 
+schedule 6). 
+ 
+4.14.1 In-building physical infrastructure in non- domestic buildings 
+ 
+Each building should be provided with in-building infrastructure up to a network 
+termination point in each building unit to enable connection to a gigabit-capable 
+electronic communications network without the need for any additional disruption to 
+the fabric of the building. 
+ 
+For a single occupancy building, in-building physical infrastructure will consist of 
+ducting from a network termination point within a building unit to an access point, 
+typically passing through the external wall or building substructure. The type, size 
+and routing of ducting should be designed to accommodate cabling suitable for a 
+gigabit-capable electronic communications network. Any horizontal ductwork through 
+external walls should be angled downward from the network termination point to the 
+access point on the outside face of the wall to prevent risk of water ingress, while 
+enabling easy access for cable installation. 
+ 
+Figure 4.12 In-building physical infrastructure serving a single occupancy building 
+ 
+ 
+ 
+
+[PDF page 71 of 72]
+516 
+ 
+For multi-occupancy buildings, the in-building physical infrastructure should 
+extend from a network termination point within each building unit to a common 
+access point within the building. Infrastructure entering the building typically consists 
+of a duct from a point outwith the footprint of the building, passing through the 
+external wall or building substructure, to a common access point usually located in a 
+communal service riser. The infrastructure from the common access point to each 
+network termination point typically consists of: 
+ 
+a. a single duct, appropriately designed and sized to accommodate gigabit-capable 
+electronic networking cable, continuous from the common access point to the 
+network termination point within each building unit, or 
+b. a cable-tray to an appropriate point adjacent to each building unit with a suitably 
+sized duct connecting the cable tray to the network termination point. 
+ 
+Figure 4.13 In-building physical infrastructure serving multi-occupancy buildings 
+ 
+ 
+ 
+The figures shown above are for illustrative purposes only. Consideration should be 
+given to the detailing necessary to maintain the integrity of the building fabric. Any 
+opening remaining after passage of cabling or physical infrastructure through any 
+element of the building structure should be sealed according to the level of fire-
+resistance for the respective building element prior to penetration (if any) as well as 
+having regard to noise and thermal insulation, taking into account the requirements 
+of Section 2 (Fire), Section 3 (Environment), Section 4 (Safety), Section 5 (Noise) 
+and Section 6 (Energy). 
+ 
+Consideration should be given to any additional works that may be necessary to 
+facilitate the future installation of cabling, for example draw ropes within ducts. 
+Where the internet service provider is known, they should be consulted. 
+
+[PDF page 72 of 72]
+517 
+ 
+ 
+At least one network termination point should be provided in a suitable position 
+within each building unit. 
+ 
+A fixed electrical supply for the network termination point and associated distribution 
+equipment should be provided close to the network termination point. The fixed 
+electrical supply should be installed in accordance with Standard 4.5 ‘Electrical 
+safety’. 
+ 
+4.14.2 Satellite and wireless communications 
+ 
+Although the preferred option for providing high-speed internet to the site of a 
+building will usually be cable, it is recognised that there will be instances where this 
+is not practical, for example, in remote areas. In such instances in-building physical 
+infrastructure suitable for satellite or wireless communications should be provided in 
+place of infrastructure for cable or fibre where a minimum network speed of 30 Mbps 
+is, or will be, available. 
