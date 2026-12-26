@@ -2,7 +2,7 @@
 Q Hvor væsentligt vurderer du generelt, at en følbart af-|5,0 4,8 3,9 2,7 4,1
 C {q}
 R {sv}
-S T217 q § grænset gangbane
+S T217 q § følbart af- grænset gangbane
 {VB}
 E How important do you judge in general that a walking zone bounded so that it can be felt has been for your clients with the following sight to be able to orient themselves? [completely blind 5.0; practically blind 4.8; very low vision 3.9; low vision 2.7; mean 4.1]
 
@@ -10,7 +10,7 @@ E How important do you judge in general that a walking zone bounded so that it c
 Q Hvor væsentligt vurderer du generelt, at en synligt af-|1,4 2,1 4,4 4,5 3,1
 C {q}
 R {sv}
-S T450 q § grænset gangbane
+S T450 q § synligt af- grænset gangbane
 {VB}
 E How important do you judge in general that a walking zone bounded so that it can be seen has been for your clients with the following sight to be able to orient themselves? [completely blind 1.4; practically blind 2.1; very low vision 4.4; low vision 4.5; mean 3.1]
 
@@ -42,7 +42,7 @@ E How important do you judge in general that clear height under street furniture
 Q Hvor væsentligt vurderer du generelt, at følbart af-|4,9 4,9 4,3 3,4 4,4
 C {q}; path divided at one level between walking and cycling
 R {sv}
-S T332 q § grænset gangareal mod cykelsti på delte stier
+S T332 q § følbart af- grænset gangareal mod cykelsti på delte stier
 {VB}
 E How important do you judge in general that a walking area bounded towards the cycle track so that it can be felt, on divided paths, has been for your clients with the following sight to be able to orient themselves? [completely blind 4.9; practically blind 4.9; very low vision 4.3; low vision 3.4; mean 4.4]
 
@@ -50,7 +50,7 @@ E How important do you judge in general that a walking area bounded towards the 
 Q Hvor væsentligt vurderer du generelt, at synligt af-|1,7 2,6 4,5 4,7 3,3
 C {q}; path divided at one level between walking and cycling
 R {sv}
-S T332 q § grænset gangareal mod cykelsti på delte stier
+S T332 q § synligt af- grænset gangareal mod cykelsti på delte stier
 {VB}
 E How important do you judge in general that a walking area bounded towards the cycle track so that it can be seen, on divided paths, has been for your clients with the following sight to be able to orient themselves? [completely blind 1.7; practically blind 2.6; very low vision 4.5; low vision 4.7; mean 3.3]
 
@@ -58,7 +58,7 @@ E How important do you judge in general that a walking area bounded towards the 
 Q Hvor væsentligt vurderer du generelt, at følbart af-|4,8 4,9 4,3 3,5 4,4
 C {q}
 R {sv}
-S T604 q § grænset ’safe space’ mod ’shared space’
+S T604 q § følbart af- grænset ’safe space’ mod ’shared space’
 {VB}
 E How important do you judge in general that a 'safe space' bounded towards the 'shared space' so that it can be felt has been for your clients with the following sight to be able to orient themselves? [completely blind 4.8; practically blind 4.9; very low vision 4.3; low vision 3.5; mean 4.4]
 
@@ -66,7 +66,7 @@ E How important do you judge in general that a 'safe space' bounded towards the 
 Q Hvor væsentligt vurderer du generelt, at synligt af-|1,8 2,6 4,4 4,5 3,3
 C {q}
 R {sv}
-S T604 q § grænset ’safe space’ mod ’shared space’
+S T604 q § synligt af- grænset ’safe space’ mod ’shared space’
 {VB}
 E How important do you judge in general that a 'safe space' bounded towards the 'shared space' so that it can be seen has been for your clients with the following sight to be able to orient themselves? [completely blind 1.8; practically blind 2.6; very low vision 4.4; low vision 4.5; mean 3.3]
 
@@ -98,7 +98,7 @@ E How important do you judge in general that that guide lines and warning fields
 Q Hvor væsentligt vurderer du generelt, at opmærksom- hedsfelt ud for busstoppesteder|4,8 4,8 4,1 3,2 4,2
 C {q}
 R {sv}
-S T010 q § hedsfelt ud for busstoppesteder
+S T010 q § opmærksom- hedsfelt ud for busstoppesteder
 {VB}
 E How important do you judge in general that a warning field at bus stops has been for your clients with the following sight to be able to orient themselves? [completely blind 4.8; practically blind 4.8; very low vision 4.1; low vision 3.2; mean 4.2]
 
@@ -114,7 +114,7 @@ E How important do you judge in general that a direction field across the footwa
 Q Hvor væsentligt vurderer du generelt, at opmærksom- hedsfelt ved nedsænket|4,6 4,6 4,1 3,1 4,1
 C {q}; signalled junctions
 R {sv}
-S T010 q § hedsfelt ved nedsænket kantsten
+S T010 q § opmærksom- hedsfelt ved nedsænket kantsten
 {VB}
 E How important do you judge in general that a warning field at a lowered kerb has been for your clients with the following sight to be able to orient themselves? [completely blind 4.6; practically blind 4.6; very low vision 4.1; low vision 3.1; mean 4.1]
 
@@ -138,7 +138,7 @@ E How important do you judge in general that a kerb up to refuge islands has bee
 Q Hvor væsentligt vurderer du generelt, at opmærksom- hedsfelt på midterheller|4,5 4,5 3,8 3,0 3,9
 C {q}; signalled junctions
 R {sv}
-S T010 q § hedsfelt på midterheller
+S T010 q § opmærksom- hedsfelt på midterheller
 {VB}
 E How important do you judge in general that a warning field on refuge islands has been for your clients with the following sight to be able to orient themselves? [completely blind 4.5; practically blind 4.5; very low vision 3.8; low vision 3.0; mean 3.9]
 
@@ -162,7 +162,7 @@ E How important do you judge in general that sound beacons at signalled junction
 Q Hvor væsentligt vurderer du generelt, at følbar marke-|4,3 4,3 3,7 2,4 3,7
 C {q}; junctions without signals
 R {sv}
-S T010 q § ring før sideveje med svag hældning til nedsænket kantsten
+S T010 q § følbar marke- ring før sideveje med svag hældning til nedsænket kantsten
 {VB}
 E How important do you judge in general that a marking to be felt before side roads with a gentle slope down to a lowered kerb has been for your clients with the following sight to be able to orient themselves? [completely blind 4.3; practically blind 4.3; very low vision 3.7; low vision 2.4; mean 3.7]
 
@@ -170,7 +170,7 @@ E How important do you judge in general that a marking to be felt before side ro
 Q Hvor væsentligt vurderer du generelt, at opmærksom- hedsfelt ved nedsænket|4,8 4,8 4,1 3,0 4,2
 C {q}; fewer than half of the teachers answered
 R {sv}
-S T602 q § hedsfelt ved nedsænket kantsten i rundkørsler
+S T602 q § opmærksom- hedsfelt ved nedsænket kantsten i rundkørsler
 {VB}
 E How important do you judge in general that a warning field at a lowered kerb at roundabouts has been for your clients with the following sight to be able to orient themselves? [completely blind 4.8; practically blind 4.8; very low vision 4.1; low vision 3.0; mean 4.2]
 
@@ -194,7 +194,7 @@ E How important do you judge in general that a kerb up to a refuge island at rou
 Q Hvor væsentligt vurderer du generelt, at opmærksom- hedsfelt på midterhelle|4,4 4,3 4,0 2,8 3,9
 C {q}; fewer than half of the teachers answered
 R {sv}
-S T602 q § hedsfelt på midterhelle i rundkørsler
+S T602 q § opmærksom- hedsfelt på midterhelle i rundkørsler
 {VB}
 E How important do you judge in general that a warning field on a refuge island at roundabouts has been for your clients with the following sight to be able to orient themselves? [completely blind 4.4; practically blind 4.3; very low vision 4.0; low vision 2.8; mean 3.9]
 
@@ -210,7 +210,7 @@ E How important do you judge in general that a direction field on a refuge islan
 Q Hvor væsentligt vurderer du generelt, at opmærksom- hedsfelt ovenfor trapper|4,6 4,6 4,3 3,6 4,3
 C {q}
 R {sv}
-S T010 q § hedsfelt ovenfor trapper
+S T010 q § opmærksom- hedsfelt ovenfor trapper
 {VB}
 E How important do you judge in general that a warning field above stairs has been for your clients with the following sight to be able to orient themselves? [completely blind 4.6; practically blind 4.6; very low vision 4.3; low vision 3.6; mean 4.3]
 
@@ -234,7 +234,7 @@ E How important do you judge in general that handrails at stairs have been for y
 Q Hvor væsentligt vurderer du generelt, at retningsgi-|1,2 3,4 4,7 4,4 3,4
 C {q}
 R {sv}
-S T214 q § vende lys på gangarealer
+S T214 q § retningsgi- vende lys på gangarealer
 {VB}
 E How important do you judge in general that light that shows the direction on walking areas has been for your clients with the following sight to be able to orient themselves? [completely blind 1.2; practically blind 3.4; very low vision 4.7; low vision 4.4; mean 3.4]
 
@@ -266,7 +266,7 @@ E How important do you judge in general that a cane rail on barriers at road wor
 Q Hvor væsentligt vurderer du generelt, at stillads mar-|1,0 2,7 4,9 4,8 3,3
 C {q}
 R {sv}
-S T420 q § keret med kontrastfarve
+S T420 q § stillads mar- keret med kontrastfarve
 {VB}
 E How important do you judge in general that scaffolding marked with a contrasting colour has been for your clients with the following sight to be able to pass safely? [completely blind 1.0; practically blind 2.7; very low vision 4.9; low vision 4.8; mean 3.3]
 
@@ -274,7 +274,7 @@ E How important do you judge in general that scaffolding marked with a contrasti
 Q Hvor sikkert vurderer du generelt, at krydsning af cy- kelsti ved busstoppested UDEN bushelle|1,6 1,7 2,0 2,4 1,9
 C {z}; bus stop beside a cycle track without an island
 R {sv}
-S T:buscross q § kelsti ved busstoppested UDEN bushelle
+S T:buscross q § krydsning af cy- kelsti ved busstoppested UDEN bushelle
 {VB}
 H a crossing where blind people are safe § UDEN bushelle § unnamed § unnamed
 E How safely do you judge in general that crossing a cycle track at a bus stop WITHOUT an island has been for your clients with the following sight? [completely blind 1.6; practically blind 1.7; very low vision 2.0; low vision 2.4; mean 1.9]
@@ -283,7 +283,7 @@ E How safely do you judge in general that crossing a cycle track at a bus stop W
 Q Hvor sikkert vurderer du generelt, at krydsning af cy- kelsti ved busstoppested MED bushelle|2,2 2,3 2,5 2,7 2,4
 C {z}; bus stop with an island, where people on foot must wait until the cycle track is free
 R {sv}
-S T:buscross q § kelsti ved busstoppested MED bushelle
+S T:buscross q § krydsning af cy- kelsti ved busstoppested MED bushelle
 {VB}
 H a crossing where blind people are safe § MED bushelle § unnamed § unnamed
 E How safely do you judge in general that crossing a cycle track at a bus stop WITH an island has been for your clients with the following sight? [completely blind 2.2; practically blind 2.3; very low vision 2.5; low vision 2.7; mean 2.4]
@@ -292,7 +292,7 @@ E How safely do you judge in general that crossing a cycle track at a bus stop W
 Q Hvor sikkert vurderer du generelt, at krydsning af cy- kelshunt|1,7 1,7 1,8 2,1 1,8
 C {z}; bypass for cyclists who turn right at a signalled junction; 17 or 18 teachers answered
 R {sv}
-S T:shunt q § kelshunt
+S T:shunt q § krydsning af cy- kelshunt
 {VB}
 H a crossing where blind people are safe § kelshunt § unnamed § unnamed
 E How safely do you judge in general that crossing a cycle bypass has been for your clients with the following sight? [completely blind 1.7; practically blind 1.7; very low vision 1.8; low vision 2.1; mean 1.8]

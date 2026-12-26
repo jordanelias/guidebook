@@ -232,7 +232,7 @@ C {th}; guide lines, warning and direction fields made of metal
 R {own}
 S T263 q § om elementerne er skridsikre, også i fugtigt vejr eller snevejr
 {V}
-{F}
+L - - A-STABLE § c § skridsikre § A paving that does not slip gives a steady footing § REF-01270
 E When metal is used, great attention should be paid to whether the elements are slip-resistant, also in damp or snowy weather, and that any loose elements are fixed so that they do not fall off in use.
 
 @c30 43 5.4.5
@@ -241,7 +241,7 @@ C {th}; guide lines, warning and direction fields made of thermoplastic
 R {fi}
 S T263 q § Termoplast kan være glat især lige efter anlæg
 {V}
-{F}
+L - - A-STABLE § c § glat § A slippery paving gives no steady footing § REF-01270
 H a surface that is not slippery § Termoplast kan være glat især lige efter anlæg § unnamed § unnamed
 E Thermoplastic can be slippery, especially just after it has been laid.
 
@@ -281,7 +281,7 @@ E This guidance does not lay down an actual recommendation for visual contrast. 
 
 @c35 47 5.5
 Q Større flader kræver ikke så meget visuel kontrast for at kunne skelnes (30 %).|er 40 LRV.
-C {th}; larger surfaces such as ordinary guide lines and warning fields against the paving around them, by Michelson's formula (difference of the two light reflectance values divided by their sum), not by their difference in points; the handbook lays down no contrast of its own
+C {th}; larger surfaces such as ordinary guide lines and warning fields against the paving around them, by Michelson's formula (difference of the two light reflectance values divided by their sum), not by their difference in points; the handbook lays down no contrast of its own and proposes a tolerance of 5 up or down on the light reflectance values
 R c § ca § - § DS/CEN/TR 17621 § su § nd
 S T450 q § Større flader kræver ikke så meget visuel kontrast for at kunne skelnes (30 %)
 S P79 n § 40 § % § >= § 40 LRV § the lighter of the two surfaces
@@ -290,7 +290,7 @@ E Larger surfaces do not need as much visual contrast to be told apart (30 %). T
 
 @c36 47 5.5
 Q Flader, der markerer steder med fare, skal være tydeligere|er 50 LRV.
-C {th}; surfaces that mark danger, such as warning fields at stairs and platform edges, against the surroundings, by Michelson's formula, not by their difference in points; the handbook lays down no contrast of its own
+C {th}; surfaces that mark danger, such as warning fields at stairs and platform edges, against the surroundings, by Michelson's formula, not by their difference in points; the handbook lays down no contrast of its own and proposes a tolerance of 5 up or down on the light reflectance values
 R c § ca § - § DS/CEN/TR 17621 § su § nd
 S T450 q § højere kontrast til omgivelserne (60 %)
 S P79 n § 50 § % § >= § 50 LRV § the lighter of the two surfaces
@@ -299,7 +299,7 @@ E Surfaces that mark places with danger must be clearer and therefore have a hig
 
 @c37 47 5.5
 Q Tekst og skiltning skal normalt have en høj visuel kontrast til baggrunden, mindst 60 %. Anbefalet mindste lysrefleksionsværdi for den lyse flade er 70 LRV.
-C {th}; text and signs against their ground, by Michelson's formula, not by the difference in points; the handbook lays down no contrast of its own
+C {th}; text and signs against their ground, by Michelson's formula, not by the difference in points; the handbook lays down no contrast of its own and proposes a tolerance of 5 up or down on the light reflectance values
 R c § ca § - § DS/CEN/TR 17621 § su § nd
 S T378 q § en høj visuel kontrast til baggrunden, mindst 60 %
 S P79 n § 70 § % § >= § 70 LRV § the lighter of the two surfaces
@@ -310,7 +310,7 @@ E Text and signs must normally have a high visual contrast to the ground, at lea
 Q Krydsningsmuligheder etableres med passende mellemrum ved alle naturlige overgange såsom kryds, sideveje og ved vigtige rejsemål.
 C {th}; no distance is given; as a rule also wherever there is public transport
 R {own}
-S T048 q § Krydsningsmuligheder etableres med passende mellemrum
+S T:chances q § Krydsningsmuligheder etableres med passende mellemrum
 {W}
 {Fe}
 {N}
@@ -360,14 +360,12 @@ S T337 q § Retningspil, som angiver retning af fodgængerfeltet, samt om der fi
 {V}
 E Direction arrow showing the direction of the crossing and whether there is a refuge island.
 
-@d3 48 5.7.1
+@d3a 48 5.7.1
 Q Tryk for blinde og taktilt signal med pilottone. Vibration for døvblinde ved signal for grønt.
 C signalled junctions; advice, not a rule
 R {own}
 S T576 q § Tryk for blinde og taktilt signal med pilottone
-S T026 q § Vibration for døvblinde ved signal for grønt
 L BLIND b210 A-NOSIGHT § n § Tryk for blinde
-L DEAFBLIND b230 A-TACTILE § n § Vibration for døvblinde
 E Push button for blind people and tactile signal with a locator tone. Vibration for deafblind people at the green signal.
 
 @d4 48 5.7.1
@@ -468,10 +466,10 @@ E Sound signals are a central part of accessibility at a signalled junction and 
 
 @d15 50 5.7.2
 Q Kvitteringslys, der angiver, at anmeldelsen er detekteret.
-C unit with push button and sound signal at a signalled crossing; advice, not a rule
+C unit with push button and sound signal at a signalled crossing; advice, not a rule, though the section notes that part of its list is required by the order on the use of road markings
 R {own}
 S T336 q § Kvitteringslys, der angiver, at anmeldelsen er detekteret
-{D}
+L DEAFBLIND b230 A-NOSOUND § c § nedsat hørelse, herunder døvblinde § The section names people who see badly and also hear badly; a light answers without a sound § REF-01270
 E Acknowledgement light, which shows that the call has been detected.
 
 @d16 50 5.7.3
@@ -500,15 +498,6 @@ S T019 q § andre figurer for eksempel symboler af dyr, kendte personer eller li
 {C}
 H a green walking and a red standing person § kan det være svært for nogle personer at forstå § unnamed § unnamed
 E If other figures are used, for example symbols of animals, famous people or the like, it can be hard for some persons to understand.
-
-@d19 52 5.7.6
-Q Fodgængerfelt i kryds skal være mindst 2,5 m bredt, og fritliggende fodgængerfelt skal være mindst 4 m bredt.
-C marked crossings; the order on the use of road markings, section 197(4), quoted in the handbook, which itself recommends at least 3.5 m at junctions for the best accessible solution
-R f § ca § - § BEK nr. 426 af 13/04/2023 (§197 stk. 4) § su § nd
-S T196 q § Fodgængerfelt i kryds skal være mindst 2,5 m bredt
-{W}
-{V}
-E A crossing at a junction must be at least 2.5 m wide, and a crossing away from a junction must be at least 4 m wide.
 
 @d20 52 5.7.6
 Q Her anbefales en så høj kant som muligt, gerne 12 cm ved kørebane og 9 cm ved cykelsti.
@@ -672,6 +661,7 @@ C side road crossed without a marked crossing, where people on foot must give wa
 R {fi}
 S T533 q § bør derfor generelt undgås i forhold til tilgængelighed
 {W}
+L - d450 - § c § dårligt gående § The next sentence names people who walk badly, who may feel unsafe there § REF-01270
 {V}
 {C}
 H a footway carried on across the side road, or a marked crossing § Løsningen er udfordrende for flere brugergrupper § unnamed § unnamed
@@ -697,9 +687,10 @@ E Studies have shown that people with a visual impairment prefer to walk a littl
 @d41 62 5.9.3
 Q En krydsning uden fodgængerfelt anbefales ikke til personer, der er blinde eller stærkt svagsynede, da de har svært ved at orientere sig i forhold til de kørende.
 C place to cross a stretch of road with no marked crossing; only beside marked crossings; it can be aimed at wheelchair and rollator users
-R {own}
+R {fi}
 S T533 q § anbefales ikke til personer, der er blinde eller stærkt svagsynede
 L BLIND b210 A-NOSIGHT § n § personer, der er blinde eller stærkt svagsynede
+H a marked crossing § de har svært ved at orientere sig i forhold til de kørende § unnamed § unnamed
 E A crossing point without a marked crossing is not recommended for persons who are blind or have very low vision, as they find it hard to orient themselves in relation to the vehicles.
 
 @d42 62 5.10
@@ -737,3 +728,11 @@ S T197 q § Midterheller i samtlige tilfarter
 {V}
 {C}
 E Refuge islands on all approaches, so that the road can be crossed in two stages.
+
+@d3b 48 5.7.1
+Q Tryk for blinde og taktilt signal med pilottone. Vibration for døvblinde ved signal for grønt.
+C signalled junctions; advice, not a rule
+R {own}
+S T026 q § Vibration for døvblinde ved signal for grønt
+L DEAFBLIND b230 A-TACTILE § n § Vibration for døvblinde
+E Push button for blind people and tactile signal with a locator tone. Vibration for deafblind people at the green signal.

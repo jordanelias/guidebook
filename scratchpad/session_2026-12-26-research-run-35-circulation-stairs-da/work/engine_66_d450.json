@@ -1,0 +1,171 @@
+[
+ {
+  "value_min": null,
+  "value_max": 2.0,
+  "value_unit": "%",
+  "value_note": null,
+  "value_notations": [
+   {
+    "notation": "%",
+    "min": null,
+    "max": "2",
+    "min_mark": null,
+    "max_mark": "stated",
+    "stated": true,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": "REF-01134",
+  "direction_is_our_judgment": false,
+  "direction_lapsed": null,
+  "direction_lapsed_why": null,
+  "rule_graded": [],
+  "parameter_id": 66,
+  "lens": {
+   "identity_code": null,
+   "icf_code": "d450",
+   "needs_code": null
+  },
+  "lens_key": "d450",
+  "slug": "accessible-circulation-geometry",
+  "note": "",
+  "state": "stated",
+  "design_scale": "universal",
+  "tier_basis": "T2",
+  "governing_refs": [
+   "REF-01254"
+  ],
+  "supporting_refs": [
+   "REF-01126"
+  ],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25cf",
+  "excluded_not_publishable": [],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "thin_extractions": [
+   920,
+   921,
+   922,
+   935,
+   4267,
+   4273
+  ],
+  "n_findings_left_out": 4,
+  "excluded_unusable": [],
+  "pending_for_direction": false,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "bb3d047df096c004d7fc18f896756456b34f39552b68ad8df2891bc13efa27ca",
+  "n_sources": 4,
+  "n_extractions_in_lens": 14,
+  "n_extractions_outside_lens": 67,
+  "unkeyed_models": [
+   "identity_code",
+   "needs_code"
+  ],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-01032",
+   "REF-01126",
+   "REF-01254",
+   "REF-01270"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
+  "gates": [
+   {
+    "gate_id": 33,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "A level way is better still: the guide by five Belgian associations behind this figure asks for that first, and gives 2 percent as the ideal only where a difference in height has to be taken up. Where that cannot be done it describes a ramp of at most 5 percent. English guidance calls a way level up to 1:60 (1.7 percent), Irish and Scottish guidance up to 1:50 (2 percent), and each also has a gentle slope of up to 1:20 with level places to rest. For streets a Danish handbook recommends at most 1:25 (4 percent). The umbrella association of Swiss disabled people's organisations said of a planned railway platform, sloping 5 percent along its whole length, that going up it would be very hard in a manual wheelchair; the Swiss transport office did not agree. No source held finds that a gentler slope serves wheelchair users worse."
+   },
+   {
+    "gate_id": 34,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "A level way is better still: the guide by five Belgian associations behind this figure asks for that first, and gives 2 percent as the ideal only where a difference in height has to be taken up. It asks for level floors with people in mind who walk with a stick, crutches or a frame, but the reason it gives is the danger of steps, not of slopes. A German report on homes, in its list for people who walk with an aid, asks for at most 3 percent on the path to a home, with stretches of up to 6 percent if there is a level place after at most 10 m. A Norwegian test on a ramp outdoors, with nine rollator users among others, does not recommend slopes above 1:10. No study held tries a path as gentle as 2 or 3 percent with people who walk with difficulty."
+   }
+  ],
+  "convergence": {
+   "status": "single_axis",
+   "clinical": [
+    "REF-01254",
+    "REF-01126"
+   ],
+   "co1": [],
+   "co2": [],
+   "downw": [
+    "REF-01126",
+    "REF-01254"
+   ],
+   "disc": [
+    "REF-01032",
+    "REF-01270"
+   ],
+   "rationale": "single evidence axis: clinical; supporting (non-governing) T3: REF-01126",
+   "synth": null
+  },
+  "confidence": null,
+  "gap_register_id": null,
+  "specification_id": 396,
+  "convergence_id": 396,
+  "source_records": [
+   {
+    "ref_id": "REF-01032",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01126",
+    "tier": 3,
+    "evidence_type": "clinical",
+    "grain": "specific",
+    "grain_why": "default map",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01254",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01270",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   }
+  ]
+ }
+]

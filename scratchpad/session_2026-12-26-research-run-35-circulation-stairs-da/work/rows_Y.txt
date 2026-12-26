@@ -1,0 +1,84 @@
+@y1 30 2.3
+Q Uden retningsfelt mis- lykkes det for 17.9 % at finde det rigtige sted at stå og kun 52.1 % kan holde retningen over krydset.
+C United States, Raleigh, a crossing with rounded corners tried by 16 blind people without a direction field; with one 2.4 % failed and 77.3 % kept the direction; reported in the Danish survey of 2020
+R f § mp § - § Bentzen, Barlow, Scott, Guth, Long og Graham 2017 § fo § nd
+S T010 q § kun 52.1 % kan holde retningen over krydset
+{VB}
+H a direction field § Uden retningsfelt mis- lykkes det for 17.9 % at finde det rigtige sted at stå § unnamed § unnamed
+E Without a direction field 17.9 % fail to find the right place to stand and only 52.1 % can keep the direction across the junction.
+
+@y2 30 2.3
+Q De 6 grader betyder, at mange ender udenfor fodgængerfeltet, før de er nået over vejen.
+C 20 blind people with at most a sense of light strayed about 6 degrees over a junction, even with the best direction fields on the footway; reported in the Danish survey of 2020
+R f § mp § - § Scott, Barlow, Guth, Bentzen, Cunningham og Long 2011 § fo § nd
+S T010 q § mange ender udenfor fodgængerfeltet, før de er nået over vejen
+{VB}
+H a means to keep the direction over the whole crossing § mange ender udenfor fodgængerfeltet § unnamed § unnamed
+E The 6 degrees mean that many end up outside the crossing before they have got across the road.
+
+@y3 31 2.3.1
+Q Det viser sig, at 85 % kan holde retningen over fodgængerfelterne.
+C Sweden, Malmö: 13 blind or blindfolded people at a junction squarer and flatter than one tried before in Denmark (51 %); the sound beacons could not be turned off and probably helped; reported in the survey of 2020, one of whose authors made the test
+R f § mp § - § Ginnerup og Bredmose 2013 (SBi 2013:17) § fo § nd
+S T436 q § 85 % kan holde retningen over fodgængerfelterne
+{VB}
+E It turns out that 85 % can keep the direction across the crossings.
+
+@y4 33 2.4
+Q Et eksempel er når retningsfliser lægges forkert, hermed mister de deres funktion og kan i mange tilfælde udgøre en uheldsrisiko for den synshandicappede.
+C direction fields laid wrongly by a contractor who does not know what they are for; an article for road builders, reported in the Danish survey of 2020
+R f § un § - § Feldthaus 2019 § su § nd
+S T010 q § når retningsfliser lægges forkert
+{VB}
+H direction fields laid rightly § kan i mange tilfælde udgøre en uheldsrisiko for den synshandicappede § unnamed § unnamed
+E One example is when direction tiles are laid wrongly; they thereby lose their function and can in many cases be a risk of accident for the person with a visual impairment.
+
+@y5 54 4.3.1
+Q Det vigtigste er, at der er en følbar kantsten.
+C {r}; junctions and roundabouts
+R {sq}
+S T217 q § en følbar kantsten
+{VB}
+E The most important thing is that there is a kerb that can be felt.
+
+@y6 55 4.3.1
+Q Retningsgivende lys må ikke placeres for højt.
+C {r}; no height is given
+R {sq}
+S T214 q § Retningsgivende lys må ikke placeres for højt
+{VB}
+E Lights that show the direction must not be placed too high.
+
+@y7 62 5.1
+Q Endvidere vil vi opfordre til, at også personer med hørenedsættelse|i mange lande.
+C {k}; sound beacons at signalled junctions
+R {bu}
+S T026 q § følbare elementer, som fx roterer eller vibrerer
+L DEAFBLIND b230 A-TACTILE § c § personer med hørenedsættelse § The survey is about people with a visual impairment; those who also hear badly are meant
+E Furthermore, we will encourage that persons with reduced hearing can also use the sound beacon by means of tactile elements that, for example, rotate or vibrate, as is seen in many countries.
+
+@y8 62 5.1
+Q Sammenfattende er det altså vigtigt, at lydfyr vedligeholdes med et tilstrækkeligt lydniveau for at fungere efter hensigten.
+C {k}; signalled junctions; no sound level is given
+R {bu}
+S T336 q § lydfyr vedligeholdes med et tilstrækkeligt lydniveau
+{VB}
+E In summary, it is thus important that sound beacons are maintained with a sufficient sound level to work as intended.
+
+@y9 64 5.2
+Q De er vanskelige eller umulige at høre, hvorved risikoen for blinde personer øges|ved vejkrydsninger
+C electric and hybrid cars at crossings where a gap in the traffic must be heard; reported in the Danish survey of 2020
+R f § un § - § Norgate 2012 § su § nd
+S T272 q § vanskelige eller umulige at høre
+{VB}
+H traffic that can be heard § hvorved risikoen for blinde personer øges § unnamed § unnamed
+E They are difficult or impossible to hear, which increases the risk for blind persons in the places where it is necessary to detect pauses in the traffic at road crossings
+
+@y10 131 Appendix_5
+Q Fri gangbane for blinde borgere 3,9 24 4,6 34
+C traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); mean marks for blind people, 5 is very important; 24 teachers whose clients had no physical impairment and 34 with clients who had one too; the marks are means for all the people these teachers had taught, with and without a further impairment; blind means completely and practically blind together
+R {sv}
+S T237 q § Fri gangbane for blinde borgere
+{VB}
+L MOB d450 - § c § fysiske funktionsned- sættelser § The table sets blind people with a physical impairment beside those without
+E Free walking zone for blind clients: 3.9 [teachers without clients with physical impairments,] 24 [teachers]; 4.6 [with,] 34 [teachers]

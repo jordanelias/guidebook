@@ -48,5 +48,9 @@
 "g1": {
 "gap_id": "GAP-1357",
 "dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1358",
+"dry_run": false
 }
 }

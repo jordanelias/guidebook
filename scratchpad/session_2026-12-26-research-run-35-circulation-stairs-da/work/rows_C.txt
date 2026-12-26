@@ -10,7 +10,7 @@ E Easily read timetable placed 1.4–1.6 metres above the ground.
 
 @e2 64 5.11.1
 Q Passagebredde på mindst 1,0 meter bag standeren. Ved meget snævre forhold kan standeren sættes i bagkant af fortovet.
-C bus stops: behind the post of the stop; where room is very narrow the post can stand at the back of the footway; advice, not a rule
+C bus stops: behind the post of the stop; at a stop with a bus platform only if passage along the platform is to be possible; where room is very narrow the post can stand at the back of the footway; advice, not a rule
 R {own}
 S P4 n § 1.0 § m § >=
 {W}
@@ -120,7 +120,7 @@ E Free walking zone of 1.5 metres (min. 1.0 metre) past the shelter
 
 @e15 68 5.12
 Q En terminal bør indrettes overskueligt og let forståeligt for alle. Ved mange skiftende informationer bør der opsættes informationsskærme med både tekst, symboler og lyd.
-C transport terminals; advice, not a rule
+C transport terminals; screens where much changing information is given; advice, not a rule
 R {own}
 S T232 q § indrettes overskueligt og let forståeligt for alle
 S T128 q § informationsskærme med både tekst, symboler og lyd
@@ -159,7 +159,7 @@ E There should always be a ramp, while stairs can be an offer. In special situat
 
 @f2 70 5.13
 Q Ramper og trapper placeres – som udgangspunkt – udenfor ganglinjen.|vinkelret på gangretningen.
-C ramps and stairs on public ways, but not in terminals, where they stand in line with the way people walk; advice, not a rule
+C ramps and stairs on public ways; marking and right angle are asked where there is no room outside the walking line; not in terminals, where they stand in line with the way people walk; advice, not a rule
 R {own}
 S T198 q § placeres – som udgangspunkt – udenfor ganglinjen
 S T571 q § bør de markeres tydeligt og anlægges vinkelret på gangretningen
@@ -335,7 +335,7 @@ E Handrails on both sides.
 
 @f22 72 5.13.2
 Q Trapper udformes så vidt muligt med lige forløb. Ved retningsændringer etableres reposer vinkelret på trappeforløbet. Spindel- og vindeltrapper bør undgås.
-C stairs outdoors on public ways; as far as possible; advice, not a rule
+C stairs outdoors on public ways; the straight run as far as possible; advice, not a rule
 R {own}
 S T198 q § Spindel- og vindeltrapper bør undgås
 {F}
@@ -359,15 +359,13 @@ L MOB d450 A-EFFORT § n § personer med nedsat fysisk styrke
 L BLIND b210 A-NOSIGHT § n § personer, der er blinde eller svagsynede
 E Handrails serve to help persons with reduced physical strength to get up and down the ramp. They are also used by persons who are blind or partially sighted as a natural guide line.
 
-@f25 74 5.13.3
+@f25a 74 5.13.3
 Q Det anbefales, at der etableres to håndlister, som er placeret hhv. 80-90 cm og 60-70 cm over terræn.|børn og lave personer.
 C ramps and stairs outdoors: two handrails, one above the other; advice, not a rule
 R {own}
 S P32 r § 80 to 90 § cm § between § § the upper rail
-S P32 r § 60 to 70 § cm § between § § the lower rail, for children and short persons
 {F}
 {W}
-L LPA d445 A-SIZE § n § lave personer
 E It is recommended to provide two handrails, placed 80–90 cm and 60–70 cm above the ground respectively. The low handrail is for use by children and short persons.
 
 @f26 74 5.13.3
@@ -501,7 +499,7 @@ S T194 q § Jævn fast belægning på parkeringspladsen og gangbanen
 {N}
 E Even, firm paving in the parking bay and on the walking zone.
 
-@g7 77 5.14.1
+@g7 77 5.14
 Q Der skal sikres et repos-/område ved ladestander, som sikrer, at standeren kan benyttes af personer i kørestol
 C charging points for electric cars, all that the public can use and not only at bays for disabled people
 R {own}
@@ -600,7 +598,9 @@ Q Dette sker ved at placere bænkene i rolige omgivelser og gerne vendt væk fra
 C benches outdoors; advice, not a rule
 R {own}
 S T535 q § placere bænkene i rolige omgivelser og gerne vendt væk fra aktiviteter
-{C}
+L ID b164 A-STIMULUS § c § personer med kognitiv funktionsnedsættelse § The sentence before says that the needs of these people are to be met § REF-01270
+L DEM - - § c § personer med kognitiv funktionsnedsættelse § Section 4.3 counts people with dementia among them § REF-01270
+L AUT - - § c § personer med kognitiv funktionsnedsættelse § Section 4.3 counts people on the autism spectrum among them § REF-01270
 E This is done by placing the benches in calm surroundings and preferably turned away from activities.
 
 @h9 80 5.15.2
@@ -683,8 +683,8 @@ E Text information is supplemented by visual symbols
 
 @h18 82 5.15.5
 Q Undgå krav om stor rækkevidde og styrke. Se LOV nr. 801 af 07/06/2022.
-C machines the public works itself; the Danish act of 2022 on the accessibility of products and services, which the handbook sums up
-R f § ca § - § LOV nr. 801 af 07/06/2022 § su § nd
+C machines the public works itself; the Danish act of 2022 on the accessibility of products and services, to which the handbook refers; its rules hold for products traded from 28 June 2025
+R c § ca § - § LOV nr. 801 af 07/06/2022 § su § nd
 S T167 q § Undgå krav om stor rækkevidde og styrke
 {W}
 L LMB d440 A-PRECISION § c § styrke § A machine that asks for strength shuts out people whose hands are weak § REF-01270
@@ -807,10 +807,9 @@ E Trees with cones and heavy leaf fall should be avoided by walking areas, as fa
 
 @h33 85 5.16
 Q Dufte fra planter og blomster kan være med til at understøtte orientering for synshandicappede, men være til gene for personer med allergi.
-C planting in streets and squares
+C planting in streets and squares; the same scents can help people with a visual impairment to find the way
 R {fi}
 S T231 q § være til gene for personer med allergi
-L BLIND b210 A-NOSIGHT § n § synshandicappede
 L - b435 A-TRIGGER § n § personer med allergi
 H a place free of strong scents § være til gene for personer med allergi § unnamed § unnamed
 E Scents from plants and flowers can help people with a visual impairment to orient themselves, but can be a nuisance for persons with allergy.
@@ -820,7 +819,7 @@ Q Giftige eller meget tornede planter undgås af hensyn til børn og personer me
 C planting in streets and squares; advice, not a rule
 R {own}
 S T331 q § Giftige eller meget tornede planter undgås
-L ID b164 A-PLAIN § n § personer med kognitiv funktionsnedsættelse
+L ID b164 - § n § personer med kognitiv funktionsnedsættelse
 E Poisonous or very thorny plants are avoided for the sake of children and persons with a cognitive impairment.
 
 @h35 85 5.16
@@ -834,9 +833,10 @@ E Rustling leaves can act as a source of sound and help people with a visual imp
 @h36 85 5.16
 Q Hække er mindre egnede pga. risikoen for grene i øjenhøjde og risikoen for, at blindestokke sidder fast.
 C {th}; an edge used as a natural guide line; a grass verge against even paving can serve
-R {own}
+R {fi}
 S T217 q § Hække er mindre egnede
-{V}
+L BLIND b210 A-NOSIGHT § c § blindestokke § White canes get stuck in hedges and branches hang at eye level § REF-01270
+H an edge without branches § risikoen for grene i øjenhøjde og risikoen for, at blindestokke sidder fast § unnamed § unnamed
 E Hedges are less suitable because of the risk of branches at eye level and the risk of white canes getting stuck.
 
 @h37 85 5.16
@@ -858,7 +858,7 @@ E For blind people or persons with very reduced sight it is especially important
 
 @k2 86 5.17
 Q Ved spærrede gangbaner skal der etableres midlertidige gangbaner med en bredde på minimum 1,0 meter i jævn og skridsikker belægning.
-C temporary walking zones past road works; wider by how many people pass
+C temporary walking zones past road works; even and slip-resistant paving; the width depends on the amount of traffic in the place
 R {own}
 S P4 n § 1.0 § m § >=
 {W}
@@ -867,7 +867,7 @@ E Where walking zones are closed off, temporary walking zones must be made with 
 
 @k3 86 5.17
 Q Ved kantstensopspring anlægges midlertidigt asfaltrampe med hældning på maksimalt 100 ‰ (1:10).
-C temporary ways past road works
+C temporary asphalt ramps at kerb upstands, on temporary ways past road works
 R {own}
 S P3 n § 1:10 § rise:run ratio § <=
 {We}
@@ -909,3 +909,13 @@ R {own}
 S T540 q § anlæg af taktile fliser efter opgravning af fortov
 {V}
 E In running road installations, accessibility can be ensured by re-establishing kerbs with the recommended upstand, laying tactile slabs after a footway has been dug up, and the like.
+
+@f25b 74 5.13.3
+Q Det anbefales, at der etableres to håndlister, som er placeret hhv. 80-90 cm og 60-70 cm over terræn.|børn og lave personer.
+C ramps and stairs outdoors: two handrails, one above the other; advice, not a rule
+R {own}
+S P32 r § 60 to 70 § cm § between § § the lower rail, for children and short persons
+{F}
+{W}
+L LPA d445 A-SIZE § n § lave personer
+E It is recommended to provide two handrails, placed 80–90 cm and 60–70 cm above the ground respectively. The low handrail is for use by children and short persons.

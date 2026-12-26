@@ -37,7 +37,7 @@ E A guide dog can lead round obstacles up to a height of about 1.5 m, so it does
 @u5 30 2.3
 Q Uden retningsfelt mis- lykkes det for 17.9 % at finde det rigtige sted at stå|77.3 % kan holde retningen over krydset.
 C United States, Raleigh, a crossing with rounded corners tried by 16 blind people with and without a field whose bars lie across the way of walking; reported in the Danish survey of 2020
-R f § mp § - § Bentzen, Barlow, Scott, Guth, Long og Graham 2017 § fo § cane
+R f § mp § - § Bentzen, Barlow, Scott, Guth, Long og Graham 2017 § fo § nd
 S T010 q § Med retningsfelt mislykkes det kun for 2.4 % at finde det rigtige sted at stå
 {VB}
 E Without a direction field 17.9 % fail to find the right place to stand and only 52.1 % can keep the direction across the junction. With a direction field only 2.4 % fail to find the right place to stand, and 77.3 % can keep the direction across the junction.
@@ -52,7 +52,7 @@ E The result is that 97 % notice when they walk from an even paving to a field o
 
 @u7 31 2.3.1
 Q testpersonerne har van- skeligt ved at holde retningen over fodgængerfelterne, idet kun 51 % kan holde sig inden for fodgængerfeltets afgrænsninger
-C Denmark, Viborg: 15 blind or blindfolded people at a rebuilt junction that is not square and slopes; in Malmö 85 % kept the direction at a squarer, flatter junction where the sound beacons could not be turned off; reported in the survey of 2020, one of whose authors made the test
+C Denmark, Viborg: 15 blind or blindfolded people at a rebuilt junction that is not square and slopes, with a new direction field whose bars lie along the way of walking; the results spread widely; in Malmö 85 % of 13 people kept the direction at a squarer, flatter junction where the sound beacons could not be turned off; reported in the survey of 2020, one of whose authors made the test
 R f § mp § - § Ginnerup og Bredmose 2013 (SBi 2013:17) § fo § nd
 S T436 q § kun 51 % kan holde sig inden for fodgængerfeltets afgrænsninger
 {VB}
@@ -71,7 +71,7 @@ E An important main result of the report is that sound beacons are the primary m
 Q De fleste af del- tagerne fortæller, at de nogle gange afstår fra at gå ud i byen på grund af barrierer i miljøet
 C Norway, Oslo: 16 people aged 35 to 75 with a visual or a physical impairment, interviewed while walking; reported in the Danish survey of 2020
 R f § participatory_finding § - § Lid og Solvang 2016 § su § nd
-S T048 q § nogle gange afstår fra at gå ud i byen på grund af barrierer i miljøet
+S T:street q § nogle gange afstår fra at gå ud i byen på grund af barrierer i miljøet
 L BLIND b210 - § c § synshandicap § People with a visual impairment were among those interviewed
 L MOB - A-REACH § c § fysiske funktionsnedsættelser § People with a physical impairment were among those interviewed
 H a town without barriers § afstår fra at gå ud i byen på grund af barrierer i miljøet § unnamed § unnamed
@@ -130,13 +130,13 @@ S T010 q § Hvor ledelinjer ikke findes
 H a guide line over the square § nødsaget til at lære borgeren en anden og længere rute § unnamed § unnamed
 E Where there are no guide lines, one is in many cases forced to teach the client another and longer route to avoid the impossible passage of the open square without a guide line.
 
-@v7 53 4.3.1
+@v7a 53 4.3.1
 Q For mange ledelinjer kan ’drukne hinanden’,|anlægge designede ledelinjer.
 C {r}
 R {sq}
 S T010 q § For mange ledelinjer kan ’drukne hinanden’
-S T217 q § Hvis der findes naturlige ledelinjer, vil det være bedre at udnytte dem
 {VB}
+H few guide lines § hvorved billedet kan blive rodet og for- virre personerne med synshandicap § unnamed § unnamed
 E Too many guide lines can "drown each other", so that the picture can become muddled and confuse the persons with a visual impairment. If there are natural guide lines, it will be better to make use of them than to lay designed guide lines.
 
 @v8 53 4.3.1
@@ -290,7 +290,7 @@ E Roundabouts are a special challenge for clients with sight problems, as it can
 Q Den forholdsvist store standardafvigelse (helt op til 1,8) viser,|kunne færdes sikkert.
 C {q}; all 34 elements; read by the authors from the mean and one standard deviation
 R {sv}
-S T048 q § de svageste borgere er helt afhængige af samt- lige fysiske elementer for at kunne færdes sikkert
+S T:street q § de svageste borgere er helt afhængige af samt- lige fysiske elementer for at kunne færdes sikkert
 {VB}
 E The relatively large standard deviation (up to 1.8) shows that there is great difference between the respondents' judgments – and thereby in what the clients can manage. That the importance of all physical elements was judged at the maximum 5.0 within the interval of uncertainty for at least one group of sight, we interpret to mean that the weakest clients depend entirely on all physical elements to be able to move about safely.
 
@@ -308,6 +308,7 @@ C {k}; crossings
 R {bu}
 S T128 q § det er afgørende med flere ikke-visuelle signaler
 {VB}
+L - b250–b279 - § c § nedsat følelse i fødderne § Paving to be felt by the feet does not reach these people
 E Attention is drawn to the fact that several non-visual signals are decisive, as the direction fields, for example, cannot be felt in snow or by persons with reduced feeling in the feet (for example because of diabetes).
 
 @w3 62 5.1
@@ -321,8 +322,8 @@ E Research (Havik, Steyvers, Kooijman, & Melis-Dankers, 2015) documents that for
 
 @w4 62 5.1
 Q Vi vil derfor anbefale, at man nøje overvejer, om shared space er den bedste løsning.|som anbefalet i ’Færdselsarealer for alle’.
-C {k}
-R {bu}
+C {k}; only if shared space is chosen, after careful thought whether it is the best solution
+R c § ca § REF-01072 § Færdselsarealer for alle – Universelt design og tilgængelighed (Vejdirektoratet 2017) § su § nd
 S T604 q § et safe space med både følbar og synlig afgrænsning til shared space
 {VB}
 E We will therefore recommend that one consider carefully whether shared space is the best solution. If this solution is chosen, it is important to provide a safe space with both tactile and visible boundaries to the shared space, as recommended in "Traffic areas for everyone".
@@ -373,16 +374,18 @@ E We recommend that the municipalities draw up and, not least, enforce such a re
 Q Sluttelig er det vigtigt, at personer med synshandicap orienteres om udformningen af nye og ombyggede anlæg.
 C {k}; new and rebuilt streets
 R {bu}
-S T322 q § personer med synshandicap orienteres om udformningen af nye og ombyggede anlæg
+S T:inform q § personer med synshandicap orienteres om udformningen af nye og ombyggede anlæg
 {VB}
 E Finally, it is important that persons with a visual impairment are informed about the design of new and rebuilt installations.
 
 @w11 70 6
 Q Følgende elementer blev vurderet til 5.0 af de O&M instruktører,|yderligere ud over synet.
-C traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); five elements follow: the edge of shared space (reduced hearing; teaching in a village), the edge of a walking zone, guide lines and warning fields, and the direction field at roundabouts (cognitive impairments)
+C traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); five elements follow: the edge of shared space (reduced hearing; teaching in a village), the edge of a walking zone, guide lines and warning fields, and the direction field at roundabouts (cognitive impairments); the marks are means for all the people these teachers had taught, with and without a further impairment
 R {sv}
-S T048 q § en funktionsnedsættelse yderligere ud over synet
+S T:street q § en funktionsnedsættelse yderligere ud over synet
 {VB}
+L DEAFBLIND b230 - § c § funktionsnedsættelse yderligere ud over synet § The list that follows names reduced hearing beside one element
+L ID b164 - § c § funktionsnedsættelse yderligere ud over synet § The list that follows names cognitive impairments beside three elements
 E The following elements were judged at 5.0 by the teachers who had taught completely blind and practically blind clients with an impairment besides that of sight.
 
 @w12 67 5.5
@@ -393,3 +396,11 @@ S T028 q § hvor busserne ikke har faste stoppesteder
 {VB}
 H buses that stop at fixed places § giver det udfordringer at finde den rigtige bus på trafikterminaler § unnamed § unnamed
 E It likewise causes difficulties to find the right bus at transport terminals where the buses have no fixed stops
+
+@v7b 53 4.3.1
+Q Hvis der findes naturlige ledelinjer, vil det|designede ledelinjer.
+C {r}
+R {sq}
+S T217 q § Hvis der findes naturlige ledelinjer
+{VB}
+E If there are natural guide lines, it will be better to make use of them than to lay designed guide lines.

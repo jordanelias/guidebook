@@ -1,0 +1,517 @@
+{
+"y1": {
+"extraction_id": 11363,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 39070,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39071,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39072,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kun 52.1 % kan holde retningen over krydset",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1565
+],
+"siblings_for_this_subject": 18,
+"dry_run": false
+},
+"y1.en": {
+"translation_id": 6877,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y3": {
+"extraction_id": 11365,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-436",
+"lens": [
+{
+"link_id": 39076,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39077,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39078,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "85 % kan holde retningen over fodgængerfelterne",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"y3.en": {
+"translation_id": 6879,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y4": {
+"extraction_id": 11366,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 39079,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39080,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39081,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "når retningsfliser lægges forkert",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1567
+],
+"siblings_for_this_subject": 19,
+"dry_run": false
+},
+"y4.en": {
+"translation_id": 6880,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y5": {
+"extraction_id": 11367,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 39082,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39083,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39084,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "en følbar kantsten",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"y5.en": {
+"translation_id": 6881,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y6": {
+"extraction_id": 11368,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-214",
+"lens": [
+{
+"link_id": 39085,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39086,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39087,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Retningsgivende lys må ikke placeres for højt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"y6.en": {
+"translation_id": 6882,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y7": {
+"extraction_id": 11369,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-026",
+"lens": [
+{
+"link_id": 39088,
+"lens": "identity_code",
+"code": "DEAFBLIND"
+},
+{
+"link_id": 39089,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 39090,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAFBLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "følbare elementer, som fx roterer eller vibrerer",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"y7.en": {
+"translation_id": 6883,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y8": {
+"extraction_id": 11370,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 39091,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39092,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39093,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "lydfyr vedligeholdes med et tilstrækkeligt lydniveau",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"y8.en": {
+"translation_id": 6884,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y9": {
+"extraction_id": 11371,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-272",
+"lens": [
+{
+"link_id": 39094,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39095,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39096,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "vanskelige eller umulige at høre",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1568
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"y9.en": {
+"translation_id": 6885,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y10": {
+"extraction_id": 11372,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 39097,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39098,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39099,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Fri gangbane for blinde borgere",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"y10.MOB": {
+"link_id": 39100,
+"extraction_id": 11372,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"y10.d450": {
+"link_id": 39101,
+"extraction_id": 11372,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"y10.en": {
+"translation_id": 6886,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn2 y2": {
+"extraction_id": 11364,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-436",
+"lens": [
+{
+"link_id": 39073,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39074,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39075,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "mange ender udenfor fodgængerfeltet, før de er nået over vejen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1566
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"withdrawn2 y2.en": {
+"translation_id": 6878,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"y2": {
+"extraction_id": 11380,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 39135,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39136,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39137,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "mange ender udenfor fodgængerfeltet, før de er nået over vejen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1572
+],
+"siblings_for_this_subject": 20,
+"dry_run": false
+},
+"y2.en": {
+"translation_id": 6894,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

@@ -1,0 +1,196 @@
+[
+ {
+  "value_min": null,
+  "value_max": 5.0,
+  "value_unit": "%",
+  "value_note": "composed from 2 of 3 unconditioned governing claims: 1 state no parsable numeric bound ('Stigningsforholdet 1:8,57 frar\u00e5des') and contribute to the cell's STATE but not to this interval; value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in %, the canonical unit of its kind, converted from the stated '%', 'rise:run ratio'; 3 conditioned claim(s) are branches, not the headline; 1 figure(s) from 1 source(s) are more accommodating than this answer and are held beside it, not judged to be the same case as this answer (REF-01270); the furthest is 4 % (extraction 11103)",
+  "value_notations": [
+   {
+    "notation": "%",
+    "min": null,
+    "max": "5",
+    "min_mark": null,
+    "max_mark": "stated",
+    "stated": true,
+    "exact": true
+   },
+   {
+    "notation": "rise:run ratio",
+    "min": null,
+    "max": "1:20",
+    "min_mark": null,
+    "max_mark": "converted",
+    "stated": false,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": "REF-00987",
+  "direction_is_our_judgment": false,
+  "direction_lapsed": null,
+  "direction_lapsed_why": null,
+  "rule_graded": [],
+  "parameter_id": 3,
+  "lens": {
+   "identity_code": null,
+   "icf_code": "d450",
+   "needs_code": null
+  },
+  "lens_key": "d450",
+  "slug": "stair-ramp-threshold-biomechanics-accessibility",
+  "note": "",
+  "state": "stated",
+  "design_scale": "universal",
+  "tier_basis": "T2",
+  "governing_refs": [
+   "REF-01161",
+   "REF-01254"
+  ],
+  "supporting_refs": [
+   "REF-01126"
+  ],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25cf",
+  "excluded_not_publishable": [],
+  "skimmed_findings": [
+   166
+  ],
+  "skimmed_finding_refs": [
+   "REF-01036"
+  ],
+  "thin_extractions": [
+   5078,
+   5079
+  ],
+  "n_findings_left_out": 1,
+  "excluded_unusable": [],
+  "pending_for_direction": false,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "ea2d88e4ef3ab94e87d8e307fd217d3052f6e971f48cb35fca3475df263da174",
+  "n_sources": 5,
+  "n_extractions_in_lens": 27,
+  "n_extractions_outside_lens": 281,
+  "unkeyed_models": [
+   "identity_code",
+   "needs_code"
+  ],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-01070",
+   "REF-01126",
+   "REF-01161",
+   "REF-01254",
+   "REF-01270"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
+  "gates": [
+   {
+    "gate_id": 26,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "Three sources stand behind this figure, and none of them speaks from its own tests with wheelchair users: FUB, for people with intellectual disability in Sweden, asks for 1:20; a French association of disabled people gives 5 percent for ramps to a house, up to 10 m long; and a guide by five Belgian associations gives 5 percent over at most 10 m, because someone in a manual wheelchair would have too much trouble going further up. A Danish handbook on streets recommends a gentler ramp, 1:25 (4 percent), and allows 1:20; Singapore asks for 1:24 where a stretch without a level landing is longer than 15 m. In an American test almost half the wheelchair users could not get to the top of a ramp of 1:12; of those who came back to try 1:16, about a third still fell well short of the top, and the three who came back once more, to 1:20, all got to the top. No source held says that a gentler slope serves wheelchair users worse."
+   },
+   {
+    "gate_id": 27,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "The 5 percent is from a guide by five Belgian associations, for a ramp of at most 10 m before a level place. The reason it gives is the effort of someone in a manual wheelchair, not of someone who walks. In a Norwegian test nine elderly people with a rollator tried slopes from 1:20 to 1:8.57: all nine found 1:20 not heavy, steeper slopes felt heavier to some, and one sat out the steepest; the slope made little difference to the speed of those who finished, but not all did. The authors advise against 1:8.57. On slippery ground at that slope a rollator was pushed forward even with its brakes on. People with multiple sclerosis who walk without an aid found walking up a slope of 5 degrees (about 9 percent) harder than level ground. Scottish guidance says that a ramp can be harder and more dangerous than steps for a person who walks with difficulty, and asks for steps beside every ramp that rises more than 300 mm."
+   }
+  ],
+  "convergence": {
+   "status": "single_axis",
+   "clinical": [
+    "REF-01161",
+    "REF-01254",
+    "REF-01126"
+   ],
+   "co1": [],
+   "co2": [],
+   "downw": [
+    "REF-01126",
+    "REF-01161",
+    "REF-01254"
+   ],
+   "disc": [
+    "REF-01070",
+    "REF-01270"
+   ],
+   "rationale": "single evidence axis: clinical; supporting (non-governing) T3: REF-01126",
+   "synth": null
+  },
+  "confidence": null,
+  "gap_register_id": null,
+  "specification_id": 420,
+  "convergence_id": 420,
+  "source_records": [
+   {
+    "ref_id": "REF-01070",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01126",
+    "tier": 3,
+    "evidence_type": "clinical",
+    "grain": "specific",
+    "grain_why": "default map",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01161",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01254",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01270",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   }
+  ]
+ }
+]

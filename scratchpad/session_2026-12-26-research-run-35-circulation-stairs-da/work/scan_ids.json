@@ -253,5 +253,25 @@
 5070,
 5071
 ]
+},
+"REF-01270.2": {
+"scan_id": 300,
+"ref_id": "REF-01270",
+"catalogue_version": 162,
+"file": "session_2026-12-26-research-run-35-circulation-stairs-da/e1ebf8c5bfa8b8fc-full-text.txt",
+"pages_read": 92,
+"pages_total": 92,
+"text_scope": "full",
+"dry_run": false
+},
+"REF-01271.2": {
+"scan_id": 301,
+"ref_id": "REF-01271",
+"catalogue_version": 162,
+"file": "session_2026-12-26-research-run-35-circulation-stairs-da/83ba686fdfdc7e28-full-text.txt",
+"pages_read": 145,
+"pages_total": 145,
+"text_scope": "full",
+"dry_run": false
 }
 }

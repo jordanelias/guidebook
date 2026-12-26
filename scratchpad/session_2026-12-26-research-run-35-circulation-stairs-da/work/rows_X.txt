@@ -1,0 +1,296 @@
+@x1 33 5.3.7
+Q Personer med fysisk funktionsnedsættelse kan opleve forbedret tilgængelighed|kognitiv funktionsnedsættelse.
+C {th}; shared space; the same surfaces give people with a visual impairment, hard-of-hearing people and people with a cognitive impairment problems
+R {fi}
+S T604 q § Personer med fysisk funktionsnedsættelse kan opleve forbedret tilgængelighed
+L MOB d465 A-REACH § n § Personer med fysisk funktionsnedsættelse
+E Persons with a physical impairment may experience improved accessibility and benefit from the continuous and level surfaces of shared-space areas, while the same areas can cause problems for people with a visual impairment, hard-of-hearing people and persons with a cognitive impairment.
+
+@x2 33 5.3.7
+Q Det skal sikres, at hastighedsdæmpende foranstaltninger for køretøjer i shared space er udformet,|udenom disse.
+C shared space: measures that slow vehicles down
+R {own}
+S T604 q § hastighedsdæmpende foranstaltninger for køretøjer i shared space
+L MOB d465 A-REACH § n § personer med bevægehandicap
+E It must be ensured that speed-reducing measures for vehicles in shared space are designed so that persons with mobility disabilities can pass through or round them without risk and without substantial trouble.
+
+@x3 35 5.3.10
+Q Vandrender på langs af gangbaner må ikke udgøre en faldrisiko for færdselshandicappede.
+C {th}; open channels for water along a walking zone
+R {own}
+S T194 q § må ikke udgøre en faldrisiko for færdselshandicappede
+{N}
+{V}
+E Water channels along walking zones must not be a risk of falling for people disabled in traffic.
+
+@x4 35 5.3.10
+Q Vandrender på tværs af en gangbane kan udgøre en betydelig gene for kørestols- og rollatorbrugere.
+C {th}; open channels for water across a walking zone
+R {fi}
+S T194 q § kan udgøre en betydelig gene for kørestols- og rollatorbrugere
+L MOB d465 A-REACH § n § kørestols- og rollatorbrugere
+H a grating over the channel § Vandrender på tværs af en gangbane kan udgøre en betydelig gene § unnamed § unnamed
+E Water channels across a walking zone can be a considerable nuisance for wheelchair and rollator users.
+
+@x5 35 5.3.10
+Q Det anbefales, at der altid etableres en rist over vandrenden. Hvis dette ikke er muligt, bør vandrenden være så flad og afrundet som muligt.
+C {th}; open channels for water across a walking zone; where a grating is not possible, the channel as flat and rounded as possible
+R {own}
+S T138 q § altid etableres en rist over vandrenden
+{W}
+{N}
+E It is recommended always to put a grating over the channel. If this is not possible, the channel should be as flat and rounded as possible.
+
+@x6 28 5.3.1
+Q Hvis gangbanen er for smal, giver det problemer for stort set alle brugere, men i særlig grad gangbesværede.
+C {th}; walking zone of a footway; no width is tied to the trouble
+R {fi}
+S P4 q § Hvis gangbanen er for smal, giver det problemer
+L MOB d450 A-STABLE § n § gangbesværede
+H a walking zone that is wide enough § Hvis gangbanen er for smal, giver det problemer § unnamed § unnamed
+E If the walking zone is too narrow, it causes problems for practically all users, but especially for people who walk with difficulty.
+
+@x7 28 5.3.1
+Q Der bør indlægges mødepladser på 1,8 x 2,0 meter pr. 25 meter (DS/CEN/TR 17621)
+C {th}; passing place beside a walking zone of 1.3 m where few people walk, one every 25 m
+R c § ca § - § DS/CEN/TR 17621 § su § nd
+S P48 n § 1.8 § m § = § § one side; the other is 2.0 m
+S P48 n § 2.0 § m § = § § one side; the other is 1.8 m
+{W}
+{N}
+E Passing places of 1.8 x 2.0 metres should be put in every 25 metres (DS/CEN/TR 17621)
+
+@x8 20 4.3.1
+Q Døre og låger udformet, så de betjenes intuitivt, uanset om de skal skubbes, trækkes eller skydes for åbning
+C {th}; needs listed for people with a cognitive impairment
+R {own}
+S T560 q § Døre og låger udformet, så de betjenes intuitivt
+{C}
+E Doors and gates designed so that they are worked intuitively, whether they are to be pushed, pulled or slid to open
+
+@x9 16 4.1.2
+Q Tilstrækkelig plads til knæene under borde i byrum
+C {th}; needs listed for people who use aids on wheels; the measures stand in section 5.15.2
+R {own}
+S P47 q § Tilstrækkelig plads til knæene under borde
+{W}
+E Sufficient room for the knees under tables in public spaces
+
+@x10 26 5.2
+Q Opholdsarealer bør udformes, så støjgener minimeres.
+C {th}; places to stay outdoors; the section says it is for all groups of users
+R {own}
+S T535 q § så støjgener minimeres
+L DEAF b230 A-NOSOUND § c § støjgener § Noise covers speech for people who hear badly § REF-01270
+E Areas to stay in should be designed so that noise nuisance is kept to a minimum.
+
+@x11 32 5.3.6
+Q Naturlig eller særlig ledelinje i midten eller bagkant af gangareal
+C {th}; path divided at one level between walking and cycling
+R {own}
+S T010 q § ledelinje i midten eller bagkant af gangareal
+{V}
+E Natural or special guide line in the middle or at the back of the walking area
+
+@x12 52 5.7.6
+Q For at få den bedste tilgængelige løsning i kryds anbefales det, at udføre fodgængerfelterne minimum 3,5 meter brede.
+C marked crossings at junctions; narrower ones (3.0 and 2.5 m) with a lower kerb or a narrower ramp are drawn too; advice, not a rule
+R {own}
+S P:cross n § 3.5 § m § >=
+{W}
+{V}
+E To get the best accessible solution at junctions it is recommended to make the crossings at least 3.5 metres wide.
+
+@x13 52 5.7.6
+Q Fodgængerfelt i kryds skal være mindst 2,5 m bredt, og fritliggende fodgængerfelt skal være mindst 4 m bredt.
+C marked crossings; the order on the use of road markings, section 197(4), quoted in the handbook
+R f § ca § - § BEK nr. 426 af 13/04/2023 (§197 stk. 4) § su § nd
+S P:cross n § 2.5 § m § >= § § at a junction; away from one 4 m
+S P:cross n § 4 § m § >= § § away from a junction; at one 2.5 m
+{W}
+{V}
+E A crossing at a junction must be at least 2.5 m wide, and a crossing away from a junction must be at least 4 m wide.
+
+@x14 61 5.9.2
+Q Dette er et problem for bl.a. dårligt gående,|vigepligtsforholdene.
+C side road crossed without a marked crossing, where people on foot must give way
+R {fi}
+S T533 q § et problem for bl.a. dårligt gående, som kan føle det utrygt at skulle krydse sidevejen
+L MOB d450 A-STABLE § n § dårligt gående
+L ID b164 A-PLAIN § n § personer med kognitiv funktionsnedsættelse
+H a footway carried on across the side road, or a marked crossing § Dette er et problem for bl.a. dårligt gående § unnamed § unnamed
+E This is a problem for, among others, people who walk badly, who may feel it unsafe to have to cross the side road, and for persons with a cognitive impairment, who may be in doubt about who is to give way.
+
+@x15 61 5.9.2
+Q Løsningen kan være en barriere for brugere, der bruger hjælpemidler på hjul, hvis kantsten ikke nedsænkes eller der etableres ramper.
+C side road crossed without a marked crossing, where the kerb is not lowered and there is no ramp
+R {fi}
+S T579 q § kan være en barriere for brugere, der bruger hjælpemidler på hjul
+L MOB d465 A-REACH § n § brugere, der bruger hjælpemidler på hjul
+H a lowered kerb or a ramp § Løsningen kan være en barriere for brugere, der bruger hjælpemidler på hjul § unnamed § unnamed
+E The solution can be a barrier for users who use aids on wheels if kerbs are not lowered or ramps are not made.
+
+@x16 62 5.9.3
+Q Der etableres taktil belægning mellem gangbanen og kantsten.|ud på kørebanen.
+C place to cross a stretch of road with no marked crossing, where the kerb is lowered for wheelchair and rollator users
+R {own}
+S T010 q § taktil belægning mellem gangbanen og kantsten
+L BLIND b210 A-NOSIGHT § n § personer, der er blinde eller svagsynede
+E Tactile paving is laid between the walking zone and the kerb. In this way persons who are blind or partially sighted are warned, so that they do not stray onto the roadway.
+
+@x17 62 5.9.3
+Q Opmærksomhedsfelter kan i særlige tilfælde anvendes ved overgange uden fodgængerfelt, men der må ikke benyttes retningsfelter.
+C places to cross without a marked crossing
+R {own}
+S T010 q § der må ikke benyttes retningsfelter
+{V}
+E Warning fields can in special cases be used at crossing places without a marked crossing, but direction fields must not be used.
+
+@x18 62 5.10
+Q Fodgængerfelter placeret vinkelret på kantstenen og så tæt på cirkulationsarealet som muligt.|en krydsende fodgænger.
+C roundabouts in towns; a crossing set back into the exit risks being seen too late by drivers; advice, not a rule
+R {own}
+S T602 q § så tæt på cirkulationsarealet som muligt
+{W}
+{V}
+{C}
+E Crossings placed at right angles to the kerb and as close to the roundabout as possible. If the crossing is drawn back into the exit, there is a risk that a driver notices the crossing too late and perhaps overlooks a pedestrian who is crossing.
+
+@x19 73 5.13.2
+Q En trappe er god at gå på, når grunden|(”trappereglen”).
+C stairs outdoors on public ways; tread and twice the riser together make 61 to 63 cm; advice, not a rule
+R {own}
+S T198 q § ligger mellem 61 cm og 63 cm
+{F}
+E A stair is good to walk on when the tread (the horizontal depth of the step from edge to edge) + twice the height of the step (vertical height of the step) lies between 61 cm and 63 cm (the "stair rule").
+
+@x20 75 5.13.3
+Q Værn etableres, når der er risiko for at fald over 60 cm ned (DS/CEN/TR 17621)
+C ramps, stairs and slopes outdoors; mostly left out on quays, where a wheel guard is recommended instead; advice, not a rule
+R c § ca § - § DS/CEN/TR 17621 § su § nd
+S T411 q § når der er risiko for at fald over 60 cm ned
+{F}
+{W}
+E Guards are put up when there is a risk of falling more than 60 cm (DS/CEN/TR 17621)
+
+@x21 80 5.15.2
+Q Ved siden af bænken etableres plads til en kørestol,|0,70 x 1,5 meter.
+C tables outdoors with benches: paved room beside the bench, sized for an electric scooter; advice, not a rule
+R {own}
+S P48 n § 0.70 § m § = § § one side; the other is 1.5 m
+S P48 n § 1.5 § m § = § § one side; the other is 0.70 m
+L MOB d465 A-REACH § n § kørestol
+E Beside the bench there is made room for a wheelchair, electric scooter, pram etc. The paved room is sized for an electric scooter, which measures 0.70 x 1.5 metres.
+
+@x22 85 5.16
+Q Dufte fra planter og blomster kan være med til at understøtte orientering for synshandicappede, men være til gene for personer med allergi.
+C planting in streets and squares; the same scents can be a nuisance for people with allergy
+R {fi}
+S T231 q § understøtte orientering for synshandicappede
+L BLIND b210 A-NOSIGHT § n § synshandicappede
+E Scents from plants and flowers can help people with a visual impairment to orient themselves, but can be a nuisance for persons with allergy.
+
+@x23 85 5.16
+Q Inden for træer og buske er det især pollen fra hassel, el, elm birk og platan, der giver personer med pollenallergi problemer i Danmark.
+C trees and shrubs in Denmark
+R {fi}
+S T331 q § pollen fra hassel, el, elm birk og platan
+L - b435 A-TRIGGER § n § personer med pollenallergi
+H plants pollinated by insects § der giver personer med pollenallergi problemer § unnamed § unnamed
+E Among trees and shrubs it is above all pollen from hazel, alder, elm, birch and plane that gives persons with pollen allergy problems in Denmark.
+
+@x24 85 5.16
+Q nogle af dem har meget stærkt lugtende blomster|følsomme luftveje
+C bred ash trees pollinated by insects, planted in streets; the handbook asks for kinds without strongly smelling flowers
+R {fi}
+S T231 q § meget stærkt lugtende blomster
+L - b435 A-TRIGGER § n § personer med astma eller følsomme luftveje
+H trees without strongly smelling flowers § som kan genere personer med astma eller følsomme luftveje § unnamed § unnamed
+E some of them have very strongly smelling flowers – for example Fraxinus ornus – which can trouble persons with asthma or sensitive airways
+
+@x25 82 5.15.5
+Q Information gennem mere end en sensorisk kanal. Se LOV nr. 801 af 07/06/2022
+C machines the public works itself; the Danish act of 2022 on the accessibility of products and services, whose rules hold for products traded from 28 June 2025
+R c § ca § - § LOV nr. 801 af 07/06/2022 § su § nd
+S T128 q § Information gennem mere end en sensorisk kanal
+{V}
+{D}
+E Information through more than one sensory channel. See Act no. 801 of 07/06/2022
+
+@x26 83 5.15.7
+Q Et kunstværk eller vandkunst kan fungere som retningsgivende element|ses tydeligt.
+C works of art and water features in squares
+R {own}
+S T:water q § kan fungere som retningsgivende element
+L BLIND b210 A-NOSIGHT § n § personer, der er blinde eller svagsynede
+E A work of art or a water feature can serve as an element that shows the direction for persons who are blind or partially sighted, because it can either be heard or seen clearly.
+
+@x27 85 5.15.10
+Q Ved fodgængerfelter og stikrydsninger kan belysningsstandere benyttes som markering af retningsændringer for synshandicappede
+C lamp posts at crossings and path crossings; otherwise they stand outside the walking zone
+R {own}
+S T028 q § belysningsstandere benyttes som markering af retningsændringer
+L BLIND b210 A-NOSIGHT § n § synshandicappede
+E At pedestrian crossings and path crossings, lamp posts can be used to mark changes of direction for people with a visual impairment
+
+@x28 49 5.7.1
+Q Kantstenen kan sænkes til 3-4 cm og suppleres med en udvendig rampe med hældning på maksimalt 100 ‰ (1:10).
+C crossings with a kerb: lowered kerb with a ramp in front of it on the road, one way to reach the level of the road; also at side roads and cycle bypasses (5.7.10, 5.9.2); a possibility, not asked for
+R {own}
+S P49 r § 3 to 4 § cm § between
+{W}
+E The kerb can be lowered to 3–4 cm and supplemented by an outer ramp with a slope of at most 100 per thousand (1:10).
+
+@x29 48 5.7.1
+Q kan en person siddende i kørestol normalt ikke nå fra rampen frem til standeren ved den høje kant, vende, betjene knapper og manøvrere tilbage til rampen
+C signalled crossing where people on foot must press a button and the only post stands at the high kerb
+R {fi}
+S T167 q § normalt ikke nå fra rampen frem til standeren ved den høje kant
+L MOB d465 A-REACH § n § person siddende i kørestol
+H an extra post at the ramp § kan en person siddende i kørestol normalt ikke nå fra rampen frem til standeren § unnamed § unnamed
+E a person sitting in a wheelchair can normally not reach from the ramp to the post at the high kerb, turn, operate buttons and manoeuvre back to the ramp
+
+@x30 47 5.6
+Q Nedsat funktionsevne medfører, at for eksempel ældre mennesker|krydses sikkert.
+C {th}; crossings of roads; no height or width is given
+R {fi}
+S P49 q § ikke kan krydse høje kantsten
+S T:chances q § ikke kan krydse høje kantsten og brede kørebaner med meget og uoverskuelig trafik fra flere retninger
+L MOB d465 A-REACH § n § mennesker med bevægehandicap
+H crossings that disabled people can use § ikke kan krydse høje kantsten og brede kørebaner § unnamed § unnamed
+E Reduced functional ability means that, for example, elderly people and people with mobility disabilities cannot cross high kerbs and wide roads with much and confusing traffic from several directions. Persons who are blind or have very low vision find it hard to perceive when the road can be crossed safely.
+
+@x31 39 5.4.1
+Q Uheldigvis resulterer dette også i en belægning i midten af fortovet, som ikke er særlig egnet til at gå eller køre på
+C the Copenhagen footway: rows of setts that have sunk below the slabs and are felt better as a guide line for it
+R {fi}
+S T194 q § ikke er særlig egnet til at gå eller køre på
+L MOB d465 A-STABLE § c § gå eller køre på § Uneven paving is hard to roll and walk over § REF-01270
+H an even paving § ikke er særlig egnet til at gå eller køre på § unnamed § unnamed
+E Unfortunately, this also results in a paving in the middle of the footway that is not very suitable for walking or rolling on
+
+@x32 43 5.4.5
+Q Det skal ligeledes sikres, at materialet ikke gør knopperne og ribberne glatte.
+C {th}; studs and ribs of tactile paving, whatever the material
+R {own}
+S T263 q § materialet ikke gør knopperne og ribberne glatte
+{V}
+L - - A-STABLE § c § glatte § A slippery paving gives no steady footing § REF-01270
+E It must likewise be ensured that the material does not make the studs and ribs slippery.
+
+@x33 44 5.4.5
+Q Start og slut af ledelinje markeres med opmærksomhedsfelt
+C {th}; the page also names crossing guide lines, bends of more than 45 degrees and information points at terminals, such as ticket machines and lifts
+R {own}
+S T010 q § Start og slut af ledelinje markeres med opmærksomhedsfelt
+{V}
+E Start and end of a guide line are marked with a warning field
+
+@x34 47 5.6
+Q Personer, der er blinde eller stærkt svagsynede, har svært ved at opfatte, hvornår vejen kan krydses sikkert.
+C {th}; crossings of roads
+R {fi}
+S T:chances q § har svært ved at opfatte, hvornår vejen kan krydses sikkert
+L BLIND b210 A-NOSIGHT § n § Personer, der er blinde eller stærkt svagsynede
+H crossings that disabled people can use § har svært ved at opfatte, hvornår vejen kan krydses sikkert § unnamed § unnamed
+E Persons who are blind or have very low vision find it hard to perceive when the road can be crossed safely.

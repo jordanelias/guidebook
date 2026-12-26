@@ -1,0 +1,42 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-35-circulation-stairs-da/work/t1.json",
+ "rows": [
+  {
+   "id": 11308,
+   "ok": true
+  },
+  {
+   "id": 11376,
+   "ok": true
+  },
+  {
+   "id": 11377,
+   "ok": true
+  },
+  {
+   "id": 11378,
+   "ok": true
+  },
+  {
+   "id": 11379,
+   "ok": true
+  },
+  {
+   "id": 11359,
+   "ok": true
+  },
+  {
+   "id": 11361,
+   "ok": true
+  },
+  {
+   "id": 11372,
+   "ok": true
+  },
+  {
+   "id": 11380,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

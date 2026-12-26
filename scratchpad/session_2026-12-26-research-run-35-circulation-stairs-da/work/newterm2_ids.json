@@ -1,0 +1,115 @@
+{
+"ochances": {
+"observation_id": 2017,
+"created": true,
+"verbatim": "scoped"
+},
+"tchances": {
+"term_id": "TERM-617",
+"canonical_en": "places to cross a street at suitable intervals",
+"adjudication_id": 2047,
+"from_surface_form": "Krydsningsmuligheder",
+"from_ref_id": "REF-01270",
+"form_id": 4086,
+"form": "Krydsningsmuligheder",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dchances": {
+"term_id": "TERM-617",
+"canonical_en": "places to cross a street at suitable intervals",
+"declined": true,
+"reason": "The source gives no distance.",
+"created_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"dry_run": false
+},
+"ostreet": {
+"observation_id": 2018,
+"created": true,
+"verbatim": "scoped"
+},
+"tstreet": {
+"term_id": "TERM-618",
+"canonical_en": "town streets as a whole",
+"adjudication_id": 2048,
+"from_surface_form": "det udendørs trafikale miljø",
+"from_ref_id": "REF-01271",
+"form_id": 4087,
+"form": "det udendørs trafikale miljø",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dstreet": {
+"term_id": "TERM-618",
+"canonical_en": "town streets as a whole",
+"declined": true,
+"reason": "It gathers many elements; no quantity of its own.",
+"created_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"dry_run": false
+},
+"oinform": {
+"observation_id": 2019,
+"created": true,
+"verbatim": "scoped"
+},
+"tinform": {
+"term_id": "TERM-619",
+"canonical_en": "word to disabled people of changes in a place they know",
+"adjudication_id": 2049,
+"from_surface_form": "orienteres om udformningen af nye og ombyggede anlæg",
+"from_ref_id": "REF-01271",
+"form_id": 4088,
+"form": "orienteres om udformningen af nye og ombyggede anlæg",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dinform": {
+"term_id": "TERM-619",
+"canonical_en": "word to disabled people of changes in a place they know",
+"declined": true,
+"reason": "Whether it is done; no quantity.",
+"created_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"dry_run": false
+},
+"ocross": {
+"observation_id": 2020,
+"created": true,
+"verbatim": "scoped"
+},
+"tcross": {
+"term_id": "TERM-620",
+"canonical_en": "street crossing width",
+"adjudication_id": 2050,
+"from_surface_form": "fodgængerfelterne minimum 3,5 meter brede",
+"from_ref_id": "REF-01270",
+"form_id": 4089,
+"form": "fodgængerfelterne minimum 3,5 meter brede",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"pcross": {
+"parameter_id": 162,
+"term_id": "TERM-620",
+"canonical_en": "street crossing width",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 2050,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://albertslund.dk/media/4n5lhfp5/vejdirektoratet_2023c_faerdselsarealer-for-alle-universelt-design-og-tilgaengelighed_haandbog.pdf",
+"quantity_kind_source_page": "52",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01270",
+"quantity_kind_quote": "anbefales det, at udføre fodgængerfelterne minimum 3,5 meter brede",
+"dry_run": false
+}
+}

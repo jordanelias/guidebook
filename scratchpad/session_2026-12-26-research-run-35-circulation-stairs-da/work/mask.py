@@ -7,7 +7,7 @@ def walk(x):
     if isinstance(x, list): return [walk(y) for y in x]
     if isinstance(x, dict): return {k: walk(v) for k, v in x.items()}
     return x
-for f in glob.glob("transcripts/harness_04368016*/**/*.jsonl", recursive=True) + glob.glob(f"scratchpad/{S}/*.jsonl"):
+for f in glob.glob("transcripts/harness_bc5beaa0*/**/*.jsonl", recursive=True) + glob.glob(f"scratchpad/{S}/*.jsonl"):
     out, bad = [], 0
     for l in open(f, encoding="utf8"):
         try: d = json.loads(l)

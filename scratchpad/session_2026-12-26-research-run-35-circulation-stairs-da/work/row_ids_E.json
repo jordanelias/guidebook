@@ -345,83 +345,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"u9": {
-"extraction_id": 11246,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-048",
-"lens": [
-{
-"link_id": 38637,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38638,
-"lens": "icf_code",
-"code": "b210"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "nogle gange afstår fra at gå ud i byen på grund af barrierer i miljøet",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [
-1530
-],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"u9.MOB": {
-"link_id": 38639,
-"extraction_id": 11246,
-"lens": "identity_code",
-"code": "MOB",
-"basis": "context",
-"connection_ref_id": null,
-"thin": true,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND",
-"MOB"
-],
-"dry_run": false
-},
-"u9.A-REACH": {
-"link_id": 38640,
-"extraction_id": 11246,
-"lens": "needs_code",
-"code": "A-REACH",
-"basis": "context",
-"connection_ref_id": null,
-"thin": true,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND",
-"MOB"
-],
-"dry_run": false
-},
-"u9.en": {
-"translation_id": 6758,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "v1": {
 "extraction_id": 11247,
 "ref_id": "REF-01271",
@@ -680,90 +603,6 @@
 },
 "v6.en": {
 "translation_id": 6764,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"v7.1": {
-"extraction_id": 11253,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-010",
-"lens": [
-{
-"link_id": 38659,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38660,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38661,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "For mange ledelinjer kan ’drukne hinanden’",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 13,
-"dry_run": false
-},
-"v7.1.en": {
-"translation_id": 6765,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"v7.2": {
-"extraction_id": 11254,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-217",
-"lens": [
-{
-"link_id": 38662,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38663,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38664,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "Hvis der findes naturlige ledelinjer, vil det være bedre at udnytte dem",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 1,
-"dry_run": false
-},
-"v7.2.en": {
-"translation_id": 6766,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
@@ -1837,48 +1676,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"v25": {
-"extraction_id": 11272,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-048",
-"lens": [
-{
-"link_id": 38733,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38734,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38735,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "de svageste borgere er helt afhængige af samt- lige fysiske elementer for at kunne færdes sikkert",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 1,
-"dry_run": false
-},
-"v25.en": {
-"translation_id": 6784,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "w1": {
 "extraction_id": 11273,
 "ref_id": "REF-01271",
@@ -2003,48 +1800,6 @@
 },
 "w3.en": {
 "translation_id": 6787,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"w4": {
-"extraction_id": 11276,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-604",
-"lens": [
-{
-"link_id": 38745,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38746,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38747,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "et safe space med både følbar og synlig afgrænsning til shared space",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 5,
-"dry_run": false
-},
-"w4.en": {
-"translation_id": 6788,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
@@ -2303,90 +2058,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"w10": {
-"extraction_id": 11283,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-322",
-"lens": [
-{
-"link_id": 38766,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38767,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38768,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "personer med synshandicap orienteres om udformningen af nye og ombyggede anlæg",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"w10.en": {
-"translation_id": 6795,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"w11": {
-"extraction_id": 11284,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-048",
-"lens": [
-{
-"link_id": 38769,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38770,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38771,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "en funktionsnedsættelse yderligere ud over synet",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 2,
-"dry_run": false
-},
-"w11.en": {
-"translation_id": 6796,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "w12": {
 "extraction_id": 11285,
 "ref_id": "REF-01271",
@@ -2427,6 +2098,744 @@
 },
 "w12.en": {
 "translation_id": 6797,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn u9": {
+"extraction_id": 11246,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 38637,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38638,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "nogle gange afstår fra at gå ud i byen på grund af barrierer i miljøet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1530
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn u9.MOB": {
+"link_id": 38639,
+"extraction_id": 11246,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"withdrawn u9.A-REACH": {
+"link_id": 38640,
+"extraction_id": 11246,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"withdrawn u9.en": {
+"translation_id": 6758,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn v7.1": {
+"extraction_id": 11253,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 38659,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38660,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38661,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "For mange ledelinjer kan ’drukne hinanden’",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 13,
+"dry_run": false
+},
+"withdrawn v7.1.en": {
+"translation_id": 6765,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn v7.2": {
+"extraction_id": 11254,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 38662,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38663,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38664,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Hvis der findes naturlige ledelinjer, vil det være bedre at udnytte dem",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"withdrawn v7.2.en": {
+"translation_id": 6766,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn v25": {
+"extraction_id": 11272,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 38733,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38734,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38735,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "de svageste borgere er helt afhængige af samt- lige fysiske elementer for at kunne færdes sikkert",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"withdrawn v25.en": {
+"translation_id": 6784,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn w4": {
+"extraction_id": 11276,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-604",
+"lens": [
+{
+"link_id": 38745,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38746,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38747,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "et safe space med både følbar og synlig afgrænsning til shared space",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"withdrawn w4.en": {
+"translation_id": 6788,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn w10": {
+"extraction_id": 11283,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-322",
+"lens": [
+{
+"link_id": 38766,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38767,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38768,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "personer med synshandicap orienteres om udformningen af nye og ombyggede anlæg",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn w10.en": {
+"translation_id": 6795,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn w11": {
+"extraction_id": 11284,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 38769,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38770,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38771,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "en funktionsnedsættelse yderligere ud over synet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"withdrawn w11.en": {
+"translation_id": 6796,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"u9": {
+"extraction_id": 11356,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-618",
+"lens": [
+{
+"link_id": 39044,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39045,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "nogle gange afstår fra at gå ud i byen på grund af barrierer i miljøet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1563
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"u9.MOB": {
+"link_id": 39046,
+"extraction_id": 11356,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"u9.A-REACH": {
+"link_id": 39047,
+"extraction_id": 11356,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"u9.en": {
+"translation_id": 6870,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"v7a": {
+"extraction_id": 11357,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 39048,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39049,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39050,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "For mange ledelinjer kan ’drukne hinanden’",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1564
+],
+"siblings_for_this_subject": 17,
+"dry_run": false
+},
+"v7a.en": {
+"translation_id": 6871,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"v25": {
+"extraction_id": 11358,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-618",
+"lens": [
+{
+"link_id": 39051,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39052,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39053,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "de svageste borgere er helt afhængige af samt- lige fysiske elementer for at kunne færdes sikkert",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"v25.en": {
+"translation_id": 6872,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w4": {
+"extraction_id": 11359,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-604",
+"lens": [
+{
+"link_id": 39054,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39055,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39056,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "et safe space med både følbar og synlig afgrænsning til shared space",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"w4.en": {
+"translation_id": 6873,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w10": {
+"extraction_id": 11360,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-619",
+"lens": [
+{
+"link_id": 39057,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39058,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39059,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "personer med synshandicap orienteres om udformningen af nye og ombyggede anlæg",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w10.en": {
+"translation_id": 6874,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w11": {
+"extraction_id": 11361,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-618",
+"lens": [
+{
+"link_id": 39060,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39061,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39062,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "en funktionsnedsættelse yderligere ud over synet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"w11.DEAFBLIND": {
+"link_id": 39063,
+"extraction_id": 11361,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"w11.b230": {
+"link_id": 39064,
+"extraction_id": 11361,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"w11.ID": {
+"link_id": 39065,
+"extraction_id": 11361,
+"lens": "identity_code",
+"code": "ID",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND",
+"ID"
+],
+"dry_run": false
+},
+"w11.b164": {
+"link_id": 39066,
+"extraction_id": 11361,
+"lens": "icf_code",
+"code": "b164",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND",
+"ID"
+],
+"dry_run": false
+},
+"w11.en": {
+"translation_id": 6875,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"v7b": {
+"extraction_id": 11362,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 39067,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39068,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39069,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Hvis der findes naturlige ledelinjer",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"v7b.en": {
+"translation_id": 6876,
 "status": "translated",
 "supersedes": null,
 "dry_run": false

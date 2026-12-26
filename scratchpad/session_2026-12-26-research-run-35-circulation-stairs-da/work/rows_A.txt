@@ -152,6 +152,7 @@ C {th}; squares and parks
 R {own}
 S T535 q § bænke placeres væk fra åbne pladser i små nicher
 {C}
+L NDV - A-STIMULUS § c § uden for mange stimuli § Too many stimuli are what the calm place is to keep out § REF-01270
 E Projects for squares and parks should include the possibility of staying in calm surroundings without too many stimuli; for example, benches can be placed away from open squares in small niches.
 
 @a20 20 4.3.1
@@ -425,7 +426,9 @@ Q Håndbogen om ”Tværprofiler i byer” tillader|jf. figur 5.5.
 C {th}; walking part of a path shared with a cycle track at one level; what another handbook allows; whether it can be wider should always be considered; the strip that divides the two comes on top
 R f § ca § - § Vejregelhåndbog Tværprofiler i byer § su § nd
 S P4 n § 1.0 § m § >=
-{W}
+{V}
+{D}
+{C}
 E The handbook "Cross-sections in towns" allows a width of pedestrian areas down to 1.0 metre on divided paths. It should however always be considered whether the walking zone can be wider, cf. figure 5.5.
 
 @b25 32 5.3.6
@@ -440,9 +443,10 @@ E the boundary between the walking part and the cycling part should be at least 
 @b26 32 5.3.6
 Q Den taktile adskillelse mellem gang- og cykeldel bør ikke bruges som naturlig ledelinje|svinger ud i cyklisten.
 C {th}; divided path; a natural or special guide line in the middle or at the back of the walking part is asked for instead
-R {own}
+R {fi}
 S T217 q § bør ikke bruges som naturlig ledelinje
 {V}
+H a guide line in the middle or at the back of the walking part § med risiko for at mobility stokken svinger ud i cyklisten § unnamed § unnamed
 E The tactile separation between the walking part and the cycling part should not be used as a natural guide line, as the person with a visual impairment comes too close to the cyclists, with the risk that the mobility cane swings out into the cyclist.
 
 @b27 32 5.3.6
@@ -472,7 +476,6 @@ S T604 q § de samme byrum kan give problemer for synshandicappede, hørehæmmed
 L BLIND b210 A-NOSIGHT § n § synshandicappede
 L DEAF b230 A-NOSOUND § n § hørehæmmede
 L ID b164 A-PLAIN § n § personer med kognitiv funktionsnedsættelse
-L MOB d465 A-REACH § n § Personer med fysisk funktionsnedsættelse
 H a street where people on foot are kept apart § de samme byrum kan give problemer for synshandicappede, hørehæmmede § unnamed § unnamed
 E Persons with a physical impairment may experience improved accessibility and benefit from the continuous and level surfaces of shared-space areas, while the same areas can cause problems for people with a visual impairment, hard-of-hearing people and persons with a cognitive impairment.
 
@@ -540,16 +543,6 @@ S P11 n § 2.2 § m § >= § § over a footway; from the paving to the lower edg
 {V}
 {F}
 E If signs are placed over a footway or cycle track, or where pedestrians often move, the distance from the paving to the lower edge of the sign must be at least 2.2 m over a footway and at least 2.3 m over a cycle track.
-
-@b37 35 5.3.10
-Q Vandrender på tværs af en gangbane kan udgøre en betydelig gene|flad og afrundet som muligt.
-C {th}; channels for water across a walking zone
-R {fi}
-S T138 q § Det anbefales, at der altid etableres en rist over vandrenden
-L MOB d465 A-REACH § n § kørestols- og rollatorbrugere
-{N}
-H a grating over the channel § Vandrender på tværs af en gangbane kan udgøre en betydelig gene for kørestols- og rollatorbrugere § unnamed § unnamed
-E Water channels across a walking zone can be a considerable nuisance for wheelchair and rollator users. It is recommended always to put a grating over the channel. If this is not possible, the channel should be as flat and rounded as possible.
 
 @b38 35 5.3.10
 Q Vandrender langs gangbaner bør som udgangspunkt ikke benyttes som ledelinjer.

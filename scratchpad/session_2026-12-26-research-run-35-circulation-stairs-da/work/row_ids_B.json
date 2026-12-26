@@ -1218,226 +1218,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"c29": {
-"extraction_id": 11007,
-"ref_id": "REF-01270",
-"parameter_id": null,
-"provision_term_id": "TERM-263",
-"lens": [
-{
-"link_id": 37690,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 37691,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 37692,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "om elementerne er skridsikre, også i fugtigt vejr eller snevejr",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 1,
-"dry_run": false
-},
-"c29.MOB": {
-"link_id": 37693,
-"extraction_id": 11007,
-"lens": "identity_code",
-"code": "MOB",
-"basis": "context",
-"connection_ref_id": "REF-01270",
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND",
-"MOB"
-],
-"dry_run": false
-},
-"c29.d450": {
-"link_id": 37694,
-"extraction_id": 11007,
-"lens": "icf_code",
-"code": "d450",
-"basis": "context",
-"connection_ref_id": "REF-01270",
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND",
-"BRAIN",
-"COM",
-"MOB",
-"PAIN",
-"SCI"
-],
-"identities_written": [
-"BLIND",
-"MOB"
-],
-"dry_run": false
-},
-"c29.A-STABLE": {
-"link_id": 37695,
-"extraction_id": 11007,
-"lens": "needs_code",
-"code": "A-STABLE",
-"basis": "context",
-"connection_ref_id": "REF-01270",
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND",
-"BRAIN",
-"COM",
-"MOB",
-"PAIN",
-"SCI"
-],
-"identities_written": [
-"BLIND",
-"MOB"
-],
-"dry_run": false
-},
-"c29.en": {
-"translation_id": 6521,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"c30": {
-"extraction_id": 11008,
-"ref_id": "REF-01270",
-"parameter_id": null,
-"provision_term_id": "TERM-263",
-"lens": [
-{
-"link_id": 37696,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 37697,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 37698,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "Termoplast kan være glat især lige efter anlæg",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [
-1511
-],
-"siblings_for_this_subject": 2,
-"dry_run": false
-},
-"c30.MOB": {
-"link_id": 37699,
-"extraction_id": 11008,
-"lens": "identity_code",
-"code": "MOB",
-"basis": "context",
-"connection_ref_id": "REF-01270",
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND",
-"MOB"
-],
-"dry_run": false
-},
-"c30.d450": {
-"link_id": 37700,
-"extraction_id": 11008,
-"lens": "icf_code",
-"code": "d450",
-"basis": "context",
-"connection_ref_id": "REF-01270",
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND",
-"BRAIN",
-"COM",
-"MOB",
-"PAIN",
-"SCI"
-],
-"identities_written": [
-"BLIND",
-"MOB"
-],
-"dry_run": false
-},
-"c30.A-STABLE": {
-"link_id": 37701,
-"extraction_id": 11008,
-"lens": "needs_code",
-"code": "A-STABLE",
-"basis": "context",
-"connection_ref_id": "REF-01270",
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND",
-"BRAIN",
-"COM",
-"MOB",
-"PAIN",
-"SCI"
-],
-"identities_written": [
-"BLIND",
-"MOB"
-],
-"dry_run": false
-},
-"c30.en": {
-"translation_id": 6522,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "c31": {
 "extraction_id": 11009,
 "ref_id": "REF-01270",
@@ -1958,117 +1738,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"c38": {
-"extraction_id": 11020,
-"ref_id": "REF-01270",
-"parameter_id": null,
-"provision_term_id": "TERM-048",
-"lens": [
-{
-"link_id": 37738,
-"lens": "identity_code",
-"code": "MOB"
-},
-{
-"link_id": 37739,
-"lens": "icf_code",
-"code": "d465"
-},
-{
-"link_id": 37740,
-"lens": "needs_code",
-"code": "A-REACH"
-}
-],
-"identities_proposed": [
-"MOB",
-"SCI"
-],
-"identities_written": [
-"MOB"
-],
-"claim_type": "qualitative",
-"claimed_value": "Krydsningsmuligheder etableres med passende mellemrum",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 2,
-"dry_run": false
-},
-"c38.d450": {
-"link_id": 37741,
-"extraction_id": 11020,
-"lens": "icf_code",
-"code": "d450",
-"basis": "context",
-"connection_ref_id": "REF-01270",
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BRAIN",
-"COM",
-"MOB",
-"PAIN",
-"SCI"
-],
-"identities_written": [
-"MOB"
-],
-"dry_run": false
-},
-"c38.A-EFFORT": {
-"link_id": 37742,
-"extraction_id": 11020,
-"lens": "needs_code",
-"code": "A-EFFORT",
-"basis": "context",
-"connection_ref_id": "REF-01270",
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BRAIN",
-"COM",
-"MOB",
-"MS",
-"PAIN",
-"SCI"
-],
-"identities_written": [
-"MOB"
-],
-"dry_run": false
-},
-"c38.A-STABLE": {
-"link_id": 37743,
-"extraction_id": 11020,
-"lens": "needs_code",
-"code": "A-STABLE",
-"basis": "context",
-"connection_ref_id": "REF-01270",
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BRAIN",
-"COM",
-"MOB",
-"MS",
-"PAIN",
-"SCI"
-],
-"identities_written": [
-"MOB"
-],
-"dry_run": false
-},
-"c38.en": {
-"translation_id": 6534,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "c39": {
 "extraction_id": 11021,
 "ref_id": "REF-01270",
@@ -2554,206 +2223,6 @@
 },
 "d2.en": {
 "translation_id": 6539,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"d3.1": {
-"extraction_id": 11026,
-"ref_id": "REF-01270",
-"parameter_id": null,
-"provision_term_id": "TERM-576",
-"lens": [
-{
-"link_id": 37771,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 37772,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 37773,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "Tryk for blinde og taktilt signal med pilottone",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"d3.1.DEAFBLIND": {
-"link_id": 37774,
-"extraction_id": 11026,
-"lens": "identity_code",
-"code": "DEAFBLIND",
-"basis": "named_in_text",
-"connection_ref_id": null,
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND",
-"DEAFBLIND"
-],
-"dry_run": false
-},
-"d3.1.b230": {
-"link_id": 37775,
-"extraction_id": 11026,
-"lens": "icf_code",
-"code": "b230",
-"basis": "named_in_text",
-"connection_ref_id": null,
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND",
-"DEAFBLIND"
-],
-"dry_run": false
-},
-"d3.1.A-TACTILE": {
-"link_id": 37776,
-"extraction_id": 11026,
-"lens": "needs_code",
-"code": "A-TACTILE",
-"basis": "named_in_text",
-"connection_ref_id": null,
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND",
-"DEAFBLIND"
-],
-"identities_written": [
-"BLIND",
-"DEAFBLIND"
-],
-"dry_run": false
-},
-"d3.1.en": {
-"translation_id": 6540,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"d3.2": {
-"extraction_id": 11027,
-"ref_id": "REF-01270",
-"parameter_id": null,
-"provision_term_id": "TERM-026",
-"lens": [
-{
-"link_id": 37777,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 37778,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 37779,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "Vibration for døvblinde ved signal for grønt",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"d3.2.DEAFBLIND": {
-"link_id": 37780,
-"extraction_id": 11027,
-"lens": "identity_code",
-"code": "DEAFBLIND",
-"basis": "named_in_text",
-"connection_ref_id": null,
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND",
-"DEAFBLIND"
-],
-"dry_run": false
-},
-"d3.2.b230": {
-"link_id": 37781,
-"extraction_id": 11027,
-"lens": "icf_code",
-"code": "b230",
-"basis": "named_in_text",
-"connection_ref_id": null,
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND",
-"DEAFBLIND"
-],
-"dry_run": false
-},
-"d3.2.A-TACTILE": {
-"link_id": 37782,
-"extraction_id": 11027,
-"lens": "needs_code",
-"code": "A-TACTILE",
-"basis": "named_in_text",
-"connection_ref_id": null,
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND",
-"DEAFBLIND"
-],
-"identities_written": [
-"BLIND",
-"DEAFBLIND"
-],
-"dry_run": false
-},
-"d3.2.en": {
-"translation_id": 6541,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
@@ -3682,48 +3151,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"d15": {
-"extraction_id": 11044,
-"ref_id": "REF-01270",
-"parameter_id": null,
-"provision_term_id": "TERM-336",
-"lens": [
-{
-"link_id": 37842,
-"lens": "identity_code",
-"code": "DEAF"
-},
-{
-"link_id": 37843,
-"lens": "icf_code",
-"code": "b230"
-},
-{
-"link_id": 37844,
-"lens": "needs_code",
-"code": "A-NOSOUND"
-}
-],
-"identities_proposed": [
-"DEAF"
-],
-"identities_written": [
-"DEAF"
-],
-"claim_type": "qualitative",
-"claimed_value": "Kvitteringslys, der angiver, at anmeldelsen er detekteret",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 2,
-"dry_run": false
-},
-"d15.en": {
-"translation_id": 6558,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "d16": {
 "extraction_id": 11045,
 "ref_id": "REF-01270",
@@ -3971,111 +3398,6 @@
 },
 "d18.en": {
 "translation_id": 6561,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"d19": {
-"extraction_id": 11048,
-"ref_id": "REF-01270",
-"parameter_id": null,
-"provision_term_id": "TERM-196",
-"lens": [
-{
-"link_id": 37859,
-"lens": "identity_code",
-"code": "MOB"
-},
-{
-"link_id": 37860,
-"lens": "icf_code",
-"code": "d465"
-},
-{
-"link_id": 37861,
-"lens": "needs_code",
-"code": "A-REACH"
-}
-],
-"identities_proposed": [
-"MOB",
-"SCI"
-],
-"identities_written": [
-"MOB"
-],
-"claim_type": "qualitative",
-"claimed_value": "Fodgængerfelt i kryds skal være mindst 2,5 m bredt",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 1,
-"dry_run": false
-},
-"d19.BLIND": {
-"link_id": 37862,
-"extraction_id": 11048,
-"lens": "identity_code",
-"code": "BLIND",
-"basis": "context",
-"connection_ref_id": "REF-01270",
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"MOB",
-"SCI"
-],
-"identities_written": [
-"MOB",
-"BLIND"
-],
-"dry_run": false
-},
-"d19.b210": {
-"link_id": 37863,
-"extraction_id": 11048,
-"lens": "icf_code",
-"code": "b210",
-"basis": "context",
-"connection_ref_id": "REF-01270",
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND",
-"MOB",
-"SCI"
-],
-"identities_written": [
-"MOB",
-"BLIND"
-],
-"dry_run": false
-},
-"d19.A-NOSIGHT": {
-"link_id": 37864,
-"extraction_id": 11048,
-"lens": "needs_code",
-"code": "A-NOSIGHT",
-"basis": "context",
-"connection_ref_id": "REF-01270",
-"thin": false,
-"retired_carried_link_id": null,
-"retired_context_link_id": null,
-"identities_proposed": [
-"BLIND",
-"MOB",
-"SCI"
-],
-"identities_written": [
-"MOB",
-"BLIND"
-],
-"dry_run": false
-},
-"d19.en": {
-"translation_id": 6562,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
@@ -5659,48 +4981,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"d41": {
-"extraction_id": 11072,
-"ref_id": "REF-01270",
-"parameter_id": null,
-"provision_term_id": "TERM-533",
-"lens": [
-{
-"link_id": 37962,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 37963,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 37964,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "anbefales ikke til personer, der er blinde eller stærkt svagsynede",
-"figure_role": "claim",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 2,
-"dry_run": false
-},
-"d41.en": {
-"translation_id": 6584,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "d42": {
 "extraction_id": 11073,
 "ref_id": "REF-01270",
@@ -6255,6 +5535,1131 @@
 },
 "d40.en": {
 "translation_id": 6593,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn c29": {
+"extraction_id": 11007,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 37690,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37691,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37692,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "om elementerne er skridsikre, også i fugtigt vejr eller snevejr",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"withdrawn c29.MOB": {
+"link_id": 37693,
+"extraction_id": 11007,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"withdrawn c29.d450": {
+"link_id": 37694,
+"extraction_id": 11007,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"withdrawn c29.A-STABLE": {
+"link_id": 37695,
+"extraction_id": 11007,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"withdrawn c29.en": {
+"translation_id": 6521,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn c30": {
+"extraction_id": 11008,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 37696,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37697,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37698,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Termoplast kan være glat især lige efter anlæg",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1511
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"withdrawn c30.MOB": {
+"link_id": 37699,
+"extraction_id": 11008,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"withdrawn c30.d450": {
+"link_id": 37700,
+"extraction_id": 11008,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"withdrawn c30.A-STABLE": {
+"link_id": 37701,
+"extraction_id": 11008,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"withdrawn c30.en": {
+"translation_id": 6522,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn c38": {
+"extraction_id": 11020,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 37738,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37739,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37740,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Krydsningsmuligheder etableres med passende mellemrum",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"withdrawn c38.d450": {
+"link_id": 37741,
+"extraction_id": 11020,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"withdrawn c38.A-EFFORT": {
+"link_id": 37742,
+"extraction_id": 11020,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"withdrawn c38.A-STABLE": {
+"link_id": 37743,
+"extraction_id": 11020,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"withdrawn c38.en": {
+"translation_id": 6534,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn d3.1": {
+"extraction_id": 11026,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-576",
+"lens": [
+{
+"link_id": 37771,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37772,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37773,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Tryk for blinde og taktilt signal med pilottone",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn d3.1.DEAFBLIND": {
+"link_id": 37774,
+"extraction_id": 11026,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"withdrawn d3.1.b230": {
+"link_id": 37775,
+"extraction_id": 11026,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"withdrawn d3.1.A-TACTILE": {
+"link_id": 37776,
+"extraction_id": 11026,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"withdrawn d3.1.en": {
+"translation_id": 6540,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn d3.2": {
+"extraction_id": 11027,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-026",
+"lens": [
+{
+"link_id": 37777,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37778,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37779,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Vibration for døvblinde ved signal for grønt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn d3.2.DEAFBLIND": {
+"link_id": 37780,
+"extraction_id": 11027,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"withdrawn d3.2.b230": {
+"link_id": 37781,
+"extraction_id": 11027,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"withdrawn d3.2.A-TACTILE": {
+"link_id": 37782,
+"extraction_id": 11027,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"withdrawn d3.2.en": {
+"translation_id": 6541,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn d15": {
+"extraction_id": 11044,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 37842,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 37843,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 37844,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Kvitteringslys, der angiver, at anmeldelsen er detekteret",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"withdrawn d15.en": {
+"translation_id": 6558,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn d19": {
+"extraction_id": 11048,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-196",
+"lens": [
+{
+"link_id": 37859,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37860,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37861,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Fodgængerfelt i kryds skal være mindst 2,5 m bredt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"withdrawn d19.BLIND": {
+"link_id": 37862,
+"extraction_id": 11048,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"withdrawn d19.b210": {
+"link_id": 37863,
+"extraction_id": 11048,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"withdrawn d19.A-NOSIGHT": {
+"link_id": 37864,
+"extraction_id": 11048,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"withdrawn d19.en": {
+"translation_id": 6562,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn d41": {
+"extraction_id": 11072,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-533",
+"lens": [
+{
+"link_id": 37962,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37963,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37964,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "anbefales ikke til personer, der er blinde eller stærkt svagsynede",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"withdrawn d41.en": {
+"translation_id": 6584,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c29": {
+"extraction_id": 11289,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 38802,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38803,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38804,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "om elementerne er skridsikre, også i fugtigt vejr eller snevejr",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c29.A-STABLE": {
+"link_id": 38805,
+"extraction_id": 11289,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"c29.en": {
+"translation_id": 6803,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c30": {
+"extraction_id": 11290,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 38806,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38807,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38808,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Termoplast kan være glat især lige efter anlæg",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1547
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c30.A-STABLE": {
+"link_id": 38809,
+"extraction_id": 11290,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"c30.en": {
+"translation_id": 6804,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c38": {
+"extraction_id": 11291,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-617",
+"lens": [
+{
+"link_id": 38810,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 38811,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 38812,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Krydsningsmuligheder etableres med passende mellemrum",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c38.d450": {
+"link_id": 38813,
+"extraction_id": 11291,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c38.A-EFFORT": {
+"link_id": 38814,
+"extraction_id": 11291,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c38.A-STABLE": {
+"link_id": 38815,
+"extraction_id": 11291,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": "REF-01270",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c38.en": {
+"translation_id": 6805,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d3a": {
+"extraction_id": 11292,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-576",
+"lens": [
+{
+"link_id": 38816,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38817,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38818,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Tryk for blinde og taktilt signal med pilottone",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d3a.en": {
+"translation_id": 6806,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d15": {
+"extraction_id": 11293,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 38819,
+"lens": "identity_code",
+"code": "DEAFBLIND"
+},
+{
+"link_id": 38820,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 38821,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAFBLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Kvitteringslys, der angiver, at anmeldelsen er detekteret",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"d15.en": {
+"translation_id": 6807,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d41": {
+"extraction_id": 11294,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-533",
+"lens": [
+{
+"link_id": 38822,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38823,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38824,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "anbefales ikke til personer, der er blinde eller stærkt svagsynede",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1548
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"d41.en": {
+"translation_id": 6808,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d3b": {
+"extraction_id": 11295,
+"ref_id": "REF-01270",
+"parameter_id": null,
+"provision_term_id": "TERM-026",
+"lens": [
+{
+"link_id": 38825,
+"lens": "identity_code",
+"code": "DEAFBLIND"
+},
+{
+"link_id": 38826,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 38827,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAFBLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Vibration for døvblinde ved signal for grønt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d3b.en": {
+"translation_id": 6809,
 "status": "translated",
 "supersedes": null,
 "dry_run": false

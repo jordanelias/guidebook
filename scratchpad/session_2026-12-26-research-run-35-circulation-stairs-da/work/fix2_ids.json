@@ -1,0 +1,70 @@
+{
+"xCh36": {
+"extraction_id": 11302,
+"retired": true,
+"retired_at": "2026-12-26 23:32",
+"dry_run": false
+},
+"xXx3": {
+"extraction_id": 11306,
+"retired": true,
+"retired_at": "2026-12-26 23:32",
+"dry_run": false
+},
+"xXx4": {
+"extraction_id": 11307,
+"retired": true,
+"retired_at": "2026-12-26 23:32",
+"dry_run": false
+},
+"xYy2": {
+"extraction_id": 11364,
+"retired": true,
+"retired_at": "2026-12-26 23:32",
+"dry_run": false
+},
+"sx5": {
+"table": "source_value_extractions",
+"extraction_id": 11308,
+"was": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; open channels for water across a walking zone"
+},
+"now": {
+"setting": "streets, squares and paths outdoors; advice, not a rule; open channels for water across a walking zone; where a grating is not possible, the channel as flat and rounded as possible"
+},
+"dry_run": false
+},
+"sw4": {
+"table": "source_value_extractions",
+"extraction_id": 11359,
+"was": {
+"setting": "streets in Denmark; what the authors of a survey recommend (2020)"
+},
+"now": {
+"setting": "streets in Denmark; what the authors of a survey recommend (2020); only if shared space is chosen, after careful thought whether it is the best solution"
+},
+"dry_run": false
+},
+"sw11": {
+"table": "source_value_extractions",
+"extraction_id": 11361,
+"was": {
+"setting": "traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); five elements follow: the edge of shared space (reduced hearing; teaching in a village), the edge of a walking zone, guide lines and warning fields, and the direction field at roundabouts (cognitive impairments)"
+},
+"now": {
+"setting": "traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); five elements follow: the edge of shared space (reduced hearing; teaching in a village), the edge of a walking zone, guide lines and warning fields, and the direction field at roundabouts (cognitive impairments); the marks are means for all the people these teachers had taught, with and without a further impairment"
+},
+"dry_run": false
+},
+"sy10": {
+"table": "source_value_extractions",
+"extraction_id": 11372,
+"was": {
+"setting": "traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); mean marks for blind people, 5 is very important; 24 teachers whose clients had no physical impairment and 34 with clients who had one too"
+},
+"now": {
+"setting": "traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); mean marks for blind people, 5 is very important; 24 teachers whose clients had no physical impairment and 34 with clients who had one too; the marks are means for all the people these teachers had taught, with and without a further impairment; blind means completely and practically blind together"
+},
+"dry_run": false
+}
+}

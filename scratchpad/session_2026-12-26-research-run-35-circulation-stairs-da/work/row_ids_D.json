@@ -1,88 +1,4 @@
 {
-"s1": {
-"extraction_id": 11199,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-217",
-"lens": [
-{
-"link_id": 38496,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38497,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38498,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "grænset gangbane",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"s1.en": {
-"translation_id": 6711,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"s2": {
-"extraction_id": 11200,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-450",
-"lens": [
-{
-"link_id": 38499,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38500,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38501,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "grænset gangbane",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"s2.en": {
-"translation_id": 6712,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "s3": {
 "extraction_id": 11201,
 "ref_id": "REF-01271",
@@ -205,174 +121,6 @@
 },
 "s5.en": {
 "translation_id": 6715,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"s6": {
-"extraction_id": 11204,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-332",
-"lens": [
-{
-"link_id": 38511,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38512,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38513,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "grænset gangareal mod cykelsti på delte stier",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"s6.en": {
-"translation_id": 6716,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"s7": {
-"extraction_id": 11205,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-332",
-"lens": [
-{
-"link_id": 38514,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38515,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38516,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "grænset gangareal mod cykelsti på delte stier",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 1,
-"dry_run": false
-},
-"s7.en": {
-"translation_id": 6717,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"s8": {
-"extraction_id": 11206,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-604",
-"lens": [
-{
-"link_id": 38517,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38518,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38519,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "grænset ’safe space’ mod ’shared space’",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"s8.en": {
-"translation_id": 6718,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"s9": {
-"extraction_id": 11207,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-604",
-"lens": [
-{
-"link_id": 38520,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38521,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38522,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "grænset ’safe space’ mod ’shared space’",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 1,
-"dry_run": false
-},
-"s9.en": {
-"translation_id": 6719,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
@@ -503,48 +251,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"s13": {
-"extraction_id": 11211,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-010",
-"lens": [
-{
-"link_id": 38532,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38533,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38534,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "hedsfelt ud for busstoppesteder",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 2,
-"dry_run": false
-},
-"s13.en": {
-"translation_id": 6723,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "s14": {
 "extraction_id": 11212,
 "ref_id": "REF-01271",
@@ -583,48 +289,6 @@
 },
 "s14.en": {
 "translation_id": 6724,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"s15": {
-"extraction_id": 11213,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-010",
-"lens": [
-{
-"link_id": 38538,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38539,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38540,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "hedsfelt ved nedsænket kantsten",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 4,
-"dry_run": false
-},
-"s15.en": {
-"translation_id": 6725,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
@@ -713,48 +377,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"s18": {
-"extraction_id": 11216,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-010",
-"lens": [
-{
-"link_id": 38547,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38548,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38549,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "hedsfelt på midterheller",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 6,
-"dry_run": false
-},
-"s18.en": {
-"translation_id": 6728,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "s19": {
 "extraction_id": 11217,
 "ref_id": "REF-01271",
@@ -835,90 +457,6 @@
 },
 "s20.en": {
 "translation_id": 6730,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"s21": {
-"extraction_id": 11219,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-010",
-"lens": [
-{
-"link_id": 38556,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38557,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38558,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "ring før sideveje med svag hældning til nedsænket kantsten",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 8,
-"dry_run": false
-},
-"s21.en": {
-"translation_id": 6731,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"s22": {
-"extraction_id": 11220,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-602",
-"lens": [
-{
-"link_id": 38559,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38560,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38561,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "hedsfelt ved nedsænket kantsten i rundkørsler",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"s22.en": {
-"translation_id": 6732,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
@@ -1007,48 +545,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"s25": {
-"extraction_id": 11223,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-602",
-"lens": [
-{
-"link_id": 38568,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38569,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38570,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "hedsfelt på midterhelle i rundkørsler",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 3,
-"dry_run": false
-},
-"s25.en": {
-"translation_id": 6735,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "s26": {
 "extraction_id": 11224,
 "ref_id": "REF-01271",
@@ -1087,48 +583,6 @@
 },
 "s26.en": {
 "translation_id": 6736,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"s27": {
-"extraction_id": 11225,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-010",
-"lens": [
-{
-"link_id": 38574,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38575,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38576,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "hedsfelt ovenfor trapper",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 9,
-"dry_run": false
-},
-"s27.en": {
-"translation_id": 6737,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
@@ -1213,48 +667,6 @@
 },
 "s29.en": {
 "translation_id": 6739,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"s30": {
-"extraction_id": 11228,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-214",
-"lens": [
-{
-"link_id": 38583,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38584,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38585,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "vende lys på gangarealer",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"s30.en": {
-"translation_id": 6740,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
@@ -1385,180 +797,6 @@
 "supersedes": null,
 "dry_run": false
 },
-"s34": {
-"extraction_id": 11232,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-420",
-"lens": [
-{
-"link_id": 38595,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38596,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38597,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "keret med kontrastfarve",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [],
-"siblings_for_this_subject": 1,
-"dry_run": false
-},
-"s34.en": {
-"translation_id": 6744,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"t1": {
-"extraction_id": 11233,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-615",
-"lens": [
-{
-"link_id": 38598,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38599,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38600,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "kelsti ved busstoppested UDEN bushelle",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [
-1521
-],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"t1.en": {
-"translation_id": 6745,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"t2": {
-"extraction_id": 11234,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-615",
-"lens": [
-{
-"link_id": 38601,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38602,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38603,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "kelsti ved busstoppested MED bushelle",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [
-1522
-],
-"siblings_for_this_subject": 1,
-"dry_run": false
-},
-"t2.en": {
-"translation_id": 6746,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
-"t3": {
-"extraction_id": 11235,
-"ref_id": "REF-01271",
-"parameter_id": null,
-"provision_term_id": "TERM-614",
-"lens": [
-{
-"link_id": 38604,
-"lens": "identity_code",
-"code": "BLIND"
-},
-{
-"link_id": 38605,
-"lens": "icf_code",
-"code": "b210"
-},
-{
-"link_id": 38606,
-"lens": "needs_code",
-"code": "A-NOSIGHT"
-}
-],
-"identities_proposed": [
-"BLIND"
-],
-"identities_written": [
-"BLIND"
-],
-"claim_type": "qualitative",
-"claimed_value": "kelshunt",
-"figure_role": "finding",
-"comparator": null,
-"relation_ids": [
-1523
-],
-"siblings_for_this_subject": 0,
-"dry_run": false
-},
-"t3.en": {
-"translation_id": 6747,
-"status": "translated",
-"supersedes": null,
-"dry_run": false
-},
 "t4": {
 "extraction_id": 11236,
 "ref_id": "REF-01271",
@@ -1641,6 +879,1530 @@
 },
 "t5.en": {
 "translation_id": 6749,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s1": {
+"extraction_id": 11199,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 38496,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38497,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38498,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "grænset gangbane",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn s1.en": {
+"translation_id": 6711,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s2": {
+"extraction_id": 11200,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 38499,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38500,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38501,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "grænset gangbane",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn s2.en": {
+"translation_id": 6712,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s6": {
+"extraction_id": 11204,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 38511,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38512,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38513,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "grænset gangareal mod cykelsti på delte stier",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn s6.en": {
+"translation_id": 6716,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s7": {
+"extraction_id": 11205,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 38514,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38515,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38516,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "grænset gangareal mod cykelsti på delte stier",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"withdrawn s7.en": {
+"translation_id": 6717,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s8": {
+"extraction_id": 11206,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-604",
+"lens": [
+{
+"link_id": 38517,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38518,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38519,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "grænset ’safe space’ mod ’shared space’",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn s8.en": {
+"translation_id": 6718,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s9": {
+"extraction_id": 11207,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-604",
+"lens": [
+{
+"link_id": 38520,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38521,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38522,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "grænset ’safe space’ mod ’shared space’",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"withdrawn s9.en": {
+"translation_id": 6719,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s13": {
+"extraction_id": 11211,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 38532,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38533,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38534,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "hedsfelt ud for busstoppesteder",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"withdrawn s13.en": {
+"translation_id": 6723,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s15": {
+"extraction_id": 11213,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 38538,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38539,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38540,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "hedsfelt ved nedsænket kantsten",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"withdrawn s15.en": {
+"translation_id": 6725,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s18": {
+"extraction_id": 11216,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 38547,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38548,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38549,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "hedsfelt på midterheller",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"withdrawn s18.en": {
+"translation_id": 6728,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s21": {
+"extraction_id": 11219,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 38556,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38557,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38558,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "ring før sideveje med svag hældning til nedsænket kantsten",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"withdrawn s21.en": {
+"translation_id": 6731,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s22": {
+"extraction_id": 11220,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-602",
+"lens": [
+{
+"link_id": 38559,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38560,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38561,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "hedsfelt ved nedsænket kantsten i rundkørsler",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn s22.en": {
+"translation_id": 6732,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s25": {
+"extraction_id": 11223,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-602",
+"lens": [
+{
+"link_id": 38568,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38569,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38570,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "hedsfelt på midterhelle i rundkørsler",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"withdrawn s25.en": {
+"translation_id": 6735,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s27": {
+"extraction_id": 11225,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 38574,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38575,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38576,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "hedsfelt ovenfor trapper",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"withdrawn s27.en": {
+"translation_id": 6737,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s30": {
+"extraction_id": 11228,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-214",
+"lens": [
+{
+"link_id": 38583,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38584,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38585,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "vende lys på gangarealer",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn s30.en": {
+"translation_id": 6740,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn s34": {
+"extraction_id": 11232,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-420",
+"lens": [
+{
+"link_id": 38595,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38596,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38597,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "keret med kontrastfarve",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"withdrawn s34.en": {
+"translation_id": 6744,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn t1": {
+"extraction_id": 11233,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-615",
+"lens": [
+{
+"link_id": 38598,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38599,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38600,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kelsti ved busstoppested UDEN bushelle",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1521
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn t1.en": {
+"translation_id": 6745,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn t2": {
+"extraction_id": 11234,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-615",
+"lens": [
+{
+"link_id": 38601,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38602,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38603,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kelsti ved busstoppested MED bushelle",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1522
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"withdrawn t2.en": {
+"translation_id": 6746,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"withdrawn t3": {
+"extraction_id": 11235,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-614",
+"lens": [
+{
+"link_id": 38604,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38605,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38606,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kelshunt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1523
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"withdrawn t3.en": {
+"translation_id": 6747,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s1": {
+"extraction_id": 11338,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 38990,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38991,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38992,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "følbart af- grænset gangbane",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s1.en": {
+"translation_id": 6852,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s2": {
+"extraction_id": 11339,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 38993,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38994,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38995,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "synligt af- grænset gangbane",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"s2.en": {
+"translation_id": 6853,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s6": {
+"extraction_id": 11340,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 38996,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 38997,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 38998,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "følbart af- grænset gangareal mod cykelsti på delte stier",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"s6.en": {
+"translation_id": 6854,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s7": {
+"extraction_id": 11341,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 38999,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39000,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39001,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "synligt af- grænset gangareal mod cykelsti på delte stier",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"s7.en": {
+"translation_id": 6855,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s8": {
+"extraction_id": 11342,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-604",
+"lens": [
+{
+"link_id": 39002,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39003,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39004,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "følbart af- grænset ’safe space’ mod ’shared space’",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"s8.en": {
+"translation_id": 6856,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s9": {
+"extraction_id": 11343,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-604",
+"lens": [
+{
+"link_id": 39005,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39006,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39007,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "synligt af- grænset ’safe space’ mod ’shared space’",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"s9.en": {
+"translation_id": 6857,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s13": {
+"extraction_id": 11344,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 39008,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39009,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39010,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "opmærksom- hedsfelt ud for busstoppesteder",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"s13.en": {
+"translation_id": 6858,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s15": {
+"extraction_id": 11345,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 39011,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39012,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39013,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "opmærksom- hedsfelt ved nedsænket kantsten",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 13,
+"dry_run": false
+},
+"s15.en": {
+"translation_id": 6859,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s18": {
+"extraction_id": 11346,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 39014,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39015,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39016,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "opmærksom- hedsfelt på midterheller",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 14,
+"dry_run": false
+},
+"s18.en": {
+"translation_id": 6860,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s21": {
+"extraction_id": 11347,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 39017,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39018,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39019,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "følbar marke- ring før sideveje med svag hældning til nedsænket kantsten",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 15,
+"dry_run": false
+},
+"s21.en": {
+"translation_id": 6861,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s22": {
+"extraction_id": 11348,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-602",
+"lens": [
+{
+"link_id": 39020,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39021,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39022,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "opmærksom- hedsfelt ved nedsænket kantsten i rundkørsler",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"s22.en": {
+"translation_id": 6862,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s25": {
+"extraction_id": 11349,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-602",
+"lens": [
+{
+"link_id": 39023,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39024,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39025,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "opmærksom- hedsfelt på midterhelle i rundkørsler",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"s25.en": {
+"translation_id": 6863,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s27": {
+"extraction_id": 11350,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 39026,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39027,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39028,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "opmærksom- hedsfelt ovenfor trapper",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 16,
+"dry_run": false
+},
+"s27.en": {
+"translation_id": 6864,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s30": {
+"extraction_id": 11351,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-214",
+"lens": [
+{
+"link_id": 39029,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39030,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39031,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "retningsgi- vende lys på gangarealer",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s30.en": {
+"translation_id": 6865,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s34": {
+"extraction_id": 11352,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-420",
+"lens": [
+{
+"link_id": 39032,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39033,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39034,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "stillads mar- keret med kontrastfarve",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"s34.en": {
+"translation_id": 6866,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t1": {
+"extraction_id": 11353,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-615",
+"lens": [
+{
+"link_id": 39035,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39036,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39037,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "krydsning af cy- kelsti ved busstoppested UDEN bushelle",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1560
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"t1.en": {
+"translation_id": 6867,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t2": {
+"extraction_id": 11354,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-615",
+"lens": [
+{
+"link_id": 39038,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39039,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39040,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "krydsning af cy- kelsti ved busstoppested MED bushelle",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1561
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"t2.en": {
+"translation_id": 6868,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t3": {
+"extraction_id": 11355,
+"ref_id": "REF-01271",
+"parameter_id": null,
+"provision_term_id": "TERM-614",
+"lens": [
+{
+"link_id": 39041,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 39042,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 39043,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "krydsning af cy- kelshunt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1562
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"t3.en": {
+"translation_id": 6869,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
