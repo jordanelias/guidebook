@@ -1,0 +1,258 @@
+{
+"s11": {
+"table": "source_value_extractions",
+"extraction_id": 11,
+"was": {
+"setting": null
+},
+"now": {
+"setting": "treadmill; 17 people with spinal cord injury pushing their own manual wheelchairs; slopes of 0, 2.7, 3.6 and 4.8 degrees; the slopes that were tried, not slopes that are asked for"
+},
+"dry_run": false
+},
+"s15": {
+"table": "source_value_extractions",
+"extraction_id": 15,
+"was": {
+"setting": null
+},
+"now": {
+"setting": "treadmill; 17 people with spinal cord injury pushing their own manual wheelchairs; slopes of 0, 2.7, 3.6 and 4.8 degrees; an index of the load on shoulder, elbow and wrist, which rose from level ground to a slope; between the three slopes the authors found little further rise"
+},
+"dry_run": false
+},
+"s391": {
+"table": "source_value_extractions",
+"extraction_id": 391,
+"was": {
+"setting": "Simulated door frames, door handles, light switches and stair nosings rated for visibility on an iPad by participants with and without vision impairment; the abstract names no population for this sentence. The quantity is luminance contrast, whose metric the abstract gives only for the 30% sentence (Michelson); it is not stated in light reflectance value points, so it is not the unit of the code rows on this parameter. The abstract itself says applicability to real life remains to be demonstrated."
+},
+"now": {
+"setting": "Drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet by 13 people with vision impairment and 15 sighted people; the conclusion of the article says it of all small area building elements and of anyone with a vision impairment, and calls it perhaps over ambitious. The scale of the 65 percent is not named; it is not points of light reflectance. That the result holds in real places remains to be shown, the authors say."
+},
+"dry_run": false
+},
+"w1.1>w1.4": {
+"relation_id": 1028,
+"from_extraction_id": 7699,
+"relation": "condition_on",
+"dry_run": false
+},
+"w1.2>w1.5": {
+"relation_id": 1029,
+"from_extraction_id": 7700,
+"relation": "condition_on",
+"dry_run": false
+},
+"w1.3>w1.6": {
+"relation_id": 1030,
+"from_extraction_id": 7701,
+"relation": "condition_on",
+"dry_run": false
+},
+"c1": {
+"candidate_id": "886",
+"dry_run": false
+},
+"c2": {
+"candidate_id": "887",
+"dry_run": false
+},
+"c3": {
+"candidate_id": "888",
+"dry_run": false
+},
+"c4": {
+"candidate_id": "889",
+"dry_run": false
+},
+"c5": {
+"candidate_id": "890",
+"dry_run": false
+},
+"c6": {
+"candidate_id": "891",
+"dry_run": false
+},
+"c7": {
+"candidate_id": "892",
+"dry_run": false
+},
+"c8": {
+"candidate_id": "893",
+"dry_run": false
+},
+"c9": {
+"candidate_id": "894",
+"dry_run": false
+},
+"c10": {
+"candidate_id": "895",
+"dry_run": false
+},
+"c11": {
+"candidate_id": "896",
+"dry_run": false
+},
+"c12": {
+"candidate_id": "897",
+"dry_run": false
+},
+"c13": {
+"candidate_id": "898",
+"dry_run": false
+},
+"c14": {
+"candidate_id": "899",
+"dry_run": false
+},
+"c15": {
+"candidate_id": "900",
+"dry_run": false
+},
+"ls deaf-acoustic-built-environment": {
+"ref_id": "REF-01247",
+"slug": "deaf-acoustic-built-environment",
+"local_ref_id": "US-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Quiet rooms, little echo and no fields that disturb hearing aids, asked for by deaf and hard of hearing people.",
+"dry_run": false
+},
+"ls visual-alerting-and-wayfinding-light": {
+"ref_id": "REF-01247",
+"slug": "visual-alerting-and-wayfinding-light",
+"local_ref_id": "US-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Lights and shaking devices that alert deaf people, and light on faces and hands.",
+"dry_run": false
+},
+"bG": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"fG": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"bA": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"fAm": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1182",
+"dry_run": false
+},
+"a418": {
+"gap_id": "GAP-418",
+"appended": true,
+"status": "OPEN",
+"chars": 9012
+},
+"x1": {
+"conflict_id": "CONF-0011",
+"dry_run": false
+},
+"fA": {
+"exec_id": 662,
+"slug": null,
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"m2": {
+"candidate_id": "901",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1183",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1184",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-1185",
+"dry_run": false
+},
+"la10BLIND": {
+"link_id": 26565,
+"extraction_id": 7694,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"la10b210": {
+"link_id": 26566,
+"extraction_id": 7694,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"la11BLIND": {
+"link_id": 26567,
+"extraction_id": 7695,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"la11b210": {
+"link_id": 26568,
+"extraction_id": 7695,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+}
+}

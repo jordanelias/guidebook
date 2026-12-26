@@ -1,0 +1,170 @@
+{
+"G": {
+"ref_id": "REF-01247",
+"linked_slug": "deaf-spatial-design",
+"local_ref_id": "US-301",
+"dry_run": false
+},
+"contrib": {
+"ref_id": "REF-01247",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Malzkuhn, Matthew Louis"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Pazeky, Halimeh Michelle"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Budzinski, Brooke Kay"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Klein, Bridget Ann"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Commerson, Ryan K"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Arnold JR, Robert Webb"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Allen, Scottie Bree"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Zernovoj, Alexander"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Duncan, Aaron Wesley"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Morrison, Brian James"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Arellano, Gabriel"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Ring, Casey C"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Sirvage, Robert Thomas"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Perez, Nieves Maria"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Doane, Keith Samuel"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Wiesblatt, David S"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Golden, Julia Terra"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Frank, Jessica Heather"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Johannsdottir, Sigridur Vala"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Crider, Summer Laraine"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Nystroem, Angelina Sofia"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Winiarczyk, Nina Maria"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Matovich, Megan Leigh"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Bahan, Ben"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Bauman, H. Dirksen"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Mitnick, Hope"
+}
+],
+"dry_run": false
+},
+"cand": {
+"candidate_id": "885",
+"dry_run": false
+},
+"res": {
+"candidate_id": 885,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01247",
+"suggested_slug": "deaf-spatial-design",
+"edge_owed": "db.py link-admission --exec-id 655 --ref-id REF-01247 --reason ... --session ..."
+},
+"link": {
+"exec_id": 655,
+"ref_id": "REF-01247",
+"changed": true,
+"edge_added": true,
+"candidates": [
+885
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+}
+}

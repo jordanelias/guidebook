@@ -1,0 +1,469 @@
+@g1 60 3.1.1
+Q Primary corridors should be a minimum|6 feet wide.
+S P4 n § 8 § ft § >= § 8 feet § main corridor
+S P4 n § 6 § ft § >= § 6 feet § secondary corridor
+C {camp}; places to stop and talk are to lie outside this width
+R own
+L DEAF d350 A-NOSOUND § c § accommodate movement while signing § The width is asked for so that people can sign to each other while they walk
+
+@g2 62 3.1.7
+Q Sidewalks and paths should be a minimum|easily.
+S P4 n § 10 § ft § >= § ten feet § pavement or path outdoors
+C {camp}; so that several groups of people who sign can pass each other
+R own
+L DEAF d350 A-NOSOUND § n § signers
+
+@g3 60 3.1
+Q Deaf individuals require wider sidewalks|two people.
+S P4 q § Deaf individuals require wider sidewalks and pathways to accommodate movement while signing, particularly when gathered in groups of more than two people
+C {camp}; ways outdoors; the introduction (p. 62) says the same of corridors
+R own
+L DEAF d350 A-NOSOUND § n § Deaf individuals
+
+@g4 58 3
+Q Signers holding conversation while walking|drifting into traffic.
+S T237 q § run into risk of tripping, colliding with others, colliding with physical obstructions, or drifting into traffic
+C {camp}; ways that leave too little clear room
+R f § pf § self § - § su § nd
+H Signers holding conversation while walking § Signers holding conversation while walking run into risk of tripping § unnamed § unnamed
+L DEAF d350 A-NOSOUND § n § Signers
+
+@g5 63 3.1.10
+Q Pathways should be kept as clear as possible.|placed in pathways.
+S T237 q § Bollards and other barriers such as street furniture, lighting, signage and planting should not be placed in pathways
+C {camp}
+R own
+L DEAF d350 A-NOSOUND § c § Signers holding conversation while walking § {sign}, also while walking
+
+@g6 60 3.1.2
+Q Along campus paths and primary corridors, provide space|outside of the flow of traffic.
+S V:nodes q § provide space to allow small groups to have stationary conversations outside of the flow of traffic
+C {camp}; above all at entrances, crossroads and along long corridors
+R own
+L DEAF d350 A-NOSOUND § c § Signers holding conversation while walking § {sign}
+
+@g7 61 3.1.4
+Q Doors should not swing into traﬃc ﬂow.|into the corridor.
+S T251 q § Doors should not swing into traﬃc ﬂow
+C {camp}; door between a room and a corridor: to open into the room where the code permits, otherwise to stand in a recess or vestibule
+R own
+L DEAF d350 A-NOSOUND § n § signed conversation
+
+@g8 61 3.1.4
+Q Doors that swing into traﬃc lanes pose|signed conversation.
+S T251 q § Doors that swing into traﬃc lanes pose a collision hazard especially to people engaged in signed conversation
+C {camp}
+R f § pf § self § - § su § nd
+H Doors that swing into traﬃc lanes § Doors that swing into traﬃc lanes pose a collision hazard § unnamed § unnamed
+L DEAF d350 A-NOSOUND § n § signed conversation
+
+@g9 61 3.1.5
+Q Doors with hold opens should be used whenever possible.|ﬁre life safety codes.
+S T132 q § Doors with hold opens should be used whenever possible
+C {camp}; door held open so that people need not break off talking, and can see what lies beyond
+R own
+L DEAF d350 A-NOSOUND § n § signed conversation
+
+@g10 62 3.1.6
+Q Eased, or “|avoid collisions.
+S T568 q § corners allow pedestrians to see others and avoid collisions
+C {camp}; corner where two ways meet, rounded or of glass in the drawing
+R own
+L DEAF d350 A-NOSOUND § c § Signers holding conversation while walking § A person who does not hear another come round the corner has to see them
+
+@g11 64 3.2
+Q Stairs are an especially troubling barrier|minimizing hazards and inconvenience.
+S T198 q § Stairs are an especially troubling barrier and pose serious tripping hazards to those distracted by conversation
+S T089 q § Ramps can help ease the ﬂow of conversation, minimizing hazards and inconvenience § § § § as against stairs
+C {camp}; change of level on a way
+R f § pf § self § - § su § nd
+H Stairs § Stairs are an especially troubling barrier and pose serious tripping hazards § unnamed § unnamed
+L DEAF d350 A-NOSOUND § c § When people engaged in signed conversation § The passage is on people who sign while they walk
+
+@g12 58 3
+Q Whenever possible ramps should be used|circulation routes.
+S T089 q § Whenever possible ramps should be used, particularly at major circulation routes
+C {camp}; in place of stairs
+R own
+L DEAF d350 A-NOSOUND § c § proper DeafSpace environment where movement and signed conversation § The sentence before gives signed conversation as the reason
+
+@g13 64 3.2.2
+Q Like paths and corridors, wider stairs are preferred.
+S P72 q § wider stairs are preferred
+C {camp}; the drawing beside it leaves its measures open
+R own
+L DEAF d350 A-NOSOUND § c § When people engaged in signed conversation § The section is on people who sign while they walk
+
+@g14 65 3.2.3
+Q Wider landings not only reduce|take in a view.
+S T562 q § Wider landings not only reduce the chance of accidental collision, but can also provide places to stop and have a conversation
+C {camp}; the drawing adds at least 4 feet to the depth that equals the width of the flight
+R own
+L DEAF d350 A-NOSOUND § c § When people engaged in signed conversation § The section is on people who sign while they walk
+
+@g15 65 3.2.5
+Q This purpose is defeated, however,|excessive switchbacks.
+S T089 q § This purpose is defeated, however, by ramps that are too narrow or conﬁgured with excessive switchbacks
+C {camp}; no width is given
+R f § pf § self § - § su § nd
+H ramps that are too narrow § by ramps that are too narrow or conﬁgured with excessive switchbacks § unnamed § unnamed
+L DEAF d350 A-NOSOUND § c § When people engaged in signed conversation § The section is on people who sign while they walk
+
+@g16 66 3.3.1
+Q Providing automatic sliding doors|signed conversations.
+S T130 q § Providing automatic sliding doors at major building entrances helps ease ﬂow into and out of buildings, especially for those engaged in signed conversations
+C {camp}
+R own
+L DEAF d350 A-NOSOUND § n § signed conversations
+
+@g17 66 3.3.2
+Q Airlocks and vestibules should be built|doors to open.
+S T250 q § Airlocks and vestibules should be built with sliding doors and properly sized to allow uninterrupted movement and signed conversation
+C {camp}; room between two entrance doors; the doors and its depth are to be set so that nobody has to wait; no depth is given
+R own
+L DEAF d350 A-NOSOUND § n § signed conversation
+
+@g18 67 3.3.5
+Q Curbs pose a tripping hazard|eliminate curbs altogether
+S P49 q § Curbs pose a tripping hazard for those engaged in signed conversation
+C {camp}; the guide asks for eased or rounded kerbs, or for none, with a textured strip where the path meets the road
+R f § pf § self § - § su § nd
+H Curbs § Curbs pose a tripping hazard for those engaged in signed conversation § unnamed § unnamed
+L DEAF d350 A-NOSOUND § n § signed conversation
+
+@g19 67 3.3.5
+Q However, the best approach may be|intersect with roadways.
+S P49 q § eliminate curbs altogether
+C {camp}
+R own
+L DEAF d350 A-NOSOUND § c § signed conversation § The kerb is to go because people who sign trip over it
+
+@g20 67 3.3.5
+Q Textured warning strips can provide|the use of a curb.
+S T010 q § Textured warning strips can provide a clue to the presence of the roadway while avoiding the use of a curb
+C {camp}; where a path without a kerb meets a road
+R own
+L DEAF d350 A-NOSOUND § c § signed conversation § The strip warns people who are looking at the person they sign with
+
+@g21 46 2.3.1
+Q Providing glazing at major building entrances|oncoming traﬃc.
+S T462 q § Providing glazing at major building entrances helps ease ﬂow into and out of buildings
+C {camp}
+R own
+L DEAF d350 A-NOSOUND § n § signed conversation
+
+@g22 44 2.2.2
+Q Doors, except when privacy dictates|the other side.
+S T149 q § should utilize some amount of glass to allow visual access to the other side
+C {camp}; every door except where privacy forbids it
+R own
+L DEAF b230 A-NOSOUND § c § visual connection and privacy § Who cannot hear what goes on behind a door has to see it
+
+@g23 47 2.3.3
+Q All habitable rooms should have at least one opening|surrounding spaces.
+S V:visual q § All habitable rooms should have at least one opening with an appropriate degree of transparency
+C {camp}; placed so that it disturbs little and shows the most public and active areas
+R own
+L DEAF b230 A-NOSOUND § c § sense of security and well-being § Who cannot hear what goes on outside a room has to see it
+
+@g24 36 1.3.5
+Q Visual connection between floors is a critical consideration|building’s volume.
+S V:visual q § should be staggered to provide visual connectivity between floors and deep within buildings
+C {camp}; building with spaces of more than one storey
+R own
+L DEAF b210 A-NOSOUND § n § deaf individuals
+
+@g25 45 2.2.3
+Q Spaces that cannot, for privacy reasons|high windows.
+S V:visual q § should consider the use of transoms or other high windows
+C {camp}; room that may have no window or glass door for privacy: light and shadow in the high window show whether somebody is there
+R own
+L DEAF b230 A-NOSOUND § c § important clues to activities taking place § Who cannot hear whether a room is in use has to see it
+
+@g26 51 2.4.2
+Q Reflective surfaces should also be used|from behind.
+S T569 q § Reflective surfaces should also be used in movement spaces to avoid collisions around corners and alert individuals when someone is approaching from behind
+C {camp}
+R own
+L DEAF b230 A-NOSOUND § c § aid deaf individuals in perceiving their environment § Who cannot hear steps from behind sees them in the surface
+
+@g27 50 2.4.1
+Q However, care should be given to use materials|visual clutter.
+S T139 q § highly reflective surfaces can create undesired conditions such as glare and visual clutter
+C {camp}; it prefers muted reflections, as of stone, metal or wood
+R f § pf § self § - § su § nd
+H highly reflective surfaces § highly reflective surfaces can create undesired conditions such as glare and visual clutter § unnamed § unnamed
+L DEAF b210 A-NOSOUND § c § extending one’s sensory reach § The passage is on what deaf people see of their surroundings
+
+@g28 52 2.5.1
+Q Floor surfaces that allow for some degree|ﬂoor or furniture.
+S T570 q § Floor surfaces that allow for some degree of noticable vibration should be used in deﬁned spaces where deaf occupants may desire to initiate contact with one another through a tap on the ﬂoor or furniture
+C {camp}; meeting rooms, classrooms and living rooms, their edge kept free of unwanted shaking
+R own
+L DEAF b230 A-NOSOUND § n § deaf occupants
+
+@g29 53 2.5.4
+Q Mechanical equipment vibrations are very distracting|their environment.
+S T157 q § Mechanical equipment vibrations are very distracting to the heightened senses of deaf individuals
+C {camp}; it asks for isolators on equipment and ducts
+R f § pf § self § - § su § nd
+H Mechanical equipment vibrations § Mechanical equipment vibrations are very distracting to the heightened senses of deaf individuals § unnamed § unnamed
+L DEAF b230 A-NOSOUND § n § deaf individuals
+
+@g30 53 2.5.4
+Q Mechanical vibrations should be limited with isolators|ductwork.
+S T157 q § Mechanical vibrations should be limited with isolators on equipment and ductwork
+C {camp}
+R own
+L DEAF b230 A-NOSOUND § c § heightened senses of deaf individuals § The sentence after it says whom the shaking distracts
+
+@g31 57 2.7.3
+Q For buildings that speciﬁcally serve the deaf community|all occupants are alerted
+S T013 q § the ADA required strobes may need to be augmented with additional devices and or be used in conjunction with shaking devices
+C {camp}; buildings that serve deaf people in particular
+R own
+L DEAF b230 A-NOSOUND § n § deaf community
+
+@g32 57 2.7.4
+Q Shaking devices are electrically operated|an emergency.
+S T026 q § used to “shake” beds, and chairs in conjunction with strobes alarms (See 2.7.3) as an additional means of alerting deaf individuals in case of an emergency
+C {camp}
+R own
+L DEAF b230 A-NOSOUND § n § deaf individuals
+
+@g33 56 2.7
+Q All visual communication systems should|throughout the day.
+S T495 q § All visual communication systems should be placed out of the path of direct sunlight to ensure full visibility throughout the day
+C {camp}; lights that announce visitors, fire or danger
+R own
+L DEAF b230 A-NOSOUND § c § buildings serving the deaf community § The lights stand in for sounds that deaf people do not hear
+
+@g34 57 2.7.2
+Q While these systems are eﬀective care should be taken|startling.
+S T169 q § easily visible from all points in the room without being too obtrusive and startling
+C {camp}; light in a room that a visitor switches from outside the door
+R own
+L DEAF b230 A-NOSOUND § c § buildings serving the deaf community § The light stands in for a door bell that deaf people do not hear
+
+@g35 30 1.2.1
+Q Square and rectangular tables present problems|horseshoe shaped tables are preferred.
+S T306 q § Round tables and horseshoe shaped tables are preferred
+C {camp}; groups larger than four at a table
+R own
+L DEAF d350 A-NOSOUND § n § deaf individuals
+
+@g36 30 1.2.1
+Q Square and rectangular tables present problems|the larger the group.
+S T306 q § Square and rectangular tables present problems for deaf individuals in groups larger than four
+C {camp}
+R f § pf § self § - § su § nd
+H Square and rectangular tables § Square and rectangular tables present problems for deaf individuals § unnamed § unnamed
+L DEAF d350 A-NOSOUND § n § deaf individuals
+
+@g37 31 1.2.3
+Q Classrooms designed to facilitate visual communication|the lecture area.
+S T303 q § should accommodate a “horseshoe” seating arrangement
+C {camp}; classroom, with the place for presenting at the open end
+R own
+L DEAF d350 A-NOSOUND § c § Presentation Space § {sign}
+
+@g38 31 1.2.2
+Q Screens should accommodate the simultaneous projection|written text (CART).
+S T025 q § Screens should accommodate the simultaneous projection of visual displays and written text (CART)
+C {camp}; room for presenting to a large group
+R own
+L DEAF b230 A-NOSOUND § c § supported by a sign language interpreter § The written text stands in for speech that is not heard
+
+@g39 31 1.2.2
+Q Spot or task lighting should be directed|reduced for presentations
+S T302 q § Spot or task lighting should be directed toward these areas to enable a clear view of visual communication while lighting levels are reduced for presentations
+C {camp}; the clear places on each side of the screen for the presenter and the interpreter
+R own
+L DEAF d350 A-NOSOUND § c § supported by a sign language interpreter § The light falls on the hands and face of who signs
+
+@g40 32 1.2.5
+Q Lecture Halls and Auditoriums—formal|in the audience.
+S T482 q § ensure unobstructed visual access of the full stage area from every seat in the audience
+C {camp}; lecture hall with stage and raked seats
+R own
+L DEAF d350 A-NOSOUND § c § designed for deaf gatherings § {sign}
+
+@g41 37 1.3.7
+Q The seating should not have arms|gesture.
+S T052 q § The seating should not have arms that restrict movement of the seated signer
+C {camp}; light movable chairs in cafes, break rooms and large halls
+R own
+L DEAF d350 A-NOSOUND § n § signer
+
+@g42 73 4.1.4
+Q Since communication between deaf and hard of hearing individuals|most skin colors.
+S T298 q § colors that are contrasting and complimentary to skin colors are best for backgrounds to sign language
+C {camp}; it names blue and green
+R own
+L DEAF d350 A-NOSOUND § n § deaf and hard of hearing individuals
+
+@g43 73 4.1.3
+Q Glare on surfaces can be distracting|signed conversation.
+S T139 q § Glare on surfaces can be distracting and disorienting for people holding a signed conversation
+C {camp}
+R f § pf § self § - § su § nd
+H Glare on surfaces § Glare on surfaces can be distracting and disorienting for people holding a signed conversation § unnamed § unnamed
+L DEAF d350 A-NOSOUND § n § signed conversation
+
+@g44 73 4.1.3
+Q Highly reﬂective or specular surfaces for building skins|instead of polished.
+S T139 q § Highly reﬂective or specular surfaces for building skins, signage and other elements should be limited in order to reduce exterior glare
+C {camp}; outside of buildings and signs: brushed metal, matt plastic, honed stone
+R own
+L DEAF d350 A-NOSOUND § c § signed conversation § The sentence before says whom glare disturbs
+
+@g45 70 4
+Q An environment with little visual distinction|cause of eyestrain.
+S T153 q § an excess of visual contrast can produce visual noise that is disorienting and a potential cause of eyestrain
+C {camp}; and too little visual distinction may make depth harder to see
+R f § pf § self § - § su § nd
+H excess of visual contrast § an excess of visual contrast can produce visual noise that is disorienting § unnamed § unnamed
+L DEAF b210 A-NOSOUND § c § Deaf and hard of hearing individuals maintain spatial awareness § The passage is on people who follow both talk and surroundings with their eyes
+
+@g46 74 4.2.1
+Q A person standing in front of a bright window|eye contact.
+S T302 q § A person standing in front of a bright window will be silhouetted, causing diﬃculty in reading facial expressions and making eye contact
+C {camp}
+R f § pf § self § - § su § nd
+H bright window § A person standing in front of a bright window will be silhouetted § unnamed § unnamed
+L DEAF d350 A-NOSOUND § c § compromise visual communication § {sign}
+
+@g47 75 4.2.3
+Q Daylight should be balanced within a given space|backlighting problems.
+S T161 q § Daylight should be balanced within a given space through multiple sources
+C {camp}; a single window can blind or throw a face into shadow
+R own
+L DEAF b210 A-NOSOUND § c § improve visual communication § {sign}
+
+@g48 75 4.2.4
+Q Te ability to control light levels based on|adjustable shades.
+S T163 q § all windows shall be provided with adjustable shades
+C {camp}
+R own
+L DEAF b210 A-NOSOUND § n § visu-centric Deaf community
+
+@g49 76 4.2.7
+Q At these threshold locations, sun light should|interior/exterior thresholds.
+S T170 q § sun light should be controlled to create a transition zone that makes the change in light level more gradual
+C {camp}; way between inside and outside
+R own
+L DEAF b210 A-NOSOUND § c § ability to maintain a signed conversation § The eyes need time to adjust and signing stops meanwhile
+
+@g50 76 4.2.8
+Q Exterior paths should be shaded from direct sunlight|signed conversation
+S T464 q § Exterior paths should be shaded from direct sunlight whenever possible
+C {camp}; by trees, louvres, awnings or overhangs
+R own
+L DEAF d350 A-NOSOUND § n § signed conversation
+
+@g51 78 4.3.2
+Q To ensure that lighting levels are appropriate|their environment.
+S T159 q § users should be given access to methods of dimming the lighting in their environment
+C {camp}
+R own
+L DEAF b210 A-NOSOUND § c § visu-centric Deaf community § The sentence before says for whom control of light matters
+
+@g52 78 4.3
+Q Te general strategy should be overall diﬀuse light|intense lighting conditions.
+S T195 q § overall diﬀuse light with some degree of control by users
+C {camp}; electric light, neither too weak nor too strong
+R own
+L DEAF b210 A-NOSOUND § c § Ideal electric light levels for DeafSpace § {sign}
+
+@g53 82 5.1
+Q In general, spaces should be acoustically quiet|hearing aids.
+S P14 q § spaces should be acoustically quiet with a minimum of background noise
+C {camp}; no level is given
+R own
+L DEAF b230 A-AT § n § those with cochlear implants and hearing aids
+
+@g54 82 5.1
+Q If background noise is not controlled|communicate and engage.
+S P14 q § individuals using these devices can become isolated and unable to fully communicate and engage
+C {camp}; people with hearing aids or cochlear implants
+R f § pf § self § - § su § nd
+H background noise § If background noise is not controlled, individuals using these devices can become isolated § unnamed § unnamed
+L DEAF b230 A-AT § c § cochlear implants and hearing aids § These are the devices of which the sentence speaks
+
+@g55 82 5.1.1
+Q Reverberation goals depend on the function|speech intelligibility.
+S P7 q § low reverberation is required for speech intelligibility
+C {camp}; the aim depends on the use of the room; no figure is given
+R own
+L DEAF b230 A-AT § c § Cochlear Implants and hearing aids operate § The passage explains how these devices also amplify late echoes
+
+@g56 82 5.1.2
+Q Spaces such as classrooms should not be placed|circulation spaces.
+S T171 q § Spaces such as classrooms should not be placed next to busy streets or mechanical rooms
+C {camp}
+R own
+L DEAF b230 A-AT § c § cochlear implants and hearing aids § The section is on noise that disturbs people with these devices
+
+@g57 83 5.1.3
+Q Equipment such as air handling units|structural systems.
+S T330 q § should be carefully dampened to prevent transmission of disruptive sound and should be isolated from building structural systems
+C {camp}; air handling units, fans, heaters, pumps and their ducts
+R own
+L DEAF b230 A-AT § c § cochlear implants and hearing aids § The section is on noise that disturbs people with these devices
+
+@g58 84 5.2
+Q Electromagnetic (EM) fields can be|hearing aids.
+S T398 q § Electromagnetic (EM) fields can be a serious source of interference for hearing aids
+C {camp}; from the building's electrical devices among others; newer aids are less disturbed
+R f § pf § self § - § su § nd
+H Electromagnetic (EM) fields § Electromagnetic (EM) fields can be a serious source of interference for hearing aids § unnamed § unnamed
+L DEAF b230 A-AT § n § hearing aids
+
+@g59 84 5.2.1
+Q Mechanical rooms that contain electrical equipment|gathering spaces
+S T398 q § should be located away from oﬃce, teaching and gathering spaces
+C {camp}; plant rooms with electrical equipment, and server rooms
+R own
+L DEAF b230 A-AT § c § interference for hearing aids § The section is on fields that disturb hearing aids
+
+@g60 17 
+Q DeafSpace Design requires that projects|space and program needs.
+S T322 q § projects are designed collaboratively with their deaf stakeholders
+C {camp}
+R own
+L DEAF d350 A-NOSOUND § n § deaf stakeholders
+
+@g61 68 3.4.1
+Q Horizontal Datum should be designed|shape of the room.
+S T217 q § Horizontal Datum should be designed to visually contrast with wall surfaces to be easily visible and highlight the shape of the room
+C {camp}; skirting board, rail or joint that runs along a way and guides the eye of people who sign while walking
+R own
+L DEAF b210 A-NOSOUND § c § visual anchor for signers § The sentence before says for whom the line is
+
+@g62 28 1.1.1
+Q Taking into account room functions|area of the room.
+S T301 q § compose private spaces so that occupants will generally face toward the most open area of the room
+C {camp}; private rooms, so that others do not come from behind unseen
+R own
+L DEAF b230 A-NOSOUND § c § visual control over the surrounding area § Who cannot hear a person come has to see them
+
+@g63 42 2.1.5
+Q Major destination points should be visible|clear and intuitive.
+S T232 q § Circulation routes and layouts should be clear and intuitive
+C {camp}; inside buildings, with destinations seen on entering
+R own
+L DEAF b210 A-NOSOUND § c § help deaf individuals orient themselves § The section says whom such views help
+
+@g64 47 2.3.4
+Q Glass elevators lessen the feeling|adjacent spaces.
+S T014 q § Glass elevators lessen the feeling of conﬁnement, increase actual and perceived safety and allow visual connection to adjacent spaces
+C {camp}
+R own
+L DEAF b230 A-NOSOUND § c § sense of security and well-being § In a closed car a person who does not hear is cut off from what goes on outside
+
+@g65 79 4.3.5
+Q Lamps should be diﬀuse and shielded to avoid glare.|signed conversations
+S T195 q § Lamps should be diﬀuse and shielded to avoid glare
+C {camp}; paths outdoors at night, the lamps beside the way
+R own
+L DEAF d350 A-NOSOUND § n § signed conversations
