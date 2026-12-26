@@ -2,7 +2,7 @@
  "schema_version": "1.0",
  "session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
  "artifact": "sessions/session_2026-12-26-research-run-24-contrast-and-usa-en.md",
- "doctrine_sha": "788f3b81",
+ "doctrine_sha": "788f3b8",
  "rules_in_scope": [
   "adherence-logging-and-attestation"
  ],
