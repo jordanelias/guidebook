@@ -50,6 +50,11 @@ TMP = tempfile.mkdtemp(prefix="scan-contract-")
 DB = os.path.join(TMP, "guidebook.db")
 LOG = os.path.join(TMP, "retrieval-log")
 shutil.copy(REPO / "data" / "guidebook.db", DB)
+# HAND, on this temporary copy only: retire every live answer. The cases below were written for a database with none, and
+# a live answer refuses what they test (register entry tests-assume-no-live-answer). No writer retires in bulk.
+with sqlite3.connect(DB) as _c:
+    _c.execute("UPDATE specifications SET retired_at='2026-01-01 00:00', retirement_reason='HAND: fixture' "
+               "WHERE retired_at IS NULL")
 os.makedirs(LOG)
 os.environ["GUIDEBOOK_DB_PATH"] = DB              # before db/dbcore resolve a path
 os.environ["GUIDEBOOK_RETRIEVAL_LOG"] = LOG       # before retrieval_log reads LOG_ROOT

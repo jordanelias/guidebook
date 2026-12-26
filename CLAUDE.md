@@ -393,8 +393,9 @@ determination's contextual choice. A determination is *"not so much a strict com
 adjudication"* (owner, 2026-12-14; OD-136): the engine computes the state, the marker (`governance/tier-system.md`
 §5) and the most accommodating value where the rule picks one (owner, 2026-09-09; OR-4, 2026-10-29); where context decides, the
 choice is made by pointing at recorded figures with the reason recorded, and no model types a value, state or
-marker. No column holds such a choice yet: one the engine's judged inputs cannot express is filed as a gap and the
-engine's answer stands. The owner vets the result on the rendered page.
+marker. Such a choice is recorded as a `same_case_as` row of `extraction_relations`, with its reason in
+`judged_reason` (migration 182; `db.py relate-extraction --judged-reason`); one it cannot express is filed as a gap
+and the engine's answer stands. The owner vets the result on the rendered page.
 
 **Both halves of the determination's key are RULED.**
 

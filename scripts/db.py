@@ -4085,10 +4085,10 @@ def main():
     p_rx = sub.add_parser("relate-extraction",
                           help="Add a comparator edge to an existing extraction row, "
                                "or repoint a label edge onto a newly-extracted row")
-    p_rx.add_argument("--from", dest="from_extraction", type=int, required=True,
+    p_rx.add_argument("--from", dest="from_extraction", type=int,
                       help="source_value_extractions.extraction_id -- the figure "
-                           "this edge qualifies")
-    p_rx.add_argument("--relation", required=True,
+                           "this edge qualifies. Required unless --withdraw")
+    p_rx.add_argument("--relation",
                       choices=dbcore.schema_choices("extraction_relations", "relation"),
                       help="Live vocabulary, read from extraction_relations."
                            "relation's own CHECK")
@@ -4103,8 +4103,8 @@ def main():
                            "the column's own CHECK")
     p_rx.add_argument("--stated",
                       choices=dbcore.schema_choices("extraction_relations", "stated"),
-                      help="Required unless --repoint. Live vocabulary, read from the "
-                           "column's own CHECK")
+                      help="Required unless --repoint or --relation same_case_as (always "
+                           "inferred). Live vocabulary, read from the column's own CHECK")
     p_rx.add_argument("--quote", help="The source's own words, verbatim -- must "
                       "occur byte-for-byte in a persisted retrieval artefact. "
                       "Required unless --repoint")
@@ -4116,6 +4116,17 @@ def main():
                       help="A reason, required when --relation is condition_on/"
                            "derived_from and --to-extraction was extracted from a "
                            "DIFFERENT ref_id than --from")
+    p_rx.add_argument("--judged-reason", dest="judged_reason",
+                      help="Required iff --relation is same_case_as, three words or more: why the --from figure and "
+                           "the --to-extraction figure, which states a cell's answer, are about the same element, "
+                           "setting and measurement, for every group they are recorded for. BEFORE recording it, look "
+                           "for a recorded finding of worse results at the more accommodating value (owner 2026-11-14); "
+                           "where there is one, record no judgment. A held figure takes an answer only through one")
+    p_rx.add_argument("--withdraw", type=int, metavar="RELATION_ID",
+                      help="Withdraw a same_case_as judgment, with --withdrawn-reason. The row stays and is read by "
+                           "nothing; the pair may be judged again")
+    p_rx.add_argument("--withdrawn-reason", dest="withdrawn_reason",
+                      help="Why the judgment is withdrawn. Required with --withdraw and accepted with nothing else")
     p_rx.add_argument("--notes")
     p_rx.add_argument("--repoint", action="store_true",
                       help="Given an existing --from/--relation LABEL edge, NULL "
@@ -5386,6 +5397,21 @@ def main():
                                 verbatim_exempt=args.verbatim_exempt))
 
     elif args.command == "relate-extraction":
+        if args.withdraw is not None:
+            _extra = [n for n, v in (
+                ("--from", args.from_extraction), ("--relation", args.relation), ("--to-extraction", args.to_extraction),
+                ("--to-label", args.to_label), ("--to-kind", args.to_kind), ("--stated", args.stated),
+                ("--quote", args.quote), ("--input-role", args.input_role), ("--notes", args.notes),
+                ("--cross-source", args.cross_source_reason), ("--judged-reason", args.judged_reason),
+                ("--old-label", args.old_label), ("--repoint", args.repoint)) if v]
+            if _extra:
+                raise Refusal(f"relate-extraction --withdraw names the edge by its relation_id and does not accept "
+                              f"{', '.join(_extra)}. Nothing was written.")
+            _emit(withdraw_judgment(args.withdraw, args.withdrawn_reason, session=args.session, dry_run=args.dry_run))
+            return
+        if args.from_extraction is None or not args.relation or args.withdrawn_reason is not None:
+            raise Refusal("relate-extraction: --from and --relation are required, and --withdrawn-reason is accepted "
+                          "only with --withdraw. Nothing was written.")
         if args.repoint:
             # REFUSE THE FLAGS --repoint CANNOT HONOUR, rather than dropping them.
             # `repoint_extraction_relation` takes from/relation/to-extraction/old-label
@@ -5399,7 +5425,8 @@ def main():
                 ("--to-label", args.to_label), ("--to-kind", args.to_kind),
                 ("--stated", args.stated), ("--quote", args.quote),
                 ("--input-role", args.input_role), ("--notes", args.notes),
-                ("--cross-source", args.cross_source_reason)) if v]
+                ("--cross-source", args.cross_source_reason),
+                ("--judged-reason", args.judged_reason)) if v]
             if _ignored:
                 raise Refusal(
                     f"relate-extraction --repoint does not accept "
@@ -5417,7 +5444,7 @@ def main():
                 dry_run=args.dry_run, to_extraction=args.to_extraction,
                 to_label=args.to_label, to_kind=args.to_kind, stated=args.stated,
                 quote=args.quote, input_role=args.input_role, notes=args.notes,
-                cross_source_reason=args.cross_source_reason))
+                cross_source_reason=args.cross_source_reason, judged_reason=args.judged_reason))
 
     elif args.command == "amend-extraction":
         _emit(amend_extraction(args.extraction_id, args.field, args.value,
@@ -12999,13 +13026,111 @@ def _refuse_derived_mismatch(conn, extraction_id: int, context: str):
                       f"Nothing was written.")
 
 
+def _judged_chain(conn, start: int, here: str, there: str) -> set:
+    """`start` and every figure reached from it along standing (not withdrawn) `same_case_as` edges, walking from the
+    `here` column to the `there` column."""
+    chain, todo = set(), [start]
+    while todo:
+        eid = todo.pop()
+        if eid not in chain:
+            chain.add(eid)
+            todo += [r[0] for r in conn.execute(f"SELECT {there} FROM extraction_relations WHERE relation = "
+                                                f"'same_case_as' AND withdrawn_reason IS NULL AND {here} = ?", (eid,))]
+    return chain
+
+
+def _pair_edge(conn, relation: str, one: int, other: int):
+    """The relation_id of a standing `relation` edge between two figures, in either direction, or None."""
+    row = conn.execute(
+        "SELECT relation_id FROM extraction_relations WHERE relation = ? AND withdrawn_reason IS NULL AND "
+        "((from_extraction_id = ? AND to_extraction_id = ?) OR (from_extraction_id = ? AND to_extraction_id = ?))",
+        (relation, one, other, other, one)).fetchone()
+    return row[0] if row else None
+
+
+def _refuse_bad_same_case(conn, context: str, from_id: int, from_figure_role, target):
+    """The refusals of a `same_case_as` edge that need the rows: it joins two figures that each state a value for one
+    parameter, on one scale, where --from asks no less than --to on the side that serves more people; never a pair one
+    of which conditions the other; and it never changes a live answer without that answer being decided again. An edge
+    reaches the answer of its target and, along earlier same_case_as edges, of every figure the target was judged to
+    be."""
+    to_id = target["extraction_id"]
+    mine = conn.execute("SELECT parameter_id FROM source_value_extractions WHERE extraction_id=?", (from_id,)).fetchone()
+    parameter = mine["parameter_id"]
+    if parameter is None or parameter != target["parameter_id"] \
+            or from_figure_role != "claim" or target["figure_role"] != "claim":
+        raise Refusal(
+            f"{context}: a same_case_as edge joins two figures that each state a value (figure_role 'claim') for ONE "
+            f"parameter; {from_id} is {from_figure_role!r} for parameter {parameter} and "
+            f"{to_id} is {target['figure_role']!r} for parameter {target['parameter_id']}. "
+            f"Nothing was written.")
+    direction = conn.execute("SELECT accessibility_direction FROM base_parameters WHERE parameter_id=?",
+                             (parameter,)).fetchone()[0]
+    if direction not in ("higher_is_better", "lower_is_better"):
+        raise Refusal(
+            f"{context}: parameter {parameter} records no side that serves more people (accessibility_direction "
+            f"{direction!r}), so neither figure asks more than the other and no judgment can change its answer. "
+            f"Nothing was written.")
+    bounds = dbcore.scaled_bounds(conn, [from_id, to_id])
+    side = 0 if direction == "higher_is_better" else 1
+    held, answer = bounds.get(from_id), bounds.get(to_id)
+    if not held or not answer or held[1] != answer[1]:
+        raise Refusal(
+            f"{context}: extraction {from_id} and {to_id} are not on one scale (another unit, or no figure that can be "
+            f"compared), so they are not the same measurement. Nothing was written.")
+    a, b = held[0][side], answer[0][side]
+    if a is None or b is None or (a < b if side == 0 else a > b):
+        raise Refusal(
+            f"{context}: {direction}, and extraction {from_id} (--from) does not ask as much as extraction {to_id} "
+            f"(--to-extraction) on that side. --from is the held figure that asks more, --to is the figure stating the "
+            f"answer; equal values are allowed. Nothing was written.")
+    if (other := _pair_edge(conn, "condition_on", from_id, to_id)) is not None:
+        raise Refusal(
+            f"{context}: relation_id {other} says one of extraction {from_id} and {to_id} holds only under the other, "
+            f"so they are not the same case. Nothing was written.")
+    live = sorted({s for eid in _judged_chain(conn, to_id, "from_extraction_id", "to_extraction_id")
+                   for s in dbcore.live_determinations_linked(conn, eid, governing_only=True)})
+    if live:
+        raise Refusal(
+            f"{context}: extraction {to_id}, or a figure it is judged the same case as, supplies the "
+            f"value of live determination(s) {', '.join(map(str, live))}; this edge would change an answer without "
+            f"re-deciding it. Retire the specification first (db.py retire-specification), add the edge, "
+            f"re-determine. Nothing was written.")
+
+
+def withdraw_judgment(relation_id: int, reason: str, session: str, dry_run: bool = False):
+    """Withdraw one `same_case_as` judgment (migration 182). The row stays, says why, and is read by nothing; the pair
+    may be judged again. Refused while the judged figure, or one judged the same case through it, supplies a live
+    answer: that answer is retired and decided again, never changed underneath."""
+    with dbcore.connect(dry_run) as conn:
+        edge = conn.execute("SELECT relation, from_extraction_id, withdrawn_reason FROM extraction_relations "
+                            "WHERE relation_id=?", (relation_id,)).fetchone()
+        if edge is None or edge["relation"] != "same_case_as" or edge["withdrawn_reason"] is not None:
+            raise Refusal(f"relate-extraction --withdraw: {relation_id} is not a standing same_case_as judgment. "
+                          f"Nothing was written.")
+        reason = (reason or "").strip()
+        if not reason:
+            raise Refusal("relate-extraction --withdraw: --withdrawn-reason is required: what was wrong with the "
+                          "judgment. Nothing was written.")
+        live = sorted({s for eid in _judged_chain(conn, edge["from_extraction_id"], "to_extraction_id",
+                                                  "from_extraction_id")
+                       for s in dbcore.live_determinations_linked(conn, eid, governing_only=True)})
+        if live:
+            raise Refusal(
+                f"relate-extraction --withdraw: the judged figure supplies the value of live determination(s) "
+                f"{', '.join(map(str, live))}. Retire each first (db.py retire-specification), withdraw, re-determine. "
+                f"Nothing was written.")
+        conn.execute("UPDATE extraction_relations SET withdrawn_reason=? WHERE relation_id=?", (reason, relation_id))
+    return {"relation_id": relation_id, "withdrawn": True, "dry_run": dry_run}
+
+
 def _write_relation_edge(conn, *, from_id: int, from_ref_id: str,
                          from_figure_role, from_comparator,
                          relation: str, session: str, context: str,
                          to_extraction: int = None, to_label: str = None,
                          to_kind: str = None, stated: str = None, quote: str = None,
                          input_role: str = None, notes: str = None,
-                         cross_source_reason: str = None,
+                         cross_source_reason: str = None, judged_reason: str = None,
                          verbatim_exempt: str = None) -> int:
     """Validate and INSERT one `extraction_relations` row. The one place every
     refusal in this junction's CHECK constraints is restated as a sentence — shared
@@ -13024,6 +13149,24 @@ def _write_relation_edge(conn, *, from_id: int, from_ref_id: str,
         if end is not None:
             _refuse_retired_figure(conn, end, context)
     dbcore.check_declared(conn, "extraction_relations", "relation", relation, context)
+
+    # A SESSION'S JUDGMENT THAT TWO FIGURES ARE ABOUT THE SAME THING (migration 182). The reason is what makes it one:
+    # without it nothing is written, and on any other relation it is refused, never dropped.
+    judged_reason = (judged_reason or "").strip() or None
+    if (relation == "same_case_as") != bool(judged_reason):
+        raise Refusal(
+            f"{context}: --judged-reason is required with --relation same_case_as and accepted with no other relation "
+            f"(db.py relate-extraction). It says why the --from and --to-extraction figures are about the same element, "
+            f"setting and measurement, for every group they are recorded for. Nothing was written.")
+    if relation == "same_case_as":
+        if stated not in (None, "inferred"):
+            raise Refusal(f"{context}: a same_case_as edge is this project's judgment, never the source's own claim, so "
+                          f"it is --stated inferred (or omit --stated). Nothing was written.")
+        stated = "inferred"
+        if len(judged_reason.split()) < 3:
+            raise Refusal(f"{context}: --judged-reason says why in three words or more: what element, setting and "
+                          f"measurement the two figures share. Nothing was written.")
+        cross_source_reason = cross_source_reason or judged_reason   # the reason is why it crosses sources
 
     has_row = to_extraction is not None
     has_label = to_label is not None
@@ -13069,6 +13212,8 @@ def _write_relation_edge(conn, *, from_id: int, from_ref_id: str,
                 f"from a different document than the one asserting the figure), "
                 f"not a plain pointer. Pass --cross-source with a reason to make "
                 f"that explicit, or point at a same-source row.")
+        if relation == "same_case_as":
+            _refuse_bad_same_case(conn, context, from_id, from_figure_role, target)
         if relation == "confirms":
             _refuse_live_confirmation(conn, context, to_extraction)
         if relation == "condition_on":
@@ -13076,6 +13221,11 @@ def _write_relation_edge(conn, *, from_id: int, from_ref_id: str,
             # (assess_cell.compose_value). Both refusals are about what that direction does to a
             # headline: an edge ARRIVING at a claim conditions nothing, so a pair filed both ways
             # would take both claims out of it.
+            if (other := _pair_edge(conn, "same_case_as", from_id, to_extraction)) is not None:
+                raise Refusal(
+                    f"{context}: relation_id {other} judges extraction {from_id} and {to_extraction} the same case, so "
+                    f"neither holds only under the other. Withdraw that judgment first if it was wrong "
+                    f"(relate-extraction --withdraw {other} --withdrawn-reason ...). Nothing was written.")
             if conn.execute(
                     "SELECT 1 FROM extraction_relations WHERE relation = 'condition_on' "
                     "AND from_extraction_id = ? AND to_extraction_id = ?",
@@ -13105,8 +13255,8 @@ def _write_relation_edge(conn, *, from_id: int, from_ref_id: str,
             raise Refusal(
                 f"{context}: relation={relation!r} requires --to-extraction (a row "
                 f"this project actually holds), not --to-label -- you cannot be "
-                f"conditioned by, or computed from, a figure that does not exist as "
-                f"a row.")
+                f"conditioned by, computed from, or the same case as a figure that does "
+                f"not exist as a row.")
         if not to_kind:
             raise Refusal(
                 f"{context}: --to-label requires --to-kind -- what sort of thing "
@@ -13195,7 +13345,7 @@ def _write_relation_edge(conn, *, from_id: int, from_ref_id: str,
     dup = conn.execute(
         "SELECT relation_id FROM extraction_relations WHERE from_extraction_id=? "
         "AND relation=? AND COALESCE(to_extraction_id,-1)=? "
-        "AND COALESCE(to_label,'')=?",
+        "AND COALESCE(to_label,'')=? AND withdrawn_reason IS NULL",
         (from_id, relation, to_extraction if has_row else -1,
          to_label if has_label else "")).fetchone()
     if dup:
@@ -13207,7 +13357,7 @@ def _write_relation_edge(conn, *, from_id: int, from_ref_id: str,
     edge = {"from_extraction_id": from_id, "relation": relation,
             "to_extraction_id": to_extraction, "to_label": to_label,
             "to_kind": to_kind, "stated": stated, "input_role": input_role,
-            "quote": quote, "notes": notes}
+            "quote": quote, "notes": notes, "judged_reason": judged_reason}
     edge = {k: v for k, v in edge.items() if v is not None}
     edge.update(dbcore.stamp_for(conn, "extraction_relations", session))
     cur = conn.execute(
@@ -14283,7 +14433,8 @@ def retire_extraction(extraction_id: int, reason: str, session: str, dry_run: bo
         leans = conn.execute(
             "SELECT r.relation_id, r.relation, r.from_extraction_id FROM extraction_relations r "
             "JOIN source_value_extractions f ON f.extraction_id = r.from_extraction_id "
-            "WHERE r.to_extraction_id = ? AND f.retired_at IS NULL ORDER BY 1", (extraction_id,)).fetchall()
+            "WHERE r.to_extraction_id = ? AND f.retired_at IS NULL AND r.withdrawn_reason IS NULL ORDER BY 1",
+            (extraction_id,)).fetchall()
         if leans:
             raise Refusal(
                 f"retire-extraction: live figure(s) hold edges to extraction {extraction_id}: "
@@ -14324,7 +14475,7 @@ def relate_extraction(from_extraction: int, relation: str, session: str,
                       dry_run: bool = False, to_extraction: int = None,
                       to_label: str = None, to_kind: str = None, stated: str = None,
                       quote: str = None, input_role: str = None, notes: str = None,
-                      cross_source_reason: str = None):
+                      cross_source_reason: str = None, judged_reason: str = None):
     """Add ONE comparator edge to an EXISTING extraction row (migration 075).
 
     The companion to `insert_extraction`'s own `relations=` for a figure that was
@@ -14346,7 +14497,7 @@ def relate_extraction(from_extraction: int, relation: str, session: str,
             from_figure_role=row["figure_role"], from_comparator=row["comparator"],
             relation=relation, to_extraction=to_extraction, to_label=to_label,
             to_kind=to_kind, stated=stated, quote=quote, input_role=input_role,
-            notes=notes, cross_source_reason=cross_source_reason,
+            notes=notes, cross_source_reason=cross_source_reason, judged_reason=judged_reason,
             session=session, context="relate-extraction")
         if row["figure_role"] == "derived" and relation == "derived_from":
             _refuse_derived_mismatch(conn, from_extraction, "relate-extraction")

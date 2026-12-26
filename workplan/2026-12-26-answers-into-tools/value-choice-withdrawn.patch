@@ -1,0 +1,880 @@
+diff --git a/governance/owner-rulings-guide.md b/governance/owner-rulings-guide.md
+index 5ecab082..d18e3139 100644
+--- a/governance/owner-rulings-guide.md
++++ b/governance/owner-rulings-guide.md
+@@ -235,7 +235,7 @@ it is already carried.
+ | How are co-researchers credited? | "Co-researchers as per academia." (2026-12-14) | ANSWERED (OD-146) | none | `CLAUDE.md` three things (3) |
+ | May a Co-1 figure set the number? | If academically sound; else the direction (2026-10-29, PS:4622) | RULED | soundness test partly answered (OR-5b) | methodology-evidence-hierarchy-mapping.md |
+ | DPO restating a norm? | "T2" (2026-12-07, PS:9513) | ANSWERED | none | glossary **T2** |
+-| A T1 study and a T4 code state the same value: which marker? | Each value carries its own source's marker (OD-59, tier-system §5); which one when several sources state it was **OD-92**, answered 2026-12-06: "Strongest verified, non-grey" (ledger, "Owner answers 2026-12-06 (second set)"). Consistent with it: "Solid circles only for high tier evidence provided." and "tier 1 item convergence is more significant than tier 4 item convergence" (2026-11-14, PS:6648) | ANSWERED, built in part | Built where every stating source is verified and none is grey or thin; otherwise the engine still refuses the cell and names OD-92. | tier-system §5 |
++| A T1 study and a T4 code state the same value: which marker? | Each value carries its own source's marker (OD-59, tier-system §5); which one when several sources state it was **OD-92**, answered 2026-12-06: "Strongest verified, non-grey" (ledger, "Owner answers 2026-12-06 (second set)"). Consistent with it: "Solid circles only for high tier evidence provided." and "tier 1 item convergence is more significant than tier 4 item convergence" (2026-11-14, PS:6648) | ANSWERED, built in part | Built where every stating source is verified (a grey or thin one holds no circle); a cell with an unverified stating source is still refused (OD-99, OD-100), naming OD-92 too where the marks could differ. | tier-system §5 |
+ | Two sources of the same rank diverge? | OR-6c: "Co-1 and T1 are same value"; at the same rank neither is stated over the other, and the divergence waits for an approach written by an Opus-class session (the same for two sources of one tier) (2026-10-29, PS:6177) | ANSWERED | none | none |
+ | Keep full copies of sources? | Log URL and locator; private copies "My own computer if need be." (2026-12-14) | ANSWERED | narrows 2026-11-06 (fifth) | `CLAUDE.md` §5(c), in part (§5c) |
+ | Refuse evidence lacking a classification? | No: "evidence shouldn't be getting refused because it doesn't have a classification yet" (2026-11-28, OM-11:1637) | RULED | none | glossary **evidence** |
+@@ -364,7 +364,7 @@ is listed open (§5a).
+ | **154** spread of code values | OD-63 (all values to synthesis; page shows minimum, mode, median, maximum, colour-coded); "No, the spread is printed in the note" (PS:4661) | The normal set, not dissent; investigate causes of a spread before calling it divergence. |
+ | **155** scoped-out pair's reason; P1/P2/P3 order | The clarification (2026-12-14): an unsearched pair is never "no literature"; OD-138 (delegated) records scope by `scope_status` or a deferral with its reason; "explicitly record all issues" (2026-11-06). Order: answer 1, "we have a set of jurisdictions/languages to prioritize" (2026-12-14, PS:9772); OD-138 (2), the set is the in-scope rows of `lang_jur_map` and no column holds an order; OD-34, studies on their merits, the 2026-09-28 bucket order covering codes and standards | Record the reason; a scoped-out pair is not counted as searched. The in-scope set is the priority; any finer order within it is an ordering decision within the grant (OD-79), recorded with its reason. Not a question for him. |
+ | **156** withdrawn or folded source | "retire in place then" (2026-09-16); "We are interested in what are best practices NOW" (2026-10-30, PS:4826) | Retire the source; its claims leave the live set and the determination is recomputed `[reading, unratified]`. No "stale" state is built. |
+-| **92** several stating sources, different markers | "Strongest verified, non-grey" (2026-12-06) | ANSWERED: the value carries the best marker held among its verified, non-grey sources. Built where every stating source is verified and none is grey or thin; otherwise the engine still refuses the cell and names OD-92. |
++| **92** several stating sources, different markers | "Strongest verified, non-grey" (2026-12-06) | ANSWERED: the value carries the best marker held among its verified, non-grey sources. Built where every stating source is verified (a grey or thin one holds no circle); a cell with an unverified stating source is still refused (OD-99, OD-100), naming OD-92 too where the marks could differ. |
+ | **99** retrieved but identity unconfirmed | "⚠ for UNVERIFIED, and yes" (2026-12-06) | ANSWERED: the value of a source that was retrieved but is UNVERIFIED carries ⚠; "could not be retrieved" means no logged retrieval or the method `corroborated-not-retrieved`. Not yet built; until it is, the engine refuses the cell and names OD-99. |
+ | **100** unretrievable, no route | "No: shown and listed, does not govern" (2026-12-06) | ANSWERED: a source that could not be retrieved and has no route is shown and listed and does not govern a value. Not yet built; until it is, the engine refuses the cell and names OD-100. |
+ 
+diff --git a/governance/tier-system.md b/governance/tier-system.md
+index 3db69641..b9aba508 100644
+--- a/governance/tier-system.md
++++ b/governance/tier-system.md
+@@ -71,7 +71,7 @@ The owner's answers of 2026-11-14 govern this section (ledger: "Owner answers 20
+ 
+ - A value carries `⚠` or a circle, never both.
+ - **Thin:** the evidence does not directly concern the people the value is shown for and is conjecture (the owner's working view: "I think thin is when the evidence doesn't directly concern someone but is conjecture"). For a figure shown for a group its source does not name, the owner's rule of 2026-12-14: "Mark as "thin" if and only if there is no existing literature that can be found which connects the unnamed group to the figure", starting from "evidence of absence, ie if there is nothing in repository recorded that establishes the connection", which "is a call for targeted research as well as for mining connections" ("Owner answers 2026-12-14 (second)" and "(third)"). In the schema: a contextual lens link with no `extraction_lens_links.connection_ref_id` (migration 171). Not thin: a clinician's professional judgment vetted by colleagues; a derivation by a clinician or an academic. Thin: the project's own inferences (cross-referential analysis, pair testing), and a value that mixes a source's finding with a project inference; each finding shown by itself keeps its own marker.
+-- **Sources that differ:** the value shown carries the mark of the figures that state it, with `⚠` only where that value's own basis is grey, unverified or thin (OD-59). Where several verified sources, none grey or thin, state it at different marks, it takes the strongest (OD-92).
++- **Sources that differ:** the value shown carries the mark of the figures that state it, with `⚠` only where that value's own basis is grey, unverified or thin (OD-59). Where several sources state it at different marks, it takes the strongest mark among the verified sources that are neither grey nor thin, and `⚠` only where none is left (OD-92).
+ - **A figure taken from a rule:** a figure a source takes from a rule or standard carries the rule's mark where that is weaker than its source's, unless a study is recorded as confirming the figure (a `confirms` edge from a study's own row, not from a row that repeats a rule); a rule that is named and not held here counts as `○` until it is admitted. The value and the state are not changed by this (owner 2026-12-26, OD-180). Where every figure stating a value is a rule's, the answer's note says so, with the code-derived flag where the cell rests on rules' figures alone.
+ - **One stratum only:** a T4-only basis takes `◐`; a T5- or T6-only basis takes `○`. A code value shown as best carries the code-derived flag with the convergence-not-evidence caveat (§3).
+ - A floor claim that a verified, retrieved study confirms by absence takes that study's marker (OR-22b).
+diff --git a/scripts/assess/assess_cell.py b/scripts/assess/assess_cell.py
+index 9884f097..ce8883ac 100644
+--- a/scripts/assess/assess_cell.py
++++ b/scripts/assess/assess_cell.py
+@@ -67,7 +67,7 @@ Module roster (PILOT-MANIFEST.md §4 — no silent omissions):
+   schemas.directness          grain-matching (grain_for, G3/G6 — promoted 2026-09-10),
+                               scale-directness, consolidation, NOT_ASSESSED (G2 —
+                               promoted 2026-09-10). Co1SourceType is consulted inside
+-                              grain_for() itself, not imported here directly.
++                              grain_for() itself, and by `_proves_harm`.
+   schemas.tier_derivation     tier/evidence_type/scope consistency audit per source
+   schemas.evidence_state      EvidenceStateRecord / ConvergenceAssessment /
+                               ProvisionalConfidenceFlag — every row validated
+@@ -123,14 +123,18 @@ from schemas.directness import (  # noqa: E402
+ )
+ from schemas.tier_derivation import band, check_tier_consistency, floor_mean  # noqa: E402
+ from schemas.enums import (  # noqa: E402
+-    ConvergenceStatus, EvidenceCellState, EvidenceMarker, EvidenceType,
++    Co1SourceType, ConvergenceStatus, EvidenceCellState, EvidenceMarker, EvidenceType,
+     VerificationStatus,
+ )
+ from schemas.evidence_state import (  # noqa: E402
+     ConvergenceAssessment, EvidenceStateRecord, ProvisionalConfidenceFlag,
+ )
+ 
+-RULE_VERSION = "pilot-11"  # pilot-11 (owner 2026-12-26): a figure taken from a rule carries the rule's mark where that is
++RULE_VERSION = "pilot-12"  # pilot-12 (GAP-1137, GAP-1138): the most accommodating figure of any verified source sets the
++#   value, a rule's or a study's (owner 2026-11-14, last: "if no, code wins"); an exact figure counts on the benefit side
++#   only; a recorded finding of worse results sets a figure aside (OD-58, `pick`, `harm_edges`); the mark where several
++#   sources state the value is completed for thin and grey (OD-92). The sha payload is as pilot-11's.
++#   pilot-11 (owner 2026-12-26): a figure taken from a rule carries the rule's mark where that is
+ #   weaker than its source's, unless a study confirms it (OD-180, `rule_bands`); a direction that names no source is the
+ #   project's own judgment and holds only while every figure sets the limit on its side (OD-187, `dbcore.limit_side`).
+ #   A recorded conflict on the parameter bars the project's judgment (`dbcore.judgment_bar`), only a study's own row
+@@ -910,7 +914,7 @@ def conditioned_governing(conn, links):
+         "SELECT from_extraction_id FROM extraction_relations WHERE relation = 'condition_on'")} & gov)
+ 
+ 
+-def compose_value(conn, links, direction):
++def compose_value(conn, links, direction, harm=()):
+     """The determination's value from its HEADLINE claims; conditioned claims are branches (OR-2).
+ 
+     A governing claim with an outgoing `condition_on` edge holds only under that condition
+@@ -925,10 +929,12 @@ def compose_value(conn, links, direction):
+     claims: a note computed over the headline alone is otherwise read as a statement about every
+     governing claim. Returns what `_compose_headline` returns.
+ 
+-    OPEN OWNER QUESTION (OI-55 (9)): OR-2 (2026-10-29) puts a conditioned claim beside the headline
+-    even when it is the gentlest value; the rulings of 2026-10-30 say the gentlest value is the
+-    gentlest value and that the steepest code value is never highlighted. This function encodes
+-    OR-2 and does not reconcile the three."""
++    A gentlest figure held for a narrower context stays a branch beside the headline (OR-2). That this also
++    settles OI-55 (9) is a reading, not an owner statement (OD-136 left it open): the value is the most
++    accommodating "within whatever context" (owner 2026-11-14, last), so the headline is the gentlest value
++    of the general case.
++
++    `harm` is `harm_edges`, passed through to `pick`."""
+     conditioned = set(conditioned_governing(conn, links))
+     headline = [l for l in links
+                 if not (l["role"] == "governing" and l["extraction_id"] in conditioned)]
+@@ -936,14 +942,112 @@ def compose_value(conn, links, direction):
+         return None, None, None, (f"piecewise only: all {len(conditioned)} governing claim(s) are "
+                                   f"conditioned (condition_on); the branches are the answer"), None, []
+     vmin, vmax, unit, note, notations, stating = _compose_headline(
+-        conn, headline, direction, "unconditioned " if conditioned else "")
++        conn, headline, direction, "unconditioned " if conditioned else "", harm)
+     if conditioned:
+         note = ((note + "; ") if note else "") + (
+             f"{len(conditioned)} conditioned claim(s) are branches, not the headline")
+     return vmin, vmax, unit, note, notations, stating
+ 
+ 
+-def _compose_headline(conn, links, direction, scope=""):
++def pick(figures, higher, harm=()):
++    """The value rule, pure (owner 2026-11-14, last: "does the research prove that the more accommodating value leads to
++    worse results? if so, research wins. if no, code wins").
++
++    `figures`: (extraction_id, ref_id, lo, hi) on one scale, None where the figure sets no bound there. The benefit side
++    is lo where higher is better and hi where lower is; the other side counts only where lo != hi (an exact figure states
++    what is asked for, not that more is worse). `harm`: (extraction_id of the figure found worse, ref_id of the finder).
++    A finding sets a figure aside only where that figure is more accommodating than every figure its own source puts
++    forward here (OD-58, "compared to the one it proposes"); every figure at or beyond it goes too. A limit on the other
++    side that the chosen figure passes is not shown as a bound.
++
++    Returns (best, other, stating, set_aside, crossing, finders): the most accommodating bound left; the loosest limit on
++    the other side that it does not pass; the ids stating a shown bound; the ids set aside; the ids whose limit is
++    passed; and the ref_ids of the findings that set something aside."""
++    ben_at, far_at = (2, 3) if higher else (3, 2)
++    most, least = (max, min) if higher else (min, max)
++    reaches = lambda a, b: most(a, b) == a                        # noqa: E731 -- a is at least as accommodating as b
++    cands = {f[0]: f for f in figures if f[ben_at] is not None}
++    proposes = {}
++    for f in cands.values():
++        proposes[f[1]] = most(proposes.get(f[1], f[ben_at]), f[ben_at])
++    counted = [(cands[t][ben_at], ref) for t, ref in harm
++               if t in cands and ref in proposes and cands[t][ben_at] != proposes[ref]
++               and reaches(cands[t][ben_at], proposes[ref])]
++    edge = least(v for v, _ref in counted) if counted else None
++    set_aside = sorted(i for i, f in cands.items() if counted and reaches(f[ben_at], edge))
++    kept = {i: f for i, f in cands.items() if i not in set_aside}
++    best = most((f[ben_at] for f in kept.values()), default=None)
++    limits = [f for f in figures if f[0] not in set_aside and f[2] != f[3] and f[far_at] is not None]
++    crossing = sorted(f[0] for f in limits if best is not None and not reaches(f[far_at], best))
++    open_ = [f for f in limits if f[0] not in crossing]
++    other = most((f[far_at] for f in open_), default=None)
++    stating = sorted({i for i, f in kept.items() if f[ben_at] == best} | {f[0] for f in open_ if f[far_at] == other})
++    return best, other, stating, set_aside, crossing, sorted({ref for _v, ref in counted})
++
++
++def _proves_harm(rec):
++    """Whether a source's statement of worse results can set a value aside. JUDGED BY the owner, OD-58 ("research
++    publication or clinical guidelines state ..."), with OD-93 (delegated: a Co-1 source that is a research publication
++    counts). Read as: verified, and clinical research, a systematic review, a professional body's clinical guideline
++    (co2) or Co-1 participatory research. Whether any other kind counts (a Co-1 statement that is not a research
++    publication, a grey report, an evidence-based standard) is OD-94, the owner's and open: until it is answered they do
++    not, so the more accommodating value stands. This is the one place that changes when it is."""
++    kind = rec["evidence_type"]
++    return _verified(rec) and (
++        kind in (EvidenceType.CLINICAL.value, EvidenceType.SR_META.value, EvidenceType.CO2.value)
++        or (kind == EvidenceType.CO1.value
++            and rec["co1_source_type"] == Co1SourceType.PARTICIPATORY_RESEARCH.value))
++
++
++def harm_edges(conn, parameter_id, lens, harm_refs):
++    """The recorded findings of worse results that reach this cell (OD-58): {(figure found worse, the finder's ref_id)},
++    read from the `insufficient` edges of live `finding` rows with `harm_finding = 1`. The finding is stated in the
++    cell's lens, publishable and usable, its source is in `harm_refs`, and it is that source's own statement: not a
++    repeat of a rule (`_no_rule_repeat`) and not held only under a condition, which would speak for that context alone."""
++    if not harm_refs or not _table_exists(conn, "extraction_relations") \
++            or not _has_column(conn, "source_value_extractions", "harm_finding"):
++        return set()
++    skim, skim_params = _publishable_clause(conn, "h")
++    lens_sql, lens_vals = _lens_clause(conn, lens, "h")
++    use_sql, use_vals = _usable_clause(unusable_figures(conn, parameter_id), "h")
++    return {(to_id, ref) for to_id, ref in conn.execute(
++        "SELECT r.to_extraction_id, h.ref_id FROM extraction_relations r JOIN source_value_extractions h "
++        "ON h.extraction_id = r.from_extraction_id WHERE r.relation = 'insufficient' AND r.to_extraction_id IS NOT NULL "
++        "AND h.parameter_id = ? AND h.figure_role = 'finding' AND h.harm_finding = 1 AND NOT EXISTS "
++        "(SELECT 1 FROM extraction_relations c WHERE c.relation = 'condition_on' "
++        f"AND c.from_extraction_id = h.extraction_id) {_live_figure(conn, 'h')} {_no_rule_repeat(conn, 'h')} "
++        f"{skim} {lens_sql} {use_sql}", (parameter_id, *skim_params, *lens_vals, *use_vals)) if ref in harm_refs}
++
++
++def _benefit_bounds(conn, extraction_ids, higher):
++    """{extraction_id: the figure's bound on the benefit side (`pick`), on the composing scale} for those that have one."""
++    ids = sorted(extraction_ids)
++    out = {}
++    for eid, v, u, c, t in conn.execute(
++            "SELECT extraction_id, claimed_value, claimed_unit, comparator, claim_type FROM source_value_extractions "
++            f"WHERE extraction_id IN ({','.join('?' * len(ids))})", ids):
++        bounds = bound_on_scale(conn, v, u, c, t)
++        if bounds and bounds[0 if higher else 1] is not None:
++            out[eid] = float(bounds[0 if higher else 1])
++    return out
++
++
++def _better_graded_note(conn, graded, value, unit, higher):
++    """The sentence that says a better-graded figure is less accommodating than the value shown, or None. `graded`:
++    {extraction_id: (ref_id, circle)} for the figures whose circle is stronger than the shown mark. Of those less
++    accommodating than `value`, the strongest circle's most accommodating figure is named."""
++    at = {e: x for e, x in _benefit_bounds(conn, graded, higher).items() if (x < value if higher else x > value)}
++    if not at:
++        return None
++    top = max((graded[e][1] for e in at), key=lambda m: m.ordinal)
++    best = (max if higher else min)(x for e, x in at.items() if graded[e][1] is top)
++    who = sorted({graded[e][0] for e, x in at.items() if x == best and graded[e][1] is top})
++    return (f"a better-graded figure is less accommodating than the one shown: the most accommodating of those graded "
++            f"{top.value} is {'at least' if higher else 'at most'} {best:g}{' ' + unit if unit else ''} "
++            f"({', '.join(who)})")
++
++
++def _compose_headline(conn, links, direction, scope="", harm=()):
+     """The determination's value, selected MOST-ACCOMMODATINGLY (owner, 2026-07-21).
+ 
+     Ratified rule, `governance/evidence-architecture.md`: a determination anchors on "the
+@@ -955,6 +1059,9 @@ def _compose_headline(conn, links, direction, scope=""):
+     value_unit` since the 057 baseline has been NULL because the engine passed literal None
+     into those three slots, having no rule it could apply.
+ 
++    The selection is `pick`, over every governing figure, whoever states it: `determine` puts every verified
++    source's figures in the governing set (owner 2026-11-14, last).
++
+     Returns (value_min, value_max, value_unit, note, notations, stating): `stating` is the extraction ids
+     of the headline rows whose own bound is a shown bound (OD-59's "its own source"; empty when no value
+     is shown). `scope` ("unconditioned " when the
+@@ -978,10 +1085,8 @@ def _compose_headline(conn, links, direction, scope=""):
+         Anchoring one number here would silently pick a winner between two groups of
+         disabled people, which is the whole thing that safeguard exists to prevent.
+ 
+-    SCOPE, STATED BECAUSE IT IS AN EXTENSION. The owner's wording is about jurisdictions'
+-    CODE FLOORS differing. This applies the same selection to any divergent governing set,
+-    because it is the only composition rule this project has ruled and the alternative is
+-    no value at all. Recorded here rather than assumed so it can be vetoed.
++    SCOPE. The 2026-07-21 wording is about jurisdictions' code floors differing; that the same selection
++    applies across every source, study or rule, is ruled (owner 2026-11-14, last).
+     """
+     gov = [l for l in links if l["role"] == "governing"]
+     if not gov:
+@@ -1057,37 +1162,21 @@ def _compose_headline(conn, links, direction, scope=""):
+                   f"claims: {len(unparsed)} state no parsable numeric bound ({_shown}) and "
+                   f"contribute to the cell's STATE but not to this interval")
+ 
+-    los = [b[0] for b, _u in bounds if b[0] is not None]
+-    his = [b[1] for b, _u in bounds if b[1] is not None]
+-    if direction == "higher_is_better":
+-        # The widest minimum: the most demanding floor is the one that serves most people.
+-        vmin = max(los) if los else None
+-        vmax = max(his) if his else None
+-    else:                                        # lower_is_better
+-        # The gentlest maximum, the lowest ceiling.
+-        vmin = min(los) if los else None
+-        vmax = min(his) if his else None
+-
+-    # ── AN INCOHERENT INTERVAL IS A DEFECT, NOT A VALUE ───────────────────────────
+-    # vmin > vmax cannot describe anything. It arises when a claim carries NO
+-    # comparator: `dbcore.bound_on_scale`'s own docstring says the comparator IS the bound, and
+-    # a bare number is read as a POINT, so a ceiling stored without `<=` contributes
+-    # a floor as well. Before the 2026-09-17 ruling this was unreachable on parameter
+-    # 3 by luck -- the offending row was written as a ratio and the engine could not
+-    # read ratios, so it never reached the selection at all. Reading it exposed the
+-    # row. Refusing here rather than emitting means a missing comparator surfaces as
+-    # a named defect instead of a nonsense interval on a published determination.
+-    if vmin is not None and vmax is not None and vmin > vmax:
+-        _pointy = sorted({repr(u) for b, u in bounds
+-                          if b[0] is not None and b[0] == b[1]})
+-        return None, None, unit, (
+-            "INCOHERENT INTERVAL: the most-accommodating selection gives a minimum "
+-            "above its maximum, which describes nothing. The usual cause is a "
+-            "governing claim stored with NO comparator, which is read as a point "
+-            "value and so contributes a floor as well as a ceiling"
+-            + (" — point-valued claims are in %s" % ", ".join(_pointy) if _pointy else "")
+-            + ". Fix the comparator on the extraction (`db.py amend-extraction "
+-              "--field comparator`), do not widen the interval here"), None, []
++    ref_of = {l["extraction_id"]: l["ref_id"] for l in gov}
++    higher = direction == "higher_is_better"
++    best, other, stating, set_aside, crossing, finders = pick(
++        [(i, ref_of[i], b[0], b[1]) for i, (b, _u) in zip(bound_ids, bounds)], higher, harm)
++    vmin, vmax = (best, other) if higher else (other, best)
++    names = lambda ids_: ", ".join(sorted({ref_of[i] for i in ids_}))     # noqa: E731
++    said = []
++    if set_aside:
++        said.append(f"{len(set_aside)} more accommodating figure(s) set aside ({names(set_aside)}), because a recorded "
++                    f"finding of worse results stands against them ({', '.join(finders)}; owner 2026-11-14)")
++    if crossing:
++        said.append(f"{len(crossing)} figure(s) set a limit on the other side that the shown value passes "
++                    f"({names(crossing)}); no finding of worse results is recorded, so the shown value stands and both "
++                    f"are listed")
++    caveat = "; ".join(([caveat] if caveat else []) + said) or None
+ 
+     # ── PRESENT BOTH ──────────────────────────────────────────────────────────────
+     # Every notation the governing set states, carrying the SELECTED bound. A notation
+@@ -1099,12 +1188,10 @@ def _compose_headline(conn, links, direction, scope=""):
+     if family:
+         _lo_from = {u for b, u in bounds if vmin is not None and b[0] == vmin}
+         _hi_from = {u for b, u in bounds if vmax is not None and b[1] == vmax}
+-        # A POINT is ONE claim that states one value (both bounds are its own): shown at the nearest increment on both
+-        # ends. A floor and a ceiling that merely coincide are two claims: the minimum is still never shown below its
+-        # source and the maximum never above (OD-22: "a minimum never shows below the source, a maximum never above
+-        # it"), the rule is dbcore.SHOWN_STEPS.
+-        _point = vmin is not None and any(b[0] == vmin and b[1] == vmin for b, _u in bounds)
+-        _lo_kind, _hi_kind = (None, None) if _point else ("min", "max")
++        # A minimum is never shown below its source and a maximum never above (OD-22: "a minimum never shows below the
++        # source, a maximum never above it"; the rule is dbcore.SHOWN_STEPS). An exact figure is shown as one of the
++        # two, on its benefit side (`pick`), so no shown bound is a point.
++        _lo_kind, _hi_kind = "min", "max"
+ 
+         def _num(text):
+             try:
+@@ -1145,8 +1232,6 @@ def _compose_headline(conn, links, direction, scope=""):
+                 "the headline is in %s, the canonical unit of its kind, converted from the stated %s"
+                 % (unit, ", ".join(sorted(repr(u) for u in stated_notations))))
+ 
+-    stating = sorted(i for i, (b, _u) in zip(bound_ids, bounds)
+-                     if (vmin is not None and b[0] == vmin) or (vmax is not None and b[1] == vmax))
+     return (float(vmin) if vmin is not None else None,
+             float(vmax) if vmax is not None else None,
+             unit, caveat, notations, stating)
+@@ -1279,6 +1364,7 @@ def assess_source(conn, src, claim_scale, population):
+         cond = COND_NON_ANCHORING
+     return {
+         "ref_id": src["ref_id"], "tier": src["tier"], "evidence_type": src["evidence_type"],
++        "co1_source_type": src.get("co1_source_type"),
+         "grain": grain, "grain_why": grain_why, "scale_directness": sd,
+         "population_directness": pop, "value_directness": val, "conditioning": cond,
+         "conditioning_before_tier_gate": cond_before_tier_gate,
+@@ -1513,7 +1599,6 @@ def determine(conn, parameter_id, lens, slug, note):
+     confirmer_anchors = _anchors_of(classify(confirmer_recs))
+     # §2.8 verification-status machinery
+     live = [r for r in recs if not _is_disqualified(r)]
+-    has_unverified = any(not _verified(r) for r in live)   # the sources the marker leaves out
+     all_disqualified = bool(recs) and not live
+     anchors = _anchors_of(b)
+     t3c = anchoring(b["t3c"])
+@@ -1541,8 +1626,8 @@ def determine(conn, parameter_id, lens, slug, note):
+     if anchors:
+         state = "stated"
+         governing = sorted(r["ref_id"] for r in anchors)
+-        # tier_basis describes the GOVERNING set only (adversarial finding 8);
+-        # supporting strata (e.g. T3 when anchors exist) are listed separately.
++        # tier_basis names the strongest stratum the cell's STATE rests on (adversarial finding 8: not the others);
++        # the marker says what the shown value rests on, and the governing set holds every figure that may set it.
+         parts = [p for p, k in (("T1", b["t1"]), ("CO1", b["co1"]), ("T2", b["t2"]),
+                                 ("CO2", b["co2"])) if anchoring(k)]
+         tier_basis = "+".join(parts)
+@@ -1568,13 +1653,13 @@ def determine(conn, parameter_id, lens, slug, note):
+                          f"Value-level convergence not yet assessable: no rule "
+                          f"exists for grading agreement between extracted values; "
+                          f"assessment queued, not assumed."
+-                         + (f" Supporting (non-governing) T3: {', '.join(supporting)}."
++                         + (f" T3 beside them, outside the anchoring basis: {', '.join(supporting)}."
+                             if supporting else ""))
+         else:
+             conv_status = "single_axis"
+             axis = axes_named[0] if axes_named else "clinical"
+             rationale = (f"single evidence axis: {axis}"
+-                         + (f"; supporting (non-governing) T3: {', '.join(supporting)}"
++                         + (f"; T3 outside the anchoring basis: {', '.join(supporting)}"
+                             if supporting else ""))
+         conv = dict(status=conv_status, clinical=axes_clinical, co1=axes_co1, co2=axes_co2,
+                     downw=down_weighted, disc=discounted, rationale=rationale, synth=None)
+@@ -1765,6 +1850,18 @@ def determine(conn, parameter_id, lens, slug, note):
+         state = "pending"
+         gap_needed = True
+ 
++    # THE FIGURES THAT MAY SET THE VALUE (owner 2026-11-14, last: "if no, code wins"). The state above says what the
++    # cell rests on; the value is the most accommodating figure of any verified source, so every verified rule or
++    # lower-control study joins the governing set. A non-VERIFIED one joins only where the branches above already put it
++    # there: OD-99 and OD-100 are answered and not built, and a published cell may not rest on it (test_db_integrity C10).
++    state_basis = governing
++    if state != "pending":
++        governing = sorted(set(governing) | {r["ref_id"] for r in t3c + regulatory if _verified(r)})
++        supporting = [s for s in supporting if s not in governing]
++    # "1 iff a governing source is UNVERIFIED" (validate_verification_consistency).
++    has_unverified = any(not _verified(r) for r in live if r["ref_id"] in governing)
++    harm_refs = {r["ref_id"] for r in finding_anchors + anchoring(fb["t3c"]) if _proves_harm(r)}
++
+     # THE PROVENANCE RECORD (migration 077). Graded AFTER the state is settled, because
+     # `governing` means "its source survived the anchoring gates this determination
+     # applied" -- which is not knowable until those gates have run. Every extraction for
+@@ -1812,7 +1909,7 @@ def determine(conn, parameter_id, lens, slug, note):
+     if _ours and (_lapsed_why := dbcore.judgment_bar(conn, parameter_id, _direction)):
+         _direction_lapsed, _direction, _ours = _direction, None, False
+     value_min, value_max, value_unit, value_note, value_notations, stating_ids = \
+-        compose_value(conn, links, _direction)
++        compose_value(conn, links, _direction, harm_edges(conn, parameter_id, lens, harm_refs))
+     # NO DIRECTION, NO ANSWER (owner 2026-12-14, OD-144; run-pipeline section 6). When the only thing that stops a value
+     # being shown is that nobody has recorded which way is better for a disabled person, the cell is `pending`, with
+     # no marker, and its gap names `db.py set-parameter-direction`: a ● (or any circle) beside no number is a claim
+@@ -1904,12 +2001,12 @@ def determine(conn, parameter_id, lens, slug, note):
+     # SHOWS A VALUE takes the mark of the figures that state it (OD-59, "its own"; `own`): the
+     # tier-system section 5 circle, the rule's circle for a figure taken from a rule (OD-180,
+     # `rule_bands`), or the warning marker in place of it for a grey basis (OD-64). Several stating
+-    # sources with circles take the strongest (OD-92).
++    # sources take the strongest circle among those verified and neither grey nor thin (OD-92), and the
++    # warning marker only where none holds a circle.
+     # Where that needs an owner answer the cell is REFUSED, naming every question that blocks it:
+     # a stating source that is not VERIFIED (OD-99 Question 1, and OD-100 if it could not be
+-    # retrieved: this engine reads no retrieval log, so it cannot tell the two apart), and, where a
+-    # stating source is unverified, grey or thin, stating sources whose marks differ, or could differ
+-    # under either answer to OD-99 Question 1 (OD-92). A
++    # retrieved: this engine reads no retrieval log, so it cannot tell the two apart), naming OD-92
++    # too where the marks could then differ under either answer to OD-99 Question 1. A
+     # cell that shows no value keeps RULINGS R7: the floor of the mean of its VERIFIED governing
+     # sources' circles, weak when none is verified. A floor claim is no longer pinned weak: a T4 basis
+     # shows the half circle ("T4 only half circle"). A row confirmed by a study takes the study's band
+@@ -1942,11 +2039,21 @@ def determine(conn, parameter_id, lens, slug, note):
+             basis = sorted({_ref_of[e] for e in stating_ids})
+             if not basis:
+                 raise AssertionError("engine defect: a value is shown that no governing row states")
++            # One mark for the row, and it is the most accommodating value's: where a limit on the other side is shown
++            # too, the figures stating only that limit neither raise nor lower it (a study's ceiling would otherwise
++            # put ● on a rule's floor).
++            if value_min is not None and value_max is not None:
++                higher = _direction == "higher_is_better"
++                at = _benefit_bounds(conn, stating_ids, higher)
++                of_value = [e for e in stating_ids if at.get(e) == (value_min if higher else value_max)]
++            else:
++                of_value = stating_ids
++            lead = {_ref_of[e] for e in of_value}
++            rows_of = {g: [e for e in (of_value if g in lead else stating_ids) if _ref_of[e] == g] for g in basis}
+             # The band of the figures that state the value (OD-59 "its own"; OD-180: a figure taken from a rule carries
+             # the rule's grade, whatever else its source states in the cell).
+-            marks = {g: own(by_ref[g], floor_mean([row_band[e] for e in stating_ids if _ref_of[e] == g])) for g in basis}
+-            marks = {g: (EvidenceMarker.WARNING if m is not None
+-                         and all(e in thin for e in stating_ids if _ref_of[e] == g) else m)
++            marks = {g: own(by_ref[g], floor_mean([row_band[e] for e in rows_of[g]])) for g in basis}
++            marks = {g: (EvidenceMarker.WARNING if m is not None and all(e in thin for e in rows_of[g]) else m)
+                      for g, m in marks.items()}
+             blocked = []
+             unverified = [g for g, m in marks.items() if m is None]
+@@ -1958,26 +2065,27 @@ def determine(conn, parameter_id, lens, slug, note):
+                     f"carries the warning marker or its tier's circle, and whether a source that "
+                     f"could not be retrieved may govern at all, the owner answered on 2026-12-06; "
+                     f"this engine does not apply those answers yet.")
+-            # OD-92 (owner 2026-12-06: "Strongest verified, non-grey"), applied where it can be without OD-99: when every
+-            # source stating the value is verified and none is grey or thin, the marks are all circles and the value
+-            # takes the strongest. With an unverified, grey or thin source among them the cell is still refused below.
+-            circles = all(m is not None and m is not EvidenceMarker.WARNING for m in marks.values())
+-            if len(basis) > 1 and not circles and any(
++            # OD-92 (owner 2026-12-06: "Strongest verified, non-grey"): the value takes the strongest circle among the
++            # sources stating it, a grey or thin one holding none. An unverified one needs OD-99, so it is named too.
++            if unverified and len(basis) > 1 and any(
+                     len({m or alt(g) for g, m in marks.items()}) > 1
+                     for alt in (lambda g: EvidenceMarker.WARNING, lambda g: confirmed[g])):
+                 blocked.append(
+                     "OD-92: several sources state the shown value and their "
+                     "markers differ (" + ", ".join(
+                         f"{g}: {m.value if m else EvidenceMarker.WARNING.value + ' or ' + confirmed[g].value}"
+-                        for g, m in marks.items()) + "); the owner answered which marker it takes on 2026-12-06 and "
+-                    "this engine does not apply that answer yet.")
++                        for g, m in marks.items()) + "); the owner answered which marker it takes on 2026-12-06, and "
++                    "it cannot be applied until that unverified source's mark is built.")
+             if blocked:
+                 raise OpenQuestion(
+                     f"parameter {parameter_id} ({lens_key(lens)}): the cell is refused, naming every "
+                     f"question that blocks it. " + " ".join(blocked) + " Nothing written.", links)
+-            mark = max(marks.values(), key=lambda m: m.ordinal) if circles else next(iter(marks.values()))
++            circles = [marks[g] for g in lead if marks[g] is not EvidenceMarker.WARNING]
++            mark = max(circles, key=lambda m: m.ordinal) if circles else EvidenceMarker.WARNING
+         else:
+-            basis = [g for g in governing if _verified(by_ref[g])]
++            # No value is shown, so no figure's mark is the row's: it stays what the state rests on. The rules that
++            # joined for the value would otherwise put ○ over a cell that rests on studies.
++            basis = [g for g in state_basis if _verified(by_ref[g])]
+             mark = floor_mean([confirmed[g] for g in basis] or [EvidenceMarker.WEAK])
+             _figs = [l["extraction_id"] for l in links if l["in_lens"] and l["ref_id"] in basis]
+             if _figs and all(e in thin for e in _figs):
+@@ -1992,7 +2100,7 @@ def determine(conn, parameter_id, lens, slug, note):
+         origins = figure_origins(conn, parameter_id)
+         of = lambda e: None if e in confirmed_rows else origins.get(e)                      # noqa: E731
+         said = []
+-        if all(of(e) == "rule" for e in stating_ids):
++        if all(of(e) == "rule" for e in of_value):
+             said.append("the figure is taken from a building rule or standard, and no study is recorded as "
+                         "confirming it")
+             # The code-derived flag (tier-system section 5), where its meaning fits: the whole basis of the cell is
+@@ -2003,6 +2111,23 @@ def determine(conn, parameter_id, lens, slug, note):
+                 tier_basis += "(regulatory_stratum_only)"
+         if any(of(e) == "unsettled" for e in stating_ids):
+             said.append("a figure stating this value names another work whose kind is not yet settled")
++        if _direction in ("higher_is_better", "lower_is_better"):
++            # Every value is shown, so a better-graded figure that asks for less is named (OD-63, OR-6). Not a branch,
++            # not thin, not one already stating the value.
++            higher = _direction == "higher_is_better"
++            branches = set(conditioned_governing(conn, links))
++            shown = 0 if mark is EvidenceMarker.WARNING else mark.ordinal
++            graded = {}
++            for l in links:
++                e = l["extraction_id"]
++                if l["role"] != "governing" or e in branches or e in stating_ids or e in thin:
++                    continue
++                m = own(by_ref[l["ref_id"]], row_band[e])
++                if m is not None and m is not EvidenceMarker.WARNING and m.ordinal > shown:
++                    graded[e] = (l["ref_id"], m)
++            note_ = graded and _better_graded_note(conn, graded, value_min if higher else value_max, value_unit, higher)
++            if note_:
++                said.append(note_)
+         if _ours:
+             # Marked as ours on the answer itself (OD-187, "marked as our judgment"), with the reason stored.
+             said.append(f"the direction ({_direction.replace('_', ' ')}) is the project's own judgment, and no source is "
+diff --git a/scripts/tests/test_assess_cell_pilot.py b/scripts/tests/test_assess_cell_pilot.py
+index 9bca9e4a..53d28a4e 100644
+--- a/scripts/tests/test_assess_cell_pilot.py
++++ b/scripts/tests/test_assess_cell_pilot.py
+@@ -29,7 +29,7 @@ sys.path.insert(0, os.path.join(REPO_ROOT, "scripts", "assess"))
+ 
+ from assess_cell import (  # noqa: E402
+     NOT_PUBLISHABLE_METHODS, RULE_VERSION, STORED_ANSWER, OpenQuestion, Refusal, derivation_handshake, determine, gap_account, population_match,
+-    scan_command, stale_determinations, validate_lens)
++    pick, scan_command, stale_determinations, validate_lens)
+ import dbcore  # noqa: E402
+ from schemas.enums import EvidenceMarker  # noqa: E402
+ from schemas.evidence_state import ConvergenceAssessment, EvidenceStateRecord  # noqa: E402
+@@ -519,6 +519,10 @@ def t117_c10_cases():
+         shutil.copy(src, path)
+         c = sqlite3.connect(path)
+         c.execute("PRAGMA ignore_check_constraints = ON")
++        # HAND, on this temporary copy only: the cell this case seeds may already hold a live answer.
++        c.execute("UPDATE specifications SET retired_at = '2026-01-01 00:00', retirement_reason = 'HAND: T117-11 fixture' "
++                  "WHERE retired_at IS NULL AND parameter_id = ? AND identity_code = 'MOB' AND icf_code IS NULL "
++                  "AND needs_code IS NULL", (pid,))
+         sid = c.execute("INSERT INTO specifications (parameter_id, identity_code, state, design_scale, marker, "
+                         "regulatory_stratum_only, rule_version) VALUES (?, 'MOB', 'provisional', 'population', ?, 0, "
+                         "'t117-11')", (pid, marker)).lastrowid
+@@ -744,6 +748,184 @@ def limit_side_cases():
+     expect("LS-05: a strict most value leaves no side", c_side is None, str(c_side))
+ 
+ 
++def value_choice_cases():
++    """Which value is shown (GAP-1137, GAP-1138): the most accommodating figure of any verified source (owner 2026-11-14,
++    last: "if no, code wins"), set aside only by a recorded finding of worse results (OD-58)."""
++    N = None
++    # (label, figures (extraction_id, ref_id, lo, hi), higher is better, harm,
++    #  (best, other, stating, set_aside, crossing, finders))
++    pure = [
++        ("P1 the door: the rule's 1160 over the study's 860 and the drawing's exact 900",
++         [(1, "S", 860, N), (2, "D", 900, 900), (3, "R", 1160, N)], True, (), (1160, N, [3], [], [], [])),
++        ("P2 the ramp: the handbook's 4 over the study's 5", [(1, "S", N, 5), (2, "H", N, 4)], False, (),
++         (4, N, [2], [], [], [])),
++        ("P3 harm: S proposes 900 and records worse results at R's 1200; Q's 1160 stands",
++         [(1, "S", 900, N), (2, "R", 1200, N), (3, "Q", 1160, N)], True, {(2, "S")}, (1160, N, [3], [2], [], ["S"])),
++        ("P4 'not enough' is not 'worse': S proposes 900 and finds 800 wanting",
++         [(1, "S", 900, N), (2, "R", 800, N), (3, "Q", 1160, N)], True, {(2, "S")}, (1160, N, [3], [], [], [])),
++        ("P5 a finder with no figure of its own in the cell sets nothing aside",
++         [(2, "R", 1200, N), (3, "Q", 1160, N)], True, {(2, "S")}, (1200, N, [2], [], [], [])),
++        ("P6 GAP-1138: exactly 1100 beside at least 1200", [(1, "A", 1100, 1100), (2, "B", 1200, N)], True, (),
++         (1200, N, [2], [], [], [])),
++        ("P7 a lone exact figure is a floor", [(1, "A", 900, 900)], True, (), (900, N, [1], [], [], [])),
++        ("P8 cannot both be met: the value stands, the ceiling is not a bound",
++         [(1, "A", 1200, N), (2, "B", N, 1000)], True, (), (1200, N, [1], [], [2], [])),
++        ("P9 a ceiling the value does not pass is shown", [(1, "A", 1200, N), (2, "B", N, 2000)], True, (),
++         (1200, 2000, [1, 2], [], [], [])),
++        ("P10 lower is better: an exact 6 sets no floor",
++         [(1, "A", N, 8), (2, "B", N, 5), (3, "C", 6, 6), (4, "D", 2, N)], False, (), (5, 2, [2, 4], [], [], [])),
++        ("P11 S finds 6 too steep, and 6 is not gentler than what S proposes",
++         [(1, "S", N, 5), (2, "S", N, 8), (3, "R", N, 6)], False, {(3, "S")}, (5, N, [1], [], [], [])),
++        ("P12 lower is better: harm at 3 sets aside 3 and everything gentler",
++         [(1, "S", N, 5), (2, "R", N, 3), (3, "Q", N, 4), (4, "T", N, 2)], False, {(2, "S")},
++         (4, N, [3], [2, 4], [], ["S"])),
++        ("P13 harm leaves only the finder's figure", [(1, "S", 900, N), (2, "R", 1200, N)], True, {(2, "S")},
++         (900, N, [1], [2], [], ["S"])),
++        ("P14 a range 850 to 1000 beside at least 1200", [(1, "A", 850, 1000), (2, "B", 1200, N)], True, (),
++         (1200, N, [2], [], [1], [])),
++        ("P15 only a ceiling where higher is better", [(1, "A", N, 1000)], True, (), (N, 1000, [1], [], [], [])),
++        ("P16 a figure set aside gives no limit on the other side either",
++         [(1, "S", 900, N), (2, "R", 1200, 1500)], True, {(2, "S")}, (900, N, [1], [2], [], ["S"])),
++        ("P17 a figure the finder also puts forward is never set aside by that finder",
++         [(1, "S", 900, N), (2, "S", 1200, N)], True, {(2, "S")}, (1200, N, [2], [], [], [])),
++    ]
++    for label, figures, higher, harm, want in pure:
++        got = pick(figures, higher, harm)
++        expect(f"pick {label}", got == want, str(got))
++
++    def fig(ref, value, comparator=">=", tier=2, kind="sr_meta", unit="mm", **more):
++        return dict({"ref_id": ref, "tier": tier, "evidence_type": kind, "claimed_value": value, "claimed_unit": unit,
++                     "comparator": comparator}, **more)
++
++    def cell(sources, direction="higher_is_better", harm=(), condition=(), finding=None):
++        """The engine on a fixture. `harm`: (finder ref, ref of the figure found worse): the finder gets a `finding` row
++        with harm_finding = 1 and an `insufficient` edge; `finding` alters that row. `condition`: refs whose figure
++        holds only under a condition."""
++        c = synth_db(sources, direction=direction)
++        c.executescript("ALTER TABLE source_value_extractions ADD COLUMN echo_of TEXT; "
++                        "ALTER TABLE source_value_extractions ADD COLUMN root_type TEXT; "
++                        "ALTER TABLE source_value_extractions ADD COLUMN root_ref_id TEXT; "
++                        "ALTER TABLE source_value_extractions ADD COLUMN harm_finding INT; "
++                        "CREATE TABLE extraction_relations (relation_id INTEGER PRIMARY KEY AUTOINCREMENT, "
++                        "from_extraction_id INT, relation TEXT, to_extraction_id INT, to_label TEXT)")
++
++        def row(ref, role, **cols):
++            cols = dict({"ref_id": ref, "slug": "syn-slug", "parameter_id": 1, "claim_type": "qualitative",
++                         "claimed_value": "x", "figure_role": role}, **cols)
++            return c.execute(f"INSERT INTO source_value_extractions ({','.join(cols)}) VALUES "
++                             f"({','.join('?' * len(cols))})", tuple(cols.values())).lastrowid
++
++        def first(ref):
++            return c.execute("SELECT MIN(extraction_id) FROM source_value_extractions WHERE ref_id = ?",
++                             (ref,)).fetchone()[0]
++
++        def edge(a, relation, b):
++            c.execute("INSERT INTO extraction_relations (from_extraction_id, relation, to_extraction_id) "
++                      "VALUES (?,?,?)", (a, relation, b))
++
++        for finder, worse in harm:
++            how = dict(finding or {})
++            lens, conditioned = how.pop("lens", {"identity_code": "MOB"}), how.pop("conditioned", False)
++            eid = row(finder, "finding", harm_finding=1, **how)
++            link_lens(c, eid, lens)
++            edge(eid, "insufficient", first(worse))
++            if conditioned:
++                edge(eid, "condition_on", row(finder, "condition"))
++            # a plain finding beside it, so that the source is one whose findings count whatever the harm row is
++            link_lens(c, row(finder, "finding"), {"identity_code": "MOB"})
++        for ref in condition:
++            edge(first(ref), "condition_on", row(ref, "condition"))
++        return determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "value-choice")
++
++    def shown(d):
++        return d["value_min"], d["value_max"], d["marker"]
++
++    S, R = fig("REF-S", "860"), fig("REF-R", "1160", tier=6, kind="code")
++    d = cell([S, R])
++    expect("V1 door: the rule's 1160 is the value at the rule's mark, both sources govern, and the reader is told "
++           "the better-graded figure",
++           d["state"] == "stated" and shown(d) == (1160.0, None, WEAK) and d["governing_refs"] == ["REF-R", "REF-S"]
++           and d["tier_basis"] == "T2" and d["regulatory_stratum_only"] == 0
++           and "graded " + FULL + " is at least 860 mm (REF-S)" in (d["value_note"] or ""),
++           f"{d['state']} {shown(d)} {d['governing_refs']} {d['tier_basis']} {d['value_note']}")
++    d = cell([fig("REF-S", "5", "<=", unit="%"), fig("REF-H", "4", "<=", 5, "national_fw", "%")], "lower_is_better")
++    expect("V2 ramp: the handbook's 4 % at its mark, the study's 5 % named",
++           shown(d) == (None, 4.0, WEAK) and "at most 5 %" in (d["value_note"] or ""), f"{shown(d)} {d['value_note']}")
++    d = cell([S, R], harm=[("REF-S", "REF-R")])
++    expect("V3 harm: a study that proposes 860 and records worse results at 1160 keeps 860; the note names the figure "
++           "set aside and the finder",
++           shown(d) == (860.0, None, FULL) and "set aside (REF-R)" in (d["value_note"] or "")
++           and "stands against them (REF-S;" in (d["value_note"] or ""), f"{shown(d)} {d['value_note']}")
++    for label, finder in (("an evidence-based standard (OD-94, open)", {"kind": "standard_eb"}),
++                          ("a Co-1 publication that is not participatory research (OD-94, open)",
++                           {"tier": 1, "kind": "co1", "co1_source_type": "lived_experience_publication"}),
++                          ("an unverified study", {"verification_status": "UNVERIFIED"})):
++        d = cell([fig("REF-S", "860", **finder), R], harm=[("REF-S", "REF-R")])
++        expect(f"V4 harm recorded by {label} sets nothing aside",
++               d["value_min"] == 1160.0 and "set aside" not in (d["value_note"] or ""), f"{shown(d)} {d['value_note']}")
++    d = cell([fig("REF-S", "860", tier=1, kind="co1", co1_source_type="participatory_research"), R],
++             harm=[("REF-S", "REF-R")])
++    expect("V4b harm recorded by Co-1 participatory research does (OD-93)", d["value_min"] == 860.0, str(shown(d)))
++    for label, how in (("repeats a rule's statement", {"echo_of": "the rule", "root_type": "committee_assertion"}),
++                       ("holds only under a condition", {"conditioned": True}),
++                       ("is stated for another group", {"lens": {"identity_code": "DEM"}})):
++        d = cell([S, R], harm=[("REF-S", "REF-R")], finding=how)
++        expect(f"V4c a finding of worse results that {label} sets nothing aside", d["value_min"] == 1160.0,
++               f"{shown(d)} {d['value_note']}")
++    d = cell([S, fig("REF-R", "1160", tier=6, kind="code", verification_status="UNVERIFIED")])
++    expect("V5 an unverified rule does not join a cell that has research",
++           shown(d) == (860.0, None, FULL) and d["governing_refs"] == ["REF-S"] and d["has_unverified_sources"] == 0,
++           f"{shown(d)} {d['governing_refs']} {d['has_unverified_sources']}")
++    d = cell([S, fig("REF-G", "1160", tier=3, kind="grey")])
++    expect("V6 a grey figure does not set the value (OD-97)", shown(d) == (860.0, None, FULL), str(shown(d)))
++    d = cell([S, R], condition=["REF-R"])
++    expect("V7 a figure held only under a condition stays a branch",
++           shown(d) == (860.0, None, FULL) and "1 conditioned claim(s) are branches" in (d["value_note"] or ""),
++           f"{shown(d)} {d['value_note']}")
++    d = cell([R, fig("REF-G", "1160", tier=6, kind="grey")])
++    expect("V8 a grey source beside a rule stating the same value: the rule's circle (OD-92), not a refusal",
++           shown(d) == (1160.0, None, WEAK), str(shown(d)))
++    d = cell([fig("REF-S", "900", "=")])
++    expect("V9 an exact figure is shown as a minimum, never as a maximum too", shown(d) == (900.0, None, FULL),
++           str(shown(d)))
++    d = cell([fig("REF-S", "1200"), fig("REF-R", "1000", "<=", 6, "code")])
++    expect("V10 cannot both be met: the value stands and the note names the limit it passes",
++           shown(d) == (1200.0, None, FULL) and "limit on the other side that the shown value passes (REF-R)"
++           in (d["value_note"] or ""), f"{shown(d)} {d['value_note']}")
++    d = cell([fig("REF-R", "1200", tier=6, kind="code"), fig("REF-S", "2000", "<=")])
++    expect("V11 a study's ceiling does not put its mark on a rule's floor", shown(d) == (1200.0, 2000.0, WEAK),
++           str(shown(d)))
++    d = cell([fig("REF-S", "1200"), fig("REF-R", "2000", "<=", 6, "code")])
++    expect("V11b and a rule's ceiling does not lower the mark of a study's floor", shown(d) == (1200.0, 2000.0, FULL),
++           str(shown(d)))
++    d = cell([S, R], direction="contested")
++    expect("V12 a cell that shows no value keeps the mark of what its state rests on: a joining rule does not lower it",
++           shown(d) == (None, None, FULL), str(shown(d)))
++    d = cell([fig("REF-C", "5", "<=", 3, "clinical", "%"), fig("REF-H", "4", "<=", 5, "national_fw", "%")],
++             "lower_is_better")
++    expect("V13 a lower-control study alone: the rule's gentler figure is the value, both govern, the state stays, and "
++           "no record calls a governing source non-governing",
++           d["state"] == "provisional" and shown(d) == (None, 4.0, WEAK) and d["governing_refs"] == ["REF-C", "REF-H"]
++           and d["supporting_refs"] == [] and d["tier_basis"] == "T3-only",
++           f"{d['state']} {shown(d)} {d['governing_refs']} {d['supporting_refs']} {d['tier_basis']}")
++    d = cell([S, fig("REF-C", "1100", tier=3, kind="clinical")])
++    expect("V14 a lower-control study beside an anchoring one joins the value and the convergence record says so truly",
++           d["value_min"] == 1100.0 and d["governing_refs"] == ["REF-C", "REF-S"] and d["supporting_refs"] == []
++           and "non-governing" not in d["convergence"]["rationale"],
++           f"{shown(d)} {d['governing_refs']} {d['convergence']['rationale']}")
++    d = cell([S, fig("REF-T", "1200"), R], harm=[("REF-S", "REF-T")])
++    expect("V15 the better-graded sentence names a figure that asks for less, never one that was set aside",
++           d["value_min"] == 1160.0 and "graded " + FULL + " is at least 860 mm (REF-S)" in (d["value_note"] or ""),
++           f"{shown(d)} {d['value_note']}")
++    d = cell([S, fig("REF-T", "1000"), R], condition=["REF-T"])
++    expect("V16 nor a branch", "graded " + FULL + " is at least 860 mm (REF-S)" in (d["value_note"] or ""),
++           str(d["value_note"]))
++    ctx = ({"identity_code": "MOB", "basis": "context"},)
++    d = cell([S, fig("REF-T", "1000", lenses=ctx), R])
++    expect("V17 nor a figure nothing connects to the group (thin)",
++           "graded " + FULL + " is at least 860 mm (REF-S)" in (d["value_note"] or ""), str(d["value_note"]))
++
++
+ def main():
+     # 1. Pure Co-2-only -> stated (§2.2 condition 3)
+     d = determine(synth_db([{"tier": 2, "evidence_type": "co2"},
+@@ -795,8 +977,15 @@ def main():
+                              "verification_status": "UNVERIFIED"}],
+                            row_lens=({"identity_code": "DEM"},)),
+                   1, {"identity_code": "DEM"}, "syn-slug", "unverified-present")
+-    expect("UNVERIFIED => has_unverified_sources=1", d["has_unverified_sources"] == 1)
++    expect("UNVERIFIED => has_unverified_sources=0 where the unverified source is not governing",
++           d["has_unverified_sources"] == 0 and len(d["governing_refs"]) == 1, f"{d['governing_refs']}")
+     expect("anchored despite unverified T6", d["state"] == "stated", d["state"])
++    d = determine(synth_db([{"tier": 2, "evidence_type": "sr_meta"},
++                            {"tier": 2, "evidence_type": "sr_meta", "verification_status": "UNVERIFIED"}],
++                           row_lens=({"identity_code": "DEM"},)),
++                  1, {"identity_code": "DEM"}, "syn-slug", "unverified-governing")
++    expect("UNVERIFIED => has_unverified_sources=1 where the unverified source governs",
++           d["has_unverified_sources"] == 1 and len(d["governing_refs"]) == 2, f"{d['governing_refs']}")
+ 
+     # 5b. A cell stated in NO identity lens leaves population-directness NOT_ASSESSED.
+     # New with the 071 re-key: evidence_population_match.target_population is written in
+@@ -1231,13 +1420,10 @@ def main():
+     expect("THIN: a shown value every stating source of which is thin takes ⚠ in place of its circle",
+            d["marker"] == EvidenceMarker.WARNING.value and len(d["thin_extractions"]) == 3,
+            f"{d['marker']} {d['thin_extractions']}")
+-    try:
+-        d = _det([dict(_valued[0], lenses=(_ctx,))] + _valued[1:])
+-        _mixed = None
+-    except Refusal as exc:
+-        _mixed = str(exc)
+-    expect("THIN: one thin source beside named ones stating the same value differs in marker, which is OD-92's refusal",
+-           _mixed is not None and "OD-92" in _mixed, str(_mixed)[:200])
++    d = _det([dict(_valued[0], lenses=(_ctx,))] + _valued[1:])
++    expect("THIN: one thin source beside named ones stating the same value takes their circle (OD-92, strongest "
++           "verified and neither grey nor thin), not a refusal",
++           d["marker"] == WEAK and len(d["thin_extractions"]) == 1, f"{d['marker']} {d['thin_extractions']}")
+     d = determine(synth_db([{"tier": 3, "evidence_type": "grey"}]), 1, {"identity_code": "MOB"}, "syn-slug",
+                   "marker-pending")
+     expect("MARKER: a pending cell carries none", d["state"] == "pending" and d["marker"] is None,
+@@ -1521,7 +1707,7 @@ def main():
+                          codes=[dict(c, claimed_value=v, claimed_unit="%", comparator="<=")
+                                 for c, v in zip(_t6, ("8.33", "6", "5"))])
+     _store(_c, _d)
+-    _c.execute("UPDATE source_value_extractions SET comparator='>=' WHERE ref_id='REF-SYN-000'")
++    _c.execute("UPDATE source_value_extractions SET comparator='>=' WHERE ref_id='REF-SYN-002'")   # it states the value
+     expect("STALE: a comparator corrected after the answer was written is found, by the bounds it composed",
+            _d["value_max"] is not None and len(stale_determinations(_c)) == 1
+            and "value_max" in stale_determinations(_c)[0][1], str(stale_determinations(_c)))
+@@ -1672,12 +1858,13 @@ def main():
+            (_nn[_canon]["min"], _nn[_canon]["min_mark"], _nn[_canon]["max"], _nn[_canon]["max_mark"]) == ("765", _ac.MARK_UP, "900", _ac.MARK_STATED)
+            and (_nn[_in]["min"], _nn[_in]["min_mark"], _nn[_in]["max"], _nn[_in]["max_mark"]) == ("30", _ac.MARK_STATED, "35.25", _ac.MARK_DOWN)
+            and _nn[_canon]["stated"] is False and _nn[_in]["stated"] is False, str(d["value_notations"]))
+-    # a point (the floor and the ceiling are one figure) is shown at the nearest increment, not min up and max down
++    # an exact figure counts on the benefit side only (GAP-1138), so it is shown as a minimum, rounded up
+     d = determine(synth_db([_w("30", _in, "=", "US"), _w("30", _in, "=", "GB"), _w("700", _canon, ">=", "AU")], direction="higher_is_better"),
+                   1, {"identity_code": "MOB"}, "syn-slug", "t030-point")
+     _nn = {x["notation"]: x for x in (d["value_notations"] or [])}
+-    expect("T030-11: a point is shown at the nearest increment on both ends (760 mm, not 765 above 760)",
+-           d["value_min"] == d["value_max"] == float(_thirty) and (_nn[_canon]["min"], _nn[_canon]["max"]) == ("760", "760"),
++    expect("T030-11: an exact figure is a minimum where higher is better: no maximum, and in mm shown 765, never below "
++           "its source",
++           (d["value_min"], d["value_max"]) == (float(_thirty), None) and (_nn[_canon]["min"], _nn[_canon]["max"]) == ("765", None),
+            f"min={d['value_min']} max={d['value_max']} {d['value_notations']}")
+     # a unit is added by data: a row in base_units and the engine composes it, with no edit to any code
+     _uc2 = synth_db([_w("3", "task-fixture-unit", "<=", "US"), _w("2500", _canon, "<=", "GB"), _w("2600", _canon, "<=", "AU")], direction="lower_is_better")
+@@ -1776,8 +1963,8 @@ def main():
+            _ac.ratio_unit(_uc, _ratio_kind) == _uc.execute("SELECT unit FROM base_units WHERE kind_id = ? AND figure_form = 'ratio'", (_ratio_kind,)).fetchone()[0]
+            and _ac.ratio_unit(_uc, _kind) is None and _ac.ratio_unit(_uc, _ratio_kind) in _ac.ratio_units(_uc), "")
+ 
+-    # A ceiling stored with NO comparator is read as a point and contributes a floor
+-    # as well, giving min > max. That describes nothing and must not be emitted.
++    # A ceiling stored with NO comparator is read as a point. An exact figure counts on the benefit side only
++    # (GAP-1138), so it sets no floor and no interval can cross.
+     d = determine(synth_db([
+         {"tier": 6, "evidence_type": "code", "jurisdiction": "US",
+          "claimed_value": "1:12", "claimed_unit": "rise:run ratio"},   # comparator MISSING
+@@ -1787,10 +1974,8 @@ def main():
+          "claimed_value": "5", "claimed_unit": "%", "comparator": "<="}],
+         direction="lower_is_better"),
+         1, {"identity_code": "MOB"}, "syn-slug", "no-comparator")
+-    expect("COMPARATOR: a missing comparator yields an INCOHERENT interval, and the "
+-           "engine refuses it instead of publishing min above max",
+-           d["value_min"] is None and d["value_max"] is None
+-           and "INCOHERENT INTERVAL" in (d["value_note"] or ""), str(d["value_note"]))
++    expect("COMPARATOR: a figure with no comparator sets no far-side limit: the three give at most 5 %, no minimum",
++           (d["value_min"], d["value_max"]) == (None, 5.0), f"{d['value_min']} {d['value_max']} {d['value_note']}")
+ 
+     # A kind whose units have no factor-1 unit must RAISE, not be read as if the number were already canonical. The
+     # old shape of the defect was a `degrees` member added to the gradient family by analogy: `degrees` is the arctangent
+@@ -2557,8 +2742,9 @@ def main():
+         _r0, _ = _engine(_q0, "q0", "2026-01-01 00:00")
+         _r1, _ = _engine(_q1, "q1", "2026-01-01 00:00")
+         _pl = lambda r: next((l.split() for l in r.stdout.splitlines() if l.startswith("param ")), [])  # noqa: E731
++        # The words, not "QUESTIONED": the copy holds the database's own open questions, which may reach the same cell.
+         expect("T021-06: the engine prints the question beside the cell (QUESTIONED, the gate id and the words) and a run without it prints none",
+-               _r0.returncode == 0 and _r1.returncode == 0 and "QUESTIONED" not in _r0.stdout
++               _r0.returncode == 0 and _r1.returncode == 0 and _Qtext[:60] not in _r0.stdout
+                and "QUESTIONED: gate" in _r1.stdout and _Qtext[:60] in _r1.stdout, f"{_r1.stdout[-300:]} {_r1.stderr[-200:]}")
+         expect("T021-07: the question does not change the determination: the printed state of the cell is the same with and without it",
+                len(_pl(_r0)) > 2 and _pl(_r0)[2] == _pl(_r1)[2], f"{_pl(_r0)[:3]} {_pl(_r1)[:3]}")
+@@ -2568,6 +2754,7 @@ def main():
+     batch_e_cases()
+     od180_od187_cases()
+     limit_side_cases()
++    value_choice_cases()
+ 
+     if FAILED:
+         print(f"\nFAIL: {len(FAILED)} test(s): {FAILED}")
+diff --git a/scripts/tests/test_run_pipeline_refusals.py b/scripts/tests/test_run_pipeline_refusals.py
+index ce243a70..c251996c 100644
+--- a/scripts/tests/test_run_pipeline_refusals.py
++++ b/scripts/tests/test_run_pipeline_refusals.py
+@@ -78,6 +78,13 @@ os.chdir(REPO)
+ TMP = tempfile.mkdtemp(prefix="run-pipeline-refusals-")
+ DB = os.path.join(TMP, "guidebook.db")
+ shutil.copy(REPO / "data" / "guidebook.db", DB)
++# HAND, on this temporary copy only: retire every live answer. The cases below were written for a database holding none:
++# `retire-parameter`, `merge-parameter` and `amend-extraction` refuse what a live answer rests on before they reach what
++# a case tests. A case that needs a live answer seeds its own.
++_fx = sqlite3.connect(DB)
++_fx.execute("UPDATE specifications SET retired_at='2026-01-01 00:00', retirement_reason='HAND: fixture' WHERE retired_at IS NULL")
++_fx.commit()
++_fx.close()
+ 
+ 
+ sys.path.insert(0, str(REPO / "scripts"))
+diff --git a/scripts/tests/test_scan_contract.py b/scripts/tests/test_scan_contract.py
+index 886d3fa0..791808a7 100644
+--- a/scripts/tests/test_scan_contract.py
++++ b/scripts/tests/test_scan_contract.py
+@@ -50,6 +50,13 @@ TMP = tempfile.mkdtemp(prefix="scan-contract-")
+ DB = os.path.join(TMP, "guidebook.db")
+ LOG = os.path.join(TMP, "retrieval-log")
+ shutil.copy(REPO / "data" / "guidebook.db", DB)
++# HAND, on this temporary copy only: retire every live answer. The cases below were written for a database holding none:
++# `retire-parameter`, `merge-parameter` and `amend-extraction` refuse what a live answer rests on before they reach what
++# a case tests. A case that needs a live answer seeds its own.
++_fx = sqlite3.connect(DB)
++_fx.execute("UPDATE specifications SET retired_at='2026-01-01 00:00', retirement_reason='HAND: fixture' WHERE retired_at IS NULL")
++_fx.commit()
++_fx.close()
+ os.makedirs(LOG)
+ os.environ["GUIDEBOOK_DB_PATH"] = DB              # before db/dbcore resolve a path
+ os.environ["GUIDEBOOK_RETRIEVAL_LOG"] = LOG       # before retrieval_log reads LOG_ROOT
+diff --git a/skills/run-pipeline_SKILL.md b/skills/run-pipeline_SKILL.md
+index 84b7855c..0eb77ec8 100644
+--- a/skills/run-pipeline_SKILL.md
++++ b/skills/run-pipeline_SKILL.md
+@@ -481,12 +481,13 @@ with its own warrant on another basis retires the context link in the same call;
+   GAP, never a hand edit. A re-run for the same cell is refused: `retire-specification` first.
+   1. Name the **most accommodating** value found in practice, read by the parameter's direction. `contested` means no
+      single value: show the spread with each population's direction. Frequency is never evidence; the steepest value a
+-     code allows is never highlighted. The engine takes the headline from the governing claims with no outgoing
+-     `condition_on` edge and lists the rest as branches (OR-2, 2026-10-29): it is empty ("piecewise only") when every
+-     governing claim is conditioned, so a gentler value that holds only under a condition is a branch and may be the
+-     gentlest value found yet not the headline. Whether that sits with "the gentlest value is the gentlest value" and
+-     "never by highlighting the steepest code value" (2026-10-30) is an open owner question (OI-55 (9)): read the
+-     headline and the branches together and flag a case where they pull apart, do not rule on it. A cell with no direction, whose figures would give a value under either direction, is
++     code allows is never highlighted. The value is the most accommodating figure of any verified source, a study or a
++     rule, at that source's own mark (owner 2026-11-14: "if no, code wins"); only a recorded finding of worse results
++     from a source that can give one (OD-58; OD-94 is open) sets a more accommodating figure aside. A figure that holds
++     only for a narrower context is not the value: record it with a `condition_on` edge, and the engine lists it as a
++     branch beside the headline (OR-2), which is empty ("piecewise only") when every governing claim is conditioned. That a
++     gentler branch never takes the headline is a reading of "within whatever context" (2026-11-14), not a ruling
++     on OI-55 (9): flag a cell where one is gentler than the headline. A cell with no direction, whose figures would give a value under either direction, is
+      `pending` with no marker and names `set-parameter-direction` in its gap (OD-144: no circle beside no number); a
+      cell empty for another reason (every claim conditioned, OR-2; no numeric claim) keeps its state. A parameter whose direction names no source (derive it as in stage 1) is read by that direction as the project's own
+      judgment while every figure held sets the limit on that side and no conflict is recorded on the parameter; the report says whether the direction is ours and
+@@ -500,8 +501,9 @@ with its own warrant on another basis retires the context link in the same call;
+      on a code-only basis, and `code_floor_only` on a T6-only one; once an anchoring-tier finding supplies the
+      direction the engine writes a proxy determination (`rests_on_proxy_inference` 1, `tier_basis` ending
+      `(proxy_inference)`), sets `regulatory_stratum_only` to 0 and stays `provisional` (owner 2026-09-16, ACTION 1),
+-     at the code's marker. Evidence that improves on it (academic
+-     research, clinical guidelines, advocacy and lived-experience work) replaces it and earns the stronger band. If
++     at the code's marker. A figure from academic research,
++     clinical guidelines, advocacy or lived-experience work that is more accommodating replaces the code's figure as
++     the value; a code's figure that is the most accommodating stays the value, at its own mark. If
+      the engine labels a code-only cell otherwise, that is an engine defect: tooling PR.
+   3. **What the engine leaves out, and why** (each is a `specification_extraction_links` row with role `excluded` and
+      its `exclusion_reason`, read through `v_determination_provenance`): a figure whose `extraction_status` is

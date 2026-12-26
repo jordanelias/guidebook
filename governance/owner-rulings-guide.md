@@ -85,6 +85,12 @@ glossary **best practice**, **minimum**, **adjudicate**, **specification and det
 - 2026-11-06: "the most commonly seen value/etc is NOT evidence of best practice but most common practice." [OM-11:133]
 - 2026-11-14: "convergence is not evidence of best practice but most common practice" [OM-11:441]; "This means that my definition of best practice IS the same as ideal IS the same as most accommodating" [PS:6747]; "if the only values are from code then code determines the ideal/best" [OM-11:738]; the harm test: "does the research prove that the more accommodating value leads to worse results? if so, research wins. if no, code wins" [OM-11:799]; "remember that value direction of parameter matters." [OM-11:741]
 
+How this is applied to a figure from a source that does not fix the state (coordinating session's reading of the two
+rulings of 2026-11-14 and 2026-12-14, taken 2026-12-26, unratified): the figure is held and named beside the answer. It
+takes the answer only once a session has recorded it, with a reason, as the same case as the figure that states the
+answer (`relate-extraction --relation same_case_as`). The harm test is applied at that point, by the session: where a
+finding of worse results at the more accommodating value is recorded, no judgment is recorded.
+
 See §3, P2. Carried by glossary **best practice**, **most common practice**,
 **convergent**, **minimum**.
 
