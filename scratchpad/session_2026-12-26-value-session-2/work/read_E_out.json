@@ -1,0 +1,49 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-2/work/read_E.json",
+ "rows": [
+  {
+   "id": 988,
+   "ok": true
+  },
+  {
+   "id": 3106,
+   "ok": true
+  },
+  {
+   "id": 3107,
+   "ok": true
+  },
+  {
+   "id": 4180,
+   "ok": true
+  }
+ ],
+ "missing": [],
+ "questions": [
+  {
+   "key": "q9",
+   "ok": false,
+   "why": "One sentence is wrong. 'For entrances and outside doors of public buildings the rules held ask for more' reads as all of them; most held ask for the same or less: Norway 860 mm (1160 only where meant for many people), Portugal 870, Japan's binding standard 800, Korea 900, England's existing buildings 775 and Ireland's 750 where the full width is not practicable. Say: 'some rules held ask for more: 950 mm for at least one entrance in Brussels, 1000 mm in new buildings for the public in England and Ireland, 1200 mm for at least one entrance in the higher Japanese standard'. Smaller points: the 1000 mm off a narrow corridor is an example drawn in a Swedish agency's advice sheet, not a rule (REF-01176, Bild 6); REF-00468 p. 110 also says that doors wider than the 1041 mm it tested 'could pose some problems' (a surmise, not a finding), which belongs beside 'No source held finds that a wider opening is harder to pass'. The rest agrees with the sources: 860 mm against 1008 mm, 915 mm for openings deeper than 610 mm, lifts up to 1065 mm, Changing Places 1000 mm, sports wheelchairs 1200 mm, the English reason (2.11), fire doors 'sometimes too heavy' (REF-01105)."
+  },
+  {
+   "key": "q9w",
+   "ok": false,
+   "why": "It drops the condition that row 988 was just corrected for. ASR V3a.2, A2.3 (2) allows the 0.90 m door only 'Im Falle des Bewegens in Fluchtrichtung ohne Begegnung'; where people with disabilities meet on the route the least width is 1.50 m. Say: 'It holds for up to 20 people and where nobody comes the other way; beyond 20 people the route may not be narrowed below 1000 mm, and where people with disabilities meet it is to be 1500 mm wide.' The rest is right: 800 and 850 mm for toilet stalls, 750 mm for rooms reached by stairs in Irish homes, two of ten rollator users with a minor problem at 850 mm as observed (one by their own account)."
+  },
+  {
+   "key": "q24",
+   "ok": false,
+   "why": "'The British handbook asks for that first, and so does an Australian rule for homes' is true of the handbook (flush; an upstand only where unavoidable) but not of the Australian rule: clause 2.2 joins its ways by 'or' (level; or a sill of up to 5 mm with a rounded or bevelled lip; or a ramped threshold no steeper than 1:8), with no order of preference; only the 15 mm of (d) is a fallback. Say: 'the British handbook asks for that first; an Australian rule for homes names it as one way, and also allows 5 mm with a rounded or bevelled edge, or a short ramp, and up to 15 mm at an outside door where these would let water in'. The rest is right: 13 mm (404.2.5), 44 against 6 percent with the narrower opening and closer named, 25 mm stopping three of ten and one of ten as observed (by their own account one of ten in wheelchairs), and the APF warning."
+  },
+  {
+   "key": "q24w",
+   "ok": false,
+   "why": "The same sentence on the Australian rule as in q24, and the same correction. The Danish counts are right (figures 1 and 2: ten with no problem; eight minor, one severe, one impossible). Not a fault, but worth a clause: the same study notes that participants held the door frame to lean on and push off when crossing the threshold (Table V, row 3135, recorded for d450)."
+  },
+  {
+   "key": "q24b",
+   "ok": true,
+   "why": "REF-01139, 2.2: 'avoir un seuil d'au plus 13 mm de hauteur (C)', (C) being the Code de construction du Quebec, for the entrance door of a building. REF-01223: 'should be flush', and 15 mm at most with chamfered edges where an upstand is unavoidable. That no study held tests this with blind people was not checked beyond the threshold rows held."
+  }
+ ]
+}

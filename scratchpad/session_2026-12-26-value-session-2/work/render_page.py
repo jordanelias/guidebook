@@ -64,7 +64,8 @@ for s in specs:
         b = dbcore.bound_on_scale(c, x["claimed_value"], x["claimed_unit"], x["comparator"], x["claim_type"]) if x["claim_type"] in ("numerical", "range") else None
         return bool(b) and ((lo is not None and b[0] is not None and float(b[0]) == lo) or (hi is not None and b[1] is not None and float(b[1]) == hi))
     st = [x for x in gov if states(x)]; ot = [x for x in gov if not states(x)]; used |= {x["ref_id"] for x in gov}
-    g = [x for x in q("SELECT * FROM v_open_determination_gates WHERE parameter_id=?", A.parameter) if not (n := {x[k] for k in ("identity_code", "icf_code", "needs_code") if x[k]}) or n & set(code)]
+    cell = {k: s[k] for k in ("identity_code", "icf_code", "needs_code")}; fam = dbcore.lens_families(c, cell)
+    g = [x for x in q("SELECT * FROM v_open_determination_gates WHERE parameter_id=?", A.parameter) if not dbcore.lens_differs(x, cell, fam) and (x["verdict"] != "QUESTION" or not (n := {x[k] for k in cell if x[k]}) or n & set(code))]
     li = lambda x: f"<li>{val(x)}{'. ' if val(x) else ''}{e(cap(x['setting']))}. {quote(x)} {cite(x['ref_id'])}, {e(x['source_section'])}.{read(x)}</li>"
     why = "".join(f'<p class="q"><b>Judged by this project.</b> This figure is shown in place of {val(by[j["to_extraction_id"]])} ({cite(by[j["to_extraction_id"]]["ref_id"])}), which asks less. {e(j["judged_reason"])}</p>' for x in st for j in q("SELECT * FROM extraction_relations WHERE relation='same_case_as' AND withdrawn_reason IS NULL AND from_extraction_id=?", x["extraction_id"]) if j["to_extraction_id"] in by)
     one = f"""<article class="card" data-g="{e(' '.join(code))}"><h3>{e(cap('; '.join(nm.get(k, k) for k in code)))}</h3>

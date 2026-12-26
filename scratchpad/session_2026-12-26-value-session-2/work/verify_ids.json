@@ -300,5 +300,53 @@
 "new": "verified",
 "changed": true,
 "dry_run": false
+},
+"v988.read_E": {
+"extraction_id": 988,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3099.read_D": {
+"extraction_id": 3099,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3100.read_D": {
+"extraction_id": 3100,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3101.read_D": {
+"extraction_id": 3101,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3106.read_E": {
+"extraction_id": 3106,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3107.read_E": {
+"extraction_id": 3107,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
 }
 }

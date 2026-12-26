@@ -1,0 +1,525 @@
+{
+"rs115": {
+"specification_id": 115,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs127": {
+"specification_id": 127,
+"parameter_id": 24,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs128": {
+"specification_id": 128,
+"parameter_id": 24,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs129": {
+"specification_id": 129,
+"parameter_id": 24,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs130": {
+"specification_id": 130,
+"parameter_id": 24,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs131": {
+"specification_id": 131,
+"parameter_id": 24,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs132": {
+"specification_id": 132,
+"parameter_id": 24,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs133": {
+"specification_id": 133,
+"parameter_id": 24,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs134": {
+"specification_id": 134,
+"parameter_id": 24,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"w1085": {
+"relation_id": 1085,
+"withdrawn": true,
+"dry_run": false
+},
+"w1086": {
+"relation_id": 1086,
+"withdrawn": true,
+"dry_run": false
+},
+"w1087": {
+"relation_id": 1087,
+"withdrawn": true,
+"dry_run": false
+},
+"t13": {
+"relation_id": 1088,
+"from_extraction_id": 2379,
+"relation": "same_case_as",
+"dry_run": false
+},
+"t13c": {
+"relation_id": 1089,
+"from_extraction_id": 6214,
+"relation": "same_case_as",
+"dry_run": false
+},
+"s988": {
+"table": "source_value_extractions",
+"extraction_id": 988,
+"was": {
+"setting": "clear opening of a hinged door on an escape route"
+},
+"now": {
+"setting": "clear opening of a hinged door on an escape route for people who use a walking aid or a wheelchair, in a German workplace; for escape routes that serve up to 20 people: the route itself is to be 1.00 m wide, and a door may narrow it to no less than 0.90 m"
+},
+"dry_run": false
+},
+"s3099": {
+"table": "source_value_extractions",
+"extraction_id": 3099,
+"was": {
+"setting": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch"
+},
+"now": {
+"setting": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch: as observed, three had a minor problem, four a severe one and three could not cross; by their own account three had none, one a minor one, five a severe one and one could not"
+},
+"dry_run": false
+},
+"s3100": {
+"table": "source_value_extractions",
+"extraction_id": 3100,
+"was": {
+"setting": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch"
+},
+"now": {
+"setting": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch: as observed and by their own account, eight had a minor problem, one a severe one and one could not cross"
+},
+"dry_run": false
+},
+"s3101": {
+"table": "source_value_extractions",
+"extraction_id": 3101,
+"was": {
+"setting": "kitchen built to the standard, ten people aged 62 to 93 with limited movement and no mobility aid making lunch"
+},
+"now": {
+"setting": "kitchen built to the standard, ten people aged 62 to 93 with limited movement and no mobility aid making lunch: as observed and by their own account, none had a problem"
+},
+"dry_run": false
+},
+"s3106": {
+"table": "source_value_extractions",
+"extraction_id": 3106,
+"was": {
+"setting": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; clear floor where turning is needed"
+},
+"now": {
+"setting": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; clear floor where turning is needed: as observed, one had no problem, three a minor one and six a severe one; by their own account two had none, two a minor one, five a severe one and one could not turn"
+},
+"dry_run": false
+},
+"s3107": {
+"table": "source_value_extractions",
+"extraction_id": 3107,
+"was": {
+"setting": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; clear floor where turning is needed"
+},
+"now": {
+"setting": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; clear floor where turning is needed: as observed, nine had no problem and one a minor one; by their own account eight had none and two a severe one"
+},
+"dry_run": false
+},
+"l28611": {
+"table": "extraction_lens_links",
+"link_id": 28611,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28612": {
+"table": "extraction_lens_links",
+"link_id": 28612,
+"was": {
+"basis_reason": "People who walk with difficulty meet a raised threshold with the foot; in the Danish kitchen test some held on to the door frame to get over it"
+},
+"now": {
+"basis_reason": "People who walk with difficulty must lift the foot, or a walking frame, over a raised threshold: in the Danish kitchen test one of ten people with a rollator could not get over one of 2.5 cm, while ten who walk without an aid had no problem"
+},
+"dry_run": false
+},
+"l28614": {
+"table": "extraction_lens_links",
+"link_id": 28614,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28619": {
+"table": "extraction_lens_links",
+"link_id": 28619,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28620": {
+"table": "extraction_lens_links",
+"link_id": 28620,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28622": {
+"table": "extraction_lens_links",
+"link_id": 28622,
+"was": {
+"basis_reason": "People who walk with difficulty meet a raised threshold with the foot; in the Danish kitchen test some held on to the door frame to get over it"
+},
+"now": {
+"basis_reason": "People who walk with difficulty must lift the foot, or a walking frame, over a raised threshold: in the Danish kitchen test one of ten people with a rollator could not get over one of 2.5 cm, while ten who walk without an aid had no problem"
+},
+"dry_run": false
+},
+"l28624": {
+"table": "extraction_lens_links",
+"link_id": 28624,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28625": {
+"table": "extraction_lens_links",
+"link_id": 28625,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28627": {
+"table": "extraction_lens_links",
+"link_id": 28627,
+"was": {
+"basis_reason": "People who walk with difficulty meet a raised threshold with the foot; in the Danish kitchen test some held on to the door frame to get over it"
+},
+"now": {
+"basis_reason": "People who walk with difficulty must lift the foot, or a walking frame, over a raised threshold: in the Danish kitchen test one of ten people with a rollator could not get over one of 2.5 cm, while ten who walk without an aid had no problem"
+},
+"dry_run": false
+},
+"l28632": {
+"table": "extraction_lens_links",
+"link_id": 28632,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28633": {
+"table": "extraction_lens_links",
+"link_id": 28633,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28635": {
+"table": "extraction_lens_links",
+"link_id": 28635,
+"was": {
+"basis_reason": "People who walk with difficulty meet a raised threshold with the foot; in the Danish kitchen test some held on to the door frame to get over it"
+},
+"now": {
+"basis_reason": "People who walk with difficulty must lift the foot, or a walking frame, over a raised threshold: in the Danish kitchen test one of ten people with a rollator could not get over one of 2.5 cm, while ten who walk without an aid had no problem"
+},
+"dry_run": false
+},
+"l28637": {
+"table": "extraction_lens_links",
+"link_id": 28637,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28638": {
+"table": "extraction_lens_links",
+"link_id": 28638,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28640": {
+"table": "extraction_lens_links",
+"link_id": 28640,
+"was": {
+"basis_reason": "People who walk with difficulty meet a raised threshold with the foot; in the Danish kitchen test some held on to the door frame to get over it"
+},
+"now": {
+"basis_reason": "People who walk with difficulty must lift the foot, or a walking frame, over a raised threshold: in the Danish kitchen test one of ten people with a rollator could not get over one of 2.5 cm, while ten who walk without an aid had no problem"
+},
+"dry_run": false
+},
+"l28642": {
+"table": "extraction_lens_links",
+"link_id": 28642,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28643": {
+"table": "extraction_lens_links",
+"link_id": 28643,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28645": {
+"table": "extraction_lens_links",
+"link_id": 28645,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28646": {
+"table": "extraction_lens_links",
+"link_id": 28646,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28615": {
+"table": "extraction_lens_links",
+"link_id": 28615,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28621": {
+"table": "extraction_lens_links",
+"link_id": 28621,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28626": {
+"table": "extraction_lens_links",
+"link_id": 28626,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28634": {
+"table": "extraction_lens_links",
+"link_id": 28634,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28639": {
+"table": "extraction_lens_links",
+"link_id": 28639,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28644": {
+"table": "extraction_lens_links",
+"link_id": 28644,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28647": {
+"table": "extraction_lens_links",
+"link_id": 28647,
+"was": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm"
+},
+"now": {
+"basis_reason": "A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test three of ten people in wheelchairs and one of ten with a rollator could not get over one of 2.5 cm"
+},
+"dry_run": false
+},
+"l28613": {
+"table": "extraction_lens_links",
+"link_id": 28613,
+"was": {
+"basis_reason": "People who walk with difficulty meet a raised threshold with the foot; in the Danish kitchen test some held on to the door frame to get over it"
+},
+"now": {
+"basis_reason": "People who walk with difficulty must lift the foot, or a walking frame, over a raised threshold: in the Danish kitchen test one of ten people with a rollator could not get over one of 2.5 cm, while ten who walk without an aid had no problem"
+},
+"dry_run": false
+},
+"l28623": {
+"table": "extraction_lens_links",
+"link_id": 28623,
+"was": {
+"basis_reason": "People who walk with difficulty meet a raised threshold with the foot; in the Danish kitchen test some held on to the door frame to get over it"
+},
+"now": {
+"basis_reason": "People who walk with difficulty must lift the foot, or a walking frame, over a raised threshold: in the Danish kitchen test one of ten people with a rollator could not get over one of 2.5 cm, while ten who walk without an aid had no problem"
+},
+"dry_run": false
+},
+"l28628": {
+"table": "extraction_lens_links",
+"link_id": 28628,
+"was": {
+"basis_reason": "People who walk with difficulty meet a raised threshold with the foot; in the Danish kitchen test some held on to the door frame to get over it"
+},
+"now": {
+"basis_reason": "People who walk with difficulty must lift the foot, or a walking frame, over a raised threshold: in the Danish kitchen test one of ten people with a rollator could not get over one of 2.5 cm, while ten who walk without an aid had no problem"
+},
+"dry_run": false
+},
+"l28636": {
+"table": "extraction_lens_links",
+"link_id": 28636,
+"was": {
+"basis_reason": "People who walk with difficulty meet a raised threshold with the foot; in the Danish kitchen test some held on to the door frame to get over it"
+},
+"now": {
+"basis_reason": "People who walk with difficulty must lift the foot, or a walking frame, over a raised threshold: in the Danish kitchen test one of ten people with a rollator could not get over one of 2.5 cm, while ten who walk without an aid had no problem"
+},
+"dry_run": false
+},
+"l28641": {
+"table": "extraction_lens_links",
+"link_id": 28641,
+"was": {
+"basis_reason": "People who walk with difficulty meet a raised threshold with the foot; in the Danish kitchen test some held on to the door frame to get over it"
+},
+"now": {
+"basis_reason": "People who walk with difficulty must lift the foot, or a walking frame, over a raised threshold: in the Danish kitchen test one of ten people with a rollator could not get over one of 2.5 cm, while ten who walk without an aid had no problem"
+},
+"dry_run": false
+},
+"i4180": {
+"relation_id": 1090,
+"from_extraction_id": 4180,
+"relation": "insufficient",
+"dry_run": false
+},
+"h4180": {
+"table": "source_value_extractions",
+"extraction_id": 4180,
+"was": {
+"harm_finding": 0
+},
+"now": {
+"harm_finding": "1"
+},
+"dry_run": false
+}
+}
