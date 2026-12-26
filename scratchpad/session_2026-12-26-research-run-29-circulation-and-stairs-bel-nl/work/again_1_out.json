@@ -1,0 +1,265 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/work/again_1.json",
+ "rows": [
+  {
+   "id": 9247,
+   "ok": true
+  },
+  {
+   "id": 9248,
+   "ok": true
+  },
+  {
+   "id": 9258,
+   "ok": true
+  },
+  {
+   "id": 9259,
+   "ok": true
+  },
+  {
+   "id": 9260,
+   "ok": true
+  },
+  {
+   "id": 9264,
+   "ok": true
+  },
+  {
+   "id": 9271,
+   "ok": true
+  },
+  {
+   "id": 9272,
+   "ok": true
+  },
+  {
+   "id": 9273,
+   "ok": true
+  },
+  {
+   "id": 9275,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "Chapter 3 is the handbook's own advice ('idealiter tussen 80 en 90cm ... (GSV)'); like 9362 (same button, 6.4) and 9378 it is a claim with the rule in echo_of.",
+     "correct": "claim"
+    },
+    {
+     "field": "setting",
+     "problem": "Last part says the handbook only reports the rule; it advises it itself.",
+     "correct": "ideal height of the push button at a street crossing with traffic lights; the region's rule gives the same height; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9287,
+   "ok": true
+  },
+  {
+   "id": 9289,
+   "ok": true
+  },
+  {
+   "id": 9291,
+   "ok": true
+  },
+  {
+   "id": 9292,
+   "ok": true
+  },
+  {
+   "id": 9293,
+   "ok": true
+  },
+  {
+   "id": 9294,
+   "ok": true
+  },
+  {
+   "id": 9296,
+   "ok": true
+  },
+  {
+   "id": 9298,
+   "ok": true
+  },
+  {
+   "id": 9300,
+   "ok": true
+  },
+  {
+   "id": 9302,
+   "ok": true
+  },
+  {
+   "id": 9307,
+   "ok": true
+  },
+  {
+   "id": 9310,
+   "ok": true
+  },
+  {
+   "id": 9311,
+   "ok": true
+  },
+  {
+   "id": 9312,
+   "ok": true
+  },
+  {
+   "id": 9345,
+   "ok": true
+  },
+  {
+   "id": 9346,
+   "ok": true
+  },
+  {
+   "id": 9360,
+   "ok": true
+  },
+  {
+   "id": 9361,
+   "ok": true
+  },
+  {
+   "id": 9371,
+   "ok": true
+  },
+  {
+   "id": 9372,
+   "ok": true
+  },
+  {
+   "id": 9378,
+   "ok": true
+  },
+  {
+   "id": 9379,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception on the same page is left out: where 1.2 m is really not possible, 0.9 m may exceptionally be left free, on one side only (box 'Opgelet', p. 7.12).",
+     "correct": "in front of the shelter at a stop for public transport; where this cannot be had another place is to be considered, and where it is really not possible 0.9 m may by exception be left free, on one side only; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody; for two people on foot to pass one another"
+    }
+   ]
+  },
+  {
+   "id": 9385,
+   "ok": true
+  },
+  {
+   "id": 9404,
+   "ok": true
+  },
+  {
+   "id": 9405,
+   "ok": true
+  },
+  {
+   "id": 9406,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'Of like age' is not in the source: it says only 'healthy matched adults', not what they were matched on.",
+     "correct": "walking down a slope over the ground, as this article reports a study of 2013 with people after a stroke and matched healthy adults; no slope is given"
+    }
+   ]
+  },
+  {
+   "id": 9408,
+   "ok": true
+  },
+  {
+   "id": 9409,
+   "ok": true
+  },
+  {
+   "id": 9410,
+   "ok": true
+  },
+  {
+   "id": 9411,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The condition of the same clause is left out: laid guide lines are made only where there is no natural line, and are needed only where its lack is dangerous or the space is so complex that a blind person may lose all direction.",
+     "correct": "where a laid guide line leads: to a crossing, and where needed to a public building or the waiting place of public transport; laid only where there is no natural line such as a wall or kerb, and needed only where that is dangerous or the space is confusing; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9412,
+   "ok": true
+  },
+  {
+   "id": 9413,
+   "ok": true
+  },
+  {
+   "id": 9414,
+   "ok": true
+  },
+  {
+   "id": 9415,
+   "ok": true
+  },
+  {
+   "id": 9416,
+   "ok": true
+  },
+  {
+   "id": 9417,
+   "ok": true
+  },
+  {
+   "id": 9418,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sentence follows on ('ook') from one that speaks of vehicles without a fold-out ramp; that condition is left out.",
+     "correct": "difference in height between the kerb or platform and a bus or tram; said together with the gap, which is crucial where the vehicle has no fold-out ramp; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9419,
+   "ok": true
+  },
+  {
+   "id": 9420,
+   "ok": true
+  },
+  {
+   "id": 9421,
+   "ok": true
+  },
+  {
+   "id": 9422,
+   "ok": true
+  },
+  {
+   "id": 9423,
+   "ok": true
+  },
+  {
+   "id": 9424,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source names no bedroom: it speaks of falls 'tijdens rusten of slapen', in a section on sleeping, sitting and resting. It also says the alarm can be set not to sound, for example when someone gets up to go to the toilet.",
+     "correct": "at home, while the person rests or sleeps; it warns the person who helps, so that they can step in and a fall is less likely; it can be set to give no alarm when none is wanted, for example when the person gets up to go to the toilet; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

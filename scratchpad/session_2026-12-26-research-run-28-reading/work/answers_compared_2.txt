@@ -1,0 +1,26 @@
+8|b210 (180 -> 205): shown 70.0 None points ● stated; the same in every cell
+8|BLIND (181 -> 206): shown 70.0 None points ● stated; the same in every cell
+9|BLIND (182 -> 207): shown 1200.0 None mm ● stated; the same in every cell
+9|A-NOSIGHT (183 -> 208): shown 1200.0 None mm ● stated; the same in every cell
+9|b210 (184 -> 209): shown 1200.0 None mm ● stated; the same in every cell
+5|A-SIZE (185 -> 210): shown 1850.0 None mm ◐ provisional; the same in every cell
+9|d450 (186 -> 211): shown 900.0 None mm ○ stated; the same in every cell
+24|d450 (187 -> 212): shown None 13.0 mm ○ stated; the same in every cell
+24|A-STABLE (188 -> 213): shown None 13.0 mm ○ stated; the same in every cell
+24|BLIND (189 -> 214): shown None 13.0 mm ○ stated; the same in every cell
+24|A-NOSIGHT (190 -> 215): shown None 13.0 mm ○ stated; the same in every cell
+24|b210 (191 -> 216): shown None 13.0 mm ○ stated; the same in every cell
+9|MOB (192 -> 217): shown 900.0 900.0 mm ● stated; the same in every cell
+9|A-REACH (193 -> 218): shown 900.0 900.0 mm ● stated; the same in every cell
+9|d465 (194 -> 219): shown 900.0 900.0 mm ● stated; the same in every cell
+3|MOB (195 -> 220): shown None 5.0 % ● provisional; the same in every cell
+3|A-REACH (196 -> 221): shown None 5.0 % ● provisional; the same in every cell
+3|A-EFFORT (197 -> 222): shown None 5.0 % ● provisional; the same in every cell
+3|d465 (198 -> 223): shown None 5.0 % ● provisional; the same in every cell
+5|MOB (199 -> 224): shown 1800.0 None mm ○ stated; the same in every cell
+5|A-REACH (200 -> 225): shown 1800.0 None mm ○ stated; the same in every cell
+5|d465 (201 -> 226): shown 1800.0 None mm ○ stated; the same in every cell
+24|MOB (202 -> 227): shown None 13.0 mm ○ stated; the same in every cell
+24|A-REACH (203 -> 228): shown None 13.0 mm ○ stated; the same in every cell
+24|d465 (204 -> 229): shown None 13.0 mm ○ stated; the same in every cell
+new gaps: 

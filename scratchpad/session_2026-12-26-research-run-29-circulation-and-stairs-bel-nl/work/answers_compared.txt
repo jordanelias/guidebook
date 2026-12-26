@@ -1,0 +1,9 @@
+5|A-SIZE (210 -> 230): shown 1850.0 None mm ◐ provisional; the same in every cell
+3|MOB (220 -> 231): shown None 5.0 % ● provisional; the same in every cell
+3|A-REACH (221 -> 232): shown None 5.0 % ● provisional; the same in every cell
+3|A-EFFORT (222 -> 233): shown None 5.0 % ● provisional; the same in every cell
+3|d465 (223 -> 234): shown None 5.0 % ● provisional; the same in every cell
+5|MOB (224 -> 235): shown 1800.0 None mm ○ stated; the same in every cell
+5|A-REACH (225 -> 236): shown 1800.0 None mm ○ stated; the same in every cell
+5|d465 (226 -> 237): shown 1800.0 None mm ○ stated; the same in every cell
+new gaps: GAP-1273, GAP-1274, GAP-1275, GAP-1276

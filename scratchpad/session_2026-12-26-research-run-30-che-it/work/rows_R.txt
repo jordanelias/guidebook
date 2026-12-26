@@ -1,0 +1,51 @@
+@c3 2 Requisiti_concreti,_Persone_con_disabilità_uditive
+Q Introdurre sistemi di allarme e d’emergenza visivi in modo capillare.
+C {pb}; throughout
+R {own1}
+S T013 q § sistemi di allarme e d’emergenza visivi in modo capillare
+{Pd}
+E Introduce visual alarm and emergency systems throughout.
+
+@m2 4 Motivazione
+Q le informazioni sono spesso esclusivamente acustiche
+C {pb}; what the members of the session say of the buildings as they are
+R {hf}
+S T128 q § spesso esclusivamente acustiche
+H le informazioni sono spesso esclusivamente acustiche § le informazioni sono spesso esclusivamente acustiche § unnamed § unnamed
+L DEAF b230 A-NOSOUND § c § Per le persone sorde e sordocieche § The passage speaks of deaf people by name just before
+L DEAFBLIND d310 A-TACTILE § c § Per le persone sorde e sordocieche § The passage speaks of deafblind people by name just before
+E information is often only acoustic
+
+@m3 4 Motivazione
+Q i sistemi di allarme non sono predisposti per diffondere segnali visivi o tattili
+C {pb}; what the members of the session say of the buildings as they are
+R {hf}
+S T013 q § non sono predisposti per diffondere segnali visivi o tattili
+H i sistemi di allarme non sono predisposti per diffondere segnali visivi o tattili § i sistemi di allarme non sono predisposti per diffondere segnali visivi o tattili § unnamed § unnamed
+L DEAF b230 A-NOSOUND § c § Per le persone sorde e sordocieche § The passage speaks of deaf people by name just before
+L DEAFBLIND - A-TACTILE § c § Per le persone sorde e sordocieche § The passage speaks of deafblind people by name just before
+E alarm systems are not set up to give visual or tactile signals
+
+@h4 4 Requisiti_concreti,_Persone_con_disabilità_visive
+Q Prevedere informazioni acustiche negli ascensori e in caso d’emergenza.
+C {pb}; in an emergency
+R {own1}
+S T128 q § informazioni acustiche negli ascensori e in caso d’emergenza
+L BLIND b210 A-NOSIGHT § c § informazioni acustiche § The demand stands under the needs of people with a visual disability
+E Provide acoustic information in lifts and in the event of an emergency.
+
+@e4 3 Requisiti_concreti,_Persone_con_disabilità_visive_e_uditive
+Q Consentire un orientamento autonomo e una fruizione sicura degli edifici.
+C {pb}
+R {own1}
+S T028 q § orientamento autonomo e una fruizione sicura
+{Pk}
+E Make it possible to find one's way without help and to use buildings safely.
+
+@h5 4 Requisiti_concreti,_Persone_con_disabilità_visive
+Q Consentire un orientamento autonomo e una fruizione sicura degli edifici.
+C {pb}
+R {own1}
+S T028 q § orientamento autonomo e una fruizione sicura
+L BLIND b210 A-NOSIGHT § c § orientamento autonomo § The demand stands under the needs of people with a visual disability
+E Make it possible to find one's way without help and to use buildings safely.

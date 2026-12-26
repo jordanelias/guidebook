@@ -1,0 +1,149 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-28-reading/work/qc_rows.json",
+ "rows": [
+  {
+   "id": 8431,
+   "ok": true
+  },
+  {
+   "id": 8479,
+   "ok": true
+  },
+  {
+   "id": 8722,
+   "ok": true
+  },
+  {
+   "id": 8723,
+   "ok": true
+  },
+  {
+   "id": 8755,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The next point of the same list (p. 35) allows a slope in the direction of travel where it is really necessary to take up an existing difference in level, ideally at most 2 cm per metre, and otherwise a ramp. The setting does not say so, and the row reads as absolute.",
+     "correct": "each floor of a building, its link with the outside and the ways to it; where an existing difference in level must be taken up, a slope of ideally at most 2 cm per metre is allowed, or else a ramp; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 8758,
+   "ok": true
+  },
+  {
+   "id": 8771,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d445 (hand and arm use) is linked with a reason about the eye level of a person who sits; the sentence is about seeing a screen, not reaching it, so the reason does not carry d445. The sister rows on this provision, and 8780 with the same reason, use d465.",
+     "correct": "d465 (context): 'rolstoelgebruiker' -- A person who sits looks at a screen from a lower eye level than one who stands (in place of d445)"
+    }
+   ]
+  },
+  {
+   "id": 8780,
+   "ok": true
+  },
+  {
+   "id": 8793,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The reason says a long way costs effort, and the guide's own reason is to limit the distance to be covered (p. 53; p. 51: people who can walk only very short distances). That is A-EFFORT, which is not linked; A-REACH does not follow from the reason given.",
+     "correct": "A-EFFORT (context): 'rolstoelgebruiker' -- A long way from the car costs a person in a wheelchair effort (in place of A-REACH)"
+    }
+   ]
+  },
+  {
+   "id": 8794,
+   "ok": true
+  },
+  {
+   "id": 8808,
+   "ok": true
+  },
+  {
+   "id": 8867,
+   "ok": true
+  },
+  {
+   "id": 8869,
+   "ok": true
+  },
+  {
+   "id": 8878,
+   "ok": true
+  },
+  {
+   "id": 8879,
+   "ok": true
+  },
+  {
+   "id": 8892,
+   "ok": true
+  },
+  {
+   "id": 8897,
+   "ok": true
+  },
+  {
+   "id": 8898,
+   "ok": true
+  },
+  {
+   "id": 8900,
+   "ok": true
+  },
+  {
+   "id": 8901,
+   "ok": true
+  },
+  {
+   "id": 8904,
+   "ok": true
+  },
+  {
+   "id": 8927,
+   "ok": true
+  },
+  {
+   "id": 9113,
+   "ok": true
+  },
+  {
+   "id": 9114,
+   "ok": true
+  },
+  {
+   "id": 9155,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The item stands under the condition 'Indien de inrichting door de persoon moet kunnen worden gezien of gehoord' (p. 159); the setting says only 'alarm'.",
+     "correct": "warning or alarm device, where the person must be able to see or hear it; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9234,
+   "ok": true
+  },
+  {
+   "id": 9235,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The words given name people who see little or nothing, who cannot find touch controls: that is A-NOSIGHT, which is not linked. They do not name A-TACTILE (offers touch), so 'named_in_text' does not hold for it.",
+     "correct": "A-NOSIGHT (named_in_text): 'personen met een visuele beperking' (in place of A-TACTILE)"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

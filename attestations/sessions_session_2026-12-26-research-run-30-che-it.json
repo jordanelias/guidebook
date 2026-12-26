@@ -1,0 +1,37 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-30-che-it",
+ "artifact": "sessions/session_2026-12-26-research-run-30-che-it.md",
+ "doctrine_sha": "f47ae5f",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-30-che-it.md",
+   "reason": "The record covers one run: eleven searches in Italian for Switzerland, the Danish access rules read whole, a petition by disabled people and a Swiss summary of rules admitted and judged, 19 live answers worked out again once, every row read by another instance, one independent critic of another model (adversarial pass 58), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The searches for organisations of deaf, hard-of-hearing and blind people and for occupational therapy bodies found no guide of theirs to buildings; the record says so and claims no absence."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Rows on parking and outdoor ways first named a norm and kinds of building that the slides do not give for them; the adjudicator corrected them."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Notes on the authors of the petition first left out that the organiser's list and the second author's own words disagree; both are recorded now."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Run 29's second migration was not read line by line by the critic or the adjudicator; the script that made most of it was."
+  }
+ ],
+ "bias_direction": "The slides and the Danish rules speak of wheelchairs above all; the petition speaks for eight groups but gives no measures, so the figures added are nearly all about moving with a wheelchair.",
+ "independent_reviewer_counterclaim": "The strongest objection was that every Swiss measure was tied to one norm although the slides name two and do not say which; the rows on parking and outdoor ways now say so.",
+ "verdict": "DEVIATION-LOGGED"
+}

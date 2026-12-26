@@ -1,0 +1,54 @@
+{
+"pad.o": {
+"observation_id": 1721,
+"created": true,
+"verbatim": "scoped"
+},
+"pad.t": {
+"term_id": "TERM-593",
+"canonical_en": "padding on walls, floors and furniture",
+"adjudication_id": 1744,
+"from_surface_form": "bepolstering",
+"from_ref_id": "REF-01256",
+"form_id": 3827,
+"form": "bepolstering",
+"form_language": "nl",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"pad.d": {
+"term_id": "TERM-593",
+"canonical_en": "padding on walls, floors and furniture",
+"declined": true,
+"reason": "Whether there is one and how it is made, not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"dry_run": false
+},
+"fence.o": {
+"observation_id": 1722,
+"created": true,
+"verbatim": "scoped"
+},
+"fence.t": {
+"term_id": "TERM-594",
+"canonical_en": "fence round a garden or play area",
+"adjudication_id": 1745,
+"from_surface_form": "omheining",
+"from_ref_id": "REF-01256",
+"form_id": 3828,
+"form": "omheining",
+"form_language": "nl",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"fence.d": {
+"term_id": "TERM-594",
+"canonical_en": "fence round a garden or play area",
+"declined": true,
+"reason": "Whether there is one and how it is made, not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"dry_run": false
+}
+}

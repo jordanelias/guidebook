@@ -1,0 +1,152 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-31-reading/work/k2.json",
+ "rows": [
+  {
+   "id": 9870,
+   "ok": true
+  },
+  {
+   "id": 9871,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'on landmarks no single study is named in this sentence' is left over from the landmark row; this row is about key facilities, and its sentence names Castle et al. (2022).",
+     "correct": "review of 25 studies on wayfinding in buildings, 2000 to 2023; music venues, asked of blind and low-vision visitors"
+    }
+   ]
+  },
+  {
+   "id": 9872,
+   "ok": true
+  },
+  {
+   "id": 9875,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The BLIND link still carries the reason 'Too many signs hide the one that is needed', which belongs to row 9876; this row is about missing directions.",
+     "correct": "BLIND (context): 'people with VI' -- A person who sees little finds no direction to go by"
+    }
+   ]
+  },
+  {
+   "id": 9888,
+   "ok": true
+  },
+  {
+   "id": 9933,
+   "ok": true
+  },
+  {
+   "id": 9934,
+   "ok": true
+  },
+  {
+   "id": 9935,
+   "ok": true
+  },
+  {
+   "id": 9936,
+   "ok": true
+  },
+  {
+   "id": 9937,
+   "ok": true
+  },
+  {
+   "id": 9938,
+   "ok": true
+  },
+  {
+   "id": 9939,
+   "ok": true
+  },
+  {
+   "id": 9940,
+   "ok": true
+  },
+  {
+   "id": 9941,
+   "ok": true
+  },
+  {
+   "id": 9942,
+   "ok": true
+  },
+  {
+   "id": 9943,
+   "ok": true
+  },
+  {
+   "id": 9944,
+   "ok": true
+  },
+  {
+   "id": 9945,
+   "ok": true
+  },
+  {
+   "id": 9946,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The source says corridors helped people feel safe and concentrate; it says nothing of an edge, wall or border being followed. Table 2 files it under 'Paths and horizontal circulation'.",
+     "correct": "circulation route"
+    }
+   ]
+  },
+  {
+   "id": 9947,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The source says only 'the colored arrows'; it does not say they are on the floor, nor that they are a line or contrast with it.",
+     "correct": "wayfinding"
+    }
+   ]
+  },
+  {
+   "id": 9948,
+   "ok": true
+  },
+  {
+   "id": 9949,
+   "ok": true
+  },
+  {
+   "id": 9950,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The sentence is about contrast of surfaces (table 2: 'between surfaces'), not furniture, posts or buttons against what is behind them.",
+     "correct": "LRV contrast"
+    }
+   ]
+  },
+  {
+   "id": 9951,
+   "ok": true
+  },
+  {
+   "id": 9952,
+   "ok": true
+  },
+  {
+   "id": 9953,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The sentence is about colour contrast in general and names no furniture or fittings. The claim that follows from it (tonal contrast first, row 9901) is filed under LRV contrast.",
+     "correct": "LRV contrast"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

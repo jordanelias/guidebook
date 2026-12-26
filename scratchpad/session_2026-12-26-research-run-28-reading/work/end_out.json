@@ -1,0 +1,26 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-28-reading/work/end.json",
+ "rows": [
+  {
+   "id": 8755,
+   "ok": true
+  },
+  {
+   "id": 8771,
+   "ok": true
+  },
+  {
+   "id": 8793,
+   "ok": true
+  },
+  {
+   "id": 9155,
+   "ok": true
+  },
+  {
+   "id": 9235,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

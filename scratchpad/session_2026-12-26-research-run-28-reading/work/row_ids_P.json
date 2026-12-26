@@ -1,0 +1,76 @@
+{
+"v4": {
+"extraction_id": 9232,
+"ref_id": "REF-01254",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31537,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31538,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "die sterk contrasteert met de achtergrond (>70%)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"v4.en": {
+"translation_id": 5111,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"v14": {
+"extraction_id": 9233,
+"ref_id": "REF-01254",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31539,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31540,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "een contrast van minimum 70%",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"v14.en": {
+"translation_id": 5112,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

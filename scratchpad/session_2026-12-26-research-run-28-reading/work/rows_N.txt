@@ -1,0 +1,139 @@
+@m6 107 Beslag
+Q Houd er rekening mee dat de vergrendelknoppen|verstandelijke beperking.
+S T167 q § een zeker “complicatie” inhouden voor bejaarden, kinderen en personen met een verstandelijke beperking
+C locks on doors; where one is needed, a bolt that the fist can work is better than a key; the guide names no study
+R {rf}
+L ID b117 A-PLAIN § n § personen met een verstandelijke beperking
+H vergrendelknoppen § een zeker “complicatie” inhouden voor bejaarden, kinderen en personen met een verstandelijke beperking § unnamed § unnamed
+E Bear in mind that the locking knobs involve a certain 'complication' for older people, children and persons with an intellectual disability.
+
+@m7 107 Beslag
+Q De kleurcode ”open/gesloten” moet zichtbaar|buitenkant
+S T294 q § De kleurcode ”open/gesloten” moet zichtbaar zijn van de buitenkant
+C door with a lock; {bo}
+R own
+E The colour code 'open/closed' must be visible from the outside
+
+@m7b 107 Beslag
+Q Om veiligheidsreden moet de inrichting|toiletdeuren.
+S T192 q § moet de inrichting van de buitenkant kunnen worden ontgrendeld
+C lock on any door; the guide adds that the law asks this of toilet doors, without naming it; {bo}
+R own
+E For safety reasons it must be possible to unlock the device from the outside (in case of feeling unwell, for example). This is a legal obligation for toilet doors.
+
+@o9 112 Zitgelegenheid
+Q Vouwbare stoeltjes met veren|uitgeklapte stand te houden.)
+S T052 q § kunnen gevaarlijk zijn
+C seats that a spring folds up again; the guide names no study
+R {rf}
+L MOB d410 A-STABLE § c § sommige personen § People who sit down slowly or weakly find the seat gone or cannot hold it down
+H strapontijnen § Men zou zich immers opnieuw kunnen neerzetten, nadat ze het weer ingeklapt zijn § unnamed § unnamed
+E Folding seats with springs (tip-up seats) can be dangerous (one could sit down again after they have folded up again. Moreover, for some persons it can take a considerable effort, given the resistance of the springs, to hold the seat in the unfolded position.)
+
+@p2 113 Leuning
+Q Voor personen met een visuele beperking kan|informatie.
+S T499 q § kan een signalisatie in reliëf de verdieping aanduiden waar ze zich bevinden
+C handrail of a stair; {bo}
+R own
+L BLIND b210 A-TACTILE § n § personen met een visuele beperking
+E For persons with a visual impairment, a sign in relief can indicate the floor where they are; they then have immediate access to the information.
+
+@p2b 130 Signalisatie
+Q Op de leuning moet in brailleschrift|worden vermeld
+S T221 q § Op de leuning moet in brailleschrift en in reliëf het nummer van de verdieping worden vermeld
+C handrail of a stair; {bo}
+R own
+{Lb}
+E On the handrail the number of the floor must be given in braille and in relief
+
+@p6 113 Leuning
+Q In een kleur die contrasteert met de steun
+S T466 q § In een kleur die contrasteert met de steun
+C handrail; {bo}
+R own
+{Lv}
+E In a colour that contrasts with the support
+
+@p9 114 Stadsmeubilair
+Q Niet met elkaar verbonden (door middel|visuele beperking
+S T237 q § Niet met elkaar verbonden (door middel van kettingen bijvoorbeeld)
+C posts in public space; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § mensen met een visuele beperking
+E Not connected with each other (by means of chains, for example), because this would be dangerous for people with a visual impairment
+
+@q8 116 Tafel
+Q Picknicktafel : Moet een vrije ruimte|plaats kan aan nemen
+S T444 q § geen bank zodat een rolstoelgebruiker er plaats kan aan nemen
+C picnic table outdoors, with free room below it; {bo}
+R own
+L MOB d465 A-REACH § n § rolstoelgebruiker
+E Picnic table : Must have a free space under the table (see characteristics above) and no bench, so that a wheelchair user can take a place at it
+
+@q11 117 Kastje / locker
+Q Met sleutel/met of zonder muntstukken|visuele beperking en door personen die moeilijkheden hebben om iets vast te grijpen
+S T167 q § dit systeem is moeilijker te gebruiken door personen die problemen hebben om iets vast te grijpen
+C locks of lockers in public places; a number wheel is harder for the same people; the guide names no study
+R {rf}
+L LMB d440 A-PRECISION § n § personen die problemen hebben om iets vast te grijpen
+L BLIND b210 § n § personen met een visuele beperking
+H Met sleutel § dit systeem is moeilijker te gebruiken door personen die problemen hebben om iets vast te grijpen § unnamed § unnamed
+E With a key/with or without coins: this system is harder to use for persons who have trouble grasping something - Numeric keypad: this system is harder to use for persons with a visual impairment and for persons who have difficulty grasping something
+
+@r1 111 Zitgelegenheid
+Q De zitting mag niet meer dan 30 cm|detecteren
+S T246 q § De zitting mag niet meer dan 30 cm boven het vloerniveau komen
+C bench or chair; the same sheet asks for a seat 45 to 55 cm high, so surely its lowest edge is meant; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § blinden
+E The seat may not come more than 30 cm above the floor level, so that blind people can detect it with their cane
+
+@r2 111 Zitgelegenheid
+Q Een gebogen zitting moet worden vermeden|houding gebracht
+S T052 q § daardoor glijdt de persoon naar voor of naar achter en wordt dus in een onstabiele houding gebracht
+C seat with a curved surface; the guide names no study; the seat in a shower may be lightly curved (page 145)
+R {rf}
+{Lw}
+H gebogen zitting § daardoor glijdt de persoon naar voor of naar achter § unnamed § unnamed
+E A curved seat must be avoided, because it makes the person slide forwards or backwards and thus brings them into an unstable position
+
+@r3 108 Automaat / terminal / dispenser
+Q moet kunnen worden gelezen door iemand|h= 120cm
+S T141 q § moet kunnen worden gelezen door iemand die neerzit; h= 120cm
+C display of a cash machine, ticket machine, terminal or the like; the sheet on lockers gives 100 cm; {bo}
+R own
+{Lh}
+E must be readable by someone who is seated; h= 120cm
+
+@r4 120 Standaard / folderhouder
+Q Opdat de standaard detecteerbaar|30 cm bedragen.
+S P78 n § 30 § cm § <= § § free space below a rack, which lets the footrests of a wheelchair in
+C {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § blindenstok
+E So that the rack is detectable with a white cane, this free space may not be more than 30 cm.
+
+@r5 120 Standaard / folderhouder
+Q Kleerkasten in kamers : roede|110 – 130 cm
+S P25 r § 110 to 130 § cm § between § 110 – 130 cm § rail of a wardrobe; the text of the sheet misprints 1130 cm
+C hotel room; {bo}
+R own
+{Lh}
+E Wardrobes in rooms : rail at a height of 110 – 130 cm
+
+@r6 125 Podotactiele geleiding
+Q De aandacht vestigen op een trap (vanaf 2|van een perron
+S T010 q § De aandacht vestigen op de rand van een perron
+C warning paving: at a stair of 2 steps or more or a single step of more than 25 cm, an escalator, a moving walk and a platform edge; {bo}
+R own
+{Lb}
+E Draw attention to a stair (from 2 successive steps or 1 step of more than 25 cm) or an escalator or moving walk - Draw attention to the edge of a platform
+
+@r7 132 Informatiesysteem
+Q In lawaaierige of zeer ruime omgevingen|hoorapparaat dragen.
+S P14 q § soms moeilijkheden om de geluiden correct te horen, zelfs wanneer ze een hoorapparaat dragen
+C noisy or very large rooms such as meeting rooms, conference halls and cinemas; no level is given; the guide names no study
+R {rf}
+L DEAF b230 A-AT § c § hoorapparaat § The hearing aid also makes the background noise louder
+H lawaaierige of zeer ruime omgevingen § soms moeilijkheden om de geluiden correct te horen, zelfs wanneer ze een hoorapparaat dragen § unnamed § unnamed
+E In noisy or very large surroundings (meeting room, conference room, cinema…), hard-of-hearing people sometimes have difficulty hearing the sounds correctly, even when they wear a hearing aid.

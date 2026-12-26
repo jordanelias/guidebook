@@ -1,0 +1,39 @@
+{
+"rows": [
+{
+"id": 9425,
+"ref": "REF-01256",
+"subject": "cushion for being cared for lying down",
+"definition": "A loose cushion, big and firm enough for an older child or an adult, on which a person lies while another cares for them.",
+"claimed_value": "Gewone verzorgingskussens zijn meestal niet groot genoeg om grotere kinderen, jongeren of volwassenen te verzorgen",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "cushion to be cared for lying down, at home; one the size of a single bed gives enough room; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody",
+"quote": "Gewone verzorgingskussens zijn meestal niet groot genoeg om grotere kinderen, jongeren of volwassenen te verzorgen. Met een verzorgingskussen met de grootte van een eenpersoonsbed heb je genoeg zorgruimte.",
+"where": "3.2 Hygiëne, p. 8",
+"english": "Ordinary changing cushions are mostly not big enough to care for bigger children, young people or adults. With a changing cushion the size of a single bed you have enough room for care.",
+"groups": [
+"ID (context): 'verstandelijke of cognitieve beperking' -- For people who are cared for lying down by someone else || CORRECTED 2026-12-26 by session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl: rewritten: The guide says cared for, not washed and changed",
+"d510 (context): 'verstandelijke of cognitieve beperking' -- For people who are cared for lying down by someone else || CORRECTED 2026-12-26 by session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl: rewritten: The guide says cared for, not washed and changed",
+"A-SELFCARE (context): 'verstandelijke of cognitieve beperking' -- For people who are cared for lying down by someone else || CORRECTED 2026-12-26 by session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl: rewritten: The guide says cared for, not washed and changed"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Gewone verzorgingskussens",
+"stated": "unnamed",
+"quote": "zijn meestal niet groot genoeg om grotere kinderen, jongeren of volwassenen te verzorgen"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+}
+]
+}

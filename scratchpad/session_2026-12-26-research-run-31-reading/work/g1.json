@@ -1,0 +1,322 @@
+{
+"rows": [
+{
+"id": 9884,
+"ref": "REF-00522",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"claimed_value": "low lighting levels reduced the visibility of obstacles and signage and impeded communication for individuals with HI who relied on lip-reading",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the four studies healthy adults wore goggles that simulate a visual impairment; no level is given",
+"quote": "Studies found that low lighting levels reduced the visibility of obstacles and signage and impeded communication for individuals with HI who relied on lip-reading ( Morag et al., 2016 ; Rousek & Hallbeck, 2011b ; Thapar et al., 2004 ; Zhao et al., 2018 ).",
+"where": "Results, Sensory Elements",
+"english": null,
+"groups": [
+"BLIND (context): 'people with VI' -- A person who sees badly needs light to find the way",
+"b210 (context): 'people with VI' -- A person who sees badly needs light to find the way",
+"A-NOSIGHT (context): 'people with VI' -- A person who sees badly needs light to find the way",
+"DEAF (named_in_text): 'individuals with HI who relied on lip-reading'",
+"b230 (named_in_text): 'individuals with HI who relied on lip-reading'",
+"A-NOSOUND (named_in_text): 'individuals with HI who relied on lip-reading'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "low lighting levels",
+"stated": "unnamed",
+"quote": "reduced the visibility of obstacles and signage and impeded communication"
+}
+],
+"echo_of": "Morag and others 2016; Rousek and Hallbeck 2011b; Thapar and others 2004; Zhao and others 2018",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9850,
+"ref": "REF-00522",
+"subject": "predictable and legible layout",
+"definition": "Rooms and streets laid out in an order that can be understood and foreseen, each space with a clear use.",
+"claimed_value": "circular layouts and those with curved hallways posed challenges for users to maintain their orientation and navigate effectively",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; a hospital; sighted people wearing simulation goggles",
+"quote": "circular layouts and those with curved hallways posed challenges for users to maintain their orientation and navigate effectively ( Rousek & Hallbeck, 2011b ).",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (context): 'people with VI' -- The study imitates low vision",
+"b114 (context): 'people with VI' -- The study imitates low vision",
+"A-NOSIGHT (context): 'people with VI' -- The study imitates low vision"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "circular layouts and those with curved hallways",
+"stated": "unnamed",
+"quote": "posed challenges for users to maintain their orientation"
+}
+],
+"echo_of": "Rousek and Hallbeck 2011b",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9852,
+"ref": "REF-00522",
+"subject": "predictable and legible layout",
+"definition": "Rooms and streets laid out in an order that can be understood and foreseen, each space with a clear use.",
+"claimed_value": "Wide-open spaces such as lobbies and open plazas were problematic, as they lacked sufficient landmarks or sensory cues",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; public buildings and a hospital; in one of the two studies sighted people wore simulation goggles",
+"quote": "Wide-open spaces such as lobbies and open plazas were problematic, as they lacked sufficient landmarks or sensory cues that are essential for orientation with SI ( Jeamwatthanachai et al., 2019b ; Rousek & Hallbeck, 2011b ).",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (context): 'orientation with SI' -- A person who sees little finds no edge or sign to go by",
+"b114 (context): 'orientation with SI' -- A person who sees little finds no edge or sign to go by",
+"A-NOSIGHT (context): 'orientation with SI' -- A person who sees little finds no edge or sign to go by"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Wide-open spaces such as lobbies and open plazas",
+"stated": "unnamed",
+"quote": "were problematic"
+}
+],
+"echo_of": "Jeamwatthanachai and others 2019b; Rousek and Hallbeck 2011b",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9873,
+"ref": "REF-00522",
+"subject": "object detectable with a white cane",
+"definition": "Furniture, barriers and other objects in or beside a route can be found with a white cane before a person walks into them.",
+"claimed_value": "objects at body or head level (such as overhanging signs or furniture), which are often undetectable by a white cane",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the three studies sighted people wore simulation goggles, in another experts were asked",
+"quote": "Barriers included static obstacles (such as pillars or information boards), objects at body or head level (such as overhanging signs or furniture), which are often undetectable by a white cane, as well as moving objects like trolleys ( Jeamwatthanachai et al., 2019a ; Müller et al., 2022 ; Rousek & Hallbeck, 2011b ).",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'white cane'",
+"b210 (named_in_text): 'white cane'",
+"A-NOSIGHT (named_in_text): 'white cane'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "objects at body or head level",
+"stated": "unnamed",
+"quote": "often undetectable by a white cane"
+}
+],
+"echo_of": "Jeamwatthanachai and others 2019a; Müller and others 2022; Rousek and Hallbeck 2011b",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9877,
+"ref": "REF-00522",
+"subject": "sign mounting height",
+"definition": "Height above the floor or ground at which a sign, name plate or bell plate is fixed.",
+"claimed_value": "high placement",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the two studies sighted people wore simulation goggles; no measure is given",
+"quote": "In terms of signage design, barriers included improper illumination, unexpected placement, limited tonal contrast, high placement, and small lettering, all of which reduce the legibility of the signs ( Müller et al., 2022 ; Rousek & Hallbeck, 2011b ).",
+"where": "Results, Information and Graphical Elements",
+"english": null,
+"groups": [
+"BLIND (context): 'people with VI' -- A person who sees badly cannot read the sign",
+"b210 (context): 'people with VI' -- A person who sees badly cannot read the sign",
+"A-NOSIGHT (context): 'people with VI' -- A person who sees badly cannot read the sign"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "improper illumination, unexpected placement, limited tonal contrast, high placement, and small lettering",
+"stated": "unnamed",
+"quote": "reduce the legibility of the signs"
+}
+],
+"echo_of": "Müller and others 2022; Rousek and Hallbeck 2011b",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9878,
+"ref": "REF-00522",
+"subject": "visual character height",
+"definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+"claimed_value": "small lettering",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the two studies sighted people wore simulation goggles; no measure is given",
+"quote": "In terms of signage design, barriers included improper illumination, unexpected placement, limited tonal contrast, high placement, and small lettering, all of which reduce the legibility of the signs ( Müller et al., 2022 ; Rousek & Hallbeck, 2011b ).",
+"where": "Results, Information and Graphical Elements",
+"english": null,
+"groups": [
+"BLIND (context): 'people with VI' -- A person who sees badly cannot read the sign",
+"b210 (context): 'people with VI' -- A person who sees badly cannot read the sign",
+"A-NOSIGHT (context): 'people with VI' -- A person who sees badly cannot read the sign"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "improper illumination, unexpected placement, limited tonal contrast, high placement, and small lettering",
+"stated": "unnamed",
+"quote": "reduce the legibility of the signs"
+}
+],
+"echo_of": "Müller and others 2022; Rousek and Hallbeck 2011b",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9879,
+"ref": "REF-00522",
+"subject": "contrast with their background",
+"definition": "Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"claimed_value": "limited tonal contrast",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the two studies sighted people wore simulation goggles; no measure is given",
+"quote": "In terms of signage design, barriers included improper illumination, unexpected placement, limited tonal contrast, high placement, and small lettering, all of which reduce the legibility of the signs ( Müller et al., 2022 ; Rousek & Hallbeck, 2011b ).",
+"where": "Results, Information and Graphical Elements",
+"english": null,
+"groups": [
+"BLIND (context): 'people with VI' -- A person who sees badly cannot read the sign",
+"b210 (context): 'people with VI' -- A person who sees badly cannot read the sign",
+"A-NOSIGHT (context): 'people with VI' -- A person who sees badly cannot read the sign"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "improper illumination, unexpected placement, limited tonal contrast, high placement, and small lettering",
+"stated": "unnamed",
+"quote": "reduce the legibility of the signs"
+}
+],
+"echo_of": "Müller and others 2022; Rousek and Hallbeck 2011b",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9880,
+"ref": "REF-00522",
+"subject": "lighting suited to what people need to see",
+"definition": "The light along a way is matched to what people must see there: steps, counters, machines and signs.",
+"claimed_value": "improper illumination",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the two studies sighted people wore simulation goggles; no measure is given",
+"quote": "In terms of signage design, barriers included improper illumination, unexpected placement, limited tonal contrast, high placement, and small lettering, all of which reduce the legibility of the signs ( Müller et al., 2022 ; Rousek & Hallbeck, 2011b ).",
+"where": "Results, Information and Graphical Elements",
+"english": null,
+"groups": [
+"BLIND (context): 'people with VI' -- A person who sees badly cannot read the sign",
+"b210 (context): 'people with VI' -- A person who sees badly cannot read the sign",
+"A-NOSIGHT (context): 'people with VI' -- A person who sees badly cannot read the sign"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "improper illumination, unexpected placement, limited tonal contrast, high placement, and small lettering",
+"stated": "unnamed",
+"quote": "reduce the legibility of the signs"
+}
+],
+"echo_of": "Müller and others 2022; Rousek and Hallbeck 2011b",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9943,
+"ref": "REF-00522",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"claimed_value": "static obstacles (such as pillars or information boards)",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the three studies sighted people wore simulation goggles, in another experts were asked",
+"quote": "The presence of obstacles within the pathway further compounded the challenges of navigation for this population. Barriers included static obstacles (such as pillars or information boards), objects at body or head level (such as overhanging signs or furniture), which are often undetectable by a white cane, as well as moving objects like trolleys ( Jeamwatthanachai et al., 2019a ; Müller et al., 2022 ; Rousek & Hallbeck, 2011b ).",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'white cane'",
+"b210 (named_in_text): 'white cane'",
+"A-NOSIGHT (named_in_text): 'white cane'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "static obstacles (such as pillars or information boards)",
+"stated": "unnamed",
+"quote": "The presence of obstacles within the pathway further compounded the challenges of navigation for this population"
+}
+],
+"echo_of": "Jeamwatthanachai and others 2019a; Müller and others 2022; Rousek and Hallbeck 2011b",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+}
+]
+}

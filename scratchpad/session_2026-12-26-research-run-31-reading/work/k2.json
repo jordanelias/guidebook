@@ -1,0 +1,821 @@
+{
+"rows": [
+{
+"id": 9870,
+"ref": "REF-00522",
+"subject": "spoken floor announcement in a lift",
+"definition": "A voice in a lift that says which floor it has reached.",
+"claimed_value": "voice output systems in lifts increased the accessibility and safety for VI users",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023",
+"quote": "Braille signs on handrails could communicate the floor numbers, and the bend at the end of the handrail signified the end of the staircase. Furthermore, the availability of help buttons and voice output systems in lifts increased the accessibility and safety for VI users ( Han et al., 2020 ; Müller et al., 2022 ).",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'VI users'",
+"b210 (named_in_text): 'VI users'",
+"A-NOSIGHT (context): 'voice output systems in lifts' -- A person who does not see hears the voice"
+],
+"relations": [],
+"echo_of": "Han and others 2020; Müller and others 2022",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9871,
+"ref": "REF-00522",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"claimed_value": "problems with locating key facilities (e.g., service desks, toilets, and bars) in public music venues",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; music venues, asked of blind and low-vision visitors; on landmarks no single study is named in this sentence",
+"quote": "visually impaired users reported problems with locating key facilities (e.g., service desks, toilets, and bars) in public music venues. While inconsistent or insufficient placement of landmarks constituted a barrier, the presence of predictable and strategically located landmarks enhanced the spatial legibility, especially those that engaged with multiple senses.",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'visually impaired users'",
+"b114 (named_in_text): 'visually impaired users'",
+"A-NOSIGHT (named_in_text): 'visually impaired users'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "locating key facilities (e.g., service desks, toilets, and bars)",
+"stated": "unnamed",
+"quote": "visually impaired users reported problems"
+}
+],
+"echo_of": "Castle and others 2022",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9872,
+"ref": "REF-00522",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"claimed_value": "the presence of predictable and strategically located landmarks enhanced the spatial legibility, especially those that engaged with multiple senses",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; a shopping mall and a trial; in one of the two studies sighted people were blindfolded; the sentence names no study, table 2 of the review names the two",
+"quote": "visually impaired users reported problems with locating key facilities (e.g., service desks, toilets, and bars) in public music venues. While inconsistent or insufficient placement of landmarks constituted a barrier, the presence of predictable and strategically located landmarks enhanced the spatial legibility, especially those that engaged with multiple senses.",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'visually impaired users'",
+"b114 (named_in_text): 'visually impaired users'",
+"A-NOSIGHT (named_in_text): 'visually impaired users'"
+],
+"relations": [],
+"echo_of": "Belir 2021; Belir and Onder 2013",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9875,
+"ref": "REF-00522",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"claimed_value": "some public buildings lacking adequate directions",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; public buildings",
+"quote": "A recurring barrier identified was the inconsistency in signage availability, with some public buildings lacking adequate directions while others present an overwhelming abundance of signs, leading to visual overload ( Afshary et al., 2019 ; Thapar et al., 2004 ).",
+"where": "Results, Information and Graphical Elements",
+"english": null,
+"groups": [
+"BLIND (context): 'people with VI' -- Too many signs hide the one that is needed",
+"b114 (context): 'people with VI' -- A person who sees little finds no direction to go by",
+"A-NOSIGHT (context): 'people with VI' -- A person who sees little finds no direction to go by"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "inconsistency in signage availability",
+"stated": "unnamed",
+"quote": "A recurring barrier"
+}
+],
+"echo_of": "Afshary and others 2019; Thapar and others 2004",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9888,
+"ref": "REF-00522",
+"subject": "LRV contrast",
+"definition": "Light Reflectance Value difference between adjacent surfaces",
+"claimed_value": "going beyond the current 30% requirement to around 65% for better visibility for those with severe VI",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; trial of four building elements with 13 people with and 15 without a visual impairment; the 30% is the current Australian requirement (AS 1428.1:2021); percent of luminance contrast, not points of light reflectance",
+"quote": "They emphasized the need to increase the luminance contrast levels in building elements such as door frames and light switches, going beyond the current 30% requirement to around 65% for better visibility for those with severe VI.",
+"where": "Results, Sensory Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'those with severe VI'",
+"b210 (named_in_text): 'those with severe VI'",
+"A-NOSIGHT (named_in_text): 'those with severe VI'"
+],
+"relations": [],
+"echo_of": "Manandhar and others 2022",
+"root_type": "measurement_primary",
+"root_ref_id": "REF-00530",
+"measurement_paradigm": "field_observation",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9933,
+"ref": "REF-01262",
+"subject": "circulation route",
+"definition": "Continuous route through a building used for horizontal movement between spaces",
+"claimed_value": "l’impossibilità di passare da un vagone all’altro",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "trains in Switzerland, as the session of disabled people of 2026 sees them",
+"quote": "I treni affollati, i gabinetti accessibili in sedia a rotelle difettosi e l’impossibilità di passare da un vagone all’altro sono altri aspetti che complicano la fruizione dei mezzi pubblici.",
+"where": "Reasons, p. 5",
+"english": "Crowded trains, defective wheelchair-accessible toilets and the impossibility of passing from one carriage to another are further aspects that complicate the use of public transport.",
+"groups": [
+"MOB (context): 'l’impossibilità di passare da un vagone all’altro' -- A person who uses a wheelchair cannot get to another part of the train",
+"d460 (context): 'l’impossibilità di passare da un vagone all’altro' -- A person who uses a wheelchair cannot get to another part of the train",
+"A-REACH (context): 'l’impossibilità di passare da un vagone all’altro' -- A person who uses a wheelchair cannot get to another part of the train"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "l’impossibilità di passare da un vagone all’altro",
+"stated": "unnamed",
+"quote": "complicano la fruizione dei mezzi pubblici"
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01262",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9934,
+"ref": "REF-01262",
+"subject": "circulation route",
+"definition": "Continuous route through a building used for horizontal movement between spaces",
+"claimed_value": "I treni affollati",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "trains in Switzerland, as the session of disabled people of 2026 sees them; crowded trains",
+"quote": "I treni affollati, i gabinetti accessibili in sedia a rotelle difettosi e l’impossibilità di passare da un vagone all’altro sono altri aspetti che complicano la fruizione dei mezzi pubblici.",
+"where": "Reasons, p. 5",
+"english": "Crowded trains, defective wheelchair-accessible toilets and the impossibility of passing from one carriage to another are further aspects that complicate the use of public transport.",
+"groups": [
+"MOB (context): 'treni affollati' -- A person who uses a wheelchair finds no room to stand in or get through",
+"d470 (context): 'treni affollati' -- A person who uses a wheelchair finds no room to stand in or get through",
+"A-REACH (context): 'treni affollati' -- A person who uses a wheelchair finds no room to stand in or get through"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "I treni affollati",
+"stated": "unnamed",
+"quote": "complicano la fruizione dei mezzi pubblici"
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01262",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9935,
+"ref": "REF-01262",
+"subject": "circulation route",
+"definition": "Continuous route through a building used for horizontal movement between spaces",
+"claimed_value": "la salita in un mezzo di trasporto pubblico e il raggiungimento di un posto appropriato e utilizzabile",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "public transport in Switzerland; asked for by the session of disabled people of 2026",
+"quote": "la salita in un mezzo di trasporto pubblico e il raggiungimento di un posto appropriato e utilizzabile",
+"where": "Demand 1, p. 1",
+"english": "getting into a means of public transport and reaching a suitable and usable place",
+"groups": [
+"MOB (context): 'la salita in un mezzo di trasporto pubblico' -- Steps and gaps at the vehicle door stop a person who cannot climb",
+"d470 (context): 'la salita in un mezzo di trasporto pubblico' -- Steps and gaps at the vehicle door stop a person who cannot climb",
+"A-REACH (context): 'la salita in un mezzo di trasporto pubblico' -- Steps and gaps at the vehicle door stop a person who cannot climb"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01262",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9936,
+"ref": "REF-01262",
+"subject": "universal design",
+"definition": "Design usable by all people without adaptation",
+"claimed_value": "un’infrastruttura completamente autonoma e testata nella prassi che sostituisca la dipendenza da un servizio di sostegno inaffidabile",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "public transport in Switzerland; asked for by the session of disabled people of 2026; stops, stations and trains",
+"quote": "L’obiettivo è un’infrastruttura completamente autonoma e testata nella prassi che sostituisca la dipendenza da un servizio di sostegno inaffidabile.",
+"where": "Demand 1, p. 2",
+"english": "The aim is an infrastructure that is completely autonomous and tested in practice, replacing dependence on an unreliable support service.",
+"groups": [
+"MOB (context): 'sedie a rotelle pesanti' -- A person who uses a wheelchair gets in without waiting for staff",
+"d470 (context): 'sedie a rotelle pesanti' -- A person who uses a wheelchair gets in without waiting for staff",
+"A-REACH (context): 'sedie a rotelle pesanti' -- A person who uses a wheelchair gets in without waiting for staff"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01262",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9937,
+"ref": "REF-01262",
+"subject": "universal design",
+"definition": "Design usable by all people without adaptation",
+"claimed_value": "le situazioni che presuppongono un preavviso devono essere progressivamente ridotte",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "public transport in Switzerland; asked for by the session of disabled people of 2026; journeys for which disabled people must give notice beforehand",
+"quote": "le situazioni che presuppongono un preavviso devono essere progressivamente ridotte.",
+"where": "Demand 1, p. 2",
+"english": "situations that require advance notice must be progressively reduced.",
+"groups": [
+"MOB (context): 'sedie a rotelle pesanti' -- Help at the train door for a wheelchair must be booked beforehand",
+"d470 (context): 'sedie a rotelle pesanti' -- Help at the train door for a wheelchair must be booked beforehand"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01262",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9938,
+"ref": "REF-01262",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"claimed_value": "mediante audiodescrizione",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "public transport in Switzerland; asked for by the session of disabled people of 2026; important public information",
+"quote": "mediante audiodescrizione",
+"where": "Demand 2, p. 3",
+"english": "by means of audio description",
+"groups": [
+"BLIND (context): 'audiodescrizione' -- A person who does not see hears what is shown",
+"b210 (context): 'audiodescrizione' -- A person who does not see hears what is shown",
+"A-NOSIGHT (context): 'audiodescrizione' -- A person who does not see hears what is shown"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01262",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9939,
+"ref": "REF-01262",
+"subject": "circulation route",
+"definition": "Continuous route through a building used for horizontal movement between spaces",
+"claimed_value": "i tempi per prendere le coincidenze sono insostenibili",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "stations in Switzerland, as the session of disabled people of 2026 sees them",
+"quote": "i tempi per prendere le coincidenze sono insostenibili",
+"where": "Reasons, p. 5",
+"english": "the times for making connections are untenable",
+"groups": [
+"MOB (context): 'tempi per prendere le coincidenze' -- A person who moves slowly or by the lift misses the connection",
+"d460 (context): 'tempi per prendere le coincidenze' -- A person who moves slowly or by the lift misses the connection",
+"A-TIME (context): 'tempi per prendere le coincidenze' -- A person who moves slowly or by the lift misses the connection"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "i tempi per prendere le coincidenze",
+"stated": "unnamed",
+"quote": "sono insostenibili"
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01262",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9940,
+"ref": "REF-01262",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"claimed_value": "la mancanza di informazioni o le informazioni non prive di barriere possono impedire o complicare inutilmente un viaggio",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "public transport in Switzerland, as the session of disabled people of 2026 sees it",
+"quote": "Anche la mancanza di informazioni o le informazioni non prive di barriere possono impedire o complicare inutilmente un viaggio.",
+"where": "Reasons, p. 5",
+"english": "The lack of information, or information that is not free of barriers, can also prevent a journey or complicate it needlessly.",
+"groups": [
+"BLIND (context): 'comunicati in un unico modo' -- A person who does not see misses what is only shown",
+"b210 (context): 'comunicati in un unico modo' -- A person who does not see misses what is only shown",
+"A-NOSIGHT (context): 'comunicati in un unico modo' -- A person who does not see misses what is only shown",
+"DEAF (context): 'comunicati in un unico modo' -- A person who does not hear misses what is only said",
+"b230 (context): 'comunicati in un unico modo' -- A person who does not hear misses what is only said",
+"A-NOSOUND (context): 'comunicati in un unico modo' -- A person who does not hear misses what is only said"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "la mancanza di informazioni o le informazioni non prive di barriere",
+"stated": "unnamed",
+"quote": "possono impedire o complicare inutilmente un viaggio"
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01262",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9941,
+"ref": "REF-00522",
+"subject": "contrasting mark on glass",
+"definition": "A mark on a glass door or wall that stands out from what is around and behind it.",
+"claimed_value": "suggested using a colored line to frame the glazed door or eye-level graphical markings to improve their visibility",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; access audit of transport buildings in Slovakia; no person is said to have tried it",
+"quote": "the use of glazed facades or doors without adequate markings poses barriers for people with VI and suggested using a colored line to frame the glazed door or eye-level graphical markings to improve their visibility.",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'people with VI'",
+"b210 (named_in_text): 'people with VI'",
+"A-NOSIGHT (named_in_text): 'people with VI'"
+],
+"relations": [],
+"echo_of": "Korček and Rollova 2014",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "field_observation",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9942,
+"ref": "REF-00522",
+"subject": "lighting suited to what people need to see",
+"definition": "The light along a way is matched to what people must see there: steps, counters, machines and signs.",
+"claimed_value": "insufficient lighting and misleading shadows that may be perceived as steps",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; stairs; interviews and trials with people who see badly, and a survey",
+"quote": "This can be compounded by insufficient lighting and misleading shadows that may be perceived as steps ( Müller et al., 2022 ; Zhao et al., 2018 ).",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (context): 'individuals with VI' -- A person who sees badly takes a shadow for a step",
+"b210 (context): 'individuals with VI' -- A person who sees badly takes a shadow for a step",
+"A-NOSIGHT (context): 'individuals with VI' -- A person who sees badly takes a shadow for a step"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "insufficient lighting and misleading shadows",
+"stated": "unnamed",
+"quote": "This can be compounded by insufficient lighting and misleading shadows that may be perceived as steps"
+}
+],
+"echo_of": "Müller and others 2022; Zhao and others 2018",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9943,
+"ref": "REF-00522",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"claimed_value": "static obstacles (such as pillars or information boards)",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the three studies sighted people wore goggles that blur the sight, in another experts were asked",
+"quote": "The presence of obstacles within the pathway further compounded the challenges of navigation for this population. Barriers included static obstacles (such as pillars or information boards), objects at body or head level (such as overhanging signs or furniture), which are often undetectable by a white cane, as well as moving objects like trolleys ( Jeamwatthanachai et al., 2019a ; Müller et al., 2022 ; Rousek & Hallbeck, 2011b ).",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'white cane'",
+"b210 (named_in_text): 'white cane'",
+"A-NOSIGHT (named_in_text): 'white cane'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "static obstacles (such as pillars or information boards)",
+"stated": "unnamed",
+"quote": "The presence of obstacles within the pathway further compounded the challenges of navigation for this population"
+}
+],
+"echo_of": "Jeamwatthanachai and others 2019a; Müller and others 2022; Rousek and Hallbeck 2011b",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9944,
+"ref": "REF-00522",
+"subject": "sound cue for orientation",
+"definition": "A sound or an echo from which a person who does not see tells where they are and where a door, a wall or a counter is.",
+"claimed_value": "overly quiet environments may fail to provide necessary auditory feedback",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; public buildings; no sound level is given",
+"quote": "While overly quiet environments may fail to provide necessary auditory feedback, excessive ambient noise in crowded areas can be overwhelming and disorienting for people with SI ( Jeamwatthanachai et al., 2019b ).",
+"where": "Results, Sensory Elements",
+"english": null,
+"groups": [
+"BLIND (context): 'people with SI' -- A person who does not see goes by sound",
+"b114 (context): 'people with SI' -- A person who does not see goes by sound",
+"A-NOSIGHT (context): 'people with SI' -- A person who does not see goes by sound"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "overly quiet environments",
+"stated": "unnamed",
+"quote": "may fail to provide necessary auditory feedback"
+}
+],
+"echo_of": "Jeamwatthanachai and others 2019b",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9945,
+"ref": "REF-00522",
+"subject": "predictable and legible layout",
+"definition": "Rooms and streets laid out in an order that can be understood and foreseen, each space with a clear use.",
+"claimed_value": "Locating destinations in a building without a clear circulation was confusing for several participants",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; public buildings and buildings in general",
+"quote": "Locating destinations in a building without a clear circulation was confusing for several participants ( Afshary et al., 2019 ; Thapar et al., 2004 ).",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (context): 'people with VI' -- Both studies asked people with a visual impairment",
+"b114 (context): 'people with VI' -- Both studies asked people with a visual impairment",
+"A-NOSIGHT (context): 'people with VI' -- Both studies asked people with a visual impairment"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "a building without a clear circulation",
+"stated": "unnamed",
+"quote": "was confusing for several participants"
+}
+],
+"echo_of": "Afshary and others 2019; Thapar and others 2004",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9946,
+"ref": "REF-00522",
+"subject": "continuous edge that can be followed",
+"definition": "A wall, border, floor edge or other continuous element that a person can follow with a cane, a foot or the eye along a route.",
+"claimed_value": "corridors helped a few users with VI to feel safe and concentrate on their wayfinding",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; public buildings; 10 people with visual impairments, of whom a few said so",
+"quote": "corridors helped a few users with VI to feel safe and concentrate on their wayfinding ( McIntyre & Hanson, 2014 ).",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'users with VI'",
+"b114 (named_in_text): 'users with VI'",
+"A-NOSIGHT (named_in_text): 'users with VI'"
+],
+"relations": [],
+"echo_of": "McIntyre and Hanson 2014",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9947,
+"ref": "REF-00522",
+"subject": "contrasting line on the floor as a guide",
+"definition": "A line on the floor in a contrasting colour that leads to a place.",
+"claimed_value": "they were unable to follow the colored arrows",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; a hospital; 56 people with visual, hearing, mobility or cognitive impairments, or another language",
+"quote": "Within a hospital setting, Morag et al. (2016) found that locating multiple destinations was complicated and time-consuming for participants (including users with VI and HI), and they were unable to follow the colored arrows.",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'users with VI and HI'",
+"b114 (named_in_text): 'users with VI and HI'",
+"A-NOSIGHT (named_in_text): 'users with VI and HI'",
+"DEAF (named_in_text): 'users with VI and HI'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the colored arrows",
+"stated": "unnamed",
+"quote": "they were unable to follow"
+}
+],
+"echo_of": "Morag and others 2016",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9948,
+"ref": "REF-00522",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"claimed_value": "inconsistent or insufficient placement of landmarks constituted a barrier",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; a shopping mall and a trial; in one of the two studies sighted people were blindfolded; table 2 of the review names the two for the barrier",
+"quote": "While inconsistent or insufficient placement of landmarks constituted a barrier, the presence of predictable and strategically located landmarks enhanced the spatial legibility, especially those that engaged with multiple senses. Additionally, the placement of structural and sensory landmarks along main pathways helped improve cognitive mapping for visually impaired users ( Belir, 2021 ; Belir & Onder, 2013 ).",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'visually impaired users'",
+"b114 (named_in_text): 'visually impaired users'",
+"A-NOSIGHT (named_in_text): 'visually impaired users'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "inconsistent or insufficient placement of landmarks",
+"stated": "unnamed",
+"quote": "constituted a barrier"
+}
+],
+"echo_of": "Belir 2021; Belir and Onder 2013",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9949,
+"ref": "REF-00522",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"claimed_value": "the placement of structural and sensory landmarks along main pathways helped improve cognitive mapping for visually impaired users",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; a shopping mall and a trial; in one of the two studies sighted people were blindfolded",
+"quote": "the placement of structural and sensory landmarks along main pathways helped improve cognitive mapping for visually impaired users ( Belir, 2021 ; Belir & Onder, 2013 ).",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'visually impaired users'",
+"b114 (named_in_text): 'visually impaired users'",
+"A-NOSIGHT (named_in_text): 'visually impaired users'"
+],
+"relations": [],
+"echo_of": "Belir 2021; Belir and Onder 2013",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9950,
+"ref": "REF-00522",
+"subject": "contrast of furniture and fittings with what is behind them",
+"definition": "Furniture, posts, buttons and other objects differ in colour or lightness from what is behind them, so that they are found by sight and not walked into.",
+"claimed_value": "Low color and tonal contrast reduced the visibility of surfaces for users with VI",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; table 2 of the review names the three studies",
+"quote": "Low color and tonal contrast reduced the visibility of surfaces for users with VI.",
+"where": "Results, Sensory Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'users with VI'",
+"b210 (named_in_text): 'users with VI'",
+"A-NOSIGHT (named_in_text): 'users with VI'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Low color and tonal contrast",
+"stated": "unnamed",
+"quote": "reduced the visibility of surfaces"
+}
+],
+"echo_of": "Afshary and others 2019; Müller and others 2022; Zhao and others 2018",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9951,
+"ref": "REF-00522",
+"subject": "change between lighting conditions",
+"definition": "Difference in brightness or kind of light met in passing from one place or moment to another.",
+"claimed_value": "evenly distributed lighting is a key factor in wayfinding, especially for users with impaired vision",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "buildings; what the authors of the review conclude from the studies on light they read",
+"quote": "evenly distributed lighting is a key factor in wayfinding, especially for users with impaired vision",
+"where": "Results, Sensory Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'users with impaired vision'",
+"b210 (named_in_text): 'users with impaired vision'",
+"A-NOSIGHT (named_in_text): 'users with impaired vision'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00522",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9952,
+"ref": "REF-00522",
+"subject": "contrasting materials and textures",
+"definition": "Surfaces beside each other differ in material or texture, so that they are told apart by touch.",
+"claimed_value": "Changes in materials, textures, and terrain slopes provide tactile cues for wayfinding",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; 7 white cane users aged 20 to 22",
+"quote": "Changes in materials, textures, and terrain slopes provide tactile cues for wayfinding ( Huang & Yu, 2013 )",
+"where": "Results, Sensory Elements",
+"english": null,
+"groups": [
+"BLIND (context): 'users with severe sight loss' -- A person who does not see feels where the place changes",
+"b114 (context): 'users with severe sight loss' -- A person who does not see feels where the place changes",
+"A-TACTILE (context): 'users with severe sight loss' -- A person who does not see feels where the place changes"
+],
+"relations": [],
+"echo_of": "Huang and Yu 2013",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9953,
+"ref": "REF-00522",
+"subject": "contrast of furniture and fittings with what is behind them",
+"definition": "Furniture, posts, buttons and other objects differ in colour or lightness from what is behind them, so that they are found by sight and not walked into.",
+"claimed_value": "Reliance on color contrast alone is not sufficient, as it excludes individuals with color vision deficiency or severe VI",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "buildings; what the authors of the review conclude",
+"quote": "Reliance on color contrast alone is not sufficient, as it excludes individuals with color vision deficiency or severe VI.",
+"where": "Discussion",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'individuals with color vision deficiency or severe VI'",
+"b210 (named_in_text): 'individuals with color vision deficiency or severe VI'",
+"A-NOSIGHT (named_in_text): 'individuals with color vision deficiency or severe VI'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "color contrast alone",
+"stated": "unnamed",
+"quote": "excludes individuals with color vision deficiency or severe VI"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00522",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+}
+]
+}

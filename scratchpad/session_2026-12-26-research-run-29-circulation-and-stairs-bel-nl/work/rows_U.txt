@@ -1,0 +1,456 @@
+@c1 21 4.1 Een doorgang vrij van hindernissen
+Q Voor een vlot voetgangersverkeer|rechtsomkeer wil maken.
+S P4 n § 1.50 § m § >= § 1,50m § for people who use a wheelchair and people on foot to pass one another
+C pavement in every street; the region's rule asks for the same; {bo}
+R {ga}
+L MOB d465 A-REACH § n § rolstoelgebruikers
+E For pedestrian traffic to flow, for wheelchair users to pass easily and for wheelchair users and other pedestrians to pass one another easily, all streets must have a walkable pavement with a minimum free width of 1.50 m. This width free of obstacles is also needed if a wheelchair wants to turn back.
+
+@c1b 21 4.1 Een doorgang vrij van hindernissen
+Q Voor een vlot voetgangersverkeer|rechtsomkeer wil maken.
+S P5 n § 1.50 § m § >= § 1,50m
+C for a wheelchair to turn back on a pavement; {bo}
+R own
+L MOB d465 A-REACH § n § rolstoelgebruikers
+E For pedestrian traffic to flow, for wheelchair users to pass easily and for wheelchair users and other pedestrians to pass one another easily, all streets must have a walkable pavement with a minimum free width of 1.50 m. This width free of obstacles is also needed if a wheelchair wants to turn back.
+
+@c3 21 4.1 Een doorgang vrij van hindernissen
+Q Aan toegangsdeuren en in geval van doorgangen|teruggebracht worden tot 0,90m
+S P4 n § 0.90 § m § >= § 0,90m
+C locally only, at entrance doors and between things such as the shelters of public transport; the general width is 1.50 m; {bo}
+R own
+L MOB d465 A-REACH § c § rolstoelgebruikers § It decides whether a wheelchair can pass
+E At entrance doors, and in the case of passages between facilities, such as at shelters for public transport, the width of the free passage may be reduced locally to 0.90 m
+
+@c4 21 4.2 De hellingen
+Q Men gaat ervan uit dat een rolstoelgebruiker|voorzien worden.
+S P3 n § 5 § % § <= § 5%
+S P12 n § 10 § m § <= § 10m
+C slope in the street or a ramp, the general rule; steeper only where this is technically impossible, and then only over shorter lengths; the handbook takes over what the region's rules allow for ramps to buildings; {bo}
+R {a4}
+L MOB d465 A-EFFORT § n § rolstoelgebruiker
+E It is assumed that a wheelchair user can manage a slope of at most 5%, over a distance of at most 10 m. A resting point must be provided at the end of the slope.
+
+@c4r 21 4.2 De hellingen
+Q Men gaat ervan uit dat een rolstoelgebruiker|voorzien worden.
+S T092 q § Op het einde van de helling moet een rustpunt voorzien worden
+C slope of at most 5 percent and at most 10 m; {bo}
+R own
+L MOB d465 A-EFFORT § n § rolstoelgebruiker
+E It is assumed that a wheelchair user can manage a slope of at most 5%, over a distance of at most 10 m. A resting point must be provided at the end of the slope.
+
+@c4a 21 4.2 De hellingen
+Q Ingeval van een steilere helling|te waarborgen.
+S T140 q § moet een andere weg voorzien en aangeduid worden om de autonomie van de PBM te waarborgen
+C where the slope is steeper than 5 percent; {bo}
+R own
+L MOB d465 A-REACH § n § PBM
+E In the case of a steeper slope, another route must be provided and signposted to guarantee the autonomy of the person with reduced mobility.
+
+@c4b 21 4.2 De hellingen
+Q Als het technisch onmogelijk is|12% 0,5m
+S P3 n § 7 § % § <= § 7% § over an unbroken length of at most 5 m
+S P12 n § 5 § m § <= § 5m § at a slope of at most 7 percent
+S P3 n § 8 § % § <= § 8% § over an unbroken length of at most 2 m
+S P12 n § 2 § m § <= § 2m § at a slope of at most 8 percent
+S P3 n § 12 § % § <= § 12% § over an unbroken length of at most 0.5 m
+S P12 n § 0.5 § m § <= § 0,5m § at a slope of at most 12 percent
+C only where 5 percent over 10 m is technically impossible, with another route provided and signposted; {bo}
+R {a4}
+{Ls}
+E If it is technically impossible to meet these conditions, the gradient is at most: 7% 5 m, 8% over an unbroken maximum length (footnote 10) of 2 m, 12% 0.5 m
+
+@c5 22 4.2 De hellingen
+Q Voor elk hoogteverschil van meer dan 2cm|minder dan 5%.
+S P3 n § 5 § % § < § minder dan 5%
+C sloped surface for every difference of level of more than 2 cm in the street; {bo}
+R own
+{Ls}
+E For every difference of level of more than 2 cm, a sloped surface must be provided with a slope of less than 5%.
+
+@c5b 22 4.2 De hellingen
+Q Voor elk hoogteverschil van meer dan 2cm|minder dan 5%.
+S P112 n § 2 § cm § <= § meer dan 2cm
+C greatest step in a street that may be left without a slope; {bo}
+R own
+{Lk}
+E For every difference of level of more than 2 cm, a sloped surface must be provided with a slope of less than 5%.
+
+@c6 22 4.2 De hellingen
+Q Een trottoir dat meer dan 2% afhelt|een rolstoel doen kantelen.
+S P34 n § 2 § % § > § meer dan 2%
+C pavement that slopes to one side, towards the road; tiring, and it can tip a wheelchair over; the handbook names no study
+R {rf}
+L MOB d465 A-EFFORT § n § rolstoel
+H Een trottoir dat meer dan 2% afhelt § is vermoeiend en kan een rolstoel doen kantelen § unnamed § unnamed
+E A pavement that slopes by more than 2% is tiring and can make a wheelchair tip over.
+
+@c6b 22 4.2 De hellingen
+Q Een helling van meer dan 5% maakt|voor rolstoelen.
+S P34 n § 5 § % § > § meer dan 5%
+C pavement that slopes to one side, towards the road; read as the slope across the pavement from the sentence before it and the table on page 4.4; the handbook names no study
+R {rf}
+L MOB d465 A-REACH § n § rolstoelen
+H Een helling van meer dan 5% § maakt het trottoir onbruikbaar voor rolstoelen § unnamed § unnamed
+E A slope of more than 5% makes the pavement unusable for wheelchairs.
+
+@c6c 22 4.2 De hellingen
+Q Op een grotere helling wordt de rolstoel|deze bijkomende kracht.
+S P34 q § Om rechtdoor te kunnen blijven rijden moet de PBM continu weerwerk bieden aan deze bijkomende kracht
+C pavement that slopes by more than 2 percent towards the road; the handbook names no study
+R {rf}
+L MOB d465 A-EFFORT § n § rolstoel
+H Op een grotere helling § wordt de rolstoel door de zwaartekracht permanent in de richting van de helling afgeleid § unnamed § unnamed
+E On a greater slope the wheelchair is constantly pulled by gravity in the direction of the slope. To keep riding straight ahead, the person with reduced mobility must continually work against this additional force.
+
+@c7 22 4.3 De stoepranden
+Q De hoogte van de stoepranden tussen|maximum 2cm zijn.
+S P49 n § 2 § cm § <= § 2cm
+C kerb between the gutter and the pavement where people cross, bevelled in the drawings, which print less than 2 cm; the region's rule asks for the same at crossings; {bo}
+R {ga}
+{Lk}
+E The height of the kerbs between the gutter and the pavement may be at most 2 cm.
+
+@c7b 22 4.3 De stoepranden
+Q Voorwaarts rijdend kan een rolstoel geen hoogteverschil van 2cm nemen.
+S P49 n § 2 § cm § = § 2cm
+C square edge met by the front wheels of a wheelchair that rides forward; the page allows kerbs of at most 2 cm and draws them bevelled; the handbook names no study
+R {rf}
+L MOB d465 A-REACH § n § rolstoel
+H hoogteverschil van 2cm § Voorwaarts rijdend kan een rolstoel geen hoogteverschil van 2cm nemen § unnamed § unnamed
+E Riding forward, a wheelchair cannot take a difference of level of 2 cm.
+
+@c8a 23 4.3 De stoepranden
+Q In geval van een smal trottoir|trottoir aanbevolen.
+S T579 q § In geval van een smal trottoir wordt een verlaging van het trottoir aanbevolen
+C crossing on a narrow pavement; the whole pavement comes down, with slopes of 5 percent along it, 2 percent across it and a kerb of at most 2 cm in the drawing; {bo}
+R own
+{Lo}
+E In the case of a narrow pavement, lowering the pavement is recommended.
+
+@c8b 23 4.3 De stoepranden
+Q Alleen bij een breed trottoir|voorzien worden.
+S P3 n § 8 § % § <= § 8%
+C slope from the pavement down to the road at a crossing, only on a wide pavement: 220 cm in the drawing, 100 cm of slope and 120 cm left level; {bo}
+R own
+{Ls}
+E Only on a wide pavement can a sloped surface of 8% be provided.
+
+@c8c 23 4.3 De stoepranden
+Q Als men aan de oversteekplaats voor voetgangers|maximum 8cm.
+S P3 n § 12 § % § = § 12%
+C ready-made sloping kerb at a crossing where the pavement keeps its level, kerb at most 8 cm high; slope at most 50 cm long in the drawing, 120 cm of pavement left; {bo}
+R own
+{Ls}
+E If the same level of the pavement is to be kept at the pedestrian crossing, a sloped surface of 12% (sloping kerb) will be chosen. The height of the pavement is then at most 8 cm.
+
+@c8c2 23 4.3 De stoepranden
+Q Als men aan de oversteekplaats voor voetgangers|maximum 8cm.
+S P49 n § 8 § cm § <= § 8cm
+C height of the pavement at a crossing with a ready-made sloping kerb of 12 percent; {bo}
+R own
+{Lk}
+E If the same level of the pavement is to be kept at the pedestrian crossing, a sloped surface of 12% (sloping kerb) will be chosen. The height of the pavement is then at most 8 cm.
+
+@c8d 23 4.3 De stoepranden
+Q De hoogte van de stoeprand kan echter ook|niveau van het trottoir.
+S P49 n § 12 § cm § <= § 12cm
+C crossing with a sloping kerb of 12 percent and a pavement that comes down by at most 5 percent; {bo}
+R own
+{Lk}
+E However, the height of the kerb can also be raised to 12 cm without problems, combined with a sloped surface of 12% at the level of the kerb and by providing a slope of at most 5% at the level of the pavement.
+
+@c8e 23 4.3 De stoepranden
+Q De hoogte van de stoeprand kan echter ook|niveau van het trottoir.
+S P66 n § 5 § % § <= § 5%
+C pavement that comes down to a crossing with a sloping kerb of 12 percent; {bo}
+R own
+{Ls}
+E However, the height of the kerb can also be raised to 12 cm without problems, combined with a sloped surface of 12% at the level of the kerb and by providing a slope of at most 5% at the level of the pavement.
+
+@c8f 23 4.3 De stoepranden
+Q De geprefabriceerde uiteinden van de stoepranden|zouden vallen.
+S T450 q § moeten een andere kleur krijgen om te vermijden dat personen met een visuele handicap zouden vallen
+C ready-made end pieces of a kerb on both sides of a slope at a crossing; {bo}
+R own
+L BLIND b210 A-STABLE § n § personen met een visuele handicap
+E The ready-made end pieces of the kerbs must be given a different colour to keep persons with a visual impairment from falling.
+
+@c9 24 4.4 De hindernissen
+Q Oneffenheden, afvoergoten, spleten|beperkte mobiliteit.
+S T194 q § kunnen grote hinder opleveren voor personen met beperkte mobiliteit
+C unevenness, gutters, gaps, holes, wide joints and street furniture; the handbook names no study
+R {rf}
+L MOB d460 A-REACH § n § personen met beperkte mobiliteit
+H Oneffenheden, afvoergoten, spleten, gaten, grote voegen of straatmeubilair § kunnen grote hinder opleveren voor personen met beperkte mobiliteit § unnamed § unnamed
+E Unevenness, gutters, gaps, holes, wide joints or street furniture can be a great hindrance for persons with reduced mobility.
+
+@c9b 24 4.4 De hindernissen
+Q Hoogteverschillen mogen maximum 2cm|comfort van iedereen.
+S P112 n § 2 § cm § <= § 2cm § rounded or bevelled
+S P112 n § 0 § cm § = § 0cm § aimed at wherever it is possible
+C surface of streets and pavements; {bo}
+R own
+{Lk}
+E Differences of level may be at most 2 cm and must be rounded or bevelled. Where possible, however, a difference of level of 0 cm is aimed at. This benefits everyone's comfort.
+
+@c9c 24 4.4 De hindernissen
+Q Grote voegen tussen de tegels|de wielen.
+S T194 q § blokkeren de wielen
+C wide joints between tiles, broken-up, uneven or sunken paving; the handbook names no study
+R {rf}
+L MOB d465 A-REACH § c § rolstoelgebruikers § The front wheels of a wheelchair catch in them
+H Grote voegen tussen de tegels, een stukgereden ondergrond, oneffenheden of verzakkingen § blokkeren de wielen § unnamed § unnamed
+E Wide joints between the tiles, a broken-up base, unevenness or subsidence block the wheels.
+
+@c9d 24 4.4 De hindernissen
+Q Een wegdek met grote voegen en putten|risico lopen te vallen.
+S T194 q § vermoeiend voor rolstoelgebruikers die hierdoor het risico lopen te vallen
+C road surface with wide joints and pits, open strips, cobbles or badly finished tiles; the handbook asks that it be avoided and names no study
+R {rf}
+L MOB d465 A-EFFORT § n § rolstoelgebruikers
+H Een wegdek met grote voegen en putten, alsook een wegdek met open stroken, kasseien of slecht afgewerkte tegels § Onregelmatigheden zijn immers vermoeiend voor rolstoelgebruikers die hierdoor het risico lopen te vallen § unnamed § unnamed
+E A road surface with wide joints and pits, and also a road surface with open strips, cobbles or badly finished tiles, must be avoided. Irregularities are after all tiring for wheelchair users, who run the risk of falling because of them.
+
+@c9e 24 4.4 De hindernissen
+Q De voegen moeten kleiner zijn|meer dan 5mm voorkomen.
+S P39 n § 2 § cm § < § kleiner zijn dan 2cm § greatest width
+S P39 n § 1 § cm § = § 1cm § ideal width
+C joints between the tiles or stones of a pavement; {bo}
+R own
+L MOB d465 A-REACH § c § rolstoelgebruikers § The front wheels of a wheelchair catch in them
+E The joints must be smaller than 2 cm (1 cm is ideal) and there may be no differences in relief of more than 5 mm.
+
+@c9f 24 4.4 De hindernissen
+Q De voegen moeten kleiner zijn|meer dan 5mm voorkomen.
+S P112 n § 5 § mm § <= § 5mm
+C differences in relief within the paving of a pavement; {bo}
+R own
+{Lk}
+E The joints must be smaller than 2 cm (1 cm is ideal) and there may be no differences in relief of more than 5 mm.
+
+@c9g 24 4.4 De hindernissen
+Q De doorgang mag geen gaten of scheuren|meer dan 2cm vertonen.
+S P39 n § 2 § cm § <= § 2cm
+C holes or cracks in the free passage of a pavement, relief tiles included; {bo}
+R own
+L MOB d465 A-REACH § c § rolstoelgebruikers § The front wheels of a wheelchair catch in them
+E The passage may show no holes or cracks of more than 2 cm.
+
+@c9h 24 4.4 De hindernissen
+Q De gleuven van de roosters|looprichting geplaatst.
+S T138 q § loodrecht of schuin ten opzichte van de looprichting geplaatst
+C gratings of street gutters and round trees; {bo}
+R own
+L MOB d465 A-REACH § c § rolstoelgebruikers § A wheel catches in a slot that runs along the way
+E The slots of the gratings of street gutters or around a tree are placed at right angles or obliquely to the direction of walking.
+
+@c9i 24 4.4 De hindernissen
+Q Het gebruik van de halvemaanvormige|geblokkeerd kunnen raken.
+S T194 q § omdat de wielen van een rolstoel hierin geblokkeerd kunnen raken
+C hollow, half-moon shaped concrete gutters, which the handbook advises against; it names no study
+R {rf}
+L MOB d465 A-REACH § n § rolstoel
+H halvemaanvormige betonnen elementen voor de watergoten § omdat de wielen van een rolstoel hierin geblokkeerd kunnen raken § unnamed § unnamed
+E The use of the half-moon shaped concrete elements for the gutters is advised against because the wheels of a wheelchair can get stuck in them.
+
+@t1 24 4.4 De hindernissen, tabel
+Q vrije breedte (cm)|L < 90
+S P4 n § 90 § cm § < § L < 90
+C free width of a way for people on foot that the table calls inaccessible; usable above 90 cm, perfectly accessible from 150 cm; {bo}
+R {rf}
+{Lr}
+H L < 90 § 90 < L L < 90 § unnamed § unnamed
+E free width (cm) 90 < L L < 90
+
+@t2 24 4.4 De hindernissen, tabel
+Q hoogte van de boordsteen (cm)|H ≥ 5
+S P49 n § 5 § cm § >= § H ≥ 5
+C height of the kerb, measured at right angles to the crossing, that the table calls inaccessible; usable between 2 and 5 cm, perfectly accessible up to 2 cm; {bo}
+R {rf}
+{Lk}
+H H ≥ 5 § 2 < H < 5 H ≥ 5 § unnamed § unnamed
+E height of the kerb (cm) 2 < H < 5 H ≥ 5
+
+@t3 24 4.4 De hindernissen, tabel
+Q dwarse helling (%)|P ≥ 5
+S P34 n § 5 § % § >= § P ≥ 5
+C slope across a way for people on foot that the table calls inaccessible; usable between 2 and 5 percent, perfectly accessible up to 2 percent; {bo}
+R {rf}
+{Ls}
+H P ≥ 5 § 2 < P < 5 P ≥ 5 § unnamed § unnamed
+E cross slope (%) 2 < P < 5 P ≥ 5
+
+@t4 24 4.4 De hindernissen, tabel
+Q overlangse helling (%)|p ≥ 8
+S P66 n § 8 § % § >= § p ≥ 8
+C slope along a way for people on foot that the table calls inaccessible; {bo}
+R {rf}
+{Ls}
+H p ≥ 8 § 5 ≤ p < 8 p ≥ 8 § unnamed § unnamed
+E longitudinal slope (%) p < 5 5 ≤ p < 8 p ≥ 8
+
+@t5 24 4.4 De hindernissen, tabel
+Q overlangse helling (%)|p ≥ 8
+S P66 n § 5 § % § < § p < 5
+C slope along a way for people on foot that the table calls perfectly accessible; from 5 to under 8 percent it is called usable, from 8 percent inaccessible; {bo}
+R own
+{Ls}
+E longitudinal slope (%) p < 5 5 ≤ p < 8 p ≥ 8
+
+@t6 65 9 De tien geboden
+Q Een helling van maximum 2 %
+S P34 n § 2 § % § <= § 2 %
+C pavement; the text does not say in which direction, chapter 4.2 and the table of chapter 4.4 give 2 percent for the slope across it; {bo}
+R own
+{Ls}
+E A slope of at most 2 %
+
+@d1 25 5 Een openbare ruimte toegankelijk voor slechthorenden
+Q Omdat doven en slechthorenden voor hun communicatie|te kunnen interpreteren.
+S T302 q § Het licht moet goed zijn om de gezichtsuitdrukkingen en handgebaren goed te kunnen interpreteren
+C light in the street, by day or from lamps, for people who sign or read lips; {bo}
+R own
+{Ld}
+E Because deaf and hard-of-hearing people rely on sign language and lip-reading for their communication, light, natural or artificial, plays an important role. The light must be good so that facial expressions and hand gestures can be interpreted well.
+
+@d1b 25 5 Een openbare ruimte toegankelijk voor slechthorenden
+Q Voor slechthorenden met een hoorapparaat is het moeilijk|te begrijpen.
+S T050 q § moeilijk om in een te lawaaierige omgeving geluiden en woorden te begrijpen
+C outdoors, for people who wear a hearing aid; the handbook asks that the sounds around be kept under control, gives no level and names no study
+R {rf}
+L DEAF b230 A-AT § n § slechthorenden met een hoorapparaat
+H een te lawaaierige omgeving § is het moeilijk om in een te lawaaierige omgeving geluiden en woorden te begrijpen § unnamed § unnamed
+E For hard-of-hearing people with a hearing aid it is difficult to understand sounds and words in too noisy an environment.
+
+@d1c 25 5 Een openbare ruimte toegankelijk voor slechthorenden
+Q Gesproken informatieboodschappen moeten|of van symbolen.
+S T512 q § Gesproken informatieboodschappen moeten een visuele transcriptie krijgen
+C announcements in public space; {bo}
+R own
+L DEAF b230 A-NOSOUND § c § slechthorenden § A person who does not hear must get it by sight
+E Spoken information messages must be given a visual transcription. This can take the form of text or of symbols.
+
+@d1d 25 5 Een openbare ruimte toegankelijk voor slechthorenden
+Q Voor mensen die zowel visuele als auditieve|belangrijke aanvulling.
+S T128 q § is tastbare informatie een belangrijke aanvulling
+C information in public space; {bo}
+R own
+L DEAFBLIND - A-TACTILE § n § mensen die zowel visuele als auditieve problemen hebben
+E For people who have both visual and hearing problems, information that can be felt is an important addition.
+
+@d2 27 6 Een openbare ruimte toegankelijk voor slechtzienden
+Q Zoals de andere PBM moeten ook personen|en slipvrij zijn.
+S T237 q § moeten voldoende breed zijn en een vrije doorgang hebben zonder hindernissen
+S T194 q § Ze moeten effen, gelijk, zonder onderbreking en slipvrij zijn
+C pavements, crossings and stops for public transport; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § personen met een visuele handicap
+E Like other persons with reduced mobility, persons with a visual impairment must have a walkable zone. Pavements, pedestrian crossings, stops for public transport … must be wide enough and have a free passage without obstacles. They must be smooth, even, without interruption and slip-resistant.
+
+@d2b 27 6 Een openbare ruimte toegankelijk voor slechtzienden
+Q Een PBM loopt meer risico om te vallen|in het wegdek hebben.
+S T194 q § Een PBM loopt meer risico om te vallen als de trottoirs verzakt zijn, gaten vertonen of oneffenheden in het wegdek hebben
+C pavements that are sunken or have holes; good lighting and upkeep make them safer; the handbook names no study
+R {rf}
+L MOB d450 A-STABLE § n § PBM
+H trottoirs verzakt zijn, gaten vertonen of oneffenheden in het wegdek hebben § Een PBM loopt meer risico om te vallen als de trottoirs verzakt zijn § unnamed § unnamed
+E A person with reduced mobility runs a greater risk of falling if the pavements have sunk, show holes or have unevenness in the surface.
+
+@d2c 27 6 Een openbare ruimte toegankelijk voor slechtzienden
+Q Alle voorwerpen of apparaten die opgehangen|brievenbussen van De Post).
+S T246 q § vormen een gevaar
+C objects hung up or fixed without a support on the ground, letter boxes for example; the handbook names no study
+R {rf}
+{Ln}
+H Alle voorwerpen of apparaten die opgehangen worden of bevestigd worden zonder steun op de grond § zonder steun op de grond vormen een gevaar § unnamed § unnamed
+E All objects or devices that are hung up or fixed without support on the ground form a danger (for example letter boxes of the Post).
+
+@d2d 27 6 Een openbare ruimte toegankelijk voor slechtzienden
+Q Alles wat een hindernis zou kunnen vormen|een gidslijn vormen.
+S T237 q § moet uit de loopzone verwijderd worden en eventueel op een zelfde strook van het trottoir geplaatst worden
+C on the side of the road above all where the fronts of buildings guide blind people; {bo}
+R own
+{Ln}
+E Everything that could form an obstacle must be removed from the walking zone and, where appropriate, be placed on one and the same strip of the pavement, in principle on the side of the road, especially if the fronts of the buildings form a natural guide line.
+
+@d3 28 6.1 De verschillende soorten podotactiele tegels
+Q De waarschuwingsmarkering wordt gevormd|of een perronrand.
+S T010 q § bedoeld om de slechtzienden te waarschuwen voor een gevaar, bijvoorbeeld een oversteekplaats, een trap of een perronrand
+C studded tiles, mostly of white concrete; {bo}
+R own
+{Lb}
+E The warning marking is formed by studded tiles, mostly in white concrete. It is meant to warn partially sighted people of a danger, for example a crossing, a stair or the edge of a platform.
+
+@d3b 28 6.1 De verschillende soorten podotactiele tegels
+Q De noppen moeten geschrankt worden|op een nop stoot.
+S T010 q § De noppen moeten geschrankt worden aangebracht anders kan de blinde zich vergissen
+C studs set in staggered rows, so that the cane does not run on between them; {bo}
+R own
+L BLIND b210 A-TACTILE § n § de blinde
+E The studs must be set in staggered rows, otherwise the blind person can make a mistake if they follow a groove with their cane and do not hit a stud.
+
+@d3c 28 6.1 De verschillende soorten podotactiele tegels
+Q De perrons van de trams|de perronrand aanduidt.
+S T450 q § belangrijk voor slechtzienden omdat ze door middel van het contrast de perronrand aanduidt
+C white line along the edge of a tram platform; {bo}
+R own
+L BLIND b210 - § n § slechtzienden
+E The platforms of the trams have a so-called safety marking, mostly in white concrete tiles (paver type). This line is important for partially sighted people because it shows the edge of the platform by means of contrast.
+
+@d4 29 6.2 Methode voor de inplanting van gidslijnen
+Q Dit punt bevindt zich op de as|van het trottoir.
+S P125 n § 40 § cm § = § 40cm
+C studded tiles before a street crossing, on the line in which people cross, from the vertical edge of the pavement; ideal; {bo}
+R own
+{Lb}
+E This point lies on the axis of the crossing, ideally 40 cm from the vertical edge of the pavement.
+
+@d4b 29 6.2 Methode voor de inplanting van gidslijnen
+Q De afstand tussen het aansluitingspunt|toegestaan worden.
+S P125 r § 15 to 45 § cm § between § tussen 15 en 45cm
+C studded tiles before a street crossing, on the line in which people cross, from the edge of the kerb; exceptionally at most 60 cm; {bo}
+R own
+{Lb}
+E The distance between the connection point and the edge of the kerb can vary between 15 and 45 cm according to the situation. Exceptionally, at most 60 cm may be allowed.
+
+@d4c 29 6.2 Methode voor de inplanting van gidslijnen
+Q De tegels worden aangelegd|minimum van 180cm).
+S P121 n § 60 § cm § = § 60cm
+C studded tiles before a street crossing, at right angles to the line in which people cross, ideally as long as the crossing is wide and at least 180 cm long; {bo}
+R own
+{Lb}
+E The tiles are laid • over a width of 60 cm • at the connection point • at right angles to the axis of the crossing • over a length that is ideally equal to the width of the crossing (with a minimum of 180 cm).
+
+@d5 30 6.2 Methode voor de inplanting van gidslijnen
+Q De reliëftegels worden aangelegd|van 60cm
+S P120 n § 60 § cm § = § 60cm
+C ribbed tiles that lead to a street crossing; {bo}
+R own
+{Lb}
+E The relief tiles are laid: • over a width of 60 cm
+
+@d5b 30 6.2 Methode voor de inplanting van gidslijnen
+Q zodat de geleidelijn de gidslijn overlapt|minimum 1,2m
+S T010 q § de geleidelijn de gidslijn overlapt over een afstand van minimum 1,2m
+C ribbed tiles beside the front of a building or other natural guide line that they take over from, about 75 cm from it, at most 90 cm; {bo}
+R own
+{Lb}
+E so that the laid guide line overlaps the natural guide line over a distance of at least 1.2 m
+
+@d5c 30 6.2 Methode voor de inplanting van gidslijnen
+Q Verlaagde delen in een bocht|trottoir te krijgen.
+S T579 q § kunnen het voorwiel van de rolstoel blokkeren
+C kerb lowered on a bend; ready-made sloping kerbs are better laid on straight stretches; the handbook names no study
+R {rf}
+L MOB d465 A-REACH § n § rolstoel
+H Verlaagde delen in een bocht § kunnen het voorwiel van de rolstoel blokkeren § unnamed § unnamed
+E Lowered parts on a bend can block the front wheel of the wheelchair, so that a manoeuvre has to be made to bring the chair at right angles to the pavement.
+
+@d5d 30 6.2 Methode voor de inplanting van gidslijnen
+Q Voor diegenen die geen kleuren kunnen onderscheiden|aandacht trekken.
+S T553 q § een verschil in legplan van de verharding tussen het trottoir en het fietspad ook de aandacht trekken
+C between a pavement and a cycle track beside it; {bo}
+R own
+L BLIND b210 - § n § diegenen die geen kleuren kunnen onderscheiden
+E For those who cannot tell colours apart, a difference in the laying pattern of the paving between the pavement and the cycle track can also draw attention.

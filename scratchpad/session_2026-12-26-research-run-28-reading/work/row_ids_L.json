@@ -1,0 +1,410 @@
+{
+"l1.1": {
+"extraction_id": 9166,
+"ref_id": "REF-01254",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31297,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31298,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31299,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moeten worden verhoogd wegens de plaats die wordt ingenomen door de rolstoel en de bediening ervan",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 13,
+"dry_run": false
+},
+"l1.1.en": {
+"translation_id": 5043,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l1.2": {
+"extraction_id": 9167,
+"ref_id": "REF-01254",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31300,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31301,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31302,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moeten worden verhoogd wegens de plaats die wordt ingenomen door de rolstoel en de bediening ervan",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"l1.2.en": {
+"translation_id": 5044,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e20": {
+"extraction_id": 9168,
+"ref_id": "REF-01254",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31303,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31304,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31305,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e20.en": {
+"translation_id": 5045,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e22.1": {
+"extraction_id": 9169,
+"ref_id": "REF-01254",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31306,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31307,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31308,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "7",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"e22.1.en": {
+"translation_id": 5046,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e22.2": {
+"extraction_id": 9170,
+"ref_id": "REF-01254",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31309,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31310,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31311,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e22.2.en": {
+"translation_id": 5047,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e23.1": {
+"extraction_id": 9171,
+"ref_id": "REF-01254",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31312,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31313,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31314,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "8",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"e23.1.en": {
+"translation_id": 5048,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e23.2": {
+"extraction_id": 9172,
+"ref_id": "REF-01254",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31315,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31316,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31317,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"e23.2.en": {
+"translation_id": 5049,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e24.1": {
+"extraction_id": 9173,
+"ref_id": "REF-01254",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31318,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31319,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31320,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "12",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"e24.1.en": {
+"translation_id": 5050,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e24.2": {
+"extraction_id": 9174,
+"ref_id": "REF-01254",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31321,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31322,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31323,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.50",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"e24.2.en": {
+"translation_id": 5051,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

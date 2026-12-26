@@ -1,0 +1,86 @@
+{
+"REF-01041": {
+"scan_id": 285,
+"ref_id": "REF-01041",
+"catalogue_version": 161,
+"file": "session_2026-12-02-ccr-ca753641-j4c63c/3e2df7474d16d47d-full-text.txt",
+"pages_read": 4,
+"pages_total": 4,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+4276,
+4277,
+4278,
+4279
+]
+},
+"REF-01260": {
+"scan_id": 286,
+"ref_id": "REF-01260",
+"catalogue_version": 161,
+"file": "session_2026-12-26-research-run-30-che-it/ce3cb098983da4fb-full-text.txt",
+"pages_read": 5,
+"pages_total": 5,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+4280,
+4281,
+4282,
+4283,
+4284
+]
+},
+"REF-01261": {
+"scan_id": 287,
+"ref_id": "REF-01261",
+"catalogue_version": 161,
+"file": "session_2026-12-26-research-run-30-che-it/eb125976130e84c4-full-text.txt",
+"pages_read": 28,
+"pages_total": 28,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+4285,
+4286,
+4287,
+4288,
+4289,
+4290,
+4291,
+4292,
+4293,
+4294,
+4295,
+4296,
+4297,
+4298,
+4299,
+4300,
+4301,
+4302,
+4303,
+4304,
+4305,
+4306,
+4307,
+4308,
+4309,
+4310,
+4311,
+4312
+]
+},
+"year": {
+"table": "evidence_sources",
+"ref_id": "REF-01261",
+"was": {
+"pub_year_note": null
+},
+"now": {
+"pub_year_note": "No year is printed; 2020 is the year in which the file was made (23 January 2020, by the file's own record)."
+},
+"dry_run": false
+}
+}

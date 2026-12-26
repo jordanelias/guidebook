@@ -1,0 +1,300 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-30-che-it/work/d1.json",
+ "rows": [
+  {
+   "id": 243,
+   "ok": true
+  },
+  {
+   "id": 244,
+   "ok": true
+  },
+  {
+   "id": 9426,
+   "ok": true
+  },
+  {
+   "id": 9427,
+   "ok": true
+  },
+  {
+   "id": 9428,
+   "ok": true
+  },
+  {
+   "id": 9429,
+   "ok": true
+  },
+  {
+   "id": 9430,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d465 and A-REACH rest on \"People who cannot use steps come in only this way\", which is true of the ramp, not of the size of a step; the figure does nothing for wheelchair users.",
+     "correct": "MOB, d450, A-STABLE only (basis: \"trin\"); remove d465 and A-REACH, and the MOB link by \"People who cannot use steps\""
+    }
+   ]
+  },
+  {
+   "id": 9431,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d465 and A-REACH rest on \"People who cannot use steps come in only this way\", which is true of the ramp, not of the size of a step; the figure does nothing for wheelchair users.",
+     "correct": "MOB, d450, A-STABLE only (basis: \"trin\"); remove d465 and A-REACH, and the MOB link by \"People who cannot use steps\""
+    }
+   ]
+  },
+  {
+   "id": 9432,
+   "ok": true
+  },
+  {
+   "id": 9433,
+   "ok": true
+  },
+  {
+   "id": 9434,
+   "ok": true
+  },
+  {
+   "id": 9435,
+   "ok": true
+  },
+  {
+   "id": 9436,
+   "ok": true
+  },
+  {
+   "id": 9437,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The link quotes the change of paving above the stair, not the marking of the edges. The edges are marked by colour only, so nothing is offered to touch.",
+     "correct": "BLIND and b210, by \"markeres med kontrastfarve\" -- a person who sees little sees the edge of the step; remove A-TACTILE"
+    }
+   ]
+  },
+  {
+   "id": 9438,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 53 ties \"i stueetagen\" (ground floor) to the escape doors only; garden, balcony and terrace doors count on every floor. The setting limits them all to the ground floor.",
+     "correct": "every outer door, escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; differences of level are taken up outside the building; Denmark; buildings other than summer houses and detached one-family homes"
+    }
+   ]
+  },
+  {
+   "id": 9439,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 53 extends § 51 and § 52 to escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift; the setting leaves this out, though sibling rows state it.",
+     "correct": "level, firm and even area outside outer doors, length and width, measured from the hinge side of the door; where the door opens outwards, 20 cm more along the front of the building; escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; Denmark; buildings other than summer houses and detached one-family homes"
+    }
+   ]
+  },
+  {
+   "id": 9440,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 53 ties \"i stueetagen\" (ground floor) to the escape doors only; garden, balcony and terrace doors count on every floor. The setting limits them all to the ground floor.",
+     "correct": "outer doors, escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; Denmark; buildings other than summer houses and detached one-family homes"
+    }
+   ]
+  },
+  {
+   "id": 9441,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 53 extends § 51 and § 52 to escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift; the setting leaves this out, though sibling rows state it.",
+     "correct": "area outside outer doors; escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; Denmark; buildings other than summer houses and detached one-family homes"
+    }
+   ]
+  },
+  {
+   "id": 9442,
+   "ok": true
+  },
+  {
+   "id": 9443,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 53 ties \"i stueetagen\" (ground floor) to the escape doors only; garden, balcony and terrace doors count on every floor. The setting limits them all to the ground floor. It also leaves out doors to shared roof terraces, and says the § 53 doors are covered in detached homes too, where § 48 stk. 3 keeps only § 51 stk. 3 and § 52.",
+     "correct": "outer doors; Denmark; buildings other than summer houses; in detached one-family homes the outer doors only; elsewhere also escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift"
+    }
+   ]
+  },
+  {
+   "id": 9444,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 53 extends § 51 and § 52 to escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift; the setting leaves this out, though sibling rows state it. § 53 does not reach detached homes (§ 48 stk. 3).",
+     "correct": "outer doors, on the side where the door opens towards the person; Denmark; buildings other than summer houses; in detached one-family homes the outer doors only; elsewhere also escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift"
+    }
+   ]
+  },
+  {
+   "id": 9445,
+   "ok": true
+  },
+  {
+   "id": 9446,
+   "ok": true
+  },
+  {
+   "id": 9447,
+   "ok": true
+  },
+  {
+   "id": 9448,
+   "ok": true
+  },
+  {
+   "id": 9449,
+   "ok": true
+  },
+  {
+   "id": 9450,
+   "ok": true
+  },
+  {
+   "id": 9451,
+   "ok": true
+  },
+  {
+   "id": 9452,
+   "ok": true
+  },
+  {
+   "id": 9453,
+   "ok": true
+  },
+  {
+   "id": 9454,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The words quoted, \"lette og sikre at gå på\", belong to the slope of the stair (hældning), not to headroom, and the reason given (walking with a helper beside you) is about width.",
+     "correct": "remove MOB, d450 and A-STABLE from the headroom figure"
+    }
+   ]
+  },
+  {
+   "id": 9455,
+   "ok": true
+  },
+  {
+   "id": 9456,
+   "ok": true
+  },
+  {
+   "id": 9457,
+   "ok": true
+  },
+  {
+   "id": 9458,
+   "ok": true
+  },
+  {
+   "id": 9459,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"galleries\" takes in access galleries (altangange), for which nr. 3 asks 1.20 m; the exceptions of nr. 2 and 3 are not stated.",
+     "correct": "guards of corridors, balconies, roof terraces and other raised places; not stairs and ramps (0.80 m; stair landings 0.90 m), nor stairs with an open well wider than 0.30 m, access galleries and open-air lobbies (1.20 m); the rule counts as met when this holds; measured from the top of the floor; Denmark; buildings other than summer houses and detached one-family homes"
+    }
+   ]
+  },
+  {
+   "id": 9460,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of nr. 3: at stairs with an open well wider than 0.30 m the guard is at least 1.20 m.",
+     "correct": "the rule counts as met when this holds; measured above the front edges of the steps, the ramp or the floor; Denmark; buildings other than summer houses and detached one-family homes; guards of stairs and ramps; not stairs with an open well wider than 0.30 m, where 1.20 m is asked"
+    }
+   ]
+  },
+  {
+   "id": 9461,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of nr. 3: at stairs with an open well wider than 0.30 m the guard is at least 1.20 m.",
+     "correct": "the rule counts as met when this holds; measured above the front edges of the steps, the ramp or the floor; Denmark; buildings other than summer houses and detached one-family homes; guards of stair landings; not stairs with an open well wider than 0.30 m, where 1.20 m is asked"
+    }
+   ]
+  },
+  {
+   "id": 9462,
+   "ok": true
+  },
+  {
+   "id": 9463,
+   "ok": true
+  },
+  {
+   "id": 9464,
+   "ok": true
+  },
+  {
+   "id": 9465,
+   "ok": true
+  },
+  {
+   "id": 9466,
+   "ok": true
+  },
+  {
+   "id": 9467,
+   "ok": true
+  },
+  {
+   "id": 9468,
+   "ok": true
+  },
+  {
+   "id": 9469,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "§ 51 stk. 2 nr. 4",
+   "page": 2,
+   "quote": "Arealet ud for yderdøre skal være i samme niveau som det indvendige gulv.",
+   "what": "The area outside outer doors must be at the same level as the floor inside; no row holds this duty."
+  },
+  {
+   "clause": "§ 56 nr. 4",
+   "page": 3,
+   "quote": "Eventuelle niveauspring og højdeforskelle skal udlignes med ramper.",
+   "what": "Differences of level in shared ways must be evened out with ramps: stands only inside the quote of the landing row 9448, while the like duty on the site has its own row (9429)."
+  },
+  {
+   "clause": "§ 62 stk. 3",
+   "page": 4,
+   "quote": "Informationen skal, under hensyn til bygningens anvendelse, være i form af punktskrift, lyd, piktogrammer, skrift og grafik i relief og ledelinjer.",
+   "what": "Guide lines (ledelinjer): only braille has a row of its own."
+  }
+ ]
+}

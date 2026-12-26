@@ -1,0 +1,610 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-28-reading/work/read_4.json",
+ "rows": [
+  {
+   "id": 9069,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is pipes behind a toilet against which a back rests; the sentence is about reaching and working the flush control of the cistern.",
+     "correct": "a provision for the flush control of a toilet (no such term found in `terms`)"
+    }
+   ]
+  },
+  {
+   "id": 9070,
+   "ok": true
+  },
+  {
+   "id": 9071,
+   "ok": true
+  },
+  {
+   "id": 9072,
+   "ok": true
+  },
+  {
+   "id": 9073,
+   "ok": true
+  },
+  {
+   "id": 9074,
+   "ok": true
+  },
+  {
+   "id": 9075,
+   "ok": true
+  },
+  {
+   "id": 9076,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is defined as kitchen fittings with open space beneath; the sentence forbids corner washbasins because they give poor positioning and balance.",
+     "correct": "a provision for the washbasin of an adapted washroom (its form), not kitchen fittings"
+    }
+   ]
+  },
+  {
+   "id": 9077,
+   "ok": true
+  },
+  {
+   "id": 9078,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The condition is left out: the rule holds only where the pipes cannot be built in.",
+     "correct": "pipes under a washbasin, where they cannot be built in; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9079,
+   "ok": true
+  },
+  {
+   "id": 9080,
+   "ok": true
+  },
+  {
+   "id": 9081,
+   "ok": true
+  },
+  {
+   "id": 9082,
+   "ok": true
+  },
+  {
+   "id": 9083,
+   "ok": true
+  },
+  {
+   "id": 9084,
+   "ok": true
+  },
+  {
+   "id": 9085,
+   "ok": true
+  },
+  {
+   "id": 9086,
+   "ok": true
+  },
+  {
+   "id": 9087,
+   "ok": true
+  },
+  {
+   "id": 9088,
+   "ok": true
+  },
+  {
+   "id": 9089,
+   "ok": true
+  },
+  {
+   "id": 9090,
+   "ok": true
+  },
+  {
+   "id": 9091,
+   "ok": true
+  },
+  {
+   "id": 9092,
+   "ok": true
+  },
+  {
+   "id": 9093,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sentence stands under TRANSVERSALE KENMERKEN and holds for every tap (washbasin, bath and shower, pp. 140-142); the setting narrows it to the washbasin.",
+     "correct": "every tap, of washbasin, bath and shower; at a washbasin a lever or a sensor, with the free end at most 30 cm from its front edge; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9094,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage names people who have trouble grasping and operating things as a reason for the raised button; no link carries them.",
+     "correct": "add d440 and A-PRECISION (named_in_text): 'personen die problemen hebben om dingen vast te grijpen en te bedienen'"
+    }
+   ]
+  },
+  {
+   "id": 9095,
+   "ok": true
+  },
+  {
+   "id": 9096,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "45 cm is measured from the middle line of the shower seat, not from a corner. The distance from the corner (wall behind the seat) is the 60 cm of the next bullet.",
+     "correct": "for this subject: value 60 cm, quote 'De as van de kraan en van de doucherail bevindt zich op 60 cm van de wand aan de rugzijde van het douchezitje.'; the 45 cm belongs in the setting or under a subject for sideways distance from a seat"
+    }
+   ]
+  },
+  {
+   "id": 9097,
+   "ok": true
+  },
+  {
+   "id": 9098,
+   "ok": true
+  },
+  {
+   "id": 9099,
+   "ok": true
+  },
+  {
+   "id": 9100,
+   "ok": true
+  },
+  {
+   "id": 9101,
+   "ok": true
+  },
+  {
+   "id": 9102,
+   "ok": true
+  },
+  {
+   "id": 9103,
+   "ok": true
+  },
+  {
+   "id": 9104,
+   "ok": true
+  },
+  {
+   "id": 9105,
+   "ok": true
+  },
+  {
+   "id": 9106,
+   "ok": true
+  },
+  {
+   "id": 9107,
+   "ok": true
+  },
+  {
+   "id": 9108,
+   "ok": true
+  },
+  {
+   "id": 9109,
+   "ok": true
+  },
+  {
+   "id": 9110,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is about wall corners shaped so that people see who is coming; the sentence is about rounded edges of a folding seat, to avoid injuries.",
+     "correct": "rounded edges of furniture (TERM-467)"
+    }
+   ]
+  },
+  {
+   "id": 9111,
+   "ok": true
+  },
+  {
+   "id": 9112,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "125 cm holds only on the side from which a person moves over; on the other side the guide asks for at least 41 cm.",
+     "correct": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; from the middle line of a folding seat in a shower or fitting room to the wall or next fitting, on each side from which a person moves over; at least 41 cm on a side without such a space; the sheets on shower and bath rooms ask for 135 cm beside a shower seat"
+    }
+   ]
+  },
+  {
+   "id": 9113,
+   "ok": true
+  },
+  {
+   "id": 9114,
+   "ok": true
+  },
+  {
+   "id": 9115,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception is left out: at a bath the height is 70 cm.",
+     "correct": "at a washbasin or shower seat; 70 cm at a bath; fixed to a wall or shelf, at most 45 cm to the side of the basin and 60 cm from its front; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9116,
+   "ok": true
+  },
+  {
+   "id": 9117,
+   "ok": true
+  },
+  {
+   "id": 9118,
+   "ok": true
+  },
+  {
+   "id": 9119,
+   "ok": true
+  },
+  {
+   "id": 9120,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Reach from the toilet is only ideal (Idealiter), and a lid with an ergonomic grip is allowed instead of opening with the fist.",
+     "correct": "bin that opens with the fist or has a lid with an easy grip, its opening at 60 to 80 cm, ideally within reach from the toilet; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9121,
+   "ok": true
+  },
+  {
+   "id": 9122,
+   "ok": true
+  },
+  {
+   "id": 9123,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The summary list on the same page says ideally (Idealiter in de hoogte verstelbaar); the level is left out.",
+     "correct": "changing bench for adults; the summary list says ideally; where its height is fixed, 50 cm; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9124,
+   "ok": true
+  },
+  {
+   "id": 9125,
+   "ok": true
+  },
+  {
+   "id": 9126,
+   "ok": true
+  },
+  {
+   "id": 9127,
+   "ok": true
+  },
+  {
+   "id": 9128,
+   "ok": true
+  },
+  {
+   "id": 9129,
+   "ok": true
+  },
+  {
+   "id": 9130,
+   "ok": true
+  },
+  {
+   "id": 9131,
+   "ok": true
+  },
+  {
+   "id": 9132,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is a light or number in a lift car showing the floor; the sentence is about a light on a door bell or intercom.",
+     "correct": "visual signal of a visitor or call (TERM-169), or door entry systems only"
+    },
+    {
+     "field": "groups",
+     "problem": "A coloured light gives nothing to a person who does not see; BLIND, b210 and A-NOSIGHT are not warranted for the light alone (they are for the ringing, row 9131).",
+     "correct": "DEAF, b230, A-NOSOUND only"
+    }
+   ]
+  },
+  {
+   "id": 9133,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "120 cm is the height at which the microphone picks up the voice of people who sit and stand; nobody has to reach or take hold of it. The reach height of this device is 80 to 110 cm.",
+     "correct": "a subject for the height of an intercom microphone, not reach height"
+    },
+    {
+     "field": "groups",
+     "problem": "Reaching does not depend on this height, speaking does.",
+     "correct": "MOB with d350 (voice of seated persons picked up); not d445 or A-REACH"
+    }
+   ]
+  },
+  {
+   "id": 9134,
+   "ok": true
+  },
+  {
+   "id": 9135,
+   "ok": true
+  },
+  {
+   "id": 9136,
+   "ok": true
+  },
+  {
+   "id": 9137,
+   "ok": true
+  },
+  {
+   "id": 9138,
+   "ok": true
+  },
+  {
+   "id": 9139,
+   "ok": true
+  },
+  {
+   "id": 9140,
+   "ok": true
+  },
+  {
+   "id": 9141,
+   "ok": true
+  },
+  {
+   "id": 9142,
+   "ok": true
+  },
+  {
+   "id": 9143,
+   "ok": true
+  },
+  {
+   "id": 9144,
+   "ok": true
+  },
+  {
+   "id": 9145,
+   "ok": true
+  },
+  {
+   "id": 9146,
+   "ok": true
+  },
+  {
+   "id": 9147,
+   "ok": true
+  },
+  {
+   "id": 9148,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "The Dutch says 'veeleer in groepen van vijf als op een dobbelsteen': 'rather in groups of five as on a die'. The English turns it into 'rather than in' without saying so (the Dutch is probably a slip, but the correction must be shown).",
+     "correct": "In circulation areas lights must be placed in a straight line, rather in groups of five as on a die [so the Dutch; probably meant: rather than in groups of five]."
+    }
+   ]
+  },
+  {
+   "id": 9149,
+   "ok": true
+  },
+  {
+   "id": 9150,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The guide says ideally (Idealiter moet elke noodoproepinrichting) of these features, waterproof only in wet rooms, and the cord is one of several forms the call may take.",
+     "correct": "emergency call in washrooms and other places where a person may be alone; one of the forms it may take; ideally raised, with a light that shows it works, and waterproof in wet rooms; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9151,
+   "ok": true
+  },
+  {
+   "id": 9152,
+   "ok": true
+  },
+  {
+   "id": 9153,
+   "ok": true
+  },
+  {
+   "id": 9154,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "'Rest rooms' reads as toilets; rustruimten are rooms where people rest or sleep.",
+     "correct": "in rooms for resting it is at least 75 cd to ensure that the persons are woken up."
+    }
+   ]
+  },
+  {
+   "id": 9155,
+   "ok": true
+  },
+  {
+   "id": 9156,
+   "ok": true
+  },
+  {
+   "id": 9157,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "Horns that lead by sound give nothing to a person who does not hear; the guide names deaf people for the visual guidance, which row 9158 holds.",
+     "correct": "remove DEAF, b230 and A-NOSOUND"
+    }
+   ]
+  },
+  {
+   "id": 9158,
+   "ok": true
+  },
+  {
+   "id": 9159,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "In a fire only the fire service may use this lift; people may not take it to leave by themselves. Under a subject defined as a lift that may be used to leave, this must be said.",
+     "correct": "in case of fire only the fire service may use it; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9160,
+   "ok": true
+  },
+  {
+   "id": 9161,
+   "ok": true
+  },
+  {
+   "id": 9162,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The call point is only ideal (Idealiter bevindt zich in deze een oproepinrichting).",
+     "correct": "refuge area, ideally with a call point like an intercom, and instructions at 120 cm; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9163,
+   "ok": true
+  },
+  {
+   "id": 9164,
+   "ok": true
+  },
+  {
+   "id": 9165,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Omgevingstemperatuur",
+   "page": 152,
+   "quote": "moet er een omgevingstemperatuur worden voorzien die hoger ligt dan het gemiddelde, namelijk ongeveer 24°",
+   "what": "Favourable figure beside finding 9127, about 24 degrees where many occupants cannot regulate body heat; only in its setting (page 13 is held as row 8728)."
+  },
+  {
+   "clause": "Indien stopcontact",
+   "page": 154,
+   "quote": "Ze zijn onbereikbaar voor personen met een motorische beperking en vormen een obstakel voor iedereen (risico op valpartijen).",
+   "what": "Harm finding on floor sockets; row 9137 holds only the ban, as a claim without the harm mark."
+  },
+  {
+   "clause": "Verlichting, verboden",
+   "page": 156,
+   "quote": "Het is ongemakkelijk voor iedereen en zeer verblindend voor slechtzienden.",
+   "what": "Harm finding on lights in the floor or low beside a route; 9146 holds only the ban."
+  },
+  {
+   "clause": "Verlichting, uitvoering",
+   "page": 156,
+   "quote": "Een bruuske verandering van lichtintensiteit verstoort immers de oriëntatie en belemmert het begrip van de ruimte.",
+   "what": "Harm finding beside claim 9147."
+  },
+  {
+   "clause": "Douche, product",
+   "page": 137,
+   "quote": "Afvoerhelling met een hellingsgraad van 1,5 tot 2% ten opzichte van het afvoerniveau. Geen dwarshellingen",
+   "what": "Fall of the shower floor, one direction only, for wheelchair users and people with balance disorders."
+  },
+  {
+   "clause": "Badkuip, product",
+   "page": 138,
+   "quote": "Een grotere lengte maakt het dan weer ingewikkelder om in een zittende houding te blijven.",
+   "what": "Length 170 to 180 cm, with the difficulty of a longer or shorter bath; only in the setting of 9090."
+  },
+  {
+   "clause": "Omkleedtafel, product",
+   "page": 149,
+   "quote": "een breedte van 60 cm en een lengte van 180 cm. Ideaal zijn een breedte van 90 cm en een lengte van 200 cm",
+   "what": "Size of the changing bench, minimum and ideal."
+  },
+  {
+   "clause": "Omkleedtafel, uitvoering",
+   "page": 150,
+   "quote": "Er moet minstens een zone waar de rolstoel kan worden geplaatst (90/130 cm) worden voorzien",
+   "what": "Wheelchair place at the changing bench; also 80 cm free at its other end for a helper."
+  },
+  {
+   "clause": "Wandbeugels (wastafel)",
+   "page": 136,
+   "quote": "Hun grondplaat zorgt voor een afstand van minimum 4 cm tot de inrichtingselementen.",
+   "what": "Gap of a rail at a washbasin, 4 cm where other rails have 3.5 cm."
+  },
+  {
+   "clause": "Schakelkast en meter",
+   "page": 154,
+   "quote": "Reikhoogte voor de bedieningen : maximum 150 cm boven het vloerniveau.",
+   "what": "Upper limit for the fuse box and meter of a dwelling or room, above the general reach of 80 to 110 cm."
+  },
+  {
+   "clause": "Geluidsinrichting",
+   "page": 159,
+   "quote": "moet de voorkeur worden gegeven aan meerdere toestellen tussen 85 dB en 95 dB, veleer dan aan één enkel met een veel hoger vermogen",
+   "what": "Alarm loudness, against confusion and disorientation."
+  },
+  {
+   "clause": "Alarminrichting, uitvoering",
+   "page": 160,
+   "quote": "Reikhoogte van de inrichting : tussen 80 en 90 cm boven het vloerniveau",
+   "what": "Reach of an alarm button, narrower than the general 80 to 110 cm."
+  }
+ ]
+}

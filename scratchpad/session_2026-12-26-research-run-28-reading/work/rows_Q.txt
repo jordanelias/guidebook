@@ -1,0 +1,16 @@
+@n8 110 Automaat / terminal / dispenser
+Q Uitgerust met een ringleiding (inductielus), stemversterking
+S T379 q § stemversterking
+C public telephone; {bo}
+R own
+{Lx}
+E Equipped with an induction loop, voice amplification
+
+@n6 41 Criterium 7 - Gebruik van de bedienings- en inrichtingselementen
+Q De tactiele bedieningselementen kunnen niet|lokaliseren.
+S T471 q § De tactiele bedieningselementen kunnen niet worden gebruikt door personen met een visuele beperking
+C controls worked by a light touch; the guide names no study
+R {rf}
+L BLIND b210 A-TACTILE § n § personen met een visuele beperking
+H tactiele bedieningselementen § De tactiele bedieningselementen kunnen niet worden gebruikt door personen met een visuele beperking § unnamed § unnamed
+E The touch controls cannot be used by persons with a visual impairment (and even less by blind people), because they can locate them only with difficulty.

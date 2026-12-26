@@ -1,0 +1,33 @@
+{
+"o": {
+"observation_id": 1765,
+"created": true,
+"verbatim": "scoped"
+},
+"t": {
+"term_id": "TERM-597",
+"canonical_en": "cushion for being cared for lying down",
+"adjudication_id": 1791,
+"from_surface_form": "verzorgingskussen",
+"from_ref_id": "REF-01256",
+"form_id": 3867,
+"form": "verzorgingskussen",
+"form_language": "nl",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"d": {
+"term_id": "TERM-597",
+"canonical_en": "cushion for being cared for lying down",
+"declined": true,
+"reason": "Whether there is one and how it is made, not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"dry_run": false
+},
+"a": {
+"adjudication_id": 1792,
+"outcome": "NAMES-EXISTING",
+"contested": true
+}
+}

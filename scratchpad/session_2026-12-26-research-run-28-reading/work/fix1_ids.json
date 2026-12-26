@@ -1,0 +1,1022 @@
+{
+"gone8727": {
+"extraction_id": 8727,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone8742": {
+"extraction_id": 8742,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone8798": {
+"extraction_id": 8798,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"set8801": {
+"table": "source_value_extractions",
+"extraction_id": 8801,
+"was": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; way to the entrance, the pavement before the building included, so that a wheelchair user can turn back at any point"
+},
+"now": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; way to the entrance, the pavement before the building included, so that a wheelchair user can turn back at any point; exception: 120 cm at a narrow point at most 50 cm long, with a level turning space before and after it"
+},
+"dry_run": false
+},
+"set8804": {
+"table": "source_value_extractions",
+"extraction_id": 8804,
+"was": {
+"setting": "outside the 150 cm of the way itself, on level ground; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "path to an entrance that lies 200 m or more from the pavement; outside the 150 cm of the way itself, on level ground; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set8812": {
+"table": "source_value_extractions",
+"extraction_id": 8812,
+"was": {
+"setting": "emergency exits too (p. 39 and 101); building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "entrance door; emergency exits too (p. 39 and 101); building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; a double inner door has 85 cm per leaf (p. 60)"
+},
+"dry_run": false
+},
+"set8813": {
+"table": "source_value_extractions",
+"extraction_id": 8813,
+"was": {
+"setting": "entrance door; page 101 gives the same for all doors; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; in a doorway; everywhere else the guide asks for 220 cm"
+},
+"now": {
+"setting": "entrance door; page 101 gives the same for all doors; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; in a doorway; on ways, in corridors and under stairs the guide asks for 220 cm, in underground car parks 240 cm (p. 53)"
+},
+"dry_run": false
+},
+"set8814": {
+"table": "source_value_extractions",
+"extraction_id": 8814,
+"was": {
+"setting": "door opened by hand; on both sides of doors to rooms (p. 71); building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; beside the handle of an entrance door"
+},
+"now": {
+"setting": "door opened by hand; on both sides of the door of toilet, shower, bath and hygiene rooms (p. 71 to 77); building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; beside the handle of an entrance door"
+},
+"dry_run": false
+},
+"set8818": {
+"table": "source_value_extractions",
+"extraction_id": 8818,
+"was": {
+"setting": "to be looked at again where many visitors are expected; kitchens and shops too; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; corridor or any way through the building, measured clear of fixed and movable obstacles, so that a wheelchair user can turn and people can pass each other"
+},
+"now": {
+"setting": "to be looked at again where many visitors are expected; kitchens and shops too; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; corridor or any way through the building, measured clear of fixed and movable obstacles, so that a wheelchair user can turn and people can pass each other; exceptions: 120 cm over at most 15 m where technical or architectural limits leave no 150 cm, and 90 cm over at most 50 cm beside a fire hose, technical cupboard or the like"
+},
+"dry_run": false
+},
+"gone8827": {
+"extraction_id": 8827,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"set8882": {
+"table": "source_value_extractions",
+"extraction_id": 8882,
+"was": {
+"setting": "lifting platform that goes straight up; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; width"
+},
+"now": {
+"setting": "lifting platform that goes straight up; allowed only in a renovation, for a difference of level of at most 180 cm; building open to the public in Belgium; advice of five associations (2017) that binds nobody; width"
+},
+"dry_run": false
+},
+"set8883": {
+"table": "source_value_extractions",
+"extraction_id": 8883,
+"was": {
+"setting": "lifting platform that goes straight up; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; depth"
+},
+"now": {
+"setting": "lifting platform that goes straight up; allowed only in a renovation, for a difference of level of at most 180 cm; building open to the public in Belgium; advice of five associations (2017) that binds nobody; depth"
+},
+"dry_run": false
+},
+"set8889": {
+"table": "source_value_extractions",
+"extraction_id": 8889,
+"was": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "only where there are several adapted toilets; the other choice is a toilet with a transfer space on both sides; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set8890": {
+"table": "source_value_extractions",
+"extraction_id": 8890,
+"was": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "one of two choices; where there are several adapted toilets, the side of the transfer space may be alternated instead; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set8899": {
+"table": "source_value_extractions",
+"extraction_id": 8899,
+"was": {
+"setting": "the text of page 73 prints 35 cm, pages 75 and 137 say 135 cm, the sheet on seats 125 cm and one list 145 cm; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; width beside a shower seat, from its middle line, for moving over from a wheelchair; depth at least 130 cm"
+},
+"now": {
+"setting": "the text of page 73 prints 35 cm, pages 75 and 137 say 135 cm, the sheet on seats 125 cm, one list 145 cm and the fifth criterion (page 38) 110 cm; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; width beside a shower seat, from its middle line, for moving over from a wheelchair; depth at least 130 cm"
+},
+"dry_run": false
+},
+"set8906": {
+"table": "source_value_extractions",
+"extraction_id": 8906,
+"was": {
+"setting": "room where adults can be changed lying down, wherever people may stay for four hours or more: schools, shopping centres, trade fairs, parks, large stations, motorway stops, hospitals; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "room where adults can be changed lying down, wherever people may stay for four hours or more: schools, shopping centres, trade fairs, parks, large stations, motorway stops, hospitals; not where the building has adapted rooms of its own, as a hotel; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set8913": {
+"table": "source_value_extractions",
+"extraction_id": 8913,
+"was": {
+"setting": "room where adults are changed, in places where disabled people live and in health care; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "room where adults are changed, in some places where disabled people stay and in health care; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set8914": {
+"table": "source_value_extractions",
+"extraction_id": 8914,
+"was": {
+"setting": "10 percent of the counters where there are several, open the whole day, near the entrance door; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "10 percent of the counters where there are several, preferably open the whole day, near the entrance door; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"cmp8938": {
+"extraction_id": 8938,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"cmp8939": {
+"extraction_id": 8939,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"cmp8942": {
+"extraction_id": 8942,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"set8948": {
+"table": "source_value_extractions",
+"extraction_id": 8948,
+"was": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "offices and meeting rooms; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set8954": {
+"table": "source_value_extractions",
+"extraction_id": 8954,
+"was": {
+"setting": "windows in a door, at 85 to 100 cm and at 140 to 160 cm; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "suggested as useful, not demanded; windows in a door, at 85 to 100 cm and at 140 to 160 cm; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"gone8970": {
+"extraction_id": 8970,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone8971": {
+"extraction_id": 8971,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone8976": {
+"extraction_id": 8976,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone8980": {
+"extraction_id": 8980,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone8981": {
+"extraction_id": 8981,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"set8989": {
+"table": "source_value_extractions",
+"extraction_id": 8989,
+"was": {
+"setting": "folding chairs; the guide does advise loose folding stools in museums, and forbids chairs on wheels that do not lock; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "folding chairs; the guide does advise folding seats (klapstoelen) in museums, and forbids chairs on wheels that do not lock; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"gone8990": {
+"extraction_id": 8990,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone8992": {
+"extraction_id": 8992,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone8995": {
+"extraction_id": 8995,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone8998": {
+"extraction_id": 8998,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone9008": {
+"extraction_id": 9008,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone9011": {
+"extraction_id": 9011,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"set9016": {
+"table": "source_value_extractions",
+"extraction_id": 9016,
+"was": {
+"setting": "knobs and switches of a kitchen; raised, apart and contrasting ones instead; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "knobs and switches of a kitchen; raised, apart and contrasting ones instead; not where the device has speech synthesis; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set9019": {
+"table": "source_value_extractions",
+"extraction_id": 9019,
+"was": {
+"setting": "shop or library; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; shelf or rack, the highest that a wheelchair user reaches with a stretched arm; not where staff are always there"
+},
+"now": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; shelf or rack, the highest that a wheelchair user reaches with a stretched arm; not where staff are always there"
+},
+"dry_run": false
+},
+"set9020": {
+"table": "source_value_extractions",
+"extraction_id": 9020,
+"was": {
+"setting": "shop or library; the same article is to be spread over several heights; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; shelf or rack, the lowest that a wheelchair user reaches with a stretched arm"
+},
+"now": {
+"setting": "the same article is to be spread over several heights; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; shelf or rack, the lowest that a wheelchair user reaches with a stretched arm"
+},
+"dry_run": false
+},
+"set9031": {
+"table": "source_value_extractions",
+"extraction_id": 9031,
+"was": {
+"setting": "walking routes indoors and out; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "walking routes indoors and out; only where there is no natural guide line; not needed in corridors or spaces under 500 cm wide, nor in spaces of up to 250 \"cm²\", surely square metres; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set9048": {
+"table": "source_value_extractions",
+"extraction_id": 9048,
+"was": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; letters on signs against their background, by the guide's own table of colours, whose formula it does not give"
+},
+"now": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; letters on signs against their background, by the guide's own table of colours, which it explains on page 130"
+},
+"dry_run": false
+},
+"set9052": {
+"table": "source_value_extractions",
+"extraction_id": 9052,
+"was": {
+"setting": "longer written texts such as information panels and safety instructions; also voice and easy text; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "longer written texts such as information panels and safety instructions; also voice and easy text; may be left out where a person who has learnt sign language is always present; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set9055": {
+"table": "source_value_extractions",
+"extraction_id": 9055,
+"was": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; number of a room, raised and in colour, on the wall beside the handle and not on the door"
+},
+"now": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; number of a room, raised and in colour, on the wall beside the handle and not on the door, except for hotel rooms"
+},
+"dry_run": false
+},
+"set9060": {
+"table": "source_value_extractions",
+"extraction_id": 9060,
+"was": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "on every door that leads to a stair, above the handle at 140 cm, with the number of the floor; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"gone9069": {
+"extraction_id": 9069,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone9076": {
+"extraction_id": 9076,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"set9078": {
+"table": "source_value_extractions",
+"extraction_id": 9078,
+"was": {
+"setting": "pipes under a washbasin; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "pipes under a washbasin, where they cannot be built in; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set9093": {
+"table": "source_value_extractions",
+"extraction_id": 9093,
+"was": {
+"setting": "lever or sensor at a washbasin, with the free end at most 30 cm from its front edge; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "every tap, of washbasin, bath and shower; at a washbasin a lever or a sensor, with the free end at most 30 cm from its front edge; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"gone9096": {
+"extraction_id": 9096,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone9110": {
+"extraction_id": 9110,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"set9112": {
+"table": "source_value_extractions",
+"extraction_id": 9112,
+"was": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; width beside a folding seat in a shower or fitting room, from its middle line; the sheets on shower and bath rooms ask for 135 cm beside a shower seat"
+},
+"now": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; from the middle line of a folding seat in a shower or fitting room to the wall or next fitting, on each side from which a person moves over; at least 41 cm on a side without such a space; the sheets on shower and bath rooms ask for 135 cm beside a shower seat"
+},
+"dry_run": false
+},
+"set9115": {
+"table": "source_value_extractions",
+"extraction_id": 9115,
+"was": {
+"setting": "fixed to a wall or shelf, at most 45 cm to the side of the basin and 60 cm from its front; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "at a washbasin or shower seat; 70 cm at a bath; fixed to a wall or shelf, at most 45 cm to the side of the basin and 60 cm from its front; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set9120": {
+"table": "source_value_extractions",
+"extraction_id": 9120,
+"was": {
+"setting": "bin with a lid that the fist can open, its opening at 60 to 80 cm, within reach from the toilet; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "bin that opens with the fist or has a lid with an easy grip, its opening at 60 to 80 cm, ideally within reach from the toilet; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set9123": {
+"table": "source_value_extractions",
+"extraction_id": 9123,
+"was": {
+"setting": "changing bench for adults; where its height is fixed, 50 cm; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "changing bench for adults; the summary list says ideally; where its height is fixed, 50 cm; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"gone9132": {
+"extraction_id": 9132,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"gone9133": {
+"extraction_id": 9133,
+"retired": true,
+"retired_at": "2026-12-26 16:15",
+"dry_run": false
+},
+"set9150": {
+"table": "source_value_extractions",
+"extraction_id": 9150,
+"was": {
+"setting": "emergency call in washrooms, bedrooms and other places where a person may be alone; waterproof, raised, with a light that shows it works; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "emergency call in washrooms and other places where a person may be alone; one of the forms it may take; ideally raised, with a light that shows it works, and waterproof in wet rooms; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set9159": {
+"table": "source_value_extractions",
+"extraction_id": 9159,
+"was": {
+"setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "in case of fire only the fire service may use it; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set9162": {
+"table": "source_value_extractions",
+"extraction_id": 9162,
+"was": {
+"setting": "refuge area, with a call point like an intercom and instructions at 120 cm; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "refuge area, ideally with a call point like an intercom, and instructions at 120 cm; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"rl29941": {
+"link_id": 29941,
+"extraction_id": 8782,
+"retired": true,
+"dry_run": false
+},
+"rl29942": {
+"link_id": 29942,
+"extraction_id": 8782,
+"retired": true,
+"dry_run": false
+},
+"rl29943": {
+"link_id": 29943,
+"extraction_id": 8782,
+"retired": true,
+"dry_run": false
+},
+"nl8782DEAF": {
+"link_id": 31511,
+"extraction_id": 8782,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"nl8782b230": {
+"link_id": 31512,
+"extraction_id": 8782,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"rl29947": {
+"link_id": 29947,
+"extraction_id": 8783,
+"retired": true,
+"dry_run": false
+},
+"rl29948": {
+"link_id": 29948,
+"extraction_id": 8783,
+"retired": true,
+"dry_run": false
+},
+"rl29949": {
+"link_id": 29949,
+"extraction_id": 8783,
+"retired": true,
+"dry_run": false
+},
+"rl29950": {
+"link_id": 29950,
+"extraction_id": 8783,
+"retired": true,
+"dry_run": false
+},
+"rl29951": {
+"link_id": 29951,
+"extraction_id": 8783,
+"retired": true,
+"dry_run": false
+},
+"rl29952": {
+"link_id": 29952,
+"extraction_id": 8783,
+"retired": true,
+"dry_run": false
+},
+"nl8783DEAF": {
+"link_id": 31513,
+"extraction_id": 8783,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl8783b230": {
+"link_id": 31514,
+"extraction_id": 8783,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl8783A-AT": {
+"link_id": 31515,
+"extraction_id": 8783,
+"lens": "needs_code",
+"code": "A-AT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"rl30673": {
+"link_id": 30673,
+"extraction_id": 8982,
+"retired": true,
+"dry_run": false
+},
+"rl30674": {
+"link_id": 30674,
+"extraction_id": 8982,
+"retired": true,
+"dry_run": false
+},
+"rl30675": {
+"link_id": 30675,
+"extraction_id": 8982,
+"retired": true,
+"dry_run": false
+},
+"nl8982DEAF": {
+"link_id": 31516,
+"extraction_id": 8982,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl8982b230": {
+"link_id": 31517,
+"extraction_id": 8982,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl8982A-AT": {
+"link_id": 31518,
+"extraction_id": 8982,
+"lens": "needs_code",
+"code": "A-AT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"rl30937": {
+"link_id": 30937,
+"extraction_id": 9062,
+"retired": true,
+"dry_run": false
+},
+"rl30938": {
+"link_id": 30938,
+"extraction_id": 9062,
+"retired": true,
+"dry_run": false
+},
+"rl30939": {
+"link_id": 30939,
+"extraction_id": 9062,
+"retired": true,
+"dry_run": false
+},
+"nl9062DEAF": {
+"link_id": 31519,
+"extraction_id": 9062,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl9062b230": {
+"link_id": 31520,
+"extraction_id": 9062,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl9062A-AT": {
+"link_id": 31521,
+"extraction_id": 9062,
+"lens": "needs_code",
+"code": "A-AT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"rl31268": {
+"link_id": 31268,
+"extraction_id": 9157,
+"retired": true,
+"dry_run": false
+},
+"rl31269": {
+"link_id": 31269,
+"extraction_id": 9157,
+"retired": true,
+"dry_run": false
+},
+"rl31270": {
+"link_id": 31270,
+"extraction_id": 9157,
+"retired": true,
+"dry_run": false
+},
+"rl30826": {
+"link_id": 30826,
+"extraction_id": 9024,
+"retired": true,
+"dry_run": false
+},
+"rl30827": {
+"link_id": 30827,
+"extraction_id": 9024,
+"retired": true,
+"dry_run": false
+},
+"rl30828": {
+"link_id": 30828,
+"extraction_id": 9024,
+"retired": true,
+"dry_run": false
+},
+"nl9024MOB": {
+"link_id": 31522,
+"extraction_id": 9024,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"nl9024d465": {
+"link_id": 31523,
+"extraction_id": 9024,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"nl9024A-EFFORT": {
+"link_id": 31524,
+"extraction_id": 9024,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"nl8793BLIND": {
+"link_id": 31525,
+"extraction_id": 8793,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"nl8793b210": {
+"link_id": 31526,
+"extraction_id": 8793,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"nl8793A-NOSIGHT": {
+"link_id": 31527,
+"extraction_id": 8793,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"nl9094d440": {
+"link_id": 31528,
+"extraction_id": 9094,
+"lens": "icf_code",
+"code": "d440",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAFBLIND",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"nl9094A-PRECISION": {
+"link_id": 31529,
+"extraction_id": 9094,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAFBLIND",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"en9148": {
+"translation_id": 5109,
+"status": "translated",
+"supersedes": 5025,
+"dry_run": false
+},
+"en9154": {
+"translation_id": 5110,
+"status": "translated",
+"supersedes": 5031,
+"dry_run": false
+}
+}

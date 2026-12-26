@@ -1,0 +1,43 @@
+@l1 14 Rolstoelgebruikers
+Q De afmetingen van de vrije doorgang en de manoeuvreerruimten|inrichtingselementen.
+S P48 q § moeten worden verhoogd wegens de plaats die wordt ingenomen door de rolstoel en de bediening ervan
+S P4 q § moeten worden verhoogd wegens de plaats die wordt ingenomen door de rolstoel en de bediening ervan
+C spaces for moving about, for coming close to furniture and for using fittings; the guide says the same for people who walk with an aid and for people who see badly (p. 14, 16 and 17); {bo}
+R own
+L MOB d465 A-REACH § n § rolstoel
+E The dimensions of the clear passage and of the manoeuvring spaces must be increased because of the space that is taken up by the wheelchair and its operation. This concerns both the circulation spaces and the access to furniture and the other fittings.
+
+@e20 66 Toegangshelling
+Q Het hellingspercentage van de toegangshelling|verder op te rijden.
+S P12 n § 10 § m § <= § § ramp of 5 %; longer, a wheelchair user in a manual wheelchair would have too much trouble riding on
+C {bo}
+R own
+L MOB d465 A-EFFORT § n § manuele rolstoel
+E The gradient of the access ramp (also called sloping plane) may be at most 5% over a maximum length of 10 m. If the distance is longer, then a wheelchair user with a manual wheelchair would have too many problems riding further up the slope.
+
+@e22 66 Toegangshelling
+Q 7% over een maximale lengte van 5 m
+S P3 n § 7 § % § <= § 7% § exception, only where 5 % cannot be had, over at most 5 m
+S P12 n § 5 § m § <= § § ramp of 7 %, only where 5 % cannot be had
+C {bo}
+R own
+{Ls}
+E 7% over a maximum length of 5 m
+
+@e23 66 Toegangshelling
+Q 8% over een maximale lengte van 2 m
+S P3 n § 8 § % § <= § 8% § exception, only where 5 % cannot be had, over at most 2 m
+S P12 n § 2 § m § <= § § ramp of 8 %, only where 5 % cannot be had
+C {bo}
+R own
+{Ls}
+E 8% over a maximum length of 2 m
+
+@e24 66 Toegangshelling
+Q 12% over een maximale lengte van 0,50 m|toegangshelling te gebruiken
+S P3 n § 12 § % § <= § 12% § exception, only where 5 % cannot be had, over at most 0.50 m; steeper is dangerous, the guide says
+S P12 n § 0.50 § m § <= § 0,50 m § ramp of 12 %, only where 5 % cannot be had
+C {bo}
+R own
+{Ls}
+E 12% over a maximum length of 0.50 m - at more than 12% it is dangerous to use the access ramp

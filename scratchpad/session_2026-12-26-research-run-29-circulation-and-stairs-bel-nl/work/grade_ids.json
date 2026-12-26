@@ -1,0 +1,30 @@
+{
+"VMOB": {
+"match_id": "session_2026-12-26-resea-REF-01255-MOB",
+"dry_run": false
+},
+"VBLIND": {
+"match_id": "session_2026-12-26-resea-REF-01255-BLIND",
+"dry_run": false
+},
+"VDEAF": {
+"match_id": "session_2026-12-26-resea-REF-01255-DEAF",
+"dry_run": false
+},
+"VDEAFBLIND": {
+"match_id": "session_2026-12-26-resea-REF-01255-DEAFBLIND",
+"dry_run": false
+},
+"IID": {
+"match_id": "session_2026-12-26-resea-REF-01256-ID",
+"dry_run": false
+},
+"IBRAIN": {
+"match_id": "session_2026-12-26-resea-REF-01256-BRAIN",
+"dry_run": false
+},
+"IDEM": {
+"match_id": "session_2026-12-26-resea-REF-01256-DEM",
+"dry_run": false
+}
+}

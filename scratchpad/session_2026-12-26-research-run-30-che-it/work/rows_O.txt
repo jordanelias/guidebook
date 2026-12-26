@@ -1,0 +1,23 @@
+@d3 17 Pianerottoli
+Q Larghezza minima 1.20 m
+C {ch}; width of the landing at the start and at the end of a ramp
+R {n5}
+S P4 n § 1.20 § m § >= § larghezza minima 1.20 m
+{Iw}
+E Minimum width 1.20 m
+
+@h3 21 Ascensori
+Q Le porte della cabina devono di preferenza essere sul lato inferiore
+C {ch}; lift; a preference; the shorter side of the car, as drawn
+R {n5}
+S T014 q § di preferenza essere sul lato inferiore
+{Ic}
+E The doors of the car should preferably be on the lesser side
+
+@l2 27 Verifica_dell’accessibilità_nelle_domande_di_costruzione
+Q Errori più comuni: - assenza di posteggi - pendenza eccessiva delle rampe - presenza di scalini nei percorsi esterni o interni - ascensori e pianerottoli sottodimensionati - wc con disposizione errata degli apparecchi
+C Ticino, Switzerland; the most common mistakes in the check of accessibility in applications for building permits, as the association lists them; it does not say who checked or how many applications
+R f § untraced § - § - § su § nd
+S T355 q § Errori più comuni
+L MOB d465 A-REACH § c § persone in carrozzella § Each of the mistakes named keeps a person who uses a wheelchair out or makes the building hard to use
+E Most common mistakes: no parking places; excessive gradient of the ramps; steps on routes outdoors or indoors; lifts and landings too small; toilets with the fittings wrongly placed

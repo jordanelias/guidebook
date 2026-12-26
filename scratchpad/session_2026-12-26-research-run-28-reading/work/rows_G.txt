@@ -1,0 +1,453 @@
+@a1 10 Woord vooraf
+Q In België moet elk openbaar gebouw|aan toegankelijkheidsnormen beantwoorden.
+S T075 q § aan toegankelijkheidsnormen beantwoorden
+C public building in Belgium for which a building permit is asked, whatever its use; the three regions each have rules of their own; as the guide says in 2017
+R f § ca § - § GSV, CWATUPE en Vlaamse stedenbouwkundige verordening § su § nd
+{Lo}
+E In Belgium every public building for which a building permit is applied for, whatever its function, must meet accessibility standards.
+
+@a2 10 Woord vooraf
+Q kan dankzij deze gids ook het gebrek|regelgevende voorschriften worden verholpen
+S T075 q § gebrek aan duidelijkheid van sommige regelgevende voorschriften
+C the rules of the three Belgian regions, as the associations judge them; the guide wants to go further than they do
+R {rf}
+{Lo}
+H regelgevende voorschriften § het gebrek aan duidelijkheid van sommige regelgevende voorschriften § standard § named
+E thanks to this guide the lack of clarity of some regulatory provisions can also be remedied
+
+@a3 10 Woord vooraf
+Q rekening kan worden gehouden met de noden|niet of amper aan bod komen.
+S T075 q § sommige categorieën van handicaps die in de stedenbouwkundige verordeningen niet of amper aan bod komen
+C the planning rules of the three Belgian regions, as the associations judge them; which groups are meant is not said here
+R {rf}
+H stedenbouwkundige verordeningen § in de stedenbouwkundige verordeningen niet of amper aan bod komen § standard § named
+E account can be taken of the needs and requirements of some categories of disability that are dealt with hardly or not at all in the planning regulations.
+
+@a4 13 Rolstoelgebruikers
+Q Wegens het verlies van gevoel|erge gevolgen kunnen hebben.
+S T376 q § is men zich soms niet bewust van de eventuele aanwezigheid van letsels
+C people whose spinal cord is damaged; the guide names no study
+R {rf}
+L MOB - A-SELFCARE § c § verlies van gevoel § A person who does not feel the skin does not notice a burn or a cut
+L SCI § c § paraplegie en tetraplegie § The passage is about loss of feeling after damage to the spinal cord
+H verlies van gevoel § is men zich soms niet bewust van de eventuele aanwezigheid van letsels (brandwonden, snijwonden § unnamed § unnamed
+E Because of the loss of feeling in the affected areas, people are sometimes not aware that there may be injuries (burns, cuts, bruises…), which does not mean that these are less real or cannot have serious consequences.
+
+@a5 14 Rolstoelgebruikers
+Q Vaak denkt men ten onrechte|meerdere personen.
+S T022 q § kunnen ze niet naar achteren worden gekanteld zonder dat het risico bestaat dat ze omkippen
+C small differences of level and electric wheelchairs, which are heavy; the guide names no study
+R f § un § - § - § su § power_chair
+L MOB d465 A-REACH § n § elektrische rolstoel
+H kleine hoogteverschillen § kunnen ze niet naar achteren worden gekanteld zonder dat het risico bestaat dat ze omkippen § unnamed § unnamed
+E People often wrongly think that small differences in height can be overcome more easily with an electric wheelchair. But since electric wheelchairs are very heavy, they cannot be tipped backwards without a risk that they tip over. Moreover, unlike manual wheelchairs, they cannot be lifted by one or even several persons.
+
+@a6 14 Rolstoelgebruikers
+Q omdat de aangepaste trajecten nog altijd veel te vaak|andere gebruikers volgen.
+S T384 q § omdat de aangepaste trajecten nog altijd veel te vaak verschillen van de trajecten die de meeste andere gebruikers volgen
+C ways for wheelchair users in buildings, as the associations see them; the reason why signs are needed all along the way
+R {rf}
+L MOB d460 A-EFFORT § c § rolstoelgebruikers § A separate way is longer and harder to find
+H aangepaste trajecten § de aangepaste trajecten nog altijd veel te vaak verschillen van de trajecten die de meeste andere gebruikers volgen § unnamed § unnamed
+E because the adapted routes still differ far too often from the routes that most other users follow.
+
+@a7 14 Rolstoelgebruikers
+Q Dit geldt niet alleen binnen|van 24° C vereist zijn.
+S T063 q § Vaak zal een temperatuur van 24° C vereist zijn
+C some specific buildings, such as those for old or disabled people and hospitals; the temperature is also to be even from room to room
+R own
+L SCI - A-SELFCARE § c § paraplegie en tetraplegie § People whose spinal cord is damaged often cannot keep their body warm or cool
+L MOB § c § thermoregulatie § The passage is about wheelchair users who cannot keep their body temperature steady
+E This applies not only within one room, but also between different rooms. In some specific buildings the ambient temperature will also have to be higher than the usual average. Often a temperature of 24° C will be required.
+
+@a8 15 Personen die moeilijk stappen
+Q Steunpunten en/of zitplaatsen zijn noodzakelijk|wordt geboden.
+S T167 q § Steunpunten en/of zitplaatsen zijn noodzakelijk om eender welk inrichtingselement te kunnen bedienen
+C people who walk with a stick, crutches or a frame; {bo}
+R own
+L MOB d450 A-STABLE § n § technische loophulpmiddel
+E Points of support and/or seats are necessary to be able to operate any fitting at all, because operating it means losing the support that the walking aid gives.
+
+@a10 17 Blinden
+Q De voorwerpen en andere inrichtingselementen die zich op een looproute|ander letsel kan vermijden.
+S T246 q § moeten kunnen worden gedetecteerd met behulp van een blindenstok
+C objects and fittings on a walking route; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § blindenstok
+E The objects and other fittings that stand on a walking route must be detectable with a white cane, so that the person concerned can adapt their route and avoid every risk of a collision, a fall or another injury.
+
+@a11 17 Blinden
+Q De kwaliteit van de akoestiek moet|geluidsomgeving te halen.
+S T272 q § een maximum aan informatie uit de geluidsomgeving te halen
+C {bo}
+R own
+{Lb}
+E The quality of the acoustics must make it possible to draw as much information as possible from the sound environment.
+
+@a13 18 Slechtzienden
+Q alle visuele informatie waarmee een gebouw|specifieke geval.
+S T128 q § moet die informatie worden ondersteund door tactiele informatie of door geluidsinformatie
+C signs and other information to be seen in a building or on a device, which must also be large and clear in contrast; {bo}
+R own
+{Lv}
+{Lb}
+E all visual information with which a building is fitted (such as the signs, for example) or a specific device must favour its legibility (size, contrast,…). Moreover, that information must be supported by tactile information or by sound information, depending on the specific case.
+
+@a14 19 Doven
+Q Afgelegen plaatsen, gesloten ruimten|die zich daar bevinden.
+S T574 q § beperken de mogelijkheden om visuele informatie in te winnen door de waarneming van de omgeving en van de mensen
+C out-of-the-way places and closed rooms, for people who do not hear; the guide names no study
+R {rf}
+{Ld}
+H Afgelegen plaatsen, gesloten ruimten § beperken de mogelijkheden om visuele informatie in te winnen § unnamed § unnamed
+E Out-of-the-way places, closed rooms, … limit the possibilities of gathering visual information by perceiving the surroundings and the people who are there.
+
+@a15 19 Doven
+Q Het gebruik van gebarentaal of van LPC|verbaal te communiceren.
+S T142 q § Ze zullen dus meer plaats gebruiken dan andere personen
+C people who sign or use cued speech and must stand so that they see each other; no measure is given; the guide names no study
+R {rf}
+L DEAF d350 § n § gebarentaal
+L - b230 A-NOSOUND § n § gebarentaal
+H gewone plaats § Ze zullen dus meer plaats gebruiken dan andere personen § unnamed § unnamed
+E The use of sign language or of LPC * requires that the persons can take up a suitable position to communicate. They will therefore use more space than other persons for whom the position they take up does not matter in order to communicate verbally.
+
+@a16 19 Doven
+Q Ze hebben eveneens goede verlichtingsomstandigheden|andere gebruikers.
+S T511 q § goede verlichtingsomstandigheden nodig om niet alleen de gebaren te zien, maar ook de gelaatsuitdrukkingen
+S T460 q § niet alleen de gebaren te zien, maar ook de gelaatsuitdrukkingen of het gedrag van de andere gebruikers
+C people who do not hear; {bo}
+R own
+{Ld}
+E They also need good lighting conditions to see not only the signs, but also the facial expressions or the behaviour of the other users.
+
+@a17 20 Slechthorenden
+Q In de regel kunnen die apparaten|lawaaierige geluidscontext.
+S P14 q § In de regel kunnen die apparaten echter alleen worden gebruikt in rustige omgevingen
+C hearing aids, which make all sounds louder; the guide names no study
+R {rf}
+L DEAF b230 A-AT § c § hoorapparaten § Hearing aids are what makes speech reachable for these people
+H lawaaierige geluidscontext § is het niet mogelijk om de nuttige informatie uit te filteren in een lawaaierige geluidscontext § unnamed § unnamed
+E As a rule, however, those devices can be used only in quiet surroundings. Because all sounds are amplified, it is not possible to filter out the useful information in a noisy sound context.
+
+@a18 21 Personen met een verstandelijke beperking
+Q De signalisatie moet bij voorrang worden uitgevoerd|woordenschat eenvoudig zijn.
+S T019 q § met behulp van pictogrammen en andere coderingen
+S T086 q § moet de gebruikte woordenschat eenvoudig zijn
+C {bo}
+R own
+{Li}
+E The signs must as a priority be made with the help of pictograms and other codes, so that people are not obliged to read a text or ask for information. Where written information must be kept, the vocabulary used must be simple.
+
+@a19 21 Personen met een verstandelijke beperking
+Q De visuele doordringbaarheid van de ruimte zorgt|geruststelling is.
+S T574 q § De visuele doordringbaarheid van de ruimte zorgt voor een geruststellende omgeving
+C seeing through from one space to another, which lets a person watch what others do and keep a companion in sight; {bo}
+R own
+{Li}
+E The visual openness of the space makes for reassuring surroundings, which may moreover offer the possibility of gathering useful information by observing other persons present in the space. Thanks to that openness, visual contact can also be kept with a companion, which is often a great reassurance for both persons.
+
+@a20 30 De 5 schakels: evacueren
+Q De evacuatieroute moet toegankelijk zijn|zonder drempels, …).
+S T074 q § De evacuatieroute moet toegankelijk zijn en mij de mogelijkheid bieden om mij in veiligheid te brengen bij elk gevaar, ongeacht mijn handicap
+C {bo}
+R own
+{Lo}
+E The evacuation route must be accessible and offer me the possibility of bringing myself to safety in any danger, whatever my disability (evacuation procedure, refuge areas, emergency exits without thresholds, …).
+
+@b1 34 Criterium 1 - Herkenbaarheid
+Q toegangsdeur gelegen aan de straatkant|ten sterkste afgeraden ;
+S T462 q § toegangsdeur gelegen aan de straatkant of zichtbaar vanaf de openbare ruimte
+S T546 q § identiek voor alle gebruikers; meerdere toegangen zijn ten sterkste afgeraden
+C {bo}
+R own
+{Lo}
+L BLIND b210 A-NOSIGHT § c § bron van desoriëntatie § A person who sees little loses the way where the entrance is hard to find
+L ID b117 A-PLAIN § c § bron van desoriëntatie § A person with an intellectual disability loses the way where the entrance is hard to find
+E entrance door on the street side or visible from the public space ; • identical for all users; several entrances are most strongly advised against ;
+
+@b2 34 Criterium 1 - Herkenbaarheid
+Q Voor personen met een visuele beperking gebeurt|geluidsbakens.
+S T217 q § de oriëntatie aan de hand van de natuurlijke context samen met tactiele markeringen
+S T272 q § aangevuld met geluidsbakens
+C finding the entrance from the street, sound beacons where needed; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § personen met een visuele beperking
+E For persons with a visual impairment, orientation takes place by means of the natural context together with tactile markings, which can if necessary be supplemented with sound beacons.
+
+@b3 35 Criterium 2 - Vloer zonder belemmeringen
+Q In een losse vloerbedekking kan men|vast komt te zitten.
+S T194 q § In een losse vloerbedekking kan men gemakkelijk wegzakken en moeilijkheden ondervinden om vooruit te komen
+C loose ground such as sand or gravel; the guide names no study
+R {rf}
+{Lo}
+{Lw}
+H losse vloerbedekking § Het kan zelfs met hulp soms onmogelijk zijn om op sommige vloeren rond te wandelen of te rijden § unnamed § unnamed
+E In a loose floor covering one can easily sink and have difficulty moving forward. Even with help it can sometimes be impossible to walk or ride about on some floors, and there is a risk of getting stuck.
+
+@b4 35 Criterium 2 - Vloer zonder belemmeringen
+Q Binnenin een gebouw vereist een te dik tapijt|eraan vasthechten.
+S P99 q § een te dik tapijt met een geringe dichtheid kracht van een rolstoelgebruiker
+C thick, loose carpet; no thickness is given; the guide names no study
+R {rf}
+L MOB d465 A-EFFORT § n § rolstoelgebruiker
+H te dik tapijt met een geringe dichtheid § vereist een te dik tapijt met een geringe dichtheid kracht van een rolstoelgebruiker die erover rijdt § unnamed § unnamed
+E Inside a building, too thick a carpet with a low density demands strength of a wheelchair user who rides over it, because the wheels rub over the surface and stick to it.
+
+@b5 35 Criterium 2 - Vloer zonder belemmeringen
+Q Tot slot lijden sommige mensen|metalen roosters.
+S T137 q § lijden sommige mensen aan evenwichtsstoornissen en duizeligheid wanneer ze op doorzichtige elementen lopen
+C floors one can see through, such as glass tiles and open metal grids; the guide names no study
+R {rf}
+L MOB d450 A-STABLE § n § evenwichtsstoornissen en duizeligheid
+L VES b235 § n § evenwichtsstoornissen en duizeligheid
+H doorzichtige elementen § lijden sommige mensen aan evenwichtsstoornissen en duizeligheid wanneer ze op doorzichtige elementen lopen § unnamed § unnamed
+E Finally, some people suffer from balance disorders and dizziness when they walk on see-through elements, such as glass tiles, or on open surfaces, such as metal grids.
+
+@b6 35 Criterium 2 - Vloer zonder belemmeringen
+Q Slechtzienden worden gehinderd in hun verplaatsingen|verblind worden.
+S T139 q § Slechtzienden worden gehinderd in hun verplaatsingen wanneer de vloerbedekking reflecterend is
+S T195 q § als er spots in de vloer zijn aangebracht
+C the guide names no study
+R {rf}
+L BLIND b210 § n § Slechtzienden
+H reflecterende vloerbedekking of spots in de vloer § Hun verplaatsing wordt dan verstoord omdat ze verblind worden § unnamed § unnamed
+E People with low vision are hindered in moving about when the floor covering is reflective or when spotlights have been fitted in the floor. Their movement is then disturbed because they are dazzled.
+
+@b7 35 Criterium 2 - Vloer zonder belemmeringen
+Q De vloerbedekking mag geen gaten|oneffenheden vertonen.
+S P39 n § 1 § cm § <= § § holes and grooves in floors indoors and in the ground around the building; gratings in the street or before the entrance may have 2 cm where the slots stand at right angles or slantwise to the way (p. 55 and 122)
+S T194 q § Hij moet gelijkvormig zijn en mag geen oneffenheden vertonen
+C {bo}
+R own
+{Lo}
+{Lw}
+E The floor covering may not have holes or grooves more than 1 cm wide. It must be uniform and may not have any unevenness.
+
+@b8 35 Criterium 2 - Vloer zonder belemmeringen
+Q De vloerbedekking moet een zekere hechting|geschikte oppervlaktebehandeling achteraf.
+S T263 q § Idealiter moet ze antislip zijn
+C {bo}
+R own
+{Lw}
+E The floor covering must offer a certain grip. Ideally it must be non-slip, either by nature or by a suitable surface treatment afterwards.
+
+@b9 36 Criterium 3 - Zonder treden noch drempels
+Q Een trede of drempel vormt een obstakel|evenwicht verliezen.
+S T022 q § Een trede of drempel vormt een obstakel voor personen met een motorische beperking
+C people who walk with a stick, crutches or a frame; the guide names no study and no height
+R {rf}
+L MOB d450 A-STABLE § n § wandelstok, krukken of een looprek
+H trede of drempel § Het gevaar bestaat dan dat ze hun evenwicht verliezen § unnamed § unnamed
+E A step or threshold forms an obstacle for persons with a motor impairment. Those people may be using a stick, crutches or a walking frame, on which they can no longer lean when they have to take a step or a threshold. There is then a danger that they lose their balance.
+
+@b10 36 Criterium 3 - Zonder treden noch drempels
+Q Er mogen helemaal geen niveauverschillen zijn.
+S P112 q § Er mogen helemaal geen niveauverschillen zijn
+S T022 q § Er mogen helemaal geen niveauverschillen zijn
+C each floor of a building, its link with the outside and the ways to it; {bo}
+R own
+{Lr}
+{Lw}
+{Lb}
+E There may be no differences in level at all.
+
+@b11 36 Criterium 3 - Zonder treden noch drempels
+Q Indien een helling in de looprichting|2 cm/ meter.
+S P66 n § 2 § % § <= § 2 cm/ meter § slope along the way, only where an existing difference of level makes it necessary; ideal; where this cannot be done a ramp of at most 5 % is described (p. 65)
+C {bo}
+R own
+{Ls}
+E If a slope in the direction of travel is really necessary (namely to take up an existing difference in level), then this may ideally not be more than 2 cm/ metre.
+
+@b12 36 Criterium 3 - Zonder treden noch drempels
+Q Indien een helling loodrecht op de looprichting|2 cm/meter bedragen.
+S P34 n § 2 § % § <= § 2 cm/meter § slope across the way, only where it is really necessary, as for rain water outdoors; on a ramp no slope across it is allowed (p. 66)
+C {bo}
+R own
+{Lo}
+E If a slope at right angles to the direction of travel is really necessary (in particular for drainage outdoors), then this may not be more than 2 cm/metre.
+
+@b13 37 Criterium 4 - Geen obstakels
+Q Door een voldoende vrije doorgangshoogte|hoogte van < 2,20 m.
+S P11 n § 2.20 § m § > § 2,20 m § in the text; the summary lists beside it say at least 220 cm
+S T547 q § moeten een visueel contrast en een tactiele beveiliging (bescherming) worden voorzien
+C free height above ways, corridors and under stairs; where it cannot be had (under a sloping roof or a stair) the low part is to be marked and shut off; entrance and inner doors may have 200 cm; {bo}
+R own
+{Lb}
+E By providing sufficient clear headroom, namely more than 2.20 m. If this is technically impossible (spaces under the roof timbers or under a staircase), a visual contrast and a tactile safeguard (protection) must be provided for the elements or the space with a height of < 2.20 m.
+
+@b14 38 Criterium 4 - Geen obstakels
+Q moeten de zijranden worden verlengd|gevoeld.
+S P77 n § 20 § cm § <= § meer dan 20 cm § further out, its sides must run down to the floor
+S P78 n § 30 § cm § <= § meer dan 30 cm § higher, and more than 20 cm out from the wall, its sides must run down to the floor
+S T246 q § zodat ze met een blindenstok kunnen worden gevoeld
+C object that hangs from a wall on a walking route and cannot stand in a niche; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § blindenstok
+E the side edges must be extended of all objects that project more than 20 cm past the wall and are more than 30 cm above the floor, so that they can be felt with a white cane.
+
+@b15 38 Criterium 4 - Geen obstakels
+Q Door laag meubilair zoals paaltjes|visueel contrast.
+S P123 n § 1 § m § > § 1 m § height of posts and other low street furniture
+C also without sharp edges and with visual contrast; {bo}
+R own
+{Lv}
+{Lb}
+E By safeguarding low furniture such as posts in a targeted way : minimum height > 1 m, no sharp edges and visual contrast.
+
+@b16 39 Criterium 5 - Voldoende manoeuvreerruimte
+Q Door een draairuimte te voorzien|- aan elk uiteinde van een toegangshelling.
+S P5 n § 150 § cm § >= § § before and behind every door, before every fitting, at every change of direction and at each end of a ramp
+C diameter, level and stable, free of obstacles up to any height and clear of opening doors; the spaces may overlap; {bo}
+R own
+{Lr}
+E By providing a turning space : 1. with a diameter of at least 150 cm ; 2. that is level and stable; 3. that is free of obstacles and outside the reach of the opening movement of doors. ►WHERE… - before and behind every door; - before every fitting; - at every change of direction; - at each end of an access ramp.
+
+@b17 39 Criterium 5 - Voldoende manoeuvreerruimte
+Q Hun rolstoel moet perfect onbeweeglijk|op de grond valt.
+S T444 q § Hun rolstoel moet perfect onbeweeglijk kunnen zijn
+C moving over from a wheelchair to a seat; the floor beside it must be level; the guide names no study
+R {rf}
+L MOB d420 A-SELFCARE § n § rolstoel
+H rolstoel die niet onbeweeglijk staat § anders bestaat het gevaar dat het lichaam van de persoon bij de transfer van het lichaamsgewicht van en naar de zitgelegenheid aan het glijden gaat of op de grond valt § unnamed § unnamed
+E Their wheelchair must be able to be perfectly still, because otherwise there is a danger that the person's body starts to slide or falls to the ground when the body weight is transferred to and from the seat.
+
+@b18 39 Criterium 5 - Voldoende manoeuvreerruimte
+Q een transferruimte van minimum 110 cm|een vlak en stabiel vloeroppervlak;
+S P48 n § 110 § cm § >= § § width beside a toilet or seat for moving over from a wheelchair, from the middle line of the seat; the sheets on showers ask for 125 or 135 cm beside a shower seat
+S P48 n § 90 § cm § >= § § width of the space along furniture for coming close in a wheelchair, as beside a bed or bath
+C level, free of obstacles, clear of opening doors and reached straight from a turning space of 150 cm; {bo}
+R own
+{Lt}
+{Lr}
+E a transfer space of at least 110 cm from the axis of the seat ; 2. an access space of 90 cm beside the furniture ; 3. a level and stable floor surface;
+
+@b19 41 Criterium 7 - Gebruik van de bedienings- en inrichtingselementen
+Q De grijphoogte van een zittende persoon|80 en 110 cm.
+S P25 r § 80 to 110 § cm § between § tussen 80 en 110 cm § for a person who sits with the elbow on the armrest; also the height the guide asks of controls
+C {bo}
+R own
+{Lh}
+E The gripping height of a seated person, with the elbow on the armrest, is roughly between 80 and 110 cm.
+
+@b20 41 Criterium 7 - Gebruik van de bedienings- en inrichtingselementen
+Q Indien het om een inrichting gaat die moet|worden aangebracht.
+S P25 r § 80 to 90 § cm § between § tussen 80 en 90 cm § what one must look at while using it, such as a screen, a keypad lock or a lift button
+S T141 q § moet die tussen 80 en 90 cm boven de grond worden aangebracht
+C {bo}
+R own
+{Lh}
+L LPA - A-SIZE § c § personen met een kleine gestalte § What stands too high is out of their sight and reach
+E If it concerns a device that must be visible (screen, electronic lock etc.), it must be fitted between 80 and 90 cm above the ground.
+
+@b21 41 Criterium 7 - Gebruik van de bedienings- en inrichtingselementen
+Q Een zijdelingse opstelruimte (minimum 50|erbij kan komen.
+S P89 n § 50 § cm § >= § § from an inside corner to any control, handle, bell or button
+C with a turning space of 150 cm before it; {bo}
+R own
+{Lr}
+E A lateral positioning space (minimum 50 cm) and a turning space (minimum 150 cm) without any obstacle, to make sure that a wheelchair user can get to it.
+
+@b22 41 Criterium 7 - Gebruik van de bedienings- en inrichtingselementen
+Q Bij bedieningselementen met geluid (deurbellen)|werd uitgevoerd.
+S T128 q § niet weten of de handeling wel degelijk werd uitgevoerd
+C bells and other controls that answer only with a sound; the guide names no study
+R {rf}
+L DEAF b230 A-NOSOUND § n § personen met een auditieve beperking
+L ID b117 § n § met een verstandelijke beperking
+H bedieningselementen met geluid, niet aangevuld door visuele signalen § kunnen personen met een auditieve beperking en met een verstandelijke beperking niet weten of de handeling wel degelijk werd uitgevoerd § unnamed § unnamed
+E With controls that make a sound (doorbells) and are not supplemented by visual signals, persons with a hearing impairment and with an intellectual disability cannot know whether the action was really carried out.
+
+@b23 41 Criterium 7 - Gebruik van de bedienings- en inrichtingselementen
+Q In reliëf: minimum 2 mm
+S P75 n § 2 § mm § >= § § relief of a button or control
+C {bo}
+R own
+{Lb}
+E In relief: minimum 2 mm
+
+@b24 41 Criterium 7 - Gebruik van de bedienings- en inrichtingselementen
+Q Voldoende groot (knoppen:|minimum 3 cm)
+S P74 n § 3 § cm § >= § § diameter of a button
+C {bo}
+R own
+{Lg}
+{Lv}
+E Large enough (buttons: diameter of at least 3 cm)
+
+@b25 43 Criterium 8 - Signalisatie
+Q Informatie over die drie grote families|universele pictogrammen
+S T028 q § van bij de toegang tot het terrein en binnenin het gebouw • doorlopend en homogeen
+S T128 q § aangevuld door tactiele en auditieve markeringen
+S T019 q § met een voorkeur voor het gebruik van universele pictogrammen
+C signs that show the way, name a place or warn of danger; {bo}
+R own
+{Lv}
+{Lb}
+{Li}
+{Ld}
+E Information on those three large families must be present : • from the entrance to the site and inside the building • continuous and uniform • with attention to visibility (placing, contrast) • supplemented by tactile and auditory markings • with a preference for the use of universal pictograms
+
+@b26 44 Criterium 9 - Gebruikscomfort
+Q Rustzones op regelmatige afstanden|(minimum om de 200 m)
+S P119 n § 200 § m § <= § § resting places away from the flow of people; on a path to an entrance 200 m or more from the pavement the guide asks for a seat every 100 m (p. 55)
+C {bo}
+R own
+{Lw}
+E Rest areas at regular distances and in places without circulation (at least every 200 m)
+
+@b27 44 Criterium 9 - Gebruikscomfort
+Q de hoogte van de steunmuren en het type|kleine gestalte hebben.
+S P63 q § mogen het gezichtsveld niet belemmeren van personen die neerzitten of een kleine gestalte hebben
+C walls below windows and parapets of balconies and terraces; {bo}
+R own
+{Lo}
+L LPA - A-SIZE § n § kleine gestalte
+E the height of the supporting walls and the type of parapets of the balconies and terraces may not obstruct the field of vision of persons who are seated or are of small stature.
+
+@b28 44 Criterium 9 - Gebruikscomfort
+Q Noodzaak om niet lang recht te moeten|wachtrijen.
+S T052 q § Noodzaak om niet lang recht te moeten blijven staan in wachtrijen
+C queues; {bo}
+R own
+{Lw}
+E Need not to have to stand for long in queues.
+
+@b29 45 Criterium 9 - Gebruikscomfort
+Q dankzij het gebruik van geschikte|(ringleiding etc.);
+S T049 q § geschikte (geluidsabsorberende) materialen voor het plafond, de wanden en de vloer
+S T273 q § de inbouw van een geluidsversterkingssysteem (ringleiding etc.)
+C {bo}
+R own
+{Ld}
+{Lb}
+E thanks to the use of suitable (sound-absorbing) materials for the ceiling, the walls and the floor of the building, by using special insulation and by building in a sound amplification system (induction loop etc.);
+
+@b30 45 Criterium 9 - Gebruikscomfort
+Q een logisch georganiseerd gebouw|oriënteren.
+S T232 q § een logisch georganiseerd gebouw, met herkenningspunten en transversale aanzichten van de ruimten
+C views to the outside help people know where in the building they are and what time of day it is; {bo}
+R own
+{Li}
+{Lv}
+E a logically organised building, with landmarks and views across the spaces. Thanks to possibilities of looking outside, persons can orient themselves both in space (place in the building) and in time (level of light, a landmark during the day).
+
+@b31 46 Criterium 10 - Evacuatie
+Q Omdat personen met een auditieve beperking eventueel|aanwezige personen.
+S T013 q § niet op de hoogte zijn van het feit dat het alarm weerklinkt, indien het alleen om een geluidssignaal gaat
+C fire alarm that only sounds, above all in out-of-the-way places where nobody else reacts; the guide names no study
+R {rf}
+L DEAF b230 A-NOSOUND § n § personen met een auditieve beperking
+H alarm met alleen een geluidssignaal § niet op de hoogte zijn van het feit dat het alarm weerklinkt, indien het alleen om een geluidssignaal gaat § unnamed § unnamed
+E Because persons with a hearing impairment may not be aware that the alarm is sounding if it is only a sound signal. This risk is even greater in 'out-of-the-way' places, where they cannot go by the reactions of the other persons present.
+
+@b32 46 Criterium 10 - Evacuatie
+Q Omdat personen met een verstandelijke beperking zich misschien|“gewone” looproute.
+S T074 q § Die moeilijkheid zal nog groter zijn indien de evacuatieroute verschilt van de “gewone” looproute
+C evacuation; the guide says the same of people with a visual impairment and names no study
+R {rf}
+L ID b117 A-PLAIN § n § personen met een verstandelijke beperking
+{Lb}
+H evacuatieroute die verschilt van de gewone looproute § Die moeilijkheid zal nog groter zijn indien de evacuatieroute verschilt van de § unnamed § unnamed
+E Because persons with an intellectual disability may not be aware of the danger and/or have problems identifying the evacuation route. That difficulty will be even greater if the evacuation route differs from the 'ordinary' walking route.

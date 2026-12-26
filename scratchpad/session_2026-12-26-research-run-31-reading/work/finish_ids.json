@@ -1,0 +1,58 @@
+{
+"d1207": {
+"finding_id": 1207,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226192108_2026-12-26-research-run-31-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-31-reading",
+"disposed_at": "2026-12-26 19:21"
+},
+"d1208": {
+"finding_id": 1208,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226192108_2026-12-26-research-run-31-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-31-reading",
+"disposed_at": "2026-12-26 19:21"
+},
+"d1209": {
+"finding_id": 1209,
+"disposition": "REJECTED",
+"disposition_ref": "The rows are as described, but the latest decision on a word is the one that counts, and the coverage query reads it so (.claude/commands/batch-done.md, MAX(adjudication_id)). Read that way each of the three words has one decision and none is wrong. The earlier rows are the history. 'The two earlier decisions' in row 1834 should be three; no verb corrects that and no reader sees it.",
+"disposed_by_session": "session_2026-12-26-research-run-31-reading",
+"disposed_at": "2026-12-26 19:21"
+},
+"d1210": {
+"finding_id": 1210,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226192108_2026-12-26-research-run-31-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-31-reading",
+"disposed_at": "2026-12-26 19:21"
+},
+"d1211": {
+"finding_id": 1211,
+"disposition": "REJECTED",
+"disposition_ref": "The type says how wide the word is beside the term, and it is right for all three: strobe lighting and the mobility chain are wider words than the fire alarm and the way through a building, and a ramp that slides out of a train is one kind of ramp. Statements on movable ramps from a platform into a train already stand under this term (rows 3977, 3997, 4067, 8419), so row 9833 is where a reader would look. The same reading of all 40 words found one wrong type, form 3911 (dropped kerb), now NARROWER.",
+"disposed_by_session": "session_2026-12-26-research-run-31-reading",
+"disposed_at": "2026-12-26 19:21"
+},
+"d1212": {
+"finding_id": 1212,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "The fact is right: on the two answers on contrast the review is named in support though its one figure comes from a study that already governs. The sentence is the engine's and no run may write it by hand; GAP-1302 says what to change. The value shown, the mark and the state did not move. 23 of the 25 answers are the same in every cell and 2 differ in this sentence only.",
+"disposed_by_session": "session_2026-12-26-research-run-31-reading",
+"disposed_at": "2026-12-26 19:21"
+},
+"d1213": {
+"finding_id": 1213,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226192108_2026-12-26-research-run-31-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-31-reading",
+"disposed_at": "2026-12-26 19:21"
+},
+"close": {
+"pass_id": 59,
+"closed_at": "2026-12-26 19:21",
+"findings": 13,
+"unresolved": {},
+"database_only": {}
+}
+}

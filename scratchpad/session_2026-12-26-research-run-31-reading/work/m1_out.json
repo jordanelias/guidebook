@@ -1,0 +1,57 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-31-reading/work/m1.json",
+ "rows": [
+  {
+   "id": 9717,
+   "ok": true
+  },
+  {
+   "id": 9792,
+   "ok": true
+  },
+  {
+   "id": 9793,
+   "ok": true
+  },
+  {
+   "id": 9871,
+   "ok": true
+  },
+  {
+   "id": 9875,
+   "ok": true
+  },
+  {
+   "id": 9922,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The clause is about a door leaf or window frame that opens across a circulation route or into a circulation space, where people walk past. The provision named is about the arc of a door kept clear of the place where a person in the room stands or sits.",
+     "correct": "footway free of obstacles"
+    }
+   ]
+  },
+  {
+   "id": 9923,
+   "ok": true
+  },
+  {
+   "id": 9954,
+   "ok": true
+  },
+  {
+   "id": 9955,
+   "ok": true
+  },
+  {
+   "id": 9956,
+   "ok": true
+  },
+  {
+   "id": 9957,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

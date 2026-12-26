@@ -1,0 +1,180 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-30-che-it/work/again_1.json",
+ "rows": [
+  {
+   "id": 335,
+   "ok": true
+  },
+  {
+   "id": 336,
+   "ok": true
+  },
+  {
+   "id": 9430,
+   "ok": true
+  },
+  {
+   "id": 9431,
+   "ok": true
+  },
+  {
+   "id": 9437,
+   "ok": true
+  },
+  {
+   "id": 9438,
+   "ok": true
+  },
+  {
+   "id": 9439,
+   "ok": true
+  },
+  {
+   "id": 9440,
+   "ok": true
+  },
+  {
+   "id": 9441,
+   "ok": true
+  },
+  {
+   "id": 9443,
+   "ok": true
+  },
+  {
+   "id": 9444,
+   "ok": true
+  },
+  {
+   "id": 9454,
+   "ok": true
+  },
+  {
+   "id": 9459,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 58 opens with \"Gange, trapper og ramper i fælles adgangsveje\": corridors count only in shared ways; the setting says every corridor.",
+     "correct": "guards of corridors in shared ways, balconies, roof terraces and other raised places; not stairs and ramps (0.80 m; stair landings 0.90 m), nor stairs with an open well wider than 0.30 m, access galleries and open-air lobbies (1.20 m); the rule counts as met when this holds; measured from the top of the floor; Denmark; buildings other than summer houses and detached one-family homes"
+    }
+   ]
+  },
+  {
+   "id": 9460,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 58 covers stairs and ramps in shared ways (\"i fælles adgangsveje\") and outdoor stairs (\"udvendige trapper\"), not every stair and ramp; the setting leaves this out, though 9454 states it for § 57.",
+     "correct": "the rule counts as met when this holds; measured above the front edges of the steps, the ramp or the floor; Denmark; buildings other than summer houses and detached one-family homes; guards of stairs and ramps in shared ways and of outdoor stairs; not stairs with an open well wider than 0.30 m, where 1.20 m is asked"
+    }
+   ]
+  },
+  {
+   "id": 9461,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 58 covers stairs in shared ways (\"i fælles adgangsveje\") and outdoor stairs (\"udvendige trapper\"), not every stair; the setting leaves this out.",
+     "correct": "the rule counts as met when this holds; measured above the front edges of the steps, the ramp or the floor; Denmark; buildings other than summer houses and detached one-family homes; guards of the landings of stairs in shared ways and of outdoor stairs; not stairs with an open well wider than 0.30 m, where 1.20 m is asked"
+    }
+   ]
+  },
+  {
+   "id": 9471,
+   "ok": true
+  },
+  {
+   "id": 9496,
+   "ok": true
+  },
+  {
+   "id": 9525,
+   "ok": true
+  },
+  {
+   "id": 9526,
+   "ok": true
+  },
+  {
+   "id": 9527,
+   "ok": true
+  },
+  {
+   "id": 9528,
+   "ok": true
+  },
+  {
+   "id": 9552,
+   "ok": true
+  },
+  {
+   "id": 9553,
+   "ok": true
+  },
+  {
+   "id": 9554,
+   "ok": true
+  },
+  {
+   "id": 9555,
+   "ok": true
+  },
+  {
+   "id": 9556,
+   "ok": true
+  },
+  {
+   "id": 9557,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is defined as a certified person who examines the drawings. Slide 27 names no person or qualification; it lists the mistakes most common in building applications, and the setting itself says it does not tell who checked.",
+     "correct": "a provision for the checking of accessibility in applications for building permits, defined without a certified person"
+    }
+   ]
+  },
+  {
+   "id": 9558,
+   "ok": true
+  },
+  {
+   "id": 9559,
+   "ok": true
+  },
+  {
+   "id": 9560,
+   "ok": true
+  },
+  {
+   "id": 9561,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The words ask for acoustic information in lifts and in an emergency; the setting keeps the emergency only.",
+     "correct": "buildings, facilities and outdoor spaces open to the public, Switzerland; asked for by the session of disabled people of 2026; in lifts and in an emergency"
+    }
+   ]
+  },
+  {
+   "id": 9562,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The heading named in the link covers visual as well as hearing disability, and finding one's way turns on sight; b210 is missing, though 9525 to 9528 under the same heading carry it.",
+     "correct": "add b210 (named_in_text): 'Persone con disabilità visive e uditive'"
+    }
+   ]
+  },
+  {
+   "id": 9563,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

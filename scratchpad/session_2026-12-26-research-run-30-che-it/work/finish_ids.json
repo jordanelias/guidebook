@@ -1,0 +1,107 @@
+{
+"d1183": {
+"finding_id": 1183,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226182909_2026-12-26-research-run-30-che-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"d1184": {
+"finding_id": 1184,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226182909_2026-12-26-research-run-30-che-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"d1185": {
+"finding_id": 1185,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226182909_2026-12-26-research-run-30-che-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"d1186": {
+"finding_id": 1186,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226182909_2026-12-26-research-run-30-che-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"d1187": {
+"finding_id": 1187,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226182909_2026-12-26-research-run-30-che-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"d1188": {
+"finding_id": 1188,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "The fact is right: two rows hold one occurrence, as the note on form 3862 itself says. No verb withdraws a form, and a second hand fix would not make it better. An address with a page is the second kind of proof the table allows, so the row does not claim something false. It is written into GAP-1269. No reader of the guidebook sees it.",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"d1189": {
+"finding_id": 1189,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226182909_2026-12-26-research-run-30-che-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"d1190": {
+"finding_id": 1190,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226182909_2026-12-26-research-run-30-che-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"d1191": {
+"finding_id": 1191,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226182909_2026-12-26-research-run-30-che-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"d1192": {
+"finding_id": 1192,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226182909_2026-12-26-research-run-30-che-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"d1193": {
+"finding_id": 1193,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226182909_2026-12-26-research-run-30-che-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"d1194": {
+"finding_id": 1194,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226182909_2026-12-26-research-run-30-che-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"d1195": {
+"finding_id": 1195,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226182909_2026-12-26-research-run-30-che-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"d1196": {
+"finding_id": 1196,
+"disposition": "REJECTED",
+"disposition_ref": "The pointer names the gap that a search was run to close. These four searches ran before GAP-1293 existed and led to it. The gap names them, so the tie is recorded once and in the right direction; the class of absence is refused for a search that listed anything.",
+"disposed_by_session": "session_2026-12-26-research-run-30-che-it",
+"disposed_at": "2026-12-26 18:29"
+},
+"close": {
+"pass_id": 58,
+"closed_at": "2026-12-26 18:29",
+"findings": 24,
+"unresolved": {},
+"database_only": {}
+}
+}

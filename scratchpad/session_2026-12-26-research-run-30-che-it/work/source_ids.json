@@ -1,0 +1,89 @@
+{
+"P": {
+"ref_id": "REF-01260",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "CH-301",
+"dry_run": false
+},
+"N": {
+"ref_id": "REF-01261",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "CH-302",
+"dry_run": false
+},
+"kP": {
+"candidate_id": "948",
+"dry_run": false
+},
+"cP": {
+"candidate_id": 948,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01260",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 693 --ref-id REF-01260 --reason ... --session ..."
+},
+"lP": {
+"exec_id": 693,
+"ref_id": "REF-01260",
+"changed": true,
+"edge_added": true,
+"candidates": [
+948
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"kN": {
+"candidate_id": "949",
+"dry_run": false
+},
+"cN": {
+"candidate_id": 949,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01261",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 693 --ref-id REF-01261 --reason ... --session ..."
+},
+"lN": {
+"exec_id": 693,
+"ref_id": "REF-01261",
+"changed": true,
+"edge_added": true,
+"candidates": [
+949
+],
+"results_admitted": {
+"was": 1,
+"now": 2
+},
+"other_admitting_execs": []
+},
+"uN": {
+"ref_id": "REF-01261",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Cavo, Caterina"
+}
+],
+"dry_run": false
+},
+"tP": {
+"translation_id": 5304,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tN": {
+"translation_id": 5305,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}
