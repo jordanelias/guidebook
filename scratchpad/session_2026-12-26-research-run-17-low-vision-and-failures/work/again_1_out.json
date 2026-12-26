@@ -1,0 +1,194 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-17-low-vision-and-failures/work/again_1.json",
+ "rows": [
+  {
+   "id": 423,
+   "ok": true
+  },
+  {
+   "id": 5355,
+   "ok": true
+  },
+  {
+   "id": 5365,
+   "ok": true
+  },
+  {
+   "id": 5371,
+   "ok": true
+  },
+  {
+   "id": 5372,
+   "ok": true
+  },
+  {
+   "id": 5406,
+   "ok": true
+  },
+  {
+   "id": 5409,
+   "ok": true
+  },
+  {
+   "id": 5412,
+   "ok": true
+  },
+  {
+   "id": 5422,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception is given without its second condition: the source also asks that the unavoidable upstand or weather bar have chamfered edges to reduce the risk of tripping (PDF p. 40).",
+     "correct": "external doorways; where an upstand or weather bar cannot be avoided, it is at most 15 mm high and has chamfered edges"
+    }
+   ]
+  },
+  {
+   "id": 5453,
+   "ok": true
+  },
+  {
+   "id": 5459,
+   "ok": true
+  },
+  {
+   "id": 5460,
+   "ok": true
+  },
+  {
+   "id": 5484,
+   "ok": true
+  },
+  {
+   "id": 5493,
+   "ok": true
+  },
+  {
+   "id": 5497,
+   "ok": true
+  },
+  {
+   "id": 5504,
+   "ok": true
+  },
+  {
+   "id": 5506,
+   "ok": true
+  },
+  {
+   "id": 5508,
+   "ok": true
+  },
+  {
+   "id": 5520,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception on the same page is left out: in smaller lifts (minimum 1400 x 1000 mm) a mirror at the rear of the cabin may be required to assist wheelchair users, so the walls are not then wholly non-reflective.",
+     "correct": "walls of a lift car, preferably in a colour that contrasts with the floor, which should also be matt; in smaller lifts (minimum 1400 x 1000 mm) a mirror at the rear, not the full height of the cabin, may be required to assist wheelchair users"
+    }
+   ]
+  },
+  {
+   "id": 5535,
+   "ok": true
+  },
+  {
+   "id": 5539,
+   "ok": true
+  },
+  {
+   "id": 5549,
+   "ok": true
+  },
+  {
+   "id": 5570,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source does not say the draft sets light levels for public transport buildings only. It says levels sufficient for access by people with low vision are specified only for the passenger areas of those buildings (Class 9b, H2.12).",
+     "correct": "light in every class of building; the Australian draft of 2009 specifies levels sufficient for people who have low vision only for the areas of public transport buildings (Class 9b) used by passengers (H2.12); no level is given here"
+    }
+   ]
+  },
+  {
+   "id": 5572,
+   "ok": true
+  },
+  {
+   "id": 5573,
+   "ok": true
+  },
+  {
+   "id": 5574,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The recorded words are Vision Australia's own judgement of the arrow. AS1428.1 is cited for the arrow's shape, not as the source of the finding that it is more distinguishable; the setting already names the standard.",
+     "correct": ""
+    }
+   ]
+  },
+  {
+   "id": 5601,
+   "ok": true
+  },
+  {
+   "id": 5602,
+   "ok": true
+  },
+  {
+   "id": 5603,
+   "ok": true
+  },
+  {
+   "id": 5604,
+   "ok": true
+  },
+  {
+   "id": 5605,
+   "ok": true
+  },
+  {
+   "id": 5606,
+   "ok": true
+  },
+  {
+   "id": 5607,
+   "ok": true
+  },
+  {
+   "id": 5608,
+   "ok": true
+  },
+  {
+   "id": 5609,
+   "ok": true
+  },
+  {
+   "id": 5610,
+   "ok": true
+  },
+  {
+   "id": 5611,
+   "ok": true
+  },
+  {
+   "id": 5612,
+   "ok": true
+  },
+  {
+   "id": 5613,
+   "ok": true
+  },
+  {
+   "id": 5614,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

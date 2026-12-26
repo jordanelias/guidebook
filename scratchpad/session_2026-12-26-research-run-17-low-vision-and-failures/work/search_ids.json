@@ -1,0 +1,82 @@
+{
+"s1": {
+"exec_id": 589,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/fb06a4324882b407.json"
+},
+"s2": {
+"exec_id": 590,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/9514b3ea7a2fe106.json"
+},
+"s3": {
+"exec_id": 591,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/d1745531cf451f25.json"
+},
+"s4": {
+"exec_id": 592,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/60001eb786de4c5d.json"
+},
+"s5": {
+"exec_id": 593,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/6b6b494e12713089.json"
+},
+"s6": {
+"exec_id": 594,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/785658e9ec7c255c.json"
+},
+"s7": {
+"exec_id": 595,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/2684114aeefc06df.json"
+},
+"s8": {
+"exec_id": 596,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/fd48e2b473e68cb6.json"
+}
+}

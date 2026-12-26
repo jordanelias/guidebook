@@ -1,0 +1,7 @@
+@marked § 12-6 (3)
+Q Nivåforskjeller skal være tydelig|nødvendig belysning.
+S T450 qualitative § tydelig merket
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C differences of level on communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2); how they are to be marked is not said
+L BLIND b210 A-NOSIGHT § c § tydelig merket § A marked change of level is seen by people who see badly
+E Differences of level shall be clearly marked and have the necessary lighting.

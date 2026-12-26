@@ -1,0 +1,162 @@
+@safe § 12-6 (1)
+Q Kommunikasjonsveier skal være sikre|som forventes.
+S T048 qualitative § sikre og brukbare for den ferdsel og transport som forventes
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C communication routes in every building the regulation reaches
+E Communication routes shall be safe and usable for the traffic and transport that is expected.
+
+@find § 12-6 (2)
+Q Kommunikasjonsveier skal være lette|orientere seg i.
+S T028 qualitative § lette å finne og orientere seg i
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C communication routes in every building the regulation reaches
+L BLIND b210 A-NOSIGHT § c § lette å finne og orientere seg i § To find a way and know where one is concerns people who are blind or see badly
+L ID b164 A-PLAIN § c § lette å finne og orientere seg i § To find a way and know where one is concerns people who understand a building with difficulty
+E Communication routes shall be easy to find and to find one's bearings in.
+
+@level § 12-6 (3)
+Q Nivåforskjeller skal være tydelig|nødvendig belysning.
+S T469 qualitative § tydelig merket og ha nødvendig belysning
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C differences of level on communication routes in every building the regulation reaches
+L BLIND b210 A-NOSIGHT § c § tydelig merket § A marked and lit change of level is seen by people who see badly
+E Differences of level shall be clearly marked and have the necessary lighting.
+
+@open § 12-6 (4)
+Q Åpninger i gulv skal|utsettes for fare.
+S T411 qualitative § sikres slik at personer og husdyr ikke utsettes for fare
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C openings in floors on communication routes in every building the regulation reaches; the clause does not say how they are secured
+L BLIND b210 A-NOSIGHT § c § Åpninger i gulv § An open edge in the floor is not seen by people who are blind
+E Openings in floors shall be secured so that persons and domestic animals are not exposed to danger.
+
+@stepd § 12-6 (5) a
+Q Kommunikasjonsveier til tilgjengelig boenhet|være trinnfrie.
+S T140 qualitative § trinnfrie
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C communication routes to an accessible dwelling, in buildings where accessible dwellings are required
+L MOB d465 A-REACH § c § tilgjengelig boenhet § A way without steps lets a person in a wheelchair reach the home
+E Communication routes to an accessible dwelling shall be free of steps.
+
+@wd15 § 12-6 (5) b
+Q Korridor og svalgang skal|minimum 1,5 m.
+S P4 numerical § 1.5 § m § >= § 1,5
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C clear width of corridors and access balconies in buildings where accessible dwellings are required; stretches under 5.0 m without a door may be 1.2 m
+L MOB d465 A-REACH § c § to rullestoler kan passere hverandre § typically concerns wheelchair users
+E Corridor and access balcony shall have a clear width of at least 1.5 m.
+
+@wd12 § 12-6 (5) b
+Q Korridor og svalgang skal|minimum 1,2 m.
+S P4 numerical § 1.2 § m § >= § 1,2
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C clear width of stretches under 5.0 m of a corridor or access balcony where there is no door, as an exception to 1.5 m, in buildings where accessible dwellings are required
+L MOB d465 A-REACH § n § to rullestoler
+E Corridor and access balcony shall have a clear width of at least 1.5 m. In long corridors sufficient area shall be set aside for two wheelchairs to be able to pass each other. Stretches under 5.0 m where there is no door may have a clear width of at least 1.2 m.
+
+@pasd § 12-6 (5) b
+Q Korridor og svalgang skal|passere hverandre.
+S P48 qualitative § tilstrekkelig areal til at to rullestoler kan passere hverandre
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C long corridors in buildings where accessible dwellings are required; neither the length of a long corridor nor the size or spacing of the places is given
+L MOB d465 A-REACH § n § to rullestoler
+E Corridor and access balcony shall have a clear width of at least 1.5 m. In long corridors sufficient area shall be set aside for two wheelchairs to be able to pass each other.
+
+@stepu § 12-6 (6) a
+Q Kommunikasjonsveier skal være trinnfrie. Stigninger|enn 1:15.
+S T140 qualitative § trinnfrie
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C communication routes in buildings that must meet universal design
+L MOB d465 A-REACH § c § trinnfrie § A way without steps lets a person in a wheelchair move through the building
+E Communication routes shall be free of steps. Gradients shall not be steeper than 1:15.
+
+@wu12 § 12-6 (6) b
+Q Korridorer og svalganger skal|minimum 1,2 m.
+S P4 numerical § 1.2 § m § >= § 1,2
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C clear width of stretches under 5.0 m of a corridor or access balcony where there is no door, as an exception to 1.5 m, in buildings that must meet universal design
+L MOB d465 A-REACH § n § to rullestoler
+E Corridors and access balconies shall have a clear width of at least 1.5 m. In long corridors sufficient area shall be set aside for two wheelchairs to be able to pass each other. Stretches under 5.0 m where there is no door may have a clear width of at least 1.2 m.
+
+@pasu § 12-6 (6) b
+Q Korridorer og svalganger skal|passere hverandre.
+S P48 qualitative § tilstrekkelig areal til at to rullestoler kan passere hverandre
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C long corridors in buildings that must meet universal design; neither the length of a long corridor nor the size or spacing of the places is given
+L MOB d465 A-REACH § n § to rullestoler
+E Corridors and access balconies shall have a clear width of at least 1.5 m. In long corridors sufficient area shall be set aside for two wheelchairs to be able to pass each other.
+
+@signe § 12-6 (6) c
+Q Det skal være skilt|lese og oppfatte.
+S T500 qualitative § lette å lese og oppfatte
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C signs and markings that give the necessary information, in buildings that must meet universal design
+L BLIND b210 A-NOSIGHT § c § lette å lese og oppfatte § A sign that is easy to read serves people who see badly
+L ID b164 A-PLAIN § c § lette å lese og oppfatte § A sign that is easy to read and take in serves people who read or understand with difficulty
+E There shall be signs and markings that give the necessary information. Signs and markings shall be easy to read and to take in.
+
+@signp § 12-6 (6) c
+Q Skilt og merking skal plasseres|sittende og gående.
+S T141 qualitative § tilgjengelig og lett synlig både for sittende og gående
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C signs and markings in buildings that must meet universal design; no height is given
+L MOB d465 A-REACH § c § sittende § People who sit in a wheelchair see from lower down
+E Signs and markings shall be placed accessibly and be easily visible both to people sitting and to people walking.
+
+@floorn § 12-6 (6) c
+Q Etasjetall skal være visuelt|i alle etasjer.
+S T499 qualitative § visuelt og taktilt lesbart i alle etasjer
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C floor numbers on every floor of buildings that must meet universal design
+L BLIND b210 A-NOSIGHT § c § taktilt lesbart § A number to be felt is read by people who do not see
+E Floor numbers shall be readable by sight and by touch on every floor.
+
+@audv § 12-6 (6) d
+Q Auditiv informasjon skal suppleres|visuell informasjon.
+S T128 qualitative § suppleres med visuell informasjon
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C information given by sound in communication routes, in buildings that must meet universal design; the clause does not ask for the reverse
+L DEAF b230 A-NOSOUND § c § Auditiv informasjon § What is only heard does not reach people who are deaf or hard of hearing
+E Auditory information shall be supplemented with visual information.
+
+@glare § 12-6 (6) e
+Q Blendende motlys skal unngås|i kommunikasjonsveier.
+S T195 qualitative § Blendende motlys skal unngås
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C communication routes in buildings that must meet universal design
+L BLIND b210 A-NOSIGHT § c § Blendende motlys § Light that dazzles from the front takes away what sight people who see badly have
+E Dazzling light from ahead shall be avoided in communication routes.
+
+@colp § 12-6 (6) f
+Q Søyler og lignende skal|hinder i kommunikasjonsveier.
+S T237 qualitative § plasseres slik at de ikke er til hinder i kommunikasjonsveier
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C columns and the like in buildings that must meet universal design
+L BLIND b210 A-NOSIGHT § c § fare for sammenstøt § The next sentence gives the danger of walking into them
+L MOB d465 A-REACH § c § til hinder i kommunikasjonsveier § A column in the way narrows it for a wheelchair
+E Columns and the like shall be placed so that they are not an obstacle in communication routes.
+
+@turn § 12-6 (6) g
+Q Ved endring av gangretning|hele bygningen.
+S T028 qualitative § retningsinformasjonen angis dersom det er nødvendig
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C where the direction of walking changes, in buildings that must meet universal design; information that recurs is to be as alike as possible in the whole building
+L BLIND b210 A-NOSIGHT § c § endring av gangretning § A change of direction must be told to people who do not see where the way goes
+L ID b164 A-PLAIN § c § mest mulig lik i hele bygningen § Information that is always alike is understood by people who learn a place with difficulty
+E Where the direction of walking changes, directional information shall be given if necessary. Repeated information shall be as alike as possible throughout the building.
+
+@zone § 12-6 (6) h
+Q Store rom, der sentrale|nødvendig ledelinje.
+S T010 qualitative § definert gangsone eller nødvendig ledelinje
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C large rooms where the main walking lines cross open areas, in buildings that must meet universal design; the clause does not say that the line must be felt
+L BLIND b210 A-NOSIGHT § c § ledelinje § A line to follow leads people who are blind or see badly across an open room
+E Large rooms where the main walking lines run across open areas shall have a defined walking zone or the necessary guiding line.
+
+@patt § 12-6 (6) h
+Q En skal unngå å bruke|villedende retningsinformasjon.
+S T153 qualitative § unngå å bruke mønster i gulv som gir villedende retningsinformasjon
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C floors in buildings that must meet universal design
+L BLIND b210 A-NOSIGHT § c § villedende retningsinformasjon § A pattern in the floor is taken for a guiding line by people who see badly
+E The use of patterns in the floor that give misleading directional information shall be avoided.

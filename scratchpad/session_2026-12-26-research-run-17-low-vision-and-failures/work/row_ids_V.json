@@ -1,0 +1,1066 @@
+{
+"rail": {
+"extraction_id": 5552,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19223,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19224,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19225,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "a handrail is not a substitute for TGSIs",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"plat": {
+"extraction_id": 5553,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19226,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19227,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19228,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "without them, such areas will be more hazardous for people who are blind or have low vision",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+719
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"exem": {
+"extraction_id": 5554,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19229,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19230,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19231,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "compromises the safety of people who are blind or have low vision",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+720
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"allst": {
+"extraction_id": 5555,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19232,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19233,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19234,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "all stairs should include such features",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"allnos": {
+"extraction_id": 5556,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-381",
+"lens": [
+{
+"link_id": 19235,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19236,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19237,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "all stairs should include such features",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"fire": {
+"extraction_id": 5557,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19238,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19239,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19240,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "There should not be an exemption for fire-isolated stairs",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"pool": {
+"extraction_id": 5558,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19241,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19242,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19243,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "often difficult to tell when the ramp is about to reach the water",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+721
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"kerb": {
+"extraction_id": 5559,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19244,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19245,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19246,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "There should not be an exemption for kerb ramps within buildings and their approaches",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"glz": {
+"extraction_id": 5560,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 19247,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19248,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19249,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "virtually invisible to many people who have low vision",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+722
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"glinj": {
+"extraction_id": 5561,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 19250,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19251,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19252,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "serious, and in some cases permanent, injuries",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+723
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"glall": {
+"extraction_id": 5562,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 19253,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19254,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19255,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "all frameless glazed surfaces should be marked in accordance with AS1428.1",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"brall": {
+"extraction_id": 5563,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-221",
+"lens": [
+{
+"link_id": 19256,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19257,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19258,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "be required to include braille and tactile components",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"brroom": {
+"extraction_id": 5564,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-221",
+"lens": [
+{
+"link_id": 19259,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19260,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19261,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Numbers on the doors of hotel rooms, offices, etc.",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"brst": {
+"extraction_id": 5565,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-221",
+"lens": [
+{
+"link_id": 19262,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19263,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19264,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Numbers on stair landings to allow the identification of floors in buildings",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"brlift": {
+"extraction_id": 5566,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-221",
+"lens": [
+{
+"link_id": 19265,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19266,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19267,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Numbers within reach of lift openings to allow the identification of floors",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"space": {
+"extraction_id": 5567,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-142",
+"lens": [
+{
+"link_id": 19268,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19269,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19270,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "such facilities are easier to navigate and provide more space for dog guides",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"car": {
+"extraction_id": 5568,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 19271,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19272,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19273,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "likely to be impossible for a person who is blind or has low vision to find",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+724
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"carc": {
+"extraction_id": 5569,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 19274,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19275,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19276,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "safe pedestrian access to premises from carparks",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"light": {
+"extraction_id": 5570,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 19277,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19278,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19279,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "a key access feature for people who have low vision",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"head": {
+"extraction_id": 5571,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-246",
+"lens": [
+{
+"link_id": 19280,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19281,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19282,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "there is always a barrier around such obstacles",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"dog": {
+"extraction_id": 5572,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-142",
+"lens": [
+{
+"link_id": 19283,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19284,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19285,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "extra space in front or under some seating",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"doorsign": {
+"extraction_id": 5573,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-499",
+"lens": [
+{
+"link_id": 19286,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19287,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19288,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "50-100mm from the latch side of the door",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"arrow": {
+"extraction_id": 5574,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-499",
+"lens": [
+{
+"link_id": 19289,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19290,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19291,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "much more distinguishable than a solid arrow",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"arrowh": {
+"extraction_id": 5575,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-499",
+"lens": [
+{
+"link_id": 19292,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19293,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19294,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "more difficult to interpret by touch",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+725
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"brgap": {
+"extraction_id": 5576,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-221",
+"lens": [
+{
+"link_id": 19295,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19296,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19297,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the braille would be too close to the tactile text above it if that text contained several descenders",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+726
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"way": {
+"extraction_id": 5577,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 19298,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19299,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19300,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "do not provide equal, independent and dignified access to premises for people who are blind or have low vision",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+727
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"toilh": {
+"extraction_id": 5578,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-294",
+"lens": [
+{
+"link_id": 19301,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19302,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19303,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "accessible sanitary facilities that are not accessible to people who are blind or have low vision",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+728
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"toilc": {
+"extraction_id": 5579,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-294",
+"lens": [
+{
+"link_id": 19304,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19305,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19306,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "must include non-visual (audio and tactile) alternatives",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"egr": {
+"extraction_id": 5580,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-221",
+"lens": [
+{
+"link_id": 19307,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19308,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19309,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Braille and tactile signage of emergency egress stairways and exits",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+}
+}

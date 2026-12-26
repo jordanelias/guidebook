@@ -1,0 +1,427 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-17-low-vision-and-failures/work/read_A.json",
+ "rows": [
+  {
+   "id": 5354,
+   "ok": true
+  },
+  {
+   "id": 5355,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The source says \"approximately 300mm\"; the comparator is empty.",
+     "correct": "approx"
+    },
+    {
+     "field": "setting",
+     "problem": "The setting gives the height as if exact; \"approximately\" is left out.",
+     "correct": "approximate height above the ground up to which a long cane swept from side to side finds an object; what hangs above it is missed"
+    }
+   ]
+  },
+  {
+   "id": 5356,
+   "ok": true
+  },
+  {
+   "id": 5357,
+   "ok": true
+  },
+  {
+   "id": 5358,
+   "ok": true
+  },
+  {
+   "id": 5359,
+   "ok": true
+  },
+  {
+   "id": 5360,
+   "ok": true
+  },
+  {
+   "id": 5361,
+   "ok": true
+  },
+  {
+   "id": 5362,
+   "ok": true
+  },
+  {
+   "id": 5363,
+   "ok": true
+  },
+  {
+   "id": 5364,
+   "ok": true
+  },
+  {
+   "id": 5365,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The quote names a second group, \"those with mobility impairments\", beside wheelchair users; only the wheelchair codes (d465, A-REACH) are linked.",
+     "correct": "add d450 and A-STABLE (named_in_text): 'those with mobility impairments'"
+    }
+   ]
+  },
+  {
+   "id": 5366,
+   "ok": true
+  },
+  {
+   "id": 5367,
+   "ok": true
+  },
+  {
+   "id": 5368,
+   "ok": true
+  },
+  {
+   "id": 5369,
+   "ok": true
+  },
+  {
+   "id": 5370,
+   "ok": true
+  },
+  {
+   "id": 5371,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"on paths with a significant gradient\" is not what the source says of the 50 m: it is a general walking distance, from which the handbook derives a shorter interval for sloped paths.",
+     "correct": "longest distance comfortably covered at a stretch by many people, particularly those who are older or with mobility impairments; not given for a slope: on a sloped path the handbook suggests a shorter interval"
+    },
+    {
+     "field": "comparator",
+     "problem": "The source says \"maximum distance\"; the comparator is empty.",
+     "correct": "<="
+    }
+   ]
+  },
+  {
+   "id": 5372,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "\"at slightly shorter intervals - say 30m\" is a suggested round figure, not an upper limit.",
+     "correct": "approx"
+    }
+   ]
+  },
+  {
+   "id": 5373,
+   "ok": false,
+   "faults": [
+    {
+     "field": "quote",
+     "problem": "A soft hyphen and space were lost: the source reads \"right angles\", the quote \"rightangles\".",
+     "correct": "The gap between grille bars should not exceed 13mm, and bars should be set at right angles to the direction of travel, so that they do not present a potential trap for the tip of a long cane."
+    }
+   ]
+  },
+  {
+   "id": 5374,
+   "ok": true
+  },
+  {
+   "id": 5375,
+   "ok": true
+  },
+  {
+   "id": 5376,
+   "ok": true
+  },
+  {
+   "id": 5377,
+   "ok": true
+  },
+  {
+   "id": 5378,
+   "ok": true
+  },
+  {
+   "id": 5379,
+   "ok": true
+  },
+  {
+   "id": 5380,
+   "ok": true
+  },
+  {
+   "id": 5381,
+   "ok": true
+  },
+  {
+   "id": 5382,
+   "ok": true
+  },
+  {
+   "id": 5383,
+   "ok": true
+  },
+  {
+   "id": 5384,
+   "ok": true
+  },
+  {
+   "id": 5385,
+   "ok": true
+  },
+  {
+   "id": 5386,
+   "ok": true
+  },
+  {
+   "id": 5387,
+   "ok": true
+  },
+  {
+   "id": 5388,
+   "ok": true
+  },
+  {
+   "id": 5389,
+   "ok": true
+  },
+  {
+   "id": 5390,
+   "ok": true
+  },
+  {
+   "id": 5391,
+   "ok": true
+  },
+  {
+   "id": 5392,
+   "ok": true
+  },
+  {
+   "id": 5393,
+   "ok": true
+  },
+  {
+   "id": 5394,
+   "ok": true
+  },
+  {
+   "id": 5395,
+   "ok": true
+  },
+  {
+   "id": 5396,
+   "ok": true
+  },
+  {
+   "id": 5397,
+   "ok": true
+  },
+  {
+   "id": 5398,
+   "ok": true
+  },
+  {
+   "id": 5399,
+   "ok": true
+  },
+  {
+   "id": 5400,
+   "ok": true
+  },
+  {
+   "id": 5401,
+   "ok": true
+  },
+  {
+   "id": 5402,
+   "ok": true
+  },
+  {
+   "id": 5403,
+   "ok": true
+  },
+  {
+   "id": 5404,
+   "ok": true
+  },
+  {
+   "id": 5405,
+   "ok": true
+  },
+  {
+   "id": 5406,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The setting says the claim is taken over from RNIB's 2021 report, and 5407 from the same passage names it, but echo_of is empty.",
+     "correct": "RNIB, Seeing Streets Differently (2021)"
+    }
+   ]
+  },
+  {
+   "id": 5407,
+   "ok": true
+  },
+  {
+   "id": 5408,
+   "ok": true
+  },
+  {
+   "id": 5409,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The passage stands under \"Seeing Streets Differently (2021)\", among the issues that publication highlights; 5408 from the same paragraph names it, but echo_of is empty.",
+     "correct": "RNIB, Seeing Streets Differently (2021)"
+    }
+   ]
+  },
+  {
+   "id": 5410,
+   "ok": true
+  },
+  {
+   "id": 5411,
+   "ok": true
+  },
+  {
+   "id": 5412,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting makes 1.1 m the width the person and dog take up; the subject is door width and the bracket qualifies \"An opening width of 1.2m is needed to cater for\", so it is the opening needed. The caption on the same page, which recommends at least 1.2 m for guide dog or helper alike, is not mentioned.",
+     "correct": "opening width of an external door needed for a blind person with a guide dog; 1.2 m with a sighted guide; a caption on the same page recommends at least 1.2 m for either"
+    }
+   ]
+  },
+  {
+   "id": 5413,
+   "ok": true
+  },
+  {
+   "id": 5414,
+   "ok": true
+  },
+  {
+   "id": 5415,
+   "ok": true
+  },
+  {
+   "id": 5416,
+   "ok": true
+  },
+  {
+   "id": 5417,
+   "ok": true
+  },
+  {
+   "id": 5418,
+   "ok": true
+  },
+  {
+   "id": 5419,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Mobility aids",
+   "page": 21,
+   "quote": "If pathways are to be easily identified with peripheral vision (which is blurred in everyone) they must be differentiated from adjacent walls.",
+   "what": "Floor or path to contrast with the walls beside it, for people with central loss"
+  },
+  {
+   "clause": "Site location",
+   "page": 27,
+   "quote": "Where changes in level are unavoidable, ramps / slopes should be used.",
+   "what": "Ramps at unavoidable changes in level on the site"
+  },
+  {
+   "clause": "Access routes: resting places",
+   "page": 28,
+   "quote": "horizontal resting places with a level surface should be provided at frequent intervals.",
+   "what": "Duty to provide level resting places on footpaths with a significant gradient; only the distances are held"
+  },
+  {
+   "clause": "Blister paving",
+   "page": 29,
+   "quote": "A red paving surface should be used at controlled crossings, and a stem of blister paving extending to the back of the footway alerts pedestrians of a safe place to cross.",
+   "what": "Colour and stem of tactile paving at controlled crossings"
+  },
+  {
+   "clause": "Blister paving (drawing)",
+   "page": 29,
+   "quote": "5; 25dia",
+   "what": "Drawing gives blister height 5 mm and diameter 25 mm on the 400 (450) mm slab; only the spacing is held"
+  },
+  {
+   "clause": "Hazard warning paving (corduroy)",
+   "page": 31,
+   "quote": "A pattern of half rod-shaped bars to give warning of a hazard which requires caution e.g. at the top and bottom of a flight of steps, at the approach to a level crossing, and at the approach ramp to an on-street light rapid transport system.",
+   "what": "Where corduroy hazard paving is used"
+  },
+  {
+   "clause": "Cycleway paving",
+   "page": 31,
+   "quote": "separation of the two is preferably achieved by a grass verge or other distinct change of surface dividing the footpath from the cycle path.",
+   "what": "Separation of footpath and cycle track at the same level; else tactile bars with a raised dividing line"
+  },
+  {
+   "clause": "Traffic-calming features",
+   "page": 33,
+   "quote": "The change of footway into carriageway must be indicated by appropriate tactile paving.",
+   "what": "Duty (must) where the kerb is removed; stands only in the setting of 5381"
+  },
+  {
+   "clause": "Open spaces",
+   "page": 35,
+   "quote": "The strategic use of guidance paths (see tactile surfaces) and landmarks can aid orientation.",
+   "what": "Favourable side of 5395"
+  },
+  {
+   "clause": "Seeing Streets Differently (2021)",
+   "page": 37,
+   "quote": "There must be a sufficient number of accessible signal-controlled pedestrian crossings over roads and cycleways in the right places to help people navigate, particularly along routes to essential services",
+   "what": "Duty on number and place of signal-controlled crossings, also in lower traffic flow areas"
+  },
+  {
+   "clause": "Seeing Streets Differently (2021)",
+   "page": 37,
+   "quote": "Electric vehicle charging points must be accessible and ensure that cables do not obstruct pedestrian paths.",
+   "what": "Charging points accessible, cables off pedestrian paths"
+  },
+  {
+   "clause": "Entrances",
+   "page": 39,
+   "quote": "The entrance to a building is important and its design should make it recognisable and inviting.",
+   "what": "Entrance to be identifiable; only the failure (5413) is held"
+  },
+  {
+   "clause": "Entrance canopies",
+   "page": 39,
+   "quote": "any supporting columns must not present an obstruction on the entrance approach.",
+   "what": "Canopy columns clear of the approach; area beneath to be adequately lit in the dark"
+  },
+  {
+   "clause": "External doors",
+   "page": 40,
+   "quote": "Consistently positioned activation buttons, located on the latch edge of the door, with an effective visual contrast, may assist regular users.",
+   "what": "Favourable side of 5418"
+  },
+  {
+   "clause": "Distinguishing the door position",
+   "page": 41,
+   "quote": "and again with a 150mm skirting across the bottom of the glass panel.",
+   "what": "150 mm marking band at the foot of glass; not in this packet nor among the p. 41 rows of read_B"
+  }
+ ]
+}

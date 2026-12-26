@@ -1,0 +1,81 @@
+@cl2 5 2.3 Access should be Provided to the Maximum Extent Possible
+Q At the very least,|common rooms.
+S T010 qualitative § should be installed in all public areas within Class 2 buildings, such as laundries, swimming pools, and common rooms
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C tactile indicators, with braille and raised signs, in the shared parts of blocks of flats (Class 2), which the Australian draft of 2009 exempts
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § The sentence before it says whom these features make safe
+
+@cl3 5 2.3 Access should be Provided to the Maximum Extent Possible
+Q There are limitations on|inconsistency and uncertainty.
+S T010 qualitative § This will result in inconsistency and uncertainty
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C hotels and like buildings (Class 3), where the Australian draft of 2009 asks for tactile indicators and contrast in some parts only or not at all
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § They must be able to count on finding these warnings
+H tactile_indicators_and_contrast_in_parts_of_a_building_only § This will result in inconsistency and uncertainty
+
+@nosh 6 3.1 Provision of Tactile Ground Surface Indicators, and Luminance Contrast features
+Q failure to provide TGSIs|have low vision.
+S T381 qualitative § compromises the safety of people who are blind or have low vision
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C stairs whose nosings carry no contrast strip; said of the many exemptions of the Australian draft of 2009
+L BLIND b210 A-NOSIGHT § n § people who are blind or have low vision
+H stair_nosings_without_a_contrast_strip § compromises the safety of people who are blind or have low vision
+
+@poolc 7 3.1 Provision of Tactile Ground Surface Indicators, and Luminance Contrast features
+Q There should not be an exemption for swimming pool ramps,|are not provided;
+S T010 qualitative § There should not be an exemption for swimming pool ramps
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C tactile indicators on ramps into swimming pools
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § The section is on what warns people who are blind or have low vision
+
+@glmis 7 3.2 Glazing on Accessways
+Q People who have low vision are|and other openings.
+S T253 qualitative § much more likely than the rest of the community to mistake glazed surfaces for doorways and other openings
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C glass in buildings; the reasons given are the little light it throws back and a narrow field of sight; no count is given
+L BLIND b210 A-NOSIGHT § n § People who have low vision
+H glass_mistaken_for_an_opening § People who have low vision are generally much more likely than the rest of the community to mistake glazed surfaces for doorways and other openings
+
+@gloff 8 3.2 Glazing on Accessways
+Q limiting the requirement to|in these circumstances.
+S T253 qualitative § overlooks the reality that people with low vision will often encounter glazed surfaces that are not on accessways
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C the Australian draft of 2009, which asks for marks on glass on accessways only
+L BLIND b210 A-NOSIGHT § n § people with low vision
+H marks_asked_for_on_accessways_only § limiting the requirement to provide markings to glazed surfaces on accessways overlooks the reality
+
+@carh 10 3.5 Carparks
+Q an increasing number of Australians|public buildings.
+S T332 qualitative § will be effectively excluded from visiting shopping centres and other public buildings
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C buildings that are entered through a car park; an expectation, not a count
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision in older age groups § The sentence before it speaks of the growing number of older people who do not see well
+H entrances_through_a_car_park_without_a_safe_way_on_foot § effectively excluded from visiting shopping centres and other public buildings
+
+@lightc 11 3.6 Lighting
+Q Vision Australia therefore recommends|in H2.12.
+S T213 qualitative § include provision similar to those in H2.12
+R claim § committee_assertion § self § Draft Disability (Access to Premises - Buildings) Standards, H2.12 § stated_unmeasured § not_device_scoped
+C light in every class of building, as the Australian draft of 2009 sets it for public transport buildings (H2.12); no level is given here
+L BLIND b210 A-NOSIGHT § c § key access feature for people who have low vision § The section is on light for people who have low vision
+
+@pred 11 4 Comments on Specific Provisions, D3.4
+Q The provision of TGSIs|must be predictable.
+S T010 qualitative § for them to be effective, their use must be predictable
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C tactile indicators, and contrast, also in areas of less than 200 m2, which the Australian draft of 2009 exempts
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § They must be able to count on finding these warnings
+
+@egl 15 5.3 Emergency Egress
+Q Adequate lighting of|egress routes
+S T511 qualitative § Adequate lighting of emergency egress routes
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C ways out of a building in an emergency, for a first review of the standards; no level is given
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § The section is on how people who are blind or have low vision leave a building in an emergency
+
+@egt 15 5.3 Emergency Egress
+Q The need for wayfinding|assembly points.
+S T010 qualitative § directional TGSIs to provide an accessible path of travel from emergency exits to designated assembly points
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C from the emergency exits of a building to the assembly point, for a first review of the standards
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § The section is on how people who are blind or have low vision leave a building in an emergency

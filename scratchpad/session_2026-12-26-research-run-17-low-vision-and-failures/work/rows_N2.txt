@@ -1,0 +1,15 @@
+@level2 § 12-6 (3)
+Q Nivåforskjeller skal være tydelig|nødvendig belysning.
+S T511 qualitative § tydelig merket og ha nødvendig belysning
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C differences of level on communication routes in every building the regulation reaches; they are to be marked as well as lit
+L BLIND b210 A-NOSIGHT § c § tydelig merket § A marked and lit change of level is seen by people who see badly
+E Differences of level shall be clearly marked and have the necessary lighting.
+
+@open2 § 12-6 (4)
+Q Åpninger i gulv skal|utsettes for fare.
+S V:opn qualitative § sikres slik at personer og husdyr ikke utsettes for fare
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C openings in floors on communication routes in every building the regulation reaches; the clause does not say how they are secured
+L BLIND b210 A-NOSIGHT § c § Åpninger i gulv § An open edge in the floor is not seen by people who are blind
+E Openings in floors shall be secured so that persons and domestic animals are not exposed to danger.

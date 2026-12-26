@@ -1,0 +1,408 @@
+{
+"cl2": {
+"extraction_id": 5641,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19507,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19508,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19509,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "should be installed in all public areas within Class 2 buildings, such as laundries, swimming pools, and common rooms",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"cl3": {
+"extraction_id": 5642,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19510,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19511,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19512,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "This will result in inconsistency and uncertainty",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+741
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"nosh": {
+"extraction_id": 5643,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-381",
+"lens": [
+{
+"link_id": 19513,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19514,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19515,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "compromises the safety of people who are blind or have low vision",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+742
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"poolc": {
+"extraction_id": 5644,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19516,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19517,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19518,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "There should not be an exemption for swimming pool ramps",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"glmis": {
+"extraction_id": 5645,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 19519,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19520,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19521,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "much more likely than the rest of the community to mistake glazed surfaces for doorways and other openings",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+743
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"gloff": {
+"extraction_id": 5646,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 19522,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19523,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19524,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "overlooks the reality that people with low vision will often encounter glazed surfaces that are not on accessways",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+744
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"carh": {
+"extraction_id": 5647,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 19525,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19526,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19527,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "will be effectively excluded from visiting shopping centres and other public buildings",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+745
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"lightc": {
+"extraction_id": 5648,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 19528,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19529,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19530,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "include provision similar to those in H2.12",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pred": {
+"extraction_id": 5649,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19531,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19532,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19533,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "for them to be effective, their use must be predictable",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"egl": {
+"extraction_id": 5650,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 19534,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19535,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19536,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Adequate lighting of emergency egress routes",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"egt": {
+"extraction_id": 5651,
+"ref_id": "REF-01224",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19537,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19538,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19539,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "directional TGSIs to provide an accessible path of travel from emergency exits to designated assembly points",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+}
+}

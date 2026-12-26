@@ -1,0 +1,79 @@
+{
+"d880": {
+"finding_id": 880,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226013126_2026-12-26-research-run-17-low-vision-and-failures.sql",
+"disposed_by_session": "session_2026-12-26-research-run-17-low-vision-and-failures",
+"disposed_at": "2026-12-26 01:31"
+},
+"d881": {
+"finding_id": 881,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226013126_2026-12-26-research-run-17-low-vision-and-failures.sql",
+"disposed_by_session": "session_2026-12-26-research-run-17-low-vision-and-failures",
+"disposed_at": "2026-12-26 01:31"
+},
+"d882": {
+"finding_id": 882,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226013126_2026-12-26-research-run-17-low-vision-and-failures.sql",
+"disposed_by_session": "session_2026-12-26-research-run-17-low-vision-and-failures",
+"disposed_at": "2026-12-26 01:31"
+},
+"d883": {
+"finding_id": 883,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226013126_2026-12-26-research-run-17-low-vision-and-failures.sql",
+"disposed_by_session": "session_2026-12-26-research-run-17-low-vision-and-failures",
+"disposed_at": "2026-12-26 01:31"
+},
+"d884": {
+"finding_id": 884,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226013126_2026-12-26-research-run-17-low-vision-and-failures.sql",
+"disposed_by_session": "session_2026-12-26-research-run-17-low-vision-and-failures",
+"disposed_at": "2026-12-26 01:31"
+},
+"d885": {
+"finding_id": 885,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226013126_2026-12-26-research-run-17-low-vision-and-failures.sql",
+"disposed_by_session": "session_2026-12-26-research-run-17-low-vision-and-failures",
+"disposed_at": "2026-12-26 01:31"
+},
+"d886": {
+"finding_id": 886,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226013126_2026-12-26-research-run-17-low-vision-and-failures.sql",
+"disposed_by_session": "session_2026-12-26-research-run-17-low-vision-and-failures",
+"disposed_at": "2026-12-26 01:31"
+},
+"d887": {
+"finding_id": 887,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226013126_2026-12-26-research-run-17-low-vision-and-failures.sql",
+"disposed_by_session": "session_2026-12-26-research-run-17-low-vision-and-failures",
+"disposed_at": "2026-12-26 01:31"
+},
+"d888": {
+"finding_id": 888,
+"disposition": "REJECTED",
+"disposition_ref": "In this table a direction marked with a reason for deferral means that it was not searched, and the reason says so. The two works named in the submission are named in its note as not looked for; no title of the report of 2004 is in hand, so no lead can be written for it.",
+"disposed_by_session": "session_2026-12-26-research-run-17-low-vision-and-failures",
+"disposed_at": "2026-12-26 01:31"
+},
+"d889": {
+"finding_id": 889,
+"disposition": "REJECTED",
+"disposition_ref": "This is what the verb is made to do: a seed alias that is met in a source takes the place and country where it was met. Another country's use of the phrase is a row of its own.",
+"disposed_by_session": "session_2026-12-26-research-run-17-low-vision-and-failures",
+"disposed_at": "2026-12-26 01:31"
+},
+"close": {
+"pass_id": 42,
+"closed_at": "2026-12-26 01:31",
+"findings": 20,
+"unresolved": {},
+"database_only": {}
+}
+}

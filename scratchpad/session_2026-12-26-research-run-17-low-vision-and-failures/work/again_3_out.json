@@ -1,0 +1,74 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-17-low-vision-and-failures/work/again_3.json",
+ "rows": [
+  {
+   "id": 5422,
+   "ok": true
+  },
+  {
+   "id": 5520,
+   "ok": true
+  },
+  {
+   "id": 5570,
+   "ok": true
+  },
+  {
+   "id": 5574,
+   "ok": true
+  },
+  {
+   "id": 5581,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Minor: the exemption is stated wider than § 1-2 (2) grants it. The law exempts the 30 m2 dwelling only if it is 'uten kjeller' and 'ikke på noe punkt overstiger en høyde på 4,5 m over bakken'; one with a basement, or higher, must meet § 12-6. The rest of the row is right.",
+     "correct": "communication routes in buildings under the regulation, farm buildings and those for animals included; not detached dwellings of one unit on one storey up to 30 m2 without a basement and nowhere higher than 4.5 m above the ground, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3))"
+    }
+   ]
+  },
+  {
+   "id": 5582,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Minor: the exemption is stated wider than § 1-2 (2) grants it. The law exempts the 30 m2 dwelling only if it is 'uten kjeller' and 'ikke på noe punkt overstiger en høyde på 4,5 m over bakken'; one with a basement, or higher, must meet § 12-6. The rest of the row is right.",
+     "correct": "communication routes in buildings under the regulation, farm buildings and those for animals included; not detached dwellings of one unit on one storey up to 30 m2 without a basement and nowhere higher than 4.5 m above the ground, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3))"
+    }
+   ]
+  },
+  {
+   "id": 5647,
+   "ok": true
+  },
+  {
+   "id": 5652,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Minor: the exemption is stated wider than § 1-2 (2) grants it. The law exempts the 30 m2 dwelling only if it is 'uten kjeller' and 'ikke på noe punkt overstiger en høyde på 4,5 m over bakken'; one with a basement, or higher, must meet § 12-6. The rest of the row is right.",
+     "correct": "differences of level on communication routes, in buildings under the regulation, farm buildings and those for animals included; not detached dwellings of one unit on one storey up to 30 m2 without a basement and nowhere higher than 4.5 m above the ground, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3)); they are to be marked as well as lit"
+    }
+   ]
+  },
+  {
+   "id": 5653,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Minor: the exemption is stated wider than § 1-2 (2) grants it. The law exempts the 30 m2 dwelling only if it is 'uten kjeller' and 'ikke på noe punkt overstiger en høyde på 4,5 m over bakken'; one with a basement, or higher, must meet § 12-6. The rest of the row is right.",
+     "correct": "openings in floors on communication routes, in buildings under the regulation, farm buildings and those for animals included; not detached dwellings of one unit on one storey up to 30 m2 without a basement and nowhere higher than 4.5 m above the ground, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3)); the clause does not say how they are secured"
+    }
+   ]
+  },
+  {
+   "id": 5655,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

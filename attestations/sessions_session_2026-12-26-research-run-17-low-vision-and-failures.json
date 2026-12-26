@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-17-low-vision-and-failures",
+ "artifact": "sessions/session_2026-12-26-research-run-17-low-vision-and-failures.md",
+ "doctrine_sha": "8550484",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-17-low-vision-and-failures.md",
+   "reason": "The record covers one research run on people who are blind or see badly and on design that fails: eight web searches, each planned before it was fired, one paragraph of a building rule and two sources read whole and judged, every row read by another instance, one independent critic (adversarial pass 42), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The loading script wrote one constant for the judged cell 'stated' on 64 relations, against the instruction of 25 December; the critic found it and each relation was then judged by itself."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Not every English lead was settled: the limit of three sources read whole left seven retrieved and not judged."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "21 cells were changed by hand by the adjudicator, because no verb corrects them; all are logged."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "All web searches used one general engine and were judged from titles, one search for most kinds owed."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The repairs were read by another instance but not by a second critic."
+  }
+ ],
+ "bias_direction": "Nearly all rows come from two organisations that serve blind people, one British and one Australian, neither of which reports a trial or counts anybody. The run says much of what is asked for blind people and little of what was measured with them; design that fails is seen through their eyes only, not those of wheelchair users or deaf people.",
+ "independent_reviewer_counterclaim": "The strongest objection is that a judged cell was filled by a script on every one of 64 rows, and that measures of the British paving guidance stood as RNIB's own, so that one origin would have counted as two.",
+ "verdict": "DEVIATION-LOGGED"
+}

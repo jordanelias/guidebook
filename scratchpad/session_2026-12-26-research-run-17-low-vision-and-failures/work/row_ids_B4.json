@@ -1,0 +1,43 @@
+{
+"restd2": {
+"extraction_id": 5655,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-092",
+"lens": [
+{
+"link_id": 19549,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 19550,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 19551,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "horizontal resting places with a level surface should be provided at frequent intervals",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+}
+}

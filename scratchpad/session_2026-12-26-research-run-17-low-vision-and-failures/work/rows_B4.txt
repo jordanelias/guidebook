@@ -1,0 +1,6 @@
+@restd2 28 Access routes: resting places
+Q Where footpaths lie on|frequent intervals.
+S T092 qualitative § horizontal resting places with a level surface should be provided at frequent intervals
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C footpaths with a significant gradient; no seat is named
+L MOB d450 A-EFFORT § c § older or with mobility impairments § People who tire on a slope need level ground to rest

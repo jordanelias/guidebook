@@ -1,0 +1,44 @@
+{
+"marked": {
+"extraction_id": 5656,
+"ref_id": "REF-01083",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 19552,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19553,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19554,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "tydelig merket",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"marked.en": {
+"translation_id": 3639,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

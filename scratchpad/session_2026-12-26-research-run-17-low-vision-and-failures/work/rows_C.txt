@@ -1,0 +1,452 @@
+@lux2 48 The key issues
+Q This will often mean providing significantly|for those who will benefit.
+S T213 qualitative § around twice for general circulation purposes
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C light in buildings, as a start from what lighting codes ask for sighted people, and much more for tasks; p. 56 of the same book asks for 25 to 50 per cent more
+L BLIND b210 A-NOSIGHT § n § blind or partially sighted
+
+@lux25 56 Evaluating lighting proposals
+Q Areas should be lit|the CIBSE recommendation.
+S T213 qualitative § 25 per cent to 50 per cent above the CIBSE recommendation
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C light in all areas of a building, over the task levels of the CIBSE code; p. 48 and p. 55 of the same book speak of around twice for circulation
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+
+@need 19 The ageing process
+Q someone with sight loss|even more.
+S T213 qualitative § between 50 per cent and 100 per cent more light than their sighted counterparts
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C how much light a person needs, in general ("generally speaking", "it is thought"); no study is named
+L BLIND b210 A-NOSIGHT § n § someone with sight loss
+
+@cibse 55 CIBSE Code for Lighting recommendations on task illuminance
+Q Circulation corridors, lifts, stairs|100
+S T213 qualitative § Circulation corridors, lifts, stairs 100
+R finding § committee_assertion § - § CIBSE Code for Lighting § stated_unmeasured § not_device_scoped
+C maintained illuminance in lux that the code gives for sighted people; the handbook asks that it be raised for people who are blind or partially sighted
+L BLIND b210 A-NOSIGHT § c § anticipated needs of those who are blind or partially sighted § The note to the table says that these levels are to be raised for them
+
+@seldom 48 The key issues
+Q From our experience of|people with sight loss.
+S T213 qualitative § even the basic CIBSE recommendations are seldom implemented
+R finding § untraced § - § - § instrumented_physical_measurement § not_device_scoped
+C light levels that RNIB measured in various buildings; neither buildings nor readings are given
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+H buildings_lit_below_the_lighting_code § even the basic CIBSE recommendations are seldom implemented
+
+@vary 45 General lighting
+Q Many people with sight|variations of light.
+S T170 qualitative § difficult to cope with extreme variations of light
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C lighting inside buildings
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+H extreme_variations_of_light § Many people with sight loss will find it difficult to cope with extreme variations of light
+
+@shiny 45 The key issues
+Q Visual confusion is caused|avoided altogether.
+S T139 qualitative § should therefore be kept to an absolute minimum or avoided altogether
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C shiny surfaces inside buildings, whose reflection and glare confuse
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Glare and reflection take away what sight people with sight loss have
+
+@shinyh 45 The key issues
+Q Visual confusion is caused|from shiny surfaces
+S T139 qualitative § Visual confusion
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C shiny surfaces inside buildings
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Glare and reflection take away what sight people with sight loss have
+H shiny_surfaces § Visual confusion is caused by reflection and glare from shiny surfaces
+
+@lglare 45 General lighting
+Q avoid glare by ensuring|normal viewing angles.
+S T195 qualitative § all luminaires have an acceptable brightness at normal viewing angles
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lights inside buildings; no brightness is given
+L BLIND b210 A-NOSIGHT § c § people with sight loss § A bright light in the line of sight makes the floor look darker than it is
+
+@shad 47 General lighting
+Q Railway platform lighting with|walk into walls.
+S T195 qualitative § can cause travellers with sight loss to ‘see’ an illusory gap between platform and train
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C platform lights with a sharp cut-off, and strong shadows in buildings
+L BLIND b210 A-NOSIGHT § n § travellers with sight loss
+H strong_shadows_and_sharp_cut-off_of_light § can cause blind and partially sighted people to walk into walls
+
+@corr 49 Lighting a corridor
+Q ceiling mounted fittings should|reduce glare.
+S T195 qualitative § positioned longitudinally, preferably down the centre line of the corridor
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C ceiling lights of a corridor, with diffusers or louvres against glare
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Even light without glare lets people who see badly use a corridor
+
+@corrh 48 Lighting a corridor
+Q The worst way to|maximum discomfort.
+S T228 qualitative § maximum discomfort
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C bare fluorescent lamps in fittings set across a corridor
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The corridor is the example given for lighting that suits people with sight loss
+H bare_fluorescent_lamps_set_across_a_corridor § This would cause maximum discomfort
+
+@stl 49 Lighting a stairway
+Q Lighting on stairs should|each step.
+S T511 qualitative § should highlight the treads as opposed to the risers to emphasise each step
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lighting of stairs inside buildings
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Light on the treads shows each step to people who see badly
+
+@stlrail 49 Lighting a stairway
+Q A fashion for incorporating|field of vision.
+S T195 qualitative § universally disliked by people with sight loss
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C lights built into the handrails of stairs
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+H lights_built_into_handrails § The rail usually becomes a glare source at some point in their field of vision
+
+@stpat 49 Lighting a stairway
+Q The stair covering should|tread and another.
+S T153 qualitative § should not have a pattern that can cause confusion between tread and riser or between one tread and another
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C covering of stairs inside buildings
+L BLIND b210 A-NOSIGHT § c § people with sight loss § A pattern hides the edge of the step from people who see badly
+
+@stnos 49 Lighting a stairway
+Q A contrasting colour of|from above.
+S T381 qualitative § must not be so wide that one step merges into the next when viewed from above
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C contrasting nosing on stairs inside buildings
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Too wide a nosing hides the depth of the step from people who see badly
+
+@spot 51 Spotlighting
+Q An area lit only|problems of adaptation.
+S T170 qualitative § unacceptable contrasts and cause problems of adaptation
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C an area inside a building lit by narrow spotlights alone
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The chapter is on light for people with sight loss, whose eyes adapt with difficulty
+H area_lit_only_by_narrow_spotlights § can create unacceptable contrasts and cause problems of adaptation
+
+@task 51 Spotlighting
+Q in an office lit|probably cause problems.
+S T160 qualitative § can be quite acceptable
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C adjustable reading lamp in an office lit to around 500 lux; the same lamp in an area lit to 50 lux will probably cause problems
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The chapter is on light for people with sight loss, who need more of it at a task
+
+@upl 51 Uplighting
+Q if the space between|resulting in discomfort.
+S T280 qualitative § unacceptably bright, resulting in discomfort
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C light thrown up at a ceiling less than 1.5 m above the uplighter
+L BLIND b210 A-NOSIGHT § n § blind or partially sighted person
+H uplighter_less_than_1.5_m_below_the_ceiling § can find an up lit ceiling unacceptably bright, resulting in discomfort
+
+@dim 48 The key issues
+Q the option to dim|a disadvantage.
+S T159 qualitative § the option to dim high levels should be retained
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lighting of buildings made brighter for people with sight loss
+L BLIND b210 A-STIMULUS § c § those who would find it a disadvantage § Some people with sight loss are dazzled by the light that others need
+
+@sens 53 Sensor lighting
+Q Sensor lighting placed along|in an instant.
+S T269 qualitative § should gradually increase rather than going from dark to full light in an instant
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C sensor lights on corridors, above all where older people live; they should pick up movement at a reasonable distance, which is not given
+L BLIND b210 A-NOSIGHT § c § accommodate for older eyes and adaptation § Eyes that adapt slowly are left in the dark or dazzled
+
+@cri 54 Warm or cool lighting
+Q Bulbs should have a|it is illuminating.
+S T531 qualitative § between 80 and 100
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C colour rendering index of lamps inside buildings
+L BLIND b210 A-NOSIGHT § c § true perception of the colour of objects § Contrast of colour helps people who see badly only where the light shows colour truly
+
+@day 54 Daylight
+Q Indoors, daylight is usually|source of glare.
+S T161 qualitative § usually the greatest source of glare
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C daylight inside buildings
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Glare takes away what sight people with sight loss have
+H daylight_without_control § daylight is usually the greatest source of glare
+
+@dayc 54 Daylight
+Q proper provision must be|than a help.
+S T163 qualitative § proper provision must be made to control daylight
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C daylight inside buildings, by film, tinted glass, shields or blinds
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Glare takes away what sight people with sight loss have
+
+@wall 61 Wall finishes
+Q Walls should be finished|matt colours.
+S T139 qualitative § plain, matt colours
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C walls inside buildings; pale for walls and ceilings, so that light is spread
+L BLIND b210 A-NOSIGHT § c § user-friendly interiors for people with sight loss § Matt walls do not dazzle and pale ones spread the light
+
+@floor 59 The basic principles of interior decoration
+Q Floorings should be plain|glare or dazzle.
+S T153 qualitative § plain without optically confusing patterns, and not gloss finished
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C floors inside buildings
+L BLIND b210 A-NOSIGHT § c § people with sight loss § A patterned or shining floor hides what lies on it from people who see badly
+
+@floorw 59 The basic principles of interior decoration
+Q The floor finish should|with the walls.
+S T450 qualitative § should contrast with the walls
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C floors inside buildings
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The edge of the floor shows the shape of the room to people who see badly
+
+@doori 59 The basic principles of interior decoration
+Q Doors should contrast with|with the door.
+S T465 qualitative § contrast with the surrounding walls
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C doors inside buildings, and the door furniture with the door
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The door and its handle are to be found by people who see badly
+
+@sock 59 The basic principles of interior decoration
+Q Items such as sockets|easily located.
+S T466 qualitative § contrasted with their background so that they can be easily located
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C sockets, switches, pull cords and handles inside buildings
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Small fittings are to be found by people who see badly
+
+@lrv30 60 Visual contrast measures
+Q Large area surfaces (i.e. walls, floors, doors, ceiling) and|the two surfaces
+S P8 numerical § 30 § points § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C large surfaces (walls, floors, doors, ceiling) and what guides (handrails, door furniture, marks on glass), against the surface beside them; not for highly glossy or shiny surfaces
+L BLIND b210 A-NOSIGHT § c § apparent for people with sight loss § The table gives the difference that makes two surfaces apparent for people with sight loss
+
+@lrv60 60 Visual contrast measures
+Q Potential hazards, (i.e. visual|background surface
+S P8 numerical § 60 § points § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C potential hazards (marks on steps and glazed doors), small items (switches and controls) and markings with a contrast of their own; not for highly glossy or shiny surfaces
+L BLIND b210 A-NOSIGHT § c § apparent for people with sight loss § The table gives the difference that makes two surfaces apparent for people with sight loss
+
+@lrv70 60 Visual contrast measures
+Q To facilitate reading of|and the background
+S P8 numerical § 70 § points § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C text or symbols of signs, information and instructions to their background; not for highly glossy or shiny surfaces
+L BLIND b210 A-NOSIGHT § c § apparent for people with sight loss § The table gives the difference that makes two surfaces apparent for people with sight loss
+
+@lrvg40 60 Visual contrast measures
+Q Large surface areas (i.e. walls, floors, doors, ceiling), elements|≥ 40 points
+S P8 numerical § 40 § points § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C large surfaces and what guides (such as the base plates of controls), where one or both surfaces are highly glossy or shiny
+L BLIND b210 A-NOSIGHT § c § apparent for people with sight loss § The table gives the difference that makes two surfaces apparent for people with sight loss
+
+@lrvg70 60 Visual contrast measures
+Q Small items necessary to|≥ 70 points
+S P8 numerical § 70 § points § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C small items needed to use a building (control buttons, inscriptions on controls), where one or both surfaces are highly glossy or shiny
+L BLIND b210 A-NOSIGHT § c § apparent for people with sight loss § The table gives the difference that makes two surfaces apparent for people with sight loss
+
+@rough 61 Wall finishes
+Q Rough finishes such as|locate specific items.
+S T165 qualitative § Rough finishes such as pebbledash should be avoided
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C walls along which people trail a hand
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+
+@skirt 61 Wall finishes
+Q Skirting boards and dado|along a corridor.
+S T217 qualitative § in a contrasting colour to the adjacent walls
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C skirting boards and dado rails inside buildings, above all in corridors
+L BLIND b210 A-NOSIGHT § n § people left with only a small amount of side vision
+
+@mirr 61 Wall finishes
+Q The use of floor-to-ceiling mirrors|perception of space.
+S T224 qualitative § a source of potential danger to people with sight loss
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C mirrors from floor to ceiling, put up to make a space look larger
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+H floor-to-ceiling_mirrors § a source of potential danger to people with sight loss, greatly distorting any realistic perception of space
+
+@glph 61 Wall finishes
+Q Where areas are divided|all light conditions.
+S P37 numerical § 150 § mm § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C height of the bands or motif that make a glass screen or floor-to-ceiling glass partition inside a building visible; to contrast in all light with what is seen through the glass
+L BLIND b210 A-NOSIGHT § c § source of potential danger to people with sight loss § The band shows the glass to people who see badly
+
+@glpl 61 Wall finishes
+Q Where areas are divided|all light conditions.
+S P38 range § 850 to 1000 § mm § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lower of two zones for the bands or motif on a glass screen or floor-to-ceiling glass partition inside a building
+L BLIND b210 A-NOSIGHT § c § source of potential danger to people with sight loss § The band shows the glass to people who see badly
+
+@glpu 61 Wall finishes
+Q Where areas are divided|all light conditions.
+S P38 range § 1400 to 1600 § mm § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C upper of two zones for the bands or motif on a glass screen or floor-to-ceiling glass partition inside a building
+L BLIND b210 A-NOSIGHT § c § source of potential danger to people with sight loss § The band shows the glass to people who see badly
+
+@carp 62 Floor patterns
+Q Highly patterned carpets with|traversing a space.
+S T153 qualitative § make a person with sight loss feel apprehensive and uncomfortable in traversing a space
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C carpets with a swirl and decorative tiles inside buildings
+L BLIND b210 A-NOSIGHT § n § person with sight loss
+H strongly_patterned_floors § At worst, such patterns will make a person with sight loss feel apprehensive and uncomfortable in traversing a space
+
+@tone 63 Door details
+Q Remember that a dark|of tonal contrast.
+S T465 qualitative § will offer very little in the way of tonal contrast
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C dark red door in a dark green wall; a dark grey door in a pale grey wall is said to be enough for most people
+L BLIND b210 A-NOSIGHT § c § contrast for most people § The handbook holds that tone, more than colour, shows the door to people who see badly
+H contrast_of_colour_without_contrast_of_tone § will offer very little in the way of tonal contrast
+
+@clos 63 Door details
+Q All doors should have|left half open.
+S T132 qualitative § soft closures or be hung on rising butt hinges
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C all doors inside a building
+L BLIND b210 A-NOSIGHT § c § minimise the risk of collision § A door left half open is walked into by people who do not see it
+
+@swing 63 Door details
+Q Side doors and windows|collide with them.
+S T251 qualitative § should not open into a corridor
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C side doors and windows beside a corridor
+L BLIND b210 A-NOSIGHT § n § person with sight loss
+
+@dnr 64 Door details: door numbers
+Q Where doors are numbered|1.25 mm ± 0.25 mm
+S P23 numerical § 1.25 § mm § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C numbers on doors inside a building, with a tolerance of 0.25 mm; to contrast with the door
+L BLIND b210 A-NOSIGHT § c § people with sight loss § A raised number is read by touch
+
+@dnh 64 Door details: door numbers
+Q Door numbers should be between|from the floor).
+S P17 range § 25 to 60 § mm § between § 25 – 60mm
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C raised numbers on doors inside a building
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The size of a raised number decides whether it can be read by touch
+
+@dnm 64 Door details: door numbers
+Q Door numbers should be between|from the floor).
+S P64 range § 1.4 to 1.6 § m § between § 1.4 – 1.6m
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C numbers on doors inside a building, "at or just above average eye level"
+L BLIND b210 A-NOSIGHT § c § people with sight loss § At this height a number can be read close up and by touch
+
+@soft 59 The basic principles of interior decoration
+Q Soft furnishings should contrast|walls and floors.
+S T466 qualitative § should contrast with both walls and floors
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C soft furnishings inside buildings
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Furniture that stands out is found, and not walked into
+
+@sgl 67 Legibility
+Q the legibility of signs|dark background;
+S T378 qualitative § white or light-coloured lettering is set on a dark background
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C signs in and outside buildings
+L BLIND b210 A-NOSIGHT § n § people with a sight loss
+
+@sgcase 67 Legibility
+Q sentence case (first letter|easier to read;
+S T500 qualitative § sentence case (first letter only capitalised)
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lettering of signs
+L BLIND b210 A-NOSIGHT § c § people with a sight loss § The list is of what makes signs legible for people with sight loss
+
+@sgh 67 Legibility
+Q fixing the sign at|advantage for all;
+S P64 range § 1.4 to 1.6 § m § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C signs at eye level that one can come close to
+L BLIND b210 A-NOSIGHT § c § people with a sight loss § A sign that can be read close up serves people who see badly
+
+@sgmatt 67 Legibility
+Q to minimise glare, avoid|matt surface.
+S T139 qualitative § avoid reflective glass cases and ensure that the sign has a matt surface
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C signs
+L BLIND b210 A-NOSIGHT § c § people with a sight loss § Glare hides the lettering from people who see badly
+
+@sgbrd 67 Key principles
+Q The sign board must|with the sign board.
+S T466 qualitative § must contrast with the background against which it is seen
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C sign boards; where the colour cannot be changed, a contrasting border of 10 per cent of the width of the sign
+L BLIND b210 A-NOSIGHT § c § For people with sight loss, the first problem is to locate the sign § A board that stands out is found by people who see badly
+
+@tsh 68 Tactile signs
+Q A tactile sign must|embossed, not engraved.
+S P16 range § 1.4 to 1.7 § m § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C signs to be read by touch, about half a metre in front of the reader
+L BLIND b210 A-NOSIGHT § c § people with no sight at all § The sign is read by touch
+
+@tse 68 Tactile signs
+Q A tactile sign must|embossed, not engraved.
+S T499 qualitative § must be embossed, not engraved
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C signs to be read by touch
+L BLIND b210 A-NOSIGHT § c § people with no sight at all § The sign is read by touch
+
+@tsd 68 Tactile signs
+Q The depth of embossing|1.75mm.
+S P23 numerical § 1.25 § mm § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C characters of signs to be read by touch, with a tolerance of 0.25 mm; stroke 1.75 mm wide, edges slightly rounded
+L BLIND b210 A-NOSIGHT § c § people with no sight at all § The sign is read by touch
+
+@tsc 68 Tactile signs
+Q The minimum character height|maximum 60mm.
+S P17 range § 15 to 60 § mm § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C characters of signs to be read by touch; numbers on doors are given 25 to 60 mm on p. 64
+L BLIND b210 A-NOSIGHT § c § people with no sight at all § The sign is read by touch
+
+@brbar 70 Braille
+Q Some braille signs are|stand and read.
+S P16 numerical § 1 § m § approx
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C braille bar set at 30 degrees from the horizontal, on which braille is read standing; a sign set low is upside down to the fingers
+L BLIND b210 A-NOSIGHT § c § reader’s fingers § Braille is read by touch
+
+@brmk 71 Braille
+Q A marker (e.g. a|braille message.
+S T221 qualitative § A marker (e.g. a notch or tactile shape) should be located at the left-hand edge of the sign
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C signs with braille
+L BLIND b210 A-NOSIGHT § c § help locate the braille message § Braille must first be found by touch
+
+@tswh 71 Braille
+Q High visibility and tactile|function of a room.
+S T499 qualitative § should always be used on or adjacent to
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C doors of toilets, bathrooms and bedrooms, lift call buttons, top and bottom of flights of stairs, and wherever the function of a room must be shown
+L BLIND b210 A-NOSIGHT § c § High visibility and tactile signs § Such signs are for people who see badly or not at all
+
+@talk 72 Talking signs
+Q Tactile signs should, where|audible information.
+S T443 qualitative § be complemented by audible information
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C beside signs to be read by touch, where practicable
+L BLIND b210 A-NOSIGHT § c § Tactile signs § Sound serves people who do not find or cannot read a tactile sign
+
+@hang 73 Height / location
+Q Where it is likely|from the floor surface.
+S P64 numerical § 2100 § mm § >= § 2 100 mm
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C signs hung from the ceiling or standing out from walls, where a wall sign may be hidden by a crowd; in addition to wall signs
+L BLIND b210 A-NOSIGHT § c § adhered to when catering for the needs of people with sight loss § The height keeps the sign in view above a crowd and clear of heads
+
+@wsign 73 Height / location
+Q This is in addition|from the floor surface.
+S P64 range § 1400 to 1700 § mm § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C signs mounted on a wall; p. 67 gives 1.4 to 1.6 m
+L BLIND b210 A-NOSIGHT § c § adhered to when catering for the needs of people with sight loss § At this height a sign can be read close up

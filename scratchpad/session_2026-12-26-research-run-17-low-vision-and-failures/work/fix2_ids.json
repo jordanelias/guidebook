@@ -1,0 +1,14 @@
+{
+"g7": {
+"gap_id": "GAP-1024",
+"dry_run": false
+},
+"dir94": {
+"parameter_id": 94,
+"canonical_en": "dimensions of the lift cars",
+"accessibility_direction": "higher_is_better",
+"direction_rationale": "RNIB's handbook says of a car of 1.4 by 1.1 m that it does not allow for larger wheelchairs and leaves too little space for wheelchair users to turn, 'so a larger lift size is better' (p. 82, extraction 5518).",
+"direction_ref_id": "REF-01223",
+"dry_run": false
+}
+}

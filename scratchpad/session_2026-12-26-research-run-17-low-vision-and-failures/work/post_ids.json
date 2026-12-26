@@ -1,0 +1,415 @@
+{
+"am420": {
+"extraction_id": 420,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am421": {
+"extraction_id": 421,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am423": {
+"extraction_id": 423,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am424": {
+"extraction_id": 424,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am425": {
+"extraction_id": 425,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"ls REF-01223 luminance-contrast-and-pattern": {
+"ref_id": "REF-01223",
+"slug": "luminance-contrast-and-pattern",
+"local_ref_id": "GB-201",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Differences in light reflectance for large surfaces, hazards, small items and signs; patterns that confuse.",
+"dry_run": false
+},
+"ls REF-01223 protactile-tactile-wayfinding": {
+"ref_id": "REF-01223",
+"slug": "protactile-tactile-wayfinding",
+"local_ref_id": "GB-201",
+"slug_status": "STUB",
+"action": "inserted",
+"relevance_note": "Tactile paving, tactile signs and braille: heights, spacing and place.",
+"dry_run": false
+},
+"ls REF-01223 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01223",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "GB-201",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Steps, nosings, handrails, ramps and thresholds as they matter to people with sight loss.",
+"dry_run": false
+},
+"ls REF-01223 accessible-design-failures-poor-performance": {
+"ref_id": "REF-01223",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "GB-201",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Doors, lights, glass and streets that endanger or shut out people with sight loss.",
+"dry_run": false
+},
+"ls REF-01223 accessible-circulation-geometry": {
+"ref_id": "REF-01223",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "GB-201",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Widths of doors for a person with a guide dog or a guide; crossfall; size of lifts.",
+"dry_run": false
+},
+"ls REF-01224 visual-impairment-built-environment": {
+"ref_id": "REF-01224",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "AU-201",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What an Australian provider for blind people asks of the access standards.",
+"dry_run": false
+},
+"ls REF-01224 protactile-tactile-wayfinding": {
+"ref_id": "REF-01224",
+"slug": "protactile-tactile-wayfinding",
+"local_ref_id": "AU-201",
+"slug_status": "STUB",
+"action": "inserted",
+"relevance_note": "Where tactile indicators and braille are missing.",
+"dry_run": false
+},
+"ls REF-01224 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01224",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "AU-201",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The Australian draft standards of 2009 on access to premises, as Vision Australia judged them.",
+"dry_run": false
+},
+"ls REF-01083 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01083",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "NO-206",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "One paragraph of the Norwegian building regulation, on communication routes, read whole.",
+"dry_run": false
+},
+"ls REF-01083 accessible-circulation-geometry": {
+"ref_id": "REF-01083",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "NO-206",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Clear width and slope of communication routes.",
+"dry_run": false
+},
+"lm REF-01223": {
+"ref_id": "REF-01223",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "GB-201",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "RNIB's handbook on buildings, streets, light, decoration, signs and services for people with sight loss.",
+"dry_run": false
+},
+"lm REF-01224": {
+"ref_id": "REF-01224",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "AU-201",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "What blind people meet in buildings that follow a draft standard: exemptions, unmarked glass, accessible toilets they cannot use.",
+"dry_run": false
+},
+"c643": {
+"candidate_id": 643,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01223",
+"suggested_slug": "visual-impairment-built-environment",
+"edge_owed": "db.py link-admission --exec-id 517 --ref-id REF-01223 --reason ... --session ..."
+},
+"c617": {
+"candidate_id": 617,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01224",
+"suggested_slug": "visual-impairment-built-environment",
+"edge_owed": "db.py link-admission --exec-id 504 --ref-id REF-01224 --reason ... --session ..."
+},
+"la1": {
+"exec_id": 517,
+"ref_id": "REF-01223",
+"changed": true,
+"edge_added": true,
+"candidates": [
+643
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"la2": {
+"exec_id": 504,
+"ref_id": "REF-01224",
+"changed": true,
+"edge_added": true,
+"candidates": [
+617
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"c616": {
+"candidate_id": 616,
+"was": "PENDING-VERIFICATION",
+"now": "REHOME",
+"admitted_ref_id": null,
+"suggested_slug": "accessible-design-failures-poor-performance"
+},
+"c618": {
+"candidate_id": 618,
+"was": "PENDING-VERIFICATION",
+"now": "EXHAUSTED",
+"admitted_ref_id": null,
+"suggested_slug": "visual-impairment-built-environment"
+},
+"c633": {
+"candidate_id": 633,
+"was": "PENDING-VERIFICATION",
+"now": "EXHAUSTED",
+"admitted_ref_id": null,
+"suggested_slug": "visual-impairment-built-environment"
+},
+"c644": {
+"candidate_id": 644,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "visual-impairment-built-environment"
+},
+"c645": {
+"candidate_id": 645,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "visual-impairment-built-environment"
+},
+"c646": {
+"candidate_id": 646,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "visual-impairment-built-environment"
+},
+"c647": {
+"candidate_id": 647,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "visual-impairment-built-environment"
+},
+"c764": {
+"candidate_id": 764,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "visual-impairment-built-environment"
+},
+"c767": {
+"candidate_id": 767,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "accessible-design-failures-poor-performance"
+},
+"c768": {
+"candidate_id": 768,
+"was": "PENDING-VERIFICATION",
+"now": "EXHAUSTED",
+"admitted_ref_id": null,
+"suggested_slug": "accessible-design-failures-poor-performance"
+},
+"c774": {
+"candidate_id": 774,
+"was": "PENDING-VERIFICATION",
+"now": "EXHAUSTED",
+"admitted_ref_id": null,
+"suggested_slug": "accessible-design-failures-poor-performance"
+},
+"n1": {
+"candidate_id": "778",
+"dry_run": false
+},
+"n2": {
+"candidate_id": "779",
+"dry_run": false
+},
+"n4": {
+"candidate_id": "780",
+"dry_run": false
+},
+"n5": {
+"candidate_id": "781",
+"dry_run": false
+},
+"n6": {
+"candidate_id": "782",
+"dry_run": false
+},
+"n7": {
+"candidate_id": "783",
+"dry_run": false
+},
+"n8": {
+"candidate_id": "784",
+"dry_run": false
+},
+"n9": {
+"candidate_id": "785",
+"dry_run": false
+},
+"n10": {
+"candidate_id": "786",
+"dry_run": false
+},
+"n11": {
+"candidate_id": "787",
+"dry_run": false
+},
+"n12": {
+"candidate_id": "788",
+"dry_run": false
+},
+"n13": {
+"candidate_id": "789",
+"dry_run": false
+},
+"n14": {
+"candidate_id": "790",
+"dry_run": false
+},
+"n15": {
+"candidate_id": "791",
+"dry_run": false
+},
+"n16": {
+"candidate_id": "792",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01225",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01226",
+"dry_run": false
+},
+"l3": {
+"ref_id": "REF-01227",
+"dry_run": false
+},
+"l4": {
+"ref_id": "REF-01228",
+"dry_run": false
+},
+"mBb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mBf": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"mVb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mVf": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0072",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0073",
+"dry_run": false
+},
+"cf2": {
+"updated": "CONF-0002"
+},
+"g1": {
+"gap_id": "GAP-1018",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1019",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1020",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-1021",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-1022",
+"dry_run": false
+},
+"g6": {
+"gap_id": "GAP-1023",
+"dry_run": false
+},
+"tek": {
+"exec_id": 597,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"tekc": {
+"candidate_id": "793",
+"dry_run": false
+}
+}

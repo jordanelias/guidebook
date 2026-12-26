@@ -1,0 +1,605 @@
+@dogw 21 Mobility aids
+Q A person with a guide|for easy passage.
+S P9 qualitative § requires more width than a wheelchair user
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C doors and other places to pass; the handbook names no study and gives no width here
+L BLIND b210 A-NOSIGHT § n § person with a guide dog
+
+@cane 21 Mobility aids
+Q This technique only locates|missed by the cane.
+S P78 numerical § 300 § mm § approx
+R finding § untraced § - § - § stated_unmeasured § cane
+C height above the ground up to which a long cane swept from side to side finds an object; what hangs above it is missed
+L BLIND b210 A-NOSIGHT § c § white cane § The cane is the aid of people with poor sight, of whom the passage speaks
+H the_reach_of_the_cane_for_objects_that_hang_above_it § above approximately 300mm will be missed by the cane
+
+@over 21 Mobility aids
+Q If collisions and possible|eliminated altogether.
+S T246 qualitative § must be indicated or protected at ground level or, better still, eliminated altogether
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C hanging or projecting hazards on ways inside and outside buildings, which cane and guide dog do not find
+L BLIND b210 A-NOSIGHT § c § People with sight loss may have a guide dog § Hanging objects are missed by cane and guide dog, the aids of people with sight loss
+
+@layout 23 Design checklist: Layout
+Q Forming a clear mental|and rational.
+S T232 qualitative § simple, logical layout
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C layout of a building and its surroundings as a whole
+L BLIND b210 A-NOSIGHT § c § helpful to people with sight loss § A layout that can be held in the mind serves people who cannot see it at a glance
+
+@cols 23 Design checklist: Visibility
+Q For example, columns in|merge in with it.
+S T466 qualitative § coloured to stand out from the background
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C columns in circulation areas of a building
+L BLIND b210 A-NOSIGHT § c § helpful to people with sight loss § A column seen by its contrast is not walked into
+
+@surf 27 Access routes
+Q The surfacing on pedestrian|when wet.
+S T194 qualitative § firm, even, and level
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C pedestrian routes approaching or surrounding a building
+L MOB d450 A-STABLE § c § must not become slippery when wet § A firm, even way concerns people who walk with difficulty or with an aid
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The handbook asks for it so that people who do not see a flaw in the ground do not trip
+
+@slip 27 Access routes
+Q The surfacing on pedestrian|when wet.
+S T263 qualitative § must not become slippery when wet
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C pedestrian routes approaching or surrounding a building; no measure of grip is given
+L MOB d450 A-STABLE § c § must not become slippery when wet § A slippery way concerns people who walk with difficulty or with an aid
+
+@xfall 27 Access routes
+Q The crossfall should not|the correct route.
+S P34 numerical § 1:50 § rise:run ratio § <=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C pedestrian routes approaching or surrounding a building
+L BLIND b210 A-NOSIGHT § n § blind person
+
+@xfall2 27 Access routes
+Q an excessive crossfall or|the correct route.
+S P34 qualitative § may cause a blind person to deviate from the correct route
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C pedestrian routes approaching or surrounding a building; excessive is more than 1:50 in the sentence before it
+L BLIND b210 A-NOSIGHT § n § blind person
+H excessive_crossfall_or_camber § an excessive crossfall or camber may cause a blind person to deviate from the correct route
+
+@slab 27 Access routes
+Q Where a route is|exceeding 10mm.
+S P112 numerical § 10 § mm § <=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C difference in height between neighbouring paving slabs on a pedestrian route; to be kept to a minimum, and never more
+L MOB d450 A-STABLE § c § firm, even, and level § A raised slab edge is a trip for people who walk with difficulty or with an aid
+L BLIND b210 A-NOSIGHT § c § people with sight loss § A raised slab edge is not seen and catches a cane or a foot
+
+@edge 27 Access routes
+Q The edge of a|grass or gravel.
+S T217 qualitative § clearly defined, either by a kerb or by a distinct change of texture
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C edge of a pedestrian route outdoors; gravel is named for the edge, not for the way itself
+L BLIND b210 A-NOSIGHT § c § people with sight loss § An edge that foot or cane can feel is what a blind person follows
+
+@gravel 27 Access routes
+Q gravel paths are not|mobility impairments.
+S T194 qualitative § virtually unusable by wheelchair users or those with mobility impairments
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C gravel paths on the way to a building
+L MOB d465 A-REACH § n § wheelchair users
+H gravel_paths § they are virtually unusable by wheelchair users or those with mobility impairments
+
+@upst 27 Access routes
+Q An upstand should have|150 mm.
+S P49 numerical § 150 § mm § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C upstand (kerb) that marks the edge of a pedestrian route
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The upstand marks the edge of the way for foot and cane
+
+@rail 28 Access routes: handrails
+Q These should be colour|sharp edges or corners.
+S T134 qualitative § smooth and comfortable to the touch, with no sharp edges or corners
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C handrails outdoors on the way to a building
+L BLIND b210 A-NOSIGHT § c § additional guidance to people with sight loss § The handrail is a guide for people with sight loss
+
+@railc 28 Access routes: handrails
+Q These should be colour|with the background.
+S T466 qualitative § with the background
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C handrails outdoors on the way to a building; contrasted in colour
+L BLIND b210 A-NOSIGHT § c § additional guidance to people with sight loss § A handrail that stands out is found by sight
+
+@railx 28 Access routes: handrails
+Q Handrails should be fitted|floor or wall.
+S P50 numerical § 300 § mm § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C beyond the start and finish of a ramp or the last nosing of a stair, at both top and bottom
+L BLIND b210 A-NOSIGHT § c § additional guidance to people with sight loss § The part that runs on tells the hand that the stair or ramp begins or ends
+L MOB d450 A-STABLE § c § support to others § People who walk with difficulty hold on before the first and after the last step
+
+@railb 28 Access routes: handrails
+Q Handrails should be fitted|floor or wall.
+S T134 qualitative § fitted to both sides, continuous
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C ramps and stairs outdoors; the ends to be shaped so that clothes are not caught, preferably returned to floor or wall
+L BLIND b210 A-NOSIGHT § c § additional guidance to people with sight loss § An unbroken rail is a guide for people with sight loss
+L MOB d450 A-STABLE § c § support to others § A rail on both sides serves people who can hold on with one hand only
+
+@rest50 28 Access routes: resting places
+Q Research has indicated that|mobility impairments.
+S P119 numerical § 50 § m § <=
+R finding § untraced § - § research, not named § stated_unmeasured § not_device_scoped
+C longest distance comfortably covered at a stretch by many people, on paths with a significant gradient
+L MOB d450 A-EFFORT § n § mobility impairments
+
+@rest30 28 Access routes: resting places
+Q Resting places on a|say 30m.
+S P119 numerical § 30 § m § <=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C resting places with a level surface on a sloped footpath; a suggestion ("might")
+L MOB d450 A-EFFORT § c § older or with mobility impairments § The interval is set by how far people with mobility impairments go in comfort
+
+@grid 28 Access routes: drainage grilles
+Q The gap between grille|a long cane.
+S P39 numerical § 13 § mm § <=
+R claim § committee_assertion § self § - § stated_unmeasured § cane
+C drainage grilles, to be set off the pedestrian route and flush with the surface; bars at right angles to the direction of travel
+L BLIND b210 A-NOSIGHT § n § tip of a long cane
+
+@blis450 29 Street-level aids: blister paving
+Q On a 450mm square|in a row.
+S P18 numerical § 64 § mm § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C blister paving on a slab 450 mm square, seven in a row; for the edge of the footway at a dropped kerb or raised road
+L BLIND b210 A-NOSIGHT § c § for the surface to be useful to people with vision loss § The studs are there to be felt by people who do not see the kerb end
+
+@blis400 29 Street-level aids: blister paving
+Q A standard design 400mm|in a row.
+S P18 numerical § 66.8 § mm § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C blister paving on a slab 400 mm square, six in a row; for the edge of the footway at a dropped kerb or raised road
+L BLIND b210 A-NOSIGHT § c § for the surface to be useful to people with vision loss § The studs are there to be felt by people who do not see the kerb end
+
+@blis 29 Street-level aids: blister paving
+Q The blister paving enables|surrounding footway surface.
+S T010 qualitative § should contrast with the surrounding footway surface
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C blister paving at a crossing with a dropped kerb or raised road
+L BLIND b210 A-NOSIGHT § n § pedestrians with sight loss
+
+@same 29 Street-level aids
+Q It is essential that|with vision loss.
+S T010 qualitative § used consistently throughout the nation
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C each kind of tactile surface used in streets
+L BLIND b210 A-NOSIGHT § n § people with vision loss
+
+@bar5 30 Street-level aids: directional guidance paving
+Q With 5mm being the|as shown below:
+S P19 numerical § 5 § mm § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C bars of directional guidance paving through a large open space; recommended, with a tolerance of 0.5 mm
+L BLIND b210 A-NOSIGHT § c § guide pedestrians with sight loss § The bars are there to be felt by people with sight loss
+
+@guide 30 Street-level aids: directional guidance paving
+Q Round ended bars which|change of direction.
+S T010 qualitative § laid in the direction of travel and turned at corners
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C directional guidance paving through a large open space such as a pedestrian precinct or town square
+L BLIND b210 A-NOSIGHT § n § pedestrians with sight loss
+
+@sound 32 Street-level aids: road crossing
+Q In addition to a|when to cross.
+S T336 qualitative § audible as well as visual
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C controlled road crossings; beside sound and light a cone that turns under the control button, to be felt
+L BLIND b210 A-NOSIGHT § c § disabled people to know when to cross § Sound and a cone to be felt serve people who do not see the light
+
+@raise 33 Traffic-calming features
+Q If that is removed|confusing and dangerous.
+S T532 qualitative § confusing and dangerous
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C road surface raised to the level of the footway, with the kerb gone; the handbook asks for tactile paving there and another colour and texture
+L BLIND b210 A-NOSIGHT § c § pedestrians with sight loss § The kerb is what tells a person with sight loss that the footway ends
+H road_raised_to_the_footway_without_a_kerb § the effect can be confusing and dangerous
+
+@boll 33 Traffic-calming features: bollards
+Q Bollards should be a|paving or concrete.
+S P123 numerical § 1 § m § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C height of bollards in the street
+L BLIND b210 A-NOSIGHT § c § further aid to visibility § A tall, contrasting post is seen or met by the cane before the body meets it
+
+@bollk 33 Traffic-calming features: bollards
+Q A knee|an unsuspecting pedestrian.
+S P123 qualitative § can cause severe injury to an unsuspecting pedestrian
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C knee-high bollards of natural coloured concrete in the street
+L BLIND b210 A-NOSIGHT § c § pedestrians with sight loss § A low, pale post is not seen by people with sight loss
+H knee-high_bollards_without_contrast § can cause severe injury to an unsuspecting pedestrian
+
+@bollc 33 Traffic-calming features: bollards
+Q There should also be|chain or rope.
+S T466 qualitative § a colour contrasted band around the neck of the bollard
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C bollards in the street; no part to stick out sideways and no chain or rope between them
+L BLIND b210 A-NOSIGHT § c § further aid to visibility § The band makes the post visible to people who see badly
+
+@furn 34 Street furniture
+Q They should be positioned|tonal contrast.
+S T237 qualitative § out of the line of pedestrian travel, off (but adjacent to) the footway
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C street furniture such as lighting columns, signposts, litter bins and seats
+L BLIND b210 A-NOSIGHT § c § potential obstructions and hazards § What stands in the way is met unseen by people with sight loss
+
+@band 34 Street furniture
+Q a signpost painted black|above ground level.
+S T466 qualitative § 150mm deep with its bottom edge at between 1.4 and 1.6m above ground level
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C white or light band at eye level round a dark post in the street; the two measures have no parameter
+L BLIND b210 A-NOSIGHT § c § potential obstructions and hazards § The band makes the post visible to people who see badly
+
+@lowr 34 Street furniture: low-level signs on two posts
+Q It is important that|walking between the posts.
+S P78 numerical § 250 § mm § <=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C rail between the two posts of a low-level sign or notice board outdoors, to be colour contrasted as well
+L BLIND b210 A-NOSIGHT § n § guide dog
+
+@signp 34 Street furniture: low-level signs on two posts
+Q the extension of the|walking into it.
+S P77 numerical § 150 § mm § <=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C how far a low-level sign outdoors runs on beyond its post on either side
+L BLIND b210 A-NOSIGHT § c § potential obstructions and hazards § The end of a board beyond its post is not found by the cane
+
+@seatc 34 Street furniture: benches and seats
+Q Benches and seats should|against their background.
+S T466 qualitative § colour contrasted so that they are clearly visible against their background
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C benches and seats outdoors, set off the pedestrian route
+L BLIND b210 A-NOSIGHT § c § potential obstructions and hazards § A seat that stands out is found, and not walked into, by people who see badly
+
+@bin 34 Street furniture: litter bins
+Q Litter bins, if they|ground level.
+S T246 qualitative § continuous to ground level
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C free-standing litter bins outdoors
+L BLIND b210 A-NOSIGHT § c § white cane user § A bin that reaches the ground is met by the cane
+
+@binh 34 Street furniture: litter bins
+Q A pedestal mounted basket|waist level.
+S T246 qualitative § could easily remain undetected by a white cane user and cause injury at hip or waist level
+R finding § untraced § - § - § stated_unmeasured § cane
+C litter basket on a pedestal which it overhangs, outdoors
+L BLIND b210 A-NOSIGHT § n § white cane user
+H litter_basket_that_overhangs_its_pedestal § could easily remain undetected by a white cane user and cause injury at hip or waist level
+
+@tree 35 Vegetation
+Q A branch overhanging a|serious injury.
+S T331 qualitative § can cause serious injury
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C trees and bushes beside footpaths
+L BLIND b210 A-NOSIGHT § c § orientation of people with sight loss § A branch at head height is missed by cane and guide dog
+H branch_overhanging_a_footpath § A branch overhanging a footpath can cause serious injury
+
+@treec 35 Vegetation
+Q There should be constant|the footway.
+S T331 qualitative § planting the vegetation well back from the edge of the footway
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C trees and bushes beside footways; this or constant maintenance
+L BLIND b210 A-NOSIGHT § c § orientation of people with sight loss § Branches over the way are missed by cane and guide dog
+
+@leaf 35 Vegetation
+Q Falling leaves, cones, nuts|to walk on.
+S T331 qualitative § the surface may become slippery, or uncomfortable to walk on
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C leaves, cones and nuts fallen on footpaths
+L MOB d450 A-STABLE § c § disabled people, and particularly those who are elderly § A slippery way concerns people who walk with difficulty
+H leaves_and_fruit_fallen_on_a_footpath § the surface may become slippery, or uncomfortable to walk on
+
+@open 35 Open spaces
+Q Unless there are sufficient|if not impossible.
+S T232 qualitative § following a particular route can be extremely difficult, if not impossible
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C large open spaces in shopping precincts or pedestrian areas without enough landmarks
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The section says that large open spaces are hard for people with sight loss
+H large_open_spaces_without_landmarks § following a particular route can be extremely difficult, if not impossible
+
+@appr 35 Approaches
+Q If the approach to|1 in 20.
+S P66 numerical § 1:20 § rise:run ratio § <= § 1 in 20
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C approach to a building that cannot be level; preferred ("preferably")
+L MOB d465 A-REACH § c § gentle gradient § A gentle slope lets people in wheelchairs reach the building
+
+@rampr 35 Approaches
+Q If ramps are used|or tapping rail.
+S T134 qualitative § a handrail on both sides
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C ramps on the approach to a building
+L MOB d450 A-STABLE § c § handrail on both sides § A rail on both sides serves people who can hold on with one hand only
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The handrail is a guide for people with sight loss
+
+@rampu 35 Approaches
+Q The upstand at the|more than 200mm.
+S P36 range § 100 to 200 § mm § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C upstand at the edge of a ramp on the approach to a building
+L BLIND b210 A-NOSIGHT § c § kerb or tapping rail § The upstand is met by the cane
+L MOB d465 A-REACH § c § upstand at the edge of a ramp § An edge keeps a wheel on the ramp
+
+@tapr 35 Approaches
+Q A tapping rail, or|above ground level.
+S P36 numerical § 200 § mm § <=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C top edge of a tapping or kicking rail at the side of a ramp, in place of an upstand
+L BLIND b210 A-NOSIGHT § c § tapping rail § The rail is there to be met by the cane
+
+@alt 36 Approaches
+Q Steps should be provided|a ramp.
+S T198 qualitative § Steps should be provided in addition to a ramp
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C approach to a building
+L MOB d450 A-STABLE § c § Steps should be provided in addition to a ramp § Some people who walk with difficulty manage steps better than a slope
+
+@nos 36 Approaches
+Q They should also be|every step.
+S T381 qualitative § a highlighted or colour contrasted nosing extending the full width of each and every step
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C steps on the approach to a building
+L BLIND b210 A-NOSIGHT § c § clearly visible in all lighting and weather conditions § The nosing shows the edge of the step to people who see badly
+
+@nost 36 Approaches
+Q Nosings should be between|tread and riser.
+S P52 range § 50 to 65 § mm § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C contrasting nosing on the tread of steps outdoors, flush with tread and riser
+L BLIND b210 A-NOSIGHT § c § clearly visible in all lighting and weather conditions § The nosing shows the edge of the step to people who see badly
+
+@nosr 36 Approaches
+Q Nosings should be between|tread and riser.
+S P52 range § 30 to 55 § mm § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C contrasting nosing on the riser of steps outdoors, flush with tread and riser
+L BLIND b210 A-NOSIGHT § c § clearly visible in all lighting and weather conditions § The nosing shows the edge of the step to people who see badly
+
+@noramp 36 Approaches
+Q Although there should be|bottom of ramps.
+S T010 qualitative § should not normally be used at the top and bottom of ramps
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C tactile warning on the approach to a building: at the top and bottom of stairs or steps, not of ramps
+L BLIND b210 A-NOSIGHT § c § tactile warning § The surface warns people who do not see the steps
+
+@shared 36 Seeing Streets Differently (2021)
+Q pedestrians and vehicles often|eye contact.
+S T332 qualitative § a significant barrier to independent mobility for people with sight loss
+R finding § untraced § - § RNIB, Seeing Streets Differently (2021) § stated_unmeasured § not_device_scoped
+C shared space streets without clearly marked pavements
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+H shared_space_streets § presents a significant barrier to independent mobility for people with sight loss
+
+@court 36 Seeing Streets Differently (2021)
+Q These types of crossings|cross safely.
+S T336 qualitative § People with sight loss need signal-controlled crossings
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C crossings over roads; zebra and courtesy crossings put in place of signals are called much less safe. Taken over from RNIB's report of 2021
+L BLIND b210 A-NOSIGHT § n § People with sight loss
+
+@courth 36 Seeing Streets Differently (2021)
+Q These types of crossings|much less safe.
+S T533 qualitative § much less safe
+R finding § untraced § - § RNIB, Seeing Streets Differently (2021) § stated_unmeasured § not_device_scoped
+C zebra and courtesy crossings, the courtesy crossing above all, put in place of crossings with signals
+L BLIND b210 A-NOSIGHT § c § People with sight loss need signal-controlled crossings § The sentence after it gives the reason: they cannot see whether traffic stops
+H zebra_and_courtesy_crossings_without_signals § particularly courtesy crossings, are much less safe
+
+@bus 37 Seeing Streets Differently (2021)
+Q The impact of this|be extremely intimidating.
+S T340 qualitative § can be extremely intimidating
+R finding § untraced § - § RNIB, Seeing Streets Differently (2021) § stated_unmeasured § not_device_scoped
+C cycle track led round the back of a bus stop, to be crossed on the way to and from the bus
+L BLIND b210 A-NOSIGHT § n § blind and partially sighted people
+H cycle_track_behind_a_bus_stop § which can be extremely intimidating
+
+@busc 37 Seeing Streets Differently (2021)
+Q Controlled crossings where cyclists|use buses.
+S T340 qualitative § Controlled crossings where cyclists are required to stop must be provided
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C cycle track led round the back of a bus stop
+L BLIND b210 A-NOSIGHT § c § blind and partially sighted people § The paragraph is on what the cycle track does to blind and partially sighted people
+
+@bike 37 Seeing Streets Differently (2021)
+Q dockless bikes do not|creating hazards.
+S T237 qualitative § often left as obstructions on pavements creating hazards
+R finding § untraced § - § RNIB, Seeing Streets Differently (2021) § stated_unmeasured § not_device_scoped
+C hire bicycles without a docking station, left on footways
+L BLIND b210 A-NOSIGHT § c § issues for streets and external environments § RNIB lists the bicycles among what stands in the way of people with sight loss
+H hire_bicycles_left_on_the_pavement § bikes are often left as obstructions on pavements creating hazards
+
+@door12 39 External doors
+Q External doors should be|is recommended.
+S P9 numerical § 1.2 § m § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C opening of an external door, for a person with sight loss with a guide dog or a helper; recommended minimum
+L BLIND b210 A-NOSIGHT § n § blind or partially sighted person
+L MOB d465 A-REACH § c § disabled people or older people with reduced mobility § typically concerns wheelchair users
+
+@door11 39 External doors
+Q An opening width of|is 1.1m).
+S P9 numerical § 1.1 § m § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C width that a blind person with a guide dog takes up at an external door, beside the 1.2 m asked for with a sighted guide
+L BLIND b210 A-NOSIGHT § n § blind person plus a guide dog
+
+@glassd 39 Entrances
+Q there are too many|in both directions.
+S T253 qualitative § indistinguishable from similar fixed panels
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C single glass doors between fixed glass panels at the entrance of a building
+L BLIND b210 A-NOSIGHT § c § people with sight loss § A glass door among glass panels cannot be told apart by sight
+H glass_doors_among_glass_panels § single glass panel doors which are indistinguishable from similar fixed panels
+
+@slide 39 External doors
+Q Automatic sliding doors are|with reduced mobility,
+S T130 qualitative § Automatic sliding doors are strongly recommended
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C external doors
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+L MOB d465 A-REACH § n § disabled people or older people with reduced mobility
+
+@hinge 40 External doors
+Q Automatic hinged doors are|walk into it.
+S T130 qualitative § potentially dangerous unless the leading edge is protected
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C automatic hinged external doors
+L BLIND b210 A-NOSIGHT § c § unsuspecting person cannot walk into it § The edge of a door that opens by itself is not seen by people with sight loss
+H automatic_hinged_doors_with_an_unprotected_edge § potentially dangerous unless the leading edge is protected
+
+@force30 40 External doors
+Q Door closure springs should|opening cycle.
+S P6 numerical § 30 § N § <=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C force to open a side-hung external door with a closing spring, measured at the leading edge, from closed to 30 degrees open
+L LMB d445 A-PRECISION § c § without making it difficult to open § A heavy door shuts out people with little strength in arm and hand
+L MOB d465 A-REACH § c § without making it difficult to open § A heavy door is hard to open from a wheelchair
+
+@force22 40 External doors
+Q Door closure springs should|opening cycle.
+S P6 numerical § 22.5 § N § <=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C force to open a side-hung external door with a closing spring, measured at the leading edge, from 30 to 60 degrees open
+L LMB d445 A-PRECISION § c § without making it difficult to open § A heavy door shuts out people with little strength in arm and hand
+L MOB d465 A-REACH § c § without making it difficult to open § A heavy door is hard to open from a wheelchair
+
+@passist 40 External doors
+Q Manually operated power|control pad.
+S T130 qualitative § not useful for people with sight loss
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C power-assisted external doors opened by a control pad that must first be found
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+H power-assisted_doors_worked_by_a_pad § not useful for people with sight loss due to the difficulty locating and using the control pad
+
+@revol 40 External doors
+Q The revolving door is|with sight loss.
+S T129 qualitative § a difficult door for all – particularly so for people with sight loss
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C revolving doors at the entrance of a building
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+H revolving_doors § a difficult door for all – particularly so for people with sight loss
+
+@lever 40 External doors
+Q Door furniture should be|with the door.
+S T004 qualitative § a handle of the lever type, visually contrasting with the door
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C external doors
+L BLIND b210 A-NOSIGHT § c § visually contrasting with the door § A handle that stands out is found by people who see badly
+L LMB d440 A-PRECISION § c § handle of the lever type § A lever is worked without a grip
+
+@thr15 40 External doors: threshold
+Q The threshold in doorways|risk of tripping.
+S P24 numerical § 15 § mm § <=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C upstand or weather bar in an external doorway where it cannot be avoided, with chamfered edges; the threshold should otherwise be flush
+L MOB d450 A-STABLE § c § risk of tripping § A raised threshold trips people who walk with difficulty and stops small wheels
+L BLIND b210 A-NOSIGHT § c § people with sight loss § A raised threshold is not seen
+
+@thr0 40 External doors: threshold
+Q The threshold in doorways|should be flush.
+S T022 qualitative § flush
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C external doorways; an upstand of at most 15 mm is allowed where it cannot be avoided
+L MOB d450 A-STABLE § c § risk of tripping § A raised threshold trips people who walk with difficulty and stops small wheels
+
+@equal 40 External doors
+Q It is most important|secondary entrance.
+S T462 qualitative § should not be directed to a secondary entrance
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C entrance with a ramp beside steps
+L MOB d465 A-REACH § n § people who have no option but to use the ramp
+
+@doorc 40 Distinguishing the door position
+Q The door should be|in floor finishes.
+S T465 qualitative § distinguishable from adjacent walls or panels
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C entrance door, by contrast of colour, by light and by a change of colour and texture in the floor
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The door is to be found by those who see badly
+
+@glsq 40 Distinguishing the door position
+Q Anything smaller than a|of the glass.
+S P37 numerical § 150 § mm § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C side of a square mark on a standard glass panel of a door or side panel; anything smaller is unlikely to show the glass
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The mark shows the glass to people who see badly
+
+@glhi 41 Distinguishing the door position
+Q The material or pattern|above ground level.
+S P38 range § 1.4 to 1.6 § m § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C mark on a glass door or side panel at the entrance, upper of two
+L BLIND b210 A-NOSIGHT § c § highlight the presence of glass § The mark shows the glass to people who see badly
+
+@gllo 41 Distinguishing the door position
+Q It is helpful to|the glass panel.
+S P38 qualitative § approximately 850mm to 1m above ground level
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C mark on a glass door or side panel at the entrance, lower of two, "helpful"; approximate; a skirting of 150 mm across the bottom of the panel goes with it
+L BLIND b210 A-NOSIGHT § c § highlight the presence of glass § The mark shows the glass to people who see badly
+
+@hand 41 Door furniture
+Q Door handles on external|given building.
+S P25 range § 850 to 1050 § mm § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C handles of external doors, at the same height throughout a building; approximate
+L MOB d445 A-REACH § c § Door handles § typically concerns wheelchair users
+L BLIND b210 A-NOSIGHT § c § consistent height throughout any given building § A handle that is always at the same height is found without looking
+
+@tread 42 External staircases
+Q Steps should be uniform|150mm and 180mm.
+S P70 range § 300 to 450 § mm § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C steps of an external staircase, all alike
+L MOB d450 A-STABLE § c § Steps should be uniform § The size of steps concerns people who walk with difficulty
+L BLIND b210 A-NOSIGHT § c § Steps should be uniform § Steps all alike can be climbed without seeing each one
+
+@riser 42 External staircases
+Q Steps should be uniform|150mm and 180mm.
+S P71 range § 150 to 180 § mm § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C steps of an external staircase, all alike
+L MOB d450 A-STABLE § c § Steps should be uniform § The size of steps concerns people who walk with difficulty
+L BLIND b210 A-NOSIGHT § c § Steps should be uniform § Steps all alike can be climbed without seeing each one
+
+@lrvst 42 External staircases
+Q There should also be|of 60 points.
+S P8 numerical § 60 § points § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C contrast nosing at the edge of each step of an external staircase
+L BLIND b210 A-NOSIGHT § c § highlighted with a contrast nosing § The contrast shows the edge of the step to people who see badly
+
+@tac400 42 External staircases
+Q The tactile surface extends|first step.
+S P53 numerical § 400 § mm § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C tactile warning at the top and bottom of an external staircase; the sentence does not say whether 400 mm is the depth of the field or the space left before the step
+L BLIND b210 A-NOSIGHT § c § tactile warning § The surface warns people who do not see the steps
+
+@lrvtac 42 External staircases
+Q The tactile surface contrasts|of 50 points.
+S P8 numerical § 50 § points § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C tactile warning surface at an external staircase to the floor or ground beside it
+L BLIND b210 A-NOSIGHT § c § contrasts visually § The contrast shows the warning to people who see badly
+
+@under 42 External staircases
+Q The underside of stairs|sloping underside of the structure.
+S V:under qualitative § enclosed or protected
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C external staircases under which a person could walk; the caption of p. 43 names planting at the base as another way
+L BLIND b210 A-NOSIGHT § c § receiving a head injury § The sloping underside is not found by the cane before the head meets it
+
+@openr 42 External staircases
+Q Open riser stairs should|be used.
+S T135 qualitative § Open riser stairs should not be used
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C external staircases
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Open risers do not show where one step ends and the next begins

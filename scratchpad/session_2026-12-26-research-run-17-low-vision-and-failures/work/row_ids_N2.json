@@ -1,0 +1,86 @@
+{
+"level2": {
+"extraction_id": 5652,
+"ref_id": "REF-01083",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 19540,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19541,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19542,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "tydelig merket og ha nødvendig belysning",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"level2.en": {
+"translation_id": 3637,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"open2": {
+"extraction_id": 5653,
+"ref_id": "REF-01083",
+"parameter_id": null,
+"provision_term_id": "TERM-548",
+"lens": [
+{
+"link_id": 19543,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19544,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19545,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "sikres slik at personer og husdyr ikke utsettes for fare",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"open2.en": {
+"translation_id": 3638,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

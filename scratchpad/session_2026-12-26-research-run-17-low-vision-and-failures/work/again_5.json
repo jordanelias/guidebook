@@ -1,0 +1,797 @@
+{
+"rows": [
+{
+"id": 5374,
+"ref": "REF-01223",
+"subject": "Dome Spacing",
+"definition": "Centre-to-centre distance between adjacent truncated domes of a detectable warning surface.",
+"claimed_value": "64",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "blister paving on a slab 450 mm square, seven in a row; for the edge of the footway at a dropped kerb or raised road",
+"quote": "On a 450mm square blister paving the distance between each blister centre would be 64mm and there would be 7 blisters in a row.",
+"where": "Street-level aids: blister paving, PDF p. 29",
+"english": null,
+"groups": [
+"BLIND (context): 'for the surface to be useful to people with vision loss' -- The studs are there to be felt by people who do not see the kerb end",
+"b210 (context): 'for the surface to be useful to people with vision loss' -- The studs are there to be felt by people who do not see the kerb end",
+"A-NOSIGHT (context): 'for the surface to be useful to people with vision loss' -- The studs are there to be felt by people who do not see the kerb end"
+],
+"relations": [],
+"echo_of": "Guidance on the Use of Tactile Paving Surfaces (REF-01070)",
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01070",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 5375,
+"ref": "REF-01223",
+"subject": "Dome Spacing",
+"definition": "Centre-to-centre distance between adjacent truncated domes of a detectable warning surface.",
+"claimed_value": "66.8",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "blister paving on a slab 400 mm square, six in a row; for the edge of the footway at a dropped kerb or raised road",
+"quote": "A standard design 400mm square blister paving the distance between each blister centre would be 66.8mm. On this slab there will be 6 blisters in a row.",
+"where": "Street-level aids: blister paving, PDF p. 29",
+"english": null,
+"groups": [
+"BLIND (context): 'for the surface to be useful to people with vision loss' -- The studs are there to be felt by people who do not see the kerb end",
+"b210 (context): 'for the surface to be useful to people with vision loss' -- The studs are there to be felt by people who do not see the kerb end",
+"A-NOSIGHT (context): 'for the surface to be useful to people with vision loss' -- The studs are there to be felt by people who do not see the kerb end"
+],
+"relations": [],
+"echo_of": "Guidance on the Use of Tactile Paving Surfaces (REF-01070)",
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01070",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 5378,
+"ref": "REF-01223",
+"subject": "tactile rib height",
+"definition": "Height of the raised ribs or bars of a directional tactile surface indicator above its base surface.",
+"claimed_value": "5",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "bars of directional guidance paving through a large open space; recommended, with a tolerance of 0.5 mm",
+"quote": "With 5mm being the recommended height of the bars with a 0.5mm tolerance in measurement as shown below:",
+"where": "Street-level aids: directional guidance paving, PDF p. 30",
+"english": null,
+"groups": [
+"BLIND (context): 'guide pedestrians with sight loss' -- The bars are there to be felt by people with sight loss",
+"b210 (context): 'guide pedestrians with sight loss' -- The bars are there to be felt by people with sight loss",
+"A-NOSIGHT (context): 'guide pedestrians with sight loss' -- The bars are there to be felt by people with sight loss"
+],
+"relations": [],
+"echo_of": "Guidance on the Use of Tactile Paving Surfaces (REF-01070)",
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01070",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 5440,
+"ref": "REF-01223",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"claimed_value": "even the basic CIBSE recommendations are seldom implemented",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "light levels that RNIB measured in various buildings; neither buildings nor readings are given",
+"quote": "From our experience of measuring light levels in various buildings, it is apparent that even the basic CIBSE recommendations are seldom implemented, let alone any additional lighting to meet the needs of people with sight loss.",
+"where": "The key issues, PDF p. 48",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'people with sight loss'",
+"b210 (named_in_text): 'people with sight loss'",
+"A-NOSIGHT (named_in_text): 'people with sight loss'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "light levels in various buildings",
+"stated": "named",
+"quote": "From our experience of measuring light levels in various buildings, it is apparent that even the basic CIBSE recommendations are seldom implemented"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 5518,
+"ref": "REF-01223",
+"subject": "dimensions of the lift cars",
+"definition": "Clear width or depth of a lift car.",
+"claimed_value": "insufficient space for wheelchair users to turn conveniently so a larger lift size is better",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "lift car of 1.4 by 1.1 m",
+"quote": "This size does not allow for larger wheelchairs and there is insufficient space for wheelchair users to turn conveniently so a larger lift size is better.",
+"where": "Lifts, PDF p. 82",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'wheelchair users'",
+"d465 (named_in_text): 'wheelchair users'",
+"A-REACH (named_in_text): 'wheelchair users'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": 5516,
+"to_label": null,
+"stated": "named",
+"quote": "insufficient space for wheelchair users to turn conveniently"
+},
+{
+"relation": "insufficient",
+"to_extraction_id": 5517,
+"to_label": null,
+"stated": "named",
+"quote": "insufficient space for wheelchair users to turn conveniently"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 5553,
+"ref": "REF-01224",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"claimed_value": "without them, such areas will be more hazardous for people who are blind or have low vision",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "platforms and raised seating of assembly buildings (Class 9b) without wheelchair seating, which the Australian draft of 2009 exempts from access",
+"quote": "There is no reason why TGSIs should not be provided in such situations—in fact, without them, such areas will be more hazardous for people who are blind or have low vision.",
+"where": "2.3 Access should be Provided to the Maximum Extent Possible, PDF p. 5",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'people who are blind or have low vision'",
+"b210 (named_in_text): 'people who are blind or have low vision'",
+"A-NOSIGHT (named_in_text): 'people who are blind or have low vision'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009), Table D3.1: no access asked for to platforms and raised seating without wheelchair seating",
+"stated": "inferred",
+"quote": "without them, such areas will be more hazardous for people who are blind or have low vision"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 5554,
+"ref": "REF-01224",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"claimed_value": "compromises the safety of people who are blind or have low vision",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "stairs, ramps and other dangers in buildings; said of the many exemptions of the Australian draft of 2009",
+"quote": "failure to provide TGSIs and sufficient luminance contrast (including contrast strips on stair nosings) compromises the safety of people who are blind or have low vision.",
+"where": "3.1 Provision of Tactile Ground Surface Indicators, and Luminance Contrast features, PDF p. 6",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'people who are blind or have low vision'",
+"b210 (named_in_text): 'people who are blind or have low vision'",
+"A-NOSIGHT (named_in_text): 'people who are blind or have low vision'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009): exemptions from tactile indicators and luminance contrast",
+"stated": "inferred",
+"quote": "compromises the safety of people who are blind or have low vision"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 5558,
+"ref": "REF-01224",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"claimed_value": "often difficult to tell when the ramp is about to reach the water",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "ramps into swimming pools, exempt from tactile indicators in the Australian draft of 2009",
+"quote": "in such situations it is often difficult to tell when the ramp is about to reach the water if TGSIs are not provided;",
+"where": "3.1 Provision of Tactile Ground Surface Indicators, and Luminance Contrast features, PDF p. 7",
+"english": null,
+"groups": [
+"BLIND (context): 'people who are blind or have low vision' -- The section is on what warns people who are blind or have low vision",
+"b210 (context): 'people who are blind or have low vision' -- The section is on what warns people who are blind or have low vision",
+"A-NOSIGHT (context): 'people who are blind or have low vision' -- The section is on what warns people who are blind or have low vision"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009): no tactile indicators asked for at swimming pool ramps",
+"stated": "inferred",
+"quote": "it is often difficult to tell when the ramp is about to reach the water if TGSIs are not provided"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 5568,
+"ref": "REF-01224",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"claimed_value": "likely to be impossible for a person who is blind or has low vision to find",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "buildings entered from a car park, as shopping centres often are; the Australian draft of 2009 asks for an accessible way from an accessible parking bay only",
+"quote": "there is currently no requirement in the Draft Premises Standards for there to be an accessible path of pedestrian travel through the carpark, only from an accessible carspace, which is likely to be impossible for a person who is blind or has low vision to find.",
+"where": "3.5 Carparks, PDF p. 10",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'person who is blind or has low vision'",
+"b210 (named_in_text): 'person who is blind or has low vision'",
+"A-NOSIGHT (named_in_text): 'person who is blind or has low vision'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Draft Premises Standards",
+"stated": "named",
+"quote": "there is currently no requirement in the Draft Premises Standards for there to be an accessible path of pedestrian travel through the carpark, only from an accessible carspace, which is likely to be impossible for a person who is blind or has low vision to find"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 5575,
+"ref": "REF-01224",
+"subject": "tactile sign",
+"definition": "A sign to be read by touch, in raised pictograms, raised letters or braille.",
+"claimed_value": "more difficult to interpret by touch",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "solid arrows on signs to be read by touch, as the Australian draft of 2009 has them",
+"quote": "We do not believe that it is appropriate to use \"solid arrows\" since they are more difficult to interpret by touch;",
+"where": "4 Comments on Specific Provisions, D4.6, PDF p. 13",
+"english": null,
+"groups": [
+"BLIND (context): 'interpret by touch' -- The arrow is read by touch",
+"b210 (context): 'interpret by touch' -- The arrow is read by touch",
+"A-NOSIGHT (context): 'interpret by touch' -- The arrow is read by touch"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009), D4.6 (h): solid arrows",
+"stated": "inferred",
+"quote": "they are more difficult to interpret by touch"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 5576,
+"ref": "REF-01224",
+"subject": "braille on signs and controls",
+"definition": "Braille beside or under the printed characters of a sign or button.",
+"claimed_value": "the braille would be too close to the tactile text above it if that text contained several descenders",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "place of braille under raised letters, when their descenders are not counted, as the Australian draft of 2009 has it",
+"quote": "means that the braille would be too close to the tactile text above it if that text contained several descenders. This would make it more difficult to read the braille.",
+"where": "4 Comments on Specific Provisions, D4.6, PDF p. 13",
+"english": null,
+"groups": [
+"BLIND (context): 'make it more difficult to read the braille' -- Braille is read by touch",
+"b210 (context): 'make it more difficult to read the braille' -- Braille is read by touch",
+"A-NOSIGHT (context): 'make it more difficult to read the braille' -- Braille is read by touch"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009), D4.6 (c): distance of braille from raised letters, not including descenders",
+"stated": "inferred",
+"quote": "This would make it more difficult to read the braille"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 5577,
+"ref": "REF-01224",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"claimed_value": "do not provide equal, independent and dignified access to premises for people who are blind or have low vision",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "the Australian draft of 2009, which asks for no help in finding one's way beyond braille and raised signs",
+"quote": "the current Draft Standards do not provide equal, independent and dignified access to premises for people who are blind or have low vision.",
+"where": "5.1 Wayfinding, PDF p. 14",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'people who are blind or have low vision'",
+"b210 (named_in_text): 'people who are blind or have low vision'",
+"A-NOSIGHT (named_in_text): 'people who are blind or have low vision'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Draft Standards",
+"stated": "named",
+"quote": "the current Draft Standards do not provide equal, independent and dignified access to premises for people who are blind or have low vision"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 5581,
+"ref": "REF-01083",
+"subject": "circulation route",
+"definition": "Continuous route through a building used for horizontal movement between spaces",
+"claimed_value": "sikre og brukbare for den ferdsel og transport som forventes",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2)",
+"quote": "Kommunikasjonsveier skal være sikre og brukbare for den ferdsel og transport som forventes.",
+"where": "§ 12-6 (1)",
+"english": "Communication routes shall be safe and usable for the traffic and transport that is expected.",
+"groups": [],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01083",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 5582,
+"ref": "REF-01083",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"claimed_value": "lette å finne og orientere seg i",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2)",
+"quote": "Kommunikasjonsveier skal være lette å finne og orientere seg i.",
+"where": "§ 12-6 (2)",
+"english": "Communication routes shall be easy to find and to find one's bearings in.",
+"groups": [
+"BLIND (context): 'lette å finne og orientere seg i' -- To find a way and know where one is concerns people who are blind or see badly",
+"b210 (context): 'lette å finne og orientere seg i' -- To find a way and know where one is concerns people who are blind or see badly",
+"A-NOSIGHT (context): 'lette å finne og orientere seg i' -- To find a way and know where one is concerns people who are blind or see badly",
+"ID (context): 'lette å finne og orientere seg i' -- To find a way and know where one is concerns people who understand a building with difficulty",
+"b164 (context): 'lette å finne og orientere seg i' -- To find a way and know where one is concerns people who understand a building with difficulty",
+"A-PLAIN (context): 'lette å finne og orientere seg i' -- To find a way and know where one is concerns people who understand a building with difficulty"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01083",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 5602,
+"ref": "REF-01223",
+"subject": "setback of a tactile field from the step edge",
+"definition": "Distance between the edge of the first step down and the near edge of the field that warns of it.",
+"claimed_value": "400",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "tactile warning at the top and bottom of an external staircase; the drawing on the page shows 400 mm of plain floor between the edge of the step and the tactile surface, which is itself 800 mm deep",
+"quote": "The tactile surface extends 400 mm before the front edge of the first step.",
+"where": "External staircases, PDF p. 42",
+"english": null,
+"groups": [
+"BLIND (context): 'tactile warning' -- The surface warns people who do not see the steps, in time to stop",
+"b210 (context): 'tactile warning' -- The surface warns people who do not see the steps, in time to stop",
+"A-NOSIGHT (context): 'tactile warning' -- The surface warns people who do not see the steps, in time to stop"
+],
+"relations": [],
+"echo_of": "Guidance on the Use of Tactile Paving Surfaces (REF-01070)",
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01070",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 5603,
+"ref": "REF-01223",
+"subject": "depth of the tactile field at a stair",
+"definition": "Depth, in the direction of travel, of the field that can be felt underfoot or by cane before the first and after the last step.",
+"claimed_value": "800",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "depth of the tactile warning at the top and bottom of an external staircase, by the drawing (\"All dimensions in mm\"); it is to run at least 400 mm beyond the width of the steps",
+"quote": "800 All dimensions in mm",
+"where": "External staircases, drawing, PDF p. 42",
+"english": null,
+"groups": [
+"BLIND (context): 'tactile warning' -- The surface warns people who do not see the steps",
+"b210 (context): 'tactile warning' -- The surface warns people who do not see the steps",
+"A-NOSIGHT (context): 'tactile warning' -- The surface warns people who do not see the steps"
+],
+"relations": [],
+"echo_of": "Guidance on the Use of Tactile Paving Surfaces (REF-01070)",
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01070",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 5607,
+"ref": "REF-01223",
+"subject": "change between lighting conditions",
+"definition": "Difference in brightness or kind of light met in passing from one place or moment to another.",
+"claimed_value": "can cause travellers with sight loss to ‘see’ an illusory gap between platform and train",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "platform lights with a sharp cut-off",
+"quote": "Railway platform lighting with a sharp cut-off can cause travellers with sight loss to ‘see’ an illusory gap between platform and train. Shadows that make spaces seem longer than they are can cause blind and partially sighted people to walk into walls.",
+"where": "General lighting, PDF p. 47",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'travellers with sight loss'",
+"b210 (named_in_text): 'travellers with sight loss'",
+"A-NOSIGHT (named_in_text): 'travellers with sight loss'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "platform lights with a sharp cut-off",
+"stated": "unnamed",
+"quote": "can cause travellers with sight loss to ‘see’ an illusory gap between platform and train"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 5642,
+"ref": "REF-01224",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"claimed_value": "This will result in inconsistency and uncertainty",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "hotels and like buildings (Class 3), where the Australian draft of 2009 asks for tactile indicators and contrast in some parts only or not at all",
+"quote": "There are limitations on the access required in Class 3 buildings such that the use of TGSIs and luminance contrast features (including contrast strips on stair nosings), is either not required at all, or else only required in certain areas of the building. This will result in inconsistency and uncertainty.",
+"where": "2.3 Access should be Provided to the Maximum Extent Possible, PDF p. 5",
+"english": null,
+"groups": [
+"BLIND (context): 'people who are blind or have low vision' -- They must be able to count on finding these warnings",
+"b210 (context): 'people who are blind or have low vision' -- They must be able to count on finding these warnings",
+"A-NOSIGHT (context): 'people who are blind or have low vision' -- They must be able to count on finding these warnings"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009): limits on tactile indicators and contrast in Class 3 buildings",
+"stated": "inferred",
+"quote": "This will result in inconsistency and uncertainty"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 5643,
+"ref": "REF-01224",
+"subject": "visual contrast on tread nosings",
+"definition": "The edge of each step stands out from the tread by its lightness or colour.",
+"claimed_value": "compromises the safety of people who are blind or have low vision",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "stairs whose nosings carry no contrast strip; said of the many exemptions of the Australian draft of 2009",
+"quote": "failure to provide TGSIs and sufficient luminance contrast (including contrast strips on stair nosings) compromises the safety of people who are blind or have low vision.",
+"where": "3.1 Provision of Tactile Ground Surface Indicators, and Luminance Contrast features, PDF p. 6",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'people who are blind or have low vision'",
+"b210 (named_in_text): 'people who are blind or have low vision'",
+"A-NOSIGHT (named_in_text): 'people who are blind or have low vision'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009): exemptions from contrast strips on stair nosings",
+"stated": "inferred",
+"quote": "compromises the safety of people who are blind or have low vision"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 5646,
+"ref": "REF-01224",
+"subject": "contrasting mark on glass",
+"definition": "A mark on a glass door or wall that stands out from what is around and behind it.",
+"claimed_value": "overlooks the reality that people with low vision will often encounter glazed surfaces that are not on accessways",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "the Australian draft of 2009, which asks for marks on glass on accessways only",
+"quote": "limiting the requirement to provide markings to glazed surfaces on accessways overlooks the reality that people with low vision will often encounter glazed surfaces that are not on accessways; their safety is just as important in these circumstances.",
+"where": "3.2 Glazing on Accessways, PDF p. 8",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'people with low vision'",
+"b210 (named_in_text): 'people with low vision'",
+"A-NOSIGHT (named_in_text): 'people with low vision'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009), D3.12: marks asked for on glass on accessways only",
+"stated": "inferred",
+"quote": "limiting the requirement to provide markings to glazed surfaces on accessways overlooks the reality"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 5652,
+"ref": "REF-01083",
+"subject": "lighting suited to what people need to see",
+"definition": "The light along a way is matched to what people must see there: steps, counters, machines and signs.",
+"claimed_value": "tydelig merket og ha nødvendig belysning",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "differences of level on communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2); they are to be marked as well as lit",
+"quote": "Nivåforskjeller skal være tydelig merket og ha nødvendig belysning.",
+"where": "§ 12-6 (3)",
+"english": "Differences of level shall be clearly marked and have the necessary lighting.",
+"groups": [
+"BLIND (context): 'tydelig merket' -- A marked and lit change of level is seen by people who see badly",
+"b210 (context): 'tydelig merket' -- A marked and lit change of level is seen by people who see badly",
+"A-NOSIGHT (context): 'tydelig merket' -- A marked and lit change of level is seen by people who see badly"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01083",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 5653,
+"ref": "REF-01083",
+"subject": "opening in a floor",
+"definition": "A hole, shaft or gap in the floor of a way or room, by whether people are kept from falling into it.",
+"claimed_value": "sikres slik at personer og husdyr ikke utsettes for fare",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "openings in floors on communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2); the clause does not say how they are secured",
+"quote": "Åpninger i gulv skal sikres slik at personer og husdyr ikke utsettes for fare.",
+"where": "§ 12-6 (4)",
+"english": "Openings in floors shall be secured so that persons and domestic animals are not exposed to danger.",
+"groups": [
+"BLIND (context): 'Åpninger i gulv' -- An open edge in the floor is not seen by people who are blind",
+"b210 (context): 'Åpninger i gulv' -- An open edge in the floor is not seen by people who are blind",
+"A-NOSIGHT (context): 'Åpninger i gulv' -- An open edge in the floor is not seen by people who are blind"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01083",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 5654,
+"ref": "REF-01223",
+"subject": "tactile dome height",
+"definition": "Height of the raised truncated domes, buttons or dots of a warning tactile surface indicator above its base surface.",
+"claimed_value": "5",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "height of the studs of blister paving at a crossing with a dropped kerb or raised road, by the drawing; studs 25 mm across on a slab of 400 or 450 mm",
+"quote": "400(450)mm; 66.8mm; 33mm; 5; 25dia; 50mm",
+"where": "Street-level aids: blister paving, drawing, PDF p. 29",
+"english": null,
+"groups": [
+"BLIND (context): 'for the surface to be useful to people with vision loss' -- The studs are there to be felt by people who do not see the kerb end",
+"b210 (context): 'for the surface to be useful to people with vision loss' -- The studs are there to be felt by people who do not see the kerb end",
+"A-NOSIGHT (context): 'for the surface to be useful to people with vision loss' -- The studs are there to be felt by people who do not see the kerb end"
+],
+"relations": [],
+"echo_of": "Guidance on the Use of Tactile Paving Surfaces (REF-01070)",
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01070",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 5656,
+"ref": "REF-01083",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"claimed_value": "tydelig merket",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "differences of level on communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2); how they are to be marked is not said",
+"quote": "Nivåforskjeller skal være tydelig merket og ha nødvendig belysning.",
+"where": "§ 12-6 (3)",
+"english": "Differences of level shall be clearly marked and have the necessary lighting.",
+"groups": [
+"BLIND (context): 'tydelig merket' -- A marked change of level is seen by people who see badly",
+"b210 (context): 'tydelig merket' -- A marked change of level is seen by people who see badly",
+"A-NOSIGHT (context): 'tydelig merket' -- A marked change of level is seen by people who see badly"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01083",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 5657,
+"ref": "REF-01223",
+"subject": "change between lighting conditions",
+"definition": "Difference in brightness or kind of light met in passing from one place or moment to another.",
+"claimed_value": "can cause blind and partially sighted people to walk into walls",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "shadows that make a space look longer than it is; the passage is on lighting in general",
+"quote": "Shadows that make spaces seem longer than they are can cause blind and partially sighted people to walk into walls.",
+"where": "General lighting, PDF p. 47",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'blind and partially sighted people'",
+"b210 (named_in_text): 'blind and partially sighted people'",
+"A-NOSIGHT (named_in_text): 'blind and partially sighted people'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "strong shadows",
+"stated": "unnamed",
+"quote": "can cause blind and partially sighted people to walk into walls"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+}
+]
+}

@@ -1,0 +1,475 @@
+{
+"under underside of stairs.obs": {
+"observation_id": 1331,
+"created": true,
+"verbatim": "scoped"
+},
+"under": {
+"term_id": "TERM-547",
+"canonical_en": "underside of stairs",
+"adjudication_id": 1351,
+"from_surface_form": "underside of stairs",
+"from_ref_id": "REF-01223",
+"form_id": 3479,
+"form": "underside of stairs",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"under.d": {
+"term_id": "TERM-547",
+"canonical_en": "underside of stairs",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-17-low-vision-and-failures",
+"dry_run": false
+},
+"xfall crossfall.obs": {
+"observation_id": 1332,
+"created": true,
+"verbatim": "scoped"
+},
+"xfall crossfall.adj": {
+"adjudication_id": 1352,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"xfall crossfall.al": {
+"term_id": "TERM-117",
+"alias": "crossfall",
+"language": "en",
+"route": "observation",
+"form_id": 3480,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"blis blister paving.obs": {
+"observation_id": 1333,
+"created": true,
+"verbatim": "scoped"
+},
+"blis blister paving.adj": {
+"adjudication_id": 1353,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"blis blister paving.al": {
+"term_id": "TERM-010",
+"alias": "blister paving",
+"language": "en",
+"route": "observation",
+"form_id": 3481,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"revol revolving door.obs": {
+"observation_id": 1334,
+"created": true,
+"verbatim": "scoped"
+},
+"revol revolving door.adj": {
+"adjudication_id": 1354,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"revol revolving door.al": {
+"term_id": "TERM-129",
+"alias": "revolving door",
+"language": "en",
+"route": "observation",
+"form_id": 3482,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"loop Induction loop systems.obs": {
+"observation_id": 1335,
+"created": true,
+"verbatim": "scoped"
+},
+"loop Induction loop systems.adj": {
+"adjudication_id": 1355,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"loop Induction loop systems.al": {
+"term_id": "TERM-006",
+"alias": "Induction loop systems",
+"language": "en",
+"route": "observation",
+"form_id": 3483,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sens Sensor lighting.obs": {
+"observation_id": 1336,
+"created": true,
+"verbatim": "scoped"
+},
+"sens Sensor lighting.adj": {
+"adjudication_id": 1356,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sens Sensor lighting.al": {
+"term_id": "TERM-269",
+"alias": "Sensor lighting",
+"language": "en",
+"route": "observation",
+"form_id": 3484,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"upl uplighter.obs": {
+"observation_id": 1337,
+"created": true,
+"verbatim": "scoped"
+},
+"upl uplighter.adj": {
+"adjudication_id": 1357,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"upl uplighter.al": {
+"term_id": "TERM-280",
+"alias": "uplighter",
+"language": "en",
+"route": "observation",
+"form_id": 3485,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"esc escalator.obs": {
+"observation_id": 1338,
+"created": true,
+"verbatim": "scoped"
+},
+"esc escalator.adj": {
+"adjudication_id": 1358,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"esc escalator.al": {
+"term_id": "TERM-418",
+"alias": "escalator",
+"language": "en",
+"route": "observation",
+"form_id": 3486,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"trav travelator.obs": {
+"observation_id": 1339,
+"created": true,
+"verbatim": "scoped"
+},
+"trav travelator.adj": {
+"adjudication_id": 1359,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"trav travelator.al": {
+"term_id": "TERM-418",
+"alias": "travelator",
+"language": "en",
+"route": "observation",
+"form_id": 3487,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"chime pull cord.obs": {
+"observation_id": 1340,
+"created": true,
+"verbatim": "scoped"
+},
+"chime pull cord.adj": {
+"adjudication_id": 1360,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"chime pull cord.al": {
+"term_id": "TERM-417",
+"alias": "pull cord",
+"language": "en",
+"route": "observation",
+"form_id": 3488,
+"alias_type": "BROADER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"pager vibrating pager.obs": {
+"observation_id": 1341,
+"created": true,
+"verbatim": "scoped"
+},
+"pager vibrating pager.adj": {
+"adjudication_id": 1361,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"pager vibrating pager.al": {
+"term_id": "TERM-026",
+"alias": "vibrating pager",
+"language": "en",
+"route": "observation",
+"form_id": 365,
+"promoted": true,
+"alias_type_kept": "NARROWER",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"exem TGSIs.obs": {
+"observation_id": 1342,
+"created": true,
+"verbatim": "scoped"
+},
+"exem TGSIs.adj": {
+"adjudication_id": 1362,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"exem TGSIs.al": {
+"term_id": "TERM-010",
+"alias": "TGSIs",
+"language": "en",
+"route": "observation",
+"form_id": 3489,
+"alias_type": "SYNONYM",
+"jurisdiction": "AUS",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"exem luminance contrast.obs": {
+"observation_id": 1343,
+"created": true,
+"verbatim": "scoped"
+},
+"exem luminance contrast.adj": {
+"adjudication_id": 1363,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"exem luminance contrast.al": {
+"term_id": "TERM-011",
+"alias": "luminance contrast",
+"language": "en",
+"route": "observation",
+"form_id": 158,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"exem contrast strips on stair nosings.obs": {
+"observation_id": 1344,
+"created": true,
+"verbatim": "scoped"
+},
+"exem contrast strips on stair nosings.adj": {
+"adjudication_id": 1364,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"exem contrast strips on stair nosings.al": {
+"term_id": "TERM-381",
+"alias": "contrast strips on stair nosings",
+"language": "en",
+"route": "observation",
+"form_id": 3490,
+"alias_type": "NARROWER",
+"jurisdiction": "AUS",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"toilh accessible sanitary facilities.obs": {
+"observation_id": 1345,
+"created": true,
+"verbatim": "scoped"
+},
+"toilh accessible sanitary facilities.adj": {
+"adjudication_id": 1365,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"toilh accessible sanitary facilities.al": {
+"term_id": "TERM-009",
+"alias": "accessible sanitary facilities",
+"language": "en",
+"route": "observation",
+"form_id": 3491,
+"alias_type": "SYNONYM",
+"jurisdiction": "AUS",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"glall glazed surfaces.obs": {
+"observation_id": 1346,
+"created": true,
+"verbatim": "scoped"
+},
+"glall glazed surfaces.adj": {
+"adjudication_id": 1366,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"glall glazed surfaces.al": {
+"term_id": "TERM-296",
+"alias": "glazed surfaces",
+"language": "en",
+"route": "observation",
+"form_id": 3492,
+"alias_type": "BROADER",
+"jurisdiction": "AUS",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"safe Kommunikasjonsveier.obs": {
+"observation_id": 1347,
+"created": true,
+"verbatim": "scoped"
+},
+"safe Kommunikasjonsveier.adj": {
+"adjudication_id": 1367,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"safe Kommunikasjonsveier.al": {
+"term_id": "TERM-048",
+"alias": "Kommunikasjonsveier",
+"language": "no",
+"route": "observation",
+"form_id": 3493,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"wd15 fri bredde.obs": {
+"observation_id": 1348,
+"created": true,
+"verbatim": "scoped"
+},
+"wd15 fri bredde.adj": {
+"adjudication_id": 1368,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"wd15 fri bredde.al": {
+"term_id": "TERM-002",
+"alias": "fri bredde",
+"language": "no",
+"route": "observation",
+"form_id": 3494,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"level Nivåforskjeller.obs": {
+"observation_id": 1349,
+"created": true,
+"verbatim": "scoped"
+},
+"level Nivåforskjeller.adj": {
+"adjudication_id": 1369,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"level Nivåforskjeller.al": {
+"term_id": "TERM-090",
+"alias": "Nivåforskjeller",
+"language": "no",
+"route": "observation",
+"form_id": 3495,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"zone ledelinje.obs": {
+"observation_id": 1350,
+"created": true,
+"verbatim": "scoped"
+},
+"zone ledelinje.adj": {
+"adjudication_id": 1370,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"zone ledelinje.al": {
+"term_id": "TERM-010",
+"alias": "ledelinje",
+"language": "no",
+"route": "observation",
+"form_id": 3496,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"glare Blendende motlys.obs": {
+"observation_id": 1351,
+"created": true,
+"verbatim": "scoped"
+},
+"glare Blendende motlys.adj": {
+"adjudication_id": 1371,
+"outcome": "NAMES-EXISTING",
+"contested": false
+}
+}

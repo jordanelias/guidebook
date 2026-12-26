@@ -1,0 +1,1548 @@
+{
+"grid2": {
+"extraction_id": 5601,
+"ref_id": "REF-01223",
+"parameter_id": 39,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 19384,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19385,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19386,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "13",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"tac400b": {
+"extraction_id": 5602,
+"ref_id": "REF-01223",
+"parameter_id": 73,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 19387,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19388,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19389,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "400",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"tac800": {
+"extraction_id": 5603,
+"ref_id": "REF-01223",
+"parameter_id": 53,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 19390,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19391,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19392,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "800",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"tacuse": {
+"extraction_id": 5604,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19393,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19394,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19395,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "at the top and bottom of the stairs",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"exhr": {
+"extraction_id": 5605,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 19396,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 19397,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 19398,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a handrail on each side",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"exhr.BLIND": {
+"link_id": 19399,
+"extraction_id": 5605,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"exhr.b210": {
+"link_id": 19400,
+"extraction_id": 5605,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"exhr.A-NOSIGHT": {
+"link_id": 19401,
+"extraction_id": 5605,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"exli": {
+"extraction_id": 5606,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 19402,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19403,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19404,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "adequately and uniformly illuminated during the day and similarly lit at night if it is likely to be used then",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"shad2": {
+"extraction_id": 5607,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-170",
+"lens": [
+{
+"link_id": 19405,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19406,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19407,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "can cause travellers with sight loss to ‘see’ an illusory gap between platform and train",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+729
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"extr": {
+"extraction_id": 5608,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-170",
+"lens": [
+{
+"link_id": 19408,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19409,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19410,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "extreme brightness differences must be avoided",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"even": {
+"extraction_id": 5609,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-170",
+"lens": [
+{
+"link_id": 19411,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19412,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19413,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "evenly distributed with no dramatic changes when moving from one area to another",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"taskm": {
+"extraction_id": 5610,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-160",
+"lens": [
+{
+"link_id": 19414,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19415,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19416,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "an essential part of the lighting system for people with sight loss",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"glup": {
+"extraction_id": 5611,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 19417,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19418,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19419,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "up to double the quantity of light needed by sighted people",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"lamp50": {
+"extraction_id": 5612,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-170",
+"lens": [
+{
+"link_id": 19420,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19421,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19422,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "will probably cause problems",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+730
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"badst": {
+"extraction_id": 5613,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 19423,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19424,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19425,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "can lead to a trip or fall",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+731
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"carpc": {
+"extraction_id": 5614,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 19426,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19427,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19428,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "could result in people with poor sight colliding with chairs and settees",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+732
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"wallp": {
+"extraction_id": 5615,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 19429,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19430,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19431,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "cause general visual confusion",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+733
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"dedge": {
+"extraction_id": 5616,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-465",
+"lens": [
+{
+"link_id": 19432,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19433,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19434,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "useful to highlight the edges of doors, windows and so on",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"dhand": {
+"extraction_id": 5617,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-465",
+"lens": [
+{
+"link_id": 19435,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19436,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19437,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "highly frustrating to someone with poor sight to have to search for a door handle",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+734
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"dsign": {
+"extraction_id": 5618,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-378",
+"lens": [
+{
+"link_id": 19438,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19439,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19440,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "pale lower-case letters on a matt dark coloured background",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"sgsun": {
+"extraction_id": 5619,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 19441,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19442,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19443,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "difficult to identify and read",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+735
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"sgpav": {
+"extraction_id": 5620,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 19444,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19445,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19446,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "dangerous obstructions",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+736
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"brg2": {
+"extraction_id": 5621,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-221",
+"lens": [
+{
+"link_id": 19447,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19448,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19449,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "For multi-word signs, contracted braille (Grade 2) must be used",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"pathw": {
+"extraction_id": 5622,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 19450,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19451,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19452,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "must be differentiated from adjacent walls",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"restd": {
+"extraction_id": 5623,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-052",
+"lens": [
+{
+"link_id": 19453,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 19454,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 19455,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "horizontal resting places with a level surface should be provided at frequent intervals",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"redp": {
+"extraction_id": 5624,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19456,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19457,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19458,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "A red paving surface should be used at controlled crossings",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"cordu": {
+"extraction_id": 5625,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19459,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19460,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19461,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "to give warning of a hazard which requires caution",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"raisec": {
+"extraction_id": 5626,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19462,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19463,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19464,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "must be indicated by appropriate tactile paving",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"orient": {
+"extraction_id": 5627,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 19465,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19466,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19467,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "can aid orientation",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"sigs": {
+"extraction_id": 5628,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 19468,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19469,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19470,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "a sufficient number of accessible signal-controlled pedestrian crossings over roads and cycleways in the right places",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"cable": {
+"extraction_id": 5629,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 19471,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19472,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19473,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "ensure that cables do not obstruct pedestrian paths",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"canop": {
+"extraction_id": 5630,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-259",
+"lens": [
+{
+"link_id": 19474,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19475,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19476,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "any supporting columns must not present an obstruction on the entrance approach",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"panlc": {
+"extraction_id": 5631,
+"ref_id": "REF-01223",
+"parameter_id": 89,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 19477,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 19478,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 19479,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "can be inaccessible",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+737
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"callb": {
+"extraction_id": 5632,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-466",
+"lens": [
+{
+"link_id": 19480,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19481,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19482,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "should be highlighted by the use of colour / tonal contrasting",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"backl": {
+"extraction_id": 5633,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-418",
+"lens": [
+{
+"link_id": 19483,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19484,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19485,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "very disorientating",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+738
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"escdir": {
+"extraction_id": 5634,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-418",
+"lens": [
+{
+"link_id": 19486,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19487,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19488,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "a high visibility and tactile sign whether the escalator is moving up or down",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"esclr": {
+"extraction_id": 5635,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-418",
+"lens": [
+{
+"link_id": 19489,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19490,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19491,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "unrestricted and free from unnecessary obstructions",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"scale": {
+"extraction_id": 5636,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-471",
+"lens": [
+{
+"link_id": 19492,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19493,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19494,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "reading the instructions or scales on switches and control knobs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+739
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"pushb": {
+"extraction_id": 5637,
+"ref_id": "REF-01223",
+"parameter_id": 74,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 19495,
+"lens": "identity_code",
+"code": "LMB"
+},
+{
+"link_id": 19496,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 19497,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"LMB"
+],
+"claim_type": "qualitative",
+"claimed_value": "should not be so small that they are difficult to operate by people with limited manual dexterity",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"ctrlp": {
+"extraction_id": 5638,
+"ref_id": "REF-01223",
+"parameter_id": 77,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 19498,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19499,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19500,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "an unsuspecting person walking close to the wall will not bump into it",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"boxes": {
+"extraction_id": 5639,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 19501,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19502,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19503,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "boxes should not be left in entrances and corridors",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"notice": {
+"extraction_id": 5640,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 19504,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19505,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19506,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "of no use to a person with sight loss",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+740
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+}
+}
