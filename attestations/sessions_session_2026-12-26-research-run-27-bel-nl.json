@@ -2,7 +2,7 @@
  "schema_version": "1.0",
  "session": "session_2026-12-26-research-run-27-bel-nl",
  "artifact": "sessions/session_2026-12-26-research-run-27-bel-nl.md",
- "doctrine_sha": "b2cdb4e8",
+ "doctrine_sha": "b2cdb4e",
  "rules_in_scope": [
   "adherence-logging-and-attestation"
  ],
