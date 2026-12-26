@@ -1,0 +1,98 @@
+{
+"gTBLIND": {
+"match_id": "session_2026-12-26-resea-REF-01266-BLIND",
+"dry_run": false
+},
+"gTDEAFBLIND": {
+"match_id": "session_2026-12-26-resea-REF-01266-DEAFBLIND",
+"dry_run": false
+},
+"gTMOB": {
+"match_id": "session_2026-12-26-resea-REF-01266-MOB",
+"dry_run": false
+},
+"gL": {
+"match_id": "session_2026-12-26-resea-REF-01267-MOB",
+"dry_run": false
+},
+"mb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"lb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"lf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"cPladskrav 2012": {
+"candidate_id": "973",
+"dry_run": false
+},
+"c392009665/BUILD_Rapport_2020_24": {
+"candidate_id": "974",
+"dry_run": false
+},
+"cDH_Publikation_Brug_af_Universel_Design": {
+"candidate_id": "975",
+"dry_run": false
+},
+"cdet-gode-badev": {
+"candidate_id": "976",
+"dry_run": false
+},
+"cwc-rum-i-eksisterende-bygninger": {
+"candidate_id": "977",
+"dry_run": false
+},
+"cSammenlignende_unders": {
+"candidate_id": "978",
+"dry_run": false
+},
+"cSBi_2018_02": {
+"candidate_id": "979",
+"dry_run": false
+},
+"csbi-2013-17": {
+"candidate_id": "980",
+"dry_run": false
+},
+"cLedelinjer_i_UDperspektiv": {
+"candidate_id": "981",
+"dry_run": false
+},
+"cbaggrundsnotat_tilgaengelighed": {
+"candidate_id": "982",
+"dry_run": false
+},
+"cugenarp1/generel_vejledning": {
+"candidate_id": "983",
+"dry_run": false
+},
+"ckoergodtudstkrav": {
+"candidate_id": "984",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1329",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1330",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1331",
+"dry_run": false
+}
+}

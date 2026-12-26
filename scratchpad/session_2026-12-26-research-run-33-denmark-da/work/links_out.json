@@ -1,0 +1,70 @@
+{
+ "2600": {
+  "code": "d450",
+  "holds": false,
+  "basis": null,
+  "basis_text": null,
+  "reason": "The sheet gives this distance so that a person can reach the handle from a wheelchair, and neither its words nor its drawings speak of people who walk with difficulty or with a frame; the Norwegian test ties room beside a door to people with a rollator, but only for distances up to 50 cm, and shows no gain for them near 70 cm or 1 metre.",
+  "connection_ref": null,
+  "evidence": [
+   {
+    "file": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb-full-text.txt",
+    "page": "p. 3 (PDF page 3; image p0002)",
+    "quote": "Dörrens handtag ska kunna nås",
+    "note": "The bullet goes on 'från en rullstol'. Drawing 4, beside which the figure stands, shows a person seated in a four-wheeled chair, side on to the wall, reaching the handle; drawing 5 is a wheelchair too."
+   },
+   {
+    "file": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb-full-text.txt",
+    "page": "p. 3",
+    "quote": "räckvidd ska kunna nå dörrhandtaget",
+    "note": "The only group named with the figure is people with reduced reach. No rollator, stick or walking person occurs anywhere in the six pages."
+   },
+   {
+    "file": "retrieval-log/session_2026-12-24-research-run-7-topics-no/a3da4a3d308e380c-full-text.txt",
+    "page": "printed p. 39 (PDF page 40)",
+    "quote": "Forsering av døren når det blir trangt er i hovedsak en utfordring for \nrullestolbrukerne. Rullatorbrukerne hadde små problemer sammenliknet \nmed rullestolbrukerne."
+   },
+   {
+    "file": "retrieval-log/session_2026-12-24-research-run-7-topics-no/a3da4a3d308e380c-full-text.txt",
+    "page": "printed p. 89 (PDF page 90), table C-4, rows J",
+    "quote": null,
+    "note": "Door opening towards the person: all seven people with a rollator report no trouble (score 1) with 50 cm beside the door. At 25 cm one reports 'difficult but possible' and two 'some trouble'; at 5 cm two could not do it. Table C-10, door opening away: score 1 for all seven at every distance."
+   },
+   {
+    "file": "retrieval-log/session_2026-12-24-research-run-7-topics-no/a3da4a3d308e380c-full-text.txt",
+    "page": "printed p. 48 and 70 (PDF pages 49 and 71)",
+    "quote": "Våre forsøk viser at 30 \ncm avstand mellom dørblad og vegg dekker behovet.",
+    "note": "Nothing above 50 cm was tried."
+   }
+  ],
+  "against": "What speaks most for the link: REF-01161, printed p. 67 (PDF page 68), says of people with a rollator and people in wheelchairs alike that even at 50 cm both must back away to open the door towards them, and 'Dess bedre \nplass man har, jo mindre distanse må rygges'; on printed p. 41 (PDF page 42) two people with a rollator had trouble because of 'den korte avstanden mellom dørbladet og veggen'. So the test does connect these people to the measure, and the project's rule lets a context link rest on such a source. It is not enough here: the trouble was one of holding the frame and the door while it opens or closes, not of reaching the handle, which is the Swedish sheet's stated purpose, and the test does not support 1 metre for them."
+ },
+ "8814": {
+  "code": "d445",
+  "holds": true,
+  "basis": "named_in_text",
+  "basis_text": "kunnen reiken ondanks de plaats die dit hulpmiddel inneemt",
+  "reason": "The clause itself gives reaching the door handle as the purpose of the 50 cm, and reaching is hand and arm use.",
+  "connection_ref": null,
+  "evidence": [
+   {
+    "file": "retrieval-log/session_2026-12-26-research-run-28-reading/4d6b11cb3f952fa1-full-text.txt",
+    "page": "p. 56 (PDF page 57)",
+    "quote": "deurklink worden voorzien, zodat personen die een technisch hulpmiddel gebruiken tot aan de deurklink \nkunnen reiken ondanks de plaats die dit hulpmiddel inneemt."
+   },
+   {
+    "file": "retrieval-log/session_2026-12-26-research-run-28-reading/4d6b11cb3f952fa1-full-text.txt",
+    "page": "p. 60 (PDF page 61)",
+    "quote": "voorzien, zodat rolstoelgebruikers de klink kunnen bereiken ondanks de plaats die hun technisch hulpmiddel inneemt.",
+    "note": "The same 50 cm at an inside door."
+   },
+   {
+    "file": "retrieval-log/session_2026-12-26-research-run-28-reading/4d6b11cb3f952fa1-full-text.txt",
+    "page": "p. 60 (PDF page 61)",
+    "quote": "kunnen zich immers niet recht voor de deurklink opstellen en vooroverbuigen om deze vast te grijpen",
+    "note": "The guide's own explanation: the person stands alongside to reach and grasp the handle."
+   }
+  ],
+  "against": "The clause names the act of reaching, not people with weak or stiff arms: what stands in the way is the room the device takes up (and, on p. 60, too little mobility or balance to lean forward). The link holds for the function the space serves, and must not be read as saying that the 50 cm was set for people with limited arm movement."
+ }
+}

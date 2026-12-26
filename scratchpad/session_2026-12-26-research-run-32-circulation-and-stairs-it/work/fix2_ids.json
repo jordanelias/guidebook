@@ -1,0 +1,452 @@
+{
+"s10266": {
+"table": "source_value_extractions",
+"extraction_id": 10266,
+"was": {
+"setting": "streets and squares, Italy; outdoor seating of bars and restaurants beside a wall that is followed"
+},
+"now": {
+"setting": "streets and squares, Italy; outdoor seating of bars and restaurants beside a wall that is followed; where it is not possible, the tables must be protected at their start by an object the cane can find"
+},
+"dry_run": false
+},
+"r10274": {
+"extraction_id": 10274,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"k10292": {
+"extraction_id": 10292,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"s10293": {
+"table": "source_value_extractions",
+"extraction_id": 10293,
+"was": {
+"setting": "toilets for people with a movement disability, Italy; written by an association of people with a stoma; shower in premises open to the public, level with the floor around it; each side; which rule asks for it is not clear"
+},
+"now": {
+"setting": "toilets for people with a movement disability, Italy; written by an association of people with a stoma; shower in premises open to the public; slip-resistant floor, level with the floor around it; which rule asks for it is not clear"
+},
+"dry_run": false
+},
+"s10294": {
+"table": "source_value_extractions",
+"extraction_id": 10294,
+"was": {
+"setting": "toilets for people with a movement disability, Italy; written by an association of people with a stoma; shower in premises open to the public, level with the floor around it; each side; which rule asks for it is not clear"
+},
+"now": {
+"setting": "toilets for people with a movement disability, Italy; written by an association of people with a stoma; shower in premises open to the public; level with the floor around it; which rule asks for it is not clear"
+},
+"dry_run": false
+},
+"r10205": {
+"extraction_id": 10205,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"r10231": {
+"extraction_id": 10231,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s10237": {
+"table": "source_value_extractions",
+"extraction_id": 10237,
+"was": {
+"setting": "stairs in streets, ways and squares, Switzerland, by the standard on pedestrian space without obstacles; a summary, for whose scope the standard itself is to be read; ways round a stair"
+},
+"now": {
+"setting": "stairs in streets, ways and squares, Switzerland, by the standard on pedestrian space without obstacles; a summary, for whose scope the standard itself is to be read; ways round a stair that cannot be seen from the stair"
+},
+"dry_run": false
+},
+"s10243": {
+"table": "source_value_extractions",
+"extraction_id": 10243,
+"was": {
+"setting": "stairs with closed risers, Switzerland"
+},
+"now": {
+"setting": "stairs with upright closed risers, without a projection, Switzerland"
+},
+"dry_run": false
+},
+"s10255": {
+"table": "source_value_extractions",
+"extraction_id": 10255,
+"was": {
+"setting": "homes and the private outdoor area of homes, Switzerland; also public buildings where no standard says anything; rail in the middle of a stair at least 5 m wide"
+},
+"now": {
+"setting": "homes and the private outdoor area of homes, Switzerland; also public buildings where no standard says anything; intermediate handrail, on a stair at least 5 m wide"
+},
+"dry_run": false
+},
+"d10099MOB": {
+"link_id": 34594,
+"extraction_id": 10099,
+"retired": true,
+"dry_run": false
+},
+"a10099MOB": {
+"link_id": 35247,
+"extraction_id": 10099,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d10099d465": {
+"link_id": 34595,
+"extraction_id": 10099,
+"retired": true,
+"dry_run": false
+},
+"a10099d465": {
+"link_id": 35248,
+"extraction_id": 10099,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d10123MOB": {
+"link_id": 34665,
+"extraction_id": 10123,
+"retired": true,
+"dry_run": false
+},
+"a10123MOB": {
+"link_id": 35249,
+"extraction_id": 10123,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d10123A-REACH": {
+"link_id": 34667,
+"extraction_id": 10123,
+"retired": true,
+"dry_run": false
+},
+"a10123A-REACH": {
+"link_id": 35250,
+"extraction_id": 10123,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a10274A-STABLE": {
+"link_id": 35251,
+"extraction_id": 10274,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d10274A-EFFORT": {
+"link_id": 35122,
+"extraction_id": 10274,
+"retired": true,
+"dry_run": false
+},
+"a10287A-REACH": {
+"link_id": 35252,
+"extraction_id": 10287,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d10287A-EFFORT": {
+"link_id": 35161,
+"extraction_id": 10287,
+"retired": true,
+"dry_run": false
+},
+"a10287d450": {
+"link_id": 35253,
+"extraction_id": 10287,
+"lens": "icf_code",
+"code": "d450",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a10287A-STABLE": {
+"link_id": 35254,
+"extraction_id": 10287,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d10293MOB": {
+"link_id": 35176,
+"extraction_id": 10293,
+"retired": true,
+"dry_run": false
+},
+"a10293MOB": {
+"link_id": 35255,
+"extraction_id": 10293,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a10293d465": {
+"link_id": 35256,
+"extraction_id": 10293,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d10293d420": {
+"link_id": 35177,
+"extraction_id": 10293,
+"retired": true,
+"dry_run": false
+},
+"d10293A-REACH": {
+"link_id": 35178,
+"extraction_id": 10293,
+"retired": true,
+"dry_run": false
+},
+"a10293A-REACH": {
+"link_id": 35257,
+"extraction_id": 10293,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d10294MOB": {
+"link_id": 35179,
+"extraction_id": 10294,
+"retired": true,
+"dry_run": false
+},
+"a10294MOB": {
+"link_id": 35258,
+"extraction_id": 10294,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d10294d420": {
+"link_id": 35180,
+"extraction_id": 10294,
+"retired": true,
+"dry_run": false
+},
+"a10294d420": {
+"link_id": 35259,
+"extraction_id": 10294,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a10294A-STABLE": {
+"link_id": 35260,
+"extraction_id": 10294,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d10294A-REACH": {
+"link_id": 35181,
+"extraction_id": 10294,
+"retired": true,
+"dry_run": false
+}
+}

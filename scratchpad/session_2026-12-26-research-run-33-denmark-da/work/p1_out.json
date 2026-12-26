@@ -1,0 +1,352 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-33-denmark-da/work/p1.json",
+ "rows": [
+  {
+   "id": 10318,
+   "ok": true
+  },
+  {
+   "id": 10319,
+   "ok": true
+  },
+  {
+   "id": 10320,
+   "ok": true
+  },
+  {
+   "id": 10321,
+   "ok": true
+  },
+  {
+   "id": 10322,
+   "ok": true
+  },
+  {
+   "id": 10323,
+   "ok": true
+  },
+  {
+   "id": 10324,
+   "ok": true
+  },
+  {
+   "id": 10325,
+   "ok": true
+  },
+  {
+   "id": 10326,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "role is claim (the guide advises yellow), but the words kept in the value are the reported experience (can be seen through snow), not the advice",
+     "correct": "Gul farve med høj luminans er et godt valg til markering af trin på udendørs trapper"
+    }
+   ]
+  },
+  {
+   "id": 10327,
+   "ok": true
+  },
+  {
+   "id": 10328,
+   "ok": true
+  },
+  {
+   "id": 10329,
+   "ok": true
+  },
+  {
+   "id": 10330,
+   "ok": true
+  },
+  {
+   "id": 10331,
+   "ok": true
+  },
+  {
+   "id": 10332,
+   "ok": true
+  },
+  {
+   "id": 10333,
+   "ok": true
+  },
+  {
+   "id": 10334,
+   "ok": true
+  },
+  {
+   "id": 10335,
+   "ok": true
+  },
+  {
+   "id": 10336,
+   "ok": true
+  },
+  {
+   "id": 10337,
+   "ok": true
+  },
+  {
+   "id": 10338,
+   "ok": true
+  },
+  {
+   "id": 10339,
+   "ok": true
+  },
+  {
+   "id": 10340,
+   "ok": true
+  },
+  {
+   "id": 10341,
+   "ok": true
+  },
+  {
+   "id": 10342,
+   "ok": true
+  },
+  {
+   "id": 10343,
+   "ok": true
+  },
+  {
+   "id": 10344,
+   "ok": true
+  },
+  {
+   "id": 10345,
+   "ok": true
+  },
+  {
+   "id": 10346,
+   "ok": true
+  },
+  {
+   "id": 10347,
+   "ok": true
+  },
+  {
+   "id": 10348,
+   "ok": true
+  },
+  {
+   "id": 10349,
+   "ok": true
+  },
+  {
+   "id": 10350,
+   "ok": true
+  },
+  {
+   "id": 10351,
+   "ok": true
+  },
+  {
+   "id": 10352,
+   "ok": true
+  },
+  {
+   "id": 10353,
+   "ok": true
+  },
+  {
+   "id": 10354,
+   "ok": true
+  },
+  {
+   "id": 10355,
+   "ok": true
+  },
+  {
+   "id": 10356,
+   "ok": true
+  },
+  {
+   "id": 10357,
+   "ok": true
+  },
+  {
+   "id": 10358,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "the provision is about keeping the arrangement, furniture and appearance of a room the same over time; the sentence is about buses without a fixed stop at a terminal, so that the right bus cannot be found",
+     "correct": "wayfinding"
+    }
+   ]
+  },
+  {
+   "id": 10359,
+   "ok": true
+  },
+  {
+   "id": 10360,
+   "ok": true
+  },
+  {
+   "id": 10361,
+   "ok": true
+  },
+  {
+   "id": 10362,
+   "ok": true
+  },
+  {
+   "id": 10363,
+   "ok": true
+  },
+  {
+   "id": 10364,
+   "ok": true
+  },
+  {
+   "id": 10365,
+   "ok": true
+  },
+  {
+   "id": 10366,
+   "ok": true
+  },
+  {
+   "id": 10367,
+   "ok": true
+  },
+  {
+   "id": 10368,
+   "ok": true
+  },
+  {
+   "id": 10369,
+   "ok": true
+  },
+  {
+   "id": 10370,
+   "ok": true
+  },
+  {
+   "id": 10371,
+   "ok": true
+  },
+  {
+   "id": 10372,
+   "ok": true
+  },
+  {
+   "id": 10373,
+   "ok": true
+  },
+  {
+   "id": 10374,
+   "ok": true
+  },
+  {
+   "id": 10375,
+   "ok": true
+  },
+  {
+   "id": 10376,
+   "ok": true
+  },
+  {
+   "id": 10377,
+   "ok": true
+  },
+  {
+   "id": 10378,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "the source says 'mindst 5-8 cm' (at least); 'between' alone reads 8 cm as a ceiling, and the setting does not say that the range is a minimum",
+     "correct": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; raised edge of a path in a park or in nature, followed with cane or guide dog; the guide says 'at least 5-8 cm', so the range is a minimum"
+    }
+   ]
+  },
+  {
+   "id": 10379,
+   "ok": true
+  },
+  {
+   "id": 10380,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Visibility and lighting; page afmaerkning-af-udendoers-trapper",
+   "page": null,
+   "quote": "Trappeskakter ved gangbaner bør helt undgås. De er til stor fare for blinde og svagsynede.",
+   "what": "harm finding beside 10327/10328: stairwells beside footpaths are a great danger; it stands only inside their quotes"
+  },
+  {
+   "clause": "Separation of traffic, access and parking areas; page adskillelse-af-trafikformer-adgangs-og-parkeringsarealer",
+   "page": null,
+   "quote": "Det kan være til stor fare for blinde og svagsynede at bevæge sig uforvarende ind imellem parkerede og kørende biler.",
+   "what": "harm finding beside 10322"
+  },
+  {
+   "clause": "Marking of outdoor stairs; page afmaerkning-af-udendoers-trapper",
+   "page": null,
+   "quote": "Trapper udgør altid en potentiel fare for blinde og svagsynede, og der sker ofte faldulykker ved trapper.",
+   "what": "harm finding: stairs are always a potential danger, falls are frequent (said again indoors and at stations)"
+  },
+  {
+   "clause": "Lighting on the way to a building; page belysning-paa-adgangsvejen",
+   "page": null,
+   "quote": "Der skal endvidere være ca. 5-25 gange så meget belysning i forhold til baggrunden af skilte og inventar samt trapper og forhindringer",
+   "what": "the upper end (25 times) for the lighting whose lower end is held in 10352"
+  },
+  {
+   "clause": "Lighting on the way to a building, recommendation; page belysning-paa-adgangsvejen",
+   "page": null,
+   "quote": "Lyskilden skal være afskærmet, så lyset ikke blænder.",
+   "what": "shielded, glare-free lamps on the way to a building"
+  },
+  {
+   "clause": "Bus stops, recommendation; page busstoppesteder",
+   "page": null,
+   "quote": "Der skal etableres naturlige eller anlagte ledelinjer frem til busstoppestedet, der tangerer retningsfelter og opmærksomhedsfelter.",
+   "what": "guide line to a bus stop"
+  },
+  {
+   "clause": "Bus stops, recommendation; page busstoppesteder",
+   "page": null,
+   "quote": "Der skal etableres fodgængerovergange med tilhørende vejskilt, på tværs af cykelstier mellem bushelle og fortov.",
+   "what": "signed pedestrian crossing across the cycle track to a bus island; cyclists should give way unconditionally before it"
+  },
+  {
+   "clause": "Bus terminals; page busterminaler",
+   "page": null,
+   "quote": "Blinde og svagsynede kan ikke læse og følge med på displays med tekster om skiftende bustider og ændringer af busholdepladser.",
+   "what": "finding that shuts out: text displays only"
+  },
+  {
+   "clause": "Bus terminals, recommendation; page busterminaler",
+   "page": null,
+   "quote": "Busser til de enkelte ruter bør så vidt muligt holde på den samme plads ved en busterminal",
+   "what": "favourable side of 10358: each route keeps the same place"
+  },
+  {
+   "clause": "Footpaths and pedestrian areas, recommendation; page gangbaner-og-fodgaengeromraader",
+   "page": null,
+   "quote": "Gangbaner etableres med jævne, plane og skridsikre belægninger.",
+   "what": "even, level, slip-resistant footpath paving; only the cobbles case is held"
+  },
+  {
+   "clause": "Shared cycle and foot paths; page kombinerede-cykel-og-gangstier",
+   "page": null,
+   "quote": "Kombinerede cykel- og gangstier skal derfor så vidt muligt undgås og kun anvendes, hvor cykel- og gangtrafikken er af begrænset omfang",
+   "what": "the duty to avoid shared paths; held only in the settings of 10373 and 10375"
+  },
+  {
+   "clause": "Planting; page natur-og-parkstier",
+   "page": null,
+   "quote": "Men beplantningen skal placeres og vedligeholdes, så grene ikke hænger ud over fortove eller gangstier, så den gående kan få grene i øjnene.",
+   "what": "harm beside 10380: branches in the eyes"
+  }
+ ]
+}

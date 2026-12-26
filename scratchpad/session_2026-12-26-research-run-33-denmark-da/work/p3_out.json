@@ -1,0 +1,347 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-33-denmark-da/work/p3.json",
+ "rows": [
+  {
+   "id": 10444,
+   "ok": true
+  },
+  {
+   "id": 10445,
+   "ok": true
+  },
+  {
+   "id": 10446,
+   "ok": true
+  },
+  {
+   "id": 10447,
+   "ok": true
+  },
+  {
+   "id": 10448,
+   "ok": true
+  },
+  {
+   "id": 10449,
+   "ok": true
+  },
+  {
+   "id": 10450,
+   "ok": true
+  },
+  {
+   "id": 10451,
+   "ok": true
+  },
+  {
+   "id": 10452,
+   "ok": true
+  },
+  {
+   "id": 10453,
+   "ok": true
+  },
+  {
+   "id": 10454,
+   "ok": true
+  },
+  {
+   "id": 10455,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The same list first asks for 'en naturlig eller anlagt ledelinje' from pavement to entrance; the setting drops that a natural line also serves.",
+     "correct": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; from the pavement to the entrance; the line may be natural or laid"
+    }
+   ]
+  },
+  {
+   "id": 10456,
+   "ok": true
+  },
+  {
+   "id": 10457,
+   "ok": true
+  },
+  {
+   "id": 10458,
+   "ok": true
+  },
+  {
+   "id": 10459,
+   "ok": true
+  },
+  {
+   "id": 10460,
+   "ok": true
+  },
+  {
+   "id": 10461,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The figure is the size of dots, logos or other graphics, not the width of a strip; the strip of the same size is another sentence (row 10502, page doere).",
+     "correct": "a parameter for the size of the single marks on glass (dots, logo, graphics), not 'glazing marking strip width'"
+    }
+   ]
+  },
+  {
+   "id": 10462,
+   "ok": true
+  },
+  {
+   "id": 10463,
+   "ok": true
+  },
+  {
+   "id": 10464,
+   "ok": true
+  },
+  {
+   "id": 10465,
+   "ok": true
+  },
+  {
+   "id": 10466,
+   "ok": true
+  },
+  {
+   "id": 10467,
+   "ok": true
+  },
+  {
+   "id": 10468,
+   "ok": true
+  },
+  {
+   "id": 10469,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "Filed under a clearance between a moving and a fixed part, kept for wheelchair users; the sentence is about being caught between the two moving doors of a narrow draught lobby, blind people named.",
+     "correct": "draught lobby between two doors"
+    }
+   ]
+  },
+  {
+   "id": 10470,
+   "ok": true
+  },
+  {
+   "id": 10471,
+   "ok": true
+  },
+  {
+   "id": 10472,
+   "ok": true
+  },
+  {
+   "id": 10473,
+   "ok": true
+  },
+  {
+   "id": 10474,
+   "ok": true
+  },
+  {
+   "id": 10475,
+   "ok": true
+  },
+  {
+   "id": 10476,
+   "ok": true
+  },
+  {
+   "id": 10477,
+   "ok": true
+  },
+  {
+   "id": 10478,
+   "ok": true
+  },
+  {
+   "id": 10479,
+   "ok": true
+  },
+  {
+   "id": 10480,
+   "ok": true
+  },
+  {
+   "id": 10481,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "1,500-3,000 lux for close work ('Men ved nærsynsopgaver') is the exception to the lower level for children; the setting parts it from them, so children seem to need less light in close work too.",
+     "correct": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; the work place itself and only there; for children with little sight or a small field the level can in most cases be lowered, but for close work it should be 1,500 to 3,000 lux"
+    }
+   ]
+  },
+  {
+   "id": 10482,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The stored words are the demand (a claim), while the row is a finding with harm; the harm stands in the next sentence of the quote.",
+     "correct": "Dette vil nemlig genere deres øjne og skabe ubehag"
+    }
+   ]
+  },
+  {
+   "id": 10483,
+   "ok": true
+  },
+  {
+   "id": 10484,
+   "ok": true
+  },
+  {
+   "id": 10485,
+   "ok": true
+  },
+  {
+   "id": 10486,
+   "ok": true
+  },
+  {
+   "id": 10487,
+   "ok": true
+  },
+  {
+   "id": 10488,
+   "ok": true
+  },
+  {
+   "id": 10489,
+   "ok": true
+  },
+  {
+   "id": 10490,
+   "ok": true
+  },
+  {
+   "id": 10491,
+   "ok": true
+  },
+  {
+   "id": 10492,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "Filed under a clearance between a moving and a fixed part, kept for wheelchair users; the sentence is about two outward-opening doors opposite each other, blind people named, and gives no clearance.",
+     "correct": "doors and gates"
+    },
+    {
+     "field": "harm",
+     "problem": "The label of the 'insufficient' relation carries the 'ikke' and so names the good arrangement as what falls short.",
+     "correct": "to sådanne døre … placeret lige over for hinanden"
+    }
+   ]
+  },
+  {
+   "id": 10493,
+   "ok": true
+  },
+  {
+   "id": 10494,
+   "ok": true
+  },
+  {
+   "id": 10495,
+   "ok": true
+  },
+  {
+   "id": 10496,
+   "ok": true
+  },
+  {
+   "id": 10497,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "'mindst 6-7 sekunder' is a least time; 'between' makes 7 s an upper end, and the setting does not say 'at least'.",
+     "correct": ">= (value 6, value_as_written 'mindst 6-7 sekunder')"
+    }
+   ]
+  },
+  {
+   "id": 10498,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "stoerre-bygninger/afmaerkning-af-indgangspartier",
+   "page": null,
+   "quote": "Bærende søjler må ikke udgøre en hindring for adgangen til bygningen. Søjlerne skal være tydeligt mærket eller være designet, så de i stedet hjælper med at identificere indgangen.",
+   "what": "columns at an entrance are no obstacle and are marked"
+  },
+  {
+   "clause": "stoerre-bygninger/afmaerkning-af-indgangspartier",
+   "page": null,
+   "quote": "Husnummer og navneskilt bør belyses med særskilt rettet lyskilde min. 5:1 i forhold til omgivelserne.",
+   "what": "house number and name sign lit by their own lamp"
+  },
+  {
+   "clause": "stoerre-bygninger/afmaerkning-af-indgangspartier",
+   "page": null,
+   "quote": "Trykknapperne må heller ikke være så følsomme, at man kan komme til at aktivere dem ved en fejltagelse.",
+   "what": "key pad buttons not so sensitive that they are pressed by mistake"
+  },
+  {
+   "clause": "stoerre-bygninger/bad-og-omklaedningsrum-i-andre-bygninger-end-beboelsesbygninger",
+   "page": null,
+   "quote": "En skydedør til brusekabine skal være i kontrastfarve til den omgivende væg.",
+   "what": "contrast of a shower's sliding door"
+  },
+  {
+   "clause": "stoerre-bygninger/bad-og-omklaedningsrum-i-andre-bygninger-end-beboelsesbygninger",
+   "page": null,
+   "quote": "Ellers er det væsentligste, at fliser, armatur og øvrigt udstyr ikke reflekterer lyset og blænder.",
+   "what": "shower tiles and fittings do not reflect light and dazzle; shower well lit"
+  },
+  {
+   "clause": "stoerre-bygninger/betjeningsknapper-elektriske-afbrydere-og-stikkontakter",
+   "page": null,
+   "quote": "Sikkerhedsafbrydere eller lignende, skal særligt markeres og logisk placeres.",
+   "what": "emergency switches specially marked and logically placed"
+  },
+  {
+   "clause": "stoerre-bygninger/doere",
+   "page": null,
+   "quote": "Personer med synshandicap benytter ofte dørtrinet som hjælp i orienteringen, ved hjælp af den hvide stok registreres det, hvornår en dør er passeret.",
+   "what": "the doorstep serves blind people as a cue felt with the cane"
+  },
+  {
+   "clause": "stoerre-bygninger/doere",
+   "page": null,
+   "quote": "Mærkningen af døren skal tydeligt kunne ses under alle lysforhold både inde fra bygningen og udefra.",
+   "what": "marks on glass doors seen in all light, from inside and outside"
+  },
+  {
+   "clause": "stoerre-bygninger/doere",
+   "page": null,
+   "quote": "Placering af retningsgivende felt ud for flugtvejsdøre, som kan identificeres ved hjælp af fødder og den hvide stok anbefales ligeledes.",
+   "what": "guiding field to be felt in front of escape doors"
+  },
+  {
+   "clause": "stoerre-bygninger/doere",
+   "page": null,
+   "quote": "Flugtvejs- og panikbelysning bør sikre, at et tilstrækkeligt lysniveau opretholdes for at lette identificering af flugtvejsruten.",
+   "what": "emergency lighting of the escape route"
+  },
+  {
+   "clause": "stoerre-bygninger/doere",
+   "page": null,
+   "quote": "Nødudgange bør være forsynet med panikbar, dvs. en åbningsmekanisme i hele dørens bredde.",
+   "what": "panic bar across the whole width of emergency exits"
+  }
+ ]
+}

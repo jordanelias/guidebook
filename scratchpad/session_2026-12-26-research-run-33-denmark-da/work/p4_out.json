@@ -1,0 +1,367 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-33-denmark-da/work/p4.json",
+ "rows": [
+  {
+   "id": 10499,
+   "ok": true
+  },
+  {
+   "id": 10500,
+   "ok": true
+  },
+  {
+   "id": 10501,
+   "ok": true
+  },
+  {
+   "id": 10502,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source offers the band as an option (\"kan evt.\") and the size as a preference (\"gerne\"); the setting does not say so, nor the reflectance tied to it.",
+     "correct": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; band round a glass door in a glazed wall, so that the door can be told from the wall; optional, the size preferred; with a light reflectance value of at least 30"
+    }
+   ]
+  },
+  {
+   "id": 10503,
+   "ok": true
+  },
+  {
+   "id": 10504,
+   "ok": true
+  },
+  {
+   "id": 10505,
+   "ok": true
+  },
+  {
+   "id": 10506,
+   "ok": true
+  },
+  {
+   "id": 10507,
+   "ok": true
+  },
+  {
+   "id": 10508,
+   "ok": true
+  },
+  {
+   "id": 10509,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is defined as a fire door inside a dwelling; the source speaks of fire doors in corridors of larger buildings, on which side they are hung.",
+     "correct": "a provision for fire doors in corridors of buildings other than homes (or widen the definition of \"internal fire doors\" beyond a dwelling)"
+    }
+   ]
+  },
+  {
+   "id": 10510,
+   "ok": true
+  },
+  {
+   "id": 10511,
+   "ok": true
+  },
+  {
+   "id": 10512,
+   "ok": true
+  },
+  {
+   "id": 10513,
+   "ok": true
+  },
+  {
+   "id": 10514,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is defined as a sound that tells that the lift doors are about to close; the words are about how long the doors stay open and a sensor that stops them closing on a person. No sound is spoken of.",
+     "correct": "automatic door opening time (or a provision for lift doors that stay open long enough and do not close on a person)"
+    }
+   ]
+  },
+  {
+   "id": 10515,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is defined as glass and mirrors through which a person sees people in other rooms or round a corner; the words are about mirror walls and very reflective walls of a lift car that confuse sight.",
+     "correct": "low-reflection surface"
+    }
+   ]
+  },
+  {
+   "id": 10516,
+   "ok": true
+  },
+  {
+   "id": 10517,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "30 mm is the ideal height (\"Den ideelle højde ... ca.\"), not a requirement; the setting does not say the level.",
+     "correct": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; raised letters, figures and symbols beside or on the buttons of a lift car; ideal height, about"
+    }
+   ]
+  },
+  {
+   "id": 10518,
+   "ok": true
+  },
+  {
+   "id": 10519,
+   "ok": true
+  },
+  {
+   "id": 10520,
+   "ok": true
+  },
+  {
+   "id": 10521,
+   "ok": true
+  },
+  {
+   "id": 10522,
+   "ok": true
+  },
+  {
+   "id": 10523,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The label of the insufficient relation, \"Ingen skilte\" (no signs), does not name what falls short: that is a sign one cannot come close to.",
+     "correct": "to_label: hvis det ikke er muligt at komme tæt ind til dem"
+    }
+   ]
+  },
+  {
+   "id": 10524,
+   "ok": true
+  },
+  {
+   "id": 10525,
+   "ok": true
+  },
+  {
+   "id": 10526,
+   "ok": true
+  },
+  {
+   "id": 10527,
+   "ok": true
+  },
+  {
+   "id": 10528,
+   "ok": true
+  },
+  {
+   "id": 10529,
+   "ok": true
+  },
+  {
+   "id": 10530,
+   "ok": true
+  },
+  {
+   "id": 10531,
+   "ok": true
+  },
+  {
+   "id": 10532,
+   "ok": true
+  },
+  {
+   "id": 10533,
+   "ok": true
+  },
+  {
+   "id": 10534,
+   "ok": true
+  },
+  {
+   "id": 10535,
+   "ok": true
+  },
+  {
+   "id": 10536,
+   "ok": true
+  },
+  {
+   "id": 10537,
+   "ok": true
+  },
+  {
+   "id": 10538,
+   "ok": true
+  },
+  {
+   "id": 10539,
+   "ok": true
+  },
+  {
+   "id": 10540,
+   "ok": true
+  },
+  {
+   "id": 10541,
+   "ok": true
+  },
+  {
+   "id": 10542,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of the source: only if the carpet contrasts in touch and colour with the covering around it.",
+     "correct": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; at entrances and reception counters; only if they contrast in touch and colour with the floor covering around them"
+    }
+   ]
+  },
+  {
+   "id": 10543,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is defined as glass and mirrors through which a person sees people in other rooms or round a corner; the words are about large mirrors on walls, with patterns and strong or dark colours, that confuse a person finding the way.",
+     "correct": "surface pattern for the patterns, and a provision for large wall mirrors that confuse (or widen the definition of this one)"
+    }
+   ]
+  },
+  {
+   "id": 10544,
+   "ok": true
+  },
+  {
+   "id": 10545,
+   "ok": true
+  },
+  {
+   "id": 10546,
+   "ok": true
+  },
+  {
+   "id": 10547,
+   "ok": true
+  },
+  {
+   "id": 10548,
+   "ok": true
+  },
+  {
+   "id": 10549,
+   "ok": true
+  },
+  {
+   "id": 10550,
+   "ok": true
+  },
+  {
+   "id": 10551,
+   "ok": true
+  },
+  {
+   "id": 10552,
+   "ok": true
+  },
+  {
+   "id": 10553,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Emergency exits, recommendation",
+   "page": "doere",
+   "quote": "Placering af retningsgivende felt ud for flugtvejsdøre, som kan identificeres ved hjælp af fødder og den hvide stok anbefales ligeledes.",
+   "what": "tactile field that gives direction in front of escape doors"
+  },
+  {
+   "clause": "Emergency exits, recommendation",
+   "page": "doere",
+   "quote": "Nødudgange bør være forsynet med panikbar, dvs. en åbningsmekanisme i hele dørens bredde.",
+   "what": "panic bar over the whole width of an emergency exit"
+  },
+  {
+   "clause": "Emergency exits, recommendation",
+   "page": "doere",
+   "quote": "Flugtvejs- og panikbelysning bør sikre, at et tilstrækkeligt lysniveau opretholdes for at lette identificering af flugtvejsruten.",
+   "what": "light on escape routes"
+  },
+  {
+   "clause": "Door handles, recommendation",
+   "page": "doere",
+   "quote": "Den åbne ende af et dørgreb bør altid være placeret ind mod døren, så det undgås, at et ærme sidder fast i håndtaget.",
+   "what": "open end of a door handle turned to the door"
+  },
+  {
+   "clause": "Place of lifts, recommendation",
+   "page": "elevatorer",
+   "quote": "Derfor vil taktile pile opad og nedad være til stor hjælp, så man også får en elevator, der skal i den rigtige retning.",
+   "what": "tactile up and down arrows on the call buttons"
+  },
+  {
+   "clause": "Place of lifts, recommendation",
+   "page": "elevatorer",
+   "quote": "De indre vægge i elevatorstolen bør være af et mat materiale, der ikke reflekterer lyset, og have en farve, der står i kontrast til gulvet.",
+   "what": "matt lift walls in contrast with the floor; the favourable side of row 10515"
+  },
+  {
+   "clause": "Place of lifts, recommendation",
+   "page": "elevatorer",
+   "quote": "Der bør opsættes håndlister langs elevatorvæggene, som man kan støtte sig til, når elevatoren er i bevægelse.",
+   "what": "handrails in the lift car"
+  },
+  {
+   "clause": "Buttons in the lift car",
+   "page": "elevatorer",
+   "quote": "Betjeningspanelet i elevatoren kan være svært at anvende for personer med synshandicap, hvis knapperne på panelet ikke er taktilt markeret.",
+   "what": "finding with harm: lift buttons without tactile marking"
+  },
+  {
+   "clause": "Buttons in the lift car, recommendation",
+   "page": "elevatorer",
+   "quote": "Betjeningsknappernes funktion skal markeres med store, tydelige ophøjede reliefbogstaver, tal eller symboler samt evt. punktskrift.",
+   "what": "raised characters and possibly braille at lift buttons; row 10517 holds only their height"
+  },
+  {
+   "clause": "Floor covering, recommendation",
+   "page": "indendoers-orientering",
+   "quote": "Stærkt mønstret gulvbelægning undgås.",
+   "what": "the advice to avoid strongly patterned floors, stricter than \"with care\" in row 10536"
+  },
+  {
+   "clause": "Ceilings and walls, recommendation",
+   "page": "indendoers-orientering",
+   "quote": "Gulv til loft spejle bør undgås, da det ændrer på rumopfattelsen.",
+   "what": "floor-to-ceiling mirrors to be avoided"
+  },
+  {
+   "clause": "Ceilings and walls, recommendation",
+   "page": "indendoers-orientering",
+   "quote": "Stormønstrede vægflader gør det umuligt at lokalisere hylder og lignende på væggen.",
+   "what": "finding with harm: large patterns on walls"
+  },
+  {
+   "clause": "Ceilings and walls, recommendation",
+   "page": "indendoers-orientering",
+   "quote": "der foran store glasflader etableres værn, i form af rækværk eller håndliste i en højde på ca. 90 cm.",
+   "what": "guard before large glass surfaces, about 90 cm, taken from BR18 section 238"
+  },
+  {
+   "clause": "Sounds and acoustics, recommendation",
+   "page": "indendoers-orientering",
+   "quote": "I større varehuse og supermarkeder skal man tage hensyn til, at blinde er afhængige af hørelsen i orienteringen.",
+   "what": "damped but not dead acoustics in large shops"
+  }
+ ]
+}

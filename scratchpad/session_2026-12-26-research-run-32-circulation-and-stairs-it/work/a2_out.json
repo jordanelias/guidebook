@@ -1,0 +1,465 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-32-circulation-and-stairs-it/work/a2.json",
+ "rows": [
+  {
+   "id": 10029,
+   "ok": true
+  },
+  {
+   "id": 10030,
+   "ok": true
+  },
+  {
+   "id": 10031,
+   "ok": true
+  },
+  {
+   "id": 10032,
+   "ok": true
+  },
+  {
+   "id": 10033,
+   "ok": true
+  },
+  {
+   "id": 10034,
+   "ok": true
+  },
+  {
+   "id": 10035,
+   "ok": true
+  },
+  {
+   "id": 10036,
+   "ok": true
+  },
+  {
+   "id": 10037,
+   "ok": true
+  },
+  {
+   "id": 10038,
+   "ok": true
+  },
+  {
+   "id": 10039,
+   "ok": true
+  },
+  {
+   "id": 10040,
+   "ok": true
+  },
+  {
+   "id": 10041,
+   "ok": true
+  },
+  {
+   "id": 10042,
+   "ok": true
+  },
+  {
+   "id": 10043,
+   "ok": true
+  },
+  {
+   "id": 10044,
+   "ok": true
+  },
+  {
+   "id": 10045,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The value is that a blind person cannot detect the bay. MOB, d410 and A-STABLE belong to the missing armrest, which is row 10046.",
+     "correct": "BLIND, b210, A-NOSIGHT only"
+    }
+   ]
+  },
+  {
+   "id": 10046,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The value is the missing armrest, which helps in rising and sitting down. BLIND, b210 and A-NOSIGHT belong to the undetectable bay, row 10045.",
+     "correct": "MOB, d410, A-STABLE only"
+    },
+    {
+     "field": "harm",
+     "problem": "The `insufficient` relation quotes the other shortfall ('non rilevabile da un cieco...'), not the missing armrest.",
+     "correct": "relation quote: 'senza bracciolo (come da norma per facilitare l’alzata e la seduta)'"
+    }
+   ]
+  },
+  {
+   "id": 10047,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source does not say that the young woman belonged to the group: only 'La stessa giovane segnalava'.",
+     "correct": "lifts of the metro of Turin, line 1, before they were changed; the buttons stood too high; reported by a young woman; no height is given"
+    }
+   ]
+  },
+  {
+   "id": 10048,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The value is the lower placing of the buttons. MOB, d450 and A-TIME rest on 'chi è molto lento', which the source ties to the door times (row 10049).",
+     "correct": "LMB, d445, A-REACH only"
+    }
+   ]
+  },
+  {
+   "id": 10049,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The value is the door times, changed 'per facilitare chi è molto lento'. LMB, d445 and A-REACH belong to the lower buttons (row 10048).",
+     "correct": "MOB, d450, A-TIME only"
+    }
+   ]
+  },
+  {
+   "id": 10050,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The value is controls at the height of a person in a wheelchair. BLIND, b210 and A-NOSIGHT are named for the speaking machines only (row 10051).",
+     "correct": "MOB, d465, A-REACH only"
+    }
+   ]
+  },
+  {
+   "id": 10051,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The value is speaking ticket machines for travellers with a visual disability. MOB, d465 and A-REACH are named for the height of the controls only (row 10050).",
+     "correct": "BLIND, b210, A-NOSIGHT only"
+    }
+   ]
+  },
+  {
+   "id": 10052,
+   "ok": true
+  },
+  {
+   "id": 10053,
+   "ok": true
+  },
+  {
+   "id": 10054,
+   "ok": true
+  },
+  {
+   "id": 10055,
+   "ok": true
+  },
+  {
+   "id": 10056,
+   "ok": true
+  },
+  {
+   "id": 10057,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The value is fountains that a person in a wheelchair can use. d450 and A-EFFORT rest on 'Aree di riposo' and belong to the interval of 200 m (row 10056).",
+     "correct": "MOB, d465, A-REACH only"
+    }
+   ]
+  },
+  {
+   "id": 10058,
+   "ok": true
+  },
+  {
+   "id": 10059,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The source takes the ramp from the technical handbook of the city ('Il Quaderno Tecnico del comune di Torino ... prevedendo che ...'); the setting says so, the cell is empty.",
+     "correct": "Quaderno Tecnico del comune di Torino"
+    },
+    {
+     "field": "root_type",
+     "problem": "Goes with the city's technical handbook, a municipal rule book, as the origin.",
+     "correct": "committee_assertion"
+    }
+   ]
+  },
+  {
+   "id": 10060,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "'banchine adibite a parcheggio' are the strips beside the road used for parking, not platforms (compare 'banchine alberate', p. 95).",
+     "correct": "Place them at the start and end of the roadside strips used for parking, so that they are near the pedestrian crossing."
+    }
+   ]
+  },
+  {
+   "id": 10061,
+   "ok": true
+  },
+  {
+   "id": 10062,
+   "ok": true
+  },
+  {
+   "id": 10063,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is defined as the way a disabled person gets into a swimming pool; the row is about a step at the door of a shop.",
+     "correct": "level difference"
+    }
+   ]
+  },
+  {
+   "id": 10064,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is upkeep of tactile paving. The source blames the material and the making (concrete below the UNI rules, not vibro-compressed), and the value also names poor contrast and too slight relief; upkeep is not mentioned.",
+     "correct": "tactile walking surface indicator"
+    }
+   ]
+  },
+  {
+   "id": 10065,
+   "ok": true
+  },
+  {
+   "id": 10066,
+   "ok": true
+  },
+  {
+   "id": 10067,
+   "ok": true
+  },
+  {
+   "id": 10068,
+   "ok": true
+  },
+  {
+   "id": 10069,
+   "ok": true
+  },
+  {
+   "id": 10070,
+   "ok": true
+  },
+  {
+   "id": 10071,
+   "ok": true
+  },
+  {
+   "id": 10072,
+   "ok": true
+  },
+  {
+   "id": 10073,
+   "ok": true
+  },
+  {
+   "id": 10074,
+   "ok": true
+  },
+  {
+   "id": 10075,
+   "ok": true
+  },
+  {
+   "id": 10076,
+   "ok": true
+  },
+  {
+   "id": 10077,
+   "ok": true
+  },
+  {
+   "id": 10078,
+   "ok": true
+  },
+  {
+   "id": 10079,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The handbook gives this as words of the decree ('Il DM 236 del 1989 ... recita: ...', closed by 'Come si vede, il DM 236 è chiaro', pp. 121-122); it reports the rule, it does not state the requirement as its own. (The quoted words themselves speak of details to be added to point 8.1.12 of the decree, so whether the decree holds them is doubtful.)",
+     "correct": "finding"
+    },
+    {
+     "field": "echo_of",
+     "problem": "Empty, though the passage is given as a quotation of the decree.",
+     "correct": "DM 236/89, as the handbook quotes it"
+    },
+    {
+     "field": "root_type",
+     "problem": "Must go with the decree named as the origin; root_ref_id then as in rows 10052 and 10053 (REF-01039).",
+     "correct": "committee_assertion"
+    }
+   ]
+  },
+  {
+   "id": 10080,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The handbook gives this as words of the decree ('Il DM 236 del 1989 ... recita: ...', closed by 'Come si vede, il DM 236 è chiaro', pp. 121-122); it reports the rule, it does not state the requirement as its own. (The quoted words themselves speak of details to be added to point 8.1.12 of the decree, so whether the decree holds them is doubtful.)",
+     "correct": "finding"
+    },
+    {
+     "field": "echo_of",
+     "problem": "Empty, though the passage is given as a quotation of the decree.",
+     "correct": "DM 236/89, as the handbook quotes it"
+    },
+    {
+     "field": "root_type",
+     "problem": "Must go with the decree named as the origin; root_ref_id then as in rows 10052 and 10053 (REF-01039).",
+     "correct": "committee_assertion"
+    }
+   ]
+  },
+  {
+   "id": 10081,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The handbook gives this as words of the decree ('Il DM 236 del 1989 ... recita: ...', closed by 'Come si vede, il DM 236 è chiaro', pp. 121-122); it reports the rule, it does not state the requirement as its own. (The quoted words themselves speak of details to be added to point 8.1.12 of the decree, so whether the decree holds them is doubtful.)",
+     "correct": "finding"
+    },
+    {
+     "field": "echo_of",
+     "problem": "Empty, though the passage is given as a quotation of the decree.",
+     "correct": "DM 236/89, as the handbook quotes it"
+    },
+    {
+     "field": "root_type",
+     "problem": "Must go with the decree named as the origin; root_ref_id then as in rows 10052 and 10053 (REF-01039).",
+     "correct": "committee_assertion"
+    }
+   ]
+  },
+  {
+   "id": 10082,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The source reports the height that was chosen for the stickers in Turin ('è stata stabilita'); it does not ask for it.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 10083,
+   "ok": true
+  },
+  {
+   "id": 10084,
+   "ok": true
+  },
+  {
+   "id": 10085,
+   "ok": true
+  },
+  {
+   "id": 10086,
+   "ok": true
+  },
+  {
+   "id": 10087,
+   "ok": true
+  },
+  {
+   "id": 10088,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Part 2, H, Foto 13",
+   "page": 71,
+   "quote": "la posizione del cestino rifiuti non è razionale in quanto non raggiungibile facilmente da una persona in sedia a rotelle o a mobilità molto ridotta",
+   "what": "litter bin out of easy reach of a wheelchair user (finding, harm)"
+  },
+  {
+   "clause": "Part 2, H Arredo urbano",
+   "page": 72,
+   "quote": "occorre delimitare questa zona con fioriere o altro tipo di transenne, in modo da impedire al cieco di finirci in mezzo",
+   "what": "tables on a footway bounded so that a blind person does not walk in among them"
+  },
+  {
+   "clause": "Part 2, I Ascensori",
+   "page": 78,
+   "quote": "non aveva nessun problema ad azionare i pulsanti che erano bassi, grandi, sporgenti",
+   "what": "the favourable counterpart of row 10047: low, large, protruding lift buttons in Berlin; p. 79 adds a horizontal panel with large buttons suited to all"
+  },
+  {
+   "clause": "Part 2, L 1 Pensiline",
+   "page": 82,
+   "quote": "è dotata di etichette in Braille e caratteri in rilievo per ipovedenti, per riconoscere il",
+   "what": "post at a stop with braille and raised characters giving the number of the stop"
+  },
+  {
+   "clause": "Part 2, L 1 Pensiline",
+   "page": 83,
+   "quote": "La seduta per l’attesa è dotata di bracciolo semicentrale per facilitare l’alzata e la seduta dei passeggeri anziani",
+   "what": "armrest near the middle of the seat at a stop, for rising and sitting down"
+  },
+  {
+   "clause": "Part 2, M 1 Parcheggi disabili",
+   "page": 88,
+   "quote": "ad ogni ingresso delle aree verdi e dei Parchi sia reso disponibile un parcheggio H da disabile “raccordato con il marciapiede”",
+   "what": "parking bay for disabled people, joined to the footway, at every entrance of a park"
+  },
+  {
+   "clause": "Part 2, M 5 Concludendo",
+   "page": 91,
+   "quote": "Prevedere percorsi tattili a terra che colleghino le fermate bus e gli ingressi principali alle guide naturali o a mappe in rilievo",
+   "what": "tactile paths from stops and park entrances to natural guides or maps in relief"
+  },
+  {
+   "clause": "Part 2, N, Foto 30",
+   "page": 94,
+   "quote": "Un parcheggio per disabili dove è pericoloso camminare e vietato alle sedie a rotelle",
+   "what": "paving of a disabled parking bay that is dangerous to walk on and shuts wheelchairs out (finding, harm); p. 95 says such paving is not accessible"
+  },
+  {
+   "clause": "Part 2, O Una piazza che spiazza",
+   "page": 96,
+   "quote": "Diventa così indispensabile, per garantire sicurezza e autonomia, creare soprattutto nei controviali dei rialzi",
+   "what": "what the union asks for against the danger of row 10062: raised strips with a kerb that give a safe path (continues on p. 97)"
+  },
+  {
+   "clause": "Part 3, Strumentazioni hardware",
+   "page": 114,
+   "quote": "avere pulsanti leggibili, con lettere e numeri in rilievo e con contrasto di colore, in Braille e su materiale non riflettente",
+   "what": "buttons of information screens: raised, contrasting, braille, not reflecting"
+  },
+  {
+   "clause": "Part 4, Touch Screen",
+   "page": 122,
+   "quote": "il pulsante esterno deve prenotare la chiamata anche se l’ascensore è in movimento",
+   "what": "outer lift button registers the call while the lift moves, since a blind person cannot see the indicator light"
+  }
+ ]
+}

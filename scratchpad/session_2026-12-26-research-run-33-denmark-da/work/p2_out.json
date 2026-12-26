@@ -1,0 +1,317 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-33-denmark-da/work/p2.json",
+ "rows": [
+  {
+   "id": 10381,
+   "ok": true
+  },
+  {
+   "id": 10382,
+   "ok": true
+  },
+  {
+   "id": 10383,
+   "ok": true
+  },
+  {
+   "id": 10384,
+   "ok": true
+  },
+  {
+   "id": 10385,
+   "ok": true
+  },
+  {
+   "id": 10386,
+   "ok": true
+  },
+  {
+   "id": 10387,
+   "ok": true
+  },
+  {
+   "id": 10388,
+   "ok": true
+  },
+  {
+   "id": 10389,
+   "ok": true
+  },
+  {
+   "id": 10390,
+   "ok": true
+  },
+  {
+   "id": 10391,
+   "ok": true
+  },
+  {
+   "id": 10392,
+   "ok": true
+  },
+  {
+   "id": 10393,
+   "ok": true
+  },
+  {
+   "id": 10394,
+   "ok": true
+  },
+  {
+   "id": 10395,
+   "ok": true
+  },
+  {
+   "id": 10396,
+   "ok": true
+  },
+  {
+   "id": 10397,
+   "ok": true
+  },
+  {
+   "id": 10398,
+   "ok": true
+  },
+  {
+   "id": 10399,
+   "ok": true
+  },
+  {
+   "id": 10400,
+   "ok": true
+  },
+  {
+   "id": 10401,
+   "ok": true
+  },
+  {
+   "id": 10402,
+   "ok": true
+  },
+  {
+   "id": 10403,
+   "ok": true
+  },
+  {
+   "id": 10404,
+   "ok": true
+  },
+  {
+   "id": 10405,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The sentence itself says ramps in walking lines are a danger to blind and partially sighted people; no row holds that as a harm finding. The advice row is right as a claim, but the danger is left unmarked.",
+     "correct": "add a finding with harm_finding 1: 'da de ellers udgør en fare for blinde og svagsynede', relation insufficient, label 'ramper' placed in walking lines; end this claim's value at 'skal generelt placeres uden for ganglinjer'"
+    }
+   ]
+  },
+  {
+   "id": 10406,
+   "ok": true
+  },
+  {
+   "id": 10407,
+   "ok": true
+  },
+  {
+   "id": 10408,
+   "ok": true
+  },
+  {
+   "id": 10409,
+   "ok": true
+  },
+  {
+   "id": 10410,
+   "ok": true
+  },
+  {
+   "id": 10411,
+   "ok": true
+  },
+  {
+   "id": 10412,
+   "ok": true
+  },
+  {
+   "id": 10413,
+   "ok": true
+  },
+  {
+   "id": 10414,
+   "ok": true
+  },
+  {
+   "id": 10415,
+   "ok": true
+  },
+  {
+   "id": 10416,
+   "ok": true
+  },
+  {
+   "id": 10417,
+   "ok": true
+  },
+  {
+   "id": 10418,
+   "ok": true
+  },
+  {
+   "id": 10419,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception the same page states for drainage channels: 'Vandrender, der er dækket med en ledelinje kan bruges, hvorimod åbne vandrender ikke fungerer.'",
+     "correct": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; laid guide lines of older kinds: one single rib, drainage channels, metal pieces laid apart in a pattern; a drainage channel covered with a guide line can be used, an open one does not work"
+    }
+   ]
+  },
+  {
+   "id": 10420,
+   "ok": true
+  },
+  {
+   "id": 10421,
+   "ok": true
+  },
+  {
+   "id": 10422,
+   "ok": true
+  },
+  {
+   "id": 10423,
+   "ok": true
+  },
+  {
+   "id": 10424,
+   "ok": true
+  },
+  {
+   "id": 10425,
+   "ok": true
+  },
+  {
+   "id": 10426,
+   "ok": true
+  },
+  {
+   "id": 10427,
+   "ok": true
+  },
+  {
+   "id": 10428,
+   "ok": true
+  },
+  {
+   "id": 10429,
+   "ok": true
+  },
+  {
+   "id": 10430,
+   "ok": true
+  },
+  {
+   "id": 10431,
+   "ok": true
+  },
+  {
+   "id": 10432,
+   "ok": true
+  },
+  {
+   "id": 10433,
+   "ok": true
+  },
+  {
+   "id": 10434,
+   "ok": true
+  },
+  {
+   "id": 10435,
+   "ok": true
+  },
+  {
+   "id": 10436,
+   "ok": true
+  },
+  {
+   "id": 10437,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "'begge fortovskanter' are the pavement edges on the two sides of the street; 'both edges of the pavement' reads as the two edges of one pavement.",
+     "correct": "Pedestrian crossings must be made at right angles to the pavement edges on both sides."
+    }
+   ]
+  },
+  {
+   "id": 10438,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The quote names people with a combined visual and hearing impairment, for whom it is a still greater challenge; only the blind groups are linked.",
+     "correct": "add DEAFBLIND and b230 ('kombineret syns- og hørehandicap')"
+    }
+   ]
+  },
+  {
+   "id": 10439,
+   "ok": true
+  },
+  {
+   "id": 10440,
+   "ok": true
+  },
+  {
+   "id": 10441,
+   "ok": true
+  },
+  {
+   "id": 10442,
+   "ok": true
+  },
+  {
+   "id": 10443,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Controlled and uncontrolled crossings, recommendation; page vejkryds-og-fodgaengerfelter",
+   "page": null,
+   "quote": "Enhver ændring af vejkryds med markeret fodovergang, hvor afmærkningen fjernes helt, udgør en øget risiko for synshandicappede når de skal krydse vejen.",
+   "what": "harm finding: taking away the marking of a crossing raises the risk for people with a visual impairment"
+  },
+  {
+   "clause": "Controlled and uncontrolled crossings; page vejkryds-og-fodgaengerfelter",
+   "page": null,
+   "quote": "Ved de uregulerede overgange, hvor fodgængeren har vigepligt, markeres overgangen ikke for blinde og svagsynede, så det er vanskeligt at være opmærksom på, at der er fare ved at passere vejen, og at man er på egen hånd.",
+   "what": "harm finding: uncontrolled crossings are left unmarked, so the danger is hard to notice (the recommendation keeps them unmarked on purpose)"
+  },
+  {
+   "clause": "Ramps and levelling of the ground; page ramper-og-udligning-i-terraen",
+   "page": null,
+   "quote": "Lovpligtige håndlister ved ramper med en hældning på 1:20, eller værn ved ramper med en hældning mellem 1:25 og 1:20 er til stor hjælp som naturlig ledelinje for blinde og svagsynede.",
+   "what": "slopes at which handrails (1:20) or guards (1:25 to 1:20) are required by law (BR18), as reported by the guide"
+  },
+  {
+   "clause": "Natural guide lines in towns, recommendation; page udendoers-ledelinjesystem",
+   "page": null,
+   "quote": "Chaussésten alene kan ikke udgøre en naturlig ledelinje, den skal altid forekomme i kombination med brede fliser og fortovsforløb.",
+   "what": "setts alone are not a natural guide line; limits row 10418"
+  },
+  {
+   "clause": "Acoustic traffic signals, new guidelines; page vejkryds-og-fodgaengerfelter",
+   "page": null,
+   "quote": "Denne bør have en omløbstid på min. to omgange, så der er tid til at nå sikkert over lyskrydset",
+   "what": "the sound is to run at least two cycles, so that there is time to cross safely"
+  }
+ ]
+}

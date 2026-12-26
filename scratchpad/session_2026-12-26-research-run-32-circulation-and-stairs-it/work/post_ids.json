@@ -1,0 +1,111 @@
+{
+"b578": {
+"ref_id": "REF-00578",
+"field": "processing_blocked_reason",
+"changed": true,
+"was_chars": 0,
+"now_chars": 12
+},
+"gCBLIND": {
+"match_id": "session_2026-12-26-resea-REF-01264-BLIND",
+"dry_run": false
+},
+"gCMOB": {
+"match_id": "session_2026-12-26-resea-REF-01264-MOB",
+"dry_run": false
+},
+"gCLMB": {
+"match_id": "session_2026-12-26-resea-REF-01264-LMB",
+"dry_run": false
+},
+"gCSCI": {
+"match_id": "session_2026-12-26-resea-REF-01264-SCI",
+"dry_run": false
+},
+"gUMOB": {
+"match_id": "session_2026-12-26-resea-REF-01265-MOB",
+"dry_run": false
+},
+"gUBLIND": {
+"match_id": "session_2026-12-26-resea-REF-01265-BLIND",
+"dry_run": false
+},
+"mb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"cDirettive_Strade_Vie_Piazze_2025_web": {
+"candidate_id": "960",
+"dry_run": false
+},
+"cLinee+Guida+LVE": {
+"candidate_id": "961",
+"dry_run": false
+},
+"cAppendice+normativa+ed+operativa": {
+"candidate_id": "962",
+"dry_run": false
+},
+"cocchio_al_gradino": {
+"candidate_id": "963",
+"dry_run": false
+},
+"cbrochure_accessibilita_2018_bassa-1": {
+"candidate_id": "964",
+"dry_run": false
+},
+"c0_0_Gradino_agevolato_DEFINITIVA": {
+"candidate_id": "965",
+"dry_run": false
+},
+"cLINEE_GUIDA_PER_IL_SUPERAMENTO": {
+"candidate_id": "966",
+"dry_run": false
+},
+"calla_ddr_-n-10-del-09082024": {
+"candidate_id": "967",
+"dry_run": false
+},
+"cBoato_Riccardo": {
+"candidate_id": "968",
+"dry_run": false
+},
+"clista_di_controllo_it_4f": {
+"candidate_id": "969",
+"dry_run": false
+},
+"cIPEST_AMBIENTE": {
+"candidate_id": "970",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1317",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1318",
+"dry_run": false
+},
+"k1": {
+"conflict_id": "CONF-0012",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1319",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-1320",
+"dry_run": false
+},
+"k2": {
+"conflict_id": "CONF-0013",
+"dry_run": false
+}
+}

@@ -1,0 +1,418 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-32-circulation-and-stairs-it/work/a3.json",
+ "rows": [
+  {
+   "id": 10089,
+   "ok": true
+  },
+  {
+   "id": 10090,
+   "ok": true
+  },
+  {
+   "id": 10091,
+   "ok": true
+  },
+  {
+   "id": 10092,
+   "ok": true
+  },
+  {
+   "id": 10093,
+   "ok": true
+  },
+  {
+   "id": 10094,
+   "ok": true
+  },
+  {
+   "id": 10095,
+   "ok": true
+  },
+  {
+   "id": 10096,
+   "ok": true
+  },
+  {
+   "id": 10097,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-REACH (can be reached) is not warranted: the passage is about burns to legs that feel heat poorly, not about reach.",
+     "correct": "remove A-REACH; keep MOB and d465"
+    }
+   ]
+  },
+  {
+   "id": 10098,
+   "ok": true
+  },
+  {
+   "id": 10099,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-REACH and its basis (\"comes close and reaches it only so\") are not warranted: the thermostatic lock is asked for so that water is not too hot.",
+     "correct": "remove A-REACH"
+    }
+   ]
+  },
+  {
+   "id": 10100,
+   "ok": true
+  },
+  {
+   "id": 10101,
+   "ok": true
+  },
+  {
+   "id": 10102,
+   "ok": true
+  },
+  {
+   "id": 10103,
+   "ok": true
+  },
+  {
+   "id": 10104,
+   "ok": true
+  },
+  {
+   "id": 10105,
+   "ok": true
+  },
+  {
+   "id": 10106,
+   "ok": true
+  },
+  {
+   "id": 10107,
+   "ok": true
+  },
+  {
+   "id": 10108,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source gives two sides (\"100 x 110 -120\", \"120 -130 x 150\") and does not say which is width and which is length.",
+     "correct": "level shower in a home, Italy; for moving over to a seat, or for a shower chair with large wheels that the person drives; average; the shorter of the two sides; which is width and which length is not said"
+    }
+   ]
+  },
+  {
+   "id": 10109,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source gives two sides (\"100 x 110 -120\", \"120 -130 x 150\") and does not say which is width and which is length.",
+     "correct": "level shower in a home, Italy; for moving over to a seat, or for a shower chair with large wheels that the person drives; average; the longer of the two sides; which is width and which length is not said"
+    }
+   ]
+  },
+  {
+   "id": 10110,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source gives two sides (\"100 x 110 -120\", \"120 -130 x 150\") and does not say which is width and which is length.",
+     "correct": "level shower in a home, Italy; for a person in a shower chair who is helped; more where the chair is tipped back; the shorter of the two sides; which is width and which length is not said"
+    }
+   ]
+  },
+  {
+   "id": 10111,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source gives two sides (\"100 x 110 -120\", \"120 -130 x 150\") and does not say which is width and which is length.",
+     "correct": "level shower in a home, Italy; for a person in a shower chair who is helped; more where the chair is tipped back; the longer of the two sides; which is width and which length is not said"
+    }
+   ]
+  },
+  {
+   "id": 10112,
+   "ok": true
+  },
+  {
+   "id": 10113,
+   "ok": true
+  },
+  {
+   "id": 10114,
+   "ok": true
+  },
+  {
+   "id": 10115,
+   "ok": true
+  },
+  {
+   "id": 10116,
+   "ok": true
+  },
+  {
+   "id": 10117,
+   "ok": true
+  },
+  {
+   "id": 10118,
+   "ok": true
+  },
+  {
+   "id": 10119,
+   "ok": true
+  },
+  {
+   "id": 10120,
+   "ok": true
+  },
+  {
+   "id": 10121,
+   "ok": true
+  },
+  {
+   "id": 10122,
+   "ok": true
+  },
+  {
+   "id": 10123,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d420 and the basis \"A person moves over from the wheelchair to the toilet with it\" belong to a grab bar; this is a flush button, which is reached and pressed.",
+     "correct": "remove d420, add d530; MOB and A-REACH stay with the basis: a person reaches the flush button at that height"
+    },
+    {
+     "field": "role",
+     "problem": "The sentence reports how the button is placed (\"viene posizionato anche sulla parete laterale ... applicato ad altezza raggiungibile\"); it asks for nothing.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 10124,
+   "ok": true
+  },
+  {
+   "id": 10125,
+   "ok": true
+  },
+  {
+   "id": 10126,
+   "ok": true
+  },
+  {
+   "id": 10127,
+   "ok": true
+  },
+  {
+   "id": 10128,
+   "ok": true
+  },
+  {
+   "id": 10129,
+   "ok": true
+  },
+  {
+   "id": 10130,
+   "ok": true
+  },
+  {
+   "id": 10131,
+   "ok": true
+  },
+  {
+   "id": 10132,
+   "ok": true
+  },
+  {
+   "id": 10133,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "\"circa\" stands before ten millimetres only; the title is \"di tredici millimetri\", a plain point.",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 10134,
+   "ok": true
+  },
+  {
+   "id": 10135,
+   "ok": true
+  },
+  {
+   "id": 10136,
+   "ok": true
+  },
+  {
+   "id": 10137,
+   "ok": true
+  },
+  {
+   "id": 10138,
+   "ok": true
+  },
+  {
+   "id": 10139,
+   "ok": true
+  },
+  {
+   "id": 10140,
+   "ok": true
+  },
+  {
+   "id": 10141,
+   "ok": true
+  },
+  {
+   "id": 10142,
+   "ok": true
+  },
+  {
+   "id": 10143,
+   "ok": true
+  },
+  {
+   "id": 10144,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Condition left out: item G holds only for very wide corridors where the walls cannot serve as natural guide (\"In caso di corridoi molto ampi ... ove non fosse possibile utilizzare le guide naturali\"; \"Questo discorso vale prettamente per casi come questo\").",
+     "correct": "university buildings, and other schools alike, Italy; very wide corridors where the walls cannot be used as a natural guide; where a tactile path ends beside a classroom door that opens onto the corridor, in front of the plate with the number of the room; from the wall"
+    }
+   ]
+  },
+  {
+   "id": 10145,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Condition left out: item G holds only for very wide corridors where the walls cannot serve as natural guide (\"In caso di corridoi molto ampi ... ove non fosse possibile utilizzare le guide naturali\"; \"Questo discorso vale prettamente per casi come questo\").",
+     "correct": "university buildings, and other schools alike, Italy; very wide corridors where the walls cannot be used as a natural guide; where a tactile path ends beside a classroom door that opens onto the corridor, in front of the plate with the number of the room; to the side of the door jamb"
+    }
+   ]
+  },
+  {
+   "id": 10146,
+   "ok": true
+  },
+  {
+   "id": 10233,
+   "ok": true
+  },
+  {
+   "id": 10234,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Part 6, Bagno",
+   "page": 135,
+   "quote": "le luci devono poter illuminare il viso della persona senza essere visibili sullo specchio. Quindi sono da evitare specchi con luci incorporate.",
+   "what": "Mirror over the washbasin: light the face, no mirror with built-in lights; some people need to come close to it"
+  },
+  {
+   "clause": "Part 6, Suggerimenti per l’installazione",
+   "page": 142,
+   "quote": "Qualora l’asse della tazza - w.c. o bidet - sia distante più di 40 cm dalla parete, si deve prevedere, a cm 40 dall’asse dell’apparecchio sanitario un maniglione o corrimano per consentire il trasferimento.",
+   "what": "Grab bar 40 cm from the axis of the toilet where the wall is farther than that"
+  },
+  {
+   "clause": "Part 6, Spazio doccia",
+   "page": 146,
+   "quote": "la doccia deve essere a pavimento antiscivolo (a raso sul resto della pavimentazione intorno alla doccia), con il piatto-doccia di 90 x 90 cm, con inclinazione del 3% per far defluire l’acqua, dotata di sedile ribaltabile e doccia a telefono.",
+   "what": "Shower in premises open to the public: level, 90 x 90 cm minimum, slope 3 %, folding seat, hand shower"
+  },
+  {
+   "clause": "Part 6, Spazio doccia",
+   "page": 146,
+   "quote": "Lo spazio necessario all’accostamento e al trasferimento laterale dalla sedia a ruote alla tazza WC e al bidet, ove previsto, deve essere minimo 100 cm misurati dall’asse dell’apparecchio sanitario",
+   "what": "Space beside the toilet, at least 100 cm from its axis; the rule of DM 236/1989, like the 80 cm before the washbasin that is held (10094)"
+  },
+  {
+   "clause": "Part 6, Spazio doccia",
+   "page": 146,
+   "quote": "lo spazio necessario all’accostamento laterale della sedia a ruote alla vasca deve essere minimo di 140 cm lungo la vasca con profondità minima di 80 cm.",
+   "what": "Space beside the bath, at least 140 cm by 80 cm; same rule"
+  },
+  {
+   "clause": "Part 6, Tazza WC",
+   "page": 148,
+   "quote": "L’altezza della seduta di un vaso standard, può inoltre essere aumentata, per esempio per chi ha difficoltà nel sedersi e rialzarsi, anche con le sedute aggiuntive dotate di braccioli, per cui, rialzati di 6 e di 10 cm si può arrivare a 46 e a 50-55 cm da terra.",
+   "what": "Seat heights of 46 and 50 to 55 cm with a raised seat for people who find it hard to sit down and get up; 10116 holds the raised seat in words, not the heights"
+  },
+  {
+   "clause": "Part 6, Tazza WC",
+   "page": 149,
+   "quote": "l’utilizzo migliore è dato dalla presenza a fianco la tazza della rubinetteria con termoregolatore dell’acqua calda-fredda, doccino con flessibile e regolatore di flusso.",
+   "what": "Hand shower with thermostatic mixer beside the toilet; its lack is named again on pages 152 and 153"
+  },
+  {
+   "clause": "Part 6, Valore aggiunto",
+   "page": 149,
+   "quote": "funge da utile appoggio non solo per il copri-asse della tazza, ma anche da sostegno per la schiena di coloro che sentono la necessità di avere un appoggio posteriore, garantendone la stabilità della seduta",
+   "what": "The cistern behind the toilet serves as back support"
+  },
+  {
+   "clause": "Part 6, Valore aggiunto",
+   "page": 149,
+   "quote": "Forse l’applicazione di una semplice maniglia a leva potrebbe agevolare, dovendo utilizzare meno forza.",
+   "what": "Lever in place of the flush button: the favourable side of 10122 (the sentence runs on to page 150)"
+  },
+  {
+   "clause": "Part 6, Valore aggiunto",
+   "page": 150,
+   "quote": "a volte è incorporato nel maniglione a ribalta, inserito nella parte anteriore di facile prensione",
+   "what": "Paper holder at the front of the folding rail, easy to grasp: the favourable side of 10124"
+  },
+  {
+   "clause": "Part 6, Porte",
+   "page": 151,
+   "quote": "la porta deve avere la semplice maniglia classica di apertura sufficientemente morbida per impedire forzature sia all’apertura che alla chiusura.",
+   "what": "Plain classic handle that works softly: the favourable side of 10127"
+  },
+  {
+   "clause": "Part 6, Servizi Igienici Campo Sportivo",
+   "page": 153,
+   "quote": "All’ingresso del servizio si trova anche la barriera costituita da circa 3 cm di gradino.",
+   "what": "A step of about 3 cm at the entrance is called a barrier (harm)"
+  },
+  {
+   "clause": "Part 7, Organizzazione del testo",
+   "page": 159,
+   "quote": "È importante non sovrapporre il testo ad una immagine o fotografia, in quanto risulterebbe di difficile lettura da parte di persone ipovedenti.",
+   "what": "No text over a picture on a panel"
+  },
+  {
+   "clause": "Part 8, 1 Sedi universitarie, B",
+   "page": 167,
+   "quote": "L’ideale sarebbe utilizzare colori ben contrastanti sulle porte oppure delle maniglie, per agevolare gli ipovedenti.",
+   "what": "Contrasting colours on doors or handles"
+  },
+  {
+   "clause": "Part 8, 1 Sedi universitarie, G",
+   "page": 168,
+   "quote": "sicuramente le aule avranno l’apertura delle porte stesse sul corridoio per questioni di sicurezza. Motivo sufficiente per spostare il percorso lateralmente per evitare spiacevoli incidenti.",
+   "what": "Tactile path led to the side of a door that opens onto the corridor, to avoid accidents; to the middle of the opening where the door opens inwards"
+  },
+  {
+   "clause": "Part 8, 1 Sedi universitarie, H",
+   "page": 168,
+   "quote": "è indispensabile per gli ipovedenti utilizzare caratteri grandi e ben contrastati, ad altezze non eccessive.",
+   "what": "Notice boards in shared spaces: large, well contrasted letters, not too high"
+  }
+ ]
+}

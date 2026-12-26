@@ -1,0 +1,997 @@
+@u1 udearealer/adskillelse-af-gangbaner-og-fortove-til-andre-trafikantformer Separation_of_footways_from_other_traffic
+Q Det er vigtigt for personer med et synshandicap, at gangbaner|fare for kollision.
+C {ud}; footways beside other traffic
+R {hf}
+S T332 q § ellers risikerer blinde og svagsynede at bevæge sig ud på områder med kørende trafik med fare for kollision
+H gangbaner, fortove og andre fodgængerområder that are not clearly separated § ellers risikerer blinde og svagsynede at bevæge sig ud på områder med kørende trafik med fare for kollision § unnamed § unnamed
+{Lb}
+E It is important for people with a visual impairment that footpaths, pavements and other pedestrian areas are clearly separated from other traffic areas, otherwise blind and partially sighted people risk moving out onto areas with moving traffic, with a danger of collision.
+
+@u2 udearealer/adskillelse-af-gangbaner-og-fortove-til-andre-trafikantformer Separation_of_footways_from_other_traffic,_recommendation
+Q en tydelig kantstenslysning på 5-9 cm mellem fortov og cykelsti
+C {ud}; upstand of the kerb between pavement and cycle track, as one way to separate them
+R {own}
+S P49 r § 5 to 9 § cm § between § 5-9 cm
+{Lb}
+E a clear kerb upstand of 5-9 cm between pavement and cycle track
+
+@u3 udearealer/adskillelse-af-gangbaner-og-fortove-til-andre-trafikantformer Separation_of_footways_from_other_traffic,_recommendation
+Q en tydelig kantstenslysning på 7-12 cm mellem fortov og kørebane
+C {ud}; upstand of the kerb between pavement and carriageway, as one way to separate them
+R {own}
+S P49 r § 7 to 12 § cm § between § 7-12 cm
+{Lb}
+E a clear kerb upstand of 7-12 cm between pavement and carriageway
+
+@u4 udearealer/adskillelse-af-gangbaner-og-fortove-til-andre-trafikantformer Separation_of_footways_from_other_traffic,_recommendation
+Q en bred græsrabat, værn eller håndlister med stokkeværn på 20 cm.
+C {ud}; bar for the cane under a guard or handrail that separates a footway from other traffic
+R {own}
+S P78 n § 20 § cm § = § 20 cm
+{Lb}
+E a wide grass verge, a guard or handrails with a cane guard at 20 cm.
+
+@u5 udearealer/adskillelse-af-trafikformer-adgangs-og-parkeringsarealer Separation_of_traffic,_access_and_parking_areas
+Q Køre- og parkeringsarealer skal være tydeligt adskilt fra fodgængerarealer.
+C {ud}; access roads and parking areas before a building; not one surface marked only with lines
+R {own}
+S T332 q § skal være tydeligt adskilt fra fodgængerarealer
+{Lb}
+E Driving and parking areas must be clearly separated from pedestrian areas.
+
+@u6 udearealer/adskillelse-af-trafikformer-adgangs-og-parkeringsarealer Separation_of_traffic,_recommendation
+Q En ledelinje, en vandrende eller en taktil belægning bør ikke stå alene|risiko for, at den ignoreres.
+C {ud}; access roads and parking areas before a building
+R {own}
+S T332 q § En ledelinje, en vandrende eller en taktil belægning bør ikke stå alene som adskillelse af trafikformer
+{Lb}
+E A guide line, a drainage channel or tactile paving should not stand alone as the separation of kinds of traffic. Many drivers do not know this marking and what it is for, with a great risk that it is ignored.
+
+@t1 udearealer/afmaerkning-af-udendoers-trapper Visibility_and_lighting
+Q Trapper bør ikke forekomme på udendørs gangbaner.|som en overraskelse for blinde og svagsynede.
+C {ud}; stairs that are needed to pass a difference of level
+R {own}
+S T198 q § bør parallelforskydes med gangbaner, så de ikke kommer som en overraskelse for blinde og svagsynede
+{Lb}
+E Stairs should not occur on outdoor footpaths. Stairs that are needed to pass differences of level in the ground should be shifted to run beside footpaths, so that they do not come as a surprise to blind and partially sighted people.
+
+@t2 udearealer/afmaerkning-af-udendoers-trapper Visibility_and_lighting
+Q Er de enkelte trin ikke markeret, kan trappen virke som én lang stejl flade|øger fare for fald på trappen.
+C {ud}; stairs whose steps are not marked
+R {hf}
+S T381 q § øger fare for fald på trappen
+H trin that are not marked § øger fare for fald på trappen § unnamed § unnamed
+{Lv}
+E If the individual steps are not marked, the stair can look like one long steep surface that runs together with the landing and the surroundings, and it increases the danger of falling on the stair.
+
+@t3 udearealer/afmaerkning-af-udendoers-trapper Visibility_and_lighting
+Q Gul farve med høj luminans er et godt valg|sammen med udvalgte farver.
+C {ud}; marking of the edges of steps of outdoor stairs
+R {own}
+S T223 q § gul kan ses igennem et let lag af sne og is
+{Lv}
+E Yellow with a high luminance is a good choice for marking steps on outdoor stairs, since experience shows that yellow can be seen through a light layer of snow and ice and contrasts well with selected colours.
+
+@t4 udearealer/afmaerkning-af-udendoers-trapper Visibility_and_lighting
+Q Trappeskakter ved gangbaner bør helt undgås.|med stokkeværn i 20 cm højde.
+C {ud}; existing stairwells that go down beside a footpath, which should be avoided altogether
+R {own}
+S P117 r § 80 to 90 § cm § between § 80-90 cm
+S P78 n § 20 § cm § = § 20 cm § bar for the cane under the guard
+{Lb}
+E Stairwells beside footpaths should be avoided altogether. They are a great danger to blind and partially sighted people. In existing buildings they must be screened with a guard at a height of 80-90 cm above the ground and with a cane guard at a height of 20 cm.
+
+@t5 udearealer/afmaerkning-af-udendoers-trapper Visibility_and_lighting
+Q Trinflader af gitterriste bør undgås; alternativt|de tyndeste hvide stokke.
+C {ud}; treads of outdoor stairs made of open grating, which should be avoided; clear opening of the grating where it is used all the same
+R {own}
+S P39 n § 9 § mm § = § ca. 9 mm
+{Lb}
+E Treads of open grating should be avoided; alternatively they can be made suitable for people with a white cane by choosing grating dimensions of about 9 mm, that is a little less than the diameter of the thinnest white canes.
+
+@t6 udearealer/afmaerkning-af-udendoers-trapper Visibility_and_lighting
+Q Trinflader med f.eks. drænhuller i metalplader|bør derfor undgås.
+C {ud}; treads of outdoor stairs of metal sheet with drain holes
+R {hf}
+S T138 q § kan give risiko for, at førerhundes kløer rives af
+H trinflader med drænhuller i metalplader § kan give risiko for, at førerhundes kløer rives af § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § førerhundes § A blind person who walks with a guide dog cannot take the stair if it hurts the dog § REF-01266
+E Treads with, for example, drain holes in metal sheets can bring a risk that guide dogs' claws are torn off, and this kind of tread should therefore be avoided.
+
+@t7 udearealer/afmaerkning-af-udendoers-trapper Visibility_and_lighting,_recommendation
+Q Trapper skal markeres før og efter trappeløbet med et anlagt opmærksomhedsfelt på minimum 90 cm i dybden|den omgivende belægning.
+C {ud}; warning field before and after each flight of an outdoor stair, over the whole width of the stair; the guide asks the same of stairs at stations and indoors
+R {own}
+S P53 n § 90 § cm § >= § minimum 90 cm
+S T450 q § Farven på opmærksomhedsfeltet skal være i kontrast til trappen og den omgivende belægning §  §  §  § colour of the field
+{Lb}
+E Stairs must be marked before and after the flight with a laid warning field at least 90 cm deep and over the whole width of the stair. The colour of the warning field must contrast with the stair and the surrounding paving.
+
+@t8 udearealer/afmaerkning-af-udendoers-trapper Visibility_and_lighting,_recommendation
+Q En ledelinje bør føre hen til opmærksomhedsfeltet således|i toppen af trappen.
+C {ud}; guide line to the top of a stair; the guide asks the same indoors
+R {own}
+S T010 q § således, at man føres hen til den højre håndliste (gelænder) i toppen af trappen
+{Lb}
+E A guide line should lead to the warning field so that one is led to the right-hand handrail at the top of the stair.
+
+@t9 udearealer/afmaerkning-af-udendoers-trapper Visibility_and_lighting,_recommendation
+Q Trinforkanter skal markeres med kontrastfarve på 5 cm på trinflade og stødtrin med skridhæmmende materiale. En forskel i lysrefleksionsværdi (LRV) på min. 60 anbefales.
+C {ud}; edge of every step of an outdoor stair, on tread and on riser; the guide asks the same of stairs at stations and indoors
+R {own}
+S P52 n § 5 § cm § = § 5 cm § width on the tread and on the riser each
+S P8 n § 60 § points § >= § min. 60 § contrast of the marking, recommended
+S T263 q § med skridhæmmende materiale §  §  §  § material of the marking
+{Lv}
+E The front edges of steps must be marked with a contrasting colour 5 cm wide on tread and riser with slip-resistant material. A difference in light reflectance value (LRV) of at least 60 is recommended.
+
+@t10 udearealer/afmaerkning-af-udendoers-trapper Visibility_and_lighting,_recommendation
+Q Der skal opsættes særlig god og ikke blændende belysning|trappens trin.
+C {ud}; outdoor stairs; the guide asks the same at stations and indoors
+R {own}
+S T469 q § særlig god og ikke blændende belysning, der belyser og fremhæver trappens trin
+{Lv}
+E Particularly good lighting that does not dazzle must be put up, which lights and brings out the steps of the stair.
+
+@t11 udearealer/afmaerkning-af-udendoers-trapper Handrails_at_stairs
+Q For at støtte blinde og svagsynede og sikre mod fald skal der etableres gribeegnede håndlister på begge sider
+C {ud}; stairs; the guide asks the same indoors
+R {own}
+S T134 q § gribeegnede håndlister på begge sider
+{Lb}
+E To support blind and partially sighted people and protect against falls, handrails that can be gripped must be put up on both sides
+
+@t12 udearealer/afmaerkning-af-udendoers-trapper Handrails_at_stairs,_recommendation
+Q Der etableres gribeegnede håndlister på begge sider af trappen i en højde på ca. 0,8 m over trinforkant.
+C {ud}; stairs, measured above the front edge of the step; the guide asks the same indoors
+R {own}
+S P32 n § 0.8 § m § = § ca. 0,8 m
+{Lb}
+E Handrails that can be gripped are put up on both sides of the stair at a height of about 0.8 m above the front edge of the step.
+
+@t13 udearealer/afmaerkning-af-udendoers-trapper Handrails_at_stairs,_recommendation
+Q Håndlister forlænges med et vandret niveau 30 – 50 cm før og efter trappeløbet.
+C {ud}; stairs, before the first and after the last step, level; the guide asks the same indoors
+R {own}
+S P50 r § 30 to 50 § cm § between § 30 – 50 cm
+{Lb}
+E Handrails are extended by a level length of 30 – 50 cm before and after the flight.
+
+@t14 udearealer/afmaerkning-af-udendoers-trapper Handrails_at_stairs,_recommendation
+Q Håndlister skal fortsætte over eventuel repos|trappen er afsluttet.
+C {ud}; stairs with a landing; the guide asks the same indoors
+R {own}
+S T134 q § skal fortsætte over eventuel repos, så blinde og svagsynede ikke tror, at trappen er afsluttet
+{Lb}
+E Handrails must run on over any landing, so that blind and partially sighted people do not think that the stair has ended.
+
+@t15 udearealer/afmaerkning-af-udendoers-trapper Screening_of_free-standing_outdoor_stairs
+Q Undersiden af fritstående og ikke afskærmede trapper udgør en fare for personer med synshandicap.
+C {ud}; free-standing stairs; the guide says the same of stairs indoors
+R {hf}
+S T547 q § udgør en fare for personer med synshandicap
+H Undersiden af fritstående og ikke afskærmede trapper § udgør en fare for personer med synshandicap § unnamed § unnamed
+{Lb}
+E The underside of free-standing stairs that are not screened is a danger to people with a visual impairment.
+
+@t16 udearealer/afmaerkning-af-udendoers-trapper Screening_of_free-standing_outdoor_stairs,_recommendation
+Q Afskærmningen af fritstående trapper etableres med værn i højden 1,2 m samt stokkeværn på 0,2 m.
+C {ud}; guard that keeps people from walking under a free-standing stair; the guide asks the same indoors
+R {own}
+S P117 n § 1.2 § m § = § 1,2 m
+S P78 n § 0.2 § m § = § 0,2 m § bar for the cane under the guard
+{Lb}
+E The screening of free-standing stairs is made with a guard at a height of 1.2 m and a cane guard at 0.2 m.
+
+@t17 udearealer/afmaerkning-af-udendoers-trapper Screening_of_free-standing_outdoor_stairs,_recommendation
+Q Trappeværnet skal placeres, så der under trappen opnås en fri højde på mindst 2,2 m.
+C {ud}; free height under a free-standing stair up to its guard; the guide asks the same indoors
+R {own}
+S P11 n § 2.2 § m § >= § mindst 2,2 m
+{Lb}
+E The guard of the stair must be placed so that a free height of at least 2.2 m is reached under the stair.
+
+@t18 udearealer/afmaerkning-af-udendoers-trapper Bicycle_channels_on_outdoor_stairs
+Q Andre former for cykelslisker, der er bredt konstrueret på store adgangstrapper|falde ned ad trappen.
+C {ud}; wide channels for bicycles and prams on large access stairs, not well screened; the guide says the same of stairs at stations
+R {hf}
+S T:bike q § kan en person med et synshandicap risikere her helt at miste fodfæstet og falde ned ad trappen
+H cykelslisker, der er bredt konstrueret § En del blinde og svagsynede er kommet til at gå på disse. I værste fald kan en person med et synshandicap risikere her helt at miste fodfæstet og falde ned ad trappen § unnamed § unnamed
+{Lb}
+E Other forms of bicycle channel, built wide on large access stairs so that they can be used both for bicycles and for prams, must be avoided if they are not well screened. A number of blind and partially sighted people have come to walk on them. At worst, a person with a visual impairment may risk losing their footing altogether here and falling down the stair.
+
+@t19 udearealer/afmaerkning-af-udendoers-trapper Bicycle_channels_on_outdoor_stairs,_recommendation
+Q Føringsfuren for cyklen skal ligge under en håndliste, så føringsfurens yderste kant ligger 13 cm længere ude fra væggen end håndlistens yderste kant.
+C {ud}; bicycle channel on a stair, where it is made at all; this holds where the channel is set at an angle with its short edge towards the walker
+R {own}
+S T:bike q § Føringsfuren for cyklen skal ligge under en håndliste
+{Lb}
+E The groove that guides the bicycle must lie under a handrail, so that the outer edge of the groove lies 13 cm further out from the wall than the outer edge of the handrail.
+
+@l1 udearealer/belysning-paa-adgangsvejen Lighting_on_the_way_to_a_building
+Q Retningsgivende belysning opsat korrekt kan virke som en naturlig ledelinje|jævnt fordelt langs adgangsvejen.
+C {ud}; way to a building
+R {own}
+S T214 q § belysningsarmaturer anbringes i samme side af og jævnt fordelt langs adgangsvejen
+{Lv}
+E Lighting that gives direction, put up correctly, can work as a natural guide line for blind and partially sighted people, but this requires that the lamps are placed on the same side of the way and evenly spread along it.
+
+@l2 udearealer/belysning-paa-adgangsvejen Lighting_on_the_way_to_a_building
+Q Personer med et synshandicap har svært ved at omstille øjet mellem mørke og lyse overgange|opleve ikke at kunne se noget.
+C {ud}; way to a building with very dark or very bright places
+R {hf}
+S T170 q § vil personen med synshandicap opleve ikke at kunne se noget
+H mørke og lyse overgange § vil personen med synshandicap opleve ikke at kunne se noget § unnamed § unnamed
+{Lv}
+E People with a visual impairment find it hard to adapt the eye between dark and light transitions, and if this occurs, the person with a visual impairment will find that they cannot see anything.
+
+@l3 udearealer/belysning-paa-adgangsvejen Lighting_on_the_way_to_a_building,_recommendation
+Q Adgangsveje skal være belyst med minimum 30 lux.|minimum 50 lux.
+C {ud}; way to a building; 50 lux where colours must be seen to take in information
+R {own}
+S T213 q § skal være belyst med minimum 30 lux
+{Lv}
+E Ways to a building must be lit with at least 30 lux. If colours must be seen to take in information, the lighting must be at least 50 lux.
+
+@l4 udearealer/belysning-paa-adgangsvejen Lighting_on_the_way_to_a_building,_recommendation
+Q Luminansspring på adgangsvejen skal ligge mellem 3:1 og 25:1.
+C {ud}; ratio of the brightest to the darkest on the way to a building
+R {own}
+S T170 q § Luminansspring på adgangsvejen skal ligge mellem 3:1 og 25:1
+{Lv}
+E The steps in luminance on the way to a building must lie between 3:1 and 25:1.
+
+@l5 udearealer/belysning-paa-adgangsvejen Lighting_on_the_way_to_a_building,_recommendation
+Q Skilte og inventar samt ramper, trappetrin og forhindringer, belyses med minimum 5 gange så meget lys som omgivelserne.
+C {ud}; signs, fittings, ramps, steps and obstacles on the way to a building
+R {own}
+S T469 q § belyses med minimum 5 gange så meget lys som omgivelserne
+{Lv}
+E Signs and fittings as well as ramps, steps and obstacles are lit with at least 5 times as much light as the surroundings.
+
+@l6 udearealer/belysning-paa-adgangsvejen Lighting_on_the_way_to_a_building,_recommendation
+Q Lyskilder skal have gode farvegengivende egenskaber på minimum Ra 96. På adgangsveje kan Ra 90 dog accepteres.
+C {ud}; lamps; on ways to a building Ra 90 is accepted; the guide asks for Ra 96 indoors and in homes too
+R {own}
+S T531 q § minimum Ra 96
+{Lv}
+E Light sources must render colours well, at least Ra 96. On ways to a building, however, Ra 90 can be accepted.
+
+@l7 udearealer/belysning-paa-adgangsvejen Lighting_on_the_way_to_a_building,_recommendation
+Q Belysningsarmaturer placeres ved krydsninger eller retningsændringer af adgangsvejen
+C {ud}; way to a building, and larger grounds such as parks and open squares
+R {own}
+S T511 q § Belysningsarmaturer placeres ved krydsninger eller retningsændringer af adgangsvejen
+{Lv}
+E Lamps are placed where the way to a building is crossed or changes direction
+
+@b1 udearealer/busstoppesteder Bus_stops
+Q Der er stor fare for kollision med cyklister|der færdes i trafikken.
+C {ud}; bus stop on an island beyond a cycle track
+R {hf}
+S T340 q § Der sker desværre ofte sammenstød, og det øger usikkerheden og utrygheden hos blinde og svagsynede
+H en cykelsti, der er placeret mellem bushellen og fortovet § Der sker desværre ofte sammenstød, og det øger usikkerheden og utrygheden hos blinde og svagsynede § unnamed § unnamed
+{Lb}
+E There is a great danger of collision with cyclists when a person with a visual impairment has to cross a cycle track that lies between the bus island and the pavement. Unfortunately collisions often happen, and this increases the uncertainty and unease of blind and partially sighted people who move in traffic.
+
+@b2 udearealer/busstoppesteder Bus_stops,_recommendation
+Q Der skal etableres opmærksomheds- og retningsfelter ved alle overgange mellem bushellen og fortovet.
+C {ud}; bus stop on an island beyond a cycle track
+R {own}
+S T010 q § opmærksomheds- og retningsfelter ved alle overgange mellem bushellen og fortovet
+{Lb}
+E Warning and direction fields must be laid at all crossings between the bus island and the pavement.
+
+@b3 udearealer/busstoppesteder Bus_stops,_recommendation
+Q Der bør etableres skærpende foranstaltning|vejstriber på cykelstien.
+C {ud}; crossing of a cycle track to a bus island
+R {own}
+S T340 q § taktile og mærkbare smalle vejstriber på cykelstien
+{Lb}
+E Something that sharpens attention to the crossing should be made, such as narrow stripes on the cycle track that can be felt.
+
+@b4 udearealer/busterminaler Bus_terminals
+Q Busterminaler med flydende stoppesteder|er utilgængelige for blinde og svagsynede.
+C {ud}; bus terminal where a bus has no fixed place, or several buses share one
+R {hf}
+S T152 q § er utilgængelige for blinde og svagsynede
+H Busterminaler med flydende stoppesteder § er utilgængelige for blinde og svagsynede § unnamed § unnamed
+{Lb}
+E Bus terminals with floating stops, where the individual bus has no fixed stop, or where several different buses stop at the same stop or bay, are inaccessible to blind and partially sighted people.
+
+@b5 udearealer/busterminaler Bus_terminals,_recommendation
+Q Til hjælp for blinde og svagsynede bør der centralt på busterminalen opsættes en digital køreplan, der med tale fortæller om afgangstider og perronafgange.
+C {ud}; bus terminal
+R {own}
+S T128 q § en digital køreplan, der med tale fortæller om afgangstider og perronafgange
+{Lb}
+E To help blind and partially sighted people, a digital timetable that tells by voice of departure times and platforms should be put up centrally at the bus terminal.
+
+@b6 udearealer/busterminaler Bus_terminals,_recommendation
+Q Der bør ved hver perron opsættes steler eller skiltning med taktil angivelse af perronnummeret samt retning mod busstoppestedet.
+C {ud}; bus terminal
+R {own}
+S T499 q § taktil angivelse af perronnummeret samt retning mod busstoppestedet
+{Lb}
+E At each platform there should be posts or signs giving the platform number to be felt and the direction to the bus stop.
+
+@b7 udearealer/busterminaler Bus_terminals,_recommendation
+Q Der bør opsættes et taktilt kort centralt på busterminalen
+C {ud}; bus terminal
+R {own}
+S T222 q § et taktilt kort centralt på busterminalen
+{Lb}
+E A tactile map should be put up centrally at the bus terminal
+
+@c1 udearealer/cykelshunt Cycle_by-pass_at_a_junction
+Q Cykelshunts kan give tilgængelighedsproblemer|ved cykelshunts.
+C {ud}; lane by which cyclists turn right past the signals of a junction, where people on foot must give way
+R {hf}
+S T340 q § blinde eller svagsynede har vanskeligt ved at opfatte vigepligtsforholdene og holde tilbage for hurtigt kørende cyklister
+H Cykelshunts § blinde eller svagsynede har vanskeligt ved at opfatte vigepligtsforholdene og holde tilbage for hurtigt kørende cyklister § unnamed § unnamed
+{Lb}
+E Cycle by-passes can cause accessibility problems if they are made so that pedestrians must give way. Blind or partially sighted people in particular find it hard to perceive who must give way and to hold back for fast cyclists at cycle by-passes.
+
+@c2 udearealer/cykelshunt Cycle_by-pass_at_a_junction,_recommendation
+Q Det anbefales at udforme cykelshunt med fodgængerfelt på tværs af cykelstien, således at cyklisterne får vigepligt for fodgængerne i shunten.
+C {ud}; lane by which cyclists turn right past the signals of a junction
+R {own}
+S T340 q § fodgængerfelt på tværs af cykelstien, således at cyklisterne får vigepligt for fodgængerne
+{Lb}
+E It is recommended to make a cycle by-pass with a pedestrian crossing across the cycle track, so that the cyclists must give way to the pedestrians in the by-pass.
+
+@g1 udearealer/gangbaner-og-fodgaengeromraader Footpaths_and_pedestrian_areas
+Q Brosten eller brostenslignende belægninger undgås generelt i gangbaner|sætter sig fast.
+C {ud}; footpaths; where cobbles are used, a band of wide slabs or cut kerbstones laid close together is to run through them
+R {hf}
+S T194 q § da de er ujævne med risiko for, at den hvide stok sætter sig fast
+H Brosten eller brostenslignende belægninger § da de er ujævne med risiko for, at den hvide stok sætter sig fast § unnamed § unnamed
+{Lb}
+E Cobblestones or paving like cobblestones are generally avoided in footpaths, since they are uneven, with a risk that the white cane gets stuck.
+
+@g2 udearealer/gangbaner-og-fodgaengeromraader Footpaths_and_pedestrian_areas,_recommendation
+Q Hvor brosten eller brostenslignende belægninger anvendes som generel belægning, anlægges gangbanen som belægningsbånd med rækker af brede fliser eller bordursten.
+C {ud}; footpaths in areas paved with cobbles
+R {own}
+S T194 q § anlægges gangbanen som belægningsbånd med rækker af brede fliser eller bordursten
+{Lb}
+E Where cobblestones or paving like cobblestones are used as the general paving, the footpath is laid as a band of paving with rows of wide slabs or kerbstones.
+
+@g3 udearealer/gangbaner-og-fodgaengeromraader Footpaths_and_pedestrian_areas
+Q Den hvide stok kan ikke fange genstande, der sidder i bryst- og hovedhøjde|komme alvorligt til skade.
+C {ud}; things at the height of chest and head over or beside a footpath
+R {hf}
+S T246 q § blinde og svagsynede risikerer at kollidere med sådanne og komme alvorligt til skade
+H genstande, der sidder i bryst- og hovedhøjde § blinde og svagsynede risikerer at kollidere med sådanne og komme alvorligt til skade § unnamed § unnamed
+{Lb}
+E The white cane cannot catch things that are at the height of chest and head, so that blind and partially sighted people risk colliding with them and being seriously injured.
+
+@g4 udearealer/gangbaner-og-fodgaengeromraader Footpaths_and_pedestrian_areas
+Q Derfor bør mindste højde på åbentstående vinduer|være 2,20 m over terræn
+C {ud}; open windows, shop signs, advertising flags, parasols and awnings that reach over a footpath; the page's own recommendation further down gives 2.5 m for signs, awnings and overhangs
+R c § ca § REF-01072 § Færdselsarealer for alle § su § nd
+S P11 n § 2.20 § m § >= § mindste højde på … 2,20 m
+{Lb}
+E For that reason the least height of open windows, shop signs, advertising flags, parasols and unfolded awnings that reach out into the walking area should be 2.20 m above the ground
+
+@g5 udearealer/gangbaner-og-fodgaengeromraader Footpaths_and_pedestrian_areas,_recommendation
+Q Frihøjden over fodgængerarealer som skiltning, markiser og udhæng skal mindst være 2,5 m.
+C {ud}; free height under signs, awnings and overhangs over pedestrian areas; the text above it on the page gives 2.20 m for signs and awnings
+R {own}
+S P11 n § 2.5 § m § >= § mindst være 2,5 m
+{Lb}
+E The free height over pedestrian areas, as under signs, awnings and overhangs, must be at least 2.5 m.
+
+@g6 udearealer/gangbaner-og-fodgaengeromraader Footpaths_and_pedestrian_areas,_recommendation
+Q Udstillingsmontrer skal anbringes uden for de naturlige gangarealer|mærkes med en stok.
+C {ud}; display stands in the street made as open frames
+R {own}
+S P78 n § 20 § cm § = § 20 cm
+{Lb}
+E Display cases must be placed outside the natural walking areas, and if they are made as open frames they must be given a fixed marking at a height of 20 cm that can be felt with a cane.
+
+@g7 udearealer/gangbaner-og-fodgaengeromraader Footpaths_and_pedestrian_areas
+Q Genstande langs gangbaner og fortove skal placeres i dertil indrettede zoner.
+C {ud}; things along footpaths and pavements
+R {own}
+S T237 q § skal placeres i dertil indrettede zoner
+{Lb}
+E Things along footpaths and pavements must be placed in zones made for them.
+
+@g8 udearealer/gangbaner-og-fodgaengeromraader Footpaths_and_pedestrian_areas
+Q Vinduer, der kan åbnes i hovedhøjde over gangarealer, bør generelt ikke forekomme.
+C {ud}; windows of buildings beside a footpath
+R {own}
+S T237 q § Vinduer, der kan åbnes i hovedhøjde over gangarealer, bør generelt ikke forekomme
+{Lb}
+E Windows that can be opened at head height over walking areas should generally not occur.
+
+@g9 udearealer/gangbaner-og-fodgaengeromraader Footpaths_and_pedestrian_areas,_recommendation
+Q Gadeinventar skal være godt oplyst om natten og have god kontrast til det omgivende miljø.
+C {ud}; street furniture
+R {own}
+S T466 q § have god kontrast til det omgivende miljø
+{Lv}
+E Street furniture must be well lit at night and contrast well with the surroundings.
+
+@k1 udearealer/kombinerede-cykel-og-gangstier Shared_cycle_and_foot_paths
+Q Cyklisterne høres næsten ikke|for begge parter.
+C {ud}; paths shared by cyclists and people on foot, which are to be avoided as far as possible
+R {hf}
+S T332 q § at mødet mellem blinde/svagsynede og cyklister kan blive farligt
+H Kombinerede cykel- og gangstier § at mødet mellem blinde/svagsynede og cyklister kan blive farligt § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § blinde/svagsynede § A person who sees little or nothing neither sees nor hears the cyclist come § REF-01266
+E The cyclists can hardly be heard, and this means that the meeting between blind or partially sighted people and cyclists can become dangerous – in fact for both.
+
+@k2 udearealer/kombinerede-cykel-og-gangstier Shared_cycle_and_foot_paths
+Q Kantsten mellem fortov og cykelsti er langt at foretrække og letter orienteringen for blinde og personer med nedsat syn og øger trygheden for blandt andet ældre.
+C {ud}; pavement beside a cycle track, in place of one shared path
+R {own}
+S T332 q § Kantsten mellem fortov og cykelsti er langt at foretrække
+{Lb}
+E A kerb between pavement and cycle track is much to be preferred and makes it easier for blind people and people with reduced sight to find their way, and increases the sense of safety of older people among others.
+
+@k3 udearealer/kombinerede-cykel-og-gangstier Shared_cycle_and_foot_paths,_recommendation
+Q Hvis kombinerede cykel- og gangstier absolut anlægges, ønsker Dansk Blindesamfund at der etableres en tydelig afgrænsning mellem fodgængerareal og cykelsti i form af en markant taktil belægning på mindst 30 cm
+C {ud}; shared cycle and foot path, made only where traffic is light and nothing else is possible; strip to be felt between the two, which also differs clearly in colour
+R {own}
+S P147 n § 30 § cm § >= § mindst 30 cm
+{Lb}
+E If shared cycle and foot paths must be made, the Danish association of the blind wishes a clear division to be made between the pedestrian area and the cycle track in the form of a marked tactile paving at least 30 cm wide
+
+@n1 udearealer/natur-og-parkstier Planning_and_making,_recommendation
+Q Såkaldte “parkstakitter” i en højde på ca. 0,20 m må ikke anvendes til dette formål, da de er svære af registrere, og man kan snuble over dem.
+C {ud}; low fences that edge a path in a park or in nature
+R {hf}
+S T217 q § må ikke anvendes til dette formål, da de er svære af registrere, og man kan snuble over dem
+H “parkstakitter” i en højde på ca. 0,20 m § de er svære af registrere, og man kan snuble over dem § unnamed § unnamed
+{Lb}
+E So-called “park fences” at a height of about 0.20 m must not be used for this purpose, since they are hard to notice and one can stumble over them.
+
+@n2 udearealer/natur-og-parkstier Planning_and_making,_recommendation
+Q Etableres stihegn, bør det etableres med lukket bund eller med en liste eller et stokkeværn i højden 0,20 m, så det kan registreres og følges med den hvide stok.
+C {ud}; fence along a path in a park or in nature; bar for the cane where the fence is not closed at the bottom
+R {own}
+S P78 n § 0.20 § m § = § 0,20 m
+{Lb}
+E If a fence is put up along the path, it should be made with a closed bottom or with a strip or a cane guard at a height of 0.20 m, so that it can be noticed and followed with the white cane.
+
+@n3 udearealer/natur-og-parkstier Planning_and_making,_recommendation
+Q Belægningskanter skal være mindst 5-8 cm i højden, så de kan registreres med den hvide stok, eller førerhunden kan følge den.
+C {ud}; raised edge of a path in a park or in nature, followed with cane or guide dog
+R {own}
+S P49 r § 5 to 8 § cm § between § mindst 5-8 cm
+{Lb}
+E Edges of paving must be at least 5-8 cm high, so that they can be noticed with the white cane, or the guide dog can follow them.
+
+@n4 udearealer/natur-og-parkstier Planning_and_making
+Q Det er især vigtigt at stikrydsninger udformes i rette vinkler|valgmuligheder i forløbet.
+C {ud}; paths in parks and in nature
+R {own}
+S T028 q § stikrydsninger udformes i rette vinkler
+{Lb}
+E It is especially important that junctions of paths are made at right angles, so that blind and partially sighted people notice that there are choices along the way.
+
+@n5 udearealer/natur-og-parkstier Planting
+Q Beplantninger, der vokser langs fortov og offentlige stier, skal være beskåret, så der er en frihøjde under grene på mindst 2,2 meter.
+C {ud}; free height under branches over pavements and public paths
+R {own}
+S P11 n § 2.2 § m § >= § mindst 2,2 meter
+{Lb}
+E Plants that grow along pavements and public paths must be cut back so that there is a free height under branches of at least 2.2 metres.
+
+@n6 udearealer/natur-og-parkstier Planting,_recommendation
+Q Gangbaner friholdes for blade, kogler, nødder mm.
+C {ud}; footpaths beside trees and plants
+R {own}
+S T237 q § friholdes for blade, kogler, nødder
+{Lb}
+E Footpaths are kept free of leaves, cones, nuts and so on.
+
+@n7 udearealer/natur-og-parkstier Clear_differences_of_paving,_recommendation
+Q Chaussésten, brosten eller anden taktil belægning bør ikke anvendes som opmærksomhedsfelt, da de erfaringsmæssigt ikke er følbare nok.
+C {ud}; setts, cobbles or other rough paving in place of a laid warning field
+R {hf}
+S T010 q § bør ikke anvendes som opmærksomhedsfelt, da de erfaringsmæssigt ikke er følbare nok
+H Chaussésten, brosten eller anden taktil belægning § de erfaringsmæssigt ikke er følbare nok § unnamed § unnamed
+{Lb}
+E Setts, cobblestones or other tactile paving should not be used as a warning field, since experience shows that they cannot be felt well enough.
+
+@n8 udearealer/natur-og-parkstier Planning_and_making,_recommendation
+Q Etableres der gangbroer eller trædebelægning hen over vådområder, er det vigtigt, at der er håndlister og stokkeværn som naturlig ledelinje for blinde og svagsynede.
+C {ud}; footbridges and stepping paving over wet ground; the bar for the cane is to be at 0.20 m
+R {own}
+S T217 q § håndlister og stokkeværn som naturlig ledelinje for blinde og svagsynede
+{Lb}
+E If footbridges or stepping paving are made over wet ground, it is important that there are handrails and cane guards as a natural guide line for blind and partially sighted people.
+
+@o1 udearealer/orienteringspunkter-og-kendetegn Points_and_marks_to_find_one's_way_by
+Q Et springvand kan bruges som et lydfyr og retningsgiver.
+C {ud}; fountain at a place where ways meet
+R {own}
+S T272 q § kan bruges som et lydfyr og retningsgiver
+{Lb}
+E A fountain can be used as a sound beacon that gives direction.
+
+@p1 udearealer/placering-og-markering-af-inventar Finding_fixed_furniture,_recommendation
+Q For at sikre, at blinde og svagsynede ikke kolliderer med det opstillede inventar, skal løst som fast inventar placeres minimum 50 cm fra yderkanten af en anlagt eller naturlig ledelinje.
+C {ud}; loose and fixed street furniture, from the outer edge of a laid or natural guide line
+R {own}
+S P146 n § 50 § cm § >= § minimum 50 cm
+{Lb}
+E To make sure that blind and partially sighted people do not collide with the furniture put up, loose as well as fixed furniture must be placed at least 50 cm from the outer edge of a laid or natural guide line.
+
+@p2 udearealer/placering-og-markering-af-inventar Finding_fixed_furniture,_recommendation
+Q Nedhængt inventar som skilte skal etableres med en frihøjde på minimum 2,2 m for at undgå kollision.
+C {ud}; things that hang down, such as signs
+R {own}
+S P11 n § 2.2 § m § >= § minimum 2,2 m
+{Lb}
+E Things that hang down, such as signs, must be put up with a free height of at least 2.2 m to avoid collision.
+
+@p3 udearealer/placering-og-markering-af-inventar Finding_fixed_furniture,_recommendation
+Q Anlagte opmærksomhedsfelter etableres foran inventar og i korrekt forbindelse med naturlig eller anlagt ledelinje.
+C {ud}; cash machines, relief maps, post boxes and the like that people come to use
+R {own}
+S T010 q § opmærksomhedsfelter etableres foran inventar
+{Lb}
+E Laid warning fields are made in front of furniture and correctly joined to a natural or laid guide line.
+
+@p4 udearealer/placering-og-markering-af-inventar Barrier_across_a_path
+Q En bom kan være en grim overraskelse, hvis man som blind eller svagsynet ikke er adviseret om dens tilstedeværelse.
+C {ud}; barrier across a path without a warning
+R {hf}
+S T534 q § kan være en grim overraskelse, hvis man som blind eller svagsynet ikke er adviseret om dens tilstedeværelse
+H En bom § kan være en grim overraskelse, hvis man som blind eller svagsynet ikke er adviseret om dens tilstedeværelse § unnamed § unnamed
+{Lb}
+E A barrier can be a nasty surprise if one is blind or partially sighted and has not been warned that it is there.
+
+@p5 udearealer/placering-og-markering-af-inventar Barrier_across_a_path,_recommendation
+Q Stibomme markeres med anlagte opmærksomhedsfelter.
+C {ud}; barriers across a path
+R {own}
+S T534 q § markeres med anlagte opmærksomhedsfelter
+{Lb}
+E Barriers across paths are marked with laid warning fields.
+
+@p6 udearealer/placering-og-markering-af-inventar Barrier_across_a_path,_recommendation
+Q Stibomme bør udføres med en lav tværbom/stokkeværn i 15-30 centimeters højde, afmærket med kontrastfarve og refleks.
+C {ud}; low cross bar of a barrier across a path, marked with contrasting colour and reflectors
+R {own}
+S P78 r § 15 to 30 § cm § between § 15-30 centimeters
+{Lb}
+E Barriers across paths should be made with a low cross bar or cane guard at a height of 15-30 centimetres, marked with a contrasting colour and reflectors.
+
+@p7 udearealer/placering-og-markering-af-inventar Parked_bicycles
+Q Når cykler parkeres på ledelinjen|falder over en cykel.
+C {ud}; bicycles parked on a guide line
+R {hf}
+S T237 q § man kan som synshandicappet komme til skade, hvis man falder over en cykel
+H cykler parkeres på ledelinjen § man kan som synshandicappet komme til skade, hvis man falder over en cykel § unnamed § unnamed
+{Lb}
+E When bicycles are parked on the guide line it is hard to get about, and a person with a visual impairment can be injured by falling over a bicycle.
+
+@p8 udearealer/placering-og-markering-af-inventar Parked_bicycles
+Q Der bør tillige opsættes piktogrammer ved cykelstativerne, der viser ledelinjens funktion, og at denne skal friholdes for cykler og andre køretøjer.
+C {ud}; bicycle racks near a guide line
+R {own}
+S T019 q § piktogrammer ved cykelstativerne, der viser ledelinjens funktion
+{Lb}
+E Pictograms should also be put up at the bicycle racks, showing what the guide line is for and that it must be kept free of bicycles and other vehicles.
+
+@p9 udearealer/placering-og-markering-af-inventar Marking_and_closing_off_of_road_works
+Q Snore og diagonalt opstillede standere skal absolut undgås som markering.
+C {ud}; barriers round excavations on and beside footpaths
+R {own}
+S T420 q § Snore og diagonalt opstillede standere skal absolut undgås som markering
+{Lb}
+E Cords and stands put up at a slant must absolutely be avoided as marking.
+
+@p10 udearealer/placering-og-markering-af-inventar Marking_and_closing_off_of_road_works,_recommendation
+Q På de sider af arbejdsstedet, der er beliggende ind mod arealer, hvor fodgængere færdes|70 – 80 cm over gangniveau.
+C {ud}; road works on or within 50 cm of a pavement or path where blind people usually walk; lower edge of the lower of two bars; the guide quotes the rules for road works of September 2017
+R f § ca § - § Vejregler for afmærkning af vejarbejder (Vejdirektoratet, September 2017) § su § nd
+S P78 r § 10 to 20 § cm § between § 10 – 20 … cm
+{Lb}
+E On the sides of the works that face areas where pedestrians move, and at the ends of the works, two O 45 “barrier bars” are put up in parallel, with their lower edges respectively 10 – 20 and 70 – 80 cm above the walking level.
+
+@p11 udearealer/placering-og-markering-af-inventar Scaffolding_and_warning_signs
+Q Opstillede stilladser kan være en udfordring|skarpe hjørner eller genstande.
+C {ud}; scaffolding on a pavement that is not announced or not marked rightly
+R {hf}
+S T420 q § så blinde og svagsynede går ind i dem og kommer til skade
+H Opstillede stilladser § så blinde og svagsynede går ind i dem og kommer til skade § unnamed § unnamed
+{Lb}
+E Scaffolding that has been put up can be a challenge for people with a visual impairment, since it is often not announced at all or not marked correctly, so that blind and partially sighted people walk into it and are injured, since scaffolding often has sharp corners or objects.
+
+@p12 udearealer/placering-og-markering-af-inventar Scaffolding_and_warning_signs,_recommendation
+Q Stilladser skal have vandrette markeringer dels i 20 cm højde, dels i 80 – 90 cm højde over gangarealet.
+C {ud}; lower of two level bars or marks on scaffolding on a pavement; the upper is at 80 to 90 cm
+R {own}
+S P78 n § 20 § cm § = § 20 cm
+{Lb}
+E Scaffolding must have level markings partly at a height of 20 cm, partly at a height of 80 – 90 cm above the walking area.
+
+@p13 udearealer/placering-og-markering-af-inventar Scaffolding_and_warning_signs,_recommendation
+Q Der må ikke opsættes stilladser, der har diagonale sammenføjninger eller udstikkende genstande under en højde på 2,20 m.
+C {ud}; height below which scaffolding on a pavement may have no slanting joints and nothing that sticks out
+R {own}
+S P11 n § 2.20 § m § >= § under en højde på 2,20 m
+{Lb}
+E Scaffolding with diagonal joints or things that stick out below a height of 2.20 m must not be put up.
+
+@p14 udearealer/placering-og-markering-af-inventar Scaffolding_and_warning_signs,_recommendation
+Q Stilladser skal være markeret med kontrastfarve, gerne fluorescerende, i øjenhøjde 1,60 m over terræn.
+C {ud}; scaffolding on a pavement
+R {own}
+S T420 q § markeret med kontrastfarve, gerne fluorescerende, i øjenhøjde 1,60 m over terræn
+{Lv}
+E Scaffolding must be marked with a contrasting colour, preferably fluorescent, at eye height, 1.60 m above the ground.
+
+@p15 udearealer/placering-og-markering-af-inventar Scaffolding_and_warning_signs
+Q Et skilt, der henviser til det modsatte fortov, er ikke tilstrækkeligt for en blind eller svagsynet.
+C {ud}; scaffolding that takes up part of a footpath, where another accessible way past it must be made
+R {hf}
+S T420 q § er ikke tilstrækkeligt for en blind eller svagsynet
+H Et skilt, der henviser til det modsatte fortov § er ikke tilstrækkeligt for en blind eller svagsynet § unnamed § unnamed
+{Lb}
+E A sign that refers to the pavement on the other side is not enough for a blind or partially sighted person.
+
+@p16 udearealer/placering-og-markering-af-inventar Scaffolding_and_warning_signs,_recommendation
+Q Hvor stilladser optager en del af gangbanen, skal der etableres et alternativt tilgængeligt fortov.
+C {ud}; scaffolding on a pavement
+R {own}
+S T420 q § skal der etableres et alternativt tilgængeligt fortov
+{Lb}
+E Where scaffolding takes up part of the footpath, another accessible pavement must be made.
+
+@p17 udearealer/placering-og-markering-af-inventar Scaffolding_and_warning_signs,_recommendation
+Q Færdselstavler, midlertidige som permanente, skal have en minimumshøjde over gangarealet på 2,20 m.
+C {ud}; traffic signs over a walking area, temporary and permanent, their lower plates included
+R {own}
+S P11 n § 2.20 § m § >= § minimumshøjde … 2,20 m
+{Lb}
+E Traffic signs, temporary as well as permanent, must have a minimum height above the walking area of 2.20 m.
+
+@q1 udearealer/pladser-og-byrum Squares_and_urban_spaces
+Q Blinde og svagsynede kan have svært ved at orientere sig og holde retningen over store åbne pladser og byrum, især når de er anlagt som ensartede flader.
+C {ud}; large open squares made as one even surface
+R {hf}
+S T217 q § svært ved at orientere sig og holde retningen over store åbne pladser og byrum
+H store åbne pladser og byrum § svært ved at orientere sig og holde retningen § unnamed § unnamed
+{Lb}
+E Blind and partially sighted people can find it hard to find their way and keep their direction across large open squares and urban spaces, especially when they are laid out as uniform surfaces.
+
+@q2 udearealer/pladser-og-byrum Squares_and_urban_spaces,_recommendation
+Q Der bør etableres tydelige gangbaner og faste holdepunkter|materialevariation i underlaget.
+C {ud}; squares and urban spaces
+R {own}
+S T217 q § faste holdepunkter som kantsten, værn, ledelinjer eller tydelig og taktil materialevariation i underlaget
+{Lb}
+E Clear footpaths and fixed points to go by should be made, such as kerbs, guards, guide lines or a clear and tactile variation of material underfoot.
+
+@q3 udearealer/pladser-og-byrum Squares_and_urban_spaces
+Q Det er vigtigt, at disse funktionsskift planlægges|færdes trygt og sikkert.
+C {ud}; squares whose use changes with markets, events or traffic
+R {own}
+S T237 q § så de tilgængelige gangbaner altid friholdes
+{Lb}
+E It is important that these changes of use are planned so that the accessible footpaths are always kept free, so that blind and partially sighted people and others, whatever the use of the place, can use the footpaths, find their way and move about safely.
+
+@r1 udearealer/ramper-og-udligning-i-terraen Ramps_and_levelling_of_the_ground
+Q Niveauforskelle i terræn, der udlignes med ramper, skal generelt placeres uden for ganglinjer, da de ellers udgør en fare for blinde og svagsynede.
+C {ud}; ramps in the ground
+R {own}
+S T089 q § skal generelt placeres uden for ganglinjer, da de ellers udgør en fare for blinde og svagsynede
+{Lb}
+E Differences of level in the ground that are evened out with ramps must generally be placed outside walking lines, since they are otherwise a danger to blind and partially sighted people.
+
+@r2 udearealer/ramper-og-udligning-i-terraen Ramps_and_levelling_of_the_ground,_recommendation
+Q Blinde og svagsynede har brug for håndlister ved rampen, som kan anvendes som naturlig ledelinje.
+C {ud}; ramps
+R {own}
+S T134 q § har brug for håndlister ved rampen, som kan anvendes som naturlig ledelinje
+{Lb}
+E Blind and partially sighted people need handrails at the ramp, which can be used as a natural guide line.
+
+@h1 udearealer/shared-space Shared_space,_risk_of_collision
+Q Shared space kan betyde utryghed og direkte fare|såkaldt safe space.
+C {ud}; street without clear borders between vehicles and people on foot, where no protected walking area is made
+R {hf}
+S T:shared q § kan betyde utryghed og direkte fare for mennesker med synshandicap
+H Shared space § kan betyde utryghed og direkte fare for mennesker med synshandicap § unnamed § unnamed
+{Lb}
+E Shared space can mean unease and direct danger for people with a visual impairment and a risk of collision with other road users, unless a so-called safe space is made.
+
+@h2 udearealer/shared-space Shared_space,_recommendation
+Q På baggrund af nationale og internationale erfaringer kan Dansk Blindesamfund ikke anbefale etablering af shared space.
+C {ud}; street without clear borders between vehicles and people on foot
+R {own}
+S T:shared q § kan Dansk Blindesamfund ikke anbefale etablering af shared space
+{Lb}
+E On the basis of national and international experience the Danish association of the blind cannot recommend making shared space.
+
+@h3 udearealer/shared-space Safe_space,_recommendation
+Q Den fysiske adskillelse mellem køreareal og safe space bør bestå af lodrette elementer som f.eks. pullerter eller andre inventarelementer.
+C {ud}; protected walking area within a street shared with vehicles
+R {own}
+S T332 q § lodrette elementer som f.eks. pullerter eller andre inventarelementer
+{Lb}
+E The physical separation between the driving area and the safe space should be made of upright elements such as bollards or other street furniture.
+
+@s1 udearealer/stationer Light_rail
+Q Perronerne er ganske smalle|barnevogne m.v. på perronen.
+C {ud}; platforms of light rail in Danish cities, open or being built when the guide was written
+R {hf}
+S P4 q § kan udgøre et problem for personer med et synshandicap
+H Perronerne er ganske smalle § kan udgøre et problem for personer med et synshandicap § unnamed § unnamed
+{Lb}
+E The platforms are quite narrow, which can be a problem for people with a visual impairment, for example if there are many people and prams and so on on the platform.
+
+@s2 udearealer/stationer Guide_lines_at_railway_stations_and_platforms
+Q hvis der ikke er udlagt ledelinjer langs og i god afstand til perronkanten|fald ud på sporet.
+C {ud}; railway platform without guide lines, beside nearly silent trains
+R {hf}
+S T010 q § det medfører stor fare for kollision med toget eller fald ud på sporet
+H hvis der ikke er udlagt ledelinjer § det medfører stor fare for kollision med toget eller fald ud på sporet § unnamed § unnamed
+{Lb}
+E if no guide lines have been laid along the platform edge and at a good distance from it, the person with a visual impairment has to use the edge as a natural guide line, although this is not lawful, and this brings a great danger of colliding with the train or falling onto the track.
+
+@s3 udearealer/stationer Guide_lines_at_railway_stations_and_platforms
+Q Mange forskellige systemer på samme stations- og nærområde kan skabe unødig forvirring og usikkerhed i forhold til orienteringen.
+C {ud}; guide lines at a railway station and around it
+R {hf}
+S T010 q § kan skabe unødig forvirring og usikkerhed i forhold til orienteringen
+H Mange forskellige systemer på samme stations- og nærområde § kan skabe unødig forvirring og usikkerhed i forhold til orienteringen § unnamed § unnamed
+{Lb}
+E Many different systems in the same station and its surroundings can cause needless confusion and uncertainty in finding one's way.
+
+@s4 udearealer/stationer Stairs_at_stations_and_platforms,_recommendation
+Q Trappeløb bør forsynes med stødtrin, for at undgå skader på fødder og ankler og beskadigelse af mobilitystokke.
+C {ud}; stairs at railway stations
+R {own}
+S T135 q § bør forsynes med stødtrin, for at undgå skader på fødder og ankler og beskadigelse af mobilitystokke
+{Lb}
+E Flights of stairs should be given risers, to avoid injuries to feet and ankles and damage to mobility canes.
+
+@x1 udearealer/strand Beach
+Q Der bør derudover etableres mindst en gribeegnet håndliste, som blinde og svagsynede kan følge og støtte sig til.
+C {ud}; firm way over dunes and sand to the water's edge
+R {own}
+S T421 q § mindst en gribeegnet håndliste, som blinde og svagsynede kan følge og støtte sig til
+{Lb}
+E There should also be at least one handrail that can be gripped, which blind and partially sighted people can follow and lean on.
+
+@x2 udearealer/strand Beach,_recommendation
+Q Der bør etableres en tilgængelig adgangsvej med fast belægning og en naturlig ledelinje fra parkeringsplads til strandkant.
+C {ud}; beach
+R {own}
+S T421 q § en tilgængelig adgangsvej med fast belægning og en naturlig ledelinje fra parkeringsplads til strandkant
+{Lb}
+E An accessible way with firm paving and a natural guide line should be made from the car park to the edge of the beach.
+
+@w1 udearealer/udendoers-ledelinjesystem Natural_guide_lines_in_towns,_recommendation
+Q Hække er mindre egnede som naturlige ledelinjer|lavt hængende grene.
+C {ud}; hedge followed with the cane
+R {hf}
+S T217 q § risiko for, at den hvide stok vikles ind i lavt hængende grene
+H Hække § risiko for, at den hvide stok vikles ind i lavt hængende grene § unnamed § unnamed
+{Lb}
+E Hedges are less suitable as natural guide lines, since there may be branches at eye height and also a risk that the white cane is caught in low-hanging branches.
+
+@w2 udearealer/udendoers-ledelinjesystem Natural_guide_lines_in_towns,_recommendation
+Q men kantsten langs fortov kan ikke anvendes som naturlig ledelinje|med fare for kollision.
+C {ud}; kerb along a pavement, beside which street furniture often stands
+R {hf}
+S T217 q § kantsten langs fortov kan ikke anvendes som naturlig ledelinje
+H kantsten langs fortov § da der ofte er placeret inventar langs kantstenen med fare for kollision § unnamed § unnamed
+{Lb}
+E but the kerb along a pavement cannot be used as a natural guide line, since street furniture is often placed along the kerb, with a danger of collision.
+
+@w3 udearealer/udendoers-ledelinjesystem Natural_guide_lines_in_towns,_recommendation
+Q Københavnerfortovet kan anvendes som naturlig ledelinje.
+C {ud}; pavement of two rows of slabs with a course of setts between them
+R {own}
+S T217 q § Københavnerfortovet kan anvendes som naturlig ledelinje
+{Lb}
+E The Copenhagen pavement can be used as a natural guide line.
+
+@w4 udearealer/udendoers-ledelinjesystem Laid_guide_lines
+Q Således vil man kunne finde enstrengede ledelinjer|ikke anbefales.
+C {ud}; laid guide lines of older kinds: one single rib, drainage channels, metal pieces laid apart in a pattern
+R {hf}
+S T010 q § Sådanne løsninger kan Dansk Blindesamfund i lyset af indhøstede erfaringer ikke anbefales
+H enstrengede ledelinjer ’marcipanbrødet’ og vandrender § Sådanne løsninger kan Dansk Blindesamfund i lyset af indhøstede erfaringer ikke anbefales § unnamed § unnamed
+{Lb}
+E Thus one will find single-strand guide lines, ‘the marzipan bar’, and drainage channels, just as several towns have made guide lines of metal pieces or rails laid in grooves in the paving, which form a pattern but are not continuous. In the light of the experience gathered, the Danish association of the blind cannot recommend such solutions.
+
+@w5 udearealer/udendoers-ledelinjesystem Laid_guide_lines,_recommendation
+Q Undersøgelser har vist, at der skal være mindst fire ribber udendørs og to ribber indendørs, før ledelinjen er tydelig nok.
+C {ud}; number of ribs of a laid guide line, outdoors and indoors; the investigations are not named
+R f § un § - § Undersøgelser, not named § su § nd
+S T010 q § mindst fire ribber udendørs og to ribber indendørs, før ledelinjen er tydelig nok
+{Lb}
+E Investigations have shown that there must be at least four ribs outdoors and two ribs indoors before the guide line is clear enough.
+
+@w6 udearealer/udendoers-ledelinjesystem Laid_guide_lines,_recommendation
+Q Den taktile markering bør have en rundet afslutning, da denne er meget mere tydelig og bedre følbar end en flad.
+C {ud}; top of the ribs and studs of tactile paving; the guide says the same indoors
+R {own}
+S T010 q § bør have en rundet afslutning, da denne er meget mere tydelig og bedre følbar end en flad
+{Lb}
+E The tactile marking should have a rounded top, since this is much clearer and can be felt better than a flat one.
+
+@w7 udearealer/udendoers-ledelinjesystem Laid_guide_lines,_recommendation
+Q afstanden til genstande skal være minimum 60 cm målt fra ledelinjens midte, eller 50 cm fra kant af en bred ledelinje.
+C {ud}; signs, planters and other things beside a laid guide line; 60 cm from its middle, or 50 cm from the edge of a wide one; the guide asks for the 60 cm indoors too
+R {own}
+S P146 n § 60 § cm § >= § minimum 60 cm § from the middle of the line
+S P146 n § 50 § cm § >= § 50 cm § from the edge of a wide line
+{Lb}
+E the distance to things must be at least 60 cm measured from the middle of the guide line, or 50 cm from the edge of a wide guide line.
+
+@w8 udearealer/udendoers-ledelinjesystem Laid_guide_lines,_recommendation
+Q Den anlagte ledelinje skal være et sammenhængende taktilt belægningsbånd, der i kontrastfarve, højde (5 mm) og overfladestruktur afviger mærkbart fra sine tilgrænsende omgivelser.
+C {ud}; ribs of a laid guide line above the paving beside them; the guide asks the same indoors
+R {own}
+S P19 n § 5 § mm § = § 5 mm
+{Lb}
+E The laid guide line must be a continuous band of tactile paving that differs noticeably from what borders on it in contrasting colour, height (5 mm) and surface structure.
+
+@w9 udearealer/udendoers-ledelinjesystem Laid_guide_lines,_recommendation
+Q Anlagte ledelinjer bør som udgangspunkt have en stor forskel i lysrefleksionsværdi i forhold til den omgivende belægning, svarende til min. 60 målt efter NCS-farvesystemet
+C {ud}; laid guide line against the paving beside it, as a rule; the guide asks the same indoors
+R {own}
+S P8 n § 60 § points § >= § min. 60
+{Lv}
+E Laid guide lines should as a rule have a large difference in light reflectance value from the surrounding paving, corresponding to at least 60 measured by the NCS colour system
+
+@w10 udearealer/udendoers-ledelinjesystem Laid_guide_lines,_recommendation
+Q Anlagte ledelinjer bør anvendes sparsomt, da deres markeringsværdi ellers falder bort.
+C {ud}; laid guide lines; the guide says the same indoors
+R {own}
+S T010 q § bør anvendes sparsomt, da deres markeringsværdi ellers falder bort
+{Lb}
+E Laid guide lines should be used sparingly, since otherwise they lose their value as markings.
+
+@w11 udearealer/udendoers-ledelinjesystem Laid_warning_fields,_recommendation
+Q For at et markeret felt kan betegnes som et opmærksomhedsfelt, skal feltet med korrekt taktil markering have et areal på minimum 90 X 90.
+C {ud}; depth of a warning field, in either direction, large enough that nobody steps over it unawares; the unit is not printed here, the same page gives 90 cm before stairs; the guide asks the same indoors
+R {own}
+S P121 n § 90 § cm § >= § minimum 90 X 90
+{Lb}
+E For a marked field to be called a warning field, the field with the correct tactile marking must have an area of at least 90 X 90.
+
+@w12 udearealer/udendoers-ledelinjesystem Laid_warning_fields,_recommendation
+Q Anlagte opmærksomhedsfelter skal i kontrastfarve, højde (5 mm) og overfladestruktur afvige mærkbart fra de tilgrænsende omgivelser.
+C {ud}; studs of a warning field above the paving beside them; the guide asks the same indoors
+R {own}
+S P20 n § 5 § mm § = § 5 mm
+{Lb}
+E Laid warning fields must differ noticeably from what borders on them in contrasting colour, height (5 mm) and surface structure.
+
+@w13 udearealer/udendoers-ledelinjesystem Laid_warning_fields,_recommendation
+Q Det anlagte opmærksomhedsfelt bør som udgangspunkt have en stor forskel i lysrefleksionsværdi i forhold til den omgivende belægning, svarende til min. 60 målt efter NCS-farvesystemet
+C {ud}; laid warning field against the paving beside it, as a rule; the guide asks the same indoors and at outer doors
+R {own}
+S P8 n § 60 § points § >= § min. 60
+{Lv}
+E The laid warning field should as a rule have a large difference in light reflectance value from the surrounding paving, corresponding to at least 60 measured by the NCS colour system
+
+@w14 udearealer/udendoers-ledelinjesystem Laid_warning_fields,_recommendation
+Q Den diagonale placering har normalt den fordel, at risikoen for at “løbe igennem” feltet med den hvide stok uden at opdage det minimeres.
+C {ud}; studs of a warning field laid in a diagonal pattern; the guide says the same indoors
+R {own}
+S T010 q § risikoen for at “løbe igennem” feltet med den hvide stok uden at opdage det minimeres
+{Lb}
+E Laying them diagonally normally has the advantage that the risk of “running through” the field with the white cane without noticing it is made as small as possible.
+
+@w15 udearealer/udendoers-ledelinjesystem Planning_and_design_of_guide_lines_and_fields
+Q Placeres ledelinjen i belægninger med mange fuger eller ujævnheder, vil den ikke kunne mærkes tilstrækkelig tydeligt.
+C {ud}; guide line laid in paving with many joints or unevenness
+R {hf}
+S T010 q § vil den ikke kunne mærkes tilstrækkelig tydeligt
+H belægninger med mange fuger eller ujævnheder § vil den ikke kunne mærkes tilstrækkelig tydeligt § unnamed § unnamed
+{Lb}
+E If the guide line is laid in paving with many joints or unevenness, it cannot be felt clearly enough.
+
+@w16 udearealer/udendoers-ledelinjesystem Laid_warning_fields
+Q Opmærksomhedsfelter anvendes ved vigtige funktioner, der ønskes opmærksomhed på, samt ved fare som niveauspring, trappenedgange, hængslede døre og fodgængerovergange.
+C {ud}; places where a warning field is laid; also at the start, end, turns and crossings of a guide line
+R {own}
+S T010 q § ved fare som niveauspring, trappenedgange, hængslede døre og fodgængerovergange
+{Lb}
+E Warning fields are used at important functions to which attention is wanted, and at dangers such as changes of level, stairs going down, hinged doors and pedestrian crossings.
+
+@w17 udearealer/udendoers-ledelinjesystem Planning_and_design_of_guide_lines_and_fields,_recommendation
+Q Elementerne skal være fri for sne og is, og de skal tilses løbende, så fald over ujævn belægning undgås.
+C {ud}; upkeep of laid guide lines and fields
+R {own}
+S T540 q § skal være fri for sne og is, og de skal tilses løbende, så fald over ujævn belægning undgås
+{Lb}
+E The elements must be free of snow and ice, and they must be looked after regularly, so that falls over uneven paving are avoided.
+
+@v1 udearealer/vejkryds-og-fodgaengerfelter Roundabouts
+Q For en synshandicappet fodgænger er en rundkørsel ikke en ønskelig løsning, da man nemt kan miste orienteringen.
+C {ud}; roundabout
+R {hf}
+S T602 q § er en rundkørsel ikke en ønskelig løsning, da man nemt kan miste orienteringen
+H en rundkørsel § ikke en ønskelig løsning, da man nemt kan miste orienteringen § unnamed § unnamed
+{Lb}
+E For a pedestrian with a visual impairment a roundabout is not a desirable solution, since one can easily lose one's bearings.
+
+@v2 udearealer/vejkryds-og-fodgaengerfelter Roundabouts,_recommendation
+Q Dansk Blindesamfund ønsker en markering af den vigtigste stikvej i en rundkørsel med retnings- og opmærksomhedsfelter som ved regulerede overgange
+C {ud}; crossing of the main side road of a roundabout, the fields farthest from the roadway of the roundabout
+R {own}
+S T602 q § markering af den vigtigste stikvej i en rundkørsel med retnings- og opmærksomhedsfelter
+{Lb}
+E The Danish association of the blind wishes the most important side road at a roundabout to be marked with direction and warning fields as at controlled crossings
+
+@v3 udearealer/vejkryds-og-fodgaengerfelter Controlled_and_uncontrolled_crossings
+Q Hvis fodgængerfeltet ikke er anlagt vinkelret, risikerer fodgængeren med synshandicap at gå direkte ud i krydset.
+C {ud}; pedestrian crossing not at right angles to the kerb
+R {hf}
+S T436 q § risikerer fodgængeren med synshandicap at gå direkte ud i krydset
+H Hvis fodgængerfeltet ikke er anlagt vinkelret § risikerer fodgængeren med synshandicap at gå direkte ud i krydset § unnamed § unnamed
+{Lb}
+E If the pedestrian crossing is not laid at right angles, the pedestrian with a visual impairment risks walking straight out into the junction.
+
+@v4 udearealer/vejkryds-og-fodgaengerfelter Controlled_and_uncontrolled_crossings,_recommendation
+Q Fodgængerovergange skal etableres vinkelret på begge fortovskanter.
+C {ud}; controlled crossings, with or without signals
+R {own}
+S T436 q § vinkelret på begge fortovskanter
+{Lb}
+E Pedestrian crossings must be made at right angles to both edges of the pavement.
+
+@v5 udearealer/vejkryds-og-fodgaengerfelter Vibration_at_signals
+Q Personer med synshandicap oplever ofte alvorlige udfordringer ved kryds uden lydfyr, men for personer med kombineret syns- og hørehandicap, er det en endnu større udfordring.
+C {ud}; junction with signals but without a sound signal
+R {hf}
+S T336 q § oplever ofte alvorlige udfordringer ved kryds uden lydfyr
+H kryds uden lydfyr § oplever ofte alvorlige udfordringer ved kryds uden lydfyr § unnamed § unnamed
+{Lb}
+E People with a visual impairment often meet serious challenges at junctions without sound beacons, but for people with a combined visual and hearing impairment it is an even greater challenge.
+
+@v6 udearealer/vejkryds-og-fodgaengerfelter Vibration_at_signals
+Q Behovet for at få et gå- eller vent-signal kan imødekommes, såfremt boksen på standeren med lydfyr er forsynet med et element, som udsender vibration.
+C {ud}; street crossing with signals; deafblind people, whom a sound signal helps little; a slow rhythm means wait, a quick one walk
+R {own}
+S T026 q § forsynet med et element, som udsender vibration
+L BLIND b210 A-NOSIGHT § c § kombineret syns- og hørehandicap § A deafblind person feels by hand whether to wait or to walk § REF-01266
+{Ld}
+E The need for a walk or wait signal can be met if the box on the post with the sound beacon is fitted with an element that vibrates.
+
+@v7 udearealer/vejkryds-og-fodgaengerfelter Controlled_and_uncontrolled_crossings,_recommendation
+Q Trafikregulering skal forsynes med standere, der viser retning, antal heller, og lyd, der markerer, hvornår det er trygt at gå over.
+C {ud}; street crossing with signals
+R {own}
+S T336 q § standere, der viser retning, antal heller, og lyd, der markerer, hvornår det er trygt at gå over
+{Lb}
+E Signals must be given posts that show the direction and the number of islands, and sound that marks when it is safe to cross.
+
+@v8 udearealer/vejkryds-og-fodgaengerfelter Acoustic_traffic_signals,_new_guidelines
+Q Lydgiver placeres på signalstander i en højde på 2,20 meter og pegende ud i lyskrydset|på vej over krydset
+C {ud}; loudspeaker on the signal post, so that it is heard while crossing; it may also be at 70 to 120 cm; the guide reports the national guidelines of 2018, which bind nobody
+R f § ca § - § guidelines for traffic signals (Vejdirektoratet, 2018) § su § nd
+S T336 q § placeres på signalstander i en højde på 2,20 meter og pegende ud i lyskrydset
+{Lb}
+E The loudspeaker is placed on the signal post at a height of 2.20 metres and pointing out into the junction, so that the pedestrian can hear the signal on the way across the junction
+
+@v9 udearealer/vejkryds-og-fodgaengerfelter Acoustic_traffic_signals,_recommendation
+Q Alle lyskryds bør så vidt muligt forsynes med lydsignaler i forbindelse med samtlige overgange samt på midterheller.
+C {ud}; junctions with signals
+R {own}
+S T336 q § lydsignaler i forbindelse med samtlige overgange samt på midterheller
+{Lb}
+E As far as possible, all junctions with signals should be given sound signals at every crossing and on the islands.
+
+@v10 udearealer/vejkryds-og-fodgaengerfelter Acoustic_traffic_signals
+Q Mange naboers klager har ført til, at anlæg enten saboteres fysisk eller at lyden slukkes om natten, eller skrues ned på et meget lavt niveau.
+C {ud}; sound signals at street crossings in Denmark
+R {hf}
+S T336 q § lyden slukkes om natten, eller skrues ned på et meget lavt niveau
+H lyden slukkes om natten § saboteres fysisk eller at lyden slukkes om natten, eller skrues ned på et meget lavt niveau § unnamed § unnamed
+{Lb}
+E Complaints by many neighbours have led to installations being either physically sabotaged, or the sound being switched off at night or turned down to a very low level.

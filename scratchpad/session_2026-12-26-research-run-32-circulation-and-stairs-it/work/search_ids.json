@@ -1,0 +1,102 @@
+{
+"a1": {
+"exec_id": 704,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-32-circulation-and-stairs-it/d3ef81f620fdaf27.json"
+},
+"a2": {
+"exec_id": 705,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-32-circulation-and-stairs-it/b324787c6ea94788.json"
+},
+"a3": {
+"exec_id": 706,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-32-circulation-and-stairs-it/2d4e60acb9cf016c.json"
+},
+"a4": {
+"exec_id": 707,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-32-circulation-and-stairs-it/baab2aa805b7ef09.json"
+},
+"a5": {
+"exec_id": 708,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-32-circulation-and-stairs-it/7995650786bce64d.json"
+},
+"b1": {
+"exec_id": 709,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-32-circulation-and-stairs-it/70618ae8574540e0.json"
+},
+"b2": {
+"exec_id": 710,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-32-circulation-and-stairs-it/e88870532db3e28e.json"
+},
+"b3": {
+"exec_id": 711,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-32-circulation-and-stairs-it/2269c855d1144047.json"
+},
+"b4": {
+"exec_id": 712,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-32-circulation-and-stairs-it/b35da9e6e3eb61ee.json"
+},
+"b5": {
+"exec_id": 713,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-32-circulation-and-stairs-it/68380871d983ed2f.json"
+}
+}

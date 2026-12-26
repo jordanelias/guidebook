@@ -1,0 +1,131 @@
+{
+"x10631": {
+"extraction_id": 10631,
+"retired": true,
+"retired_at": "2026-12-26 21:36",
+"dry_run": false
+},
+"s10632": {
+"table": "source_value_extractions",
+"extraction_id": 10632,
+"was": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; walls and ceilings; large mirrors on walls too"
+},
+"now": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; walls and ceilings; large mirrors on walls too; used on purpose and in limited areas, strong colours and patterns can help people find their way"
+},
+"dry_run": false
+},
+"s10639": {
+"table": "source_value_extractions",
+"extraction_id": 10639,
+"was": {
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; way to a building; the recommendation below it gives at least 5 times"
+},
+"now": {
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; way to a building; signs and fittings, stairs, and obstacles that one must be specially aware of; the recommendation below it gives at least 5 times"
+},
+"dry_run": false
+},
+"s10644": {
+"table": "source_value_extractions",
+"extraction_id": 10644,
+"was": {
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; bus terminal"
+},
+"now": {
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; bus terminal; as far as possible"
+},
+"dry_run": false
+},
+"s10659": {
+"table": "source_value_extractions",
+"extraction_id": 10659,
+"was": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; doorstep between two rooms"
+},
+"now": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; doorstep, noticed with the white cane"
+},
+"dry_run": false
+},
+"e10650": {
+"extraction_id": 10650,
+"field": "echo_of",
+"old": "BR18, the Danish building regulations, as the guide reports them",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"rr10650": {
+"extraction_id": 10650,
+"field": "root_ref_id",
+"old": "REF-01041",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"rt10650": {
+"extraction_id": 10650,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"c10570": {
+"extraction_id": 10570,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"s10570": {
+"table": "source_value_extractions",
+"extraction_id": 10570,
+"was": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; toilet, washbasin, towel holder and soap dispenser against what is behind them"
+},
+"now": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; toilet, washbasin, towel holder and soap dispenser against what is behind them; the sentence says a difference of 30, elsewhere the guide says at least 30 for the same measure"
+},
+"dry_run": false
+},
+"k10321": {
+"relation_id": 1471,
+"from_extraction_id": 10321,
+"relation": "condition_on",
+"dry_run": false
+},
+"k10328": {
+"relation_id": 1472,
+"from_extraction_id": 10328,
+"relation": "condition_on",
+"dry_run": false
+},
+"k10344": {
+"relation_id": 1473,
+"from_extraction_id": 10344,
+"relation": "condition_on",
+"dry_run": false
+},
+"k10377": {
+"relation_id": 1474,
+"from_extraction_id": 10377,
+"relation": "condition_on",
+"dry_run": false
+},
+"k10390": {
+"relation_id": 1475,
+"from_extraction_id": 10390,
+"relation": "condition_on",
+"dry_run": false
+},
+"k10396": {
+"relation_id": 1476,
+"from_extraction_id": 10396,
+"relation": "condition_on",
+"dry_run": false
+}
+}

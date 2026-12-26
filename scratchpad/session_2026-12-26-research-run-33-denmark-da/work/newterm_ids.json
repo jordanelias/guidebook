@@ -1,0 +1,158 @@
+{
+"obike": {
+"observation_id": 1883,
+"created": true,
+"verbatim": "scoped"
+},
+"tbike": {
+"term_id": "TERM-603",
+"canonical_en": "bicycle channel on a stair",
+"adjudication_id": 1913,
+"from_surface_form": "cykelslisker",
+"from_ref_id": "REF-01266",
+"form_id": 3971,
+"form": "cykelslisker",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dbike": {
+"term_id": "TERM-603",
+"canonical_en": "bicycle channel on a stair",
+"declined": true,
+"reason": "What matters is where it lies and whether it is screened; the one measure is a distance from a rail that no other source gives.",
+"created_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"dry_run": false
+},
+"oshared": {
+"observation_id": 1884,
+"created": true,
+"verbatim": "scoped"
+},
+"tshared": {
+"term_id": "TERM-604",
+"canonical_en": "shared space",
+"adjudication_id": 1914,
+"from_surface_form": "shared space",
+"from_ref_id": "REF-01266",
+"form_id": 3972,
+"form": "shared space",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dshared": {
+"term_id": "TERM-604",
+"canonical_en": "shared space",
+"declined": true,
+"reason": "Whether it is made at all and what protects people in it, not a quantity.",
+"created_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"dry_run": false
+},
+"olobby": {
+"observation_id": 1885,
+"created": true,
+"verbatim": "scoped"
+},
+"tlobby": {
+"term_id": "TERM-605",
+"canonical_en": "draught lobby between two doors",
+"adjudication_id": 1915,
+"from_surface_form": "vindfang",
+"from_ref_id": "REF-01266",
+"form_id": 3973,
+"form": "vindfang",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dlobby": {
+"term_id": "TERM-605",
+"canonical_en": "draught lobby between two doors",
+"declined": true,
+"reason": "The source gives no size.",
+"created_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"dry_run": false
+},
+"oletter": {
+"observation_id": 1886,
+"created": true,
+"verbatim": "scoped"
+},
+"tletter": {
+"term_id": "TERM-606",
+"canonical_en": "letter box",
+"adjudication_id": 1916,
+"from_surface_form": "brevkasser",
+"from_ref_id": "REF-01266",
+"form_id": 3974,
+"form": "brevkasser",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dletter": {
+"term_id": "TERM-606",
+"canonical_en": "letter box",
+"declined": true,
+"reason": "Its sizes stand in the statement; one source gives them.",
+"created_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"dry_run": false
+},
+"omirror": {
+"observation_id": 1929,
+"created": true,
+"verbatim": "scoped"
+},
+"tmirror": {
+"term_id": "TERM-607",
+"canonical_en": "mirror at a washbasin",
+"adjudication_id": 1959,
+"from_surface_form": "Spejle",
+"from_ref_id": "REF-01266",
+"form_id": 4009,
+"form": "Spejle",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dmirror": {
+"term_id": "TERM-607",
+"canonical_en": "mirror at a washbasin",
+"declined": true,
+"reason": "Whether one can come close and is not dazzled, not a quantity; heights of mirrors have their own.",
+"created_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"dry_run": false
+},
+"ostore": {
+"observation_id": 1930,
+"created": true,
+"verbatim": "scoped"
+},
+"tstore": {
+"term_id": "TERM-608",
+"canonical_en": "cupboard whose contents are easy to find",
+"adjudication_id": 1960,
+"from_surface_form": "hylder, der kan trækkes ud",
+"from_ref_id": "REF-01266",
+"form_id": 4010,
+"form": "hylder, der kan trækkes ud",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dstore": {
+"term_id": "TERM-608",
+"canonical_en": "cupboard whose contents are easy to find",
+"declined": true,
+"reason": "Not a quantity.",
+"created_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"dry_run": false
+}
+}

@@ -1,0 +1,546 @@
+@t3 udearealer/afmaerkning-af-udendoers-trapper Visibility_and_lighting
+Q Gul farve med høj luminans er et godt valg|sammen med udvalgte farver.
+C {ud}; marking of the edges of steps of outdoor stairs; yellow can be seen through a light layer of snow and ice
+R {own}
+S T223 q § Gul farve med høj luminans er et godt valg til markering af trin på udendørs trapper
+{Lv}
+E Yellow with a high luminance is a good choice for marking steps on outdoor stairs, since experience shows that yellow can be seen through a light layer of snow and ice and contrasts well with selected colours.
+
+@b4 udearealer/busterminaler Bus_terminals
+Q Busterminaler med flydende stoppesteder|er utilgængelige for blinde og svagsynede.
+C {ud}; bus terminal where a bus has no fixed place, or several buses share one
+R {hf}
+S T028 q § er utilgængelige for blinde og svagsynede
+H Busterminaler med flydende stoppesteder § er utilgængelige for blinde og svagsynede § unnamed § unnamed
+{Lb}
+E Bus terminals with floating stops, where the individual bus has no fixed stop, or where several different buses stop at the same stop or bay, are inaccessible to blind and partially sighted people.
+
+@r1a udearealer/ramper-og-udligning-i-terraen Ramps_and_levelling_of_the_ground
+Q Niveauforskelle i terræn, der udlignes med ramper, skal generelt placeres uden for ganglinjer, da de ellers udgør en fare for blinde og svagsynede.
+C {ud}; ramps in the ground
+R {own}
+S T089 q § skal generelt placeres uden for ganglinjer
+{Lb}
+E Differences of level in the ground that are evened out with ramps must generally be placed outside walking lines, since they are otherwise a danger to blind and partially sighted people.
+
+@r1b udearealer/ramper-og-udligning-i-terraen Ramps_and_levelling_of_the_ground
+Q Niveauforskelle i terræn, der udlignes med ramper, skal generelt placeres uden for ganglinjer, da de ellers udgør en fare for blinde og svagsynede.
+C {ud}; ramps in the ground that lie in a walking line
+R {hf}
+S T089 q § de ellers udgør en fare for blinde og svagsynede
+H ramps that lie in a walking line § de ellers udgør en fare for blinde og svagsynede § unnamed § unnamed
+{Lb}
+E Differences of level in the ground that are evened out with ramps must generally be placed outside walking lines, since they are otherwise a danger to blind and partially sighted people.
+
+@e12 stoerre-bygninger/afmaerkning-af-indgangspartier Marking_of_glass,_recommendation
+Q Anvendes prikker, logo eller anden grafik, skal markeringerne være i reflekterende materiale og så store (gerne 0,1- 0,2 m), at de er synlige og sidde så tæt, at de opfattes som en ret linje.
+C {sb}; dots, logos or other graphics on glazed walls and glass doors, preferably 0.1 to 0.2 m large
+R {own}
+S T253 q § skal markeringerne være i reflekterende materiale og så store (gerne 0,1- 0,2 m), at de er synlige og sidde så tæt, at de opfattes som en ret linje
+{Lv}
+E If dots, a logo or other graphics are used, the marks must be of reflecting material and so large (preferably 0.1- 0.2 m) that they are visible, and sit so close that they are seen as a straight line.
+
+@e19 stoerre-bygninger/afmaerkning-af-indgangspartier Draught_lobby
+Q I smalle vindfang kan blinde og svagsynede risikere at blive klemt|blinde med førerhund.
+C {sb}; narrow draught lobby whose doors open inward and outward
+R {hf}
+S T:lobby q § risikere at blive klemt mellem indad- og udadgående døre
+H smalle vindfang § kan blinde og svagsynede risikere at blive klemt mellem indad- og udadgående døre § unnamed § unnamed
+{Lb}
+E In narrow draught lobbies blind and partially sighted people can risk being caught between doors that open inward and outward. The challenge is greatest for blind people with a guide dog.
+
+@l5 stoerre-bygninger/belysning-i-bygninger Lighting_in_buildings
+Q For personer med et synshandicap, der er lysoverfølsomme, skal belysningsstyrken f.eks. ikke være så høj som angivet ovenfor. Dette vil nemlig genere deres øjne og skabe ubehag.
+C {sb}; people with a visual impairment whose eyes are over-sensitive to light; the levels meant are those of up to several thousand lux at a work place
+R {hf}
+S T213 q § Dette vil nemlig genere deres øjne og skabe ubehag
+H belysningsstyrken så høj som angivet ovenfor § Dette vil nemlig genere deres øjne og skabe ubehag § unnamed § unnamed
+{Lv}
+E For people with a visual impairment who are over-sensitive to light, the level of light must not, for example, be as high as given above. This will irritate their eyes and cause discomfort.
+
+@d2 stoerre-bygninger/doere Side-hung_doors
+Q Hvis døre åbner udad, er det vigtigt|blive klemt mellem disse.
+C {sb}; side-hung doors that open outward opposite each other
+R {hf}
+S T560 q § kan risikere at blive klemt mellem disse
+H to outward-opening doors right opposite each other § da blinde og svagsynede kan risikere at blive klemt mellem disse § unnamed § unnamed
+{Lb}
+E If doors open outward, it is important that two such doors are not placed right opposite each other, since blind and partially sighted people can risk being caught between them.
+
+@d7 stoerre-bygninger/doere Automatic_sliding_doors,_recommendation
+Q Det skal sikres, at automatiske døre er åbne længe nok, mindst 6-7 sekunder, så en dårligt gående eller blind med førerhund ubesværet kan passere.
+C {sb}; automatic doors; the guide says at least 6 to 7 seconds
+R {own}
+S P76 n § 6 § s § >= § mindst 6-7 sekunder
+{Lb}
+L MOB d450 A-TIME § c § dårligt gående § A person who walks with difficulty needs the door to stay open while passing
+E It must be made sure that automatic doors are open long enough, at least 6-7 seconds, so that a person who walks with difficulty or a blind person with a guide dog can pass without trouble.
+
+@d19 stoerre-bygninger/doere Emergency_exits,_fire_doors_and_the_like,_recommendation
+Q Branddøre i korridorer bør være sidehængt i den samme side, i hele korridorens længde.
+C {sb}; fire doors in corridors; where they differ in width, the widest leaf is always on the same side
+R {own}
+S T560 q § bør være sidehængt i den samme side, i hele korridorens længde
+{Lb}
+E Fire doors in corridors should be hung on the same side along the whole length of the corridor.
+
+@f5 stoerre-bygninger/elevatorer Place_of_lifts,_recommendation
+Q Elevatordørene skal være åbne i så lang tid|når passagen er spærret.
+C {sb}; doors of a lift; no time is given
+R {own}
+S P76 q § åbne i så lang tid, at personer med begrænset førlighed kan komme ind eller ud uden at sidde fast i dørene
+L MOB d460 A-TIME § c § personer med begrænset førlighed § A person who moves slowly needs time to get in and out
+E The lift doors must be open for so long that people with limited mobility can get in or out without getting stuck in the doors. The closing of the doors must be controlled by a sensor, so that the doors cannot close when the passage is blocked.
+
+@f6 stoerre-bygninger/elevatorer Place_of_lifts,_recommendation
+Q De indre vægge i elevatorstolen bør være af et mat materiale|Spejlvægge og meget reflekterende vægge giver ekstrem synsforvirring.
+C {sb}; walls of a lift car
+R {hf}
+S T139 q § Spejlvægge og meget reflekterende vægge giver ekstrem synsforvirring
+H Spejlvægge og meget reflekterende vægge § giver ekstrem synsforvirring § unnamed § unnamed
+{Lv}
+E The inner walls of the lift car should be of a matt material that does not reflect the light, and have a colour that contrasts with the floor. Mirror walls and very reflective walls cause extreme visual confusion.
+
+@f6b stoerre-bygninger/elevatorer Place_of_lifts,_recommendation
+Q De indre vægge i elevatorstolen bør være af et mat materiale, der ikke reflekterer lyset, og have en farve, der står i kontrast til gulvet.
+C {sb}; walls of a lift car
+R {own}
+S T139 q § bør være af et mat materiale, der ikke reflekterer lyset, og have en farve, der står i kontrast til gulvet
+{Lv}
+E The inner walls of the lift car should be of a matt material that does not reflect the light, and have a colour that contrasts with the floor.
+
+@o1 stoerre-bygninger/indendoers-orientering Indoor_signs_and_information_boards
+Q Ingen skilte er brugbare for svagsynede, hvis det ikke er muligt at komme tæt ind til dem.
+C {sb}; signs
+R {hf}
+S T524 q § hvis det ikke er muligt at komme tæt ind til dem
+H signs that one cannot come close up to § Ingen skilte er brugbare for svagsynede, hvis det ikke er muligt at komme tæt ind til dem § unnamed § unnamed
+{Lv}
+E No signs are of use to partially sighted people if it is not possible to come close up to them.
+
+@o21 stoerre-bygninger/indendoers-orientering Ceilings_and_walls
+Q For mange mønstre og stærke eller mørke farver samt store spejle på vægge kan skabe forvirring i forhold til orienteringen.
+C {sb}; walls and ceilings; large mirrors on walls too
+R {hf}
+S T153 q § For mange mønstre og stærke eller mørke farver samt store spejle på vægge kan skabe forvirring
+H For mange mønstre og stærke eller mørke farver samt store spejle på vægge § kan skabe forvirring i forhold til orienteringen § unnamed § unnamed
+{Lv}
+E Too many patterns and strong or dark colours, and large mirrors on walls, can cause confusion in finding one's way.
+
+@z7 stoerre-bygninger/toiletter-i-andre-bygninger-end-beboelsesbygninger Toilets,_recommendation
+Q Spejle opsættes, så man kan komme helt tæt på. Lys ved spejlet skal kunne lyse ansigtet op, men må ikke reflekteres i spejlet.
+C {sb}; mirrors in toilets; the guide asks the same in homes
+R {own}
+S T:mirror q § så man kan komme helt tæt på
+{Lv}
+E Mirrors are put up so that one can come quite close. Light at the mirror must be able to light up the face, but must not be reflected in the mirror.
+
+@h18 boliger/koekken Layout_of_the_kitchen,_recommendation
+Q Underskabe bør forsynes med hylder, der kan trækkes ud, så det er nemmere at finde det bagerste i skabet.
+C {bo}; kitchen base cupboards
+R {own}
+S T:store q § hylder, der kan trækkes ud, så det er nemmere at finde det bagerste i skabet
+{Lb}
+E Base cupboards should be given shelves that can be pulled out, so that it is easier to find what is at the back of the cupboard.
+
+@h24 boliger/opholdsrum-stue Living_room,_recommendation
+Q Bevidst brug af farver gør det enklere at orientere sig. En væg med stærke farver kan fungere som referencevæg til orientering.
+C {bo}; living room
+R {own}
+S T028 q § En væg med stærke farver kan fungere som referencevæg til orientering
+{Lv}
+E Conscious use of colours makes it simpler to find one's way. A wall in strong colours can work as a reference wall to go by.
+
+@m1 udearealer/afmaerkning-af-udendoers-trapper Visibility_and_lighting
+Q Trappeskakter ved gangbaner bør helt undgås. De er til stor fare for blinde og svagsynede.
+C {ud}; stairwells that go down beside a footpath
+R {hf}
+S T548 q § De er til stor fare for blinde og svagsynede
+H Trappeskakter ved gangbaner § De er til stor fare for blinde og svagsynede § unnamed § unnamed
+{Lb}
+E Stairwells beside footpaths should be avoided altogether. They are a great danger to blind and partially sighted people.
+
+@m2 udearealer/adskillelse-af-trafikformer-adgangs-og-parkeringsarealer Separation_of_traffic,_access_and_parking_areas
+Q Det kan være til stor fare for blinde og svagsynede at bevæge sig uforvarende ind imellem parkerede og kørende biler.
+C {ud}; parking areas and drives to be crossed on the way to an entrance
+R {hf}
+S T332 q § stor fare for blinde og svagsynede at bevæge sig uforvarende ind imellem parkerede og kørende biler
+H parking areas and drives not parted from the way on foot § Det kan være til stor fare for blinde og svagsynede at bevæge sig uforvarende ind imellem parkerede og kørende biler § unnamed § unnamed
+{Lb}
+E It can be a great danger to blind and partially sighted people to move unawares in among parked and moving cars.
+
+@m3 udearealer/afmaerkning-af-udendoers-trapper Marking_of_outdoor_stairs
+Q Trapper udgør altid en potentiel fare for blinde og svagsynede, og der sker ofte faldulykker ved trapper.
+C {ud}; stairs; the guide says the same indoors, at stations and in homes, where it blames poor light among other things
+R {hf}
+S T198 q § der sker ofte faldulykker ved trapper
+H Trapper § udgør altid en potentiel fare for blinde og svagsynede, og der sker ofte faldulykker ved trapper § unnamed § unnamed
+{Lb}
+E Stairs are always a potential danger to blind and partially sighted people, and falls often happen at stairs.
+
+@m4 udearealer/belysning-paa-adgangsvejen Lighting_on_the_way_to_a_building
+Q Der skal endvidere være ca. 5-25 gange så meget belysning i forhold til baggrunden af skilte og inventar samt trapper og forhindringer
+C {ud}; way to a building; the recommendation below it gives at least 5 times
+R {own}
+S T469 q § ca. 5-25 gange så meget belysning i forhold til baggrunden
+{Lv}
+E There must also be about 5-25 times as much lighting, compared with the background, of signs and fittings as well as stairs and obstacles
+
+@m5 udearealer/belysning-paa-adgangsvejen Lighting_on_the_way_to_a_building,_recommendation
+Q Lyskilden skal være afskærmet, så lyset ikke blænder.
+C {ud}; way to a building
+R {own}
+S T195 q § skal være afskærmet, så lyset ikke blænder
+{Lv}
+E The light source must be screened, so that the light does not dazzle.
+
+@m6 udearealer/busstoppesteder Bus_stops,_recommendation
+Q Der skal etableres naturlige eller anlagte ledelinjer frem til busstoppestedet, der tangerer retningsfelter og opmærksomhedsfelter.
+C {ud}; bus stops
+R {own}
+S T010 q § naturlige eller anlagte ledelinjer frem til busstoppestedet
+{Lb}
+E Natural or laid guide lines to the bus stop must be made, which meet direction fields and warning fields.
+
+@m7 udearealer/busstoppesteder Bus_stops,_recommendation
+Q Der skal etableres fodgængerovergange med tilhørende vejskilt, på tværs af cykelstier mellem bushelle og fortov.
+C {ud}; bus stop on an island beyond a cycle track; cyclists should be made to give way before it
+R {own}
+S T340 q § fodgængerovergange med tilhørende vejskilt, på tværs af cykelstier mellem bushelle og fortov
+{Lb}
+E Pedestrian crossings with a road sign must be made across cycle tracks between bus island and pavement.
+
+@m8 udearealer/busterminaler Bus_terminals
+Q Blinde og svagsynede kan ikke læse og følge med på displays med tekster om skiftende bustider og ændringer af busholdepladser.
+C {ud}; bus terminal that tells changes by written displays only
+R {hf}
+S T311 q § kan ikke læse og følge med på displays med tekster om skiftende bustider
+H displays med tekster § Blinde og svagsynede kan ikke læse og følge med på displays med tekster om skiftende bustider § unnamed § unnamed
+{Lb}
+E Blind and partially sighted people cannot read and keep up with displays with texts on changing bus times and changes of bus bays.
+
+@m9 udearealer/busterminaler Bus_terminals,_recommendation
+Q Busser til de enkelte ruter bør så vidt muligt holde på den samme plads ved en busterminal
+C {ud}; bus terminal
+R {own}
+S T028 q § holde på den samme plads ved en busterminal
+{Lb}
+E Buses on the individual routes should as far as possible stop at the same place at a bus terminal
+
+@m10 udearealer/gangbaner-og-fodgaengeromraader Footpaths_and_pedestrian_areas,_recommendation
+Q Gangbaner etableres med jævne, plane og skridsikre belægninger.
+C {ud}; footpaths
+R {own}
+S T194 q § jævne, plane og skridsikre belægninger
+{Lb}
+E Footpaths are made with even, level and slip-resistant paving.
+
+@m11 udearealer/kombinerede-cykel-og-gangstier Shared_cycle_and_foot_paths
+Q Kombinerede cykel- og gangstier skal derfor så vidt muligt undgås|pladsforholdene er begrænsede.
+C {ud}; paths shared by cyclists and people on foot
+R {own}
+S T332 q § skal derfor så vidt muligt undgås og kun anvendes, hvor cykel- og gangtrafikken er af begrænset omfang
+{Lb}
+E Shared cycle and foot paths must therefore be avoided as far as possible and be used only where cycle and foot traffic is limited and where it is not possible to use another solution because room is limited.
+
+@m12 udearealer/natur-og-parkstier Planting
+Q Men beplantningen skal placeres og vedligeholdes, så grene ikke hænger ud over fortove eller gangstier, så den gående kan få grene i øjnene.
+C {ud}; trees and bushes beside pavements and paths
+R {hf}
+S T237 q § så den gående kan få grene i øjnene
+H grene that hang over pavements or paths § så den gående kan få grene i øjnene § unnamed § unnamed
+{Lb}
+E But the planting must be placed and looked after so that branches do not hang out over pavements or paths, where the walker can get branches in the eyes.
+
+@m13 udearealer/vejkryds-og-fodgaengerfelter Controlled_and_uncontrolled_crossings,_recommendation
+Q Enhver ændring af vejkryds med markeret fodovergang, hvor afmærkningen fjernes helt, udgør en øget risiko for synshandicappede når de skal krydse vejen.
+C {ud}; junction whose marked crossing is taken away
+R {hf}
+S T533 q § udgør en øget risiko for synshandicappede når de skal krydse vejen
+H afmærkningen fjernes helt § udgør en øget risiko for synshandicappede når de skal krydse vejen § unnamed § unnamed
+{Lb}
+E Any change to a junction with a marked pedestrian crossing by which the marking is taken away altogether is a greater risk to people with a visual impairment when they have to cross the road.
+
+@m14 udearealer/vejkryds-og-fodgaengerfelter Controlled_and_uncontrolled_crossings
+Q Ved de uregulerede overgange, hvor fodgængeren har vigepligt|på egen hånd.
+C {ud}; crossings where people on foot must give way; the guide wants them left unmarked, as a sign that one is on one's own
+R {hf}
+S T533 q § så det er vanskeligt at være opmærksom på, at der er fare ved at passere vejen
+H de uregulerede overgange § det er vanskeligt at være opmærksom på, at der er fare ved at passere vejen § unnamed § unnamed
+{Lb}
+E At the uncontrolled crossings, where the pedestrian must give way, the crossing is not marked for blind and partially sighted people, so that it is hard to be aware that there is danger in crossing the road and that one is on one's own.
+
+@m15 udearealer/ramper-og-udligning-i-terraen Ramps_and_levelling_of_the_ground
+Q Lovpligtige håndlister ved ramper med en hældning på 1:20, eller værn ved ramper med en hældning mellem 1:25 og 1:20 er til stor hjælp som naturlig ledelinje for blinde og svagsynede.
+C {ud}; ramps with a slope of 1:20 (handrails) or between 1:25 and 1:20 (guard), where Danish law asks for them
+R f § ca § REF-01041 § BR18, the Danish building regulations, as the guide reports them § su § nd
+S T134 q § er til stor hjælp som naturlig ledelinje for blinde og svagsynede
+{Lb}
+E Handrails required by law at ramps with a slope of 1:20, or guards at ramps with a slope between 1:25 and 1:20, are a great help as a natural guide line for blind and partially sighted people.
+
+@m16 udearealer/udendoers-ledelinjesystem Natural_guide_lines_in_towns,_recommendation
+Q Chaussésten alene kan ikke udgøre en naturlig ledelinje, den skal altid forekomme i kombination med brede fliser og fortovsforløb.
+C {ud}; course of setts in a pavement
+R {own}
+S T217 q § Chaussésten alene kan ikke udgøre en naturlig ledelinje
+{Lb}
+E Setts alone cannot be a natural guide line; they must always occur together with wide slabs and the run of a pavement.
+
+@m17 udearealer/vejkryds-og-fodgaengerfelter Acoustic_traffic_signals,_new_guidelines
+Q Det er vigtigt, at lyden først slås til|nå sikkert over lyskrydset
+C {ud}; sound signal at a street crossing, switched on by a button; the guide reports the national guidelines of 2018, which bind nobody
+R f § ca § - § guidelines for traffic signals (Vejdirektoratet, 2018) § su § nd
+S T336 q § omløbstid på min. to omgange, så der er tid til at nå sikkert over lyskrydset
+{Lb}
+E It is important that the sound is not switched on until there is a change in the cycle. It should run for at least two rounds, so that there is time to get safely across the junction
+
+@m18 stoerre-bygninger/afmaerkning-af-indgangspartier Finding_the_entrance,_recommendation
+Q Bærende søjler må ikke udgøre en hindring|identificere indgangen.
+C {sb}; columns at an entrance
+R {own}
+S T552 q § Søjlerne skal være tydeligt mærket eller være designet, så de i stedet hjælper med at identificere indgangen
+{Lb}
+E Load-bearing columns must not be an obstacle to getting into the building. The columns must be clearly marked or be designed so that they instead help to identify the entrance.
+
+@m19 stoerre-bygninger/afmaerkning-af-indgangspartier Finding_the_entrance,_recommendation
+Q Husnummer og navneskilt bør belyses med særskilt rettet lyskilde min. 5:1 i forhold til omgivelserne.
+C {sb}; house number and name sign at an entrance
+R {own}
+S T469 q § bør belyses med særskilt rettet lyskilde min. 5:1 i forhold til omgivelserne
+{Lv}
+E House number and name sign should be lit by a light source of their own, at least 5:1 compared with the surroundings.
+
+@m20 stoerre-bygninger/afmaerkning-af-indgangspartier Locks
+Q Trykknapperne må heller ikke være så følsomme, at man kan komme til at aktivere dem ved en fejltagelse.
+C {sb}; key pad of an entrance
+R {own}
+S T260 q § må heller ikke være så følsomme, at man kan komme til at aktivere dem ved en fejltagelse
+{Lb}
+E Nor must the buttons be so sensitive that one can come to press them by mistake.
+
+@m21 stoerre-bygninger/bad-og-omklaedningsrum-i-andre-bygninger-end-beboelsesbygninger Showers_and_changing_rooms,_recommendation
+Q Ellers er det væsentligste, at fliser, armatur og øvrigt udstyr ikke reflekterer lyset og blænder.
+C {sb}; showers; the guide asks the same in homes
+R {own}
+S T139 q § fliser, armatur og øvrigt udstyr ikke reflekterer lyset og blænder
+{Lv}
+E Otherwise what matters most is that tiles, taps and other equipment do not reflect the light and dazzle.
+
+@m22 stoerre-bygninger/bad-og-omklaedningsrum-i-andre-bygninger-end-beboelsesbygninger Showers_and_changing_rooms,_recommendation
+Q En skydedør til brusekabine skal være i kontrastfarve til den omgivende væg.
+C {sb}; sliding door of a shower cabin; in homes the guide asks for a coloured edge round its opening
+R {own}
+S T465 q § skal være i kontrastfarve til den omgivende væg
+{Lv}
+E A sliding door to a shower cabin must be in a colour that contrasts with the surrounding wall.
+
+@m23 stoerre-bygninger/betjeningsknapper-elektriske-afbrydere-og-stikkontakter Buttons,_switches_and_sockets,_recommendation
+Q Sikkerhedsafbrydere eller lignende, skal særligt markeres og logisk placeres.
+C {sb}; emergency switches; the guide asks the same in homes
+R {own}
+S T284 q § skal særligt markeres og logisk placeres
+{Lb}
+E Safety switches or the like must be specially marked and logically placed.
+
+@m24 stoerre-bygninger/doere Finding_the_door
+Q Personer med synshandicap benytter ofte dørtrinet som hjælp i orienteringen, ved hjælp af den hvide stok registreres det, hvornår en dør er passeret.
+C {sb}; doorstep between two rooms
+R f § un § - § - § su § nd
+S T022 q § benytter ofte dørtrinet som hjælp i orienteringen
+{Lb}
+E People with a visual impairment often use the doorstep as a help in finding their way; with the white cane they notice when a door has been passed.
+
+@m25 stoerre-bygninger/doere Glass_doors,_recommendation
+Q Mærkningen af døren skal tydeligt kunne ses under alle lysforhold både inde fra bygningen og udefra.
+C {sb}; glass doors
+R {own}
+S T253 q § tydeligt kunne ses under alle lysforhold både inde fra bygningen og udefra
+{Lv}
+E The marking of the door must be clearly visible in all conditions of light, both from inside the building and from outside.
+
+@m26 stoerre-bygninger/doere Emergency_exits,_fire_doors_and_the_like,_recommendation
+Q Placering af retningsgivende felt ud for flugtvejsdøre, som kan identificeres ved hjælp af fødder og den hvide stok anbefales ligeledes.
+C {sb}; doors on escape routes; at the end of an escape stair a like field leads out of the building
+R {own}
+S T598 q § retningsgivende felt ud for flugtvejsdøre, som kan identificeres ved hjælp af fødder og den hvide stok
+{Lb}
+E Placing a field that gives direction in front of doors on escape routes, which can be recognised with the feet and the white cane, is likewise recommended.
+
+@m27 stoerre-bygninger/doere Emergency_exits,_fire_doors_and_the_like,_recommendation
+Q Flugtvejs- og panikbelysning bør sikre, at et tilstrækkeligt lysniveau opretholdes for at lette identificering af flugtvejsruten.
+C {sb}; lighting of escape routes; no level is given
+R {own}
+S T598 q § et tilstrækkeligt lysniveau opretholdes for at lette identificering af flugtvejsruten
+{Lv}
+E Escape and panic lighting should make sure that a sufficient level of light is kept up, to make it easier to recognise the escape route.
+
+@m28 stoerre-bygninger/doere Emergency_exits,_fire_doors_and_the_like,_recommendation
+Q Nødudgange bør være forsynet med panikbar, dvs. en åbningsmekanisme i hele dørens bredde.
+C {sb}; emergency exits
+R {own}
+S T598 q § panikbar, dvs. en åbningsmekanisme i hele dørens bredde
+{Lb}
+E Emergency exits should be fitted with a panic bar, that is, an opening mechanism over the whole width of the door.
+
+@m29 stoerre-bygninger/doere Door_handles,_recommendation
+Q Den åbne ende af et dørgreb bør altid være placeret ind mod døren, så det undgås, at et ærme sidder fast i håndtaget.
+C {sb}; door handles
+R {own}
+S T004 q § Den åbne ende af et dørgreb bør altid være placeret ind mod døren
+{Lb}
+E The open end of a door handle should always be turned towards the door, so that a sleeve does not get caught in the handle.
+
+@m30 stoerre-bygninger/elevatorer Place_of_lifts,_recommendation
+Q Derfor vil taktile pile opad og nedad være til stor hjælp, så man også får en elevator, der skal i den rigtige retning.
+C {sb}; call buttons of a lift
+R {own}
+S T471 q § taktile pile opad og nedad være til stor hjælp
+{Lb}
+E Tactile arrows up and down will therefore be a great help, so that one also gets a lift going in the right direction.
+
+@m31 stoerre-bygninger/elevatorer Place_of_lifts,_recommendation
+Q Der bør opsættes håndlister langs elevatorvæggene, som man kan støtte sig til, når elevatoren er i bevægelse.
+C {sb}; lift car
+R {own}
+S T014 q § håndlister langs elevatorvæggene, som man kan støtte sig til
+{Lb}
+E Handrails should be put up along the walls of the lift, on which one can lean when the lift is moving.
+
+@m32 stoerre-bygninger/elevatorer Buttons_in_the_lift_car
+Q Betjeningspanelet i elevatoren kan være svært at anvende for personer med synshandicap, hvis knapperne på panelet ikke er taktilt markeret.
+C {sb}; lift car whose buttons have no tactile marking
+R {hf}
+S T479 q § kan være svært at anvende for personer med synshandicap, hvis knapperne på panelet ikke er taktilt markeret
+H buttons without a tactile marking § kan være svært at anvende for personer med synshandicap § unnamed § unnamed
+{Lb}
+E The panel in the lift can be hard to use for people with a visual impairment if the buttons on the panel are not marked to be felt.
+
+@m33 stoerre-bygninger/elevatorer Buttons_in_the_lift_car,_recommendation
+Q Betjeningsknappernes funktion skal markeres med store, tydelige ophøjede reliefbogstaver, tal eller symboler samt evt. punktskrift.
+C {sb}; buttons of a lift car
+R {own}
+S T479 q § store, tydelige ophøjede reliefbogstaver, tal eller symboler samt evt. punktskrift
+{Lb}
+E What the buttons do must be marked with large, clear raised letters, figures or symbols and possibly braille.
+
+@m34 stoerre-bygninger/indendoers-orientering Floor_covering,_recommendation
+Q Stærkt mønstret gulvbelægning undgås.
+C {sb}; floor covering, in the recommendation; the text above it says to use it with care
+R {own}
+S T153 q § Stærkt mønstret gulvbelægning undgås
+{Lv}
+E Strongly patterned floor covering is avoided.
+
+@m35 stoerre-bygninger/indendoers-orientering Ceilings_and_walls,_recommendation
+Q Gulv til loft spejle bør undgås, da det ændrer på rumopfattelsen.
+C {sb}; mirrors from floor to ceiling
+R {own}
+S T139 q § Gulv til loft spejle bør undgås
+{Lv}
+E Floor-to-ceiling mirrors should be avoided, since they change the perception of the room.
+
+@m36 stoerre-bygninger/indendoers-orientering Ceilings_and_walls,_recommendation
+Q Stormønstrede vægflader gør det umuligt at lokalisere hylder og lignende på væggen.
+C {sb}; walls
+R {hf}
+S T153 q § gør det umuligt at lokalisere hylder og lignende på væggen
+H Stormønstrede vægflader § gør det umuligt at lokalisere hylder og lignende på væggen § unnamed § unnamed
+{Lv}
+E Walls with large patterns make it impossible to find shelves and the like on the wall.
+
+@m37 stoerre-bygninger/indendoers-orientering Ceilings_and_walls,_recommendation
+Q der foran store glasflader etableres værn, i form af rækværk eller håndliste i en højde på ca. 90 cm.
+C {sb}; guard, as a railing or handrail, before large glass surfaces; the guide gives it as what the Danish building regulations of 2018 take for granted
+R f § ca § - § BR18, section 238 § su § nd
+S P117 n § 90 § cm § = § ca. 90 cm
+{Lv}
+E a guard is put up before large glass surfaces, as a railing or handrail at a height of about 90 cm.
+
+@m38 stoerre-bygninger/indendoers-orientering Sounds_and_acoustics,_recommendation
+Q I større varehuse og supermarkeder skal man tage hensyn til|uden at denne bliver helt død.
+C {sb}; large shops
+R {own}
+S T049 q § dæmpe akustikken i lokalet så meget som muligt, uden at denne bliver helt død
+{Lb}
+E In large department stores and supermarkets one must bear in mind that blind people depend on hearing to find their way. This is done by damping the acoustics of the room as much as possible, without making them wholly dead.
+
+@m39 stoerre-bygninger/indendoers-trapper Handrails
+Q bør der i forbindelse med trappen placeres et tal i relief på væggen dér, hvor håndlisten/gelænderet ender
+C {sb}; stairs, to tell which floor one is on; or studs on the handrail, as many as the number of the floor
+R {own}
+S T499 q § et tal i relief på væggen dér, hvor håndlisten/gelænderet ender
+{Lb}
+E at the stair a raised number should be placed on the wall where the handrail ends
+
+@m40 stoerre-bygninger/rulletrapper Escalators,_recommendation
+Q Flytbare skilte eller udstilling af varer lige foran rulletrappen må ikke forekomme.
+C {sb}; floor before an escalator
+R {own}
+S T418 q § Flytbare skilte eller udstilling af varer lige foran rulletrappen må ikke forekomme
+{Lb}
+E Movable signs or goods on display right before the escalator must not occur.
+
+@m41 stoerre-bygninger/rulletrapper Escalators
+Q I sådanne tilfælde er der ikke behov|den omgivende belægning.
+C {sb}; escalators whose metal plate before and after the steps can be felt and heard
+R {own}
+S T418 q § Det er dog en forudsætning, at den taktile metalplade er i kontrast til den omgivende belægning
+{Lb}
+E In such cases there is no need to lay a warning field before the escalator. It is, however, a condition that the tactile metal plate contrasts with the surrounding floor.
+
+@m42 stoerre-bygninger/toiletter-i-andre-bygninger-end-beboelsesbygninger Toilets
+Q For blinde, der orienterer sig ved at føle sig frem|toiletkumme og håndvask.
+C {sb}; toilets where one finds the fittings by feeling one's way
+R {own}
+S T232 q § en opdeling mellem vaskeafdelingen og toilet(ter)
+{Lb}
+E For blind people, who find their way by feeling it, it is best to part the washing area from the toilet or toilets, since in finding the fittings one can come to mistake the toilet bowl for the washbasin.
+
+@m43 stoerre-bygninger/toiletter-i-andre-bygninger-end-beboelsesbygninger Toilets,_recommendation
+Q Toiletautomater ved betalingstoiletter skal kunne betjenes af personer med synshandicap, fx ved lydgivere eller personlig assistance.
+C {sb}; toilets that must be paid for at a machine
+R {own}
+S T522 q § skal kunne betjenes af personer med synshandicap, fx ved lydgivere eller personlig assistance
+{Lb}
+E Machines at toilets that must be paid for must be usable by people with a visual impairment, for example by sound or personal help.
+
+@m44 boliger/belysning Lighting_at_home
+Q Ved opførelse af boligbyggeri bør man derfor tilrettelægge forholdene sådan, at dagslyset udnyttes bedst muligt med mulighed for afskærmning, og bratte overgange fra lys til mørke undgås.
+C {bo}; daylight; coming in from strong sun to a dim room is the example given
+R {own}
+S T161 q § dagslyset udnyttes bedst muligt med mulighed for afskærmning, og bratte overgange fra lys til mørke undgås
+{Lv}
+E In building homes one should therefore arrange things so that daylight is used as well as possible, with the possibility of screening it, and abrupt changes from light to dark are avoided.
+
+@m45 boliger/belysning Lighting_at_home,_recommendation
+Q Anbefalet belysningsstyrke i opholdsrum mellem 50 i rummet og 2000 lux på arbejdsopgaven, det er 40:1
+C {bo}; living room: 50 lux in the room, 2000 at what one works on
+R {own}
+S T213 q § mellem 50 i rummet og 2000 lux på arbejdsopgaven
+{Lv}
+E Recommended level of light in a living room between 50 in the room and 2000 lux on the task, which is 40:1
+
+@m46 boliger/belysning Lighting_at_home,_recommendation
+Q Anbefalet belysningsstyrke i soveværelse på 50 – 200 lux, dog 500-750 gerne 1-3000 lux i forbindelse med sengebelysning.
+C {bo}; bedroom in general, and at the bed
+R {own}
+S T213 q § 50 – 200 lux, dog 500-750 gerne 1-3000 lux i forbindelse med sengebelysning
+{Lv}
+E Recommended level of light in a bedroom of 50 – 200 lux, but 500-750, preferably 1-3000 lux, for lighting at the bed.
+
+@m47 boliger/koekken Handles_and_control_panels,_recommendation
+Q Ovnknappen skal kunne afmærkes, og det skal være muligt at afmærke køleskab og vaskemaskine, så blinde og svagsynede selv kan betjene/indstille disse.
+C {bo}; kitchen appliances; other knobs are to show 0 and max in relief
+R {own}
+S T320 q § Ovnknappen skal kunne afmærkes, og det skal være muligt at afmærke køleskab og vaskemaskine
+{Lb}
+E It must be possible to mark the oven knob, and to mark refrigerator and washing machine, so that blind and partially sighted people can use and set them themselves.
+
+@m48 boliger/sovevaerelse Windows
+Q Blænding er særligt et problem for svagsynede, idet blænding gør det umuligt for svagsynede at udnytte sit restsyn og orientere sig.
+C {bo}; direct sun through a window, or walls lit too strongly
+R {hf}
+S T195 q § blænding gør det umuligt for svagsynede at udnytte sit restsyn og orientere sig
+H blænding § gør det umuligt for svagsynede at udnytte sit restsyn og orientere sig § unnamed § unnamed
+{Lv}
+E Dazzle is a particular problem for partially sighted people, since dazzle makes it impossible for partially sighted people to use what sight they have and find their way.

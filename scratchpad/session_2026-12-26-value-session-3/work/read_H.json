@@ -1,0 +1,90 @@
+{
+"rows": [
+{
+"id": 9966,
+"ref": "REF-01161",
+"subject": "handle-side door clearance",
+"definition": "Clear width beside a door on its handle side, up to the nearest wall or obstacle; measured from the edge of the leaf or of the opening, or in some rules from the handle, as the setting of each figure says.",
+"claimed_value": "allerede ved en snubredde på 180 cm, at døren var \nvanskelig å åpne",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; one user of a powered chair with little strength and reach in arms and hands, going through against the way the door swings (the door opens towards the person); a corridor of 180 cm leaves 50 cm beside the door; the same person had no trouble with 45 cm and less trouble with 40 and 35 cm, and could not open the door with 30 cm or less; more than 50 cm was not tried; the authors say that this person needs doors that open by themselves",
+"quote": "En \ntestperson registrerte allerede ved en snubredde på 180 cm, at døren var \nvanskelig å åpne.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.2 Testresultat, printed p. 40 (PDF p. 41)",
+"english": "One test person recorded already at a turning width of 180 cm that the door was hard to open.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-REACH (heading): 'rullestol'",
+"d445 (heading): 'rullestol'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "50 cm between door and wall",
+"stated": "unnamed",
+"quote": "En \ntestperson registrerte allerede ved en snubredde på 180 cm, at døren var \nvanskelig å åpne."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "power_chair",
+"harm_finding": 1
+},
+{
+"id": 2600,
+"ref": "REF-01176",
+"subject": "handle-side door clearance",
+"definition": "Clear width beside a door on its handle side, up to the nearest wall or obstacle; measured from the edge of the leaf or of the opening, or in some rules from the handle, as the setting of each figure says.",
+"claimed_value": "1",
+"claimed_unit": "m",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "from the edge of the door on its handle side to an inside corner or obstacle; preferred; not needed to reach the handle where the door has an automatic opener",
+"quote": "Bild 4. För att också personer med nedsatt räckvidd ska kunna nå dörrhandtaget måste dörren sitta minst 70 centimeter, men helst 1 meter från innerhörn eller annat hinder.",
+"where": "Title: Tillgängliga dörrar; Ytan som behövs för att ÖPPNA dörren, p. 3",
+"english": "Figure 4. So that people with limited reach can also reach the door handle, the door must sit at least 70 centimetres, but preferably 1 metre, from an inside corner or another obstacle.",
+"groups": [
+"MOB (context): 'personer med nedsatt' -- The Norwegian door tests found that the further the handle is from the wall, the easier a person in a wheelchair reaches it [source that joins group and measure: REF-01161]",
+"d465 (context): 'personer med nedsatt' -- The Norwegian door tests found that the further the handle is from the wall, the easier a person in a wheelchair reaches it [source that joins group and measure: REF-01161]",
+"A-REACH (context): 'personer med nedsatt' -- The Norwegian door tests found that the further the handle is from the wall, the easier a person in a wheelchair reaches it [source that joins group and measure: REF-01161]",
+"d445 (context): 'personer med nedsatt' -- The Norwegian door tests found that the further the handle is from the wall, the easier a person in a wheelchair reaches it [source that joins group and measure: REF-01161]"
+],
+"relations": [
+{
+"relation": "same_case_as",
+"to_extraction_id": 8814,
+"to_label": null,
+"stated": "inferred",
+"quote": "måste dörren sitta minst 70 centimeter, \nmen helst 1 meter från innerhörn eller"
+},
+{
+"relation": "same_case_as",
+"to_extraction_id": 8814,
+"to_label": null,
+"stated": "inferred",
+"quote": "måste dörren sitta minst 70 centimeter, \nmen helst 1 meter från innerhörn eller"
+},
+{
+"relation": "same_case_as",
+"to_extraction_id": 8814,
+"to_label": null,
+"stated": "inferred",
+"quote": "måste dörren sitta minst 70 centimeter, \nmen helst 1 meter från innerhörn eller"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01176",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

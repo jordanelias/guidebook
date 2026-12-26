@@ -1,0 +1,44 @@
+{
+"r1": {
+"extraction_id": 10687,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 36293,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36294,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36295,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal anbringes uden for de naturlige gangarealer",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"r1.en": {
+"translation_id": 6197,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

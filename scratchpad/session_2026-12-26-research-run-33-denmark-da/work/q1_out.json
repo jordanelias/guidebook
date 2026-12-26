@@ -1,0 +1,190 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-33-denmark-da/work/q1.json",
+ "rows": [
+  {
+   "id": 10378,
+   "ok": true
+  },
+  {
+   "id": 10419,
+   "ok": true
+  },
+  {
+   "id": 10437,
+   "ok": true
+  },
+  {
+   "id": 10438,
+   "ok": true
+  },
+  {
+   "id": 10455,
+   "ok": true
+  },
+  {
+   "id": 10481,
+   "ok": true
+  },
+  {
+   "id": 10502,
+   "ok": true
+  },
+  {
+   "id": 10517,
+   "ok": true
+  },
+  {
+   "id": 10542,
+   "ok": true
+  },
+  {
+   "id": 10566,
+   "ok": true
+  },
+  {
+   "id": 10583,
+   "ok": true
+  },
+  {
+   "id": 10618,
+   "ok": true
+  },
+  {
+   "id": 10619,
+   "ok": true
+  },
+  {
+   "id": 10620,
+   "ok": true
+  },
+  {
+   "id": 10621,
+   "ok": true
+  },
+  {
+   "id": 10622,
+   "ok": true
+  },
+  {
+   "id": 10623,
+   "ok": true
+  },
+  {
+   "id": 10624,
+   "ok": true
+  },
+  {
+   "id": 10625,
+   "ok": true
+  },
+  {
+   "id": 10626,
+   "ok": true
+  },
+  {
+   "id": 10627,
+   "ok": true
+  },
+  {
+   "id": 10628,
+   "ok": true
+  },
+  {
+   "id": 10629,
+   "ok": true
+  },
+  {
+   "id": 10630,
+   "ok": true
+  },
+  {
+   "id": 10631,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "the stored words are only the condition ('if it is not possible to come close'); the finding itself, that no sign is then of use, is left out",
+     "correct": "Ingen skilte er brugbare for svagsynede, hvis det ikke er muligt at komme tæt ind til dem"
+    }
+   ]
+  },
+  {
+   "id": 10632,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "leaves out the exception of the same section: 'Anvendt bevidst, og på afgrænsede områder, kan kraftige farver og mønstre være med til at fremhæve væggen og hjælpe til orienteringen.'",
+     "correct": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; walls and ceilings; large mirrors on walls too; used on purpose and in limited areas, strong colours and patterns can help people find their way"
+    }
+   ]
+  },
+  {
+   "id": 10633,
+   "ok": true
+  },
+  {
+   "id": 10634,
+   "ok": true
+  },
+  {
+   "id": 10635,
+   "ok": true
+  },
+  {
+   "id": 10636,
+   "ok": true
+  },
+  {
+   "id": 10637,
+   "ok": true
+  },
+  {
+   "id": 10638,
+   "ok": true
+  },
+  {
+   "id": 10639,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "the quote stops before the end of the sentence, ', man skal være særligt opmærksom på': the obstacles meant are those one must be specially aware of, and neither setting nor English says so",
+     "correct": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; way to a building; signs and fittings, stairs, and obstacles that one must be specially aware of; the recommendation below it gives at least 5 times"
+    }
+   ]
+  },
+  {
+   "id": 10640,
+   "ok": true
+  },
+  {
+   "id": 10641,
+   "ok": true
+  },
+  {
+   "id": 10642,
+   "ok": true
+  },
+  {
+   "id": 10643,
+   "ok": true
+  },
+  {
+   "id": 10644,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "the guide asks this only 'så vidt muligt'; neither the stored words nor the setting says so",
+     "correct": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; bus terminal; as far as possible"
+    }
+   ]
+  },
+  {
+   "id": 10645,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

@@ -1,0 +1,69 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-33-denmark-da/work/t1.json",
+ "rows": [
+  {
+   "id": 10321,
+   "ok": true
+  },
+  {
+   "id": 10328,
+   "ok": true
+  },
+  {
+   "id": 10344,
+   "ok": true
+  },
+  {
+   "id": 10377,
+   "ok": true
+  },
+  {
+   "id": 10390,
+   "ok": true
+  },
+  {
+   "id": 10396,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "the condition_on relation (to 10395) marks the bar as part of a barrier. The source's scaffold is not a railing, fence or barrier but an open thing standing in the footway that people walk into or in under ('undgår man ... at falde ind under stilladset'); its mark at 20 cm does what the mark on the open display stand (10369) does, and that row carries no such relation",
+     "correct": "height of the lowest edge of a protruding object, without the condition_on relation to 10395"
+    }
+   ]
+  },
+  {
+   "id": 10570,
+   "ok": true
+  },
+  {
+   "id": 10625,
+   "ok": true
+  },
+  {
+   "id": 10632,
+   "ok": true
+  },
+  {
+   "id": 10639,
+   "ok": true
+  },
+  {
+   "id": 10644,
+   "ok": true
+  },
+  {
+   "id": 10650,
+   "ok": true
+  },
+  {
+   "id": 10659,
+   "ok": true
+  },
+  {
+   "id": 10685,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

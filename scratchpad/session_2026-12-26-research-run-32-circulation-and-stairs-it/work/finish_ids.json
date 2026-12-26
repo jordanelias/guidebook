@@ -1,0 +1,79 @@
+{
+"d1238": {
+"finding_id": 1238,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226205747_2026-12-26-research-run-32-circulation-and-stairs-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"disposed_at": "2026-12-26 20:57"
+},
+"d1239": {
+"finding_id": 1239,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226205747_2026-12-26-research-run-32-circulation-and-stairs-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"disposed_at": "2026-12-26 20:57"
+},
+"d1240": {
+"finding_id": 1240,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226205747_2026-12-26-research-run-32-circulation-and-stairs-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"disposed_at": "2026-12-26 20:57"
+},
+"d1241": {
+"finding_id": 1241,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226205747_2026-12-26-research-run-32-circulation-and-stairs-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"disposed_at": "2026-12-26 20:57"
+},
+"d1242": {
+"finding_id": 1242,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted, not mended: the engine counts a source as co-produced for every group its figures reach (issue engine-coproduction-counted-per-source). No shown mark rests on it: on the slope to the side the mark is the law's, and on door width value and mark were the same before this source was added. The grade for wheelchair users stays PARTIAL and says why.",
+"disposed_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"disposed_at": "2026-12-26 20:57"
+},
+"d1243": {
+"finding_id": 1243,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "True that the two figures are not recorded for the same groups: d450 stands only on the Belgian figure, d445 only on the Swedish one, and the reason names only the first. Nothing wrong reaches a reader: the 1000 mm is shown only for MOB, d465 and A-REACH, for which both are recorded; d450 shows 500 mm and d445 has no answer. The judgment stands and is not rewritten, because that would mean withdrawing it under a live answer.",
+"disposed_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"disposed_at": "2026-12-26 20:57"
+},
+"d1245": {
+"finding_id": 1245,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226205747_2026-12-26-research-run-32-circulation-and-stairs-it.sql",
+"disposed_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"disposed_at": "2026-12-26 20:57"
+},
+"d1246": {
+"finding_id": 1246,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted, not mended: the sentence is written by the engine for every figure of this kind (GAP-1315). The question beside the answer says that an agency prefers the figure.",
+"disposed_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"disposed_at": "2026-12-26 20:57"
+},
+"d1247": {
+"finding_id": 1247,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted as a matter of wording, not applied. The setting beside each figure says that the summary names one norm for buildings and does not say of each measure that it comes from there. Changing the cell would send 36 read figures back to unread and withdraw answers, and no value or mark would change.",
+"disposed_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"disposed_at": "2026-12-26 20:57"
+},
+"d1248": {
+"finding_id": 1248,
+"disposition": "REJECTED",
+"disposition_ref": "The box names the groups for the whole criterion, not for this sentence, so a link by context, with its reason and a source, is the more careful type. The reason of the links on 8758 says that the guide writes the rule for people with a visual impairment in particular.",
+"disposed_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"disposed_at": "2026-12-26 20:57"
+},
+"close": {
+"pass_id": 61,
+"closed_at": "2026-12-26 20:57",
+"findings": 14,
+"unresolved": {},
+"database_only": {}
+}
+}

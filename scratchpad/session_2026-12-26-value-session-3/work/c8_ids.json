@@ -1,0 +1,47 @@
+{
+"s1871": {
+"table": "source_value_extractions",
+"extraction_id": 1871,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; one user of a powered chair with little strength and reach in arms and hands; a corridor of 140 cm leaves 30 cm beside the door"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; one user of a powered chair with little strength and reach in arms and hands; a corridor of 140 cm leaves 30 cm beside the door; going through against the way it swings (the door opens towards the person)"
+},
+"dry_run": false
+},
+"s1876": {
+"table": "source_value_extractions",
+"extraction_id": 1876,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; width of the corridor, wheelchair with an attendant"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; width of the corridor, wheelchair with an attendant; going through against the way it swings (the door opens towards the person)"
+},
+"dry_run": false
+},
+"n1963d465": {
+"link_id": 34150,
+"extraction_id": 1963,
+"lens": "icf_code",
+"code": "d465",
+"basis": "heading",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"LMB",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+}
+}

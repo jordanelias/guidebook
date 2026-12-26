@@ -1,0 +1,529 @@
+{
+"rows": [
+{
+"id": 1869,
+"ref": "REF-01161",
+"subject": "handle-side door clearance",
+"definition": "Clear width beside a door on its handle side, up to the nearest wall or obstacle; measured from the edge of the leaf or of the opening, or in some rules from the handle, as the setting of each figure says.",
+"claimed_value": "30",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; measured from the door leaf to the side wall",
+"quote": "Våre studier viser at avstanden mellom dørblad og vegg på begge sider av døren ved dørhåndtaksiden, kan være ned til 30 cm.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 5 Konklusjon, printed p. 70 (PDF p. 71)",
+"english": "Our studies show that the distance between door leaf and wall on both sides of the door, at the handle side, can be as little as 30 cm.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d445 (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-REACH (heading): 'rullestol'",
+"d450 (heading): 'rullator'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 1871,
+"ref": "REF-01161",
+"subject": "handle-side door clearance",
+"definition": "Clear width beside a door on its handle side, up to the nearest wall or obstacle; measured from the edge of the leaf or of the opening, or in some rules from the handle, as the setting of each figure says.",
+"claimed_value": "Fra 140 cm snubredde og smalere kunne ikke testpersonen åpne døren",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; one user of a powered chair with little strength and reach in arms and hands; a corridor of 140 cm leaves 30 cm beside the door",
+"quote": "Fra 140 cm snubredde og smalere kunne ikke testpersonen åpne døren, fordi testpersonen ikke klarer å nå dørhåndtaket.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.2 Testresultat, printed p. 40 (PDF p. 41)",
+"english": "From a turning width of 140 cm and narrower the test person could not open the door, because the test person cannot reach the door handle.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d445 (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-REACH (heading): 'rullestol'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "30 cm between door leaf and wall",
+"stated": "unnamed",
+"quote": "Fra 140 cm snubredde og smalere kunne ikke testpersonen åpne døren, fordi testpersonen ikke klarer å nå dørhåndtaket."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "power_chair",
+"harm_finding": 1
+},
+{
+"id": 1872,
+"ref": "REF-01161",
+"subject": "handle-side door clearance",
+"definition": "Clear width beside a door on its handle side, up to the nearest wall or obstacle; measured from the edge of the leaf or of the opening, or in some rules from the handle, as the setting of each figure says.",
+"claimed_value": "25",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; the distance from which one rollator user found the door hard to close, because the rollator was in the way; going through against the way it swings (the door opens towards the person)",
+"quote": "Ved 130 cm tilgjengelig snubredde er avstanden mellom dør og vegg 25 cm i vår test.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.3 Drøfting av testresultat for forsering av dør, printed p. 46 (PDF p. 47)",
+"english": "At an available turning width of 130 cm the distance between door and wall is 25 cm in our test.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d445 (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-REACH (heading): 'rullestol'",
+"d450 (heading): 'rullator'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "25 cm between door leaf and wall",
+"stated": "unnamed",
+"quote": "Ved 130 cm tilgjengelig snubredde er avstanden mellom dør og vegg 25 cm i vår test."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "walker_rollator",
+"harm_finding": 1
+},
+{
+"id": 1873,
+"ref": "REF-01161",
+"subject": "handle-side door clearance",
+"definition": "Clear width beside a door on its handle side, up to the nearest wall or obstacle; measured from the edge of the leaf or of the opening, or in some rules from the handle, as the setting of each figure says.",
+"claimed_value": "Jo lenger unna veggen dørhåndtaket er, jo lettere er det å nå det",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator",
+"quote": "Jo lenger unna veggen dørhåndtaket er, jo lettere er det å nå det.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.3 Drøfting av testresultat for forsering av dør, printed p. 48 (PDF p. 49)",
+"english": "The further the door handle is from the wall, the easier it is to reach.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d445 (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-REACH (heading): 'rullestol'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "field_observation",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 1874,
+"ref": "REF-01161",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"claimed_value": "130",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; width of the corridor at the door",
+"quote": "viser at en tilgjengelig snubredde på 130 cm dekker plassbehovet for å snu en rullestol for å kunne lukke døren.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.3 Drøfting av testresultat for forsering av dør, printed p. 48 (PDF p. 49)",
+"english": "show that an available turning width of 130 cm covers the space needed to turn a wheelchair so as to be able to close the door.",
+"groups": [
+"MOB (named_in_text): 'rullestol'",
+"d445 (named_in_text): 'rullestol'",
+"d465 (named_in_text): 'rullestol'",
+"A-REACH (named_in_text): 'rullestol'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 1875,
+"ref": "REF-01161",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"claimed_value": "120",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; width of the corridor, driving in the direction in which the door swings",
+"quote": "Vesentlige problemer oppstår ved tilgjengelig snubredde 120 cm.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.3 Drøfting av testresultat for forsering av dør, printed p. 47 (PDF p. 48)",
+"english": "Considerable problems arise at an available turning width of 120 cm.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d445 (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-REACH (heading): 'rullestol'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "a corridor of 120 cm at a door",
+"stated": "unnamed",
+"quote": "Vesentlige problemer oppstår ved tilgjengelig snubredde 120 cm."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 1876,
+"ref": "REF-01161",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"claimed_value": "90",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; width of the corridor, wheelchair with an attendant",
+"quote": "Særlig ved tilgjengelig snubredde 90 cm er det vanskelig for en ledsager å komme seg forbi rullestolen for å åpne døren.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.2 Testresultat, printed p. 37 (PDF p. 38)",
+"english": "Especially at an available turning width of 90 cm it is hard for an attendant to get past the wheelchair to open the door.",
+"groups": [
+"MOB (named_in_text): 'rullestolen'",
+"d445 (named_in_text): 'rullestolen'",
+"d465 (named_in_text): 'rullestolen'",
+"A-REACH (named_in_text): 'rullestolen'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "a corridor of 90 cm at a door",
+"stated": "unnamed",
+"quote": "Særlig ved tilgjengelig snubredde 90 cm er det vanskelig for en ledsager å komme seg forbi rullestolen for å åpne døren."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "manual_attendant",
+"harm_finding": 1
+},
+{
+"id": 1877,
+"ref": "REF-01161",
+"subject": "door width",
+"definition": "Width left to pass through when an accessible door stands open, clear of its leaf",
+"claimed_value": "mange tilfeller der rullestolen sneiet dørkarmen",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; one user of a wheelchair much wider than usual",
+"quote": "Vi hadde mange tilfeller der rullestolen sneiet dørkarmen, og i ett tilfelle traff rullestolen dørkarmen.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.2 Testresultat, printed p. 41 (PDF p. 42)",
+"english": "We had many cases where the wheelchair grazed the door frame, and in one case the wheelchair hit the door frame.",
+"groups": [
+"MOB (named_in_text): 'rullestolen'",
+"d465 (named_in_text): 'rullestolen'",
+"A-SIZE (named_in_text): 'rullestolen'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "a door with a clear opening of 78 cm",
+"stated": "unnamed",
+"quote": "Vi hadde mange tilfeller der rullestolen sneiet dørkarmen, og i ett tilfelle traff rullestolen dørkarmen."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "field_observation",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 1878,
+"ref": "REF-01161",
+"subject": "door pull bar",
+"definition": "A horizontal bar on a door leaf with which a wheelchair user pulls the door shut.",
+"claimed_value": "det ekstra dørhåndtaket på hengslesiden av døren var til stor hjelp, og for enkelte nødvendig",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; some had the use of one hand only",
+"quote": "Det er å bemerke at det ekstra dørhåndtaket på hengslesiden av døren var til stor hjelp, og for enkelte nødvendig.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.3 Drøfting av testresultat for forsering av dør, printed p. 47 (PDF p. 48)",
+"english": "It should be noted that the extra door handle on the hinge side of the door was a great help, and for some necessary.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d445 (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-REACH (heading): 'rullestol'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "field_observation",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 1961,
+"ref": "REF-01161",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"claimed_value": "For enkelte funksjonshemninger kan dette være svært smertefullt",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; a corridor of 100 cm and narrower, where the wheelchair cannot be turned to close the door; the door is opened towards the person",
+"quote": "Skal døren lukkes, må testpersonen vri seg i stolen for å kunne lukke døren. For enkelte funksjonshemninger kan dette være svært smertefullt.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.2 Testresultat, printed p. 41 (PDF p. 42)",
+"english": "If the door is to be closed, the test person must twist in the chair to be able to close it. For some disabilities this can be very painful.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d445 (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-REACH (heading): 'rullestol'",
+"b280 (named_in_text): 'svært smertefullt'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "a corridor of 100 cm at a door",
+"stated": "unnamed",
+"quote": "Skal døren lukkes, må testpersonen vri seg i stolen for å kunne lukke døren. For enkelte funksjonshemninger kan dette være svært smertefullt."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "field_observation",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 1962,
+"ref": "REF-01161",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"claimed_value": "Rullestolen kan kile seg fast i korridoren",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; a corridor of 100 cm and narrower, where the wheelchair cannot be turned to close the door; the door is opened towards the person",
+"quote": "Rullestolen kan kile seg fast i korridoren.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.2 Testresultat, printed p. 41 (PDF p. 42)",
+"english": "The wheelchair can become wedged in the corridor.",
+"groups": [
+"MOB (named_in_text): 'Rullestolen'",
+"d445 (named_in_text): 'Rullestolen'",
+"d465 (named_in_text): 'Rullestolen'",
+"A-REACH (named_in_text): 'Rullestolen'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "a corridor of 100 cm at a door",
+"stated": "unnamed",
+"quote": "Rullestolen kan kile seg fast i korridoren."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "field_observation",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 1963,
+"ref": "REF-01161",
+"subject": "handle-side door clearance",
+"definition": "Clear width beside a door on its handle side, up to the nearest wall or obstacle; measured from the edge of the leaf or of the opening, or in some rules from the handle, as the setting of each figure says.",
+"claimed_value": "Med dårlig balanse kan dette være problematisk, og også risikabelt",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; two rollator users with 5 cm of wall beside the door, who must let go of one handle of the rollator to hold the door while walking backwards; the door is opened towards the person; one rollator user met the trouble already with 25 cm between door and wall, in a corridor of 130 cm",
+"quote": "Med dårlig balanse kan dette være problematisk, og også risikabelt.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.2 Testresultat, printed p. 41 (PDF p. 42)",
+"english": "With poor balance this can be a problem, and also risky.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d445 (heading): 'rullestol'",
+"A-REACH (heading): 'rullestol'",
+"A-STABLE (named_in_text): 'dårlig balanse'",
+"d450 (heading): 'rullator'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "5 cm between door leaf and wall",
+"stated": "unnamed",
+"quote": "Med dårlig balanse kan dette være problematisk, og også risikabelt."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "field_observation",
+"device_class": "walker_rollator",
+"harm_finding": 1
+},
+{
+"id": 1964,
+"ref": "REF-01161",
+"subject": "handle-side door clearance",
+"definition": "Clear width beside a door on its handle side, up to the nearest wall or obstacle; measured from the edge of the leaf or of the opening, or in some rules from the handle, as the setting of each figure says.",
+"claimed_value": "5",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; opening the door towards oneself; down to there only one person, with little reach and strength in arms and hands, could not open it; those who had difficulty at 5 cm were rollator users",
+"quote": "Vi må helt ned til avstanden mellom dør og vegg på 5 cm før vi fikk flere testpersoner som hadde vanskeligheter med å åpne døren.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 4 Diskusjon, printed p. 67 (PDF p. 68)",
+"english": "We have to go right down to a distance between door and wall of 5 cm before we had more test persons who had difficulty opening the door.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d445 (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-REACH (heading): 'rullestol'",
+"d450 (heading): 'rullator'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "5 cm between door leaf and wall",
+"stated": "unnamed",
+"quote": "Vi må helt ned til avstanden mellom dør og vegg på 5 cm før vi fikk flere testpersoner som hadde vanskeligheter med å åpne døren."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 1965,
+"ref": "REF-01161",
+"subject": "handle-side door clearance",
+"definition": "Clear width beside a door on its handle side, up to the nearest wall or obstacle; measured from the edge of the leaf or of the opening, or in some rules from the handle, as the setting of each figure says.",
+"claimed_value": "har avstanden mellom dør og vegg svært liten betydning ved forsering av døren med slagåpningen",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; going through in the direction in which the door swings; not so for the test person with extensive disability in upper body, arms and hands",
+"quote": "Med unntak for testpersonen med omfattende funksjonshemning i overkropp, armer og hender, har avstanden mellom dør og vegg svært liten betydning ved forsering av døren med slagåpningen.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 4 Diskusjon, printed p. 68 (PDF p. 69)",
+"english": "Except for the test person with extensive disability in upper body, arms and hands, the distance between door and wall matters very little when going through the door in the direction in which it opens.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d445 (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-REACH (heading): 'rullestol'",
+"d450 (heading): 'rullator'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 9962,
+"ref": "REF-01161",
+"subject": "handle-side door clearance",
+"definition": "Clear width beside a door on its handle side, up to the nearest wall or obstacle; measured from the edge of the leaf or of the opening, or in some rules from the handle, as the setting of each figure says.",
+"claimed_value": "50",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; the authors' reading of their tests with people with a rollator: 50 cm between door and wall leaves no room for the rollator beside the door, so that room to turn it at an angle is what counts; closing the door after going through against the way it swings (the door opens towards the person)",
+"quote": "Det er heller ikke \nplass ved siden av døren til en rullator om avstanden er 50 cm. Det som \nhar betydning, er at det er plass til å skråstille rullatoren slik at brukeren \nkan holde i både rullatoren og dørhåndtaket når døren skal lukkes",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.3 Drøfting av testresultat for forsering av dør, printed p. 46 (PDF p. 47)",
+"english": "Nor is there room for a rollator beside the door if the distance is 50 cm. What matters is that there is room to set the rollator at an angle, so that the user can hold both the rollator and the door handle when the door is to be closed",
+"groups": [
+"MOB (named_in_text): 'rullator'",
+"d450 (named_in_text): 'rullator'",
+"d465 (named_in_text): 'rullator'",
+"A-REACH (named_in_text): 'rullator'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "walker_rollator",
+"harm_finding": 0
+},
+{
+"id": 9965,
+"ref": "REF-01161",
+"subject": "handle-side door clearance",
+"definition": "Clear width beside a door on its handle side, up to the nearest wall or obstacle; measured from the edge of the leaf or of the opening, or in some rules from the handle, as the setting of each figure says.",
+"claimed_value": "Dess bedre \nplass man har, jo mindre distanse må rygges",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; people with a rollator or in a wheelchair, going through against the way it swings (the door opens towards the person); even with 50 cm between door and wall they must back away to get it open, and the more room there is, the less they must back",
+"quote": "Selv ved en avstand mellom dør og vegg på 50 cm må \nbåde rullatorbrukere og rullestolbrukere rygge for å frigjøre plass til døren \nfor at man skal få den opp når man kjører mot slagåpningen. Dess bedre \nplass man har, jo mindre distanse må rygges.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 4 Diskusjon, printed p. 67 (PDF p. 68)",
+"english": "Even with a distance of 50 cm between door and wall, both rollator users and wheelchair users have to back up to free room for the door, so that one can get it open when going against the way it opens. The more room one has, the shorter the distance one must back up.",
+"groups": [
+"MOB (named_in_text): 'rullator'",
+"d450 (named_in_text): 'rullator'",
+"d465 (named_in_text): 'rullator'",
+"A-REACH (named_in_text): 'rullator'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "mixed",
+"harm_finding": 0
+}
+]
+}

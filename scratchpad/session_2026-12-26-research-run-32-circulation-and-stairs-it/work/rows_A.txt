@@ -1,0 +1,1316 @@
+@a1 10 Part_1,_Focus_on_visually_disabled_people
+Q I muri degli edifici devono necessariamente essere privi|bici, motociclette in divieto di sosta, dehors attaccati agli edifici ecc.
+C {st}; the wall of a building that a blind person follows with the cane
+R {own1}
+S T217 q § I muri degli edifici devono necessariamente essere privi di arredi che ne compromettano il corretto utilizzo
+{Lb}
+E The walls of buildings must necessarily be free of furniture that spoils their proper use, so that one does not continually go round movable and fixed objects such as rubbish bins, litter baskets, advertising signs, posts, bicycle racks, scooters, bicycles, motorcycles parked where it is forbidden, outdoor seating areas set against the buildings and so on.
+
+@a2 11 Part_1,_Focus_on_visually_disabled_people
+Q i tavolini o gli arredi del locale devono essere protetti|bastone bianco di intercettare e superare gli eventuali tavolini
+C {st}; tables of a bar or restaurant that leave no clear way along the wall
+R {own1}
+S T246 q § protetti al loro inizio da un presidio dotato di una base a terra intercettabile
+L BLIND b210 A-NOSIGHT § n § bastone bianco
+E the tables or furniture of the premises must be protected at their beginning by something with a base on the ground that can be found, such as panels or planters with a rectangular or square base, which let the white cane find and pass any tables
+
+@a3 11 Part_1,_Focus_on_visually_disabled_people
+Q La posizione di tende parasole deve essere oltre i 2.10 metri di altezza
+C {st}; awnings over a footway; elsewhere (pages 71, 73 and 77) the handbook asks for 2.20 m
+R {own1}
+S P11 n § 2.10 § m § > § oltre i 2.10 metri
+{Lb}
+E The position of awnings must be over 2.10 metres in height
+
+@a4 12 Part_1,_Focus_on_visually_disabled_people
+Q I pali e i cestini devono essere posizionati|fastidiosi durante il percorso.
+C {st}; posts and litter baskets on a footway
+R {own1}
+S T237 q § devono essere posizionati sul bordo esterno dell’area pedonale
+{Lb}
+E Posts and litter baskets must be placed on the outer edge of the pedestrian area, so as not to create confusion and annoying obstructions along the way.
+
+@a5 12 Part_1,_Focus_on_visually_disabled_people
+Q Per gli arredi aggettanti e voluminosi|non intercettabile se posizionato in alto.
+C {st}; bulky things that stand out from a wall, such as letter boxes, where they cannot be avoided
+R {own1}
+S T246 q § fornire questi oggetti di uno zoccolino collegato a terra
+L BLIND b210 A-NOSIGHT § n § bastone bianco
+E For projecting and bulky furniture, if it really cannot be avoided, as for example for letter boxes hung on walls, it is necessary to give these objects a small plinth joined to the ground to allow the white cane to find them and to avoid this obstacle, which cannot be found if it is placed high up.
+
+@a6 12 Part_1,_Focus_on_visually_disabled_people
+Q La mancanza di potatura di siepi private o pubbliche|dal flusso pedonale.
+C {st}; hedges, low branches and plants beside a footway
+R {hf}
+S T237 q § può essere grave fonte di ferite al viso e alle braccia
+H La mancanza di potatura di siepi private o pubbliche § può essere grave fonte di ferite al viso e alle braccia § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § pedone cieco o ipovedente
+E Lack of pruning of private or public hedges, lack of upkeep of low branches, excessive growth of any plant that is part of public ground can be a serious source of injuries to the face and arms, can damage the eyes, or make glasses fall or leave the blind or partially sighted pedestrian caught in branches not kept at due distance and height from the flow of pedestrians.
+
+@a7 12 Part_1,_Focus_on_visually_disabled_people
+Q I cartelli o le indicazioni di uffici o servizi|contrastati con lo sfondo.
+C signs and notices of offices or services, Italy; large letters that contrast well with the background
+R {own1}
+S P64 n § 160 § cm § = § mediamente 160 cm
+{Lv}
+E The signs or notices of offices or services must be placed at the height of a person, on average 160 cm, with large letters that contrast well with the background.
+
+@a8 12 Part_1,_Focus_on_visually_disabled_people
+Q lo spazio occupato sul marciapiede è il doppio|sicurezza di due esseri viventi.
+C {st}; a blind person led by a guide dog
+R {hf}
+S T237 q § lo spazio occupato sul marciapiede è il doppio
+H qualsiasi manufatto imprevisto § intralcia il lavoro del cane guida e la sicurezza di due esseri viventi § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § cane guida
+E the space taken up on the footway is double; as a result the clear way free of obstacles is even more important, because any unexpected object gets in the way of the guide dog's work and of the safety of two living beings.
+
+@a9 17 Part_1,_A_Cantieri
+Q I cantieri devono prevedere un corridoio sicuro|i muri dell’edificio.
+C {st}; building works that can be walked through on the footway itself
+R {own1}
+S T420 q § un corridoio sicuro e protetto da ambo i lati
+{Lb}
+E Building sites must provide a corridor that is safe and protected on both sides if they can be crossed on the footway itself, thus provisionally replacing the natural guide of the building with plastic nets, which keep the pedestrian from “slipping” between the supports of the scaffolding and the walls of the building.
+
+@a10 18 Part_1,_A_Cantieri
+Q si deve prevedere sempre e comunque un percorso alternativo|a rischio di disorientamento.
+C {st}; building works that take up the whole footway
+R {own1}
+S T420 q § un percorso alternativo, chiaro e intercettabile dai pedoni ciechi e ipovedenti
+L BLIND b210 A-NOSIGHT § n § pedoni ciechi e ipovedenti
+E an alternative way must always and in any case be provided, clear and able to be found by blind and partially sighted pedestrians, which lets them go round the site area, protecting the alternative passage with railings or panels of wood or plastic on both sides when it runs parallel to the road for vehicles and so carries more risk of disorientation.
+
+@a11 18 Part_1,_A_Cantieri
+Q tali pericoli devono essere segnalati con transenne|la marcia di un non vedente.
+C {st}; digging works or an open manhole; plastic tapes, where they are used instead of rigid barriers, at two heights and at least one and a half metres before the danger
+R {own1}
+S T420 q § transenne rigide e solide che delimitino sui quattro lati il perimetro del pericolo
+S P117 n § 1 § m § approx § circa un metro §  the upper of the two tapes
+L BLIND b210 A-NOSIGHT § n § non vedente
+E these dangers must be signalled with rigid and solid barriers that mark the perimeter of the danger on its four sides. If plastic tapes are used, they must be placed at two different levels, one not too far from the ground and the other at a height of about one metre, and above all they must come at least one and a half metres before the danger zone, since this material, being elastic and light, cannot stop a blind person's walk at once.
+
+@a12 18 Part_1,_A_Cantieri
+Q Anche solo un minuto di apertura di un tombino può determinare danni gravi se non mortali.
+C {st}; a manhole left open without rigid barriers during short works
+R {hf}
+S T548 q § può determinare danni gravi se non mortali
+H Anche solo un minuto di apertura di un tombino § può determinare danni gravi se non mortali § unnamed § unnamed
+{Lb}
+E Even a single minute of an open manhole can cause serious if not fatal harm.
+
+@a13 18 Part_1,_B_Attraversamenti_semaforizzati
+Q Se l’incrocio è fornito di un semaforo senza un sistema sonoro|ipovedente grave.
+C {st}; a junction with traffic lights that give no sound
+R {hf}
+S T336 q § il semaforo risulta inutilizzabile per un cieco o un ipovedente grave
+H un semaforo senza un sistema sonoro § il semaforo risulta inutilizzabile per un cieco o un ipovedente grave § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § un cieco o un ipovedente grave
+E If the junction has a traffic light without a sound system for blind people, the traffic light cannot be used by a blind person or a person with severe low vision.
+
+@a14 20 Part_1,_C_Intersezioni_attrezzate_con_semafori_sonori
+Q Un simbolo a forma di freccia, in rilievo, indicherà la direzione esatta dell’attraversamento.
+C {st}; the box on the post of a traffic light with sound
+R {own1}
+S T337 q § Un simbolo a forma di freccia, in rilievo
+{Lb}
+E A raised symbol in the shape of an arrow will show the exact direction of the crossing.
+
+@a15 20 Part_1,_C_Intersezioni_attrezzate_con_semafori_sonori
+Q La scatola di attivazione sarà ben contrastata cromaticamente, per segnalarne la presenza agli ipovedenti.
+C {st}; the box on the post of a traffic light with sound
+R {own1}
+S T466 q § ben contrastata cromaticamente
+L BLIND b210 - § n § ipovedenti
+E The activation box will contrast well in colour, to signal its presence to partially sighted people.
+
+@a16 20 Part_1,_C_Intersezioni_attrezzate_con_semafori_sonori
+Q Gli impianti semaforici, di nuova installazione o di sostituzione|che si muovono lentamente.
+C {st}; new or replaced traffic lights; the handbook gives here the words of article 6 of the decree of the President of the Republic 503 of 1996
+R f § ca § - § DPR 503/1996, art. 6 § su § nd
+S T336 q § devono essere dotati di avvisatori acustici che segnalano il tempo di via libera anche a non vedenti
+S T342 q § tempi sufficienti per l’attraversamento da parte di persone che si muovono lentamente §  §  §  § where needed, by a hand control
+L BLIND b210 A-NOSIGHT § n § non vedenti
+L MOB d450 A-TIME § n § persone che si muovono lentamente
+E Traffic light systems, newly installed or replaced, must have sound signals that tell the time of the green light to blind people too and, where necessary, accessible hand controls to allow enough time for crossing by people who move slowly.
+
+@a17 21 Part_1,_D_Attraversamenti_regolati_da_rotatorie
+Q Le rotatorie, per i pedoni ciechi e ipovedenti, sono un pericolo assoluto.|disabilità visiva.
+C {st}; crossing a road at a roundabout without traffic lights
+R {hf}
+S T:round q § un pericolo assoluto
+H Le rotatorie § per i pedoni ciechi e ipovedenti, sono un pericolo assoluto § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § pedoni ciechi e ipovedenti
+E Roundabouts, for blind and partially sighted pedestrians, are an absolute danger. The rules of engagement of a blind or partially sighted pedestrian at a roundabout are no longer valid. Listening to the traffic at the side, to tell the red or green signal of the crossing, is no longer an effective method, given that the flows of cars in a roundabout are ambiguous and confusing for a pedestrian with a visual disability.
+
+@a18 22 Part_1,_E_Piste_ciclabili
+Q i percorsi tattili per non vedenti non dovranno mai invadere la corsia ciclabile|la stessa corsia ciclabile.
+C {st}; tactile paths that meet a cycle path; as a rule, each place to be looked at by itself
+R {own1}
+S T010 q § non dovranno mai invadere la corsia ciclabile
+L BLIND b210 A-NOSIGHT § n § percorsi tattili per non vedenti
+E the tactile paths for blind people must never enter the cycle lane, but stop before crossing the cycle lane itself.
+
+@a19 22 Part_1,_E_Piste_ciclabili
+Q Indispensabile segnalare con le strisce bianche di attraversamento anche il tratto ciclabile.
+C {st}; a street crossing that also crosses a cycle path
+R {own1}
+S T340 q § Indispensabile segnalare con le strisce bianche di attraversamento anche il tratto ciclabile
+{Lb}
+E It is indispensable to mark the cycle stretch too with the white stripes of the crossing.
+
+@a20 22 Part_1,_F_Piazze
+Q Le piazze sono per i disabili visivi, molto disorientanti.|guide naturali esistenti
+C {st}; open squares
+R {hf}
+S T232 q § molto disorientanti
+H Le piazze § sono per i disabili visivi, molto disorientanti § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § n § disabili visivi
+E Squares are very disorienting for visually disabled people. The only safe way is to go along them using the natural guides given by the buildings that border them, or to reinforce the existing natural guides
+
+@a21 24 Part_1,_I_Vie_secondarie
+Q Se raccordate con scivolo per abbattere il dislivello|se ne renda conto.
+C {st}; a side street of one lane where the kerb is lowered
+R {own1}
+S T010 q § si dovrà porre sempre una segnalazione prima dell’inizio delle strisce bianche di attraversamento
+L BLIND b210 A-NOSIGHT § n § pedone cieco
+E If joined by a ramp to remove the level difference for citizens with movement problems, a signal must always be placed before the start of the white stripes of the crossing, on pain of the danger of ending up in the middle of the street without the blind pedestrian noticing.
+
+@a22 24 Part_1,_I_Vie_secondarie
+Q Paradossalmente il gradino per un pedone cieco|ciechi e ipovedenti.
+C {st}; the kerb before a crossing, which is lowered for people who cannot climb it
+R {own1}
+S P49 q § il gradino per un pedone cieco era un segnale di riferimento prima dell’attraversamento
+S T010 q § Il giusto abbattimento del gradino deve essere integrato con la pavimentazione tattile a terra
+L BLIND b210 A-NOSIGHT § n § pedone cieco
+E Paradoxically the step was, for a blind pedestrian, a reference signal before the crossing. The rightful removal of the step must be completed with tactile paving on the ground for blind and partially sighted people.
+
+@a23 24 Part_1,_L_Stazioni_ferroviarie
+Q collegare i percorsi tattili interni alla stazione con i punti di interesse|non semaforizzati.
+C {st}; railway stations and the streets around them
+R {own1}
+S T048 q § collegare i percorsi tattili interni alla stazione con i punti di interesse
+{Lb}
+E connect the tactile paths inside the station with the points of interest, such as taxis, metro, buses, crossings with or without traffic lights.
+
+@a24 32 Part_1,_Percorsi_L.V.E.
+Q La larghezza dei percorsi L.V.E è di 60 cm., che garantisce|statura media.
+C tactile guide path of the Italian LVE system, in streets and buildings
+R {own1}
+S P120 n § 60 § cm § =
+{Lb}
+E The width of the L.V.E. paths is 60 cm, which ensures that a person of average height can use the path comfortably.
+
+@a25 27 Part_1,_Codice_di_incrocio
+Q Piastrella di 60 cm per 60 cm, che posata lungo il percorso|altri percorsi lineari
+C LVE system: the tile laid where tactile guide paths meet
+R {own1}
+S P121 n § 60 § cm § =
+{Lb}
+E Tile of 60 cm by 60 cm which, laid along the path of tiles of the linear code, signals, through small bars on its surface that set it apart from the linear code, the possibility of crossing over, as needed, to other linear paths
+
+@a26 28 Part_1,_Codice_di_pericolo_valicabile
+Q Questa piastrella di 40 cm per una larghezza variabile|semisfere alte 3 mm.
+C LVE system: the tile that warns of a danger one can walk into, such as a road or a stair going down
+R {own1}
+S P121 n § 40 § cm § = §  § before a road
+S P53 n § 40 § cm § = §  § before a stair going down
+S P20 n § 3 § mm § = 
+{Lb}
+E This tile of 40 cm, with a width that varies between 30 cm or 60 cm according to the materials, is made up of 20 cm of closely spaced grooves and of 20 cm of “bubbles”, that is hemispheres 3 mm high.
+
+@a27 29 Part_1,_Codice_di_pericolo_valicabile
+Q Deve essere posto ad almeno 40 cm dall’inizio di un attraversamento stradale|discesa di una scala.
+C LVE system: the tile that warns of a danger one can walk into
+R {own1}
+S P73 n § 40 § cm § >= § ad almeno 40 cm § before the first step of a stair going down
+S P125 n § 40 § cm § >= § ad almeno 40 cm § before a street crossing
+{Lb}
+E It must be placed at least 40 cm from the start of a street crossing, or before the first step down of a stair.
+
+@a28 30 Part_1,_Codice_pericolo_invalicabile
+Q Altro caso lo sbarramento di un percorso di codice lineare|bordi delle banchine
+C LVE system: tiles of domes alone, which mean that one cannot go on
+R {own1}
+S P121 n § 60 § cm § = §  § across the end of a guide path
+S P121 n § 40 § cm § = §  § along the edge of a railway platform
+{Lb}
+E Another case is the blocking of a path of linear code, which at its end will be interrupted by this tile of hemispheres only, 60 cm deep instead of 40 cm as on the edges of platforms
+
+@a29 31 Part_1,_Percorsi_L.V.E.
+Q in ambito esterno il colore delle piastrelle L.V.E.|pavimento chiaro percorso tattile scuro e viceversa.
+C tactile paths, outdoors and in buildings
+R {own1}
+S T450 q § pavimento chiaro percorso tattile scuro e viceversa §  §  §  § indoors
+S T450 q § può essere giallo o bianco §  §  §  § outdoors
+{Lv}
+E outdoors the colour of the L.V.E. tiles can be yellow or white. Indoors, however, it depends on the existing floor: light floor, dark tactile path and the other way round.
+
+@a30 31 Part_1,_Percorsi_L.V.E.
+Q Bisogna stare attenti alle tonalità del grigio|non percependolo come contrastante.
+C colour of tactile paths; people with a weak sense of colour
+R {hf}
+S T450 q § confondono questo colore non percependolo come contrastante
+H colore rosso § persone con scarso senso cromatico confondono questo colore non percependolo come contrastante § unnamed § unnamed
+L BLIND b210 - § n § persone con scarso senso cromatico
+E One must be careful with shades of grey and with the colour red, to be ruled out or weighed carefully, since people with a weak sense of colour mistake this colour and do not perceive it as contrasting.
+
+@a31 31 Part_1,_Percorsi_L.V.E.
+Q Evitare nel modo più assoluto piastrelle composte da autobloccanti.|da parte dei pedoni non vedenti.
+C tactile paths; paving blocks laid on sand
+R {own1}
+S T010 q § Evitare nel modo più assoluto piastrelle composte da autobloccanti
+L BLIND b210 A-NOSIGHT § n § pedoni non vedenti
+E Avoid most absolutely tiles made of interlocking blocks. This is because interlocking blocks in general are laid on a sandy base and do not guarantee stability over time, straightness and perceptibility for blind pedestrians.
+
+@a32 32 Part_1,_Manutenzione
+Q È indispensabile prevedere la manutenzione delle piastrelle L.V.E.
+C tactile paths, above all in streets
+R {own1}
+S T540 q § È indispensabile prevedere la manutenzione
+{Lb}
+E It is indispensable to provide for the upkeep of the L.V.E. tiles.
+
+@a33 33 Part_1,_Manutenzione
+Q L’ambiente se è caotico, crea confusione|disabilità visiva.
+C {st}; any surroundings a blind person moves in
+R {hf}
+S T232 q § crea confusione di interpretazione, mette in serio pericolo la persona con disabilità visiva
+H L’ambiente se è caotico § mette in serio pericolo la persona con disabilità visiva § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § n § persona con disabilità visiva
+E If the surroundings are chaotic, they create confusion of interpretation and put the person with a visual disability in serious danger.
+
+@b1 54 Part_2,_G_Piano_orizzontale
+Q il mantenimento della pendenza trasversale all’1% per almeno 140 cm.|sicuri e tutelati.
+C {st}; footways and pedestrian areas, over a width of at least 140 cm; the handbook calls it a basic principle recalled by the law
+R c § ca § REF-01039 § DM 236/89 and DPR 503/96: the handbook says only 'the law' § su § nd
+S P34 n § 1 § % § =
+L BLIND b210 A-NOSIGHT § c § senza tenere in considerazione anche i disabili visivi § The handbook asks that this level strip serve blind people as well as wheelchair users § REF-01264
+L MOB d465 A-EFFORT § c § disabili motori § A slope to the side costs a person who uses a wheelchair effort and turns the chair aside § REF-01161
+E keeping the cross slope at 1% for at least 140 cm. This “vital space”, indispensable for safety and for getting about on one's own, is the natural continuation of the “corridor at home” where everybody feels safe and protected.
+
+@b2 55 Part_2,_G_1_L.V.E.
+Q Quindi non è necessario tappezzare la città|autonomia e sicurezza.
+C {st}; how many tactile paths a city needs; a blind person has a map of the places in mind
+R {own1}
+S T010 q § dare pochi e utili riferimenti sempre puntuali
+{Lb}
+E So it is not necessary to cover the city with these signals. It is instead indispensable to give few and useful references, always precise, which together with an orderly and rational layout of the city will be a useful aid to independence and safety.
+
+@b3 56 Part_2,_G_2_Segnale_di_pericolo_valicabile
+Q Altri segnali, come piastrelle di percorso lineare|orientare il disabile visivo.
+C {st}; tactile guide paths, as against the warning tile, which is asked for at every crossing
+R {own1}
+S T010 q § devono essere posate solo in casi eccezionali in ambienti ampi e complessi, dove le guide naturali, quali ringhiere e muri, non sono sufficienti
+L BLIND b210 A-NOSIGHT § n § disabile visivo
+E Other signals, such as tiles of a linear path, must be laid only in exceptional cases in large and complex surroundings where the natural guides, such as railings and walls, are not enough to orient the visually disabled person.
+
+@b4 57 Part_2,_G_3_Percorso_a_sezione_costante
+Q In questo tipo di interventi, eseguiti da anni, vediamo scivoli di tutti i generi e con pendenze pericolose.
+C {st}; ramps that join a footway to the road at crossings; no figure is given
+R {hf}
+S T579 q § scivoli di tutti i generi e con pendenze pericolose
+H scivoli di tutti i generi § con pendenze pericolose § unnamed § unnamed
+L MOB d465 A-EFFORT § c § sedia a ruote § A steep ramp at the kerb is hard to climb and to go down in a wheelchair § REF-01161
+E In this kind of work, carried out for years, we see ramps of all kinds and with dangerous slopes.
+
+@b5 58 Part_2,_G_3_Percorso_a_sezione_costante
+Q permette a chi è molto lento di sostare qualche istante in sicurezza.
+C {st}; refuge island in the middle of a road
+R {own1}
+S T197 q § permette a chi è molto lento di sostare qualche istante in sicurezza
+L MOB d450 A-TIME § c § chi è molto lento § A person who walks slowly may not reach the other side in one go
+E allows those who are very slow to stop for a few moments in safety.
+
+@b6 64 Part_2,_G_7_Attraversamenti_stradali_semaforizzati
+Q devono prevedere una zona pedonale|Questa zona deve essere dotata anche di segnali tattili.
+C {st}; crossings of some length, with several lanes in both directions
+R {own1}
+S T197 q § una zona pedonale (isola spartitraffico e salvavita) fra i due sensi che permetta la sosta in sicurezza
+S T010 q § Questa zona deve essere dotata anche di segnali tattili §  §  §  § on the island
+{Lb}
+E must provide a pedestrian zone (traffic and life-saving island) between the two directions that allows people to stop in safety and to limit the possibility that a car standing for a pedestrian to pass is overtaken, creating situations of serious danger. This zone must also be given tactile signals.
+
+@b7 60 Part_2,_G_5_Percorso_a_livello
+Q In questi casi la segnalazione tattile per non vedenti|a quello stradale.
+C {st}; a crossing where footway and road lie at one level
+R {own1}
+S T010 q § la segnalazione tattile per non vedenti è ancora più necessaria
+L BLIND b210 A-NOSIGHT § n § segnalazione tattile per non vedenti
+E In these cases the tactile signal for blind people is even more necessary, since one does not perceive the passage from the pedestrian way to the road.
+
+@b8 60 Part_2,_G_5_Percorso_a_livello
+Q Questi elementi sono rappresentati da blocchi a piramide|per la sua incolumità.
+C {st}; low blocks in the shape of a pyramid or a dome that keep cars from parking at a crossing; no height is given
+R {hf}
+S P123 q § purtroppo pericolosi in quanto troppo bassi
+H blocchi a piramide o a forma di panettone § pericolosi in quanto troppo bassi e il pedone ipovedente come molti anziani rischia di caderci sopra § unnamed § unnamed
+L BLIND b210 - § n § pedone ipovedente
+E These elements are blocks in the shape of a pyramid or of a panettone, unfortunately dangerous because they are too low, and the partially sighted pedestrian, like many old people, risks falling over them with serious consequences for their safety.
+
+@b9 61 Part_2,_G_5_Percorso_a_livello
+Q due paletti con una luce di un metro circa fra di loro.|una caduta rovinosa.
+C {st}; between two posts that keep cars from parking at a crossing, in place of low blocks
+R {own1}
+S P4 n § 1 § m § approx § un metro circa
+{Lb}
+E two posts with an opening of about one metre between them. Even if a blind or partially sighted person should run into them without meaning to, the harm would not be serious, since the obstacle of the post would not cause a ruinous fall.
+
+@b10 61 Part_2,_G_5_Percorso_a_livello
+Q Anche le protezioni tipo ringhiere a croce di S. Andrea|una guida naturale.
+C {st}; railings along a footway at a crossing, if well placed
+R {own1}
+S T217 q § sono sempre una guida naturale
+{Lb}
+E Protections of the type of railings with a St Andrew's cross are also advised, given that they would prevent wild parking, if well placed, and are always a natural guide.
+
+@b11 62 Part_2,_G_6_Percorso_a_livello
+Q bisogna sempre prevedere la segnalazione tattile a terra per ipovedenti e ciechi, arginata sui lati|nel passaggio.
+C {st}; avenues with side roads that are crossed in several stages, where the footway has no level difference
+R {own1}
+S T217 q § arginata sui lati da un cordolo che traccia un sentiero sicuro e lineare nel passaggio
+L BLIND b210 A-NOSIGHT § n § ipovedenti e ciechi
+E the tactile signal on the ground for partially sighted and blind people must always be provided, bounded at the sides by a kerb that traces a safe and straight path through the passage.
+
+@b12 62 Part_2,_G_6,_Foto_10
+Q Perfetto per i disabili motori ma pericoloso|passaggio pedonale.
+C {st}; a crossing level with the road, without a step and without tactile paving; caption of a photograph
+R {hf}
+S T010 q § pericoloso per i disabili sensoriali in quanto senza segnalazione LOGES di pericolo valicabile
+H passaggio pedonale “a raso” senza nessun gradino § pericoloso per i disabili sensoriali in quanto senza segnalazione LOGES di pericolo valicabile § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § disabili sensoriali
+E Perfect for people with a movement disability but dangerous for people with a sensory disability, since it has no LOGES signal of a danger that can be walked into “before” entering the always dangerous pedestrian crossing.
+
+@b13 63 Part_2,_G_6_Percorso_a_livello
+Q Infatti si ha la tendenza a creare degli attraversamenti a raso|alla persona in sedia a rotelle.
+C {st}; the surface of a crossing raised to slow cars
+R {hf}
+S T194 q § materiali troppo ruvidi, che risultano faticosi, scomodi e possono provocare fastidiose e pericolose vibrazioni
+H materiali troppo ruvidi § risultano faticosi, scomodi e possono provocare fastidiose e pericolose vibrazioni alla persona in sedia a rotelle § unnamed § unnamed
+L MOB d465 A-EFFORT § n § persona in sedia a rotelle
+E Indeed there is a tendency to create level crossings with materials that are too rough, which turn out to be tiring and uncomfortable and can cause annoying and dangerous vibrations to the person in a wheelchair.
+
+@b14 63 Part_2,_G_7,_Foto_11
+Q Un “sentiero” di 1,5 m liscio ed asfaltato|sedie a rotelle.
+C {st}; a raised crossing paved with rough cubes; caption of a photograph
+R {own1}
+S P145 n § 1.5 § m § = § 1,5 m
+L MOB d465 A-EFFORT § n § sedie a rotelle
+L BLIND b210 - § n § ipovedenti
+E A “path” of 1.5 m, smooth and asphalted, would have been a perfect guiding corridor for partially sighted people and for wheelchairs.
+
+@b15 64 Part_2,_G_7_Attraversamenti_stradali_semaforizzati
+Q Sarebbe sempre meglio invece che la zebratura fosse lineare|del disabile visivo.
+C {st}; crossings on roads that do not meet at right angles
+R {own1}
+S T436 q § Sarebbe sempre meglio invece che la zebratura fosse lineare anche in corsi non ortogonali
+L BLIND b114 A-NOSIGHT § n § disabile visivo
+E It would always be better instead for the stripes to be straight, even on avenues that do not meet at right angles, to avoid the visually disabled person's losing direction.
+
+@b16 64 Part_2,_G_7_Attraversamenti_stradali_semaforizzati
+Q portare il percorso lineare a 35 o 40 cm dalla palina del semaforo|“a portata di braccio”.
+C {st}; where the tactile guide path ends beside the post of a traffic light with sound
+R {own1}
+S P125 r § 35 to 40 § cm § between § 35 o 40 cm
+{Lb}
+E bring the linear path to 35 or 40 cm from the post of the traffic light, so as to allow the sound signal to be activated; the distance given from the post is a distance “within arm's reach”.
+
+@b17 96 Part_2,_O_Una_piazza_che_spiazza
+Q Un pedone disabile sensoriale, dal momento in cui comincia|la direzione corretta.
+C {st}; crossing a wide avenue without a sound or an edge to follow; reported by members of the union about a square in Turin
+R {hf}
+S T436 q § mantiene la direzione rettilinea per otto metri, dopo comincia a deviare di parecchi gradi a destra o a sinistra
+H attraversare un corso § perdendo definitivamente l’orientamento e la direzione corretta § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § n § pedone disabile sensoriale
+E A pedestrian with a sensory disability, from the moment they begin to cross an avenue, keeps a straight direction for eight metres, after which they begin to deviate by several degrees to the right or left, losing for good their orientation and the correct direction.
+
+@b18 65 Part_2,_G_7_Attraversamenti_stradali_semaforizzati
+Q OBBLIGATORIO sbarrare tutta la luce dello scivolo|sulle segnalazioni LOGES.
+C {st}; street crossings
+R {own1}
+S T010 q § sbarrare tutta la luce dello scivolo o la larghezza delle strisce con il codice di pericolo valicabile
+S T237 q § NON sistemare MAI nessun elemento di arredo urbano o dissuasori di parcheggio o altri ammennicoli vari, sulle segnalazioni LOGES
+{Lb}
+E IT IS OBLIGATORY to bar the whole opening of the ramp or the width of the stripes with the code for a danger that can be walked into. N.B. NEVER place any item of street furniture or parking barriers or other odds and ends on the LOGES signals.
+
+@b19 65 Part_2,_G_8_Rotatorie
+Q risulta dannoso e disorientante per un disabile visivo ma anche motorio
+C {st}; roundabouts put in place of junctions with traffic lights
+R {hf}
+S T:round q § dannoso e disorientante per un disabile visivo ma anche motorio
+H questo presidio che si sta sempre più estendendo § risulta dannoso e disorientante per un disabile visivo ma anche motorio § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § n § disabile visivo
+L MOB d460 A-TIME § c § un disabile visivo ma anche motorio § A person who moves slowly crosses in front of cars that do not stop
+E turns out to be harmful and disorienting for a person with a visual but also a movement disability
+
+@b20 66 Part_2,_G_8_Rotatorie
+Q La soluzione naturale sarebbe attrezzare la rotatoria con un semaforo acustico a chiamata.
+C {st}; crossing at a roundabout
+R {own1}
+S T:round q § attrezzare la rotatoria con un semaforo acustico a chiamata
+{Lb}
+E The natural solution would be to equip the roundabout with a sound traffic light on request.
+
+@b21 66 Part_2,_G_8_Rotatorie
+Q In pratica la zebratura deve sempre partire in modo ortogonale|bisogno di guide naturali per orientarsi
+C {st}; crossings, above all at a roundabout
+R {own1}
+S T436 q § la zebratura deve sempre partire in modo ortogonale
+L BLIND b114 A-NOSIGHT § n § non vedente
+E In practice the stripes must always start at a right angle and must coincide with the end of a building, and must lead to the other side in line with another building. This is because the blind person needs natural guides to orient themselves
+
+@b22 67 Part_2,_Prassi_pericolose_da_evitare
+Q Riteniamo pericoloso installare percorsi tattili a terra su strade carrabili.|in asse con le strisce bianche.
+C {st}; tactile guide paths at a street crossing
+R {hf}
+S T010 q § pericoloso installare percorsi tattili a terra su strade carrabili
+H percorsi tattili a terra su strade carrabili § Riteniamo pericoloso installare percorsi tattili a terra su strade carrabili § unnamed § unnamed
+{Lb}
+E We hold it dangerous to install tactile paths on roads for vehicles. The tactile path on the ground, of the L.V.E. type, must stop at the threshold of the street crossing, starting from the nearest natural guide in the pedestrian zone and ending in line with the white stripes.
+
+@b23 68 Part_2,_Prassi_pericolose_da_evitare
+Q codice che deve coprire tutta “la luce”|prima zebratura.
+C {st}; the warning tile before a crossing without a step
+R {own1}
+S P125 n § 40 § cm § approx § circa 40 cm
+{Lb}
+E a code that must cover the whole “opening” and the length of the white stripes, about 40 cm from the start of the first stripe.
+
+@b24 70 Part_2,_Prassi_pericolose_da_evitare
+Q impianti semaforici con sistemi sonori durante i cicli di verde|cieco o ipovedente.
+C {st}; street crossings; the handbook names the decree 503 of 1996, which prescribes them
+R {own1}
+S T336 q § gli unici che possono dare una direzionalità certa al pedone cieco o ipovedente
+L BLIND b210 A-NOSIGHT § n § pedone cieco o ipovedente
+E traffic lights with sound systems during the green cycles for the pedestrian, the only ones that can give a sure direction to the blind or partially sighted pedestrian.
+
+@b25 71 Part_2,_H_Arredo_urbano
+Q un ottimo riferimento solo se privo di qualsiasi ostacolo sino a 2.20 m da terra.
+C {st}; the wall of a building that a blind person follows with the cane
+R {own1}
+S P11 n § 2.20 § m § >= § sino a 2.20 m
+S T217 q § privo di qualsiasi ostacolo
+L BLIND b210 A-NOSIGHT § c § I disabili visivi usano il bastone bianco § The cane does not find what hangs above the ground § REF-01264
+E an excellent reference only if free of any obstacle up to 2.20 m from the ground.
+
+@b26 71 Part_2,_H,_Foto_13
+Q Panchine fuori norma perché non utilizzabili|sicurezza ed autonomia.
+C {st}; old benches in a street; caption of a photograph
+R {hf}
+S T383 q § la mancanza di schienale e di appoggio per il sollevamento
+H Panchine § non utilizzabili da molte categorie di persone per la mancanza di schienale e di appoggio per il sollevamento § unnamed § unnamed
+L MOB d410 A-STABLE § c § Molti anziani discriminati § A person who walks with difficulty rises only with a support for the arms
+E Benches that do not meet the rules because they cannot be used by many categories of people for lack of a back and of a support for getting up. Many old people, discriminated against, will not be able to use it in safety and independence.
+
+@b27 72 Part_2,_H_Arredo_urbano
+Q Evitare l’installazione di ostacoli che sporgono dai muri|e simili.
+C {st}; letter boxes, telephones and the like
+R {own1}
+S T246 q § una base a terra di uguale ingombro per essere intercettata dal bastone bianco
+L BLIND b210 A-NOSIGHT § n § bastone bianco
+E Avoid installing obstacles that stand out from the walls without having a base on the ground of the same size, to be found by the white cane. Typical cases: letter boxes, telephones and the like.
+
+@b28 72 Part_2,_H_Arredo_urbano
+Q Disporre piante e vasi ornamentali|“guida naturale”.
+C {st}; plants and tubs on a footway
+R {own1}
+S T217 q § sul bordo esterno del marciapiede e non contro il muro
+{Lb}
+E Place plants and ornamental tubs on the outer edge of the footway and not against the wall, avoiding interrupting the “natural guide”.
+
+@b29 73 Part_2,_H_Arredo_urbano
+Q gli spazi esterni dei bar devono essere “senza dislivelli” sia per i disabili visivi che motori.
+C {st}; outdoor seating of bars
+R {own1}
+S T090 q § “senza dislivelli”
+L BLIND b210 A-NOSIGHT § n § disabili visivi
+L MOB d465 A-REACH § c § motori § A wheelchair user does not get over a step
+E the outdoor spaces of bars must be “without level differences”, both for people with a visual and with a movement disability.
+
+@b30 73 Part_2,_H_Arredo_urbano
+Q fare rispettare con fermezza il Regolamento Comunale che prevede un’altezza di 2,20 m per le tende
+C {st}; awnings of shops; the municipal rules, of Turin by the context
+R f § ca § - § Regolamento comunale (municipal rules, of Turin by the context) § su § nd
+S P11 n § 2.20 § m § = § 2,20 m
+{Lb}
+E have the Municipal Rules firmly respected, which provide for a height of 2.20 m for awnings
+
+@b31 74 Part_2,_H_Arredo_urbano
+Q un solo paletto, al centro del percorso, diventa pericoloso|campo visivo ridotto.
+C {st}; a post that keeps cars from parking at a corner; the handbook asks for posts at the side of the way
+R {hf}
+S T237 q § un solo paletto, al centro del percorso, diventa pericoloso
+H un solo paletto, al centro del percorso § diventa pericoloso in quanto l’ipovedente non lo percepisce § unnamed § unnamed
+L BLIND b210 - § n § ipovedente
+E a single post, in the middle of the way, becomes dangerous, since the partially sighted person often does not perceive it because of a reduced field of vision.
+
+@b32 73 Part_2,_H,_Foto_14
+Q Un classico Toret non identificabile dai disabili visivi e irraggiungibile dalle sedie a rotelle.
+C {st}; a drinking fountain in Turin behind a kerb; caption of a photograph
+R {hf}
+S T555 q § non identificabile dai disabili visivi e irraggiungibile dalle sedie a rotelle
+H Un classico Toret § non identificabile dai disabili visivi e irraggiungibile dalle sedie a rotelle § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § disabili visivi
+L MOB d465 A-REACH § n § sedie a rotelle
+E A classic Toret that cannot be identified by visually disabled people and cannot be reached by wheelchairs.
+
+@b33 74 Part_2,_H_Arredo_urbano
+Q La normativa prescrive che anche i “percorsi nel verde”|per la sosta.
+C paths in parks, Italy; which law is not said
+R f § ca § - § 'La normativa'; the handbook does not say which law § su § nd
+S T217 q § una “guida naturale”, di pochi centimetri, per delimitare il percorso
+{Lb}
+E The law prescribes that “paths in greenery” too must have a “natural guide”, a few centimetres high, to bound the path and, in this case, also the place with a bench for resting.
+
+@b34 75 Part_2,_H,_Foto_16
+Q Un posizionamento dei cassonetti sul marciapiede|cassoni e pali.
+C {st}; large refuse bins on a footway; caption of a photograph
+R {hf}
+S T237 q § obbliga tutte le categorie di disabili a “slalomare” tra cassoni e pali
+H cassonetti sul marciapiede § riprovevole e pericoloso che obbliga tutte le categorie di disabili a “slalomare” § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § disabile visivo § A blind person walks into what stands on the way
+L MOB d465 A-REACH § c § tutte le categorie di disabili § A wheelchair does not pass between bins and posts
+E A placing of the refuse bins on the footway that is reprehensible and dangerous and forces all categories of disabled people to “slalom” between containers and posts.
+
+@b35 76 Part_2,_H_Arredo_urbano
+Q occorre predisporre un “sentiero libero da ostacoli|sicurezza e autonomia.
+C {st}; footways, and stops of buses and trams; free of obstacles on the ground and on the wall
+R {own1}
+S P4 n § 140 § cm § >= § almeno 140 cm
+L BLIND b210 A-NOSIGHT § c § indispensabile ad un disabile visivo § What stands or hangs on the way is not seen § REF-01264
+L MOB d465 A-REACH § c § disabili motori sia in sedia a rotelle § It decides whether a person who uses a wheelchair gets through § REF-00468
+E it is necessary to provide a “path free of obstacles on the ground and on the wall” for at least 140 cm so as to guarantee everybody's right to get about in safety and independence.
+
+@b36 77 Part_2,_H_Arredo_urbano
+Q Anche la segnaletica deve essere posizionata|inferiori a 2,2 m.
+C {st}; signs over or beside a footway
+R {own1}
+S P11 n § 2.2 § m § >= § non deve avere spigoli inferiori a 2,2 m
+{Lb}
+E Signs too must be placed so as not to be in anyone's way and must have no edges lower than 2.2 m.
+
+@b37 77 Part_2,_H,_Foto_18
+Q Una buona panchina ma senza bracciolo|la presenza della piazzola.
+C {st}; a bench in a bay beside a path; caption of a photograph
+R {hf}
+S T052 q § non rilevabile da un cieco che non riesce a capire la presenza della piazzola
+S T052 q § senza bracciolo (come da norma per facilitare l’alzata e la seduta) §  §  §  § the armrest helps in sitting down and getting up
+H Una buona panchina ma senza bracciolo § non rilevabile da un cieco che non riesce a capire la presenza della piazzola § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § un cieco
+L MOB d410 A-STABLE § c § per facilitare l’alzata e la seduta § A person who walks with difficulty rises with the arms
+E A good bench but without an armrest (as by the rules, to make getting up and sitting down easier). Unfortunately it cannot be detected by a blind person, who does not manage to understand that the bay is there.
+
+@b38 78 Part_2,_I_Ascensori
+Q rendendo impossibile l’uso della Metropolitana in autonomia a chi non riesce ad alzare troppo le mani.
+C lifts of the metro of Turin, line 1, before they were changed; the buttons stood too high; told by a young woman of the group; no height is given
+R {hf}
+S P25 q § rendendo impossibile l’uso della Metropolitana in autonomia a chi non riesce ad alzare troppo le mani
+H un’infrastruttura importante per l’autonomia degli spostamenti § rendendo impossibile l’uso della Metropolitana in autonomia a chi non riesce ad alzare troppo le mani § unnamed § unnamed
+L LMB d445 A-REACH § c § chi non riesce ad alzare troppo le mani § A person who cannot raise the arms does not reach a high button
+E making it impossible for those who cannot raise their hands very much to use the Metro on their own.
+
+@b39 79 Part_2,_I_1_Ascensori_della_metropolitana
+Q Gli interventi hanno riguardato il posizionamento più basso|chi è molto lento.
+C lifts of the metro of Turin, after disabled people had reported that they could not use them; no figures
+R f § participatory_finding § self § - § su § nd
+S P25 q § posizionamento più basso dei pulsanti esterni ed interni
+S P76 q § intervenendo sui tempi di chiusura ed apertura delle porte per facilitare chi è molto lento
+L LMB d445 A-REACH § n § persone con ridotta destrezza degli arti superiori
+L MOB d450 A-TIME § c § chi è molto lento § A person who walks slowly needs the doors to stay open
+E The changes concerned the lower placing of the outer and inner buttons, and acting on the closing and opening times of the doors to help those who are very slow.
+
+@b40 87 Part_2,_L_4_Metropolitana
+Q Gli erogatori di biglietti, i telefoni|con disabilità visiva.
+C metro stations, Italy
+R {own1}
+S T468 q § i comandi sistemati ad “altezza di persona in sedia a rotelle”
+S T522 q § le biglietterie devono essere vocalizzate
+L MOB d465 A-REACH § n § persona in sedia a rotelle
+L BLIND b210 A-NOSIGHT § n § viaggiatori con disabilità visiva
+E The ticket dispensers, telephones, alarm buttons and so on must have their controls placed at the “height of a person in a wheelchair”, if need be also by doubling them; moreover the ticket machines must speak, for the renewal of passes and the purchase of tickets by travellers with a visual disability.
+
+@b41 88 Part_2,_M_2_Pavimentazioni
+Q Le pavimentazioni devono rispettare la normativa|cioè “compatte”.
+C paths in parks and gardens, Italy; the handbook sums up the law
+R f § ca § REF-01039 § 'la normativa' (DM 236/89 by the context) § su § nd
+S P112 n § 2 § mm § <= § 2 mm max
+S T194 q § “non essere troppo ruvide”
+L MOB d465 A-EFFORT § c § sedia a rotelle § Rough paving makes a wheelchair shake and hard to push § REF-01264
+E Paving must respect the law which, in great synthesis, means “not to be too rough” (2 mm max on the ridges) and not uneven, that is “compact”.
+
+@b42 90 Part_2,_M,_Foto_24
+Q sono state posizionate su terreno accidentato|Impossibili da rilevare dai disabili visivi.
+C {st}; benches round a square, on rough ground or behind a kerb; caption of a photograph
+R {hf}
+S T052 q § rendendo faticoso ed impossibile la fruizione ai disabili in sedia a rotelle
+H terreno accidentato o come in questo caso con la barriera del cordolo § rendendo faticoso ed impossibile la fruizione ai disabili in sedia a rotelle § unnamed § unnamed
+L MOB d465 A-REACH § n § disabili in sedia a rotelle
+L BLIND b210 A-NOSIGHT § n § disabili visivi
+E were placed on rough ground or, as in this case, with the barrier of the kerb, making their use tiring and impossible for disabled people in wheelchairs. Impossible for visually disabled people to detect.
+
+@b43 91 Part_2,_M_5_Concludendo
+Q Cordoli anche piccoli non arrotondati|l’angolo retto del cordolo.
+C parks and gardens, Italy
+R {own1}
+S T217 q § Cordoli anche piccoli non arrotondati per avere la percezione del perimetro delle aree verdi
+{Lb}
+E Kerbs, even small ones, not rounded, so as to perceive the perimeter of the green areas and to perceive a change of direction by using the right angle of the kerb.
+
+@b44 92 Part_2,_M_5_Concludendo
+Q Aree di riposo con panchine accessibili|ogni 200 m.
+C parks and gardens, Italy; rest areas with accessible benches, suitable paving and water fountains that a person in a wheelchair can use
+R {own1}
+S P119 n § 200 § m § = § ogni 200 m
+S T555 q § usabili anche da chi è in sedia a rotelle
+L MOB d465 A-REACH § n § chi è in sedia a rotelle
+L - d450 A-EFFORT § c § Aree di riposo § A person who walks with difficulty needs places to rest
+E Rest areas with accessible benches, suitable paving, water fountains that can also be used by those in a wheelchair, placed every 200 m.
+
+@b45 92 Part_2,_M,_Foto_27
+Q Purtroppo, non sono usufruibili da chi è in sedia a rotelle perché non riesce ad introdursi sotto al tavolo.
+C tables in rest areas of parks, Italy; caption of a photograph; no height is given
+R {hf}
+S P28 q § non riesce ad introdursi sotto al tavolo
+H Molti tavoli § non sono usufruibili da chi è in sedia a rotelle perché non riesce ad introdursi sotto al tavolo § unnamed § unnamed
+L MOB d465 A-REACH § n § chi è in sedia a rotelle
+E Unfortunately they cannot be used by those in a wheelchair because they cannot get in under the table.
+
+@b46 93 Part_2,_N_Parcheggi_per_disabili
+Q assieme al parcheggio venga eseguito lo “scivolo di raccordo con il marciapiede”|garantire l’autonomia.
+C {st}; parking bays for disabled people; taken from the technical handbook of the city of Turin and called indispensable by the union
+R {own1}
+S T027 q § assieme al parcheggio venga eseguito lo “scivolo di raccordo con il marciapiede”
+L MOB d465 A-REACH § c § disabili in sedia a rotelle § Without it a wheelchair user cannot get from the bay onto the footway
+E together with the parking bay the “ramp joining it to the footway” is built, an indispensable provision to guarantee independence.
+
+@b47 94 Part_2,_N_Parcheggi_per_disabili
+Q Sistemarli all’inizio e alla fine delle banchine|passaggio pedonale.
+C {st}; parking bays for disabled people along a street
+R {own1}
+S T027 q § in modo da essere vicini al passaggio pedonale
+L MOB d450 A-EFFORT § c § massima autonomia con fatica ridotta ai disabili § A short way from the car spares effort
+E Place them at the start and end of the platforms used for parking, so that they are near the pedestrian crossing.
+
+@b48 95 Part_2,_O_Una_piazza_che_spiazza
+Q Questa scelta crea una grossa ambiguità fra la zona pedonale e la sede stradale|visibili per molti).
+C a large square in Turin joined to the road without kerbs or ramps
+R {hf}
+S T332 q § crea una grossa ambiguità fra la zona pedonale e la sede stradale
+H Questa scelta § crea una grossa ambiguità fra la zona pedonale e la sede stradale § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § c § problema di orientamento dei disabili visivi § A person who does not see does not notice that they step onto the road § REF-01264
+E This choice creates a great ambiguity between the pedestrian zone and the road, which can be recognised only by the markings on the ground (stripes and writing on the road, hardly visible for many).
+
+@b49 96 Part_2,_O_Una_piazza_che_spiazza
+Q I controviali e le aree a raso senza cordoli|per molti metri.
+C a large square in Turin
+R {hf}
+S T217 q § risultano pericolosi perché non danno il senso direzionale al pedone per molti metri
+H le aree a raso senza cordoli e quindi “senza guida naturale” § risultano pericolosi perché non danno il senso direzionale al pedone per molti metri § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § c § non vedenti che ipovedenti § Without an edge a blind person has no line to follow § REF-01264
+E The side roads and the level areas without kerbs, and so “without a natural guide”, turn out to be dangerous because they give the pedestrian no sense of direction for many metres.
+
+@b50 96 Part_2,_O,_Foto_32
+Q ha lasciato un gradino di pochi centimetri, ma sufficienti a renderlo inaccessibile
+C a shop in a street of Turin; caption of a photograph
+R {hf}
+S T384 q § un gradino di pochi centimetri, ma sufficienti a renderlo inaccessibile
+H un gradino di pochi centimetri § sufficienti a renderlo inaccessibile § unnamed § unnamed
+L MOB d465 A-REACH § c § disabili motori § A small step shuts a wheelchair user out of a shop
+E left a step of a few centimetres, but enough to make it inaccessible
+
+@b51 97 Part_2,_O_Una_piazza_che_spiazza
+Q non sono percorribili dal bastone bianco|codici di pericolo.
+C tactile paths on a square in Turin made of unsuitable concrete
+R {hf}
+S T540 q § degradati e troppo ruvidi, il contrasto cromatico per ipovedenti è deludente
+H i percorsi tattili § non sono percorribili dal bastone bianco, in quanto degradati e troppo ruvidi § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § bastone bianco
+E they cannot be followed with the white cane, since they are worn and too rough; the colour contrast for partially sighted people is disappointing; the grooves are negligible, as are the bubbles of the danger codes.
+
+@c1 104 Part_3,_Barriere_percettive
+Q da evitare ostacoli pendenti e/o sporgenti|cane guida
+C {mu}
+R {own1}
+S T246 q § da evitare ostacoli pendenti e/o sporgenti tali da non poter essere intercettati con il movimento del bastone e del cane guida
+L BLIND b210 A-NOSIGHT § c § persone non vedenti § The cane does not find what hangs above the ground § REF-01264
+E to be avoided: hanging and/or projecting obstacles that cannot be found by the movement of the cane and by the guide dog
+
+@c2 106 Part_3,_1_Sussidi_didattici
+Q utilizzare caratteri a bastone, privi, cioè|sans serif o verdana
+C {mu}; captions and panels
+R {own1}
+S T225 q § caratteri a bastone, privi, cioè, di chiaroscuri e di filetti
+{Lv}
+E use plain letters, that is without thick and thin strokes and without hairlines, of the type arial, helvetica bold, sans serif or verdana
+
+@c3 106 Part_3,_1_Sussidi_didattici
+Q utilizzare caratteri di larghezza non inferiore a mm. 2,5|un’opera d’arte
+C {mu}; a caption beside a work of art; letters at least 2.5 mm wide; for a panel read from at least one metre the handbook asks for a body of about 50 points
+R {own1}
+S P15 n § 4.0 § mm § >= § non inferiore a mm. 4,0
+{Lv}
+E use letters no less than 2.5 mm wide and no less than 4.0 mm high, which means, in the case of the arial font, letters with a body of 16 points, if it is a caption that stands beside a work of art
+
+@c4 106 Part_3,_1_Sussidi_didattici
+Q lo sfondo deve essere uniforme, senza zigrinature|per gli ipovedenti
+C {mu}; captions and panels
+R {hf}
+S T378 q § le immagini sullo sfondo sono una vera e propria barriera percettiva per gli ipovedenti
+H le immagini sullo sfondo § sono una vera e propria barriera percettiva per gli ipovedenti § unnamed § unnamed
+L BLIND b210 - § n § ipovedenti
+E the background must be uniform, without texture, shading or decoration: pictures in the background are a real perceptual barrier for partially sighted people
+
+@c5 107 Part_3,_1_Sussidi_didattici
+Q un testo scuro su fondo chiaro, per esempio nero o blu|bianche o gialle
+C {mu}; captions and panels
+R {own1}
+S T378 q § un testo scuro su fondo chiaro
+{Lv}
+E dark text on a light ground, for example black or blue on a ground of cream or light grey. Also the negative form: dark blue or black ground, with white or yellow writing
+
+@c6 107 Part_3,_1_Sussidi_didattici
+Q bisogna posizionare le sorgenti luminose|filtri alle lampade
+C {mu}; light on what is shown and read
+R {own1}
+S T195 q § L’abbagliamento può essere evitato schermando le fonti di luce dirette con filtri alle lampade
+{Lv}
+E the light sources must be placed so that the beam of light spreads evenly over the whole surface concerned, avoiding shadow zones. Glare can be avoided by screening direct light sources with filters on the lamps
+
+@c7 107 Part_3,_1_Sussidi_didattici
+Q Un’illuminazione troppo bassa o eccessiva può generare malesseri fisici, stanchezza e abbagliamento.
+C {mu}
+R {hf}
+S T511 q § può generare malesseri fisici, stanchezza e abbagliamento
+H Un’illuminazione troppo bassa o eccessiva § può generare malesseri fisici, stanchezza e abbagliamento § unnamed § unnamed
+{Lv}
+E Lighting that is too low or excessive can cause physical discomfort, tiredness and glare.
+
+@c8 108 Part_3,_1_Sussidi_didattici
+Q a conoscere il Braille è solo una minoranza|rettangoli o cerchi.
+C {mu}; raised marks for things that must be found and used
+R {own1}
+S T499 q § ricorrere a sistemi rilevati di marcatura basati sull’impiego di simboli
+L BLIND b210 A-TACTILE § n § popolazione affetta da cecità o da ipovisione grave
+E only a minority of the population affected by blindness or by severe low vision knows Braille. It is therefore advisable to resort to raised marking systems based on the use of symbols, such as dots, lines, triangles, squares, lozenges, rectangles or circles.
+
+@c9 108 Part_3,_2_Mappe_e_cartellonistica_tattile
+Q All’interno dei luoghi pubblici e di interesse culturale|al maggior numero di persone
+C public places and places of culture, Italy; near the entrance and at other key points, such as lifts, stairs, crossings and changes of direction
+R {own1}
+S T222 q § è necessario garantire la presenza di una mappa fissa chiara ed accessibile al maggior numero di persone
+L BLIND b114 A-TACTILE § c § pannelli tattili § A person who does not see learns the layout from it § REF-01264
+E Inside public places and places of cultural interest, certainly near the entrance but also at other strategic points (for example near the elements of vertical connection, crossings, changes of direction and so on), it is necessary to guarantee the presence of a fixed map that is clear and accessible to the greatest number of people
+
+@c10 110 Part_3,_2_Mappe_e_cartellonistica_tattile
+Q Le mappe sono a rilievo, con colori a forte contrasto|percorso tattile a terra.
+C {mu}; tactile maps
+R {own1}
+S T222 q § a rilievo, con colori a forte contrasto
+L BLIND b114 A-TACTILE § c § non vedenti § It is read by touch and by people who see little § REF-01264
+E The maps are in relief, with strongly contrasting colours, and show: the plan of the place to be visited, the tactile visiting route provided in the museum room, any tactile path on the ground.
+
+@c11 114 Part_3,_Pavimentazioni_a_rilievo
+Q in assenza di un sistema tattile a terra si può prevedere|in Braille
+C {mu}; where there is no tactile paving
+R {own1}
+S T217 q § una guida, un tappeto-guida a percezione tattile plantare o un corrimano che conducono il disabile lungo il percorso di visita
+{Lb}
+E in the absence of a tactile system on the ground one can provide a guide, a guiding carpet felt with the soles or a handrail, which lead the disabled person along the visiting route with points of reference, symbols as above, at the places to attend to, with panels or plates in Braille
+
+@d1 118 Part_4,_Monopattini
+Q questo mezzo difficilmente intercettabile dal bastone bianco|muove in città
+C {st}; hired electric scooters left anywhere on the footway
+R {hf}
+S T237 q § è diventato una trappola per chi si muove in città
+H questo mezzo § difficilmente intercettabile dal bastone bianco § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § bastone bianco
+E this vehicle, hard to find with the white cane or for people with limited sight, has become a trap for those who move about the city
+
+@d2 121 Part_4,_Touch_Screen
+Q Gli ascensori, e più in generale i citofoni touch screen, sono per ciechi e ipovedenti inaccessibili in modo assoluto.
+C lifts and door phones with a touch screen, in public and private buildings, Italy
+R {hf}
+S T471 q § sono per ciechi e ipovedenti inaccessibili in modo assoluto
+H citofoni touch screen § sono per ciechi e ipovedenti inaccessibili in modo assoluto § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § ciechi e ipovedenti
+E Lifts, and more generally door phones, with a touch screen are absolutely inaccessible to blind and partially sighted people.
+
+@d3 121 Part_4,_Touch_Screen
+Q Quindi si devono mantenere i presidi di pulsantiere e citofoni accessibili|non il contrario.
+C lifts and door phones, in public and private buildings, Italy
+R {own1}
+S T471 q § si devono mantenere i presidi di pulsantiere e citofoni accessibili
+{Lb}
+E So the accessible button panels and door phones must be kept, and at most the touch operation made possible too as an alternative, not the other way round.
+
+@d4 122 Part_4,_Touch_Screen
+Q la pulsantiera deve essere contrassegnata con numeri e lettere in Braille|non conoscono il Braille
+C {li}
+R {own1}
+S T221 q § contrassegnata con numeri e lettere in Braille e in caratteri ingranditi e a rilievo
+L BLIND b210 A-TACTILE § n § non vedenti che non conoscono il Braille
+E the button panel must be marked with numbers and letters in Braille and in enlarged and raised characters for partially sighted people and for blind people who do not know Braille
+
+@d5 122 Part_4,_Touch_Screen
+Q deve essere previsto l’annuncio vocale del numero o della denominazione del piano raggiunto|quel piano
+C {li}
+R {own1}
+S T219 q § l’annuncio vocale del numero o della denominazione del piano raggiunto
+{Lb}
+E a voice announcement of the number or the name of the floor reached must be provided, with the possible addition of other information on the services on that floor
+
+@d6 122 Part_4,_Touch_Screen
+Q all’esterno dell’ascensore, in prossimità del pulsante di chiamata|servizi che raggiunge.
+C {li}; a plate outside the lift, near the call button, that names destinations or services
+R {own1}
+S P16 r § 140 to 170 § cm § between § tra 140 e 170 cm
+L BLIND b210 A-TACTILE § c § una targa tattile e visiva § It is read by touch or from close by § REF-01264
+E outside the lift, near the call button and at a height between 140 and 170 cm, a tactile and visual plate must be fixed that informs about the destinations or services it reaches.
+
+@d7 132 Part_5,_QR_Code
+Q L’altezza è stata stabilita, quando possibile, a 1,20 m da terra, per agevolare tutti
+C stickers with a QR code at stops, Turin; where possible
+R {own1}
+S P64 n § 1.20 § m § = § 1,20 m
+L BLIND b210 A-NOSIGHT § c § ciechi e ipovedenti § A blind person points the telephone at it
+L MOB d465 A-REACH § c § per agevolare tutti § A person sitting in a wheelchair reaches it
+E The height was set, when possible, at 1.20 m from the ground, to help everybody
+
+@e1 133 Part_6,_Bagno
+Q I bagni progettati per le persone con disabilità motoria risultano, per i cittadini ciechi e ipovedenti, disorientanti e troppo vasti.
+C toilets designed for people with a movement disability, Italy; the union says that many visually disabled people make this remark; no size is given
+R {hf}
+S P91 q § disorientanti e troppo vasti
+H I bagni progettati per le persone con disabilità motoria § risultano, per i cittadini ciechi e ipovedenti, disorientanti e troppo vasti § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § n § cittadini ciechi e ipovedenti
+E Toilets designed for people with a movement disability turn out, for blind and partially sighted citizens, to be disorienting and too vast.
+
+@e2 134 Part_6,_Bagno
+Q L’illuminazione deve essere diffusa.|abbagliamento e riflessione.
+C {wb}
+R {own1}
+S T139 q § La superficie delle pareti e dei vari componenti dovrebbe essere opaca (non riflettente)
+S T195 q § L’illuminazione deve essere diffusa
+{Lv}
+E The lighting must be diffused. The surface of the walls and of the various components should be matt (not reflecting) to avoid glare and reflection.
+
+@e3 134 Part_6,_Bagno
+Q Il pavimento dovrebbe essere antiscivolo|filo pavimento.
+C {wb}; mats set flush with the floor
+R {own1}
+S T263 q § Il pavimento dovrebbe essere antiscivolo
+{Lb}
+E The floor should be slip-resistant and easy to clean; if there are mats it is advisable that they be set flush with the floor.
+
+@e4 135 Part_6,_Bagno
+Q Lavabo, wc, porta asciugamani, e pulsanti dovrebbero essere|lungo il loro bordo.
+C {wb}
+R {own1}
+S T466 q § dovrebbero essere bene evidenziati attraverso l’uso di piastrelle, di colore contrastante
+{Lv}
+E Washbasin, toilet, towel holder and buttons should be made to stand out well through the use of tiles in a contrasting colour set along their edge.
+
+@e5 135 Part_6,_Bagno
+Q I cestini porta rifiuti vanno messi in contrasto|spazi di percorrenza.
+C {wb}
+R {own1}
+S T426 q § non vanno posizionati lungo gli spazi di percorrenza
+{Lb}
+E Waste bins are to be set in contrast with the walls and the floor behind them and are not to be placed along the spaces where people walk.
+
+@e6 135 Part_6,_Bagno
+Q Il pulsante o la corda del segnale di allarme|zone inaccessibili.
+C {wb}
+R {own1}
+S T417 q § collocato a due altezze: una normale e l’altra raggiungibile da terra
+{Lb}
+E The button or cord of the alarm signal should be placed at two heights: a normal one and the other reachable from the ground. The alarm cord must be easy to tell from its surroundings, and it is important that its place be chosen with care, avoiding corners or inaccessible zones.
+
+@e7 135 Part_6,_Bagno
+Q Specchi a parete ubicati sulla parete opposta alla porta|vanno evitati.
+C {wb}; a mirror on the wall opposite the door
+R {hf}
+S T569 q § possono causare alle persone ipovedenti confusione nella percezione dello spazio
+H Specchi a parete ubicati sulla parete opposta alla porta § possono causare alle persone ipovedenti confusione nella percezione dello spazio § unnamed § unnamed
+L BLIND b210 - § n § persone ipovedenti
+E Wall mirrors placed on the wall opposite the door can cause partially sighted people confusion in perceiving the space, and so are to be avoided.
+
+@e8 135 Part_6,_Bagno
+Q Attaccapanni ad altezza della testa sono da evitare perché sono un potenziale pericolo.
+C {wb}
+R {hf}
+S T514 q § sono un potenziale pericolo
+H Attaccapanni ad altezza della testa § sono un potenziale pericolo § unnamed § unnamed
+{Lb}
+E Coat hooks at head height are to be avoided because they are a potential danger.
+
+@e9 136 Part_6,_Bagno
+Q I comandi di on e off e di caldo e freddo devono essere ben visibili e a rilievo.
+C {wb}
+R {own1}
+S T494 q § devono essere ben visibili e a rilievo
+L BLIND b210 A-TACTILE § c § persona con disabilità visiva § Hot and cold are told apart by touch § REF-01264
+E The controls for on and off and for hot and cold must be clearly visible and raised.
+
+@e10 136 Part_6,_Servizi_igienici_in_ambito_pubblico
+Q una MAPPA TATTILE VISIVA dei servizi igienici|non vedenti e ipovedenti.
+C toilets in public places, such as hotels, restaurants and places of culture, Italy; at the entrance and on the door
+R {own1}
+S T222 q § una MAPPA TATTILE VISIVA dei servizi igienici, collocata in corrispondenza dell’ingresso e sulla porta del bagno
+L BLIND b114 A-TACTILE § n § persone non vedenti e ipovedenti
+E a TACTILE AND VISUAL MAP of the toilets, placed at the entrance and on the door of the toilet, could make it easier for blind and partially sighted people to find their way and use the facility.
+
+@f1 140 Part_6,_Lavabo
+Q lo spazio necessario per l’accostamento frontale|passaggio delle gambe
+C {wm}; before the washbasin, measured from its front edge
+R f § ca § REF-01039 § DM 236/1989 § su § nd
+S P48 n § 80 § cm § >= § minimo di 80 cm
+{Lw}
+E the space needed for the frontal approach of the wheelchair to the washbasin, which must be of the shelf type, without a pedestal, or half recessed, must be at least 80 cm measured from the front edge of the washbasin itself, to allow the legs to pass
+
+@f2 140 Part_6,_Lavabo
+Q uno specchio inclinato (basculante), sistemato sopra la mensola|facilità d’uso
+C {wm}; above the shelf for toilet things, which hangs about 15 cm above the washbasin
+R {own1}
+S T454 q § uno specchio inclinato (basculante)
+{Lw}
+E a tilted (tilting) mirror, set above the shelf for toilet things (about 15 cm above the washbasin), ensure comfort and ease of use
+
+@f3 140 Part_6,_Lavabo
+Q anche l’erogatore del sapone e il porta-rotolo per la carta asciuga- mano|senza affaticamento.
+C {wm}
+R {own1}
+S T428 q § devono essere collocati ad altezza raggiungibile dalla persona seduta su una carrozzina, senza affaticamento
+L MOB d445 A-REACH § n § persona seduta su una carrozzina
+E the soap dispenser too and the holder for paper hand towels must be placed at a height that a person sitting in a wheelchair can reach without tiring.
+
+@f4 141 Part_6,_Lavabo
+Q il sifone preferibilmente deve essere del tipo accostato|contatto diretto delle gambe).
+C {wm}; above all for people who feel heat and touch poorly
+R {hf}
+S T376 q § il passaggio di acqua calda nel tubo di scarico potrebbe provocare delle bruciature
+H il passaggio di acqua calda nel tubo di scarico § potrebbe provocare delle bruciature § unnamed § unnamed
+L MOB d465 A-REACH § c § persone con scarsa sensibilità termica e tattile § A seated person's legs touch the pipe and do not feel the heat
+E the trap should preferably be of the type set against or into the wall, above all for people with poor sensitivity to heat and touch, because the passage of hot water in the waste pipe could cause burns (for this reason direct contact of the legs is to be avoided).
+
+@f5 141 Part_6,_Lavabo
+Q il rubinetto, preferibilmente con manovra a leva|temperature eccessive.
+C {wm}
+R {own1}
+S T191 q § il rubinetto, preferibilmente con manovra a leva
+S T023 q § un miscelatore con blocco termostatico
+{Lw}
+E the tap, preferably lever-operated, must have a mixer with a pull-out hand shower and a mixer with a thermostatic lock, to prevent the water from being delivered at excessive temperatures.
+
+@f6 142 Part_6,_Suggerimenti_per_l’installazione
+Q L’altezza da terra risulta comoda generalmente se compresa tra 70 e 75 cm (la normativa prescrive 80 cm).
+C {wm}; horizontal rail beside the toilet; generally comfortable
+R {own1}
+S P87 r § 70 to 75 § cm § between § tra 70 e 75 cm
+{Lt}
+E The height from the ground is generally comfortable if it lies between 70 and 75 cm (the law prescribes 80 cm).
+
+@f7 142 Part_6,_Suggerimenti_per_l’installazione
+Q L’altezza da terra risulta comoda generalmente se compresa tra 70 e 75 cm (la normativa prescrive 80 cm).
+C {wm}; horizontal rail beside the toilet; the handbook finds 70 to 75 cm comfortable
+R f § ca § REF-01039 § DM 236/1989 § su § nd
+S P87 n § 80 § cm § = § 80 cm
+{Lt}
+E The height from the ground is generally comfortable if it lies between 70 and 75 cm (the law prescribes 80 cm).
+
+@f8 142 Part_6,_Fattori_critici
+Q Un ambiente ridondante di sostegni verticali e orizzontali|chi usa la sedia a ruote.
+C {wm}
+R {hf}
+S T008 q § può risultare scomodo e ostacolare la mobilità di chi usa la sedia a ruote
+H Un ambiente ridondante di sostegni verticali e orizzontali § può risultare scomodo e ostacolare la mobilità di chi usa la sedia a ruote § unnamed § unnamed
+L MOB d420 A-REACH § n § chi usa la sedia a ruote
+E A place with too many vertical and horizontal supports, instead of being easier to use, can be uncomfortable and hinder the mobility of those who use a wheelchair.
+
+@f9 143 Part_6,_Aspetti_normativi
+Q Gli allarmi specie nel settore pubblico|al primo allarme
+C {wm}; by the toilet and by the shower, or where there is no shower on the side opposite the first
+R {own1}
+S T417 q § collocati a cordino che raggiunga il pavimento
+L MOB d530 A-REACH § c § chi fosse caduto a terra § A person who has fallen reaches a cord that hangs to the floor
+E The alarms, especially in the public sector, must be, besides obligatory, placed as a cord that reaches the floor, making it easier to grasp for anyone who has fallen to the ground and cannot get up alone. Two cord alarms would be needed, near the toilet and at the shower or, in the absence of the latter, placed in the position opposite the first alarm
+
+@f10 143 Part_6,_Aspetti_normativi
+Q l’allarme deve essere ACUSTICO e VISIVO|funzionante.
+C {wm}
+R {own1}
+S T417 q § l’allarme deve essere ACUSTICO e VISIVO
+L MOB d530 - § c § per chi ha chiamato l’aiuto § The person who called hears that the call has gone out
+E the alarm must be AUDIBLE and VISIBLE, so as to be heard outside and, for those who called for help, they feel reassured because they hear that the alarm is set off and working.
+
+@f11 143 Part_6,_Aspetti_normativi
+Q Nei servizi igienici dei locali aperti al pubblico|cm 5 dalla stessa.
+C {wm}; rail near the toilet in premises open to the public
+R f § ca § REF-01039 § DM 236/1989 § su § nd
+S P87 n § 80 § cm § = § cm 80
+S P51 r § 3 to 4 § cm § between § cm 3 - 4
+S P105 n § 5 § cm § = § cm 5 § where the rail is fixed to the wall
+{Lt}
+E In the toilets of premises open to the public it is necessary to provide and install the rail near the toilet, placed at a height of 80 cm from the floor and with a diameter of 3 - 4 cm; if fixed to the wall it must be placed 5 cm from it.
+
+@f12 147 Part_6,_Consigli_per_il_dimensionamento_dello_spazio_doccia
+Q Per il trasferimento dalla sedia a ruote al seggiolino|100 x 110 -120 cm.
+C {sh}; for moving over to a seat, or for a shower chair with large wheels that the person drives; average
+R {own1}
+S P103 n § 100 § cm § = §  § width
+S P103 r § 110 to 120 § cm § between § 110 -120 cm § length
+{Ls}
+E For the transfer from the wheelchair to the seat, or for the use of a shower chair with self-propelling wheels, the average dimensions of the shower space can be 100 x 110 -120 cm.
+
+@f13 147 Part_6,_Consigli_per_il_dimensionamento_dello_spazio_doccia
+Q Le persone che utilizzano una sedia comoda e che hanno bisogno di assistenza|essere reclinata).
+C {sh}; for a person in a shower chair who is helped; more where the chair is tipped back
+R {own1}
+S P103 r § 120 to 130 § cm § between § 120 -130 § width
+S P103 n § 150 § cm § = §  § length
+{Ls}
+E People who use a shower chair and who need assistance require larger dimensions (120 -130 x 150 cm, or even more where the chair needs to be reclined).
+
+@f14 147 Part_6,_Consigli_per_il_dimensionamento_dello_spazio_doccia
+Q Nel caso di trasferimento su seggiolino|il trasferimento.
+C {sh}; floor kept free on one side of the wall seat, measured from the middle of the seat
+R {own1}
+S P48 r § 100 to 110 § cm § between § circa 100 - 110 cm
+L MOB d420 A-REACH § n § l’avvicinamento con la carrozzina
+E In the case of a transfer onto a seat there is a need to leave free of clutter and fittings one of the two sides of the wall to which the seat is fixed, for about 100 - 110 cm from its axis, to allow the approach with the wheelchair and the transfer.
+
+@f15 148 Part_6,_Tazza_WC
+Q Le caratteristiche del wc ergonomico|più difficile l’equilibrio.
+C {wm}; a toilet higher than usual, near the height of a wheelchair, with an opening at the front
+R {hf}
+S P54 q § i piedi non toccano per terra rendendo più difficile l’equilibrio
+H altezza superiore al normale, prossima a quella della carrozzina § i piedi non toccano per terra rendendo più difficile l’equilibrio § unnamed § unnamed
+L MOB d420 A-STABLE § n § persone su sedia a ruote
+E The characteristics of the ergonomic toilet (dimensions larger than normal, a height above the standard one and a front opening for personal cleaning) mean, for many people in a wheelchair, an uncomfortable and unstable seat; in particular because of the height above normal, close to that of the wheelchair, the feet do not touch the ground, making balance more difficult.
+
+@f16 148 Part_6,_Tazza_WC
+Q I water alti più di 40 cm possono inoltre impedire il posizionamento di una sedia a ruote “comoda”.
+C {wm}; a shower chair that is rolled over the toilet
+R {hf}
+S P54 q § alti più di 40 cm possono inoltre impedire il posizionamento di una sedia a ruote “comoda”
+H I water alti più di 40 cm § possono inoltre impedire il posizionamento di una sedia a ruote “comoda” § unnamed § unnamed
+L MOB d530 A-REACH § n § sedia a ruote “comoda”
+E Toilets more than 40 cm high can moreover prevent the positioning of a “comoda” (shower and toilet chair) wheelchair.
+
+@f17 148 Part_6,_Tazza_WC
+Q È possibile e preferibile scegliere un water comune, con altezza, compresa la tavoletta, non superiore a 45 cm.
+C {wm}; measured with the seat; preferred
+R {own1}
+S P54 n § 45 § cm § <= § non superiore a 45 cm
+{Lt}
+E It is possible and preferable to choose an ordinary toilet, with a height, including the seat, not above 45 cm.
+
+@f18 148 Part_6,_Tazza_WC
+Q per chi ha difficoltà nel sedersi e rialzarsi, anche con le sedute aggiuntive dotate di braccioli
+C {wm}; a raised seat put on an ordinary toilet for a person who needs it
+R {own1}
+S T239 q § le sedute aggiuntive dotate di braccioli
+L MOB d410 A-STABLE § n § chi ha difficoltà nel sedersi e rialzarsi
+E for those who have difficulty in sitting down and getting up again, also with add-on seats fitted with armrests
+
+@f19 151 Part_6,_Porte
+Q Il caso dell’altezza del WC (50 cm) è emblematico|quella misura eccessivamente alta
+C {wm}; the height asked for by the decree of 1989; the sentence goes on: it brings more discomfort than help for wheelchair users themselves
+R f § ca § REF-01039 § DM 236/1989 § su § nd
+S P54 n § 50 § cm § = § 50 cm
+H DM 236/1989 § il DM 236/1989 riprendeva quella immotivata indicazione da una norma degli Anni ‘70 § standard § named
+L MOB d420 A-STABLE § c § stesse persone in carrozzina § A high seat makes it hard to move over from a wheelchair § REF-01264
+E The case of the height of the toilet (50 cm) is emblematic: DM 236/1989 took up that unfounded indication from a standard of the ‘70s. It is by now widely known and tried out that that excessively high measure
+
+@f20 152 Part_6,_Porte
+Q più è alta la tazza e più è difficoltoso il trasferimento.|toccare il pavimento con i piedi.
+C {wm}; the handbook calls on body measurements; no study is named
+R {hf}
+S P54 q § più è alta la tazza e più è difficoltoso il trasferimento
+H più è alta la tazza § più è difficoltoso il trasferimento § unnamed § unnamed
+L MOB d420 A-STABLE § c § stesse persone in carrozzina § It says what a wheelchair user meets when moving over § REF-01264
+E the higher the bowl, the more difficult the transfer. The higher the bowl, the more difficult it is to touch the floor with the feet.
+
+@f21 152 Part_6,_Porte
+Q l’istallazione di una tazza WC di altezza normale (40-42 cm)
+C {wm}; height of the bowl; the designer can propose it in place of the 50 cm of the decree
+R {own1}
+S P54 r § 40 to 42 § cm § between § 40-42 cm
+L MOB d420 A-STABLE § c § stesse persone in carrozzina § A person moves over from a wheelchair to a lower seat with the feet on the floor § REF-01264
+E the installation of a toilet bowl of normal height (40-42 cm)
+
+@f22 149 Part_6,_Valore_aggiunto
+Q sarebbe opportuno e necessario, poter usare un piccolo tavolino a parete|vescicale sterilmente
+C {wm}; folding table on the wall before the toilet, for a person who uses a catheter or has a stoma
+R {own1}
+S T425 q § un piccolo tavolino a parete e a scomparsa applicato davanti al wc
+L MOB d530 A-SELFCARE § c § auto-cateterismo § A person who empties the bladder with a catheter needs a clean place for it
+E it would be advisable and necessary to be able to use a small folding table on the wall, fixed in front of the toilet, so that the disabled person can lay out the material indispensable for carrying out delicate operations: lay down a disposable cloth, the gloves to be able to catheterise their own bladder in a sterile way
+
+@f23 149 Part_6,_Tazza_WC
+Q È però necessario applicare ugualmente il wc e l’asse aperto anteriormente|paralisi midollari.
+C {wm}; the page before says that such a toilet is uncomfortable and unstable for many wheelchair users
+R {own1}
+S T432 q § È però necessario applicare ugualmente il wc e l’asse aperto anteriormente
+L SCI d530 A-SELFCARE § n § paralisi midollari
+E It is however necessary to fit the toilet and seat open at the front all the same, considering that the disabled users of that toilet must wash themselves and catheterise the bladder, since they have incontinence from spinal paralysis.
+
+@f24 149 Part_6,_Valore_aggiunto
+Q il pulsante per azionare lo scarico viene posizionato|utilizzare questo pulsante.
+C {wm}; flush button on the side wall
+R {hf}
+S P6 q § la pressione che si esercita su esso per scaricare l’acqua dalla vaschetta, è eccessiva
+H il pulsante per azionare lo scarico § trovano difficoltà ad utilizzare questo pulsante § unnamed § unnamed
+L LMB d440 A-PRECISION § c § disabilità diversificate § A person with weak hands cannot press hard
+E the button to work the flush is also placed on the side wall beside the toilet, fixed at a reachable height (about 70 cm from the ground). They are push buttons, clearly visible, but often the pressure exerted on it to flush the water from the cistern is excessive, so that both the old person and those with various disabilities find it difficult to use this button.
+
+@f25 149 Part_6,_Valore_aggiunto
+Q il pulsante per azionare lo scarico viene posizionato|dal suolo).
+C {wm}; flush button on the side wall beside the toilet
+R {own1}
+S P25 n § 70 § cm § approx § circa a 70 cm
+{Lt}
+E the button to work the flush is also placed on the side wall beside the toilet, fixed at a reachable height (about 70 cm from the ground).
+
+@f26 150 Part_6,_Valore_aggiunto
+Q Purtroppo si assiste anche all’applicazione di porta-rotoli|persona dal wc.
+C {wm}; a paper holder on the wall behind the toilet
+R {hf}
+S T424 q § lontano dalla prensione, ma soprattutto pericoloso
+H porta-rotoli sulla parete posteriore del wc § pericoloso per coloro che non possono fare movimentazioni complesse, torsioni col torace § unnamed § unnamed
+L MOB d530 A-STABLE § n § coloro che non possono fare movimentazioni complesse
+E Unfortunately one also sees paper holders fixed on the wall behind the toilet, out of grasp, but above all dangerous for those who cannot make complex movements, twist the trunk and/or stretch the sound limb, at the risk of making the person fall off the toilet.
+
+@f27 151 Part_6,_Porte
+Q le porte preferibili sono quelle scorrevoli|del bagno
+C {wm}; rail on the inner side of the door, at 75 to 80 cm from the ground
+R {own1}
+S T192 q § quelle scorrevoli o comunque devono aprirsi esternamente
+S T131 q § devono avere il mancorrente sul lato interno (75-80 cm dal suolo)
+{Lw}
+E the preferable doors are sliding ones, or in any case they must open outwards; they must have a rail on the inner side (75-80 cm from the ground) with the same characteristics as the rails of the toilet
+
+@f28 151 Part_6,_Porte
+Q Sono da abolire altri tipologie di maniglie|per il suo funzionamento.
+C {wm}; door handles other than the plain classic one, above all knobs with the lock in them
+R {hf}
+S T004 q § diventa difficoltoso l’utilizzo di queste maniglie per chi presenta patologie alle mani
+H quelle a “pomello” § diventa difficoltoso l’utilizzo di queste maniglie per chi presenta patologie alle mani § unnamed § unnamed
+L LMB d440 A-PRECISION § n § chi presenta patologie alle mani
+E Other types of handle are to be abolished, given the varied users in public places in particular, especially “knob” ones with the closing and opening lock set in them: it becomes difficult to use these handles for those who have diseases of the hands and general ones (deforming arthritis, muscular dystrophy, amputated fingers, spasticity and so on), which involve using both hands at the same time and a certain force to work them.
+
+@f29 151 Part_6,_Porte
+Q La larghezza ottimale della porta è di 90 cm|inferiore a 75 cm.
+C {wm}; width of the door; whether it is measured clear is not said
+R {own1}
+S P9 n § 90 § cm § = §  § best
+S P9 n § 75 § cm § >= § non deve essere inferiore a 75 cm § only where the building leaves no more room
+{Lc}
+E The best width of the door is 90 cm, but in the case of structural shortcomings it must not be less than 75 cm.
+
+@g1 157 Part_7,_Sfondo_e_contrasto
+Q uno sfondo blu scuro, con i caratteri delle lettere|colore giallo.
+C {pa}
+R {own1}
+S T378 q § uno sfondo blu scuro, con i caratteri delle lettere di colore bianco
+{Lv}
+E a dark blue background, with the letters in white, or a black background with the letters of the text in yellow.
+
+@g2 157 Part_7,_Sfondo_e_contrasto
+Q La superficie del cartello non deve essere lucida per evitare fastidiosi riflessi e abbagliamenti
+C {pa}
+R {own1}
+S T139 q § La superficie del cartello non deve essere lucida
+{Lv}
+E The surface of the sign must not be shiny, to avoid annoying reflections and glare
+
+@g3 158 Part_7,_Grandezza_del_carattere
+Q Suggeriamo, in generale, un corpo venti|fra testo e titolo.
+C {pa}; a panel at a moderate height that one can walk up to
+R {own1}
+S P15 n § 10 § mm § approx § circa dieci millimetri § text
+S P15 n § 13 § mm § approx § tredici millimetri § title
+{Lv}
+E We suggest, in general, a body of twenty, or a height of the words of about ten millimetres, with titles of the text, if present, of thirteen millimetres, to bring out the difference between text and title.
+
+@g4 159 Part_7,_Grandezza_del_carattere
+Q la maggioranza delle persone ipovedenti avrà difficoltà|fortemente sconsigliato.
+C {pa}; a sign hung very high up; no height is given
+R {hf}
+S P64 q § la maggioranza delle persone ipovedenti avrà difficoltà o addirittura impossibilità a leggere il testo
+H tale posizionamento § la maggioranza delle persone ipovedenti avrà difficoltà o addirittura impossibilità a leggere il testo § unnamed § unnamed
+L BLIND b210 - § n § persone ipovedenti
+E the majority of partially sighted people will have difficulty in reading the text or will even be unable to, and therefore such a placing is strongly advised against.
+
+@h1 163 Part_7,_2_Questione_di_illuminazione
+Q Per ottenere una luce il più possibile vicina alla luce naturale|2700 e i 3000K
+C lamps at home, Italy; to come close to sunlight
+R {own1}
+S P10 r § 2700 to 3000 § kelvin § between § tra i 2700 e i 3000K
+E To obtain a light as close as possible to the natural light of the sun, on which our eyes were designed, one must buy LED bulbs with a temperature between 2700 and 3000K
+
+@h2 166 Part_8,_1_Sedi_universitarie
+Q segnalare a fianco di ogni aula il numero dell’aula stessa|scritte in Braille.
+C {un}; the plate beside the door of a room
+R {own1}
+S P64 n § 160 § cm § <= § non superiore a 160 cm
+S T499 q § targhette per tutti e anche per i disabili visivi, comprendenti scritte in Braille
+L BLIND b210 A-TACTILE § n § disabili visivi
+E signal beside every classroom the number of the classroom itself in enlarged characters and at a height not above 160 cm from the ground, with plates for everybody and also for visually disabled people, including writing in Braille.
+
+@h3 166 Part_8,_1_Sedi_universitarie
+Q è necessario apporre la targhetta di fianco alla porta, sempre nella stessa posizione
+C {un}
+R {own1}
+S T218 q § sempre nella stessa posizione
+{Lb}
+E it is necessary to put the plate beside the door, always in the same position
+
+@h4 167 Part_8,_1_Sedi_universitarie
+Q Le scale dovranno essere provviste di segnale di pericolo|della scala naturalmente.
+C {un}; stairs, over the whole width of the stair
+R {own1}
+S P73 n § 40 § cm § >= § ad almeno 40 cm § at the top, before the first step down
+S T010 q § codice di servizio all’inizio della rampa in salita §  §  §  § at the foot
+{Lb}
+E The stairs must have the LVE signal of a danger that can be walked into, on the flight going down at least 40 cm from the start of the first step, and the service code at the start of the flight going up, over the whole opening of the stair of course.
+
+@h5 167 Part_8,_1_Sedi_universitarie
+Q apporre un “manicotto” in Braille e a caratteri ingranditi in rilievo|inizi la sua discesa
+C {un}; on the handrail, before it begins to go down
+R {own1}
+S T499 q § un “manicotto” in Braille e a caratteri ingranditi in rilievo
+L BLIND b210 A-TACTILE § c § ciechi e ipovedenti § A blind person finds it with the hand on the rail § REF-01264
+E put a “sleeve” in Braille and in enlarged raised characters, a small plate fitted at the start of the handrail, before the handrail begins its descent
+
+@h6 167 Part_8,_1_Sedi_universitarie
+Q Anche un numero sulla parete che indichi il piano|per gli ipovedenti.
+C {un}; stairs
+R {own1}
+S T028 q § un numero sulla parete che indichi il piano, molto grande e contrastante con il colore del muro
+L BLIND b210 - § n § ipovedenti
+E A number on the wall too that shows the floor, very large and contrasting with the colour of the wall, will be a useful reference for everybody, above all for partially sighted people.
+
+@h7 167 Part_8,_1_Sedi_universitarie
+Q prevedere sempre tre corridoi fra i banchi: uno centrale e due laterali.
+C {un}; classrooms; a blind person reaches the rows of desks and the lectern along the walls
+R {own1}
+S T048 q § tre corridoi fra i banchi: uno centrale e due laterali
+{Lb}
+E always provide three aisles between the desks: a central one and two at the sides.
+
+@h8 168 Part_8,_1_Sedi_universitarie
+Q Questo percorso deve portare a 20 cm di fronte al muro|la funzione dell’aula.
+C {un}; where a tactile path ends beside a classroom door that opens onto the corridor, in front of the plate with the number of the room
+R {own1}
+S P125 n § 20 § cm § = §  § from the wall
+S P125 n § 30 § cm § = §  § to the side of the door jamb
+{Lb}
+E This path must lead to 20 cm in front of the wall, beside the door, 30 cm from the jamb, in front of the plate bearing the number and function of the classroom.
+
+@h9 169 Part_8,_1_I_Aule_Magne
+Q è assolutamente necessario segnalare con il codice di pericolo valicabile|senza ambiguità.
+C {un}; steps between the seats of a lecture hall
+R {own1}
+S T010 q § segnalare con il codice di pericolo valicabile, la scalinata in discesa nei corridoi fra i banchi
+{Lb}
+E it is absolutely necessary to signal with the code for a danger that can be walked into the steps going down in the aisles between the desks, so as to signal the stairs without ambiguity.

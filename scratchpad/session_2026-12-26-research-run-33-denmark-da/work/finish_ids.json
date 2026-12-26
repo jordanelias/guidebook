@@ -1,0 +1,86 @@
+{
+"d1252": {
+"finding_id": 1252,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226215442_2026-12-26-research-run-33-denmark-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"disposed_at": "2026-12-26 21:54"
+},
+"d1253": {
+"finding_id": 1253,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted for the display stand, which is now set apart as well. The five bars stay set apart: each is part of a guard, fence or barrier. Scaffolding, like RNIB's rail between two posts, is an open thing that stands in the way, so both stay in the answer. The parting is a judgment, recorded as inferred.",
+"disposed_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"disposed_at": "2026-12-26 21:54"
+},
+"d1254": {
+"finding_id": 1254,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226215442_2026-12-26-research-run-33-denmark-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"disposed_at": "2026-12-26 21:54"
+},
+"d1255": {
+"finding_id": 1255,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226215442_2026-12-26-research-run-33-denmark-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"disposed_at": "2026-12-26 21:54"
+},
+"d1256": {
+"finding_id": 1256,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226215442_2026-12-26-research-run-33-denmark-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"disposed_at": "2026-12-26 21:54"
+},
+"d1258": {
+"finding_id": 1258,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226215442_2026-12-26-research-run-33-denmark-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"disposed_at": "2026-12-26 21:54"
+},
+"d1259": {
+"finding_id": 1259,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226215442_2026-12-26-research-run-33-denmark-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"disposed_at": "2026-12-26 21:54"
+},
+"d1260": {
+"finding_id": 1260,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Decided once by the adjudicator of run 32 and not reopened: the handbook recalls a principle of the law, the held decree has the same 1 % as the most allowed, and the row's origin cell and setting say that the handbook names no law there.",
+"disposed_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"disposed_at": "2026-12-26 21:54"
+},
+"d1261": {
+"finding_id": 1261,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226215442_2026-12-26-research-run-33-denmark-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"disposed_at": "2026-12-26 21:54"
+},
+"d1262": {
+"finding_id": 1262,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226215442_2026-12-26-research-run-33-denmark-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"disposed_at": "2026-12-26 21:54"
+},
+"d1263": {
+"finding_id": 1263,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226215442_2026-12-26-research-run-33-denmark-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"disposed_at": "2026-12-26 21:54"
+},
+"close": {
+"pass_id": 62,
+"closed_at": "2026-12-26 21:54",
+"findings": 20,
+"unresolved": {},
+"database_only": {}
+}
+}

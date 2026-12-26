@@ -1,0 +1,24 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-3/work/read_H.json",
+ "rows": [
+  {
+   "id": 9966,
+   "ok": true
+  },
+  {
+   "id": 2600,
+   "ok": true
+  }
+ ],
+ "missing": [],
+ "judgment": {
+  "ok": true,
+  "why": "The live reason (relation 1332) is true. Table C-4 (PDF p. 90), last-but-one row of category D: 180 cm = 3 (hard but possible), 170 = 1 (no trouble), 160 and 150 = 2 (some), 140 and narrower = 4 (impossible). Note, not a fault: this person is not the only one with a better mark at less room. One user of category G has 2 at 180 and 170 and 1 at 160 to 140. The reason does not say 'only'."
+ },
+ "texts": {
+  "q30": {
+   "ok": true,
+   "why": "The Norwegian sentences hold: widest corridor 180 cm = 500 mm; 30 cm held enough (pp. 48, 68, 70); the person in a powered chair could not open the door at 300 mm (p. 40) and marks 1, 2, 2 at 450, 400, 350 mm against 3 at 500 (table C-4); needs automatic openers (p. 40); further from the wall easier (p. 48); backing even at 500 mm (p. 67). The Swedish, Belgian and American figures agree with their sources or held rows; no live row on parameter 30 tries 1000 mm (the most is 800, REF-00468)."
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "q3": {
+  "ok": false,
+  "faults": [
+   {
+    "words": "In an American test every wheelchair user got to the top of a ramp of 1:20",
+    "problem": "Both earlier faults are mended, but this new sentence misleads. REF-01005 (PDF p. 52; extraction 52 and its note) says it of the group, yet only those who failed at 1:12 were called back for 1:16, and only the three wheelchair users who failed there tried 1:20. The reader takes it that the whole group went up 1:20.",
+    "correct": "In an American test almost half the wheelchair users could not get to the top of a ramp of 1:12; those who failed were asked back to gentler ramps, and the three who still failed at 1:16 all got to the top at 1:20."
+   }
+  ]
+ },
+ "q3w": {
+  "ok": true
+ },
+ "q9": {
+  "ok": false,
+  "faults": [
+   {
+    "words": "pulling it open took the greatest effort or failed more often (27 against 13 percent of the tries), with less room beside the handle",
+    "problem": "The four earlier faults are mended and the figures are right, but the text does not say what the 13 percent belongs to: the door of 825 mm in the same test (REF-00468, PDF p. 78 and 114). Beside a figure of 900 mm the reader will take it for a door of 900 mm, which was not tried.",
+    "correct": "pulling it open took the greatest effort or failed more often than at a door of 825 mm (27 against 13 percent of the tries), with less room beside the handle"
+   }
+  ]
+ },
+ "q30": {
+  "ok": true
+ },
+ "q30w": {
+  "ok": true
+ },
+ "q66": {
+  "ok": true
+ },
+ "q66w": {
+  "ok": true
+ },
+ "q66b": {
+  "ok": true
+ },
+ "q77": {
+  "ok": true
+ },
+ "q78": {
+  "ok": true
+ }
+}

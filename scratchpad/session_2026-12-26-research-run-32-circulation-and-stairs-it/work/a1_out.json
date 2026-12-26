@@ -1,0 +1,379 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-32-circulation-and-stairs-it/work/a1.json",
+ "rows": [
+  {
+   "id": 9967,
+   "ok": true
+  },
+  {
+   "id": 9968,
+   "ok": true
+  },
+  {
+   "id": 9969,
+   "ok": true
+  },
+  {
+   "id": 9970,
+   "ok": true
+  },
+  {
+   "id": 9971,
+   "ok": true
+  },
+  {
+   "id": 9972,
+   "ok": true
+  },
+  {
+   "id": 9973,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The source says \"mediamente 160 cm\" (on average), not a plain 160; value_as_written is empty and loses the word.",
+     "correct": "approx (value_as_written: \"mediamente 160 cm\")"
+    }
+   ]
+  },
+  {
+   "id": 9974,
+   "ok": true
+  },
+  {
+   "id": 9975,
+   "ok": true
+  },
+  {
+   "id": 9976,
+   "ok": true
+  },
+  {
+   "id": 9977,
+   "ok": true
+  },
+  {
+   "id": 9978,
+   "ok": true
+  },
+  {
+   "id": 9979,
+   "ok": true
+  },
+  {
+   "id": 9980,
+   "ok": true
+  },
+  {
+   "id": 9981,
+   "ok": true
+  },
+  {
+   "id": 9982,
+   "ok": true
+  },
+  {
+   "id": 9983,
+   "ok": true
+  },
+  {
+   "id": 9984,
+   "ok": true
+  },
+  {
+   "id": 9985,
+   "ok": true
+  },
+  {
+   "id": 9986,
+   "ok": true
+  },
+  {
+   "id": 9987,
+   "ok": true
+  },
+  {
+   "id": 9988,
+   "ok": true
+  },
+  {
+   "id": 9989,
+   "ok": true
+  },
+  {
+   "id": 9990,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The stored words report that the step used to serve the blind pedestrian as a cue; they ask for nothing. The demand (tactile paving) is row 9991.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 9991,
+   "ok": true
+  },
+  {
+   "id": 9992,
+   "ok": true
+  },
+  {
+   "id": 9993,
+   "ok": true
+  },
+  {
+   "id": 9994,
+   "ok": true
+  },
+  {
+   "id": 9995,
+   "ok": true
+  },
+  {
+   "id": 9996,
+   "ok": true
+  },
+  {
+   "id": 9997,
+   "ok": true
+  },
+  {
+   "id": 9998,
+   "ok": true
+  },
+  {
+   "id": 9999,
+   "ok": true
+  },
+  {
+   "id": 10000,
+   "ok": true
+  },
+  {
+   "id": 10001,
+   "ok": true
+  },
+  {
+   "id": 10002,
+   "ok": true
+  },
+  {
+   "id": 10003,
+   "ok": true
+  },
+  {
+   "id": 10004,
+   "ok": true
+  },
+  {
+   "id": 10005,
+   "ok": true
+  },
+  {
+   "id": 10006,
+   "ok": true
+  },
+  {
+   "id": 10007,
+   "ok": true
+  },
+  {
+   "id": 10008,
+   "ok": true
+  },
+  {
+   "id": 10009,
+   "ok": true
+  },
+  {
+   "id": 10010,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words speak of dangerous slopes. \"curb ramp\" by its definition records only where there must be one.",
+     "correct": "ramp gradient"
+    }
+   ]
+  },
+  {
+   "id": 10011,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The words report what an existing island does (\"La presenza dell'isola ... permette a chi è molto lento di sostare\"); they do not ask for one (row 10012 does).",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 10012,
+   "ok": true
+  },
+  {
+   "id": 10013,
+   "ok": true
+  },
+  {
+   "id": 10014,
+   "ok": true
+  },
+  {
+   "id": 10015,
+   "ok": true
+  },
+  {
+   "id": 10016,
+   "ok": true
+  },
+  {
+   "id": 10017,
+   "ok": true
+  },
+  {
+   "id": 10018,
+   "ok": true
+  },
+  {
+   "id": 10019,
+   "ok": true
+  },
+  {
+   "id": 10020,
+   "ok": true
+  },
+  {
+   "id": 10021,
+   "ok": true
+  },
+  {
+   "id": 10022,
+   "ok": true
+  },
+  {
+   "id": 10023,
+   "ok": true
+  },
+  {
+   "id": 10024,
+   "ok": true
+  },
+  {
+   "id": 10025,
+   "ok": true
+  },
+  {
+   "id": 10026,
+   "ok": true
+  },
+  {
+   "id": 10027,
+   "ok": true
+  },
+  {
+   "id": 10028,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Part 1, dehors",
+   "page": 11,
+   "quote": "i dehors dei locali devono lasciare un corridoio",
+   "what": "outdoor seating must leave a clear way along the wall (row 9968 holds only the fallback)"
+  },
+  {
+   "clause": "Part 1, C",
+   "page": 20,
+   "quote": "Le piattaforme salvagente devono essere accessibili alle persone su sedia a ruote.",
+   "what": "refuge islands accessible to wheelchair users (finding, echo of DPR 503/1996 art. 6)"
+  },
+  {
+   "clause": "Part 1, C",
+   "page": 20,
+   "quote": "Le paline semaforiche dovranno essere allineate per evitare disorientamento nell’individuazione della palina stessa, ma soprattutto per dare indicazioni acustiche corrette dal lato opposto dell’incrocio.",
+   "what": "traffic light posts in line, so that the sound guides from the far side"
+  },
+  {
+   "clause": "Part 1, E",
+   "page": 22,
+   "quote": "Visibilità del pedone che attraversa, quindi niente ostacoli che possano limitare la visibilità dei ciclisti.",
+   "what": "no obstacles to sight where a crossing meets a cycle path"
+  },
+  {
+   "clause": "Part 1, F",
+   "page": 22,
+   "quote": "in mancanza di queste possibilità progettuali, installare percorsi tattili a terra",
+   "what": "tactile paths in squares where no natural guide exists or can be reinforced"
+  },
+  {
+   "clause": "Part 1, G",
+   "page": 23,
+   "quote": "è necessario avere un minimo di segnaletica tattile a terra",
+   "what": "tactile paving leading to the head post of a bus stop"
+  },
+  {
+   "clause": "Part 1, H",
+   "page": 23,
+   "quote": "è indispensabile prevedere accorgimenti tattili a terra per fornire orientamento ai pedoni ciechi e ipovedenti all’interno, all’ingresso e all’uscita",
+   "what": "tactile paving in, at the entrance to and at the exit from metro stations"
+  },
+  {
+   "clause": "Codice di attenzione servizio",
+   "page": 30,
+   "quote": "Deve coprire obbligatoriamente e anticipare la luce di una porta o di un ascensore",
+   "what": "service code across the whole opening of a door or lift"
+  },
+  {
+   "clause": "Part 1, L.V.E.",
+   "page": 31,
+   "quote": "in modo da non essere di inciampo ai pedoni in generale e a chi si sposta su sedia a ruote in particolare",
+   "what": "tactile tiles set in or glued so that nobody trips, wheelchair users above all"
+  },
+  {
+   "clause": "Manutenzione",
+   "page": 32,
+   "quote": "non lasciare vie di fuga, pena la difficoltà di scorrimento del bastone bianco all’interno del percorso",
+   "what": "no joints between guide tiles, or the cane does not run"
+  },
+  {
+   "clause": "Part 2, G.3, photo 6",
+   "page": 58,
+   "quote": "Questa importante segnalazione dovrebbe essere sostituita da un cordolo.",
+   "what": "on wide footways a kerb rather than red colour should show where the level area ends and the slope begins"
+  },
+  {
+   "clause": "Part 2, G.6",
+   "page": 62,
+   "quote": "Se questo corridoio non è delimitato da cordoli, necessari come guida naturale ad un cieco, bisogna necessariamente collegare il transito con un codice L.V.E. lineare",
+   "what": "guide strip needed across a traffic island without kerbs"
+  },
+  {
+   "clause": "Part 2, G.6",
+   "page": 61,
+   "quote": "Questa zebratura deve essere sempre in ottimo stato in modo da essere vista anche da lontano dalle auto, ma specialmente anche dalle",
+   "what": "crossing stripes kept in very good state so that partially sighted people see them (sentence ends on p. 62: 'persone ipovedenti')"
+  },
+  {
+   "clause": "Part 2, G.6",
+   "page": 63,
+   "quote": "deve essere liscio, almeno sul passaggio pedonale per non affaticare le persone su sedia a ruote",
+   "what": "the demand for a smooth raised crossing; row 10020 holds only the harm (starts on p. 62)"
+  },
+  {
+   "clause": "Part 2, G.7",
+   "page": 64,
+   "quote": "Il codice lineare L.V.E. in caso di incrocio con semaforo sonoro dovrà partire dalla prima guida naturale utile",
+   "what": "guide strip from the first natural guide to the post of the sound traffic light"
+  },
+  {
+   "clause": "Part 2, G.7",
+   "page": 64,
+   "quote": "In caso di semaforo senza presidio acustico per ciechi e ipovedenti, è preferibile portare la pista tattile di codice lineare al centro dello scivolo o attraversamento pedonale",
+   "what": "without a sound signal the guide strip should lead to the middle of the crossing"
+  }
+ ]
+}

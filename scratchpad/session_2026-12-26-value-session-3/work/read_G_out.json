@@ -1,0 +1,224 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-3/work/read_G.json",
+ "rows": [
+  {
+   "id": 9476,
+   "ok": true
+  },
+  {
+   "id": 9477,
+   "ok": true
+  },
+  {
+   "id": 9478,
+   "ok": true
+  },
+  {
+   "id": 9479,
+   "ok": true
+  },
+  {
+   "id": 9480,
+   "ok": true
+  },
+  {
+   "id": 9481,
+   "ok": true
+  },
+  {
+   "id": 9482,
+   "ok": true
+  },
+  {
+   "id": 9483,
+   "ok": true
+  },
+  {
+   "id": 9484,
+   "ok": true
+  },
+  {
+   "id": 9485,
+   "ok": true
+  },
+  {
+   "id": 9486,
+   "ok": true
+  },
+  {
+   "id": 9487,
+   "ok": true
+  },
+  {
+   "id": 9488,
+   "ok": true
+  },
+  {
+   "id": 9489,
+   "ok": true
+  },
+  {
+   "id": 9490,
+   "ok": true
+  },
+  {
+   "id": 9491,
+   "ok": true
+  },
+  {
+   "id": 9492,
+   "ok": true
+  },
+  {
+   "id": 9493,
+   "ok": true
+  },
+  {
+   "id": 9494,
+   "ok": true
+  },
+  {
+   "id": 9495,
+   "ok": true
+  },
+  {
+   "id": 9496,
+   "ok": true
+  },
+  {
+   "id": 9497,
+   "ok": true
+  },
+  {
+   "id": 9498,
+   "ok": true
+  },
+  {
+   "id": 9499,
+   "ok": true
+  },
+  {
+   "id": 9500,
+   "ok": true
+  },
+  {
+   "id": 9501,
+   "ok": true
+  },
+  {
+   "id": 9502,
+   "ok": true
+  },
+  {
+   "id": 9503,
+   "ok": true
+  },
+  {
+   "id": 9504,
+   "ok": true
+  },
+  {
+   "id": 9505,
+   "ok": true
+  },
+  {
+   "id": 9506,
+   "ok": true
+  },
+  {
+   "id": 9507,
+   "ok": true
+  },
+  {
+   "id": 9508,
+   "ok": true
+  },
+  {
+   "id": 9509,
+   "ok": true
+  },
+  {
+   "id": 9555,
+   "ok": true
+  },
+  {
+   "id": 9556,
+   "ok": true
+  },
+  {
+   "id": 2600,
+   "ok": false,
+   "faults": [
+    {
+     "field": "relation",
+     "problem": "In judged_reason: 'had trouble at 500 mm and not at 350 to 450'. Table C-4 (PDF p. 90) gives this person (category D, the only one with 4 from 140 cm down) 3 at 180 cm, 1 at 170, 2 at 160 and 150, 4 from 140: no trouble only with 45 cm beside the door, some trouble ('Noe besvær') with 40 and 35 cm. The text on p. 41 says only that no corresponding ('tilsvarende') trouble was recorded there.",
+     "correct": "found the door hard to open at 500 mm, had no trouble at 450 and some trouble at 400 and 350, and could not open it at all with 300 or less"
+    }
+   ]
+  },
+  {
+   "id": 8757,
+   "ok": true
+  },
+  {
+   "id": 8758,
+   "ok": true
+  },
+  {
+   "id": 8849,
+   "ok": true
+  },
+  {
+   "id": 9962,
+   "ok": true
+  },
+  {
+   "id": 9966,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'had no such trouble with 45, 40 and 35 cm' will be read as no trouble. Table C-4 (PDF p. 90) gives this person (category D, the only one with 4 from 140 cm down) 3 at 180 cm, 1 at 170, 2 at 160 and 150, 4 from 140: no trouble only with 45 cm beside the door, some trouble ('Noe besvær') with 40 and 35 cm. ",
+     "correct": "the same person had no trouble with 45 cm and some trouble, but less, with 40 and 35 cm (table C-4, PDF p. 90), and could not open the door with 30 cm or less"
+    },
+    {
+     "field": "groups",
+     "problem": "d445 (hand and arm use) is missing: the trouble is laid to little strength in arms and hands and an arm that can hardly be moved sideways (PDF p. 41). Row 1871, on the same person and the same page, carries it.",
+     "correct": "add d445"
+    }
+   ]
+  }
+ ],
+ "missing": [],
+ "texts": {
+  "q34b": {
+   "ok": true
+  },
+  "q66b": {
+   "ok": true
+  },
+  "q78": {
+   "ok": true
+  },
+  "q30": {
+   "ok": false,
+   "faults": [
+    {
+     "words": "Where the floor before the door is only 1300 mm deep, the same sheet draws 1200 mm",
+     "problem": "The sentence before speaks of the Belgian guide, so 'the same sheet' now points to it. The drawing is in the Swedish sheet (REF-01176, p. 3, figure 5).",
+     "correct": "Where the floor before the door is only 1300 mm deep, the Swedish sheet draws 1200 mm (or put this sentence before the one on the Belgian guide)"
+    }
+   ]
+  },
+  "q34": {
+   "ok": false,
+   "faults": [
+    {
+     "words": "an American study of 2009 ... gives 5 percent as the most for a ramp",
+     "problem": "Leaves out the condition in the summary (REF-01002): 'for a transit distance of up to 20 feet, a ramp should not exceed a maximum cross slope of 5%'.",
+     "correct": "gives 5 percent as the most for a ramp of up to about 6 m"
+    }
+   ]
+  }
+ }
+}

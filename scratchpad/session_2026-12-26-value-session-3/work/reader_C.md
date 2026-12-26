@@ -1,0 +1,7 @@
+# Packet read_C and changed questions (value session 3)
+
+You wrote none of this. Part 1: instructions `.claude/agents/second-reader.md`, unchanged. Packet `scratchpad/session_2026-12-26-value-session-3/work/read_C.json`, answer `scratchpad/session_2026-12-26-value-session-3/work/read_C_out.json`. These rows were corrected or written after an earlier reading (`scratchpad/session_2026-12-26-value-session-3/work/read_A_out.json`), or are new (the highest ids). Saved files by source as listed in `scratchpad/session_2026-12-26-value-session-3/work/files.json` (`find retrieval-log -name <file>`); REF-01161 is a3da4a3d308e380c-full-text.txt.
+
+Part 2: `scratchpad/session_2026-12-26-value-session-3/work/questions.json` holds texts an ordinary reader sees beside a figure. An earlier reader's faults are in `scratchpad/session_2026-12-26-value-session-3/work/read_B_out.json`; the texts were changed as it said. Read the texts q3, q3w, q9, q30, q30w, q66, q66w, q66b, q77 and q78 again: is each fault mended, and is every statement that is new or changed true to its source (database `/tmp/claude-0/s/692800073680/scratchpad/s.db`, read-only, for the rows; the saved files for the words)? Answer in `scratchpad/session_2026-12-26-value-session-3/work/read_D_out.json`, keyed as in the earlier answer.
+
+Search and fetch nothing on the web. Change no file but your two answers. Do not type any e-mail address. Report in under 120 words.

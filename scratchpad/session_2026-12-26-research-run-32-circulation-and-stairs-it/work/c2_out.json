@@ -1,0 +1,208 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-32-circulation-and-stairs-it/work/c2.json",
+ "rows": [
+  {
+   "id": 10281,
+   "ok": true
+  },
+  {
+   "id": 10282,
+   "ok": true
+  },
+  {
+   "id": 10283,
+   "ok": true
+  },
+  {
+   "id": 10284,
+   "ok": true
+  },
+  {
+   "id": 10285,
+   "ok": true
+  },
+  {
+   "id": 10286,
+   "ok": true
+  },
+  {
+   "id": 10287,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The paving shuts wheelchairs out, so the place cannot be reached; the words say nothing of effort. They also say it is dangerous to walk there, which no link holds.",
+     "correct": "replace A-EFFORT by A-REACH (named_in_text: 'vietato alle sedie a rotelle'); add d450 and A-STABLE (named_in_text: 'pericoloso camminare'); keep MOB and d465"
+    }
+   ]
+  },
+  {
+   "id": 10288,
+   "ok": true
+  },
+  {
+   "id": 10289,
+   "ok": true
+  },
+  {
+   "id": 10290,
+   "ok": true
+  },
+  {
+   "id": 10291,
+   "ok": true
+  },
+  {
+   "id": 10292,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The list is headed \"Per i locali aperti al pubblico: minimi dimensionali:\" (p. 146), so 90 x 90 cm is the least size, not a plain point.",
+     "correct": ">="
+    }
+   ]
+  },
+  {
+   "id": 10293,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"each side\" belongs to the 90 cm of the tray (row 10292); it says nothing of a level floor.",
+     "correct": "toilets for people with a movement disability, Italy; written by an association of people with a stoma; shower in premises open to the public; slip-resistant floor, level with the floor around it; which rule asks for it is not clear"
+    },
+    {
+     "field": "groups",
+     "problem": "The basis \"decides whether a wheelchair or a shower chair and a helper have room\" is about size, not about a level floor.",
+     "correct": "keep MOB and A-REACH, d465 in place of d420, with the basis: a wheelchair or shower chair rolls in only where there is no edge"
+    }
+   ]
+  },
+  {
+   "id": 10294,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"each side\" belongs to the 90 cm of the tray (row 10292); it says nothing of a seat.",
+     "correct": "toilets for people with a movement disability, Italy; written by an association of people with a stoma; shower in premises open to the public; level with the floor around it; which rule asks for it is not clear"
+    },
+    {
+     "field": "groups",
+     "problem": "The basis \"decides whether a wheelchair or a shower chair and a helper have room\" is about size, not about a folding seat.",
+     "correct": "keep MOB and d420, with the basis: a person moves over from the wheelchair to the seat (p. 146: 'spostarsi dalla sedia a ruote ad un seggiolino fissato a parete'); A-STABLE in place of A-REACH"
+    }
+   ]
+  },
+  {
+   "id": 10295,
+   "ok": true
+  },
+  {
+   "id": 10296,
+   "ok": true
+  },
+  {
+   "id": 10297,
+   "ok": true
+  },
+  {
+   "id": 10298,
+   "ok": true
+  },
+  {
+   "id": 10299,
+   "ok": true
+  },
+  {
+   "id": 10300,
+   "ok": true
+  },
+  {
+   "id": 10301,
+   "ok": true
+  },
+  {
+   "id": 10302,
+   "ok": true
+  },
+  {
+   "id": 10303,
+   "ok": true
+  },
+  {
+   "id": 10304,
+   "ok": true
+  },
+  {
+   "id": 10305,
+   "ok": true
+  },
+  {
+   "id": 10306,
+   "ok": true
+  },
+  {
+   "id": 10307,
+   "ok": true
+  },
+  {
+   "id": 10308,
+   "ok": true
+  },
+  {
+   "id": 10309,
+   "ok": true
+  },
+  {
+   "id": 10310,
+   "ok": true
+  },
+  {
+   "id": 10311,
+   "ok": true
+  },
+  {
+   "id": 10312,
+   "ok": true
+  },
+  {
+   "id": 10313,
+   "ok": true
+  },
+  {
+   "id": 10163,
+   "ok": true
+  },
+  {
+   "id": 10167,
+   "ok": true
+  },
+  {
+   "id": 10172,
+   "ok": true
+  },
+  {
+   "id": 10173,
+   "ok": true
+  },
+  {
+   "id": 10177,
+   "ok": true
+  },
+  {
+   "id": 10180,
+   "ok": true
+  },
+  {
+   "id": 10182,
+   "ok": true
+  },
+  {
+   "id": 10195,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

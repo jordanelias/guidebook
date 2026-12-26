@@ -1,0 +1,6 @@
+# Faults and missing entries not applied as written
+
+- First reading: 46 of 269 rows faulted, every fault applied. Second: 13 of 124. Third: 1 of 13. All applied.
+- Row 10231 (a handrail makes a ramp safer) was faulted at its third reading for two group links; they are taken off in the reader's sense and the row stays preliminary. There is no fourth round.
+- Missing, held in a gap, a setting or another row and not written as rows: the slope of 3 percent and the step formulas of the Swiss document (GAP-1319); bevel and rounding of a step edge (10 mm; 2 to 5 mm); a landing as long as the flight is wide; landings without slope for a stairlift; damage to be repaired at once; crossing stripes kept in good state; raised strips with a kerb on side roads (it stands with the danger, row 10062); the post of a stop with braille (vehicles and stops of Turin, described and not asked for); a lever in place of the flush button (a guess of the author's, 'forse'); the railing 'of at most 90 cm' that contradicts the table (in the setting of row 10203); contrast of steps in the directives on homes for older people (the first half of the cell has a row, 10245).
+- The first reader of the toilets' chapter said that the sentence on page 148 lets a seat be raised and does not say that a higher one helps. The conflict (CONF-0013) and the reason for the direction say so now.

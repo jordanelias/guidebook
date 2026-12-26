@@ -1,0 +1,7 @@
+@r1 udearealer/gangbaner-og-fodgaengeromraader Footpaths_and_pedestrian_areas,_recommendation
+Q Udstillingsmontrer skal anbringes uden for de naturlige gangarealer
+C {ud}; display stands in the street
+R {own}
+S T237 q § skal anbringes uden for de naturlige gangarealer
+{Lb}
+E Display cases must be placed outside the natural walking areas

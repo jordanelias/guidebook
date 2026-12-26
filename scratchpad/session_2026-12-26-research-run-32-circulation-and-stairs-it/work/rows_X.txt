@@ -1,0 +1,265 @@
+@x1 10 III,_Tabella_1
+Q Non permesso all’accesso della|terno dell’abita- zione
+C {aw}; stairs at the entrance of the house and inside a home
+R {AW}
+S T198 q § Non permesso all’accesso della casa
+{Ca}
+L MOB d465 A-REACH § c § problemi di orientamento o mobilità § A stair at the entrance or inside the home shuts a wheelchair user out
+E Not permitted at the entrance of the house; in the building it must always be made in the best way; no stair inside the home
+
+@x2 10 III,_Tabella_1
+Q Se non visibili dalla scala, le vie alternative vanno segna- late
+C {sn}; ways round a stair
+R {SN}
+S T140 q § le vie alternative vanno segna- late
+L MOB d465 A-REACH § c § problemi di orientamento o mobilità § A wheelchair user must find the way round the stair
+E If they cannot be seen from the stair, the alternative ways are to be signposted
+
+@x3 10 III,_Tabella_1
+Q I pavimenti non de- vono essere inter- rotti da pianerottoli o singoli gradini
+C {si}
+R {SI}
+S T090 q § non de- vono essere inter- rotti da pianerottoli o singoli gradini
+{Ca}
+E Floors must not be interrupted by landings or single steps
+
+@x4 10 III,_Tabella_1
+Q Rampe diritte, non a chiocciola
+C {aw}
+R {AW}
+S T198 q § Rampe diritte, non a chiocciola
+{Ca}
+E Straight flights, not spiral
+
+@x5 10 III,_Linea_di_passo
+Q Per le scale comuni dell’edilizia residen- ziale|≥ 26 cm.
+C winding or spiral stairs in housing, Switzerland
+R own
+S P70 n § 12 § cm § >= § ≥ 12 cm § at the narrowest point, on stairs shared by several homes; inside a home it can be less
+S P70 n § 26 § cm § >= § ≥ 26 cm § on the walking line, inside a home
+{Ca}
+E For the shared stairs of housing one should keep to x ≥ 12 cm. Inside a home this measure can be smaller, but the surface to stand on at the walking line should be ≥ 26 cm.
+
+@x6 11 III,_Rapporto_di_salita
+Q Idealmente tutte le scale dell’edificio|singole rampe.
+C stairs in buildings, Switzerland; within each flight in any case, best through the whole building
+R own
+S T198 q § un rapporto di salita uniforme
+{Ca}
+E Ideally all the stairs of the building must be made with a uniform ratio of riser to tread. In any case this must be ensured for each flight.
+
+@x7 11 III,_Forma_dei_gradini
+Q In caso di superficie di ap- poggio troppo piccola|Pedata p ≥ 26 cm
+C stairs with closed risers, Switzerland
+R own
+S P70 n § 26 § cm § >= § ≥ 26 cm
+{Ca}
+E Where the surface to stand on is too small, vertical closed steps with short treads can be dangerous when going down. When going up there is a risk of stumbling. Tread p ≥ 26 cm
+
+@x8 11 III,_Forma_dei_gradini
+Q Nel caso di alzate aperte: sporgenza ≥ 3 cm e aperture < Ø 12 cm
+C stairs of every kind with open risers, Switzerland; openings between the steps of less than 12 cm
+R own
+S P33 n § 3 § cm § >= § ≥ 3 cm
+{Ca}
+E In the case of open risers: projection ≥ 3 cm and openings < Ø 12 cm
+
+@x9 11 III,_Tabella_2
+Q Opaco, monocroma- tico o motivo a debole contrasto; contrasto sufficiente|gradini e pareti Monocromatico
+C {aw}; colour of the steps; the table repeats the same words in this column
+R {AW}
+S T153 q § Opaco, monocroma- tico o motivo a debole contrasto
+{Cv}
+E Matt, of one colour or with a pattern of weak contrast; sufficient contrast between floor or steps and walls Of one colour
+
+@x10 12 III,_Angolo_d’inclinazione
+Q Più l’angolo d’inclinazione è basso|anche più sicura.
+C stairs of every kind, Switzerland; for homes a slope of 30 degrees is advised
+R f § ca § self § - § su § nd
+S T198 q § Più l’angolo d’inclinazione è basso, meno forza occorre per salire
+L MOB d450 A-EFFORT § c § problemi di orientamento o mobilità § A gentle stair costs a person who walks with difficulty less strength
+E The lower the angle of slope, the less strength is needed to climb. As a result the stair is also safer.
+
+@x11 13 III,_Tabella_4
+Q A partire da 16 alzate, realizzare con piane- rottoli A partire da 10 alzate
+C {si}; from how many steps on a stair needs a landing
+R {SI}
+S T562 q § A partire da 16 alzate
+{Ca}
+E From 16 risers on, make with landings From 10 risers on
+
+@x12 13 III,_Tabella_4
+Q A partire da 16 alzate, realizzare con piane- rottoli A partire da 10 alzate
+C {aw}; from how many steps on a stair needs a landing
+R {AW}
+S T562 q § A partire da 10 alzate
+{Ca}
+E From 16 risers on, make with landings From 10 risers on
+
+@x13 13 III,_Pianerottoli_all’inizio_e_alla_fine
+Q i pianerottoli ovvero gli spazi li- beri all’inizio|la porta + 60 cm.
+C at the start of a stair, Switzerland; unless other duties hold; at least as wide as the door and 60 cm more
+R own
+S T562 q § privi di pen- denze
+{Ca}
+E the landings, that is the free spaces at the start of a stair, must be without slope and at least as wide as the door + 60 cm.
+
+@x14 9 II.7_Scala_a_chiocciola_con_anima_chiusa
+Q con una rampa larga 90 cm, solo poco più della metà|risulta difficoltoso
+C spiral stair with a closed core, in a home, Switzerland; only as an extra stair
+R {cf}
+S P72 q § solo poco più della metà è calpestabile
+H una rampa larga 90 cm § salire o scendere con oggetti ingombranti risulta difficoltoso § unnamed § unnamed
+{Ca}
+E with a flight 90 cm wide, only a little more than half can be walked on, and as a result it is difficult to go up or down with bulky objects
+
+@x15 6 I.6_Resistenza_allo_scivolamento
+Q Le pedate devono essere sufficientemente anti- sdrucciolevoli.
+C stairs of every kind, Switzerland
+R own
+S T263 q § sufficientemente anti- sdrucciolevoli
+{Ca}
+E Treads must be sufficiently slip-resistant.
+
+@x16 6 I.7_Nota
+Q Sulle scale non devono essere deposi- tati oggetti di alcun tipo.
+C stairs of every kind, Switzerland
+R own
+S T237 q § non devono essere deposi- tati oggetti di alcun tipo
+{Ca}
+{Cb}
+E No objects of any kind must be put down on stairs.
+
+@y1 16 III,_Figura_17
+Q min. 30 cm
+V Read from the drawing, figure 17 on printed page 16: page render 50bcbacbee2578b1.p0015.png
+C handrail of a stair, Switzerland; level run beyond the top and the bottom step, with the end turned down; drawing
+R own
+S P50 n § 30 § cm § >= § min. 30 cm
+{Ca}
+L BLIND b210 A-NOSIGHT § c § disabilità visive § A person who sees little or nothing feels by the level rail that the steps begin or end
+E min. 30 cm
+
+@y2 16 III,_Figura_16
+Q min. 5 cm
+V Read from the drawing, figure 16 on printed page 16: page render 50bcbacbee2578b1.p0015.png
+C handrail of a stair, Switzerland; between the rail and the wall; the same clearance is drawn below the rail, above its bracket; drawing
+R own
+S P69 n § 5 § cm § >= § min. 5 cm
+{Ca}
+E min. 5 cm
+
+@y3 16 III,_Figura_17
+Q 65 cm 85 – 90 cm
+V Read from the drawing, figure 17 on printed page 16: page render 50bcbacbee2578b1.p0015.png
+C second, lower handrail of a stair, below the one at 85 to 90 cm, Switzerland; drawing
+R own
+S P32 n § 65 § cm § = § 65 cm
+{Ca}
+E 65 cm 85 – 90 cm
+
+@y4 16 III,_Tabella_7
+Q Sporgenti libera- mente nello spazio, devono puntare in basso o essere cur- vate di lato
+C {uz}; free ends of the handrail
+R own
+S T134 q § devono puntare in basso o essere cur- vate di lato
+{Ca}
+E Projecting freely into the space, they must point down or be curved to the side
+
+@y5 16 III,_Tabella_7
+Q Devono essere sicure e ben visibili
+C {sn}; ends of the handrail
+R {SN}
+S T134 q § Devono essere sicure e ben visibili
+{Ca}
+{Cv}
+E They must be safe and clearly visible
+
+@y6 16 III,_Tabella_7
+Q Da una larghezza di scala min. pari a 5 m; non utilizzabili come nastri antisdrucciolo
+C {uz}; rail in the middle of a stair at least 5 m wide
+R own
+S T134 q § Da una larghezza di scala min. pari a 5 m
+{Ca}
+E From a stair width of at least 5 m; not to be used as slip-resistant strips
+
+@y7 16 III,_Tabella_7
+Q Mai, sempre su en- trambi i lati Mai, sempre su en- trambi i lati Mai, sempre su en- trambi i lati
+C {aw}; one-sided handrail
+R {AW}
+S T134 q § sempre su en- trambi i lati
+{Ca}
+E Never, always on both sides Never, always on both sides Never, always on both sides
+
+@y8 16 III,_Tabella_7
+Q Possibile accanto a canaline antiscivolo, rampe per passeggini
+C {sn}; a handrail on one side only, allowed beside channels and ramps for prams; else always on both sides
+R {SN}
+S T134 q § Possibile accanto a canaline antiscivolo, rampe per passeggini
+{Ca}
+E Possible beside slip-resistant channels, ramps for prams
+
+@y9 16 III,_Montaggio
+Q Con staffe che permet- tono di impugnare salda- mente il corrimano in qualsiasi momento
+C handrails of stairs, Switzerland
+R own
+S T134 q § impugnare salda- mente il corrimano in qualsiasi momento
+{Ca}
+E With brackets that allow the handrail to be gripped firmly at any moment
+
+@y10 14 III,_Tabella_5
+Q Rilevatore di pre- senza da 200 lx|gradino di invito
+C {uz}; light on a stair, with a motion sensor or a switch at the first step or the landing
+R own
+S T213 q § Rilevatore di pre- senza da 200 lx
+{Cv}
+E Presence detector from 200 lx; motion detector or switch to turn on the light at the height of the first step
+
+@y11 14 III,_Tabella_5
+Q Demarcazione con strisce della pedata|del pianerottolo
+C {sn}; tread of the last step and riser of the first step of every flight, and the first step or the landing
+R {SN}
+S T381 q § strisce della pedata dell’ultimo gradino e dell’alzata del primo gradino di ogni rampa
+{Cv}
+E Marking with strips of the tread of the last step and of the riser of the first step of every flight, as well as of the first step or of the landing
+
+@y12 14 III,_Tabella_5
+Q Deve essere a forte contrasto rispetto al restante pavimento
+C {si}; the first step of a stair and the landing
+R {SI}
+S T450 q § a forte contrasto rispetto al restante pavimento
+{Cv}
+E Must contrast strongly with the rest of the floor
+
+@y13 14 III,_Tabella_5
+Q Prevedere delle tran- senne
+C {aw}; flights of stairs under which one can walk
+R {AW}
+S T547 q § Prevedere delle tran- senne
+{Cb}
+E Provide barriers
+
+@y14 14 III,_Tabella_5
+Q Le rampe devono es- sere segnalate come ostacoli
+C {sn}; flights of stairs under which one can walk
+R {SN}
+S T547 q § segnalate come ostacoli
+{Cb}
+E The flights must be signalled as obstacles
+
+@y15 19 IV.1_Pavimento
+Q i pavimenti danneggiati possono presentare punti|formarsi del ghiaccio.
+C stairs outdoors, Switzerland; damaged surfaces
+R {cf}
+S T263 q § punti in cui si rischia di inciam- pare
+H i pavimenti danneggiati § possono presentare punti in cui si rischia di inciam- pare § unnamed § unnamed
+{Ca}
+E damaged surfaces can have places where one risks stumbling, and in winter ice can form at these places.
+
+@y16 19 IV.3_Rampa
+Q Se non è possi- bile realizzare una rampa|più diretto possibile.
+C outdoors, Switzerland; where no ramp can be made
+R own
+S T140 q § un ac- cesso privo di gradini che sia il più diretto possibile
+L MOB d465 A-REACH § c § problemi di orientamento o mobilità § A person who uses a wheelchair does not get past a stair without one
+E If it is not possible to make a ramp, an access without steps that is as direct as possible must be built.

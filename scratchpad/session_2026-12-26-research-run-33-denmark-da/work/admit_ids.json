@@ -1,0 +1,153 @@
+{
+"kT": {
+"candidate_id": "971",
+"dry_run": false
+},
+"cT": {
+"candidate_id": 971,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01266",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 715 --ref-id REF-01266 --reason ... --session ..."
+},
+"lT": {
+"exec_id": 715,
+"ref_id": "REF-01266",
+"changed": true,
+"edge_added": true,
+"candidates": [
+971
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"kL": {
+"candidate_id": "972",
+"dry_run": false
+},
+"cL": {
+"candidate_id": 972,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01267",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 720 --ref-id REF-01267 --reason ... --session ..."
+},
+"lL": {
+"exec_id": 720,
+"ref_id": "REF-01267",
+"changed": true,
+"edge_added": true,
+"candidates": [
+972
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"svisual-impairment-built-environment": {
+"ref_id": "REF-01266",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "DK-303",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The whole guide is by the Danish association of the blind, for blind and partially sighted people.",
+"dry_run": false
+},
+"sprotactile-tactile-wayfinding": {
+"ref_id": "REF-01266",
+"slug": "protactile-tactile-wayfinding",
+"local_ref_id": "DK-304",
+"slug_status": "STUB",
+"action": "inserted",
+"relevance_note": "It says how tactile guide lines and warning fields are to be made and where they are to lie.",
+"dry_run": false
+},
+"sstair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01266",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "DK-305",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "It says how stairs, ramps, rails and step edges are to be made for people who see little or nothing.",
+"dry_run": false
+},
+"tt": {
+"translation_id": 5837,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"u": {
+"ref_id": "REF-01266",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Heilbrunn, John"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Olesen, Torben"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Bak, Jørgen"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Hoff, Tina Adele"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Ollendorff, Rie"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Rosenberg, Thomas"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Christiansen, Asger Bay"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Rasmussen, Hans"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Holten, Jesper"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Deichmann, Jacob"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Ginnerup, Søren"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Møller, Mogens"
+}
+],
+"dry_run": false
+}
+}

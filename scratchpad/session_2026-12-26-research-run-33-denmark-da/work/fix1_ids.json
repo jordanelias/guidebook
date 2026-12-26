@@ -1,0 +1,292 @@
+{
+"x10326": {
+"extraction_id": 10326,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10358": {
+"extraction_id": 10358,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10405": {
+"extraction_id": 10405,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10461": {
+"extraction_id": 10461,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10469": {
+"extraction_id": 10469,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10482": {
+"extraction_id": 10482,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10492": {
+"extraction_id": 10492,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10497": {
+"extraction_id": 10497,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10509": {
+"extraction_id": 10509,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10514": {
+"extraction_id": 10514,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10515": {
+"extraction_id": 10515,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10543": {
+"extraction_id": 10543,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10523": {
+"extraction_id": 10523,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10573": {
+"extraction_id": 10573,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10591": {
+"extraction_id": 10591,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10597": {
+"extraction_id": 10597,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"x10613": {
+"extraction_id": 10613,
+"retired": true,
+"retired_at": "2026-12-26 21:34",
+"dry_run": false
+},
+"s10378": {
+"table": "source_value_extractions",
+"extraction_id": 10378,
+"was": {
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; raised edge of a path in a park or in nature, followed with cane or guide dog"
+},
+"now": {
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; raised edge of a path in a park or in nature, followed with cane or guide dog; the guide says 'at least 5-8 cm', so the range is a minimum"
+},
+"dry_run": false
+},
+"s10419": {
+"table": "source_value_extractions",
+"extraction_id": 10419,
+"was": {
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; laid guide lines of older kinds: one single rib, drainage channels, metal pieces laid apart in a pattern"
+},
+"now": {
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; laid guide lines of older kinds: one single rib, drainage channels, metal pieces laid apart in a pattern; a drainage channel covered with a guide line can be used, an open one does not work"
+},
+"dry_run": false
+},
+"s10455": {
+"table": "source_value_extractions",
+"extraction_id": 10455,
+"was": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; from the pavement to the entrance"
+},
+"now": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; from the pavement to the entrance; the line may be natural or laid"
+},
+"dry_run": false
+},
+"s10481": {
+"table": "source_value_extractions",
+"extraction_id": 10481,
+"was": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; the work place itself and only there; for close work the page asks for 1,500 to 3,000 lux, for children with little sight or a small field often less"
+},
+"now": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; the work place itself and only there; for children with little sight or a small field the level can in most cases be lowered, but for close work it should be 1,500 to 3,000 lux"
+},
+"dry_run": false
+},
+"s10502": {
+"table": "source_value_extractions",
+"extraction_id": 10502,
+"was": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; band round a glass door in a glazed wall, so that the door can be told from the wall"
+},
+"now": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; band round a glass door in a glazed wall, so that the door can be told from the wall; optional, the size preferred; with a light reflectance value of at least 30"
+},
+"dry_run": false
+},
+"s10517": {
+"table": "source_value_extractions",
+"extraction_id": 10517,
+"was": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; raised letters, figures and symbols beside or on the buttons of a lift car"
+},
+"now": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; raised letters, figures and symbols beside or on the buttons of a lift car; ideal height, about"
+},
+"dry_run": false
+},
+"s10542": {
+"table": "source_value_extractions",
+"extraction_id": 10542,
+"was": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; at entrances and reception counters"
+},
+"now": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; at entrances and reception counters; only if they contrast in touch and colour with the floor covering around them"
+},
+"dry_run": false
+},
+"s10566": {
+"table": "source_value_extractions",
+"extraction_id": 10566,
+"was": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; escalators"
+},
+"now": {
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; escalators; not where the escalator lies in the direction of walking"
+},
+"dry_run": false
+},
+"s10583": {
+"table": "source_value_extractions",
+"extraction_id": 10583,
+"was": {
+"setting": "homes, Denmark; advice of the Danish association of the blind that binds nobody; letter box 36 cm wide and 36 cm deep, opening 3 cm high and 32 cm long, so that post in braille goes in"
+},
+"now": {
+"setting": "homes, Denmark; advice of the Danish association of the blind that binds nobody; letter box at least 36 cm wide and 36 cm deep, opening at least 3 cm high and 32 cm long, so that post in braille goes in"
+},
+"dry_run": false
+},
+"s10617": {
+"table": "source_value_extractions",
+"extraction_id": 10617,
+"was": {
+"setting": "free area to turn in a toilet room, for the largest new devices; Danish rules and guides of 2010 to 2012 and the international standard of 2011"
+},
+"now": {
+"setting": "free area to turn in a toilet room, for the largest new devices; Danish rules and guides (SBi 222, no year given; BR10; SBi 230 of 2012) and the international standard of 2011"
+},
+"dry_run": false
+},
+"en10437": {
+"translation_id": 6127,
+"status": "translated",
+"supersedes": 5957,
+"dry_run": false
+},
+"en10583": {
+"translation_id": 6128,
+"status": "translated",
+"supersedes": 6103,
+"dry_run": false
+},
+"a10438DEAFBLIND": {
+"link_id": 36104,
+"extraction_id": 10438,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": "REF-01266",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a10438b230": {
+"link_id": 36105,
+"extraction_id": 10438,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": "REF-01266",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a10438A-TACTILE": {
+"link_id": 36106,
+"extraction_id": 10438,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": "REF-01266",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"g375": {
+"gap_id": "GAP-1332",
+"dry_run": false
+},
+"gstep": {
+"gap_id": "GAP-1333",
+"dry_run": false
+}
+}

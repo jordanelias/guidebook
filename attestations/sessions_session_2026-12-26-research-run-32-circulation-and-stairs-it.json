@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+ "artifact": "sessions/session_2026-12-26-research-run-32-circulation-and-stairs-it.md",
+ "doctrine_sha": "b396f44",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-32-circulation-and-stairs-it.md",
+   "reason": "The record covers one research run: ten searches before any admission, a handbook by the Italian union of blind and partially sighted people and the Swiss documentation on stairs read whole and judged, 20 live answers worked out again, every row read by another instance, one independent critic of another model (adversarial pass 61), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The queue's first source, REF-00578, was not read: its publisher refused the request. It is marked as without obtainable full text and its figure stays as read from the abstract."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The answers on slope to the side were withdrawn and worked out three times, not once: after the rows, after the adjudicator, and after the last reader corrected one reason. The last time nothing stored differed and no copy was written."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first version of the changed answer said exactly 1 percent and named a source for wheelchair users that says nothing of slopes to the side; the critic found it and the adjudicator mended it."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Rows 10231 and 10317 stay preliminary."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Parts of value session 3's repair migrations, the lines that only link figures to answers, were read by neither the critic nor the adjudicator."
+  }
+ ],
+ "bias_direction": "The handbook speaks for blind and partially sighted people; what it says of wheelchair users is said about them, but for one chapter by a member of an association of people with a stoma. The Swiss document speaks of stairs for everybody. Nothing was found on ways or stairs from people with other impairments.",
+ "independent_reviewer_counterclaim": "The strongest objection was that the new answer on slope to the side shut out a level pavement, rested on a source that does not speak of it, and stood beside questions that explained the former value; all three were mended.",
+ "verdict": "DEVIATION-LOGGED"
+}
