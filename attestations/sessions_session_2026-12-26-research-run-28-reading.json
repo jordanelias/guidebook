@@ -1,0 +1,37 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-28-reading",
+ "artifact": "sessions/session_2026-12-26-research-run-28-reading.md",
+ "doctrine_sha": "09d5d57",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-28-reading.md",
+   "reason": "The record covers one reading run: no search made, one design guide of 165 pages read whole and judged, one closed article set aside, twenty-five live answers worked out again, every row read by another instance, one independent critic of another model (adversarial pass 56), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "A file of 38 megabytes, the guide itself, was committed and pushed by a script; the commit was made again without it on a new branch, but the old branch on GitHub still holds it, because deleting a branch is refused from here."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The commit the critic read (ba17dc0d) is on that old branch; the pass names the commit made again, whose content is the same but for that file and the session's logs."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "One figure was faulted at its third reading and stays preliminary."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The critic did not read all of run 27's second migration nor all the relations of this run; the adjudicator read the changes to existing rows and the relations, and only counted the new rows of run 27."
+  }
+ ],
+ "bias_direction": "All rows come from one guide written for people with disabilities by associations, in a Dutch translation; it speaks of wheelchair users far more than of others, and does not say that disabled people were asked.",
+ "independent_reviewer_counterclaim": "The strongest objection was that the American wheelchair study still stood as the ground for things it never measured; it was right, and seven more such rows of this run were found and mended.",
+ "verdict": "DEVIATION-LOGGED"
+}

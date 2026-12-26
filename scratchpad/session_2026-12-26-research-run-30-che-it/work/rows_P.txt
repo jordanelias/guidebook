@@ -1,0 +1,277 @@
+@a1 1 Rivendicazione,_Accessi_paritari
+Q Accessi paritari: tutte le persone devono poter accedere a nuovi edifici tramite la stessa entrata principale in modo indipendente, autonomo e senza particolari difficoltà.|non rispettano il concetto della costruzione integrativa.
+C new {pb}
+R {own1}
+S T462 q § tramite la stessa entrata principale
+L MOB d460 A-REACH § c § Persone con disabilità motorie e in sedia a rotelle § Steps at the main door send people who use a wheelchair to another one
+E Equal access: all people must be able to enter new buildings through the same main entrance, independently, on their own and without particular difficulty. Secondary and often hidden entrances for persons with disabilities are not equal solutions and do not respect the concept of integrative building.
+
+@a2 1 Rivendicazione,_Assenza_completa_di_barriere_per_informazioni_e_comunicazioni
+Q Secondo le esigenze, le informazioni vanno diffuse senza barriere in modo visivo, acustico, tattile e in forma comprensibile.
+C {pb}
+R {own1}
+S T128 q § in modo visivo, acustico, tattile e in forma comprensibile
+L BLIND b210 A-NOSIGHT § c § acustico, tattile § A person who does not see hears or feels the information
+L DEAF b230 A-NOSOUND § c § visivo § A person who does not hear sees the information
+L DEAFBLIND - A-TACTILE § c § tattile § A deafblind person feels the information
+L ID b117 A-PLAIN § c § in forma comprensibile § A person who understands slowly needs plain information
+E According to need, information must be given without barriers in visual, acoustic and tactile ways and in an understandable form.
+
+@b1 2 Rivendicazione,_Sistemi_di_informazione_e_di_guida
+Q Sistemi di informazione e di guida visivi e tattili: gli edifici pubblici devono disporre in modo capillare di sistemi di informazione e di guida visivi, tattili e con sufficiente contrasto.
+C {pb}; public buildings, throughout
+R {own1}
+S T028 q § sistemi di informazione e di guida visivi, tattili e con sufficiente contrasto
+L BLIND b210 A-TACTILE § c § tattili e con sufficiente contrasto § A person who sees little or nothing finds the way by touch or strong contrast
+L DEAF b230 A-NOSOUND § c § visivi § A person who does not hear finds the way by what is shown
+E Visual and tactile information and guidance systems: public buildings must have, throughout, information and guidance systems that are visual, tactile and with sufficient contrast.
+
+@b2 2 Rivendicazione,_Sistemi_di_allarme_e_d’emergenza
+Q i sistemi di allarme e d’emergenza devono essere predisposti con segnali visivi, tattili e, dove necessario, vibranti. Gli allarmi antincendio, in particolare, non possono limitarsi a segnali acustici.
+C {pb}
+R {own1}
+S T013 q § non possono limitarsi a segnali acustici
+S T026 q § tattili e, dove necessario, vibranti
+L DEAF b230 A-NOSOUND § c § non possono limitarsi a segnali acustici § A person who does not hear is not warned by sound
+L DEAFBLIND - A-TACTILE § c § vibranti § A deafblind person is warned only by what is felt
+E Alarm and emergency systems must be provided with visual, tactile and, where necessary, vibrating signals. Fire alarms in particular must not be limited to acoustic signals.
+
+@b3 2 Rivendicazione,_Possibilità_di_chiamate_d’emergenza
+Q ascensori, edifici pubblici e altre infrastrutture rilevanti devono essere equipaggiati con sistemi di chiamata d’emergenza utilizzabili autonomamente anche da persone sorde e sordocieche per comunicare con il personale di salvataggio e di assistenza.
+C {pb}; lifts, public buildings and other relevant places
+R {own1}
+S T419 q § sistemi di chiamata d’emergenza utilizzabili autonomamente anche da persone sorde e sordocieche § § § § in lifts
+S T515 q § sistemi di chiamata d’emergenza utilizzabili autonomamente anche da persone sorde e sordocieche § § § § in public buildings
+L DEAF b230 A-NOSOUND § n § persone sorde
+L DEAFBLIND d310 A-NOSPEECH § n § sordocieche
+E Lifts, public buildings and other relevant infrastructure must be equipped with emergency call systems that deaf and deafblind people too can use on their own to communicate with rescue and assistance staff.
+
+@b4 2 Rivendicazione,_Coinvolgimento_delle_dirette_e_dei_diretti_interessati
+Q le persone con disabilità e le loro organizzazioni devono essere coinvolte nei processi di pianificazione e di controllo.
+C {pb}; planning and inspection
+R {own1}
+S T322 q § coinvolte nei processi di pianificazione e di controllo
+E Persons with disabilities and their organisations must be involved in the planning and inspection processes.
+
+@c1 2 Requisiti_concreti,_Persone_con_disabilità_uditive
+Q Predisporre sistemi di informazione visiva e avvisi elettronici negli edifici pubblici.
+C {pb}; public buildings
+R {own1}
+S T128 q § sistemi di informazione visiva e avvisi elettronici
+{Pd}
+E Provide visual information systems and electronic notices in public buildings.
+
+@c2 2 Requisiti_concreti,_Persone_con_disabilità_uditive
+Q Dotare gli allarmi antincendio anche di segnali luminosi e di altri avvisi visivi adeguati.
+C {pb}
+R {own1}
+S T013 q § segnali luminosi e di altri avvisi visivi adeguati
+{Pd}
+E Equip fire alarms also with light signals and other suitable visual warnings.
+
+@d1 3 Requisiti_concreti,_Persone_con_disabilità_uditive
+Q Assicurare possibilità di comunicazione senza barriere nelle ricezioni e negli uffici di informazione.
+C {pb}; receptions and information desks
+R {own1}
+S T226 q § comunicazione senza barriere nelle ricezioni
+L DEAF d350 A-NOSOUND § c § Assicurare possibilità di comunicazione § The demand stands under the needs of people with a hearing disability
+E Ensure that barrier-free communication is possible at receptions and information offices.
+
+@d2 3 Requisiti_concreti,_Persone_con_disabilità_uditive
+Q Mettere a disposizione dove necessario impianti acustici induttivi e altri sistemi tecnici di assistenza.
+C {pb}; where necessary
+R {own1}
+S T006 q § impianti acustici induttivi
+S T399 q § impianti acustici induttivi e altri sistemi tecnici di assistenza
+L DEAF b230 A-AT § c § impianti acustici induttivi § A loop carries the sound into the hearing aid
+E Make inductive hearing systems and other technical assistance systems available where necessary.
+
+@d3 3 Requisiti_concreti,_Persone_con_disabilità_uditive
+Q Installare sistemi di avviso digitali, non trasmettere informazioni solo mediante altoparlanti.
+C {pb}
+R {own1}
+S T128 q § non trasmettere informazioni solo mediante altoparlanti
+L DEAF b230 A-NOSOUND § c § solo mediante altoparlanti § A person who does not hear misses what is only announced
+E Install digital notice systems; do not transmit information only by loudspeaker.
+
+@e1 3 Requisiti_concreti,_Persone_con_disabilità_visive_e_uditive
+Q Introdurre sistemi di guida tattili e allarmi vibranti in edifici e infrastrutture pubbliche rilevanti.
+C {pb}; relevant public buildings and infrastructure
+R {own1}
+S T010 q § sistemi di guida tattili
+S T026 q § allarmi vibranti
+{Pk}
+E Introduce tactile guidance systems and vibrating alarms in relevant public buildings and infrastructure.
+
+@e2 3 Requisiti_concreti,_Persone_con_disabilità_visive_e_uditive
+Q Predisporre la possibilità di effettuare chiamate d’emergenza senza barriere.
+C {pb}
+R {own1}
+S T515 q § chiamate d’emergenza senza barriere
+{Pk}
+E Provide the possibility of making emergency calls without barriers.
+
+@e3 3 Requisiti_concreti,_Persone_con_disabilità_visive_e_uditive
+Q Rendere accessibili le informazioni anche mediante sistemi tattili o vibranti adeguati.
+C {pb}
+R {own1}
+S T128 q § mediante sistemi tattili o vibranti adeguati
+{Pk}
+E Make information accessible also through suitable tactile or vibrating systems.
+
+@f1 3 Requisiti_concreti,_Persone_con_disabilità_motorie_e_in_sedia_a_rotelle
+Q Prevedere accessi senza soglie, rampe, porte automatiche e gabinetti privi di barriere.
+C {pb}
+R {own1}
+S T022 q § accessi senza soglie
+S T089 q § rampe
+S T130 q § porte automatiche
+S T009 q § gabinetti privi di barriere
+{Pm}
+E Provide entrances without thresholds, ramps, automatic doors and barrier-free toilets.
+
+@f2 3 Requisiti_concreti,_Persone_con_disabilità_motorie_e_in_sedia_a_rotelle
+Q Installare ascensori con spazio a sufficienza e dispositivi di comando ben raggiungibili.
+C {pb}
+R {own1}
+S T014 q § ascensori con spazio a sufficienza e dispositivi di comando ben raggiungibili
+{Pm}
+E Install lifts with enough space and with controls within easy reach.
+
+@f3 3 Requisiti_concreti,_Persone_con_disabilità_motorie_e_in_sedia_a_rotelle
+Q Assicurare vie di fuga senza barriere negli edifici.
+C {pb}
+R {own1}
+S T:escape q § vie di fuga senza barriere
+{Pm}
+E Ensure barrier-free escape routes in buildings.
+
+@f4 3 Requisiti_concreti,_Persone_con_disabilità_motorie_e_in_sedia_a_rotelle
+Q Rendere autonomamente accessibili gli spazi, i parchi, le aree con posti a sedere e le zone di sosta pubblici.
+C {pb}; outdoor spaces, parks, areas with seats and places to rest
+R {own1}
+S T052 q § le aree con posti a sedere e le zone di sosta pubblici
+{Pm}
+E Make public spaces, parks, areas with seats and rest zones accessible without help.
+
+@g1 3 Requisiti_concreti,_Persone_con_disabilità_psichiche,_neurodivergenze_e_disabilità_cognitive
+Q Garantire un orientamento chiaro, comprensibile e ben strutturato negli edifici.
+C {pb}
+R {own1}
+S T232 q § orientamento chiaro, comprensibile e ben strutturato
+L MH b114 - § n § Persone con disabilità psichiche
+L NDV b114 A-PLAIN § n § neurodivergenze
+L ID b114 A-PLAIN § n § disabilità cognitive
+E Guarantee clear, understandable and well-structured orientation in buildings.
+
+@g2 3 Requisiti_concreti,_Persone_con_disabilità_psichiche,_neurodivergenze_e_disabilità_cognitive
+Q Predisporre aree tranquille e povere di stimoli negli edifici.
+C {pb}
+R {own1}
+S T074 q § aree tranquille e povere di stimoli
+L MH d240 A-STIMULUS § n § Persone con disabilità psichiche
+L NDV b156 A-STIMULUS § n § neurodivergenze
+L ID - A-STIMULUS § n § disabilità cognitive
+E Provide quiet areas with few stimuli in buildings.
+
+@g3 3 Requisiti_concreti,_Persone_con_disabilità_psichiche,_neurodivergenze_e_disabilità_cognitive
+Q Trasmettere informazioni in modo chiaro, comprensibile e possibilmente non stressante.
+C {pb}
+R {own1}
+S T086 q § in modo chiaro, comprensibile e possibilmente non stressante
+L MH d240 A-CALM § n § Persone con disabilità psichiche
+L NDV - A-PLAIN § n § neurodivergenze
+L ID b117 A-PLAIN § n § disabilità cognitive
+E Convey information in a clear, understandable and, where possible, unstressful way.
+
+@h1 3 Requisiti_concreti,_Persone_con_disabilità_visive
+Q Introdurre sistemi tattili di guida al suolo, informazioni in Braille e segnali con sufficiente contrasto negli edifici.
+C {pb}
+R {own1}
+S T010 q § sistemi tattili di guida al suolo
+S T221 q § informazioni in Braille
+S T378 q § segnali con sufficiente contrasto
+{Pv}
+E Introduce tactile guidance systems on the floor, information in Braille and signals with sufficient contrast in buildings.
+
+@h2 4 Requisiti_concreti,_Persone_con_disabilità_visive
+Q Prevedere informazioni acustiche negli ascensori e in caso d’emergenza.
+C {pb}; lifts and emergencies
+R {own1}
+S T219 q § informazioni acustiche negli ascensori
+L BLIND b210 A-NOSIGHT § c § informazioni acustiche § The demand stands under the needs of people with a visual disability
+E Provide acoustic information in lifts and in the event of an emergency.
+
+@h3 4 Requisiti_concreti,_Persone_con_disabilità_visive
+Q Rendere accessibili le informazioni visive anche in forma acustica o tattile.
+C {pb}
+R {own1}
+S T128 q § le informazioni visive anche in forma acustica o tattile
+L BLIND b210 A-NOSIGHT § c § in forma acustica o tattile § A person who does not see hears or feels the information
+E Make visual information accessible also in acoustic or tactile form.
+
+@k1 4 Motivazione
+Q Scale senza rampe, porte girevoli pesanti,|escludono sistematicamente le persone con disabilità.
+C {pb}; what the members of the session say of the buildings as they are
+R {hf}
+S T140 q § Scale senza rampe
+H Scale senza rampe § Scale senza rampe § unnamed § unnamed
+L MOB d465 A-REACH § c § Scale senza rampe § A person who uses a wheelchair cannot climb stairs
+E Stairs without ramps, heavy revolving doors, missing tactile guidance systems, alarm systems that are only acoustic, inadequate sanitary facilities and rest areas with possibilities to sit systematically exclude persons with disabilities.
+
+@k2 4 Motivazione
+Q Scale senza rampe, porte girevoli pesanti,|escludono sistematicamente le persone con disabilità.
+C {pb}; what the members of the session say of the buildings as they are
+R {hf}
+S T129 q § porte girevoli pesanti
+H porte girevoli pesanti § porte girevoli pesanti § unnamed § unnamed
+L MOB d465 A-EFFORT § c § porte girevoli pesanti § A person who uses a wheelchair or has little strength cannot push through such a door
+E Stairs without ramps, heavy revolving doors, missing tactile guidance systems, alarm systems that are only acoustic, inadequate sanitary facilities and rest areas with possibilities to sit systematically exclude persons with disabilities.
+
+@k3 4 Motivazione
+Q Scale senza rampe, porte girevoli pesanti,|escludono sistematicamente le persone con disabilità.
+C {pb}; what the members of the session say of the buildings as they are
+R {hf}
+S T010 q § sistemi di guida tattili mancanti
+H sistemi di guida tattili mancanti § sistemi di guida tattili mancanti § unnamed § unnamed
+L BLIND b210 A-TACTILE § c § sistemi di guida tattili mancanti § A person who does not see finds no way to follow
+E Stairs without ramps, heavy revolving doors, missing tactile guidance systems, alarm systems that are only acoustic, inadequate sanitary facilities and rest areas with possibilities to sit systematically exclude persons with disabilities.
+
+@k4 4 Motivazione
+Q Scale senza rampe, porte girevoli pesanti,|escludono sistematicamente le persone con disabilità.
+C {pb}; what the members of the session say of the buildings as they are
+R {hf}
+S T013 q § sistemi di allarme esclusivamente acustici
+H sistemi di allarme esclusivamente acustici § sistemi di allarme esclusivamente acustici § unnamed § unnamed
+L DEAF b230 A-NOSOUND § c § sistemi di allarme esclusivamente acustici § A person who does not hear is not warned
+L DEAFBLIND - - § c § sistemi di allarme esclusivamente acustici § A deafblind person is not warned either
+E Stairs without ramps, heavy revolving doors, missing tactile guidance systems, alarm systems that are only acoustic, inadequate sanitary facilities and rest areas with possibilities to sit systematically exclude persons with disabilities.
+
+@k5 4 Motivazione
+Q Scale senza rampe, porte girevoli pesanti,|escludono sistematicamente le persone con disabilità.
+C {pb}; what the members of the session say of the buildings as they are
+R {hf}
+S T009 q § impianti sanitari e aree di sosta con possibilità di sedersi inadeguati
+H impianti sanitari e aree di sosta con possibilità di sedersi inadeguati § impianti sanitari e aree di sosta con possibilità di sedersi inadeguati § unnamed § unnamed
+L MOB d530 A-SELFCARE § c § impianti sanitari § A person who uses a wheelchair cannot use a toilet that does not suit them
+E Stairs without ramps, heavy revolving doors, missing tactile guidance systems, alarm systems that are only acoustic, inadequate sanitary facilities and rest areas with possibilities to sit systematically exclude persons with disabilities.
+
+@k6 4 Motivazione
+Q Scale senza rampe, porte girevoli pesanti,|escludono sistematicamente le persone con disabilità.
+C {pb}; what the members of the session say of the buildings as they are
+R {hf}
+S T052 q § impianti sanitari e aree di sosta con possibilità di sedersi inadeguati
+H impianti sanitari e aree di sosta con possibilità di sedersi inadeguati § impianti sanitari e aree di sosta con possibilità di sedersi inadeguati § unnamed § unnamed
+L MOB d450 A-EFFORT § c § aree di sosta con possibilità di sedersi § A person who walks with difficulty needs seats on the way
+E Stairs without ramps, heavy revolving doors, missing tactile guidance systems, alarm systems that are only acoustic, inadequate sanitary facilities and rest areas with possibilities to sit systematically exclude persons with disabilities.
+
+@m1 4 Motivazione
+Q le informazioni sono spesso esclusivamente acustiche, i sistemi di allarme non sono predisposti per diffondere segnali visivi o tattili,|in caso di allarme antincendio o di altre emergenze.
+C {pb}; what the members of the session say of the buildings as they are
+R {hf}
+S T419 q § nelle situazioni di pericolo mancano possibilità di comunicazione e di chiamate d’emergenza adeguate § § § § in lifts above all
+S T128 q § le informazioni sono spesso esclusivamente acustiche
+H possibilità di comunicazione e di chiamate d’emergenza § nelle situazioni di pericolo mancano possibilità di comunicazione e di chiamate d’emergenza adeguate § unnamed § unnamed
+L DEAF b230 A-NOSOUND § c § Per le persone sorde e sordocieche § The passage speaks of deaf people by name just before
+L DEAFBLIND d310 A-TACTILE § c § Per le persone sorde e sordocieche § The passage speaks of deafblind people by name just before
+E Information is often only acoustic, alarm systems are not set up to give visual or tactile signals, and in dangerous situations there are no adequate possibilities of communicating and of making emergency calls, which can increase the risks in particular in lifts, in the event of a fire alarm or other emergencies.

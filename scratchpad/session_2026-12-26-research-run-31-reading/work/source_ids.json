@@ -1,0 +1,71 @@
+{
+"P": {
+"ref_id": "REF-01262",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "CH-303",
+"dry_run": false
+},
+"H": {
+"ref_id": "REF-01263",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "GB-301",
+"dry_run": false
+},
+"cP": {
+"candidate_id": 953,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01262",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 703 --ref-id REF-01262 --reason ... --session ..."
+},
+"lP": {
+"exec_id": 703,
+"ref_id": "REF-01262",
+"changed": true,
+"edge_added": true,
+"candidates": [
+953
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"cH": {
+"candidate_id": 829,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01263",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 619 --ref-id REF-01263 --reason ... --session ..."
+},
+"lH": {
+"exec_id": 619,
+"ref_id": "REF-01263",
+"changed": true,
+"edge_added": true,
+"candidates": [
+829
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"cH2": {
+"candidate_id": 830,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01263",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards"
+},
+"tP": {
+"translation_id": 5446,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

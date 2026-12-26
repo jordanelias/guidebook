@@ -1,0 +1,112 @@
+{
+"s9923": {
+"table": "source_value_extractions",
+"extraction_id": 9923,
+"was": {
+"setting": "ways and spaces in and around non-domestic buildings, Scotland; any part of the obstruction less than 2.0 m above the ground; fixed thing that stands out further the higher it goes; more than this is guarded"
+},
+"now": {
+"setting": "ways and spaces in and around non-domestic buildings, Scotland; any part of the obstruction less than 2.0 m above the ground; fixed thing that stands out further the higher it goes; the figure is how much further it stands out higher up than lower down; more than this is guarded"
+},
+"dry_run": false
+},
+"s9884": {
+"table": "source_value_extractions",
+"extraction_id": 9884,
+"was": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the four studies sighted people wore goggles that blur the sight; no level is given"
+},
+"now": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the four studies healthy adults wore goggles that simulate a visual impairment; no level is given"
+},
+"dry_run": false
+},
+"s9850": {
+"table": "source_value_extractions",
+"extraction_id": 9850,
+"was": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; a hospital; sighted people wearing goggles that blur the sight"
+},
+"now": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; a hospital; sighted people wearing simulation goggles"
+},
+"dry_run": false
+},
+"s9852": {
+"table": "source_value_extractions",
+"extraction_id": 9852,
+"was": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; public buildings and a hospital; in one of the two studies sighted people wore goggles that blur the sight"
+},
+"now": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; public buildings and a hospital; in one of the two studies sighted people wore simulation goggles"
+},
+"dry_run": false
+},
+"s9873": {
+"table": "source_value_extractions",
+"extraction_id": 9873,
+"was": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the three studies sighted people wore goggles that blur the sight, in another experts were asked"
+},
+"now": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the three studies sighted people wore simulation goggles, in another experts were asked"
+},
+"dry_run": false
+},
+"s9877": {
+"table": "source_value_extractions",
+"extraction_id": 9877,
+"was": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the two studies sighted people wore goggles that blur the sight; no measure is given"
+},
+"now": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the two studies sighted people wore simulation goggles; no measure is given"
+},
+"dry_run": false
+},
+"s9878": {
+"table": "source_value_extractions",
+"extraction_id": 9878,
+"was": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the two studies sighted people wore goggles that blur the sight; no measure is given"
+},
+"now": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the two studies sighted people wore simulation goggles; no measure is given"
+},
+"dry_run": false
+},
+"s9879": {
+"table": "source_value_extractions",
+"extraction_id": 9879,
+"was": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the two studies sighted people wore goggles that blur the sight; no measure is given"
+},
+"now": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the two studies sighted people wore simulation goggles; no measure is given"
+},
+"dry_run": false
+},
+"s9880": {
+"table": "source_value_extractions",
+"extraction_id": 9880,
+"was": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the two studies sighted people wore goggles that blur the sight; no measure is given"
+},
+"now": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the two studies sighted people wore simulation goggles; no measure is given"
+},
+"dry_run": false
+},
+"s9943": {
+"table": "source_value_extractions",
+"extraction_id": 9943,
+"was": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the three studies sighted people wore goggles that blur the sight, in another experts were asked"
+},
+"now": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; in one of the three studies sighted people wore simulation goggles, in another experts were asked"
+},
+"dry_run": false
+}
+}

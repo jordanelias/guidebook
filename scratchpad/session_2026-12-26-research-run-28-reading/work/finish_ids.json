@@ -1,0 +1,65 @@
+{
+"d1152": {
+"finding_id": 1152,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226163351_2026-12-26-research-run-28-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-28-reading",
+"disposed_at": "2026-12-26 16:33"
+},
+"d1153": {
+"finding_id": 1153,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226163351_2026-12-26-research-run-28-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-28-reading",
+"disposed_at": "2026-12-26 16:33"
+},
+"d1154": {
+"finding_id": 1154,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226163351_2026-12-26-research-run-28-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-28-reading",
+"disposed_at": "2026-12-26 16:33"
+},
+"d1156": {
+"finding_id": 1156,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226163351_2026-12-26-research-run-28-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-28-reading",
+"disposed_at": "2026-12-26 16:33"
+},
+"d1157": {
+"finding_id": 1157,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226163351_2026-12-26-research-run-28-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-28-reading",
+"disposed_at": "2026-12-26 16:33"
+},
+"d1160": {
+"finding_id": 1160,
+"disposition": "REJECTED",
+"disposition_ref": "True, and nothing in the database rests on it: the title is that of the page's heading. The false clause stands in a log of run 27 that is already merged and is kept as written; this report corrects it.",
+"disposed_by_session": "session_2026-12-26-research-run-28-reading",
+"disposed_at": "2026-12-26 16:33"
+},
+"d1161": {
+"finding_id": 1161,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226163351_2026-12-26-research-run-28-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-28-reading",
+"disposed_at": "2026-12-26 16:33"
+},
+"d1162": {
+"finding_id": 1162,
+"disposition": "REJECTED",
+"disposition_ref": "Fourteen were written, but six of them start from three slopes withdrawn before the first migration, so eight hang on live figures. Those eight were compared with the guide (pages 39 and 65) and hold.",
+"disposed_by_session": "session_2026-12-26-research-run-28-reading",
+"disposed_at": "2026-12-26 16:33"
+},
+"close": {
+"pass_id": 56,
+"closed_at": "2026-12-26 16:33",
+"findings": 17,
+"unresolved": {},
+"database_only": {}
+}
+}

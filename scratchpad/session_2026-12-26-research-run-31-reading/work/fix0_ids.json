@@ -1,0 +1,219 @@
+{
+"d4.1.MOB": {
+"link_id": 32928,
+"extraction_id": 9632,
+"retired": true,
+"dry_run": false
+},
+"d4.1.d450": {
+"link_id": 32929,
+"extraction_id": 9632,
+"retired": true,
+"dry_run": false
+},
+"d4.1.A-TIME": {
+"link_id": 32930,
+"extraction_id": 9632,
+"retired": true,
+"dry_run": false
+},
+"d4.2.BLIND": {
+"link_id": 32931,
+"extraction_id": 9633,
+"retired": true,
+"dry_run": false
+},
+"d4.2.b210": {
+"link_id": 32932,
+"extraction_id": 9633,
+"retired": true,
+"dry_run": false
+},
+"d4.3.MOB": {
+"link_id": 32938,
+"extraction_id": 9634,
+"retired": true,
+"dry_run": false
+},
+"d4.3.d450": {
+"link_id": 32939,
+"extraction_id": 9634,
+"retired": true,
+"dry_run": false
+},
+"d4.3.A-TIME": {
+"link_id": 32940,
+"extraction_id": 9634,
+"retired": true,
+"dry_run": false
+},
+"k15.1.BLIND": {
+"link_id": 33344,
+"extraction_id": 9765,
+"retired": true,
+"dry_run": false
+},
+"k15.1.b210": {
+"link_id": 33345,
+"extraction_id": 9765,
+"retired": true,
+"dry_run": false
+},
+"k15.2.MOB": {
+"link_id": 33346,
+"extraction_id": 9766,
+"retired": true,
+"dry_run": false
+},
+"k15.2.d450": {
+"link_id": 33347,
+"extraction_id": 9766,
+"retired": true,
+"dry_run": false
+},
+"k15.2.A-STABLE": {
+"link_id": 33348,
+"extraction_id": 9766,
+"retired": true,
+"dry_run": false
+},
+"i5.1.DEAF": {
+"link_id": 33153,
+"extraction_id": 9706,
+"retired": true,
+"dry_run": false
+},
+"i5.1.b230": {
+"link_id": 33154,
+"extraction_id": 9706,
+"retired": true,
+"dry_run": false
+},
+"i5.1.A-NOSOUND": {
+"link_id": 33155,
+"extraction_id": 9706,
+"retired": true,
+"dry_run": false
+},
+"i5.2.MOB": {
+"link_id": 33156,
+"extraction_id": 9707,
+"retired": true,
+"dry_run": false
+},
+"i5.2.d410": {
+"link_id": 33157,
+"extraction_id": 9707,
+"retired": true,
+"dry_run": false
+},
+"i5.2.A-REACH": {
+"link_id": 33158,
+"extraction_id": 9707,
+"retired": true,
+"dry_run": false
+},
+"Pb2.1DEAF": {
+"link_id": 33732,
+"extraction_id": 9835,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"Pb2.1b230": {
+"link_id": 33733,
+"extraction_id": 9835,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"Pb2.1A-NOSOUND": {
+"link_id": 33734,
+"extraction_id": 9835,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"Pb2.2BLIND": {
+"link_id": 33735,
+"extraction_id": 9836,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"Pb2.2b210": {
+"link_id": 33736,
+"extraction_id": 9836,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"Pb2.2A-TACTILE": {
+"link_id": 33737,
+"extraction_id": 9836,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+}
+}

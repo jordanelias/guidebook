@@ -1,0 +1,1337 @@
+{
+"i1": {
+"extraction_id": 9386,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-593",
+"lens": [
+{
+"link_id": 32072,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32073,
+"lens": "icf_code",
+"code": "b117"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "een bekleding van een slaapkamermuur om te voorkomen dat iemand zich pijn doet als hij daar met zijn hoofd tegen stoot",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i1.BRAIN": {
+"link_id": 32074,
+"extraction_id": 9386,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i1.DEM": {
+"link_id": 32075,
+"extraction_id": 9386,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i1.en": {
+"translation_id": 5261,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i2": {
+"extraction_id": 9387,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-023",
+"lens": [
+{
+"link_id": 32076,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32077,
+"lens": "icf_code",
+"code": "b117"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Dankzij de regelbare temperatuur verbrand je je niet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i2.BRAIN": {
+"link_id": 32078,
+"extraction_id": 9387,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i2.DEM": {
+"link_id": 32079,
+"extraction_id": 9387,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i2.en": {
+"translation_id": 5262,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i3": {
+"extraction_id": 9388,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-466",
+"lens": [
+{
+"link_id": 32080,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32081,
+"lens": "icf_code",
+"code": "b117"
+},
+{
+"link_id": 32082,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "maken het makkelijker om ze te herkennen en te gebruiken",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i3.BRAIN": {
+"link_id": 32083,
+"extraction_id": 9388,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i3.DEM": {
+"link_id": 32084,
+"extraction_id": 9388,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i3.en": {
+"translation_id": 5263,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i4": {
+"extraction_id": 9389,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-289",
+"lens": [
+{
+"link_id": 32085,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32086,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 32087,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Gewone verzorgingskussens zijn meestal niet groot genoeg om grotere kinderen, jongeren of volwassenen te verzorgen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1230
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i4.en": {
+"translation_id": 5264,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i5": {
+"extraction_id": 9390,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 32088,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32089,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 32090,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "geeft een extra trapleuning extra ondersteuning en een veilig gevoel",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i5.BRAIN": {
+"link_id": 32091,
+"extraction_id": 9390,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i5.DEM": {
+"link_id": 32092,
+"extraction_id": 9390,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i5.en": {
+"translation_id": 5265,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i6": {
+"extraction_id": 9391,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-481",
+"lens": [
+{
+"link_id": 32093,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32094,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 32095,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "een oplossing voor mensen die bang zijn om de trap te nemen of dat niet alleen kunnen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i6.BRAIN": {
+"link_id": 32096,
+"extraction_id": 9391,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i6.DEM": {
+"link_id": 32097,
+"extraction_id": 9391,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i6.en": {
+"translation_id": 5266,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i7": {
+"extraction_id": 9392,
+"ref_id": "REF-01256",
+"parameter_id": 45,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32098,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32099,
+"lens": "icf_code",
+"code": "b117"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "om geluidsoverlast voor medebewoners te beperken",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i7.en": {
+"translation_id": 5267,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i8": {
+"extraction_id": 9393,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-284",
+"lens": [
+{
+"link_id": 32100,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32101,
+"lens": "icf_code",
+"code": "b117"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "plaats elektriciteitsbediening niet in maar buiten de slaapkamer",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i8.BRAIN": {
+"link_id": 32102,
+"extraction_id": 9393,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i8.DEM": {
+"link_id": 32103,
+"extraction_id": 9393,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i8.en": {
+"translation_id": 5268,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i9": {
+"extraction_id": 9394,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [
+{
+"link_id": 32104,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32105,
+"lens": "icf_code",
+"code": "b117"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "kan je de deuren verstevigen met aangepast hang- en sluitwerk",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i9.BRAIN": {
+"link_id": 32106,
+"extraction_id": 9394,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i9.DEM": {
+"link_id": 32107,
+"extraction_id": 9394,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i9.en": {
+"translation_id": 5269,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i10": {
+"extraction_id": 9395,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-593",
+"lens": [
+{
+"link_id": 32108,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32109,
+"lens": "icf_code",
+"code": "b117"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "met bijvoorbeeld stootvaste bepleistering op basis van glasvezel of bepolstering",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i10.BRAIN": {
+"link_id": 32110,
+"extraction_id": 9395,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i10.DEM": {
+"link_id": 32111,
+"extraction_id": 9395,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i10.en": {
+"translation_id": 5270,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i11": {
+"extraction_id": 9396,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-214",
+"lens": [
+{
+"link_id": 32112,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32113,
+"lens": "icf_code",
+"code": "b117"
+},
+{
+"link_id": 32114,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "De weg naar het toilet vind je makkelijker met aangepaste routeverlichting",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i11.BRAIN": {
+"link_id": 32115,
+"extraction_id": 9396,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i11.DEM": {
+"link_id": 32116,
+"extraction_id": 9396,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i11.en": {
+"translation_id": 5271,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i12": {
+"extraction_id": 9397,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-466",
+"lens": [
+{
+"link_id": 32117,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32118,
+"lens": "icf_code",
+"code": "b117"
+},
+{
+"link_id": 32119,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Met contrastrijke kleuren maak je het makkelijker om te zien waar de toiletdeur en de toiletbril zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i12.BRAIN": {
+"link_id": 32120,
+"extraction_id": 9397,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i12.DEM": {
+"link_id": 32121,
+"extraction_id": 9397,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i12.en": {
+"translation_id": 5272,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i13": {
+"extraction_id": 9398,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-284",
+"lens": [
+{
+"link_id": 32122,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32123,
+"lens": "icf_code",
+"code": "b117"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "is het beter om de spoelknop en de lichtschakelaar buiten de toiletruimte te plaatsen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i13.BRAIN": {
+"link_id": 32124,
+"extraction_id": 9398,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i13.DEM": {
+"link_id": 32125,
+"extraction_id": 9398,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i13.en": {
+"translation_id": 5273,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i14": {
+"extraction_id": 9399,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-297",
+"lens": [
+{
+"link_id": 32126,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32127,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 32128,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "kan je kiezen om een deel van de eetruimte visueel of akoestisch af te schermen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i14.BRAIN": {
+"link_id": 32129,
+"extraction_id": 9399,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i14.DEM": {
+"link_id": 32130,
+"extraction_id": 9399,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i14.en": {
+"translation_id": 5274,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i15": {
+"extraction_id": 9400,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-012",
+"lens": [
+{
+"link_id": 32131,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32132,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 32133,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een aparte ruimte om te snoezelen en te spelen helpt om veilig de dag door te brengen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i15.BRAIN": {
+"link_id": 32134,
+"extraction_id": 9400,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i15.DEM": {
+"link_id": 32135,
+"extraction_id": 9400,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i15.en": {
+"translation_id": 5275,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i16": {
+"extraction_id": 9401,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-594",
+"lens": [
+{
+"link_id": 32136,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32137,
+"lens": "icf_code",
+"code": "b117"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "als er een stevige en veilige omheining is zodat je niet zomaar kan weglopen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i16.BRAIN": {
+"link_id": 32138,
+"extraction_id": 9401,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i16.DEM": {
+"link_id": 32139,
+"extraction_id": 9401,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i16.en": {
+"translation_id": 5276,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i17": {
+"extraction_id": 9402,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-360",
+"lens": [
+{
+"link_id": 32140,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32141,
+"lens": "icf_code",
+"code": "b117"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Met een systeem voor toegangscontrole in de woning beslis je wie in of uit de woning mag",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i17.BRAIN": {
+"link_id": 32142,
+"extraction_id": 9402,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i17.DEM": {
+"link_id": 32143,
+"extraction_id": 9402,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i17.en": {
+"translation_id": 5277,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i18": {
+"extraction_id": 9403,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-491",
+"lens": [
+{
+"link_id": 32144,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32145,
+"lens": "icf_code",
+"code": "b117"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een optische sensor geeft een waarschuwingssignaal als iemand gaat zitten of staan",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i18.BRAIN": {
+"link_id": 32146,
+"extraction_id": 9403,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"i18.DEM": {
+"link_id": 32147,
+"extraction_id": 9403,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"i18.en": {
+"translation_id": 5278,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

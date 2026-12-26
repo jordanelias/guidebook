@@ -1,0 +1,89 @@
+{
+"dog.o": {
+"observation_id": 1660,
+"created": true,
+"verbatim": "scoped"
+},
+"dog.t": {
+"term_id": "TERM-590",
+"canonical_en": "waiting place for an assistance dog",
+"adjudication_id": 1683,
+"from_surface_form": "opvangboxen",
+"from_ref_id": "REF-01254",
+"form_id": 3770,
+"form": "opvangboxen",
+"form_language": "nl",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dog.d": {
+"term_id": "TERM-590",
+"canonical_en": "waiting place for an assistance dog",
+"declined": true,
+"reason": "Whether there is one and how it is made, not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-28-reading",
+"dry_run": false
+},
+"chair.o": {
+"observation_id": 1661,
+"created": true,
+"verbatim": "scoped"
+},
+"chair.t": {
+"term_id": "TERM-591",
+"canonical_en": "evacuation chair or mat",
+"adjudication_id": 1684,
+"from_surface_form": "evacuatiestoel of –mat",
+"from_ref_id": "REF-01254",
+"form_id": 3771,
+"form": "evacuatiestoel of –mat",
+"form_language": "nl",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"chair.d": {
+"term_id": "TERM-591",
+"canonical_en": "evacuation chair or mat",
+"declined": true,
+"reason": "Whether there is one and how it is made, not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-28-reading",
+"dry_run": false
+},
+"under.o": {
+"observation_id": 1662,
+"created": true,
+"verbatim": "scoped"
+},
+"under.t": {
+"term_id": "TERM-592",
+"canonical_en": "free height under a bed or bath for a hoist",
+"adjudication_id": 1685,
+"from_surface_form": "vrije ruimte",
+"from_ref_id": "REF-01254",
+"form_id": 3772,
+"form": "vrije ruimte",
+"form_language": "nl",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"under.p": {
+"parameter_id": 160,
+"term_id": "TERM-592",
+"canonical_en": "free height under a bed or bath for a hoist",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1685,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://assets.vlaanderen.be/image/upload/v1689243252/Cawab_ONTWERPGIDS_VOOR_TOEGANKELIJKE_GEBOUWEN_2017_tfsyjl.pdf",
+"quantity_kind_source_page": "112",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01254",
+"quantity_kind_quote": "De ruimte onder het bed blijft toegankelijk door een vrije ruimte te voorzien van minimum 115 cm lang, met een hoogte van 14 cm en een diepte van 80 cm, aan de kant van de draairuimte van 150 cm.",
+"dry_run": false
+}
+}

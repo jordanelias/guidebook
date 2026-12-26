@@ -1,0 +1,214 @@
+{
+"m243": {
+"extraction_id": 243,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"s243": {
+"extraction_id": 243,
+"field": "setting",
+"old": null,
+"new": "ramp steeper than 1:25 on the way on the site from the road to entrances, places to stay and parking; Denmark; buildings other than summer houses and detached one-family homes; length of ramp between landings",
+"changed": true,
+"dry_run": false
+},
+"m244": {
+"extraction_id": 244,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"s244": {
+"extraction_id": 244,
+"field": "setting",
+"old": null,
+"new": "ramp in a shared way in or outside a building that leads to two or more homes, offices or other units, where it bridges more than 0.60 m; Denmark; buildings other than summer houses and detached one-family homes",
+"changed": true,
+"dry_run": false
+},
+"l243d465": {
+"link_id": 32649,
+"extraction_id": 243,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"l243A-EFFORT": {
+"link_id": 32650,
+"extraction_id": 243,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"l244d465": {
+"link_id": 32651,
+"extraction_id": 244,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"l244A-EFFORT": {
+"link_id": 32652,
+"extraction_id": 244,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"s335": {
+"table": "source_value_extractions",
+"extraction_id": 335,
+"was": {
+"setting": "ramp on a site access route"
+},
+"now": {
+"setting": "ramp on the way on the site from the road to entrances, places to stay and parking; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"dry_run": false
+},
+"root_type335": {
+"extraction_id": 335,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"root_ref_id335": {
+"extraction_id": 335,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01041",
+"changed": true,
+"dry_run": false
+},
+"measurement_paradigm335": {
+"extraction_id": 335,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"device_class335": {
+"extraction_id": 335,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"t335": {
+"translation_id": 313,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s336": {
+"table": "source_value_extractions",
+"extraction_id": 336,
+"was": {
+"setting": "ramp on a common access route in the building"
+},
+"now": {
+"setting": "ramp in a shared way in or outside a building that leads to two or more homes, offices or other units; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"dry_run": false
+},
+"root_type336": {
+"extraction_id": 336,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"root_ref_id336": {
+"extraction_id": 336,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01041",
+"changed": true,
+"dry_run": false
+},
+"measurement_paradigm336": {
+"extraction_id": 336,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"device_class336": {
+"extraction_id": 336,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"t336": {
+"translation_id": 314,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

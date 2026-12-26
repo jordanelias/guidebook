@@ -1,0 +1,386 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-31-reading/work/h1.json",
+ "rows": [
+  {
+   "id": 9566,
+   "ok": true
+  },
+  {
+   "id": 9567,
+   "ok": true
+  },
+  {
+   "id": 9568,
+   "ok": true
+  },
+  {
+   "id": 9569,
+   "ok": true
+  },
+  {
+   "id": 9570,
+   "ok": true
+  },
+  {
+   "id": 9571,
+   "ok": true
+  },
+  {
+   "id": 9572,
+   "ok": true
+  },
+  {
+   "id": 9573,
+   "ok": true
+  },
+  {
+   "id": 9574,
+   "ok": true
+  },
+  {
+   "id": 9575,
+   "ok": true
+  },
+  {
+   "id": 9576,
+   "ok": true
+  },
+  {
+   "id": 9577,
+   "ok": true
+  },
+  {
+   "id": 9578,
+   "ok": true
+  },
+  {
+   "id": 9579,
+   "ok": true
+  },
+  {
+   "id": 9580,
+   "ok": true
+  },
+  {
+   "id": 9581,
+   "ok": true
+  },
+  {
+   "id": 9582,
+   "ok": true
+  },
+  {
+   "id": 9583,
+   "ok": true
+  },
+  {
+   "id": 9584,
+   "ok": true
+  },
+  {
+   "id": 9585,
+   "ok": true
+  },
+  {
+   "id": 9586,
+   "ok": true
+  },
+  {
+   "id": 9587,
+   "ok": true
+  },
+  {
+   "id": 9588,
+   "ok": true
+  },
+  {
+   "id": 9589,
+   "ok": true
+  },
+  {
+   "id": 9590,
+   "ok": true
+  },
+  {
+   "id": 9591,
+   "ok": true
+  },
+  {
+   "id": 9592,
+   "ok": true
+  },
+  {
+   "id": 9593,
+   "ok": true
+  },
+  {
+   "id": 9594,
+   "ok": true
+  },
+  {
+   "id": 9595,
+   "ok": true
+  },
+  {
+   "id": 9596,
+   "ok": true
+  },
+  {
+   "id": 9597,
+   "ok": true
+  },
+  {
+   "id": 9598,
+   "ok": true
+  },
+  {
+   "id": 9599,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The cell joins the finding with a duty ('should not be used'); the row is a finding, so the duty is filed under the wrong role. The duty needs a claim row of its own (see missing).",
+     "correct": "will present difficulties to many people"
+    }
+   ]
+  },
+  {
+   "id": 9600,
+   "ok": true
+  },
+  {
+   "id": 9601,
+   "ok": true
+  },
+  {
+   "id": 9602,
+   "ok": true
+  },
+  {
+   "id": 9603,
+   "ok": true
+  },
+  {
+   "id": 9604,
+   "ok": true
+  },
+  {
+   "id": 9605,
+   "ok": true
+  },
+  {
+   "id": 9606,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the route may need another width where it is an escape route; 4.1.6 says so of the minimum width at large and row 9607 carries it.",
+     "correct": "accessible route from accessible parking spaces or a setting-down point to a non-domestic building, Scotland; an escape route may need more"
+    }
+   ]
+  },
+  {
+   "id": 9607,
+   "ok": true
+  },
+  {
+   "id": 9608,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Names only junctions and changes of direction; the 1.8 m also holds for the passing places at most every 10 m where the whole route is not visible.",
+     "correct": "accessible route to a non-domestic building, Scotland, other than from accessible parking or a setting-down point; width of the passing place, where the route is narrower: at every junction and change of direction and, where the whole length of the route is not visible, also at most every 10 m"
+    }
+   ]
+  },
+  {
+   "id": 9609,
+   "ok": true
+  },
+  {
+   "id": 9610,
+   "ok": true
+  },
+  {
+   "id": 9611,
+   "ok": true
+  },
+  {
+   "id": 9612,
+   "ok": true
+  },
+  {
+   "id": 9613,
+   "ok": true
+  },
+  {
+   "id": 9614,
+   "ok": true
+  },
+  {
+   "id": 9615,
+   "ok": true
+  },
+  {
+   "id": 9616,
+   "ok": true
+  },
+  {
+   "id": 9617,
+   "ok": true
+  },
+  {
+   "id": 9618,
+   "ok": true
+  },
+  {
+   "id": 9619,
+   "ok": true
+  },
+  {
+   "id": 9620,
+   "ok": true
+  },
+  {
+   "id": 9621,
+   "ok": true
+  },
+  {
+   "id": 9622,
+   "ok": true
+  },
+  {
+   "id": 9623,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Does not say what stands at this height: the intercom or entry control.",
+     "correct": "accessible entrance of a non-domestic building, Scotland; intercom or entry control system, where there is one; above the floor; the lower end"
+    }
+   ]
+  },
+  {
+   "id": 9624,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Does not say what stands at this height: the intercom or entry control.",
+     "correct": "accessible entrance of a non-domestic building, Scotland; intercom or entry control system, where there is one; above the floor; the upper end"
+    }
+   ]
+  },
+  {
+   "id": 9625,
+   "ok": true
+  },
+  {
+   "id": 9626,
+   "ok": true
+  },
+  {
+   "id": 9627,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence asks for nothing; it reports an effect of powered doors ('will improve accessibility').",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 9628,
+   "ok": true
+  },
+  {
+   "id": 9629,
+   "ok": true
+  },
+  {
+   "id": 9630,
+   "ok": true
+  },
+  {
+   "id": 9631,
+   "ok": true
+  },
+  {
+   "id": 9632,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "BLIND and b210 rest on 'finds it by the contrast', but the source says nothing of contrast for this signage; contrast is asked only of the manual control and the opening edge of a swing door.",
+     "correct": "no group (remove BLIND and b210)"
+    }
+   ]
+  },
+  {
+   "id": 9633,
+   "ok": true
+  },
+  {
+   "id": 9634,
+   "ok": true
+  },
+  {
+   "id": 9635,
+   "ok": true
+  },
+  {
+   "id": 9636,
+   "ok": true
+  },
+  {
+   "id": 9637,
+   "ok": true
+  },
+  {
+   "id": 9638,
+   "ok": true
+  },
+  {
+   "id": 9639,
+   "ok": true
+  },
+  {
+   "id": 9640,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "4.1.2 Setting-down points",
+   "page": 453,
+   "quote": "with a dropped kerb between the road and an accessible route to the building",
+   "what": "claim: dropped kerb at a setting-down point; stands only inside the quote of row 9579, no row holds it"
+  },
+  {
+   "clause": "4.1.3 Accessible routes",
+   "page": 454,
+   "quote": "There should also be an accessible route between accessible entrances of different buildings within the same curtilage.",
+   "what": "claim: accessible route between buildings on the same grounds"
+  },
+  {
+   "clause": "4.1.3 Accessible routes",
+   "page": 454,
+   "quote": "Street furniture can present a hazard, particularly to a wheelchair user or a person with a visual impairment",
+   "what": "finding with harm mark; row 9584 quotes it but holds only the duty, row 9585 only bollards and chain-linked posts"
+  },
+  {
+   "clause": "4.1.4 Surface of an accessible route",
+   "page": 455,
+   "quote": "should have a profile that will not offer a trip hazard or result in standing water",
+   "what": "claim: profile of the surface of an accessible route"
+  },
+  {
+   "clause": "4.1.4 Surface of an accessible route",
+   "page": 455,
+   "quote": "Uneven surfaces, such as cobbles, or looselaid materials, such as gravel, will present difficulties to many people and should not be used.",
+   "what": "claim: cobbles and gravel should not be used; held only inside the finding row 9599"
+  }
+ ]
+}

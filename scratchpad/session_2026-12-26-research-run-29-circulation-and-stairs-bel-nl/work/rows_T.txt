@@ -1,0 +1,272 @@
+@d7 33 6.3.2 Oversteekplaats loodrecht op de gidslijn
+Q Het is aanbevolen geen hindernissen|comfortabel voelt.
+S T237 q § Het is aanbevolen geen hindernissen te plaatsen op de geleidelijn of op de noppentegels
+C ribbed and studded tiles that lead to a street crossing; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § blinde of slechtziende
+E It is recommended not to place any obstacles on the laid guide line or on the studded tiles. The lines must create a space where the blind or partially sighted person feels comfortable.
+
+@d7b 33 6.3.2 Oversteekplaats loodrecht op de gidslijn
+Q De paaltjes worden aan weerskanten|contrasterende kleur.
+S T338 q § aan weerskanten van de waarschuwingsmarkering geplaatst en indien mogelijk worden ze voorzien van banden in een contrasterende kleur
+C bollards at a street crossing; {bo}
+R own
+{Lv}
+E The bollards are placed on both sides of the warning marking and, if possible, are given bands in a contrasting colour.
+
+@d8 35 6.3.4 Het oversteken van een eiland
+Q Het aansluitingspunt wordt bij voorkeur|50km/u of meer geldt.
+S P125 n § 15 § cm § = § 15cm § along roads with a limit of 30 km/h or less
+S P125 n § 45 § cm § = § 45cm § along roads with a limit of 50 km/h or more
+C studded tiles on a refuge island, from the edge of the kerb on the line in which people cross; preferred; {bo}
+R own
+{Lb}
+E The connection point is preferably placed at 15 cm along roads where 30 km/h or less applies, 45 cm along roads where 50 km/h or more applies.
+
+@d9 37 6.4 De verkeerslichten
+Q Het uitrusten van verkeerslichten|en hun veiligheid.
+S T336 q § belangrijk aspect voor hun autonomie en hun veiligheid
+C traffic lights with a system that a person with a visual impairment can hear or feel; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § personen met een visuele handicap
+E Fitting traffic lights with a special system for persons with a visual impairment is an important aspect of their autonomy and their safety.
+
+@d9b 37 6.4 De verkeerslichten
+Q het geluidssignaal geeft aan wanneer|= groen licht).
+S T336 q § langzaam tikkend signaal = rood licht, snel tikkend signaal = groen licht
+C sound at a street crossing with traffic lights; {bo}
+R own
+{Ln}
+E the sound signal shows when one may cross the road (slowly ticking signal = red light, quickly ticking signal = green light).
+
+@d9c 37 6.4 De verkeerslichten
+Q Om geen overlast te veroorzaken|het achtergrondgeluid.
+S T336 q § kan het automatisch aangepast worden naargelang de sterkte van het achtergrondgeluid
+C sound at a street crossing with traffic lights, so that it does not disturb those who live near; {bo}
+R own
+{Ln}
+E So as not to cause nuisance for the surroundings, the system can mostly be adjusted, so that it can be adapted to the time of day (day/night) or can be adapted automatically to the strength of the background noise.
+
+@d9d 37 6.4 De verkeerslichten
+Q de trillingen worden doorgegeven via een plaatje|veilig is om over te steken.
+S T026 q § de trillingen worden doorgegeven via een plaatje (drukknop) en geven net zoals het geluidssysteem aan wanneer het veilig is om over te steken
+C street crossing with traffic lights, mostly together with a sound; {bo}
+R own
+L BLIND b210 A-TACTILE § c § blinden en slechtzienden § A person who does not see feels when it is safe to cross
+L DEAFBLIND - A-TACTILE § c § trillingen § A person who neither sees nor hears can only feel when it is safe to cross
+E the vibrations are passed on through a plate (push button) and, just like the sound system, show when it is safe to cross.
+
+@d10 38 6.4 De verkeerslichten
+Q de onderkant brengt trillingen voort|oversteekplaats aan;
+S T337 q § geeft met een pijl in reliëf de richting van de oversteekplaats aan
+C underside of the vibrating plate on the post of a traffic light, as the region's road service recommends it; {bo}
+R own
+{Lb}
+E the underside gives off vibrations and shows the direction of the crossing with an arrow in relief;
+
+@d10b 38 6.4 De verkeerslichten
+Q de zijkant (kant van de noppentegels)|aantal rijstroken, perrons,…);
+S T341 q § geeft in reliëf de configuratie van de oversteekplaats aan
+C side of the vibrating plate on the post of a traffic light: pavement, cycle track, number of lanes, platforms; {bo}
+R own
+{Lb}
+E the side (on the side of the studded tiles) shows in relief the layout of the crossing (pavement, cycle track, number of lanes, platforms, …);
+
+@d10c 38 6.4 De verkeerslichten
+Q De drukknop van verkeerslichten moet|voor de rolstoelgebruikers.
+S P25 r § 80 to 90 § cm § between § tussen 80 en 90cm
+C push button at a street crossing with traffic lights; on old posts it is sometimes set at 110 cm all the same; the region's rule gives the same height; {bo}
+R {ga}
+{Lh}
+E The push button of traffic lights must be placed at a height between 80 and 90 cm to be reachable for wheelchair users.
+
+@d11 40 6.5 Podotactiele tegels: technische aanbevelingen
+Q Een geleidelijn in een verharding zonder duidelijk|moeten aanleggen.
+S T553 q § een strook van minimum 40cm breed (maximum 60cm) in een duidelijk voelbare contrasterende verharding (glad maar slipvrij)
+C on both sides of ribbed tiles that lie in paving that feels much the same; {bo}
+R own
+{Lb}
+E A laid guide line in a paving without a contrast that can clearly be felt. In this case a strip at least 40 cm wide (at most 60 cm) in a clearly palpable contrasting paving (smooth but slip-resistant) should have been laid along both sides of the guide line.
+
+@d11b 40 6.5 Podotactiele tegels: technische aanbevelingen
+Q Reliëftegels in een oneffen wegverharding|de blindenstok.
+S T010 q § zijn moeilijk te interpreteren met de blindenstok
+C ribbed tiles laid among cobbles, bricks or broken stone; the handbook then prefers a natural material that contrasts, such as bluestone, or a smooth border; it names no study
+R {rf}
+L BLIND b210 A-TACTILE § n § blindenstok
+H Reliëftegels in een oneffen wegverharding (kasseien, straatklinkers, breukstenen) § zijn moeilijk te interpreteren met de blindenstok § unnamed § unnamed
+E Relief tiles in an uneven road surface (cobbles, street bricks, broken stone) are hard to interpret with the white cane.
+
+@d12 42 6.6.2 Ribbeltegels
+Q De kleur van de tegels contrasteert|5,5mm hoog.
+S P19 r § 4.5 to 5.5 § mm § between § tussen 4,5 en 5,5mm
+C ribbed tile of 30 by 30 by 6 cm that guides people who do not see; ribs 16 to 18 mm wide, grooves of 18 to 20 mm between them; {bo}
+R own
+{Lb}
+E The colour of the tiles contrasts with the surrounding paving. The ribs are between 16 and 18 mm wide. The groove between two ribs is between 18 and 20 mm wide. The ribs are between 4.5 and 5.5 mm high.
+
+@d12b 42 6.6.2 Ribbeltegels
+Q De kleur van de tegels contrasteert met de omliggende verharding.
+S T450 q § De kleur van de tegels contrasteert met de omliggende verharding
+C ribbed tiles that guide people who do not see or see little; the same is asked of studded tiles; {bo}
+R own
+{Lv}
+E The colour of the tiles contrasts with the surrounding paving.
+
+@d13 43 6.6.3 Noppentegels
+Q De noppen zijn tussen 4,5 en 5,5mm hoog.
+S P20 r § 4.5 to 5.5 § mm § between § tussen 4,5 en 5,5mm
+C studded tile of 30 by 30 by 6 cm that warns people who do not see, studs 23 to 27 mm across; {bo}
+R own
+{Lb}
+E The studs are between 4.5 and 5.5 mm high.
+
+@d13b 43 6.6.3 Noppentegels
+Q De afstand tussen de assen van de noppen|geschrankt aangebracht.
+S P18 r § 50 to 60 § mm § between § tussen 50 en 60mm
+C studded tile that warns people who do not see, from the middle of one stud to the middle of the next, in staggered rows; {bo}
+R own
+{Lb}
+E The distance between the axes of the studs is between 50 and 60 mm. The studs are set in staggered rows.
+
+@e1 45 7.2 Smal trottoir en schuin kruispunt of grote kromming
+Q De noppentegels situeren zich te ver|gevaar kunnen inschatten.
+S P125 q § de PBM kunnen met hun stok de rand van het trottoir niet voelen waardoor ze moeilijk het gevaar kunnen inschatten
+C studded tiles laid too far from the kerb, on a narrow pavement at a crossing that runs obliquely; the handbook names no study
+R {rf}
+L BLIND b210 A-TACTILE § n § stok
+H De noppentegels situeren zich te ver van de boordsteen § kunnen met hun stok de rand van het trottoir niet voelen § unnamed § unnamed
+E The studded tiles lie too far from the kerb: the persons with reduced mobility cannot feel the edge of the pavement with their cane, so that they find it hard to judge the danger.
+
+@e1b 45 7.2 Smal trottoir en schuin kruispunt of grote kromming
+Q De PBM die van de zijweg komen, kunnen verward raken|risico komt.
+S T010 q § kunnen verward raken doordat de noppentegels de doorgang op het trottoir doorbreken
+C studded tiles that run across the way people walk along a pavement; the handbook names no study
+R {rf}
+{Lb}
+H noppentegels de doorgang op het trottoir doorbreken § kunnen verward raken doordat de noppentegels de doorgang op het trottoir doorbreken § unnamed § unnamed
+E The persons with reduced mobility who come from the side road can become confused because the studded tiles interrupt the passage on the pavement and they have to ask themselves where the risk comes from.
+
+@e2 54 7.13 Haltes van openbaar vervoer
+Q De Europese aanbeveling m.b.t. de ruimte|d’ en d < 5cm.
+S P68 n § 5 § cm § < § < 5cm
+C between the edge of the kerb or platform and a bus or tram; a European recommendation that the handbook does not name further
+R f § un § - § Europese aanbeveling § su § nd
+{Lr}
+E The European recommendation on the space between the edge of the kerb (or the nose of the platform) and the vehicle is d' and d < 5 cm.
+
+@e2b 54 7.13 Haltes van openbaar vervoer
+Q Bij de voertuigen van het Brusselse netwerk|minimum 6,5cm.
+S P68 n § 6.5 § cm § >= § 6,5cm
+C between the platform or kerb and the trams or buses of the Brussels network as they were in 2008; more than the 5 cm of the European recommendation on the same page
+R {rf}
+{Lr}
+H Bij de voertuigen van het Brusselse netwerk is de afstand echter minimum 6,5cm § Bij de voertuigen van het Brusselse netwerk is de afstand echter minimum 6,5cm § unnamed § unnamed
+E With the vehicles of the Brussels network, however, the distance is at least 6.5 cm.
+
+@e2c 54 7.13 Haltes van openbaar vervoer
+Q Bij nieuwe inrichtingen moet men dan ook|toegankelijkheid beperkt wordt.
+S P68 q § absoluut vermijden de halte in een bocht aan te leggen aangezien de toegankelijkheid beperkt wordt
+C stop for a bus or tram on a bend, where the vehicle stands too far from the edge; {bo}
+R own
+L MOB d470 A-REACH § c § rolstoelgebruikers § The gap decides whether a wheelchair gets into the vehicle
+E In new layouts it must therefore absolutely be avoided to lay the stop on a bend, since accessibility is restricted.
+
+@e3 55 7.13 Haltes van openbaar vervoer
+Q Blinden en slechtzienden worden naar de eerste deur|eigenlijke wachtzone.
+S T010 q § naar de eerste deur van de bus geleid door middel van een duidelijk zichtbaar dispositief met een geleidelijn als overgang tussen de natuurlijke gidslijn
+C stop for public transport; ribbed tiles 60 cm wide in a contrasting colour, then a waiting place of soft tiles of 90 by 100 cm; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § Blinden en slechtzienden
+E Blind and partially sighted people are guided to the first door of the bus by a clearly visible arrangement with a laid guide line as the transition between the natural guide line (building line, railings, …) and the waiting zone proper.
+
+@e3b 55 7.13 Haltes van openbaar vervoer
+Q De witte veiligheidsmarkering is ongeveer|te vermijden.
+S P130 n § 10 § cm § = § 10cm
+C white line along the edge of a stop for public transport, about this wide; it tells everyone to keep back; {bo}
+R own
+{Lv}
+E The white safety marking is about 10 cm wide and is laid parallel to the kerb at a distance of 30 cm from the outer edge of the kerb. This points out to all users that they must keep away from the edge of the zone to avoid possible accidents with arriving vehicles.
+
+@e3c 55 7.13 Haltes van openbaar vervoer
+Q De witte veiligheidsmarkering is ongeveer|te vermijden.
+S P149 n § 30 § cm § = § 30cm
+C white line, not a field that is felt, along the edge of a stop for public transport; the list of terms of the same handbook (p. 8.1) gives 35 cm; {bo}
+R own
+{Lv}
+E The white safety marking is about 10 cm wide and is laid parallel to the kerb at a distance of 30 cm from the outer edge of the kerb. This points out to all users that they must keep away from the edge of the zone to avoid possible accidents with arriving vehicles.
+
+@e3d 55 7.13 Haltes van openbaar vervoer
+Q Als een voertuig niet voorzien is|voor rolstoelgebruikers.
+S P68 q § is de afstand tussen de neus van de boordsteen (van het perron) en het voertuig van cruciaal belang voor rolstoelgebruikers
+C where a bus or tram has no ramp that folds out; {bo}
+R own
+L MOB d470 A-REACH § n § rolstoelgebruikers
+E If a vehicle is not fitted with a fold-out ramp, the distance between the nose of the kerb (of the platform) and the vehicle is of crucial importance for wheelchair users.
+
+@e4 56 7.13 Haltes van openbaar vervoer
+Q Achter het hokje moet een doorgang|zo groot mogelijke doorgang vrij blijven.
+S P4 n § 1.5 § m § >= § 1,5m
+C behind the shelter at a stop for public transport; in front of it a passage as wide as possible; {gz}
+R {gs}
+{Lr}
+E Behind the shelter a passage of 1.5 m must stay free (GSV) and in front a passage as wide as possible must stay free.
+
+@e4b 56 7.13 Haltes van openbaar vervoer
+Q Aangezien minimum 1,2m vereist is|van het hokje.
+S P4 n § 1.2 § m § >= § 1,2m § for two people on foot to pass one another
+C in front of the shelter at a stop for public transport; where this cannot be had another place is to be considered; {bo}
+R own
+L MOB d465 A-REACH § c § gebruikers met specifieke behoeften § It decides whether a wheelchair can pass to the door of the vehicle
+E Since at least 1.2 m is required to let two pedestrians pass one another, this width should stay free at the front of the shelter.
+
+@e4c 56 7.13 Haltes van openbaar vervoer
+Q Als het echt niet mogelijk is|aan één kant.
+S P4 n § 0.9 § m § >= § 0,9m
+C on one side only of the shelter at a stop for public transport, as an exception where 1.2 m is truly impossible; {bo}
+R own
+L MOB d465 A-REACH § c § gebruikers met specifieke behoeften § It decides whether a wheelchair can pass to the door of the vehicle
+E If it is really not possible to leave a free passage of 1.2 m, one may exceptionally leave a passage of only 0.9 m free, but only on one side.
+
+@e4d 56 7.13 Haltes van openbaar vervoer
+Q In het uitzonderlijke geval van een fietspad|gevrijwaard zijn.
+S T246 q § moeten de PBM correct geleid worden (vooral de blinden en slechtzienden) door middel van een andreaskruis
+C X-shaped railings at a stop where a cycle track runs over the pavement past the shelter, so that people do not walk onto it; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § blinden en slechtzienden
+E In the exceptional case of a cycle track on the pavement beside a shelter, persons with reduced mobility must be guided correctly (above all blind and partially sighted people) by means of X-shaped railings, and the cyclists' view of the pedestrians must be kept clear.
+
+@e5 58 7.13 Haltes van openbaar vervoer, Bomen
+Q Als de openingen van deze roosters|noch voor de rolstoelgebruikers.
+S P39 n § 2 § cm § < § smaller zijn dan 2cm
+C gratings over the pit of a tree at a stop for public transport; narrower openings are said to be no problem for either group; {bo}
+R own
+L MOB d465 A-REACH § n § rolstoelgebruikers
+L BLIND b210 A-NOSIGHT § n § blinden en slechtzienden
+E If the openings of these gratings are narrower than 2 cm, they form no problem for blind and partially sighted people, nor for wheelchair users.
+
+@e5b 58 7.13 Haltes van openbaar vervoer, Bomen
+Q De foto hiernaast toont een boom|te vermijden.
+S T237 q § doordat de toegankelijkheid tot de halte voor PBM quasi onmogelijk gemaakt wordt
+C tree badly placed at a stop for public transport; tubs that stand up from the ground are to be avoided too; one photograph of Brussels
+R {rf}
+L MOB d465 A-REACH § n § PBM
+H een boom die zeer slecht geplaatst is § doordat de toegankelijkheid tot de halte voor PBM quasi onmogelijk gemaakt wordt § unnamed § unnamed
+E The photo opposite shows a tree that is very badly placed because access to the stop is made almost impossible for persons with reduced mobility. Tubs that stand up from the ground are also generally to be avoided.
+
+@e6 60 7.13.2 Halte ingericht als perron
+Q Het andreaskruis, dat uitstekend voldoet|reling heeft.
+S T246 q § vormt een efficiënte geleiding voor blinden en slechtzienden doordat het onderaan een horizontale reling heeft
+C X-shaped railings along a stop laid out as a platform; {bo}
+R own
+L BLIND b210 A-TACTILE § n § blinden en slechtzienden
+E The X-shaped railing, which meets these criteria excellently, is efficient guidance for blind and partially sighted people because it has a horizontal rail at the bottom.
+
+@e7 61 7.15 Onmogelijke situatie ?
+Q In bepaalde gevallen maken de geometrie|een slechte oplossing.
+S T010 q § In dat geval is het beter niets te doen dan te kiezen voor een slechte oplossing
+C place where the shape of the road and other constraints leave no room for guidance or a safe way; {bo}
+R own
+{Lb}
+E In certain cases the geometry of the road, the local requirements and other sticking points make it impossible to provide guidance or a protected route for persons with reduced mobility. In that case it is better to do nothing than to choose a bad solution.
+

@@ -1,0 +1,142 @@
+{
+"yi17": {
+"extraction_id": 9423,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-595",
+"lens": [
+{
+"link_id": 32213,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32214,
+"lens": "icf_code",
+"code": "b117"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Met een systeem voor toegangscontrole in de woning beslis je wie in of uit de woning mag",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"yi17.BRAIN": {
+"link_id": 32215,
+"extraction_id": 9423,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"yi17.DEM": {
+"link_id": 32216,
+"extraction_id": 9423,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"yi17.en": {
+"translation_id": 5300,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"yi18": {
+"extraction_id": 9424,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-596",
+"lens": [
+{
+"link_id": 32217,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32218,
+"lens": "icf_code",
+"code": "b117"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een optische sensor geeft een waarschuwingssignaal als iemand gaat zitten of staan",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"yi18.BRAIN": {
+"link_id": 32219,
+"extraction_id": 9424,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN"
+],
+"dry_run": false
+},
+"yi18.DEM": {
+"link_id": 32220,
+"extraction_id": 9424,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ID",
+"BRAIN",
+"DEM"
+],
+"dry_run": false
+},
+"yi18.en": {
+"translation_id": 5301,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

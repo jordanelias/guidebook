@@ -1,0 +1,68 @@
+@a1 5 Reasons
+Q I treni affollati, i gabinetti accessibili in sedia a rotelle difettosi|dei mezzi pubblici.
+C trains in Switzerland, as the session of disabled people of 2026 sees them
+R {hf}
+S T048 q § l’impossibilità di passare da un vagone all’altro
+H l’impossibilità di passare da un vagone all’altro § complicano la fruizione dei mezzi pubblici § unnamed § unnamed
+L MOB d460 A-REACH § c § l’impossibilità di passare da un vagone all’altro § A person who uses a wheelchair cannot get to another part of the train
+E Crowded trains, defective wheelchair-accessible toilets and the impossibility of passing from one carriage to another are further aspects that complicate the use of public transport.
+
+@a2 5 Reasons
+Q I treni affollati, i gabinetti accessibili in sedia a rotelle difettosi|dei mezzi pubblici.
+C trains in Switzerland, as the session of disabled people of 2026 sees them; crowded trains
+R {hf}
+S T048 q § I treni affollati
+H I treni affollati § complicano la fruizione dei mezzi pubblici § unnamed § unnamed
+L MOB d470 A-REACH § c § treni affollati § A person who uses a wheelchair finds no room to stand in or get through
+E Crowded trains, defective wheelchair-accessible toilets and the impossibility of passing from one carriage to another are further aspects that complicate the use of public transport.
+
+@a3 1 Demand_1
+Q la salita in un mezzo di trasporto pubblico e il raggiungimento di un posto appropriato e utilizzabile
+C {pt}
+R {own1}
+S T048 q § la salita in un mezzo di trasporto pubblico e il raggiungimento di un posto appropriato e utilizzabile
+L MOB d470 A-REACH § c § la salita in un mezzo di trasporto pubblico § Steps and gaps at the vehicle door stop a person who cannot climb
+E getting into a means of public transport and reaching a suitable and usable place
+
+@a4 2 Demand_1
+Q L’obiettivo è un’infrastruttura completamente autonoma|sostegno inaffidabile.
+C {pt}; stops, stations and trains
+R {own1}
+S T017 q § un’infrastruttura completamente autonoma e testata nella prassi che sostituisca la dipendenza da un servizio di sostegno inaffidabile
+L MOB d470 A-REACH § c § sedie a rotelle pesanti § A person who uses a wheelchair gets in without waiting for staff
+E The aim is an infrastructure that is completely autonomous and tested in practice, replacing dependence on an unreliable support service.
+
+@a5 2 Demand_1
+Q le situazioni che presuppongono un preavviso devono essere progressivamente ridotte.
+C {pt}; journeys for which disabled people must give notice beforehand
+R {own1}
+S T017 q § le situazioni che presuppongono un preavviso devono essere progressivamente ridotte
+L MOB d470 - § c § sedie a rotelle pesanti § Help at the train door for a wheelchair must be booked beforehand
+E situations that require advance notice must be progressively reduced.
+
+@a6 3 Demand_2
+Q mediante audiodescrizione
+C {pt}; important public information
+R {own1}
+S T128 q § mediante audiodescrizione
+L BLIND b210 A-NOSIGHT § c § audiodescrizione § A person who does not see hears what is shown
+E by means of audio description
+
+@a7 5 Reasons
+Q i tempi per prendere le coincidenze sono insostenibili
+C stations in Switzerland, as the session of disabled people of 2026 sees them
+R {hf}
+S T048 q § i tempi per prendere le coincidenze sono insostenibili
+H i tempi per prendere le coincidenze § sono insostenibili § unnamed § unnamed
+L MOB d460 A-TIME § c § tempi per prendere le coincidenze § A person who moves slowly or by the lift misses the connection
+E the times for making connections are untenable
+
+@a8 5 Reasons
+Q Anche la mancanza di informazioni o le informazioni non prive di barriere|un viaggio.
+C public transport in Switzerland, as the session of disabled people of 2026 sees it
+R {hf}
+S T128 q § la mancanza di informazioni o le informazioni non prive di barriere possono impedire o complicare inutilmente un viaggio
+H la mancanza di informazioni o le informazioni non prive di barriere § possono impedire o complicare inutilmente un viaggio § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § comunicati in un unico modo § A person who does not see misses what is only shown
+L DEAF b230 A-NOSOUND § c § comunicati in un unico modo § A person who does not hear misses what is only said
+E The lack of information, or information that is not free of barriers, can also prevent a journey or complicate it needlessly.

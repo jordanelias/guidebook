@@ -1,0 +1,50 @@
+{
+"o8": {
+"extraction_id": 9236,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-052",
+"lens": [
+{
+"link_id": 31555,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31556,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31557,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "omdat ze geen armsteunen hebben en dus het risico bestaat dat personen ten val komen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1201
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"o8.en": {
+"translation_id": 5115,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

@@ -1,0 +1,392 @@
+{
+"s164": {
+"table": "source_value_extractions",
+"extraction_id": 164,
+"was": {
+"setting": "treadmill, level, uphill and downhill walking",
+"notes": "Eighteen ambulatory people with multiple sclerosis (mean EDSS 2.9) and 23 healthy adults; slope not stated in the abstract. Abstract read only (no full text); skimmed, so the finding sets no value and confirms nothing."
+},
+"now": {
+"setting": "treadmill at a 5-degree slope, safety harness worn; 18 people with multiple sclerosis who walk without an aid (mean EDSS 2.9) and 23 healthy adults, each at their own comfortable speed for 6 minutes",
+"notes": "Checked against the whole article (PMC10035443) on 2026-12-26. The scale is Borg's, 0 to 10: uphill 4.1 against 2.9 in healthy adults."
+},
+"dry_run": false
+},
+"i164": {
+"link_id": 32148,
+"extraction_id": 164,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MS"
+],
+"dry_run": false
+},
+"s165": {
+"table": "source_value_extractions",
+"extraction_id": 165,
+"was": {
+"setting": "treadmill, level, uphill and downhill walking",
+"notes": "Abstract read only (no full text); skimmed, so the finding sets no value and confirms nothing."
+},
+"now": {
+"setting": "treadmill at a 5-degree slope, safety harness worn; 18 people with multiple sclerosis who walk without an aid (mean EDSS 2.9) and 23 healthy adults, each at their own comfortable speed for 6 minutes",
+"notes": "Checked against the whole article (PMC10035443) on 2026-12-26. The scale is Borg's, 0 to 10: uphill 4.1 against 2.9 in healthy adults."
+},
+"dry_run": false
+},
+"i165": {
+"link_id": 32149,
+"extraction_id": 165,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MS"
+],
+"dry_run": false
+},
+"n164": {
+"link_id": 32150,
+"extraction_id": 164,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MS"
+],
+"dry_run": false
+},
+"cost": {
+"extraction_id": 9404,
+"ref_id": "REF-01035",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32151,
+"lens": "identity_code",
+"code": "MS"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"MS"
+],
+"claim_type": "qualitative",
+"claimed_value": "this value increased by only ~70% in pwMS",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"cost.d450": {
+"link_id": 32152,
+"extraction_id": 9404,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MS"
+],
+"dry_run": false
+},
+"cost.A-EFFORT": {
+"link_id": 32153,
+"extraction_id": 9404,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MS"
+],
+"dry_run": false
+},
+"fear": {
+"extraction_id": 9405,
+"ref_id": "REF-01035",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32154,
+"lens": "identity_code",
+"code": "MS"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"MS"
+],
+"claim_type": "qualitative",
+"claimed_value": "might have been a bit frightening for several of the pwMS",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"fear.d450": {
+"link_id": 32155,
+"extraction_id": 9405,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MS"
+],
+"dry_run": false
+},
+"fear.A-EFFORT": {
+"link_id": 32156,
+"extraction_id": 9405,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MS"
+],
+"dry_run": false
+},
+"gB": {
+"match_id": "session_2026-12-26-resea-REF-01035-BRAIN",
+"dry_run": false
+},
+"stroke": {
+"extraction_id": 9406,
+"ref_id": "REF-01035",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32157,
+"lens": "identity_code",
+"code": "BRAIN"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"BRAIN"
+],
+"claim_type": "qualitative",
+"claimed_value": "stroke survivors reduce their walking speed and length of steps",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"stroke.d450": {
+"link_id": 32158,
+"extraction_id": 9406,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BRAIN"
+],
+"dry_run": false
+},
+"stroke.A-EFFORT": {
+"link_id": 32159,
+"extraction_id": 9406,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BRAIN"
+],
+"dry_run": false
+},
+"m164": {
+"extraction_id": 164,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"m165": {
+"extraction_id": 165,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"down": {
+"extraction_id": 9407,
+"ref_id": "REF-01035",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32160,
+"lens": "identity_code",
+"code": "MS"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"MS"
+],
+"claim_type": "qualitative",
+"claimed_value": "3.60 (1.40)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"down.d450": {
+"link_id": 32161,
+"extraction_id": 9407,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MS"
+],
+"dry_run": false
+},
+"down.A-EFFORT": {
+"link_id": 32162,
+"extraction_id": 9407,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MS"
+],
+"dry_run": false
+}
+}

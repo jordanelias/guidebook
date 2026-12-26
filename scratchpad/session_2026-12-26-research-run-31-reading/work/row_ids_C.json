@@ -1,0 +1,505 @@
+{
+"a1": {
+"extraction_id": 9941,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 33879,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33880,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33881,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "suggested using a colored line to frame the glazed door or eye-level graphical markings to improve their visibility",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a2": {
+"extraction_id": 9942,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 33882,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33883,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33884,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "insufficient lighting and misleading shadows that may be perceived as steps",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1315
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a3": {
+"extraction_id": 9943,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 33885,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33886,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33887,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "static obstacles (such as pillars or information boards)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1316
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a4": {
+"extraction_id": 9944,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-272",
+"lens": [
+{
+"link_id": 33888,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33889,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33890,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "overly quiet environments may fail to provide necessary auditory feedback",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1317
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b1": {
+"extraction_id": 9945,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 33891,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33892,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33893,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Locating destinations in a building without a clear circulation was confusing for several participants",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1318
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"b2": {
+"extraction_id": 9946,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 33894,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33895,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33896,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "corridors helped a few users with VI to feel safe and concentrate on their wayfinding",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b3": {
+"extraction_id": 9947,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-216",
+"lens": [
+{
+"link_id": 33897,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33898,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33899,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "they were unable to follow the colored arrows",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1319
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b3.DEAF": {
+"link_id": 33900,
+"extraction_id": 9947,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"b4": {
+"extraction_id": 9948,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 33901,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33902,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33903,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "inconsistent or insufficient placement of landmarks constituted a barrier",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1320
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"b5": {
+"extraction_id": 9949,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 33904,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33905,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33906,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the placement of structural and sensory landmarks along main pathways helped improve cognitive mapping for visually impaired users",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"b6": {
+"extraction_id": 9950,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-466",
+"lens": [
+{
+"link_id": 33907,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33908,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33909,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Low color and tonal contrast reduced the visibility of surfaces for users with VI",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1321
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b7": {
+"extraction_id": 9951,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-170",
+"lens": [
+{
+"link_id": 33910,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33911,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33912,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "evenly distributed lighting is a key factor in wayfinding, especially for users with impaired vision",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b8": {
+"extraction_id": 9952,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-553",
+"lens": [
+{
+"link_id": 33913,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33914,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33915,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Changes in materials, textures, and terrain slopes provide tactile cues for wayfinding",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b9": {
+"extraction_id": 9953,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-466",
+"lens": [
+{
+"link_id": 33916,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33917,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33918,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Reliance on color contrast alone is not sufficient, as it excludes individuals with color vision deficiency or severe VI",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1322
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+}
+}

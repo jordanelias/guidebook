@@ -1,0 +1,38 @@
+{
+"c1294": {
+"closed": "GAP-1294",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 18:28",
+"resolved_by_session": "session_2026-12-26-research-run-30-che-it",
+"resolution_kind": "reason",
+"resolution_ref": "A setting already filled is corrected with correct-cell, as the refusal says; that call succeeded.",
+"dry_run": false
+},
+"c1295": {
+"closed": "GAP-1295",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 18:28",
+"resolved_by_session": "session_2026-12-26-research-run-30-che-it",
+"resolution_kind": "reason",
+"resolution_ref": "The gap was a different matter; the call that says so succeeded.",
+"dry_run": false
+},
+"c1296": {
+"closed": "GAP-1296",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 18:28",
+"resolved_by_session": "session_2026-12-26-research-run-30-che-it",
+"resolution_kind": "reason",
+"resolution_ref": "The verb withdraws judgments of the same case only; the want of a verb for the relations of a retired row is GAP-1076.",
+"dry_run": false
+},
+"c1297": {
+"closed": "GAP-1297",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 18:28",
+"resolved_by_session": "session_2026-12-26-research-run-30-che-it",
+"resolution_kind": "reason",
+"resolution_ref": "The cell held the value already.",
+"dry_run": false
+}
+}

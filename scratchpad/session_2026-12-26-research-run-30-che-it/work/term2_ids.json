@@ -1,0 +1,875 @@
+{
+"t573": {
+"table": "term_aliases",
+"form_id": 573,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "SYNONYM"
+},
+"dry_run": false
+},
+"t1502": {
+"table": "term_aliases",
+"form_id": 1502,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "SYNONYM"
+},
+"dry_run": false
+},
+"o107.adj": {
+"adjudication_id": 1795,
+"outcome": "NAMES-EXISTING",
+"contested": true
+},
+"o107.al": {
+"term_id": "TERM-092",
+"alias": "reposer",
+"language": "da",
+"route": "observation",
+"form_id": 3870,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"o108.adj": {
+"adjudication_id": 1796,
+"outcome": "NAMES-EXISTING",
+"contested": true
+},
+"o108.al": {
+"term_id": "TERM-092",
+"alias": "vandret repos",
+"language": "da",
+"route": "observation",
+"form_id": 3871,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P a1 entrata principale.obs": {
+"observation_id": 1768,
+"created": true,
+"verbatim": "scoped"
+},
+"P a1 entrata principale.adj": {
+"adjudication_id": 1797,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P a1 entrata principale.al": {
+"term_id": "TERM-462",
+"alias": "entrata principale",
+"language": "it",
+"route": "observation",
+"form_id": 3872,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P b2 Gli allarmi antincendio.obs": {
+"observation_id": 1769,
+"created": true,
+"verbatim": "scoped"
+},
+"P b2 Gli allarmi antincendio.adj": {
+"adjudication_id": 1798,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P b2 Gli allarmi antincendio.al": {
+"term_id": "TERM-013",
+"alias": "Gli allarmi antincendio",
+"language": "it",
+"route": "observation",
+"form_id": 3873,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P b3 sistemi di chiamata d’emergenza.obs": {
+"observation_id": 1770,
+"created": true,
+"verbatim": "scoped"
+},
+"P b3 sistemi di chiamata d’emergenza.adj": {
+"adjudication_id": 1799,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P b3 sistemi di chiamata d’emergenza.al": {
+"term_id": "TERM-515",
+"alias": "sistemi di chiamata d’emergenza",
+"language": "it",
+"route": "observation",
+"form_id": 3874,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P d2 impianti acustici induttivi.obs": {
+"observation_id": 1771,
+"created": true,
+"verbatim": "scoped"
+},
+"P d2 impianti acustici induttivi.adj": {
+"adjudication_id": 1800,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P d2 impianti acustici induttivi.al": {
+"term_id": "TERM-006",
+"alias": "impianti acustici induttivi",
+"language": "it",
+"route": "observation",
+"form_id": 3875,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P e1 sistemi di guida tattili.obs": {
+"observation_id": 1772,
+"created": true,
+"verbatim": "scoped"
+},
+"P e1 sistemi di guida tattili.adj": {
+"adjudication_id": 1801,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P e1 sistemi di guida tattili.al": {
+"term_id": "TERM-010",
+"alias": "sistemi di guida tattili",
+"language": "it",
+"route": "observation",
+"form_id": 3876,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P e1 allarmi vibranti.obs": {
+"observation_id": 1773,
+"created": true,
+"verbatim": "scoped"
+},
+"P e1 allarmi vibranti.adj": {
+"adjudication_id": 1802,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P e1 allarmi vibranti.al": {
+"term_id": "TERM-026",
+"alias": "allarmi vibranti",
+"language": "it",
+"route": "observation",
+"form_id": 3877,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P f1 accessi senza soglie.obs": {
+"observation_id": 1774,
+"created": true,
+"verbatim": "scoped"
+},
+"P f1 accessi senza soglie.adj": {
+"adjudication_id": 1803,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P f1 accessi senza soglie.al": {
+"term_id": "TERM-022",
+"alias": "accessi senza soglie",
+"language": "it",
+"route": "observation",
+"form_id": 3878,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P f1 porte automatiche.obs": {
+"observation_id": 1775,
+"created": true,
+"verbatim": "scoped"
+},
+"P f1 porte automatiche.adj": {
+"adjudication_id": 1804,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P f1 porte automatiche.al": {
+"term_id": "TERM-130",
+"alias": "porte automatiche",
+"language": "it",
+"route": "observation",
+"form_id": 3879,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P f1 gabinetti privi di barriere.obs": {
+"observation_id": 1776,
+"created": true,
+"verbatim": "scoped"
+},
+"P f1 gabinetti privi di barriere.adj": {
+"adjudication_id": 1805,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P f1 gabinetti privi di barriere.al": {
+"term_id": "TERM-009",
+"alias": "gabinetti privi di barriere",
+"language": "it",
+"route": "observation",
+"form_id": 3880,
+"alias_type": "NARROWER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P f4 zone di sosta.obs": {
+"observation_id": 1777,
+"created": true,
+"verbatim": "scoped"
+},
+"P f4 zone di sosta.adj": {
+"adjudication_id": 1806,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P f4 zone di sosta.al": {
+"term_id": "TERM-052",
+"alias": "zone di sosta",
+"language": "it",
+"route": "observation",
+"form_id": 3881,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P g2 aree tranquille e povere di stimoli.obs": {
+"observation_id": 1778,
+"created": true,
+"verbatim": "scoped"
+},
+"P g2 aree tranquille e povere di stimoli.adj": {
+"adjudication_id": 1807,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P g2 aree tranquille e povere di stimoli.al": {
+"term_id": "TERM-074",
+"alias": "aree tranquille e povere di stimoli",
+"language": "it",
+"route": "observation",
+"form_id": 3882,
+"alias_type": "NARROWER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P h1 sistemi tattili di guida al suolo.obs": {
+"observation_id": 1779,
+"created": true,
+"verbatim": "scoped"
+},
+"P h1 sistemi tattili di guida al suolo.adj": {
+"adjudication_id": 1808,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P h1 sistemi tattili di guida al suolo.al": {
+"term_id": "TERM-010",
+"alias": "sistemi tattili di guida al suolo",
+"language": "it",
+"route": "observation",
+"form_id": 3883,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P h1 informazioni in Braille.obs": {
+"observation_id": 1780,
+"created": true,
+"verbatim": "scoped"
+},
+"P h1 informazioni in Braille.adj": {
+"adjudication_id": 1809,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P h1 informazioni in Braille.al": {
+"term_id": "TERM-221",
+"alias": "informazioni in Braille",
+"language": "it",
+"route": "observation",
+"form_id": 3884,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P h2 informazioni acustiche negli ascensori.obs": {
+"observation_id": 1781,
+"created": true,
+"verbatim": "scoped"
+},
+"P h2 informazioni acustiche negli ascensori.adj": {
+"adjudication_id": 1810,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P h2 informazioni acustiche negli ascensori.al": {
+"term_id": "TERM-219",
+"alias": "informazioni acustiche negli ascensori",
+"language": "it",
+"route": "observation",
+"form_id": 3885,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P k2 porte girevoli.obs": {
+"observation_id": 1782,
+"created": true,
+"verbatim": "scoped"
+},
+"P k2 porte girevoli.adj": {
+"adjudication_id": 1811,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P k2 porte girevoli.al": {
+"term_id": "TERM-129",
+"alias": "porte girevoli",
+"language": "it",
+"route": "observation",
+"form_id": 3886,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"N c2 Pendenza massima.obs": {
+"observation_id": 1783,
+"created": true,
+"verbatim": "scoped"
+},
+"N c2 Pendenza massima.adj": {
+"adjudication_id": 1812,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"N c3 Pendenza trasversale.obs": {
+"observation_id": 1784,
+"created": true,
+"verbatim": "scoped"
+},
+"N c3 Pendenza trasversale.adj": {
+"adjudication_id": 1813,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"N c3 Pendenza trasversale.al": {
+"term_id": "TERM-117",
+"alias": "Pendenza trasversale",
+"language": "it",
+"route": "observation",
+"form_id": 3887,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"N c4 Dislivello.obs": {
+"observation_id": 1785,
+"created": true,
+"verbatim": "scoped"
+},
+"N c4 Dislivello.adj": {
+"adjudication_id": 1814,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"N c4 Dislivello.al": {
+"term_id": "TERM-090",
+"alias": "Dislivello",
+"language": "it",
+"route": "observation",
+"form_id": 3888,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"N c4 pianerottolo intermedio.obs": {
+"observation_id": 1786,
+"created": true,
+"verbatim": "scoped"
+},
+"N c4 pianerottolo intermedio.adj": {
+"adjudication_id": 1815,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"N c4 pianerottolo intermedio.al": {
+"term_id": "TERM-092",
+"alias": "pianerottolo intermedio",
+"language": "it",
+"route": "observation",
+"form_id": 3889,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"N d1 pianerottolo.obs": {
+"observation_id": 1787,
+"created": true,
+"verbatim": "scoped"
+},
+"N d1 pianerottolo.adj": {
+"adjudication_id": 1816,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"N d1 pianerottolo.al": {
+"term_id": "TERM-092",
+"alias": "pianerottolo",
+"language": "it",
+"route": "observation",
+"form_id": 3890,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"N d1 rampa.obs": {
+"observation_id": 1788,
+"created": true,
+"verbatim": "scoped"
+},
+"N d1 rampa.adj": {
+"adjudication_id": 1817,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"N d1 rampa.al": {
+"term_id": "TERM-089",
+"alias": "rampa",
+"language": "it",
+"route": "observation",
+"form_id": 3891,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"N e3 larghezza in luce.obs": {
+"observation_id": 1789,
+"created": true,
+"verbatim": "scoped"
+},
+"N e3 larghezza in luce.adj": {
+"adjudication_id": 1818,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"N e3 larghezza in luce.al": {
+"term_id": "TERM-002",
+"alias": "larghezza in luce",
+"language": "it",
+"route": "observation",
+"form_id": 3892,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"N e4 Soglie.obs": {
+"observation_id": 1790,
+"created": true,
+"verbatim": "scoped"
+},
+"N e4 Soglie.adj": {
+"adjudication_id": 1819,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"N e4 Soglie.al": {
+"term_id": "TERM-107",
+"alias": "Soglie",
+"language": "it",
+"route": "observation",
+"form_id": 3893,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"N a3 antisdrucciolevole.obs": {
+"observation_id": 1791,
+"created": true,
+"verbatim": "scoped"
+},
+"N a3 antisdrucciolevole.adj": {
+"adjudication_id": 1820,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"N a3 antisdrucciolevole.al": {
+"term_id": "TERM-263",
+"alias": "antisdrucciolevole",
+"language": "it",
+"route": "observation",
+"form_id": 3894,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"N a5 superficie libera.obs": {
+"observation_id": 1792,
+"created": true,
+"verbatim": "scoped"
+},
+"N a5 superficie libera.adj": {
+"adjudication_id": 1821,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"N a5 superficie libera.al": {
+"term_id": "TERM-168",
+"alias": "superficie libera",
+"language": "it",
+"route": "observation",
+"form_id": 3895,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"N k1 spazio libero.obs": {
+"observation_id": 1793,
+"created": true,
+"verbatim": "scoped"
+},
+"N k1 spazio libero.adj": {
+"adjudication_id": 1822,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"N k1 spazio libero.al": {
+"term_id": "TERM-168",
+"alias": "spazio libero",
+"language": "it",
+"route": "observation",
+"form_id": 3896,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"N i1 locale sanitario.obs": {
+"observation_id": 1794,
+"created": true,
+"verbatim": "scoped"
+},
+"N i1 locale sanitario.adj": {
+"adjudication_id": 1823,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"N i1 locale sanitario.al": {
+"term_id": "TERM-009",
+"alias": "locale sanitario",
+"language": "it",
+"route": "observation",
+"form_id": 3897,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D b1 niveaufri adgang.obs": {
+"observation_id": 1795,
+"created": true,
+"verbatim": "scoped"
+},
+"D b1 niveaufri adgang.adj": {
+"adjudication_id": 1824,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D b1 niveaufri adgang.al": {
+"term_id": "TERM-022",
+"alias": "niveaufri adgang",
+"language": "da",
+"route": "observation",
+"form_id": 573,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D b3 Dørtrin.obs": {
+"observation_id": 1796,
+"created": true,
+"verbatim": "scoped"
+},
+"D b3 Dørtrin.adj": {
+"adjudication_id": 1825,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D b3 Dørtrin.al": {
+"term_id": "TERM-107",
+"alias": "Dørtrin",
+"language": "da",
+"route": "observation",
+"form_id": 3898,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D b6 fri passagebredde.obs": {
+"observation_id": 1797,
+"created": true,
+"verbatim": "scoped"
+},
+"D b6 fri passagebredde.adj": {
+"adjudication_id": 1826,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D b6 fri passagebredde.al": {
+"term_id": "TERM-021",
+"alias": "fri passagebredde",
+"language": "da",
+"route": "observation",
+"form_id": 3899,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D e1 Trappens fri bredde.obs": {
+"observation_id": 1798,
+"created": true,
+"verbatim": "scoped"
+},
+"D e1 Trappens fri bredde.adj": {
+"adjudication_id": 1827,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D e1 Trappens fri bredde.al": {
+"term_id": "TERM-208",
+"alias": "Trappens fri bredde",
+"language": "da",
+"route": "observation",
+"form_id": 3900,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D e1 fri højde.obs": {
+"observation_id": 1799,
+"created": true,
+"verbatim": "scoped"
+},
+"D e1 fri højde.adj": {
+"adjudication_id": 1828,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D e1 fri højde.al": {
+"term_id": "TERM-061",
+"alias": "fri højde",
+"language": "da",
+"route": "observation",
+"form_id": 1502,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D e2 Trappens stigning.obs": {
+"observation_id": 1800,
+"created": true,
+"verbatim": "scoped"
+},
+"D e2 Trappens stigning.adj": {
+"adjudication_id": 1829,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D e2 Trappens stigning.al": {
+"term_id": "TERM-207",
+"alias": "Trappens stigning",
+"language": "da",
+"route": "observation",
+"form_id": 3901,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D a7 belægningsskift i farve og følbarhed.obs": {
+"observation_id": 1801,
+"created": true,
+"verbatim": "scoped"
+},
+"D a7 belægningsskift i farve og følbarhed.adj": {
+"adjudication_id": 1830,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D a7 belægningsskift i farve og følbarhed.al": {
+"term_id": "TERM-450",
+"alias": "belægningsskift i farve og følbarhed",
+"language": "da",
+"route": "observation",
+"form_id": 3902,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D g4 ledelinjer.obs": {
+"observation_id": 1802,
+"created": true,
+"verbatim": "scoped"
+},
+"D g4 ledelinjer.adj": {
+"adjudication_id": 1831,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D g4 ledelinjer.al": {
+"term_id": "TERM-010",
+"alias": "ledelinjer",
+"language": "da",
+"route": "observation",
+"form_id": 543,
+"promoted": true,
+"alias_type_kept": "BROADER",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"D g4 piktogrammer.obs": {
+"observation_id": 1803,
+"created": true,
+"verbatim": "scoped"
+},
+"D g4 piktogrammer.adj": {
+"adjudication_id": 1832,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"D g4 piktogrammer.al": {
+"term_id": "TERM-019",
+"alias": "piktogrammer",
+"language": "da",
+"route": "observation",
+"form_id": 3903,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

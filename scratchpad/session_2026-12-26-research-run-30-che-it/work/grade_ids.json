@@ -1,0 +1,34 @@
+{
+"PDEAF": {
+"match_id": "session_2026-12-26-resea-REF-01260-DEAF",
+"dry_run": false
+},
+"PMOB": {
+"match_id": "session_2026-12-26-resea-REF-01260-MOB",
+"dry_run": false
+},
+"PBLIND": {
+"match_id": "session_2026-12-26-resea-REF-01260-BLIND",
+"dry_run": false
+},
+"PDEAFBLIND": {
+"match_id": "session_2026-12-26-resea-REF-01260-DEAFBLIND",
+"dry_run": false
+},
+"PID": {
+"match_id": "session_2026-12-26-resea-REF-01260-ID",
+"dry_run": false
+},
+"PMH": {
+"match_id": "session_2026-12-26-resea-REF-01260-MH",
+"dry_run": false
+},
+"PNDV": {
+"match_id": "session_2026-12-26-resea-REF-01260-NDV",
+"dry_run": false
+},
+"NMOB": {
+"match_id": "session_2026-12-26-resea-REF-01261-MOB",
+"dry_run": false
+}
+}

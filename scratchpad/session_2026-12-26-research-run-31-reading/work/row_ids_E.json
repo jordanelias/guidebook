@@ -1,0 +1,38 @@
+{
+"d5": {
+"extraction_id": 9958,
+"ref_id": "REF-01263",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 33933,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33934,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33935,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "any moveable projection, such as a door leaf or window frame, that opens across a circulation route or into a circulation space",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+}
+}

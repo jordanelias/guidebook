@@ -1,0 +1,23 @@
+@b8 2 § 51 stk. 2 nr. 4
+Q Arealet ud for yderdøre skal være i samme niveau som det indvendige gulv.
+C area outside outer doors; escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; {dk}
+R own
+S T022 q § i samme niveau som det indvendige gulv
+{Dr}
+E The area outside outer doors must be at the same level as the floor inside.
+
+@d6 3 § 56 nr. 4
+Q Eventuelle niveauspring og højdeforskelle skal udlignes med ramper.
+C {cm}; {dk}
+R own
+S T140 q § skal udlignes med ramper
+{Dr}
+E Any changes and differences of level must be evened out with ramps.
+
+@g5 4 § 62 stk. 3
+Q Informationen skal, under hensyn til bygningens anvendelse, være i form af punktskrift, lyd, piktogrammer, skrift og grafik i relief og ledelinjer.
+C buildings open to the public that serve citizens, Denmark, with regard to the building's use; at the entrance and at toilets, lifts, stairs and main corridors
+R own
+S T010 q § ledelinjer
+L BLIND b210 A-TACTILE § c § ledelinjer § A person who does not see follows the line by foot or cane
+E The information must, with regard to the building's use, be in the form of braille, sound, pictograms, writing and graphics in relief, and guide lines.

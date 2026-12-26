@@ -1,0 +1,265 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-28-reading/work/again_1.json",
+ "rows": [
+  {
+   "id": 8782,
+   "ok": true
+  },
+  {
+   "id": 8783,
+   "ok": true
+  },
+  {
+   "id": 8793,
+   "ok": true
+  },
+  {
+   "id": 8801,
+   "ok": true
+  },
+  {
+   "id": 8804,
+   "ok": true
+  },
+  {
+   "id": 8812,
+   "ok": true
+  },
+  {
+   "id": 8813,
+   "ok": true
+  },
+  {
+   "id": 8814,
+   "ok": true
+  },
+  {
+   "id": 8818,
+   "ok": true
+  },
+  {
+   "id": 8882,
+   "ok": true
+  },
+  {
+   "id": 8883,
+   "ok": true
+  },
+  {
+   "id": 8889,
+   "ok": true
+  },
+  {
+   "id": 8890,
+   "ok": true
+  },
+  {
+   "id": 8899,
+   "ok": true
+  },
+  {
+   "id": 8906,
+   "ok": true
+  },
+  {
+   "id": 8913,
+   "ok": true
+  },
+  {
+   "id": 8914,
+   "ok": true
+  },
+  {
+   "id": 8938,
+   "ok": true
+  },
+  {
+   "id": 8939,
+   "ok": true
+  },
+  {
+   "id": 8942,
+   "ok": true
+  },
+  {
+   "id": 8948,
+   "ok": true
+  },
+  {
+   "id": 8954,
+   "ok": true
+  },
+  {
+   "id": 8982,
+   "ok": true
+  },
+  {
+   "id": 8989,
+   "ok": true
+  },
+  {
+   "id": 9016,
+   "ok": true
+  },
+  {
+   "id": 9019,
+   "ok": true
+  },
+  {
+   "id": 9020,
+   "ok": true
+  },
+  {
+   "id": 9024,
+   "ok": true
+  },
+  {
+   "id": 9031,
+   "ok": true
+  },
+  {
+   "id": 9048,
+   "ok": true
+  },
+  {
+   "id": 9052,
+   "ok": true
+  },
+  {
+   "id": 9055,
+   "ok": true
+  },
+  {
+   "id": 9060,
+   "ok": true
+  },
+  {
+   "id": 9062,
+   "ok": true
+  },
+  {
+   "id": 9078,
+   "ok": true
+  },
+  {
+   "id": 9093,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 141 (bath taps; page 142 makes it hold for showers) gives an exception the setting leaves out: 'Indien een bediening met de vuist niet kan worden overwogen, moet worden geopteerd voor bedieningssystemen waaraan een verdikkingsbus, een koordje of een andere bedieningshulp kan worden aangebracht.'",
+     "correct": "every tap, of washbasin, bath and shower; where a bath or shower tap cannot be worked with the fist, one to which a thickening sleeve, a cord or another aid can be fitted; at a washbasin a lever or a sensor, with the free end at most 30 cm from its front edge; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9094,
+   "ok": true
+  },
+  {
+   "id": 9112,
+   "ok": true
+  },
+  {
+   "id": 9115,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The summary list of the same page gives the height as at most 90 cm ('maximum 90 cm boven het vloerniveau'), which the setting does not say; and fixing to a wall or shelf is 'Idealiter' in the text, not a plain demand.",
+     "correct": "at a washbasin or shower seat; 70 cm at a bath; the summary list says at most 90 cm; ideally fixed to a wall or shelf, at most 45 cm to the side of the basin and 60 cm from its front; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9120,
+   "ok": true
+  },
+  {
+   "id": 9123,
+   "ok": true
+  },
+  {
+   "id": 9148,
+   "ok": true
+  },
+  {
+   "id": 9150,
+   "ok": true
+  },
+  {
+   "id": 9154,
+   "ok": true
+  },
+  {
+   "id": 9157,
+   "ok": true
+  },
+  {
+   "id": 9159,
+   "ok": true
+  },
+  {
+   "id": 9162,
+   "ok": true
+  },
+  {
+   "id": 9166,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 16, which the setting cites, is the sheet on blind people ('Blinden'), page 17 the one on people who see badly; the setting names only the latter.",
+     "correct": "spaces for moving about, for coming close to furniture and for using fittings; the guide says the same for people who walk with an aid and for blind people and people who see badly (p. 14, 16 and 17); building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9167,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 16, which the setting cites, is the sheet on blind people ('Blinden'), page 17 the one on people who see badly; the setting names only the latter.",
+     "correct": "spaces for moving about, for coming close to furniture and for using fittings; the guide says the same for people who walk with an aid and for blind people and people who see badly (p. 14, 16 and 17); building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9168,
+   "ok": true
+  },
+  {
+   "id": 9169,
+   "ok": true
+  },
+  {
+   "id": 9170,
+   "ok": true
+  },
+  {
+   "id": 9171,
+   "ok": true
+  },
+  {
+   "id": 9172,
+   "ok": true
+  },
+  {
+   "id": 9173,
+   "ok": true
+  },
+  {
+   "id": 9174,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Zitgelegenheid - Afgeraden",
+   "page": 111,
+   "quote": "omdat ze geen armsteunen hebben en dus het risico bestaat dat personen ten val komen",
+   "what": "Finding with the harm mark: folding chairs, having no armrests, carry a risk that people fall. Only the prohibition (8989) is held."
+  }
+ ]
+}

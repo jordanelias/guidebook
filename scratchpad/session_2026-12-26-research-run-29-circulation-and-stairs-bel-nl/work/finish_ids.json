@@ -1,0 +1,58 @@
+{
+"d1169": {
+"finding_id": 1169,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226173425_2026-12-26-research-run-29-circulation-and-stairs-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"disposed_at": "2026-12-26 17:34"
+},
+"d1170": {
+"finding_id": 1170,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226173425_2026-12-26-research-run-29-circulation-and-stairs-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"disposed_at": "2026-12-26 17:34"
+},
+"d1171": {
+"finding_id": 1171,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226173425_2026-12-26-research-run-29-circulation-and-stairs-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"disposed_at": "2026-12-26 17:34"
+},
+"d1173": {
+"finding_id": 1173,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226173425_2026-12-26-research-run-29-circulation-and-stairs-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"disposed_at": "2026-12-26 17:34"
+},
+"d1174": {
+"finding_id": 1174,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226173425_2026-12-26-research-run-29-circulation-and-stairs-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"disposed_at": "2026-12-26 17:34"
+},
+"d1175": {
+"finding_id": 1175,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226173425_2026-12-26-research-run-29-circulation-and-stairs-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"disposed_at": "2026-12-26 17:34"
+},
+"d1180": {
+"finding_id": 1180,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226173425_2026-12-26-research-run-29-circulation-and-stairs-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"disposed_at": "2026-12-26 17:34"
+},
+"close": {
+"pass_id": 57,
+"closed_at": "2026-12-26 17:34",
+"findings": 14,
+"unresolved": {},
+"database_only": {}
+}
+}
