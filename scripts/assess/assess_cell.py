@@ -1444,10 +1444,11 @@ def sha(parameter_id, lens, links, conditioned=()):
 
 def _verified(rec):
     """Only a VERIFIED source earns a band ("must be verified", owner 2026-10-21). An unverified
-    one may still anchor a determination (D-0157: a return pass is owed) and is flagged by
-    `has_unverified_sources`. When it states the shown value the cell is refused (`own`, OD-99);
-    otherwise it is left out of the marker, so it can neither raise nor lower it, and a cell that
-    shows no value and has no verified governing source is weak (evidence-methodology 2.8)."""
+    one may still anchor a determination (D-0157: a return pass is owed); an answer that rests on it is
+    flagged by `has_unverified_sources` (`dbcore.unverified_behind`). When it states the shown value
+    the cell is refused (`own`, OD-99); otherwise it is left out of the marker, so it can neither raise
+    nor lower it, and a cell that shows no value and has no verified governing source is weak
+    (evidence-methodology 2.8)."""
     return (rec["verification_status"] or "") in VERIFIED_OK
 
 
@@ -1622,7 +1623,6 @@ def determine(conn, parameter_id, lens, slug, note):
     confirmer_anchors = _anchors_of(classify(confirmer_recs))
     # §2.8 verification-status machinery
     live = [r for r in recs if not _is_disqualified(r)]
-    has_unverified = any(not _verified(r) for r in live)   # the sources the marker leaves out
     all_disqualified = bool(recs) and not live
     anchors = _anchors_of(b)
     t3c = anchoring(b["t3c"])
@@ -2051,12 +2051,12 @@ def determine(conn, parameter_id, lens, slug, note):
     if state == "pending":
         functional_basis = derivation_paths = derivation_rationale = cultural_claim_anchor = None
 
-    # The finding and confirming sources are inputs of an answer that rests on the regulatory
-    # stratum, so an unverified one is flagged too, whether or not it anchors: an unverified Co-1
-    # finding is no anchor and supplies no direction, and that is the reason to say it exists.
-    if regulatory_stratum_only or rests_on_proxy_inference:
-        has_unverified = has_unverified or any(
-            not _verified(r) for r in finding_recs + confirmer_recs if not _is_disqualified(r))
+    # Every source examined is an input of an answer that rests on the regulatory stratum, so an
+    # unverified one is flagged too, whether or not it anchors: an unverified Co-1 finding is no
+    # anchor and supplies no direction, and that is the reason to say it exists. Read here, before
+    # the marker block, which lifts `regulatory_stratum_only` from a floor claim a study confirms.
+    floor_inputs = [r for r in live + finding_recs + confirmer_recs if not _is_disqualified(r)] \
+        if regulatory_stratum_only or rests_on_proxy_inference else []
 
     # THE MARKER (migration 116; T-117). Only a stated or provisional cell carries one. A cell that
     # SHOWS A VALUE takes the mark of the figures that state it (OD-59, "its own"; `own`): the
@@ -2175,6 +2175,16 @@ def determine(conn, parameter_id, lens, slug, note):
                         + (f". Reason recorded: {_rationale.strip()}" if (_rationale or "").strip() else ""))
         if said:
             value_note = "; ".join(([value_note] if value_note else []) + said)
+
+    # WHAT THE ANSWER RESTS ON, and nothing else (GAP-1144): a source gathered and set aside is in the junction with
+    # its reason and is not behind the value. A `pending` cell has no answer, so it says what was gathered.
+    if state == "pending":
+        has_unverified = any(not _verified(r) for r in live)
+    else:
+        cited = [ref for role in dbcore.EVIDENCE_AXIS_ROLES for ref in (conv or {}).get(role) or []]
+        has_unverified = any(not _verified(r) for r in floor_inputs) or bool(dbcore.unverified_behind(
+            conn, parameter_id, governing, cited, [l["extraction_id"] for l in links if l["role"] == "governing"],
+            value_min is not None or value_max is not None))
 
     return {
         "links": links,
