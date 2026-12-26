@@ -1,0 +1,72 @@
+{
+"d967": {
+"finding_id": 967,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226055600_2026-12-26-research-run-20-gbr-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-20-gbr-en",
+"disposed_at": "2026-12-26 05:56"
+},
+"d968": {
+"finding_id": 968,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226055600_2026-12-26-research-run-20-gbr-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-20-gbr-en",
+"disposed_at": "2026-12-26 05:56"
+},
+"d969": {
+"finding_id": 969,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226055600_2026-12-26-research-run-20-gbr-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-20-gbr-en",
+"disposed_at": "2026-12-26 05:56"
+},
+"d970": {
+"finding_id": 970,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226055600_2026-12-26-research-run-20-gbr-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-20-gbr-en",
+"disposed_at": "2026-12-26 05:56"
+},
+"d971": {
+"finding_id": 971,
+"disposition": "REJECTED",
+"disposition_ref": "Disputed for these rows. The table has no kind for a thing the source names without a figure, and stated=named is refused beside an unnamed kind, so no truer value can be written. The label and the words name the thing. The missing kind is entered in issues.jsonl.",
+"disposed_by_session": "session_2026-12-26-research-run-20-gbr-en",
+"disposed_at": "2026-12-26 05:56"
+},
+"d972": {
+"finding_id": 972,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226055600_2026-12-26-research-run-20-gbr-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-20-gbr-en",
+"disposed_at": "2026-12-26 05:56"
+},
+"d973": {
+"finding_id": 973,
+"disposition": "REJECTED",
+"disposition_ref": "The relation hangs on a withdrawn row and is not shown, as with finding 953. No verb withdraws a relation; that is entered in the issues of run 19.",
+"disposed_by_session": "session_2026-12-26-research-run-20-gbr-en",
+"disposed_at": "2026-12-26 05:56"
+},
+"d974": {
+"finding_id": 974,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226055600_2026-12-26-research-run-20-gbr-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-20-gbr-en",
+"disposed_at": "2026-12-26 05:56"
+},
+"d975": {
+"finding_id": 975,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226055600_2026-12-26-research-run-20-gbr-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-20-gbr-en",
+"disposed_at": "2026-12-26 05:56"
+},
+"close": {
+"pass_id": 46,
+"closed_at": "2026-12-26 05:56",
+"findings": 18,
+"unresolved": {},
+"database_only": {}
+}
+}

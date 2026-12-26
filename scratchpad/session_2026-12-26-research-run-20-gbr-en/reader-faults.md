@@ -11,3 +11,7 @@ Second round (again_*_out.json): every fault was applied but one.
 - 7273 (up to 600 seats): the reader finds the cells of the table run together in the words kept. They stand so in the saved text; the setting says the rule in plain order. The row on more than 600 seats was written anew.
 
 Two labels typed by eye in the saved text of the source are wrong (Diagrams 16 and 19); the note of the reading says so, and no row rests on them.
+
+Last reading, after the adjudication (work/qc_rows_out.json): 21 of 22 right.
+
+- 7368 (more than 600 seats): the value stops before "if desired". The setting and the quote say it whole. There is no fourth round; the row stays preliminary, as every statement on a provision does (GAP-1054).

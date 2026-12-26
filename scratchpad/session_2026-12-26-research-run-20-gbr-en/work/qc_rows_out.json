@@ -1,0 +1,101 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-20-gbr-en/work/qc_rows.json",
+ "rows": [
+  {
+   "id": 6791,
+   "ok": true
+  },
+  {
+   "id": 6884,
+   "ok": true
+  },
+  {
+   "id": 6946,
+   "ok": true
+  },
+  {
+   "id": 6992,
+   "ok": true
+  },
+  {
+   "id": 7050,
+   "ok": true
+  },
+  {
+   "id": 7104,
+   "ok": true
+  },
+  {
+   "id": 7182,
+   "ok": true
+  },
+  {
+   "id": 7183,
+   "ok": true
+  },
+  {
+   "id": 7185,
+   "ok": true
+  },
+  {
+   "id": 7186,
+   "ok": true
+  },
+  {
+   "id": 7238,
+   "ok": true
+  },
+  {
+   "id": 7239,
+   "ok": true
+  },
+  {
+   "id": 7250,
+   "ok": true
+  },
+  {
+   "id": 7263,
+   "ok": true
+  },
+  {
+   "id": 7273,
+   "ok": true
+  },
+  {
+   "id": 7290,
+   "ok": true
+  },
+  {
+   "id": 7291,
+   "ok": true
+  },
+  {
+   "id": 7301,
+   "ok": true
+  },
+  {
+   "id": 7333,
+   "ok": true
+  },
+  {
+   "id": 7339,
+   "ok": true
+  },
+  {
+   "id": 7358,
+   "ok": true
+  },
+  {
+   "id": 7368,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The value stops in the middle of the table row: without the last cell 'if desired' it reads as if removable spaces were also to be provided, while Table 4 leaves them to choice, and the upper bound of 10,000 seats is lost.",
+     "correct": "More than 600 1% of total seating Additional provision, but less than10,000(ii) | capacity(i) if desired"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

@@ -17,3 +17,12 @@ You wrote none of the run's rows. Decide each of the critic's points (`scratchpa
 - `work/qc_rows.json`: {"rows": [...]} of the rows you wrote or whose words you changed, made with `one(id)` of `work/export.py`, for the last reader. Put into it as well the rows 6791, 6992, 7104, 7250, 7273, 7290, 7291, 7301, 7333, 7339 and the row of tag au4c in `work/row_ids_G.json`, corrected after their last reading.
 - The run of `qc_apply.py` with no failures.
 Final message, under 150 words: decisions by count, the gravest thing you corrected, anything only the owner can answer. Plain language in every text a reader may see. You have about 15 minutes; leave out what does not matter to a reader of the guidebook.
+
+**The pass** is number 46; its sustained findings are 967 to 975, in the order of the critic's points 1 to 9.
+
+**Notes from the author of the rows, for you to weigh, not to follow.**
+- 967: done by hand before you came (`work/priors.py`); it only has to be checked and disposed.
+- 968: no verb changes a direction once set (`set-parameter-direction --help`), and the rationale can be corrected with `correct-cell --table base_parameters`. The limit of 450 mm is the document's, given without a reason; both sentences that give a reason speak for more depth. Other quantities with a direction have figures with an upper end too. `contested` is for groups that differ. Judge it by what the direction is used for (`governance/glossary.md`, `run-pipeline` section 6).
+- 969: the saved file is named in the retrieval log with its checksum and in the reading; rewriting it breaks both. The note of the reading can name what else is missing from the labels of Diagram 19.
+- 970, 971: `correct-cell --table extraction_relations` exists; see `--help` and the definitions in the table's own DDL, and how rows of earlier runs were judged (358 of the same shape; run 19's critic and adjudicator let them stand).
+- 975: 'tip- up seat' is broken by a line end in the source. "Tip-up seat 480 mm" stands whole in the labels of Diagram 21 (PDF p. 106).
