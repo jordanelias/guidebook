@@ -585,6 +585,12 @@ A Status may add the standing of one part (`; the columns: DERIVED`) and, once, 
 - **Not:** a quasi-tier beside the ladder — `governance/functional-taxonomy.md:359` — superseded; ○ for grey — the stale marker carriers (see **marker**). Which stored fact (`evidence_type`, `source_type`, `grey_flag`, `metadata_quality`) makes a basis grey at another tier is not ruled.
 - **Status:** OWNER DECISION NEEDED; open: section 7 item 15
 
+### held figure
+- **Means:** A value figure from a source that does not fix a cell's state, asking for more than the answer shown: it stands beside the answer, named in the value's note, until a session judges it the same case or records the condition that makes it a special case. From a verified source that is not grey.
+- **Authority:** the coordinating session's reading (2026-12-26) of the owner's 2026-11-14 and 2026-12-14 words, unratified; `scripts/assess/assess_cell.py` (`_beside_note`, `judgeable_refs`).
+- **Not:** a held source (one the project already has on file); a conditioned claim, which is a branch.
+- **Status:** RULED (reading unratified)
+
 ### independent
 - **Means:** No sense governs across uses.
 - **Authority:** None.
@@ -644,6 +650,12 @@ A Status may add the standing of one part (`; the columns: DERIVED`) and, once, 
 - **Authority:** The two foreign keys on `source_value_extractions`; migration 114; "Recording 2026-10-14 — the root registry: a `root_id` references the registry and nothing else" (RULINGS R24, adopted under the owner's delegation).
 - **Not:** `root_id` resolving to a ref_id — superseded (PS:4450).
 - **Status:** DERIVED
+
+### same case
+- **Means:** A session's judgment that a held figure is about the same element, setting and measurement as the figure that states a cell's answer, for every group they are recorded for. Stored as the `extraction_relations.relation` value `same_case_as`, with its reason in `judged_reason` (migration 182); withdrawn, never deleted, by giving `withdrawn_reason`. It is the project's judgment, never a claim of the source, and the engine then takes the held figure as the answer unless a limit the answer states on its other side stops it or it is in another unit. No session records one where a finding of worse results at the more accommodating value is recorded.
+- **Authority:** the coordinating session's reading (2026-12-26) of the owner's 2026-11-14 and 2026-12-14 words, unratified; `extraction_relations` `CHECK`; `assess_cell.judged_same_case`.
+- **Not:** `confirms` — a source's study confirming a rule's figure; `exceeds` — the source's own claim that the other value is more than needed.
+- **Status:** RULED (reading unratified)
 
 ### T2
 - **Means:** The evidence-ladder level T2, defined in `governance/tier-system.md` §1 (read it there); `derive_tier` computes which evidence types and scopes reach it.

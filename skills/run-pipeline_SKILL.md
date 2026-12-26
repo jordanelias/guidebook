@@ -420,6 +420,20 @@ with its own warrant on another basis retires the context link in the same call;
   explicit synthesis act; the quote verifies the from-source only), `derive-extraction` for computed figures (the comparator and the unit are its inputs'; a derived figure has no quote or locator of its own: its words and its place are its inputs', reached through its `derived_from` edges),
   `raise-follow-up` for doubtful rows — its `--reason` vocabulary is `extraction_follow_ups.reason` (`raise-follow-up
   --help` prints it, and says what each means: `absence-needs-tested-value` is only for a `claim_type='absent'` extraction whose tested value is still to find by backward citation mining; a doubt it cannot name is a GAP until the owner extends it).
+- **Held figures (Opus-class or above, `CLAUDE.md` §6).** For each figure the answer's note names as held, either judge
+  it the same case, or record the condition that makes it a special case (`relate-extraction --relation condition_on`),
+  or leave it held.
+  - **Judge only where the two figures are about the same element, setting and measurement, for every group they are
+    recorded for.** `--judged-reason` says which they share, in three words or more.
+  - **First look for a recorded finding of worse results at the more accommodating value** (owner 2026-11-14; OD-58: a
+    research publication or clinical guideline states a disabled person has more difficulty at it). Where there is one,
+    record no judgment. The engine makes no such test: the session does.
+  - `relate-extraction --from <held figure> --relation same_case_as --to-extraction <a figure stating the answer>`, with
+    `--quote` from the held figure's own source. The writer refuses another unit, a figure that asks less than the one
+    it is judged to, a parameter with no direction, a pair one of which conditions the other, and an edge to a figure
+    that states a live answer: `retire-specification`, add the edge, determine again.
+  - A judgment found wrong is withdrawn, never deleted: `relate-extraction --withdraw <relation_id>
+    --withdrawn-reason "..."`, refused while the judged figure supplies a live answer.
 - `add-population-match` grades **identity only** (R13; children, general population, no participants are PROXY); ICF
   and access-need attribution live on the extraction's lens links (`v_live_lens_links`, one row per code). A second grade for the same source and
   population is a contest, written with a NOTE, never refused (CLAUDE.md §4).
@@ -491,6 +505,9 @@ with its own warrant on another basis retires the context link in the same call;
      cell empty for another reason (every claim conditioned, OR-2; no numeric claim) keeps its state. A parameter whose direction names no source (derive it as in stage 1) is read by that direction as the project's own
      judgment while every figure held sets the limit on that side and no conflict is recorded on the parameter; the report says whether the direction is ours and
      whether it has lapsed, and the value's note carries it (OD-187).
+     A figure that asks for more, from a source that does not fix the state, is not the headline: the value's note names
+     it as held, and it takes the headline only through a `same_case_as` judgment (stage 4). A limit the answer states on
+     its other side stays; a judged figure that limit cannot hold is named in the note.
   2. **Code is the weakest tier, not disqualified** (Option A, tier-system §8; ledger 2026-10-30, ratified). A
      determination resting on T4–T6 alone is `stated` at its tier's marker (`tier-system.md` §5: ◐ for T4, ○ for T5
      or T6), from one source up, with the code-derived flag and the convergence-not-evidence caveat, and is **never ●**

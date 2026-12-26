@@ -776,6 +776,25 @@ def bound_on_scale(conn, claimed_value, unit, comparator, claim_type):
     return (v, v)
 
 
+def scaled_bounds(conn, extraction_ids):
+    """{extraction_id: ((low, high), unit, stated unit)}: each figure's own bounds (`bound_on_scale`), the unit a
+    headline of it would be in, and the unit its source stated. A figure that cannot be placed on a scale is left out.
+    Read by the engine's held and judged figures and by the `same_case_as` writer."""
+    ids = sorted(set(extraction_ids))
+    if not ids:
+        return {}
+    out = {}
+    for eid, value, unit, comparator, claim_type in conn.execute(
+            "SELECT extraction_id, claimed_value, claimed_unit, comparator, claim_type FROM source_value_extractions "
+            f"WHERE extraction_id IN ({','.join('?' * len(ids))})", ids).fetchall():
+        bound = bound_on_scale(conn, value, unit, comparator, claim_type)
+        if bound is None:
+            continue
+        kind, stated = unit_kind(conn, unit), (unit or "").strip()
+        out[eid] = (bound, canonical_unit(conn, kind) if kind else stated or None, stated)
+    return out
+
+
 #: A name or a unit may not state its own answer: digits, comparator symbols, min/max words. Moved here
 #: from `db.py` (which keeps `_VALUE_BEARING = dbcore.VALUE_BEARING`): one definition for both screens.
 VALUE_BEARING = re.compile(r"[0-9\u2265\u2264<>=]|\b(min|max|minimum|maximum)\b", re.I)
