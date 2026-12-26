@@ -1,0 +1,420 @@
+{
+"x947": {
+"link_id": 34057,
+"extraction_id": 947,
+"retired": true,
+"dry_run": false
+},
+"n947A-REACH": {
+"link_id": 34115,
+"extraction_id": 947,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"n5396BLIND": {
+"link_id": 34116,
+"extraction_id": 5396,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"n5396b210": {
+"link_id": 34117,
+"extraction_id": 5396,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"n5396A-NOSIGHT": {
+"link_id": 34118,
+"extraction_id": 5396,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"x7389BLIND": {
+"link_id": 34096,
+"extraction_id": 7389,
+"retired": true,
+"dry_run": false
+},
+"m7389BLIND": {
+"link_id": 34119,
+"extraction_id": 7389,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01237",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"x7389b114": {
+"link_id": 34097,
+"extraction_id": 7389,
+"retired": true,
+"dry_run": false
+},
+"m7389b114": {
+"link_id": 34120,
+"extraction_id": 7389,
+"lens": "icf_code",
+"code": "b114",
+"basis": "context",
+"connection_ref_id": "REF-01237",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"x7389A-NOSIGHT": {
+"link_id": 34098,
+"extraction_id": 7389,
+"retired": true,
+"dry_run": false
+},
+"m7389A-NOSIGHT": {
+"link_id": 34121,
+"extraction_id": 7389,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01237",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"s2599": {
+"table": "source_value_extractions",
+"extraction_id": 2599,
+"was": {
+"setting": "from the edge of the door on its handle side to an inside corner or obstacle"
+},
+"now": {
+"setting": "from the edge of the door on its handle side to an inside corner or obstacle; not needed to reach the handle where the door has an automatic opener"
+},
+"dry_run": false
+},
+"s2600": {
+"table": "source_value_extractions",
+"extraction_id": 2600,
+"was": {
+"setting": "from the edge of the door on its handle side to an inside corner or obstacle; preferred"
+},
+"now": {
+"setting": "from the edge of the door on its handle side to an inside corner or obstacle; preferred; not needed to reach the handle where the door has an automatic opener"
+},
+"dry_run": false
+},
+"s1872": {
+"table": "source_value_extractions",
+"extraction_id": 1872,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; the distance from which one rollator user found the door hard to close, because the rollator was in the way"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; the distance from which one rollator user found the door hard to close, because the rollator was in the way; going through towards the side to which the door opens"
+},
+"dry_run": false
+},
+"s9962": {
+"table": "source_value_extractions",
+"extraction_id": 9962,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; the authors' reading of their tests with people with a rollator: 50 cm between door and wall leaves no room for the rollator beside the door, so that room to turn it at an angle is what counts"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; the authors' reading of their tests with people with a rollator: 50 cm between door and wall leaves no room for the rollator beside the door, so that room to turn it at an angle is what counts; closing the door after going through towards the side to which it opens"
+},
+"dry_run": false
+},
+"n9961d465": {
+"link_id": 34122,
+"extraction_id": 9961,
+"lens": "icf_code",
+"code": "d465",
+"basis": "heading",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"n9962d465": {
+"link_id": 34123,
+"extraction_id": 9962,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"n9962A-REACH": {
+"link_id": 34124,
+"extraction_id": 9962,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rspeed": {
+"extraction_id": 9960,
+"retired": true,
+"retired_at": "2026-12-26 19:49",
+"dry_run": false
+},
+"sp1": {
+"extraction_id": 9963,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 34125,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 34126,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 34127,
+"lens": "icf_code",
+"code": "d465"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "endringen i stigningsforholdet ingen stor betydning for kjørehastigheten",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 14,
+"dry_run": false
+},
+"sp1.en": {
+"translation_id": 5479,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"sp2": {
+"extraction_id": 9964,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 34128,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 34129,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 34130,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "synker \nkjørehastigheten med økende stigningsforhold",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 15,
+"dry_run": false
+},
+"sp2.en": {
+"translation_id": 5480,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"back": {
+"extraction_id": 9965,
+"ref_id": "REF-01161",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 34131,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 34132,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 34133,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 34134,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Dess bedre \nplass man har, jo mindre distanse må rygges",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"back.en": {
+"translation_id": 5481,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

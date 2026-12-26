@@ -1994,5 +1994,425 @@
 "setting": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; door opened by hand, beside its handle, at the entrance and inside (p. 60), and on both sides of the door of toilet, shower, bath and hygiene rooms (p. 71 to 77); in the box beside the text, from the handle to an inside corner"
 },
 "dry_run": false
+},
+"x1063MOB": {
+"link_id": 3179,
+"extraction_id": 1063,
+"retired": true,
+"dry_run": false
+},
+"n1063MOB": {
+"link_id": 34135,
+"extraction_id": 1063,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x1063d465": {
+"link_id": 3180,
+"extraction_id": 1063,
+"retired": true,
+"dry_run": false
+},
+"n1063d465": {
+"link_id": 34136,
+"extraction_id": 1063,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x1063A-EFFORT": {
+"link_id": 3181,
+"extraction_id": 1063,
+"retired": true,
+"dry_run": false
+},
+"n1063A-EFFORT": {
+"link_id": 34137,
+"extraction_id": 1063,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x7402MOB": {
+"link_id": 25193,
+"extraction_id": 7402,
+"retired": true,
+"dry_run": false
+},
+"n7402MOB": {
+"link_id": 34138,
+"extraction_id": 7402,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x7402d465": {
+"link_id": 25194,
+"extraction_id": 7402,
+"retired": true,
+"dry_run": false
+},
+"n7402d465": {
+"link_id": 34139,
+"extraction_id": 7402,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x7402A-EFFORT": {
+"link_id": 25195,
+"extraction_id": 7402,
+"retired": true,
+"dry_run": false
+},
+"n7402A-EFFORT": {
+"link_id": 34140,
+"extraction_id": 7402,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x7403MOB": {
+"link_id": 25196,
+"extraction_id": 7403,
+"retired": true,
+"dry_run": false
+},
+"n7403MOB": {
+"link_id": 34141,
+"extraction_id": 7403,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x7403d465": {
+"link_id": 25197,
+"extraction_id": 7403,
+"retired": true,
+"dry_run": false
+},
+"n7403d465": {
+"link_id": 34142,
+"extraction_id": 7403,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x7403A-EFFORT": {
+"link_id": 25198,
+"extraction_id": 7403,
+"retired": true,
+"dry_run": false
+},
+"n7403A-EFFORT": {
+"link_id": 34143,
+"extraction_id": 7403,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x7470MOB": {
+"link_id": 25416,
+"extraction_id": 7470,
+"retired": true,
+"dry_run": false
+},
+"n7470MOB": {
+"link_id": 34144,
+"extraction_id": 7470,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x7470d465": {
+"link_id": 25417,
+"extraction_id": 7470,
+"retired": true,
+"dry_run": false
+},
+"n7470d465": {
+"link_id": 34145,
+"extraction_id": 7470,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x7470A-EFFORT": {
+"link_id": 25418,
+"extraction_id": 7470,
+"retired": true,
+"dry_run": false
+},
+"n7470A-EFFORT": {
+"link_id": 34146,
+"extraction_id": 7470,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x9329MOB": {
+"link_id": 31904,
+"extraction_id": 9329,
+"retired": true,
+"dry_run": false
+},
+"n9329MOB": {
+"link_id": 34147,
+"extraction_id": 9329,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x9329d465": {
+"link_id": 31905,
+"extraction_id": 9329,
+"retired": true,
+"dry_run": false
+},
+"n9329d465": {
+"link_id": 34148,
+"extraction_id": 9329,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x9329A-EFFORT": {
+"link_id": 31906,
+"extraction_id": 9329,
+"retired": true,
+"dry_run": false
+},
+"n9329A-EFFORT": {
+"link_id": 34149,
+"extraction_id": 9329,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01239",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
 }
 }

@@ -1,0 +1,16 @@
+# What the critic of value session 3 is to attack
+
+Attack the committed state at HEAD. Database `data/guidebook.db`, opened read-only. Session `session_2026-12-26-value-session-3`; S3 = `scratchpad/session_2026-12-26-value-session-3/`; its scripts are `S3/work/c1.py` to `c8.py`; its migration is the newest `scripts/migrations/data_*value-session-3.sql`. Rules: `governance/tier-system.md` sections 5 and 8, `.claude/skills/run-pipeline/SKILL.md` section 4 ("Held figures") and section 6, the owner's rulings of 2026-12-26 at the end of `references/project-standards.md`. In doubt, ask first what accessible design is for.
+
+**A. This session's answers (about half your time).** Live rows of `specifications` (`retired_at IS NULL`) for parameters 3 (ramp slope; new: walking, d450), 30 (room beside a door on its handle side), 34 (slope to the side), 66 (path slope), 77 (how far a thing juts out), 78 (lowest edge of a thing that juts out).
+1. The one `same_case_as` row, extraction 2600 (Sweden, 1 m preferred) to 8814 (Belgian guide, 500 mm). Same element, setting and measurement, for every group both are recorded for? Is a "preferably" rightly an answer? Look for a recorded worse result with more room.
+2. Judgments not made: English 1:60 (1983, 2005, 2074) beside 2 percent on paths; the Irish rail of 150 mm (6660) and the barriers of 100 and 51 mm beside 250 mm (parameter 78); the American 1065 mm (2373). Right?
+3. The condition put on 4598 (150 mm, a bar in a railing at the end of a platform, `condition_on` 4681), which took it out of the headline. Would the same reasoning take 5387 (250 mm, rail between the posts of a sign) out too?
+4. Group links added: d450 (walking) on 8757, 8758, 8849, 8814 (Belgian guide) and on the rows of REF-01161; BLIND on 5396. Does the passage or its context, with the source named, warrant each? The answers for walking rest on them.
+5. Gate 2 was resolved and raised again with d465, so that a study of wheelchair users no longer holds back the ramp answer for walking. Right?
+6. What an ordinary reader sees: `python3 S3/work/render_page.py 30 /tmp/<your dir>/30.html` (also 3, 34, 66, 77, 78, 9). What misleads?
+Second readers: `S3/work/read_{A,B,C,D,E,F}_out.json`.
+
+**B. Owed from before.** (1) `scripts/migrations/data_20261226182909_2026-12-26-research-run-30-che-it.sql`, the first repair migration of run 30, which the last critic read in part only: what is left is the statements on 43 rows and 23 group links, not gone through one by one. Go through them against the saved sources. (2) `data_20261226192108_...run-31-reading.sql` and `data_20261226192112_...run-31-reading.sql`, run 31's repairs, which no critic has read. No cell was changed by hand in run 31 or in this session.
+
+Out of scope: economics; code. No web search. Temporary scripts go in your own new directory under /tmp. Never type an e-mail address, nor any part of one, nor search for one. No full test suites. Rank findings worst first, give each the row and the words of the source, and end with the `json adversarial-findings` block, every lens covered and at least one SURVIVED row naming a committed file. If B cannot be finished, say exactly which rows were not read.

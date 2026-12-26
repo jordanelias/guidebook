@@ -1,0 +1,304 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-3/work/read_A.json",
+ "rows": [
+  {
+   "id": 164,
+   "ok": true
+  },
+  {
+   "id": 165,
+   "ok": true
+  },
+  {
+   "id": 906,
+   "ok": true
+  },
+  {
+   "id": 910,
+   "ok": true
+  },
+  {
+   "id": 944,
+   "ok": true
+  },
+  {
+   "id": 945,
+   "ok": true
+  },
+  {
+   "id": 946,
+   "ok": true
+  },
+  {
+   "id": 947,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The link to A-EFFORT is not warranted: the passage is about safety, not effort. It says pushing is safer because the helper stands below and the wheelchair cannot run away; when pulling, a lost grip lets it escape. Its own basis reason ('a condition of that access') says nothing of effort.",
+     "correct": "A-REACH in place of A-EFFORT, as on the safety rows 1269 and 1615 of the same report; MOB and d465 stand"
+    }
+   ]
+  },
+  {
+   "id": 948,
+   "ok": true
+  },
+  {
+   "id": 959,
+   "ok": true
+  },
+  {
+   "id": 962,
+   "ok": true
+  },
+  {
+   "id": 972,
+   "ok": true
+  },
+  {
+   "id": 1269,
+   "ok": true
+  },
+  {
+   "id": 1615,
+   "ok": true
+  },
+  {
+   "id": 1847,
+   "ok": true
+  },
+  {
+   "id": 1848,
+   "ok": true
+  },
+  {
+   "id": 1849,
+   "ok": true
+  },
+  {
+   "id": 1851,
+   "ok": true
+  },
+  {
+   "id": 1858,
+   "ok": true
+  },
+  {
+   "id": 1861,
+   "ok": true
+  },
+  {
+   "id": 1862,
+   "ok": true
+  },
+  {
+   "id": 1864,
+   "ok": true
+  },
+  {
+   "id": 1869,
+   "ok": true
+  },
+  {
+   "id": 1870,
+   "ok": true
+  },
+  {
+   "id": 1872,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the direction. The page stands under 'Ved forsering av dør mot slagåpningen' (p. 46); going the other way, with the swing, 'Rullatorbrukerne hadde ingen problemer' (p. 68).",
+     "correct": "add: going through against the way the door swings (door opening towards the person)"
+    }
+   ]
+  },
+  {
+   "id": 1963,
+   "ok": true
+  },
+  {
+   "id": 1964,
+   "ok": true
+  },
+  {
+   "id": 1965,
+   "ok": true
+  },
+  {
+   "id": 2599,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception on p. 4 of the same sheet: 'Vid dörrar med dörröppnare/dörrstängare behövs inget utrymme runt dörren för att personer som använder rullstol ska kunna nå dörrhandtaget'.",
+     "correct": "add: not needed for reaching the handle at a door with an automatic opener (p. 4)"
+    }
+   ]
+  },
+  {
+   "id": 2600,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception on p. 4 of the same sheet: 'Vid dörrar med dörröppnare/dörrstängare behövs inget utrymme runt dörren för att personer som använder rullstol ska kunna nå dörrhandtaget'. With it the row matches 8814 (door opened by hand) more plainly.",
+     "correct": "add: not needed for reaching the handle at a door with an automatic opener (p. 4)"
+    }
+   ]
+  },
+  {
+   "id": 3158,
+   "ok": true
+  },
+  {
+   "id": 4598,
+   "ok": true
+  },
+  {
+   "id": 5355,
+   "ok": true
+  },
+  {
+   "id": 5388,
+   "ok": true
+  },
+  {
+   "id": 5396,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The handbook is on building for people with sight loss and this chapter speaks of them throughout, yet no link names them. REF-01139 (criteria for people with a visual impairment, 1.2) joins that group to this very measure: 'Le chemin d'accès devrait être plat ou en pente douce (maximum 1:20)'. The links that stand (MOB, d465, A-REACH) are an inference from REF-01161 and may stay; its finding, harder the steeper, is one of effort.",
+     "correct": "add BLIND, b210 and A-NOSIGHT (context; joining source REF-01139); A-EFFORT is what the stated basis reason supports"
+    }
+   ]
+  },
+  {
+   "id": 5638,
+   "ok": true
+  },
+  {
+   "id": 7389,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The groups are right, but the source in brackets does not join them to this measure: REF-01139 says nothing of a cross slope (crossfall, devers, pente transversale); it speaks only of the slope along the approach path (1.2, 1:20). The passage itself joins them: 'visually impaired participants used a mixture of indicators ... by using a crossfall towards the carriageway'.",
+     "correct": "joining source REF-01237 (the source itself) for BLIND, b114 and A-NOSIGHT, or none"
+    }
+   ]
+  },
+  {
+   "id": 8757,
+   "ok": true
+  },
+  {
+   "id": 8758,
+   "ok": true
+  },
+  {
+   "id": 8814,
+   "ok": true
+  },
+  {
+   "id": 8828,
+   "ok": true
+  },
+  {
+   "id": 8849,
+   "ok": true
+  },
+  {
+   "id": 9330,
+   "ok": true
+  },
+  {
+   "id": 9404,
+   "ok": true
+  },
+  {
+   "id": 9405,
+   "ok": true
+  },
+  {
+   "id": 9406,
+   "ok": true
+  },
+  {
+   "id": 9407,
+   "ok": true
+  },
+  {
+   "id": 9471,
+   "ok": true
+  },
+  {
+   "id": 9478,
+   "ok": true
+  },
+  {
+   "id": 9960,
+   "ok": false,
+   "faults": [
+    {
+     "field": "measured",
+     "problem": "device_class walker_rollator covers half the finding: the sentence is about rollator users and about the attendants, who pushed wheelchairs ('ledsagerstyrte allroundrullestoler').",
+     "correct": "mixed"
+    },
+    {
+     "field": "groups",
+     "problem": "d465 (moving around using equipment) is missing: the finding is on moving with a rollator and in a pushed wheelchair. Other rows of this source on rollator users carry it (1867, 1872, 1964).",
+     "correct": "add d465"
+    }
+   ]
+  },
+  {
+   "id": 9961,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d465 (moving around using equipment) is missing: the finding is about the walking aid itself sliding away from the person who leans on it. Other rows of this source on rollator users carry it (1867, 1872, 1964).",
+     "correct": "add d465"
+    }
+   ]
+  },
+  {
+   "id": 9962,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the direction: the passage stands under 'Ved forsering av dør mot slagåpningen' and is on closing the door behind oneself; going with the swing 'Rullatorbrukerne hadde ingen problemer' (p. 68).",
+     "correct": "add: closing the door after going through against the way it swings (door opening towards the person)"
+    },
+    {
+     "field": "groups",
+     "problem": "d465 and A-REACH are missing: the passage is on room to place a rollator and on holding it and the door handle at once. The other rows of this source on this measure carry both (1872, 1964).",
+     "correct": "add d465 and A-REACH"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "3.1.2 Testresultat (REF-01161), printed p. 24",
+   "page": 25,
+   "quote": "For brukere av manuell aktiv- og allroundrullestoler, synker kjørehastigheten med økende stigningsforhold.",
+   "what": "The sentence after 9960: people who push their own wheelchair go slower the steeper the ramp. Without it 9960 shows only the half that finds slope of no importance."
+  },
+  {
+   "clause": "4 Diskusjon (REF-01161), printed p. 67",
+   "page": 68,
+   "quote": "Selv ved en avstand mellom dør og vegg på 50 cm må både rullatorbrukere og rullestolbrukere rygge for å frigjøre plass til døren for at man skal få den opp når man kjører mot slagåpningen. Dess bedre plass man har, jo mindre distanse må rygges.",
+   "what": "Handle-side door clearance: even at 50 cm people with a rollator or wheelchair must back up to open the door; the more room, the less backing. Bears on the choice between 50 cm and 1 m."
+  }
+ ],
+ "judgment": {
+  "ok": true,
+  "why": "Same element: free wall between a door and an inside corner or obstacle, on the handle side. Same purpose: the drawing (Bild 4) shows a person in a wheelchair alongside the door reaching the handle, under 'Dörrens handtag ska kunna nås från en rullstol'; the Belgian guide gives the same reason (pp. 56 and 60). Same measurement but for the end point: the Swedish line runs to the edge of the door, the Belgian box to the handle, so 1 m Swedish is a little more than 1 m Belgian and the Swedish figure is the more generous, as the reason says. Setting: the Swedish sheet is on doors in general and the Belgian on public buildings, which lie within it; both fall away where the door is automatic (Swedish p. 4). MOB, d465 and A-REACH stand on both. Two limits: 1 m is a preference ('helst'), 70 cm the Swedish minimum; and 2600 carries no d450, so the case does not reach 8814's d450. I read all live rows on parameter 30: none finds more room worse for anyone. 1873 finds the handle easier to reach the further it is from the wall; 1965 finds the distance matters very little going with the swing; 7484 finds passage no harder at 406 than at 800 mm, but pulling the door open harder at 406; 9962 says 50 cm does not hold a rollator beside the door."
+ }
+}

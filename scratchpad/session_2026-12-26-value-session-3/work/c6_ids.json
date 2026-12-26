@@ -1,0 +1,178 @@
+{
+"s1869": {
+"table": "source_value_extractions",
+"extraction_id": 1869,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; measured from the door leaf to the side wall"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; measured from the door leaf to the side wall"
+},
+"dry_run": false
+},
+"s1871": {
+"table": "source_value_extractions",
+"extraction_id": 1871,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; one user of a powered chair with little strength and reach in arms and hands; a corridor of 140 cm leaves 30 cm beside the door"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; one user of a powered chair with little strength and reach in arms and hands; a corridor of 140 cm leaves 30 cm beside the door"
+},
+"dry_run": false
+},
+"s1872": {
+"table": "source_value_extractions",
+"extraction_id": 1872,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; the distance from which one rollator user found the door hard to close, because the rollator was in the way; going through towards the side to which the door opens"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; the distance from which one rollator user found the door hard to close, because the rollator was in the way; going through against the way it swings (the door opens towards the person)"
+},
+"dry_run": false
+},
+"s1873": {
+"table": "source_value_extractions",
+"extraction_id": 1873,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator"
+},
+"dry_run": false
+},
+"s1874": {
+"table": "source_value_extractions",
+"extraction_id": 1874,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; width of the corridor at the door"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; width of the corridor at the door"
+},
+"dry_run": false
+},
+"s1875": {
+"table": "source_value_extractions",
+"extraction_id": 1875,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; width of the corridor, driving in the direction in which the door swings"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; width of the corridor, driving in the direction in which the door swings"
+},
+"dry_run": false
+},
+"s1876": {
+"table": "source_value_extractions",
+"extraction_id": 1876,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; width of the corridor, wheelchair with an attendant"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; width of the corridor, wheelchair with an attendant"
+},
+"dry_run": false
+},
+"s1877": {
+"table": "source_value_extractions",
+"extraction_id": 1877,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; one user of a wheelchair much wider than usual"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; one user of a wheelchair much wider than usual"
+},
+"dry_run": false
+},
+"s1878": {
+"table": "source_value_extractions",
+"extraction_id": 1878,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; some had the use of one hand only"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; some had the use of one hand only"
+},
+"dry_run": false
+},
+"s1961": {
+"table": "source_value_extractions",
+"extraction_id": 1961,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; a corridor of 100 cm and narrower, where the wheelchair cannot be turned to close the door; the door is opened towards the person"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; a corridor of 100 cm and narrower, where the wheelchair cannot be turned to close the door; the door is opened towards the person"
+},
+"dry_run": false
+},
+"s1962": {
+"table": "source_value_extractions",
+"extraction_id": 1962,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; a corridor of 100 cm and narrower, where the wheelchair cannot be turned to close the door; the door is opened towards the person"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; a corridor of 100 cm and narrower, where the wheelchair cannot be turned to close the door; the door is opened towards the person"
+},
+"dry_run": false
+},
+"s1963": {
+"table": "source_value_extractions",
+"extraction_id": 1963,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; two rollator users with 5 cm of wall beside the door, who must let go of one handle of the rollator to hold the door while walking backwards; the door is opened towards the person; one rollator user met the trouble already with 25 cm between door and wall, in a corridor of 130 cm"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; two rollator users with 5 cm of wall beside the door, who must let go of one handle of the rollator to hold the door while walking backwards; the door is opened towards the person; one rollator user met the trouble already with 25 cm between door and wall, in a corridor of 130 cm"
+},
+"dry_run": false
+},
+"s1964": {
+"table": "source_value_extractions",
+"extraction_id": 1964,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; opening the door towards oneself; down to there only one person, with little reach and strength in arms and hands, could not open it; those who had difficulty at 5 cm were rollator users"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; opening the door towards oneself; down to there only one person, with little reach and strength in arms and hands, could not open it; those who had difficulty at 5 cm were rollator users"
+},
+"dry_run": false
+},
+"s1965": {
+"table": "source_value_extractions",
+"extraction_id": 1965,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests; going through in the direction in which the door swings; not so for the test person with extensive disability in upper body, arms and hands"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; going through in the direction in which the door swings; not so for the test person with extensive disability in upper body, arms and hands"
+},
+"dry_run": false
+},
+"s9962": {
+"table": "source_value_extractions",
+"extraction_id": 9962,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; the authors' reading of their tests with people with a rollator: 50 cm between door and wall leaves no room for the rollator beside the door, so that room to turn it at an angle is what counts; closing the door after going through towards the side to which it opens"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; the authors' reading of their tests with people with a rollator: 50 cm between door and wall leaves no room for the rollator beside the door, so that room to turn it at an angle is what counts; closing the door after going through against the way it swings (the door opens towards the person)"
+},
+"dry_run": false
+},
+"s9965": {
+"table": "source_value_extractions",
+"extraction_id": 9965,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; people with a rollator or in a wheelchair, going through towards the side to which the door opens; even with 50 cm between door and wall they must back away to get it open, and the more room there is, the less they must back"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; people with a rollator or in a wheelchair, going through against the way it swings (the door opens towards the person); even with 50 cm between door and wall they must back away to get it open, and the more room there is, the less they must back"
+},
+"dry_run": false
+}
+}

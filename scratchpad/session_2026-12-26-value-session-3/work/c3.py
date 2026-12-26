@@ -7,7 +7,7 @@ def flag(k): return "--needs" if "-" in k else "--icf" if k[0].islower() else "-
 WHEEL, WALK = {"MOB", "d465", "A-REACH", "A-EFFORT"}, {"d450", "A-STABLE"}
 # REF-01161 tried wheelchairs and rollators on slopes; REF-01035 people with multiple sclerosis walking uphill; REF-01239 wheelchairs on ground sloping to the side; REF-01223 and REF-01139 are written for people who see little or nothing
 TIES = [((910, 944, 945, 946, 947, 948, 959, 962, 972, 1269, 1615, 3158, 9330), WHEEL, "REF-01161"), ((962, 972, 8828), {"d450"}, "REF-01035"), ((8828,), {"A-STABLE"}, "REF-01263"),
- ((906, 9471, 9478), WHEEL, "REF-01239"), ((7389, 5355), {"BLIND", "b210", "A-NOSIGHT", "b114"}, "REF-01139"), ((5388, 5638), {"BLIND", "b210", "A-NOSIGHT"}, "REF-01139")]
+ ((906, 9471, 9478, 1063, 7402, 7403, 7470, 9329), WHEEL, "REF-01239"), ((7389, 5355), {"BLIND", "b210", "A-NOSIGHT", "b114"}, "REF-01139"), ((5388, 5638), {"BLIND", "b210", "A-NOSIGHT"}, "REF-01139")]
 for es, codes, ref in TIES:
     for e in es:
         for l in c.execute("select link_id, coalesce(identity_code,icf_code,needs_code), basis_text, basis_reason from v_live_lens_links where extraction_id=? and basis='context' and connection_ref_id is null", (e,)).fetchall():

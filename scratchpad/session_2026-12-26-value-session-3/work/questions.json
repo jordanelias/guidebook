@@ -1,16 +1,109 @@
 {
-"q3": {"p": 3, "cells": ["identity MOB icf d465 needs A-REACH", "needs A-EFFORT"], "replaces": [9], "text": "Three sources stand behind this figure, and none of them speaks from its own tests with wheelchair users: FUB, for people with intellectual disability in Sweden, asks for 1:20; a French association of disabled people gives 5 percent for ramps to a house, up to 10 m long; and a guide by five Belgian associations gives 5 percent over at most 10 m, because someone in a manual wheelchair would have too much trouble going further up. A Danish handbook on streets recommends a gentler ramp, 1:25 (4 percent), and allows 1:20; Singapore asks for 1:24 where a ramp is longer than 15 m. No source held says that a gentler slope serves wheelchair users worse."},
-"q3w": {"p": 3, "cells": ["icf d450 needs A-STABLE"], "text": "The 5 percent is from a guide by five Belgian associations, for a ramp of at most 10 m before a level place. The reason it gives is the effort of someone in a manual wheelchair, not of someone who walks. In a Norwegian test nine elderly people with a rollator tried slopes from 1:20 to 1:8.57: the slope made little difference to the speed of those who finished, and one sat out the steepest. On slippery ground at that steepest slope a rollator was pushed forward even with its brakes on. People with multiple sclerosis who walk without an aid found walking up a slope of 5 degrees (about 9 percent) harder than level ground. A Scottish rule says that a ramp can be harder and more dangerous than steps for a person who walks with difficulty, and asks for steps beside every ramp that rises more than 300 mm. The answer is marked provisional because a study of wheelchair users has not been read, not because of anything said here."},
-"q9": {"p": 9, "cells": ["identity MOB icf d465 needs A-REACH"], "replaces": [16], "text": "The 900 mm is for the door of a toilet, drawn by the Norwegian association of disabled people, whose members use wheelchairs. For entrances and outside doors of public buildings the sources held ask for more: 950 mm in a guide by five Belgian associations, which lets inner doors have 850 mm, and for at least one entrance in Brussels; 1000 mm in new buildings in England and Ireland; 1200 mm for at least one entrance in the higher Japanese standard. The English guidance gives the reason: wheelchair users, people with luggage, with assistance dogs and with pushchairs should all pass freely. Other rules ask for more at doors in Norwegian buildings meant for many people (1160 mm), at some lifts (up to 1065 mm), where the opening is deeper than 610 mm (915 mm), at a Changing Places toilet (1000 mm) and for sports wheelchairs (1200 mm), and a Swedish agency draws 1000 mm for a door off a narrow corridor. The drawing does not say whether the thickness of the leaf is taken off. The one study that measured people in wheelchairs and on scooters asks for at least 860 mm, but the widest in its own tables measured 1008 mm and would not pass a door of 900 mm. It tried a door of 1041 mm and found it no harder to use, though it supposes that still wider ones could pose some problems; the 900 mm is not a most value. A study of homes says that wide fire doors are sometimes too heavy to open."},
-"q30": {"p": 30, "cells": ["identity MOB icf d465 needs A-REACH"], "text": "The 1000 mm is what a Swedish government agency for disability policy prefers; the least it accepts is 700 mm. It is measured from the edge of the door, on the side of the handle, to an inside corner or anything else in the way, so that people with little reach can also get to the handle. A guide by five Belgian associations asks for at least 500 mm, measured from the handle. The American rule asks for more, up to 1065 mm, where a door is pulled open by someone who comes along the wall from the side of the hinges. A door that opens by itself does not need this room for reaching a handle. In a Norwegian test the authors held 300 mm to be enough, though one person in a powered wheelchair with little strength and reach could not open the door with that much; the further the handle was from the wall, the easier it was to reach. No source held finds that more room serves anyone worse."},
-"q30w": {"p": 30, "cells": ["icf d450"], "text": "The 500 mm is from a guide by five Belgian associations, which asks for it so that people with an assistive device can reach the handle; it is measured from the handle to an inside corner. In a Norwegian test with seven people using a rollator, one found the door hard to close with 250 mm beside it and two had trouble getting through with 50 mm. Its authors say that even 500 mm leaves no room for the rollator beside the door, and that what counts is room to turn it at an angle, so that one can hold both the rollator and the handle. No source held says how much room that takes."},
-"q30b": {"p": 30, "cells": ["identity BLIND icf b210 needs A-NOSIGHT"], "text": "The 600 mm is a rule of the building code of Québec, taken over by criteria written there for people with a visual impairment. It holds for a door that is pulled open; for one that is pushed they give 300 mm. They do not say what the room does for a person who sees little or nothing, and no study held asks."},
-"q66": {"p": 66, "cells": ["identity MOB icf d465 needs A-REACH", "needs A-EFFORT"], "text": "A level way is better still: the guide by five Belgian associations behind this figure asks for that first, and gives 2 percent as the ideal only where a difference in height has to be taken up. Where that cannot be done it describes a ramp of at most 5 percent. British guidance calls a way level up to 1:60 (1.7 percent), Irish and Scottish guidance up to 1:50 (2 percent), and each also has a gentle slope of up to 1:20 with level places to rest. For streets a Danish handbook recommends at most 1:25 (4 percent). The umbrella association of Swiss disabled people's organisations said of a railway platform sloping 5 percent along its whole length that going up it is very hard in a manual wheelchair. No source held finds that a gentler slope serves wheelchair users worse."},
-"q66w": {"p": 66, "cells": ["icf d450"], "text": "A level way is better still: the guide by five Belgian associations behind this figure asks for that first, and gives 2 percent as the ideal only where a difference in height has to be taken up. It asks for level floors with people in mind who walk with a stick, crutches or a frame, but the reason it gives is the danger of steps, not of slopes. A German report on homes takes 3 percent from the German standard for the path to a home. No study held says how steep a path may be for a person who walks with difficulty."},
-"q66b": {"p": 66, "cells": ["identity BLIND icf b210 needs A-NOSIGHT"], "text": "The 1:20 is from criteria written in Québec for people with a visual impairment, for the path from the pavement to the entrance of a building, which is to be flat or gently sloping. They do not say what a steeper path does to a person who sees little or nothing, and no study held asks."},
-"q34": {"p": 34, "cells": ["identity MOB icf d465 needs A-REACH", "needs A-EFFORT"], "text": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors, and on a ramp it allows none at all. Rules in Spain and the United States allow about 2 percent on ramps too. A handbook of the Brussels region says that a pavement sloping more than 2 percent to the side is tiring and can tip a wheelchair over, and that more than 5 percent makes it unusable; it names no study. A review of studies found that people in wheelchairs need more force on ground that slopes to the side. American rules for streets allow 5 percent on some crossings."},
-"q34w": {"p": 34, "cells": ["icf d450"], "text": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors. On a ramp it allows none at all, because going up and being tilted sideways at the same time asks too much effort and strength of a person who walks with difficulty. No study held tries slopes to the side with people who walk."},
-"q34b": {"p": 34, "cells": ["identity BLIND icf b210 needs A-NOSIGHT"], "text": "The 1:50 is from the handbook of the British organisation RNIB, for ways to and around a building. It says that a greater slope to the side may lead a blind person off the right way. In a Scottish study people who see badly said that they can sometimes use the slope of the pavement towards the road to keep their direction; it gives no figure."},
-"q77": {"p": 77, "cells": ["identity BLIND icf b210 needs A-NOSIGHT"], "text": "Nothing standing out is better still: the criteria from Québec behind this figure ask that things be set in a recess, and the higher Japanese standard allows nothing to stand out in corridors open to the public or used mainly by blind people, unless they are made safe in another way. What stands out further than 100 mm is, by the same criteria, to reach low enough for a white cane to find it. Other sources allow more: 150 mm for a low sign beyond its post in the handbook of the British organisation RNIB, 200 mm for things on a wall in a guide by five Belgian associations, 115 mm for handrails and up to 305 mm for things on posts in American rules."},
-"q78": {"p": 78, "cells": ["identity BLIND icf b210 needs A-NOSIGHT"], "text": "The 150 mm is for one kind of thing: the lower edge of a bar for the cane in a railing that closes the end of a railway platform, as the European Disability Forum asks. For other things the strong sources allow more: 250 mm for a rail between the posts of a low sign (the British organisation RNIB), and 300 mm for things that stand out from a wall (a guide by five Belgian associations, and criteria from Québec, which would best have them reach the floor). RNIB says that a cane misses what hangs above about 300 mm; rules in the United States, Portugal and Singapore still allow 580 to 700 mm. Some barriers are to start lower: 100 mm around building works in Brussels, 51 mm where the American rules for streets close a way. The figure is about the lowest edge of things a cane should meet, not about room to pass beneath them."}
+ "q3": {
+  "p": 3,
+  "cells": [
+   "identity MOB icf d465 needs A-REACH",
+   "needs A-EFFORT"
+  ],
+  "replaces": [
+   9
+  ],
+  "text": "Three sources stand behind this figure, and none of them speaks from its own tests with wheelchair users: FUB, for people with intellectual disability in Sweden, asks for 1:20; a French association of disabled people gives 5 percent for ramps to a house, up to 10 m long; and a guide by five Belgian associations gives 5 percent over at most 10 m, because someone in a manual wheelchair would have too much trouble going further up. A Danish handbook on streets recommends a gentler ramp, 1:25 (4 percent), and allows 1:20; Singapore asks for 1:24 where a stretch without a level landing is longer than 15 m. In an American test almost half the wheelchair users could not get to the top of a ramp of 1:12; of those who came back to try 1:16, about a third still fell well short of the top, and the three who came back once more, to 1:20, all got to the top. No source held says that a gentler slope serves wheelchair users worse."
+ },
+ "q3w": {
+  "p": 3,
+  "cells": [
+   "icf d450"
+  ],
+  "text": "The 5 percent is from a guide by five Belgian associations, for a ramp of at most 10 m before a level place. The reason it gives is the effort of someone in a manual wheelchair, not of someone who walks. In a Norwegian test nine elderly people with a rollator tried slopes from 1:20 to 1:8.57: all nine found 1:20 not heavy, steeper slopes felt heavier to some, and one sat out the steepest; the slope made little difference to the speed of those who finished, but not all did. The authors advise against 1:8.57. On slippery ground at that slope a rollator was pushed forward even with its brakes on. People with multiple sclerosis who walk without an aid found walking up a slope of 5 degrees (about 9 percent) harder than level ground. Scottish guidance says that a ramp can be harder and more dangerous than steps for a person who walks with difficulty, and asks for steps beside every ramp that rises more than 300 mm."
+ },
+ "q9": {
+  "p": 9,
+  "cells": [
+   "identity MOB icf d465 needs A-REACH"
+  ],
+  "replaces": [
+   16
+  ],
+  "text": "The 900 mm is for the door of a toilet, drawn by the Norwegian association of disabled people, from the experience of members who use wheelchairs. For entrances and outside doors of public buildings some of the sources held ask for more: 950 mm in a guide by five Belgian associations, which lets inner doors have 850 mm, and for at least one entrance in Brussels; 1000 mm in new buildings in England and Ireland; 1200 mm for at least one entrance in the higher Japanese standard. The English guidance gives the reason: wheelchair users, people with luggage, with assistance dogs and with pushchairs should all pass freely. Other rules ask for more at doors in Norwegian buildings meant for many people (1160 mm), at some lifts (up to 1065 mm), where the opening is deeper than 610 mm (915 mm), at a Changing Places toilet (1000 mm) and for sports wheelchairs (1200 mm), and a Swedish agency draws 1000 mm for a door off a narrow corridor. The drawing does not say whether the thickness of the leaf is taken off. The one study that measured people in wheelchairs and on scooters asks for at least 860 mm, but the widest in its own tables measured 1008 mm and would not pass a door of 900 mm. It tried a door of 1041 mm too: going through was no harder, but pulling it open took the greatest effort or failed more often than at a door of 825 mm (27 against 13 percent of the tries), with less room beside the handle. The 900 mm is not a most value. A study of people with a visual impairment in their homes says that wide inner fire doors are sometimes too heavy to open."
+ },
+ "q30": {
+  "p": 30,
+  "cells": [
+   "identity MOB icf d465 needs A-REACH"
+  ],
+  "text": "The 1000 mm is what a Swedish government agency for disability policy prefers; the least it accepts is 700 mm. It is measured from the edge of the door, on the side of the handle, to an inside corner or anything else in the way, so that people with little reach can also get to the handle. A guide by five Belgian associations asks for at least 500 mm, measured from the handle. Where the floor before the door is only 1300 mm deep, the same sheet draws 1200 mm, so that a wheelchair along the wall is out of the way of the door. The American rule asks for 915 mm where a door is pulled open by someone who comes along the wall from the side of the hinges, or 1065 mm if the free floor before the door is less deep. A door that opens by itself does not need this room for reaching a handle. In a Norwegian test the authors held 300 mm to be enough, though one person in a powered wheelchair with little strength and reach could not open the door with that much; the further the handle was from the wall, the easier it was to reach, and even with 500 mm people had to back away to get the door open towards them. No source held finds that more room serves anyone worse."
+ },
+ "q30w": {
+  "p": 30,
+  "cells": [
+   "icf d450"
+  ],
+  "text": "The 500 mm is from a guide by five Belgian associations, which asks for it so that people with an assistive device can reach the handle; it is measured from the handle to an inside corner. In a Norwegian test with seven people using a rollator, one found the door hard to close with 250 mm beside it and two had trouble getting through with 50 mm. Its authors hold 300 mm to be enough, but say that even 500 mm leaves no room for the rollator beside the door, and that what counts is room to turn it at an angle, so that one can hold both the rollator and the handle. No source held gives a figure for that."
+ },
+ "q30b": {
+  "p": 30,
+  "cells": [
+   "identity BLIND icf b210 needs A-NOSIGHT"
+  ],
+  "text": "The 600 mm is a rule of the building code of Québec, taken over by criteria written there for people with a visual impairment. It holds for a door that is pulled open; for one that is pushed they give 300 mm. They do not say what the room does for a person who sees little or nothing, and no study held asks."
+ },
+ "q66": {
+  "p": 66,
+  "cells": [
+   "identity MOB icf d465 needs A-REACH",
+   "needs A-EFFORT"
+  ],
+  "text": "A level way is better still: the guide by five Belgian associations behind this figure asks for that first, and gives 2 percent as the ideal only where a difference in height has to be taken up. Where that cannot be done it describes a ramp of at most 5 percent. English guidance calls a way level up to 1:60 (1.7 percent), Irish and Scottish guidance up to 1:50 (2 percent), and each also has a gentle slope of up to 1:20 with level places to rest. For streets a Danish handbook recommends at most 1:25 (4 percent). The umbrella association of Swiss disabled people's organisations said of a planned railway platform, sloping 5 percent along its whole length, that going up it would be very hard in a manual wheelchair; the Swiss transport office did not agree. No source held finds that a gentler slope serves wheelchair users worse."
+ },
+ "q66w": {
+  "p": 66,
+  "cells": [
+   "icf d450"
+  ],
+  "text": "A level way is better still: the guide by five Belgian associations behind this figure asks for that first, and gives 2 percent as the ideal only where a difference in height has to be taken up. It asks for level floors with people in mind who walk with a stick, crutches or a frame, but the reason it gives is the danger of steps, not of slopes. A German report on homes, in its list for people who walk with an aid, asks for at most 3 percent on the path to a home, with stretches of up to 6 percent if there is a level place after at most 10 m. A Norwegian test on a ramp outdoors, with nine rollator users among others, does not recommend slopes above 1:10. No study held tries a path as gentle as 2 or 3 percent with people who walk with difficulty."
+ },
+ "q66b": {
+  "p": 66,
+  "cells": [
+   "identity BLIND icf b210 needs A-NOSIGHT"
+  ],
+  "text": "The 1:20 is from criteria written in Québec for people with a visual impairment, for the path from the pavement to the entrance of a building, which is to be flat or gently sloping; the handbook of the British organisation RNIB prefers the same where a way to a building cannot be level. They do not say what a steeper path does to a person who sees little or nothing, and no study held asks."
+ },
+ "q34": {
+  "p": 34,
+  "cells": [
+   "identity MOB icf d465 needs A-REACH",
+   "needs A-EFFORT"
+  ],
+  "text": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors, and on a ramp it allows none at all. Rules in Spain and the United States allow about 2 percent on ramps too. A handbook of the Brussels region says that a pavement sloping more than 2 percent to the side is tiring and can tip a wheelchair over, and that more than 5 percent makes it unusable; it names no study. A review of studies found that people in wheelchairs need more force on ground that slopes to the side. American rules for streets allow 5 percent on some crossings."
+ },
+ "q34w": {
+  "p": 34,
+  "cells": [
+   "icf d450"
+  ],
+  "text": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors. On a ramp it allows none at all, because going up and being tilted sideways at the same time asks too much effort and strength of a person who walks with difficulty. No study held tries slopes to the side with people who walk."
+ },
+ "q34b": {
+  "p": 34,
+  "cells": [
+   "identity BLIND icf b210 needs A-NOSIGHT"
+  ],
+  "text": "The 1:50 is from the handbook of the British organisation RNIB, for ways to and around a building. It says that a greater slope to the side may lead a blind person off the right way. In a Scottish study people who see badly said that they can sometimes use the slope of the pavement towards the road to keep their direction; it gives no figure."
+ },
+ "q77": {
+  "p": 77,
+  "cells": [
+   "identity BLIND icf b210 needs A-NOSIGHT"
+  ],
+  "text": "Nothing standing out is better still: the criteria from Québec behind this figure ask that things be set in a recess, and the higher Japanese standard allows nothing to stand out in corridors open to the public or used mainly by people with a visual impairment, unless they are made safe in another way. What stands out further than 100 mm is, by the same criteria, to reach low enough for a white cane to find it. Other sources allow more: 150 mm for a low sign beyond its post in the handbook of the British organisation RNIB, 200 mm for things on a wall in a guide by five Belgian associations, 115 mm for handrails and up to 305 mm for things on posts in American rules."
+ },
+ "q78": {
+  "p": 78,
+  "cells": [
+   "identity BLIND icf b210 needs A-NOSIGHT"
+  ],
+  "text": "The 250 mm is for one kind of thing: the rail between the two posts of a low sign or notice board outdoors, from the handbook of the British organisation RNIB. It says that a guide dog, too, is then kept from walking between the posts. For things that stand out from a wall a guide by five Belgian associations allows 300 mm; criteria from Québec prefer the same, or best of all down to the floor, but require only 680 mm. RNIB says that a cane misses what hangs above about 300 mm; rules in the United States, Portugal and Singapore still allow 580 to 700 mm. Irish guidance wants a rail for the cane beneath things that stand out into a way, with its underside at most 150 mm above the ground. Bars that close a way are to start lower than the figure too: 150 mm in a railing at the end of a railway platform (European Disability Forum), 100 mm around building works in Brussels, 51 mm where the American rules for streets close a way. The figure is about the lowest edge of things a cane should meet, not about room to pass beneath them."
+ }
 }
