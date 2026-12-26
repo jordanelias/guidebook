@@ -25,8 +25,8 @@ Three classes, each printed with its sources and its remedy:
                                  mode with catalogue_version >= parameter_id, or targeted at
                                  the parameter -- the rule v_scan_ledger states; a provision
                                  row, a catalogue reading of its source): record-scan
-A provision row that is `verified` is VERIFIED-WITHOUT-FULL-READING whatever its readings:
-no reading can yet be recorded as covering a provision (db._require_full_scan_for_verified).
+A provision row that is `verified` (owner 2026-12-26, OD-191) needs a FULL-scope catalogue reading of its
+source by method full-read (db._require_full_scan_for_verified): a pre-screen reads for parameters only.
 A row can sit in more than one class. FAIL when any class is non-empty.
 
 ADVISORY, and red on main while the legacy rows stand (derive: run it). Re-grading them is
@@ -55,14 +55,14 @@ def main():
                   file=sys.stderr)
             return 2
         # db._covering_scan's rule: a provision row (parameter_id NULL, migration 170) is covered by a catalogue
-        # reading of its source only, and is never `verified` (no reading can yet be recorded as covering a provision)
+        # reading of its source only; `verified`, it needs that reading at full scope and read, not pre-screened (OD-191)
         cover = ("EXISTS (SELECT 1 FROM source_scans s WHERE s.ref_id = x.ref_id{full} "
                  "AND ((s.mode = 'catalogue' AND (x.parameter_id IS NULL OR s.catalogue_version >= x.parameter_id)) "
                  "  OR (s.mode = 'targeted' AND s.target_parameter_id = x.parameter_id)))")
         rows = conn.execute(
             "SELECT x.extraction_id, x.ref_id, COALESCE(x.parameter_id, x.provision_term_id), "
-            "  x.extraction_status = 'verified' AND (x.parameter_id IS NULL OR NOT "
-            + cover.format(full=" AND s.text_scope = 'full'") + "), "
+            "  x.extraction_status = 'verified' AND NOT "
+            + cover.format(full=" AND s.text_scope = 'full' AND (x.parameter_id IS NOT NULL OR s.method = 'full-read')") + ", "
             "  COALESCE(e.verification_status, '') <> 'VERIFIED', "
             "  NOT " + cover.format(full="") + " "
             "FROM source_value_extractions x "

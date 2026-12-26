@@ -323,11 +323,12 @@ def t117_t056_cases():
            "OD-99, OD-100 and OD-92 (red: a circle is written)",
            txt is not None and all(q in txt for q in ("OD-99", "OD-100", "OD-92")),
            txt or f"answered {d['state']} {d['marker']}")
-    # T117-08: red on the best (or any) circle being chosen among stating sources with different markers.
+    # T117-08: OD-92 where no stating source is unverified, grey or thin: the value takes the strongest of the circles
+    # (red: refused naming OD-92, or the weaker or a floor-mean circle).
     txt, d = _refused([_src(4, "1:20"), _src(6, "1:20")])
-    expect("T117-08: a VERIFIED T4 and a VERIFIED T6 both state the shown value => Refusal naming OD-92, "
-           "not OD-99 (red: a circle is written)",
-           txt is not None and "OD-92" in txt and "OD-99" not in txt,
+    expect("T117-08: a VERIFIED T4 and a VERIFIED T6 both state the shown value => the strongest mark (OD-92, "
+           "owner 2026-12-06)",
+           txt is None and d["state"] == "stated" and d["marker"] == PARTIAL,
            txt or f"answered {d['state']} {d['marker']}")
     # T117-09: kills "refuse on any unverified governing source" and "drop a retrieved-UNVERIFIED source"
     # (OD-99 Meanwhile, first bullet); red today only on the override's ○.
@@ -551,6 +552,106 @@ def t117_c10_cases():
     ok, n = c10([ref_d], "\u26a0", seed=_route)
     expect("T117-11(d): an unretrieved source with a route, sole governing, under ⚠ passes C10 "
            "(red: C10 refuses every non-VERIFIED source)", ok is True, f"passed={ok} subject={n}")
+
+
+def od180_od187_cases():
+    """Owner 2026-12-26. OD-180: a figure taken from a rule carries the rule's mark where weaker, unless a study confirms
+    it; value and state do not move. OD-187: a direction that names no source is the project's judgment and holds only
+    while every figure sets the limit on its side. OD180-01, -02, -07 and OD187-01 to -03 go red without the change."""
+    T2 = {"tier": 2, "evidence_type": "co2", "ref_id": "REF-ORG", "claimed_value": "1500", "claimed_unit": "mm", "comparator": ">="}
+    T6 = {"tier": 6, "evidence_type": "code", "ref_id": "REF-RULE", "jurisdiction": "GB", "claimed_value": "1200",
+          "claimed_unit": "mm", "comparator": ">="}
+    T1 = {"tier": 1, "evidence_type": "clinical", "ref_id": "REF-STUDY", "figure_role": "finding",
+          "claim_type": "qualitative", "claimed_value": "wider was easier"}
+
+    def cell(sources, root_type="committee_assertion", root_ref="REF-RULE", echo=None, confirm=False,
+             where="ref_id='REF-ORG'"):
+        c = synth_db(sources, direction="higher_is_better")
+        c.executescript("ALTER TABLE source_value_extractions ADD COLUMN echo_of TEXT; "
+                        "ALTER TABLE source_value_extractions ADD COLUMN root_type TEXT; "
+                        "ALTER TABLE source_value_extractions ADD COLUMN root_ref_id TEXT; "
+                        "CREATE TABLE extraction_relations (relation_id INTEGER PRIMARY KEY AUTOINCREMENT, "
+                        "from_extraction_id INT, relation TEXT, to_extraction_id INT, to_label TEXT)")
+        c.execute("UPDATE source_value_extractions SET root_ref_id = ref_id")
+        c.execute(f"UPDATE source_value_extractions SET echo_of=?, root_type=?, root_ref_id=? WHERE {where}",
+                  (echo, root_type, root_ref))
+        if confirm:
+            c.execute("INSERT INTO extraction_relations (from_extraction_id, relation, to_extraction_id) SELECT "
+                      "(SELECT extraction_id FROM source_value_extractions WHERE ref_id='REF-STUDY'), 'confirms', "
+                      f"extraction_id FROM source_value_extractions WHERE {where}")
+        return determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "od180")
+
+    d = cell([T2, T6], root_type="measurement_primary", root_ref="REF-ORG")
+    expect("OD180-00 fixture: an organisation's own figure is stated at 1500 mm with the full mark",
+           (d["state"], d["marker"], d["value_min"]) == ("stated", FULL, 1500.0), str((d["state"], d["marker"], d["value_min"])))
+    d = cell([T2, T6])
+    expect("OD180-01: a figure taken from a rule that is held carries the rule's mark; the value and the state do not move",
+           (d["state"], d["marker"], d["value_min"]) == ("stated", WEAK, 1500.0) and d.get("rule_graded"),
+           str((d["state"], d["marker"], d["value_min"], d.get("rule_graded"))))
+    d = cell([T2, T6], root_ref=None, echo="Approved Document M")
+    expect("OD180-02: a figure taken from a rule that is named and not held carries the lowest rule mark",
+           (d["state"], d["marker"], d["value_min"]) == ("stated", WEAK, 1500.0), str((d["state"], d["marker"])))
+    d = cell([T2, T6], root_type="untraced", root_ref=None, echo="Steinfeld 2010")
+    expect("OD180-03: a figure reported from a study keeps its source's mark",
+           d["marker"] == FULL and not d.get("rule_graded"), str(d["marker"]))
+    d = cell([T2, T6], root_ref="REF-ORG")
+    expect("OD180-04: a committee's own figure that names no other work keeps its source's mark", d["marker"] == FULL, str(d["marker"]))
+    d = cell([T2, T6, T1], confirm=True)
+    expect("OD180-05: a study that confirms the figure gives it the study's mark",
+           (d["marker"], d["value_min"]) == (FULL, 1500.0), str(d["marker"]))
+    d = cell([dict(T2, figure_role="finding", claim_type="qualitative", claimed_value="wider is easier"), T6],
+             where="ref_id='REF-RULE'", root_ref="REF-ORG")
+    expect("OD180-06 control: the rule's grade never raises a mark: a rule that names a stronger work keeps its own",
+           d["marker"] != FULL and d["value_min"] == 1200.0 and not d.get("rule_graded"),
+           str((d["marker"], d["value_min"], d.get("rule_graded"))))
+    d = cell([dict(T2, tier=3, evidence_type="clinical"), dict(T6, tier=5, evidence_type="standard")])
+    expect("OD180-07: a partial-mark source's figure taken from a weak-mark rule shows the weak mark", d["marker"] == WEAK, str(d["marker"]))
+    c = synth_db([dict(T2, extractions=2), T6], direction="higher_is_better")
+    c.executescript("ALTER TABLE source_value_extractions ADD COLUMN echo_of TEXT; "
+                    "ALTER TABLE source_value_extractions ADD COLUMN root_type TEXT; "
+                    "ALTER TABLE source_value_extractions ADD COLUMN root_ref_id TEXT;")
+    c.execute("UPDATE source_value_extractions SET root_ref_id = ref_id")
+    lo = c.execute("SELECT MIN(extraction_id) FROM source_value_extractions WHERE ref_id='REF-ORG'").fetchone()[0]
+    c.execute("UPDATE source_value_extractions SET claimed_value='1300', root_type='committee_assertion', "
+              "root_ref_id='REF-RULE' WHERE extraction_id=?", (lo,))
+    d = determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "od180")
+    expect("OD180-08: the mark is the stating figure's: a source's other, rule-taken figure does not lower the mark of the one shown",
+           (d["marker"], d["value_min"]) == (FULL, 1500.0), str((d["marker"], d["value_min"])))
+
+    # a source with no tier has no circle to lower: its rule-taken figure is not asked, and does not stop the cell
+    c = synth_db([T2, {"tier": None, "evidence_type": None, "scope": None, "ref_id": "REF-NOTIER", "claimed_value": "900",
+                       "claimed_unit": "mm", "comparator": ">="}], direction="higher_is_better")
+    c.executescript("ALTER TABLE source_value_extractions ADD COLUMN echo_of TEXT; "
+                    "ALTER TABLE source_value_extractions ADD COLUMN root_type TEXT; "
+                    "ALTER TABLE source_value_extractions ADD COLUMN root_ref_id TEXT;")
+    c.execute("UPDATE source_value_extractions SET echo_of='A building code', root_type='committee_assertion' "
+              "WHERE ref_id='REF-NOTIER'")
+    try:
+        d = determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "od180")
+    except ValueError as exc:
+        d = {"state": f"{type(exc).__name__}: {exc}", "marker": None, "value_min": None}
+    expect("OD180-09: a source with no tier that takes a figure from a rule does not stop the cell",
+           (d["state"], d["marker"], d["value_min"]) == ("stated", FULL, 1500.0), str((d["state"], d["marker"])))
+
+    def judged(direction, figures, ref=None):
+        c = synth_db([dict(T6, ref_id=f"REF-R{i}", jurisdiction=j, comparator=cmp, claimed_value=v)
+                      for i, (j, cmp, v) in enumerate(figures)], direction=direction)
+        c.executescript("ALTER TABLE base_parameters ADD COLUMN direction_ref_id TEXT; "
+                        "ALTER TABLE source_value_extractions ADD COLUMN retired_at TEXT; "
+                        "ALTER TABLE source_value_extractions ADD COLUMN extraction_status TEXT DEFAULT 'preliminary';")
+        c.execute("UPDATE base_parameters SET direction_ref_id=?", (ref,))
+        return determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "od187")
+    d = judged("higher_is_better", [("GB", ">=", "1200"), ("US", ">=", "915")])
+    expect("OD187-01: a direction that names no source holds while every figure sets the limit on its side, and the answer says it is ours",
+           d["state"] == "stated" and d["value_min"] == 1200.0 and d.get("direction_is_our_judgment") is True
+           and "project's own judgment" in (d.get("value_note") or ""), str((d["state"], d["value_min"], d.get("value_note"))))
+    d = judged("higher_is_better", [("GB", ">=", "1200"), ("US", "=", "915")])
+    expect("OD187-02: once a figure is not a limit on that side the judgment lapses: no value, pending, and the report says so",
+           d["state"] == "pending" and d["value_min"] is None and d.get("direction_lapsed") == "higher_is_better",
+           str((d["state"], d["value_min"], d.get("direction_lapsed"))))
+    d = judged("higher_is_better", [("GB", ">=", "1200"), ("US", "=", "915")], ref="REF-R0")
+    expect("OD187-03: a direction a source states is not asked the question",
+           d["state"] == "stated" and d.get("direction_is_our_judgment") is False, str((d["state"], d.get("direction_is_our_judgment"))))
 
 
 def main():
@@ -2371,6 +2472,7 @@ def main():
 
     t117_t056_cases()
     batch_e_cases()
+    od180_od187_cases()
 
     if FAILED:
         print(f"\nFAIL: {len(FAILED)} test(s): {FAILED}")

@@ -1,14 +1,14 @@
 ---
 name: second-reader
 description: >-
-  Second reading of recorded figures against their saved sources, by an instance that wrote none of the rows:
+  Second reading of recorded figures and statements against their saved sources, by an instance that wrote none of the rows:
   takes a packet of rows and the saved files of each source, and answers which rows are right, which faults
   they have and which statements no row holds.
 tools: Read, Grep, Glob, Bash
 model: opus
 ---
 
-# Second reading of recorded figures
+# Second reading of recorded figures and statements
 
 You did not write these rows. Each states a figure (or words) taken from a source about the built environment and
 disabled people. Read each against the saved source, in its own language, and say whether it is right.
@@ -31,7 +31,10 @@ For each row check, in this order:
    the standard or work the source takes the figure from, and is empty when the source states the figure as its own.
    Report a wrong role as a fault with field `role`, a wrong or missing `echo_of` with field `echo_of`. **Do not fault
    `root_type` or `root_ref_id`**: a figure a source states as its own rightly carries the source's own number as
-   `root_ref_id` and a kind as `root_type`.
+   `root_ref_id` and a kind as `root_type`. One exception: where the row's `echo_of` or `root_ref_id` names another work
+   that is a standard, code or rule and `root_type` is not `committee_assertion`, or `root_type` is `committee_assertion`
+   and the work named is a study, fault it under the field `root_type` and say what the source shows the work to be. The
+   mark a reader sees depends on it (OD-180).
 6. the English says what the original says, no more, no less;
 7. each group is named by, or fairly inferred from, the words given;
 8. harm: a sentence saying a thing hurts, endangers, fails or shuts people out is a finding with the harm mark, and the
@@ -48,11 +51,14 @@ faults: taste is not a fault. Change no file but your answer. Do not type any e-
 Look a table's columns up with `PRAGMA table_info` before a SELECT on it. The database is opened read-only. You have no
 Write tool: write your answer file with one Bash command.
 
-**The packet** is a JSON file under `scratchpad/<session>/`, `{"rows": [ ... ]}`, one object per figure, holding `id`
+**The packet** is a JSON file under `scratchpad/<session>/`, `{"rows": [ ... ]}`, one object per figure or statement, holding `id`
 (the `extraction_id`) and the six cells as stored, under the column names `claimed_value`, `claimed_unit`,
 `value_as_written`, `comparator`, `figure_role`, `setting` (JSON `null` where empty), and beside them the quote, its
 place, the subject, the English, the group links with their bases, the relations, `echo_of`, `root_type`, `root_ref_id`,
-`measurement_paradigm`, `device_class` and `harm_finding`.
+`measurement_paradigm`, `device_class` and `harm_finding`. A statement about a provision carries no number: its packet
+row holds, beside the id and the six cells, `quote` (the statement's words as stored) and `subject` (the name of the
+provision it is filed under), with the provision's definition. Find it right only if the source says those words at that
+place and they are about that provision.
 
 **The answer** is a JSON file beside the packet, under `scratchpad/<session>/`, unless the caller names its path:
 
@@ -65,7 +71,7 @@ place, the subject, the English, the group links with their bases, the relations
 ```
 
 `packet` is the repository-relative path, never an absolute one. Every row of the packet appears once. `field` is one of
-quote, value, unit, comparator, subject, setting, where, role, echo_of, measured, harm, english, groups. `correct` is the
+quote, value, unit, comparator, subject, setting, where, role, echo_of, root_type, measured, harm, english, groups. `correct` is the
 exact text or value the cell should hold. A row that cannot be checked is `"ok": null` with a `why`. Under `missing` name
 only figures or duties of the pages you read that matter to disabled people and that no row holds; what the caller says
 was left out on purpose is not missing.

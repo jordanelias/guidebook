@@ -327,6 +327,37 @@ def hand_scan(c, ref, scope):
     return cur.lastrowid
 
 
+# The verified-scan reader: independent oracle (SQL over the base tables), not the script's own query.
+# A live extraction is not retired (migration 158) and names an active parameter or a provision's term (migration
+# 170; owner 2026-12-09). A provision row is covered by a catalogue reading of its source; `verified`, it needs that
+# reading at full scope and read, not pre-screened (OD-191).
+LIVE = ("FROM source_value_extractions x JOIN evidence_sources e USING (ref_id) LEFT JOIN base_parameters p "
+        "ON p.parameter_id = x.parameter_id WHERE e.superseded_by_ref_id IS NULL AND x.retired_at IS NULL "
+        "AND (x.parameter_id IS NULL OR p.status='active')")
+COVER = ("EXISTS (SELECT 1 FROM source_scans s WHERE s.ref_id=x.ref_id{full} AND ((s.mode='catalogue' AND "
+         "(x.parameter_id IS NULL OR s.catalogue_version>=x.parameter_id)) "
+         "OR (s.mode='targeted' AND s.target_parameter_id=x.parameter_id)))")
+CLASSES = {"VERIFIED-WITHOUT-FULL-READING": "x.extraction_status='verified' AND NOT " +
+           COVER.format(full=" AND s.text_scope='full' AND (x.parameter_id IS NOT NULL OR s.method='full-read')"),
+           "SOURCE-NOT-VERIFIED": "COALESCE(e.verification_status,'')<>'VERIFIED'",
+           "NO-COVERING-READING": "NOT " + COVER.format(full="")}
+
+
+def integrity(db_path):
+    """(exit code, EXAMINED, {class: (row count, {ref_id}))) from the script's own output."""
+    r = subprocess.run([sys.executable, str(REPO / "scripts/audit/verified_scan_integrity.py")],
+                       capture_output=True, text=True, env=dict(os.environ, GUIDEBOOK_DB_PATH=db_path))
+    got, cur = {k: (0, set()) for k in CLASSES}, None
+    for ln in r.stdout.splitlines():
+        m = re.match(r"  ([A-Z-]+): (\d+) row\(s\)", ln)
+        if m:
+            cur = got[m.group(1)] = (int(m.group(2)), set())
+        elif cur and (m := re.match(r"    (REF-\w+):", ln)):
+            cur[1].add(m.group(1))
+    ex = re.search(r"EXAMINED: (\d+)", r.stdout)
+    return r.returncode, int(ex.group(1)) if ex else None, got
+
+
 LIVE_REFS = {r[0] for r in con.execute("SELECT ref_id FROM evidence_sources")}   # before any fixture is added
 
 # ───────────────────────────── registry rows every section needs ─────────────────────────────
@@ -617,6 +648,56 @@ res, err = ok(db.amend_extraction, any_row, "extraction_method", "full-read", "p
 record("V06b", "amend-extraction calls a skimmed figure read once a full reading covers it", res is not None, err)
 hand("UPDATE source_value_extractions SET extraction_method=? WHERE extraction_id=?", held, any_row)
 
+# V07 (owner 2026-12-26, OD-191): a statement about a provision is marked verified as a figure is, on a full, read
+# catalogue reading of its source and a second reading whose packet showed its words and the provision it is filed under.
+with scratch() as c:
+    st = c.execute("SELECT x.*, t.canonical_en AS subject FROM source_value_extractions x "
+                   "JOIN terms t ON t.term_id = x.provision_term_id WHERE x.retired_at IS NULL "
+                   "AND x.extraction_status='preliminary' ORDER BY x.extraction_id LIMIT 1").fetchone()
+    if st is None:
+        for t_ in ("V07", "V07b", "V07c", "V07d", "V07e"):
+            skip(t_, "no live preliminary statement about a provision")
+    else:
+        sid, sref = st["extraction_id"], st["ref_id"]
+        other = c.execute("SELECT canonical_en FROM terms WHERE canonical_en<>? ORDER BY term_id LIMIT 1",
+                          (st["subject"],)).fetchone()[0]
+        _scans = lambda method: hand("UPDATE source_scans SET text_scope='full', method=? "  # noqa: E731  HAND
+                                     "WHERE ref_id=? AND mode='catalogue'", method, sref)
+        _now = {"id": sid, **{k: st[k] for k in db._READ_CELLS}, "quote": st["claim_text"], "subject": st["subject"]}
+        _root = dbcore.REPO_ROOT
+        with tempfile.TemporaryDirectory() as _d:
+            dbcore.REPO_ROOT = pathlib.Path(_d)
+            (pathlib.Path(_d) / "scratchpad").mkdir()
+            (pathlib.Path(_d) / "scratchpad" / "read.json").write_text(
+                json.dumps({"packet": "scratchpad/packet.json", "rows": [{"id": sid, "ok": True}]}))
+
+            def _mark(packet_row, dry_run=True):
+                (pathlib.Path(_d) / "scratchpad" / "packet.json").write_text(json.dumps({"rows": [packet_row]}))
+                return (sid, "extraction_status", "verified", "Second reader: scratchpad/read.json.", S, dry_run)
+
+            _scans("full-read")
+            res, err = ok(db.amend_extraction, *_mark(_now))
+            record("V07", "amend-extraction marks a statement about a provision verified when the source was read whole and "
+                   "the reader's packet holds its words and its provision (OD-191)", res is not None, err)
+            r = refusal(db.amend_extraction, *_mark({k: v for k, v in _now.items() if k != "quote"}))
+            record("V07b", "...refused when the packet lacks the statement's words", r and "lacks quote" in r, r)
+            r = refusal(db.amend_extraction, *_mark({**_now, "subject": other}))
+            record("V07c", "...refused when the packet named another provision", r and "subject was" in r, r)
+            _scans("pre-screen")
+            r = refusal(db.amend_extraction, *_mark(_now))
+            record("V07d", "...refused when the source was only pre-screened",
+                   r and "full-read" in r and "OD-191" in r, r)
+            _scans("full-read")
+            res, err = ok(db.amend_extraction, *_mark(_now, dry_run=False))
+            _, _, read_ = integrity(os.environ["GUIDEBOOK_DB_PATH"])
+            _scans("pre-screen")
+            _, _, screened = integrity(os.environ["GUIDEBOOK_DB_PATH"])
+            record("V07e", "verified_scan_integrity passes a verified statement resting on a full, read reading and lists "
+                   "it when the reading was a pre-screen",
+                   res is not None and sref not in read_["VERIFIED-WITHOUT-FULL-READING"][1]
+                   and sref in screened["VERIFIED-WITHOUT-FULL-READING"][1], err or (read_, screened))
+        dbcore.REPO_ROOT = _root
+
 print("Section A3: --verbatim-exempt only where no decodable body is held")
 r = refusal(db.insert_extraction, extraction(FULL_REF, P_FULL, claim_text="fabricated clause",
                                              claimed_value="12"),
@@ -668,7 +749,7 @@ record("S02", "record-scan accepts full over the derived text", res is not None,
 print("Section A6: a direction names the admitted source it was read from")
 r = refusal(db.set_parameter_direction, parameter_id=P_FULL, direction="higher_is_better",
             rationale="no admitted source read", session=S, dry_run=True)
-record("D01", "set-parameter-direction refuses with no --ref-id", r and "ref-id" in r, r)
+record("D01", "set-parameter-direction refuses with neither --ref-id nor --our-judgment", r and "exactly one" in r, r)
 r = refusal(db.set_parameter_direction, parameter_id=P_FULL, direction="higher_is_better",
             rationale="x", ref_id=ABSTRACT_REF, session=S, dry_run=True)
 record("D02", "refuses a source holding no extraction for the parameter",
@@ -678,6 +759,61 @@ res, err = ok(db.set_parameter_direction, parameter_id=P_FULL, direction="higher
 stored = scalar("SELECT direction_ref_id FROM base_parameters WHERE parameter_id=?", P_FULL)
 record("D03", "accepted with a source that holds one; direction_ref_id stored",
        res is not None and stored == FULL_REF, err or stored)
+with scratch() as c:
+    # HAND: a parameter with no direction whose live value rows all set a least value.
+    pj = c.execute("SELECT x.parameter_id FROM source_value_extractions x JOIN base_parameters p USING (parameter_id) "
+                   "WHERE x.retired_at IS NULL AND p.status='active' AND x.figure_role IN ('claim','derived') "
+                   "AND x.claim_type IN ('numerical','range') ORDER BY x.parameter_id LIMIT 1").fetchone()
+    if pj is None:
+        for t_ in ("D04", "D05", "D06", "D07", "D08", "D09", "D10"):
+            skip(t_, "no active parameter holds a live value-supplying figure")
+    else:
+        pj = pj[0]
+        rj = c.execute("SELECT ref_id FROM source_value_extractions WHERE parameter_id=? AND retired_at IS NULL LIMIT 1",
+                       (pj,)).fetchone()[0]
+        _undirect = lambda: hand("UPDATE base_parameters SET accessibility_direction=NULL, "  # noqa: E731  HAND
+                                 "direction_rationale=NULL, direction_ref_id=NULL WHERE parameter_id=?", pj)
+        _stored = lambda: tuple(c.execute("SELECT accessibility_direction, direction_ref_id FROM base_parameters "  # noqa: E731
+                                          "WHERE parameter_id=?", (pj,)).fetchone())
+        _undirect()
+        hand("UPDATE source_value_extractions SET comparator='>=' WHERE parameter_id=? AND retired_at IS NULL "
+             "AND figure_role IN ('claim','derived') AND claim_type IN ('numerical','range')", pj)
+        hand("UPDATE specifications SET retired_at='2026-01-01 00:00', retirement_reason='HAND: fixture' "
+             "WHERE parameter_id=? AND retired_at IS NULL", pj)
+        J = dict(parameter_id=pj, rationale="every figure held sets a least value; no source read says less is better",
+                 session=S)
+        r = refusal(db.set_parameter_direction, direction="lower_is_better", our_judgment=True, dry_run=True, **J)
+        record("D04", "--our-judgment is refused for the side the figures do not set",
+               r and "OD-187" in r and "other side" in r, r)
+        r = refusal(db.set_parameter_direction, direction="contested", our_judgment=True, dry_run=True, **J)
+        record("D05", "--our-judgment is refused for contested", r and "names that source" in r, r)
+        res, err = ok(db.set_parameter_direction, direction="higher_is_better", our_judgment=True, dry_run=False, **J)
+        got = _stored()
+        record("D06", "--our-judgment is accepted where every figure sets the limit on that side; no source is stored",
+               res is not None and got == ("higher_is_better", None), err or got)
+        r = refusal(db.set_parameter_direction, direction="higher_is_better", our_judgment=True, dry_run=True, **J)
+        record("D07", "a second judgment over a judgment is refused", r and "already carries" in r, r)
+        # HAND again, so D10 and D08 stand on a judged direction whatever D06 did.
+        hand("UPDATE base_parameters SET accessibility_direction='higher_is_better', direction_rationale='HAND: our "
+             "judgment', direction_ref_id=NULL WHERE parameter_id=?", pj)
+        hand("INSERT INTO specifications (parameter_id, identity_code, state) VALUES (?, ?, 'pending')", pj, IDENT)
+        r = refusal(db.set_parameter_direction, direction="contested", ref_id=rj, dry_run=True, **J)
+        record("D10", "a source's statement waits until no live determination of the parameter stands",
+               r and "already carries" in r and "retire-specification" in r, r)
+        hand("UPDATE specifications SET retired_at='2026-01-01 00:00', retirement_reason='HAND: fixture' "
+             "WHERE parameter_id=? AND retired_at IS NULL", pj)
+        res, err = ok(db.set_parameter_direction, direction="contested", ref_id=rj, dry_run=False, **J)
+        got = _stored()
+        r = refusal(db.set_parameter_direction, direction="higher_is_better", ref_id=rj, dry_run=True, **J)
+        record("D08", "a source's statement replaces the project's judgment, and is then write-once",
+               res is not None and got == ("contested", rj) and r and "already carries" in r, err or got)
+        _undirect()
+        hand("UPDATE source_value_extractions SET comparator='=' WHERE extraction_id=(SELECT MIN(extraction_id) FROM "
+             "source_value_extractions WHERE parameter_id=? AND retired_at IS NULL AND figure_role IN "
+             "('claim','derived') AND claim_type IN ('numerical','range') AND extraction_status<>'contradicted')", pj)
+        r = refusal(db.set_parameter_direction, direction="higher_is_better", our_judgment=True, dry_run=True, **J)
+        record("D09", "--our-judgment is refused once one figure is a single point",
+               r and "do not all set it on one side" in r, r)
 
 print("Section A7: equivalence before minting; NAMES-NEW only through add-term")
 # The probe name is the term's words less the last, made plural. It is near only where db._name_tokens folds that
@@ -2776,36 +2912,6 @@ h_ls, h_ag = cli("log-search", "--results-found", "1", "--help").stdout, cli("ad
 record("T013-12", "log-search --help lists --gap-id; add-gap --help lists the subject flags",
        "--gap-id" in h_ls and all(f_ in h_ag for f_ in ("--parameter", "--identity", "--icf", "--needs",
                                                           "--jurisdiction", "--language")), (h_ls[-100:], h_ag[-100:]))
-
-# The verified-scan reader: independent oracle (SQL over the base tables), not the script's own query.
-# A live extraction is not retired (migration 158) and names an active parameter or a provision's term (migration
-# 170; owner 2026-12-09). A provision row is covered by a catalogue reading of its source and is never `verified`.
-LIVE = ("FROM source_value_extractions x JOIN evidence_sources e USING (ref_id) LEFT JOIN base_parameters p "
-        "ON p.parameter_id = x.parameter_id WHERE e.superseded_by_ref_id IS NULL AND x.retired_at IS NULL "
-        "AND (x.parameter_id IS NULL OR p.status='active')")
-COVER = ("EXISTS (SELECT 1 FROM source_scans s WHERE s.ref_id=x.ref_id{full} AND ((s.mode='catalogue' AND "
-         "(x.parameter_id IS NULL OR s.catalogue_version>=x.parameter_id)) "
-         "OR (s.mode='targeted' AND s.target_parameter_id=x.parameter_id)))")
-CLASSES = {"VERIFIED-WITHOUT-FULL-READING": "x.extraction_status='verified' AND (x.parameter_id IS NULL OR NOT " +
-           COVER.format(full=" AND s.text_scope='full'") + ")",
-           "SOURCE-NOT-VERIFIED": "COALESCE(e.verification_status,'')<>'VERIFIED'",
-           "NO-COVERING-READING": "NOT " + COVER.format(full="")}
-
-
-def integrity(db_path):
-    """(exit code, EXAMINED, {class: (row count, {ref_id}))) from the script's own output."""
-    r = subprocess.run([sys.executable, str(REPO / "scripts/audit/verified_scan_integrity.py")],
-                       capture_output=True, text=True, env=dict(os.environ, GUIDEBOOK_DB_PATH=db_path))
-    got, cur = {k: (0, set()) for k in CLASSES}, None
-    for ln in r.stdout.splitlines():
-        m = re.match(r"  ([A-Z-]+): (\d+) row\(s\)", ln)
-        if m:
-            cur = got[m.group(1)] = (int(m.group(2)), set())
-        elif cur and (m := re.match(r"    (REF-\w+):", ln)):
-            cur[1].add(m.group(1))
-    ex = re.search(r"EXAMINED: (\d+)", r.stdout)
-    return r.returncode, int(ex.group(1)) if ex else None, got
-
 
 want = {k: q(f"SELECT COUNT(*) {LIVE} AND ({w})")[0][0] for k, w in CLASSES.items()}
 rc, ex, got = integrity(DB)

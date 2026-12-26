@@ -113,7 +113,11 @@ MEASURES = [
      "Whether it is a length, a ratio, a force and so on, which is needed to convert units.", False),
     ("base", DONE, "Parameters whose accommodating direction comes from a source", "base_parameters",
      PARAMETERS + " AND accessibility_direction IS NOT NULL AND direction_ref_id IS NOT NULL", PARAMETERS,
-     "Whether a higher or a lower value is more accommodating, taken from an admitted source. Without it the most accommodating value cannot be picked.", True),
+     "Whether a higher or a lower value is more accommodating, taken from an admitted source. With no direction, from a source or the project's own, the most accommodating value cannot be picked.", True),
+    ("base", DONE, "Parameters whose accommodating direction is the project's own judgment", "base_parameters",
+     PARAMETERS + " AND accessibility_direction IS NOT NULL AND direction_ref_id IS NULL", PARAMETERS,
+     "No source is named for which way is better. The project may say it only where every figure held sets the limit on the same side and no source says the opposite, "
+     "with the reason written; it stops being used when that no longer holds.", False),
     ("base", DONE, "Links between identities, access needs and ICF codes that you have accepted", "identity_need_icf",
      "SELECT triple_id FROM identity_need_icf WHERE retired_at IS NULL AND state = 'stated'", "SELECT triple_id FROM identity_need_icf WHERE retired_at IS NULL",
      "Each link says that an identity has an access need through an ICF code. The rest are proposals waiting for your review.", True),
@@ -153,7 +157,8 @@ MEASURES = [
     ("judgment", ARRIVED, "Extractions", "source_value_extractions", FIGURES, None,
      "Each is one thing a source says about one parameter or provision. A source does not say how many it holds, so completeness cannot be measured.", False),
     ("judgment", DONE, "Extractions verified", "source_value_extractions", FIGURES + " AND extraction_status IN ('verified', 'absent-confirmed')", FIGURES,
-     "Marked verified, or confirmed as saying nothing. The mark does not show who made the check.", True),
+     "Marked verified, or confirmed as saying nothing. Figures and statements about provisions. Marking one verified now needs a second reader who found "
+     "it right; some early marks have no second reading on record.", True),
     ("judgment", DONE, "Extractions linked to a disability-lens", "source_value_extractions", FIGURES + " AND extraction_id IN (SELECT extraction_id FROM v_live_lens_links)", FIGURES,
      "Says which identity, access need or ICF code the extraction concerns.", False),
     ("judgment", DONE, "Phrases from sources judged against our terms", "observed_terms",

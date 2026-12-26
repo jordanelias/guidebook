@@ -640,7 +640,7 @@ A Status may add the standing of one part (`; the columns: DERIVED`) and, once, 
 - **Status:** RULED; the columns: DERIVED; open: section 7 item 56
 
 ### root
-- **Means:** The origin of a value: an in-corpus root is `root_ref_id` (FK to `evidence_sources`); `root_id` points only into `external_root_registry` (FK; empty on 2026-12-07, so no external root is recorded yet).
+- **Means:** The origin of a value: an in-corpus root is `root_ref_id` (FK to `evidence_sources`); `root_id` points only into `external_root_registry` (FK; empty on 2026-12-07, so no external root is recorded yet). A figure whose `root_type` is `committee_assertion` and which names another work (`root_ref_id` or `echo_of`) is taken from a rule and shows the rule's mark where that is weaker (OD-180, `governance/tier-system.md` §5).
 - **Authority:** The two foreign keys on `source_value_extractions`; migration 114; "Recording 2026-10-14 — the root registry: a `root_id` references the registry and nothing else" (RULINGS R24, adopted under the owner's delegation).
 - **Not:** `root_id` resolving to a ref_id — superseded (PS:4450).
 - **Status:** DERIVED
@@ -682,8 +682,8 @@ A Status may add the standing of one part (`; the columns: DERIVED`) and, once, 
 - **Status:** RULED; the retrieved-but-unconfirmed sense: OWNER DECISION NEEDED, open: section 7 item 16
 
 ### verified
-- **Means:** Depends on the column. A source's `verification_status = 'VERIFIED'`: the document was obtained and its recorded metadata read from it. An extraction's `extraction_status = 'verified'`: the figure was checked against a recorded full-scope reading, by a second reader who did not write it (since 2026-12-25; findings 697 and 716). The two are independent.
-- **Authority:** D-0157 (ACTIVE, owner directive 2026-08-04); OR-11a ("Owner rulings 2026-10-29 (second) — OR-8, OR-1b, OR-4, OR-6b, OR-7, OR-9, OR-10, OR-11a, OR-11b, OR-12a, OR-12b, OR-13, OR-14, OR-15 and OR-16 answered"); schema `CHECK`s on `evidence_sources.verification_status` and `source_value_extractions.extraction_status`.
+- **Means:** Depends on the column. A source's `verification_status = 'VERIFIED'`: the document was obtained and its recorded metadata read from it. An extraction's `extraction_status = 'verified'`: the figure, or the statement about a provision, was checked against a recorded full-scope reading, by a second reader who did not write it (since 2026-12-25; findings 697 and 716). The two are independent.
+- **Authority:** D-0157 (ACTIVE, owner directive 2026-08-04); OR-11a ("Owner rulings 2026-10-29 (second) — OR-8, OR-1b, OR-4, OR-6b, OR-7, OR-9, OR-10, OR-11a, OR-11b, OR-12a, OR-12b, OR-13, OR-14, OR-15 and OR-16 answered"); "Owner rulings 2026-12-26" OD-191; schema `CHECK`s on `evidence_sources.verification_status` and `source_value_extractions.extraction_status`.
 - **Not:** existence only — DR-2026-05-13, `governance/project-instructions-v10_14.md:148` — superseded; numbered suffixes (`VERIFIED-1` and the rest) — retired (section 6); alias provenance VERIFIED-GLOSSARY / -NATIVE / -CROSS — a separate vocabulary (DR-2026-07-25); "reviewed" — see **reviewed**.
 - **Status:** RULED; the columns: DERIVED
 

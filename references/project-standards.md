@@ -10884,3 +10884,19 @@ Said to the orchestrating session (https://claude.ai/code/session_01Ub36iPaTrwAH
 CONDITION: any confusion, or any presumed conflict between sources, figures, rulings, records or rules.
 ACTION: put the owner's question to it first and answer from that; say how the answer follows. It comes before putting a question to the owner.
 DATE: 2026-12-26 — owner ruling, in session.
+
+## Recording 2026-12-26: OD-180, OD-187 and OD-191 built
+
+Recorded by the session that carried out `workplan/2026-12-26-answers-into-tools/PLAN.md`, per `CLAUDE.md` rule 0. No owner words are added here: the three answers are those of "Owner rulings 2026-12-26", and each was settled where it met another rule by the owner's ruling of the same day on what accessible design is for. Every reading below is the recorder's and unratified.
+
+DECISION: the three answers are carried into the tools, with these readings.
+- [ASSUMPTION: OD-180 grades the figure, not the source. No source is re-tiered. The value and the state do not move; the shown mark is that of the figures that state the value, and a figure taken from a rule carries the rule's mark where that is weaker than its source's. A figure is taken from a rule when `root_type` is `committee_assertion` and it names another work (`root_ref_id` or `echo_of`). A rule named and not held counts as the lowest rule mark. "A study confirms" is the `confirms` edge to that row.]
+- [ASSUMPTION: OD-187's "every rule found" is every live value-supplying quantity figure of the parameter, any tier, less those a second reader rejected. A point, a range, an approximate figure or one with no comparator leaves no side. "No source says the opposite" is read by the run and confirmed by the second reader, not computed. A direction that names no source is the project's judgment: it gives way to a source's statement once no live determination of the parameter stands, and the engine stops using it when the same-side test stops holding. `contested` names the source that says the opposite.]
+- [ASSUMPTION: OD-191's statement is marked `verified` by `amend-extraction`, never at insert, on a full-scope catalogue reading by method full-read, from a packet whose `quote` and `subject` equal the row's words and its provision's name.]
+- [ASSUMPTION: OD-92 ("Strongest verified, non-grey") is built only where every source stating the shown value is verified and none is grey or thin; without that part OD-180 would have turned answered cells into refusals. The other cases refuse as before.]
+
+Supersessions, in prose (no SUPERSEDES line: the sentences concerned were rewritten in place or are quoted here already): OD-187 supersedes "Owner rulings 2026-10-30" ACTION (6) as to "not hand-set"; OD-191 supersedes the refusal of `verified` for a row about a provision (built 2026-12-09); OD-180 supersedes the default (a) that runs followed.
+
+CONDITION: any session computing a determination, writing a direction or marking a statement verified.
+ACTION: (1) Use the verbs: `set-parameter-direction --ref-id` or `--our-judgment`, `amend-extraction`. (2) Carry out the data steps of Part 4 of that plan, the ramp gradient direction first. (3) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-26 — recorder's readings, in session.

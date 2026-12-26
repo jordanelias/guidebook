@@ -85,13 +85,16 @@ stages:
     kind: integrity
     criterion: 'A parameter''s accessibility direction is recorded from an admitted source that
       holds an extraction for the parameter (base_parameters.direction_ref_id, migration 122),
-      never hand-set. Held by the writer (db.py set-parameter-direction refuses a direction with
-      no source, or a source with no row for the parameter) and read by the determination engine
-      into its report; rows written before the column carry NULL and are history (derive: SELECT
-      parameter_id FROM base_parameters WHERE accessibility_direction IS NOT NULL AND
-      direction_ref_id IS NULL).'
+      or is the project''s own judgment where no source states it, every figure held sets the
+      limit on the same side and no source says the opposite (owner 2026-12-26, OD-187). The
+      empty direction_ref_id is what marks a judgment (derive: SELECT parameter_id FROM
+      base_parameters WHERE accessibility_direction IS NOT NULL AND direction_ref_id IS NULL).
+      Held by the writer (db.py set-parameter-direction refuses a direction with neither, a
+      source with no row for the parameter, and a judgment the figures do not bear,
+      dbcore.limit_side) and re-asked by the determination engine on every run.'
     references: 'references/project-standards.md, "Owner rulings 2026-10-30" ACTION (6) ("with its
-      direction recorded from an admitted source and not hand-set"); scripts/tests/
+      direction recorded from an admitted source and not hand-set"), superseded as to "not
+      hand-set" by "Owner rulings 2026-12-26" OD-187; scripts/tests/
       test_run_pipeline_refusals.py section A6'
     check: null
   re_entry:
@@ -241,13 +244,17 @@ stages:
     kind: integrity
     criterion: 'An extraction marked verified rests on a recorded FULL-scope source_scans reading
       that covers its parameter (catalogue mode at a catalogue_version >= the parameter, or
-      targeted at it), and no extraction on an active parameter exists for a source that is not
+      targeted at it; a verified statement about a provision rests on a FULL-scope catalogue
+      reading by method full-read, and was marked from a second reader''s packet that showed its
+      words and its provision, owner 2026-12-26, OD-191), and no extraction on an active
+      parameter exists for a source that is not
       VERIFIED or for a (source, parameter) no reading covers (rows on a retired parameter are
       history, as the ledger says). Held at write time by db.py add-extraction and
       amend-extraction; the corpus-wide reader is the check below, red while rows written
       before the writer refused the state stand (derive: run it).'
     references: 'references/project-standards.md, "Owner rulings 2026-10-29 (second)" OR-11a
-      ("Yes, require a full-scope scan"); the scan contract (migration 103, v_scan_ledger)'
+      ("Yes, require a full-scope scan"); "Owner rulings 2026-12-26" OD-191; the scan contract
+      (migration 103, v_scan_ledger)'
     check: scripts/audit/verified_scan_integrity.py
   - id: judgment-code-value-identity-not-omitted
     kind: integrity
