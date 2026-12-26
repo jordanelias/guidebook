@@ -1,0 +1,14 @@
+{
+"B": {
+"ref_id": "REF-01223",
+"linked_slug": "visual-impairment-built-environment",
+"local_ref_id": "GB-201",
+"dry_run": false
+},
+"V": {
+"ref_id": "REF-01224",
+"linked_slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "AU-201",
+"dry_run": false
+}
+}

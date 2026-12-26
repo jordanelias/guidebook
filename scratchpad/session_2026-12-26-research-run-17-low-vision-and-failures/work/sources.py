@@ -1,0 +1,7 @@
+"""The two admissions of this run, reached through candidates 643 and 617. Resumable: source_ids.json."""
+from lib import *
+r = Run("source_ids"); VI, FA = "visual-impairment-built-environment", "accessible-design-failures-poor-performance"
+C = ["--url-accessed", "2026-12-26", "--verification-status", "VERIFIED", "--verification-method", "direct-render", "--lang-detected", "EN", "--lang-detection-method", "native_title_verified", "--metadata-quality", "GREY", "--evidence-type", "standard_eb", "--scope", "national"]
+b = r("B", "add-source", *C, "--jurisdiction", "GBR", "--source-type", "guideline", "--year", 2023, "--title", "Building Sight: Design principles and practical recommendations for accessible buildings and environments", "--author", "Barker|Peter", "--author", "Barrick|Jon", "--author", "Wilson|Rod", "--author", "Thomas|Carol", "--author", "Lewis|Caroline", "--publisher", "Royal National Institute of Blind People", "--pages", 96, "--url", "https://RNIB.Org.UK/documents/2223/APDF-SV230106_Accessible_Building_Design-v19.pdf", "--slug", VI, "--local-ref-id", "GB-201")
+v = r("V", "add-source", *C, "--jurisdiction", "AUS", "--source-type", "letter", "--year", 2009, "--title", "Submission to House of Representatives Legal and Constitutional Affairs Committee Inquiry into Draft Disability (Access to Premises - Buildings) Standards", "--author", "corp|Vision Australia", "--pages", 15, "--url", "https://aphref.aph.gov.au/house/committee/laca/disabilitystandards/subs/sub055.pdf", "--slug", FA, "--local-ref-id", "AU-201")
+r.end(); print(b, v)

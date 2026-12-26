@@ -1,0 +1,391 @@
+@beac 75 Sound
+Q Similar auditory clues or|warn of hazards.
+S T272 qualitative § could be provided in and around buildings to aid orientation and warn of hazards
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C sound beacons and like clues, at the entrance for instance; a suggestion ("could")
+L BLIND b210 A-NOSIGHT § c § blind or partially sighted person § The section is on what sound tells a blind person
+
+@keep 75 Sound
+Q The common sounds within|eliminate them totally.
+S T272 qualitative § great care should be taken not to suppress or eliminate them totally
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C common sounds inside buildings, such as a cash register, a kitchen, an escalator or a lift
+L BLIND b210 A-NOSIGHT § c § blind or partially sighted person § The section is on what sound tells a blind person
+
+@music 75 Sound
+Q Background music played too|and tension.
+S T276 qualitative § can obliterate useful noises and result in disorientation and tension
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C loud background music in shops, public houses and restaurants; no level is given
+L BLIND b210 A-NOSIGHT § c § blind or partially sighted person § The section is on what sound tells a blind person
+H loud_background_music § can obliterate useful noises and result in disorientation and tension
+
+@db55 75 Sound
+Q In office environments, the|(maximum 70),
+S P14 numerical § 55 § dB § approx
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C background noise in offices; at most 70 dB; how it is weighted or measured is not said
+L BLIND b210 A-NOSIGHT § c § swamp useful audible clues § Noise covers the sounds by which a blind person finds the way
+
+@db70 75 Sound
+Q In office environments, the|(maximum 70),
+S P14 numerical § 70 § dB § <=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C background noise in offices, upper limit beside the 55 dB asked for; how it is weighted or measured is not said
+L BLIND b210 A-NOSIGHT § c § swamp useful audible clues § Noise covers the sounds by which a blind person finds the way
+
+@loop 76 Sound
+Q Induction loop systems to|be installed.
+S T006 qualitative § could be installed
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C buildings in general; a suggestion ("could"); many people with sight loss are older and also hear badly
+L DEAF b230 A-NOSOUND § n § hard of hearing
+
+@gloss 76 Sound
+Q high gloss floors and|sound reproduction.
+S T399 qualitative § can cause reflection of infra-red beams and seriously distort sound reproduction
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C infra-red listening systems in rooms with highly glossy floors and walls
+L DEAF b230 A-NOSOUND § c § help the hard of hearing § The paragraph is on listening systems for people who hear badly
+H glossy_floors_and_walls_with_an_infra-red_system § seriously distort sound reproduction
+
+@vibr 76 Sound
+Q Vibrating pads beneath pillows|or other emergency.
+S T026 qualitative § Vibrating pads beneath pillows to indicate fire or other emergency
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C home of a deafblind person; named as something that technology offers
+L DEAFBLIND b230 A-TACTILE § c § Technology now exists for deafblind people § The paragraph is on deafblind people
+
+@ster 78 Other sensory input
+Q Sterile environments devoid of|partially sighted people.
+S T272 qualitative § make life much more difficult on a practical level for blind and partially sighted people
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C places without sounds, smells and other sensory input
+L BLIND b210 A-NOSIGHT § n § blind and partially sighted people
+H places_without_sound_or_smell § they make life much more difficult on a practical level for blind and partially sighted people
+
+@smell 77 Aromas
+Q In outdoor areas, fragrant|people with sight loss.
+S T331 qualitative § provide pleasure and orientation clues for people with sight loss
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C fragrant plants outdoors; many bloom for a short season only
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+
+@entry 81 Door entry and exit systems
+Q This is best achieved|above floor level.
+S P25 range § 900 to 1100 § mm § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lock, card reader or keypad of a door entry system, on the latch side and close to the door frame
+L BLIND b210 A-NOSIGHT § c § easy-to-find, accessible position § A lock in a known place is found by people who do not see it
+L MOB d445 A-REACH § c § at a height of between § typically concerns wheelchair users
+
+@entryc 81 Door entry and exit systems
+Q The lock or keypad|it is seen.
+S T466 qualitative § colour – or tone-contrasted with the background against which it is seen
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lock or keypad of a door entry system, by a surround, border or backplate if need be
+L BLIND b210 A-NOSIGHT § c § many people with sight loss § A keypad that stands out is found by people who see badly
+
+@card 81 Door entry and exit systems
+Q card systems requiring the|avoided where possible.
+S T260 qualitative § Such systems should be avoided where possible
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C door entry by a card pushed in from below or at a slant, or whose right end is not clear; a key fob read at a distance is called better
+L BLIND b210 A-NOSIGHT § c § disabled or elderly people § Which way a card goes in must be seen
+L LMB d440 A-PRECISION § c § disabled or elderly people § A card must be aimed and pushed with the fingers
+
+@cardh 81 Door entry and exit systems
+Q card systems requiring the|elderly people.
+S T260 qualitative § known to make life difficult and stressful for disabled or elderly people
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C door entry by a card pushed in from below or at a slant, or whose right end is not clear
+L BLIND b210 A-NOSIGHT § c § disabled or elderly people § Which way a card goes in must be seen
+L LMB d440 A-PRECISION § c § disabled or elderly people § A card must be aimed and pushed with the fingers
+H card_to_be_pushed_in_from_below_or_at_a_slant § have been known to make life difficult and stressful for disabled or elderly people
+
+@key3n 81 Door entry and exit systems
+Q The keys should not|approximately 2mm.
+S P6 numerical § 3 § N § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C pressure to work a key of a keypad at a door, "a good guide", with a travel of about 2 mm; not so light that a key is pressed in error
+L LMB d440 A-PRECISION § c § people with limited manual dexterity § The paragraph is on keys for people with limited dexterity
+
+@key5 81 Door entry and exit systems
+Q if a ten-figure keyboard|embossed mark.
+S T471 qualitative § the ‘5’ should be highlighted with an embossed mark
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C keypad with ten figures at a door, laid out like a telephone
+L BLIND b210 A-NOSIGHT § c § many people with sight loss § A mark on the 5 lets a hand find the other keys
+
+@pad 82 Door entry and exit systems
+Q A useful system is|or handrail.
+S T260 qualitative § a large push-pad is used on the door frame and positioned at the end of a dado rail or handrail
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C control to leave a building through a locked door
+L BLIND b210 A-NOSIGHT § c § people with sight loss § A rail leads the hand to the pad
+L LMB d440 A-PRECISION § c § large push-pad § A large pad is worked without fingers
+
+@liftd 82 Lifts
+Q The minimum internal dimensions|and so on.
+S P94 numerical § 1.4 § m § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C depth of a lift car; the smallest that gives access to wheelchair users or a person with a guide dog or escort; does not allow for larger wheelchairs, nor for turning
+L MOB d465 A-REACH § n § wheelchair users
+L BLIND b210 A-NOSIGHT § n § person with a guide dog, sighted escort
+
+@liftw 82 Lifts
+Q The minimum internal dimensions|and so on.
+S P94 numerical § 1.1 § m § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C width of a lift car; the smallest that gives access to wheelchair users or a person with a guide dog or escort; does not allow for larger wheelchairs, nor for turning
+L MOB d465 A-REACH § n § wheelchair users
+L BLIND b210 A-NOSIGHT § n § person with a guide dog, sighted escort
+
+@lifts 82 Lifts
+Q This size does not|size is better.
+S P94 qualitative § insufficient space for wheelchair users to turn conveniently so a larger lift size is better
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C lift car of 1.4 by 1.1 m
+L MOB d465 A-REACH § n § wheelchair users
+H lift_car_of_1.4_by_1.1_m § insufficient space for wheelchair users to turn conveniently
+
+@liftl 82 Lifts
+Q ensuring an illuminance of|control devices.
+S T213 qualitative § at least 100 lux at the landing and on the control devices
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lift; evenly spread light, without spotlights
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Light on landing and controls lets people who see badly use the lift
+
+@liftm 82 Lifts
+Q The internal walls of|matt finish).
+S T139 qualitative § covered with a non-reflective matt material
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C walls of a lift car, in a colour that contrasts with the floor
+L BLIND b210 A-NOSIGHT § c § people with sight loss § Matt walls do not confuse people who see badly
+
+@liftmh 82 Lifts
+Q Highly reflective, or mirrored|visual confusion.
+S T361 qualitative § cause extreme visual confusion
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C walls of a lift car
+L BLIND b210 A-NOSIGHT § c § lack of visual stimuli in lift cabins § A mirrored wall misleads people who see badly
+H mirrored_walls_in_a_lift § cause extreme visual confusion
+
+@mirb 82 Lifts
+Q This mirror should not|above floor level.
+S P102 numerical § 600 § mm § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C mirror at the rear of a smaller lift car (1400 by 1000 mm); at least 1000 mm tall, not the full height of the car
+L MOB d465 A-REACH § c § assist wheelchair users § The mirror lets a person who cannot turn round see behind them
+
+@lrail 82 Lifts
+Q A handrail along both|above floor level.
+S P32 range § 900 to 1000 § mm § between
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C handrail along both sides and the back wall of a lift car; approximate
+L MOB d450 A-STABLE § n § people who may need support
+
+@lctop 83 Lifts
+Q The lift controls should|of 1.4m.
+S P25 numerical § 1.4 § m § <=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lift controls, greatest height above the floor
+L MOB d445 A-REACH § c § accessible to wheelchair users, people with restricted height § The controls must be within reach of a seated person
+L LPA d445 A-SIZE § c § people with restricted height, or small children § The controls must be within reach of a short person
+
+@lcbot 83 Lifts
+Q The bottom of the|below 900mm.
+S P25 numerical § 900 § mm § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C bottom of the control panel of a lift
+L MOB d445 A-REACH § c § bottom of the control panel § typically concerns wheelchair users
+
+@lcmid 83 Lifts
+Q An optimum arrangement might|the car floor.
+S P25 numerical § 1100 § mm § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C middle of a control panel 200 mm deep in a lift car; a suggestion ("might be"), called the optimum
+L MOB d445 A-REACH § c § access for people in wheelchairs § The controls must be within reach of a seated person
+
+@lccor 83 Lifts
+Q The control panel should|be inaccessible.
+S P89 numerical § 400 § mm § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C control panel on a side wall of a lift car, from the front wall
+L MOB d465 A-REACH § n § people in wheelchairs
+
+@lbtn 83 Lifts
+Q The control buttons should|not engraved).
+S T471 qualitative § the legend on the button both visible and tactile (embossed, not engraved)
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C control buttons of a lift, contrasted in colour and lit from behind
+L BLIND b210 A-NOSIGHT § c § both visible and tactile § A raised legend is read by touch
+
+@lvoice 83 Lifts
+Q On any lift covering|floor level.
+S T219 qualitative § an audible indication of floor level should be used
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lifts covering more than two floors; between two floors it is called reassuring
+L BLIND b210 A-NOSIGHT § n § person with sight loss
+
+@ltime 83 Lifts
+Q The door opening time|mobility restriction.
+S P76 qualitative § set to allow unhurried movement in and out of the lift
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C doors of a lift; no time is given
+L MOB d450 A-TIME § n § those with a mobility restriction
+
+@lphoto 83 Lifts
+Q Door closing should be|against an obstruction.
+S T382 qualitative § controlled by photocell or proximity switches
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C doors of a lift
+L MOB d450 A-TIME § c § those with a mobility restriction § A door that does not close on a person gives time to people who are slow
+L BLIND b210 A-NOSIGHT § c § person with sight loss § A closing door is not seen
+
+@ldoor 83 Lifts: Location
+Q the colour of the|in the vicinity.
+S T465 qualitative § should contrast with the wall finish in the vicinity
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C doors of a lift, seen from the landing
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The lift is to be found by people who see badly
+
+@lfloor 83 Lifts: Location
+Q The floor level should|a tactile form.
+S T499 qualitative § using both clear letters and a tactile form
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C number of the floor on the landing, beside or just above the call button of the lift
+L BLIND b210 A-NOSIGHT § c § tactile form § A raised number is read by touch
+
+@esc 83 Escalators and travelators
+Q In any event, there|an escalator.
+S T418 qualitative § there should always be a lift, stairs or ramp as an alternative
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C beside an escalator
+L MOB d465 A-REACH § n § wheelchair users
+L BLIND b210 A-NOSIGHT § n § those with a guide dog
+
+@esct 84 Escalators and travelators
+Q There should be a|from the escalator.
+S T418 qualitative § a tactile warning (a distinct change in floor surface through texture and colour) at both the entry and exit
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C escalators, whose entry and exit should also be clearly visible and well lit
+L BLIND b210 A-NOSIGHT § c § tactile warning § The surface warns people who do not see the escalator begin or end
+
+@escr 86 Escalators and travelators
+Q The moving handrail should|at least 150mm.
+S P50 numerical § 150 § mm § >=
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C moving handrail of an escalator beyond the entry and exit point, contrasted with its surround
+L BLIND b210 A-NOSIGHT § c § high visibility and tactile sign § The hand finds the escalator before the foot does
+
+@trav 87 Escalators and travelators
+Q On a travelator, an|start and finish,
+S T418 qualitative § an audible warning is needed at the start and finish
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C moving walkways, with contrast between the moving and the fixed floor and good light
+L BLIND b210 A-NOSIGHT § c § no warning of the imminent end of your journey § Without steps that flatten out nothing tells a person who does not see that the end is near
+
+@travh 87 Escalators and travelators
+Q there is no warning|flattening out.
+S T418 qualitative § no warning of the imminent end of your journey
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C moving walkways, unlike escalators
+L BLIND b210 A-NOSIGHT § c § audible warning is needed § What the sound must replace is a sign that people who do not see would feel
+H moving_walkway_without_a_warning_at_its_end § there is no warning of the imminent end of your journey by steps and handrail flattening out
+
+@valve 87 Valves and switches
+Q Isolation valves, switches, fuse|physical agility.
+S T167 qualitative § easily accessible to people with sight loss and physical agility
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C isolation valves, switches and fuse panels, in housing above all; the words as printed lack a "limited" before "physical agility"
+L BLIND b210 A-NOSIGHT § n § people with sight loss
+L MOB d445 A-REACH § c § at a low level in a corner of the kitchen § typically concerns wheelchair users
+
+@valveh 87 Valves and switches
+Q It is unfortunately common|or a ladder.
+S T167 qualitative § access can only be gained by use of steps or a ladder
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C fuse box high on a wall, and the water stopcock low in a corner inside a kitchen cupboard, in housing
+L BLIND b210 A-NOSIGHT § c § people with sight loss § What must be found and worked quickly is out of sight and reach
+L MOB d445 A-REACH § c § at a low level in a corner of the kitchen § typically concerns wheelchair users
+H stopcock_low_in_a_cupboard_and_fuse_box_high_on_a_wall § access can only be gained by use of steps or a ladder
+
+@heat 87 Heating and air-conditioning controls
+Q Many of these problems|on scales.
+S T471 qualitative § embossed tactile indicators and high visibility numbers or characters on scales
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C controls of heating and air conditioning
+L BLIND b210 A-NOSIGHT § c § main problem people with sight loss face § The paragraph before it says that people with sight loss cannot read the scales
+
+@rad 87 Heating and air-conditioning controls
+Q It is important that|carefully sited.
+S T362 qualitative § not placed adjacent to the WC or any other area where there is a danger of being burnt
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C radiators and hot water pipes; radiators of low surface temperature are an option but must be placed with care too
+L BLIND b210 A-NOSIGHT § c § people with sight loss § A hot surface is touched before it is seen
+
+@cord 88 Emergency call systems
+Q A continuous cord stretching|easy to grip.
+S T417 qualitative § A continuous cord stretching from ceiling to just above floor level
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C emergency call in a toilet, bathroom or kitchen; the cord fairly thick and red, to contrast with what is behind it
+L MOB d445 A-REACH § c § just above floor level § A person who has fallen from a wheelchair or toilet reaches the cord from the floor
+L BLIND b210 A-NOSIGHT § c § contrast with the background § A thick red cord is found by people who see badly
+L LMB d440 A-PRECISION § c § easy to grip § A thick cord is pulled without a fine grip
+
+@bang1 88 Emergency call systems
+Q It may be helpful|above floor level.
+S P25 numerical § 100 § mm § =
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C lower of two bangles on an emergency cord in a toilet, bathroom or kitchen, "just above floor level"; a suggestion ("may be helpful")
+L MOB d445 A-REACH § c § just above floor level § A person who has fallen from a wheelchair or toilet reaches the cord from the floor
+
+@bang2 88 Emergency call systems
+Q It may be helpful|above floor level.
+S P25 range § 800 to 1000 § mm § between § 800 mm – 1000 mm
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C upper of two bangles on an emergency cord in a toilet, bathroom or kitchen; a suggestion ("may be helpful")
+L MOB d445 A-REACH § c § provide two bangles § typically concerns wheelchair users
+
+@chime 88 Emergency call systems
+Q it is a good idea|touch or movement.
+S T417 qualitative § an audible clue to the location of the pull cord such as small bells or rods
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C building used by many people with sight loss
+L BLIND b210 A-NOSIGHT § n § many people with sight loss
+
+@btn 88 Emergency call systems
+Q If an emergency button|accidental operation.
+S T515 qualitative § have a pressing area large enough to be operated by a person with restricted manual dexterity
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C emergency button in a toilet, bathroom or kitchen, clearly visible, with a raised rim against accidents
+L LMB d440 A-PRECISION § n § person with restricted manual dexterity
+
+@btnf 88 Emergency call systems
+Q An operating force of|is recommended.
+S P6 numerical § 3 § N § approx
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C emergency button in a toilet, bathroom or kitchen, with a movement of about 2 mm; recommended
+L LMB d440 A-PRECISION § c § person with restricted manual dexterity § The sentence before it asks that a person with restricted dexterity can work the button
+
+@pager 88 Emergency call systems
+Q For deafblind people, a|patterns of vibration.
+S T026 qualitative § by different patterns of vibration
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C pager worn by a deafblind person, for doorbell, telephone and fire alarm; beside it a visual alarm
+L DEAFBLIND b230 A-TACTILE § n § deafblind people
+
+@listen 13 Inclusive design
+Q it is essential to|design process.
+S T521 qualitative § listen to the comments of blind and partially sighted people as part of the design process
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C design or change of any building
+L BLIND b210 A-NOSIGHT § n § blind and partially sighted people
+
+@pic 72 Symbols or pictograms
+Q Where symbols or pictograms|as possible if not.
+S T019 qualitative § as simple and uncomplicated as possible
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C symbols on signs, where no standard public design exists; contrast, size and embossing as for other signs
+L BLIND b210 A-NOSIGHT § c § people with sight loss § The chapter is on signs for people with sight loss

@@ -1,0 +1,212 @@
+@rail 5 2.3 Access should be Provided to the Maximum Extent Possible
+Q Our strong view is|from other buildings.
+S T010 qualitative § a handrail is not a substitute for TGSIs
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C health-care buildings (Class 9a), where the Australian draft of 2009 lets a handrail stand in for tactile indicators
+L BLIND b210 A-NOSIGHT § n § people who are blind or have low vision
+
+@plat 5 2.3 Access should be Provided to the Maximum Extent Possible
+Q There is no reason|have low vision.
+S T010 qualitative § without them, such areas will be more hazardous for people who are blind or have low vision
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C platforms and raised seating of assembly buildings (Class 9b) without wheelchair seating, which the Australian draft of 2009 exempts from access
+L BLIND b210 A-NOSIGHT § n § people who are blind or have low vision
+H platforms_and_raised_seating_without_tactile_indicators § without them, such areas will be more hazardous for people who are blind or have low vision
+
+@exem 6 3.1 Provision of Tactile Ground Surface Indicators, and Luminance Contrast features
+Q failure to provide TGSIs|have low vision.
+S T010 qualitative § compromises the safety of people who are blind or have low vision
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C stairs, ramps and other dangers in buildings; said of the many exemptions of the Australian draft of 2009
+L BLIND b210 A-NOSIGHT § n § people who are blind or have low vision
+H exemptions_from_tactile_indicators_and_contrast § compromises the safety of people who are blind or have low vision
+
+@allst 7 3.1 Provision of Tactile Ground Surface Indicators, and Luminance Contrast features
+Q In general, our view|include such features.
+S T010 qualitative § all stairs should include such features
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C tactile indicators at stairs in every class of building, fire stairs and blocks of flats included; no measure is given
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § The section is on what warns people who are blind or have low vision
+
+@allnos 7 3.1 Provision of Tactile Ground Surface Indicators, and Luminance Contrast features
+Q In general, our view|include such features.
+S T381 qualitative § all stairs should include such features
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C contrast strips on stair nosings in every class of building, fire stairs and blocks of flats included; no measure is given
+L BLIND b210 A-NOSIGHT § c § contrast strips on stair nosings § The section is on what warns people who are blind or have low vision
+
+@fire 7 3.1 Provision of Tactile Ground Surface Indicators, and Luminance Contrast features
+Q There should not be|are addressed);
+S T010 qualitative § There should not be an exemption for fire-isolated stairs
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C fire stairs, exempt from tactile indicators and contrast in the Australian draft of 2009; used by people in a hurry and under pressure
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § The section is on what warns people who are blind or have low vision
+
+@pool 7 3.1 Provision of Tactile Ground Surface Indicators, and Luminance Contrast features
+Q in such situations it|are not provided;
+S T010 qualitative § often difficult to tell when the ramp is about to reach the water
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C ramps into swimming pools, exempt from tactile indicators in the Australian draft of 2009
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § The section is on what warns people who are blind or have low vision
+H pool_ramps_without_tactile_indicators § it is often difficult to tell when the ramp is about to reach the water if TGSIs are not provided
+
+@kerb 7 3.1 Provision of Tactile Ground Surface Indicators, and Luminance Contrast features
+Q There should not be an exemption for kerb ramps|the approaching kerb.
+S T010 qualitative § There should not be an exemption for kerb ramps within buildings and their approaches
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C kerb ramps in buildings and on the way to them, exempt from tactile indicators in the Australian draft of 2009; quiet cars make them more needed
+L BLIND b210 A-NOSIGHT § n § people who are blind or have low vision
+
+@glz 7 3.2 Glazing on Accessways
+Q glazed surfaces can be|have low vision.
+S T253 qualitative § virtually invisible to many people who have low vision
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C glass in buildings without a mark on it
+L BLIND b210 A-NOSIGHT § n § people who have low vision
+H glass_without_a_mark § glazed surfaces can be virtually invisible to many people who have low vision
+
+@glinj 8 3.2 Glazing on Accessways
+Q We are aware of|closed glass window.
+S T253 qualitative § serious, and in some cases permanent, injuries
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C glass that people with low vision took for a doorway; cases known to the organisation, not counted
+L BLIND b210 A-NOSIGHT § n § people with low vision
+H glass_taken_for_a_doorway § serious, and in some cases permanent, injuries that have been caused when people with low vision have attempted to walk through what they believed was a doorway
+
+@glall 8 3.2 Glazing on Accessways
+Q our view is that all|handrail or transom.
+S T253 qualitative § all frameless glazed surfaces should be marked in accordance with AS1428.1
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C frameless glass in buildings without a chair rail, handrail or transom, on accessways or not; the Australian draft of 2009 asks for a mark on accessways only, where the glass can be taken for a doorway
+L BLIND b210 A-NOSIGHT § c § people who have low vision § Glass is not seen by people who have low vision
+
+@brall 9 3.3 Braille and Tactile Signage
+Q all signage required to|tactile components.
+S T221 qualitative § be required to include braille and tactile components
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C every sign that the Australian standards on access to premises ask for, those that point the way to accessible toilets and entrances included
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § Braille and raised signs are for people who are blind or have low vision
+
+@brroom 9 3.3 Braille and Tactile Signage
+Q Numbers on the doors|to locate them;
+S T221 qualitative § Numbers on the doors of hotel rooms, offices, etc.
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C braille and raised numbers on doors, not required by the Australian draft of 2009
+L BLIND b210 A-NOSIGHT § n § are blind or have low vision
+
+@brst 9 3.3 Braille and Tactile Signage
+Q Numbers on stair landings|floors in buildings;
+S T221 qualitative § Numbers on stair landings to allow the identification of floors in buildings
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C braille and raised numbers, not required by the Australian draft of 2009
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § Braille and raised signs are for people who are blind or have low vision
+
+@brlift 9 3.3 Braille and Tactile Signage
+Q Numbers within reach of|identification of floors,
+S T221 qualitative § Numbers within reach of lift openings to allow the identification of floors
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C braille and raised numbers beside lifts, above all where the lift speaks no floor because it serves one or two levels only
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § Braille and raised signs are for people who are blind or have low vision
+
+@space 9 3.3 Braille and Tactile Signage
+Q People who are blind|for dog guides.
+S T142 qualitative § such facilities are easier to navigate and provide more space for dog guides
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C accessible toilets, which people who are blind or have low vision often prefer
+L BLIND b210 A-NOSIGHT § n § People who are blind or have low vision
+
+@car 10 3.5 Carparks
+Q there is currently no|to find.
+S T332 qualitative § likely to be impossible for a person who is blind or has low vision to find
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C buildings entered from a car park, as shopping centres often are; the Australian draft of 2009 asks for an accessible way from an accessible parking bay only
+L BLIND b210 A-NOSIGHT § n § person who is blind or has low vision
+H car_park_without_a_way_on_foot_to_the_entrance § which is likely to be impossible for a person who is blind or has low vision to find
+
+@carc 11 3.5 Carparks
+Q they include provisions for|from carparks.
+S T332 qualitative § safe pedestrian access to premises from carparks
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C way on foot through a car park to the entrance of a building
+L BLIND b210 A-NOSIGHT § c § person who is blind or has low vision § The section is on how people who are blind or have low vision enter through a car park
+
+@light 11 3.6 Lighting
+Q Adequate lighting is a|have low vision.
+S T511 qualitative § a key access feature for people who have low vision
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C light in every class of building; the Australian draft of 2009 sets levels for public transport buildings only (H2.12); no level is given here
+L BLIND b210 A-NOSIGHT § n § people who have low vision
+
+@head 12 4 Comments on Specific Provisions, D3.8
+Q While TGSIs can be|such obstacles.
+S T246 qualitative § there is always a barrier around such obstacles
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C obstacles overhead in buildings, where the Australian draft of 2009 allows tactile indicators as the warning
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § What hangs at head height is missed by the cane
+
+@dog 12 4 Comments on Specific Provisions, D3.9
+Q we recommend that it|("guide dogs").
+S T142 qualitative § extra space in front or under some seating
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C seats in theatres, cinemas and other assembly buildings (Class 9b), in the same ratio as wheelchair seating
+L BLIND b210 A-NOSIGHT § n § people who use dog guides
+
+@doorsign 12 4 Comments on Specific Provisions, D4.2
+Q when a sign is mounted|on the sign.
+S T499 qualitative § 50-100mm from the latch side of the door
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C braille and raised sign on a door, where it cannot stand on the wall beside it; given as an example of a place stated precisely
+L BLIND b210 A-NOSIGHT § n § people who are blind or have low vision
+
+@arrow 13 4 Comments on Specific Provisions, D4.6
+Q We do not believe|than a solid arrow.
+S T499 qualitative § much more distinguishable than a solid arrow
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C arrows on signs to be read by touch; the open arrow of AS 1428.1, with a wide angle between barbs and shaft, in place of a solid one
+L BLIND b210 A-NOSIGHT § c § interpret by touch § The arrow is read by touch
+
+@arrowh 13 4 Comments on Specific Provisions, D4.6
+Q We do not believe|interpret by touch;
+S T499 qualitative § more difficult to interpret by touch
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C solid arrows on signs to be read by touch, as the Australian draft of 2009 has them
+L BLIND b210 A-NOSIGHT § c § interpret by touch § The arrow is read by touch
+H solid_arrows_on_tactile_signs § they are more difficult to interpret by touch
+
+@brgap 13 4 Comments on Specific Provisions, D4.6
+Q means that the braille|read the braille.
+S T221 qualitative § the braille would be too close to the tactile text above it if that text contained several descenders
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C place of braille under raised letters, when their descenders are not counted, as the Australian draft of 2009 has it
+L BLIND b210 A-NOSIGHT § c § make it more difficult to read the braille § Braille is read by touch
+H braille_too_close_to_raised_letters § This would make it more difficult to read the braille
+
+@way 14 5.1 Wayfinding
+Q the current Draft Standards|have low vision.
+S T028 qualitative § do not provide equal, independent and dignified access to premises for people who are blind or have low vision
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C the Australian draft of 2009, which asks for no help in finding one's way beyond braille and raised signs
+L BLIND b210 A-NOSIGHT § n § people who are blind or have low vision
+H access_rules_without_help_in_finding_the_way § do not provide equal, independent and dignified access to premises for people who are blind or have low vision
+
+@toilh 14 5.2 Fitout and Fixtures
+Q a trend that we|have low vision.
+S T294 qualitative § accessible sanitary facilities that are not accessible to people who are blind or have low vision
+R finding § untraced § - § - § stated_unmeasured § not_device_scoped
+C accessible toilets with lights that show whether the door is locked, buttons to lock it and flushing by a sensor, seen in the year or so before 2009
+L BLIND b210 A-NOSIGHT § n § people who are blind or have low vision
+H accessible_toilets_with_visual_cues_only § a growing number of accessible sanitary facilities that are not accessible to people who are blind or have low vision
+
+@toilc 14 5.2 Fitout and Fixtures
+Q accessible sanitary facilities that|tactile) alternatives.
+S T294 qualitative § must include non-visual (audio and tactile) alternatives
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C accessible toilets that rely on something to be seen, such as lights that show that the door is locked
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § What is shown by light only is not seen by people who are blind
+
+@egr 15 5.3 Emergency Egress
+Q These include: |assembly points.
+S T221 qualitative § Braille and tactile signage of emergency egress stairways and exits
+R claim § committee_assertion § self § - § stated_unmeasured § not_device_scoped
+C ways out of a building in an emergency; with them adequate lighting of the way and directional tactile indicators from the exit to the assembly point
+L BLIND b210 A-NOSIGHT § c § people who are blind or have low vision § The section is on how people who are blind or have low vision leave a building in an emergency
