@@ -55,7 +55,7 @@ A further Opus instance decided these, read the rows, and withdrew an older figu
 
 ## Problems with the machinery
 
-In the register (`python3 scripts/db.py issues --open`). New: the number check misreads Japanese digits (GAP-1234), no verb writes a PubMed Central number (GAP-1235), the reason that names three causes (GAP-1236), and page images are counted from zero while everything else counts from one, so the first images saved were each a page off (GAP-1237).
+In the register (`python3 scripts/db.py issues --open`). New: the number check misreads Japanese digits (GAP-1234), no verb writes a PubMed Central number (GAP-1235), the reason that names three causes (GAP-1236), and page images are counted from zero while everything else counts from one, so the first images saved were each a page off (GAP-1237). The hand-corrected "Z 8210" (translation 4295) keeps two advisory checks red, `translation_pointer_audit` and `test_translations`, until the number check is mended.
 
 ## Questions for the owner
 
