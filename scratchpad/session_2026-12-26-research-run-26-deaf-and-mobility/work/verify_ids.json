@@ -2957,5 +2957,42 @@
 "new": "verified",
 "changed": true,
 "dry_run": false
+},
+"v8151.qc_rows": {
+"extraction_id": 8151,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v8418.qc_rows": {
+"extraction_id": 8418,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4296": {
+"translation_id": 4296,
+"status": "reviewed",
+"dry_run": false
+},
+"v8419.qc_rows": {
+"extraction_id": 8419,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v8417.end": {
+"extraction_id": 8417,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
 }
 }

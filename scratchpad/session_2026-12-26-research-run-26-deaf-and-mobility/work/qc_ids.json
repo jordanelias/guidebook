@@ -1,0 +1,228 @@
+{
+"x4552": {
+"extraction_id": 4552,
+"retired": true,
+"retired_at": "2026-12-26 13:31",
+"dry_run": false
+},
+"n4552": {
+"extraction_id": 8419,
+"ref_id": "REF-01203",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 28604,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28605,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 28606,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the maximum gradient allowed should be 8%",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"x24": {
+"extraction_id": 24,
+"retired": true,
+"retired_at": "2026-12-26 13:31",
+"dry_run": false
+},
+"s668": {
+"exec_id": 668,
+"appended": true,
+"chars": 660,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"m1": {
+"match_id": "session_2026-12-26-resea-REF-01250-DEAF",
+"changed": true,
+"was": "EXACT",
+"now": "PARTIAL"
+},
+"m2": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01250-DEAF",
+"was": {
+"sample_size": 46
+},
+"now": {
+"sample_size": "28"
+},
+"dry_run": false
+},
+"r1053": {
+"relation_id": 1053,
+"repointed_from_label": "1500mm x 1500mm",
+"to_extraction_id": 8198,
+"dry_run": false
+},
+"a3718": {
+"table": "term_aliases",
+"form_id": 3718,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"l8222": {
+"link_id": 28607,
+"extraction_id": 8222,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"l8180": {
+"link_id": 28608,
+"extraction_id": 8180,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"sc272": {
+"table": "source_scans",
+"scan_id": 272,
+"was": {
+"notes": "Read whole on 2026-12-26 in the text that the Japanese law service serves today, the same bytes as on 2026-11-20. The standard for buildings whose owner asks to have the plan approved under article 17 of the Barrier-Free Act: higher than the binding order (REF-00990) and voluntary. Not recorded: which parts of an altered building it covers (article 17), the readings for special and agreed buildings (articles 18 and 19) and the rules on coming into force. What the minister lays down in notices (the wheelchair places of theatres, bathrooms, lifts of special kinds, exceptions) is named and not held."
+},
+"now": {
+"notes": "Read whole on 2026-12-26 in the text that the Japanese law service serves today, the same bytes as on 2026-11-20. The standard for buildings whose owner asks to have the plan approved under article 17 of the Barrier-Free Act: higher than the binding order (REF-00990) and voluntary. Not recorded: which parts of an altered building it covers (article 17), the reading for agreed buildings (article 19) and the rules on coming into force. What the minister lays down in notices (the wheelchair places of theatres, bathrooms, lifts of special kinds, exceptions) is named and not held. For the buildings that the law obliges (special specified buildings, public primary schools and the like apart) article 18 reads 'used by many people' as 'used by the general public, or mainly by old or disabled people', and in article 7 paragraph 3 as 'used mainly by old or disabled people'; there the lifts for the general public come under paragraphs 4 and 5, which it leaves as they are."
+},
+"dry_run": false
+},
+"l25538": {
+"link_id": 25538,
+"extraction_id": 94,
+"retired": true,
+"dry_run": false
+},
+"k94": {
+"link_id": 28609,
+"extraction_id": 94,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"l25540": {
+"link_id": 25540,
+"extraction_id": 447,
+"retired": true,
+"dry_run": false
+},
+"k447": {
+"link_id": 28610,
+"extraction_id": 447,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"r1068": {
+"table": "extraction_relations",
+"relation_id": 1068,
+"was": {
+"to_kind": "own_sample",
+"stated": "inferred"
+},
+"now": {
+"to_kind": "unnamed",
+"stated": "unnamed"
+},
+"dry_run": false
+}
+}

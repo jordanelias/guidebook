@@ -1,0 +1,37 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+ "artifact": "sessions/session_2026-12-26-research-run-26-deaf-and-mobility.md",
+ "doctrine_sha": "78a1190",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-26-deaf-and-mobility.md",
+   "reason": "The record covers one research run: eight searches planned, run and logged one at a time, three sources read whole and judged, eleven live answers worked out again, every row read by another instance, one independent critic of another model (adversarial pass 53), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The critic did not reach run 25's repairs; the adjudicator read two of the three migrations whole and the first in part, not its lists of figures."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first page images of the British guide were saved one page off; two second readers rendered the right pages themselves and one read a drawing as text only."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Six cells were changed by hand and logged: four markers on worked-out answers, one translated standard number and one source number, two of the markers on answers since replaced."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "A second study was fetched and set aside because it repeats a test already held."
+  }
+ ],
+ "bias_direction": "Most rows come from a rule and from therapists writing for wheelchair users; blind and deaf people stand in them by inference, and nobody with a disability is known to have written any of the three sources.",
+ "independent_reviewer_counterclaim": "The strongest objection was that the door answer of 900 mm is stored as a most value that no source states, which is a fault of the software and stands registered.",
+ "verdict": "DEVIATION-LOGGED"
+}

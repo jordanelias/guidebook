@@ -3,17 +3,8 @@
   "value_min": null,
   "value_max": 5.0,
   "value_unit": "%",
-  "value_note": "composed from 3 of 4 unconditioned governing claims: 1 state no parsable numeric bound ('Stigningsforholdet 1:8,57 frar\u00e5des') and contribute to the cell's STATE but not to this interval; value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in %, the canonical unit of its kind, converted from the stated '%', 'rise:run ratio'; 3 conditioned claim(s) are branches, not the headline; 1 figure(s) from 1 source(s) are more accommodating than this answer and are held beside it, not judged to be the same case as this answer (REF-01072); the furthest is 4 % (extraction 4800)",
+  "value_note": "composed from 2 of 3 unconditioned governing claims: 1 state no parsable numeric bound ('Stigningsforholdet 1:8,57 frar\u00e5des') and contribute to the cell's STATE but not to this interval; the headline is in %, the canonical unit of its kind, converted from the stated 'rise:run ratio'; 3 conditioned claim(s) are branches, not the headline; 1 figure(s) from 1 source(s) are more accommodating than this answer and are held beside it, not judged to be the same case as this answer (REF-01072); the furthest is 4 % (extraction 4800)",
   "value_notations": [
-   {
-    "notation": "%",
-    "min": null,
-    "max": "5",
-    "min_mark": null,
-    "max_mark": "converted",
-    "stated": false,
-    "exact": true
-   },
    {
     "notation": "rise:run ratio",
     "min": null,
@@ -44,8 +35,7 @@
   "tier_basis": "T2",
   "governing_refs": [
    "REF-01025",
-   "REF-01161",
-   "REF-01203"
+   "REF-01161"
   ],
   "supporting_refs": [],
   "code_floor_only": 0,
@@ -122,10 +112,10 @@
   "pending_for_direction": false,
   "has_unverified_sources": 1,
   "all_sources_disqualified": 0,
-  "derivation_sha": "d2d2a248e7d3ca7161eb2be62fa3edf0ba02ee85d0d7f78b1f8f6962f97799e1",
-  "n_sources": 19,
-  "n_extractions_in_lens": 107,
-  "n_extractions_outside_lens": 151,
+  "derivation_sha": "2759db6e61d241abdee69d3132c99d13c9f271ebb82852a0f6c243a7bbde101f",
+  "n_sources": 18,
+  "n_extractions_in_lens": 106,
+  "n_extractions_outside_lens": 150,
   "unkeyed_models": [
    "identity_code",
    "icf_code"
@@ -147,7 +137,6 @@
    "REF-01120",
    "REF-01161",
    "REF-01178",
-   "REF-01203",
    "REF-01229",
    "REF-01248",
    "REF-01251"
@@ -175,15 +164,13 @@
    "status": "single_axis",
    "clinical": [
     "REF-01025",
-    "REF-01161",
-    "REF-01203"
+    "REF-01161"
    ],
    "co1": [],
    "co2": [],
    "downw": [
     "REF-01025",
     "REF-01161",
-    "REF-01203",
     "REF-01251"
    ],
    "disc": [
@@ -216,8 +203,8 @@
    "basis": "The evidence would carry a `stated` cell; an OPEN determination gate caps it at `provisional` until resolved. Resolve the gate to restore the cell, never re-run the engine to route around it."
   },
   "gap_register_id": null,
-  "specification_id": 99,
-  "convergence_id": 99,
+  "specification_id": 110,
+  "convergence_id": 110,
   "source_records": [
    {
     "ref_id": "REF-00139",
@@ -397,18 +384,6 @@
     "population_directness": "NOT_ASSESSED",
     "conditioning": "NON-ANCHORING",
     "conditioning_before_tier_gate": "NON-ANCHORING",
-    "tier_consistent": true
-   },
-   {
-    "ref_id": "REF-01203",
-    "tier": 2,
-    "evidence_type": "standard_eb",
-    "grain": "aggregate",
-    "grain_why": "G6:standard_eb@T2=synthesis-tier",
-    "scale_directness": "DIRECT",
-    "population_directness": "NOT_ASSESSED",
-    "conditioning": "DOWN-WEIGHTED",
-    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
     "tier_consistent": true
    },
    {

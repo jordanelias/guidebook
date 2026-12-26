@@ -158,10 +158,10 @@
   "pending_for_direction": false,
   "has_unverified_sources": 0,
   "all_sources_disqualified": 0,
-  "derivation_sha": "145b509b0ea3b47e6a6acde3bf1d31b194e0ab7207660471083fd650c2ef2e6f",
+  "derivation_sha": "15ef6c85ad5ce387afe2c6b13a09bb228c6ba8a02d5ac821b51de29a0639aeee",
   "n_sources": 11,
   "n_extractions_in_lens": 66,
-  "n_extractions_outside_lens": 192,
+  "n_extractions_outside_lens": 190,
   "unkeyed_models": [
    "identity_code",
    "icf_code"
@@ -238,8 +238,8 @@
    "basis": "The evidence would carry a `stated` cell; an OPEN determination gate caps it at `provisional` until resolved. Resolve the gate to restore the cell, never re-run the engine to route around it."
   },
   "gap_register_id": null,
-  "specification_id": 98,
-  "convergence_id": 98,
+  "specification_id": 109,
+  "convergence_id": 109,
   "source_records": [
    {
     "ref_id": "REF-01025",
