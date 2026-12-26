@@ -1,0 +1,1478 @@
+{
+"f3b": {
+"extraction_id": 6535,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-292",
+"lens": [
+{
+"link_id": 22315,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22316,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22317,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "utsetter toalettets gulvfeste for så stor belastning at skruene kan slippe taket i gulvet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+811
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"f3b.BAR": {
+"link_id": 22318,
+"extraction_id": 6535,
+"lens": "identity_code",
+"code": "BAR",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BAR"
+],
+"dry_run": false
+},
+"f3b.A-SIZE": {
+"link_id": 22319,
+"extraction_id": 6535,
+"lens": "needs_code",
+"code": "A-SIZE",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB",
+"BAR"
+],
+"dry_run": false
+},
+"f3b.en": {
+"translation_id": 3964,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f5": {
+"extraction_id": 6536,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 22320,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22321,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22322,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "de kun passer en begrenset del av målgruppen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+812
+],
+"siblings_for_this_subject": 21,
+"dry_run": false
+},
+"f5.en": {
+"translation_id": 3965,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f6": {
+"extraction_id": 6537,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-270",
+"lens": [
+{
+"link_id": 22323,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22324,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22325,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "veggen ikke tåler det",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+813
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"f6.en": {
+"translation_id": 3966,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f7": {
+"extraction_id": 6538,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 22326,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22327,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22328,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "tåle mye større belastning enn i boliger",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 22,
+"dry_run": false
+},
+"f7.en": {
+"translation_id": 3967,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f8": {
+"extraction_id": 6539,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-270",
+"lens": [
+{
+"link_id": 22329,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22330,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22331,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal gi festemulighet for ettermontering av nødvendig utstyr",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"f8.en": {
+"translation_id": 3968,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g2b": {
+"extraction_id": 6540,
+"ref_id": "REF-01235",
+"parameter_id": 56,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22332,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22333,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22334,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "finding",
+"comparator": "approx",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"g2b.en": {
+"translation_id": 3969,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g3b": {
+"extraction_id": 6541,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 22335,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22336,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22337,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Man kan vaskelig gripe rundt støtten i forkant, og de har lett for å vippe opp",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+814
+],
+"siblings_for_this_subject": 23,
+"dry_run": false
+},
+"g3b.en": {
+"translation_id": 3970,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g3c": {
+"extraction_id": 6542,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 22338,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22339,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 22340,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "vanskelig å få posisjonert rullestol tett inntil for sideveis forflytning",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+815
+],
+"siblings_for_this_subject": 24,
+"dry_run": false
+},
+"g3c.en": {
+"translation_id": 3971,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g4b": {
+"extraction_id": 6543,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-309",
+"lens": [
+{
+"link_id": 22341,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22342,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22343,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "med full toalettrull er det dårlig plass til hånden",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+816
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g4b.en": {
+"translation_id": 3972,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g5b": {
+"extraction_id": 6544,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-309",
+"lens": [
+{
+"link_id": 22344,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22345,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22346,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "toalettrullen er i veien og kan lett falle av",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+817
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g5b.en": {
+"translation_id": 3973,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g5c": {
+"extraction_id": 6545,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 22347,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22348,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 22349,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "vanskelig å få posisjonert rullestol tett inntil for sideveis forflytning",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+818
+],
+"siblings_for_this_subject": 25,
+"dry_run": false
+},
+"g5c.en": {
+"translation_id": 3974,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g6.1": {
+"extraction_id": 6546,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 22350,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22351,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22352,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "heldigvis uten støtteben",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 26,
+"dry_run": false
+},
+"g6.1.en": {
+"translation_id": 3975,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g6.2": {
+"extraction_id": 6547,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-309",
+"lens": [
+{
+"link_id": 22353,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22354,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22355,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "her henger toalettrullen fint",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g6.2.en": {
+"translation_id": 3976,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a2b": {
+"extraction_id": 6548,
+"ref_id": "REF-01235",
+"parameter_id": 87,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22356,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22357,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22358,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Den lave høyden skaper funksjonshemmende barrierer ved at enkelte ellers velfungerende mennesker gjøres avhengig av assistanse",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+819
+],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"a2b.en": {
+"translation_id": 3977,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a4b": {
+"extraction_id": 6549,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 22359,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22360,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 22361,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "de skaper hindringer for rullestol ved sideveis forflytning",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+820
+],
+"siblings_for_this_subject": 27,
+"dry_run": false
+},
+"a4b.en": {
+"translation_id": 3978,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a4c": {
+"extraction_id": 6550,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-142",
+"lens": [
+{
+"link_id": 22362,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22363,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22364,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "de vil i oppfelt tilstand være til hinder for assistanse",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+821
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a4c.en": {
+"translation_id": 3979,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a4d": {
+"extraction_id": 6551,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 22365,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22366,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22367,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "de tåler ikke intensiv bruk uten å bli slarkete",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+822
+],
+"siblings_for_this_subject": 28,
+"dry_run": false
+},
+"a4d.en": {
+"translation_id": 3980,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a4e.1": {
+"extraction_id": 6552,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 22368,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22369,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22370,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "de har en tendens til å tippe opp",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+823
+],
+"siblings_for_this_subject": 29,
+"dry_run": false
+},
+"a4e.1.en": {
+"translation_id": 3981,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a4e.2": {
+"extraction_id": 6553,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-292",
+"lens": [
+{
+"link_id": 22371,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22372,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22373,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "de utsetter toalettskålens gulvfeste for stor belastning",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+824
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a4e.2.en": {
+"translation_id": 3982,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a8": {
+"extraction_id": 6554,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-292",
+"lens": [
+{
+"link_id": 22374,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22375,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22376,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "toalettskålen plutselig løsner fra gulvet grunnet overbelastning",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+825
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a8.en": {
+"translation_id": 3983,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n6": {
+"extraction_id": 6555,
+"ref_id": "REF-01235",
+"parameter_id": 87,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22377,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22378,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22379,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "0.80 to 0.85",
+"figure_role": "finding",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"n6.en": {
+"translation_id": 3984,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n7.1": {
+"extraction_id": 6556,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 22380,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22381,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22382,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "det ikke er mulig å montere håndstøtter på veggen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 30,
+"dry_run": false
+},
+"n7.1.en": {
+"translation_id": 3985,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n7.2": {
+"extraction_id": 6557,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-142",
+"lens": [
+{
+"link_id": 22383,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22384,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22385,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Plasseringen er valgt for å lette assistansen til pasienter som har behov for hjelp ved toalettbesøk",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"n7.2.en": {
+"translation_id": 3986,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t0": {
+"extraction_id": 6558,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-072",
+"lens": [
+{
+"link_id": 22386,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22387,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22388,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "1/10 og minst ett av disse være universelt utformet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t0.en": {
+"translation_id": 3987,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t6.1": {
+"extraction_id": 6559,
+"ref_id": "REF-01235",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22389,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22390,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22391,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Gulv og vegg skal ha synlig fargekontrast",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t6.1.en": {
+"translation_id": 3988,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t6.2": {
+"extraction_id": 6560,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-466",
+"lens": [
+{
+"link_id": 22392,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22393,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22394,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Fastmontert utstyr skal ha synlig fargekontrast til gulv/vegg",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t6.2.en": {
+"translation_id": 3989,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t7": {
+"extraction_id": 6561,
+"ref_id": "REF-01235",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22395,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22396,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22397,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "tilstrekkelig fri plass under servant",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"t7.en": {
+"translation_id": 3990,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t8.1": {
+"extraction_id": 6562,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-189",
+"lens": [
+{
+"link_id": 22398,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22399,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 22400,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Dusjsone skal være trinnfri",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t8.1.en": {
+"translation_id": 3991,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t8.2": {
+"extraction_id": 6563,
+"ref_id": "REF-01235",
+"parameter_id": null,
+"provision_term_id": "TERM-290",
+"lens": [
+{
+"link_id": 22401,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22402,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 22403,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Dusjhode skal være høyderegulerbart",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t8.2.en": {
+"translation_id": 3992,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t9": {
+"extraction_id": 6564,
+"ref_id": "REF-01235",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22404,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22405,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22406,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "kan betjenes både fra sittende og stående stilling",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t9.en": {
+"translation_id": 3993,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t10": {
+"extraction_id": 6565,
+"ref_id": "REF-01235",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22407,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22408,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 22409,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "gjør det mulig å komme til fra begge sider",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"t10.en": {
+"translation_id": 3994,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t11": {
+"extraction_id": 6566,
+"ref_id": "REF-01235",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22410,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22411,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22412,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Fast innredning som for eksempel servant kan ikke plasseres i areal avsatt til passasjebredde",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"t11.en": {
+"translation_id": 3995,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

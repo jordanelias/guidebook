@@ -1,0 +1,511 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/read_T2.json",
+ "rows": [
+  {
+   "id": 6014,
+   "ok": true
+  },
+  {
+   "id": 6015,
+   "ok": true
+  },
+  {
+   "id": 6016,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The figure is the distance of the door-opener control from an inside corner, not the height of a shower seat.",
+     "correct": "distance of a control from an inside corner"
+    }
+   ]
+  },
+  {
+   "id": 6017,
+   "ok": true
+  },
+  {
+   "id": 6018,
+   "ok": true
+  },
+  {
+   "id": 6019,
+   "ok": true
+  },
+  {
+   "id": 6020,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "any stair in Norway; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6021,
+   "ok": true
+  },
+  {
+   "id": 6022,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "at least one handrail of any stair in Norway; upper edge above the floor or step; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, have rules of their own; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6023,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "any stair in Norway; no height is given; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6024,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "any stair in Norway; in the walking line; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6025,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "any stair in Norway; straight flights; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6026,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "any stair in Norway; a landing is needed where the difference in height is greater; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6027,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "any stair in Norway; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6028,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "stairwell of any building in Norway; no level of light is given; not stairs used only to run the building, unless they are part of the escape route"
+    },
+    {
+     "field": "subject",
+     "problem": "The subject is defined as light outdoors; the clause is about light inside a stairwell. TERM-511 (light along a way matched to what people must see there: steps) fits.",
+     "correct": "lighting suited to what people need to see"
+    }
+   ]
+  },
+  {
+   "id": 6029,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "treads of any stair in Norway; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6030,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; not inside a home; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6031,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; not inside a home; free height; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6032,
+   "ok": true
+  },
+  {
+   "id": 6033,
+   "ok": true
+  },
+  {
+   "id": 6034,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "stairs whose flights are not straight, in Norway; added to 0.90 m, or to 0.80 m inside a home; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6035,
+   "ok": true
+  },
+  {
+   "id": 6036,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 12-14 (3) adds the second paragraph to buildings of universal design, and no other free height is set for them, so the 2.1 m holds for their main stairs too. The sibling rows 6037 to 6046 say so.",
+     "correct": "main stair with straight flights that serves more than one home, and of buildings for the public and workplaces in Norway, which must be of universal design; free height"
+    }
+   ]
+  },
+  {
+   "id": 6037,
+   "ok": true
+  },
+  {
+   "id": 6038,
+   "ok": true
+  },
+  {
+   "id": 6039,
+   "ok": true
+  },
+  {
+   "id": 6040,
+   "ok": true
+  },
+  {
+   "id": 6041,
+   "ok": true
+  },
+  {
+   "id": 6042,
+   "ok": true
+  },
+  {
+   "id": 6043,
+   "ok": true
+  },
+  {
+   "id": 6044,
+   "ok": true
+  },
+  {
+   "id": 6045,
+   "ok": true
+  },
+  {
+   "id": 6046,
+   "ok": true
+  },
+  {
+   "id": 6047,
+   "ok": true
+  },
+  {
+   "id": 6048,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "stairs of buildings for the public and workplaces in Norway, which must be of universal design; the handrail against what is behind it; on a scale of 0 to 1, the formula is not named; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6049,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "stairs of buildings for the public and workplaces in Norway, which must be of universal design; number of the storey, at the start of each; not stairs used only to run the building, unless they are part of the escape route"
+    },
+    {
+     "field": "subject",
+     "problem": "The clause asks that the storey be marked at the start of each storey. It does not ask that anything lie at the same place on every floor.",
+     "correct": "marking of the storey at the stair (no such term found; one is needed)"
+    }
+   ]
+  },
+  {
+   "id": 6050,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "stairs of buildings for the public and workplaces in Norway, which must be of universal design; beyond the top and the bottom step; not stairs used only to run the building, unless they are part of the escape route"
+    },
+    {
+     "field": "groups",
+     "problem": "The only links rest on 'luminanskontrast', which is another sentence about another property. The 0.3 m extension of the rail is what row 6040 links to people who walk unsteadily and to blind people who feel where the stair begins and ends.",
+     "correct": "MOB, d450, A-STABLE on 'Håndløperen'; BLIND, d460, A-TACTILE on 'føres minimum 0,3 m forbi øverste og nederste trinn'; drop the links on 'luminanskontrast'"
+    }
+   ]
+  },
+  {
+   "id": 6051,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "fields to be felt and seen at the stairs of buildings for the public and workplaces in Norway, which must be of universal design; no depth is given; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6052,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "fields to be felt and seen at the stairs of buildings for the public and workplaces in Norway, which must be of universal design; the fields against the floor; on a scale of 0 to 1, the formula is not named; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6053,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-14 (5) b: a stair, ladder or steps used only to run the building is exempt from the provisions of the section, unless it is part of the escape route. Row 6021 carries the exception, this one does not.",
+     "correct": "handrail in buildings in Norway with homes that must be accessible, and in buildings for the public and workplaces in Norway, which must be of universal design; no shape or size is given; not stairs used only to run the building, unless they are part of the escape route"
+    }
+   ]
+  },
+  {
+   "id": 6054,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out § 12-15 (4): differences in level of less than 3.0 m to the terrain or the level below may be secured in another safe way than with a railing. Row 6056 carries it.",
+     "correct": "railings of stairs and ramps in any building in Norway, above the floor or step, those on landings included; below 3.0 m the drop may be secured in another way"
+    }
+   ]
+  },
+  {
+   "id": 6055,
+   "ok": true
+  },
+  {
+   "id": 6056,
+   "ok": true
+  },
+  {
+   "id": 6057,
+   "ok": true
+  },
+  {
+   "id": 6058,
+   "ok": true
+  },
+  {
+   "id": 6059,
+   "ok": true
+  },
+  {
+   "id": 6060,
+   "ok": true
+  },
+  {
+   "id": 6061,
+   "ok": true
+  },
+  {
+   "id": 6062,
+   "ok": true
+  },
+  {
+   "id": 6063,
+   "ok": true
+  },
+  {
+   "id": 6064,
+   "ok": true
+  },
+  {
+   "id": 6065,
+   "ok": true
+  },
+  {
+   "id": 6066,
+   "ok": true
+  },
+  {
+   "id": 6067,
+   "ok": true
+  },
+  {
+   "id": 6068,
+   "ok": true
+  },
+  {
+   "id": 6069,
+   "ok": true
+  },
+  {
+   "id": 6070,
+   "ok": true
+  },
+  {
+   "id": 6071,
+   "ok": true
+  },
+  {
+   "id": 6072,
+   "ok": true
+  },
+  {
+   "id": 6073,
+   "ok": true
+  },
+  {
+   "id": 6074,
+   "ok": true
+  },
+  {
+   "id": 6075,
+   "ok": true
+  },
+  {
+   "id": 6076,
+   "ok": true
+  },
+  {
+   "id": 6077,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "Text beside sound is what serves deaf people, and the passage names both ('tekst og lyd'); only blind people are linked, and on 'lett å lese og oppfatte', which is about legibility.",
+     "correct": "add DEAF, b230, A-NOSOUND on 'tekst og lyd'; BLIND, b210, A-NOSIGHT to rest on 'lyd' and 'Taktile tegn'"
+    }
+   ]
+  },
+  {
+   "id": 6078,
+   "ok": true
+  },
+  {
+   "id": 6079,
+   "ok": true
+  },
+  {
+   "id": 6080,
+   "ok": true
+  },
+  {
+   "id": 6081,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The source asks for a functional grip; it names no lever and no working without grip or twist.",
+     "correct": "operable control"
+    }
+   ]
+  },
+  {
+   "id": 6082,
+   "ok": true
+  },
+  {
+   "id": 6083,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The thermostat is asked for only at the tap in the shower, not at washbasins.",
+     "correct": "taps in showers of buildings for the public and workplaces in Norway, which must be of universal design; not asked for in homes"
+    },
+    {
+     "field": "groups",
+     "problem": "The links rest on 'betjenes med én hånd', another sentence; a thermostat is not a matter of grip or force, and the passage names no group for it.",
+     "correct": "no group"
+    }
+   ]
+  },
+  {
+   "id": 6084,
+   "ok": true
+  },
+  {
+   "id": 6085,
+   "ok": true
+  },
+  {
+   "id": 6086,
+   "ok": true
+  },
+  {
+   "id": 6087,
+   "ok": true
+  },
+  {
+   "id": 6521,
+   "ok": true
+  },
+  {
+   "id": 6522,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "§ 12-18 (2)",
+   "page": null,
+   "quote": "Informasjon skal være lett å lese og oppfatte.",
+   "what": "Information in any building shall be easy to read and perceive; it stands in the quote of 6076 and 6077, but no row holds it as a duty."
+  },
+  {
+   "clause": "§ 12-13 (3) b",
+   "page": null,
+   "quote": "Den skal være godt synlig",
+   "what": "The control of an automatic door opener shall be clearly visible; it stands in the quote of 6014 to 6016, but no row holds it."
+  }
+ ]
+}

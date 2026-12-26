@@ -1,0 +1,391 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/again_N2.json",
+ "rows": [
+  {
+   "id": 6619,
+   "ok": true
+  },
+  {
+   "id": 6620,
+   "ok": true
+  },
+  {
+   "id": 6421,
+   "ok": true
+  },
+  {
+   "id": 6422,
+   "ok": true
+  },
+  {
+   "id": 6423,
+   "ok": true
+  },
+  {
+   "id": 6424,
+   "ok": true
+  },
+  {
+   "id": 6425,
+   "ok": true
+  },
+  {
+   "id": 6426,
+   "ok": true
+  },
+  {
+   "id": 6436,
+   "ok": true
+  },
+  {
+   "id": 6447,
+   "ok": true
+  },
+  {
+   "id": 6621,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words say where the eye wash station or emergency shower stands, not anything about a handle, switch or other part by which it is worked (controls are clause (1) d and (2) c).",
+     "correct": "a term for the place of a fitting on the barrier-free path; no exact one was found in the vocabulary"
+    }
+   ]
+  },
+  {
+   "id": 6465,
+   "ok": true
+  },
+  {
+   "id": 6466,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "A door viewer is looked through; it is not operated or taken hold of, so its height is an eye height and not a reach height. The vocabulary has a term for it (TERM-363), which already holds the 1050 and 1500 mm viewer heights of REF-00992.",
+     "correct": "wide angle viewers"
+    }
+   ]
+  },
+  {
+   "id": 6579,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "A door viewer is looked through; it is not operated or taken hold of, so its height is an eye height and not a reach height. The vocabulary has a term for it (TERM-363), which already holds the 1050 and 1500 mm viewer heights of REF-00992.",
+     "correct": "wide angle viewers"
+    }
+   ]
+  },
+  {
+   "id": 6586,
+   "ok": true
+  },
+  {
+   "id": 6468,
+   "ok": true
+  },
+  {
+   "id": 6469,
+   "ok": true
+  },
+  {
+   "id": 6470,
+   "ok": true
+  },
+  {
+   "id": 6475,
+   "ok": true
+  },
+  {
+   "id": 6476,
+   "ok": true
+  },
+  {
+   "id": 6477,
+   "ok": true
+  },
+  {
+   "id": 6478,
+   "ok": true
+  },
+  {
+   "id": 6479,
+   "ok": true
+  },
+  {
+   "id": 6480,
+   "ok": true
+  },
+  {
+   "id": 6481,
+   "ok": true
+  },
+  {
+   "id": 6482,
+   "ok": true
+  },
+  {
+   "id": 6483,
+   "ok": true
+  },
+  {
+   "id": 6484,
+   "ok": true
+  },
+  {
+   "id": 6485,
+   "ok": true
+  },
+  {
+   "id": 6486,
+   "ok": true
+  },
+  {
+   "id": 6487,
+   "ok": true
+  },
+  {
+   "id": 6488,
+   "ok": true
+  },
+  {
+   "id": 6489,
+   "ok": true
+  },
+  {
+   "id": 6490,
+   "ok": true
+  },
+  {
+   "id": 6491,
+   "ok": true
+  },
+  {
+   "id": 6492,
+   "ok": true
+  },
+  {
+   "id": 6493,
+   "ok": true
+  },
+  {
+   "id": 6494,
+   "ok": true
+  },
+  {
+   "id": 6495,
+   "ok": true
+  },
+  {
+   "id": 6496,
+   "ok": true
+  },
+  {
+   "id": 6497,
+   "ok": true
+  },
+  {
+   "id": 6498,
+   "ok": true
+  },
+  {
+   "id": 6499,
+   "ok": true
+  },
+  {
+   "id": 6500,
+   "ok": true
+  },
+  {
+   "id": 6501,
+   "ok": true
+  },
+  {
+   "id": 6502,
+   "ok": true
+  },
+  {
+   "id": 6580,
+   "ok": true
+  },
+  {
+   "id": 6581,
+   "ok": true
+  },
+  {
+   "id": 6603,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The level area lies at an entrance doorway; the definition given is of floor in front of a machine or control.",
+     "correct": "movement space"
+    },
+    {
+     "field": "setting",
+     "problem": "The clause pointed to also asks that the level area reach past the latch side of the door; the setting gives only its size.",
+     "correct": "walk outdoors on a barrier-free path of travel to buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; the clause it names asks for at least 1700 mm by 1700 mm, reaching on the latch side at least 600 mm beyond the door opening where the door opens towards the ramp, 300 mm where it opens away"
+    }
+   ]
+  },
+  {
+   "id": 6196,
+   "ok": true
+  },
+  {
+   "id": 6567,
+   "ok": true
+  },
+  {
+   "id": 6604,
+   "ok": true
+  },
+  {
+   "id": 6605,
+   "ok": true
+  },
+  {
+   "id": 6217,
+   "ok": true
+  },
+  {
+   "id": 6606,
+   "ok": true
+  },
+  {
+   "id": 6607,
+   "ok": true
+  },
+  {
+   "id": 6242,
+   "ok": true
+  },
+  {
+   "id": 6243,
+   "ok": true
+  },
+  {
+   "id": 6244,
+   "ok": true
+  },
+  {
+   "id": 6245,
+   "ok": true
+  },
+  {
+   "id": 6608,
+   "ok": true
+  },
+  {
+   "id": 6251,
+   "ok": true
+  },
+  {
+   "id": 6568,
+   "ok": true
+  },
+  {
+   "id": 6609,
+   "ok": true
+  },
+  {
+   "id": 6582,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "3.8.4.1 (2) b frees tiny houses complying with Section 9.39 from Subsection 3.8.4; \"other small houses\" reads as including them.",
+     "correct": "entrance door of detached, semi-detached, row and other small houses in Nova Scotia that must be adaptable, new or altered, tiny houses under Section 9.39 excepted; the threshold rule of 13 mm does not bind it"
+    }
+   ]
+  },
+  {
+   "id": 6584,
+   "ok": true
+  },
+  {
+   "id": 6585,
+   "ok": true
+  },
+  {
+   "id": 6512,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "3.8.4.1 (2) frees hotels, motels and the homes that must be barrier-free under 3.8.2.1 (7) from the whole of Subsection 3.8.4. Buildings of this size contain just such homes, and the row reads as binding every home in them. The other 3.8.4 rows say \"that must be adaptable\".",
+     "correct": "toilet in the bathroom on the entry level of homes that must be adaptable in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; to any wall or other fixture"
+    }
+   ]
+  },
+  {
+   "id": 6513,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "3.8.4.1 (2) frees hotels, motels and the homes that must be barrier-free under 3.8.2.1 (7) from the whole of Subsection 3.8.4. Buildings of this size contain just such homes, and the row reads as binding every home in them. The other 3.8.4 rows say \"that must be adaptable\".",
+     "correct": "clear floor in the bathroom on the entry level of homes that must be adaptable in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; free of the swing of the door, one side"
+    }
+   ]
+  },
+  {
+   "id": 6514,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "3.8.4.1 (2) frees hotels, motels and the homes that must be barrier-free under 3.8.2.1 (7) from the whole of Subsection 3.8.4. Buildings of this size contain just such homes, and the row reads as binding every home in them. The other 3.8.4 rows say \"that must be adaptable\".",
+     "correct": "clear floor in the bathroom on the entry level of homes that must be adaptable in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; free of the swing of the door, the other side"
+    }
+   ]
+  },
+  {
+   "id": 6515,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "3.8.4.1 (2) frees hotels, motels and the homes that must be barrier-free under 3.8.2.1 (7) from the whole of Subsection 3.8.4. Buildings of this size contain just such homes, and the row reads as binding every home in them. The other 3.8.4 rows say \"that must be adaptable\".",
+     "correct": "clear floor in the bathroom on the entry level of homes that must be adaptable in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; before the washbasin and centred on it, one side"
+    },
+    {
+     "field": "where",
+     "problem": "The clear floor before the lavatory, centred on it, is sentence (7); sentence (6) is the clear floor free of the door swing.",
+     "correct": "3.8.4.5 (7), Bathrooms in Dwelling Units"
+    }
+   ]
+  },
+  {
+   "id": 6516,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "3.8.4.1 (2) frees hotels, motels and the homes that must be barrier-free under 3.8.2.1 (7) from the whole of Subsection 3.8.4. Buildings of this size contain just such homes, and the row reads as binding every home in them. The other 3.8.4 rows say \"that must be adaptable\".",
+     "correct": "clear floor in the bathroom on the entry level of homes that must be adaptable in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; before the washbasin and centred on it, the other side"
+    },
+    {
+     "field": "where",
+     "problem": "The clear floor before the lavatory, centred on it, is sentence (7); sentence (6) is the clear floor free of the door swing.",
+     "correct": "3.8.4.5 (7), Bathrooms in Dwelling Units"
+    }
+   ]
+  },
+  {
+   "id": 6518,
+   "ok": true
+  },
+  {
+   "id": 6519,
+   "ok": true
+  },
+  {
+   "id": 6583,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

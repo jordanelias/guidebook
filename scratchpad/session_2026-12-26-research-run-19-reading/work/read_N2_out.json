@@ -1,0 +1,557 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/read_N2.json",
+ "rows": [
+  {
+   "id": 6239,
+   "ok": true
+  },
+  {
+   "id": 6240,
+   "ok": true
+  },
+  {
+   "id": 6241,
+   "ok": true
+  },
+  {
+   "id": 6242,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause (1)(a) opens \"where located in a storey where a barrier-free path of travel is required and unless otherwise stated\"; the setting drops the storey condition, which the rows on drinking fountains keep.",
+     "correct": "controls on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, unless a rule of their own says otherwise"
+    }
+   ]
+  },
+  {
+   "id": 6243,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause (1)(a) opens \"where located in a storey where a barrier-free path of travel is required and unless otherwise stated\"; the setting drops the storey condition, which the rows on drinking fountains keep.",
+     "correct": "controls on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, unless a rule of their own says otherwise; clear space at the control, one side"
+    },
+    {
+     "field": "comparator",
+     "problem": "The clause says \"a clear space of 1350 mm by 800 mm\", with no \"not less than\"; the same wording has \"=\" in rows 6253, 6254, 6264 and 6265.",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 6244,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause (1)(a) opens \"where located in a storey where a barrier-free path of travel is required and unless otherwise stated\"; the setting drops the storey condition, which the rows on drinking fountains keep.",
+     "correct": "controls on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, unless a rule of their own says otherwise; clear space at the control, the other side"
+    },
+    {
+     "field": "comparator",
+     "problem": "The clause says \"a clear space of 1350 mm by 800 mm\", with no \"not less than\"; the same wording has \"=\" in rows 6253, 6254, 6264 and 6265.",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 6245,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"unless otherwise stated\" stands in (1)(a) and in (1)(b)(ii), on the force; (1)(b)(i), on the closed fist, has no such exception.",
+     "correct": "controls in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+    }
+   ]
+  },
+  {
+   "id": 6246,
+   "ok": true
+  },
+  {
+   "id": 6247,
+   "ok": true
+  },
+  {
+   "id": 6248,
+   "ok": true
+  },
+  {
+   "id": 6249,
+   "ok": true
+  },
+  {
+   "id": 6250,
+   "ok": true
+  },
+  {
+   "id": 6251,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sentence covers all signs required by Article 3.8.2.10. The list in the setting is closed and leaves out 3.8.2.10.(1)(g), facilities required under Article 3.3.1.7. (protection on floor areas with a barrier-free path), and the signs of Sentences (2) to (4).",
+     "correct": "signs required by Article 3.8.2.10, among them those that show barrier-free entrances, washrooms, showers, lifts, parking, facilities for people who hear badly and the protection of floor areas with a barrier-free path (Article 3.3.1.7), in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+    }
+   ]
+  },
+  {
+   "id": 6252,
+   "ok": true
+  },
+  {
+   "id": 6253,
+   "ok": true
+  },
+  {
+   "id": 6254,
+   "ok": true
+  },
+  {
+   "id": 6255,
+   "ok": true
+  },
+  {
+   "id": 6256,
+   "ok": true
+  },
+  {
+   "id": 6257,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The row is about colour contrast, which is seen. Touch (A-TACTILE) and the clear floor for a wheelchair (MOB, d465, A-REACH) do not concern it; other rows on contrast carry BLIND, b210 and A-NOSIGHT.",
+     "correct": "BLIND, b210, A-NOSIGHT (context: \"colour-contrasted with the background\")"
+    }
+   ]
+  },
+  {
+   "id": 6258,
+   "ok": true
+  },
+  {
+   "id": 6259,
+   "ok": true
+  },
+  {
+   "id": 6260,
+   "ok": true
+  },
+  {
+   "id": 6261,
+   "ok": true
+  },
+  {
+   "id": 6262,
+   "ok": true
+  },
+  {
+   "id": 6263,
+   "ok": true
+  },
+  {
+   "id": 6264,
+   "ok": true
+  },
+  {
+   "id": 6265,
+   "ok": true
+  },
+  {
+   "id": 6266,
+   "ok": true
+  },
+  {
+   "id": 6267,
+   "ok": true
+  },
+  {
+   "id": 6268,
+   "ok": true
+  },
+  {
+   "id": 6269,
+   "ok": true
+  },
+  {
+   "id": 6270,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "3.8.3.26.(3)(b) also asks for Clause 3.8.3.12.(1)(b) in the bathroom of a barrier-free suite; row 6289, reached by the same clause, names the suite.",
+     "correct": "clear space beside the toilet in a barrier-free stall, a universal washroom or a barrier-free suite of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; length, from the wall behind the toilet"
+    }
+   ]
+  },
+  {
+   "id": 6271,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "3.8.3.26.(3)(b) also asks for Clause 3.8.3.12.(1)(b) in the bathroom of a barrier-free suite; row 6289, reached by the same clause, names the suite.",
+     "correct": "clear space beside the toilet in a barrier-free stall, a universal washroom or a barrier-free suite of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; width, from the nearest edge of the seat"
+    }
+   ]
+  },
+  {
+   "id": 6272,
+   "ok": true
+  },
+  {
+   "id": 6273,
+   "ok": true
+  },
+  {
+   "id": 6274,
+   "ok": true
+  },
+  {
+   "id": 6275,
+   "ok": true
+  },
+  {
+   "id": 6276,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause gives a choice: aligned with the transfer space or with a clear floor space of at least 1700 mm by 1700 mm within the stall. Value and setting show the first as the only way.",
+     "correct": "door of a barrier-free toilet stall in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; or, instead, with a clear floor space of at least 1700 mm by 1700 mm within the stall"
+    }
+   ]
+  },
+  {
+   "id": 6277,
+   "ok": true
+  },
+  {
+   "id": 6278,
+   "ok": true
+  },
+  {
+   "id": 6279,
+   "ok": true
+  },
+  {
+   "id": 6280,
+   "ok": true
+  },
+  {
+   "id": 6281,
+   "ok": true
+  },
+  {
+   "id": 6282,
+   "ok": true
+  },
+  {
+   "id": 6283,
+   "ok": true
+  },
+  {
+   "id": 6284,
+   "ok": true
+  },
+  {
+   "id": 6285,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "Visual contrast plainly concerns blind and low-vision people; only the wheelchair groups are linked.",
+     "correct": "add BLIND, b210, A-NOSIGHT (context: \"visually contrasting\")"
+    }
+   ]
+  },
+  {
+   "id": 6286,
+   "ok": true
+  },
+  {
+   "id": 6287,
+   "ok": true
+  },
+  {
+   "id": 6288,
+   "ok": true
+  },
+  {
+   "id": 6289,
+   "ok": true
+  },
+  {
+   "id": 6290,
+   "ok": true
+  },
+  {
+   "id": 6291,
+   "ok": true
+  },
+  {
+   "id": 6292,
+   "ok": true
+  },
+  {
+   "id": 6293,
+   "ok": true
+  },
+  {
+   "id": 6294,
+   "ok": true
+  },
+  {
+   "id": 6295,
+   "ok": true
+  },
+  {
+   "id": 6296,
+   "ok": true
+  },
+  {
+   "id": 6297,
+   "ok": true
+  },
+  {
+   "id": 6298,
+   "ok": true
+  },
+  {
+   "id": 6299,
+   "ok": true
+  },
+  {
+   "id": 6300,
+   "ok": true
+  },
+  {
+   "id": 6301,
+   "ok": true
+  },
+  {
+   "id": 6302,
+   "ok": true
+  },
+  {
+   "id": 6303,
+   "ok": true
+  },
+  {
+   "id": 6304,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The pull is asked for only on an outward swinging door that is not self-closing, on the inside; rows 6303 and 6305 say so, this one does not.",
+     "correct": "door of a universal washroom in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; pull on the inside of a door that opens outward and does not close by itself"
+    }
+   ]
+  },
+  {
+   "id": 6305,
+   "ok": true
+  },
+  {
+   "id": 6306,
+   "ok": true
+  },
+  {
+   "id": 6307,
+   "ok": true
+  },
+  {
+   "id": 6308,
+   "ok": true
+  },
+  {
+   "id": 6309,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause adds that this space \"does not overlap with the clear spaces required by Clauses (1)(c), (1)(e) and (j)\"; the condition is missing.",
+     "correct": "universal washroom with a place to change an adult, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor for the table, width; it must not overlap the clear spaces for the washbasin, beside the toilet and for turning"
+    }
+   ]
+  },
+  {
+   "id": 6310,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause adds that this space \"does not overlap with the clear spaces required by Clauses (1)(c), (1)(e) and (j)\"; the condition is missing.",
+     "correct": "universal washroom with a place to change an adult, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor for the table, length; it must not overlap the clear spaces for the washbasin, beside the toilet and for turning"
+    }
+   ]
+  },
+  {
+   "id": 6311,
+   "ok": true
+  },
+  {
+   "id": 6312,
+   "ok": true
+  },
+  {
+   "id": 6313,
+   "ok": true
+  },
+  {
+   "id": 6314,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The height holds only where the toilet does not flush automatically; row 6335, for the urinal, says \"if not automatic\".",
+     "correct": "flush of a toilet for disabled people in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; the control must work with a closed fist; above the floor, if not automatic"
+    }
+   ]
+  },
+  {
+   "id": 6315,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The position holds only where the toilet does not flush automatically.",
+     "correct": "flush of a toilet for disabled people in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; the control must work with a closed fist; if not automatic"
+    },
+    {
+     "field": "subject",
+     "problem": "The subject is defined as valves and pipes behind a toilet against which a back can come to rest. The clause is about the control a person works; the same rule from REF-00139 is filed under \"operable control\".",
+     "correct": "operable control"
+    }
+   ]
+  },
+  {
+   "id": 6316,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is defined as valves and pipes behind a toilet against which a back can come to rest. The clause is about the control a person works; the same rule from REF-00139 is filed under \"operable control\".",
+     "correct": "operable control"
+    },
+    {
+     "field": "setting",
+     "problem": "As worded, \"the control must work with a closed fist\" also stands over the automatic flush; it applies to the flushing control only.",
+     "correct": "flush of a toilet for disabled people in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; a control, if not automatic, must work with a closed fist"
+    }
+   ]
+  },
+  {
+   "id": 6317,
+   "ok": true
+  },
+  {
+   "id": 6318,
+   "ok": true
+  },
+  {
+   "id": 6319,
+   "ok": true
+  },
+  {
+   "id": 6320,
+   "ok": true
+  },
+  {
+   "id": 6321,
+   "ok": true
+  },
+  {
+   "id": 6322,
+   "ok": true
+  },
+  {
+   "id": 6323,
+   "ok": true
+  },
+  {
+   "id": 6324,
+   "ok": true
+  },
+  {
+   "id": 6325,
+   "ok": true
+  },
+  {
+   "id": 6326,
+   "ok": true
+  },
+  {
+   "id": 6327,
+   "ok": true
+  },
+  {
+   "id": 6328,
+   "ok": true
+  },
+  {
+   "id": 6329,
+   "ok": true
+  },
+  {
+   "id": 6330,
+   "ok": true
+  },
+  {
+   "id": 6331,
+   "ok": true
+  },
+  {
+   "id": 6332,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "3.8.3.8 (1) a i",
+   "page": null,
+   "quote": "be in or adjacent to the barrier-free path of travel,",
+   "what": "Where controls must be, on a barrier-free storey"
+  },
+  {
+   "clause": "3.8.3.9 (2) a",
+   "page": null,
+   "quote": "have Braille and tactile characters in accordance with Clauses 4.5.6.2 and 4.5.6.3 of CSA B651, Accessible design for the built environment ,",
+   "what": "Tactile signs must have both braille and tactile characters"
+  },
+  {
+   "clause": "3.8.3.10 (2) a",
+   "page": null,
+   "quote": "be located along the barrier-free path of travel,",
+   "what": "Where drinking fountains must be, on a barrier-free storey"
+  },
+  {
+   "clause": "3.8.3.11 (1)",
+   "page": null,
+   "quote": "Water-bottle filling stations required by Sentence 3.8.2.8.(11) shall be equipped with controls that a) activate automatically, or b) comply with Clause 3.8.3.8.(1)(b).",
+   "what": "Controls of a water-bottle filling station: automatic, or worked with a closed fist; the like rule for fountains is row 6258"
+  },
+  {
+   "clause": "3.8.3.11 (2) a",
+   "page": null,
+   "quote": "be located along the barrier-free path of travel,",
+   "what": "Where water-bottle filling stations must be, on a barrier-free storey"
+  },
+  {
+   "clause": "3.8.3.14 (1) d",
+   "page": null,
+   "quote": "where it has a tank, have a securely attached tank top.",
+   "what": "Tank top of a toilet for disabled people must be fixed"
+  },
+  {
+   "clause": "3.8.3.15 (1) c",
+   "page": null,
+   "quote": "have on [one] water closet conforming to Article 3.8.3.14. centred within the stall,",
+   "what": "Toilet stands in the middle of a stall for people with limited mobility"
+  }
+ ]
+}

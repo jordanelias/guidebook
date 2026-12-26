@@ -1,0 +1,284 @@
+@kb1 3.8.3.24 (1) a
+Q one section of the counter shall comply with Sentence|915 mm,
+S P29 r § 735 to 915 § mm § between § between a height of 735 mm and 915 mm § adjustable counter, in place of a section with knee space whose surface is at most 865 mm high
+C one section of the counter in a kitchen or break room for employees in {bf}
+R own
+L MOB d465 A-REACH § c § adjustable § {ty}
+
+@kb2 3.8.3.24 (1) b
+Q an electrical receptacle shall be located at the front or side of the counter|
+S T268 q § located at the front or side of the counter
+C socket outlet at the lower or adjustable counter in a kitchen or break room for employees in {bf}
+R own
+L MOB d465 A-REACH § c § at the front or side § {re}
+
+@kb3 3.8.3.24 (1) c
+Q where a sink is provided, the trap arm shall be installed no higher than 305 mm|finished floor, and
+S T190 q § the trap arm shall be installed no higher than 305 mm to the centre line of the pipe measured from the finished floor
+C sink in a kitchen or break room for employees in {bf}
+R own
+L MOB d465 A-REACH § c § trap arm § A low pipe leaves room for the knees, or for lowering the sink
+
+@kb4 3.8.3.24 (1) d
+Q a clear floor space of 800 mm by 1350 mm shall be centred|major appliance.
+S P48 n § 800 § mm § = § § one side
+S P48 n § 1350 § mm § = § § the other side
+C clear floor before each sink, range, cooktop, refrigerator, dishwasher and other large appliance in a kitchen or break room for employees in {bf}
+R own
+L MOB d465 A-REACH § c § clear floor space § {lim}
+
+@sl1 3.8.3.25 (1) a
+Q sufficient space to provide a turning area of not less than 1700 mm|persons in wheelchairs,
+S P5 n § 1700 § mm § >= § § on one side of the bed, diameter
+S P48 n § 1000 § mm § >= § § clear width for use of the room
+C barrier-free sleeping unit in a hotel or other lodging in {bf}
+R own
+L MOB d465 A-REACH § n § persons in wheelchairs
+
+@sl2 3.8.3.25 (1) c
+Q an accessible balcony, where balconies are provided,|
+S T022 q § an accessible balcony, where balconies are provided
+C barrier-free sleeping unit in a hotel or other lodging in {bf}
+R own
+L MOB d465 A-REACH § c § accessible balcony § {ty}
+
+@sl3 3.8.3.25 (1) d
+Q at least one closet that provides i) a minimum clear opening|1200 mm above the finished floor
+S T349 q § a minimum clear opening of 900 mm
+S P25 n § 1200 § mm § <= § § rod for clothes hangers, above the finished floor
+S P25 r § 400 to 1200 § mm § between § between 400 mm and 1200 mm § at least one shelf, above the finished floor
+C closet in a barrier-free sleeping unit in a hotel or other lodging in {bf}
+R own
+L MOB d465 A-REACH § c § closet § {re}
+
+@sl4 3.8.3.25 (1) e
+Q light switches, thermostats and other controls|a GFI outlet located not more than 1200 mm above the floor
+S P25 n § 1200 § mm § <= § § light switches, thermostats and other controls for the guest, above the floor
+S P25 r § 400 to 550 § mm § between § between 400 mm and 550 mm § socket outlets, above the finished floor
+S P25 n § 1200 § mm § <= § § protected (GFI) outlet, above the floor
+C barrier-free sleeping unit in a hotel or other lodging in {bf}
+R own
+L MOB d465 A-REACH § c § controls § {re}
+
+@sl5 3.8.3.25 (1) h
+Q an accessible bathroom that shall be designed|door swings in,
+S P91 n § 1700 § mm § >= § § shortest side, where the door opens outward; floor of at least 3.7 m2
+S P91 n § 1800 § mm § >= § § shortest side, where the door opens inward; floor of at least 4.0 m2
+C bathroom of a barrier-free sleeping unit in a hotel or other lodging in {bf}
+R own
+L MOB d465 A-REACH § n § persons in wheelchairs
+
+@sl6 3.8.3.25 (1) i
+Q a towel bar or rack located not more than 1200 mm|to the lavatory, and
+S P25 n § 1200 § mm § <= § § above the finished floor
+C towel rail in a barrier-free sleeping unit in a hotel or other lodging in {bf}
+R own
+L MOB d465 A-REACH § c § towel bar § {re}
+
+@sl7 3.8.3.25 (1) j
+Q has a lock that is operable with one hand|finished floor.
+S T167 q § has a lock that is operable with one hand
+S P25 r § 1050 to 1150 § mm § between § between 1050 mm and 1150 mm § lower door viewer, above the finished floor
+S P25 r § 1450 to 1550 § mm § between § between 1450 mm and 1550 mm § upper door viewer, above the finished floor
+C entrance door of a barrier-free sleeping unit in a hotel or other lodging in {bf}
+R own
+L MOB d465 A-REACH § c § door viewers § The lower viewer is at the eyes of a person who sits
+L LMB d445 A-PRECISION § c § operable with one hand § {gr}
+
+@su1 3.8.3.26 (1) d
+Q barrier-free controls for the operation of building services|finished floor, except
+S P25 n § 1200 § mm § <= § § switches, thermostats and intercoms, above the floor
+S P25 r § 400 to 550 § mm § between § between 400 mm and 550 mm § socket outlets, above the finished floor; one in the bathroom and one at the work surface have places of their own
+S T167 q § operable with one hand
+C {bu}
+R own
+L MOB d465 A-REACH § n § person in a wheelchair
+
+@su2 3.8.3.26 (2)
+Q a minimum floor space of 12.25 m|3.35 m, and
+S P84 n § 3.35 § m § >= § § at least one side of the room; floor of at least 12.25 m2
+C one sleeping area in {bu}
+R own
+L MOB d465 A-REACH § c § horizontal room dimension § {lim}
+
+@su3 3.8.3.26 (2) c
+Q at least one closet that provides i) a minimum clear opening|finished floor.
+S T349 q § a minimum clear opening of 900 mm
+S P25 n § 1200 § mm § <= § § rod for clothes hangers
+S P25 r § 400 to 1200 § mm § between § between 400 mm and 1200 mm § at least one shelf, above the finished floor
+C closet of one sleeping area in {bu}
+R own
+L MOB d465 A-REACH § c § closet § {re}
+
+@su4 3.8.3.26 (3) a
+Q a floor space of not less than 3.7 m|door swings in,
+S P91 n § 1700 § mm § >= § § shortest side, where the door opens outward; floor of at least 3.7 m2
+S P91 n § 1800 § mm § >= § § shortest side, where the door opens inward; floor of at least 4.0 m2
+C one bathroom in {bu}
+R own
+L MOB d465 A-REACH § c § floor space § {lim}
+
+@su5 3.8.3.26 (3) f
+Q a GFI razor outlet located not more than 1200 mm above the floor, and|
+S P25 n § 1200 § mm § <=
+C socket outlet for a razor in one bathroom in {bu}
+R own
+L MOB d465 A-REACH § c § above the floor § {re}
+
+@ki1 3.8.3.26 (4) a
+Q a minimum 1200 mm clearance between counters|1500 mm,
+S P48 n § 1200 § mm § >=
+S P48 n § 1500 § mm § >= § § in a U-shaped kitchen
+C between the counters of a kitchen and whatever stands opposite, in {bu}
+R own
+L MOB d465 A-REACH § c § clearance between counters § {lim}
+
+@ki2 3.8.3.26 (4) b
+Q a minimum clear floor space of 800 mm by 1350 mm at each|major appliance,
+S P48 n § 800 § mm § >= § § one side
+S P48 n § 1350 § mm § >= § § the other side
+C clear floor at each range, cooktop, oven, refrigerator or freezer, dishwasher and other large appliance of the kitchen in {bu}
+R own
+L MOB d465 A-REACH § c § clear floor space § {lim}
+
+@ki3 3.8.3.26 (4) c
+Q a minimum of one work surface that i)|of the work surface,
+S T190 q § is 800 mm wide by 600 mm deep § § § § size of the surface
+S P29 r § 730 to 860 § mm § between § 730 mm to 860 mm § above the floor
+S P48 n § 800 § mm § = § § clear floor, one side
+S P48 n § 1350 § mm § = § § clear floor, the other side, of which 480 mm may lie under the surface
+S P60 n § 800 § mm § >= § § space for the knees, width
+S P47 n § 480 § mm § >= § § space for the knees, depth
+S P28 n § 685 § mm § >= § § space for the knees, height
+S T268 q § has a minimum of one electrical receptacle located at the front or side of the work surface
+C at least one work surface of the kitchen in {bu}
+R own
+L MOB d465 A-REACH § c § knee space § {ty}
+
+@ki4 3.8.3.26 (4) d
+Q base cabinets with a minimum toe space that is 150 mm deep and 230 mm high,|
+S P47 n § 150 § mm § >= § § depth
+S P28 n § 230 § mm § >= § § height
+C space for the toes under the base cabinets of the kitchen in {bu}
+R own
+L MOB d465 A-REACH § c § toe space § {ty}
+
+@ki5 3.8.3.26 (4) e
+Q mounted with the rim between 810 mm and 860 mm|required clear space,
+S P98 r § 810 to 860 § mm § between § between 810 mm and 860 mm § rim above the floor
+S P60 n § 800 § mm § >= § § space for the knees, width
+S P47 n § 250 § mm § >= § § space for the knees, depth
+S P60 n § 800 § mm § = § § space for the toes, width
+S P47 n § 230 § mm § = § § space for the toes, depth
+S P28 n § 230 § mm § = § § space for the toes, height
+S P48 n § 800 § mm § = § § clear floor, one side
+S P48 n § 1350 § mm § = § § clear floor, the other side, of which 480 mm may lie under the work surface
+S T191 q § with faucets equipped with lever handles or [that] activate automatically
+S T376 q § with insulated hot water and drain pipes that do not abut the required clear space
+C sink of the kitchen in {bu}
+R own
+L MOB d465 A-REACH § c § knee space § {ty}
+
+@ki6 3.8.3.26 (4) f
+Q where upper cabinets are provided, an upper cabinet|finished floor,
+S P25 n § 1100 § mm § <= § § one shelf
+C upper cabinet of the kitchen in {bu}, where there are any
+R own
+L MOB d465 A-REACH § c § upper cabinet § {re}
+
+@ki7 3.8.3.26 (4) g
+Q with handles that are easily graspable, and ii)|upper cabinets, and
+S T240 q § with handles that are easily graspable
+S T240 q § mounted at the top of base cabinets and bottom of upper cabinets
+C handles of doors and drawers of the kitchen cabinets in {bu}
+R own
+L LMB d440 A-PRECISION § c § easily graspable § {gr}
+L MOB d465 A-REACH § c § top of base cabinets and bottom of upper cabinets § {re}
+
+@ad1 3.8.4.2 (1)
+Q shall have at least one entrance door having|850 mm wide
+S P9 n § 850 § mm § >=
+C at least one entrance door of {ad}; clear width
+R own
+L MOB d465 A-REACH § c § clear width § {lim}
+
+@ad2 3.8.4.2 (3)
+Q The entrance door to a building described in Clause|parking area.
+S T022 q § easily accessed and capable of being made barrier-free from a sidewalk or parking area
+C entrance door of detached, semi-detached, row and other small houses in Nova Scotia, new or altered; the threshold rule of 13 mm does not bind it
+R own
+L MOB d465 A-REACH § c § capable of being made barrier-free § {ty}
+
+@ad3 3.8.4.3 (1)
+Q habitable rooms and service rooms shall have|850 mm wide
+S P9 n § 850 § mm § >=
+C doors and passageways to living and service rooms inside {ad}; clear width
+R own
+L MOB d465 A-REACH § c § clear width § {lim}
+
+@ad4 3.8.4.3 (3)
+Q shall have a clear width of not less than 900 mm.|
+S P4 n § 900 § mm § >=
+C corridors inside {ad}
+R own
+L MOB d465 A-REACH § c § clear width § {lim}
+
+@ad5 3.8.4.4 (2)
+Q All trap arms running from P-traps under the kitchen sink|finished floor.
+S T190 q § shall be installed no higher than 305 mm to the centre line of the pipe measured from the finished floor
+C pipes under the kitchen sink of {ad}
+R own
+L MOB d465 A-REACH § c § under the kitchen sink § A low pipe leaves room for the knees, or for lowering the sink later
+
+@ad6 3.8.4.5 (2)
+Q shall include reinforcement to accommodate the future installation of grab bars|for a shower.
+S T270 q § shall include reinforcement to accommodate the future installation of grab bars
+C walls round a bathroom of {ad}: at the toilet, the bathtub and the shower
+R own
+L MOB d530 A-STABLE § c § grab bars § {hr}
+
+@ad7 3.8.4.5 (4)
+Q There shall be at least one bathroom located on the main entry level|
+S T437 q § at least one bathroom located on the main entry level
+C each home on the storeys with a barrier-free path of travel in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered
+R own
+L MOB d465 A-REACH § c § main entry level § {ty}
+
+@ad8 3.8.4.5 (5) a
+Q is located so that the distance between the centre line of the fixture and any wall|460 mm, and
+S P81 n § 460 § mm § >=
+C toilet in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, on storeys with a barrier-free path of travel; to any wall or other fixture
+R own
+L MOB d420 A-SELFCARE § c § centre line of the fixture § {lim}
+
+@ad9 3.8.4.5 (6)
+Q exclusive of door swing, of not less than 800 mm by 1350 mm|centred on the lavatory
+S P48 n § 800 § mm § >= § § free of the swing of the door, one side
+S P48 n § 1350 § mm § >= § § free of the swing of the door, the other side
+S P48 n § 800 § mm § >= § § before the washbasin and centred on it, one side
+S P48 n § 1350 § mm § >= § § before the washbasin and centred on it, the other side
+C clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, on storeys with a barrier-free path of travel; the two spaces may overlap
+R own
+L MOB d465 A-REACH § c § door swing § {lim}
+
+@ad10 3.8.4.6 (2)
+Q all controls in a dwelling unit shall be operable|22 N.
+S T167 q § another method of operation that does not require tight grasping, pinching or twisting of the wrist
+S P6 n § 22 § N § <=
+C controls in {ad}: switches, thermostats, outlets; door handles, locks, taps and shower heads need only allow such hardware to be fitted
+R own
+L LMB d445 A-PRECISION § c § does not require tight grasping § {gr}
+
+@ad11 3.8.4.6 (4)
+Q the centre line height of the operating controls shall be located|finished floor.
+S P25 r § 400 to 1200 § mm § between § between 400 mm and 1200 mm
+C controls in {ad}, centre line above the finished floor; not an outlet that may be set elsewhere than on a wall
+R own
+L MOB d465 A-REACH § c § operating controls § {re}
+
+@ad12 3.8.4.4 (1)
+Q shall be equipped with lever-type faucets or hardware|
+S T191 q § shall be equipped with lever-type faucets or hardware
+C kitchen sinks of {ad}; washbasins too, by 3.8.4.5 (1)
+R own
+L LMB d445 A-PRECISION § c § lever-type § {gr}

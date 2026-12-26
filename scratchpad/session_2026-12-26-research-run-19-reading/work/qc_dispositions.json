@@ -1,0 +1,50 @@
+{
+ "943": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. 34 rows now name the buildings that paragraph 1-2 leaves out, and the rule for student homes has a row of its own."
+ },
+ "944": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The version read stands with REF-01233 and REF-01234; the gaps say that the two older entries still lack it."
+ },
+ "945": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The six figures stay in words, because no unit holds them; GAP-1041 now names them and the three older rows."
+ },
+ "946": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted for REF-01235: 26 rows have a new ground for their groups. Rejected for the rest of the run: there the passage names the people, and the function goes with them, as the rows of earlier sessions have it."
+ },
+ "947": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The conflict now says that both sides speak for people who are helped, and cites the rows it left out."
+ },
+ "948": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Each of the rows 6094 to 6096 names one origin; 6125 has the same kind of origin as its siblings."
+ },
+ "949": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The reason for the grade, the notes on who was heard and three settings are corrected; that the decision needs an entry of its own is now a gap."
+ },
+ "951": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. Two types of alias are corrected; the third was right as a wider word; plural names mislead nobody."
+ },
+ "952": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The definition now covers distances from centre to centre, and the 850 mm have a row as the length of the rail."
+ },
+ "953": {
+  "disposition": "REJECTED",
+  "reason": "The relations hang on withdrawn rows and are not shown without them; no verb withdraws a relation. Entered in issues.jsonl."
+ },
+ "954": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The address is marked as resolved; the candidate stays open because the proposal was read only in part, as its note says."
+ },
+ "955": {
+  "disposition": "REJECTED",
+  "reason": "The reason given for finding 921 says openly that the fault was real and was met. A finding's outcome is never changed by hand, and no cell of the guidebook depends on it."
+ }
+}

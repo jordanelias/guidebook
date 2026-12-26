@@ -1,0 +1,224 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/again_L.json",
+ "rows": [
+  {
+   "id": 6123,
+   "ok": true
+  },
+  {
+   "id": 6124,
+   "ok": true
+  },
+  {
+   "id": 6549,
+   "ok": true
+  },
+  {
+   "id": 6550,
+   "ok": true
+  },
+  {
+   "id": 6551,
+   "ok": true
+  },
+  {
+   "id": 6552,
+   "ok": true
+  },
+  {
+   "id": 6553,
+   "ok": true
+  },
+  {
+   "id": 6554,
+   "ok": true
+  },
+  {
+   "id": 6548,
+   "ok": true
+  },
+  {
+   "id": 6564,
+   "ok": true
+  },
+  {
+   "id": 6565,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The same guide passage (p. 9) gives an exception the setting leaves out: 'Der det er flere toalett i nærheten av hverandre på samme plan, er det tilstrekkelig at det er 0,9 m fri plass på en side av toalettet forutsatt at det er speilvendt utforming i et annet toalett.' It changes when free floor on both sides is asked for.",
+     "correct": "free floor on both sides of an accessible toilet; the guide to the Norwegian rules of 2010, as the tribunal quotes it; where several toilets lie near each other on one storey, 0.9 m on one side is enough if another toilet is laid out as its mirror image"
+    }
+   ]
+  },
+  {
+   "id": 6566,
+   "ok": true
+  },
+  {
+   "id": 6140,
+   "ok": true
+  },
+  {
+   "id": 6141,
+   "ok": true
+  },
+  {
+   "id": 6558,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the building condition that opens the clause ('I byggverk med krav om universell utforming') and that the share counts only on storeys that have a bathroom and toilet.",
+     "correct": "buildings that must be of universal design: share of the bathrooms and toilets on each storey that has them, by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017"
+    }
+   ]
+  },
+  {
+   "id": 6559,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'bad og toalett' (one in ten, and at least one, of these); 'bathroom' alone leaves out toilet rooms, to which letters a and c apply as well.",
+     "correct": "bathroom or toilet that must be of universal design by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; no figure is given"
+    }
+   ]
+  },
+  {
+   "id": 6560,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'bad og toalett' (one in ten, and at least one, of these); 'bathroom' alone leaves out toilet rooms, to which letters a and c apply as well.",
+     "correct": "bathroom or toilet that must be of universal design by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; no figure is given"
+    }
+   ]
+  },
+  {
+   "id": 6561,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'bad og toalett' (one in ten, and at least one, of these); 'bathroom' alone leaves out toilet rooms, to which letters a and c apply as well.",
+     "correct": "bathroom or toilet that must be of universal design by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; no measure is given"
+    }
+   ]
+  },
+  {
+   "id": 6562,
+   "ok": true
+  },
+  {
+   "id": 6563,
+   "ok": true
+  },
+  {
+   "id": 6132,
+   "ok": true
+  },
+  {
+   "id": 6555,
+   "ok": true
+  },
+  {
+   "id": 6556,
+   "ok": true
+  },
+  {
+   "id": 6557,
+   "ok": true
+  },
+  {
+   "id": 6103,
+   "ok": true
+  },
+  {
+   "id": 6540,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The sentence that opens the list says these rails are 'dårlig utformet og plassert', and the almost 80 cm is the placing it faults in picture 1 (the writer asks for 60 cm). It is a finding that the thing falls short, as the rows of pictures 2 to 4 are marked.",
+     "correct": 1
+    }
+   ]
+  },
+  {
+   "id": 6541,
+   "ok": true
+  },
+  {
+   "id": 6542,
+   "ok": true
+  },
+  {
+   "id": 6543,
+   "ok": true
+  },
+  {
+   "id": 6544,
+   "ok": true
+  },
+  {
+   "id": 6545,
+   "ok": true
+  },
+  {
+   "id": 6546,
+   "ok": true
+  },
+  {
+   "id": 6547,
+   "ok": true
+  },
+  {
+   "id": 6088,
+   "ok": true
+  },
+  {
+   "id": 6089,
+   "ok": true
+  },
+  {
+   "id": 6090,
+   "ok": true
+  },
+  {
+   "id": 6091,
+   "ok": true
+  },
+  {
+   "id": 6092,
+   "ok": true
+  },
+  {
+   "id": 6093,
+   "ok": true
+  },
+  {
+   "id": 6535,
+   "ok": true
+  },
+  {
+   "id": 6536,
+   "ok": true
+  },
+  {
+   "id": 6537,
+   "ok": true
+  },
+  {
+   "id": 6538,
+   "ok": true
+  },
+  {
+   "id": 6539,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

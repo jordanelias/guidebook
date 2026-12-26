@@ -1,0 +1,129 @@
+{
+"x6612": {
+"extraction_id": 6612,
+"retired": true,
+"retired_at": "2026-12-26 04:42",
+"dry_run": false
+},
+"s6264": {
+"table": "source_value_extractions",
+"extraction_id": 6264,
+"was": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest; clear floor in front, one side"
+},
+"now": {
+"setting": "station for filling water bottles, at least one at each place that has any, on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest; clear floor in front, one side"
+},
+"dry_run": false
+},
+"s6265": {
+"table": "source_value_extractions",
+"extraction_id": 6265,
+"was": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest; clear floor in front, the other side"
+},
+"now": {
+"setting": "station for filling water bottles, at least one at each place that has any, on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest; clear floor in front, the other side"
+},
+"dry_run": false
+},
+"s6266": {
+"table": "source_value_extractions",
+"extraction_id": 6266,
+"was": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest"
+},
+"now": {
+"setting": "station for filling water bottles, at least one at each place that has any, on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest"
+},
+"dry_run": false
+},
+"s6267": {
+"table": "source_value_extractions",
+"extraction_id": 6267,
+"was": {
+"setting": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest; height at which it is worked, above the floor"
+},
+"now": {
+"setting": "station for filling water bottles, at least one at each place that has any, on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest; height at which it is worked, above the floor"
+},
+"dry_run": false
+},
+"s6611": {
+"table": "source_value_extractions",
+"extraction_id": 6611,
+"was": {
+"setting": "station for filling water bottles in buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest; by the clause it names, worked with one closed fist and at most 22 N"
+},
+"now": {
+"setting": "station for filling water bottles, at least one at each place that has any, in buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest; by the clause it names, worked with one closed fist and at most 22 N"
+},
+"dry_run": false
+},
+"s6259": {
+"table": "source_value_extractions",
+"extraction_id": 6259,
+"was": {
+"setting": "drinking fountain on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor in front, one side"
+},
+"now": {
+"setting": "drinking fountain, at least one at each place that has any, on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor in front, one side"
+},
+"dry_run": false
+},
+"s6260": {
+"table": "source_value_extractions",
+"extraction_id": 6260,
+"was": {
+"setting": "drinking fountain on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor in front, the other side"
+},
+"now": {
+"setting": "drinking fountain, at least one at each place that has any, on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor in front, the other side"
+},
+"dry_run": false
+},
+"s6261": {
+"table": "source_value_extractions",
+"extraction_id": 6261,
+"was": {
+"setting": "drinking fountain on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "drinking fountain, at least one at each place that has any, on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6262": {
+"table": "source_value_extractions",
+"extraction_id": 6262,
+"was": {
+"setting": "drinking fountain on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; height of the spout above the floor, near the front of the unit"
+},
+"now": {
+"setting": "drinking fountain, at least one at each place that has any, on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; height of the spout above the floor, near the front of the unit"
+},
+"dry_run": false
+},
+"s6263": {
+"table": "source_value_extractions",
+"extraction_id": 6263,
+"was": {
+"setting": "drinking fountain on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "drinking fountain, at least one at each place that has any, on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6610": {
+"table": "source_value_extractions",
+"extraction_id": 6610,
+"was": {
+"setting": "drinking fountain on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "drinking fountain, at least one at each place that has any, on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+}
+}

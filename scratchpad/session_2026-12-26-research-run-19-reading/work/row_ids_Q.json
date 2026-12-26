@@ -1,0 +1,46 @@
+{
+"q1": {
+"extraction_id": 6636,
+"ref_id": "REF-01235",
+"parameter_id": 127,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22707,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22708,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22709,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "850",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"q1.en": {
+"translation_id": 4005,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

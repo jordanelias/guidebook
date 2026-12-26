@@ -1,0 +1,2063 @@
+{
+"waste.o": {
+"observation_id": 1417,
+"created": true,
+"verbatim": "scoped"
+},
+"waste": {
+"term_id": "TERM-559",
+"canonical_en": "shared waste system",
+"adjudication_id": 1440,
+"from_surface_form": "Felles avfallssystem",
+"from_ref_id": "REF-01233",
+"form_id": 3555,
+"form": "Felles avfallssystem",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"waste.d": {
+"term_id": "TERM-559",
+"canonical_en": "shared waste system",
+"declined": true,
+"reason": "A provision; the height of its opening is recorded as a height of reach.",
+"created_by_session": "session_2026-12-26-research-run-19-reading",
+"dry_run": false
+},
+"door.o": {
+"observation_id": 1418,
+"created": true,
+"verbatim": "scoped"
+},
+"door": {
+"term_id": "TERM-560",
+"canonical_en": "doors and gates",
+"adjudication_id": 1441,
+"from_surface_form": "Dør, port og lignende",
+"from_ref_id": "REF-01233",
+"form_id": 3556,
+"form": "Dør, port og lignende",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"door.d": {
+"term_id": "TERM-560",
+"canonical_en": "doors and gates",
+"declined": true,
+"reason": "The thing itself; its width, force and floor space have entries of their own.",
+"created_by_session": "session_2026-12-26-research-run-19-reading",
+"dry_run": false
+},
+"soap.o": {
+"observation_id": 1419,
+"created": true,
+"verbatim": "scoped"
+},
+"soap": {
+"term_id": "TERM-561",
+"canonical_en": "soap holders",
+"adjudication_id": 1442,
+"from_surface_form": "recessed soap holders",
+"from_ref_id": "REF-01234",
+"form_id": 3557,
+"form": "recessed soap holders",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"soap.d": {
+"term_id": "TERM-561",
+"canonical_en": "soap holders",
+"declined": true,
+"reason": "A provision, present or absent; it is not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-19-reading",
+"dry_run": false
+},
+"x5942": {
+"extraction_id": 5942,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6005": {
+"extraction_id": 6005,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6006": {
+"extraction_id": 6006,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6016": {
+"extraction_id": 6016,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6028": {
+"extraction_id": 6028,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6049": {
+"extraction_id": 6049,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6050": {
+"extraction_id": 6050,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6077": {
+"extraction_id": 6077,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6081": {
+"extraction_id": 6081,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6083": {
+"extraction_id": 6083,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6100": {
+"extraction_id": 6100,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6104": {
+"extraction_id": 6104,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6107": {
+"extraction_id": 6107,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6108": {
+"extraction_id": 6108,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6110": {
+"extraction_id": 6110,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6112": {
+"extraction_id": 6112,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6117": {
+"extraction_id": 6117,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6118": {
+"extraction_id": 6118,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6189": {
+"extraction_id": 6189,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6257": {
+"extraction_id": 6257,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6315": {
+"extraction_id": 6315,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6316": {
+"extraction_id": 6316,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6336": {
+"extraction_id": 6336,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6355": {
+"extraction_id": 6355,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6379": {
+"extraction_id": 6379,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6392": {
+"extraction_id": 6392,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6395": {
+"extraction_id": 6395,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6396": {
+"extraction_id": 6396,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6419": {
+"extraction_id": 6419,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6467": {
+"extraction_id": 6467,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6503": {
+"extraction_id": 6503,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6504": {
+"extraction_id": 6504,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6506": {
+"extraction_id": 6506,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6517": {
+"extraction_id": 6517,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6520": {
+"extraction_id": 6520,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"x6115": {
+"extraction_id": 6115,
+"retired": true,
+"retired_at": "2026-12-26 04:37",
+"dry_run": false
+},
+"a6103figure_role": {
+"extraction_id": 6103,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a6123figure_role": {
+"extraction_id": 6123,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a6243comparator": {
+"extraction_id": 6243,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"a6244comparator": {
+"extraction_id": 6244,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"s5944": {
+"table": "source_value_extractions",
+"extraction_id": 5944,
+"was": {
+"setting": "buildings for the public and workplaces in Norway, with two storeys or more"
+},
+"now": {
+"setting": "buildings for the public and workplaces in Norway, with two storeys or more; up to three storeys with little traffic a lifting platform may replace the lift"
+},
+"dry_run": false
+},
+"s5952": {
+"table": "source_value_extractions",
+"extraction_id": 5952,
+"was": {
+"setting": "buildings with homes in Norway, three storeys or more; not small houses with one home, nor where the way from the entrance to the home goes over at most one storey"
+},
+"now": {
+"setting": "buildings with homes in Norway, three storeys or more; not small houses with one home, nor where the way from the entrance to the home goes over at most one storey; in three storeys a lifting platform for at most six homes may replace the lift"
+},
+"dry_run": false
+},
+"s5958": {
+"table": "source_value_extractions",
+"extraction_id": 5958,
+"was": {
+"setting": "way into any building in Norway"
+},
+"now": {
+"setting": "way into buildings in Norway; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2 (2))"
+},
+"dry_run": false
+},
+"s5959": {
+"table": "source_value_extractions",
+"extraction_id": 5959,
+"was": {
+"setting": "way into any building in Norway"
+},
+"now": {
+"setting": "way into buildings in Norway; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2 (2))"
+},
+"dry_run": false
+},
+"s5966": {
+"table": "source_value_extractions",
+"extraction_id": 5966,
+"was": {
+"setting": "rooms of a home in Norway in which people stay for long; other rooms at least 2.2 m, as do holiday homes with one home and small detached houses; parts of a room may be lower where its use does not suffer"
+},
+"now": {
+"setting": "rooms of a home in Norway in which people stay for long; other rooms at least 2.2 m, as do holiday homes with one home and small detached houses; parts of a room may be lower where its use does not suffer; may be lower where a room changes from additional to main part of the home or the reverse"
+},
+"dry_run": false
+},
+"s5971": {
+"table": "source_value_extractions",
+"extraction_id": 5971,
+"was": {
+"setting": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design"
+},
+"now": {
+"setting": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; where many rooms have the same function, one tenth of them is enough unless the use calls for more"
+},
+"dry_run": false
+},
+"s5972": {
+"table": "source_value_extractions",
+"extraction_id": 5972,
+"was": {
+"setting": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; no measure is given"
+},
+"now": {
+"setting": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; no measure is given; where many rooms have the same function, one tenth of them is enough unless the use calls for more"
+},
+"dry_run": false
+},
+"s5973": {
+"table": "source_value_extractions",
+"extraction_id": 5973,
+"was": {
+"setting": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design"
+},
+"now": {
+"setting": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; where many rooms have the same function, one tenth of them is enough unless the use calls for more"
+},
+"dry_run": false
+},
+"s5974": {
+"table": "source_value_extractions",
+"extraction_id": 5974,
+"was": {
+"setting": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design"
+},
+"now": {
+"setting": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; where many rooms have the same function, one tenth of them is enough unless the use calls for more"
+},
+"dry_run": false
+},
+"s5976": {
+"table": "source_value_extractions",
+"extraction_id": 5976,
+"was": {
+"setting": "buildings for the public and workplaces in Norway, which must be of universal design, with many rooms of the same function, as in a hotel; not where the use makes it needful that more or all rooms are of universal design"
+},
+"now": {
+"setting": "buildings for the public and workplaces in Norway, which must be of universal design, with many rooms of the same function; not where the use makes it needful that more or all rooms are of universal design"
+},
+"dry_run": false
+},
+"s6001": {
+"table": "source_value_extractions",
+"extraction_id": 6001,
+"was": {
+"setting": "storage place or storeroom of a home in Norway that must be accessible"
+},
+"now": {
+"setting": "necessary storage place or storeroom of a home in Norway that must be accessible"
+},
+"dry_run": false
+},
+"s6007": {
+"table": "source_value_extractions",
+"extraction_id": 6007,
+"was": {
+"setting": "buildings in Norway; free width; entrance door and doors on the ways through a building"
+},
+"now": {
+"setting": "buildings in Norway; free width; entrance door and doors on the ways through a building; in a building meant for many people 1.16 m"
+},
+"dry_run": false
+},
+"s6010": {
+"table": "source_value_extractions",
+"extraction_id": 6010,
+"was": {
+"setting": "buildings for the public and workplaces in Norway, which must be of universal design; free width; doors inside the building"
+},
+"now": {
+"setting": "buildings for the public and workplaces in Norway, which must be of universal design; free width; doors inside the building; not the bathroom door of rooms for the night that need not be of universal design (0.76 m)"
+},
+"dry_run": false
+},
+"s6012": {
+"table": "source_value_extractions",
+"extraction_id": 6012,
+"was": {
+"setting": "under a door frame in any building in Norway"
+},
+"now": {
+"setting": "under a door frame in buildings in Norway; not farm buildings, holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6020": {
+"table": "source_value_extractions",
+"extraction_id": 6020,
+"was": {
+"setting": "any stair in Norway"
+},
+"now": {
+"setting": "any stair in Norway; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6022": {
+"table": "source_value_extractions",
+"extraction_id": 6022,
+"was": {
+"setting": "at least one handrail of any stair in Norway; upper edge above the floor or step; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, have rules of their own"
+},
+"now": {
+"setting": "at least one handrail of any stair in Norway; upper edge above the floor or step; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, have rules of their own; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6023": {
+"table": "source_value_extractions",
+"extraction_id": 6023,
+"was": {
+"setting": "any stair in Norway; no height is given"
+},
+"now": {
+"setting": "any stair in Norway; no height is given; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6024": {
+"table": "source_value_extractions",
+"extraction_id": 6024,
+"was": {
+"setting": "any stair in Norway; in the walking line"
+},
+"now": {
+"setting": "any stair in Norway; in the walking line; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6025": {
+"table": "source_value_extractions",
+"extraction_id": 6025,
+"was": {
+"setting": "any stair in Norway; straight flights"
+},
+"now": {
+"setting": "any stair in Norway; straight flights; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6026": {
+"table": "source_value_extractions",
+"extraction_id": 6026,
+"was": {
+"setting": "any stair in Norway; a landing is needed where the difference in height is greater"
+},
+"now": {
+"setting": "any stair in Norway; a landing is needed where the difference in height is greater; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6027": {
+"table": "source_value_extractions",
+"extraction_id": 6027,
+"was": {
+"setting": "any stair in Norway"
+},
+"now": {
+"setting": "any stair in Norway; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6029": {
+"table": "source_value_extractions",
+"extraction_id": 6029,
+"was": {
+"setting": "treads of any stair in Norway"
+},
+"now": {
+"setting": "treads of any stair in Norway; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6030": {
+"table": "source_value_extractions",
+"extraction_id": 6030,
+"was": {
+"setting": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; not inside a home"
+},
+"now": {
+"setting": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; not inside a home; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6031": {
+"table": "source_value_extractions",
+"extraction_id": 6031,
+"was": {
+"setting": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; not inside a home; free height"
+},
+"now": {
+"setting": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; not inside a home; free height; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6034": {
+"table": "source_value_extractions",
+"extraction_id": 6034,
+"was": {
+"setting": "stairs whose flights are not straight, in Norway; added to 0.90 m, or to 0.80 m inside a home"
+},
+"now": {
+"setting": "stairs whose flights are not straight, in Norway; added to 0.90 m, or to 0.80 m inside a home; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6036": {
+"table": "source_value_extractions",
+"extraction_id": 6036,
+"was": {
+"setting": "main stair with straight flights that serves more than one home, in Norway; free height"
+},
+"now": {
+"setting": "main stair with straight flights that serves more than one home, and of buildings for the public and workplaces in Norway, which must be of universal design; free height"
+},
+"dry_run": false
+},
+"s6048": {
+"table": "source_value_extractions",
+"extraction_id": 6048,
+"was": {
+"setting": "stairs of buildings for the public and workplaces in Norway, which must be of universal design; the handrail against what is behind it; on a scale of 0 to 1, the formula is not named"
+},
+"now": {
+"setting": "stairs of buildings for the public and workplaces in Norway, which must be of universal design; the handrail against what is behind it; on a scale of 0 to 1, the formula is not named; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6051": {
+"table": "source_value_extractions",
+"extraction_id": 6051,
+"was": {
+"setting": "fields to be felt and seen at the stairs of buildings for the public and workplaces in Norway, which must be of universal design; no depth is given"
+},
+"now": {
+"setting": "fields to be felt and seen at the stairs of buildings for the public and workplaces in Norway, which must be of universal design; no depth is given; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6052": {
+"table": "source_value_extractions",
+"extraction_id": 6052,
+"was": {
+"setting": "fields to be felt and seen at the stairs of buildings for the public and workplaces in Norway, which must be of universal design; the fields against the floor; on a scale of 0 to 1, the formula is not named"
+},
+"now": {
+"setting": "fields to be felt and seen at the stairs of buildings for the public and workplaces in Norway, which must be of universal design; the fields against the floor; on a scale of 0 to 1, the formula is not named; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6053": {
+"table": "source_value_extractions",
+"extraction_id": 6053,
+"was": {
+"setting": "handrail in buildings in Norway with homes that must be accessible, and in buildings for the public and workplaces in Norway, which must be of universal design; no shape or size is given"
+},
+"now": {
+"setting": "handrail in buildings in Norway with homes that must be accessible, and in buildings for the public and workplaces in Norway, which must be of universal design; no shape or size is given; not stairs used only to run the building, unless they are part of the escape route"
+},
+"dry_run": false
+},
+"s6054": {
+"table": "source_value_extractions",
+"extraction_id": 6054,
+"was": {
+"setting": "railings of stairs and ramps in any building in Norway, above the floor or step, those on landings included"
+},
+"now": {
+"setting": "railings of stairs and ramps in any building in Norway, above the floor or step, those on landings included; below 3.0 m the drop may be secured in another way"
+},
+"dry_run": false
+},
+"s6088": {
+"table": "source_value_extractions",
+"extraction_id": 6088,
+"was": {
+"setting": "toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017"
+},
+"now": {
+"setting": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017"
+},
+"dry_run": false
+},
+"s6089": {
+"table": "source_value_extractions",
+"extraction_id": 6089,
+"was": {
+"setting": "toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017"
+},
+"now": {
+"setting": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017"
+},
+"dry_run": false
+},
+"s6090": {
+"table": "source_value_extractions",
+"extraction_id": 6090,
+"was": {
+"setting": "toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017"
+},
+"now": {
+"setting": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017"
+},
+"dry_run": false
+},
+"s6091": {
+"table": "source_value_extractions",
+"extraction_id": 6091,
+"was": {
+"setting": "toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; measured from the centre of one rail to the centre of the other"
+},
+"now": {
+"setting": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; measured from the centre of one rail to the centre of the other"
+},
+"dry_run": false
+},
+"s6092": {
+"table": "source_value_extractions",
+"extraction_id": 6092,
+"was": {
+"setting": "toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; at least as far as the front edge of the toilet"
+},
+"now": {
+"setting": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; at least as far as the front edge of the toilet"
+},
+"dry_run": false
+},
+"s6093": {
+"table": "source_value_extractions",
+"extraction_id": 6093,
+"was": {
+"setting": "toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; adjustable rails in place of fixed ones; best for schools, nursing homes and hotel rooms, says page 2"
+},
+"now": {
+"setting": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; adjustable rails in place of fixed ones; best for schools, nursing homes and hotel rooms, says page 2"
+},
+"dry_run": false
+},
+"s6124": {
+"table": "source_value_extractions",
+"extraction_id": 6124,
+"was": {
+"setting": "rails at toilets of buildings for the public with many users a day, hospitals above all, as a patient argues"
+},
+"now": {
+"setting": "robust design and solid mounting of the rails at toilets of buildings for the public with many users a day, hospitals above all, as a patient argues"
+},
+"dry_run": false
+},
+"s6132": {
+"table": "source_value_extractions",
+"extraction_id": 6132,
+"was": {
+"setting": "toilet by the building research guide Byggforsk 879.201, as the tribunal quotes it"
+},
+"now": {
+"setting": "toilet by the building research guide Byggforsk 879.201, as the tribunal quotes it; a recommendation"
+},
+"dry_run": false
+},
+"s6140": {
+"table": "source_value_extractions",
+"extraction_id": 6140,
+"was": {
+"setting": "shower by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; one side"
+},
+"now": {
+"setting": "shower in a bathroom that must be of universal design (buildings under that duty: one in ten, and at least one, on each floor with bath and toilet) by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; one side"
+},
+"dry_run": false
+},
+"s6141": {
+"table": "source_value_extractions",
+"extraction_id": 6141,
+"was": {
+"setting": "shower by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; the other side"
+},
+"now": {
+"setting": "shower in a bathroom that must be of universal design (buildings under that duty: one in ten, and at least one, on each floor with bath and toilet) by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; the other side"
+},
+"dry_run": false
+},
+"s6145": {
+"table": "source_value_extractions",
+"extraction_id": 6145,
+"was": {
+"setting": "buildings in Nova Scotia with more than 3 suites of care or homes, detached, semi-detached and row houses excepted: no barrier-free suite up to 24 units, one from 25 to 45, above that one more for each further 20 or part of it; the other suites must be adaptable"
+},
+"now": {
+"setting": "buildings in Nova Scotia with more than 3 suites of care or homes, detached and semi-detached houses, duplexes, triplexes, row houses, boarding houses and rooming houses excepted: no barrier-free suite up to 24 units, one from 25 to 45, above that one more for each further 20 or part of it; the other suites must be adaptable"
+},
+"dry_run": false
+},
+"s6146": {
+"table": "source_value_extractions",
+"extraction_id": 6146,
+"was": {
+"setting": "hotels and other lodging in Nova Scotia; at least half of these units need a barrier-free shower; camping lodgings: one in 20"
+},
+"now": {
+"setting": "hotels and other lodging in Nova Scotia; at least half of these units need a barrier-free shower; camping lodgings: one in 20 or part of it; not a house that lodges no more than 10 people, the owner's family included, which needs one such unit only when an alteration on the entrance level adds sleeping places"
+},
+"dry_run": false
+},
+"s6147": {
+"table": "source_value_extractions",
+"extraction_id": 6147,
+"was": {
+"setting": "entrances of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, service entrances excepted; of several doorways at one entrance, one need meet the rules"
+},
+"now": {
+"setting": "entrances of buildings that must be barrier-free in Nova Scotia, service entrances excepted; of several doorways at one entrance, one need meet the rules"
+},
+"dry_run": false
+},
+"s6150": {
+"table": "source_value_extractions",
+"extraction_id": 6150,
+"was": {
+"setting": "number of wheelchair spaces by the number of fixed seats, in halls and in waiting rooms or areas with fixed seats of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; the table goes on to more than 7999 seats"
+},
+"now": {
+"setting": "number of wheelchair spaces by the number of fixed seats, in halls and in waiting rooms or areas with fixed seats of buildings that must be barrier-free in Nova Scotia; the table goes on to more than 7999 seats"
+},
+"dry_run": false
+},
+"s6151": {
+"table": "source_value_extractions",
+"extraction_id": 6151,
+"was": {
+"setting": "halls with more than 25 fixed seats in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; at least 5 percent of these seats, but no more than 20, stand beside a barrier-free path"
+},
+"now": {
+"setting": "halls with more than 25 fixed seats in buildings that must be barrier-free in Nova Scotia; at least 5 percent of these seats, but no more than 20, stand beside a barrier-free path"
+},
+"dry_run": false
+},
+"s6152": {
+"table": "source_value_extractions",
+"extraction_id": 6152,
+"was": {
+"setting": "storeys reached by an escalator or an inclined moving walk in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "storeys reached by an escalator or an inclined moving walk in buildings that must be barrier-free in Nova Scotia"
+},
+"dry_run": false
+},
+"s6154": {
+"table": "source_value_extractions",
+"extraction_id": 6154,
+"was": {
+"setting": "doors that close by themselves in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead: at a barrier-free entrance, in a barrier-free path from there to suites or rooms, and into a washroom with a barrier-free toilet; not doors with a hold-open device; of several doorways at one entrance, one need meet it"
+},
+"now": {
+"setting": "doors that close by themselves in buildings that must be barrier-free in Nova Scotia: at a barrier-free entrance, in a barrier-free path from there to suites or rooms, and into a washroom with a barrier-free toilet; not doors with a hold-open device; of several doorways at one entrance, one need meet it; of a door with several leaves, only the active leaf"
+},
+"dry_run": false
+},
+"s6155": {
+"table": "source_value_extractions",
+"extraction_id": 6155,
+"was": {
+"setting": "each place with washrooms on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; not within a home or a suite of care"
+},
+"now": {
+"setting": "each place with washrooms on a barrier-free storey of buildings that must be barrier-free in Nova Scotia; not within a home or a suite of care, except one that must itself be barrier-free"
+},
+"dry_run": false
+},
+"s6156": {
+"table": "source_value_extractions",
+"extraction_id": 6156,
+"was": {
+"setting": "barrier-free washroom in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "barrier-free washroom in buildings that must be barrier-free in Nova Scotia"
+},
+"dry_run": false
+},
+"s6157": {
+"table": "source_value_extractions",
+"extraction_id": 6157,
+"was": {
+"setting": "at least one universal washroom on the main entrance storey, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, where halls, places of care or shops are planned for more than 500 people"
+},
+"now": {
+"setting": "at least one universal washroom on the main entrance storey, in buildings that must be barrier-free in Nova Scotia, where halls, places of treatment such as hospitals or shops are planned for more than 500 people"
+},
+"dry_run": false
+},
+"s6158": {
+"table": "source_value_extractions",
+"extraction_id": 6158,
+"was": {
+"setting": "buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "buildings of assembly occupancy that must be barrier-free in Nova Scotia"
+},
+"dry_run": false
+},
+"s6159": {
+"table": "source_value_extractions",
+"extraction_id": 6159,
+"was": {
+"setting": "service counters for the public in halls and other places of assembly among buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "service counters for the public in halls and other places of assembly among buildings that must be barrier-free in Nova Scotia"
+},
+"dry_run": false
+},
+"s6160": {
+"table": "source_value_extractions",
+"extraction_id": 6160,
+"was": {
+"setting": "service counters for the public in halls and other places of assembly among buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "service counters for the public in halls and other places of assembly among buildings that must be barrier-free in Nova Scotia"
+},
+"dry_run": false
+},
+"s6161": {
+"table": "source_value_extractions",
+"extraction_id": 6161,
+"was": {
+"setting": "signs at or near doors in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; not at service spaces, nor inside a suite"
+},
+"now": {
+"setting": "signs at or near doors in buildings that must be barrier-free in Nova Scotia; not at service spaces, nor inside a suite"
+},
+"dry_run": false
+},
+"s6162": {
+"table": "source_value_extractions",
+"extraction_id": 6162,
+"was": {
+"setting": "buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "buildings that must be barrier-free in Nova Scotia"
+},
+"dry_run": false
+},
+"s6163": {
+"table": "source_value_extractions",
+"extraction_id": 6163,
+"was": {
+"setting": "new barrier-free buildings in Nova Scotia: the designer follows the code or the national standard; grab bars, bottle filling and emergency equipment follow the code in either case"
+},
+"now": {
+"setting": "buildings that must be barrier-free in Nova Scotia: the designer follows the code or the national standard; the sign of a parking stall, bottle filling stations and emergency equipment follow the code in either case; under the national standard its grab bar rules must be met"
+},
+"dry_run": false
+},
+"s6196": {
+"table": "source_value_extractions",
+"extraction_id": 6196,
+"was": {
+"setting": "sign of a parking stall for disabled people at buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; above the ground"
+},
+"now": {
+"setting": "sign of a parking stall for disabled people at buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed; above the ground"
+},
+"dry_run": false
+},
+"s6217": {
+"table": "source_value_extractions",
+"extraction_id": 6217,
+"was": {
+"setting": "control of a power-operated door in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, where the door does not open by itself; above the floor, to be worked with the foot, as well as the higher range"
+},
+"now": {
+"setting": "control of a power-operated door in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, where the door does not open by itself; above the floor, as well as the higher range"
+},
+"dry_run": false
+},
+"s6242": {
+"table": "source_value_extractions",
+"extraction_id": 6242,
+"was": {
+"setting": "controls in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, unless a rule of their own says otherwise"
+},
+"now": {
+"setting": "controls on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, unless a rule of their own says otherwise"
+},
+"dry_run": false
+},
+"s6243": {
+"table": "source_value_extractions",
+"extraction_id": 6243,
+"was": {
+"setting": "controls in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, unless a rule of their own says otherwise; clear space at the control, one side"
+},
+"now": {
+"setting": "controls on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, unless a rule of their own says otherwise; clear space at the control, one side"
+},
+"dry_run": false
+},
+"s6244": {
+"table": "source_value_extractions",
+"extraction_id": 6244,
+"was": {
+"setting": "controls in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, unless a rule of their own says otherwise; clear space at the control, the other side"
+},
+"now": {
+"setting": "controls on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, unless a rule of their own says otherwise; clear space at the control, the other side"
+},
+"dry_run": false
+},
+"s6245": {
+"table": "source_value_extractions",
+"extraction_id": 6245,
+"was": {
+"setting": "controls in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, unless a rule of their own says otherwise"
+},
+"now": {
+"setting": "controls in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6251": {
+"table": "source_value_extractions",
+"extraction_id": 6251,
+"was": {
+"setting": "signs that show barrier-free entrances, washrooms, showers, lifts, parking and facilities for people who hear badly, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "signs required by Article 3.8.2.10, among them those that show barrier-free entrances, washrooms, showers, lifts, parking, facilities for people who hear badly and the protection of floor areas with a barrier-free path (Article 3.3.1.7), in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6270": {
+"table": "source_value_extractions",
+"extraction_id": 6270,
+"was": {
+"setting": "clear space beside the toilet in a barrier-free stall or a universal washroom of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; length, from the wall behind the toilet"
+},
+"now": {
+"setting": "clear space beside the toilet in a barrier-free stall, a universal washroom or a barrier-free suite of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; length, from the wall behind the toilet"
+},
+"dry_run": false
+},
+"s6271": {
+"table": "source_value_extractions",
+"extraction_id": 6271,
+"was": {
+"setting": "clear space beside the toilet in a barrier-free stall or a universal washroom of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; width, from the nearest edge of the seat"
+},
+"now": {
+"setting": "clear space beside the toilet in a barrier-free stall, a universal washroom or a barrier-free suite of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; width, from the nearest edge of the seat"
+},
+"dry_run": false
+},
+"s6276": {
+"table": "source_value_extractions",
+"extraction_id": 6276,
+"was": {
+"setting": "door of a barrier-free toilet stall in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "door of a barrier-free toilet stall in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; or, instead, with a clear floor space of at least 1700 mm by 1700 mm within the stall"
+},
+"dry_run": false
+},
+"s6304": {
+"table": "source_value_extractions",
+"extraction_id": 6304,
+"was": {
+"setting": "door of a universal washroom in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "door of a universal washroom in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; pull on the inside of a door that opens outward and does not close by itself"
+},
+"dry_run": false
+},
+"s6309": {
+"table": "source_value_extractions",
+"extraction_id": 6309,
+"was": {
+"setting": "universal washroom with a place to change an adult, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor for the table, width"
+},
+"now": {
+"setting": "universal washroom with a place to change an adult, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor for the table, width; it must not overlap the clear spaces for the washbasin, beside the toilet and for turning"
+},
+"dry_run": false
+},
+"s6310": {
+"table": "source_value_extractions",
+"extraction_id": 6310,
+"was": {
+"setting": "universal washroom with a place to change an adult, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor for the table, length"
+},
+"now": {
+"setting": "universal washroom with a place to change an adult, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor for the table, length; it must not overlap the clear spaces for the washbasin, beside the toilet and for turning"
+},
+"dry_run": false
+},
+"s6314": {
+"table": "source_value_extractions",
+"extraction_id": 6314,
+"was": {
+"setting": "flush of a toilet for disabled people in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; the control must work with a closed fist; above the floor"
+},
+"now": {
+"setting": "flush of a toilet for disabled people in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; the control must work with a closed fist; above the floor, if not automatic"
+},
+"dry_run": false
+},
+"s6385": {
+"table": "source_value_extractions",
+"extraction_id": 6385,
+"was": {
+"setting": "room with an accessible bathtub in a barrier-free home of homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; diameter"
+},
+"now": {
+"setting": "room with an accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead; diameter"
+},
+"dry_run": false
+},
+"s6386": {
+"table": "source_value_extractions",
+"extraction_id": 6386,
+"was": {
+"setting": "accessible bathtub in a barrier-free home of homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6387": {
+"table": "source_value_extractions",
+"extraction_id": 6387,
+"was": {
+"setting": "accessible bathtub in a barrier-free home of homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor beside the whole length of the bath, width"
+},
+"now": {
+"setting": "accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor beside the whole length of the bath, width"
+},
+"dry_run": false
+},
+"s6388": {
+"table": "source_value_extractions",
+"extraction_id": 6388,
+"was": {
+"setting": "accessible bathtub in a barrier-free home of homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6389": {
+"table": "source_value_extractions",
+"extraction_id": 6389,
+"was": {
+"setting": "taps of an accessible bathtub in a barrier-free home of homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; they must work with a closed fist"
+},
+"now": {
+"setting": "taps of an accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead; they must work with a closed fist"
+},
+"dry_run": false
+},
+"s6390": {
+"table": "source_value_extractions",
+"extraction_id": 6390,
+"was": {
+"setting": "grab bars of an accessible bathtub in a barrier-free home of homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; each of three bars"
+},
+"now": {
+"setting": "grab bars of an accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead; each of three bars"
+},
+"dry_run": false
+},
+"s6391": {
+"table": "source_value_extractions",
+"extraction_id": 6391,
+"was": {
+"setting": "grab bars of an accessible bathtub in a barrier-free home of homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; lower end of the two upright bars, one at each end of the bath"
+},
+"now": {
+"setting": "grab bars of an accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead; lower end of the two upright bars, one at each end of the bath"
+},
+"dry_run": false
+},
+"s6393": {
+"table": "source_value_extractions",
+"extraction_id": 6393,
+"was": {
+"setting": "grab bars of an accessible bathtub in a barrier-free home of homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; the two upright bars"
+},
+"now": {
+"setting": "grab bars of an accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead; the two upright bars"
+},
+"dry_run": false
+},
+"s6394": {
+"table": "source_value_extractions",
+"extraction_id": 6394,
+"was": {
+"setting": "accessible bathtub in a barrier-free home of homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6397": {
+"table": "source_value_extractions",
+"extraction_id": 6397,
+"was": {
+"setting": "halls, meeting rooms and theatres of more than 100 m2, classrooms and court rooms of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "halls, meeting rooms and theatres of more than 100 m2, and all classrooms and court rooms, in a building of assembly occupancy that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6411": {
+"table": "source_value_extractions",
+"extraction_id": 6411,
+"was": {
+"setting": "buildings in Nova Scotia with 4 or more public telephones, or with any in a larger building of listed kinds (above 600 m2), in hotels above that size or with a barrier-free suite, and in camping lodgings"
+},
+"now": {
+"setting": "buildings in Nova Scotia, if the standard CSA B651 is not followed instead, in a publicly accessible place: with 4 or more public telephones inside and outside; or with any telephones in a Group A, B, D or E building above 600 m2; in a hotel or motel above 600 m2 or that must have a barrier-free suite; and in camping accommodation that must have barrier-free suites, unless a portable unit is available"
+},
+"dry_run": false
+},
+"s6421": {
+"table": "source_value_extractions",
+"extraction_id": 6421,
+"was": {
+"setting": "station for washing the eyes in an emergency, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor in front, width"
+},
+"now": {
+"setting": "station for washing the eyes in an emergency, in buildings that must be barrier-free in Nova Scotia, in an area where a barrier-free path of travel is required, also when the standard CSA B651 is followed for the rest; clear floor in front, width"
+},
+"dry_run": false
+},
+"s6422": {
+"table": "source_value_extractions",
+"extraction_id": 6422,
+"was": {
+"setting": "station for washing the eyes in an emergency, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor in front, length"
+},
+"now": {
+"setting": "station for washing the eyes in an emergency, in buildings that must be barrier-free in Nova Scotia, in an area where a barrier-free path of travel is required, also when the standard CSA B651 is followed for the rest; clear floor in front, length"
+},
+"dry_run": false
+},
+"s6423": {
+"table": "source_value_extractions",
+"extraction_id": 6423,
+"was": {
+"setting": "station for washing the eyes in an emergency, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; height of the spray heads above the floor"
+},
+"now": {
+"setting": "station for washing the eyes in an emergency, in buildings that must be barrier-free in Nova Scotia, in an area where a barrier-free path of travel is required, also when the standard CSA B651 is followed for the rest; height of the spray heads above the floor"
+},
+"dry_run": false
+},
+"s6424": {
+"table": "source_value_extractions",
+"extraction_id": 6424,
+"was": {
+"setting": "station for washing the eyes in an emergency, in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "station for washing the eyes in an emergency, in buildings that must be barrier-free in Nova Scotia, in an area where a barrier-free path of travel is required, also when the standard CSA B651 is followed for the rest"
+},
+"dry_run": false
+},
+"s6425": {
+"table": "source_value_extractions",
+"extraction_id": 6425,
+"was": {
+"setting": "clear floor centred under an emergency shower in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; one side"
+},
+"now": {
+"setting": "clear floor centred under an emergency shower in buildings that must be barrier-free in Nova Scotia, in an area where a barrier-free path of travel is required, also when the standard CSA B651 is followed for the rest; one side"
+},
+"dry_run": false
+},
+"s6426": {
+"table": "source_value_extractions",
+"extraction_id": 6426,
+"was": {
+"setting": "clear floor centred under an emergency shower in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; the other side"
+},
+"now": {
+"setting": "clear floor centred under an emergency shower in buildings that must be barrier-free in Nova Scotia, in an area where a barrier-free path of travel is required, also when the standard CSA B651 is followed for the rest; the other side"
+},
+"dry_run": false
+},
+"s6447": {
+"table": "source_value_extractions",
+"extraction_id": 6447,
+"was": {
+"setting": "work surface beside a barrier-free sink in a classroom laboratory of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, where there is one; socket outlet"
+},
+"now": {
+"setting": "work surface beside a barrier-free sink in a classroom laboratory of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, where there is one; socket outlets, if any are provided: at least one of them"
+},
+"dry_run": false
+},
+"s6468": {
+"table": "source_value_extractions",
+"extraction_id": 6468,
+"was": {
+"setting": "homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; switches, thermostats and intercoms, above the floor"
+},
+"now": {
+"setting": "homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; switches, thermostats and intercoms, above the floor"
+},
+"dry_run": false
+},
+"s6469": {
+"table": "source_value_extractions",
+"extraction_id": 6469,
+"was": {
+"setting": "homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; socket outlets, above the finished floor; one in the bathroom and one at the work surface have places of their own"
+},
+"now": {
+"setting": "homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; socket outlets, above the finished floor; one in the bathroom and one at the work surface have places of their own"
+},
+"dry_run": false
+},
+"s6470": {
+"table": "source_value_extractions",
+"extraction_id": 6470,
+"was": {
+"setting": "homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; switches, thermostats and intercoms"
+},
+"dry_run": false
+},
+"s6475": {
+"table": "source_value_extractions",
+"extraction_id": 6475,
+"was": {
+"setting": "one bathroom in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; shortest side, where the door opens outward; floor of at least 3.7 m2"
+},
+"now": {
+"setting": "one bathroom in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; shortest side, where the door opens outward; floor of at least 3.7 m2"
+},
+"dry_run": false
+},
+"s6476": {
+"table": "source_value_extractions",
+"extraction_id": 6476,
+"was": {
+"setting": "one bathroom in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; shortest side, where the door opens inward; floor of at least 4.0 m2"
+},
+"now": {
+"setting": "one bathroom in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; shortest side, where the door opens inward; floor of at least 4.0 m2"
+},
+"dry_run": false
+},
+"s6477": {
+"table": "source_value_extractions",
+"extraction_id": 6477,
+"was": {
+"setting": "socket outlet for a razor in one bathroom in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "socket outlet for a razor in one bathroom in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6478": {
+"table": "source_value_extractions",
+"extraction_id": 6478,
+"was": {
+"setting": "between the counters of a kitchen and whatever stands opposite, in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "between the counters of a kitchen and whatever stands opposite, in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; not in a U-shaped kitchen, where it is 1500 mm"
+},
+"dry_run": false
+},
+"s6479": {
+"table": "source_value_extractions",
+"extraction_id": 6479,
+"was": {
+"setting": "between the counters of a kitchen and whatever stands opposite, in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; in a U-shaped kitchen"
+},
+"now": {
+"setting": "between the counters of a kitchen and whatever stands opposite, in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; in a U-shaped kitchen"
+},
+"dry_run": false
+},
+"s6480": {
+"table": "source_value_extractions",
+"extraction_id": 6480,
+"was": {
+"setting": "clear floor at each range, cooktop, oven, refrigerator or freezer, dishwasher and other large appliance of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; one side"
+},
+"now": {
+"setting": "clear floor at each range, cooktop, oven, refrigerator or freezer, dishwasher and other large appliance of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; one side"
+},
+"dry_run": false
+},
+"s6481": {
+"table": "source_value_extractions",
+"extraction_id": 6481,
+"was": {
+"setting": "clear floor at each range, cooktop, oven, refrigerator or freezer, dishwasher and other large appliance of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; the other side"
+},
+"now": {
+"setting": "clear floor at each range, cooktop, oven, refrigerator or freezer, dishwasher and other large appliance of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; the other side"
+},
+"dry_run": false
+},
+"s6482": {
+"table": "source_value_extractions",
+"extraction_id": 6482,
+"was": {
+"setting": "at least one work surface of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; size of the surface"
+},
+"now": {
+"setting": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; size of the surface"
+},
+"dry_run": false
+},
+"s6483": {
+"table": "source_value_extractions",
+"extraction_id": 6483,
+"was": {
+"setting": "at least one work surface of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; above the floor"
+},
+"now": {
+"setting": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; above the floor"
+},
+"dry_run": false
+},
+"s6484": {
+"table": "source_value_extractions",
+"extraction_id": 6484,
+"was": {
+"setting": "at least one work surface of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor, one side"
+},
+"now": {
+"setting": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor, one side"
+},
+"dry_run": false
+},
+"s6485": {
+"table": "source_value_extractions",
+"extraction_id": 6485,
+"was": {
+"setting": "at least one work surface of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor, the other side, of which 480 mm may lie under the surface"
+},
+"now": {
+"setting": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor, the other side, of which 480 mm may lie under the surface"
+},
+"dry_run": false
+},
+"s6486": {
+"table": "source_value_extractions",
+"extraction_id": 6486,
+"was": {
+"setting": "at least one work surface of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, width"
+},
+"now": {
+"setting": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, width"
+},
+"dry_run": false
+},
+"s6487": {
+"table": "source_value_extractions",
+"extraction_id": 6487,
+"was": {
+"setting": "at least one work surface of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, depth"
+},
+"now": {
+"setting": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, depth"
+},
+"dry_run": false
+},
+"s6488": {
+"table": "source_value_extractions",
+"extraction_id": 6488,
+"was": {
+"setting": "at least one work surface of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, height"
+},
+"now": {
+"setting": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, height"
+},
+"dry_run": false
+},
+"s6489": {
+"table": "source_value_extractions",
+"extraction_id": 6489,
+"was": {
+"setting": "at least one work surface of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6490": {
+"table": "source_value_extractions",
+"extraction_id": 6490,
+"was": {
+"setting": "space for the toes under the base cabinets of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; depth"
+},
+"now": {
+"setting": "space for the toes under the base cabinets of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; depth"
+},
+"dry_run": false
+},
+"s6491": {
+"table": "source_value_extractions",
+"extraction_id": 6491,
+"was": {
+"setting": "space for the toes under the base cabinets of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; height"
+},
+"now": {
+"setting": "space for the toes under the base cabinets of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; height"
+},
+"dry_run": false
+},
+"s6492": {
+"table": "source_value_extractions",
+"extraction_id": 6492,
+"was": {
+"setting": "sink of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; rim above the floor"
+},
+"now": {
+"setting": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; rim above the floor"
+},
+"dry_run": false
+},
+"s6493": {
+"table": "source_value_extractions",
+"extraction_id": 6493,
+"was": {
+"setting": "sink of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, width"
+},
+"now": {
+"setting": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, width"
+},
+"dry_run": false
+},
+"s6494": {
+"table": "source_value_extractions",
+"extraction_id": 6494,
+"was": {
+"setting": "sink of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, depth"
+},
+"now": {
+"setting": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, depth"
+},
+"dry_run": false
+},
+"s6495": {
+"table": "source_value_extractions",
+"extraction_id": 6495,
+"was": {
+"setting": "sink of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the toes, width"
+},
+"now": {
+"setting": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the toes, width"
+},
+"dry_run": false
+},
+"s6496": {
+"table": "source_value_extractions",
+"extraction_id": 6496,
+"was": {
+"setting": "sink of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the toes, depth"
+},
+"now": {
+"setting": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the toes, depth"
+},
+"dry_run": false
+},
+"s6497": {
+"table": "source_value_extractions",
+"extraction_id": 6497,
+"was": {
+"setting": "sink of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the toes, height"
+},
+"now": {
+"setting": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the toes, height"
+},
+"dry_run": false
+},
+"s6498": {
+"table": "source_value_extractions",
+"extraction_id": 6498,
+"was": {
+"setting": "sink of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor, one side"
+},
+"now": {
+"setting": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor, one side"
+},
+"dry_run": false
+},
+"s6499": {
+"table": "source_value_extractions",
+"extraction_id": 6499,
+"was": {
+"setting": "sink of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor, the other side, of which 480 mm may lie under the work surface"
+},
+"now": {
+"setting": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor, the other side, of which 480 mm may lie under the work surface"
+},
+"dry_run": false
+},
+"s6500": {
+"table": "source_value_extractions",
+"extraction_id": 6500,
+"was": {
+"setting": "sink of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6501": {
+"table": "source_value_extractions",
+"extraction_id": 6501,
+"was": {
+"setting": "sink of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"now": {
+"setting": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+},
+"dry_run": false
+},
+"s6502": {
+"table": "source_value_extractions",
+"extraction_id": 6502,
+"was": {
+"setting": "upper cabinet of the kitchen in homes that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, where there are any; one shelf"
+},
+"now": {
+"setting": "upper cabinet of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, where there are any; one shelf"
+},
+"dry_run": false
+},
+"s6512": {
+"table": "source_value_extractions",
+"extraction_id": 6512,
+"was": {
+"setting": "toilet in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, on storeys with a barrier-free path of travel; to any wall or other fixture"
+},
+"now": {
+"setting": "toilet in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; to any wall or other fixture"
+},
+"dry_run": false
+},
+"s6513": {
+"table": "source_value_extractions",
+"extraction_id": 6513,
+"was": {
+"setting": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, on storeys with a barrier-free path of travel; the two spaces may overlap; free of the swing of the door, one side"
+},
+"now": {
+"setting": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; free of the swing of the door, one side"
+},
+"dry_run": false
+},
+"s6514": {
+"table": "source_value_extractions",
+"extraction_id": 6514,
+"was": {
+"setting": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, on storeys with a barrier-free path of travel; the two spaces may overlap; free of the swing of the door, the other side"
+},
+"now": {
+"setting": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; free of the swing of the door, the other side"
+},
+"dry_run": false
+},
+"s6515": {
+"table": "source_value_extractions",
+"extraction_id": 6515,
+"was": {
+"setting": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, on storeys with a barrier-free path of travel; the two spaces may overlap; before the washbasin and centred on it, one side"
+},
+"now": {
+"setting": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; before the washbasin and centred on it, one side"
+},
+"dry_run": false
+},
+"s6516": {
+"table": "source_value_extractions",
+"extraction_id": 6516,
+"was": {
+"setting": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, on storeys with a barrier-free path of travel; the two spaces may overlap; before the washbasin and centred on it, the other side"
+},
+"now": {
+"setting": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; before the washbasin and centred on it, the other side"
+},
+"dry_run": false
+},
+"s6518": {
+"table": "source_value_extractions",
+"extraction_id": 6518,
+"was": {
+"setting": "controls in homes in Nova Scotia that must be adaptable, new or altered: switches, thermostats, outlets; door handles, locks, taps and shower heads need only allow such hardware to be fitted"
+},
+"now": {
+"setting": "controls in homes in Nova Scotia that must be adaptable, new or altered: switches, thermostats, outlets, but not those over a kitchen counter; door handles, locks, taps and shower heads too"
+},
+"dry_run": false
+},
+"s6519": {
+"table": "source_value_extractions",
+"extraction_id": 6519,
+"was": {
+"setting": "controls in homes in Nova Scotia that must be adaptable, new or altered, centre line above the finished floor; not an outlet that may be set elsewhere than on a wall"
+},
+"now": {
+"setting": "controls in homes in Nova Scotia that must be adaptable, new or altered, centre line above the finished floor; not an outlet that may be set elsewhere than on a wall or that is over a kitchen counter"
+},
+"dry_run": false
+},
+"rl6149BLIND": {
+"link_id": 21058,
+"extraction_id": 6149,
+"retired": true,
+"dry_run": false
+},
+"rl6149b210": {
+"link_id": 21059,
+"extraction_id": 6149,
+"retired": true,
+"dry_run": false
+},
+"rl6149A-NOSIGHT": {
+"link_id": 21060,
+"extraction_id": 6149,
+"retired": true,
+"dry_run": false
+},
+"rl6157COM": {
+"link_id": 21085,
+"extraction_id": 6157,
+"retired": true,
+"dry_run": false
+},
+"rl6465MOB": {
+"link_id": 22081,
+"extraction_id": 6465,
+"retired": true,
+"dry_run": false
+},
+"rl6465d465": {
+"link_id": 22082,
+"extraction_id": 6465,
+"retired": true,
+"dry_run": false
+},
+"rl6465A-REACH": {
+"link_id": 22083,
+"extraction_id": 6465,
+"retired": true,
+"dry_run": false
+},
+"rl6466LMB": {
+"link_id": 22090,
+"extraction_id": 6466,
+"retired": true,
+"dry_run": false
+},
+"rl6466d445": {
+"link_id": 22091,
+"extraction_id": 6466,
+"retired": true,
+"dry_run": false
+},
+"rl6466A-PRECISION": {
+"link_id": 22092,
+"extraction_id": 6466,
+"retired": true,
+"dry_run": false
+},
+"rl6308COM": {
+"link_id": 21603,
+"extraction_id": 6308,
+"retired": true,
+"dry_run": false
+},
+"rl6309COM": {
+"link_id": 21608,
+"extraction_id": 6309,
+"retired": true,
+"dry_run": false
+},
+"rl6310COM": {
+"link_id": 21613,
+"extraction_id": 6310,
+"retired": true,
+"dry_run": false
+},
+"rl6311COM": {
+"link_id": 21618,
+"extraction_id": 6311,
+"retired": true,
+"dry_run": false
+},
+"rl6312COM": {
+"link_id": 21623,
+"extraction_id": 6312,
+"retired": true,
+"dry_run": false
+},
+"l6285BLIND": {
+"link_id": 22270,
+"extraction_id": 6285,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"l6285b210": {
+"link_id": 22271,
+"extraction_id": 6285,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"l6285A-NOSIGHT": {
+"link_id": 22272,
+"extraction_id": 6285,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"l6436LMB": {
+"link_id": 22273,
+"extraction_id": 6436,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"l6436d445": {
+"link_id": 22274,
+"extraction_id": 6436,
+"lens": "icf_code",
+"code": "d445",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"l6436A-PRECISION": {
+"link_id": 22275,
+"extraction_id": 6436,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"l6500LMB": {
+"link_id": 22276,
+"extraction_id": 6500,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"l6500d445": {
+"link_id": 22277,
+"extraction_id": 6500,
+"lens": "icf_code",
+"code": "d445",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"l6500A-PRECISION": {
+"link_id": 22278,
+"extraction_id": 6500,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"l6470LMB": {
+"link_id": 22279,
+"extraction_id": 6470,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"l6470d445": {
+"link_id": 22280,
+"extraction_id": 6470,
+"lens": "icf_code",
+"code": "d445",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"l6470A-PRECISION": {
+"link_id": 22281,
+"extraction_id": 6470,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+}
+}

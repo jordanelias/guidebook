@@ -1,0 +1,87 @@
+@bo2b 12-2 (2)
+Q I en bygning med krav om heis, jf.|gjelder unntaket samlet for alle bygningene.
+S T068 q § minst 50 prosent av boenhetene på inntil 50 m 2 BRA oppfyller kravet om tilgjengelig boenhet
+C buildings in Norway that must have a lift; exception for small homes: at least half of those of up to 50 m2 must be accessible and have the accessible bathroom; where several buildings are applied for, counted over all of them together
+R own
+L MOB d465 A-REACH § c § tilgjengelig boenhet § The accessible home is the one a wheelchair user can live in
+E In a building required to have a lift, cf. § 12-3, it is nevertheless sufficient that at least 50 per cent of the dwelling units of up to 50 m2 usable floor area (BRA) meet the requirement for an accessible dwelling unit and the requirement for the design of bathroom and toilet in § 12-9 first paragraph. Where an application is made for the erection of several buildings, the exception applies to all the buildings taken together.
+
+@wa2 12-12 (2)
+Q Felles avfallssystem for boligbygninger med krav|1,2 m.
+S V:waste q § lett tilgjengelig, ha trinnfri atkomst
+C shared waste system of {uu}, and of {tb}
+R own
+L MOB d465 A-REACH § c § trinnfri atkomst § {ty}
+E A shared waste system for residential buildings with a requirement for accessible dwelling units and for buildings with a requirement for universal design shall be easily accessible, have step-free access and have an insertion height of maximum 1.2 m.
+
+@do0b 12-13 (1)
+Q Dør, port og lignende skal være lett å se og bruke|utstyr.
+S V:door q § lett å se og bruke
+C doors and gates in {by}
+R own
+E Doors, gates and the like shall be easy to see and use, and shall be designed so that they do not harm persons, livestock or equipment.
+
+@do6b 12-13 (3) b
+Q Automatisk døråpner skal monteres utenfor|innvendig hjørne.
+S P89 q § i tilstrekkelig avstand fra innvendig hjørne § § § § no measure is given
+S T130 q § Den skal være godt synlig
+C control of an automatic door opener in {tb}, and in {uu}
+R own
+L MOB d465 A-REACH § c § betjeningshøyde § {ty}
+E An automatic door opener shall be mounted outside the door's swing radius. It shall be clearly visible and be placed with an operating height between 0.8 m and 1.2 m above the floor. The door opener shall be placed at a sufficient distance from an inside corner.
+
+@tr6b 12-14 (1) f
+Q Trapperom skal ha god belysning slik at trappetrinn er synlige.|
+S T511 q § god belysning slik at trappetrinn er synlige
+C stairwell in {by}; no level of light is given; {noserv}
+R own
+L BLIND b210 A-NOSIGHT § c § trappetrinn er synlige § {fall}
+E Stairwells shall have good lighting so that the steps are visible.
+
+@tu2b 12-14 (3) b
+Q Ved begynnelsen av hver etasje skal etasjeangivelse markeres.|
+S T028 q § Ved begynnelsen av hver etasje skal etasjeangivelse markeres
+C stairs of {uu}; {noserv}
+R own
+E At the beginning of each storey the storey indication shall be marked.
+
+@tu2c 12-14 (3) b
+Q Håndløperen skal føres minimum 0,3 m forbi|avslutning.
+S P50 n § 0.3 § m § >= § 0,3 m
+C handrail of the stairs of {uu}, beyond the top and the bottom step; {noserv}
+R own
+L MOB d450 A-STABLE § c § Håndløperen § {hr}
+L BLIND d460 A-TACTILE § c § forbi øverste og nederste trinn § A rail that runs on tells the hand where the stair begins and ends
+E The handrail shall be carried minimum 0.3 m past the top and bottom step with a rounded end.
+
+@sg2b 12-18 (2)
+Q Viktig informasjon skal være tilgjengelig med tekst og lyd.|kan erstatte lyd.
+S T128 q § Viktig informasjon skal være tilgjengelig med tekst og lyd. Taktile tegn kan erstatte lyd
+C information on signs and panels in {by}
+R own
+L DEAF b230 A-NOSOUND § c § tekst og lyd § Text beside sound serves people who do not hear
+L BLIND b210 A-NOSIGHT § c § Taktile tegn § Sound and signs to be felt serve people who do not see
+E Important information shall be available with text and sound. Tactile signs may replace sound.
+
+@sg2c 12-18 (2)
+Q Informasjon skal være lett å lese og oppfatte.|
+S T500 q § lett å lese og oppfatte
+C information on signs and panels in {by}
+R own
+L BLIND b210 A-NOSIGHT § c § lett å lese § Lettering that is easy to read serves people who see badly
+E Information shall be easy to read and perceive.
+
+@sg4b 12-18 (3) b
+Q Håndtak skal være plassert med betjeningshøyde|enkle å bruke.
+S T167 q § utformet med funksjonelt grep
+C handles in {tb}, and in {uu}
+R own
+L LMB d445 A-PRECISION § c § funksjonelt grep § {gr}
+E Handles shall be placed with an operating height between 0.8 m and 1.2 m, be designed with a functional grip and have an operating force such that they are simple to use.
+
+@sg5b 12-18 (3) c
+Q Armaturen i dusjen skal ha termostat.|
+S T023 q § Armaturen i dusjen skal ha termostat
+C taps in showers of {uu}; not asked for in homes
+R own
+E The tap in the shower shall have a thermostat.

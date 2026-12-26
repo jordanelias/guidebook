@@ -1,0 +1,648 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/read_N1.json",
+ "rows": [
+  {
+   "id": 6145,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Boarding and rooming houses, duplexes and triplexes are exempt too under Clause (1)(a); boarding and rooming houses can have more than 3 suites, so the omission changes where the rule holds.",
+     "correct": "buildings in Nova Scotia with more than 3 suites of care or homes, detached and semi-detached houses, duplexes, triplexes, row houses, boarding houses and rooming houses excepted: no barrier-free suite up to 24 units, one from 25 to 45, above that one more for each further 20 or part of it; the other suites must be adaptable"
+    }
+   ]
+  },
+  {
+   "id": 6146,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exemption of 3.8.2.1 (1)(d): a house used as lodging for not more than 10 persons, owner and family included, is exempt from the Section if it meets Sentence (5) (one such unit when an alteration on the entrance level adds sleeping accommodation).",
+     "correct": "hotels and other lodging in Nova Scotia; at least half of these units need a barrier-free shower; camping lodgings: one in 20 or part of it; not a house that lodges no more than 10 people, the owner's family included, which needs one such unit only when an alteration on the entrance level adds sleeping places"
+    }
+   ]
+  },
+  {
+   "id": 6147,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The CSA B651 option of 3.8.3.1 (1) replaces only the design rules of Subsection 3.8.3; this duty stands in Subsection 3.8.2 and holds whichever design standard is followed.",
+     "correct": "entrances of buildings that must be barrier-free in Nova Scotia, service entrances excepted; of several doorways at one entrance, one need meet the rules"
+    }
+   ]
+  },
+  {
+   "id": 6148,
+   "ok": true
+  },
+  {
+   "id": 6149,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "BLIND, b210 and A-NOSIGHT are linked by the audible door-release signal of Clause (a); this row is the closed-circuit visual monitoring of Clause (b), which gives a blind person nothing.",
+     "correct": "remove BLIND, b210, A-NOSIGHT; keep DEAF, b230, A-NOSOUND"
+    }
+   ]
+  },
+  {
+   "id": 6150,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The CSA B651 option of 3.8.3.1 (1) replaces only the design rules of Subsection 3.8.3; this duty stands in Subsection 3.8.2 and holds whichever design standard is followed.",
+     "correct": "number of wheelchair spaces by the number of fixed seats, in halls and in waiting rooms or areas with fixed seats of buildings that must be barrier-free in Nova Scotia; the table goes on to more than 7999 seats"
+    }
+   ]
+  },
+  {
+   "id": 6151,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The CSA B651 option of 3.8.3.1 (1) replaces only the design rules of Subsection 3.8.3; this duty stands in Subsection 3.8.2 and holds whichever design standard is followed.",
+     "correct": "halls with more than 25 fixed seats in buildings that must be barrier-free in Nova Scotia; at least 5 percent of these seats, but no more than 20, stand beside a barrier-free path"
+    }
+   ]
+  },
+  {
+   "id": 6152,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The CSA B651 option of 3.8.3.1 (1) replaces only the design rules of Subsection 3.8.3; this duty stands in Subsection 3.8.2 and holds whichever design standard is followed.",
+     "correct": "storeys reached by an escalator or an inclined moving walk in buildings that must be barrier-free in Nova Scotia"
+    }
+   ]
+  },
+  {
+   "id": 6153,
+   "ok": true
+  },
+  {
+   "id": 6154,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The CSA B651 option of 3.8.3.1 (1) replaces only the design rules of Subsection 3.8.3; this duty stands in Subsection 3.8.2 and holds whichever design standard is followed. Also left out: 3.8.2.7 (2), only the active leaf of a multiple-leaf door need conform.",
+     "correct": "doors that close by themselves in buildings that must be barrier-free in Nova Scotia: at a barrier-free entrance, in a barrier-free path from there to suites or rooms, and into a washroom with a barrier-free toilet; not doors with a hold-open device; of several doorways at one entrance, one need meet it; of a door with several leaves, only the active leaf"
+    }
+   ]
+  },
+  {
+   "id": 6155,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The CSA B651 option of 3.8.3.1 (1) replaces only the design rules of Subsection 3.8.3; this duty stands in Subsection 3.8.2 and holds whichever design standard is followed. Also left out: suites that 3.8.2.1 (7) requires to be barrier-free are not exempt (3.8.2.8 (3)).",
+     "correct": "each place with washrooms on a barrier-free storey of buildings that must be barrier-free in Nova Scotia; not within a home or a suite of care, except one that must itself be barrier-free"
+    }
+   ]
+  },
+  {
+   "id": 6156,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The CSA B651 option of 3.8.3.1 (1) replaces only the design rules of Subsection 3.8.3; this duty stands in Subsection 3.8.2 and holds whichever design standard is followed.",
+     "correct": "barrier-free washroom in buildings that must be barrier-free in Nova Scotia"
+    }
+   ]
+  },
+  {
+   "id": 6157,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The CSA B651 option of 3.8.3.1 (1) replaces only the design rules of Subsection 3.8.3; this duty stands in Subsection 3.8.2 and holds whichever design standard is followed. Also, Group B, Division 2 is treatment occupancy (hospitals and the like), not care occupancy, which is Division 3.",
+     "correct": "at least one universal washroom on the main entrance storey, in buildings that must be barrier-free in Nova Scotia, where halls, places of treatment such as hospitals or shops are planned for more than 500 people"
+    },
+    {
+     "field": "groups",
+     "problem": "COM is the group of energy-limiting conditions (long COVID, ME/CFS, POTS); nothing in the passage names or implies it, and the basis given (adults changed lying down) does not describe it.",
+     "correct": "remove COM; keep MOB, d530, A-SELFCARE"
+    }
+   ]
+  },
+  {
+   "id": 6158,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The CSA B651 option of 3.8.3.1 (1) replaces only the design rules of Subsection 3.8.3; this duty stands in Subsection 3.8.2 and holds whichever design standard is followed. Also left out: the rule is for \"a building of assembly occupancy\".",
+     "correct": "buildings of assembly occupancy that must be barrier-free in Nova Scotia"
+    }
+   ]
+  },
+  {
+   "id": 6159,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The CSA B651 option of 3.8.3.1 (1) replaces only the design rules of Subsection 3.8.3; this duty stands in Subsection 3.8.2 and holds whichever design standard is followed.",
+     "correct": "service counters for the public in halls and other places of assembly among buildings that must be barrier-free in Nova Scotia"
+    }
+   ]
+  },
+  {
+   "id": 6160,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The CSA B651 option of 3.8.3.1 (1) replaces only the design rules of Subsection 3.8.3; this duty stands in Subsection 3.8.2 and holds whichever design standard is followed.",
+     "correct": "service counters for the public in halls and other places of assembly among buildings that must be barrier-free in Nova Scotia"
+    }
+   ]
+  },
+  {
+   "id": 6161,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The CSA B651 option of 3.8.3.1 (1) replaces only the design rules of Subsection 3.8.3; this duty stands in Subsection 3.8.2 and holds whichever design standard is followed.",
+     "correct": "signs at or near doors in buildings that must be barrier-free in Nova Scotia; not at service spaces, nor inside a suite"
+    }
+   ]
+  },
+  {
+   "id": 6162,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The CSA B651 option of 3.8.3.1 (1) replaces only the design rules of Subsection 3.8.3; this duty stands in Subsection 3.8.2 and holds whichever design standard is followed.",
+     "correct": "buildings that must be barrier-free in Nova Scotia"
+    }
+   ]
+  },
+  {
+   "id": 6163,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"new\" is not said in the clause. Grab bars do not follow the code in either case: Note 2 requires the grab bar rules of the CSA standard itself (Clauses 6.2.5 and 6.2.6.4). Left out: Note 1, the sign of a parking stall (3.8.3.4 (3)(e)) follows the code in either case.",
+     "correct": "buildings that must be barrier-free in Nova Scotia: the designer follows the code or the national standard; the sign of a parking stall, bottle filling stations and emergency equipment follow the code in either case; under the national standard its grab bar rules must be met"
+    }
+   ]
+  },
+  {
+   "id": 6164,
+   "ok": true
+  },
+  {
+   "id": 6165,
+   "ok": true
+  },
+  {
+   "id": 6166,
+   "ok": true
+  },
+  {
+   "id": 6167,
+   "ok": true
+  },
+  {
+   "id": 6168,
+   "ok": true
+  },
+  {
+   "id": 6169,
+   "ok": true
+  },
+  {
+   "id": 6170,
+   "ok": true
+  },
+  {
+   "id": 6171,
+   "ok": true
+  },
+  {
+   "id": 6172,
+   "ok": true
+  },
+  {
+   "id": 6173,
+   "ok": true
+  },
+  {
+   "id": 6174,
+   "ok": true
+  },
+  {
+   "id": 6175,
+   "ok": true
+  },
+  {
+   "id": 6176,
+   "ok": true
+  },
+  {
+   "id": 6177,
+   "ok": true
+  },
+  {
+   "id": 6178,
+   "ok": true
+  },
+  {
+   "id": 6179,
+   "ok": true
+  },
+  {
+   "id": 6180,
+   "ok": true
+  },
+  {
+   "id": 6181,
+   "ok": true
+  },
+  {
+   "id": 6182,
+   "ok": true
+  },
+  {
+   "id": 6183,
+   "ok": true
+  },
+  {
+   "id": 6184,
+   "ok": true
+  },
+  {
+   "id": 6185,
+   "ok": true
+  },
+  {
+   "id": 6186,
+   "ok": true
+  },
+  {
+   "id": 6187,
+   "ok": true
+  },
+  {
+   "id": 6188,
+   "ok": true
+  },
+  {
+   "id": 6189,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is a zero-step entry at a doorway; the clause is about the join between a curb ramp and the surfaces beside it, with no doorway.",
+     "correct": "Changes in level"
+    }
+   ]
+  },
+  {
+   "id": 6190,
+   "ok": true
+  },
+  {
+   "id": 6191,
+   "ok": true
+  },
+  {
+   "id": 6192,
+   "ok": true
+  },
+  {
+   "id": 6193,
+   "ok": true
+  },
+  {
+   "id": 6194,
+   "ok": true
+  },
+  {
+   "id": 6195,
+   "ok": true
+  },
+  {
+   "id": 6196,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Note 1 to Table 3.8.3.1 says Clause 3.8.3.4 (3)(e) must be complied with as well when CSA B651 is followed, so this figure holds in either case.",
+     "correct": "sign of a parking stall for disabled people at buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed; above the ground"
+    }
+   ]
+  },
+  {
+   "id": 6197,
+   "ok": true
+  },
+  {
+   "id": 6198,
+   "ok": true
+  },
+  {
+   "id": 6199,
+   "ok": true
+  },
+  {
+   "id": 6200,
+   "ok": true
+  },
+  {
+   "id": 6201,
+   "ok": true
+  },
+  {
+   "id": 6202,
+   "ok": true
+  },
+  {
+   "id": 6203,
+   "ok": true
+  },
+  {
+   "id": 6204,
+   "ok": true
+  },
+  {
+   "id": 6205,
+   "ok": true
+  },
+  {
+   "id": 6206,
+   "ok": true
+  },
+  {
+   "id": 6207,
+   "ok": true
+  },
+  {
+   "id": 6208,
+   "ok": true
+  },
+  {
+   "id": 6209,
+   "ok": true
+  },
+  {
+   "id": 6210,
+   "ok": true
+  },
+  {
+   "id": 6211,
+   "ok": true
+  },
+  {
+   "id": 6212,
+   "ok": true
+  },
+  {
+   "id": 6213,
+   "ok": true
+  },
+  {
+   "id": 6214,
+   "ok": true
+  },
+  {
+   "id": 6215,
+   "ok": true
+  },
+  {
+   "id": 6216,
+   "ok": true
+  },
+  {
+   "id": 6217,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"to be worked with the foot\" is not said: the clause asks that the controls be operable with a fist, arm or foot and ties neither height range to the foot.",
+     "correct": "control of a power-operated door in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, where the door does not open by itself; above the floor, as well as the higher range"
+    }
+   ]
+  },
+  {
+   "id": 6218,
+   "ok": true
+  },
+  {
+   "id": 6219,
+   "ok": true
+  },
+  {
+   "id": 6220,
+   "ok": true
+  },
+  {
+   "id": 6221,
+   "ok": true
+  },
+  {
+   "id": 6222,
+   "ok": true
+  },
+  {
+   "id": 6223,
+   "ok": true
+  },
+  {
+   "id": 6224,
+   "ok": true
+  },
+  {
+   "id": 6225,
+   "ok": true
+  },
+  {
+   "id": 6226,
+   "ok": true
+  },
+  {
+   "id": 6227,
+   "ok": true
+  },
+  {
+   "id": 6228,
+   "ok": true
+  },
+  {
+   "id": 6229,
+   "ok": true
+  },
+  {
+   "id": 6230,
+   "ok": true
+  },
+  {
+   "id": 6231,
+   "ok": true
+  },
+  {
+   "id": 6232,
+   "ok": true
+  },
+  {
+   "id": 6233,
+   "ok": true
+  },
+  {
+   "id": 6234,
+   "ok": true
+  },
+  {
+   "id": 6235,
+   "ok": true
+  },
+  {
+   "id": 6236,
+   "ok": true
+  },
+  {
+   "id": 6237,
+   "ok": true
+  },
+  {
+   "id": 6238,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "3.8.2.1 (5)",
+   "page": null,
+   "quote": "Where an alteration on the entrance level is made to a dwelling unit used as roofed accommodation to add sleeping accommodation, all of the following shall be provided: a) one sleeping unit conforming to Article 3.8.3.25., b) a barrier-free entrance",
+   "what": "Small lodging houses that add sleeping places: one accessible unit, a barrier-free entrance and path, one parking stall per unit."
+  },
+  {
+   "clause": "3.8.2.2 (4)",
+   "page": null,
+   "quote": "If a walkway or pedestrian bridge connects two barrier-free storeys in different buildings , the path of travel from one storey to the other storey by means of a walkway or bridge shall be barrier-free .",
+   "what": "Walkway or bridge between buildings."
+  },
+  {
+   "clause": "3.8.2.2 (7)",
+   "page": null,
+   "quote": "vision glass or transparent doors and panels complying with Article 3.3.1.20. shall be used in entrances required by Sentence (1) to be barrier-free unless prohibited elsewhere by the Code.",
+   "what": "The same duty as row 6237, but in Subsection 3.8.2: it holds whichever design standard is followed."
+  },
+  {
+   "clause": "3.8.2.3 (1)",
+   "page": null,
+   "quote": "a barrier-free path of travel from the entrances required by Sentences 3.8.2.2.(1) to be barrier-free shall be provided throughout the entrance storey and within all normally occupied floor areas .",
+   "what": "The central duty: where in the building a barrier-free path is needed."
+  },
+  {
+   "clause": "3.8.2.4 (2)",
+   "page": null,
+   "quote": "The route from the escalator or inclined moving walk to the barrier-free path of travel that leads from floor to floor required by Sentence (1) shall be clearly indicated by appropriate signs.",
+   "what": "Signs from the escalator to the step-free route."
+  },
+  {
+   "clause": "3.8.2.5 (1)",
+   "page": null,
+   "quote": "A direct exterior barrier-free path of travel that complies with Subsection 3.8.3. shall be provided between a barrier-free entrance referred to in Article 3.8.2.2. and a) a designated barrier-free parking area, where provided, b) an exterior passenger-loading zone, where provided, and c) a public thoroughfare.",
+   "what": "Direct outdoor route from entrance to parking, loading zone and street."
+  },
+  {
+   "clause": "3.8.2.5 (2)",
+   "page": null,
+   "quote": "In storage garages , a barrier-free path of travel that complies with Subsection 3.8.3. shall be provided between each parking level with barrier-free parking and all other parts of the building",
+   "what": "Route from garage parking levels to the building."
+  },
+  {
+   "clause": "3.8.2.8 (2)",
+   "page": null,
+   "quote": "where more than two water closets or a combination of more than one water closet and one urinal are provided in a washroom located in a storey to which a barrier-free path of travel is required in accordance with Article 3.8.2.3., at least one water-closet stall shall be barrier-free",
+   "what": "When an ordinary washroom needs a barrier-free stall."
+  },
+  {
+   "clause": "3.8.2.8 (4)",
+   "page": null,
+   "quote": "at least one barrier-free water closet shall be provided in the entrance storey , unless",
+   "what": "Barrier-free toilet on the entrance storey, with two exceptions."
+  },
+  {
+   "clause": "3.8.2.8 (6)",
+   "page": null,
+   "quote": "at least one urinal for persons with limited mobility conforming to Subsection 3.8.3. shall be provided for every 10 urinals.",
+   "what": "Number of urinals for people with limited mobility."
+  },
+  {
+   "clause": "3.8.2.8 (12)",
+   "page": null,
+   "quote": "where showers are provided in a building , at least one shower stall in each group of showers shall comply with Subsection 3.8.3.",
+   "what": "Number of accessible showers; not in suites of care or homes."
+  },
+  {
+   "clause": "3.8.2.8 (13)",
+   "page": null,
+   "quote": "at least one universal dressing and shower room conforming to Subsection 3.8.3. shall be provided.",
+   "what": "Universal dressing and shower room where the public, customers or employees have showers."
+  },
+  {
+   "clause": "3.8.2.8 (16)",
+   "page": null,
+   "quote": "Where laboratory sinks are installed in classrooms, one in 20 sinks or part thereof, but not less than 1 shall conform to Subsection 3.8.3.",
+   "what": "Number of accessible laboratory sinks."
+  },
+  {
+   "clause": "3.8.2.10 (1)",
+   "page": null,
+   "quote": "Signs complying with Subsection 3.8.3. shall be installed to indicate the location of a) barrier-free entrances, b) barrier-free washrooms, c) barrier-free showers, d) barrier-free elevators, e) barrier-free parking spaces, f) facilities for persons with hearing disabilities,",
+   "what": "Which accessible facilities must be signed."
+  },
+  {
+   "clause": "3.8.2.10 (2)",
+   "page": null,
+   "quote": "Where a washroom is not designed to accommodate persons with physical disabilities in a storey to which a barrier-free path of travel is required, signs providing visual and tactile information in accordance with Subsection 3.8.3. shall be installed to indicate the location of barrier-free facilities.",
+   "what": "Signs from an inaccessible washroom to an accessible one."
+  },
+  {
+   "clause": "3.8.3.3 (1) c",
+   "page": null,
+   "quote": "have a level area conforming to Clause 3.8.3.5.(1)(c) adjacent to each entrance doorway,",
+   "what": "Level area on the outdoor walk at each entrance door (1700 by 1700 mm)."
+  },
+  {
+   "clause": "3.8.3.4 (1) b",
+   "page": null,
+   "quote": "a curb ramp complying with Sentence (2), where there are curbs between the access aisle and the vehicle pull-up space,",
+   "what": "Curb ramp duty at a passenger-loading zone."
+  },
+  {
+   "clause": "3.8.3.4 (3) d",
+   "page": null,
+   "quote": "be clearly marked as being for the use of persons with physical disabilities,",
+   "what": "Marking of the parking stall."
+  },
+  {
+   "clause": "3.8.3.6 (6) a",
+   "page": null,
+   "quote": "are marked with the International Symbol of Access,",
+   "what": "Symbol on the control of a power-operated door."
+  },
+  {
+   "clause": "3.8.3.6 (13)",
+   "page": null,
+   "quote": "Only the active leaf in a multiple-leaf door in a barrier-free path of travel need conform to the requirements of this Article.",
+   "what": "Exception that bears on every door row of 3.8.3.6 (among them 6211, door width) and stands in none."
+  }
+ ]
+}

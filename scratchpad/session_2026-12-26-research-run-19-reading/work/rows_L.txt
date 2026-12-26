@@ -1,0 +1,281 @@
+@own1 1 Submission
+Q Armstøtter på begge sider av toalettet skal være:|optimal tilpasning
+S T008 q § Armstøtter på begge sider av toalettet
+S T008 q § Veggmontert
+S P87 n § 80 § cm § = § Høyde 80 cm
+S P56 n § 60 § cm § = § Senteravstand 60 cm § measured from the centre of one rail to the centre of the other
+S P57 n § 10 § cm § <= § ikke mer enn 10 cm lenger § at least as far as the front edge of the toilet
+S T008 q § Alternativt kan regulerbare armstøtter benyttes for optimal tilpasning § § § § adjustable rails in place of fixed ones; best for schools, nursing homes and hotel rooms, says page 2
+C toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017
+R c § un § self § - § su § nd
+L MOB d530 A-STABLE § n § rullestolbruker
+E Arm supports on both sides of the toilet shall be: 1. Wall-mounted 2. Height 80 cm 3. Centre distance 60 cm 4. Length at least to the front edge of the toilet but not more than 10 cm longer 5. Alternatively, adjustable arm supports can be used for optimal adaptation
+
+@rep1 1 Submission
+Q Både den gamle REN Veiledning til TEK 97|variert brukererfaring.
+S P87 n § 80 § cm § = § angir høyden til 80 cm
+S P56 n § 60 § cm § = § senteravstanden til 60 cm § measured from the centre of one rail to the centre of the other
+S T008 q § anbefaler vegghengte støtter
+C toilet; what four Norwegian guides ask for, as the submission reports them
+R f § ca § - § REN Veiledning til TEK 97; NS 11001-1:2009 (printed "NS 1001-1:2009"); Byggforsk 879.201; Norges Handikapforbund, Toalett og bad, detaljer som teller § su § nd
+L MOB d530 A-STABLE § n § rullestolbruker
+E Both the old REN Guide to TEK 97, NS 1001-1:2009, Byggforsk 879.201 and the Handicap Association's guide "Toilet and bath, details that count" recommend wall-hung supports, give the height as 80 cm and the centre distance as 60 cm. The details build on many years of varied user experience.
+
+@f1 1 Submission
+Q De fleste slike armstøtter er for lave til at voksne|stående stilling
+S P87 q § for lave til at voksne får støtte helt opp i stående stilling
+C rails fixed to the toilet itself, as makers sell them, in public places; no height is given
+R f § un § self § - § su § nd
+H rails fixed to the toilet by its maker § De fleste slike armstøtter er for lave § unnamed § unnamed
+L MOB d530 A-STABLE § n § rullestolbruker
+L TALL d410 A-SIZE § c § for lave til at voksne får støtte § A rail set low gives least support to tall people
+E Most such arm supports are too low for adults to get support all the way up to a standing position
+
+@f2 1 Submission
+Q de stikker ut på siden av toalettet|sideveis forflytning
+S T008 q § forhindrer at rullestol kan plasseres tett inntil for trygg, sideveis forflytning
+C rails fixed to the toilet itself, as makers sell them, in public places; they stick out at the side
+R f § un § self § - § su § nd
+H rails fixed to the toilet by its maker § forhindrer at rullestol kan plasseres tett inntil § unnamed § unnamed
+L MOB d420 A-SELFCARE § n § rullestol
+E they stick out at the side of the toilet and prevent a wheelchair from being placed close up for safe, sideways transfer
+
+@f3 1 Submission
+Q festene til støttene blir slarkete ved hyppig bruk|taket i gulvet
+S T008 q § festene til støttene blir slarkete ved hyppig bruk
+S T292 q § utsetter toalettets gulvfeste for så stor belastning at skruene kan slippe taket i gulvet
+C rails fixed to the toilet itself, much used, or used by heavy or unsteady people, in public places
+R f § un § self § - § su § nd
+H rails fixed to the toilet by its maker § festene til støttene blir slarkete ved hyppig bruk § unnamed § unnamed
+L MOB d530 A-STABLE § c § ustødige brukere § {hr}
+L BAR d530 A-SIZE § n § tunge eller ustødige brukere
+E the fixings of the supports become loose with frequent use, and heavy or unsteady users expose the toilet's floor fixing to so great a load that the screws can lose their hold in the floor
+
+@f4 1 Submission
+Q Vegg i dusj og toalettsone skal gi festemulighet|enn i boliger!
+S T270 q § Dette kravet gjelder merkelig nok IKKE for arbeids-og publikumsbygninger i TEK 10
+C walls strong enough for later fittings: the Norwegian rules of 2010 ask for them in homes only, though rails in public places must bear far more
+R f § un § self § - § su § nd
+H TEK 10 § Dette kravet gjelder merkelig nok IKKE for arbeids-og publikumsbygninger i TEK 10 § standard § named
+L MOB d530 A-STABLE § n § rullestolbruker
+E "Wall in shower and toilet zone shall allow fixing for later installation of necessary equipment". Strangely enough this requirement does NOT apply to workplaces and buildings for the public in TEK 10, nor has it been added in the proposal for TEK 17, even though arm supports in a public setting must meet many different needs and must stand much greater load than in homes!
+
+@p1a 2 Submission
+Q Punkt 5 vil sikre best tilgjengelighet på skoler|en stor fordel.
+S T008 q § sikre best tilgjengelighet på skoler, i sykehjem/omsorgsboliger og på hotellrom der skreddersøm for periodisk faste brukere er en stor fordel
+C adjustable rails at the toilet (point 5 of the proposal)
+R c § un § self § - § su § nd
+L MOB d530 A-STABLE § n § rullestolbruker
+E Point 5 will ensure the best accessibility in schools, in nursing homes/care homes and in hotel rooms where tailoring for periodically regular users is a great advantage.
+
+@g1 3 Pictures of support rails
+Q De er robuste og det er mulig|vipper opp.
+S T008 q § robuste og det er mulig å holde rundt på flere steder uten at de dermed vipper opp
+C rails fixed to the wall, shown as good examples
+R c § un § self § - § su § nd
+L MOB d530 A-STABLE § n § rullestolbruker
+E They are robust and it is possible to hold round them in several places without their tipping up.
+
+@g2 3 Pictures of support rails
+Q Disse står med en senteravstand på|ved dårlig balanse!
+S P56 q § senteravstand på nesten 80 cm
+S T008 q § har en form som gjør at man lett kan få fingrene i beknip ved dårlig balanse
+C rails shown as badly made and placed, picture 1; distance measured from centre to centre
+R f § un § self § - § su § nd
+H rails in picture 1 § man lett kan få fingrene i beknip ved dårlig balanse § unnamed § unnamed
+L MOB d530 A-STABLE § n § rullestolbruker
+E These stand at a centre distance of almost 80 cm and have a shape such that one can easily get one's fingers pinched when balance is poor!
+
+@g3 3 Pictures of support rails
+Q Disse er så lave at et voksent menneske får|sideveis forflytning.
+S P87 q § så lave at et voksent menneske får strake albuer lenge før man er kommet helt opp i stående stilling
+S T008 q § stikker de i oppfelt tilstand ut på siden av toalettskålen slik at det er vanskelig å få posisjonert rullestol tett inntil for sideveis forflytning
+S T008 q § Man kan vaskelig gripe rundt støtten i forkant, og de har lett for å vippe opp
+C rails shown as badly made and placed, picture 2; no height is given
+R f § un § self § - § su § nd
+H rails in picture 2 § så lave at et voksent menneske får strake albuer § unnamed § unnamed
+L MOB d530 A-STABLE § n § rullestol
+E These are so low that an adult gets straight elbows long before one has come all the way up to a standing position. One can hardly grip round the support at the front, and they tip up easily. Moreover, when folded up they stick out at the side of the toilet bowl so that it is difficult to get a wheelchair positioned close up for sideways transfer.
+
+@g4 3 Pictures of support rails
+Q Disse er nesten umulig å gripe rundt|plass til hånden.
+S T008 q § nesten umulig å gripe rundt
+S T309 q § med full toalettrull er det dårlig plass til hånden
+C rails shown as badly made and placed, picture 3
+R f § un § self § - § su § nd
+H rails in picture 3 § nesten umulig å gripe rundt § unnamed § unnamed
+L MOB d530 A-STABLE § n § rullestolbruker
+E These are almost impossible to grip round, and with a full toilet roll there is little room for the hand.
+
+@g5 3 Pictures of support rails
+Q Disse er kantete og vonde å gripe rundt|lett falle av.
+S T008 q § kantete og vonde å gripe rundt
+S T309 q § toalettrullen er i veien og kan lett falle av
+C rails shown as badly made and placed, picture 4; they too stick out at the side when folded up
+R f § un § self § - § su § nd
+H rails in picture 4 § kantete og vonde å gripe rundt § unnamed § unnamed
+L MOB d530 A-STABLE § n § rullestolbruker
+E These are angular and painful to grip round, the toilet roll is in the way and can easily fall off.
+
+@a1 5 Decision 41/2012 of the equality tribunal, the facts and the complainant's arguments
+Q Håndstøttene er slarkete, for ustabile|for lave.
+S T008 q § slarkete, for ustabile, er vridd i feil posisjon og er for lave
+C rails fixed to the toilets of a hospital in Norway, as a patient who complained of them describes them; the hospital changed the rails after the complaint
+R f § un § self § - § su § nd
+H rails fixed to the toilets of the hospital § for ustabile, er vridd i feil posisjon og er for lave § unnamed § unnamed
+L MOB d530 A-STABLE § c § tilstrekkelig for å nedbygge funksjonshemmende barrierer § {hr}
+E The hand supports are loose, too unstable, are twisted into the wrong position and are too low.
+
+@a2 5 Decision 41/2012 of the equality tribunal, the facts and the complainant's arguments
+Q De omstridte håndstøttene er 6,5 cm lavere|av assistanse.
+S P87 q § 6,5 cm lavere enn anbefalingene og passer svært dårlig for høye mennesker
+S P87 q § Den lave høyden skaper funksjonshemmende barrierer ved at enkelte ellers velfungerende mennesker gjøres avhengig av assistanse
+C rails fixed to the toilets of a hospital in Norway, as a patient who complained of them argues; the recommendations are the national standard NS 11001-1:2009, the guides of users' organisations and Byggforsk 879.201
+R f § un § self § - § su § nd
+H rails 6.5 cm lower than recommended § passer svært dårlig for høye mennesker § unnamed § unnamed
+L TALL d530 A-SIZE § n § høye mennesker
+L MOB d530 A-STABLE § c § avhengig av assistanse § {hr}
+E The disputed hand supports are 6.5 cm lower than the recommendations and suit tall people very badly. The low height creates disabling barriers in that some otherwise well-functioning people are made dependent on assistance.
+
+@a3 5 Decision 41/2012 of the equality tribunal, the facts and the complainant's arguments
+Q tidligere var det et krav om at høyden på HC-toalettenes|over gulv.
+S P87 r § 0.80 to 0.85 § m § between § 0,80-0,85 meter
+C rails at accessible toilets by the Norwegian rules of 1997, no longer in force, as the patient reports them
+R f § ca § - § TEK 97 § su § nd
+L MOB d530 A-STABLE § c § HC-toalettenes håndstøtter § {hr}
+E previously there was a requirement that the height of the accessible toilets' hand supports should be mounted at a height of 0.80-0.85 metres above the floor.
+
+@a4 6 Decision 41/2012 of the equality tribunal, the complainant's arguments
+Q de passer dårlig når det gjelder høyden|å tippe opp.
+S T008 q § de skaper hindringer for rullestol ved sideveis forflytning
+S T142 q § de vil i oppfelt tilstand være til hinder for assistanse
+S P87 q § de passer dårlig når det gjelder høyden til voksne mennesker
+C rails fixed to the toilets of a hospital in Norway, as a patient who complained of them argues
+R f § un § self § - § su § nd
+H rails fixed to the toilets of the hospital § de passer dårlig når det gjelder høyden til voksne mennesker, de tåler ikke intensiv bruk uten å bli slarkete § unnamed § unnamed
+L MOB d530 A-SELFCARE § n § rullestol
+E they suit adults' height badly, they do not stand intensive use without becoming loose, they create obstacles for a wheelchair in sideways transfer, when folded up they will be in the way of assistance, they expose the toilet bowl's floor fixing to great load and they have a tendency to tip up.
+
+@a5 6 Decision 41/2012 of the equality tribunal, the complainant's arguments
+Q Det er viktig for henne at pålitelige håndstøtter|langt inn.
+S P87 r § 0.80 to 0.85 § m § between § 0,80-0,85 meter
+S T008 q § solid forankring i ryggen og at de holder seg nede når hun trenger det
+S T008 q § en utforming som gjør at hun kan holde rundt dem, enten hun holder ytterst eller langt inn
+C rails at the toilets of a hospital in Norway: what a patient who depends on a strong assistant needs in order to use them; above the floor
+R c § un § self § - § su § nd
+L MOB d530 A-STABLE § c § avhengig av en sterk personlig assistent § {hr}
+E It is important for her that reliable hand supports are mounted at a height of 0.80-0.85 metres above the floor, that they have a solid anchorage at the back and that they stay down when she needs it. The hand supports must have a shape such that she can hold round them, whether she holds at the outer end or far in.
+
+@a6 6 Decision 41/2012 of the equality tribunal, the complainant's arguments
+Q Robust utforming og solid montering av håndstøtter|toalettmonterte håndstøtter.
+S T008 q § Veggmonterte håndstøtter er tryggere og har bedre brukskvalitet enn toalettmonterte håndstøtter
+S T008 q § særlig viktig for sykehuspasienter med nylig redusert funksjonsevne fordi disse er urutinerte og usikre
+C rails at toilets of buildings for the public with many users a day, hospitals above all, as a patient argues
+R c § un § self § - § su § nd
+L MOB d530 A-STABLE § c § nylig redusert funksjonsevne § {hr}
+E Robust design and solid mounting of hand supports must weigh heavily in buildings for the public with many daily users, and is especially important for hospital patients with recently reduced functional ability because these are unpractised and unsure. Wall-mounted hand supports are safer and have better usability than toilet-mounted hand supports.
+
+@a7 6 Decision 41/2012 of the equality tribunal, the complainant's arguments
+Q Norges Handikap Forbund anbefaler|fra gulvet.
+S P87 n § 80 § cm § approx § cirka 80 cm
+C rails fixed to the wall beside a toilet; the recommendation of the Norwegian association of disabled people, as the patient reports it
+R f § un § - § Norges Handikapforbund § su § nd
+L MOB d530 A-STABLE § c § veggmonterte håndstøtter § {hr}
+E The Norwegian Association of Disabled People recommends wall-mounted hand supports at a height of about 80 cm from the floor.
+
+@h1 6 Decision 41/2012 of the equality tribunal, the hospital's arguments
+Q Sykepleiere var involvert i utformingen|rundt toalettene.
+S T008 q § festet på toalettet for at personalet som yter hjelp skal kunne komme rundt toalettene
+C toilets of a hospital in Norway: the hospital's reason for fixing the rails to the toilet and not to the wall
+R f § un § self § - § su § nd
+L MOB d530 A-SELFCARE § c § personalet som yter hjelp § Room on both sides lets staff help a person who cannot move over alone
+E Nurses were involved in the design and the hand supports in the accessible toilets are fixed to the toilet so that the staff who give help shall be able to get round the toilets.
+
+@n1 10 Decision 41/2012 of the equality tribunal, the tribunal's assessment
+Q setehøyden på vannklosettet skal være mellom 480|veggmontert
+S P54 r § 480 to 500 § mm § between § mellom 480 mm og 500 mm
+S T008 q § det skal monteres nedfellbare armstøtter på begge sider av vannklosettet, fortrinnsvis veggmontert
+C toilet by the Norwegian standard NS 11001-1:2009, as the tribunal quotes it
+R f § ca § - § NS 11001-1:2009 § su § nd
+L MOB d530 A-SELFCARE § c § nedfellbare armstøtter § {hr}
+E the seat height of the water closet shall be between 480 mm and 500 mm, and fold-down arm supports shall be mounted on both sides of the water closet, preferably wall-mounted
+
+@n2 10 Decision 41/2012 of the equality tribunal, the tribunal's assessment
+Q Armstøtter monteres med senteravstand på 0,6 m|rygges inn
+S P56 n § 0.6 § m § = § 0,6 m § measured from the centre of one rail to the centre of the other
+S P87 n § 800 § mm § = § 800 mm (± 20 mm) § above the finished floor, 20 mm more or less allowed
+S P55 n § 850 § mm § = § 850 mm § the rails should reach to the front of the bowl
+S T008 q § hengslet og kan slås opp mot veggen
+S T008 q § Armstøttene må ikke komme i veien for rullestolen når den rygges inn
+C toilet by the building research guide Byggforsk 879.201, as the tribunal quotes it
+R f § ca § - § Byggforsk 879.201 § su § nd
+L MOB d530 A-SELFCARE § n § rullestolen
+E Arm supports are mounted with a centre distance of 0.6 m at a height above finished floor of 800 mm (± 20 mm). The supports should reach to the front edge of the toilet bowl, that is 850 mm. We recommend a type that is hinged and can be folded up against the wall. The arm supports must not get in the way of the wheelchair when it is backed in
+
+@n3 10 Decision 41/2012 of the equality tribunal, the tribunal's assessment
+Q Slik nemnda ser det, er det lite formålstjenlig|sin hensikt.
+S T009 q § lite formålstjenlig å ha HC-toaletter som tilfredsstiller forskriftens krav, hvis de ikke fungerer etter sin hensikt
+C accessible toilets of a hospital in Norway that met the building rules of 2010; the tribunal found no breach of the law
+R f § un § self § - § su § nd
+H forskriftens krav § lite formålstjenlig å ha HC-toaletter som tilfredsstiller forskriftens krav, hvis de ikke fungerer etter sin hensikt § standard § named
+L MOB d530 A-SELFCARE § c § HC-toaletter § {hr}
+E As the tribunal sees it, there is little purpose in having accessible toilets that satisfy the regulation's requirements if they do not function as intended.
+
+@n4 9 Decision 41/2012 of the equality tribunal, the tribunal's assessment
+Q Det fremgår av gjeldende byggteknisk forskrift|plassering av håndstøttene.
+S T008 q § skal ha håndstøtte på begge sider, men verken forskriften eller veiledningen fra DiBk angir noen nærmere krav til plassering av håndstøttene
+C accessible toilet by the Norwegian rules of 2010 and their guide, as the tribunal reads them
+R f § ca § - § TEK 10, 12-9 second paragraph letter b § su § nd
+L MOB d530 A-STABLE § c § håndstøtte på begge sider § {hr}
+E It appears from the current building regulation § 12-9 second paragraph letter b that a universally designed toilet shall have a hand support on both sides, but neither the regulation nor the guide from DiBk gives any further requirements for the placing of the hand supports.
+
+@n5 9 Decision 41/2012 of the equality tribunal, the tribunal's assessment
+Q Bakgrunnen for at krav om høyde på håndstøttene|behovet er stort.
+S P87 q § variasjonen i behovet er stort
+C why the height of the rails, set by the Norwegian rules of 1997, is no longer set by those of 2010: the view of the building authority, as the tribunal reports it
+R f § ca § - § Direktoratet for byggkvalitet § su § nd
+L MOB d530 A-STABLE § c § høyde på håndstøttene § {hr}
+E The background to the requirement on the height of the hand supports in the earlier regulation not being continued is that DiBk considers that the variation in need is great.
+
+@t1 8 Decision 41/2012 of the equality tribunal, the rules it cites
+Q Størrelse og planløsning skal være slik at det er fri|på begge sider.
+S P5 n § 1.5 § m § >= § 1,5 m § turning circle in front of the toilet, diameter
+S P48 n § 0.9 § m § >= § 0,9 m § free floor on each side of the toilet, width
+S P48 n § 0.9 § m § = § 0,9 m § free passage to the place beside the toilet, width
+C accessible toilet by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017
+R f § ca § - § TEK 10 § su § nd
+L MOB d465 A-REACH § c § snusirkel § {lim}
+E Size and layout shall be such that there is free floor space for a turning circle with a diameter of minimum 1.5 m in front of the toilet and minimum 0.9 m free floor space on both sides of the toilet. There shall be a free passage width of 0.9 m up to the free space beside the toilet. The toilet shall have a hand support on both sides.
+
+@t2 8 Decision 41/2012 of the equality tribunal, the rules it cites
+Q Dusjsone skal være trinnfri og minimum|veggmontert utstyr.
+S P103 n § 1.6 § m § >= § 1,6 m § one side
+S P103 n § 1.3 § m § >= § 1,3 m § the other side
+C shower by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017
+R f § ca § - § TEK 10 § su § nd
+L MOB d510 A-SELFCARE § c § trinnfri § A shower without a step, with room, can be used in a wheelchair or on a shower chair
+E The shower zone shall be step-free and minimum 1.6 m x 1.3 m. The shower head shall be adjustable in height and the shower zone shall have wall-mounted equipment.
+
+@t3 9 Decision 41/2012 of the equality tribunal, the guide it cites
+Q Snusirkel kan plasseres slik at|en servant.
+S P28 n § 0.67 § m § >= § 0,67 m § height of the lower edge of the fitting above the floor
+C turning circle that reaches under a fixed fitting such as a washbasin; the guide to the Norwegian rules of 2010, as the tribunal quotes it
+R f § ca § - § guide H-2/2011 to TEK 10 § su § nd
+L MOB d465 A-REACH § c § snu under fast inventar § The legs of a person in a wheelchair go under the washbasin
+E The turning circle can be placed so that one can turn under fixed fittings placed minimum 0.67 m above the floor, for example a washbasin.
+
+@t4 9 Decision 41/2012 of the equality tribunal, the guide it cites
+Q Toalett bør monteres med|fra vegg.
+S P55 n § 0.7 § m § >= § 0,7 m
+C front edge of the toilet from the wall; the guide to the Norwegian rules of 2010, a recommendation, as the tribunal quotes it
+R f § ca § - § guide H-2/2011 to TEK 10 § su § nd
+L MOB d420 A-SELFCARE § c § forkant § A toilet that stands out lets a wheelchair come beside it
+E Toilets should be mounted with the front edge minimum 0.7 m from the wall.
+
+@t5 9 Decision 41/2012 of the equality tribunal, the guide it cites
+Q Der det er flere toalett i nærheten|annet toalett.
+S P48 n § 0.9 § m § >= § 0,9 m § free floor on one side only, width
+C several toilets near one another on the same floor, if another has its free side on the other hand; the guide to the Norwegian rules of 2010, as the tribunal quotes it
+R f § ca § - § guide H-2/2011 to TEK 10 § su § nd
+L MOB d420 A-SELFCARE § c § fri plass på en side av toalettet § A person moves over from the side that suits them
+E Where there are several toilets near one another on the same level, it is sufficient that there is 0.9 m free space on one side of the toilet provided there is a mirrored design in another toilet.

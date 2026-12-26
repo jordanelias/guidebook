@@ -1,0 +1,86 @@
+{
+"T": {
+"ref_id": "REF-01233",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "NO-301",
+"dry_run": false
+},
+"N": {
+"ref_id": "REF-01234",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "CA-301",
+"dry_run": false
+},
+"L": {
+"ref_id": "REF-01235",
+"linked_slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "NO-302",
+"dry_run": false
+},
+"cT": {
+"candidate_id": 793,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01233",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 597 --ref-id REF-01233 --reason ... --session ..."
+},
+"lT": {
+"exec_id": 597,
+"ref_id": "REF-01233",
+"changed": true,
+"edge_added": true,
+"candidates": [
+793
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"cN": {
+"candidate_id": 755,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01234",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 581 --ref-id REF-01234 --reason ... --session ..."
+},
+"lN": {
+"exec_id": 581,
+"ref_id": "REF-01234",
+"changed": true,
+"edge_added": true,
+"candidates": [
+755
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"cL": {
+"candidate_id": 514,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01235",
+"suggested_slug": "accessible-bathroom-and-grab-bar",
+"edge_owed": "db.py link-admission --exec-id 462 --ref-id REF-01235 --reason ... --session ..."
+},
+"lL": {
+"exec_id": 462,
+"ref_id": "REF-01235",
+"changed": true,
+"edge_added": true,
+"candidates": [
+514
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+}
+}

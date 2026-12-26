@@ -1,0 +1,24 @@
+{
+"s6090": {
+"table": "source_value_extractions",
+"extraction_id": 6090,
+"was": {
+"setting": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017"
+},
+"now": {
+"setting": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; adjustable rails may be used instead"
+},
+"dry_run": false
+},
+"s6091": {
+"table": "source_value_extractions",
+"extraction_id": 6091,
+"was": {
+"setting": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; measured from the centre of one rail to the centre of the other"
+},
+"now": {
+"setting": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; measured from the centre of one rail to the centre of the other; adjustable rails may be used instead"
+},
+"dry_run": false
+}
+}

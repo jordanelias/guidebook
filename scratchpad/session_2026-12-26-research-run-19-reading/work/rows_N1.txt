@@ -1,0 +1,511 @@
+@app 3.8.2.1 (7)
+Q Except as exempted by Clause (1)(a), in a building with more than|Table 3.8.2.1.
+S T068 q § barrier-free units conforming to Article 3.8.3.26. shall be provided according to Table 3.8.2.1.
+C buildings in Nova Scotia with more than 3 suites of care or homes, detached, semi-detached and row houses excepted: no barrier-free suite up to 24 units, one from 25 to 45, above that one more for each further 20 or part of it; the other suites must be adaptable
+R own
+L MOB d465 A-REACH § c § barrier-free units § {ty}
+
+@slp 3.8.2.1 (2)
+Q In roofed accommodation one sleeping unit|or part thereof.
+S T455 q § one sleeping unit conforming to Article 3.8.3.25. shall be provided for every 10 sleeping units or part thereof
+C hotels and other lodging in Nova Scotia; at least half of these units need a barrier-free shower; camping lodgings: one in 20
+R own
+L MOB d465 A-REACH § c § sleeping unit § The article it names asks for room to turn a wheelchair
+
+@ent1 3.8.2.2 (1)
+Q Except for service entrances, all pedestrian entrances|3.8.2.5.(1).
+S T462 q § all pedestrian entrances to a barrier-free storey
+C entrances of {bf}, service entrances excepted; of several doorways at one entrance, one need meet the rules
+R own
+L MOB d465 A-REACH § c § barrier-free exterior path of travel § {ty}
+
+@ent2 3.8.2.2 (5)
+Q Where a principal entrance to a building of residential|individual suites
+S T193 q § both visual and audible signals shall be used to indicate when the door lock is released
+S T261 q § where there are more than 20 suites, a closed-circuit visual monitoring system shall be provided
+C main entrance, with a security door system, of a residential building in Nova Scotia that must be barrier-free
+R own
+L DEAF b230 A-NOSOUND § c § visual and audible signals § A signal to be seen serves people who do not hear it
+L BLIND b210 A-NOSIGHT § c § visual and audible signals § A signal to be heard serves people who do not see it
+
+@sea1 3.8.2.3 (3)
+Q Number of Fixed Seats in Seating Area|100 seats in excess of 8000
+S T364 q § 2–99 2 100–499 3, plus 1 for each additional increment of 70 seats in excess of 100
+C number of wheelchair spaces by the number of fixed seats, in halls and in waiting rooms or areas with fixed seats of {bf}; the table goes on to more than 7999 seats
+R own
+L MOB d465 A-REACH § n § Wheelchairs
+
+@sea2 3.8.2.3 (5)
+Q in an assembly occupancy with more than 25 fixed seats|to one of the aisles.
+S V:seat q § each row of seats served by two aisles shall have one adaptable seat
+C halls with more than 25 fixed seats in {bf}; at least 5 percent of these seats, but no more than 20, stand beside a barrier-free path
+R own
+L MOB d420 A-STABLE § c § adaptable seat § A seat beside the aisle whose armrest moves away lets a person sit down from the side
+
+@esc 3.8.2.4 (1)
+Q In a building in which an escalator or inclined|to that floor level.
+S T140 q § an interior barrier-free path of travel shall be provided to that floor level
+C storeys reached by an escalator or an inclined moving walk in {bf}
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § {ty}
+
+@pk0 3.8.2.5 (4)
+Q Number of Parking Stalls Number of Designated|additional spaces provided
+S T027 q § 1–10 1 11–35 2 36–50 3 51–99 4 100 and greater 5 plus 1 for every 50 additional spaces provided
+C number of parking stalls for disabled people by the number of stalls on the site, in Nova Scotia; in place of the table, one for each wheelchair viewing place in a hall, or one for each barrier-free home
+R own
+L MOB d465 A-REACH § c § Persons with Disability § {ty}
+
+@pdo 3.8.2.7 (1)
+Q doors equipped with a self-closing device shall|barrier-free water closet.
+S T130 q § doors equipped with a self-closing device shall be equipped with power door operators
+C doors that close by themselves in {bf}: at a barrier-free entrance, in a barrier-free path from there to suites or rooms, and into a washroom with a barrier-free toilet; not doors with a hold-open device; of several doorways at one entrance, one need meet it
+R own
+L MOB d465 A-REACH § c § self-closing device § A door that closes by itself is hard to pass in a wheelchair
+
+@wc0 3.8.2.8 (1)
+Q at each location where washrooms are provided|shall be provided.
+S T072 q § at least one universal washroom complying with Subsection 3.8.3. shall be provided
+C each place with washrooms on a barrier-free storey of {bf}; not within a home or a suite of care
+R own
+L MOB d530 A-SELFCARE § c § universal washroom § A room of one's own with space to turn a wheelchair and for a helper
+
+@wc1 3.8.2.8 (7)
+Q Where water-closet stalls are provided in a barrier-free washroom|10 stalls.
+S T072 q § at least one stall for persons with limited mobility conforming to Subsection 3.8.3. shall be provided for every 10 stalls
+C barrier-free washroom in {bf}
+R own
+L MOB d450 A-STABLE § n § persons with limited mobility
+
+@wc2 3.8.2.8 (15)
+Q In buildings containing Group A, Group B, Division 2|conforming to Subsection 3.8.3.
+S T058 q § shall incorporate an accessible change space
+C at least one universal washroom on the main entrance storey, in {bf}, where halls, places of care or shops are planned for more than 500 people
+R own
+L MOB d530 A-SELFCARE § c § accessible change space § {ty}
+L COM d530 A-SELFCARE § c § accessible change space § Adults who cannot use a toilet are changed lying down
+
+@als1 3.8.2.9 (1)
+Q auditoria, meeting rooms and theatres|complying with Subsection 3.8.3.
+S T399 q § auditoria, meeting rooms and theatres with an area of more than 100 m 2 and all classrooms and court rooms shall be equipped with an assistive listening system
+C {bf}
+R own
+L DEAF b230 A-NOSOUND § c § assistive listening system § The system serves people who hear badly
+
+@als2 3.8.2.9 (2)
+Q In each location where information, goods or services|glass screen.
+S T399 q § at least one of the service counters shall be equipped with a) an assistive listening system or adaptive technology
+S T497 q § an amplification system, where there is a barrier to communication such as a glass screen
+C service counters for the public in halls and other places of assembly among {bf}
+R own
+L DEAF b230 A-NOSOUND § c § assistive listening system § The system serves people who hear badly
+
+@sig1 3.8.2.10 (3)
+Q signs installed at or near doors shall provide|visual and tactile forms
+S T499 q § shall provide the same information in both visual and tactile forms
+C signs at or near doors in {bf}; not at service spaces, nor inside a suite
+R own
+L BLIND b210 A-TACTILE § c § tactile forms § {fi}
+
+@sig2 3.8.2.10 (5)
+Q A floor plan diagram complying with Article 3.8.3.9.|shall be installed.
+S T463 q § showing exits , means of egress , and facilities required under Article 3.3.1.7.
+C {bf}
+R own
+L MOB d460 A-REACH § c § means of egress § People who cannot take the stairs need to know the way out that is meant for them
+
+@std 3.8.3.1 (1)
+Q Buildings or parts thereof and facilities that are required|in their entirety.
+S T075 q § shall be designed in accordance with a) this Subsection, or b) the provisions of CSA B651, Accessible design for the built environment listed in Table 3.8.3.1., in their entirety
+C new barrier-free buildings in Nova Scotia: the designer follows the code or the national standard; grab bars, bottle filling and emergency equipment follow the code in either case
+R own
+
+@pa1 3.8.3.2 (1)
+Q the clear width of a barrier-free path of travel shall be|1000 mm.
+S P4 n § 1000 § mm § >=
+C barrier-free path of travel inside {bf}; at a doorway and over a short stretch it may be narrower
+R own
+L MOB d465 A-REACH § c § clear width § {lim}
+
+@pa2 3.8.3.2 (2)
+Q The clear width of a barrier-free path of travel is permitted|1500 mm.
+S P4 n § 850 § mm § >= § § over a length of no more than 600 mm, with level clear floor at either end
+S P48 n § 1000 § mm § >= § § clear floor at either end of the narrow stretch, along the path
+S P48 n § 1500 § mm § >= § § clear floor at either end of the narrow stretch, across the path
+C narrow stretch of a barrier-free path of travel in {bf}
+R own
+L MOB d465 A-REACH § c § clear width § {lim}
+
+@pa3 3.8.3.2 (3)
+Q Interior and exterior walking surfaces that are within|13 mm.
+S P39 n § 13 § mm § <= § § a sphere of this diameter must not pass
+S T138 q § have any elongated openings oriented approximately perpendicular to the direction of travel
+S T263 q § be stable, firm and slip-resistant
+S P34 n § 1:50 § rise:run ratio § <= § no steeper than 1 in 50
+S P112 r § 6 to 13 § mm § between § § a change in level of this size is bevelled at a slope of no more than 1 in 2; a larger one needs a sloped floor or a ramp
+C walking surfaces, indoors and out, of a barrier-free path of travel in {bf}
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § Wheels catch in openings and at edges and slide on a slope to the side
+L MOB d450 A-STABLE § c § walking surfaces § {walk}
+
+@pa5 3.8.3.2 (5)
+Q The width of a barrier-free path of travel that is more|24 m.
+S P4 n § 1750 § mm § >= § § at the wider places, over a length of 1750 mm
+S P65 n § 24 § m § <=
+C barrier-free path of travel longer than 24 m in {bf}
+R own
+L MOB d465 A-REACH § c § width of a barrier-free path § Two people in wheelchairs can pass each other at the wider places
+
+@pa6 3.8.3.2 (6)
+Q Where a section of barrier-free path of travel is less|from each arm.
+S P5 n § 1700 § mm § >= § § round space, diameter
+S P48 n § 1700 § mm § >= § § rectangular space, one side; or a T-shaped space of this width overall
+S P48 n § 1500 § mm § >= § § rectangular space, the other side; or a T-shaped space of this length overall
+S P48 q § T-shaped with overall dimensions measuring 1700 mm wide by 1500 mm long
+C clear floor in which a path narrower than 1500 mm over more than 12 m must end, one of three shapes, in {bf}
+R own
+L MOB d465 A-REACH § c § clear floor space § Room to turn a wheelchair round at the end of a long narrow way
+
+@xw 3.8.3.3 (1)
+Q have a slip-resistant, continuous and even surface|1600 mm wide,
+S T194 q § slip-resistant, continuous and even surface
+S P4 n § 1600 § mm § >= § § width
+C walk outdoors on a barrier-free path of travel to {bf}
+R own
+L MOB d465 A-REACH § c § 1600 mm wide § {lim}
+
+@lz1 3.8.3.4 (1)
+Q an access aisle not less than 1500 mm wide|egress routes.
+S P97 n § 1500 § mm § >= § § access aisle beside the pull-up space, width
+S P97 n § 6000 § mm § >= § § access aisle beside the pull-up space, length
+S P11 n § 3000 § mm § >= § § clear height at the pull-up space and along the ways to and from it
+C place outdoors where vehicles set people down, if there is one, at {bf}
+R own
+L MOB d465 A-REACH § c § access aisle § {lim}
+
+@cr1 3.8.3.4 (2) a
+Q a minimum width of 1500 mm,|
+S P90 n § 1500 § mm § >=
+C curb ramp at {bf}
+R own
+L MOB d465 A-REACH § c § minimum width § {lim}
+
+@cr2 3.8.3.4 (2) b
+Q a maximum slope of i) 1 in 12|75 mm,
+S P3 n § 1:12 § rise:run ratio § <= § 1 in 12 § rise between 75 mm and 200 mm
+S P3 n § 1:10 § rise:run ratio § <= § 1 in 10 § rise less than 75 mm
+C curb ramp at {bf}
+R own
+L MOB d465 A-REACH § c § maximum slope § {ty}
+
+@cr3 3.8.3.4 (2) c
+Q have a surface including flared sides that shall|adjacent surfaces,
+S T263 q § be slip-resistant
+S T010 q § have a detectable warning surface
+S T022 q § have a smooth transition from the ramp and adjacent surfaces
+C surface of a curb ramp, its flared sides included, at {bf}
+R own
+L BLIND d460 A-TACTILE § c § detectable warning surface § Where the curb is lowered, a blind person cannot feel where the road begins
+L MOB d465 A-REACH § c § smooth transition § {ty}
+
+@cr4 3.8.3.4 (2) d
+Q have flared sides with a slope of not more than 1 in 10|across them.
+S P150 n § 1:10 § rise:run ratio § <= § 1 in 10
+C flared sides of a curb ramp where people are likely to walk across them, at {bf}
+R own
+L MOB d450 A-STABLE § c § pedestrians are likely to walk across them § {walk}
+
+@pk1 3.8.3.4 (3) a
+Q be not less than 2600 mm wide and provided on one side|7500 mm long,
+S P96 n § 2600 § mm § >= § § width
+S P97 n § 2000 § mm § >= § § access aisle on one side, width; one aisle may serve two stalls
+S P96 n § 7500 § mm § >= § § length of a stall parallel to the kerb
+C parking stall for disabled people at {bf}
+R own
+L MOB d465 A-REACH § c § access aisle § {lim}
+
+@pk2 3.8.3.4 (3) b
+Q have a firm, slip-resistant and level surface|compacted gravel,
+S T027 q § firm, slip-resistant and level surface of asphalt, concrete or compacted gravel
+C parking stall for disabled people at {bf}
+R own
+L MOB d465 A-REACH § c § level surface § {ty}
+
+@pk3 3.8.3.4 (3) c
+Q be located close to an entrance|from the entrance,
+S P148 n § 50 § m § <=
+C parking stall for disabled people at {bf}; to a barrier-free entrance
+R own
+L MOB d450 A-EFFORT § c § close to an entrance § {walk}
+
+@pk4 3.8.3.4 (3) e
+Q be identified by a sign located not less than 1500 mm|(Nova Scotia).
+S P64 n § 1500 § mm § >= § § above the ground
+C sign of a parking stall for disabled people at {bf}
+R own
+L MOB d465 A-REACH § c § identified by a sign § The stall is kept for people with physical disabilities
+
+@rp1 3.8.3.5 (1) a
+Q have a clear width of not less than 1000 mm,|
+S P4 n § 1000 § mm § >=
+C ramp on a barrier-free path of travel in {bf}
+R own
+L MOB d465 A-REACH § c § clear width § {lim}
+
+@rp2 3.8.3.5 (1) b
+Q have a slope not more than 1 in 12,|
+S P3 n § 1:12 § rise:run ratio § <= § 1 in 12
+C ramp on a barrier-free path of travel in {bf}
+R own
+L MOB d465 A-REACH § c § slope § {ty}
+
+@rp3 3.8.3.5 (1) c
+Q have a level area not less than 1700 by 1700 mm|away from the ramp
+S P35 n § 1700 § mm § >= § § length
+S P48 n § 1700 § mm § >= § § width
+S P30 n § 600 § mm § >= § § level ground beyond the edge of the door opening on the latch side, where the door opens towards the ramp
+S P30 n § 300 § mm § >= § § level ground beyond the edge of the door opening on the latch side, where the door opens away from the ramp
+C level area at the top, bottom and between flights of a ramp that leads to a door, in {bf}
+R own
+L MOB d465 A-REACH § c § level area § {lim}
+
+@rp4 3.8.3.5 (1) d
+Q have a level area not less than 1500 mm long|direction of the ramp
+S P35 n § 1500 § mm § >= § § at least as wide as the ramp; also where the ramp turns sharply
+S P12 n § 9 § m § <= § § along the ramp from one level area to the next
+C level areas of a ramp on a barrier-free path of travel in {bf}
+R own
+L MOB d465 A-REACH § c § level area § {ty}
+
+@rp5 3.8.3.5 (1) e
+Q be equipped with handrails conforming to Article 3.4.6.5.|965 mm high,
+S P32 r § 865 to 965 § mm § between § not less than 865 mm and not more than 965 mm
+C handrails of a ramp on a barrier-free path of travel in {bf}; not a ramp that is an aisle to fixed seats; rails added to the required ones may be at another height
+R own
+L MOB d450 A-STABLE § c § handrails § {hr}
+
+@rp6 3.8.3.5 (4) a
+Q be hard or resilient where the ramp is steeper than 1 in 15|
+S T137 q § be hard or resilient where the ramp is steeper than 1 in 15
+C surface of ramps and landings in {bf}
+R own
+L MOB d465 A-REACH § c § ramp is steeper § A soft surface makes a steep ramp harder to wheel up
+
+@rp7 3.8.3.5 (4) b
+Q have a cross slope no steeper than 1 in 50, and|to drain.
+S P34 n § 1:50 § rise:run ratio § <= § no steeper than 1 in 50
+S T093 q § where exposed to water, be designed to drain
+C ramps and landings in {bf}
+R own
+L MOB d465 A-REACH § c § cross slope § {ty}
+
+@rp8 3.8.3.5 (5)
+Q Ramps and landings not at grade or adjacent to a wall|landing surface.
+S P36 n § 75 § mm § >= § § height of a curb, one of two ways
+S P143 n § 100 § mm § <= § § gap under a raised barrier or rail, the other way
+C edge of ramps and landings that lie above the ground and not against a wall, in {bf}
+R own
+L MOB d465 A-REACH § c § edge protection § The edge stops a wheel from running off
+
+@dr1 3.8.3.6 (2)
+Q Every doorway that is located in a barrier-free path|open position.
+S P9 n § 850 § mm § >=
+C doorway on a barrier-free path of travel in {bf}; door open
+R own
+L MOB d465 A-REACH § c § clear width § {lim}
+
+@dr1b 3.8.3.6 (3)
+Q Doorways in a path of travel to and into at least one bathroom|open position.
+S P9 n § 850 § mm § >=
+C doorways on the way to and into at least one bathroom of a suite of care or a home, in {bf}; door open
+R own
+L MOB d465 A-REACH § c § clear width § {lim}
+
+@dr2 3.8.3.6 (4)
+Q Door-operating devices shall|above the floor.
+S P25 r § 900 to 1100 § mm § between § between 900 mm and 1100 mm
+C handles and other devices that work a door in {bf}; they must also work with a closed fist and without a tight grasp
+R own
+L MOB d465 A-REACH § c § operable at a height § {ty}
+
+@dr3 3.8.3.6 (5)
+Q A threshold for a doorway referred to in Sentence|passage of wheelchairs.
+S P24 n § 13 § mm § <=
+S T022 q § bevelled to facilitate the passage of wheelchairs
+C threshold of a doorway on a barrier-free path of travel, or to a bathroom of a suite, in {bf}
+R own
+L MOB d465 A-REACH § n § wheelchairs
+
+@dr4 3.8.3.6 (6) a
+Q activate automatically or through the use of controls|arm or foot,
+S P31 n § 1500 § mm § <= § § from the swing of the door, and clear of it
+S P25 r § 150 to 300 § mm § between § between 150 mm and 300 mm § above the floor, to be worked with the foot, as well as the higher range
+S P25 r § 900 to 1100 § mm § between § between 900 mm and 1100 mm § above the floor, as well as the lower range
+S T130 q § operable by touching or approaching any part of their surface with a fist, arm or foot
+C control of a power-operated door in {bf}, where the door does not open by itself
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § {re}
+L LMB d445 A-PRECISION § c § with a fist, arm or foot § {gr}
+
+@dr5 3.8.3.6 (6) b
+Q unless equipped with safety sensors, i) fully open|minimum of 10 s.
+S P76 n § 3 § s § >= § § time in which the door opens fully
+S T130 q § require a force not more than 65 N to stop movement of the door
+S P76 n § 10 § s § >= § § time for which the door stays open
+C power-operated door without safety sensors in {bf}
+R own
+L MOB d465 A-TIME § c § fully open the door § A person who moves slowly needs time to pass and must not be struck
+L MOB d450 A-TIME § c § remain open § {walk}
+
+@dr6 3.8.3.6 (7)
+Q A cane-detectable guard shall be installed on|path of travel.
+S T246 q § cane-detectable guard shall be installed on the hinged side of power-assisted doors that swing open into the path of travel
+C power-assisted doors in {bf}
+R own
+L BLIND b210 A-TACTILE § c § cane-detectable guard § The guard keeps a person with a cane out of the swing of the door
+
+@dr7 3.8.3.6 (8)
+Q a door in a barrier-free path of travel shall open when|sliding door.
+S P6 n § 38 § N § <= § § exterior swinging door
+S P6 n § 22 § N § <= § § interior swinging door
+S P6 n § 22 § N § <= § § sliding door
+C door on a barrier-free path of travel in {bf}, once unlatched; not a power-operated door, the entrance door of a home, or a door that needs more force to close against a difference in air pressure
+R own
+L MOB d445 A-REACH § c § force applied to the handle § {ty}
+L LMB d445 A-PRECISION § c § force applied to the handle § {gr}
+
+@dr8 3.8.3.6 (10)
+Q a closer for an interior door in a barrier-free path|side of the door.
+S P100 n § 3 § s § >= § § from 70 degrees open until 75 mm short of closed
+C closer of an interior door on a barrier-free path of travel in {bf}; not the entrance door of a home
+R own
+L MOB d465 A-TIME § c § closing period § A person who moves slowly needs time to pass
+
+@dr9 3.8.3.6 (11)
+Q Unless equipped with a power door operator complying|from the approach side.
+S P30 n § 600 § mm § >= § § the door swings towards the person
+S P30 n § 300 § mm § >= § § the door swings away from the person
+C clear space beside the latch of a hinged door on a barrier-free path of travel in {bf}, from the edge of the opening, over the height of the doorway; not at a power-operated door
+R own
+L MOB d465 A-REACH § c § clear space on the latch side § {lim}
+
+@dr10 3.8.3.6 (12)
+Q A vestibule located in a barrier-free path of travel|door to another.
+S P48 q § not less than 1350 mm plus the width of any door that swings into the space
+C distance between two doors one after the other in a vestibule on a barrier-free path of travel in {bf}
+R own
+L MOB d465 A-REACH § n § wheelchairs
+
+@dr11 3.8.3.6 (14)
+Q the clear floor space on the pull side of a swinging door|side of the door.
+S P48 n § 1700 § mm § >= § § one side of the rectangle; 1000 mm along the door is enough where it is power-operated
+S P48 n § 1500 § mm § >= § § the other side of the rectangle
+C level clear floor on the pull side of a hinged door on a barrier-free path of travel in {bf}, measured from the hinged side; not at a door beside a ramp, which has a rule of its own
+R own
+L MOB d465 A-REACH § c § clear floor space § {lim}
+
+@dr12 3.8.3.6 (15)
+Q the clear floor space on the push side of a swinging door|1500 mm.
+S P48 n § 1200 § mm § >= § § along the closed door; 1000 mm is enough where it is power-operated
+S P48 n § 1500 § mm § >= § § at right angles to the closed door
+C level clear floor on the push side of a hinged door, and on each side of a sliding door, on a barrier-free path of travel in {bf}; not at a door beside a ramp, which has a rule of its own
+R own
+L MOB d465 A-REACH § c § clear floor space § {lim}
+
+@dr13 3.8.3.6 (16)
+Q Where a door referred to in Sentences (14) and (15)|1000 mm.
+S P48 n § 1000 § mm § >=
+C clear floor before a power-operated door on a barrier-free path of travel in {bf}, along the closed door
+R own
+L MOB d465 A-REACH § c § clear floor space § {lim}
+
+@dr14 3.8.3.6 (17)
+Q Except for facilities for persons with cognitive disabilities|adjacent wall surfaces.
+S T465 q § a door or door frame that has a readily apparent visual contrast with adjacent wall surfaces
+C doorways from a public corridor to a public area or an exit in {bf}; not in facilities for people with cognitive disabilities such as dementia; no figure is given
+R own
+L BLIND b210 A-NOSIGHT § c § visual contrast § {lv}
+L DEM b156 A-CALM § n § dementia
+
+@dr15 3.8.3.6 (18)
+Q glass or transparent doors or doors with vision glass|required by Sentence 3.8.2.2.(1).
+S T149 q § glass or transparent doors or doors with vision glass complying with Article 3.3.1.20. shall be used
+C barrier-free entrances of {bf}, places of detention excepted
+R own
+
+@lf1 3.8.3.7 (1) b
+Q have a clear floor space not less than 1500 mm long by 1000 mm wide,|
+S P95 n § 1500 § mm § >= § § length
+S P95 n § 1000 § mm § >= § § width
+C platform lift on a barrier-free path of travel in {bf}
+R own
+L MOB d465 A-REACH § c § clear floor space § {lim}
+
+@lf2 3.8.3.7 (1) c
+Q have entry doors or gates i) providing|passenger-elevating device.
+S P9 n § 850 § mm § >= § § door on the short side
+S P9 n § 1000 § mm § >= § § door at either end of the long side
+C door or gate of a platform lift on a barrier-free path of travel in {bf}; open
+R own
+L MOB d465 A-REACH § c § clear width § {lim}
+
+@ct1 3.8.3.8 (1) a
+Q be mounted 400 mm to 1200 mm above the floor,|800 mm,
+S P25 r § 400 to 1200 § mm § between § 400 mm to 1200 mm
+S P48 n § 1350 § mm § >= § § clear space at the control, one side
+S P48 n § 800 § mm § >= § § clear space at the control, the other side
+C controls in {bf}, unless a rule of their own says otherwise
+R own
+L MOB d465 A-REACH § c § mounted 400 mm to 1200 mm above the floor § {re}
+
+@ct2 3.8.3.8 (1) b
+Q be operable i) with one hand in a closed fist position|22 N
+S T167 q § with one hand in a closed fist position, without requiring tight grasping, pinching with fingers or twisting of the wrist
+S P6 n § 22 § N § <=
+C controls in {bf}, unless a rule of their own says otherwise
+R own
+L LMB d445 A-PRECISION § c § without requiring tight grasping § {gr}
+
+@ct3 3.8.3.8 (1) c
+Q where controls provide a feedback signal to the user, it shall be both audible and visible.|
+S T128 q § it shall be both audible and visible
+C controls that answer with a signal in {bf}
+R own
+L DEAF b230 A-NOSOUND § c § visible § A signal to be seen serves people who do not hear it
+L BLIND b210 A-NOSIGHT § c § audible § A signal to be heard serves people who do not see it
+
+@sn2 3.8.3.9 (2) b
+Q be installed on the wall closest to the latch side|at the latch side,
+S T499 q § on the wall closest to the latch side of the door or on the nearest wall on the right side of the door, where there is no wall at the latch side
+C tactile signs at doors in {bf}
+R own
+L BLIND b210 A-TACTILE § c § tactile information signs § {fi}
+
+@sn3 3.8.3.9 (2) c
+Q be centred 1500 mm above the finished floor with|from the door.
+S P16 n § 1500 § mm § = § § centre of the sign
+S T499 q § with the edge of the sign located not more than 300 mm from the door
+C tactile signs at doors in {bf}
+R own
+L BLIND b210 A-TACTILE § c § tactile information signs § {fi}
+
+@sn4 3.8.3.9 (3)
+Q Signs required by Article 3.8.2.10. shall incorporate|facilities available.
+S T019 q § shall incorporate the International Symbol of Access or the International Symbol of Access for Hearing Loss
+C signs that show barrier-free entrances, washrooms, showers, lifts, parking and facilities for people who hear badly, in {bf}
+R own
+L MOB d465 A-REACH § c § International Symbol of Access § The symbol tells wheelchair users which facility they can use
+L DEAF b230 A-NOSOUND § n § Hearing Loss
+
+@sn5 3.8.3.9 (4)
+Q be installed between 900 mm and 1100 mm above|with the background.
+S P64 r § 900 to 1100 § mm § between § between 900 mm and 1100 mm § to the highest point of the plan, above the finished floor
+S P48 n § 800 § mm § = § § clear floor before the plan, one side
+S P48 n § 1350 § mm § = § § clear floor before the plan, the other side
+S T463 q § installed near the elevators or in a central location where elevators are not installed
+S T463 q § incorporate appropriate tactile, graphical or textual information indicating the location of all provided facilities
+S T378 q § be colour-contrasted with the background
+C floor plan on the wall of {bf}, with exits and ways out
+R own
+L MOB d465 A-REACH § c § clear floor space § {re}
+L BLIND b210 A-TACTILE § c § tactile, graphical or textual information § {fi}

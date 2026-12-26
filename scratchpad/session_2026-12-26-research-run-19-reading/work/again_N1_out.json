@@ -1,0 +1,390 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/again_N1.json",
+ "rows": [
+  {
+   "id": 6145,
+   "ok": true
+  },
+  {
+   "id": 6146,
+   "ok": true
+  },
+  {
+   "id": 6587,
+   "ok": true
+  },
+  {
+   "id": 6161,
+   "ok": true
+  },
+  {
+   "id": 6162,
+   "ok": true
+  },
+  {
+   "id": 6600,
+   "ok": true
+  },
+  {
+   "id": 6601,
+   "ok": true
+  },
+  {
+   "id": 6602,
+   "ok": true
+  },
+  {
+   "id": 6147,
+   "ok": true
+  },
+  {
+   "id": 6149,
+   "ok": true
+  },
+  {
+   "id": 6588,
+   "ok": true
+  },
+  {
+   "id": 6589,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the clause's second exception, 'unless prohibited elsewhere by the Code'.",
+     "correct": "barrier-free entrances of buildings that must be barrier-free in Nova Scotia, places of detention excepted, unless the Code forbids it elsewhere"
+    }
+   ]
+  },
+  {
+   "id": 6150,
+   "ok": true
+  },
+  {
+   "id": 6151,
+   "ok": true
+  },
+  {
+   "id": 6590,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out exceptions of 3.8.2.3.(2): a storey served by an escalator or inclined moving walk also needs the path (g i), and no path is needed in a parking level without barrier-free spaces (h), in high-hazard industrial occupancies (i), in fixed-seat areas off the way to the wheelchair places (j), on floor levels of a home other than its entry level (k), or within a suite of care (l).",
+     "correct": "buildings that must be barrier-free in Nova Scotia; not to rooms for services and machines, crawl spaces or attics, nor to a storey above or below without a lift, escalator or inclined moving walk unless it is 600 m2 or more, holds what the entrance storey lacks, or has a hall of more than 100 m2, nor in a parking level without barrier-free spaces, high-hazard industrial premises, or fixed seating off the way to the wheelchair places, nor on levels of a home other than its entry level, nor within homes or suites of care unless they must be barrier-free or adaptable"
+    }
+   ]
+  },
+  {
+   "id": 6152,
+   "ok": true
+  },
+  {
+   "id": 6591,
+   "ok": true
+  },
+  {
+   "id": 6592,
+   "ok": true
+  },
+  {
+   "id": 6593,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The value stops at 'all other parts of the building', and the setting does not restore the limit: only the parts that must have barrier-free access and that the garage serves.",
+     "correct": "garages of buildings that must be barrier-free in Nova Scotia; only to the parts of the building that must have barrier-free access and that the garage serves"
+    }
+   ]
+  },
+  {
+   "id": 6154,
+   "ok": true
+  },
+  {
+   "id": 6155,
+   "ok": true
+  },
+  {
+   "id": 6156,
+   "ok": true
+  },
+  {
+   "id": 6157,
+   "ok": true
+  },
+  {
+   "id": 6594,
+   "ok": true
+  },
+  {
+   "id": 6595,
+   "ok": true
+  },
+  {
+   "id": 6596,
+   "ok": true
+  },
+  {
+   "id": 6597,
+   "ok": true
+  },
+  {
+   "id": 6598,
+   "ok": true
+  },
+  {
+   "id": 6599,
+   "ok": true
+  },
+  {
+   "id": 6158,
+   "ok": true
+  },
+  {
+   "id": 6159,
+   "ok": true
+  },
+  {
+   "id": 6160,
+   "ok": true
+  },
+  {
+   "id": 6163,
+   "ok": true
+  },
+  {
+   "id": 6610,
+   "ok": true
+  },
+  {
+   "id": 6611,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Table 3.8.3.1, Note 3: water-bottle filling stations must comply with the NSBCR where installed even if the CSA standard is used for the design. The CSA option therefore does not lift this duty (row 6163 says so itself).",
+     "correct": "station for filling water bottles in buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest; by the clause it names, worked with one closed fist and at most 22 N"
+    }
+   ]
+  },
+  {
+   "id": 6612,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Table 3.8.3.1, Note 3: water-bottle filling stations must comply with the NSBCR where installed even if the CSA standard is used for the design. The CSA option therefore does not lift this duty (row 6163 says so itself).",
+     "correct": "station for filling water bottles on a barrier-free storey of buildings that must be barrier-free in Nova Scotia, also where the standard CSA B651 is followed for the rest"
+    }
+   ]
+  },
+  {
+   "id": 6270,
+   "ok": true
+  },
+  {
+   "id": 6271,
+   "ok": true
+  },
+  {
+   "id": 6276,
+   "ok": true
+  },
+  {
+   "id": 6285,
+   "ok": true
+  },
+  {
+   "id": 6304,
+   "ok": true
+  },
+  {
+   "id": 6308,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out when it holds: 3.8.3.13.(2) covers only a universal washroom required to have the changing space by 3.8.2.8.(15), i.e. at least one on the main entrance storey where an assembly, treatment or shop occupancy has an occupant load of more than 500.",
+     "correct": "universal washroom that must have a place to change an adult (at least one on the main entrance storey where halls, places of treatment or shops are planned for more than 500 people), in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+    }
+   ]
+  },
+  {
+   "id": 6309,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out when it holds: 3.8.3.13.(2) covers only a universal washroom required to have the changing space by 3.8.2.8.(15), i.e. at least one on the main entrance storey where an assembly, treatment or shop occupancy has an occupant load of more than 500.",
+     "correct": "universal washroom that must have a place to change an adult (at least one on the main entrance storey where halls, places of treatment or shops are planned for more than 500 people), in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor for the table, width; it must not overlap the clear spaces for the washbasin, beside the toilet and for turning"
+    }
+   ]
+  },
+  {
+   "id": 6310,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out when it holds: 3.8.3.13.(2) covers only a universal washroom required to have the changing space by 3.8.2.8.(15), i.e. at least one on the main entrance storey where an assembly, treatment or shop occupancy has an occupant load of more than 500.",
+     "correct": "universal washroom that must have a place to change an adult (at least one on the main entrance storey where halls, places of treatment or shops are planned for more than 500 people), in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor for the table, length; it must not overlap the clear spaces for the washbasin, beside the toilet and for turning"
+    }
+   ]
+  },
+  {
+   "id": 6311,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out when it holds: 3.8.3.13.(2) covers only a universal washroom required to have the changing space by 3.8.2.8.(15), i.e. at least one on the main entrance storey where an assembly, treatment or shop occupancy has an occupant load of more than 500.",
+     "correct": "universal washroom that must have a place to change an adult (at least one on the main entrance storey where halls, places of treatment or shops are planned for more than 500 people), in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear space beside the long side of the table for moving over, width"
+    }
+   ]
+  },
+  {
+   "id": 6312,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out when it holds: 3.8.3.13.(2) covers only a universal washroom required to have the changing space by 3.8.2.8.(15), i.e. at least one on the main entrance storey where an assembly, treatment or shop occupancy has an occupant load of more than 500.",
+     "correct": "universal washroom that must have a place to change an adult (at least one on the main entrance storey where halls, places of treatment or shops are planned for more than 500 people), in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear space beside the long side of the table for moving over, length"
+    }
+   ]
+  },
+  {
+   "id": 6314,
+   "ok": true
+  },
+  {
+   "id": 6569,
+   "ok": true
+  },
+  {
+   "id": 6570,
+   "ok": true
+  },
+  {
+   "id": 6613,
+   "ok": true
+  },
+  {
+   "id": 6571,
+   "ok": true
+  },
+  {
+   "id": 6614,
+   "ok": true
+  },
+  {
+   "id": 6572,
+   "ok": true
+  },
+  {
+   "id": 6622,
+   "ok": true
+  },
+  {
+   "id": 6573,
+   "ok": true
+  },
+  {
+   "id": 6615,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Sentence 3.8.3.17.(3) stands in Subsection 3.8.3, which CSA B651 may replace (Table 3.8.3.1, bathing facilities); the setting leaves out that option, which the other rows of 3.8.3 carry.",
+     "correct": "showers of residents and patients in buildings of care and treatment that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+    }
+   ]
+  },
+  {
+   "id": 6385,
+   "ok": true
+  },
+  {
+   "id": 6386,
+   "ok": true
+  },
+  {
+   "id": 6387,
+   "ok": true
+  },
+  {
+   "id": 6388,
+   "ok": true
+  },
+  {
+   "id": 6389,
+   "ok": true
+  },
+  {
+   "id": 6390,
+   "ok": true
+  },
+  {
+   "id": 6391,
+   "ok": true
+  },
+  {
+   "id": 6393,
+   "ok": true
+  },
+  {
+   "id": 6394,
+   "ok": true
+  },
+  {
+   "id": 6574,
+   "ok": true
+  },
+  {
+   "id": 6575,
+   "ok": true
+  },
+  {
+   "id": 6576,
+   "ok": true
+  },
+  {
+   "id": 6397,
+   "ok": true
+  },
+  {
+   "id": 6616,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the building type: the sentence covers only systems required by 3.8.2.9.(2), at service counters for the public in buildings of assembly occupancy.",
+     "correct": "listening system or adaptive technology at a service counter for the public in halls and other places of assembly among buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+    }
+   ]
+  },
+  {
+   "id": 6411,
+   "ok": true
+  },
+  {
+   "id": 6617,
+   "ok": true
+  },
+  {
+   "id": 6577,
+   "ok": true
+  },
+  {
+   "id": 6578,
+   "ok": true
+  },
+  {
+   "id": 6618,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

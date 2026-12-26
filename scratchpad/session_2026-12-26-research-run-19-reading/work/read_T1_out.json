@@ -1,0 +1,440 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/read_T1.json",
+ "rows": [
+  {
+   "id": 5939,
+   "ok": true
+  },
+  {
+   "id": 5940,
+   "ok": true
+  },
+  {
+   "id": 5941,
+   "ok": true
+  },
+  {
+   "id": 5942,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The words are cut off inside the unit: \"50 m\" for \"50 m 2 BRA\" (floor area became a length).",
+     "correct": "minst 50 prosent av boenhetene på inntil 50 m​ 2 BRA"
+    },
+    {
+     "field": "setting",
+     "problem": "The next sentence of § 12-2 (2) is left out: where several buildings are applied for, the exception is counted over all of them together, so one building may hold fewer.",
+     "correct": "buildings in Norway that must have a lift; exception for small homes: at least half of those of up to 50 m2 must be accessible and have the accessible bathroom; where several buildings are applied for, counted over all of them together"
+    }
+   ]
+  },
+  {
+   "id": 5943,
+   "ok": true
+  },
+  {
+   "id": 5944,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception in the same quote is left out: a lifting platform may replace the lift.",
+     "correct": "buildings for the public and workplaces in Norway, with two storeys or more; up to three storeys with little traffic a lifting platform may replace the lift"
+    }
+   ]
+  },
+  {
+   "id": 5945,
+   "ok": true
+  },
+  {
+   "id": 5946,
+   "ok": true
+  },
+  {
+   "id": 5947,
+   "ok": true
+  },
+  {
+   "id": 5948,
+   "ok": true
+  },
+  {
+   "id": 5949,
+   "ok": true
+  },
+  {
+   "id": 5950,
+   "ok": true
+  },
+  {
+   "id": 5951,
+   "ok": true
+  },
+  {
+   "id": 5952,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception in the same quote is left out: a lifting platform may replace the lift in three storeys.",
+     "correct": "buildings with homes in Norway, three storeys or more; not small houses with one home, nor where the way from the entrance to the home goes over at most one storey; in three storeys a lifting platform for at most six homes may replace the lift"
+    }
+   ]
+  },
+  {
+   "id": 5953,
+   "ok": true
+  },
+  {
+   "id": 5954,
+   "ok": true
+  },
+  {
+   "id": 5955,
+   "ok": true
+  },
+  {
+   "id": 5958,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"any building\" is too wide: § 1-2 (2) does not apply § 12-4 to holiday homes with one home, nor to detached one-storey homes of up to 30 m2.",
+     "correct": "way into buildings in Norway; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2 (2))"
+    }
+   ]
+  },
+  {
+   "id": 5959,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"any building\" is too wide: § 1-2 (2) does not apply § 12-4 to holiday homes with one home, nor to detached one-storey homes of up to 30 m2.",
+     "correct": "way into buildings in Norway; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2 (2))"
+    }
+   ]
+  },
+  {
+   "id": 5960,
+   "ok": true
+  },
+  {
+   "id": 5961,
+   "ok": true
+  },
+  {
+   "id": 5962,
+   "ok": true
+  },
+  {
+   "id": 5963,
+   "ok": true
+  },
+  {
+   "id": 5964,
+   "ok": true
+  },
+  {
+   "id": 5965,
+   "ok": true
+  },
+  {
+   "id": 5966,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 12-7 (3) is left out: where a room of a home changes from additional to main part or the reverse, the height may be lower than 2.4 m.",
+     "correct": "rooms of a home in Norway in which people stay for long; other rooms at least 2.2 m, as do holiday homes with one home and small detached houses; parts of a room may be lower where its use does not suffer; may be lower where a room changes from additional to main part of the home or the reverse"
+    }
+   ]
+  },
+  {
+   "id": 5967,
+   "ok": true
+  },
+  {
+   "id": 5968,
+   "ok": true
+  },
+  {
+   "id": 5969,
+   "ok": true
+  },
+  {
+   "id": 5970,
+   "ok": true
+  },
+  {
+   "id": 5971,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception in § 12-7 (7) is left out: with many rooms of the same function one tenth of them is enough.",
+     "correct": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; where many rooms have the same function, one tenth of them is enough unless the use calls for more"
+    }
+   ]
+  },
+  {
+   "id": 5972,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception in § 12-7 (7) is left out: with many rooms of the same function one tenth of them is enough.",
+     "correct": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; no measure is given; where many rooms have the same function, one tenth of them is enough unless the use calls for more"
+    }
+   ]
+  },
+  {
+   "id": 5973,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception in § 12-7 (7) is left out: with many rooms of the same function one tenth of them is enough.",
+     "correct": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; where many rooms have the same function, one tenth of them is enough unless the use calls for more"
+    }
+   ]
+  },
+  {
+   "id": 5974,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception in § 12-7 (7) is left out: with many rooms of the same function one tenth of them is enough.",
+     "correct": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; where many rooms have the same function, one tenth of them is enough unless the use calls for more"
+    }
+   ]
+  },
+  {
+   "id": 5975,
+   "ok": true
+  },
+  {
+   "id": 5976,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"as in a hotel\" is not in the source.",
+     "correct": "buildings for the public and workplaces in Norway, which must be of universal design, with many rooms of the same function; not where the use makes it needful that more or all rooms are of universal design"
+    }
+   ]
+  },
+  {
+   "id": 5977,
+   "ok": true
+  },
+  {
+   "id": 5978,
+   "ok": true
+  },
+  {
+   "id": 5979,
+   "ok": true
+  },
+  {
+   "id": 5980,
+   "ok": true
+  },
+  {
+   "id": 5981,
+   "ok": true
+  },
+  {
+   "id": 5982,
+   "ok": true
+  },
+  {
+   "id": 5983,
+   "ok": true
+  },
+  {
+   "id": 5984,
+   "ok": true
+  },
+  {
+   "id": 5985,
+   "ok": true
+  },
+  {
+   "id": 5986,
+   "ok": true
+  },
+  {
+   "id": 5987,
+   "ok": true
+  },
+  {
+   "id": 5988,
+   "ok": true
+  },
+  {
+   "id": 5989,
+   "ok": true
+  },
+  {
+   "id": 5990,
+   "ok": true
+  },
+  {
+   "id": 5991,
+   "ok": true
+  },
+  {
+   "id": 5992,
+   "ok": true
+  },
+  {
+   "id": 5993,
+   "ok": true
+  },
+  {
+   "id": 5994,
+   "ok": true
+  },
+  {
+   "id": 5995,
+   "ok": true
+  },
+  {
+   "id": 5996,
+   "ok": true
+  },
+  {
+   "id": 5997,
+   "ok": true
+  },
+  {
+   "id": 5998,
+   "ok": true
+  },
+  {
+   "id": 5999,
+   "ok": true
+  },
+  {
+   "id": 6000,
+   "ok": true
+  },
+  {
+   "id": 6001,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The duty covers only the necessary storage (\"Nødvendig oppbevaringsplass eller bod\"); the setting drops the limit.",
+     "correct": "necessary storage place or storeroom of a home in Norway that must be accessible"
+    }
+   ]
+  },
+  {
+   "id": 6002,
+   "ok": true
+  },
+  {
+   "id": 6003,
+   "ok": true
+  },
+  {
+   "id": 6004,
+   "ok": true
+  },
+  {
+   "id": 6005,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The term is defined as a bin reached from the toilet, for used catheters. The clause is about the shared waste system of a building.",
+     "correct": "a term for the shared waste system or waste collection point of a building"
+    },
+    {
+     "field": "groups",
+     "problem": "LPA, d445 and A-SIZE rest on the height of the opening, which is row 6004. This row states easy access without a step, which concerns wheelchair users.",
+     "correct": "MOB, d465, A-REACH only, on the words 'trinnfri atkomst'"
+    }
+   ]
+  },
+  {
+   "id": 6006,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The term is about outdoor light that makes a door stand out. The clause says nothing of light: doors and gates shall be easy to see and use.",
+     "correct": "a term for doors that are easy to see and use"
+    }
+   ]
+  },
+  {
+   "id": 6007,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception in the same quote is left out: in a building meant for many people the width is 1.16 m.",
+     "correct": "buildings in Norway; free width; entrance door and doors on the ways through a building; in a building meant for many people 1.16 m"
+    }
+   ]
+  },
+  {
+   "id": 6008,
+   "ok": true
+  },
+  {
+   "id": 6009,
+   "ok": true
+  },
+  {
+   "id": 6010,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception in the same quote is left out: 0.76 m for the bathroom door of rooms for the night that need not be of universal design.",
+     "correct": "buildings for the public and workplaces in Norway, which must be of universal design; free width; doors inside the building; not the bathroom door of rooms for the night that need not be of universal design (0.76 m)"
+    }
+   ]
+  },
+  {
+   "id": 6011,
+   "ok": true
+  },
+  {
+   "id": 6012,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"any building\" is too wide: § 1-2 (1) and (2) do not apply § 12-13 (2) e to farm buildings, holiday homes with one home, or detached one-storey homes of up to 30 m2.",
+     "correct": "under a door frame in buildings in Norway; not farm buildings, holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+    }
+   ]
+  },
+  {
+   "id": 6013,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "§ 1-2 (6) a, and (7)",
+   "page": null,
+   "quote": "er det tilstrekkelig at 20 prosent av boenhetene oppfyller kravene til tilgjengelig boenhet i § 12-7 fjerde ledd, § 12-8 første ledd, § 12-11 tredje ledd og § 12-18 tredje ledd, og utforming av bad og toalett i § 12-9 første ledd",
+   "what": "Outside chapter 12, but it limits its rules: in subsidised student housing (and other student housing bound to that use for 20 years) 20 per cent of the homes need be accessible. Neither a row nor the note at the source holds it; it bears on every row on accessible homes and on § 12-9 (1)."
+  },
+  {
+   "clause": "§ 1-2 (6) c",
+   "page": null,
+   "quote": "skal det for besøkende være likestilt tilgang til toalett som oppfyller § 12-9 første ledd i hver etasje i bygning med krav om heis.",
+   "what": "Duty in the same student housing: visitors have equal access to a toilet meeting § 12-9 (1) on every storey, where a lift is required."
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+"s5962": {
+"table": "source_value_extractions",
+"extraction_id": 5962,
+"was": {
+"setting": "way into buildings for the public and workplaces in Norway, which must be of universal design, and into buildings in Norway with homes that must be accessible; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"now": {
+"setting": "area at the main entrance door of buildings for the public and workplaces in Norway, which must be of universal design, and of buildings in Norway with homes that must be accessible; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+},
+"dry_run": false
+},
+"s5967": {
+"table": "source_value_extractions",
+"extraction_id": 5967,
+"was": {
+"setting": "rooms on the entrance floor of an accessible home in Norway; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"now": {
+"setting": "rooms on the entrance floor of an accessible home in Norway; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+},
+"dry_run": false
+},
+"s5971": {
+"table": "source_value_extractions",
+"extraction_id": 5971,
+"was": {
+"setting": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; where many rooms have the same function, one tenth of them is enough unless the use calls for more; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"now": {
+"setting": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; where many rooms have the same function, one tenth of them is enough unless the use calls for more; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+},
+"dry_run": false
+},
+"s5984": {
+"table": "source_value_extractions",
+"extraction_id": 5984,
+"was": {
+"setting": "at least one bathroom of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; a threshold of up to 25 mm counts as step-free (§ 1-3); not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"now": {
+"setting": "at least one bathroom of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3); not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s5995": {
+"table": "source_value_extractions",
+"extraction_id": 5995,
+"was": {
+"setting": "at least one, and one tenth, of the bathrooms on a storey of buildings for the public and workplaces in Norway, which must be of universal design; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"now": {
+"setting": "at least one, and one tenth, of the bathrooms on a storey of buildings for the public and workplaces in Norway, which must be of universal design; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+},
+"dry_run": false
+},
+"s6000": {
+"table": "source_value_extractions",
+"extraction_id": 6000,
+"was": {
+"setting": "storage place or storeroom of a home in Norway that must be accessible; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"now": {
+"setting": "storage place or storeroom of a home in Norway that must be accessible; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+},
+"dry_run": false
+},
+"s6002": {
+"table": "source_value_extractions",
+"extraction_id": 6002,
+"was": {
+"setting": "ways to a balcony, terrace or place outdoors in buildings for the public and workplaces in Norway, which must be of universal design, and on the entrance floor of the homes in buildings in Norway with homes that must be accessible; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"now": {
+"setting": "ways to a balcony, terrace or place outdoors in buildings for the public and workplaces in Norway, which must be of universal design, and on the entrance floor of the homes in buildings in Norway with homes that must be accessible; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+},
+"dry_run": false
+},
+"s6017": {
+"table": "source_value_extractions",
+"extraction_id": 6017,
+"was": {
+"setting": "thresholds in buildings in Norway with homes that must be accessible, and in buildings for the public and workplaces in Norway, which must be of universal design; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"now": {
+"setting": "thresholds in buildings in Norway with homes that must be accessible, and in buildings for the public and workplaces in Norway, which must be of universal design; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+},
+"dry_run": false
+},
+"s6094": {
+"table": "source_value_extractions",
+"extraction_id": 6094,
+"was": {
+"setting": "toilet; what the Norwegian standard NS 11001-1:2009 asks for, as the submission reports it, which says the same of Byggforsk 879.201, the guide of the association of disabled people and the old guide to the rules of 1997"
+},
+"now": {
+"setting": "rails fixed to the wall beside a toilet; a recommendation of the Norwegian standard NS 11001-1:2009, as the submission reports it, which says the same of Byggforsk 879.201, the guide of the association of disabled people and the old guide to the rules of 1997"
+},
+"dry_run": false
+},
+"s6095": {
+"table": "source_value_extractions",
+"extraction_id": 6095,
+"was": {
+"setting": "toilet; what the Norwegian standard NS 11001-1:2009 asks for, as the submission reports it, which says the same of Byggforsk 879.201, the guide of the association of disabled people and the old guide to the rules of 1997; measured from the centre of one rail to the centre of the other"
+},
+"now": {
+"setting": "rails fixed to the wall beside a toilet; a recommendation of the Norwegian standard NS 11001-1:2009, as the submission reports it, which says the same of Byggforsk 879.201, the guide of the association of disabled people and the old guide to the rules of 1997; measured from the centre of one rail to the centre of the other"
+},
+"dry_run": false
+},
+"s6097": {
+"table": "source_value_extractions",
+"extraction_id": 6097,
+"was": {
+"setting": "rails fixed to the toilet itself, as makers sell them, in public places; no height is given"
+},
+"now": {
+"setting": "most rails fixed to the toilet itself, as makers sell them, in public places; no height is given"
+},
+"dry_run": false
+},
+"s6537": {
+"table": "source_value_extractions",
+"extraction_id": 6537,
+"was": {
+"setting": "workplaces and buildings for the public in Norway: owners refuse rails fixed to the wall, because no rule asked that the wall be able to carry them"
+},
+"now": {
+"setting": "workplaces and buildings for the public in Norway: owners often refuse rails fixed to the wall, because no rule asked that the wall be able to carry them"
+},
+"dry_run": false
+},
+"s6547": {
+"table": "source_value_extractions",
+"extraction_id": 6547,
+"was": {
+"setting": "rails fixed to the wall, shown as good examples; the writer regrets the leg that one of them has"
+},
+"now": {
+"setting": "rail fixed to the wall, one of two shown as good examples: the one with a support leg, which the writer regrets"
+},
+"dry_run": false
+},
+"s6629": {
+"table": "source_value_extractions",
+"extraction_id": 6629,
+"was": {
+"setting": "stairs in Norway; no size is given; not stairs used only to run the building, unless they are part of the escape route; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"now": {
+"setting": "stairs in Norway; no size is given in this letter; for main stairs that serve more than one home, and in buildings that must be universally designed, (2) d asks for a depth of at least 1.5 m; not stairs used only to run the building, unless they are part of the escape route; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"e6089": {
+"extraction_id": 6089,
+"field": "echo_of",
+"old": null,
+"new": "NS 11001-1:2009",
+"changed": true,
+"dry_run": false
+},
+"e6090": {
+"extraction_id": 6090,
+"field": "echo_of",
+"old": null,
+"new": "Byggforsk 879.201",
+"changed": true,
+"dry_run": false
+},
+"e6091": {
+"extraction_id": 6091,
+"field": "echo_of",
+"old": null,
+"new": "Byggforsk 879.201",
+"changed": true,
+"dry_run": false
+}
+}
