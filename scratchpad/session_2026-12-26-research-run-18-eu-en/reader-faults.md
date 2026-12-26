@@ -4,7 +4,8 @@ First reading (read_A to read_D):
 
 - `missing`, hoisting power of a lift and of a staircase lift (part A): both rows stand already, in part B's packet.
 - `missing`, REF-01230, opening paragraph ("The European Union has directed that all developments receiving public funds must provide accessibility"): not written. It is about law and public purchase; it says nothing about a building or a person's use of it.
-- Every other fault was applied, and every other missing statement was written as a row.
+- `missing`, REF-01229, p. 8 and 9 (sufficient space around street furniture and facilities): no term holds it and it gives no measure; named in GAP-1043.
+- Every other fault was applied, and every other missing statement was written as a row or, for the exceptions to the criteria (p. 11 and 12), into the note on the reading.
 
 Reading of the adjudicated rows (qc_read):
 
