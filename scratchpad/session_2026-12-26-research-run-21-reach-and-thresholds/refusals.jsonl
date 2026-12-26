@@ -116,3 +116,4 @@
 {"kind": "disposition", "refusal_id": "23072f2f6ff74931939ba55e1fa0ee36", "as": "retried", "gap_id": null, "reason": null, "ts": "2026-12-26 07:00:09.547581"}
 {"kind": "disposition", "refusal_id": "1112d6197bb840ef9712c455f5b5d22e", "as": "retried", "gap_id": null, "reason": null, "ts": "2026-12-26 07:00:09.548697"}
 {"kind": "disposition", "refusal_id": "7d1e94dd2bd94b568cf9d546dd2785a3", "as": "retried", "gap_id": null, "reason": null, "ts": "2026-12-26 07:00:09.549921"}
+{"refusal_id": "d0f0884b63bf4840bcb2278a6e921887", "ts": "2026-12-26 07:00:44.912085", "session": "session_2026-12-26-research-run-21-reach-and-thresholds", "script": "scripts/research/retrieval_log.py", "verb": "retrieval_log", "argv": ["--verify-authors", "--session", "session_2026-12-26-research-run-21-reach-and-thresholds"], "sentence": "BrokenPipeError: [Errno 32] Broken pipe", "db": "data/guidebook.db"}

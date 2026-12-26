@@ -1,0 +1,21 @@
+# Brief for the adjudicator of research run 21
+
+You wrote none of the run's rows. Decide each of the critic's points (`scratchpad/session_2026-12-26-research-run-21-reach-and-thresholds/critic-report.md`), and check the run yourself. Nothing is merged before you have done it (`.claude/commands/research-run.md`, step 7b). The owner decides doctrine; his rulings are in `governance/owner-rulings-guide.md` and, the latest, in `references/project-standards.md` under the headings of 2026-12-26. When facing a presumed conflict, ask first what accessible design is for (his ruling of that day).
+
+**Where to work.** The scratch copy `/tmp/claude-0/s/333476946040/scratchpad/guidebook.db` only (`. scratchpad/session_2026-12-26-research-run-21-reach-and-thresholds/work/env.sh` sets GUIDEBOOK_DB_PATH, S, W, Q). It equals the real database plus the recorded critic's pass. Never write `data/guidebook.db`, never emit a migration, commit or push. No code of the project is changed. Put throw-away scripts in your own new directory under /tmp, never in $Q. Never type anyone's e-mail address or any part of one, not even in a search.
+
+**How to correct.** Through `scripts/db.py` verbs where one exists (`correct-cell` corrects settings, notes, connections, gaps, search notes, locators; `--help` lists tables). By hand only within `workplan/2026-12-23-research-routine/PLAN.md` section 4 (the content is right and no verb can write it; never a tier, a code, an author, title or figure not in something fetched), with `hand()` of `work/hand.py`, which logs each cell to `spot-repairs.jsonl`; its issue_key must have a line in `issues.jsonl` (`work/issue.py KEY TOOL MESSAGE COMMAND HELD_BACK`), and its reason says what the solution is. Put all corrections in one resumable script `work/qc_apply.py` (new), built on `Run` of `work/lib.py` (ids in `work/qc_ids.json`); `work/fix1.py` is a worked example, with `retire-lens-link` and `add-lens-link` for groups. New rows go in `work/rows_Q.txt`, written as `rows_F.txt` is, and `python3 work/load.py Q <ref_id>` loads them; never fill a judged cell by a table or pattern in a script. A wrong row is withdrawn (`retire-extraction`) and written again when no verb corrects it. New or rewritten figures stay `preliminary`, and a verified figure whose read cells you change goes back to it: another instance reads them after you.
+
+**What to decide.**
+1. Each point: accepted, accepted in part, or disputed, with the reason, and what was done. No unit is added in a research run. Faults of code: an entry in `issues.jsonl`, no code.
+2. Your own checks, at least 30 rows of this run against the texts named in `work/critic_brief.md`; every one of the data steps D1 and D2, and a sample of 25 of D3's 914 marks, against the reports named in the rows' notes; the grades and who was studied for REF-01237, REF-01238 and REF-01239; the gaps GAP-1095 to GAP-1098; the aliases; the notes on searches 622 to 635 against the saved lists; the added evidence of CONF-0003; and what of the critic's scope on run 20's repairs the critic did not reach.
+3. Best is to need no web search; if one, plan it first with `python3 scripts/db.py log-search ... --dry-run` in a command of its own, then log it.
+
+**What to hand back.**
+- `scratchpad/session_2026-12-26-research-run-21-reach-and-thresholds/qc-report.md`, like `scratchpad/session_2026-12-26-research-run-20-gbr-en/qc-report.md`: verdict, a table of decisions by finding number, your own findings, questions left open.
+- `work/qc_dispositions.json`: {"<finding_id>": {"disposition": "REPAIRED|REJECTED|PROVISIONAL-DISPUTED", "reason": "..."}} for every finding of the pass whose verdict is SUSTAINED (REPAIRED where any cell of the database was changed for it).
+- `work/qc_rows.json`: {"rows": [...]} of the rows you wrote or whose words you changed, made with `one(id)` of `work/export.py`, for the last reader.
+- The run of `qc_apply.py` with no failures.
+Final message, under 150 words: decisions by count, the gravest thing you corrected, anything only the owner can answer. Plain language in every text a reader may see. You have about 15 minutes; leave out what does not matter to a reader of the guidebook.
+
+PASS_LINE
