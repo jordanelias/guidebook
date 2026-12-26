@@ -542,6 +542,10 @@ of this guidebook is to get people to ask the right questions."* Not a prescript
 legal authority, not a substitute for professional judgment. "Inclusive / accessible / universal"
 here always means *inclusion of persons with disabilities*.
 
+**When confused, or facing a presumed conflict** (owner, 2026-12-26), ask first: *"what does accessible design aim to
+accomplish, and based on that, how does this question/conflict fit into the paradigm of how best to design accessibility
+for people with disabilities?"* Settle it from that answer before putting anything to the owner.
+
 Pre-launch, single author (`@jordanelias`). The governance and tooling are elaborate; **the content
 is barely started.** Query the DB for the real state.
 
