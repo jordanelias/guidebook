@@ -1,0 +1,74 @@
+{
+"rows": [
+{
+"id": 3102,
+"ref": "REF-01186",
+"subject": "door width",
+"definition": "Width left to pass through when an accessible door stands open, clear of its leaf",
+"claimed_value": "85",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "door of a kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch: as observed, four had no problem, four a minor one and two a severe one; by their own account six had none, one a minor one and three a severe one",
+"quote": "Door width 85 cm",
+"where": "Table I; Figure 3, p. 29; manuscript PDF p. 19",
+"english": null,
+"groups": [
+"MOB (context): 'Door width 85 cm' -- Tested with the ten wheelchair users of the thirty people tested, all with limited movement; the counts are in figures 1 to 3 and the notes",
+"d465 (context): 'Door width 85 cm' -- Tested with the ten wheelchair users of the thirty people tested, all with limited movement; the counts are in figures 1 to 3 and the notes",
+"A-REACH (context): 'Door width 85 cm' -- Tested with the ten wheelchair users of the thirty people tested, all with limited movement; the counts are in figures 1 to 3 and the notes"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Nordic Housing Enabler standard definition (Iwarsson and Slaug, 2008): door width 85 cm",
+"stated": "inferred",
+"quote": "accessibility problems were found for at least five participants for each of the 12 design features. One exception was door width, which was only reported to cause accessibility problems by four participants."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01186",
+"measurement_paradigm": "field_observation",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 3103,
+"ref": "REF-01186",
+"subject": "door width",
+"definition": "Width left to pass through when an accessible door stands open, clear of its leaf",
+"claimed_value": "85",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "door of a kitchen built to the standard, ten rollator users aged 69 to 88 making lunch: as observed, eight had no problem and two a minor one; by their own account nine had none and one a minor one",
+"quote": "Door width 85 cm",
+"where": "Table I; Figure 2, p. 28; manuscript PDF p. 19",
+"english": null,
+"groups": [
+"MOB (context): 'Door width 85 cm' -- Tested with the ten rollator users of the thirty people tested, all with limited movement; the counts are in figures 1 to 3 and the notes",
+"d465 (context): 'Door width 85 cm' -- Tested with the ten rollator users of the thirty people tested, all with limited movement; the counts are in figures 1 to 3 and the notes",
+"A-REACH (context): 'Door width 85 cm' -- Tested with the ten rollator users of the thirty people tested, all with limited movement; the counts are in figures 1 to 3 and the notes"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Nordic Housing Enabler standard definition (Iwarsson and Slaug, 2008): door width 85 cm",
+"stated": "inferred",
+"quote": "For those using a rollator, all 12 design features caused accessibility problems."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01186",
+"measurement_paradigm": "field_observation",
+"device_class": "walker_rollator",
+"harm_finding": 1
+}
+]
+}

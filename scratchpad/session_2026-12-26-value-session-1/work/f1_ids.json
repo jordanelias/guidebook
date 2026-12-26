@@ -1,0 +1,26 @@
+{
+"rs10": {
+"specification_id": 10,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs12": {
+"specification_id": 12,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs14": {
+"specification_id": 14,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+}
+}

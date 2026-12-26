@@ -1,0 +1,32 @@
+{
+"rows": [
+{
+"id": 94,
+"ref": "REF-01025",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"claimed_value": "1:20",
+"claimed_unit": "rise:run ratio",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "ramp in or at a building under the Swedish building rules, as FUB, the Swedish organisation for children, young people and adults with intellectual disability, asked in 2007 in its answer to a proposal to revise them; where 1:20 cannot be had it asks for a lifting device",
+"quote": "Eftersom utgångspunkten för föreskrifterna är att en person självständigt ska kunna förflytta sig anser vi det absolut nödvändigt att lutningen 1:20 införs som standard. Vi yrkar att högsta tillåtna ramplutning anges till 1:20. Går inte detta att åstadkomma krävs lyftanordning.",
+"where": "Yttrande, punkt 3:1222 (PDF p. 2)",
+"english": "Since the premise of the regulations is that a person should be able to move about independently, we consider it absolutely necessary that the slope 1:20 be introduced as the standard. We demand that the maximum permitted ramp slope be stated as 1:20. If this cannot be achieved, a lifting device is required.",
+"groups": [
+"MOB (named_in_text): 'rullstolen'",
+"d465 (named_in_text): 'rullstolen'",
+"A-EFFORT (named_in_text): 'rullstolen'",
+"A-REACH (named_in_text): 'rullstolen'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01025",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "manual_self_propelled",
+"harm_finding": 0
+}
+]
+}

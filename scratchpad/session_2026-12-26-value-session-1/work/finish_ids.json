@@ -1,0 +1,97 @@
+{
+"d1004": {
+"finding_id": 1004,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226080237_2026-12-26-value-session-1.sql",
+"disposed_by_session": "session_2026-12-26-value-session-1",
+"disposed_at": "2026-12-26 08:03"
+},
+"d1007": {
+"finding_id": 1007,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226080237_2026-12-26-value-session-1.sql",
+"disposed_by_session": "session_2026-12-26-value-session-1",
+"disposed_at": "2026-12-26 08:03"
+},
+"d1008": {
+"finding_id": 1008,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226080237_2026-12-26-value-session-1.sql",
+"disposed_by_session": "session_2026-12-26-value-session-1",
+"disposed_at": "2026-12-26 08:03"
+},
+"d1009": {
+"finding_id": 1009,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226080237_2026-12-26-value-session-1.sql",
+"disposed_by_session": "session_2026-12-26-value-session-1",
+"disposed_at": "2026-12-26 08:03"
+},
+"d1010": {
+"finding_id": 1010,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226080237_2026-12-26-value-session-1.sql",
+"disposed_by_session": "session_2026-12-26-value-session-1",
+"disposed_at": "2026-12-26 08:03"
+},
+"d1011": {
+"finding_id": 1011,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226080237_2026-12-26-value-session-1.sql",
+"disposed_by_session": "session_2026-12-26-value-session-1",
+"disposed_at": "2026-12-26 08:03"
+},
+"d1012": {
+"finding_id": 1012,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226080237_2026-12-26-value-session-1.sql",
+"disposed_by_session": "session_2026-12-26-value-session-1",
+"disposed_at": "2026-12-26 08:03"
+},
+"d1013": {
+"finding_id": 1013,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226080237_2026-12-26-value-session-1.sql",
+"disposed_by_session": "session_2026-12-26-value-session-1",
+"disposed_at": "2026-12-26 08:03"
+},
+"d1014": {
+"finding_id": 1014,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226080237_2026-12-26-value-session-1.sql",
+"disposed_by_session": "session_2026-12-26-value-session-1",
+"disposed_at": "2026-12-26 08:03"
+},
+"d1015": {
+"finding_id": 1015,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226080237_2026-12-26-value-session-1.sql",
+"disposed_by_session": "session_2026-12-26-value-session-1",
+"disposed_at": "2026-12-26 08:03"
+},
+"d1005": {
+"finding_id": 1005,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted, not disputed, and not mended here: the engine takes the figure from the strongest kind of source alone, no value may be typed, and code is not changed in a session of rows. It stands in the register as GAP-1137, and beside each answer shown in plain words",
+"disposed_by_session": "session_2026-12-26-value-session-1",
+"disposed_at": "2026-12-26 08:03"
+},
+"d1006": {
+"finding_id": 1006,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted, not disputed, and not mended here: the engine takes the figure from the strongest kind of source alone, no value may be typed, and code is not changed in a session of rows. It stands in the register as GAP-1137, and beside each answer shown in plain words",
+"disposed_by_session": "session_2026-12-26-value-session-1",
+"disposed_at": "2026-12-26 08:03"
+},
+"close": {
+"pass_id": 48,
+"closed_at": "2026-12-26 08:03",
+"findings": 20,
+"unresolved": {},
+"database_only": {
+"1017": [
+"data/guidebook.db"
+]
+}
+}
+}

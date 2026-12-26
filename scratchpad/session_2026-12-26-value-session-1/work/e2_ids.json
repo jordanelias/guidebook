@@ -1,0 +1,124 @@
+{
+"rsMOB": {
+"specification_id": 9,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rsA-REACH": {
+"specification_id": 11,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rsd465": {
+"specification_id": 13,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rsNS": {
+"specification_id": 16,
+"parameter_id": 8,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"g3": {
+"gate_id": 3,
+"parameter_id": 9,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-1",
+"dry_run": false
+},
+"g5": {
+"gate_id": 5,
+"parameter_id": 8,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-1",
+"dry_run": false
+},
+"g6": {
+"gate_id": 6,
+"parameter_id": 3,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-1",
+"dry_run": false
+},
+"q9": {
+"gate_id": 7,
+"parameter_id": 9,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q8": {
+"gate_id": 8,
+"parameter_id": 8,
+"identity_code": null,
+"icf_code": null,
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q3": {
+"gate_id": 9,
+"parameter_id": 3,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"a": {
+"table": "gaps",
+"gap_id": "GAP-1125",
+"was": {
+"description": "For people who walk with difficulty only rules give a door width (800 to 900 mm, for toilet stalls and an escape route in the main), and no answer was worked out for them: the figure would rest on an escape route in German workplaces. Owed: a study or disabled people's own words on doors met with crutches or a walking frame; the one held (extraction 3103: two of ten people with a rollator had slight trouble at a door of 85 cm) gives no width to aim for. || CORRECTED 2026-12-26 by session_2026-12-26-value-session-1: rewritten: The sentence was wrong or unclear as first written"
+},
+"now": {
+"description": "For people who walk with difficulty only rules give a door width (750 to 900 mm: toilet stalls, rooms reached by stairs, an escape route). The one study that watched people with a rollator found that two of ten had slight trouble at a door of 85 cm (extraction 3103); it gives no width to aim for. Owed: a study, or disabled people's own words, on doors met with crutches, canes or a walking frame. || CORRECTED 2026-12-26 by session_2026-12-26-value-session-1: rewritten: The sentence was wrong or unclear as first written"
+},
+"dry_run": false
+},
+"b": {
+"table": "gaps",
+"gap_id": "GAP-1126",
+"was": {
+"description": "No work by disabled people themselves (Co-1) and no controlled study gives a door width. The figure rests on one report of an American institute of 2010, whose sample had 189 powered chairs and 30 scooters among 495, and on a French association's memento that repeats the French rule. Whether chairs have grown since then is not known here. Owed: newer measurements. || CORRECTED 2026-12-26 by session_2026-12-26-value-session-1: rewritten: The sentence was wrong or unclear as first written"
+},
+"now": {
+"description": "No controlled study, and no work that names disabled people as its authors (Co-1), gives a door width. The 900 mm rests on a drawing by the Norwegian association of disabled people; the measured figure, 860 mm, on one American report of 2010 on 495 people, 189 of them in powered chairs and 30 on scooters. Whether chairs have grown since then is not known here. Owed: newer measurements, and what wheelchair users themselves ask for. || CORRECTED 2026-12-26 by session_2026-12-26-value-session-1: rewritten: The sentence was wrong or unclear as first written"
+},
+"dry_run": false
+},
+"c": {
+"table": "gaps",
+"gap_id": "GAP-1122",
+"was": {
+"description": "Rules ask for wider doors than the figure shown for wheelchair users. The figure shown, at least 860 mm, comes from an American study. Rules held here ask for more in named places: 900 mm (German workplaces, Korea, European railway stations), 1000 mm (outside doors of buildings for the public in England and Ireland), 1160 mm (buildings for many people in Norway) and 1200 mm (Korean sports buildings, for sports wheelchairs). No source held says that a wider door serves disabled people worse: the study tried one of 1040 mm and found it no harder to use, and says only that wider ones 'could pose some problems'. By the owner's answer of 2026-11-14 the most accommodating value stands unless research shows worse results, so the wider rule would be the figure shown, with a rule's mark. The engine takes the figure from the strongest kind of source alone."
+},
+"now": {
+"description": "Rules ask for wider doors than the figure shown for wheelchair users. The figure shown, 900 mm, comes from an organisation of disabled people. Rules held here ask for more in named places: 1000 mm (outside doors of buildings for the public in England and Ireland), 1160 mm (buildings for many people in Norway) and 1200 mm (Korean sports buildings, for sports wheelchairs). No source held finds that a wider opening is harder to pass: the American study tried one of 1040 mm and found it no harder to use, and says only that wider ones 'could pose some problems'; a study of homes says that wide fire doors are sometimes too heavy to open (extraction 1656). By the owner's answer of 2026-11-14 the most accommodating value stands unless research shows worse results, so the wider rule would be the figure shown, with a rule's mark. The engine takes the figure from the strongest kind of source alone."
+},
+"dry_run": false
+}
+}

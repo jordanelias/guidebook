@@ -1,0 +1,86 @@
+{
+"rows": [
+{
+"id": 7509,
+"ref": "REF-01156",
+"subject": "door width",
+"definition": "Width left to pass through when an accessible door stands open, clear of its leaf",
+"claimed_value": "0.9",
+"claimed_unit": "m",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "door of a toilet in a building for the public or a workplace, in the drawings of the Norwegian association of disabled people; measured in the drawing from the frame to the leaf standing open at 90 degrees; the drawing does not say whether the thickness of the leaf is taken off",
+"quote": "0,9 m",
+"where": "3 Toalett - gode løsninger, p. 4 (PDF p. 4)",
+"english": "0.9 m",
+"groups": [
+"MOB (named_in_text): 'medlemmer i Norges Handikapforbund som bruker manuelle og elektriske rullestoler'",
+"d465 (named_in_text): 'medlemmer i Norges Handikapforbund som bruker manuelle og elektriske rullestoler'",
+"A-REACH (named_in_text): 'medlemmer i Norges Handikapforbund som bruker manuelle og elektriske rullestoler'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01156",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 94,
+"ref": "REF-01025",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"claimed_value": "1:20",
+"claimed_unit": "rise:run ratio",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "ramp in or at a building under the Swedish building rules, as FUB, the Swedish organisation of people with intellectual disability and their families, asked in 2007 in its answer to a proposal to revise them; where 1:20 cannot be had it asks for a lifting device",
+"quote": "Eftersom utgångspunkten för föreskrifterna är att en person självständigt ska kunna förflytta sig anser vi det absolut nödvändigt att lutningen 1:20 införs som standard. Vi yrkar att högsta tillåtna ramplutning anges till 1:20. Går inte detta att åstadkomma krävs lyftanordning.",
+"where": "Yttrande, punkt 3:1222 (PDF p. 2)",
+"english": "Since the premise of the regulations is that a person should be able to move about independently, we consider it absolutely necessary that the slope 1:20 be introduced as the standard. We demand that the maximum permitted ramp slope be stated as 1:20. If this cannot be achieved, a lifting device is required.",
+"groups": [
+"MOB (named_in_text): 'rullstolen'",
+"d465 (named_in_text): 'rullstolen'",
+"A-EFFORT (named_in_text): 'rullstolen'",
+"A-REACH (named_in_text): 'rullstolen'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01025",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "manual_self_propelled",
+"harm_finding": 0
+},
+{
+"id": 1464,
+"ref": "REF-01147",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"claimed_value": "5",
+"claimed_unit": "%",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "ramp to a house, not more than 10 m long, with a level resting place every 10 m where it slopes 4 % or more",
+"quote": "La pente doit être inférieure ou égale à 5 %",
+"where": "Titre: Construction Maison Individuelle pour personne à mobilité réduite; 3. Puis-je accéder à ma maison seul(e) ?, p. 6 (PDF p. 6)",
+"english": "The slope must be less than or equal to 5 %",
+"groups": [
+"MOB (heading): 'personne à mobilité réduite'",
+"d465 (heading): 'personne à mobilité réduite'",
+"A-REACH (heading): 'personne à mobilité réduite'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01037",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

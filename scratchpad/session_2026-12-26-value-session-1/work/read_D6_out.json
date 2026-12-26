@@ -1,0 +1,18 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-1/work/read_D6.json",
+ "rows": [
+  {
+   "id": 94,
+   "ok": true
+  },
+  {
+   "id": 297,
+   "ok": true
+  },
+  {
+   "id": 7508,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

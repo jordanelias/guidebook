@@ -1,0 +1,345 @@
+{
+"cmp5431": {
+"extraction_id": 5431,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"cmp5433": {
+"extraction_id": 5433,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"rt401": {
+"extraction_id": 401,
+"field": "root_type",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ec401": {
+"extraction_id": 401,
+"field": "echo_of",
+"old": null,
+"new": "NF P 98-351",
+"changed": true,
+"dry_run": false
+},
+"ro401": {
+"extraction_id": 401,
+"field": "root_ref_id",
+"old": "REF-01068",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"fr401": {
+"extraction_id": 401,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s25": {
+"scan_id": 255,
+"ref_id": "REF-01025",
+"catalogue_version": 151,
+"file": "session_2026-10-01-research-batch-23/488584f70967745f-text.txt",
+"pages_read": 7,
+"pages_total": 7,
+"text_scope": "full",
+"dry_run": false
+},
+"u94": {
+"extraction_id": 94,
+"field": "claimed_unit",
+"old": "rise:run ratio (requested maximum; a lifting device where it cannot be achieved)",
+"new": "rise:run ratio",
+"changed": true,
+"dry_run": false
+},
+"c94": {
+"table": "source_value_extractions",
+"extraction_id": 94,
+"was": {
+"setting": null
+},
+"now": {
+"setting": "ramp in or at a building under the Swedish building rules, as a disabled people's federation asked in its answer to a proposal of 2007; where 1:20 cannot be had it asks for a lifting device"
+},
+"dry_run": false
+},
+"v101": {
+"extraction_id": 101,
+"field": "claimed_value",
+"old": "8%",
+"new": "8",
+"changed": true,
+"dry_run": false
+},
+"u101": {
+"extraction_id": 101,
+"field": "claimed_unit",
+"old": "% longitudinal slope: <=10% for ramps under 3 m, <=8% for ramps of 3-10 m",
+"new": "%",
+"changed": true,
+"dry_run": false
+},
+"c101": {
+"table": "source_value_extractions",
+"extraction_id": 101,
+"was": {
+"setting": null
+},
+"now": {
+"setting": "ramp of 3 to 10 m on a public street or square in Madrid; the method takes the figure from the Spanish order of 2010 on public spaces, since replaced"
+},
+"dry_run": false
+},
+"t101": {
+"extraction_id": 101,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"ro101": {
+"extraction_id": 101,
+"field": "root_ref_id",
+"old": "REF-01029",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"n101b": {
+"extraction_id": 7502,
+"ref_id": "REF-01029",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25533,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25534,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25535,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"n101b.en": {
+"translation_id": 4021,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k94MOB": {
+"link_id": 25536,
+"extraction_id": 94,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": 81,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"k94d465": {
+"link_id": 25537,
+"extraction_id": 94,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"k94A-EFFORT": {
+"link_id": 25538,
+"extraction_id": 94,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"k447d465": {
+"link_id": 25539,
+"extraction_id": 447,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"k447A-EFFORT": {
+"link_id": 25540,
+"extraction_id": 447,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"k101MOB": {
+"link_id": 25541,
+"extraction_id": 101,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": 88,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"k101d465": {
+"link_id": 25542,
+"extraction_id": 101,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"k101A-REACH": {
+"link_id": 25543,
+"extraction_id": 101,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"s29": {
+"scan_id": 256,
+"ref_id": "REF-01029",
+"catalogue_version": 151,
+"file": "session_2026-12-02-ramp-render-pilot/76d6a5953998c402-full-text.txt",
+"pages_read": 68,
+"pages_total": 68,
+"text_scope": "full",
+"dry_run": false
+},
+"h447": {
+"relation_id": 941,
+"from_extraction_id": 447,
+"relation": "insufficient",
+"dry_run": false
+},
+"hh447": {
+"table": "source_value_extractions",
+"extraction_id": 447,
+"was": {
+"harm_finding": 0,
+"setting": null
+},
+"now": {
+"harm_finding": "1",
+"setting": "ramp of 1:12 in or at a building under the Swedish building rules of the time, in a manual wheelchair, as a disabled people's federation wrote in 2007"
+},
+"dry_run": false
+}
+}

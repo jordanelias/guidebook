@@ -1,0 +1,177 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-1/work/read_D1.json",
+ "rows": [
+  {
+   "id": 7485,
+   "ok": true
+  },
+  {
+   "id": 7486,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The leaf reading is certain only for 7487 ('vantail') and well supported for 7485 (the same 920 mm is asked of a 'vantail'). For sliding doors the source says only 'avoir une largeur de1200 mm' and never says whether the panel or the opening is meant; the setting denies the opening as if the source did. The subject may stand, since the words are those of the door's width.",
+     "correct": "sliding entrance doors of a building; recommended criterion, new buildings and renovation; the document says the width of the door and does not say whether the opening is meant"
+    }
+   ]
+  },
+  {
+   "id": 7487,
+   "ok": true
+  },
+  {
+   "id": 7488,
+   "ok": true
+  },
+  {
+   "id": 7489,
+   "ok": true
+  },
+  {
+   "id": 7490,
+   "ok": true
+  },
+  {
+   "id": 7491,
+   "ok": true
+  },
+  {
+   "id": 7492,
+   "ok": true
+  },
+  {
+   "id": 7493,
+   "ok": true
+  },
+  {
+   "id": 7494,
+   "ok": true
+  },
+  {
+   "id": 7495,
+   "ok": true
+  },
+  {
+   "id": 7496,
+   "ok": true
+  },
+  {
+   "id": 7497,
+   "ok": true
+  },
+  {
+   "id": 7498,
+   "ok": true
+  },
+  {
+   "id": 7499,
+   "ok": true
+  },
+  {
+   "id": 7500,
+   "ok": true
+  },
+  {
+   "id": 7501,
+   "ok": true
+  },
+  {
+   "id": 5412,
+   "ok": true
+  },
+  {
+   "id": 267,
+   "ok": true
+  },
+  {
+   "id": 268,
+   "ok": true
+  },
+  {
+   "id": 271,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The source says only 'largeur des portes' / 'portes d’une largeur minimale de 0,80m', never clear or free width; the row's own setting concedes it. The same words in REF-01139 are filed under the door itself. Nothing in the saved text bears the clear opening.",
+     "correct": "width of the door itself"
+    }
+   ]
+  },
+  {
+   "id": 273,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "門框間之距離 is the distance between the frames. Figure 205.2.3 (PDF p. 12) draws the 90 across the shut leaf, frame to frame: the width of the door as drawn. The same clause uses another word, 淨寬度 (clear width), for sliding and folding doors (row 279). The setting itself says the leaf is not deducted, so it is not the clear opening.",
+     "correct": "width of the door itself"
+    }
+   ]
+  },
+  {
+   "id": 279,
+   "ok": true
+  },
+  {
+   "id": 290,
+   "ok": true
+  },
+  {
+   "id": 296,
+   "ok": true
+  },
+  {
+   "id": 297,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'andra byggnader än bostadshus' is buildings other than residential buildings; 'bostadshus' is not 'blocks of flats' (that is 'flervåningsbostadshus'), and detached houses are among them. The clause also covers 'utrymmen som betjänar användningen av en byggnad' (storerooms, laundry, shared sauna), which the setting leaves out.",
+     "correct": "doors to rooms in buildings other than residential buildings, to the living rooms of homes, to what residents need and to rooms that serve the use of the building; in detached houses the entrance storey only; the opening is measured at the leaf of the opened door"
+    }
+   ]
+  },
+  {
+   "id": 307,
+   "ok": true
+  },
+  {
+   "id": 316,
+   "ok": true
+  },
+  {
+   "id": 341,
+   "ok": true
+  },
+  {
+   "id": 2205,
+   "ok": true
+  },
+  {
+   "id": 5712,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "REF-01047, 2.4.1",
+   "page": 17,
+   "quote": "tjänar som huvudsaklig dörr rekommenderas med tanke på tillgängligheten vara minst 800 mm i småhus och minst 850 mm i andra byggnader",
+   "what": "Clear width ('Den fria bredden på dörrar som', the sentence begins on PDF p. 16) of the door that serves as main door: recommended at least 800 mm in small houses and at least 850 mm in other buildings. Two figures, subject door width; row 296 only says outside doors are ruled elsewhere."
+  },
+  {
+   "clause": "REF-01048, Transformation des bâtiments, Bonnes pratiques",
+   "page": 108,
+   "quote": "Prévoir une largeur libre des portes d’au moins 800 mm.",
+   "what": "Clear width of doors in existing dwellings being altered, where the code's rules inside dwellings do not apply: the guide's own good practice, not the code's rule (rows 316 and 341 hold only the code)."
+  },
+  {
+   "clause": "REF-01147, Schéma 11",
+   "page": 13,
+   "quote": "à l'aide d'une porte coulissante de 1m15 par 2m02",
+   "what": "Sliding door 1.15 m wide in the example of an accessible bathroom; width of the door itself. Its neighbours from the same caption are held (1596, 1597)."
+  }
+ ]
+}

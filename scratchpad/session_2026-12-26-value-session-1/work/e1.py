@@ -1,0 +1,13 @@
+"""After the critic (pass on 852c142c): rows. Resumable: e1_ids.json."""
+from lib import *
+import adder
+r = adder.r = Run("e1_ids")
+M = [("--identity", "MOB"), ("--icf", "d465"), ("--needs", "A-REACH")]
+r("ret", "retire-extraction", "--extraction-id", 7489, "--reason", "Critic of value session 1, finding 1: the drawing measures from the frame to the leaf standing open at 90 degrees, which is the clear opening as drawn. The figure goes back under door width.")
+adder.add("nhf", "REF-01156", 9, "0.9", "m", "=", "0,9 m", "door of a toilet in a building for the public or a workplace, in the drawings of the Norwegian association of disabled people; measured in the drawing from the frame to the leaf standing open at 90 degrees; the drawing does not say whether the thickness of the leaf is taken off", "3 Toalett - gode løsninger, p. 4 (PDF p. 4)", M, "named_in_text", "medlemmer i Norges Handikapforbund som bruker manuelle og elektriske rullestoler", aw="0,9 m", en="0.9 m")
+def cell(k, i, v, why): r(k, "correct-cell", "--table", "source_value_extractions", "--row", i, "--set", "setting=" + v, "--reason", why)
+cell("c94", 94, "ramp in or at a building under the Swedish building rules, as FUB, the Swedish organisation of people with intellectual disability and their families, asked in 2007 in its answer to a proposal to revise them; where 1:20 cannot be had it asks for a lifting device", "Critic, finding 7: the row did not say whose organisation speaks")
+cell("c1464", 1464, "ramp to a house, not more than 10 m long, with a level resting place every 10 m where it slopes 4 % or more", "Critic, finding 7: the passage's own conditions stood only in rows of other measures")
+r("pop", "add-connection", "--confidence", "HIGH", "--connection-type", "CROSS-PARAMETER", "--filed-in", "threshold-door-hardware", "--source-skill", "connection-discovery", "--parameter", 9, "--parameter", 151, "--extraction", 1469, "--description", "The width of a door and the width left to pass are two measures. A French memento gives 90 cm of door for 83 cm of passage. Some sources give the door only: criteria from Québec for blind and partially sighted people ask for doors of 860 mm inside, 920 mm at an entrance and, by preference, 1200 mm where they slide; a Swiss interpretation asks for 0.80 m and names people who are fat and people who walk with canes.")
+cell("c94b", 94, "ramp in or at a building under the Swedish building rules, as FUB, the Swedish organisation for children, young people and adults with intellectual disability, asked in 2007 in its answer to a proposal to revise them; where 1:20 cannot be had it asks for a lifting device", "Second reading: read_E1_out.json")
+r.end(); print(r.d["nhf"]["extraction_id"])

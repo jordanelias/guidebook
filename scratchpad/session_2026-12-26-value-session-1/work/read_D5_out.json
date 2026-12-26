@@ -1,0 +1,5 @@
+{"packet": "scratchpad/session_2026-12-26-value-session-1/work/read_D5.json",
+ "rows": [{"id": 401, "ok": true},
+  {"id": 94, "ok": false, "faults": [{"field": "setting", "problem": "The source dates the federation's answer (Stockholm 2007-01-10, PDF p. 7), not the proposal it answers; the text gives no date for the proposal, so 'a proposal of 2007' says more than the source.", "correct": "ramp in or at a building under the Swedish building rules, as a disabled people's federation asked in 2007 in its answer to a proposal to revise them; where 1:20 cannot be had it asks for a lifting device"}]},
+  {"id": 447, "ok": true}],
+ "missing": []}

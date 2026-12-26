@@ -1,0 +1,88 @@
+{
+"ret": {
+"extraction_id": 7489,
+"retired": true,
+"retired_at": "2026-12-26 08:00",
+"dry_run": false
+},
+"nhf": {
+"extraction_id": 7509,
+"ref_id": "REF-01156",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25696,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25697,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25698,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.9",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"nhf.en": {
+"translation_id": 4028,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c94": {
+"table": "source_value_extractions",
+"extraction_id": 94,
+"was": {
+"setting": "ramp in or at a building under the Swedish building rules, as a disabled people's federation asked in 2007 in its answer to a proposal to revise them; where 1:20 cannot be had it asks for a lifting device"
+},
+"now": {
+"setting": "ramp in or at a building under the Swedish building rules, as FUB, the Swedish organisation of people with intellectual disability and their families, asked in 2007 in its answer to a proposal to revise them; where 1:20 cannot be had it asks for a lifting device"
+},
+"dry_run": false
+},
+"c1464": {
+"table": "source_value_extractions",
+"extraction_id": 1464,
+"was": {
+"setting": "ramp to a house"
+},
+"now": {
+"setting": "ramp to a house, not more than 10 m long, with a level resting place every 10 m where it slopes 4 % or more"
+},
+"dry_run": false
+},
+"pop": {
+"con_id": "CON-0078",
+"dry_run": false
+},
+"c94b": {
+"table": "source_value_extractions",
+"extraction_id": 94,
+"was": {
+"setting": "ramp in or at a building under the Swedish building rules, as FUB, the Swedish organisation of people with intellectual disability and their families, asked in 2007 in its answer to a proposal to revise them; where 1:20 cannot be had it asks for a lifting device"
+},
+"now": {
+"setting": "ramp in or at a building under the Swedish building rules, as FUB, the Swedish organisation for children, young people and adults with intellectual disability, asked in 2007 in its answer to a proposal to revise them; where 1:20 cannot be had it asks for a lifting device"
+},
+"dry_run": false
+}
+}
