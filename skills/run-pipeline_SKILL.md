@@ -112,11 +112,14 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   (a hearing loop, a visual alarm) is related to its element by `element has provision` and is never made a parameter
   (OD-56).
 - `set-parameter-direction --ref-id` records which way is better **from an admitted source** that holds an
-  extraction for the parameter (ledger 2026-10-30, ACTION 6; stored in `base_parameters.direction_ref_id`); a
-  direction with no source is refused. Without a direction stage 6 cannot select a value and says so in its gap. A
-  direction set before that rule carries no source (derive: `SELECT parameter_id FROM base_parameters WHERE
-  accessibility_direction IS NOT NULL AND direction_ref_id IS NULL`): it stands as history, and whether it is
-  backfilled, and whether `contested` takes a source, are open owner question 7 of the 2026-11-06 round-3 adjudication.
+  extraction for the parameter (ledger 2026-10-30, ACTION 6; stored in `base_parameters.direction_ref_id`). Where no
+  source states it, `--our-judgment` records the project's own (owner 2026-12-26, OD-187): accepted only where every
+  figure held for the parameter sets the limit on the same side, never where a conflict not withdrawn names the
+  parameter or for `contested`, with the reason in `--rationale`. A direction that names no source is the project's judgment (derive: `SELECT parameter_id FROM
+  base_parameters WHERE accessibility_direction IS NOT NULL AND direction_ref_id IS NULL`); it gives way to a source's
+  statement, and the engine stops using it when a figure stops setting the limit on that side or a conflict is
+  recorded on the parameter. `contested` always names the
+  source that says the opposite. Without a direction stage 6 cannot select a value and says so in its gap.
 - Checks: `scripts/validate_parameters.py`, `scripts/audit/schema_reference_audit.py`,
   `scripts/audit/identifier_floor_audit.py`.
 
@@ -362,8 +365,9 @@ with its own warrant on another basis retires the context link in the same call;
   with `add-lens-link`; `cell-status` lists under judgment those of a parameter still without one. A statement about a provision (how to place or install it, that it be
   present; owner 2026-12-09) is `add-extraction --provision-term-id <term>` in place of `--parameter-id`, with a lens
   as for a figure, `--claim-type` qualitative, framework or absent, and no unit or comparator: a number it states is a
-  figure, written under its parameter. Its source needs a catalogue reading, and the row is not marked `verified` until a
-  reading's coverage of a provision can be recorded. Each flag repeats, one link per code in `extraction_lens_links` (the
+  figure, written under its parameter. Its source needs a catalogue reading. It is written preliminary and marked
+  `verified` as a figure is, once a second reader has been shown its words and the provision it is filed under and found
+  it right; the source's catalogue reading must be full and read, not pre-screened (owner 2026-12-26, OD-191). Each flag repeats, one link per code in `extraction_lens_links` (the
   figure's own lens columns are held NULL), and `--lens-basis` with `--lens-basis-text` (the figure's own words that
   name the group, or, for a code value's `context` basis, the words that state its context, with `--lens-basis-reason`)
   are required with any lens flag; a code with a different warrant, or a judged one that replaces a carried link, is
@@ -378,7 +382,8 @@ with its own warrant on another basis retires the context link in the same call;
   (source, parameter) no `source_scans` row covers (record the reading first); `--extraction-status verified`
   (its writer is its only reader; `amend-extraction` marks it, given a full-scope covering reading (OR-11a) and, in `--reason`, the path of
   the second reader's report, `{"packet": "scratchpad/<session>/<file>.json", "rows": [{"id": N, "ok": true}]}`, whose shape and whose packet's are in `.claude/agents/second-reader.md`; a figure read as wrong is corrected and read again, and a change of its value, unit,
-  comparator, role or setting puts a verified one back to preliminary); an exemption that does not name the page render it was read from, when several are held; a numerical or range row with no locator —
+  comparator, role, setting, `echo_of`, `root_type` or `root_ref_id` puts a verified one back to preliminary; a report
+  named in `--reason` that faults the row refuses the mark, whatever another says); an exemption that does not name the page render it was read from, when several are held; a numerical or range row with no locator —
   `--source-section` suffices below tier 4, the locator hierarchy (`--loc-division` … `--loc-subclause`) is
   required from tier 4 — unless `[UNVERIFIED-QUANT]` is in `--notes` (R3); `--verbatim-exempt` when a decodable body is held for the source (a fetched `text/*` page, a derived text, or a PDF
   with a text layer) and no page render is persisted (`scripts/research/page_image.py`; the refusal names the files and the
@@ -408,7 +413,9 @@ with its own warrant on another basis retires the context link in the same call;
   another guide's or a maker's figure. Look for the source's own figure in its conclusions or recommendations: it is a second
   row, a `claim`. A source that puts a norm's figure forward as its own guidance or criterion, in a catalogue it draws up
   itself for instance, asks for it: a `claim` too, whose `--root-ref-id` (or `--echo-of`, when the norm is not held) names the
-  norm. The engine weighs it at the source's own tier; whether it should is an open owner question (OD-180).
+  norm. Give it `--root-type committee_assertion`: the engine then shows the figure at the norm's mark where that is
+  weaker than the source's, unless a study is recorded as confirming it (`relate-extraction … confirms`); a norm not held
+  here counts as the lowest mark until it is admitted (owner 2026-12-26, OD-180).
 - `relate-extraction` for comparators (`--cross-source <reason>` makes a condition drawn from another document an
   explicit synthesis act; the quote verifies the from-source only), `derive-extraction` for computed figures (the comparator and the unit are its inputs'; a derived figure has no quote or locator of its own: its words and its place are its inputs', reached through its `derived_from` edges),
   `raise-follow-up` for doubtful rows — its `--reason` vocabulary is `extraction_follow_ups.reason` (`raise-follow-up
@@ -481,9 +488,9 @@ with its own warrant on another basis retires the context link in the same call;
      "never by highlighting the steepest code value" (2026-10-30) is an open owner question (OI-55 (9)): read the
      headline and the branches together and flag a case where they pull apart, do not rule on it. A cell with no direction, whose figures would give a value under either direction, is
      `pending` with no marker and names `set-parameter-direction` in its gap (OD-144: no circle beside no number); a
-     cell empty for another reason (every claim conditioned, OR-2; no numeric claim) keeps its state. A parameter whose direction stands with no source (history from before the source rule; derive it as in
-     stage 1) is read by that direction, and the report's `direction_ref_id` is NULL for it; whether that is
-     backfilled is open owner question 7 of the 2026-11-06 round-3 adjudication.
+     cell empty for another reason (every claim conditioned, OR-2; no numeric claim) keeps its state. A parameter whose direction names no source (derive it as in stage 1) is read by that direction as the project's own
+     judgment while every figure held sets the limit on that side and no conflict is recorded on the parameter; the report says whether the direction is ours and
+     whether it has lapsed, and the value's note carries it (OD-187).
   2. **Code is the weakest tier, not disqualified** (Option A, tier-system §8; ledger 2026-10-30, ratified). A
      determination resting on T4–T6 alone is `stated` at its tier's marker (`tier-system.md` §5: ◐ for T4, ○ for T5
      or T6), from one source up, with the code-derived flag and the convergence-not-evidence caveat, and is **never ●**

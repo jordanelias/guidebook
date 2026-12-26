@@ -232,7 +232,7 @@ Known resolution archetypes (apply where evidence supports):
 - `references/connection-register-active.md` (archived)
 
 **Preceded by:** population-specific extractions for the parameter
-**Followed by:** the determination. Where the conflict is irreducible, `set-parameter-direction --direction contested` records it, but the writer requires `--ref-id`, one admitted source holding an extraction for the parameter; whether a contested direction takes one source or one per side is open owner question 7 of the 2026-11-06 round-3 adjudication
+**Followed by:** the determination. Where the conflict is irreducible, `set-parameter-direction --direction contested` records it, naming with `--ref-id` the admitted source that says the opposite for some group, and both groups and both sources in `--rationale` (owner 2026-12-26, OD-187). A conflict recorded on a parameter and not RETIRED or SUPERSEDED also stops the project saying a direction for it itself (`--our-judgment`): file one only where the groups do need opposite things
 
 ---
 

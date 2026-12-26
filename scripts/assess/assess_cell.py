@@ -130,7 +130,14 @@ from schemas.evidence_state import (  # noqa: E402
     ConvergenceAssessment, EvidenceStateRecord, ProvisionalConfidenceFlag,
 )
 
-RULE_VERSION = "pilot-10"  # pilot-10 (GAP-872): a finding that only repeats a rule's figure supplies no direction
+RULE_VERSION = "pilot-11"  # pilot-11 (owner 2026-12-26): a figure taken from a rule carries the rule's mark where that is
+#   weaker than its source's, unless a study confirms it (OD-180, `rule_bands`); a direction that names no source is the
+#   project's own judgment and holds only while every figure sets the limit on its side (OD-187, `dbcore.limit_side`).
+#   A recorded conflict on the parameter bars the project's judgment (`dbcore.judgment_bar`), only a study's own row
+#   confirms a figure (`STUDY_ROOT_TYPES`), and the answer's note says where a figure is a rule's or names a work of
+#   unsettled kind (`figure_origins`), with the code-derived flag where the whole basis is rules' figures.
+#   The sha payload is as pilot-10's.
+#   pilot-10 (GAP-872): a finding that only repeats a rule's figure supplies no direction
 #   (`_no_rule_repeat`); before, a tier 2 source quoting a building rule made that rule's own figure look backed by a
 #   finding. The sha payload is unchanged.
 #   pilot-9 (T-117, OD-57, OD-59, OD-64; T-056 item 3a, OD-48): the marker is the tier-system
@@ -309,6 +316,66 @@ def _gather(conn, join, where, params):
                 f"ORDER BY e.ref_id", params)]
 
 
+#: The grade a figure takes from a rule that is named and not held: the lowest rule tier, until the rule is admitted
+#: and the row points at it (`root_ref_id`). One home; `governance/tier-system.md` section 5 states it.
+UNHELD_RULE_BAND = EvidenceMarker.WEAK
+
+#: The `root_type` of a row that is a study's own: it measured, asked disabled people or calculated. The set
+#: `v_value_independence` counts as origins (codes and standards are not). Only such a row confirms a figure.
+STUDY_ROOT_TYPES = ("measurement_primary", "participatory_finding", "derived_calculation")
+
+
+def rule_bands(conn, parameter_id):
+    """{extraction_id: band} for the live figures of the parameter that carry a RULE'S grade, not
+    their source's (owner 2026-12-26, OD-180: "A figure a source takes from a rule or standard carries the rule's grade
+    unless a study confirms the figure"; the confirmation is R39's `confirms` edge, `_confirmed_bands`).
+
+    A figure is taken from a rule when its row says a committee laid it down (`root_type='committee_assertion'`) and
+    names a work other than its own source: a held one (`root_ref_id`), whose grade is read from its own row, or one
+    named only in `echo_of`, which is graded `UNHELD_RULE_BAND`. The rule's grade is carried only where its circle is
+    weaker than the source's own (`band`): a mark is never raised by naming a rule, and a figure whose rule has the
+    same circle changes nothing. The source's tier is not changed. A source with no tier has no circle to lower and
+    never governs, so its rows are not asked. A fixture without the cells has no such figure."""
+    if not all(_has_column(conn, "source_value_extractions", c) for c in ("echo_of", "root_type", "root_ref_id")):
+        return {}
+    out = {}
+    for eid, tier, etype, r_tier, r_type in conn.execute(
+            "SELECT x.extraction_id, e.tier, e.evidence_type, g.tier, g.evidence_type "
+            "FROM source_value_extractions x JOIN evidence_sources e ON e.ref_id = x.ref_id "
+            "LEFT JOIN evidence_sources g ON g.ref_id = x.root_ref_id AND g.ref_id <> x.ref_id "
+            "WHERE x.parameter_id = ? AND x.root_type = 'committee_assertion' AND e.tier IS NOT NULL "
+            f"AND (g.ref_id IS NOT NULL OR x.echo_of IS NOT NULL) {_live_figure(conn, 'x')}", (parameter_id,)):
+        rule = band(r_tier, r_type) if r_tier is not None else UNHELD_RULE_BAND
+        if rule.ordinal < band(tier, etype).ordinal:
+            out[eid] = rule
+    return out
+
+
+def figure_origins(conn, parameter_id):
+    """{extraction_id: "rule" | "unsettled"} for the live figures a reader is told about in the answer's note.
+
+    "rule": the figure is a rule's or standard's -- its own source's tier is in the regulatory stratum, or a committee
+    laid it down (`root_type='committee_assertion'`) and it names another work that is in that stratum or is not held.
+    "unsettled": it names another work (`echo_of`) and its root cells do not say what that work is (`untraced` or
+    empty), or call the figure the source's own. Nothing is guessed from the name: the row is repaired by reading it.
+    A fixture without the cells has no such figure."""
+    if not all(_has_column(conn, "source_value_extractions", c) for c in ("echo_of", "root_type", "root_ref_id")):
+        return {}
+    out = {}
+    for eid, tier, root_type, echo, own_root, r_ref, r_tier in conn.execute(
+            "SELECT x.extraction_id, e.tier, x.root_type, x.echo_of, x.root_ref_id = x.ref_id, g.ref_id, g.tier "
+            "FROM source_value_extractions x JOIN evidence_sources e ON e.ref_id = x.ref_id "
+            "LEFT JOIN evidence_sources g ON g.ref_id = x.root_ref_id AND g.ref_id <> x.ref_id "
+            f"WHERE x.parameter_id = ? {_live_figure(conn, 'x')}", (parameter_id,)):
+        named_rule = (root_type == "committee_assertion" and (r_ref is not None or echo is not None)
+                      and (r_tier is None or r_tier >= dbcore.REGULATORY_FROM_TIER))
+        if named_rule or (tier is not None and tier >= dbcore.REGULATORY_FROM_TIER):
+            out[eid] = "rule"
+        elif echo is not None and (root_type in (None, "untraced") or (root_type != "committee_assertion" and own_root)):
+            out[eid] = "unsettled"
+    return out
+
+
 def gather_sources(conn, parameter_id, lens):
     """The sources holding an EXTRACTION FOR THIS PARAMETER. Not the slug's sources.
 
@@ -463,9 +530,9 @@ def _no_rule_repeat(conn, alias):
     work, `root_type='committee_assertion'` says its figure is a committee's). Such a row examined nobody, so it says
     nothing about which end of a range serves people: the owner's ground for counting findings is that they examine impacts
     (2026-09-16), at whatever tier. NOT left out, because no ruling settles it: a review's report of a study, or of any work
-    but a rule (`echo_of` with another root_type); a row that `confirms` a figure, whose edge records that a study tested
-    it (owner 2026-09-13); a `claim`, the source's own demand even where it takes a norm's figure over, which is weighed at
-    that source's tier."""
+    but a rule (`echo_of` with another root_type); a study's row that `confirms` a figure, whose edge records that a study
+    tested it (owner 2026-09-13; a row that repeats a rule confirms nothing, `_confirmed_bands`); a `claim`. A source that puts the norm's figure forward as its own demand keeps it as a `claim`;
+    it supplies the value and carries the rule's mark (`rule_bands`, OD-180)."""
     if not _has_column(conn, "source_value_extractions", "echo_of"):
         return ""
     return f"AND NOT ({alias}.echo_of IS NOT NULL AND {alias}.root_type IS 'committee_assertion')"
@@ -1342,16 +1409,21 @@ def thin_extractions(conn, lens, extraction_ids):
     return thin
 
 
-def _confirmed_bands(conn, parameter_id, links, confirmer_anchors, lens, bands):
+def _confirmed_bands(conn, parameter_id, links, confirmer_anchors, lens, bands, rule_bands=None):
     """R39: each governing source's band under confirmation by study. One confirmed clause does
     not confirm the code (owner 2026-10-21): an unconfirmed row takes its source's own band
     (`bands`, the tier-system section 5 table; it was weak while a regulatory source could be
     nothing else), and a source takes the floor of the mean of its rows, so it reaches the
-    confirming band only when every row does. Returns (bands, confirmed): every governing source's
-    band, and the sources every governing row of which a study confirms (only those are a "confirmed
-    claim, not a regulation-only floor", OR-22 and OR-22b).
+    confirming band only when every row does. Returns (bands, confirmed, by_row, confirmed_rows): every
+    governing source's band, the sources every governing row of which a study confirms (only those are a
+    "confirmed claim, not a regulation-only floor", OR-22 and OR-22b), every governing row's own band and the
+    rows a study confirms. A row
+    no study confirms that takes its figure from a rule (the `rule_bands` argument) carries the
+    rule's band, not its source's (OD-180).
 
-    A row is confirmed by a `confirms` edge, whose referent is that row, from a VERIFIED
+    A row is confirmed by a `confirms` edge, whose referent is that row, from a row that is a study's
+    own (`STUDY_ROOT_TYPES`: a row that repeats a rule, or whose origin is untraced or empty, confirms
+    nothing; a fixture without `root_type` is not asked) of a VERIFIED
     anchoring source (`confirmer_anchors`, from `gather_confirmers`: not the direction set, which
     leaves out an `absent` row) through a finding row of THIS parameter that is
     not skimmed (`_publishable_clause`). An `absent` row confirms, because the edge is itself the
@@ -1364,28 +1436,32 @@ def _confirmed_bands(conn, parameter_id, links, confirmer_anchors, lens, bands):
     (`_lens_clause`, as in `gather_confirmers`): a finding tagged for another group confirms nothing
     here, though its source is a confirmer through a row that is."""
     rows = {l["extraction_id"]: l["ref_id"] for l in links if l["role"] == "governing"}
-    if not rows or not _table_exists(conn, "extraction_relations"):
-        return dict(bands), set()
+    rule_bands = rule_bands or {}
     confirmer_bands = {r["ref_id"]: band(r["tier"], r["evidence_type"])
                        for r in confirmer_anchors if _verified(r)}
     skim, skim_params = _publishable_clause(conn, "e")
     lens_sql, lens_vals = _lens_clause(conn, lens, "e")
+    study_sql = (f"AND e.root_type IN ({','.join(repr(t) for t in STUDY_ROOT_TYPES)})"
+                 if _has_column(conn, "source_value_extractions", "root_type") else "")
     confirmers = {}
     for to_id, from_ref in conn.execute(
             "SELECT r.to_extraction_id, e.ref_id FROM extraction_relations r "
             "JOIN source_value_extractions e ON e.extraction_id = r.from_extraction_id "
             "WHERE r.relation = 'confirms' AND e.parameter_id = ? "
-            "AND e.figure_role IN (%s) %s %s AND r.to_extraction_id IN (%s)"
-            % (",".join("?" * len(DIRECTION_SUPPLYING_ROLES)), skim, lens_sql, ",".join("?" * len(rows))),
-            (parameter_id, *DIRECTION_SUPPLYING_ROLES, *skim_params, *lens_vals, *rows)):
+            "AND e.figure_role IN (%s) %s %s %s AND r.to_extraction_id IN (%s)"
+            % (",".join("?" * len(DIRECTION_SUPPLYING_ROLES)), study_sql, skim, lens_sql, ",".join("?" * len(rows))),
+            (parameter_id, *DIRECTION_SUPPLYING_ROLES, *skim_params, *lens_vals, *rows)
+            ) if rows and _table_exists(conn, "extraction_relations") else ():
         if from_ref in confirmer_bands:
             confirmers.setdefault(to_id, {})[from_ref] = confirmer_bands[from_ref]
+    by_row = {eid: floor_mean(confirmers[eid].values()) if eid in confirmers else rule_bands.get(eid, bands[ref])
+              for eid, ref in rows.items()}
     by_source = {}
     for eid, ref in rows.items():
-        by_source.setdefault(ref, []).append(
-            floor_mean(confirmers[eid].values()) if eid in confirmers else bands[ref])
+        by_source.setdefault(ref, []).append(by_row[eid])
     return ({**bands, **{ref: floor_mean(rb) for ref, rb in by_source.items()}},
-            {ref for ref in by_source if all(eid in confirmers for eid, r in rows.items() if r == ref)})
+            {ref for ref in by_source if all(eid in confirmers for eid, r in rows.items() if r == ref)}, by_row,
+            set(confirmers))
 
 
 def determine(conn, parameter_id, lens, slug, note):
@@ -1708,7 +1784,7 @@ def determine(conn, parameter_id, lens, slug, note):
     _has_params = conn.execute(
         "SELECT 1 FROM sqlite_master WHERE type='table' AND name='base_parameters'"
     ).fetchone() is not None
-    _direction, _direction_ref = None, None
+    _direction, _direction_ref, _rationale = None, None, None
     if _has_params:
         _cols = {r[1] for r in conn.execute("PRAGMA table_info(base_parameters)")}
         if "accessibility_direction" in _cols:
@@ -1721,6 +1797,20 @@ def determine(conn, parameter_id, lens, slug, note):
                 (parameter_id,)).fetchone()
             _direction = _dir_row[0] if _dir_row else None
             _direction_ref = _dir_row[1] if _dir_row and len(_dir_row) > 1 else None
+            if "direction_rationale" in _cols:
+                _rationale = conn.execute("SELECT direction_rationale FROM base_parameters WHERE parameter_id = ?",
+                                          (parameter_id,)).fetchone()
+                _rationale = _rationale[0] if _rationale else None
+    # OUR OWN JUDGMENT OF DIRECTION (owner 2026-12-26, OD-187). A direction that names no source is the project's, and
+    # holds "only where every rule found sets the limit on the same side" and no recorded conflict says groups need
+    # opposite things: asked again on every run (`dbcore.judgment_bar`), never trusted from the day it was written.
+    # Where it no longer holds, the cell is computed as having no direction and says why. A fixture whose
+    # `base_parameters` has no source column records nobody's.
+    _ours = (_direction in ("higher_is_better", "lower_is_better") and _direction_ref is None
+             and "direction_ref_id" in _cols)
+    _direction_lapsed = _lapsed_why = None
+    if _ours and (_lapsed_why := dbcore.judgment_bar(conn, parameter_id, _direction)):
+        _direction_lapsed, _direction, _ours = _direction, None, False
     value_min, value_max, value_unit, value_note, value_notations, stating_ids = \
         compose_value(conn, links, _direction)
     # NO DIRECTION, NO ANSWER (owner 2026-12-14, OD-144; run-pipeline section 6). When the only thing that stops a value
@@ -1811,12 +1901,15 @@ def determine(conn, parameter_id, lens, slug, note):
             not _verified(r) for r in finding_recs + confirmer_recs if not _is_disqualified(r))
 
     # THE MARKER (migration 116; T-117). Only a stated or provisional cell carries one. A cell that
-    # SHOWS A VALUE takes the mark of the sources that state it (OD-59, "its own"; `own`): the
-    # tier-system section 5 circle, or the warning marker in place of it for a grey basis (OD-64).
+    # SHOWS A VALUE takes the mark of the figures that state it (OD-59, "its own"; `own`): the
+    # tier-system section 5 circle, the rule's circle for a figure taken from a rule (OD-180,
+    # `rule_bands`), or the warning marker in place of it for a grey basis (OD-64). Several stating
+    # sources with circles take the strongest (OD-92).
     # Where that needs an owner answer the cell is REFUSED, naming every question that blocks it:
     # a stating source that is not VERIFIED (OD-99 Question 1, and OD-100 if it could not be
-    # retrieved: this engine reads no retrieval log, so it cannot tell the two apart), and stating
-    # sources whose marks differ, or could differ under either answer to OD-99 Question 1 (OD-92). A
+    # retrieved: this engine reads no retrieval log, so it cannot tell the two apart), and, where a
+    # stating source is unverified, grey or thin, stating sources whose marks differ, or could differ
+    # under either answer to OD-99 Question 1 (OD-92). A
     # cell that shows no value keeps RULINGS R7: the floor of the mean of its VERIFIED governing
     # sources' circles, weak when none is verified. A floor claim is no longer pinned weak: a T4 basis
     # shows the half circle ("T4 only half circle"). A row confirmed by a study takes the study's band
@@ -1838,16 +1931,20 @@ def determine(conn, parameter_id, lens, slug, note):
     thin = thin_extractions(conn, lens, [l["extraction_id"] for l in links if l["in_lens"]])
     _unusable = unusable_figures(conn, parameter_id)
     marker = None
+    _rule = rule_bands(conn, parameter_id)
     if state in ("stated", "provisional"):
         by_ref = {r["ref_id"]: r for r in recs}
         bands = {g: band(by_ref[g]["tier"], by_ref[g]["evidence_type"]) for g in governing}
-        confirmed, wholly_confirmed = _confirmed_bands(conn, parameter_id, links, confirmer_anchors, lens, bands)
+        confirmed, wholly_confirmed, row_band, confirmed_rows = _confirmed_bands(
+            conn, parameter_id, links, confirmer_anchors, lens, bands, _rule)
         if value_min is not None or value_max is not None:
             _ref_of = {l["extraction_id"]: l["ref_id"] for l in links}
             basis = sorted({_ref_of[e] for e in stating_ids})
             if not basis:
                 raise AssertionError("engine defect: a value is shown that no governing row states")
-            marks = {g: own(by_ref[g], confirmed[g]) for g in basis}
+            # The band of the figures that state the value (OD-59 "its own"; OD-180: a figure taken from a rule carries
+            # the rule's grade, whatever else its source states in the cell).
+            marks = {g: own(by_ref[g], floor_mean([row_band[e] for e in stating_ids if _ref_of[e] == g])) for g in basis}
             marks = {g: (EvidenceMarker.WARNING if m is not None
                          and all(e in thin for e in stating_ids if _ref_of[e] == g) else m)
                      for g, m in marks.items()}
@@ -1861,7 +1958,11 @@ def determine(conn, parameter_id, lens, slug, note):
                     f"carries the warning marker or its tier's circle, and whether a source that "
                     f"could not be retrieved may govern at all, the owner answered on 2026-12-06; "
                     f"this engine does not apply those answers yet.")
-            if len(basis) > 1 and any(
+            # OD-92 (owner 2026-12-06: "Strongest verified, non-grey"), applied where it can be without OD-99: when every
+            # source stating the value is verified and none is grey or thin, the marks are all circles and the value
+            # takes the strongest. With an unverified, grey or thin source among them the cell is still refused below.
+            circles = all(m is not None and m is not EvidenceMarker.WARNING for m in marks.values())
+            if len(basis) > 1 and not circles and any(
                     len({m or alt(g) for g, m in marks.items()}) > 1
                     for alt in (lambda g: EvidenceMarker.WARNING, lambda g: confirmed[g])):
                 blocked.append(
@@ -1874,7 +1975,7 @@ def determine(conn, parameter_id, lens, slug, note):
                 raise OpenQuestion(
                     f"parameter {parameter_id} ({lens_key(lens)}): the cell is refused, naming every "
                     f"question that blocks it. " + " ".join(blocked) + " Nothing written.", links)
-            mark = next(iter(marks.values()))
+            mark = max(marks.values(), key=lambda m: m.ordinal) if circles else next(iter(marks.values()))
         else:
             basis = [g for g in governing if _verified(by_ref[g])]
             mark = floor_mean([confirmed[g] for g in basis] or [EvidenceMarker.WEAK])
@@ -1886,11 +1987,37 @@ def determine(conn, parameter_id, lens, slug, note):
             tier_basis = tier_basis.replace("(regulatory_stratum_only)", "(confirmed_by_study)")
         marker = mark.value
 
+    # WHAT THE READER IS TOLD ABOUT THE ANSWER ITSELF. Plain sentences, saying only what the rows record.
+    if marker is not None and (value_min is not None or value_max is not None):
+        origins = figure_origins(conn, parameter_id)
+        of = lambda e: None if e in confirmed_rows else origins.get(e)                      # noqa: E731
+        said = []
+        if all(of(e) == "rule" for e in stating_ids):
+            said.append("the figure is taken from a building rule or standard, and no study is recorded as "
+                        "confirming it")
+            # The code-derived flag (tier-system section 5), where its meaning fits: the whole basis of the cell is
+            # rules' figures. A cell with findings keeps the flags it has.
+            if not (regulatory_stratum_only or rests_on_proxy_inference or finding_anchors) and all(
+                    of(l["extraction_id"]) == "rule" for l in links if l["role"] == "governing"):
+                regulatory_stratum_only = 1
+                tier_basis += "(regulatory_stratum_only)"
+        if any(of(e) == "unsettled" for e in stating_ids):
+            said.append("a figure stating this value names another work whose kind is not yet settled")
+        if _ours:
+            # Marked as ours on the answer itself (OD-187, "marked as our judgment"), with the reason stored.
+            said.append(f"the direction ({_direction.replace('_', ' ')}) is the project's own judgment, and no source is "
+                        "named for it"
+                        + (f". Reason recorded: {_rationale.strip()}" if (_rationale or "").strip() else ""))
+        if said:
+            value_note = "; ".join(([value_note] if value_note else []) + said)
+
     return {
         "links": links,
         "marker": marker,
         # Research owed (OD-140): the figures in this cell that no recorded source connects to its group.
         "thin_extractions": sorted(thin),
+        # OD-180: the governing figures that carry a rule's grade, not their source's (`rule_bands`).
+        "rule_graded": sorted(l["extraction_id"] for l in links if l["role"] == "governing" and l["extraction_id"] in _rule),
         # OD-144: pending only because no accessibility_direction is recorded (`gap_account` names the verb).
         "pending_for_direction": pending_for_direction,
         # Left out whatever their role: rejected by a second reader, or not yet translated (`unusable_figures`).
@@ -1911,6 +2038,9 @@ def determine(conn, parameter_id, lens, slug, note):
         "value_note": value_note, "value_notations": value_notations,
         "accessibility_direction": _direction,
         "direction_ref_id": _direction_ref,
+        # OD-187: the direction is the project's own judgment (it names no source), or was and no longer holds.
+        "direction_is_our_judgment": _ours,
+        "direction_lapsed": _direction_lapsed, "direction_lapsed_why": _lapsed_why,
         # The two counts name their scope: the figures of the parameter the cell's lens reaches, and
         # those it does not. Neither is "the parameter's extractions".
         "n_extractions_in_lens": n_extractions, "n_extractions_outside_lens": n_outside_lens,
@@ -2026,9 +2156,14 @@ def gap_account(det):
         cause = (f"{held}, from {det_at} source(s) whose figures would give a value, but no "
                  f"accessibility_direction is recorded for parameter {parameter_id}, so the most "
                  f"accommodating value cannot be picked and none is shown (owner 2026-12-14, OD-144)")
+        if det.get("direction_lapsed"):
+            cause += (f". The project's own judgment ({det['direction_lapsed']}) no longer holds: "
+                      f"{det['direction_lapsed_why']} (owner 2026-12-26, OD-187)")
         remedy = ("record which way is better for a disabled person, from an admitted source that holds a "
                   f"finding for the parameter: `db.py set-parameter-direction --parameter-id {parameter_id} --direction "
-                  "... --rationale ... --ref-id REF-NNNNN`; then retire this "
+                  "... --rationale ... --ref-id REF-NNNNN`; where no source states it, every figure held sets the limit "
+                  "on the same side, no source says the opposite and no conflict names the parameter, as the project's "
+                  "own judgment (`--our-judgment` in place of `--ref-id`; OD-187); then retire this "
                   "pending determination (`db.py retire-specification`) and run the engine again for the cell")
     elif det_at == 0 and _excluded_unusable(det):
         # EVERY FIGURE THAT COULD GIVE A VALUE IS EXCLUDED BEFORE USE (unusable_figures): not translated, its source's
@@ -2130,7 +2265,9 @@ def gap_account(det):
                   f"no value could be selected even with anchoring evidence")
         remedy += ("; record which way is better for a disabled person, from an admitted "
                    "source that holds a finding for the parameter: `db.py "
-                   "set-parameter-direction --ref-id REF-NNNNN`")
+                   "set-parameter-direction --ref-id REF-NNNNN` (or `--our-judgment` where no source states it, every "
+                   "figure held sets the limit on the same side, no source says the opposite and no conflict names the "
+                   "parameter; OD-187)")
     return cause, remedy
 
 
@@ -2712,6 +2849,7 @@ def main():
         report.append({k: det[k] for k in
                        ("value_min", "value_max", "value_unit", "value_note",
                         "value_notations", "accessibility_direction", "direction_ref_id",
+                        "direction_is_our_judgment", "direction_lapsed", "direction_lapsed_why", "rule_graded",
                         "parameter_id", "lens", "lens_key", "slug", "note", "state", "design_scale",
                         "tier_basis", "governing_refs", "supporting_refs", "code_floor_only",
                         "regulatory_stratum_only", "rests_on_proxy_inference", "marker",

@@ -89,5 +89,33 @@
     "bytes": 750436,
     "agent_id_prefix": "aaaeb9e3",
     "file": "2026-12-26T00-00-52_other_aaaeb9e3.jsonl"
+  },
+  {
+    "started": "2026-12-26T03:14:30",
+    "role": "other",
+    "bytes": 4242975,
+    "agent_id_prefix": "a44b80e5",
+    "file": "2026-12-26T03-14-30_other_a44b80e5.jsonl"
+  },
+  {
+    "started": "2026-12-26T03:14:30",
+    "role": "other",
+    "bytes": 2748938,
+    "agent_id_prefix": "ab4cbee5",
+    "file": "2026-12-26T03-14-30_other_ab4cbee5.jsonl"
+  },
+  {
+    "started": "2026-12-26T03:14:30",
+    "role": "planner",
+    "bytes": 4469777,
+    "agent_id_prefix": "ac2c5edd",
+    "file": "2026-12-26T03-14-30_planner_ac2c5edd.jsonl"
+  },
+  {
+    "started": "2026-12-26T04:08:15",
+    "role": "other",
+    "bytes": 1042128,
+    "agent_id_prefix": "a9711357",
+    "file": "2026-12-26T04-08-15_other_a9711357.jsonl"
   }
 ]

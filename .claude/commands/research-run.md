@@ -76,12 +76,17 @@ retrieved; it is first in line the next time the topic is taken.
 **5. Finish what is admitted** (`run-pipeline` sections 3 and 4, and 5 for links and conflicts between figures). Nothing admitted is left for the next run. In this routine:
 
 - No determination, no rendered page, no economics.
-- A parameter's direction is set only from a source that states it (`set-parameter-direction --ref-id`), never from an
-  inference; if none does, it stays empty. Before the critic, go through the sentences this run recorded for each parameter
-  that has none: one saying that wider, lower, gentler or lighter is better for disabled people states it. A stored reason
-  that begins "No direction is set" was true on its date only. A rule that only sets a least or a most value does not state
-  one. A direction cannot be changed once set: use `--dry-run`, and have the second reader confirm the sentence first. If
-  another source says the opposite for some group, record `contested`, with both groups and both sources in the reason.
+- A parameter's direction is set from a source that states it (`set-parameter-direction --ref-id`). Before the critic, go
+  through the sentences this run recorded for each parameter that has none: one saying that wider, lower, gentler or lighter
+  is better for disabled people states it. A rule that only sets a least or a most value does not state one. Where no source
+  states it, the project may say it (`--our-judgment`; owner 2026-12-26, OD-187), only where every figure held sets the
+  limit on the same side and no recorded conflict names the parameter (the verb checks both) and no source says the opposite: read the parameter's recorded sentences for
+  one, write the reason in `--rationale`, and have the second reader confirm it first. Where a group may plausibly be served
+  by the other side and no search was made for it, file the gap and leave the direction empty. If a source says the
+  opposite for some group, record `contested` with `--ref-id`, with both groups and both sources in the reason, and file the
+  pair with `add-conflict`. A direction a source states cannot be changed once set: use `--dry-run`, and have the second
+  reader confirm the sentence first. One that is the project's judgment gives way to a source's statement. A stored reason
+  that begins "No direction is set" was true on its date only.
 - A commissioned report that no one outside its authors reviewed is `grey` unless a disability institute published it
   (`governance/glossary.md`, **grey**). A disability institute's report is tier 2, filed as other
   disability organisations' guidance is (`standard_eb`), with a note that it is a research report (OD-175). A disability organisation's letter, policy
@@ -122,13 +127,15 @@ retrieved; it is first in line the next time the topic is taken.
   where it names its studies or gives its results and tier 5 where it does not; an unreviewed conference paper is grey.
 - Translations are reviewed by a second instance. An English text the reviewer changed is recorded as a new translation in the reviewer's
   name and reviewed by another instance; the script that applies a review copies verdicts and writes no wording or reason of its own.
-  Figures are written preliminary and every one is read against the source by the `second-reader` agent
+  Figures and statements about provisions are written preliminary and every one is read against the source by the `second-reader` agent
   (`.claude/agents/second-reader.md`), whose brief is passed unchanged with the packet's path and the list of files to read. Its packet and
   its answer have the shape that file gives, both saved under `scratchpad/<session>/` and named by repository-relative path. Every entry
   under `missing` becomes a row or a line of a named gap, and every fault is applied, or answered in
   `scratchpad/<session>/reader-faults.md` (one line per fault not applied, with the reason), which the critic's brief names, before the
-  critic. Mark verified the figures found right, giving the answer's path in `--reason` (`amend-extraction` compares the packet with the
-  row as it stands). A corrected figure is read again as it stands, by someone who did not write the correction's words, before it is
+  critic. Mark verified the figures and statements found right, giving the answer's path in `--reason` (`amend-extraction` compares the
+  packet with the row as it stands, the origin cells `echo_of`, `root_type` and `root_ref_id` among them, and refuses where any report
+  named faults the row; name the report of the reading of the row as it stands). For a statement the packet row also holds `quote` (the row's `claim_text`) and `subject` (the
+  provision's name), and the verb compares both. A corrected figure is read again as it stands, by someone who did not write the correction's words, before it is
   marked. A row still faulted at its third reading stays preliminary, with the fault in `reader-faults.md`; there is no
   fourth round.
 - The `stated` cell of a "falls short" relation is judged for that sentence: `named` when the label of what it falls short of

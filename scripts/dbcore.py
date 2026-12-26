@@ -548,7 +548,7 @@ ABSENCE_FOLLOW_UP_REASON = "absence-needs-tested-value"
 ENGINE_SOURCE_COLUMNS = ("tier", "evidence_type", "co1_source_type", "verification_status",
                          "verification_disposition", "scope", "jurisdiction")
 ENGINE_EXTRACTION_COLUMNS = ("figure_role", "claim_type", "extraction_method", "claimed_value",
-                             "claimed_unit", "comparator", "echo_of", "root_type")
+                             "claimed_unit", "comparator", "echo_of", "root_type", "root_ref_id")
 
 #: The `source_value_extractions.claim_type` values that state a QUANTITY, so a `claimed_value` of
 #: that type must contain a number. A JUDGED rule, not a derived one: no CHECK says which claim
@@ -814,6 +814,41 @@ SUPERSEDE_SQL = ("UPDATE specifications SET superseded_by_specification_id=?, up
 #: `assess_cell`, which imports it back): `gather_sources` filters on it, `gather_extraction_links` grades
 #: on it, K01 recomputes the sha from the links this produces, and the writers read it for the comparator rule.
 VALUE_SUPPLYING_ROLES = ("claim", "derived")
+
+
+def limit_side(conn, parameter_id):
+    """`higher_is_better` when every figure held for the parameter sets a least value, `lower_is_better` when every one
+    sets a most value, else None: the half of the owner's condition for the project saying a direction itself that the
+    rows can answer ("only where every rule found sets the limit on the same side", 2026-12-26, OD-187). The figures are
+    the live value-supplying quantity rows of sources not superseded, less those a second reader rejected. A point, a
+    range, an approximate figure or one with no comparator sets a limit on both sides or on neither, so one such row
+    leaves no side; so does a parameter with no such row. Whether a source says the opposite is read, not computed.
+    One definition, read by `db.py set-parameter-direction` when it writes and by `assess_cell` every time it computes."""
+    sides = {{">=": "higher_is_better", ">": "higher_is_better", "<=": "lower_is_better", "<": "lower_is_better"}.get(c)
+             for (c,) in conn.execute(
+                 "SELECT x.comparator FROM source_value_extractions x JOIN evidence_sources e ON e.ref_id = x.ref_id "
+                 "WHERE x.parameter_id = ? AND x.retired_at IS NULL AND e.superseded_by_ref_id IS NULL "
+                 "AND x.extraction_status <> 'contradicted' "
+                 f"AND x.figure_role IN ({','.join('?' * len(VALUE_SUPPLYING_ROLES))}) "
+                 f"AND x.claim_type IN ({','.join('?' * len(QUANTITY_CLAIM_TYPES))})",
+                 (parameter_id, *VALUE_SUPPLYING_ROLES, *QUANTITY_CLAIM_TYPES))}
+    return sides.pop() if len(sides) == 1 else None
+
+
+def judgment_bar(conn, parameter_id, direction):
+    """Why the project cannot say `direction` for the parameter itself, else None (OD-187). A `conflicts` row that is
+    not withdrawn says groups of disabled people need opposite things of it, so no one direction serves them; a settled
+    conflict still says so, hence only RETIRED and SUPERSEDED rows are passed over. Then `limit_side`. One definition,
+    read by `db.py set-parameter-direction` when it writes, by `assess_cell` every time it computes and by the
+    dashboard when it counts."""
+    named = [] if not conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='conflicts'").fetchone() else [
+        c for (c,) in conn.execute("SELECT conflict_id FROM conflicts WHERE parameter_id = ? AND status NOT IN "
+                                   "('RETIRED', 'SUPERSEDED') ORDER BY 1", (parameter_id,))]
+    if named:
+        return f"{', '.join(named)} records that groups of disabled people need opposite things of this parameter"
+    if limit_side(conn, parameter_id) != direction:
+        return "not every figure held sets the limit on that side"
+    return None
 
 
 def comparator_refusal(figure_role, claim_type, comparator):

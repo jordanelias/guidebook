@@ -30,6 +30,7 @@ sys.path.insert(0, os.path.join(REPO_ROOT, "scripts", "assess"))
 from assess_cell import (  # noqa: E402
     NOT_PUBLISHABLE_METHODS, RULE_VERSION, STORED_ANSWER, OpenQuestion, Refusal, derivation_handshake, determine, gap_account, population_match,
     scan_command, stale_determinations, validate_lens)
+import dbcore  # noqa: E402
 from schemas.enums import EvidenceMarker  # noqa: E402
 from schemas.evidence_state import ConvergenceAssessment, EvidenceStateRecord  # noqa: E402
 
@@ -323,11 +324,12 @@ def t117_t056_cases():
            "OD-99, OD-100 and OD-92 (red: a circle is written)",
            txt is not None and all(q in txt for q in ("OD-99", "OD-100", "OD-92")),
            txt or f"answered {d['state']} {d['marker']}")
-    # T117-08: red on the best (or any) circle being chosen among stating sources with different markers.
+    # T117-08: OD-92 where no stating source is unverified, grey or thin: the value takes the strongest of the circles
+    # (red: refused naming OD-92, or the weaker or a floor-mean circle).
     txt, d = _refused([_src(4, "1:20"), _src(6, "1:20")])
-    expect("T117-08: a VERIFIED T4 and a VERIFIED T6 both state the shown value => Refusal naming OD-92, "
-           "not OD-99 (red: a circle is written)",
-           txt is not None and "OD-92" in txt and "OD-99" not in txt,
+    expect("T117-08: a VERIFIED T4 and a VERIFIED T6 both state the shown value => the strongest mark (OD-92, "
+           "owner 2026-12-06)",
+           txt is None and d["state"] == "stated" and d["marker"] == PARTIAL,
            txt or f"answered {d['state']} {d['marker']}")
     # T117-09: kills "refuse on any unverified governing source" and "drop a retrieved-UNVERIFIED source"
     # (OD-99 Meanwhile, first bullet); red today only on the override's ○.
@@ -551,6 +553,195 @@ def t117_c10_cases():
     ok, n = c10([ref_d], "\u26a0", seed=_route)
     expect("T117-11(d): an unretrieved source with a route, sole governing, under ⚠ passes C10 "
            "(red: C10 refuses every non-VERIFIED source)", ok is True, f"passed={ok} subject={n}")
+
+
+def od180_od187_cases():
+    """Owner 2026-12-26. OD-180: a figure taken from a rule carries the rule's mark where weaker, unless a study confirms
+    it; value and state do not move. OD-187: a direction that names no source is the project's judgment and holds only
+    while every figure sets the limit on its side. OD180-01, -02, -07 and OD187-01 to -03 go red without the change."""
+    T2 = {"tier": 2, "evidence_type": "co2", "ref_id": "REF-ORG", "claimed_value": "1500", "claimed_unit": "mm", "comparator": ">="}
+    T6 = {"tier": 6, "evidence_type": "code", "ref_id": "REF-RULE", "jurisdiction": "GB", "claimed_value": "1200",
+          "claimed_unit": "mm", "comparator": ">="}
+    T1 = {"tier": 1, "evidence_type": "clinical", "ref_id": "REF-STUDY", "figure_role": "finding",
+          "claim_type": "qualitative", "claimed_value": "wider was easier"}
+
+    def cell(sources, root_type="committee_assertion", root_ref="REF-RULE", echo=None, confirm=False,
+             where="ref_id='REF-ORG'", by="REF-STUDY", by_root="measurement_primary"):
+        c = synth_db(sources, direction="higher_is_better")
+        c.executescript("ALTER TABLE source_value_extractions ADD COLUMN echo_of TEXT; "
+                        "ALTER TABLE source_value_extractions ADD COLUMN root_type TEXT; "
+                        "ALTER TABLE source_value_extractions ADD COLUMN root_ref_id TEXT; "
+                        "CREATE TABLE extraction_relations (relation_id INTEGER PRIMARY KEY AUTOINCREMENT, "
+                        "from_extraction_id INT, relation TEXT, to_extraction_id INT, to_label TEXT)")
+        c.execute("UPDATE source_value_extractions SET root_ref_id = ref_id")
+        c.execute(f"UPDATE source_value_extractions SET echo_of=?, root_type=?, root_ref_id=? WHERE {where}",
+                  (echo, root_type, root_ref))
+        if confirm:
+            c.execute("UPDATE source_value_extractions SET root_type=? WHERE ref_id=?", (by_root, by))
+            c.execute("INSERT INTO extraction_relations (from_extraction_id, relation, to_extraction_id) SELECT "
+                      "(SELECT extraction_id FROM source_value_extractions WHERE ref_id=?), 'confirms', "
+                      f"extraction_id FROM source_value_extractions WHERE {where}", (by,))
+        return determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "od180")
+
+    d = cell([T2, T6], root_type="measurement_primary", root_ref="REF-ORG")
+    expect("OD180-00 fixture: an organisation's own figure is stated at 1500 mm with the full mark",
+           (d["state"], d["marker"], d["value_min"]) == ("stated", FULL, 1500.0), str((d["state"], d["marker"], d["value_min"])))
+    d = cell([T2, T6])
+    expect("OD180-01: a figure taken from a rule that is held carries the rule's mark; the value and the state do not move",
+           (d["state"], d["marker"], d["value_min"]) == ("stated", WEAK, 1500.0) and d.get("rule_graded"),
+           str((d["state"], d["marker"], d["value_min"], d.get("rule_graded"))))
+    d = cell([T2, T6], root_ref=None, echo="Approved Document M")
+    expect("OD180-02: a figure taken from a rule that is named and not held carries the lowest rule mark",
+           (d["state"], d["marker"], d["value_min"]) == ("stated", WEAK, 1500.0), str((d["state"], d["marker"])))
+    d = cell([T2, T6], root_type="untraced", root_ref=None, echo="Steinfeld 2010")
+    expect("OD180-03: a figure reported from a study keeps its source's mark",
+           d["marker"] == FULL and not d.get("rule_graded"), str(d["marker"]))
+    d = cell([T2, T6], root_ref="REF-ORG")
+    expect("OD180-04: a committee's own figure that names no other work keeps its source's mark", d["marker"] == FULL, str(d["marker"]))
+    d = cell([T2, T6, T1], confirm=True)
+    expect("OD180-05: a study that confirms the figure gives it the study's mark",
+           (d["marker"], d["value_min"]) == (FULL, 1500.0), str(d["marker"]))
+    guide = dict(T1, tier=2, evidence_type="co2", ref_id="REF-ECHO")
+    d = cell([T2, T6, guide], confirm=True, by="REF-ECHO", by_root="committee_assertion")
+    expect("OD180-10: a guideline's row that repeats a rule confirms nothing", d["marker"] == WEAK, str(d["marker"]))
+    d = cell([T2, T6, T1], confirm=True, by_root="untraced")
+    expect("OD180-11: a row whose origin is untraced confirms nothing", d["marker"] == WEAK, str(d["marker"]))
+
+    # What the answer's note says, and the code-derived flag (tier-system section 5).
+    RULE_NOTE, ECHO_NOTE = "taken from a building rule or standard", "kind is not yet settled"
+    flags = lambda d: (RULE_NOTE in (d["value_note"] or ""), ECHO_NOTE in (d["value_note"] or ""),  # noqa: E731
+                       d["regulatory_stratum_only"], d["tier_basis"].endswith("(regulatory_stratum_only)"))
+    d = cell([T2, T6])
+    expect("OD180-12: a value every figure of which is a rule's says so and carries the code-derived flag",
+           flags(d) == (True, False, 1, True), str((flags(d), d["value_note"])))
+    d = cell([T2, T6], root_type="measurement_primary", root_ref="REF-ORG")
+    expect("OD180-13 control: an organisation's own figure says neither and carries no flag",
+           flags(d) == (False, False, 0, False), str((flags(d), d["value_note"])))
+    d = cell([T2, T6, T1], confirm=True)
+    expect("OD180-14 control: a figure a study confirms says neither and carries no flag",
+           flags(d) == (False, False, 0, False), str((flags(d), d["value_note"])))
+    own = dict(T2, ref_id="REF-OWN", claimed_value="1300")
+    d = cell([T2, own, T6])
+    expect("OD180-15: a rule's figure shown beside another source's own figure says so; the flag waits, since the cell "
+           "does not rest on rules alone", flags(d) == (True, False, 0, False), str((flags(d), d["value_note"])))
+    d = cell([T6, T1], where="ref_id='REF-RULE'", root_ref="REF-RULE")
+    expect("OD180-16: a proxy answer says the figure is a rule's and keeps the proxy's flags",
+           d["rests_on_proxy_inference"] == 1 and flags(d) == (True, False, 0, False),
+           str((flags(d), d["rests_on_proxy_inference"], d["value_note"])))
+    d = cell([T2, T6], root_type="untraced", root_ref=None, echo="Code de construction du Québec")
+    expect("OD180-17: a figure that names a work of untraced kind keeps its mark, and the note says the kind is not "
+           "settled", d["marker"] == FULL and flags(d) == (False, True, 0, False), str((flags(d), d["value_note"])))
+    d = cell([T2, T6], root_type="measurement_primary", root_ref="REF-ORG", echo="ADA-ABA Accessibility Guidelines")
+    expect("OD180-18: so does a row that names another work and calls the figure the source's own",
+           flags(d) == (False, True, 0, False), str((flags(d), d["value_note"])))
+    d = cell([T2, T6], root_type="measurement_primary", root_ref="REF-STUDY", echo="Steinfeld 2010")
+    expect("OD180-19 control: a study reported by its pointer says neither", flags(d) == (False, False, 0, False),
+           str((flags(d), d["value_note"])))
+
+    d = cell([dict(T2, figure_role="finding", claim_type="qualitative", claimed_value="wider is easier"), T6],
+             where="ref_id='REF-RULE'", root_ref="REF-ORG")
+    expect("OD180-06 control: the rule's grade never raises a mark: a rule that names a stronger work keeps its own",
+           d["marker"] != FULL and d["value_min"] == 1200.0 and not d.get("rule_graded"),
+           str((d["marker"], d["value_min"], d.get("rule_graded"))))
+    d = cell([dict(T2, tier=3, evidence_type="clinical"), dict(T6, tier=5, evidence_type="standard")])
+    expect("OD180-07: a partial-mark source's figure taken from a weak-mark rule shows the weak mark", d["marker"] == WEAK, str(d["marker"]))
+    c = synth_db([dict(T2, extractions=2), T6], direction="higher_is_better")
+    c.executescript("ALTER TABLE source_value_extractions ADD COLUMN echo_of TEXT; "
+                    "ALTER TABLE source_value_extractions ADD COLUMN root_type TEXT; "
+                    "ALTER TABLE source_value_extractions ADD COLUMN root_ref_id TEXT;")
+    c.execute("UPDATE source_value_extractions SET root_ref_id = ref_id")
+    lo = c.execute("SELECT MIN(extraction_id) FROM source_value_extractions WHERE ref_id='REF-ORG'").fetchone()[0]
+    c.execute("UPDATE source_value_extractions SET claimed_value='1300', root_type='committee_assertion', "
+              "root_ref_id='REF-RULE' WHERE extraction_id=?", (lo,))
+    d = determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "od180")
+    expect("OD180-08: the mark is the stating figure's: a source's other, rule-taken figure does not lower the mark of the one shown",
+           (d["marker"], d["value_min"]) == (FULL, 1500.0), str((d["marker"], d["value_min"])))
+
+    # a source with no tier has no circle to lower: its rule-taken figure is not asked, and does not stop the cell
+    c = synth_db([T2, {"tier": None, "evidence_type": None, "scope": None, "ref_id": "REF-NOTIER", "claimed_value": "900",
+                       "claimed_unit": "mm", "comparator": ">="}], direction="higher_is_better")
+    c.executescript("ALTER TABLE source_value_extractions ADD COLUMN echo_of TEXT; "
+                    "ALTER TABLE source_value_extractions ADD COLUMN root_type TEXT; "
+                    "ALTER TABLE source_value_extractions ADD COLUMN root_ref_id TEXT;")
+    c.execute("UPDATE source_value_extractions SET echo_of='A building code', root_type='committee_assertion' "
+              "WHERE ref_id='REF-NOTIER'")
+    try:
+        d = determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "od180")
+    except ValueError as exc:
+        d = {"state": f"{type(exc).__name__}: {exc}", "marker": None, "value_min": None}
+    expect("OD180-09: a source with no tier that takes a figure from a rule does not stop the cell",
+           (d["state"], d["marker"], d["value_min"]) == ("stated", FULL, 1500.0), str((d["state"], d["marker"])))
+
+    REASON = "every figure held sets a least value"
+
+    def judged(direction, figures, ref=None, conflict=None):
+        c = synth_db([dict(T6, ref_id=f"REF-R{i}", jurisdiction=j, comparator=cmp, claimed_value=v)
+                      for i, (j, cmp, v) in enumerate(figures)], direction=direction)
+        c.executescript("ALTER TABLE base_parameters ADD COLUMN direction_ref_id TEXT; "
+                        "ALTER TABLE source_value_extractions ADD COLUMN retired_at TEXT; "
+                        "ALTER TABLE source_value_extractions ADD COLUMN extraction_status TEXT DEFAULT 'preliminary'; "
+                        "CREATE TABLE conflicts (conflict_id TEXT, parameter_id INT, status TEXT);")
+        c.execute("UPDATE base_parameters SET direction_ref_id=?, direction_rationale=?", (ref, REASON))
+        if conflict:
+            c.execute("INSERT INTO conflicts VALUES ('CONF-9999', 1, ?)", (conflict,))
+        return determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "od187")
+    d = judged("higher_is_better", [("GB", ">=", "1200"), ("US", ">=", "915")])
+    expect("OD187-01: a direction that names no source holds while every figure sets the limit on its side, and the answer says it is ours",
+           d["state"] == "stated" and d["value_min"] == 1200.0 and d.get("direction_is_our_judgment") is True
+           and "project's own judgment" in (d.get("value_note") or ""), str((d["state"], d["value_min"], d.get("value_note"))))
+    d = judged("higher_is_better", [("GB", ">=", "1200"), ("US", "=", "915")])
+    expect("OD187-02: once a figure is not a limit on that side the judgment lapses: no value, pending, and the report says so",
+           d["state"] == "pending" and d["value_min"] is None and d.get("direction_lapsed") == "higher_is_better",
+           str((d["state"], d["value_min"], d.get("direction_lapsed"))))
+    d = judged("higher_is_better", [("GB", ">=", "1200"), ("US", "=", "915")], ref="REF-R0")
+    expect("OD187-03: a direction a source states is not asked the question",
+           d["state"] == "stated" and d.get("direction_is_our_judgment") is False, str((d["state"], d.get("direction_is_our_judgment"))))
+
+    ok = [("GB", ">=", "1200"), ("US", ">=", "915")]
+    note = judged("higher_is_better", ok)["value_note"] or ""
+    expect("OD187-04: the note of a judged answer says only that the direction is ours, that no source is named for it, "
+           "and the stored reason; no ruling numbers", "no source is named for it" in note and REASON in note
+           and "OD-" not in note and "no source held states" not in note and "every figure held sets the limit on" not in note,
+           note)
+    for status in ("ACTIVE", "RESOLVED-CONSENSUS"):
+        d = judged("higher_is_better", ok, conflict=status)
+        cause, remedy = gap_account(d)
+        expect(f"OD187-05: the judgment lapses while a conflict ({status}) names the parameter, and the gap names it",
+               d["state"] == "pending" and d["value_min"] is None and "CONF-9999" in cause
+               and "no conflict names the parameter" in remedy, str((d["state"], d["value_min"], cause)))
+    d = judged("higher_is_better", ok, conflict="RETIRED")
+    expect("OD187-06 control: a withdrawn conflict bars nothing", d["state"] == "stated" and d["value_min"] == 1200.0,
+           str((d["state"], d["value_min"])))
+    d = judged("higher_is_better", ok, ref="REF-R0", conflict="ACTIVE")
+    expect("OD187-07 control: a direction a source states is not stopped by a conflict", d["state"] == "stated",
+           d["state"])
+
+
+def limit_side_cases():
+    """`dbcore.limit_side` leaves out what is no figure held: contradicted, retired and superseded-source rows. A strict
+    comparator sets a side as the inclusive one does. Each case but the last two adds one row to two least values."""
+    def side(*extra):
+        c = sqlite3.connect(":memory:")
+        c.executescript("CREATE TABLE evidence_sources (ref_id TEXT, superseded_by_ref_id TEXT); "
+                        "CREATE TABLE source_value_extractions (parameter_id INT, ref_id TEXT, comparator TEXT, "
+                        "retired_at TEXT, extraction_status TEXT, figure_role TEXT, claim_type TEXT); "
+                        "INSERT INTO evidence_sources VALUES ('A', NULL), ('OLD', 'A');")
+        row = {"ref_id": "A", "comparator": ">=", "retired_at": None, "extraction_status": "preliminary"}
+        for r in ({}, {}) + extra:
+            v = {**row, **r}
+            c.execute("INSERT INTO source_value_extractions VALUES (1, ?, ?, ?, ?, 'claim', 'numerical')",
+                      (v["ref_id"], v["comparator"], v["retired_at"], v["extraction_status"]))
+        return dbcore.limit_side(c, 1)
+
+    expect("LS-00: two least values set the lower limit's side", side() == "higher_is_better", str(side()))
+    for tid, what, row in (("LS-01", "a contradicted figure", {"extraction_status": "contradicted"}),
+                           ("LS-02", "a retired figure", {"retired_at": "2026-01-01"}),
+                           ("LS-03", "a superseded source's figure", {"ref_id": "OLD"})):
+        got = side({**row, "comparator": "<="})
+        expect(f"{tid}: {what} that sets the other side is not counted", got == "higher_is_better", str(got))
+    expect("LS-04: a strict least value sets the same side", side({"comparator": ">"}) == "higher_is_better")
+    c_side = side({"comparator": "<"})
+    expect("LS-05: a strict most value leaves no side", c_side is None, str(c_side))
 
 
 def main():
@@ -1267,7 +1458,11 @@ def main():
            and _l["left_out"] == "repeated" and "the building rule" in _l["exclusion_reason"],
            f"{_d['rests_on_proxy_inference']} {_l}")
     _d = _repeat("committee_assertion", confirms=True)
-    expect("REPEAT: a study that confirms the rule it names still confirms it (owner 2026-09-13)", _d["marker"] != WEAK, str(_d["marker"]))
+    expect("REPEAT: a row that only repeats a rule confirms nothing, whatever edge it carries (OD-180: 'unless a study "
+           "confirms')", _d["marker"] == WEAK, str(_d["marker"]))
+    _d = _repeat("measurement_primary", confirms=True)
+    expect("REPEAT: a study's own row that names the rule it tested still confirms it (owner 2026-09-13)",
+           _d["marker"] != WEAK, str(_d["marker"]))
     for _lbl, _a in (("a reported study", ("untraced", "Steinfeld 2010")), ("a rule-rooted finding that names no work",
                                                                            ("committee_assertion", None))):
         expect(f"REPEAT: {_lbl} still supplies direction", _repeat(*_a)["rests_on_proxy_inference"] == 1)
@@ -2371,6 +2566,8 @@ def main():
 
     t117_t056_cases()
     batch_e_cases()
+    od180_od187_cases()
+    limit_side_cases()
 
     if FAILED:
         print(f"\nFAIL: {len(FAILED)} test(s): {FAILED}")

@@ -3282,11 +3282,17 @@ def main():
                             "single value is anchored, DR-2026-07-21 section 5)")
     p_spd.add_argument("--rationale", required=True,
                        help="WHY, for a disabled person. Required by the schema too.")
-    p_spd.add_argument("--ref-id", dest="ref_id", required=True,
+    p_spd.add_argument("--ref-id", dest="ref_id",
                        help="the admitted source the direction was READ FROM (ledger "
-                            "2026-10-30 ACTION 6: never hand-set); it must hold an "
+                            "2026-10-30 ACTION 6); it must hold an "
                             "extraction for this parameter. Stored in "
-                            "base_parameters.direction_ref_id")
+                            "base_parameters.direction_ref_id. Exactly one of this and --our-judgment")
+    p_spd.add_argument("--our-judgment", dest="our_judgment", action="store_true",
+                       help="no source states the direction: record the project's own judgment (owner 2026-12-26, "
+                            "OD-187). Refused unless every figure held for the parameter sets the limit on the side "
+                            "given, where a conflict not withdrawn names the parameter, and for `contested`. "
+                            "--rationale is the written reason; direction_ref_id stays empty, which is what marks the "
+                            "direction as ours")
     p_spd.add_argument("--session", required=True)
     p_spd.add_argument("--dry-run", action="store_true")
 
@@ -5082,7 +5088,7 @@ def main():
     elif args.command == "set-parameter-direction":
         _emit(set_parameter_direction(
             parameter_id=args.parameter_id, direction=args.direction,
-            rationale=args.rationale, ref_id=args.ref_id, session=args.session,
+            rationale=args.rationale, ref_id=args.ref_id, our_judgment=args.our_judgment, session=args.session,
             dry_run=args.dry_run))
 
     elif args.command == "add-parameter":
@@ -9753,7 +9759,7 @@ def element_parameters(element: str):
 
 
 def set_parameter_direction(*, parameter_id: int, direction: str, rationale: str,
-                           session: str, ref_id: str = None, dry_run: bool = False):
+                           session: str, ref_id: str = None, our_judgment: bool = False, dry_run: bool = False):
     """Record which way is BETTER FOR A DISABLED PERSON on this parameter.
 
     THE JUDGMENT THE ENGINE CANNOT MAKE, and the one it has been blocked on since
@@ -9777,56 +9783,94 @@ def set_parameter_direction(*, parameter_id: int, direction: str, rationale: str
     between two populations; leaving the field NULL would let a later session mistake "not
     yet examined" for "nothing to see".
 
-    RE-STATING A DIRECTION IS REFUSED. The direction conditions every determination already
+    RE-STATING A DIRECTION A SOURCE STATES IS REFUSED. The direction conditions every determination already
     computed for the parameter, so changing it silently re-points those determinations at a
     rule they were not computed under. Retire the parameter or open a decision; do not
     overwrite.
+
+    FROM A SOURCE, OR SAID BY THE PROJECT (owner 2026-12-26, OD-187). `ref_id` names the admitted source that states
+    the direction. Where no source does, `our_judgment` records the project's own: "only where every rule found sets
+    the limit on the same side and no source says the opposite, with the reason written and marked as our judgment".
+    The first half is computed (`dbcore.limit_side`) and the direction must be that side; the second is read by the
+    session and its second reader, and `rationale` is the written reason. A conflict recorded on the parameter and not
+    withdrawn bars the judgment (`dbcore.judgment_bar`): it says groups need opposite things. The mark is the empty `direction_ref_id`:
+    a direction that names no source is the project's, and nothing else is stored to say so. `contested` is never
+    ours: it records that a source says the opposite for some people, so it names that source. A direction that
+    names no source gives way to a source's statement (the same call with `ref_id`), once no live determination
+    of the parameter stands.
     """
     if not (rationale or "").strip():
         raise Refusal(
             "--rationale is required: a direction is a claim about what serves disabled "
             "people on this parameter, and one with no stated reason cannot be reviewed, "
             "disputed or superseded. The schema refuses the pair too (migration 078).")
-    # FROM AN ADMITTED SOURCE, NEVER HAND-SET (ledger 2026-10-30, ACTION 6). The source
-    # the direction was read from is a column (base_parameters.direction_ref_id, migration
-    # 122), and it must hold an extraction for this parameter: a direction is read out of
-    # what a document says about the quantity, not recalled. A walk-through on 2026-11-06
-    # recorded a direction whose rationale was "no admitted source read".
+    # FROM AN ADMITTED SOURCE (ledger 2026-10-30, ACTION 6), OR THE PROJECT'S OWN JUDGMENT (owner 2026-12-26, OD-187).
+    # The source a direction was read from is a column (base_parameters.direction_ref_id, migration 122), and it must
+    # hold an extraction for this parameter: what a document says about the quantity is read out of it, not recalled.
+    # A walk-through on 2026-11-06 recorded a direction whose rationale was "no admitted source read".
     ref_id = dbcore.fold_ref(ref_id) if ref_id else None
-    if not ref_id:
+    if bool(ref_id) == bool(our_judgment):
         raise Refusal(
-            "--ref-id is required: the direction is recorded FROM an admitted source "
-            "(ledger 2026-10-30, ACTION 6), never hand-set. Name the evidence_sources.ref_id "
-            "whose extraction for this parameter states which way is better.")
+            "give exactly one of --ref-id and --our-judgment. --ref-id names the admitted source whose extraction for "
+            "this parameter states which way is better (ledger 2026-10-30, ACTION 6). --our-judgment is for a parameter "
+            "no source states it for, where every figure held sets the limit on the same side, no source says the "
+            "opposite and no conflict names the parameter (owner 2026-12-26, OD-187). Nothing was written.")
+    if our_judgment and direction == "contested":
+        raise Refusal(
+            "--our-judgment with --direction contested is refused: `contested` records that a source says the opposite "
+            "for some people, so it names that source (--ref-id), with both groups and both sources in --rationale "
+            "(owner 2026-12-26, OD-187). Nothing was written.")
     with dbcore.connect(dry_run) as conn:
         row = conn.execute(
             "SELECT p.parameter_id, t.canonical_en, p.accessibility_direction, "
-            "p.direction_rationale FROM base_parameters p JOIN terms t "
+            "p.direction_rationale, p.direction_ref_id FROM base_parameters p JOIN terms t "
             "ON t.term_id = p.term_id WHERE p.parameter_id = ?", [parameter_id]).fetchone()
         if row is None:
             raise Refusal(
                 f"parameter_id {parameter_id}: no such parameter. Mint one from a term "
                 f"first: db.py add-parameter --term-id TERM-NNN --quantity-kind K --quantity-kind-quote Q --quantity-kind-source-url U --quantity-kind-source-page P --session ...")
-        if not dbcore.exists(conn, "evidence_sources", "ref_id", ref_id):
+        if ref_id and not dbcore.exists(conn, "evidence_sources", "ref_id", ref_id):
             raise Refusal(f"--ref-id {ref_id} is not an admitted source. The direction is "
                           f"read from a document this project holds; admit it first.")
-        if not conn.execute("SELECT 1 FROM source_value_extractions WHERE ref_id=? AND "
-                            "parameter_id=? AND retired_at IS NULL", (ref_id, parameter_id)).fetchone():
+        if ref_id and not conn.execute("SELECT 1 FROM source_value_extractions WHERE ref_id=? AND "
+                                       "parameter_id=? AND retired_at IS NULL", (ref_id, parameter_id)).fetchone():
             raise Refusal(
                 f"--ref-id {ref_id} holds no extraction for parameter {parameter_id}, so "
                 f"nothing it states about this quantity is on record. Extract the finding "
                 f"that gives the direction (db.py add-extraction --figure-role finding ...) "
                 f"first; then the direction points at it.")
-        if row["accessibility_direction"]:
+        live = [r[0] for r in conn.execute("SELECT specification_id FROM specifications WHERE parameter_id=? "
+                                           "AND retired_at IS NULL ORDER BY 1", (parameter_id,))]
+        if row["accessibility_direction"] and (row["direction_ref_id"] or our_judgment or live):
             raise Refusal(
                 f"parameter {parameter_id} ({row['canonical_en']!r}) already carries "
                 f"direction {row['accessibility_direction']!r}: "
                 f"{row['direction_rationale']!r}.\nA direction conditions every "
                 f"determination computed for the parameter, so overwriting it silently "
                 f"re-points those at a rule they were not computed under. If it is wrong, "
-                f"that is a decision (governance/decision-protocol.md), not an amendment.")
+                f"that is a decision (governance/decision-protocol.md), not an amendment. Only a direction that "
+                f"names no source gives way, to a source's statement (--ref-id)"
+                + (f", once live determination(s) {', '.join(map(str, live))} of the parameter are retired "
+                   f"(db.py retire-specification)" if live and not row["direction_ref_id"] and not our_judgment else "")
+                + ". Nothing was written.")
         dbcore.check_declared(conn, "base_parameters", "accessibility_direction",
                               direction, "set-parameter-direction")
+        bar = dbcore.judgment_bar(conn, parameter_id, direction) if our_judgment else None
+        if bar and dbcore.limit_side(conn, parameter_id) == direction:     # the figures pass: a conflict stops it
+            raise Refusal(
+                f"--our-judgment {direction} for parameter {parameter_id} ({row['canonical_en']!r}) is refused: {bar}, "
+                f"so the project says no one direction (owner 2026-12-26, OD-187). Where a source says the opposite for "
+                f"some group, record `contested` from it (--ref-id); a conflict wrongly filed is withdrawn with "
+                f"`db.py update-conflict --status RETIRED`. Nothing was written.")
+        if bar:
+            raise Refusal(
+                f"--our-judgment {direction} for parameter {parameter_id} ({row['canonical_en']!r}) is refused: the "
+                f"project says a direction itself only where every figure held sets the limit on that side (owner "
+                f"2026-12-26, OD-187), and the figures held "
+                f"{'set it on the other side' if dbcore.limit_side(conn, parameter_id) else 'do not all set it on one side (a point, a range, an approximate figure, both sides, or no figure)'}: "
+                f"comparators held "
+                f"{sorted({str(c) for (c,) in conn.execute('SELECT DISTINCT comparator FROM source_value_extractions WHERE parameter_id=? AND retired_at IS NULL AND figure_role IN (?,?) AND claim_type IN (?,?)', (parameter_id, *dbcore.VALUE_SUPPLYING_ROLES, *dbcore.QUANTITY_CLAIM_TYPES))})}. "
+                f"Record it from a source that states it (--ref-id), or leave it empty. Nothing was written.")
         stamp = dbcore.stamp_for(conn, "base_parameters", session)
         sets = ["accessibility_direction = ?", "direction_rationale = ?", "direction_ref_id = ?"]
         vals = [direction, rationale.strip(), ref_id]
@@ -12437,23 +12481,20 @@ def _refuse_figure_on_provision(cells: dict, context: str):
 def _require_full_scan_for_verified(conn, ref_id: str, parameter_id, context: str):
     """OR-11a (owner 2026-10-29): `verified` requires a recorded FULL-scope reading that covers
     the row's parameter. Before this, `verified` was a self-declared word nothing read.
-    A provision row (parameter_id None) is refused outright: no reading can yet be recorded as covering
-    a provision, so no reading can warrant `verified` for one."""
-    if parameter_id is None:
-        raise Refusal(
-            f"{context}: extraction_status='verified' requires a full-scope reading that covers the row's "
-            f"subject (OR-11a), and a provision row's subject is a provision: `record-scan` records a reading "
-            f"against parameters only, so no reading can yet be recorded as covering a provision. Leave the "
-            f"row preliminary or reviewed until a reading's coverage of a provision can be recorded. Nothing "
-            f"was written.")
+    A statement about a provision (parameter_id None) may be verified too (owner 2026-12-26, OD-191). The reading that
+    covers it is a catalogue reading of its whole source that was read, not pre-screened: a pre-screen lists where the
+    catalogue's parameter terms occur and says nothing about a provision. What the second reader must have been shown
+    is `amend_extraction`'s to check (`_read_as_right`)."""
     scan = _covering_scan(conn, ref_id, parameter_id)
-    if scan is None or scan["text_scope"] != "full":
+    if scan is None or scan["text_scope"] != "full" or (parameter_id is None and scan["method"] != "full-read"):
         have = "no reading covers it" if scan is None else (
             f"the strongest covering reading is scan {scan['scan_id']} at "
-            f"text_scope={scan['text_scope']!r}")
+            f"text_scope={scan['text_scope']!r}, method={scan['method']!r}")
         raise Refusal(
             f"{context}: extraction_status='verified' requires a full-scope reading of "
-            f"{ref_id} that covers parameter {parameter_id} (OR-11a, owner 2026-10-29); "
+            f"{ref_id} that covers "
+            f"{f'parameter {parameter_id}' if parameter_id is not None else 'its provisions (a catalogue reading of the whole source, method full-read; owner 2026-12-26, OD-191)'} "
+            f"(OR-11a, owner 2026-10-29); "
             f"{have}. Derive the whole text (scripts/research/full_text.py), record it "
             f"(db.py record-scan --text-scope full), then mark the row verified. Nothing "
             f"was written.")
@@ -13487,8 +13528,8 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
 
     * NEITHER OR BOTH of `parameter_id` and `provision_term_id` (migration 170). A provision row also refuses a
       term `terms` lacks, no claim_type or a quantity claim_type, a unit or a comparator (a figure is filed under its
-      parameter), a source with no catalogue reading, and `verified` (`_covering_scan`,
-      `_require_full_scan_for_verified`).
+      parameter) and a source with no catalogue reading (`_covering_scan`). Like a figure it is written preliminary
+      and marked `verified` by `amend-extraction` after a second reading (owner 2026-12-26, OD-191).
 
     * A `parameter_id` whose row is not `status='active'`. A
       determination keyed on a parameter folded into another is a determination about
@@ -14575,8 +14616,10 @@ def _refuse_copy_after_amend(conn, row, field, value):
                       f"code with add-lens-link on one of them, and retire the other. Nothing was written.")
 
 
-#: The cells a second reader holds against the source: a change to one makes a verified figure unread again.
-_READ_CELLS = {"claimed_value", "claimed_unit", "value_as_written", "comparator", "figure_role", "setting"}
+#: The cells a second reader holds against the source: a change to one makes a verified figure unread again. The three
+#: origin cells are among them because they decide the circle a figure shows (OD-180).
+_READ_CELLS = {"claimed_value", "claimed_unit", "value_as_written", "comparator", "figure_role", "setting",
+               "echo_of", "root_type", "root_ref_id"}
 
 
 def _unread(row, fields):
@@ -14586,10 +14629,15 @@ def _unread(row, fields):
     return {}, ""
 
 
-def _read_as_right(reason, row):
+def _read_as_right(reason, row, shown=None):
     """None when `reason` names a reader's report under scratchpad/ that calls this figure right and names the packet
-    the reader was given, whose read cells (_READ_CELLS) equal the row as it stands; else the sentence saying why not."""
+    the reader was given, whose read cells (_READ_CELLS) equal the row as it stands, and no report it names faults the
+    row (`"ok": false`, or any `faults`, beside `"ok": true` too); else the sentence saying why not.
+    `shown` is what else the packet must hold, as {packet key: value}: for a statement about a provision, its words
+    and the provision it is filed under (owner 2026-12-26, OD-191; `amend_extraction` builds it)."""
+    want = {**{c: row[c] for c in _READ_CELLS}, **(shown or {})}
     why = "no report named in --reason calls this figure right"
+    right = False
     for f in re.findall(r"scratchpad/[\w./-]+\.json\b", reason):
         if ".." in f or not (dbcore.REPO_ROOT / f).is_file():
             continue
@@ -14599,8 +14647,12 @@ def _read_as_right(reason, row):
             why = f"{f} is not JSON"
             continue
         rows = said.get("rows") if isinstance(said, dict) else None
-        if not any(isinstance(r, dict) and r.get("id") == row["extraction_id"] and r.get("ok") is True
-                   for r in (rows if isinstance(rows, list) else [])):
+        mine = [r for r in (rows if isinstance(rows, list) else [])
+                if isinstance(r, dict) and r.get("id") == row["extraction_id"]]
+        if any(r.get("ok") is False or r.get("faults") for r in mine):
+            return (f"{f} faults this figure: correct it, have it read again, and name only reports that find the row "
+                    f"as it stands right")
+        if not any(r.get("ok") is True for r in mine):
             continue
         p = said.get("packet")
         if not (isinstance(p, str) and re.fullmatch(r"scratchpad/[\w./-]+\.json", p) and ".." not in p
@@ -14618,13 +14670,14 @@ def _read_as_right(reason, row):
         if obj is None:
             why = f"{p} holds no row with id {row['extraction_id']}"
             continue
-        bad = next((c for c in sorted(_READ_CELLS) if c not in obj
-                    or (None if obj[c] is None else str(obj[c])) != (None if row[c] is None else str(row[c]))), None)
+        bad = next((c for c in sorted(want) if c not in obj
+                    or (None if obj[c] is None else str(obj[c])) != (None if want[c] is None else str(want[c]))), None)
         if bad is None:
-            return None
+            right = True        # the other reports named are still asked whether they fault it
+            continue
         why = (f"{p} lacks {bad}" if bad not in obj else
-               f"{bad} was {obj[bad]!r} when it was read and is {row[bad]!r} now: it is read again as it stands")
-    return why
+               f"{bad} was {obj[bad]!r} when it was read and is {want[bad]!r} now: it is read again as it stands")
+    return None if right else why
 
 
 def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
@@ -14705,14 +14758,24 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
         if field == "extraction_status" and value == "verified":
             _require_full_scan_for_verified(conn, row["ref_id"], row["parameter_id"],
                                             "amend-extraction")
-            why = _read_as_right(reason, row)
+            # OD-191: a statement about a provision is verified once its reader was shown its words and the provision
+            # it is filed under, so the packet holds both as they stand: `quote` (claim_text) and `subject` (the term's
+            # name). Neither can be amended in place, and a renamed term is read again.
+            shown = None if row["provision_term_id"] is None else {
+                "quote": row["claim_text"],
+                "subject": conn.execute("SELECT canonical_en FROM terms WHERE term_id=?",
+                                        (row["provision_term_id"],)).fetchone()[0]}
+            why = _read_as_right(reason, row, shown)
             if why:
                 raise Refusal(f"amend-extraction: --reason must name the second reader's report (scratchpad/<session>/....json), "
                               f'whose "rows" hold {{"id": {extraction_id}, "ok": true}}: a figure is verified when someone who did '
                               f"not write it has read it against the source as it stands and found it right. One read as wrong is "
                               f"corrected and read again. "
                               f'The report also names the packet the reader was given ("packet": "scratchpad/<session>/<file>.json"), '
-                              f"whose row holds id and the six read cells under their column names. Here: {why}. "
+                              f"whose row holds id and the read cells under their column names ({', '.join(sorted(_READ_CELLS))})"
+                              + ("" if shown is None else ", and for a statement about a provision `quote` (its words, the "
+                                 "row's claim_text) and `subject` (the name of the provision it is filed under)")
+                              + f". Here: {why}. "
                               f"Nothing was written.")
         if field == "figure_role":
             if row["claim_type"] == "absent" and value != "finding":
