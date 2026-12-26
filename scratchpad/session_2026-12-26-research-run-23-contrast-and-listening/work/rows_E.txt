@@ -1,0 +1,51 @@
+@e1 1
+Q EFHOH upholds the position that maintaining the|10 to 15 years.
+S T006 q § providing access to hearing loops is essential for safeguarding inclusive hearing access across Europe
+C public and private life in Europe, for at least the next 10 to 15 years from 2025, while newer systems (Auracast) are not ready; loops and the telecoil in the hearing aid together
+R own
+L DEAF b230 A-NOSOUND § c § access to hearing loops § {eu}
+L - - A-AT § c § telecoil feature § The loop reaches people through the coil in their own hearing aid
+
+@e2 2
+Q We call on venues, building planners:|assistive listening systems.
+S T399 q § maintain existing hearing loops and assistive listening systems
+C venues and buildings that have such a system already; addressed to venues and building planners
+R own
+L DEAF b230 A-NOSOUND § c § hearing loops and assistive listening systems § {eu}
+
+@e3 2
+Q consult with hard of hearing organisations prior to|installation plans.
+S T322 q § consult with hard of hearing organisations prior to refurbishment and installation plans
+C venues, before they are refurbished or a listening system is installed; addressed to venues and building planners
+R own
+L DEAF b230 A-NOSOUND § n § hard of hearing organisations
+
+@e4 2
+Q continue the inclusion of existing assistive|hearing loss.
+S T399 q § continue the inclusion of existing assistive listening systems in accessibility requirements
+C rules on accessibility in Europe, until listening by Auracast has matured and has enough users; addressed to policy makers and accessibility professionals
+R own
+L DEAF b230 A-NOSOUND § n § people with hearing loss
+
+@e5 1
+Q Furthermore, removing telecoils from hearing devices|integrated and reliable.
+S T006 q § removing telecoils from hearing devices too early risks cutting off access to proven systems
+C hearing aids made without a telecoil, while newer systems such as Auracast are not fully integrated and reliable (2025)
+R f § ca § self § - § su § nd
+H removing telecoils from hearing devices § removing telecoils from hearing devices too early risks cutting off access to proven systems § unnamed § unnamed
+L DEAF b230 A-NOSOUND § c § access to proven systems § {eu}
+
+@e6 1
+Q Auracast™ audio streaming, designed to be|is not ready.
+S T399 q § is not ready
+C sound sent by Bluetooth (Auracast) in facilities, in place of an existing listening system or beside it; as of 2025
+R f § ca § self § - § su § nd
+H Auracast™ audio streaming § Auracast™ audio streaming, designed to be used in facilities as a replacement or add-on option for existing assistive listening systems, is not ready. § unnamed § unnamed
+L DEAF b230 A-NOSOUND § c § assistive listening systems § {eu}
+
+@e7 1
+Q Telecoil is an essential accessibility feature|offering a hearing loop.
+S T006 q § offering access to clear, reliable sound in public spaces offering a hearing loop
+C public spaces that have a hearing loop; people whose hearing aid has a telecoil
+R f § ca § self § - § su § nd
+L DEAF b230 A-NOSOUND § c § access to clear, reliable sound § {eu}

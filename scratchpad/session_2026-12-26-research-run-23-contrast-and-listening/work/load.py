@@ -4,16 +4,17 @@ Block: @tag article place | Q quote start|end | C setting | R role words | L ide
 R: own = the document's own demand (claim, committee assertion, itself the root, stated and not measured, no device); otherwise role § root type § root ref § echo of § paradigm § device.
 {..} stands for a phrase of AB, chosen row by row to save typing. Usage: load.py FILE REF [--dry N | ctx]"""
 from lib import *
-F = {"REF-01017": "a3ea3b94554704d2", "REF-01240": "1079f923f2f766e0", "REF-01241": "270f164452554551"}
+F = {"REF-01242": "e3738ed8b437e8ee", "REF-01243": "b9a1ca4b23a5581c", "REF-01244": "a62cb7ae8d5158ae"}
 AB = dict(c="claim", f="finding", d="condition", ca="committee_assertion", un="untraced", su="stated_unmeasured", nd="not_device_scoped")
-PH = {"bfi": "buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)", "ex1": "not at detached houses, semi-detached houses or town houses where plot and levels make an accessible way impossible",
- "cha": "Said of the way of a person who uses a wheelchair or a walking frame with wheels", "slope": "Concerns the effort of moving a wheelchair or of walking with difficulty over a slope", "walk": "People who walk with difficulty slip or trip on an uneven or slippery surface", "toi": "The accessible toilet is the one a person moves over to from a wheelchair",
- "we": "The association speaks here for Deaf people", "al": "The paper is on people who do not hear an alarm", "db": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"}
+PH = {"eu": "Said by an organisation of hard of hearing people about the hearing aids and listening systems they use",
+ "hall": "lecture hall of a retirement community (73 ft 7 in by 43 ft 6 in) with a hearing loop; 12 people of 62 to 89 with hearing aids",
+ "ha": "The people tested wear hearing aids; the loop carries the speech to the aid",
+ "low": "16 people with moderate to severe low vision, in their 60s or younger; a grey walkway in a room without windows, on which one 7 inch step or a ramp of 7 inches over 8 ft was shown; they knew that one of five shapes was there and where to look"}
 def sp(t): return re.sub(r"\s+", " ", re.sub("[\u200b\u2060]", "", t)).strip()
 def ab(t): return re.sub(r"\{(\w+)\}", lambda m: PH[m[1]], t)
 name, ref = sys.argv[1:3]; ctxonly = sys.argv[3:] == ["ctx"]; dry = int(sys.argv[4]) if sys.argv[3:4] == ["--dry"] else 0
 raw = open(f"{R}/retrieval-log/{S}/{F[ref]}-full-text.txt", encoding="utf8").read(); PG, HD = {}, {}
-PAT = {"REF-01017": r"(?m)^(\d+) §\n(.*)$", "REF-01240": r"(?m)^(Equitable|Flexibility|Simple|Perceptible|Tolerance|Size|Low) ([^–\n]*) –", "REF-01241": r"(?m)^(?:THE |OUR )?(ISSUE|POSITION|BACKGROUND|RECOMMENDATIONS|RATIONALE|CONCLUSION)()\s*$"}[ref]
+PAT = {"REF-01243": r"(?m)^(Abstract|Introduction|Method|Results|Discussion|Conclusion)()$"}.get(ref, r"(?m)^\[PDF page (\d+) of \d+\]()$")
 m = list(re.finditer(PAT, raw))
 for x, y in zip(m, m[1:] + [None]): PG[x[1]] = sp(raw[x.start():y.start() if y else len(raw)]); HD[x[1]] = sp(x[2])
 def quote(q, pg):
@@ -21,10 +22,10 @@ def quote(q, pg):
     if j < 0: raise LookupError(f"not in {pg}: {q}")
     return t[i:j + len(b)]
 r = Run("row_ids_" + name); terms = json.load(open(W + "/term_ids.json")) if os.path.exists(W + "/term_ids.json") else {}
-JU = {"REF-01017": "FIN"}.get(ref, "CAN"); B = {"n": "named_in_text", "c": "context"}
+JU = {"REF-01242": "EU"}.get(ref); B = {"n": "named_in_text", "c": "context"}
 def place(pg, at):
-    if ref != "REF-01017": return ["--source-section", f"{pg} {HD[pg]}".strip() if ref == "REF-01240" else pg]
-    return ["--source-section", f"{pg} § {at[0]} mom., {HD[pg]}", "--locator-scheme", "section", "--loc-section", f"§ {pg}", "--loc-subsection", at[0]]
+    if ref == "REF-01243": return ["--source-section", " ".join([pg, *at])]
+    return ["--source-section", " ".join([*at, "p. " + (pg if ref == "REF-01242" else str(287 + int(pg)))]).strip()]
 n = 0; miss = []; ctx = {}
 for blk in re.split(r"\n\s*\n", open(f"{W}/rows_{name}.txt", encoding="utf8").read().strip()):
     ls = [ab(l) for l in blk.split("\n") if l.strip()]; tag, pg, *at = ls[0][1:].split(); c = {}
@@ -42,7 +43,7 @@ for blk in re.split(r"\n\s*\n", open(f"{W}/rows_{name}.txt", encoding="utf8").re
         a = ["add-extraction", "--ref-id", ref, *(["--parameter-id", subj[1:]] if subj[0] == "P" else ["--parameter-id", terms["P:" + subj[2:]]] if "P:" + subj[2:] in terms else ["--provision-term-id", terms[subj[2:]] if subj[:2] == "V:" else "TERM-" + subj[1:]])]
         if typ == "qualitative" and s[0] not in q: miss.append(f"{t}: value not in quote: {s[0]}"); continue
         a += ["--claim-type", typ, "--claimed-value", s[0], *(["--claimed-unit", s[1]] if s[1] else []), *(["--comparator", s[2]] if s[2] else []), *(["--value-as-written", s[3]] if s[3] else [])]
-        a += ["--claim-text", q, "--jurisdiction", JU, "--setting", c["C"][0] + (f"; {s[4]}" if s[4] else ""), "--extraction-method", "full-read", "--figure-role", role, "--root-type", root, "--measurement-paradigm", par, "--device-class", dev, *pl]
+        a += ["--claim-text", q, *(["--jurisdiction", JU] if JU else []), "--setting", c["C"][0] + (f"; {s[4]}" if s[4] else ""), "--extraction-method", "full-read", "--figure-role", role, "--root-type", root, "--measurement-paradigm", par, "--device-class", dev, *pl]
         if rr != "-": a += ["--root-ref-id", ref if rr == "self" else rr]
         if echo != "-": a += ["--echo-of", echo]
         warr = lambda x: ["--basis", B[x[1]], "--basis-text", x[2], *(["--basis-reason", x[3]] if x[1] == "c" else []), *(["--connection-ref", x[4]] if x[4] else [])]

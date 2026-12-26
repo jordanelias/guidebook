@@ -1,0 +1,40 @@
+{
+"j12": {
+"extraction_id": 7661,
+"ref_id": "REF-01243",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26244,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26245,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26246,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "either to avoid attending events or to participate by using any strategy that might be helpful in reducing the distance between communicators",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+978
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+}
+}

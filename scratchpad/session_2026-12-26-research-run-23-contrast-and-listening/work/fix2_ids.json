@@ -1,0 +1,19 @@
+{
+"s7657": {
+"table": "source_value_extractions",
+"extraction_id": 7657,
+"was": {
+"setting": "meeting area, auditorium or lecture hall; old people with loss of hearing in the ear or the brain, or with trouble of memory and attention; taken from Helfer 1991, Pichora-Fuller 2003 and Ross 1992"
+},
+"now": {
+"setting": "meeting area, auditorium or lecture hall; many old people with problems of hearing in the ear and the brain and of cognition; taken from Helfer 1991, Pichora-Fuller 2003 and Ross 1992"
+},
+"dry_run": false
+},
+"x7658": {
+"extraction_id": 7658,
+"retired": true,
+"retired_at": "2026-12-26 09:35",
+"dry_run": false
+}
+}
