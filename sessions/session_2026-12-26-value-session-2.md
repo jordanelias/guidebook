@@ -45,7 +45,7 @@ python3 scratchpad/session_2026-12-26-value-session-2/work/render_page.py 9 /tmp
 ## What was repaired
 
 - The direction of the turning circle (more is better) is recorded from the American study that measured it, confirmed by a second reader.
-- Three French figures of 1.50 m and three others on turning are least values by the words or the drawing of their source, and had been recorded as exact.
+- Three French figures of 1.50 m and the two of a Changing Places toilet in Ireland are least values by the words or the drawing of their source, and had been recorded as exact.
 - Two figures of a German study describe wheelchairs and ask for nothing; they are findings now.
 - Eleven rule figures on turning that had been read once were translated, and their origin recorded.
 - The outcome of a Danish kitchen test stands in the row a reader sees, for thresholds and for turning; it had stood in a note only.
