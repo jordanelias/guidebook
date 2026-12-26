@@ -752,7 +752,7 @@ try:
                    "SELECT 1 FROM connections WHERE con_id IN ('CON-9991','CON-9992')"),
                f"rc={r.returncode},{r2.returncode} {r.stderr[-200:]!r}")
         r = run_cli("log-search", "--results-found", "1", "--slug", plain, "--language", "EN", "--query-text", "fixture zero-yield",
-                    "--engine", "manual", "--depth-method", "scoping", "--prior-expectation", "none",
+                    "--engine", "manual", "--depth-method", "scoping", "--prior-expectation", "nothing expected",
                     "--results-found", "0", "--absence-class", "query_shape_failure", "--session", S)
         r2 = run_cli("log-search", "--results-found", "1", "--slug", plain, "--language", "EN", "--query-text", "fixture found",
                      "--engine", "manual", "--depth-method", "scoping", "--prior-expectation", "some",

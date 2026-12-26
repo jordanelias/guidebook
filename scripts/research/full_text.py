@@ -31,9 +31,14 @@ session doing the reading, not the one that fetched the PDF (the manifest line n
 PDF it was derived from). Prints pages read / pages total, the pages with no text layer
 (render those with page_image.py and read them), the sha256, and the record-scan call.
 
+A LINE THAT IS A PICTURE is not in the text, and the page still has text, so nothing above says
+it (GAP-1087: a source's lettered lists and headings were pictures; its text held little more than
+half its words). The pages holding pictures the size of a line of text are listed: read each image.
+
 Exit 0 written or already registered; 1 nothing derivable; 2 refused or ambiguous.
 """
 import argparse
+import collections
 import hashlib
 import html
 import re
@@ -53,8 +58,39 @@ _BLOCK = re.compile(r"<\s*(br|/p|/div|/li|/tr|/h[1-6]|/td|/th|/section|/article|
 _TAGS = re.compile(r"<[^>]+>")
 
 
+def _line_pictures(page):
+    """(content, box) of each picture on the page shaped like a line of text, with no word of the text layer over
+    it (a picture under text is a background, and the text is there). The shape, in points as the page is shown:
+    wider than 80, 6 to 30 high (the measure of GAP-1090). Contents are hashed only for a page that has one: hashing
+    decodes every picture, which on a scanned document costs far more than the text does."""
+    import pymupdf
+
+    def shaped(info):
+        shown = pymupdf.Rect(info["bbox"]) * page.rotation_matrix
+        return shown.width > 80 and 6 <= shown.height <= 30 and shown.intersects(page.rect)
+
+    if not any(map(shaped, page.get_image_info())):
+        return []
+    words = [(x0 + x1, y0 + y1) for x0, y0, x1, y1, *_ in page.get_text("words")]
+    found = []
+    for info in filter(shaped, page.get_image_info(hashes=True)):
+        x0, y0, x1, y1 = box = info["bbox"]
+        if not any(x0 <= x / 2 <= x1 and y0 <= y / 2 <= y1 for x, y in words):
+            found.append((info["digest"], tuple(round(v) for v in box)))
+    return found
+
+
+def pictured_lines(pages):
+    """{page number: count} from each page's `_line_pictures`. The same picture at the same place on three pages or
+    more is a running head or a logo, not a line the text lost."""
+    seen = collections.Counter(p for found in pages for p in set(found))
+    counts = {i: sum(seen[p] < 3 for p in found) for i, found in enumerate(pages, start=1)}
+    return {i: n for i, n in counts.items() if n}
+
+
 def pdf_text(path):
-    """(text, pages_total, empty_pages) -- every page, each headed by its marker.
+    """(text, pages_total, empty_pages, pictured) -- every page, each headed by its marker; `pictured` is
+    `pictured_lines` over the pages.
 
     The join reproduces the batch 23 files byte-for-byte in shape: the marker line, the
     page's text as PyMuPDF returns it, and one blank line before the next marker.
@@ -62,13 +98,14 @@ def pdf_text(path):
     import pymupdf
     with pymupdf.open(str(path)) as doc:
         n = doc.page_count
-        parts, empty = [], []
+        parts, empty, pictures = [], [], []
         for i, page in enumerate(doc, start=1):
             t = page.get_text()
             if not retrieval_log.normalise_quote(t):
                 empty.append(i)
+            pictures.append(_line_pictures(page))
             parts.append(f"[PDF page {i} of {n}]\n{t}")
-    return "\n".join(parts), n, empty
+    return "\n".join(parts), n, empty, pictured_lines(pictures)
 
 
 def html_text(path, content_type=None):
@@ -140,14 +177,14 @@ def main():
 
     if src["path"].suffix.lower() == ".pdf":
         try:
-            text, total, empty = pdf_text(src["path"])
+            text, total, empty, pictured = pdf_text(src["path"])
         except ImportError:
             return _refuse(args, "pymupdf is not installed: run .claude/hooks/ensure-deps.sh (it is the "
                            "research battery's declared reader).", lead="")
         how = (f"PyMuPDF text extraction, all {total} page(s), each headed "
                f"'[PDF page N of M]' (scripts/research/full_text.py)")
     else:
-        text, total, empty = html_text(src["path"]), None, []
+        text, total, empty, pictured = html_text(src["path"]), None, [], {}
         how = ("markup visible-text extraction, whole document (scripts/research/full_text.py: "
                "script/style dropped, tags stripped, html.unescape)")
 
@@ -172,6 +209,11 @@ def main():
                   + (" ..." if len(empty) > 20 else "")
                   + " -- render them (scripts/research/page_image.py) and read the "
                     "images; a missing text layer is a fact about the layer, not the page")
+        if pictured:
+            print(f"TEXT LIKELY INCOMPLETE on {len(pictured)} page(s): pictures the size of a line of text stand "
+                  f"there with no text layer, and what they show is not in the derived text. Page (pictures): "
+                  + ", ".join(f"{i} ({n})" for i, n in pictured.items())
+                  + " -- render each (scripts/research/page_image.py) and read the image")
     else:
         print("pages read:  not paged (a web page or XML document is read whole)")
     print(f"sha256:      {sha}")

@@ -467,21 +467,24 @@ def print_issues(match: str = None, open_only: bool = False, gap_id: str = None)
 
 #: What correct-cell may correct: table -> (the column its dated line goes to, the correctable columns). Each is a label
 #: or a class a session recorded wrongly and no other verb could reach (the hand fixes of research run 1, 2026-12-23), or
-#: one of the four fields DR-2026-05-09 asks of a gap closed by research, which had no writer. A figure, a quote, a query
-#: and an attestation are not here: a second reading of those is a second row. A row of two keys is named KEY/KEY.
+#: one of the four fields DR-2026-05-09 asks of a gap closed by research, which had no writer. A figure, a query and an
+#: attestation are not here: a second reading of those is a second row. The words copied for a clause, an observed phrase
+#: and a relation are here, under the rules they were written under, because no second row can replace them (GAP-1049,
+#: 1050, 1064): nothing retires the wrong one. A row of two keys is named KEY/KEY.
 _CORRECTABLE_CELLS = {
     "term_aliases": ("notes", ("alias_type",)),
-    "source_clauses": ("notes", ("locator_scheme", "loc_*")),
+    "source_clauses": ("notes", ("locator_scheme", "loc_*", "clause_text")),
     "search_executions": ("findings_note", ("slug", "language", "absence_class")),
     "evidence_sources": ("metadata_integrity_detail", ("edition", "isbn", "pub_year_note")),
-    "gaps": ("description", ("description", "falsification_condition", "confidence_interval", "shift_conditions", "named_dissenter")),
+    "gaps": ("description", ("description", "section", "falsification_condition", "confidence_interval", "shift_conditions",
+                             "named_dissenter")),
     # What a recorder wrote about a row, corrected by hand SQL until now (GAP-841, 818, 087, 842, 761, 669, 670, 856, 819, 843, 816, 874).
-    "search_candidates": ("notes", ("notes", "locator_status", "harm_finding")),
+    "search_candidates": ("notes", ("notes", "locator_status", "harm_finding", "tier_guess")),
     "source_scans": ("notes", ("notes",)),
     "extraction_lens_links": ("basis_reason", ("basis_reason",)),
-    "observed_terms": ("notes", ("locator",)),
-    "extraction_relations": ("notes", ("to_kind", "to_label")),
-    "evidence_population_match": ("mismatch_note", ("sample_size", "mismatch_note")),
+    "observed_terms": ("notes", ("locator", "context_quote")),
+    "extraction_relations": ("notes", ("to_kind", "to_label", "stated", "quote")),
+    "evidence_population_match": ("mismatch_note", ("sample_size", "study_population", "mismatch_note")),
     "connections": ("description", ("description",)),
     # A figure's setting is the recorder's description of its clause, not the source's words. OR-3 opened an empty one; for
     # recorder's words that misstate the source the owner's answer is "Yes, you can correct in place" (2026-11-20, GAP-368), and by
@@ -493,9 +496,31 @@ _CORRECTABLE_CELLS = {
 }
 
 
+def _require_clause_text(conn, clause, text, context):
+    """The two rules a clause's words were written under: their letters and digits are a passage of the file the reading
+    names (record-scan --clauses), and every figure read from the clause still has its own quote inside them
+    (add-extraction --clause-id)."""
+    rl = _retrieval_log()
+    ref, sha, url = conn.execute("SELECT s.ref_id, s.file_sha256, e.url FROM source_scans s JOIN evidence_sources e "
+                                 "USING (ref_id) WHERE s.scan_id=?", (clause["scan_id"],)).fetchone()
+    held = next((h for h in rl.artefacts_for_source(ref, url) if h["exists"] and (h["sha256"] or "").lower() == sha), None)
+    body = held and rl.decode_artefact(held["path"].read_bytes(), held.get("content_type"))[0]
+    words = rl.normalise_quote(text or "")
+    if not words or not body or words not in rl.normalise_quote(body):
+        raise Refusal(f"{context}: the clause_text is not a passage of the file this clause was read from "
+                      f"({held['artefact'] if held else 'sha256 ' + sha[:16] + ', not held'}). Copy it from there. "
+                      f"Nothing was written.")
+    for ext, claim in conn.execute("SELECT extraction_id, claim_text FROM source_value_extractions WHERE clause_id=? "
+                                   "AND retired_at IS NULL", (clause["clause_id"],)):
+        if rl.normalise_quote(claim or "") not in words:
+            raise Refusal(f"{context}: extraction {ext} is read from this clause and its quote is not inside the new "
+                          f"text. Nothing was written.")
+
+
 def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str, dry_run: bool = False) -> dict:
     """Correct a recorded label, class or recorder's note in place, keeping the value it replaces in the row's own dated
-    notes (of a note that is itself rewritten only the reason is kept; its old text stands in the migration that wrote it).
+    notes (of a note that is itself rewritten, and of a column that is never shown, only the reason is kept; the old text
+    stands in the migration that wrote it).
 
     `sets` is {column: new value, or None to empty it}; several cells of one row move in one statement, since a clause's
     place is unique as a whole. The vocabulary is the column's own CHECK and foreign key. REFUSES: a table or column
@@ -503,7 +528,9 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
     search's slug or language while candidates or fired forms rest on the old one; taking a harm flag away (R7:
     this verb raises it only); an absence class on a search that was
     not run, or `genuine_absence` with no attested form fired; an edition or ISBN not in the text logged for the source,
-    or one a DOI payload states (correct-source)."""
+    or one a DOI payload states (correct-source); a quote of a phrase or a relation not in a file saved for its source,
+    or one that no longer holds the phrase, or the label it is said to name; a clause's words that are not in the file
+    read, or that drop a figure's quote; a study population that drops the words a live lens link rests on."""
     ctx = f"correct-cell {table} {row_key}"
     if table not in _CORRECTABLE_CELLS:
         raise Refusal(f"correct-cell: --table {table!r} is not one of {sorted(_CORRECTABLE_CELLS)}. Nothing was written.")
@@ -541,6 +568,37 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
                 if not _as_whole_words(words, after):
                     raise Refusal(f"{ctx}: extraction {ext} is stated in a group on the words {words!r} of this clause's "
                                   f"heading, which the new labels drop. Retire that link first (retire-lens-link). "
+                                  f"Nothing was written.")
+        quoted = {"observed_terms": "context_quote", "extraction_relations": "quote"}.get(table)
+        if quoted in sets:
+            ref = row["ref_id"] if table == "observed_terms" else conn.execute(
+                "SELECT ref_id FROM source_value_extractions WHERE extraction_id=?", (row["from_extraction_id"],)).fetchone()[0]
+            if not sets[quoted] or not _saved_text_has(sets[quoted], ref):
+                raise Refusal(f"{ctx}: the {quoted} is not in a file saved for {ref}. A quote is copied from the bytes, "
+                              f"never from memory. Nothing was written.")
+            if table == "observed_terms" and not _retrieval_log().phrase_in_quote(row["surface_form"], sets[quoted]):
+                raise Refusal(f"{ctx}: the phrase {row['surface_form']!r} does not occur inside the new context_quote. "
+                              f"Nothing was written.")
+        if table == "extraction_relations":
+            after = {**dict(row), **sets}
+            if ({"stated", "to_label", "quote"} & set(sets) and after["stated"] == "named"
+                    and after["to_label"] is not None and after["to_label"] not in after["quote"]):
+                raise Refusal(f"{ctx}: stated=named says the source names {after['to_label']!r}, and the quote does not "
+                              f"hold that label. Nothing was written.")
+            if "to_kind" in sets and (after["to_kind"] is None) != (after["to_label"] is None):
+                raise Refusal(f"{ctx}: to_kind says what a label names: a label has one, and a row referent has none. "
+                              f"Nothing was written.")
+        if table == "source_clauses" and "clause_text" in sets:
+            _require_clause_text(conn, row, sets["clause_text"], ctx)
+        if table == "evidence_population_match" and "study_population" in sets:
+            others = [p for (p,) in conn.execute("SELECT study_population FROM evidence_population_match WHERE ref_id=? "
+                                                 "AND match_id<>?", (row["ref_id"], row_key))]
+            for ext, words in conn.execute(
+                    "SELECT x.extraction_id, l.basis_text FROM v_live_lens_links l JOIN source_value_extractions x "
+                    "USING (extraction_id) WHERE x.ref_id=? AND l.basis='study_participants'", (row["ref_id"],)):
+                if not any(_as_whole_words(words, p) for p in [*others, sets["study_population"]]):
+                    raise Refusal(f"{ctx}: extraction {ext} is stated in a group on the words {words!r} of the study "
+                                  f"population, which the new text drops. Retire that link first (retire-lens-link). "
                                   f"Nothing was written.")
         if table == "source_value_extractions":
             _refuse_retired_figure(conn, row_key, "correct-cell")
@@ -598,7 +656,9 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
                           f"lines as they stand. Nothing was written.")
         stamp = dbcore.now()
         # A note that is itself rewritten keeps the reason, not the wrong text beside the right one; the migration holds that.
-        line = "; ".join("rewritten" if c == trail else f"{c} {row[c]!r} -> {v!r}" for c, v in sets.items()) + f": {reason}"
+        hidden = dbcore.NOT_SHOWN.get(table, ())    # a note is shown: it must not carry what is held back (OD-23)
+        line = "; ".join("rewritten" if c == trail else f"{c} rewritten" if c in hidden else f"{c} {row[c]!r} -> {v!r}"
+                         for c, v in sets.items()) + f": {reason}"
         status, said = _unread(row, sets) if table == "source_value_extractions" else ({}, "")
         new = {**sets, **status, trail: dbcore.append_dated_note(sets.get(trail, row[trail]), "CORRECTED", session, line + said, stamp),
                **_updated(conn, table, session, stamp)}
@@ -1366,14 +1426,16 @@ def log_search(slug: str, language: str, query_text: str, engine: str,
     # Deliberately NOT argparse required=True: this refusal also catches programmatic
     # callers, and it can say why. An empty string is refused too -- R8 keeps empties
     # as completed work, and "I expected nothing" is a prior worth typing.
-    if not (prior_expectation or "").strip():
+    # A word a script passes for "no value" is no prior (GAP-1089: a loading script passed 'None' for six searches), and the column is
+    # written once.
+    if (prior_expectation or "").strip().casefold() in ("", "none", "null", "nan", "n/a", "-"):
         raise Refusal(
             "--prior-expectation is required. Write what you expect this search to "
             "find BEFORE you run it (DR-2026-05-09 24). Written afterwards it is a "
             "rationalisation wearing the field that exists to prevent one, and there "
             "is no sanctioned path to add it later: search_executions is append-only "
             "under R8 and amend-search cannot touch this column. A zero-yield "
-            "expectation is a legitimate prior -- say so.")
+            "expectation is a legitimate prior -- say so in a sentence; a bare None, null or n/a is not one.")
     # The declared jurisdiction vocabulary (I7). Append-only like the prior: amend-search
     # cannot correct this column either, so a wrong code here costs a compensating
     # migration.
@@ -2559,7 +2621,7 @@ def insert_conflict(data: dict, session: str, dry_run: bool = False) -> str:
 def update_conflict(conflict_id: str, session: str,
                     status: str = None, resolution: str = None,
                     evidence: str = None, gap_id: str = None,
-                    dry_run: bool = False):
+                    dry_run: bool = False, domain: str = None):
     u    = _upd(session)
     sets = [f"updated_at=?", f"updated_by_session=?"]
     vals = [u["updated_at"], u["updated_by_session"]]
@@ -2571,6 +2633,10 @@ def update_conflict(conflict_id: str, session: str,
         sets.append("evidence=?");   vals.append(evidence)
     if gap_id is not None:
         sets.append("gap_id=?");     vals.append(gap_id)
+    if domain is not None:          # add-conflict's own rule (GAP-1074); the words replaced stand in its migration
+        if not domain.strip():
+            raise Refusal("update-conflict: --domain is blank: name the parameter's domain. Nothing was written.")
+        sets.append("domain=?");     vals.append(domain.strip())
     vals.append(conflict_id)
     with connect(dry_run) as conn:
         if not dbcore.exists(conn, "conflicts", "conflict_id", conflict_id):
@@ -2965,7 +3031,8 @@ def main():
     p_is.add_argument("--gap-id", help="one problem in full, with its occurrences and the hand fixes made for it")
     p_cc = sub.add_parser("correct-cell", help="Correct a recorded label or class in place (an alias type, a clause label, "
                                                "a search's slug, language or absence class, an edition or ISBN, the note on "
-                                               "a candidate, reading, lens link, match or connection), keeping "
+                                               "a candidate, reading, lens link, match or connection, the copied words of a "
+                                               "clause, phrase or relation, checked against the saved file), keeping "
                                                "the replaced value in the row's dated notes")
     p_cc.add_argument("--table", required=True, choices=sorted(_CORRECTABLE_CELLS))
     p_cc.add_argument("--row", required=True, help="the row's primary key; KEY/KEY where it has two")
@@ -4573,6 +4640,7 @@ def main():
     p_uconf.add_argument("--resolution")
     p_uconf.add_argument("--evidence")
     p_uconf.add_argument("--gap-id")
+    p_uconf.add_argument("--domain", help="Correct the domain's words (the key stays --parameter-id and the two groups)")
     p_uconf.add_argument("--session", required=True)
     p_uconf.add_argument("--dry-run", action="store_true")
 
@@ -5622,7 +5690,7 @@ def main():
             args.conflict_id, session=args.session,
             status=args.status, resolution=args.resolution,
             evidence=args.evidence, gap_id=args.gap_id,
-            dry_run=args.dry_run,
+            domain=args.domain, dry_run=args.dry_run,
         )
         _emit({"updated": args.conflict_id})
 
@@ -10474,9 +10542,10 @@ def add_alias(term_id: str, observation_id: int, alias_type: str, session: str,
     owner_supplied or unrecorded, with no observation or this one) PROMOTES that row in place
     (attestation and pointer or locator set, type and history kept, updated_by_session set to
     this session); no second row. It is REFUSED when its type is TRANSLATION or DEPRECATED
-    (the routes refuse those for a new row; the legacy type must be typed first, T-107) or
-    when its jurisdiction is not NULL and not the attesting source's or the supplied one (a
-    seed's unrecorded jurisdiction is not laundered into an attested row). A further
+    (the routes refuse those for a new row; the legacy type must be typed first, T-107). A seed
+    held for ANOTHER jurisdiction than the attesting source's or the supplied one (none
+    included) is not this occurrence: it is left as it stands (a seed's unrecorded jurisdiction
+    is not laundered into an attested row) and the occurrence is a new row (GAP-1062). A further
     occurrence (another observation, jurisdiction or locator) is a NEW row; no attested row is
     ever re-attested, and the same occurrence twice is refused. The seed route refuses any
     held row.
@@ -10637,18 +10706,14 @@ def add_alias(term_id: str, observation_id: int, alias_type: str, session: str,
                           f"occurrence is not written twice, and a held row is never re-attested; another "
                           f"source, jurisdiction or locator is a new occurrence. Nothing was written.")
         held = next((h for h in rows if h["attestation"] not in dbcore.ATTESTED_FORMS
-                     and h["observation_id"] in (None, this["observation_id"])), None)
+                     and h["observation_id"] in (None, this["observation_id"])
+                     and h["jurisdiction"] in (None, jur)), None)
         if held and held["alias_type"] in ("TRANSLATION", "DEPRECATED"):
             raise Refusal(f"add-alias: {term_id} holds {text!r} ({lang}) with the legacy type "
                           f"{held['alias_type']}, which no route writes for a new row. Promoting "
                           f"it would attest a back-translation or a former name as a source's "
                           f"own phrase; type it first (db.py correct-cell --table term_aliases "
                           f"--row {held['form_id']} --set alias_type=..., T-107). Nothing was written.")
-        if held and held["jurisdiction"] is not None and held["jurisdiction"] != jur:
-            raise Refusal(f"add-alias: {term_id} holds {text!r} ({lang}) for jurisdiction "
-                          f"{held['jurisdiction']!r}; the attesting source's is {jur!r}. A held "
-                          f"jurisdiction is neither overwritten nor kept under a source of "
-                          f"another or no jurisdiction. Nothing was written.")
         others = [r[0] for r in conn.execute(
             "SELECT DISTINCT term_id FROM term_aliases WHERE alias = ? AND language = ? "
             "AND term_id <> ?", (text, lang, term_id))]
