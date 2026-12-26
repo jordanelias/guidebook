@@ -52,6 +52,6 @@ for blk in re.split(r"\n\s*\n", open(f"{W}/rows_{name}.txt", encoding="utf8").re
     for k, x in enumerate(L[1:]):
         for f, v in zip(("--identity", "--icf", "--needs"), x[0]):
             if v not in [z for y in L[:k + 1] for z in y[0]]: r(f"{tag}.{v}", "add-lens-link", "--extraction-id", o["extraction_id"], f, v, *warr(x))
-    if "E" in c: r(f"{tag}.en", "record-translation", "--source-table", "source_value_extractions", "--source-column", "claim_text", "--source-row-id", o["extraction_id"], "--target-language", "EN", "--stage", "judgment", "--text", c["E"][0], "--translator-kind", "model", "--translator-name", "Claude, author instance of run 18")
+    if "E" in c: r(f"{tag}.en", "record-translation", "--source-table", "source_value_extractions", "--source-column", "claim_text", "--source-row-id", o["extraction_id"], "--target-language", "EN", "--stage", "judgment", "--text", c["E"][0], "--translator-kind", "model", "--translator-name", os.environ.get("WHO", "Claude, author instance of run 18"))
 if ctxonly: d = json.load(open(W + "/ctx.json")) if os.path.exists(W + "/ctx.json") else {}; d[name] = ctx; json.dump(d, open(W + "/ctx.json", "w"), ensure_ascii=False)
 print("rows", n, "quotes not found", len(miss)); print("\n".join(miss)); r.end()

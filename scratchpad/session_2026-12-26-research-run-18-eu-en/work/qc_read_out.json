@@ -1,0 +1,130 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-18-eu-en/work/qc_read.json",
+ "rows": [
+  {
+   "id": 5809,
+   "ok": true
+  },
+  {
+   "id": 5810,
+   "ok": true
+  },
+  {
+   "id": 5811,
+   "ok": true
+  },
+  {
+   "id": 5812,
+   "ok": true
+  },
+  {
+   "id": 5837,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "1.1.4 (PDF p. 7) and 2.1.2 (PDF p. 15) give 0.8, not 0.7, for black-and-white presentations, and p. 7 says so of the marking of obstacles as well as of lettering ('0,7 (bei Schwarz-Weiß-Darstellungen 0,8)'). The setting leaves the exception out, though the sister row 5927 on the same table cell holds it.",
+     "correct": "warning of all places of danger and obstacles, and what must be found in an emergency: glass walls beside ways, bollards, fire-fighting equipment, controls for emergencies, emergency calls; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5; for black-and-white presentations K ≥ 0.8 is to be aimed at"
+    }
+   ]
+  },
+  {
+   "id": 5840,
+   "ok": true
+  },
+  {
+   "id": 5854,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Marks on glass are marks of obstacles, for which 1.1.4 (PDF p. 7) gives 0.7 but 0.8 for black-and-white presentations ('0,7 (bei Schwarz-Weiß-Darstellungen 0,8)'); black-and-white marks are the very example the brochure shows for glass (PDF p. 25). Section 3.2 does not repeat the exception, and the setting leaves it out.",
+     "correct": "safety marks across the whole width of all-glass doors and doors with large glazed areas; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5; for black-and-white presentations K ≥ 0.8 is to be aimed at"
+    }
+   ]
+  },
+  {
+   "id": 5857,
+   "ok": true
+  },
+  {
+   "id": 5858,
+   "ok": true
+  },
+  {
+   "id": 5866,
+   "ok": true
+  },
+  {
+   "id": 5870,
+   "ok": true
+  },
+  {
+   "id": 5877,
+   "ok": true
+  },
+  {
+   "id": 5882,
+   "ok": true
+  },
+  {
+   "id": 5884,
+   "ok": true
+  },
+  {
+   "id": 5885,
+   "ok": true
+  },
+  {
+   "id": 5924,
+   "ok": true
+  },
+  {
+   "id": 5925,
+   "ok": true
+  },
+  {
+   "id": 5926,
+   "ok": true
+  },
+  {
+   "id": 5927,
+   "ok": true
+  },
+  {
+   "id": 5934,
+   "ok": true
+  },
+  {
+   "id": 5935,
+   "ok": true
+  },
+  {
+   "id": 5936,
+   "ok": true
+  },
+  {
+   "id": 5937,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "1.1.4 (PDF p. 7) says the factor rises when K is found by an approximate method and/or a maintenance factor applies ('Der anzuwendende Faktor erhöht sich, wenn zur Ermittlung von K eine Näherungsmethode verwendet wird und/oder ein Wartungsfaktor zu beachten ist (siehe 2.2)'). This row's method works from light reflectance values, which 2.2.2 (PDF p. 17) says always need a tolerance of 0.1. The setting leaves this condition out.",
+     "correct": "orientation and floor markings: the light reflectance value of the lighter surface must be at least 2.5 times that of the darker; rounded up from 2.33, which the formula gives for the contrast K of 0.4 that the standard asks; the lighter surface reflects at least 0.5; the factor is higher where the contrast is found by an approximate method (a tolerance of 0.1 when makers' light reflectance values are used) or an allowance for wear and dirt is needed"
+    }
+   ]
+  },
+  {
+   "id": 5938,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "1.1.4 (PDF p. 7) says the factor rises when K is found by an approximate method and/or a maintenance factor applies ('Der anzuwendende Faktor erhöht sich, wenn zur Ermittlung von K eine Näherungsmethode verwendet wird und/oder ein Wartungsfaktor zu beachten ist (siehe 2.2)'). This row's method works from light reflectance values, which 2.2.2 (PDF p. 17) says always need a tolerance of 0.1. The setting leaves this condition out.",
+     "correct": "lettering and safety markings: the light reflectance value of the lighter surface must be at least 6 times that of the darker; rounded up from 5.67, which the formula gives for the contrast K of 0.7 that the standard asks; the lighter surface reflects at least 0.5; the factor is higher where the contrast is found by an approximate method (a tolerance of 0.1 when makers' light reflectance values are used) or an allowance for wear and dirt is needed"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

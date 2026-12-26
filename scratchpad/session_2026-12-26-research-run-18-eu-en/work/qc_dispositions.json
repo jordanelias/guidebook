@@ -1,0 +1,42 @@
+{
+ "920": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The keypad's steel plate is what falls short; the minimum reflectance of 0.5 is what it is measured against and has its own relation (789)."
+ },
+ "921": {
+  "disposition": "REJECTED",
+  "reason": "The fault was real and is met: the three page images were committed after the pass. No cell was wrong, so none was changed."
+ },
+ "922": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted for the factors: rows 5937 and 5938 hold them, and GAP-1041 says how they lead from one scale to the other and what they do not settle. Disputed for the marking of steps: rows 5840 and 5810 hold the same demand (0.4) from two other pages of the brochure."
+ },
+ "923": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted and carried further: eighteen rows, not eight, now name the standard and no longer the brochure as their origin; ten of them now stand as reports of what the standard asks. Rows in which the brochure asks in its own words for the standard's figure stay claims and name the standard."
+ },
+ "924": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. Every person of the supervisory group is now credited, 21 added, so nobody's judgment decides who is. The note on people with reduced mobility names the bodies as the document does. The editor stays an author: the table knows authors and contributors only, and the document names no other person as its writer."
+ },
+ "925": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The lift is defined as a lift only; safety zones or refuges have their own term (TERM-554) with two rows, and row 5792 is withdrawn."
+ },
+ "926": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. New judgments stand as the latest: Leitsystem names wayfinding, where the word is held already; the words for serif typefaces and for walking under a stair name no term of ours."
+ },
+ "927": {
+  "disposition": "REJECTED",
+  "reason": "The tool refuses the mark for a statement on a provision, because a reading cannot yet be recorded as covering a provision. The owner has allowed the mark (OD-191), so the tool is to follow; it is in issues.jsonl. The rows were read, and the reports are kept."
+ },
+ "928": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Row 5934 replaces 5910 with the hyphen restored, the quote of observation 1368 is corrected, and the contributor is C. W. Noble, as the document's own list of members gives the name."
+ },
+ "929": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The date was that of the reading, which is right; the note now also says that the copy was saved on 2026-12-06 and that the address could not be reached on 2026-12-26."
+ }
+}

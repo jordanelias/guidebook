@@ -1544,5 +1544,111 @@
 "translation_id": 3736,
 "status": "reviewed",
 "dry_run": false
+},
+"rv3743": {
+"translation_id": 3743,
+"status": "reviewed",
+"dry_run": false
+},
+"v5937": {
+"extraction_id": 5937,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv3744": {
+"translation_id": 3744,
+"status": "reviewed",
+"dry_run": false
+},
+"v5809.qc_read": {
+"extraction_id": 5809,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5810.qc_read": {
+"extraction_id": 5810,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5811.qc_read": {
+"extraction_id": 5811,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5812.qc_read": {
+"extraction_id": 5812,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5840.qc_read": {
+"extraction_id": 5840,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5857.qc_read": {
+"extraction_id": 5857,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5866.qc_read": {
+"extraction_id": 5866,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5870.qc_read": {
+"extraction_id": 5870,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5882.qc_read": {
+"extraction_id": 5882,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5926.qc_read": {
+"extraction_id": 5926,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5927.qc_read": {
+"extraction_id": 5927,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
 }
 }

@@ -1,0 +1,15 @@
+@fac25 17 2.2.3 Vorgehen bei der Planung
+Q Anhand der Kontrasttabelle|erforderlich ist.
+S P8 qualitative § ein Faktor von 2,5 (Orientierung, Bodenmarkierung)
+R c § derived_calculation § - § DIN 32975 § su § nd
+C orientation and floor markings: the light reflectance value of the lighter surface must be at least 2.5 times that of the darker; rounded up from 2.33, which the formula gives for the contrast K of 0.4 that the standard asks; the lighter surface reflects at least 0.5
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E By means of the contrast table (see 2.1) it is determined whether, for the required contrast, a factor of 2.5 (orientation, floor marking) or 6 (lettering, safety marking) between the light reflectance values of the two surfaces is required.
+
+@fac6 17 2.2.3 Vorgehen bei der Planung
+Q Anhand der Kontrasttabelle|erforderlich ist.
+S P8 qualitative § 6 (Beschriftung, Sicherheitsmarkierung)
+R c § derived_calculation § - § DIN 32975 § su § nd
+C lettering and safety markings: the light reflectance value of the lighter surface must be at least 6 times that of the darker; rounded up from 5.67, which the formula gives for the contrast K of 0.7 that the standard asks; the lighter surface reflects at least 0.5
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E By means of the contrast table (see 2.1) it is determined whether, for the required contrast, a factor of 2.5 (orientation, floor marking) or 6 (lettering, safety marking) between the light reflectance values of the two surfaces is required.

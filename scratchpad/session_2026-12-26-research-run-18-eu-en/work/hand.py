@@ -7,4 +7,4 @@ def hand(k, table, pk, row, col, after, reason):
     if before == after: return
     c.execute(f"UPDATE {table} SET {col}=? WHERE {pk}=?", (after, row)); c.commit()
     back = c.execute(f"SELECT {col} FROM {table} WHERE {pk}=?", (row,)).fetchone()[0]; assert back == after
-    open(p, "a", encoding="utf8").write(json.dumps(dict(issue_key=k, model="Claude, author instance of run 18", table=table, row_key=str(row), column=col, before=before, after=after, statement=f"UPDATE {table} SET {col}=? WHERE {pk}={row!r}", reason=reason, recheck=f"read back as {str(back)[:80]}"), ensure_ascii=False) + "\n"); print(table, row, col)
+    open(p, "a", encoding="utf8").write(json.dumps(dict(issue_key=k, model=os.environ.get("WHO", "Claude, author instance of run 18"), table=table, row_key=str(row), column=col, before=before, after=after, statement=f"UPDATE {table} SET {col}=? WHERE {pk}={row!r}", reason=reason, recheck=f"read back as {str(back)[:80]}"), ensure_ascii=False) + "\n"); print(table, row, col)

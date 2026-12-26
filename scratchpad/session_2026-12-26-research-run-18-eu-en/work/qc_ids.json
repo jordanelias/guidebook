@@ -1,0 +1,552 @@
+{
+"774": {
+"table": "extraction_relations",
+"relation_id": 774,
+"was": {
+"to_kind": "standard",
+"to_label": "Mindestreflexionsgrad von 0,5"
+},
+"now": {
+"to_kind": "own_sample",
+"to_label": "Die Chromstahlplatte"
+},
+"dry_run": false
+},
+"774b": {
+"relation_id": 789,
+"from_extraction_id": 5884,
+"relation": "audited_against",
+"dry_run": false
+},
+"5809.root_ref_id": {
+"extraction_id": 5809,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5810.root_ref_id": {
+"extraction_id": 5810,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5811.root_ref_id": {
+"extraction_id": 5811,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5812.root_ref_id": {
+"extraction_id": 5812,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5837.root_ref_id": {
+"extraction_id": 5837,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5840.root_ref_id": {
+"extraction_id": 5840,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5854.root_ref_id": {
+"extraction_id": 5854,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5866.root_ref_id": {
+"extraction_id": 5866,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5870.root_ref_id": {
+"extraction_id": 5870,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5877.root_ref_id": {
+"extraction_id": 5877,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5882.root_ref_id": {
+"extraction_id": 5882,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5924.root_ref_id": {
+"extraction_id": 5924,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5925.root_ref_id": {
+"extraction_id": 5925,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5926.root_ref_id": {
+"extraction_id": 5926,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5927.root_ref_id": {
+"extraction_id": 5927,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5809.figure_role": {
+"extraction_id": 5809,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"5811.figure_role": {
+"extraction_id": 5811,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"5837.figure_role": {
+"extraction_id": 5837,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"5926.figure_role": {
+"extraction_id": 5926,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"5927.figure_role": {
+"extraction_id": 5927,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"5924.figure_role": {
+"extraction_id": 5924,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"5925.figure_role": {
+"extraction_id": 5925,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"5885.figure_role": {
+"extraction_id": 5885,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"5857.figure_role": {
+"extraction_id": 5857,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"5858.figure_role": {
+"extraction_id": 5858,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"5885.echo_of": {
+"extraction_id": 5885,
+"field": "echo_of",
+"old": null,
+"new": "DIN 32975",
+"changed": true,
+"dry_run": false
+},
+"5885.root_ref_id": {
+"extraction_id": 5885,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"5857.root_ref_id": {
+"extraction_id": 5857,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": "REF-01040",
+"changed": true,
+"dry_run": false
+},
+"5858.root_ref_id": {
+"extraction_id": 5858,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": "REF-01040",
+"changed": true,
+"dry_run": false
+},
+"credits": {
+"ref_id": "REF-01229",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Grosbois, Louis Pierre"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Philippen, P."
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Polinszky, Tibor"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Kinsella, Gerry"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Bollani, Mitzi"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Izzi, Giovanna"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Izzi, Clelia"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Ossani, Massimo"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Guerrero Vega, José Manuel"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Rodriguez-Porrero, Christina"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Romera Mejias, Juan Antonio"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Thorén, Clas"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Manser, Joe"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Stegmeijer, Louis"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Weekers, Peter"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Bougie, Theo"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Kort, Willem"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "van Hek, Roy"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Goldsmith, Selwyn"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Langton-Lockton, Sarah"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Richards, Alan"
+}
+],
+"dry_run": false
+},
+"mob": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01229-MOB",
+"was": {
+"mismatch_note": "Wheelchair users and people who walk with difficulty are drawn and named; the concept says that its criteria rest on various studies and on the group's expertise and names no study. Members came from disabled people's organisations in Denmark, Finland, Hungary and the United Kingdom, among others."
+},
+"now": {
+"mismatch_note": "Wheelchair users and people who walk with difficulty are drawn and named; the concept says that its criteria rest on various studies and on the group's expertise and names no study. Among the bodies its supervisory group came from are the Danish Council of organisations of Disabled People, the National Association of the Disabled (Finland) and Disability Action (Northern Ireland); it does not say who in the group is disabled."
+},
+"dry_run": false
+},
+"t549": {
+"term_id": "TERM-549",
+"field": "definition",
+"changed": true
+},
+"ref.obs": {
+"observation_id": 1379,
+"created": true,
+"verbatim": "scoped"
+},
+"ref.term": {
+"term_id": "TERM-554",
+"canonical_en": "safety zones or refuges",
+"adjudication_id": 1399,
+"from_surface_form": "safety zones or refuges",
+"from_ref_id": "REF-01229",
+"form_id": 3520,
+"form": "safety zones or refuges",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ref.d": {
+"term_id": "TERM-554",
+"canonical_en": "safety zones or refuges",
+"declined": true,
+"reason": "A provision, present or absent; it is not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-18-eu-en",
+"dry_run": false
+},
+"5792": {
+"extraction_id": 5792,
+"retired": true,
+"retired_at": "2026-12-26 03:48",
+"dry_run": false
+},
+"aL": {
+"adjudication_id": 1400,
+"outcome": "NAMES-EXISTING",
+"contested": true
+},
+"aS": {
+"adjudication_id": 1401,
+"outcome": "NOT-OURS",
+"contested": true
+},
+"aU": {
+"adjudication_id": 1402,
+"outcome": "NOT-OURS",
+"contested": true
+},
+"5910": {
+"extraction_id": 5910,
+"retired": true,
+"retired_at": "2026-12-26 03:48",
+"dry_run": false
+},
+"gui3": {
+"extraction_id": 5934,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 20409,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20410,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20411,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kann ein durchgängiges taktil-visuelles Leitsystem (geschlossene Wegekette) erforderlich sein",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"gui3.en": {
+"translation_id": 3743,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s238": {
+"table": "source_scans",
+"scan_id": 238,
+"was": {
+"notes": "Read whole, 31 pages, on 2026-12-26, with the table of p. 16. Left out: how contrast is measured and reckoned (p. 6 to 8, 10, 11, 16 to 22), except where it changes what is asked of a building; the prefaces, the picture credits and an advertisement."
+},
+"now": {
+"notes": "Read whole, 31 pages, on 2026-12-26, with the table of p. 16, in the copy of the file saved on 2026-12-06; the web address did not answer on 2026-12-26. Left out: how contrast is measured and reckoned (p. 6 to 8, 10, 11, 16 to 22), except where it changes what is asked of a building; the factors of the table on p. 16 are held from the sentence on p. 17 that says them in words; the prefaces, the picture credits and an advertisement."
+},
+"dry_run": false
+},
+"g1041": {
+"gap_id": "GAP-1041",
+"appended": true,
+"status": "OPEN",
+"chars": 1428
+},
+"gfont": {
+"gap_id": "GAP-1044",
+"dry_run": false
+},
+"5810.extraction_status": {
+"extraction_id": 5810,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"5812.extraction_status": {
+"extraction_id": 5812,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"5840.extraction_status": {
+"extraction_id": 5840,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"5854.extraction_status": {
+"extraction_id": 5854,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"5866.extraction_status": {
+"extraction_id": 5866,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"5870.extraction_status": {
+"extraction_id": 5870,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"5882.extraction_status": {
+"extraction_id": 5882,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+}
+}
