@@ -35,7 +35,7 @@ A question in plain words stands beside each of them and is shown with it.
 ## What was repaired
 
 - People who walk with difficulty were not joined to the figures of the Norwegian test of rollators, nor to the Belgian guide's; blind people not to two of its slopes.
-- Five findings of the Norwegian test that no row held were added.
+- Six findings of the Norwegian test that no row held were added.
 - About a hundred links that named no source tying the group to the measure name one now.
 - The Norwegian door test had 45 people, not 45 tests; fourteen rows say so. The direction in which one goes through the door was missing on several.
 - 36 rows from a Swiss summary (run 30) said "blocks of flats" where it has residential buildings, and did not say that it leaves open which rule each measure comes from.
@@ -55,7 +55,7 @@ python3 scratchpad/session_2026-12-26-value-session-3/work/render_page.py 30 /tm
 
 Every changed row and every question was read by one of two instances that had not written them. All faults were applied and read again; no row is left unconfirmed.
 
-One critic (adversarial pass 60, the same model as the author's) sustained eleven findings, two of them grave: the false sentence above, and that the 2 percent on paths had been withheld from blind people though the guide names them. Nine led to repairs; one is a sentence of the software; one is disputed in part. No second critic has read the repairs; the next run's takes them (`data_20261226200541` and `data_20261226200544`).
+One critic (adversarial pass 60, the same model as the author's) sustained eleven findings, two of them grave: the false sentence above, and that the 2 percent on paths had been withheld from blind people though the guide names them. Nine led to repairs; one is a sentence of the software; one is disputed in part. No second critic has read the repairs; the next run's takes them (the three migrations of this session after the first).
 
 **Owed from run 31:** the critic read run 30's first repair migration row by row, 43 rows and 23 links, and found the two faults named above and no wrong number. Ten readings of drawings could not be checked, because the PDF of the Swiss summary (REF-01261) is not kept here: 9475, 9482, 9486, 9496, 9501, 9502, 9506, 9507, 9508, 9556. It also read run 31's repairs, which hold; one author entry (679) was not compared.
 
