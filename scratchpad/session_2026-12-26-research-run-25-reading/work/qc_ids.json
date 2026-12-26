@@ -1,0 +1,221 @@
+{
+"t1248": {
+"ref_id": "REF-01248",
+"field": "evidence_type",
+"changed": true,
+"was_chars": 11,
+"now_chars": 4,
+"type_was": "national_fw",
+"type_now": "code",
+"scope_was": "intrinsic",
+"scope_now": "intrinsic",
+"tier_was": 5,
+"tier_now": 6,
+"nulled": [],
+"ledger_segment": "2026-12-26 evidence_type CORRECTED (Critic, finding 1077: the guidelines bind where a federal body has adopted them, and two have: adopted by the General Services Administration on 3 July 2024 as part of its enforceable standards for federal buildings and grounds, and by the Department of Transportation on 18 December 2024 for new and altered transit stops (retrieval-log/session_2026-12-26-research-run-25-reading/f5cfeb8bc975217b.html and b0666ca69ea4f611.html, the board's own pages). Tier 5 is for what is not enforced anywhere.). Replaced text was: 'national_fw'. scope 'intrinsic' unchanged; tier 5 -> 6, derived from (evidence_type, scope) by the ratified ladder in the same statement as the type."
+},
+"n1248": {
+"ref_id": "REF-01248",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 615
+},
+"g1216": {
+"gap_id": "GAP-1216",
+"appended": true,
+"status": "OPEN",
+"chars": 1173
+},
+"s271": {
+"table": "source_scans",
+"scan_id": 271,
+"was": {
+"notes": "Read whole on 2026-12-26 on the board's page; the figures are drawings and were not opened, the page itself calls them informational. A guideline: binding only where another federal body has adopted it as a standard, which was not checked; filed at tier 5 for that reason. Everything recorded holds for what is new or altered; altered places need to comply only as far as is possible. Not recorded: definitions beyond those used, waivers, and the measures named in the gap filed with this reading. The reasons in the Federal Register of 8 August 2023 were not read."
+},
+"now": {
+"notes": "Read whole on 2026-12-26 on the board's page; the figures are drawings and were not opened, the page itself calls them informational. A guideline that binds where another federal body has adopted it: adopted by the General Services Administration on 3 July 2024 as part of its enforceable standards for federal buildings and grounds, and by the Department of Transportation on 18 December 2024 for new and altered transit stops, by the board's pages; filed at tier 6 for that reason. Everything recorded holds for what is new or altered; altered places need to comply only as far as is possible. Not recorded: definitions beyond those used, waivers, and the measures named in the gap filed with this reading. The reasons in the Federal Register of 8 August 2023 were not read."
+},
+"dry_run": false
+},
+"c886": {
+"table": "search_candidates",
+"candidate_id": 886,
+"was": {
+"notes": "FIRST TO READ of the American rules not held: streets and pavements. Not read. Whether, for whom and since when it is in force is to be settled on reading. || RESOLVED 2026-12-26 by session_2026-12-26-research-run-25-reading: R15, re-described from the source; admitted as REF-01248: The Access Board's guidelines for streets and pavements (36 CFR part 1190, appendix), read whole on 2026-12-26 on the board's own page. By their own words they bind only once another federal body adopts them. The reasons printed before them in the Federal Register of 8 August 2023 (the address staged) were not read."
+},
+"now": {
+"notes": "FIRST TO READ of the American rules not held: streets and pavements. In force for federal buildings and grounds since the General Services Administration adopted it (3 July 2024) and for new and altered transit stops since the Department of Transportation did (18 December 2024), by the board's pages. || RESOLVED 2026-12-26 by session_2026-12-26-research-run-25-reading: R15, re-described from the source; admitted as REF-01248: The Access Board's guidelines for streets and pavements (36 CFR part 1190, appendix), read whole on 2026-12-26 on the board's own page. By their own words they bind only once another federal body adopts them. The reasons printed before them in the Federal Register of 8 August 2023 (the address staged) were not read."
+},
+"dry_run": false
+},
+"p7808": {
+"table": "source_value_extractions",
+"extraction_id": 7808,
+"was": {
+"setting": "whom the American guidelines for streets bind: nobody until another federal body adopts them"
+},
+"now": {
+"setting": "whom the American guidelines for streets bind: nobody by themselves, only where another federal body adopts them; by the board's pages two had by the end of 2024, one for federal buildings and grounds, one for new and altered transit stops"
+},
+"dry_run": false
+},
+"y1249": {
+"table": "evidence_sources",
+"ref_id": "REF-01249",
+"was": {
+"pub_year_note": null
+},
+"now": {
+"pub_year_note": "Inferred, not printed: the chapter bears no date. It speaks of early 2012 as still to come and cites nothing later than 2008, so it was written between 2008 and 2011."
+},
+"dry_run": false
+},
+"n1249": {
+"ref_id": "REF-01249",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 451
+},
+"d578": {
+"term_id": "TERM-578",
+"field": "definition",
+"changed": true
+},
+"d579": {
+"term_id": "TERM-579",
+"field": "definition",
+"changed": true
+},
+"e951": {
+"table": "extraction_relations",
+"relation_id": 951,
+"was": {
+"stated": "named"
+},
+"now": {
+"stated": "inferred"
+},
+"dry_run": false
+},
+"e956": {
+"table": "extraction_relations",
+"relation_id": 956,
+"was": {
+"stated": "named"
+},
+"now": {
+"stated": "inferred"
+},
+"dry_run": false
+},
+"e1049": {
+"table": "extraction_relations",
+"relation_id": 1049,
+"was": {
+"to_label": "louder locator tone"
+},
+"now": {
+"to_label": "countdown messages at an elevated volume"
+},
+"dry_run": false
+},
+"e1050": {
+"table": "extraction_relations",
+"relation_id": 1050,
+"was": {
+"to_label": "safe to cross"
+},
+"now": {
+"to_label": "the APS Walk sound"
+},
+"dry_run": false
+},
+"e1040": {
+"table": "extraction_relations",
+"relation_id": 1040,
+"was": {
+"to_label": "consistency in installation as well as features",
+"to_kind": "standard",
+"stated": "inferred"
+},
+"now": {
+"to_label": "The location of APS",
+"to_kind": "unnamed",
+"stated": "unnamed"
+},
+"dry_run": false
+},
+"e1041": {
+"table": "extraction_relations",
+"relation_id": 1041,
+"was": {
+"to_label": "aligned with the direction of travel on the crosswalk",
+"to_kind": "standard",
+"stated": "inferred"
+},
+"now": {
+"to_label": "The arrows",
+"to_kind": "unnamed",
+"stated": "unnamed"
+},
+"dry_run": false
+},
+"r8044": {
+"extraction_id": 8044,
+"field": "root_ref_id",
+"old": "REF-01249",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"p7604": {
+"extraction_id": 7604,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7624": {
+"extraction_id": 7624,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p8054": {
+"extraction_id": 8054,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p8055": {
+"extraction_id": 8055,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p8099": {
+"extraction_id": 8099,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p8104": {
+"extraction_id": 8104,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+}
+}

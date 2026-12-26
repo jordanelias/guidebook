@@ -1,0 +1,632 @@
+{
+"w1.1": {
+"extraction_id": 7699,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26316,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26317,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26318,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "finding",
+"comparator": "<",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"w1.2": {
+"extraction_id": 7700,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26319,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26320,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26321,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "8",
+"figure_role": "finding",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"w1.3": {
+"extraction_id": 7701,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26322,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26323,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26324,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "finding",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"w1.4": {
+"extraction_id": 7702,
+"ref_id": "REF-00985",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26325,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26326,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26327,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w1.5": {
+"extraction_id": 7703,
+"ref_id": "REF-00985",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26328,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26329,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26330,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"w1.6": {
+"extraction_id": 7704,
+"ref_id": "REF-00985",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26331,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26332,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26333,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.5",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"w2": {
+"extraction_id": 7705,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26334,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26335,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26336,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "8",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+1010
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"w3.1": {
+"extraction_id": 7706,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26337,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26338,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26339,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"w3.2": {
+"extraction_id": 7707,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26340,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26341,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26342,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"w4": {
+"extraction_id": 7708,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26343,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26344,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26345,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "2.09- to 2.38-times higher when pushing up a 3° slope in comparison to a level surface",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"w5": {
+"extraction_id": 7709,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26346,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26347,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26348,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "able to propel their MWC on level ground and on the treadmill at 0°, as well as up slopes of 2.7°, 3.6° and 4.8°",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"w6": {
+"extraction_id": 7710,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26349,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26350,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26351,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "The risk was high for the 4.8° slope",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1011
+],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"w7": {
+"extraction_id": 7711,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26352,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26353,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26354,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "greater efforts are required to propulse the wheelchair from the smallest slope (2.7°), but that this effort does not increase further with the increasing slope",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"w8": {
+"extraction_id": 7712,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26355,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26356,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26357,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "firstly, when a slope was introduced; secondly, when the gradient became much steeper",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1012
+],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"w9": {
+"extraction_id": 7713,
+"ref_id": "REF-00985",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 26358,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26359,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26360,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "up-slope propulsion was one of the most painful activities",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1013
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w10": {
+"extraction_id": 7714,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26361,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26362,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26363,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the velocity decreases by about 1.5 and 2.7 times for slopes of 3° and 6°, respectively, in comparison with level ground",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 13,
+"dry_run": false
+}
+}

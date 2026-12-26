@@ -1,0 +1,404 @@
+{
+"7710.MOB": {
+"link_id": 26642,
+"extraction_id": 7710,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26349,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7710.d465": {
+"link_id": 26643,
+"extraction_id": 7710,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26350,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7710.A-EFFORT": {
+"link_id": 26644,
+"extraction_id": 7710,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26351,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7712.MOB": {
+"link_id": 26645,
+"extraction_id": 7712,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26355,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7712.d465": {
+"link_id": 26646,
+"extraction_id": 7712,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26356,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7712.A-EFFORT": {
+"link_id": 26647,
+"extraction_id": 7712,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26357,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7784.MOB": {
+"link_id": 26648,
+"extraction_id": 7784,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26573,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7784.d465": {
+"link_id": 26649,
+"extraction_id": 7784,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26574,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7784.A-EFFORT": {
+"link_id": 26650,
+"extraction_id": 7784,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26575,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7785.MOB": {
+"link_id": 26651,
+"extraction_id": 7785,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26576,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7785.d465": {
+"link_id": 26652,
+"extraction_id": 7785,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26577,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7785.A-EFFORT": {
+"link_id": 26653,
+"extraction_id": 7785,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26578,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7786.MOB": {
+"link_id": 26654,
+"extraction_id": 7786,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26579,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7786.d465": {
+"link_id": 26655,
+"extraction_id": 7786,
+"lens": "icf_code",
+"code": "d465",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26580,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7786.A-EFFORT": {
+"link_id": 26656,
+"extraction_id": 7786,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26581,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7686.BLIND": {
+"link_id": 26657,
+"extraction_id": 7686,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26298,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"7686.b210": {
+"link_id": 26658,
+"extraction_id": 7686,
+"lens": "icf_code",
+"code": "b210",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26299,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"7687.BLIND": {
+"link_id": 26659,
+"extraction_id": 7687,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26300,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"7687.b210": {
+"link_id": 26660,
+"extraction_id": 7687,
+"lens": "icf_code",
+"code": "b210",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 26301,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+}
+}

@@ -1,0 +1,1118 @@
+{
+"a1": {
+"extraction_id": 8037,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27386,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27387,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27388,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no longer the recommended standard in the US",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a2": {
+"extraction_id": 8038,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27389,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27390,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27391,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "cuckoo-chirp signals resulted in incorrect decisions about which street had the walk signal",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1038
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a3": {
+"extraction_id": 8039,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27392,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27393,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27394,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no advantage to overhead mounted signals, in terms of providing directional guidance for crossing",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a4": {
+"extraction_id": 8040,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27395,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27396,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27397,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "pushbutton locator tones, audible and vibrotactile walk indications, tactile arrows, and automatic volume adjustment",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a5.1": {
+"extraction_id": 8041,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-576",
+"lens": [
+{
+"link_id": 27398,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27399,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27400,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "repeat constantly at once per second",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a5.2": {
+"extraction_id": 8042,
+"ref_id": "REF-01249",
+"parameter_id": 158,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27401,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27402,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27403,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "6 to 12",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a6": {
+"extraction_id": 8043,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-576",
+"lens": [
+{
+"link_id": 27404,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27405,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27406,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "quieter locator tone allows you to hear traffic sounds better",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a7": {
+"extraction_id": 8044,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-337",
+"lens": [
+{
+"link_id": 27407,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27408,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27409,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "supposed to be installed so that it lines up with the direction of travel on the crosswalk",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a8": {
+"extraction_id": 8045,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-337",
+"lens": [
+{
+"link_id": 27410,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27411,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27412,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "new APS installations have a tactile arrow on the pushbutton",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a9.1": {
+"extraction_id": 8046,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27413,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27414,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27415,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "If it’s impossible to separate the pushbuttons 10 feet or more, a speech message is needed in order to tell which street has the walk",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a9.2": {
+"extraction_id": 8047,
+"ref_id": "REF-01249",
+"parameter_id": 157,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27416,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27417,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27418,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a10": {
+"extraction_id": 8048,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27419,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27420,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27421,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the rapid tick to be more detectable in traffic noise and to result in more accurate and faster decisions by pedestrians who were blind",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a11": {
+"extraction_id": 8049,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27422,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27423,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27424,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "have to be louder to be detected and understood, require users to understand English and know the street names, and result in somewhat slower crossing decisions",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1039
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"a12": {
+"extraction_id": 8050,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27425,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27426,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27427,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "vibrates for the entire time the visual Walk or ‘walking man’ symbol is displayed",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"a12.DEAFBLIND": {
+"link_id": 27428,
+"extraction_id": 8050,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a12.b230": {
+"link_id": 27429,
+"extraction_id": 8050,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a12.A-TACTILE": {
+"link_id": 27430,
+"extraction_id": 8050,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a13": {
+"extraction_id": 8051,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27431,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27432,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27433,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "getting louder when traffic is loud and quieter when traffic is quieter",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"a14": {
+"extraction_id": 8052,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27434,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27435,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27436,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "on two separated poles, rather than with two pushbuttons on one pole",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"a15": {
+"extraction_id": 8053,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27437,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27438,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27439,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "installed on a pole on the side of the ramp landing, farthest from the parallel street",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"a16": {
+"extraction_id": 8054,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27440,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27441,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27442,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "not very consistent now",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1040
+],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"a17": {
+"extraction_id": 8055,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-337",
+"lens": [
+{
+"link_id": 27443,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27444,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27445,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "should be, but are not always, aligned with the direction of travel on the crosswalk",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1041
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a18": {
+"extraction_id": 8056,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27446,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27447,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27448,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "may be reluctant to approach poles that support pedestrian pushbuttons",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"a19": {
+"extraction_id": 8057,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-577",
+"lens": [
+{
+"link_id": 27449,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27450,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27451,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no consensus at this time within the blind and visually impaired community",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a20": {
+"extraction_id": 8058,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-577",
+"lens": [
+{
+"link_id": 27452,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27453,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27454,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "not as important to them, because of the possible negative effect on their ability to hear cars",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a21": {
+"extraction_id": 8059,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-577",
+"lens": [
+{
+"link_id": 27455,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27456,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27457,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "they have the right to all the same information that is made available to persons who are sighted, such as the length of time remaining during the pedestrian clearance interval",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a22": {
+"extraction_id": 8060,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-577",
+"lens": [
+{
+"link_id": 27458,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27459,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27460,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "might be mistaken for the Walk signal",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1042
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a23": {
+"extraction_id": 8061,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-577",
+"lens": [
+{
+"link_id": 27461,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27462,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27463,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "could distract them from hearing traffic, particularly quiet vehicles",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1043
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a24": {
+"extraction_id": 8062,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-577",
+"lens": [
+{
+"link_id": 27464,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27465,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27466,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "resulting in their beginning to cross just as conflicting traffic commenced",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1044
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a25": {
+"extraction_id": 8063,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-577",
+"lens": [
+{
+"link_id": 27467,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27468,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27469,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "may not provide information that is usable or advantageous",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"a26": {
+"extraction_id": 8064,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-576",
+"lens": [
+{
+"link_id": 27470,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27471,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27472,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "improves accuracy for pedestrians who are blind in completing crossings within the crosswalk",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a27": {
+"extraction_id": 8065,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-577",
+"lens": [
+{
+"link_id": 27473,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27474,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27475,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "APS sounds should be restricted to",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+}
+}

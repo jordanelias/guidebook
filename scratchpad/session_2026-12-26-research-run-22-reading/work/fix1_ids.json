@@ -1,0 +1,1210 @@
+{
+"s80": {
+"table": "source_value_extractions",
+"extraction_id": 80,
+"was": {
+"setting": "ramp beside a step on the way to a building; the same ramp may join levels inside buildings other than homes; up to 8 % where the whole difference in height is at most 1000 mm (a row of its own); buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "ramp beside a step on the way to a building; the same ramp may join levels inside buildings other than homes; up to 8 % where the whole difference in height is at most 1000 mm (a row of its own); buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s250": {
+"table": "source_value_extractions",
+"extraction_id": 250,
+"was": {
+"setting": "ramp steeper than 5 and up to 8 %, which is allowed only where the whole difference in height is at most 1000 mm; after it a level landing of at least 2000 mm; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "ramp steeper than 5 and up to 8 %, which is allowed only where the whole difference in height is at most 1000 mm; after it a level landing of at least 2000 mm; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7510": {
+"table": "source_value_extractions",
+"extraction_id": 7510,
+"was": {
+"setting": "what the Finnish decree binds: small houses only by the sections on the way to the building, its entrance and its doors; stores and factories not by those on homes, lifts in homes, halls and guest rooms"
+},
+"now": {
+"setting": "what the Finnish decree binds: small houses only by the sections on the way to the building, its entrance and its doors; stores and factories not by those on the other rooms of a building (6), lifts in homes (7), wash rooms in homes (9), halls (12) and guest rooms (13)"
+},
+"dry_run": false
+},
+"s7512": {
+"table": "source_value_extractions",
+"extraction_id": 7512,
+"was": {
+"setting": "way to a building from the edge of the plot and from the places outside that serve it; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); not at detached houses, semi-detached houses or town houses where plot and levels make an accessible way impossible"
+},
+"now": {
+"setting": "way to a building from the edge of the plot and from the places outside that serve it; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); not at detached houses, semi-detached houses or town houses where plot and levels make an accessible way impossible"
+},
+"dry_run": false
+},
+"s7513": {
+"table": "source_value_extractions",
+"extraction_id": 7513,
+"was": {
+"setting": "way to a building from the edge of the plot and from the places outside that serve it; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); not at detached houses, semi-detached houses or town houses where plot and levels make an accessible way impossible"
+},
+"now": {
+"setting": "way to a building from the edge of the plot and from the places outside that serve it; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); not at detached houses, semi-detached houses or town houses where plot and levels make an accessible way impossible"
+},
+"dry_run": false
+},
+"s7514": {
+"table": "source_value_extractions",
+"extraction_id": 7514,
+"was": {
+"setting": "way to a building, outdoors; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); not at detached houses, semi-detached houses or town houses where plot and levels make an accessible way impossible"
+},
+"now": {
+"setting": "way to a building, outdoors; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); not at detached houses, semi-detached houses or town houses where plot and levels make an accessible way impossible"
+},
+"dry_run": false
+},
+"s7515": {
+"table": "source_value_extractions",
+"extraction_id": 7515,
+"was": {
+"setting": "step on the way to a building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); not at detached houses, semi-detached houses or town houses where plot and levels make an accessible way impossible"
+},
+"now": {
+"setting": "step on the way to a building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); not at detached houses, semi-detached houses or town houses where plot and levels make an accessible way impossible"
+},
+"dry_run": false
+},
+"s7516": {
+"table": "source_value_extractions",
+"extraction_id": 7516,
+"was": {
+"setting": "ramp beside a step on the way to a building; the same ramp may join levels inside buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "ramp beside a step on the way to a building; the same ramp may join levels inside buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7517": {
+"table": "source_value_extractions",
+"extraction_id": 7517,
+"was": {
+"setting": "ramp beside a step on the way to a building; the same ramp may join levels inside buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); width of the ramp"
+},
+"now": {
+"setting": "ramp beside a step on the way to a building; the same ramp may join levels inside buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); width of the ramp"
+},
+"dry_run": false
+},
+"s7518": {
+"table": "source_value_extractions",
+"extraction_id": 7518,
+"was": {
+"setting": "ramp beside a step on the way to a building; the same ramp may join levels inside buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); on an edge of the ramp that does not border on a fixed structure"
+},
+"now": {
+"setting": "ramp beside a step on the way to a building; the same ramp may join levels inside buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); on an edge of the ramp that does not border on a fixed structure"
+},
+"dry_run": false
+},
+"s7519": {
+"table": "source_value_extractions",
+"extraction_id": 7519,
+"was": {
+"setting": "ramp beside a step on the way to a building; the same ramp may join levels inside buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); at the foot and at the head of the ramp"
+},
+"now": {
+"setting": "ramp beside a step on the way to a building; the same ramp may join levels inside buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); at the foot and at the head of the ramp"
+},
+"dry_run": false
+},
+"s7520": {
+"table": "source_value_extractions",
+"extraction_id": 7520,
+"was": {
+"setting": "ramp where the whole difference in height is at most 1000 mm; no run may then climb more than 500 mm without a level landing of 2000 mm; outdoors only if the ramp can be kept in a state like that of a ramp indoors; otherwise at most 5 percent; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "ramp where the whole difference in height is at most 1000 mm; no run may then climb more than 500 mm without a level landing of 2000 mm; outdoors only if the ramp can be kept in a state like that of a ramp indoors; otherwise at most 5 percent; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7521": {
+"table": "source_value_extractions",
+"extraction_id": 7521,
+"was": {
+"setting": "ramp steeper than 5 and up to 8 percent, after each run that climbs 500 mm; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); level landing between two runs"
+},
+"now": {
+"setting": "ramp steeper than 5 and up to 8 percent, after each run that climbs 500 mm; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); level landing between two runs"
+},
+"dry_run": false
+},
+"s7522": {
+"table": "source_value_extractions",
+"extraction_id": 7522,
+"was": {
+"setting": "ramp outdoors; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "ramp outdoors; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7527": {
+"table": "source_value_extractions",
+"extraction_id": 7527,
+"was": {
+"setting": "outer door of a building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); from an inside corner of the wall or another fixed obstacle, on the outer side of the door"
+},
+"now": {
+"setting": "outer door of a building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); from an inside corner of the wall or another fixed obstacle, on the outer side of the door; measured from the opening side of the door, not from the handle"
+},
+"dry_run": false
+},
+"s7528": {
+"table": "source_value_extractions",
+"extraction_id": 7528,
+"was": {
+"setting": "landing in front of the outer door of a building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); width of the level landing"
+},
+"now": {
+"setting": "landing in front of the outer door of a building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); width of the level landing"
+},
+"dry_run": false
+},
+"s7529": {
+"table": "source_value_extractions",
+"extraction_id": 7529,
+"was": {
+"setting": "landing in front of the outer door of a building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); length of the level landing"
+},
+"now": {
+"setting": "landing in front of the outer door of a building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); length of the level landing"
+},
+"dry_run": false
+},
+"s7530": {
+"table": "source_value_extractions",
+"extraction_id": 7530,
+"was": {
+"setting": "door or opening on a way inside a building, door from the stairwell to a flat, and door of the wash room of homes for assisted living and of an accessible toilet; outer doors and exits have a decree of their own; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "door or opening on a way inside a building, door from the stairwell to a flat, and door of the wash room of homes for assisted living and of an accessible toilet; outer doors and exits have a decree of their own; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7531": {
+"table": "source_value_extractions",
+"extraction_id": 7531,
+"was": {
+"setting": "door or opening to a room: in buildings other than homes to every room; in homes to the living rooms, the spaces needed to live there and those that serve the building; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "door or opening to a room: in buildings other than homes to every room; in homes to the living rooms, the spaces needed to live there and those that serve the building; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7532": {
+"table": "source_value_extractions",
+"extraction_id": 7532,
+"was": {
+"setting": "any door; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "any door; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7533": {
+"table": "source_value_extractions",
+"extraction_id": 7533,
+"was": {
+"setting": "threshold or difference in level at a door, only where sound, moisture or a like condition makes one necessary; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "threshold or difference in level at a door, only where sound, moisture or a like condition makes one necessary; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); not on the outer side of the door to a home's own outdoor space, where the difference may be more than 20 mm if it can reasonably be removed (a row of its own)"
+},
+"dry_run": false
+},
+"s7534": {
+"table": "source_value_extractions",
+"extraction_id": 7534,
+"was": {
+"setting": "threshold or difference in level at a door, only where sound, moisture or a like condition makes one necessary; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "threshold at a door, only where sound, moisture or a like condition makes one necessary; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7535": {
+"table": "source_value_extractions",
+"extraction_id": 7535,
+"was": {
+"setting": "door between a home and its own outdoor space (balcony, terrace), on the outer side; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "door between a home and its own outdoor space (balcony, terrace), on the outer side; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7536": {
+"table": "source_value_extractions",
+"extraction_id": 7536,
+"was": {
+"setting": "outer door of a building, and door of a space that serves a residential building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "outer door of a building, and door of a space that serves a residential building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7537": {
+"table": "source_value_extractions",
+"extraction_id": 7537,
+"was": {
+"setting": "way inside a building other than a home, and in the common rooms of a residential building; not small houses; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "way inside a building other than a home, and in the common rooms of a residential building; not small houses; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7538": {
+"table": "source_value_extractions",
+"extraction_id": 7538,
+"was": {
+"setting": "way narrower than 1500 mm inside a building other than a home, or in the common rooms of a residential building; not small houses; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); diameter of a turning place at least every 15 m"
+},
+"now": {
+"setting": "way narrower than 1500 mm inside a building other than a home, or in the common rooms of a residential building; not small houses; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); diameter of a turning place at least every 15 m"
+},
+"dry_run": false
+},
+"s7539": {
+"table": "source_value_extractions",
+"extraction_id": 7539,
+"was": {
+"setting": "way narrower than 1500 mm inside a building other than a home, or in the common rooms of a residential building; not small houses; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "way narrower than 1500 mm inside a building other than a home, or in the common rooms of a residential building; not small houses; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7540": {
+"table": "source_value_extractions",
+"extraction_id": 7540,
+"was": {
+"setting": "rooms of buildings other than homes, and common rooms of residential buildings, with what is fixed in them; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "rooms of buildings other than homes, and common rooms of residential buildings, with what is fixed in them; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7541": {
+"table": "source_value_extractions",
+"extraction_id": 7541,
+"was": {
+"setting": "home in a residential building in Finland that must have a lift (a home on the third floor or higher); new buildings and changes of use to housing; diameter, in the hall and in the kitchen"
+},
+"now": {
+"setting": "any home in a residential building in Finland that must have a lift (one where some home is entered on the third storey or higher, counting the entrance storey as the first); new buildings, and changes of use to housing as far as suits the building and the work; diameter, in the hall and in the kitchen"
+},
+"dry_run": false
+},
+"s7544": {
+"table": "source_value_extractions",
+"extraction_id": 7544,
+"was": {
+"setting": "residential building in Finland, the floor one enters counted as the first; where one enters between two floors, the lower counts; not small houses; new buildings and changes of use to housing"
+},
+"now": {
+"setting": "residential building in Finland, the floor one enters counted as the first; where one enters between two floors, the lower counts; not small houses; new buildings, and work on the common rooms of blocks of flats and changes of use to housing as far as suits the building and the work"
+},
+"dry_run": false
+},
+"s7545": {
+"table": "source_value_extractions",
+"extraction_id": 7545,
+"was": {
+"setting": "residential building in Finland that must have a lift; not small houses; new buildings and changes of use to housing"
+},
+"now": {
+"setting": "residential building in Finland that must have a lift; not small houses; new buildings, and work on the common rooms of blocks of flats and changes of use to housing as far as suits the building and the work"
+},
+"dry_run": false
+},
+"s7546": {
+"table": "source_value_extractions",
+"extraction_id": 7546,
+"was": {
+"setting": "lift of a residential building that must have one, and lift between levels of other buildings; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); a lift added to an existing residential building may differ where that is needed to keep the building's significant features; width, on the side of the door"
+},
+"now": {
+"setting": "lift of a residential building that must have one, and lift between levels of other buildings; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); a lift added to an existing residential building may differ where that is needed to keep the building's significant features; width, on the side of the door"
+},
+"dry_run": false
+},
+"s7547": {
+"table": "source_value_extractions",
+"extraction_id": 7547,
+"was": {
+"setting": "lift of a residential building that must have one, and lift between levels of other buildings; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); a lift added to an existing residential building may differ where that is needed to keep the building's significant features; depth"
+},
+"now": {
+"setting": "lift of a residential building that must have one, and lift between levels of other buildings; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); a lift added to an existing residential building may differ where that is needed to keep the building's significant features; depth"
+},
+"dry_run": false
+},
+"s7549": {
+"table": "source_value_extractions",
+"extraction_id": 7549,
+"was": {
+"setting": "difference in level smaller than the height of a storey inside a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "difference in level smaller than the height of a storey inside a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7550": {
+"table": "source_value_extractions",
+"extraction_id": 7550,
+"was": {
+"setting": "difference in level of a storey or more inside a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "difference in level of a storey or more inside a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7551": {
+"table": "source_value_extractions",
+"extraction_id": 7551,
+"was": {
+"setting": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (a home on the third floor or higher); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing; diameter of the free space"
+},
+"now": {
+"setting": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (a home on the third floor or higher); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work; diameter of the free space"
+},
+"dry_run": false
+},
+"s7552": {
+"table": "source_value_extractions",
+"extraction_id": 7552,
+"was": {
+"setting": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (a home on the third floor or higher); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing"
+},
+"now": {
+"setting": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (a home on the third floor or higher); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work"
+},
+"dry_run": false
+},
+"s7553": {
+"table": "source_value_extractions",
+"extraction_id": 7553,
+"was": {
+"setting": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (a home on the third floor or higher); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing"
+},
+"now": {
+"setting": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (a home on the third floor or higher); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work"
+},
+"dry_run": false
+},
+"s7554": {
+"table": "source_value_extractions",
+"extraction_id": 7554,
+"was": {
+"setting": "toilet and wash room, at least one in each home meant for assisted living or supported living of a person with a mobility or functional impairment; also in 5 percent of the homes (at least one) of buildings only for students or people aged 18 to 29, beside a shared sauna in a residential building, and in the guest rooms for disabled people of hotels; Finland; diameter of the free space"
+},
+"now": {
+"setting": "toilet and wash room, at least one in each home meant for assisted living or supported living of a person with a mobility or functional impairment; also in 5 percent of the homes (at least one) of buildings only for students or people aged 18 to 29, beside a shared sauna in a residential building, and in the guest rooms for disabled people of hotels; not small houses; Finland; diameter of the free space"
+},
+"dry_run": false
+},
+"s7555": {
+"table": "source_value_extractions",
+"extraction_id": 7555,
+"was": {
+"setting": "toilet and wash room, at least one in each home meant for assisted living or supported living of a person with a mobility or functional impairment; also in 5 percent of the homes (at least one) of buildings only for students or people aged 18 to 29, beside a shared sauna in a residential building, and in the guest rooms for disabled people of hotels; Finland"
+},
+"now": {
+"setting": "toilet and wash room, at least one in each home meant for assisted living or supported living of a person with a mobility or functional impairment; also in 5 percent of the homes (at least one) of buildings only for students or people aged 18 to 29, beside a shared sauna in a residential building, and in the guest rooms for disabled people of hotels; not small houses; Finland"
+},
+"dry_run": false
+},
+"s7556": {
+"table": "source_value_extractions",
+"extraction_id": 7556,
+"was": {
+"setting": "toilet and wash room, at least one in each home meant for assisted living or supported living of a person with a mobility or functional impairment; also in 5 percent of the homes (at least one) of buildings only for students or people aged 18 to 29, beside a shared sauna in a residential building, and in the guest rooms for disabled people of hotels; Finland; free space on one side of the toilet"
+},
+"now": {
+"setting": "toilet and wash room, at least one in each home meant for assisted living or supported living of a person with a mobility or functional impairment; also in 5 percent of the homes (at least one) of buildings only for students or people aged 18 to 29, beside a shared sauna in a residential building, and in the guest rooms for disabled people of hotels; not small houses; Finland; free space on one side of the toilet"
+},
+"dry_run": false
+},
+"s7557": {
+"table": "source_value_extractions",
+"extraction_id": 7557,
+"was": {
+"setting": "toilet and wash room, at least one in each home meant for assisted living or supported living of a person with a mobility or functional impairment; also in 5 percent of the homes (at least one) of buildings only for students or people aged 18 to 29, beside a shared sauna in a residential building, and in the guest rooms for disabled people of hotels; Finland"
+},
+"now": {
+"setting": "toilet and wash room, at least one in each home meant for assisted living or supported living of a person with a mobility or functional impairment; also in 5 percent of the homes (at least one) of buildings only for students or people aged 18 to 29, beside a shared sauna in a residential building, and in the guest rooms for disabled people of hotels; not small houses; Finland"
+},
+"dry_run": false
+},
+"s7558": {
+"table": "source_value_extractions",
+"extraction_id": 7558,
+"was": {
+"setting": "residential building in Finland that must have a lift and has homes only for students on study support or only for people aged 18 to 29; the other homes need no accessible wash room"
+},
+"now": {
+"setting": "residential building in Finland that must have a lift and has homes only for students in education that entitles to study support or only for people aged 18 to 29; the other homes need no accessible wash room"
+},
+"dry_run": false
+},
+"s7559": {
+"table": "source_value_extractions",
+"extraction_id": 7559,
+"was": {
+"setting": "residential building in Finland that must have a lift and has homes only for students on study support or only for people aged 18 to 29; the other homes need no accessible wash room"
+},
+"now": {
+"setting": "residential building in Finland that must have a lift and has homes only for students in education that entitles to study support or only for people aged 18 to 29; the other homes need no accessible wash room"
+},
+"dry_run": false
+},
+"s7561": {
+"table": "source_value_extractions",
+"extraction_id": 7561,
+"was": {
+"setting": "toilets in buildings other than homes, the number by the building's use, its parts and the length of the ways in it; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "toilets in buildings other than homes, the number by the building's use, its parts and the length of the ways in it; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7562": {
+"table": "source_value_extractions",
+"extraction_id": 7562,
+"was": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7563": {
+"table": "source_value_extractions",
+"extraction_id": 7563,
+"was": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7564": {
+"table": "source_value_extractions",
+"extraction_id": 7564,
+"was": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); diameter of the free space"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); diameter of the free space"
+},
+"dry_run": false
+},
+"s7565": {
+"table": "source_value_extractions",
+"extraction_id": 7565,
+"was": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7566": {
+"table": "source_value_extractions",
+"extraction_id": 7566,
+"was": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); free space on both sides of the toilet, or in two toilets close together one with the free space on the left and one on the right"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); free space on both sides of the toilet, or in two toilets close together one with the free space on the left and one on the right"
+},
+"dry_run": false
+},
+"s7567": {
+"table": "source_value_extractions",
+"extraction_id": 7567,
+"was": {
+"setting": "accessible toilet in a building other than a home, instead of free space on both sides of one toilet; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home, instead of free space on both sides of one toilet; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7568": {
+"table": "source_value_extractions",
+"extraction_id": 7568,
+"was": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7569": {
+"table": "source_value_extractions",
+"extraction_id": 7569,
+"was": {
+"setting": "accessible toilet in a building other than a home; the alarm only if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home; the alarm only if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7570": {
+"table": "source_value_extractions",
+"extraction_id": 7570,
+"was": {
+"setting": "accessible toilet in a building other than a home; the alarm only if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home; the alarm only if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7571": {
+"table": "source_value_extractions",
+"extraction_id": 7571,
+"was": {
+"setting": "changing rooms, washing rooms, saunas and pools in buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "changing rooms, washing rooms, saunas and pools in buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7572": {
+"table": "source_value_extractions",
+"extraction_id": 7572,
+"was": {
+"setting": "changing rooms, washing rooms, saunas and pools in buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "changing rooms, washing rooms, saunas and pools in buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7573": {
+"table": "source_value_extractions",
+"extraction_id": 7573,
+"was": {
+"setting": "changing rooms, washing rooms, saunas and pools for disabled people in buildings other than homes, if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "changing rooms, washing rooms, saunas and pools for disabled people in buildings other than homes, if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7574": {
+"table": "source_value_extractions",
+"extraction_id": 7574,
+"was": {
+"setting": "at least one set of changing and washing rooms in swimming halls, spas, service centres, schools and like buildings; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "at least one set of changing and washing rooms in swimming halls, spas, service centres, schools and like buildings; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7575": {
+"table": "source_value_extractions",
+"extraction_id": 7575,
+"was": {
+"setting": "swimming pool in swimming halls, spas, service centres, schools and like buildings; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "swimming pool in swimming halls, spas, service centres, schools and like buildings; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7576": {
+"table": "source_value_extractions",
+"extraction_id": 7576,
+"was": {
+"setting": "stand, auditorium, hall for feasts, meetings or meals, classroom or like room, or place where the public is served, that has a sound system; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "stand, auditorium, hall for feasts, meetings or meals, classroom or like room, or place where the public is served, that has a sound system; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7577": {
+"table": "source_value_extractions",
+"extraction_id": 7577,
+"was": {
+"setting": "stand, auditorium, hall, classroom or like room with fixed seats; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "stand, auditorium, hall, classroom or like room, or place where the public is served, with fixed seats; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7578": {
+"table": "source_value_extractions",
+"extraction_id": 7578,
+"was": {
+"setting": "stand, auditorium, hall, classroom or like room with fixed seats; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "stand, auditorium, hall, classroom or like room, or place where the public is served, with fixed seats; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7579": {
+"table": "source_value_extractions",
+"extraction_id": 7579,
+"was": {
+"setting": "hotel or like building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "hotel or like building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7580": {
+"table": "source_value_extractions",
+"extraction_id": 7580,
+"was": {
+"setting": "guest rooms for disabled people in a hotel or like building; the wash rooms not fitted out must be such that they can be; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "guest rooms for disabled people in a hotel or like building; the wash rooms not fitted out must be such that they can be; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7581": {
+"table": "source_value_extractions",
+"extraction_id": 7581,
+"was": {
+"setting": "guest rooms for disabled people in a hotel or like building; the wash rooms not fitted out must be such that they can be; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "guest rooms for disabled people in a hotel or like building; the wash rooms not fitted out must be such that they can be; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7586": {
+"table": "source_value_extractions",
+"extraction_id": 7586,
+"was": {
+"setting": "lighting of rooms where people sign; the association's reading of the principle of tolerance for error; Canada"
+},
+"now": {
+"setting": "lighting, as an environmental factor, wherever Deaf people communicate; the association's reading of the principle of tolerance for error; Canada"
+},
+"dry_run": false
+},
+"s7587": {
+"table": "source_value_extractions",
+"extraction_id": 7587,
+"was": {
+"setting": "walls and curtains of rooms where people sign; the association's reading of the principle of tolerance for error; Canada"
+},
+"now": {
+"setting": "wallpaper, curtains and wall paint, as environmental factors, no kind of room named; the association's reading of the principle of tolerance for error; Canada"
+},
+"dry_run": false
+},
+"s7588": {
+"table": "source_value_extractions",
+"extraction_id": 7588,
+"was": {
+"setting": "colours of the walls of rooms where people sign; which colours is not said; the association's reading of the principle of tolerance for error; Canada"
+},
+"now": {
+"setting": "wall paint colours, as an environmental factor, no kind of room named; which colours is not said; the association's reading of the principle of tolerance for error; Canada"
+},
+"dry_run": false
+},
+"s7600": {
+"table": "source_value_extractions",
+"extraction_id": 7600,
+"was": {
+"setting": "homes and places for the public; the National Building Code and National Fire Code of Canada as they stood in December 2024"
+},
+"now": {
+"setting": "homes and places for the public; national standards, the National Building Code and the National Fire Code of Canada as they stood in December 2024; some provisions for visual alarms exist in certain jurisdictions and building types"
+},
+"dry_run": false
+},
+"s7617": {
+"table": "source_value_extractions",
+"extraction_id": 7617,
+"was": {
+"setting": "ramp beside a step on the way to a building; the same ramp may join levels inside buildings other than homes; up to 8 % where the whole difference in height is at most 1000 mm (a row of its own); buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+},
+"now": {
+"setting": "ramp beside a step on the way to a building; the same ramp may join levels inside buildings other than homes; up to 8 % where the whole difference in height is at most 1000 mm (a row of its own); buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"l7516BLIND": {
+"link_id": 26075,
+"extraction_id": 7516,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"l7516d460": {
+"link_id": 26076,
+"extraction_id": 7516,
+"lens": "icf_code",
+"code": "d460",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"l7516A-NOSIGHT": {
+"link_id": 26077,
+"extraction_id": 7516,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"l7516d450": {
+"link_id": 26078,
+"extraction_id": 7516,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"l7516A-STABLE": {
+"link_id": 26079,
+"extraction_id": 7516,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"l7537d450": {
+"link_id": 26080,
+"extraction_id": 7537,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"u7537d465": {
+"link_id": 25787,
+"extraction_id": 7537,
+"retired": true,
+"dry_run": false
+},
+"u7608DEAFBLIND": {
+"link_id": 26029,
+"extraction_id": 7608,
+"retired": true,
+"dry_run": false
+},
+"u7608A-TACTILE": {
+"link_id": 26030,
+"extraction_id": 7608,
+"retired": true,
+"dry_run": false
+},
+"l7599DEAFBLIND": {
+"link_id": 26081,
+"extraction_id": 7599,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"l7599A-TACTILE": {
+"link_id": 26082,
+"extraction_id": 7599,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"l7600DEAFBLIND": {
+"link_id": 26083,
+"extraction_id": 7600,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"l7600A-TACTILE": {
+"link_id": 26084,
+"extraction_id": 7600,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"l7601DEAFBLIND": {
+"link_id": 26085,
+"extraction_id": 7601,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"l7601A-TACTILE": {
+"link_id": 26086,
+"extraction_id": 7601,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"l7603DEAFBLIND": {
+"link_id": 26087,
+"extraction_id": 7603,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"l7603A-TACTILE": {
+"link_id": 26088,
+"extraction_id": 7603,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"l7605DEAFBLIND": {
+"link_id": 26089,
+"extraction_id": 7605,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"l7605A-TACTILE": {
+"link_id": 26090,
+"extraction_id": 7605,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"l7606DEAFBLIND": {
+"link_id": 26091,
+"extraction_id": 7606,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"l7606A-TACTILE": {
+"link_id": 26092,
+"extraction_id": 7606,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"l7614DEAFBLIND": {
+"link_id": 26093,
+"extraction_id": 7614,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"l7614A-TACTILE": {
+"link_id": 26094,
+"extraction_id": 7614,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"x7582": {
+"extraction_id": 7582,
+"retired": true,
+"retired_at": "2026-12-26 08:46",
+"dry_run": false
+}
+}

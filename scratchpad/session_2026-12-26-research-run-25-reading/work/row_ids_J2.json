@@ -1,0 +1,269 @@
+{
+"k10": {
+"extraction_id": 8066,
+"ref_id": "REF-00990",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 27489,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27490,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27491,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "傾斜がある部分には、手すりを設けること",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"k10.en": {
+"translation_id": 4196,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k48": {
+"extraction_id": 8067,
+"ref_id": "REF-00990",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27492,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27493,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27494,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"k48.en": {
+"translation_id": 4197,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k1": {
+"extraction_id": 8068,
+"ref_id": "REF-00990",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27495,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27496,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27497,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1:12",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"k1.en": {
+"translation_id": 4198,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k1b": {
+"extraction_id": 8069,
+"ref_id": "REF-00990",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27498,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27499,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27500,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1:8",
+"figure_role": "condition",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"k1b.en": {
+"translation_id": 4199,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k2": {
+"extraction_id": 8070,
+"ref_id": "REF-00990",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 27501,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27502,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27503,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "高齢者、障害者等が円滑に利用できる経路",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"k2.en": {
+"translation_id": 4200,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k3": {
+"extraction_id": 8071,
+"ref_id": "REF-00990",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 27504,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27505,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27506,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "利用居室、車椅子使用者用便房又は車椅子使用者用駐車施設がある階及び地上階に停止すること",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"k3.en": {
+"translation_id": 4201,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

@@ -1,0 +1,249 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-22-reading/work/read_F2.json",
+ "rows": [
+  {
+   "id": 7544,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Section 1(2) also applies the decree to repair, alteration, extension and added floor area in the common spaces of blocks of flats (where the lift stands), and to changes of use to housing only 'siltä osin kuin ... tarkoituksenmukaista'. The setting leaves out the first and states the second without its limit; rows 7546 and 7547 have it right.",
+     "correct": "residential building in Finland, the floor one enters counted as the first; where one enters between two floors, the lower counts; not small houses; new buildings, and work on the common rooms of blocks of flats and changes of use to housing as far as suits the building and the work"
+    }
+   ]
+  },
+  {
+   "id": 7545,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Section 1(2) also applies the decree to repair, alteration, extension and added floor area in the common spaces of blocks of flats (where the lift stands), and to changes of use to housing only 'siltä osin kuin ... tarkoituksenmukaista'. The setting leaves out the first and states the second without its limit; rows 7546 and 7547 have it right.",
+     "correct": "residential building in Finland that must have a lift; not small houses; new buildings, and work on the common rooms of blocks of flats and changes of use to housing as far as suits the building and the work"
+    }
+   ]
+  },
+  {
+   "id": 7546,
+   "ok": true
+  },
+  {
+   "id": 7547,
+   "ok": true
+  },
+  {
+   "id": 7548,
+   "ok": true
+  },
+  {
+   "id": 7549,
+   "ok": true
+  },
+  {
+   "id": 7550,
+   "ok": true
+  },
+  {
+   "id": 7551,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Section 1(2) applies the decree to a change of use to housing only 'siltä osin kuin esteettömyyden parantaminen on ... tarkoituksenmukaista'; the setting states it without that limit.",
+     "correct": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (a home on the third floor or higher); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work; diameter of the free space"
+    }
+   ]
+  },
+  {
+   "id": 7552,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Section 1(2) applies the decree to a change of use to housing only 'siltä osin kuin esteettömyyden parantaminen on ... tarkoituksenmukaista'; the setting states it without that limit.",
+     "correct": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (a home on the third floor or higher); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work"
+    }
+   ]
+  },
+  {
+   "id": 7553,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Section 1(2) applies the decree to a change of use to housing only 'siltä osin kuin esteettömyyden parantaminen on ... tarkoituksenmukaista'; the setting states it without that limit.",
+     "correct": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (a home on the third floor or higher); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work"
+    }
+   ]
+  },
+  {
+   "id": 7554,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Section 1(1): only sections 2 to 4 apply to small houses (pientalo), so section 9(2) does not bind an assisted-living home in a small house. The setting leaves this out; row 7560 of the same section has it.",
+     "correct": "toilet and wash room, at least one in each home meant for assisted living or supported living of a person with a mobility or functional impairment; also in 5 percent of the homes (at least one) of buildings only for students or people aged 18 to 29, beside a shared sauna in a residential building, and in the guest rooms for disabled people of hotels; not small houses; Finland; diameter of the free space"
+    }
+   ]
+  },
+  {
+   "id": 7555,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Section 1(1): only sections 2 to 4 apply to small houses (pientalo), so section 9(2) does not bind an assisted-living home in a small house. The setting leaves this out; row 7560 of the same section has it.",
+     "correct": "toilet and wash room, at least one in each home meant for assisted living or supported living of a person with a mobility or functional impairment; also in 5 percent of the homes (at least one) of buildings only for students or people aged 18 to 29, beside a shared sauna in a residential building, and in the guest rooms for disabled people of hotels; not small houses; Finland"
+    }
+   ]
+  },
+  {
+   "id": 7556,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Section 1(1): only sections 2 to 4 apply to small houses (pientalo), so section 9(2) does not bind an assisted-living home in a small house. The setting leaves this out; row 7560 of the same section has it.",
+     "correct": "toilet and wash room, at least one in each home meant for assisted living or supported living of a person with a mobility or functional impairment; also in 5 percent of the homes (at least one) of buildings only for students or people aged 18 to 29, beside a shared sauna in a residential building, and in the guest rooms for disabled people of hotels; not small houses; Finland; free space on one side of the toilet"
+    }
+   ]
+  },
+  {
+   "id": 7557,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Section 1(1): only sections 2 to 4 apply to small houses (pientalo), so section 9(2) does not bind an assisted-living home in a small house. The setting leaves this out; row 7560 of the same section has it.",
+     "correct": "toilet and wash room, at least one in each home meant for assisted living or supported living of a person with a mobility or functional impairment; also in 5 percent of the homes (at least one) of buildings only for students or people aged 18 to 29, beside a shared sauna in a residential building, and in the guest rooms for disabled people of hotels; not small houses; Finland"
+    }
+   ]
+  },
+  {
+   "id": 7558,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says persons taking part in education that entitles to study support ('opintotukeen oikeuttavaan koulutukseen osallistuville henkilöille'), not persons who receive that support.",
+     "correct": "residential building in Finland that must have a lift and has homes only for students in education that entitles to study support or only for people aged 18 to 29; the other homes need no accessible wash room"
+    }
+   ]
+  },
+  {
+   "id": 7559,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says persons taking part in education that entitles to study support ('opintotukeen oikeuttavaan koulutukseen osallistuville henkilöille'), not persons who receive that support.",
+     "correct": "residential building in Finland that must have a lift and has homes only for students in education that entitles to study support or only for people aged 18 to 29; the other homes need no accessible wash room"
+    }
+   ]
+  },
+  {
+   "id": 7560,
+   "ok": true
+  },
+  {
+   "id": 7561,
+   "ok": true
+  },
+  {
+   "id": 7562,
+   "ok": true
+  },
+  {
+   "id": 7563,
+   "ok": true
+  },
+  {
+   "id": 7564,
+   "ok": true
+  },
+  {
+   "id": 7565,
+   "ok": true
+  },
+  {
+   "id": 7566,
+   "ok": true
+  },
+  {
+   "id": 7567,
+   "ok": true
+  },
+  {
+   "id": 7568,
+   "ok": true
+  },
+  {
+   "id": 7569,
+   "ok": true
+  },
+  {
+   "id": 7570,
+   "ok": true
+  },
+  {
+   "id": 7571,
+   "ok": true
+  },
+  {
+   "id": 7572,
+   "ok": true
+  },
+  {
+   "id": 7573,
+   "ok": true
+  },
+  {
+   "id": 7574,
+   "ok": true
+  },
+  {
+   "id": 7575,
+   "ok": true
+  },
+  {
+   "id": 7576,
+   "ok": true
+  },
+  {
+   "id": 7577,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'1 momentissa tarkoitetussa tilassa' covers every space of paragraph 1, so also 'yleisön palvelutila', a place where the public is served; the setting leaves it out.",
+     "correct": "stand, auditorium, hall, classroom or like room, or place where the public is served, with fixed seats; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+    }
+   ]
+  },
+  {
+   "id": 7578,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'1 momentissa tarkoitetussa tilassa' covers every space of paragraph 1, so also 'yleisön palvelutila', a place where the public is served; the setting leaves it out.",
+     "correct": "stand, auditorium, hall, classroom or like room, or place where the public is served, with fixed seats; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats)"
+    }
+   ]
+  },
+  {
+   "id": 7579,
+   "ok": true
+  },
+  {
+   "id": 7580,
+   "ok": true
+  },
+  {
+   "id": 7581,
+   "ok": true
+  }
+ ],
+ "missing": []
+}
