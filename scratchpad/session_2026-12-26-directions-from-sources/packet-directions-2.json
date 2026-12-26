@@ -1,0 +1,1874 @@
+{
+ "rows": [
+  {
+   "id": 48,
+   "parameter": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 4107,
+     "ref_id": "REF-00468",
+     "filed_under": 48,
+     "quote": "The basic clear floor space requirement, 760 mm x 1220 mm (30 in. x 48 in.), should be increased.",
+     "place": "4.3.3, PDF p. 91 (report p. 87)",
+     "setting": "place where a wheelchair or scooter user stays: size the American standard asks for, which the report finds too small for the larger devices and wants increased; width",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt"
+    },
+    {
+     "extraction_id": 2213,
+     "ref_id": "REF-01173",
+     "filed_under": 48,
+     "quote": "Författningsförslaget innehåller ökade mått för hjälpare på sängens andra långsida från 600/700 mm till 0,8 meter vilket är bra eftersom detta är det minimiutrymme som krävs för en acceptabel arbetsmiljö för hjälpare",
+     "place": "Title: REMISSVAR gällande ”Modernare byggregler”; Utrymme för sömn och vila, p. 17",
+     "setting": "the far side of a bed in a dwelling, where a helper stands; the one measure of the proposal that the federation welcomes",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d420",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-SELFCARE"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-8-sweden/9dbbb4b9a6c78141-full-text.txt"
+    },
+    {
+     "extraction_id": 1789,
+     "ref_id": "REF-01156",
+     "filed_under": 48,
+     "quote": "For liten plass til å bevege seg mellom toalett- og dusjsone med hjelpemidler samt sikre tørr plassering av hjelpemidler utenfor dusj.",
+     "place": "5 Vanlige feil, p. 7 (PDF p. 7)",
+     "setting": "combined toilet and bathroom, for example in a hotel",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d510",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-SELFCARE"
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-AT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 1112,
+     "ref_id": "REF-01139",
+     "filed_under": 48,
+     "quote": "Si un vestibule est aménagé, il doit avoir une profondeur d’au moins 2120 mm",
+     "place": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 2, 2.1 Concept de base, page 1 (PDF p. 14)",
+     "setting": "depth of a vestibule between two doors; minimum criterion in new buildings, recommended in renovation",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt"
+    }
+   ],
+   "note": "REF-00468 also says the dimensions are inadequate for larger devices."
+  },
+  {
+   "id": 5,
+   "parameter": "turning circle",
+   "definition": "Space for wheelchair 360° rotation",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 193,
+     "ref_id": "REF-00468",
+     "filed_under": 5,
+     "quote": "The 360-degree turning diameter would have to be increased to 2500 mm (a little over 98 in.) to accommodate our entire study sample.",
+     "place": "Anthropometry of Wheeled Mobility Project Final Report, section 3.3.13",
+     "setting": "full turn in a closed square space, several short turns allowed; the report writes diameter, but the space was a square; what the widest-turning of the 339 people tested needed",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt"
+    },
+    {
+     "extraction_id": 4083,
+     "ref_id": "REF-00468",
+     "filed_under": 5,
+     "quote": "with 95% of scooter users needing a space of at least 250 x 250 cm (98 in.)",
+     "place": "4.3.5.4, figure 4-7, PDF p. 103 (report p. 99)",
+     "setting": "full turn in a closed square space, several short turns allowed; side of the square that 95 percent of the 15 scooter users needed (the figure is the widest need seen, as the sample was small)",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt"
+    },
+    {
+     "extraction_id": 4195,
+     "ref_id": "REF-00468",
+     "filed_under": 5,
+     "quote": "A second strategy is to provide a turning space in all covered public spaces like toilet rooms, laundries and shared kitchenettes to accommodate the 50th or 75th percentile and, in addition, require at least one of each type of space somewhere in a building to be large enough to accommodate the largest devices.",
+     "place": "4.3.5.4, PDF p. 102 (report p. 98)",
+     "setting": "public rooms such as toilet rooms, laundries and shared kitchenettes; offered as an option",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 47,
+   "parameter": "knee and toe clearance depth",
+   "definition": "Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 4125,
+     "ref_id": "REF-00468",
+     "filed_under": 47,
+     "quote": "A knee clearance depth of over 400 mm (16 in.) is needed to accommodate close to 95% of our sample’s manual and powered wheelchair users.",
+     "place": "3.3.8, PDF p. 58 (report p. 54)",
+     "setting": "depth from the front of the knee to the foremost point, close to 95 percent of manual and powered wheelchair users",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": ">",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt"
+    },
+    {
+     "extraction_id": 4186,
+     "ref_id": "REF-00468",
+     "filed_under": 47,
+     "quote": "While the Canadian standard accommodates over 85% of our WhMD users, the U.S. standard accommodates fewer than 50% of our sample.",
+     "place": "3.3.9, PDF p. 59 (report p. 55)",
+     "setting": "under a counter or basin, at the feet, where the American standard asks for a depth of 150 mm and the Canadian for 230 mm; manual and powered wheelchair users",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt"
+    },
+    {
+     "extraction_id": 4123,
+     "ref_id": "REF-00468",
+     "filed_under": 47,
+     "quote": "Knee clearance should not be sloped, in other words, it should be the same depth throughout.",
+     "place": "4.3.4, PDF p. 94 (report p. 90)",
+     "setting": "under a counter, table or basin approached from the front",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 11,
+   "parameter": "headroom clearance",
+   "definition": "Unobstructed vertical dimension above a route or usable floor area",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 1141,
+     "ref_id": "REF-01139",
+     "filed_under": 11,
+     "quote": "Une hauteur libre insuffisante constitue un danger : la hauteur libre doit être d’au moins 1980 mm (C)",
+     "place": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 3, 3.4 Objets en saillie, obstacles, page 3 (PDF p. 21)",
+     "setting": "routes inside a building; minimum criterion, new buildings and renovation; the source marks it (C), taken from the Quebec Construction Code of 2000",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt"
+    },
+    {
+     "extraction_id": 1627,
+     "ref_id": "REF-01139",
+     "filed_under": 11,
+     "quote": "Une hauteur libre insuffisante constitue un danger, particulièrement sous un escalier.",
+     "place": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 4, 4.5 Espace ouvert sous un escalier, page 3 (PDF p. 26)",
+     "setting": "open space under a stair; sheet 3 (3.4) says the same of routes inside a building; the height asked for is 1980 mm",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 20,
+   "parameter": "tactile dome height",
+   "definition": "Height of the raised truncated domes, buttons or dots of a warning tactile surface indicator above its base surface.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 5071,
+     "ref_id": "REF-01070",
+     "filed_under": 20,
+     "quote": "At 4.5mm (the lower tolerance) the blister surface will still be effective, but if the blisters fall below that height, the effectiveness of the surface will be significantly reduced: below 3mm, blisters are likely to be virtually undetectable.",
+     "place": "1.7.1, PDF p. 14",
+     "setting": "blister surface at crossings, worn or as made: it still works at this height, and much less well below it; the guidance names no measurement",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/a4994db43e55fd3b-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 453,
+     "ref_id": "REF-01068",
+     "filed_under": 20,
+     "quote": "Les clous ne sont pas recommandés car ils entraînent un risque de glissance important pour la personne et sont mal supportés par les chiens-guides car emmagasinent le chaud et le froid.",
+     "place": "II.2 Préconisation CFPSAA",
+     "setting": "Individual tactile studs (clous podotactiles) forming a warning band, as against embedded or applied slabs; a position of the signing CFPSAA commission",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-TACTILE"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/13539ebbfe769aeb-full-text.txt"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": 74,
+   "parameter": "control button size",
+   "definition": "Smallest dimension or diameter of a button that a person presses.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 5637,
+     "ref_id": "REF-01223",
+     "filed_under": 74,
+     "quote": "buttons should not be so small that they are difficult to operate by people with limited manual dexterity.",
+     "place": "Door entry and exit systems, PDF p. 81",
+     "setting": "buttons of a keypad at a door; no size is given",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "LMB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d440",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-PRECISION"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 76,
+   "parameter": "automatic door opening time",
+   "definition": "Time allowed by the opening of a door that a drive opens.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 2050,
+     "ref_id": "REF-00992",
+     "filed_under": 76,
+     "quote": "when installed, automatic sensors are set so that automatically operated doors open early enough, and stay open long enough, to permit safe entry and exit;",
+     "place": "Approved Document M Volume 2, para 2.21(b), printed p. 26 (PDF p. 28)",
+     "setting": "powered entrance door with a sensor",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-TIME"
+      }
+     ],
+     "file": "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt"
+    },
+    {
+     "extraction_id": 5530,
+     "ref_id": "REF-01223",
+     "filed_under": 76,
+     "quote": "The door opening time should be set to allow unhurried movement in and out of the lift for those with a mobility restriction.",
+     "place": "Lifts, PDF p. 83",
+     "setting": "doors of a lift; no time is given",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d450",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-TIME"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6-full-text.txt"
+    },
+    {
+     "extraction_id": 3552,
+     "ref_id": "REF-00139",
+     "filed_under": 76,
+     "quote": "remain open for at least 5 seconds after the release of the activating device, or longer where required to allow for safe passage;",
+     "place": "4.4.1.2(a), PDF p. 37",
+     "setting": "power-operated door, after the control is let go",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-TIME"
+      }
+     ],
+     "file": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/846c3044c1745df7-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 1110,
+     "ref_id": "REF-01139",
+     "filed_under": 76,
+     "quote": "avoir un temps d’ouverture entre 10 et 15 secondes",
+     "place": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 2, 2.2 Porte d’entrée, page 1 (PDF p. 14)",
+     "setting": "automatic hinged entrance door that opens into a route; minimum criterion, new buildings and renovation",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "between",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": 79,
+   "parameter": "light reflectance value of a surface",
+   "definition": "Share of the light falling on one surface that it reflects.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 1408,
+     "ref_id": "REF-01139",
+     "filed_under": 79,
+     "quote": "Les couleurs à indice élevé de réflexion de la lumière doivent être utilisées pour les murs et les plafonds",
+     "place": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 8, 8.2 Utilisation de couleur/contraste (suite), page 2 (PDF p. 46)",
+     "setting": "walls and ceilings inside a building; table 1 of the sheet gives the index of twelve named colours and the source sets no limit; minimum criterion in new buildings, recommended in renovation",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt"
+    },
+    {
+     "extraction_id": 2085,
+     "ref_id": "REF-00992",
+     "filed_under": 79,
+     "quote": "the floor of the lifting device should not be of a dark colour and should have frictional qualities similar to, or higher than, the floor of the landing;",
+     "place": "Approved Document M Volume 2, para 3.28(e), printed p. 33 (PDF p. 35)",
+     "setting": "floor of a lift or platform",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 4498,
+     "ref_id": "REF-01032",
+     "filed_under": 79,
+     "quote": "é recomendável que a reflectância média das superfícies dos revestimentos de piso nos espaços encerrados esteja compreendida entre 15% e 40%.",
+     "place": "Anexo, 4.7.2, PDF p. 18",
+     "setting": "mean of the floor surfaces of enclosed spaces; recommended, not required",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "between",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-02-ramp-render-pilot/5b800bfbee2efde7-full-text.txt"
+    }
+   ],
+   "note": "The parameter covers any surface: floors, walls, ceilings."
+  },
+  {
+   "id": 95,
+   "parameter": "clear dimensions of the platform",
+   "definition": "Clear width or depth of the platform of a lifting platform or a platform stairlift, or width of the plate over which a wheelchair rolls off it.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 4555,
+     "ref_id": "REF-01203",
+     "filed_under": 95,
+     "quote": "the platform lift shall have at a surface level, a minimum clear width of 900mm (now it is 800 mm) and a minimum clear length of 1400mm (now it is 1200 mm), preferably 1500mm, and a withstand a weight of minimum 350 kg.",
+     "place": "Part 1, Level access and boarding aids, PDF p. 10",
+     "setting": "lift that raises a wheelchair from a station platform into a train; asked for until boarding is level; 1500 mm length preferred; length",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-25-research-run-14-eu-fr/aa4dea460ed8893b-full-text.txt"
+    },
+    {
+     "extraction_id": 4553,
+     "ref_id": "REF-01203",
+     "filed_under": 95,
+     "quote": "for platform ramps, the maximum gradient allowed should be 8% and a minimum clear width of 800 mm (now it is 18% gradient and a minimum clear width of 760 mm)",
+     "place": "Part 1, Level access and boarding aids, PDF p. 10",
+     "setting": "movable ramp from a station platform into a train; asked for until boarding is level; width of the ramp",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-25-research-run-14-eu-fr/aa4dea460ed8893b-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": "1500 mm length is preferred to 1400."
+  },
+  {
+   "id": 96,
+   "parameter": "dimensions of the designated parking bays",
+   "definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 4831,
+     "ref_id": "REF-01072",
+     "filed_under": 96,
+     "quote": "Pladser til almindelig bil udformes med et brugsareal på 3,5 m x 5,0 m. Den ekstra bredde på 1 m gør det muligt at flytte over i en kørestol eller bruge stokken ved siden af bilen.",
+     "place": "3.6.2, PDF p. 53",
+     "setting": "bay for a disabled person's ordinary car in a parking area, not along a kerb; the width holds an extra 1 m to move over into a wheelchair or use a cane; narrower if kept for one person who does not need it; where the bay borders on an area that can be used for getting in and out it may by exception be 2.5 m wide; width",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d470",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-07-visual-aids-wayfinding-3/e27faca0837052a9-full-text.txt"
+    },
+    {
+     "extraction_id": 4828,
+     "ref_id": "REF-01072",
+     "filed_under": 96,
+     "quote": "Pladser til kassevogn udformes med et brugsareal på 4,5 m x 8,0 m. Det ekstra areal anvendes til manøvrering omkring lift, som kan være monteret på siden eller bagpå bilen.",
+     "place": "3.6.2, PDF p. 53",
+     "setting": "bay for a disabled person's van in a parking area, not along a kerb, with room for a lift at the side or the back; where the bay borders on an area that can be used for getting in and out it may by exception be 2.5 m wide; narrower if kept for one person who does not need the extra width; width",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d470",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-07-visual-aids-wayfinding-3/e27faca0837052a9-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 98,
+   "parameter": "washbasin rim height",
+   "definition": "Height of the rim of a washbasin above the floor.",
+   "already_recorded": null,
+   "proposed_direction": "contested",
+   "sentences": [
+    {
+     "extraction_id": 2810,
+     "ref_id": "REF-01179",
+     "filed_under": 98,
+     "quote": "For some wheelchair users, the standard heights for sinks remain too high, and their structural stability is critical because many people have to lean on sinks to use the taps:",
+     "place": "Results, 6, manuscript p. 14",
+     "setting": "public toilet built to the Australian standard; height not measured",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d510",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-10-australia/a6c0daf8c1fdb9c7-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 2308,
+     "ref_id": "REF-00992",
+     "filed_under": 98,
+     "quote": "Diagram 20 Height of various fittings in toilet accommodation height to rim of basin A. 780–800mm B. 720–740mm A. For people standing B. For use from WC",
+     "place": "Approved Document M Volume 2, para 5.10 Diagram 20, printed p. 52 (PDF p. 54)",
+     "setting": "rim of a washbasin used standing",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "between",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d450",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-STABLE"
+      }
+     ],
+     "file": "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt"
+    },
+    {
+     "extraction_id": 2307,
+     "ref_id": "REF-00992",
+     "filed_under": 98,
+     "quote": "Diagram 20 Height of various fittings in toilet accommodation height to rim of basin A. 780–800mm B. 720–740mm A. For people standing B. For use from WC",
+     "place": "Approved Document M Volume 2, para 5.10 Diagram 20, printed p. 52 (PDF p. 54)",
+     "setting": "rim of a washbasin used from the toilet",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "between",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d530",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-SELFCARE"
+      }
+     ],
+     "file": "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt"
+    }
+   ],
+   "note": "Wheelchair users find the standard height too high; the English document gives a higher rim for people standing. Contested, lower, or unset?"
+  },
+  {
+   "id": 109,
+   "parameter": "noise made by furniture and objects in use",
+   "definition": "Sound level near a chair, table, cupboard or utensil at the moment it is moved, shut or dropped on.",
+   "already_recorded": null,
+   "proposed_direction": "lower_is_better",
+   "sentences": [
+    {
+     "extraction_id": 2650,
+     "ref_id": "REF-01175",
+     "filed_under": 109,
+     "quote": "Vanligt träbord Bord med akustikyta VINST 95 dB(A) 80 dB(A) 15 dB",
+     "place": "Title: Minska bullret!; 4 Resultat, PDF p. 5",
+     "setting": "spoon dropped 10 cm onto a table with an acoustic top, measured 50 cm away; dB(A)",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": "=",
+     "groups": [
+      {
+       "identity_code": "DEAF",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b230",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSOUND"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/e4cf2c2b4bcb825e-full-text.txt"
+    },
+    {
+     "extraction_id": 2653,
+     "ref_id": "REF-01175",
+     "filed_under": 109,
+     "quote": "Utan stolstassar Med tennisbollar VINST 90 dB(A) 50 dB(A) 40 dB",
+     "place": "Title: Minska bullret!; 4 Resultat, PDF p. 6",
+     "setting": "wooden chair with tennis balls on its legs, measured 50 cm away; what was done with the chair is not said; dB(A)",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": "=",
+     "groups": [
+      {
+       "identity_code": "DEAF",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b230",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSOUND"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/e4cf2c2b4bcb825e-full-text.txt"
+    },
+    {
+     "extraction_id": 2657,
+     "ref_id": "REF-01175",
+     "filed_under": 109,
+     "quote": "Utan dämplist Med dämplist VINST 90 dB(A) 60 dB(A) 30 dB",
+     "place": "Title: Minska bullret!; 4 Resultat, PDF p. 7",
+     "setting": "kitchen cupboard door with damping strip, measured 50 cm away; what was done with the door is not said; dB(A)",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": "=",
+     "groups": [
+      {
+       "identity_code": "DEAF",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b230",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSOUND"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/e4cf2c2b4bcb825e-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 85,
+   "parameter": "sound level of a hand dryer",
+   "definition": "The sound level of an electric hand dryer in use, at the place of the person using it.",
+   "already_recorded": null,
+   "proposed_direction": "lower_is_better",
+   "sentences": [
+    {
+     "extraction_id": 1580,
+     "ref_id": "REF-01060",
+     "filed_under": 85,
+     "quote": "les équipements des toilettes, tels que les chasses d’eau automatiques puissantes et les sèche-mains, produisent des sons dont les caractéristiques et le niveau peuvent être angoissants, en particulier pour les personnes atteintes d’hypersensibilité sensorielle",
+     "place": "4.4 d) Établissements scolaires, p. 24 (PDF p. 27)",
+     "setting": "toilet rooms, with powerful automatic flushes and hand dryers; after Drever 2017",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": null,
+       "icf_code": "b152",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-TRIGGER"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/0c1239350d1e01db-full-text.txt"
+    },
+    {
+     "extraction_id": 1534,
+     "ref_id": "REF-01060",
+     "filed_under": 85,
+     "quote": "les turbulences ajoutent un sifflement chaotique qui varie en temps et en fréquence en fonction du mouvement des mains; le niveau de ce son a été mesuré à 97 dBA",
+     "place": "4.5 d) Autres espaces, Salles de bain, p. 29 (PDF p. 32)",
+     "setting": "jet hand dryer in a tiled universal toilet room, with hands under the jet, A-weighted; study of the campus of Carleton University, sound level meter",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": "=",
+     "groups": [
+      {
+       "identity_code": null,
+       "icf_code": "b152",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-TRIGGER"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/0c1239350d1e01db-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 119,
+   "parameter": "interval between rest places",
+   "definition": "Length of a route after which a place to sit and rest is provided.",
+   "already_recorded": null,
+   "proposed_direction": "lower_is_better",
+   "sentences": [
+    {
+     "extraction_id": 5371,
+     "ref_id": "REF-01223",
+     "filed_under": 119,
+     "quote": "Research has indicated that 50m is the maximum distance that can be comfortably covered at a stretch by many people, particularly those who are older or with mobility impairments.",
+     "place": "Access routes: resting places, PDF p. 28",
+     "setting": "longest distance comfortably covered at a stretch by many people, above all those who are older or have mobility impairments; not given for a slope: on a sloped path the handbook suggests a shorter interval",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": "<=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d450",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-EFFORT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6-full-text.txt"
+    },
+    {
+     "extraction_id": 5372,
+     "ref_id": "REF-01223",
+     "filed_under": 119,
+     "quote": "Resting places on a sloped path might therefore be introduced at slightly shorter intervals – say 30m.",
+     "place": "Access routes: resting places, PDF p. 28",
+     "setting": "resting places with a level surface on a sloped footpath; a suggestion (\"might\")",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "approx",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d450",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-EFFORT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 120,
+   "parameter": "tactile guide strip width",
+   "definition": "Width of a strip of ribbed paving that a blind person follows with cane or foot.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 5160,
+     "ref_id": "REF-01070",
+     "filed_under": 120,
+     "quote": "the guidance path should be 800mm wide. If the path is narrower, people may find it difficult to maintain contact with it",
+     "place": "6.4, PDF p. 72",
+     "setting": "guidance path surface; if narrower, people may find it hard to keep contact with it",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "=",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/a4994db43e55fd3b-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 125,
+   "parameter": "distance of a tactile field from a door, lift or machine",
+   "definition": "Distance between a door, lift button, toilet room, ticket machine or like place, or the edge of a road or foot of a kerb ramp, and the tactile field laid on the floor before it.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 5132,
+     "ref_id": "REF-01070",
+     "filed_under": 125,
+     "quote": "the corduroy surface should start 400mm from the barrier, or from the projected line of the barrier on the open side. If the corduroy surface is installed closer, people may not have enough time to adjust their walking speed",
+     "place": "3.4.3, PDF p. 49",
+     "setting": "railway level crossing: from the barrier, or from its projected line on the open side",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "=",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/a4994db43e55fd3b-full-text.txt"
+    },
+    {
+     "extraction_id": 5130,
+     "ref_id": "REF-01070",
+     "filed_under": 125,
+     "quote": "the corduroy surface should be laid to a depth of 800mm and set back 400mm back from the bottom of the ramp, to give people time to adjust their walking speed",
+     "place": "3.4.2, PDF p. 48",
+     "setting": "foot of a ramp to an on-street tram or light rail platform; at the bottom only, across the full width of the ramp; from the bottom of the ramp",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "=",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/a4994db43e55fd3b-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 149,
+   "parameter": "back from the platform edge",
+   "definition": "Distance between the edge of a railway, underground or tram platform and the tactile field that warns of it.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 5140,
+     "ref_id": "REF-01070",
+     "filed_under": 149,
+     "quote": "The lozenge surface should be laid immediately behind the platform coping stone (Figure 21) and set back at least 500mm from the platform edge, to give people enough time to stop walking once they have detected the surface.",
+     "place": "4.4, PDF p. 53",
+     "setting": "warning surface of an on-street tram or light rail platform, laid right behind the coping stone: the least distance from the edge, so that people have time to stop; figure 21 shows 500 to 700 mm",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/a4994db43e55fd3b-full-text.txt"
+    },
+    {
+     "extraction_id": 5168,
+     "ref_id": "REF-01070",
+     "filed_under": 149,
+     "quote": "In most cases this will be between 600mm and 700mm back from the platform edge, but in some circumstances may be as little as 500mm. It should never be less than this because people may not have enough time to stop walking once they have detected the tactile surface.",
+     "place": "7.4, PDF p. 78",
+     "setting": "warning surface of off-street railway, underground and tram platforms, laid right behind the coping stone; never less, as people may not have time to stop",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/a4994db43e55fd3b-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 73,
+   "parameter": "setback of a tactile field from the step edge",
+   "definition": "Distance between the edge of the first step down and the near edge of the field that warns of it.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 5123,
+     "ref_id": "REF-01070",
+     "filed_under": 73,
+     "quote": "where possible, the surface should start 400mm from the first nosing, to give people time to adjust their walking speed",
+     "place": "3.4.1, PDF p. 46",
+     "setting": "corduroy surface at the top and bottom of steps, where possible",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "=",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/a4994db43e55fd3b-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 37,
+   "parameter": "glazing marking strip width",
+   "definition": "Width of the strip that makes a transparent door leaf or wall visible.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 5425,
+     "ref_id": "REF-01223",
+     "filed_under": 37,
+     "quote": "Anything smaller than a 150mm square set in a standard glass panel is unlikely to be large enough adequately to signal the presence of the glass.",
+     "place": "Distinguishing the door position, PDF p. 40",
+     "setting": "side of a square mark on a standard glass panel of a door or side panel; anything smaller is unlikely to show the glass",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 145,
+   "parameter": "width of unbroken even paving",
+   "definition": "Width of the band of a way that is paved evenly and without a break, on which wheels run, whatever the free width of the way.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 4735,
+     "ref_id": "REF-01072",
+     "filed_under": 145,
+     "quote": "Den udformning af Københavnerfortovet, hvor fliserne ligger på langs af gangretningen, og den samlede gangbane er afgrænset af chaussésten på begge sider, kan imidlertid give udfordringer for kørestols- og rollatorbrugere, da bredden af det sammenhængende jævne areal i fortovet kun er 62,5 cm mod de anbefalede 80 cm.",
+     "place": "3.1.5, PDF p. 23",
+     "setting": "the Copenhagen footway: concrete slabs in rows between rows of setts, where the slabs lie along the way and setts bound both sides",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": "=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d450",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-STABLE"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-07-visual-aids-wayfinding-3/e27faca0837052a9-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 81,
+   "parameter": "distance of the toilet axis from the side wall",
+   "definition": "The distance from the centre line of a toilet to the wall, washbasin, cupboard or other fixed thing beside it.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 1517,
+     "ref_id": "REF-01147",
+     "filed_under": 81,
+     "quote": "Quand l’axe de la cuvette est à 60 cm du mur c'est mieux.",
+     "place": "Titre: Construction Maison Individuelle pour personne à mobilité réduite; 4. Les sanitaires, p. 13 (PDF p. 13)",
+     "setting": "toilet of a house; given as better, without saying than what",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d420",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-SELFCARE"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/623448d55bcdd3e3-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 3308,
+     "ref_id": "REF-01031",
+     "filed_under": 81,
+     "quote": "한쪽 손잡이는 변기중심에서 0.4미터 이내의 지점에 고정하여 설치하여야 하며,",
+     "place": "별표 1, 13.나.(3)(나), PDF p. 12",
+     "setting": "fixed grab rail on one side of a toilet, from the middle of the toilet",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "<=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d530",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-SELFCARE"
+      }
+     ],
+     "file": [
+      "retrieval-log/session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt"
+     ]
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": 91,
+   "parameter": "dimensions of a bathroom or toilet room",
+   "definition": "Length or width of a bathroom or toilet room between its walls.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 5216,
+     "ref_id": "REF-01215",
+     "filed_under": 91,
+     "quote": "“The washroom stalls are small.”—Participant 4",
+     "place": "Table 1, PDF p. 8",
+     "setting": "one public building; no size is given",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-25-research-run-16-can-en/12052d156f917bb9-full-text.txt"
+    },
+    {
+     "extraction_id": 2242,
+     "ref_id": "REF-01173",
+     "filed_under": 91,
+     "quote": "Andra måttkombinationer som ofta används är 1700 x 2350 mm där man placerar toalettstol och handfat mitt emot varandra. I detta utrymme finns ingen plats för hjälpare.",
+     "place": "Title: REMISSVAR gällande ”Modernare byggregler”; Utrymme för personhygien, p. 19",
+     "setting": "bathroom of a dwelling of 1700 by 2350 mm, toilet and washbasin opposite each other",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d420",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-SELFCARE"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-8-sweden/9dbbb4b9a6c78141-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 25,
+   "parameter": "reach height",
+   "definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+   "already_recorded": null,
+   "proposed_direction": "contested",
+   "sentences": [
+    {
+     "extraction_id": 4133,
+     "ref_id": "REF-00468",
+     "filed_under": 25,
+     "quote": "Our results also indicate that the upper limit of reach could be increased for wheeled mobility users but this may result in limitations for people of small stature.",
+     "place": "4.3.6, PDF p. 105 (report p. 101)",
+     "setting": "if the highest control within reach to the side were set higher than the 1220 mm of the American standard, as wheelchair and scooter users could reach; a remark of the authors, without a figure",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "LPA",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d445",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-SIZE"
+      }
+     ],
+     "file": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt"
+    },
+    {
+     "extraction_id": 4131,
+     "ref_id": "REF-00468",
+     "filed_under": 25,
+     "quote": "The lower limit of side reach should be increased to 700 mm (28 in.). We recommend that the lower limit only be applied to controls and devices that are needed for business services (e.g. recharging station for mobile phones or wheelchairs).",
+     "place": "4.3.6, PDF p. 105 (report p. 101)",
+     "setting": "lowest control within reach to the side; to be asked only of controls and devices that people need for the services of a business, such as a place to recharge a phone or a wheelchair",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d445",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 1712,
+     "ref_id": "REF-01105",
+     "filed_under": 25,
+     "quote": "the windows are actually upside down. And why I have done this, is so that the handles are on the bottom. So I can actually open and close the windows. If they were at the top I couldn’t reach them at all.",
+     "place": "Title: Experiencing visual impairment in a lifetime home: an interpretative phenomenological inquiry; 3.3.3 Physical ways of coping, printed p. 60 (PDF p. 16)",
+     "setting": "window handles, home built to the Lifetime Homes standards; one man who also has a physical impairment",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d445",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      },
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-16-research-run-3-lrv-contrast/857495d89c2c4c1a-full-text.txt"
+    },
+    {
+     "extraction_id": 1787,
+     "ref_id": "REF-01156",
+     "filed_under": 25,
+     "quote": "Spyleknapp for høyt plassert.",
+     "place": "5 Vanlige feil, p. 7 (PDF p. 7)",
+     "setting": "flush button of a wall-hung toilet",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d445",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": 123,
+   "parameter": "dimensions of a bollard",
+   "definition": "Height or width of a post that keeps vehicles off a footway.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 5383,
+     "ref_id": "REF-01223",
+     "filed_under": 123,
+     "quote": "A knee‑high, natural coloured concrete bollard can cause severe injury to an unsuspecting pedestrian.",
+     "place": "Traffic-calming features: bollards, PDF p. 33",
+     "setting": "knee-high bollards of natural coloured concrete in the street",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": "The parameter holds height and diameter together."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "started": "2026-12-26T02:18:19",
+    "role": "other",
+    "bytes": 1410152,
+    "agent_id_prefix": "acd05d93",
+    "file": "2026-12-26T02-18-19_other_acd05d93.jsonl"
+  },
+  {
+    "started": "2026-12-26T02:18:19",
+    "role": "other",
+    "bytes": 887158,
+    "agent_id_prefix": "aea4a047",
+    "file": "2026-12-26T02-18-19_other_aea4a047.jsonl"
+  },
+  {
+    "started": "2026-12-26T02:23:39",
+    "role": "other",
+    "bytes": 1849715,
+    "agent_id_prefix": "a810f659",
+    "file": "2026-12-26T02-23-39_other_a810f659.jsonl"
+  },
+  {
+    "started": "2026-12-26T02:36:43",
+    "role": "other",
+    "bytes": 3674990,
+    "agent_id_prefix": "a3ad6b63",
+    "file": "2026-12-26T02-36-43_other_a3ad6b63.jsonl"
+  },
+  {
+    "started": "2026-12-26T02:43:36",
+    "role": "other",
+    "bytes": 602382,
+    "agent_id_prefix": "a08a71c9",
+    "file": "2026-12-26T02-43-36_other_a08a71c9.jsonl"
+  }
+]

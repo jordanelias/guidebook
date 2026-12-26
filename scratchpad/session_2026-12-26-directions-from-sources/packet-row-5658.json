@@ -1,0 +1,68 @@
+{
+ "rows": [
+  {
+   "claimed_value": "concerns with regard to the demands of extra wide doorways",
+   "claimed_unit": null,
+   "value_as_written": null,
+   "comparator": null,
+   "figure_role": "finding",
+   "setting": "inner doors of homes built to the Lifetime Homes standards; what is hard is the weight of a larger door worked by hand, which one participant describes (extraction 1655); no width is given",
+   "echo_of": null,
+   "root_type": "participatory_finding",
+   "root_ref_id": "REF-01105",
+   "measurement_paradigm": "stated_unmeasured",
+   "device_class": "not_device_scoped",
+   "harm_finding": 1,
+   "ref_id": "REF-01105",
+   "parameter_id": 9,
+   "claim_type": "qualitative",
+   "id": 5658,
+   "quote": "some participants voiced concerns with regard to the demands of extra wide doorways required to ensure wheelchair access in the LTHS.",
+   "place": "Title: Experiencing visual impairment in a lifetime home: an interpretative phenomenological inquiry; 3.1.4 Challenges in the home, printed p. 54 (PDF p. 10)",
+   "subject": "door width: clear opening width of accessible door",
+   "file": "retrieval-log/session_2026-12-16-research-run-3-lrv-contrast/857495d89c2c4c1a-full-text.txt",
+   "groups": [
+    {
+     "identity_code": "BLIND",
+     "icf_code": null,
+     "needs_code": null,
+     "basis": "heading",
+     "basis_text": "visual impairment",
+     "basis_reason": null
+    },
+    {
+     "identity_code": null,
+     "icf_code": "d445",
+     "needs_code": null,
+     "basis": "heading",
+     "basis_text": "visual impairment",
+     "basis_reason": null
+    },
+    {
+     "identity_code": null,
+     "icf_code": null,
+     "needs_code": "A-EFFORT",
+     "basis": "heading",
+     "basis_text": "visual impairment",
+     "basis_reason": null
+    }
+   ],
+   "relations": [
+    {
+     "relation_id": 748,
+     "from_extraction_id": 5658,
+     "relation": "insufficient",
+     "to_extraction_id": null,
+     "to_label": "extra wide doorways required to ensure wheelchair access in the LTHS",
+     "to_kind": "standard",
+     "stated": "named",
+     "input_role": null,
+     "quote": "some participants voiced concerns with regard to the demands of extra wide doorways required to ensure wheelchair access in the LTHS.",
+     "notes": null,
+     "created_at": "2026-12-26 02:40",
+     "created_by_session": "session_2026-12-26-directions-from-sources"
+    }
+   ]
+  }
+ ]
+}

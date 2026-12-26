@@ -1,0 +1,302 @@
+[
+ {
+  "parameter_id": 9,
+  "group": "MOB",
+  "figures": 76,
+  "state": "stated",
+  "value_min": 860.0,
+  "value_max": null,
+  "value_unit": "mm",
+  "value_note": "composed from 2 of 6 governing claims: 4 state no parsable numeric bound (\"une norme standard qu'il faut adapter en fonction de ses besoins\", 'det fria passagemåttet i dörröppningen avses när dörren är öppen 90 grader', 'la porte d’entrée devra être large et facile à manœuvrer', 'there is no need to put an upper limit on the size of doors in regulations at this time') and contribute to the cell's STATE but not to this interval; value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in mm, the canonical unit of its kind, converted from the stated 'cm', 'mm'",
+  "tier_basis": "T2",
+  "marker": "●",
+  "governing_refs": [
+   "REF-00468",
+   "REF-01147",
+   "REF-01173"
+  ]
+ },
+ {
+  "parameter_id": 9,
+  "group": "BLIND",
+  "figures": 6,
+  "state": "stated",
+  "value_min": 1200.0,
+  "value_max": 1200.0,
+  "value_unit": "mm",
+  "value_note": "value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in mm, the canonical unit of its kind, converted from the stated 'm', 'mm'",
+  "tier_basis": "T2",
+  "marker": "●",
+  "governing_refs": [
+   "REF-01139",
+   "REF-01223"
+  ]
+ },
+ {
+  "parameter_id": 4,
+  "group": "MOB",
+  "figures": 134,
+  "state": "stated",
+  "value_min": null,
+  "value_max": null,
+  "value_unit": "mm",
+  "value_note": "accessibility_direction is CONTESTED -- most-accommodating selection is inapplicable (DR-2026-07-21 section 5) and no single value is anchored; the spread is rendered with each population's direction stated",
+  "tier_basis": "T2",
+  "marker": "●",
+  "governing_refs": [
+   "REF-00468",
+   "REF-01147",
+   "REF-01156",
+   "REF-01161",
+   "REF-01203"
+  ]
+ },
+ {
+  "parameter_id": 4,
+  "group": "BLIND",
+  "figures": 7,
+  "state": "stated",
+  "value_min": null,
+  "value_max": null,
+  "value_unit": "mm",
+  "value_note": "accessibility_direction is CONTESTED -- most-accommodating selection is inapplicable (DR-2026-07-21 section 5) and no single value is anchored; the spread is rendered with each population's direction stated",
+  "tier_basis": "T2",
+  "marker": "●",
+  "governing_refs": [
+   "REF-01139"
+  ]
+ },
+ {
+  "parameter_id": 4,
+  "group": "AUT",
+  "figures": 1,
+  "state": "stated",
+  "value_min": null,
+  "value_max": null,
+  "value_unit": null,
+  "value_note": "no governing claim states a numeric value (all are qualitative, or a notation this engine does not read into a bound)",
+  "tier_basis": "CO1",
+  "marker": "●",
+  "governing_refs": [
+   "REF-01121"
+  ]
+ },
+ {
+  "parameter_id": 30,
+  "group": "MOB",
+  "figures": 27,
+  "state": "stated",
+  "value_min": 457.0,
+  "value_max": null,
+  "value_unit": "mm",
+  "value_note": "value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in mm, the canonical unit of its kind, converted from the stated 'cm', 'mm'",
+  "tier_basis": "T2",
+  "marker": "●",
+  "governing_refs": [
+   "REF-00468",
+   "REF-01161"
+  ]
+ },
+ {
+  "parameter_id": 30,
+  "group": "BLIND",
+  "figures": 2,
+  "state": "stated",
+  "value_min": 600.0,
+  "value_max": null,
+  "value_unit": "mm",
+  "value_note": null,
+  "tier_basis": "T2",
+  "marker": "●",
+  "governing_refs": [
+   "REF-01139"
+  ]
+ },
+ {
+  "parameter_id": 99,
+  "group": "MOB",
+  "figures": 2,
+  "state": "stated",
+  "value_min": null,
+  "value_max": 13.0,
+  "value_unit": "mm",
+  "value_note": "value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in mm, the canonical unit of its kind, converted from the stated 'm', 'mm'",
+  "tier_basis": "T6-only(regulatory_stratum_only)",
+  "marker": "⚠",
+  "governing_refs": [
+   "REF-00987",
+   "REF-01032"
+  ]
+ },
+ {
+  "parameter_id": 7,
+  "group": "DEAF",
+  "figures": 9,
+  "state": "stated",
+  "value_min": null,
+  "value_max": null,
+  "value_unit": "s",
+  "value_note": "accessibility_direction is CONTESTED -- most-accommodating selection is inapplicable (DR-2026-07-21 section 5) and no single value is anchored; the spread is rendered with each population's direction stated",
+  "tier_basis": "T2",
+  "marker": "●",
+  "governing_refs": [
+   "REF-01058",
+   "REF-01119",
+   "REF-01155"
+  ]
+ },
+ {
+  "parameter_id": 7,
+  "group": "BLIND",
+  "figures": 1,
+  "state": "provisional",
+  "value_min": null,
+  "value_max": null,
+  "value_unit": "s",
+  "value_note": "accessibility_direction is CONTESTED -- most-accommodating selection is inapplicable (DR-2026-07-21 section 5) and no single value is anchored; the spread is rendered with each population's direction stated",
+  "tier_basis": "T6-only-threshold+T2-direction(proxy_inference)",
+  "marker": "⚠",
+  "governing_refs": [
+   "REF-01053"
+  ]
+ },
+ {
+  "parameter_id": 7,
+  "group": "AUT",
+  "figures": 1,
+  "state": "stated",
+  "value_min": null,
+  "value_max": null,
+  "value_unit": "s",
+  "value_note": "accessibility_direction is CONTESTED -- most-accommodating selection is inapplicable (DR-2026-07-21 section 5) and no single value is anchored; the spread is rendered with each population's direction stated",
+  "tier_basis": "T6-only(regulatory_stratum_only)",
+  "marker": "⚠",
+  "governing_refs": [
+   "REF-01053"
+  ]
+ },
+ {
+  "parameter_id": 7,
+  "group": "ADHD",
+  "figures": 1,
+  "state": "stated",
+  "value_min": null,
+  "value_max": null,
+  "value_unit": "s",
+  "value_note": "accessibility_direction is CONTESTED -- most-accommodating selection is inapplicable (DR-2026-07-21 section 5) and no single value is anchored; the spread is rendered with each population's direction stated",
+  "tier_basis": "T6-only(regulatory_stratum_only)",
+  "marker": "⚠",
+  "governing_refs": [
+   "REF-01053"
+  ]
+ },
+ {
+  "parameter_id": 107,
+  "group": "DEAF",
+  "figures": 4,
+  "state": "stated",
+  "value_min": 20.0,
+  "value_max": null,
+  "value_unit": "dB",
+  "value_note": null,
+  "tier_basis": "T4-6-only(regulatory_stratum_only)",
+  "marker": "○",
+  "governing_refs": [
+   "REF-00987",
+   "REF-01185"
+  ]
+ },
+ {
+  "parameter_id": 107,
+  "group": "BLIND",
+  "figures": 2,
+  "state": "stated",
+  "value_min": 10.0,
+  "value_max": null,
+  "value_unit": "dB",
+  "value_note": null,
+  "tier_basis": "T6-only(regulatory_stratum_only)",
+  "marker": "⚠",
+  "governing_refs": [
+   "REF-00987"
+  ]
+ },
+ {
+  "parameter_id": 109,
+  "group": "DEAF",
+  "figures": 8,
+  "state": "pending",
+  "value_min": null,
+  "value_max": null,
+  "value_unit": null,
+  "value_note": null,
+  "tier_basis": null,
+  "marker": null,
+  "governing_refs": []
+ },
+ {
+  "parameter_id": 15,
+  "group": "BLIND",
+  "figures": 28,
+  "state": "stated",
+  "value_min": null,
+  "value_max": null,
+  "value_unit": "mm",
+  "value_note": "INCOHERENT INTERVAL: the most-accommodating selection gives a minimum above its maximum, which describes nothing. The usual cause is a governing claim stored with NO comparator, which is read as a point value and so contributes a floor as well as a ceiling — point-valued claims are in 'cm'. Fix the comparator on the extraction (`db.py amend-extraction --field comparator`), do not widen the interval here",
+  "tier_basis": "T2",
+  "marker": "●",
+  "governing_refs": [
+   "REF-01139",
+   "REF-01203",
+   "REF-01207"
+  ]
+ },
+ {
+  "parameter_id": 26,
+  "group": "MOB",
+  "figures": 11,
+  "state": "stated",
+  "value_min": null,
+  "value_max": null,
+  "value_unit": null,
+  "value_note": "no governing claim states a numeric value (all are qualitative, or a notation this engine does not read into a bound)",
+  "tier_basis": "T2",
+  "marker": "●",
+  "governing_refs": [
+   "REF-00468"
+  ]
+ },
+ {
+  "parameter_id": 26,
+  "group": "LPA",
+  "figures": 3,
+  "state": "stated",
+  "value_min": null,
+  "value_max": 300.0,
+  "value_unit": "mm",
+  "value_note": "value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in mm, the canonical unit of its kind, converted from the stated 'cm', 'm'",
+  "tier_basis": "T4-6-only(regulatory_stratum_only)",
+  "marker": "⚠",
+  "governing_refs": [
+   "REF-01032",
+   "REF-01120"
+  ]
+ },
+ {
+  "parameter_id": 78,
+  "group": "BLIND",
+  "figures": 21,
+  "state": "stated",
+  "value_min": null,
+  "value_max": null,
+  "value_unit": "mm",
+  "value_note": "INCOHERENT INTERVAL: the most-accommodating selection gives a minimum above its maximum, which describes nothing. The usual cause is a governing claim stored with NO comparator, which is read as a point value and so contributes a floor as well as a ceiling — point-valued claims are in 'mm'. Fix the comparator on the extraction (`db.py amend-extraction --field comparator`), do not widen the interval here; 1 conditioned claim(s) are branches, not the headline",
+  "tier_basis": "T2",
+  "marker": "●",
+  "governing_refs": [
+   "REF-01139",
+   "REF-01203",
+   "REF-01223"
+  ]
+ }
+]

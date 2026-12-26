@@ -1,0 +1,416 @@
+{
+ "packet": "scratchpad/session_2026-12-26-directions-from-sources/packet-directions-2.json",
+ "rows": [
+  {
+   "id": 48,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [],
+   "faults": [
+    "2213: the reason given is an acceptable working environment for the helper, not a benefit stated for the disabled person; the groups linked are the bed user's.",
+    "4107: the passage goes on to qualify it, and the packet leaves this out: \"Where aisles and other spaces adjoin the clear floor area, the real need for the 'universal space' may be minimal\" (PDF p. 91)."
+   ],
+   "why": "Each sentence says that one size is too small, or welcomes a size because it is the least required (\"minimiutrymme\"); none says more space is better in general. The vestibule sentence is a least value and does not say the opposite. The parameter covers rooms, doors and transfers; the sentences cover single cases."
+  },
+  {
+   "id": 5,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": null,
+     "ref_id": "REF-00468",
+     "page": "PDF p. 102 (report p. 98)",
+     "sentence": "The largest turning space could also be required in places where the impact of increasing turning spaces is insignificant, for example, in a lobby or outdoors.",
+     "english": "(English original) Nearest sentence; an option for regulators, not a statement of direction.",
+     "group": "wheelchair and scooter users"
+    }
+   ],
+   "faults": [],
+   "why": "193 and 4083 report what size accommodates what share of the people tested; 4195 is a policy option on which share to accommodate. That a larger circle is better follows only by the reader's own step. No sentence says the opposite."
+  },
+  {
+   "id": 47,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": null,
+     "ref_id": "REF-00468",
+     "page": "PDF p. 94 (report p. 90)",
+     "sentence": "Toe clearance depth: 127 mm (5 in.) maximum, measured from wall",
+     "english": "(English original) In the recommended dimensions the toe depth is an upper limit.",
+     "group": "manual and powered wheelchair users"
+    }
+   ],
+   "faults": [
+    "Left out of the packet: the list just before sentence 4123 sets the toe clearance depth as a MAXIMUM (127 mm from the wall), while the knee depth is a minimum; the parameter holds both.",
+    "4123 is about slope (the same depth throughout), not about more or less depth."
+   ],
+   "why": "4125 and 4186 report shares accommodated by a size. The source treats toe depth as a maximum in its own recommendation, so a single direction for the parameter as defined, knee and toe together, is not what it says; the maximum gives no group for whom deeper is worse, so this is not a contest either."
+  },
+  {
+   "id": 11,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [],
+   "faults": [],
+   "why": "\"Une hauteur libre insuffisante constitue un danger\" asks for enough height and is tied to a least value of 1980 mm. Nothing says that height above that is better. No sentence says the opposite."
+  },
+  {
+   "id": 20,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": 5071,
+     "ref_id": "REF-01070",
+     "page": "PDF p. 14",
+     "sentence": "At 4.5mm (the lower tolerance) the blister surface will still be effective, but if the blisters fall below that height, the effectiveness of the surface will be significantly reduced: below 3mm, blisters are likely to be virtually undetectable.",
+     "english": "(English original) Nearest sentence: a floor on wear, not a direction.",
+     "group": "vision impaired people"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01070",
+     "page": "PDF p. 8",
+     "sentence": "However, they are also designed to avoid constituting a trip hazard or causing undue discomfort to people with painful conditions such as arthritis, or to wheelchair and mobility scooter users.",
+     "english": "(English original) Said of the surface textures as a whole, not of dome height by name.",
+     "group": "people with painful conditions such as arthritis; wheelchair and mobility scooter users"
+    }
+   ],
+   "faults": [
+    "Left out of the packet: PDF p. 8 of the same source limits how pronounced the textures may be, for other disabled people."
+   ],
+   "why": "The sentence says lower is worse only below 4.5 mm; it sets the least height that works, and the profile has a tolerance both ways. Nothing says a dome higher than specified is better, and p. 8 points the other way for other groups. The French sentence on studs (453) is about separate studs that are slippery and hold heat and cold, not about height, so it is no opposing statement."
+  },
+  {
+   "id": 74,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01223",
+     "page": "PDF p. 85, photo caption",
+     "sentence": "Controls inside lifts should be accessible to wheelchair users and have large, maximum contrast control buttons",
+     "english": "(English original) Nearest sentence; lifts only, and names a quality (\"large\") without saying larger is better.",
+     "group": "wheelchair users; people with sight loss"
+    }
+   ],
+   "faults": [
+    "Left out of the packet: the caption on PDF p. 85 on large lift buttons."
+   ],
+   "why": "\"Not so small that they are difficult to operate\" asks for enough, and only for door keypads. The caption on lift controls comes nearer but gives no comparison, and is a special case. No sentence says the opposite."
+  },
+  {
+   "id": 76,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [],
+   "faults": [
+    "3552 and 2050 name no group in the sentence; the time is for \"safe passage\" or \"safe entry and exit\" for all."
+   ],
+   "why": "\"Long enough\", \"unhurried\" and \"at least 5 seconds ... or longer where required\" all ask for enough. The 10 to 15 seconds of REF-01139 is a range with no reason given; it neither opposes nor supports a direction."
+  },
+  {
+   "id": 79,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01139",
+     "page": "PDF p. 41 (sheet 7, 7.1)",
+     "sentence": "Rehausser l’éclairage général en choisissant des couleurs pâles, qui offrent un indice de réflexion de la lumière plus élevé.",
+     "english": "Raise the general lighting by choosing pale colours, which have a higher light reflectance.",
+     "group": "people with a visual impairment"
+    },
+    {
+     "extraction_id": 4498,
+     "ref_id": "REF-01032",
+     "page": "PDF p. 18",
+     "sentence": "Os revestimentos de piso devem ter superfícies com reflectâncias correspondentes a cores nem demasiado claras nem demasiado escuras e com acabamento não polido;",
+     "english": "Floor coverings must have surfaces with reflectances that correspond to colours neither too light nor too dark, and an unpolished finish;",
+     "group": "none named"
+    }
+   ],
+   "faults": [
+    "Quote 4498 leaves out the first half of its sentence, \"nem demasiado claras nem demasiado escuras\" (neither too light nor too dark), which is what bears on direction.",
+    "REF-01139 p. 31 (5.3) asks for pale walls and at least 70 % contrast between wall and floor, so not every surface is to be pale; left out of the packet.",
+    "2085 only rules out a dark floor in a lift; it names no group."
+   ],
+   "why": "For walls and ceilings REF-01139 does prefer high reflectance, but the parameter covers any surface. For floors the Portuguese text wants a middle range, and the contrast rules need some surfaces dark. As put, the direction would not hold for the parameter as defined; the Portuguese sentence names no group, so it is not a contest between groups."
+  },
+  {
+   "id": 95,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": 4555,
+     "ref_id": "REF-01203",
+     "page": "PDF p. 10",
+     "sentence": "the platform lift shall have at a surface level, a minimum clear width of 900mm (now it is 800 mm) and a minimum clear length of 1400mm (now it is 1200 mm), preferably 1500mm, and a withstand a weight of minimum 350 kg.",
+     "english": "(English original) Nearest sentence: raised minimums and one preferred length.",
+     "group": "wheelchair users boarding trains"
+    }
+   ],
+   "faults": [
+    "4553 is the width of a movable ramp from station platform to train, not of a lifting platform; it does not measure the parameter."
+   ],
+   "why": "The sentence raises least values and prefers one length as a point, without saying why longer is better; that the point is to \"improve use by persons with disabilities\" is said of the whole amendment. It concerns lifts at trains only, while the parameter covers every lifting platform and stairlift. No sentence says the opposite."
+  },
+  {
+   "id": 96,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [],
+   "faults": [],
+   "why": "Both sentences give one size and what its extra width or area is for. The same page allows a narrower bay for a user who does not need the extra width, and p. 54 allows 2.5 m where the bay borders on usable space, so it is a matter of need, not of more being better."
+  },
+  {
+   "id": 98,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": 2810,
+     "ref_id": "REF-01179",
+     "page": "manuscript p. 14",
+     "sentence": "For some wheelchair users, the standard heights for sinks remain too high, and their structural stability is critical because many people have to lean on sinks to use the taps:",
+     "english": "(English original) One height is too high for some.",
+     "group": "some wheelchair users"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01179",
+     "page": "manuscript p. 14",
+     "sentence": "they're too high for me, but they might not be high for other people who are in higher wheelchairs.",
+     "english": "(English original) The participant's own qualification.",
+     "group": "wheelchair users in lower and in higher wheelchairs"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-00992",
+     "page": "para 5.13, PDF p. 54",
+     "sentence": "it should be possible for them to use both a urinal, where appropriate, and a washbasin at a lower height than is provided for other users.",
+     "english": "(English original) A lower basin for wheelchair users than for others.",
+     "group": "wheelchair users"
+    }
+   ],
+   "faults": [
+    "Left out of the packet: Participant 10's words right after 2810, and Approved Document M para 5.13.",
+    "2307 and 2308: the quote is in the drawing only, not in the saved text; confirmed on the page image. The drawing names \"people standing\" and \"for use from WC\", not a group of disabled people.",
+    "The proposal \"contested\" is not borne out: no source says higher is better for anyone."
+   ],
+   "why": "One standard height is too high for some wheelchair users, and the English document gives two fixed ranges for two uses. That shows that heights suit different people, not that lower, or higher, is better. Leave unset; if the owner wants the difference recorded, 5.13 is the sentence nearest to a direction (lower, for wheelchair users)."
+  },
+  {
+   "id": 109,
+   "verdict": "states",
+   "direction": "lower_is_better",
+   "decisive": [
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01175",
+     "page": "PDF p. 3",
+     "sentence": "För att man skall få till och bevara en bra ljudmiljö måste man fortlöpande arbeta medvetet mot en tystare ljudmiljö.",
+     "english": "To achieve and keep a good sound environment one must work continuously and deliberately towards a quieter sound environment.",
+     "group": "children with hearing impairment (title and p. 3)"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01175",
+     "page": "PDF p. 3",
+     "sentence": "Har man en hörselnedsättning blir det extra viktigt då man vet att talförståelsen försämras i en bullrig miljö.",
+     "english": "If one has a hearing impairment it is all the more important, since it is known that understanding of speech gets worse in a noisy environment.",
+     "group": "people with hearing impairment"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01175",
+     "page": "PDF p. 10",
+     "sentence": "En grupp som är behjälplig med kunskap kring inköp av bra möbler gällande ljudmiljön så att man undviker inköp av stolar som skrapar, bord som bullrar och skåp med dörrar som smäller högt då de stängs.",
+     "english": "A group that helps with knowledge about buying furniture that is good for the sound environment, so that one avoids buying chairs that scrape, tables that make noise and cupboards with doors that slam loudly when shut.",
+     "group": "children and young people with hearing impairment (p. 9)"
+    }
+   ],
+   "faults": [
+    "The three quotes of the packet are bare table cells and do not carry the direction by themselves (only \"VINST\", gain, hints at it); record the sentences given here instead."
+   ],
+   "why": "The report is titled \"Minska bullret!\" (Reduce the noise!), names quiet furniture as a condition of a good sound environment for children with hearing impairment, and counts each fall in dB(A) from chairs, tables, cupboards and utensils as a gain. This is the parameter as defined, over all its kinds of object. No sentence says the opposite."
+  },
+  {
+   "id": 85,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": 1580,
+     "ref_id": "REF-01060",
+     "page": "PDF p. 27",
+     "sentence": "les équipements des toilettes, tels que les chasses d’eau automatiques puissantes et les sèche-mains, produisent des sons dont les caractéristiques et le niveau peuvent être angoissants, en particulier pour les personnes atteintes d’hypersensibilité sensorielle",
+     "english": "toilet room equipment, such as powerful automatic flushes and hand dryers, makes sounds whose characteristics and level can be distressing, especially for people with sensory hypersensitivity",
+     "group": "people with sensory hypersensitivity"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01060",
+     "page": "PDF p. 32",
+     "sentence": "Le niveau sonore remarquablement élevé de ces appareils et leur effet potentiel sur les personnes atteintes d’hypersensibilité sensorielle ont déjà été signalés (Drever, 2017).",
+     "english": "The remarkably high sound level of these devices and their possible effect on people with sensory hypersensitivity have already been reported (Drever, 2017).",
+     "group": "people with sensory hypersensitivity"
+    }
+   ],
+   "faults": [
+    "Left out of the packet: the sentence after 1534 on PDF p. 32, which is closer to a direction than 1534 itself (a bare measurement).",
+    "Both statements rest on Drever 2017, not on this source's own finding."
+   ],
+   "why": "A close case. The source says that the present level, along with the character of the sound, can distress, and calls the level remarkably high; the reader must add that a quieter dryer is better. It asks for no lower level. No sentence says the opposite. Doubt means no."
+  },
+  {
+   "id": 119,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01223",
+     "page": "PDF p. 28",
+     "sentence": "Where footpaths lie on a significant gradient, horizontal resting places with a level surface should be provided at frequent intervals.",
+     "english": "(English original) Nearest sentence; sloped footpaths only.",
+     "group": "older people and people with mobility impairments (next sentence)"
+    }
+   ],
+   "faults": [
+    "Left out of the packet: the sentence just before 5371, which limits the whole passage to footpaths on a significant gradient."
+   ],
+   "why": "50 m is a greatest value, and 30 m a suggested point for slopes. \"At frequent intervals\" is the nearest to a direction but sets no comparison and holds for sloped footpaths only, while the parameter covers any route. No sentence says the opposite."
+  },
+  {
+   "id": 120,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [],
+   "faults": [
+    "Left out of the packet: the next bullets of 6.4 ask for clear space beside the path for \"anyone who finds the surface uncomfortable\"; it concerns the space beside, not the strip width."
+   ],
+   "why": "It prefers one width, 800 mm, and says why less is worse. Nothing says that wider than 800 mm is better."
+  },
+  {
+   "id": 125,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [],
+   "faults": [
+    "Left out of the packet: PDF p. 35 of the same source puts the blister surface behind the kerb or only 150 mm from the carriageway edge, a road edge that the definition covers."
+   ],
+   "why": "Both sentences set one distance, 400 mm, and say why closer is worse; neither says farther is better. They cover a level crossing barrier and the foot of a tram ramp only, not doors, lifts or machines."
+  },
+  {
+   "id": 149,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [],
+   "faults": [
+    "Left out of the packet: PDF p. 78 also places the surface \"immediately behind the platform edge coping stone\", which fixes the distance from both sides."
+   ],
+   "why": "A least value of 500 mm with its reason, and a usual range of 600 to 700 mm. Nothing says that farther back than that is better. No sentence says the opposite."
+  },
+  {
+   "id": 73,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [],
+   "faults": [],
+   "why": "It sets one distance, 400 mm, where possible, with its reason. It does not say that a greater setback is better. No sentence says the opposite."
+  },
+  {
+   "id": 37,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [],
+   "faults": [
+    "The sentence is about the side of a square mark (logo, sign), not the width of a strip across the glass, which is what the parameter defines."
+   ],
+   "why": "It says that a mark smaller than one size is unlikely to be enough: a least value, for another kind of mark. No sentence says the opposite."
+  },
+  {
+   "id": 145,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [],
+   "faults": [],
+   "why": "It says that 62.5 cm is too narrow against the recommended 80 cm, and p. 21 sets \"mindst 80 cm\" (at least). That is a least value; nothing says that a band wider than 80 cm is better. No sentence says the opposite."
+  },
+  {
+   "id": 81,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [],
+   "faults": [
+    "3308 is the distance of a grab rail from the middle of the toilet, not of the wall; it does not say the opposite about this parameter."
+   ],
+   "why": "\"Quand l’axe de la cuvette est à 60 cm du mur c'est mieux\" prefers one value as a point and gives neither a reason nor what it is better than. It does not say that farther is better."
+  },
+  {
+   "id": 91,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [],
+   "faults": [
+    "2242: what is lacking is room for a helper; the sentence judges one combination of measures.",
+    "5216 is about toilet stalls and names no person or group for whom they are too small."
+   ],
+   "why": "Both say that a particular room or stall is small or lacks room; neither says that larger is better. No sentence says the opposite."
+  },
+  {
+   "id": 25,
+   "verdict": "contested",
+   "direction": "contested",
+   "decisive": [
+    {
+     "extraction_id": 4133,
+     "ref_id": "REF-00468",
+     "page": "PDF p. 105 (report p. 101)",
+     "sentence": "Our results also indicate that the upper limit of reach could be increased for wheeled mobility users but this may result in limitations for people of small stature.",
+     "english": "(English original)",
+     "group": "wheelchair and scooter users, against people of small stature"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-00468",
+     "page": "PDF p. 105 (report p. 101)",
+     "sentence": "However, a large percentage of the sub-sample of individuals who had functional reach could not safely reach to the lower limit of 380 mm (15 in.).",
+     "english": "(English original)",
+     "group": "wheelchair and scooter users"
+    },
+    {
+     "extraction_id": 1712,
+     "ref_id": "REF-01105",
+     "page": "printed p. 60 (PDF p. 16)",
+     "sentence": "If they were at the top I couldn’t reach them at all.",
+     "english": "(English original)",
+     "group": "a man with a visual and a physical impairment"
+    }
+   ],
+   "faults": [
+    "Left out of the packet: PDF p. 85 of REF-00468, that applying the low limit to all outlets would make them \"so high that they would be dysfunctional\", and PDF p. 70, that forward reach falls off fast both above 1200 mm and below 600 mm.",
+    "1787 (flush button too high) judges one position and names no height at fault; it adds little."
+   ],
+   "why": "4133 itself sets the two groups against each other: raising the limit suits wheeled mobility users and may shut out people of small stature; the next sentences find the low end unsafe for wheeled mobility users. So neither higher nor lower holds for the parameter. Caution: what the source describes is a band, too high and too low both failing, so \"contested\" is sound only if it means that no single direction holds; it is no warrant for \"higher is better\" for wheelchair users."
+  },
+  {
+   "id": 123,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [],
+   "faults": [
+    "Left out of the packet: the next sentence sets the least height, \"Bollards should be a minimum of 1m in height\".",
+    "The sentence says nothing of diameter, which the parameter also holds."
+   ],
+   "why": "One low height (and its colour) is called dangerous, and 1 m is set as a minimum; nothing says that higher still, or thicker, is better. A direction from height could not cover width. No sentence says the opposite."
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "packet": "scratchpad/session_2026-12-26-directions-from-sources/packet-directions-3.json",
+ "rows": [
+  {
+   "id": 9,
+   "verdict": "states",
+   "direction": "higher_is_better",
+   "decisive": [
+    {
+     "extraction_id": 4154,
+     "ref_id": "REF-00468",
+     "page": "PDF p. 114 (report p. 110)",
+     "sentence": "The findings demonstrate that wider doors are better for accessibility and there is no need to put an upper limit on the size of doors in regulations at this time, although doors wider than this could pose some problems.",
+     "english": "(English original)",
+     "group": "wheeled mobility device users (the study population)"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-00468",
+     "page": "PDF p. 114",
+     "sentence": "A wider clear opening than current ADA-ABA standards 815 mm (32 in.) would improve usability.",
+     "english": "(English original)",
+     "group": "wheeled mobility device users (the study population)"
+    },
+    {
+     "extraction_id": 5658,
+     "ref_id": "REF-01105",
+     "page": "PDF p. 10",
+     "sentence": "some participants voiced concerns with regard to the demands of extra wide doorways required to ensure wheelchair access in the LTHS.",
+     "english": "(English original)",
+     "group": "visually impaired occupants of Lifetime Homes"
+    },
+    {
+     "extraction_id": 1655,
+     "ref_id": "REF-01105",
+     "page": "PDF p. 10",
+     "sentence": "But as you get older obviously…the doors are very heavy…so if you hold onto the door, if you leave it to close by itself, it would nearly wreck the whole apartment",
+     "english": "(English original)",
+     "group": "Participant L5, a blind woman of 83"
+    },
+    {
+     "extraction_id": 1656,
+     "ref_id": "REF-01105",
+     "page": "PDF p. 18",
+     "sentence": "Criterion 6 of LTHS requires wider doorways; however, wide internal fire doors are sometimes too heavy for occupants to open.",
+     "english": "(English original)",
+     "group": "visually impaired occupants of Lifetime Homes"
+    },
+    {
+     "extraction_id": 1657,
+     "ref_id": "REF-01105",
+     "page": "PDF p. 12",
+     "sentence": "Participant L6 also stated that he appreciated the benefit of wider doorways for his visual and physical impairments.",
+     "english": "(English original)",
+     "group": "Participant L6, visually and physically impaired"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01105",
+     "page": "PDF p. 12",
+     "sentence": "Wide spaces were important for both visually and physically impaired people",
+     "english": "(English original)",
+     "group": "visually and physically impaired people"
+    }
+   ],
+   "faults": [
+    "Direction: 'contested' is not borne out. The two sources do not say opposite things of one quantity: REF-01105 says what burdens is the cost of power-assisted doors and the weight and closing of the large manual (fire) doors, not the clear opening.",
+    "Group wrong: 'For older people with a visual impairment'. The sentence quoted says 'some participants', visually impaired people aged from 43 (Table 2); of the two then named, L4 is 47 and L5 is 83. Only the weight is tied to age.",
+    "Left out: the first burden the passage names, that power-assisted doors were too expensive (L4, PDF p. 10). 'What is hard is the weight' is therefore more exclusive than the passage.",
+    "Left out: the authors' own summary of the matter, extraction 1656 (PDF p. 18), which sets the wider doorway and the too heavy fire door apart with 'however'.",
+    "Understated: L6 valued wider doorways 'for his visual and physical impairments' and the authors say wide spaces were important for both visually and physically impaired people (PDF p. 12). The reason says only that one participant valued them, so it hides that the supposedly opposed group is also on the side of wider."
+   ],
+   "why": "REF-00468 states in plain words that wider doors are better, with a bare reserve about doors wider than the 1041 mm tried ('could pose some problems') that names no problem and no group. In REF-01105 'the demands of extra wide doorways' puts the word on the width, but the passage explains the demands by the price of power assistance and the weight of a manual door that closes by itself, and p. 18 says the same: the doorway is wanted wider, the fire door in it is too heavy. No sentence says that a narrower clear opening is better for anyone, and the same source reports wider doorways as a benefit to a visually impaired man. The burden is real and belongs under operating force; the reason for door width should keep it as an attendant burden, with the reserve above 1041 mm."
+  },
+  {
+   "id": 6,
+   "verdict": "states",
+   "direction": "lower_is_better",
+   "decisive": [
+    {
+     "extraction_id": 4144,
+     "ref_id": "REF-00468",
+     "page": "PDF p. 114 (report p. 110)",
+     "sentence": "Their impact on passage through the door indicates that they must be set to the lowest operating force possible to insure that they accommodate the broadest population.",
+     "english": "(English original)",
+     "group": "wheeled mobility device users (the study population)"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-00468",
+     "page": "executive summary, finding 13, and conclusions",
+     "sentence": "The maximum operating force in the current standards is too high for the majority of WhMD users.",
+     "english": "(English original)",
+     "group": "wheeled mobility device users (the study population)"
+    },
+    {
+     "extraction_id": 2929,
+     "ref_id": "REF-01028",
+     "page": "art. 27 a)",
+     "sentence": "El mecanismo de accionamiento del grifo será de fácil detección y manejo permitiendo su accionamiento con el puño o con el codo y requerirá poco esfuerzo.",
+     "english": "The mechanism that works the tap shall be easy to detect and handle, allowing it to be worked with the fist or the elbow, and shall require little effort.",
+     "group": "none named; inferred: people with limited use of their hands"
+    },
+    {
+     "extraction_id": 5513,
+     "ref_id": "REF-01223",
+     "page": "PDF p. 81",
+     "sentence": "The keys should not be so sensitive that they can be pressed in error. A good guide is an operating pressure of 3 Newtons",
+     "english": "(English original)",
+     "group": "none named for the force"
+    }
+   ],
+   "faults": [
+    "Minor: 'a bound for keys and buttons' is wider than the quotation given, which is about keys only; the button is another passage (PDF p. 88, extraction 5548: 'An operating force of around 3 Newtons'), which the reason does not cite."
+   ],
+   "why": "'The lowest operating force possible', so that the broadest population is accommodated, is a direction in so many words. It is said of door closers only, but the same report's general finding that the maximum force of the standards is too high for most users, and the Spanish 'poco esfuerzo', point the same way for other controls. The sentence on sensitive keys sets a floor against pressing in error; it does not say that more force is better for any group, so nothing is contested."
+  },
+  {
+   "id": 15,
+   "verdict": "states",
+   "direction": "higher_is_better",
+   "decisive": [
+    {
+     "extraction_id": 5228,
+     "ref_id": "REF-01215",
+     "page": "PDF p. 9, Table 2",
+     "sentence": "Make sure that all signage is in a larger font to make it easier to read.",
+     "english": "(English original)",
+     "group": "Participant 2, a person with an intellectual or developmental disability"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01215",
+     "page": "PDF p. 11, Wayfinding",
+     "sentence": "It could have a bigger font and formatting with white space to make it easier to read.",
+     "english": "(English original)",
+     "group": "Participant 3, a person with an intellectual or developmental disability"
+    },
+    {
+     "extraction_id": 5313,
+     "ref_id": "REF-01215",
+     "page": "PDF p. 9, Table 2",
+     "sentence": "The parking signs were challenging to read because of the small font and weather conditions",
+     "english": "(English original)",
+     "group": "Participant 3"
+    }
+   ],
+   "faults": [],
+   "why": "Participant 2 says of all signage that a larger font makes it easier to read, a comparative with its reason and no size preferred as a point. Font size and capital height rise together within a typeface; the reason says openly that this step is its own, and it is arithmetic, not judgment. Nothing in the source says smaller characters are better for anyone. The quotations, pages and extraction numbers are right."
+  },
+  {
+   "id": 68,
+   "verdict": "states",
+   "direction": "lower_is_better",
+   "decisive": [
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01203",
+     "page": "PDF p. 8",
+     "sentence": "minimal horizontal and vertical gap between the platform and the door sill of the train",
+     "english": "(English original)",
+     "group": "persons with disabilities who travel by train"
+    },
+    {
+     "extraction_id": 4546,
+     "ref_id": "REF-01203",
+     "page": "PDF p. 8",
+     "sentence": "The target value for level access should be 0 mm horizontally and 0 mm vertically, with some deviation tolerances up to 50 mm horizontally and 25 mm vertically",
+     "english": "(English original)",
+     "group": "persons with disabilities; the passage names wheelchairs"
+    },
+    {
+     "extraction_id": 4544,
+     "ref_id": "REF-01203",
+     "page": "PDF p. 8",
+     "sentence": "(75 mm horizontally and 50 mm vertically), this is a gap that most wheelchairs’ wheels cannot overcome",
+     "english": "(English original)",
+     "group": "wheelchair users"
+    }
+   ],
+   "faults": [
+    "Qualification left out: 'Of the 75 mm that the European rule allows it says ...'. The source says it of 75 mm horizontally AND 50 mm vertically together, not of the 75 mm alone. Correct: 'Of the 75 mm horizontally and 50 mm vertically that the European rule allows it says: ...'.",
+    "Minor: extractions 4546 and 4548 hold the target sentence only; the first quotation ('minimal horizontal and vertical gap ...') stands on the same page but in neither row's quote."
+   ],
+   "why": "The source asks for a minimal gap, sets zero as the target and allows only a tolerance above it, for the sake of independent travel by persons with disabilities. It speaks of trains, but its reason, wheels that must cross the gap, holds for any vehicle at a platform. No sentence of the source says a larger gap is better for anyone."
+  }
+ ]
+}
