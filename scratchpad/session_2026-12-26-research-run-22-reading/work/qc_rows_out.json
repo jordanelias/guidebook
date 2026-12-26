@@ -1,0 +1,221 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-22-reading/work/qc_rows.json",
+ "rows": [
+  {
+   "id": 250,
+   "ok": true
+  },
+  {
+   "id": 1725,
+   "ok": true
+  },
+  {
+   "id": 1726,
+   "ok": true
+  },
+  {
+   "id": 1809,
+   "ok": true
+  },
+  {
+   "id": 4132,
+   "ok": true
+  },
+  {
+   "id": 4142,
+   "ok": true
+  },
+  {
+   "id": 4250,
+   "ok": true
+  },
+  {
+   "id": 7511,
+   "ok": true
+  },
+  {
+   "id": 7512,
+   "ok": true
+  },
+  {
+   "id": 7513,
+   "ok": true
+  },
+  {
+   "id": 7516,
+   "ok": true
+  },
+  {
+   "id": 7518,
+   "ok": true
+  },
+  {
+   "id": 7520,
+   "ok": true
+  },
+  {
+   "id": 7521,
+   "ok": true
+  },
+  {
+   "id": 7538,
+   "ok": true
+  },
+  {
+   "id": 7539,
+   "ok": true
+  },
+  {
+   "id": 7546,
+   "ok": true
+  },
+  {
+   "id": 7547,
+   "ok": true
+  },
+  {
+   "id": 7549,
+   "ok": true
+  },
+  {
+   "id": 7550,
+   "ok": true
+  },
+  {
+   "id": 7571,
+   "ok": true
+  },
+  {
+   "id": 7573,
+   "ok": true
+  },
+  {
+   "id": 7574,
+   "ok": true
+  },
+  {
+   "id": 7575,
+   "ok": true
+  },
+  {
+   "id": 7576,
+   "ok": true
+  },
+  {
+   "id": 7577,
+   "ok": true
+  },
+  {
+   "id": 7578,
+   "ok": true
+  },
+  {
+   "id": 7579,
+   "ok": true
+  },
+  {
+   "id": 7580,
+   "ok": true
+  },
+  {
+   "id": 7581,
+   "ok": true
+  },
+  {
+   "id": 7599,
+   "ok": true
+  },
+  {
+   "id": 7600,
+   "ok": true
+  },
+  {
+   "id": 7601,
+   "ok": true
+  },
+  {
+   "id": 7602,
+   "ok": true
+  },
+  {
+   "id": 7603,
+   "ok": true
+  },
+  {
+   "id": 7604,
+   "ok": true
+  },
+  {
+   "id": 7605,
+   "ok": true
+  },
+  {
+   "id": 7606,
+   "ok": true
+  },
+  {
+   "id": 7607,
+   "ok": true
+  },
+  {
+   "id": 7609,
+   "ok": true
+  },
+  {
+   "id": 7610,
+   "ok": true
+  },
+  {
+   "id": 7611,
+   "ok": true
+  },
+  {
+   "id": 7612,
+   "ok": true
+  },
+  {
+   "id": 7613,
+   "ok": true
+  },
+  {
+   "id": 7614,
+   "ok": true
+  },
+  {
+   "id": 7622,
+   "ok": true
+  },
+  {
+   "id": 7624,
+   "ok": true
+  },
+  {
+   "id": 7625,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The same paragraph allows more than 5 percent outdoors only if the ramp can be kept in a state like that of a ramp indoors. The setting says that a rise of at most 1000 mm is enough for 8 percent; row 7520 names this second condition, this row does not.",
+     "correct": "whole difference in height up to which a ramp may slope by up to 8 percent instead of 5; outdoors only if the ramp can also be kept in a state like that of a ramp indoors; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    },
+    {
+     "field": "groups",
+     "problem": "No group is linked. The condition is part of the ramp clause for the user of a wheelchair or a walking frame with wheels, and row 7520, which hangs on it, is linked on that ground.",
+     "correct": "add MOB, d465, A-EFFORT (context), as in row 7520"
+    }
+   ]
+  },
+  {
+   "id": 7626,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "No group is linked. The condition decides where a wheelchair needs a turning place, and rows 7538 and 7539, which hang on it, are linked on that ground.",
+     "correct": "add MOB, d465, A-REACH (context: 'kääntymistila', in the rest of the sentence), as in row 7538"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

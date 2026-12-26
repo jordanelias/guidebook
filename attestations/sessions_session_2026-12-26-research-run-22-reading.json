@@ -1,0 +1,25 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-22-reading",
+ "artifact": "sessions/session_2026-12-26-research-run-22-reading.md",
+ "doctrine_sha": "788f3b81",
+ "rules_in_scope": ["adherence-logging-and-attestation"],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-22-reading.md",
+   "reason": "The record covers one reading run: three sources read whole and judged, three searches the queue owed, the origins of older figures decided from their sources, eleven live answers worked out again on the coordinating session's word, every row read by another instance, one independent critic of another model (adversarial pass 49), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {"rule": "adherence-logging-and-attestation", "reason": "The two statements of the Canadian Association of the Deaf were admitted before this run's searches for disabled people's and occupational therapists' work were made, so rule R1 fails for the run. Both are themselves the work of a disabled people's organisation, found by such a search in run 16."},
+  {"rule": "adherence-logging-and-attestation", "reason": "The three searches were fired together after their three plans, not one at a time."},
+  {"rule": "adherence-logging-and-attestation", "reason": "The author recorded the decree's conditional ramp figures without tying them to their conditions, and named a study as the ground of links it does not speak to; the critic found both and both are repaired."},
+  {"rule": "adherence-logging-and-attestation", "reason": "The queue's first source, REF-00979, could not be read whole: it is sold and no free copy is known."},
+  {"rule": "adherence-logging-and-attestation", "reason": "Answers were retired and worked out again, which the run's first order forbade; the coordinating session replaced that order while the run went on."},
+  {"rule": "adherence-logging-and-attestation", "reason": "The repairs were read by other instances but not by a second critic."}
+ ],
+ "bias_direction": "A national rule written for people who use a wheelchair or a walking frame, silent on people who see badly but for one word; and two statements of one association of Deaf people, which do not say whom they asked.",
+ "independent_reviewer_counterclaim": "The strongest objection was that Finland's exception for steep ramps stood as if it were its general limit.",
+ "verdict": "DEVIATION-LOGGED"
+}

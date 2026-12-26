@@ -18,3 +18,19 @@ You wrote none of the run's rows. Decide each of the critic's points (`scratchpa
 - `work/qc_rows.json`: {"rows": [...]} of the rows you wrote or whose words you changed, made with `one(id)` of `work/export.py`, together with every live row of this run that is still preliminary except 7558, 7559 and 7572 (their last corrections were not read), for the last reader.
 - The run of `qc_apply.py` with no failures.
 Final message, under 150 words: decisions by count, the gravest thing you corrected, anything only the owner can answer. Plain language in every text a reader may see. You have about 15 minutes; leave out what does not matter to a reader of the guidebook.
+
+**The pass** is number 49; its sustained findings are 1024 to 1037, which are points 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15 of the report in that order. Points 12, 16 and 17 stand in the text only.
+
+**Changed since the brief of the critic.** The coordinating session has asked that the 11 live answers on ramp slope and door width be worked out again in this run. The author does it after you, with `work/recompute.py` (rehearsed: no shown value, mark or state changes). It answers point 3 (1026): dispose it as REPAIRED, "worked out again after the adjudication". Do not run it and write no determination yourself.
+
+**Notes from the author of the rows, for you to weigh, not to follow.**
+- 1024 (conditions): 7520 (8 %), 7521 (landing 2000 mm after each run) and 250 (rise 500 mm) hold only under conditions that stand in their settings. 250 and 7521 can be related `condition_on` to 7520 (`relate-extraction --from <claim> --to-extraction <condition>`, with `--quote`); the 1000 mm of total height difference has no quantity of its own (level difference is a term, not a parameter). See what the engine does with a claim that has an outgoing condition (OR-2): it becomes a branch. For 7520 that would be right, since 8 % is an exception.
+- 1025 (connecting source): the tie of a wheelchair to clear width, turning and doors rests on REF-00468; it was named too widely. A link can be retired and written again without it (two calls a code); a source that ties the group to the thing may be held (REF-00468's text: retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt).
+- 1027 (7527): the decree measures from the opening side of the door, which is the side of the handle. What is the more faithful: the quantity held, or none?
+- 1028 (1725, 1726, 1809): what OD-180 changes is the mark shown to a reader. An unattributed coincidence with a standard is a fact worth keeping, but in which cell?
+- 1031 (DeafBlind people): the paper's title and first section name Deaf-Blind people; the second reader asked for these links. The reasons can be reworded to what the paper says (`correct-cell --table extraction_lens_links`, basis_reason).
+- 1032: `references/project-standards.md`, 2026-12-26, and `research-run.md` section 5: a professional body's statement is tier 2 where it names its studies or gives its results and tier 5 where it does not; run 20's adjudicator had asked that the guess be emptied on 827 and 828.
+- 1033: does a study that tests a rule's figure on its own people confirm it? Run 21's adjudicator said no where the study had tested other values (row 4177).
+- 1034: the author looked before closing: the tool now flags one page of REF-00139 (41), whose picture is the lower part of a drawing with "1200 min", which the text holds. That fact is written nowhere; a note on the gap would do. REF-01015 is superseded in use by REF-01018 (edition 2022), but has never been read whole.
+- 1037: the clause is the text of the file that was read; the note on the source says what changed.
+- Point 16: is `data_capture_status` written by any verb?
