@@ -200,8 +200,10 @@ const dated = d => new Date(d + "T00:00Z").toLocaleDateString("en-GB", {timeZone
 const languages = new Intl.DisplayNames(["en"], {type: "language"});
 const language = c => { try { return languages.of(c.toLowerCase()); } catch { return c; } };
 const loaded = {};
+const unpack = async f => JSON.parse(await new Response(new Blob([Uint8Array.from(atob(f.gz), c => c.charCodeAt(0))]).stream()
+  .pipeThrough(new DecompressionStream("gzip"))).text());   // coverage_dashboard_build.py squeezed() wrote it
 const load = name => loaded[name] ||= fetch(`data/${name}.json`, {cache: "no-cache"}).then(r => {
-  if (!r.ok) throw new Error(`${name}: ${r.status}`); return r.json(); }).catch(e => { delete loaded[name]; throw e; });
+  if (!r.ok) throw new Error(`${name}: ${r.status}`); return r.json(); }).then(unpack).catch(e => { delete loaded[name]; throw e; });
 
 let C, E, G, S;                                // coverage, extent, stages, sources
 const open = new Set();

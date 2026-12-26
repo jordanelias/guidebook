@@ -15,6 +15,10 @@ measures and the matrix can differ). `followup`: it ran, but only took a documen
 by the way, or followed a source's references; the pair was not searched by it. `failed`: malformed or in the wrong index.
 `notrun`: deferred. A cell takes the first of these it holds.
 
+EACH DATA FILE IS COMPRESSED, {"gz": base64 of its gzipped JSON}, because the page's limit counts bytes as published and the
+rows alone outgrew it. It stays a .json file, which the host serves; the page unpacks it (unpack). mtime is fixed, so an
+unchanged table keeps its sha256 and is not published again.
+
 THE OUTPUT IS NEVER COMMITTED: --out inside the repository is refused, as owner_browser_build.py does.
 
 USAGE
@@ -24,7 +28,9 @@ Exit codes: 0 ok; 1 built, but too large to publish; 2 refused. It takes about a
 parameter, jurisdiction and language.
 """
 import argparse
+import base64
 import datetime
+import gzip
 import json
 import os
 import shutil
@@ -675,6 +681,11 @@ def git(*args):
     return subprocess.run(["git", "-C", str(REPO), *args], check=True, stdout=subprocess.PIPE).stdout
 
 
+def squeezed(value):
+    raw = json.dumps(value, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    return json.dumps({"gz": base64.b64encode(gzip.compress(raw, mtime=0)).decode("ascii")})
+
+
 def write(out, files):
     shutil.copyfile(HERE / "coverage_dashboard.html", out / "index.html")
     for old in (out / "data").rglob("*.json"):      # a table that is gone leaves no file behind
@@ -682,7 +693,7 @@ def write(out, files):
     for name, value in files.items():
         path = out / name
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        path.write_text(squeezed(value), encoding="utf-8")
 
 
 def main(argv=None):
