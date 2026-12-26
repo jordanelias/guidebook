@@ -30,7 +30,7 @@ Figures and statements without a group: 57, by the command in `research-run.md` 
 
 **Next in the queue:** REF-00990 to clear, then sound for deaf people and buildings for people with reduced mobility, in English. Run 25 is a reading run.
 
-CHECKS
+**Test suites.** All blocking checks of the diff-scoped gate pass; one, the attestation schema, failed in the full run, was corrected and passes when run again by itself. Eleven advisory or informational checks are red. Three of them (`test_assess_cell_pilot`, `test_scan_contract`, `derivation_handshake_integrity`) were run on run 23's branch and are red there too; the other eight were not compared. The batch gates of `/batch-done` pass.
 
 The record is `sessions/session_2026-12-26-research-run-24-contrast-and-usa-en.md`.
 
