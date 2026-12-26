@@ -165,7 +165,7 @@ class EvidenceStateRecord(BaseModel):
     marker: Optional[EvidenceMarker] = None
 
     # Source quality flags
-    has_unverified_sources: bool = False  # Any UNVERIFIED-1 sources in basis
+    has_unverified_sources: bool = False  # The answer rests on an UNVERIFIED source (dbcore.unverified_behind)
     all_sources_disqualified: bool = False  # All qualifying sources CLOSED
 
     # --- Validators ---

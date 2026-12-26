@@ -1589,11 +1589,13 @@ if _P_fig is not None:
 
 print("Section T048: an external root is registered by a verb, and a figure already written can point at it")
 _RT = next(iter(sorted(dbcore.schema_choices("external_root_registry", "root_type"))), None)
-_EID = scalar("SELECT extraction_id FROM source_value_extractions WHERE root_id IS NULL ORDER BY extraction_id LIMIT 1")
+_EID = scalar("SELECT extraction_id FROM source_value_extractions WHERE retired_at IS NULL ORDER BY extraction_id LIMIT 1")
 if _RT is None or _EID is None:
-    skip("T048", "no root type in the CHECK or no figure without a root on the live database")
+    skip("T048", "no root type in the CHECK or no live figure on the database")
 else:
     with scratch() as c:
+        # HAND: a live figure with no root recorded, whatever the live rows carry (a retired figure is never amended).
+        hand("UPDATE source_value_extractions SET root_id = NULL, root_ref_id = NULL WHERE extraction_id = ?", _EID)
         _n0 = c.execute("SELECT COUNT(*) FROM external_root_registry").fetchone()[0]
         res, err = ok(db.register_root, "T048-ROOT-A", "a fixture root", _RT, "TASK-FIXTURE: a warrant", "n", None, session=S, dry_run=False)
         _row = c.execute("SELECT description, root_type, provenance, root_population_note, created_by_session FROM external_root_registry "
