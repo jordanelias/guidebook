@@ -4480,5 +4480,84 @@
 "translation_id": 6195,
 "status": "reviewed",
 "dry_run": false
+},
+"v10231.r1": {
+"extraction_id": 10231,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv5749": {
+"translation_id": 5749,
+"status": "reviewed",
+"dry_run": false
+},
+"v10329.r1": {
+"extraction_id": 10329,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v10339.r1": {
+"extraction_id": 10339,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v10369.r1": {
+"extraction_id": 10369,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v10517.r1": {
+"extraction_id": 10517,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v10672.r1": {
+"extraction_id": 10672,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v10686.r1": {
+"extraction_id": 10686,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv6196": {
+"translation_id": 6196,
+"status": "reviewed",
+"dry_run": false
+},
+"v10687.r1": {
+"extraction_id": 10687,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv6197": {
+"translation_id": 6197,
+"status": "reviewed",
+"dry_run": false
 }
 }

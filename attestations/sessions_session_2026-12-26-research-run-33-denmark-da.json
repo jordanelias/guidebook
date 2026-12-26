@@ -2,7 +2,7 @@
  "schema_version": "1.0",
  "session": "session_2026-12-26-research-run-33-denmark-da",
  "artifact": "sessions/session_2026-12-26-research-run-33-denmark-da.md",
- "doctrine_sha": "b396f44",
+ "doctrine_sha": "e592597",
  "rules_in_scope": [
   "adherence-logging-and-attestation"
  ],
@@ -25,9 +25,21 @@
   {
    "rule": "adherence-logging-and-attestation",
    "reason": "The first working-out left contrast without a value, because one figure was stored as an exact point; it was found by comparing the answers before and after, and mended before anything was saved."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Row 10317, of run 32, stays preliminary: the decree was read for this measure at two places only."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The migration files of run 32's repairs were read by neither the critic nor the adjudicator line by line; their effect in the database was."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Two notes on relations were changed by hand on the scratch copy, because no verb writes them; both are logged."
   }
  ],
  "bias_direction": "The guide speaks for blind and partially sighted people; what it says of wheelchair users and deafblind people is said about them. The paper reckons sizes from devices and asked nobody. Nothing was found from Danish organisations of people with other impairments.",
- "independent_reviewer_counterclaim": "The strongest objection was that the new answer on slope to the side shut out a level pavement, rested on a source that does not speak of it, and stood beside questions that explained the former value; all three were mended.",
+ "independent_reviewer_counterclaim": "The strongest objection was that the new 200 mm for low edges rested on display stands which the guide wants kept out of the walking area. They are set apart now, and the figure rests on scaffolding alone, for which it is one source and one kind of thing.",
  "verdict": "DEVIATION-LOGGED"
 }

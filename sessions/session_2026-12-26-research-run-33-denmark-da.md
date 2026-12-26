@@ -14,7 +14,14 @@ Eight web searches in Danish for Denmark: three for disabled people's organisati
 
 ## The answers that changed
 
-@@ANSWERS@@
+| Measure | For whom | Answer now | Before |
+|---|---|---|---|
+| Room beside a door, on the side of the handle | wheelchair users | at least 500 mm ● | exactly 1000 mm ○ |
+| Lowest edge of a thing that stands out into a way | blind and low-vision people | 200 mm ● | at most 250 mm ● |
+
+- **Room beside a door.** The 1000 mm was the preference of a Swedish government agency, put in place of the 500 mm of five Belgian associations by a judgment that both speak of the same case. That judgment is withdrawn (see "Two tasks"). The 1000 mm stands beside the answer and in its question.
+- **Lowest edge.** The 200 mm is for one kind of thing: scaffolding on a pavement, which the Danish guide wants marked at that height for the cane. The 250 mm it replaces was for the rail of a low sign on two posts. No source held asks for 200 mm on things fixed to a wall, and the question beside the answer says so. The page would show "exactly 200", though the guide does not say that a lower bar is worse; no verb can show that (GAP-1334, GAP-1339).
+- **Contrast** (at least 70 points ●) and the answers on room beside a door for people who walk (at least 500 mm ●) and for blind people (at least 600 mm ○) keep their value, mark and state. The question for people who walk now says that five of seven people with a rollator had trouble with 50 mm, where it said two.
 
 ## Judgments the owner may want to look at
 
@@ -30,7 +37,11 @@ Eight web searches in Danish for Denmark: three for disabled people's organisati
 
 ## The second reading, the critic and the adjudication
 
-@@CHECKS@@
+Every row was read by an instance that had not written it. The first reading faulted 29 of 300 rows, mostly conditions left out and statements filed under a provision that did not fit; no figure was wrong. The second faulted 6 of 79, the third 1 of 14, the last none of 10. The first readers also named 56 statements that no row held (three of them twice); 50 rows were written for them, and the rest stand in the settings of other rows.
+
+**The critic, another model (adversarial pass 62),** took run 32's repairs first and sustained eleven findings, one of them grave: the 200 mm rested partly on display stands, which the guide wants kept out of the walking area altogether. **The adjudicator** set the display stands apart, so that the 200 mm rests on scaffolding alone; found four figures given as "about" and stored as exact; and put the withdrawal on the ground the rule names. Nine findings led to changes in the database, two stand with the reason, none was rejected. One point the critic held back for the owner (whether two figures judged alike must serve the same groups) decides nothing any more, and stays recorded as withheld.
+
+**Run 32's repairs hold.** The reasons of eight group links on slope to the side now say that they are our judgment. Row 10231 is read and confirmed. **Row 10317, the Italian decree's own 1 percent, was read as right and stays unconfirmed,** because the decree was read for this measure at two places only and a check asks for a whole reading. The migration files of those repairs were not read line by line.
 
 ## What was not done, and why
 
@@ -43,7 +54,7 @@ Eight web searches in Danish for Denmark: three for disabled people's organisati
 
 ## By hand
 
-@@HAND@@
+Two cells, by the adjudicator, both notes on relations that no verb can write (GAP-1340): the reason of the withdrawn judgment on room beside a door, and the note of a condition found wrong.
 
 ## What is in the repository
 
@@ -53,12 +64,15 @@ No large PDF and no saved web page but one (who made the guide, 54 kB). **Two ex
 
 In the register (`python3 scripts/db.py issues --open`). New:
 
-@@ISSUES@@
-- The size of the database: 78.7 MB at the start, @@SIZE@@ MB at the end (GAP-1285). GitHub refuses 100.
+- A source made of many web pages has no route; its pages were joined into one text by a script of this session (GAP-1336).
+- A condition found wrong cannot be withdrawn (GAP-1337), nor can the note of a relation be corrected (GAP-1340).
+- A web address with a letter such as æ fails without saying why (GAP-1338); a booklet on bathrooms could not be fetched for it.
+- A plain figure is shown as exact, and can empty an answer (GAP-1339, GAP-1334). That happened here with contrast, was seen on comparing, and was mended before anything was saved.
+- The size of the database: 78.7 MB at the start, 80.5 MB at the end (GAP-1285). GitHub refuses 100.
 
 ## Questions for the owner
 
-@@QUESTIONS@@
+None. `references/project-standards.md` still says that OD-193 is unanswered; the session that started this run said that it was decided on 2026-12-26 and has the words to record.
 
 ## Returns to an earlier stage
 
@@ -67,7 +81,7 @@ In the register (`python3 scripts/db.py issues --open`). New:
 
 ## Next
 
-@@NEXT@@
+`next-run` names REF-00980 to clear, then ways and stairs in Danish. Denmark is gone from the list of countries. Run 34 is a reading run.
 
 ## Where the counts are
 

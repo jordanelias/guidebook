@@ -3,7 +3,7 @@
   "value_min": 200.0,
   "value_max": 200.0,
   "value_unit": "mm",
-  "value_note": "value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in mm, the canonical unit of its kind, converted from the stated 'cm', 'mm'; 8 conditioned claim(s) are branches, not the headline; 5 figure(s) from 4 source(s) are more accommodating than this answer and are held beside it, not judged to be the same case as this answer (REF-01018, REF-01248, REF-01255, REF-01263); the furthest is 51 mm (extraction 7835)",
+  "value_note": "value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in mm, the canonical unit of its kind, converted from the stated 'cm', 'mm'; 9 conditioned claim(s) are branches, not the headline; 5 figure(s) from 4 source(s) are more accommodating than this answer and are held beside it, not judged to be the same case as this answer (REF-01018, REF-01248, REF-01255, REF-01263); the furthest is 51 mm (extraction 7835)",
   "value_notations": [
    {
     "notation": "mm",
@@ -85,7 +85,7 @@
   "pending_for_direction": false,
   "has_unverified_sources": 0,
   "all_sources_disqualified": 0,
-  "derivation_sha": "9223c8b745c6023575d8f6dc0dc863f2d77267920115d11aee2ceeee1dc4d604",
+  "derivation_sha": "66128321914d6e9bb380052c6e9ba2458bfa13b26db48add356178ef72bc7287",
   "n_sources": 17,
   "n_extractions_in_lens": 44,
   "n_extractions_outside_lens": 0,
@@ -117,12 +117,12 @@
   "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
   "gates": [
    {
-    "gate_id": 58,
+    "gate_id": 59,
     "verdict": "QUESTION",
     "trigger_tier": null,
     "binds": false,
     "question": true,
-    "why": "The 200 mm is from a guide of the Danish association of the blind and is for two kinds of thing that stand open in the way: display stands in the street made as frames, and scaffolding on a pavement. Both are to have a fixed bar or mark at that height that a cane can feel. It names no test. The guide does not say that a lower bar would be worse, and a thing that reaches down to the ground is found by a cane as well. For the rail between the two posts of a low sign outdoors the handbook of the British organisation RNIB allows 250 mm; a guide dog, too, is then kept from walking between the posts. For things that stand out from a wall a guide by five Belgian associations allows 300 mm; criteria from Qu\u00e9bec prefer the same, or best of all down to the floor, but require only 680 mm. RNIB says that a cane misses what hangs above about 300 mm; rules in the United States, Portugal and Singapore still allow 580 to 700 mm. Beneath things that stand out into a way, Irish guidance wants a rail for the cane with its underside at most 150 mm above the ground, and Scottish guidance a kerb or rail at about 100 mm. Bars in railings, fences and barriers are another matter: the Danish guide has them at 200 mm, and at 150 to 300 mm in a barrier across a path; the European Disability Forum asks for 150 mm at the end of a railway platform, and others for at most 100 mm around building works in Brussels, at most 51 mm where the American rules for streets mark out a way in place of a closed one, and at most 40 mm where the criteria from Qu\u00e9bec close a stair for repairs. The figure is about the lowest edge of things a cane should meet, not about room to pass beneath them."
+    "why": "The 200 mm is from a guide of the Danish association of the blind and is for one kind of thing that stands in the way: scaffolding on a pavement. It is to have a level bar or mark at that height, so that a cane meets it and nobody stumbles and falls in under it. The guide names no test. It does not say that a lower bar would be worse, and a thing that reaches down to the ground is found by a cane as well. The same guide asks for a mark at 200 mm on display stands made as open frames, but wants such stands outside the walking areas altogether. For the rail between the two posts of a low sign outdoors the handbook of the British organisation RNIB allows 250 mm; a guide dog, too, is then kept from walking between the posts. For things that stand out from a wall a guide by five Belgian associations allows 300 mm; criteria from Qu\u00e9bec prefer the same, or best of all down to the floor, but require only 680 mm. No source held asks for 200 mm on things fixed to a wall. RNIB says that a cane misses what hangs above about 300 mm; rules in the United States, Portugal and Singapore still allow 580 to 700 mm. Beneath things that stand out into a way, Irish guidance wants a rail for the cane with its underside at most 150 mm above the ground, and Scottish guidance a kerb or rail at about 100 mm. Bars in railings, fences and barriers are another matter: the Danish guide has them at 200 mm, and at 150 to 300 mm in a barrier across a path; the European Disability Forum asks for 150 mm at the end of a railway platform, and others for at most 100 mm around building works in Brussels, at most 51 mm where the American rules for streets mark out a way in place of a closed one, and at most 40 mm where the criteria from Qu\u00e9bec close a stair for repairs. The figure is about the lowest edge of things a cane should meet, not about room to pass beneath them."
    }
   ],
   "convergence": {
@@ -162,8 +162,8 @@
   },
   "confidence": null,
   "gap_register_id": null,
-  "specification_id": 371,
-  "convergence_id": 371,
+  "specification_id": 374,
+  "convergence_id": 374,
   "source_records": [
    {
     "ref_id": "REF-00139",

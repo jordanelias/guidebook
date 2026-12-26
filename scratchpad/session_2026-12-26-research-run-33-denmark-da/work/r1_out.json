@@ -1,0 +1,46 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-33-denmark-da/work/r1.json",
+ "rows": [
+  {
+   "id": 10686,
+   "ok": true
+  },
+  {
+   "id": 10369,
+   "ok": true
+  },
+  {
+   "id": 10687,
+   "ok": true
+  },
+  {
+   "id": 10329,
+   "ok": true
+  },
+  {
+   "id": 10339,
+   "ok": true
+  },
+  {
+   "id": 10517,
+   "ok": true
+  },
+  {
+   "id": 10672,
+   "ok": true
+  },
+  {
+   "id": 10007,
+   "ok": true
+  },
+  {
+   "id": 10231,
+   "ok": true
+  },
+  {
+   "id": 10317,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

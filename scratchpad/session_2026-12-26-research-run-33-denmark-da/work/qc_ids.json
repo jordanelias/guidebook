@@ -1,0 +1,271 @@
+{
+"s10369": {
+"table": "source_value_extractions",
+"extraction_id": 10369,
+"was": {
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; display stands in the street made as open frames"
+},
+"now": {
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; display stands in the street made as open frames, which are to stand outside the natural walking areas"
+},
+"dry_run": false
+},
+"k10369": {
+"relation_id": 1478,
+"from_extraction_id": 10369,
+"relation": "condition_on",
+"dry_run": false
+},
+"g58": {
+"gate_id": 58,
+"parameter_id": 78,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"dry_run": false
+},
+"g58n": {
+"gate_id": 59,
+"parameter_id": 78,
+"identity_code": "BLIND",
+"icf_code": "b210",
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"gap1316": {
+"gap_id": "GAP-1316",
+"appended": true,
+"status": "OPEN",
+"chars": 882
+},
+"gap1150": {
+"gap_id": "GAP-1150",
+"appended": true,
+"status": "OPEN",
+"chars": 1221
+},
+"g56": {
+"gate_id": 56,
+"parameter_id": 30,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"dry_run": false
+},
+"g56n": {
+"gate_id": 60,
+"parameter_id": 30,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"b35261": {
+"table": "extraction_lens_links",
+"link_id": 35261,
+"was": {
+"basis_reason": "The handbook asks for this strip for the safety of all, blind people and people with a movement disability; the review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"now": {
+"basis_reason": "Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own; just before, the page names people with a movement disability. The review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"dry_run": false
+},
+"b35262": {
+"table": "extraction_lens_links",
+"link_id": 35262,
+"was": {
+"basis_reason": "The handbook asks for this strip for the safety of all, blind people and people with a movement disability; the review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"now": {
+"basis_reason": "Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own; just before, the page names people with a movement disability. The review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"dry_run": false
+},
+"b35263": {
+"table": "extraction_lens_links",
+"link_id": 35263,
+"was": {
+"basis_reason": "The handbook asks for this strip for the safety of all, blind people and people with a movement disability; the review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"now": {
+"basis_reason": "Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own; just before, the page names people with a movement disability. The review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"dry_run": false
+},
+"b35264": {
+"table": "extraction_lens_links",
+"link_id": 35264,
+"was": {
+"basis_reason": "The handbook asks for this strip for the safety of all, blind people and people with a movement disability; the review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"now": {
+"basis_reason": "Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own; just before, the page names people with a movement disability. The review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"dry_run": false
+},
+"b35266": {
+"table": "extraction_lens_links",
+"link_id": 35266,
+"was": {
+"basis_reason": "The clause on paths sizes them for a person in a wheelchair; the review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"now": {
+"basis_reason": "Our judgment: the sentence on slope names no group. The words are from another sentence of the same clause, which asks for wider places so that a person in a wheelchair can turn round. The review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"dry_run": false
+},
+"b35267": {
+"table": "extraction_lens_links",
+"link_id": 35267,
+"was": {
+"basis_reason": "The clause on paths sizes them for a person in a wheelchair; the review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"now": {
+"basis_reason": "Our judgment: the sentence on slope names no group. The words are from another sentence of the same clause, which asks for wider places so that a person in a wheelchair can turn round. The review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"dry_run": false
+},
+"b35268": {
+"table": "extraction_lens_links",
+"link_id": 35268,
+"was": {
+"basis_reason": "The clause on paths sizes them for a person in a wheelchair; the review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"now": {
+"basis_reason": "Our judgment: the sentence on slope names no group. The words are from another sentence of the same clause, which asks for wider places so that a person in a wheelchair can turn round. The review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"dry_run": false
+},
+"b35269": {
+"table": "extraction_lens_links",
+"link_id": 35269,
+"was": {
+"basis_reason": "The clause on paths sizes them for a person in a wheelchair; the review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"now": {
+"basis_reason": "Our judgment: the sentence on slope names no group. The words are from another sentence of the same clause, which asks for wider places so that a person in a wheelchair can turn round. The review found that a wheelchair on ground that slopes to the side takes more force"
+},
+"dry_run": false
+},
+"csu": {
+"ref_id": "REF-01266",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "CSU Slagelse"
+}
+],
+"dry_run": false
+},
+"sfl": {
+"ref_id": "REF-01266",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Larsen, Signe Find"
+}
+],
+"dry_run": false
+},
+"pBLIND": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01266-BLIND",
+"was": {
+"study_population": "The Danish association of the blind, an organisation of blind and partially sighted people. Four of its people made up the editorial group; architects, an eye doctor and light experts gave help. How many blind people were asked is not said."
+},
+"now": {
+"study_population": "The Danish association of the blind, an organisation of blind and partially sighted people. Four of its people made up the editorial group; an architect, an eye doctor, light experts and others gave help. How many blind people were asked is not said."
+},
+"dry_run": false
+},
+"pDEAFBLIND": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01266-DEAFBLIND",
+"was": {
+"study_population": "The Danish association of the blind, an organisation of blind and partially sighted people. Four of its people made up the editorial group; architects, an eye doctor and light experts gave help. How many blind people were asked is not said."
+},
+"now": {
+"study_population": "The Danish association of the blind, an organisation of blind and partially sighted people. Four of its people made up the editorial group; an architect, an eye doctor, light experts and others gave help. How many blind people were asked is not said."
+},
+"dry_run": false
+},
+"pMOB": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01266-MOB",
+"was": {
+"study_population": "The Danish association of the blind, an organisation of blind and partially sighted people. Four of its people made up the editorial group; architects, an eye doctor and light experts gave help. How many blind people were asked is not said."
+},
+"now": {
+"study_population": "The Danish association of the blind, an organisation of blind and partially sighted people. Four of its people made up the editorial group; an architect, an eye doctor, light experts and others gave help. How many blind people were asked is not said."
+},
+"dry_run": false
+},
+"c10329": {
+"extraction_id": 10329,
+"field": "comparator",
+"old": "=",
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"c10339": {
+"extraction_id": 10339,
+"field": "comparator",
+"old": "=",
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"c10517": {
+"extraction_id": 10517,
+"field": "comparator",
+"old": "=",
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"c10672": {
+"extraction_id": 10672,
+"field": "comparator",
+"old": "=",
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"a4009": {
+"table": "term_aliases",
+"form_id": 4009,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"a4010": {
+"table": "term_aliases",
+"form_id": 4010,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+},
+"t5837": {
+"translation_id": 5837,
+"status": "reviewed",
+"dry_run": false
+}
+}
