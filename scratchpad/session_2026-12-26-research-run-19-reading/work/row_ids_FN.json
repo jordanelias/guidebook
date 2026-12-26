@@ -1,0 +1,2353 @@
+{
+"cr3b": {
+"extraction_id": 6567,
+"ref_id": "REF-01234",
+"parameter_id": 112,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22413,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22414,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22415,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "have a smooth transition from the ramp and adjacent surfaces",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"sn5b": {
+"extraction_id": 6568,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-378",
+"lens": [
+{
+"link_id": 22416,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22417,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22418,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "be colour-contrasted with the background",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"wc2b.1": {
+"extraction_id": 6569,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 22419,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22420,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22421,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "is located no more than 350 mm from the transfer side",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"wc2b.2": {
+"extraction_id": 6570,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 22422,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22423,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22424,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "flush automatically or be equipped with a flushing control",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"ur2b": {
+"extraction_id": 6571,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 22425,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22426,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 22427,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "is automatic, or ii) complies with Clause 3.8.3.8.(1)(b)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"mi2": {
+"extraction_id": 6572,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-454",
+"lens": [
+{
+"link_id": 22428,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22429,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22430,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "fixed in an inclined position so as to be usable by a person in a wheelchair",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"sh11b": {
+"extraction_id": 6573,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-561",
+"lens": [
+{
+"link_id": 22431,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22432,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 22433,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "recessed soap holders that can be reached from a seated position",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"bt4b": {
+"extraction_id": 6574,
+"ref_id": "REF-01234",
+"parameter_id": 135,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22434,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22435,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 22436,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "180 to 280",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"bt5b.1": {
+"extraction_id": 6575,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-290",
+"lens": [
+{
+"link_id": 22437,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22438,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 22439,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a hand-held shower head with not less than 1800 mm of flexible hose",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"bt5b.2": {
+"extraction_id": 6576,
+"ref_id": "REF-01234",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22440,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22441,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 22442,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "used in a fixed position at a height of 1200 mm to 2030 mm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 38,
+"dry_run": false
+},
+"ws3b.1": {
+"extraction_id": 6577,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-556",
+"lens": [
+{
+"link_id": 22443,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22444,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 22445,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "provide a choice of viewing location on every level with a barrier-free path of travel and a clear view of the event taking place",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"ws3b.2": {
+"extraction_id": 6578,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-556",
+"lens": [
+{
+"link_id": 22446,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22447,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 22448,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "be located adjoining an aisle without infringing on egress from any row of seating or any aisle requirements",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"sl7b": {
+"extraction_id": 6579,
+"ref_id": "REF-01234",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "range",
+"claimed_value": "1450 to 1550",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 39,
+"dry_run": false
+},
+"ki7b.1": {
+"extraction_id": 6580,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 22449,
+"lens": "identity_code",
+"code": "LMB"
+},
+{
+"link_id": 22450,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 22451,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"LMB"
+],
+"claim_type": "qualitative",
+"claimed_value": "with handles that are easily graspable",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"ki7b.1.MOB": {
+"link_id": 22452,
+"extraction_id": 6580,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"LMB",
+"MOB"
+],
+"dry_run": false
+},
+"ki7b.1.d465": {
+"link_id": 22453,
+"extraction_id": 6580,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"LMB",
+"MOB"
+],
+"dry_run": false
+},
+"ki7b.1.A-REACH": {
+"link_id": 22454,
+"extraction_id": 6580,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"LMB",
+"MOB"
+],
+"dry_run": false
+},
+"ki7b.2": {
+"extraction_id": 6581,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-349",
+"lens": [
+{
+"link_id": 22455,
+"lens": "identity_code",
+"code": "LMB"
+},
+{
+"link_id": 22456,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 22457,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"LMB"
+],
+"claim_type": "qualitative",
+"claimed_value": "mounted at the top of base cabinets and bottom of upper cabinets",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"ki7b.2.MOB": {
+"link_id": 22458,
+"extraction_id": 6581,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"LMB",
+"MOB"
+],
+"dry_run": false
+},
+"ki7b.2.d465": {
+"link_id": 22459,
+"extraction_id": 6581,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"LMB",
+"MOB"
+],
+"dry_run": false
+},
+"ki7b.2.A-REACH": {
+"link_id": 22460,
+"extraction_id": 6581,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"LMB",
+"MOB"
+],
+"dry_run": false
+},
+"ad2b": {
+"extraction_id": 6582,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-552",
+"lens": [
+{
+"link_id": 22461,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22462,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22463,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "easily accessed and capable of being made barrier-free from a sidewalk or parking area",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"ad10b": {
+"extraction_id": 6583,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 22464,
+"lens": "identity_code",
+"code": "LMB"
+},
+{
+"link_id": 22465,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 22466,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"LMB"
+],
+"claim_type": "qualitative",
+"claimed_value": "with one hand, using i) a closed fist position, or ii) another method of operation that does not require tight grasping, pinching or twisting of the wrist",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"ad12b": {
+"extraction_id": 6584,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-191",
+"lens": [
+{
+"link_id": 22467,
+"lens": "identity_code",
+"code": "LMB"
+},
+{
+"link_id": 22468,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 22469,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"LMB"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall be equipped with lever-type faucets or hardware conforming to Sentence 3.8.4.6.(2)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"ad13": {
+"extraction_id": 6585,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-268",
+"lens": [
+{
+"link_id": 22470,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22471,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22472,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "An electrical rough-in shall be located below the counter top to allow for the installation of an electrical receptacle",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"sl5b": {
+"extraction_id": 6586,
+"ref_id": "REF-01234",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22473,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22474,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22475,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "are permitted to overlap",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 67,
+"dry_run": false
+},
+"m1": {
+"extraction_id": 6587,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-455",
+"lens": [
+{
+"link_id": 22476,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22477,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22478,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "one sleeping unit conforming to Article 3.8.3.25., b) a barrier-free entrance designed in accordance with Subsection 3.8.3., c) a barrier-free path of travel",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m2": {
+"extraction_id": 6588,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 22479,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22480,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22481,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the path of travel from one storey to the other storey by means of a walkway or bridge shall be barrier-free",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m3": {
+"extraction_id": 6589,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-149",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "vision glass or transparent doors and panels complying with Article 3.3.1.20. shall be used",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m4": {
+"extraction_id": 6590,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 22482,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22483,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22484,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall be provided throughout the entrance storey and within all normally occupied floor areas",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m5": {
+"extraction_id": 6591,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 22485,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22486,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22487,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall be clearly indicated by appropriate signs",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m6": {
+"extraction_id": 6592,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 22488,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22489,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22490,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "A direct exterior barrier-free path of travel",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m7": {
+"extraction_id": 6593,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 22491,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22492,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22493,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "between each parking level with barrier-free parking and all other parts of the building",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"m8": {
+"extraction_id": 6594,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-072",
+"lens": [
+{
+"link_id": 22494,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22495,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22496,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "at least one water-closet stall shall be barrier-free",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m9": {
+"extraction_id": 6595,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-072",
+"lens": [
+{
+"link_id": 22497,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22498,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22499,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "at least one barrier-free water closet shall be provided in the entrance storey",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"m10": {
+"extraction_id": 6596,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-072",
+"lens": [
+{
+"link_id": 22500,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22501,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22502,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "at least one urinal for persons with limited mobility conforming to Subsection 3.8.3. shall be provided for every 10 urinals",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m11": {
+"extraction_id": 6597,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-496",
+"lens": [
+{
+"link_id": 22503,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22504,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 22505,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "at least one shower stall in each group of showers shall comply with Subsection 3.8.3.",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m12": {
+"extraction_id": 6598,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-496",
+"lens": [
+{
+"link_id": 22506,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22507,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 22508,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "at least one universal dressing and shower room conforming to Subsection 3.8.3. shall be provided",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m13": {
+"extraction_id": 6599,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-190",
+"lens": [
+{
+"link_id": 22509,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22510,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22511,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "one in 20 sinks or part thereof, but not less than 1",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m14.1": {
+"extraction_id": 6600,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-462",
+"lens": [
+{
+"link_id": 22512,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22513,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22514,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "barrier-free entrances",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m14.1.DEAF": {
+"link_id": 22515,
+"extraction_id": 6600,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"DEAF"
+],
+"dry_run": false
+},
+"m14.1.b230": {
+"link_id": 22516,
+"extraction_id": 6600,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"DEAF"
+],
+"dry_run": false
+},
+"m14.1.A-NOSOUND": {
+"link_id": 22517,
+"extraction_id": 6600,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"DEAF"
+],
+"dry_run": false
+},
+"m14.2": {
+"extraction_id": 6601,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-019",
+"lens": [
+{
+"link_id": 22518,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22519,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22520,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "barrier-free washrooms, c) barrier-free showers, d) barrier-free elevators, e) barrier-free parking spaces, f) facilities for persons with hearing disabilities",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m14.2.DEAF": {
+"link_id": 22521,
+"extraction_id": 6601,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"DEAF"
+],
+"dry_run": false
+},
+"m14.2.b230": {
+"link_id": 22522,
+"extraction_id": 6601,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"DEAF"
+],
+"dry_run": false
+},
+"m14.2.A-NOSOUND": {
+"link_id": 22523,
+"extraction_id": 6601,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"DEAF"
+],
+"dry_run": false
+},
+"m15": {
+"extraction_id": 6602,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-499",
+"lens": [
+{
+"link_id": 22524,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22525,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22526,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "signs providing visual and tactile information in accordance with Subsection 3.8.3. shall be installed to indicate the location of barrier-free facilities",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"m15.BLIND": {
+"link_id": 22527,
+"extraction_id": 6602,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"m15.b210": {
+"link_id": 22528,
+"extraction_id": 6602,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"m15.A-TACTILE": {
+"link_id": 22529,
+"extraction_id": 6602,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"m16": {
+"extraction_id": 6603,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-204",
+"lens": [
+{
+"link_id": 22530,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22531,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22532,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "have a level area conforming to Clause 3.8.3.5.(1)(c) adjacent to each entrance doorway",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m17": {
+"extraction_id": 6604,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 22533,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22534,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22535,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a curb ramp complying with Sentence (2), where there are curbs between the access aisle and the vehicle pull-up space",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m18": {
+"extraction_id": 6605,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 22536,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22537,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22538,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "be clearly marked as being for the use of persons with physical disabilities",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m19": {
+"extraction_id": 6606,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 22539,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22540,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22541,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "are marked with the International Symbol of Access",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"m21": {
+"extraction_id": 6607,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-387",
+"lens": [
+{
+"link_id": 22542,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22543,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22544,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Only the active leaf in a multiple-leaf door in a barrier-free path of travel need conform to the requirements of this Article",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m22": {
+"extraction_id": 6608,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 22545,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22546,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22547,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "be in or adjacent to the barrier-free path of travel",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"m23": {
+"extraction_id": 6609,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-499",
+"lens": [
+{
+"link_id": 22548,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22549,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22550,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "have Braille and tactile characters",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m24": {
+"extraction_id": 6610,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-555",
+"lens": [
+{
+"link_id": 22551,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22552,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22553,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "be located along the barrier-free path of travel",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m25": {
+"extraction_id": 6611,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 22554,
+"lens": "identity_code",
+"code": "LMB"
+},
+{
+"link_id": 22555,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 22556,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"LMB"
+],
+"claim_type": "qualitative",
+"claimed_value": "activate automatically, or b) comply with Clause 3.8.3.8.(1)(b)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"m26": {
+"extraction_id": 6612,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 22557,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22558,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22559,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "be located along the barrier-free path of travel",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"m27": {
+"extraction_id": 6613,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-293",
+"lens": [
+{
+"link_id": 22560,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22561,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22562,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "have a securely attached tank top",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m28": {
+"extraction_id": 6614,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 22563,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22564,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 22565,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "centred within the stall",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m29": {
+"extraction_id": 6615,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-496",
+"lens": [
+{
+"link_id": 22566,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22567,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 22568,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "they shall conform to the requirements of Sentence (1) except where a) common showers are provided in conformance with Sentence (1), or b) common bathtubs equipped with hoist mechanisms to accommodate residents and patients are available",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m30": {
+"extraction_id": 6616,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-399",
+"lens": [
+{
+"link_id": 22569,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 22570,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 22571,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall provide for the clear communication required for the exchange of information, goods or services",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"m31": {
+"extraction_id": 6617,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-268",
+"lens": [
+{
+"link_id": 22572,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 22573,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 22574,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "at least one electrical receptacle shall be provided within 500 mm of one of the public telephones",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m32": {
+"extraction_id": 6618,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-364",
+"lens": [
+{
+"link_id": 22575,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22576,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22577,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "at least one designated space shall be clear and level for each increment of 200 seats and the remaining designated spaces shall be level and have removable seats",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"m33": {
+"extraction_id": 6619,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-364",
+"lens": [
+{
+"link_id": 22578,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22579,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22580,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "located adjoining a barrier-free path of travel without infringing on egress from any row of seating or any aisle requirements",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m34": {
+"extraction_id": 6620,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-364",
+"lens": [
+{
+"link_id": 22581,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22582,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22583,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "be clear and level",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"m35": {
+"extraction_id": 6621,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 22584,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22585,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22586,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "be located along the barrier-free path of travel",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"m36": {
+"extraction_id": 6622,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-429",
+"lens": [
+{
+"link_id": 22587,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22588,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22589,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "in an area that is accessible to persons in wheelchairs",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+}
+}

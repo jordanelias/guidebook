@@ -1,0 +1,62 @@
+{
+"s1": {
+"exec_id": 610,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-19-reading/49e91314588f1e94.json"
+},
+"s2": {
+"exec_id": 611,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-19-reading/b70d8715387aed2e.json"
+},
+"s3": {
+"exec_id": 612,
+"slug": "accessible-bathroom-and-grab-bar",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-19-reading/bfef2c23c6e1987b.json"
+},
+"s4": {
+"exec_id": 613,
+"slug": "accessible-bathroom-and-grab-bar",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-19-reading/a8df7e651075a2de.json"
+},
+"s5": {
+"exec_id": 614,
+"slug": "accessible-bathroom-and-grab-bar",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-19-reading/4cd43c8844b954c7.json"
+},
+"s6": {
+"exec_id": 615,
+"slug": "accessible-bathroom-and-grab-bar",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-19-reading/cef8d4c337785215.json"
+}
+}

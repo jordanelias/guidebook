@@ -1,0 +1,265 @@
+{
+"ls REF-01233 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01233",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "NO-301",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Norway's rule in force on plan, access and universal design in buildings, read whole but for the paragraph held apart.",
+"dry_run": false
+},
+"ls REF-01233 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01233",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "NO-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Free floor beside and before the toilet, showers without a step, walls that take rails.",
+"dry_run": false
+},
+"ls REF-01233 accessible-circulation-geometry": {
+"ref_id": "REF-01233",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "NO-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Widths of doors and passages, lifts, level ground before doors.",
+"dry_run": false
+},
+"ls REF-01233 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01233",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "NO-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Stairs: treads, landings, handrails, marks; ramps.",
+"dry_run": false
+},
+"ls REF-01233 reach-range-and-accessible-controls": {
+"ref_id": "REF-01233",
+"slug": "reach-range-and-accessible-controls",
+"local_ref_id": "NO-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Heights at which handles, panels and door openers are worked, and their force.",
+"dry_run": false
+},
+"ls REF-01234 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01234",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "CA-301",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Section 3.8 of the Canadian building code as Nova Scotia replaces it.",
+"dry_run": false
+},
+"ls REF-01234 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01234",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "CA-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Toilet stalls, universal washrooms, rails, showers, bathtubs, washbasins.",
+"dry_run": false
+},
+"ls REF-01234 accessible-circulation-geometry": {
+"ref_id": "REF-01234",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "CA-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Widths of paths and doors, clear floor at doors and controls, places for wheelchairs.",
+"dry_run": false
+},
+"ls REF-01234 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01234",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "CA-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Ramps, curb ramps, thresholds, handrails of ramps.",
+"dry_run": false
+},
+"ls REF-01234 reach-range-and-accessible-controls": {
+"ref_id": "REF-01234",
+"slug": "reach-range-and-accessible-controls",
+"local_ref_id": "CA-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Heights and force of controls, counters, sinks and telephones.",
+"dry_run": false
+},
+"ls REF-01234 residential-dar-provisions-priority-register": {
+"ref_id": "REF-01234",
+"slug": "residential-dar-provisions-priority-register",
+"local_ref_id": "CA-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What every new home must have so that it can be adapted (3.8.4).",
+"dry_run": false
+},
+"ls REF-01235 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01235",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "NO-302",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "What a wheelchair user asks of the rails beside a toilet, and how rails fixed to the toilet fail.",
+"dry_run": false
+},
+"ls REF-01235 accessible-design-failures-poor-performance": {
+"ref_id": "REF-01235",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "NO-302",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Toilets that met the rules and could not be used by the patient who complained.",
+"dry_run": false
+},
+"c791": {
+"candidate_id": 791,
+"was": "PENDING-VERIFICATION",
+"now": "EXHAUSTED",
+"admitted_ref_id": null,
+"suggested_slug": "accessible-bathroom-and-grab-bar"
+},
+"c792": {
+"candidate_id": 792,
+"was": "PENDING-VERIFICATION",
+"now": "EXHAUSTED",
+"admitted_ref_id": null,
+"suggested_slug": "accessible-bathroom-and-grab-bar"
+},
+"c522": {
+"candidate_id": 522,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "jurisdiction-matrix-accessibility-standards"
+},
+"n1": {
+"candidate_id": "807",
+"dry_run": false
+},
+"n2": {
+"candidate_id": "808",
+"dry_run": false
+},
+"n3": {
+"candidate_id": "809",
+"dry_run": false
+},
+"n4": {
+"candidate_id": "810",
+"dry_run": false
+},
+"n5": {
+"candidate_id": "811",
+"dry_run": false
+},
+"n6": {
+"candidate_id": "812",
+"dry_run": false
+},
+"n7": {
+"candidate_id": "813",
+"dry_run": false
+},
+"n8": {
+"candidate_id": "814",
+"dry_run": false
+},
+"n9": {
+"candidate_id": "815",
+"dry_run": false
+},
+"n10": {
+"candidate_id": "816",
+"dry_run": false
+},
+"n11": {
+"candidate_id": "817",
+"dry_run": false
+},
+"n12": {
+"candidate_id": "818",
+"dry_run": false
+},
+"conf": {
+"conflict_id": "CONF-0010",
+"dry_run": false
+},
+"cl47": {
+"lead_id": 47,
+"changed": true,
+"jurisdiction": "NOR",
+"standard_name": "TEK17 §12-18",
+"moves": [
+"status 'REFERENCE-ONLY' -> 'RETRIEVED'"
+],
+"status": "RETRIEVED",
+"clause": null,
+"appended": "status 'REFERENCE-ONLY' -> 'RETRIEVED'. Paragraph 12-18 read whole on 2026-12-26 on the page of Lovdata; its figures and statements stand under REF-01233.",
+"dry_run": false
+},
+"cl61": {
+"lead_id": 61,
+"changed": true,
+"jurisdiction": "NOR",
+"standard_name": "TEK17 §12-4",
+"moves": [
+"status 'REFERENCE-ONLY' -> 'RETRIEVED'"
+],
+"status": "RETRIEVED",
+"clause": null,
+"appended": "status 'REFERENCE-ONLY' -> 'RETRIEVED'. Paragraph 12-4 read whole on 2026-12-26 on the page of Lovdata; its figures and statements stand under REF-01233.",
+"dry_run": false
+},
+"cl63": {
+"lead_id": 63,
+"changed": true,
+"jurisdiction": "NOR",
+"standard_name": "TEK17 §12-6",
+"moves": [
+"status 'REFERENCE-ONLY' -> 'RETRIEVED'"
+],
+"status": "RETRIEVED",
+"clause": null,
+"appended": "status 'REFERENCE-ONLY' -> 'RETRIEVED'. Paragraph 12-6 was read whole on 2026-12-26 by an earlier session; its figures stand under REF-01083.",
+"dry_run": false
+},
+"g423": {
+"closed": "GAP-423",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-26 04:34",
+"resolved_by_session": "session_2026-12-26-research-run-19-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The contrast figures outside paragraph 12-6 are recorded under REF-01233 (doors, steps, handrail, hazard field, ramp, lettering); ledelinje and the numbers of storeys in 12-6 stand under REF-01083 since run 17. That the two sources name different issuers is said again in the new gap on this regulation.",
+"dry_run": false
+},
+"g827": {
+"closed": "GAP-827",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-26 04:34",
+"resolved_by_session": "session_2026-12-26-research-run-19-reading",
+"resolution_kind": "reason",
+"resolution_ref": "Chapter 12 as in force on 2026-12-26 was read (REF-01233). The new section 12-19 proposed in November 2024 is not in it. What is still unread is in the new gap on this regulation.",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-1056",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1057",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1058",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1059",
+"dry_run": false
+}
+}

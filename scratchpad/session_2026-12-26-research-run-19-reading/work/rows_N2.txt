@@ -1,0 +1,617 @@
+@df1 3.8.3.10 (1)
+Q Drinking fountains required by Sentence 3.8.2.8.(10)|sides of the fountain.
+S V:fount q § shall be equipped with controls that a) activate automatically, or b) comply with Clause 3.8.3.8.(1)(b) and are located on the front or on both sides of the fountain
+C drinking fountain in {bf}; at least one at each place that has any
+R own
+L LMB d445 A-PRECISION § c § controls § {gr}
+L MOB d465 A-REACH § c § located on the front § {re}
+
+@df2 3.8.3.10 (2)
+Q have a minimum clear floor space of 800 mm by 1350 mm|not less than 100 mm.
+S P48 n § 800 § mm § >= § § clear floor in front, one side
+S P48 n § 1350 § mm § >= § § clear floor in front, the other side
+S P28 q § where they have frontal access, provide a knee clearance in accordance with Clause 3.8.3.16.(1)(e)
+S P25 r § 750 to 915 § mm § between § between 750 mm and 915 mm § height of the spout above the floor, near the front of the unit
+S V:fount q § directs water flow in a trajectory that is nearly parallel to the front of the unit, at a height not less than 100 mm
+C drinking fountain on a barrier-free storey of {bf}
+R own
+L MOB d465 A-REACH § c § knee clearance § {re}
+
+@bf2 3.8.3.11 (2)
+Q have a clear floor space of 800 mm by 1350 mm|above the floor.
+S P48 n § 800 § mm § = § § clear floor in front, one side
+S P48 n § 1350 § mm § = § § clear floor in front, the other side
+S P28 q § where they have frontal access, provide a knee clearance in accordance with Clause 3.8.3.16.(1)(e)
+S P25 n § 1200 § mm § <= § § height at which it is worked, above the floor
+C station for filling water bottles on a barrier-free storey of {bf}
+R own
+L MOB d465 A-REACH § c § knee clearance § {re}
+
+@st1 3.8.3.12 (1) a
+Q be not less than 1500 mm wide by 1500 mm deep,|
+S P91 n § 1500 § mm § >= § § width
+S P91 n § 1500 § mm § >= § § depth
+C barrier-free toilet stall in a washroom of {bf}
+R own
+L MOB d465 A-REACH § c § 1500 mm wide § {lim}
+
+@st2 3.8.3.12 (1) b
+Q have a clear lateral transfer space adjacent|water closet seat,
+S P48 n § 1500 § mm § >= § § length, from the wall behind the toilet
+S P48 n § 900 § mm § >= § § width, from the nearest edge of the seat
+C clear space beside the toilet in a barrier-free stall or a universal washroom of {bf}
+R own
+L MOB d420 A-SELFCARE § c § transfer space § A person moves over sideways from a wheelchair
+
+@st3 3.8.3.12 (1) c
+Q have a clear floor space of 1700 mm by 1700 mm in front of the accessible stall,|
+S P48 n § 1700 § mm § = § § one side
+S P48 n § 1700 § mm § = § § the other side
+C clear floor in front of a barrier-free toilet stall in {bf}
+R own
+L MOB d465 A-REACH § c § accessible stall § {lim}
+
+@st4 3.8.3.12 (1) d
+Q can be latched from the inside with a mechanism|within the stall,
+S P25 r § 900 to 1100 § mm § between § 900 mm to 1100 mm § latch above the floor; worked with a closed fist
+S P48 n § 1700 § mm § >= § by 1700 § clear floor within the stall, if the door does not face the space beside the toilet; each side
+S T009 q § is aligned with either the transfer space adjacent to the water closet
+C door of a barrier-free toilet stall in {bf}
+R own
+L MOB d465 A-REACH § c § transfer space § {re}
+
+@st5 3.8.3.12 (1) d iii
+Q provides a clear opening not less than 850 mm wide|by 1350 mm,
+S P9 n § 850 § mm § >= § § clear opening, door open
+S T132 q § is self-closing so that, when at rest, the door is ajar by not more than 50 mm beyond the jamb
+S T192 q § swings outward, unless there is sufficient floor space within the stall for the door to swing inward
+S P48 n § 800 § mm § >= § § clear floor besides the swing, if the door opens inward; one side
+S P48 n § 1350 § mm § >= § § clear floor besides the swing, if the door opens inward; the other side
+C door of a barrier-free toilet stall in {bf}
+R own
+L MOB d465 A-REACH § c § clear opening § {lim}
+
+@st6 3.8.3.12 (1) d vi
+Q where the door swings outward, is provided with a horizontal|above the floor, and
+S P131 n § 140 § mm § >= § § length
+S P25 r § 800 to 1000 § mm § between § 800 mm to 1000 mm § above the floor
+S T131 q § its midpoint is 200 mm to 300 mm from the hinged side of the door
+S T378 q § visually contrasting door pull
+C pull on the inside of the door of a barrier-free toilet stall in {bf}, where the door opens outward
+R own
+L MOB d465 A-REACH § c § door pull § With the pull a person in a wheelchair draws the door shut behind them
+
+@st7 3.8.3.12 (1) d vii
+Q is provided with a horizontal, D-shaped, visually contrasting door pull not less than 140 mm long located on the outside|above the floor,
+S P131 n § 140 § mm § >= § § length
+S P25 r § 800 to 1000 § mm § between § 800 mm to 1000 mm § above the floor
+S T131 q § its midpoint is 120 mm to 220 mm from the latch side
+C pull on the outside of the door of a barrier-free toilet stall in {bf}
+R own
+L MOB d465 A-REACH § c § door pull § {re}
+
+@st8 3.8.3.12 (1) e
+Q have a water closet located so that the distance|460 mm to 480 mm,
+S P81 r § 460 to 480 § mm § between § 460 mm to 480 mm
+C toilet in a barrier-free stall, a universal washroom or a barrier-free suite of {bf}; to the wall on one side
+R own
+L MOB d420 A-SELFCARE § c § centre line of the fixture § The rail on the wall is within reach of a person who sits on the toilet
+
+@st9 3.8.3.12 (1) f
+Q be equipped with an L-shaped grab bar that|of the water closet, and
+S T008 q § mounted on the side wall closest to the water closet
+S P127 n § 760 § mm § >= § § each arm of the L
+S P87 r § 750 to 850 § mm § between § 750 mm to 850 mm § the level arm
+S P142 n § 150 § mm § = § § the upright arm; the clause says in front of the water closet
+C L-shaped grab bar beside a toilet in a barrier-free stall, a universal washroom, a barrier-free sleeping unit or suite of {bf}
+R own
+L MOB d530 A-STABLE § c § grab bar § {hr}
+
+@st10 3.8.3.12 (1) g
+Q be equipped with either one grab bar at least 600 mm|if applicable,
+S P127 n § 600 § mm § >= § § one bar, centred over the toilet
+S P127 n § 300 § mm § >= § § two bars, one on either side of the flush valve; each
+S T008 q § are mounted at the same height as the grab bar on the side wall or 100 mm above the top of the attached water tank, if applicable
+C grab bar on the wall behind a toilet in a barrier-free stall, a universal washroom, a barrier-free sleeping unit or suite of {bf}
+R own
+L MOB d530 A-STABLE § c § grab bar § {hr}
+
+@st11 3.8.3.12 (1) h
+Q be equipped with a coat hook mounted not more than|from the wall, and
+S P25 n § 1200 § mm § <= § § above the floor
+S T514 q § projecting not more than 50 mm from the wall
+C coat hook in a barrier-free stall, a universal washroom, a shower room or a barrier-free sleeping unit of {bf}
+R own
+L MOB d465 A-REACH § c § mounted not more than 1200 mm above the floor § {re}
+
+@st12 3.8.3.12 (1) i
+Q be equipped with a toilet paper dispenser mounted|front of the water closet.
+S P25 r § 600 to 800 § mm § between § 600 mm to 800 mm § lower edge above the floor
+S T424 q § the closest edge of the dispenser is 300 mm from the front of the water closet
+C holder for toilet paper on the side wall nearest the toilet, in a barrier-free stall or a universal washroom of {bf}
+R own
+L MOB d530 A-REACH § c § toilet paper dispenser § {re}
+
+@uw1 3.8.3.13 (1) b
+Q has a latch-operating mechanism located 900 mm|above the floor, and
+S P25 r § 900 to 1100 § mm § between § 900 mm to 1100 mm § latch above the floor; worked with a closed fist
+S T192 q § capable of being locked from the inside and released from the outside in case of emergency
+S P131 n § 140 § mm § >= § § pull on the inside of a door that opens outward and does not close by itself; length
+S T131 q § its midpoint is not less than 200 mm and not more than 300 mm from the hinged side of the door
+S P25 r § 900 to 1100 § mm § between § not less than 900 mm and not more than 1100 mm § pull on the inside of a door that opens outward and does not close by itself; above the floor
+C door of a universal washroom in {bf}
+R own
+L MOB d465 A-REACH § c § latch-operating mechanism § {re}
+
+@uw2 3.8.3.13 (1) i
+Q unless a counter is provided, have a shelf located|above the floor, and
+S P25 n § 1200 § mm § <= § § above the floor
+C shelf in a universal washroom of {bf}, where there is no counter
+R own
+L MOB d465 A-REACH § c § shelf § {re}
+
+@uw3 3.8.3.13 (1) j
+Q be designed to permit a wheelchair to turn in an open|in diameter.
+S P5 n § 1700 § mm § >=
+C universal washroom of {bf}; diameter
+R own
+L MOB d465 A-REACH § n § wheelchair
+
+@uw4 3.8.3.13 (2)
+Q be equipped with an adult-sized change table,|change table.
+S T289 q § be equipped with an adult-sized change table
+S P48 n § 810 § mm § = § § clear floor for the table, width
+S P48 n § 1830 § mm § = § § clear floor for the table, length
+S P48 n § 900 § mm § = § § clear space beside the long side of the table for moving over, width
+S P48 n § 1350 § mm § = § § clear space beside the long side of the table for moving over, length
+C universal washroom with a place to change an adult, in {bf}
+R own
+L MOB d420 A-SELFCARE § c § clear transfer space § {ty}
+L COM d530 A-SELFCARE § c § adult-sized change table § Adults who cannot use a toilet are changed lying down
+
+@wc1 3.8.3.14 (1) a
+Q be equipped with a seat located 430 mm to 460 mm above the floor,|
+S P54 r § 430 to 460 § mm § between § 430 mm to 460 mm
+C toilet for disabled people in {bf}
+R own
+L MOB d420 A-SELFCARE § c § seat § A seat near the height of a wheelchair makes it easier to move over
+
+@wc2 3.8.3.14 (1) b
+Q flush automatically or be equipped with a flushing|transfer side, and
+S P25 r § 500 to 900 § mm § between § 500 mm to 900 mm § above the floor
+S T405 q § is located no more than 350 mm from the transfer side
+S T405 q § flush automatically or be equipped with a flushing control
+C flush of a toilet for disabled people in {bf}; the control must work with a closed fist
+R own
+L MOB d530 A-REACH § c § transfer side § {re}
+
+@wc3 3.8.3.14 (1) c
+Q be equipped with a seat lid or other back support, and|
+S T293 q § be equipped with a seat lid or other back support
+C toilet for disabled people in {bf}
+R own
+L MOB d530 A-STABLE § c § back support § {hr}
+
+@lm1 3.8.3.15 (1) a
+Q be at least 1500 mm deep and 890 to 940 mm wide,|
+S P91 n § 1500 § mm § >= § § depth
+S P91 r § 890 to 940 § mm § between § 890 to 940 mm § width
+C toilet stall for people with limited mobility in {bf}
+R own
+L MOB d450 A-STABLE § n § limited mobility
+
+@lm2 3.8.3.15 (1) b
+Q has a latch-operating mechanism conforming to|finished floor,
+S T192 q § can be locked from the inside and released from the outside in the event of an emergency
+S P9 n § 850 § mm § >= § § clear opening, door open
+S T192 q § swings outward, unless the minimum dimensions required by Clause (a) do not overlap with the area of the door swing
+S T132 q § is self-closing so that, when at rest, the door is ajar by not more than 50 mm beyond the jamb
+S P25 r § 900 to 1100 § mm § between § 900 mm to 1100 mm § pull on both sides of the door, above the finished floor
+C door of a toilet stall for people with limited mobility in {bf}
+R own
+L MOB d450 A-STABLE § n § limited mobility
+
+@lm3 3.8.3.15 (1) d
+Q have a horizontal grab bar conforming to|toilet seat, and
+S T008 q § on each side of the water closet
+S P87 r § 750 to 850 § mm § between § 750 mm to 850 mm
+S T008 q § begins not more than 300 mm from the wall behind the water closet
+S P57 n § 450 § mm § >= § § beyond the front of the seat
+C level grab bars in a toilet stall for people with limited mobility in {bf}
+R own
+L MOB d530 A-STABLE § n § limited mobility
+
+@lm4 3.8.3.15 (1) e
+Q be equipped with a coat hook mounted not more than|from the wall.
+S P25 n § 1200 § mm § <= § § above the floor
+S T514 q § projecting not more than 50 mm from the wall
+C coat hook in a toilet stall for people with limited mobility in {bf}
+R own
+L MOB d450 A-REACH § n § limited mobility
+
+@ur1 3.8.3.15 (2)
+Q be wall-mounted, with the opening of the basin|step in front of it,
+S P136 n § 430 § mm § <=
+S P48 n § 800 § mm § = § § clear approach, width, centred on the urinal, no privacy screen within it
+S P48 n § 1350 § mm § = § § clear approach, length
+S T446 q § have no step in front of it
+C urinal for people with limited mobility in a barrier-free washroom of {bf}; at least one for every 10 urinals
+R own
+L MOB d530 A-SELFCARE § n § limited mobility
+
+@ur2 3.8.3.15 (2) e
+Q have a flush valve that i) is automatic, or|above the floor, and
+S P25 r § 900 to 1100 § mm § between § 900 mm to 1100 mm § above the floor, if not automatic; it must work with a closed fist
+S T405 q § is automatic
+C flush of a urinal for people with limited mobility in {bf}
+R own
+L MOB d445 A-REACH § n § limited mobility
+
+@ur3 3.8.3.15 (2) f
+Q have a vertically mounted grab bar installed on each side|the urinal.
+S T008 q § a vertically mounted grab bar installed on each side
+S P127 n § 600 § mm § >= § § length
+S P87 n § 1000 § mm § = § § middle of the upright bar, not its lower end, above the floor
+S T446 q § is located not more than 380 mm from the centre line of the urinal
+C upright grab bars at a urinal for people with limited mobility in {bf}
+R own
+L MOB d530 A-STABLE § n § limited mobility
+
+@lv1 3.8.3.16 (1) b
+Q be located so that the distance between the centre line of the lavatory|460 mm,
+S P141 n § 460 § mm § >=
+C washbasin in a barrier-free washroom of {bf}
+R own
+L MOB d465 A-REACH § c § centre line of the lavatory § {lim}
+
+@lv2 3.8.3.16 (1) c
+Q have a clear floor space in front of the lavatory|beneath the lavatory,
+S P48 n § 800 § mm § >= § § width, centred on the washbasin
+S P48 n § 1350 § mm § >= § § length, of which no more than 430 mm may lie beneath the washbasin
+C clear floor before a washbasin in a barrier-free washroom of {bf}
+R own
+L MOB d465 A-REACH § c § clear floor space § {lim}
+
+@lv3 3.8.3.16 (1) d
+Q have a rim height not more than 865 mm above the floor,|
+S P98 n § 865 § mm § <=
+C washbasin in a barrier-free washroom of {bf}
+R own
+L MOB d465 A-REACH § c § rim height § {ty}
+
+@lv4 3.8.3.16 (1) e
+Q have a clearance beneath the lavatory not less than|430 mm back from the front edge
+S P60 n § 800 § mm § >= § § width
+S P28 n § 735 § mm § >= § § at the front edge
+S P28 n § 685 § mm § >= § § at a point 200 mm back from the front edge
+S P28 n § 230 § mm § >= § § from 280 mm to 430 mm back from the front edge
+C clear space beneath a washbasin in a barrier-free washroom of {bf}
+R own
+L MOB d465 A-REACH § c § clearance beneath the lavatory § {ty}
+
+@lv5 3.8.3.16 (1) f
+Q have insulated water supply and drain pipes where these pipes are exposed,|
+S T376 q § have insulated water supply and drain pipes where these pipes are exposed
+C pipes beneath a washbasin in a barrier-free washroom of {bf}
+R own
+L SCI d465 A-REACH § c § insulated § Legs that do not feel heat are burned by hot pipes
+
+@lv6 3.8.3.16 (1) g
+Q is located not more than 1100 mm above the floor|the lavatory, and
+S P25 n § 1100 § mm § <= § § above the floor
+S P26 n § 500 § mm § <= § § from the front of the washbasin
+C soap dispenser at a washbasin in a barrier-free washroom of {bf}, if not automatic; it must work with a closed fist
+R own
+L MOB d465 A-REACH § c § above the floor § {re}
+
+@lv7 3.8.3.16 (1) h
+Q have a towel dispenser or other hand-drying equipment|persons in wheelchairs.
+S P25 n § 1200 § mm § <= § § above the floor
+S T429 q § located close to the lavatory
+C towels or hand dryer in a barrier-free washroom of {bf}
+R own
+L MOB d465 A-REACH § n § persons in wheelchairs
+
+@mi1 3.8.3.16 (2)
+Q mounted with their bottom edge not more than|person in a wheelchair.
+S P102 n § 1100 § mm § <= § § upright mirror; one of two ways
+S T361 q § fixed in an inclined position so as to be usable by a person in a wheelchair § § § § the other way
+C at least one mirror in a barrier-free washroom of {bf}
+R own
+L MOB d465 A-REACH § n § person in a wheelchair
+
+@sh1 3.8.3.17 (1) a
+Q be not less than 1500 mm wide and 900 mm deep,|
+S P103 n § 1500 § mm § >= § § width
+S P103 n § 900 § mm § >= § § depth
+C barrier-free shower in {bf}
+R own
+L MOB d510 A-SELFCARE § c § 1500 mm wide § {lim}
+
+@sh2 3.8.3.17 (1) b
+Q have a clear floor space at the entrance to the shower|as the shower,
+S P48 n § 900 § mm § >= § § depth; as wide as the shower; fixtures may stand in it if they do not hinder the way in
+C clear floor before a barrier-free shower in {bf}
+R own
+L MOB d420 A-SELFCARE § c § entrance to the shower § {lim}
+
+@sh3 3.8.3.17 (1) c
+Q have no doors or curtains that obstruct the controls|to the shower,
+S T475 q § have no doors or curtains that obstruct the controls or clear floor space at the entrance to the shower
+C barrier-free shower in {bf}
+R own
+L MOB d510 A-SELFCARE § c § entrance to the shower § {ty}
+
+@sh4 3.8.3.17 (1) d
+Q have a slip-resistant floor surface,|
+S T263 q § have a slip-resistant floor surface
+C barrier-free shower in {bf}
+R own
+L MOB d510 A-STABLE § c § slip-resistant § {walk}
+
+@sh5 3.8.3.17 (1) e
+Q have a threshold not more than 13 mm higher|1 in 2 (50%),
+S P24 n § 13 § mm § <= § § above the finished floor; bevelled where it is higher than 6 mm, at a slope of no more than 1 in 2
+C edge at the entrance of a barrier-free shower in {bf}
+R own
+L MOB d465 A-REACH § c § threshold § {ty}
+
+@sh6 3.8.3.17 (1) f ii
+Q one of which is not less than 1000 mm long and located|above the floor, and
+S P127 n § 1000 § mm § >= § § length
+S P87 r § 600 to 650 § mm § between § 600 mm to 650 mm § lower end above the floor
+S T008 q § located vertically on the side wall 50 mm to 80 mm from the adjacent clear floor space
+C upright grab bar in a barrier-free shower in {bf}, one of two bars
+R own
+L MOB d510 A-STABLE § c § located vertically on the side wall § {hr}
+
+@sh7 3.8.3.17 (1) f iii
+Q one of which is L-shaped and located on the wall opposite|grab bar is mounted,
+S P127 n § 1000 § mm § >= § § the level arm
+S P87 r § 750 to 870 § mm § between § 750 mm to 870 mm § the level arm, above the floor
+S P127 n § 750 § mm § >= § § the upright arm
+S T008 q § mounted 400 mm to 500 mm from the side wall on which the other vertical grab bar is mounted § § § § the upright arm
+C L-shaped grab bar on the wall opposite the entrance of a barrier-free shower in {bf}, one of two bars
+R own
+L MOB d510 A-STABLE § c § L-shaped § {hr}
+
+@sh8 3.8.3.17 (1) g
+Q have a hinged seat that is not spring loaded|1.3 kN,
+S T254 q § a hinged seat that is not spring loaded, or a fixed seat with a smooth slip-resistant surface and no rough edges
+S P115 n § 450 § mm § >= § § width
+S P115 n § 400 § mm § >= § § depth
+S P88 r § 460 to 480 § mm § between § 460 mm to 480 mm
+S T254 q § designed to carry a minimum load of 1.3 kN
+C seat of a barrier-free shower in {bf}, on the same side wall as the upright grab bar
+R own
+L MOB d420 A-SELFCARE § c § seat § A person moves over to the seat from a wheelchair
+
+@sh9 3.8.3.17 (1) h
+Q have a pressure-equalizing or thermostatic-mixing valve|reach of the seat,
+S T023 q § have a pressure-equalizing or thermostatic-mixing valve
+S P25 n § 1200 § mm § <= § § above the floor, on the wall opposite the entrance and within reach of the seat
+C valve of a barrier-free shower in {bf}; it must work with a closed fist
+R own
+L MOB d510 A-REACH § c § within reach of the seat § {re}
+
+@sh10 3.8.3.17 (1) i
+Q have a hand-held shower head with not less than 1800 mm|grab bars, and
+S T290 q § a hand-held shower head with not less than 1800 mm of flexible hose
+S P25 q § can be used in a fixed position at a height of 1200 mm and 2030 mm
+S T290 q § can be reached from the seated position
+C barrier-free shower in {bf}; the head must not hinder the use of the grab bars
+R own
+L MOB d510 A-REACH § c § seated position § {re}
+
+@sh11 3.8.3.17 (1) j
+Q have recessed soap holders that can be reached from a seated position.|
+S T425 q § recessed soap holders that can be reached from a seated position
+C barrier-free shower in {bf}
+R own
+L MOB d510 A-REACH § c § seated position § {re}
+
+@dr1 3.8.3.17 (2) e
+Q have a bench that is at least 1830 mm long|as the bench
+S P133 n § 1830 § mm § >= § § bench, length
+S P133 n § 760 § mm § >= § § bench, width
+S P104 r § 480 to 520 § mm § between § 480 mm to 520 mm § bench, height
+S P48 n § 900 § mm § = § § clear space along the long side of the bench for moving over, width
+C universal dressing and shower room in {bf}
+R own
+L MOB d420 A-SELFCARE § c § clear transfer space § A person moves over to the bench from a wheelchair
+
+@dr2 3.8.3.17 (2) b
+Q have a door capable of being locked from the inside|emergency,
+S T192 q § capable of being locked from the inside and released from the outside in the event of an emergency
+C universal dressing and shower room in {bf}
+R own
+L MOB d510 A-SELFCARE § c § emergency § Help can come in to a person who has fallen
+
+@bt1 3.8.3.18 (1) a
+Q be located in a room with a clear floor space|1700 mm in diameter,
+S P5 n § 1700 § mm § >=
+C room with an accessible bathtub in a barrier-free home of {bu}; diameter
+R own
+L MOB d465 A-REACH § c § clear floor space § {lim}
+
+@bt2 3.8.3.18 (1) b
+Q be not less than 1500 mm long,|rim,
+S V:tub q § not less than 1500 mm long
+S P48 n § 900 § mm § >= § § clear floor beside the whole length of the bath, width
+S V:tub q § capable of being accessed along its full length with no tracks mounted on its rim
+C accessible bathtub in a barrier-free home of {bu}
+R own
+L MOB d420 A-SELFCARE § c § accessed along its full length § A person moves over to the bath from a wheelchair
+
+@bt3 3.8.3.18 (1) e
+Q have faucets or other controls that i) conform|above the rim,
+S V:tub q § located on the centre line or between the centre line of the bathtub and the exterior edge of the bathtub rim, at a maximum height of 450 mm above the rim
+C taps of an accessible bathtub in a barrier-free home of {bu}; they must work with a closed fist
+R own
+L MOB d510 A-REACH § c § controls § {re}
+
+@bt4 3.8.3.18 (1) f
+Q that are not less than 1200 mm long, iii)|bathtub rim,
+S P127 n § 1200 § mm § >= § § each of three bars
+S P135 r § 180 to 280 § mm § between § 180 mm to 280 mm § lower end of the two upright bars, one at each end of the bath
+S P135 r § 180 to 280 § mm § between § 180 mm to 280 mm § the level bar along the bath
+S T008 q § set 80 mm to 120 mm in from the outside edge of the bathtub § § § § the two upright bars
+C grab bars of an accessible bathtub in a barrier-free home of {bu}
+R own
+L MOB d510 A-STABLE § c § located vertically at each end of the bathtub § {hr}
+
+@bt5 3.8.3.18 (1) g
+Q have a slip-resistant bottom surface, and|2030 mm.
+S T263 q § have a slip-resistant bottom surface
+S T290 q § a hand-held shower head with not less than 1800 mm of flexible hose
+S P25 q § used in a fixed position at a height of 1200 mm to 2030 mm
+C accessible bathtub in a barrier-free home of {bu}
+R own
+L MOB d510 A-STABLE § c § slip-resistant § {walk}
+
+@al1 3.8.3.19 (1)
+Q Assistive listening systems required by Sentence 3.8.2.9.(1)|seating area.
+S T399 q § shall encompass the entire seating area
+C halls, meeting rooms and theatres of more than 100 m2, classrooms and court rooms of {bf}
+R own
+L DEAF b230 A-NOSOUND § c § Assistive listening systems § The system serves people who hear badly
+
+@co1 3.8.3.20 (1)
+Q be not less than 800 mm long centred over a knee|485 mm deep.
+S T226 q § not less than 800 mm long centred over a knee space § § § § length of the section
+S P29 n § 865 § mm § <= § § surface above the floor
+S P60 n § 800 § mm § >= § § space for the knees, width, where people face the clerk or a device
+S P28 n § 685 § mm § >= § § space for the knees, height, where people face the clerk or a device
+S P47 n § 485 § mm § >= § § space for the knees, depth, where people face the clerk or a device
+C at least one section of a service counter in {bf}; no space for the knees is needed where people move along it, as at a checkout
+R own
+L MOB d465 A-REACH § c § knee space § {ty}
+
+@te1 3.8.3.21 (1)
+Q be adjacent to and centred on either the length|above the floor.
+S P48 n § 1350 § mm § >= § § clear floor at the telephone, one side
+S P48 n § 800 § mm § >= § § clear floor at the telephone, the other side
+S P25 n § 1200 § mm § <= § § receiver and parts that are worked, above the floor
+S T458 q § where a forward approach is provided, have a knee space underneath it
+C at least one public telephone in {bf}, at each place that has any
+R own
+L MOB d465 A-REACH § c § clear floor space § {re}
+
+@te2 3.8.3.21 (2)
+Q be level, b) be not less than 305 mm deep|one telephone.
+S P29 n § 865 § mm § <= § § surface above the floor, in a section that serves at least one telephone
+S T458 q § be not less than 305 mm deep
+S T458 q § a clear floor space not less than 250 mm wide having no obstruction within 250 mm above the surface § § § § for each telephone; the code says floor, though the space lies on the shelf
+C shelf or counter for public telephones in {bf}
+R own
+L MOB d465 A-REACH § c § surface not more than 865 mm above the floor § {ty}
+
+@te3 3.8.3.21 (3)
+Q Where public telephones are provided, at least one telephone|the receiver.
+S T379 q § at least one telephone shall be provided with a variable volume control on the receiver
+C public telephones in {bf}
+R own
+L DEAF b230 A-NOSOUND § c § volume control § Louder speech helps people who hear badly
+
+@te4 3.8.3.21 (4)
+Q At least one built-in teletypewriter telephone|available for use.
+S V:tty q § At least one built-in teletypewriter telephone (TTY/TTD) shall be provided
+C buildings in Nova Scotia with 4 or more public telephones, or with any in a larger building of listed kinds (above 600 m2), in hotels above that size or with a barrier-free suite, and in camping lodgings
+R own
+L DEAF b230 A-NOSOUND § c § teletypewriter telephone § A deaf person writes and reads in place of speaking and hearing
+
+@ws1 3.8.3.22 (1) b
+Q they shall be not less than 900 mm wide and 1700 mm long|rear of the space,
+S P48 n § 900 § mm § >= § § width
+S P48 n § 1700 § mm § >= § § length, entered from the side
+S P48 n § 1350 § mm § >= § § length, entered from the front or the rear
+C place for a wheelchair among fixed seats and in waiting rooms of {bf}
+R own
+L MOB d465 A-REACH § n § wheelchair
+
+@ws2 3.8.3.22 (1) c
+Q at least 2 designated spaces are side by side|taking place.
+S T364 q § at least 2 designated spaces are side by side
+S T385 q § at least one fixed seat is located beside each designated space
+S T364 q § provide a choice of viewing location on every level with a barrier-free path of travel and a clear view of the event taking place
+C places for wheelchairs in a hall of {bf}
+R own
+L MOB d465 A-REACH § c § designated spaces § {ty}
+
+@ws3 3.8.3.22 (3)
+Q be located adjoining an aisle without infringing on egress|taking place.
+S V:seat q § be equipped with a movable or removable armrest on the side of the seat adjoining the aisle
+S V:seat q § provide a choice of viewing location on every level with a barrier-free path of travel
+C adaptable seats in a hall with more than 25 fixed seats, in {bf}
+R own
+L MOB d420 A-STABLE § c § removable armrest § A person sits down from the side
+
+@ws4 3.8.3.22 (4)
+Q Storage spaces for mobility aids shall be provided|infringe on egress.
+S T158 q § Storage spaces for mobility aids shall be provided in a location a) that is on the same level as and in proximity to the adaptable seats
+C hall with adaptable seats, in {bf}
+R own
+L MOB d450 A-AT § n § mobility aids
+
+@ey1 3.8.3.23 (1)
+Q have a minimum clear floor space of 800 mm wide by 1350 mm long|above the floor.
+S P48 n § 800 § mm § >= § § clear floor in front, width
+S P48 n § 1350 § mm § >= § § clear floor in front, length
+S P25 r § 750 to 915 § mm § between § between 750 mm and 915 mm § height of the spray heads above the floor
+S P28 q § provide a knee clearance as described in Clause 3.8.3.16.(1)(e)
+C station for washing the eyes in an emergency, in {bf}
+R own
+L MOB d465 A-REACH § c § knee clearance § {re}
+
+@es1 3.8.3.23 (2) b
+Q have a minimum clear floor space of 800 mm by 1350 mm centred under the shower, and|
+S P48 n § 800 § mm § >= § § one side
+S P48 n § 1350 § mm § >= § § the other side
+C clear floor centred under an emergency shower in {bf}
+R own
+L MOB d465 A-REACH § c § clear floor space § {lim}
+
+@ls1 3.8.3.23 (3) a
+Q there must be a minimum of 1200 mm clearance between|or walls,
+S P48 n § 1200 § mm § >=
+C between counters and whatever stands opposite, at the barrier-free sinks of a classroom laboratory in {bf}; one sink in 20, at least one
+R own
+L MOB d465 A-REACH § c § clearance between counters § {lim}
+
+@ls2 3.8.3.23 (3) b
+Q be mounted with the rim between 810 [mm]|required clear space,
+S P98 r § 810 to 860 § mm § between § between 810 [mm] and 860 mm § rim above the floor
+S P60 n § 800 § mm § >= § § space for the knees, width
+S P47 n § 200 § mm § >= § § space for the knees, depth
+S P60 n § 800 § mm § = § § space for the toes, width
+S P47 n § 230 § mm § = § § space for the toes, depth
+S P28 n § 230 § mm § = § § space for the toes, height
+S P48 n § 800 § mm § = § § clear floor, width
+S P48 n § 1350 § mm § = § § clear floor, length, of which 480 mm may lie under the work surface
+S T191 q § have faucets that are equipped with lever handles or automatically activate
+S T376 q § have insulated hot water and drain pipes that do not abut the required clear space
+C sink in a classroom laboratory of {bf}; one sink in 20, at least one
+R own
+L MOB d465 A-REACH § c § knee space § {ty}
+
+@ls3 3.8.3.23 (3) c
+Q base cabinets shall have a toe space|230 mm high, and
+S P47 n § 150 § mm § >= § § depth
+S P28 n § 230 § mm § >= § § height; the clause may mean at least for the depth only
+C space for the toes under the base cabinets at the barrier-free sinks of a classroom laboratory in {bf}
+R own
+L MOB d465 A-REACH § c § toe space § {ty}
+
+@ls4 3.8.3.23 (3) d
+Q be a minimum of 800 mm wide by 600 mm deep|the work surface.
+S T190 q § a minimum of 800 mm wide by 600 mm deep § § § § size of the surface
+S P29 r § 730 to 860 § mm § between § between 730 mm and 860 mm § above the finished floor
+S P48 n § 800 § mm § >= § § clear floor centred on the surface, width
+S P48 n § 1350 § mm § >= § § clear floor centred on the surface, length, of which 480 mm may lie under the counter
+S P60 n § 800 § mm § >= § § space for the knees, width
+S P47 n § 480 § mm § >= § § space for the knees, depth
+S P28 n § 685 § mm § >= § § space for the knees, height
+S T268 q § located on the front or side of the work surface § § § § socket outlet
+C work surface beside a barrier-free sink in a classroom laboratory of {bf}, where there is one
+R own
+L MOB d465 A-REACH § c § knee space § {ty}

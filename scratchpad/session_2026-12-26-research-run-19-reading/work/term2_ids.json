@@ -1,0 +1,830 @@
+{
+"df1 Drinking fountains.obs": {
+"observation_id": 1380,
+"created": true,
+"verbatim": "scoped"
+},
+"fount": {
+"term_id": "TERM-555",
+"canonical_en": "drinking fountains",
+"adjudication_id": 1403,
+"from_surface_form": "Drinking fountains",
+"from_ref_id": "REF-01234",
+"form_id": 3521,
+"form": "Drinking fountains",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"fount.d": {
+"term_id": "TERM-555",
+"canonical_en": "drinking fountains",
+"declined": true,
+"reason": "A fitting; its spout, floor and knee space are recorded under the heights and spaces held.",
+"created_by_session": "session_2026-12-26-research-run-19-reading",
+"dry_run": false
+},
+"sea2 adaptable seat.obs": {
+"observation_id": 1381,
+"created": true,
+"verbatim": "scoped"
+},
+"seat": {
+"term_id": "TERM-556",
+"canonical_en": "adaptable seat",
+"adjudication_id": 1404,
+"from_surface_form": "adaptable seat",
+"from_ref_id": "REF-01234",
+"form_id": 3522,
+"form": "adaptable seat",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"seat.d": {
+"term_id": "TERM-556",
+"canonical_en": "adaptable seat",
+"declined": true,
+"reason": "A provision, present or absent; it is not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-19-reading",
+"dry_run": false
+},
+"ad6 bathtub.obs": {
+"observation_id": 1382,
+"created": true,
+"verbatim": "scoped"
+},
+"tub": {
+"term_id": "TERM-557",
+"canonical_en": "bathtub",
+"adjudication_id": 1405,
+"from_surface_form": "bathtub",
+"from_ref_id": "REF-01234",
+"form_id": 3523,
+"form": "bathtub",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"tub.d": {
+"term_id": "TERM-557",
+"canonical_en": "bathtub",
+"declined": true,
+"reason": "The thing itself, with several measures; the space beside it and its rails are recorded under quantities held.",
+"created_by_session": "session_2026-12-26-research-run-19-reading",
+"dry_run": false
+},
+"te4 teletypewriter telephone.obs": {
+"observation_id": 1383,
+"created": true,
+"verbatim": "scoped"
+},
+"tty": {
+"term_id": "TERM-558",
+"canonical_en": "teletypewriter telephone",
+"adjudication_id": 1406,
+"from_surface_form": "teletypewriter telephone",
+"from_ref_id": "REF-01234",
+"form_id": 3524,
+"form": "teletypewriter telephone",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"tty.d": {
+"term_id": "TERM-558",
+"canonical_en": "teletypewriter telephone",
+"declined": true,
+"reason": "A provision, present or absent; it is not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-19-reading",
+"dry_run": false
+},
+"li1 heis.obs": {
+"observation_id": 1384,
+"created": true,
+"verbatim": "scoped"
+},
+"li1 heis.adj": {
+"adjudication_id": 1407,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"li1 heis.al": {
+"term_id": "TERM-014",
+"alias": "heis",
+"language": "no",
+"route": "observation",
+"form_id": 3525,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"li4 Løfteplattformer.obs": {
+"observation_id": 1385,
+"created": true,
+"verbatim": "scoped"
+},
+"li4 Løfteplattformer.adj": {
+"adjudication_id": 1408,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"li4 Løfteplattformer.al": {
+"term_id": "TERM-481",
+"alias": "Løfteplattformer",
+"language": "no",
+"route": "observation",
+"form_id": 3526,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"en1 Inngangspartier.obs": {
+"observation_id": 1386,
+"created": true,
+"verbatim": "scoped"
+},
+"en1 Inngangspartier.adj": {
+"adjudication_id": 1409,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"en1 Inngangspartier.al": {
+"term_id": "TERM-552",
+"alias": "Inngangspartier",
+"language": "no",
+"route": "observation",
+"form_id": 3527,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ha3 garderobene.obs": {
+"observation_id": 1387,
+"created": true,
+"verbatim": "scoped"
+},
+"ha3 garderobene.adj": {
+"adjudication_id": 1410,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"ba2 trinnfri dusjsone.obs": {
+"observation_id": 1388,
+"created": true,
+"verbatim": "scoped"
+},
+"ba2 trinnfri dusjsone.adj": {
+"adjudication_id": 1411,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ba2 trinnfri dusjsone.al": {
+"term_id": "TERM-189",
+"alias": "trinnfri dusjsone",
+"language": "no",
+"route": "observation",
+"form_id": 3528,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ba3 festemulighet for ettermontering.obs": {
+"observation_id": 1389,
+"created": true,
+"verbatim": "scoped"
+},
+"ba3 festemulighet for ettermontering.adj": {
+"adjudication_id": 1412,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ba3 festemulighet for ettermontering.al": {
+"term_id": "TERM-270",
+"alias": "festemulighet for ettermontering",
+"language": "no",
+"route": "observation",
+"form_id": 3529,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bb2 håndstøtte.obs": {
+"observation_id": 1390,
+"created": true,
+"verbatim": "scoped"
+},
+"bb2 håndstøtte.adj": {
+"adjudication_id": 1413,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"bb2 håndstøtte.al": {
+"term_id": "TERM-008",
+"alias": "håndstøtte",
+"language": "no",
+"route": "observation",
+"form_id": 3530,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tr1 håndløper.obs": {
+"observation_id": 1391,
+"created": true,
+"verbatim": "scoped"
+},
+"tr1 håndløper.adj": {
+"adjudication_id": 1414,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"tr1 håndløper.al": {
+"term_id": "TERM-134",
+"alias": "håndløper",
+"language": "no",
+"route": "observation",
+"form_id": 3531,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tr0 Trapper.obs": {
+"observation_id": 1392,
+"created": true,
+"verbatim": "scoped"
+},
+"tr0 Trapper.adj": {
+"adjudication_id": 1415,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"tr0 Trapper.al": {
+"term_id": "TERM-198",
+"alias": "Trapper",
+"language": "no",
+"route": "observation",
+"form_id": 3532,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tr3 opptrinn.obs": {
+"observation_id": 1393,
+"created": true,
+"verbatim": "scoped"
+},
+"tr3 opptrinn.adj": {
+"adjudication_id": 1416,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"tr3 opptrinn.al": {
+"term_id": "TERM-207",
+"alias": "opptrinn",
+"language": "no",
+"route": "observation",
+"form_id": 3533,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tr4 Inntrinn.obs": {
+"observation_id": 1394,
+"created": true,
+"verbatim": "scoped"
+},
+"tr4 Inntrinn.adj": {
+"adjudication_id": 1417,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"tr4 Inntrinn.al": {
+"term_id": "TERM-206",
+"alias": "Inntrinn",
+"language": "no",
+"route": "observation",
+"form_id": 3534,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tr5 Repos.obs": {
+"observation_id": 1395,
+"created": true,
+"verbatim": "scoped"
+},
+"tr5 Repos.adj": {
+"adjudication_id": 1418,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"tr5 Repos.al": {
+"term_id": "TERM-092",
+"alias": "Repos",
+"language": "no",
+"route": "observation",
+"form_id": 3535,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tu3 farefelt.obs": {
+"observation_id": 1396,
+"created": true,
+"verbatim": "scoped"
+},
+"tu3 farefelt.adj": {
+"adjudication_id": 1419,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"tu3 farefelt.al": {
+"term_id": "TERM-010",
+"alias": "farefelt",
+"language": "no",
+"route": "observation",
+"form_id": 3536,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ra1 Rekkverk.obs": {
+"observation_id": 1397,
+"created": true,
+"verbatim": "scoped"
+},
+"ra1 Rekkverk.adj": {
+"adjudication_id": 1420,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ra1 Rekkverk.al": {
+"term_id": "TERM-411",
+"alias": "Rekkverk",
+"language": "no",
+"route": "observation",
+"form_id": 3537,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rm1 Rampe.obs": {
+"observation_id": 1398,
+"created": true,
+"verbatim": "scoped"
+},
+"rm1 Rampe.adj": {
+"adjudication_id": 1421,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rm1 Rampe.al": {
+"term_id": "TERM-089",
+"alias": "Rampe",
+"language": "no",
+"route": "observation",
+"form_id": 3538,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"gl1 glassmarkør.obs": {
+"observation_id": 1399,
+"created": true,
+"verbatim": "scoped"
+},
+"gl1 glassmarkør.adj": {
+"adjudication_id": 1422,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"gl1 glassmarkør.al": {
+"term_id": "TERM-253",
+"alias": "glassmarkør",
+"language": "no",
+"route": "observation",
+"form_id": 3539,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sg5 termostat.obs": {
+"observation_id": 1400,
+"created": true,
+"verbatim": "scoped"
+},
+"sg5 termostat.adj": {
+"adjudication_id": 1423,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sg5 termostat.al": {
+"term_id": "TERM-023",
+"alias": "termostat",
+"language": "no",
+"route": "observation",
+"form_id": 3540,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sg7 stikkontakter.obs": {
+"observation_id": 1401,
+"created": true,
+"verbatim": "scoped"
+},
+"sg7 stikkontakter.adj": {
+"adjudication_id": 1424,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sg7 stikkontakter.al": {
+"term_id": "TERM-268",
+"alias": "stikkontakter",
+"language": "no",
+"route": "observation",
+"form_id": 3541,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"own1 Armstøtter.obs": {
+"observation_id": 1402,
+"created": true,
+"verbatim": "scoped"
+},
+"own1 Armstøtter.adj": {
+"adjudication_id": 1425,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"own1 Armstøtter.al": {
+"term_id": "TERM-008",
+"alias": "Armstøtter",
+"language": "no",
+"route": "observation",
+"form_id": 3542,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"own1 Senteravstand.obs": {
+"observation_id": 1403,
+"created": true,
+"verbatim": "scoped"
+},
+"own1 Senteravstand.adj": {
+"adjudication_id": 1426,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"own1 Senteravstand.al": {
+"term_id": "TERM-179",
+"alias": "Senteravstand",
+"language": "no",
+"route": "observation",
+"form_id": 3543,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"n3 HC-toaletter.obs": {
+"observation_id": 1404,
+"created": true,
+"verbatim": "scoped"
+},
+"n3 HC-toaletter.adj": {
+"adjudication_id": 1427,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"n3 HC-toaletter.al": {
+"term_id": "TERM-009",
+"alias": "HC-toaletter",
+"language": "no",
+"route": "observation",
+"form_id": 3544,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"n1 setehøyden.obs": {
+"observation_id": 1405,
+"created": true,
+"verbatim": "scoped"
+},
+"n1 setehøyden.adj": {
+"adjudication_id": 1428,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"n1 setehøyden.al": {
+"term_id": "TERM-177",
+"alias": "setehøyden",
+"language": "no",
+"route": "observation",
+"form_id": 3545,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"pdo power door operators.obs": {
+"observation_id": 1406,
+"created": true,
+"verbatim": "scoped"
+},
+"pdo power door operators.adj": {
+"adjudication_id": 1429,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"pdo power door operators.al": {
+"term_id": "TERM-130",
+"alias": "power door operators",
+"language": "en",
+"route": "observation",
+"form_id": 3546,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"wc0 universal washroom.obs": {
+"observation_id": 1407,
+"created": true,
+"verbatim": "scoped"
+},
+"wc0 universal washroom.adj": {
+"adjudication_id": 1430,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"wc0 universal washroom.al": {
+"term_id": "TERM-009",
+"alias": "universal washroom",
+"language": "en",
+"route": "observation",
+"form_id": 3547,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"lz1 access aisle.obs": {
+"observation_id": 1408,
+"created": true,
+"verbatim": "scoped"
+},
+"lz1 access aisle.adj": {
+"adjudication_id": 1431,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lz1 access aisle.al": {
+"term_id": "TERM-359",
+"alias": "access aisle",
+"language": "en",
+"route": "observation",
+"form_id": 3548,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"cr3 detectable warning surface.obs": {
+"observation_id": 1409,
+"created": true,
+"verbatim": "scoped"
+},
+"cr3 detectable warning surface.adj": {
+"adjudication_id": 1432,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"dr6 cane-detectable guard.obs": {
+"observation_id": 1410,
+"created": true,
+"verbatim": "scoped"
+},
+"dr6 cane-detectable guard.adj": {
+"adjudication_id": 1433,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"dr6 cane-detectable guard.al": {
+"term_id": "TERM-246",
+"alias": "cane-detectable guard",
+"language": "en",
+"route": "observation",
+"form_id": 3549,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sn5 tactile, graphical or textual information.obs": {
+"observation_id": 1411,
+"created": true,
+"verbatim": "scoped"
+},
+"sn5 tactile, graphical or textual information.adj": {
+"adjudication_id": 1434,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"lv3 rim height.obs": {
+"observation_id": 1412,
+"created": true,
+"verbatim": "scoped"
+},
+"lv3 rim height.adj": {
+"adjudication_id": 1435,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lv3 rim height.al": {
+"term_id": "TERM-365",
+"alias": "rim height",
+"language": "en",
+"route": "observation",
+"form_id": 3550,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-490"
+],
+"seed_matches": [],
+"dry_run": false
+},
+"ls3 toe space.obs": {
+"observation_id": 1413,
+"created": true,
+"verbatim": "scoped"
+},
+"ls3 toe space.adj": {
+"adjudication_id": 1436,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ls3 toe space.al": {
+"term_id": "TERM-111",
+"alias": "toe space",
+"language": "en",
+"route": "observation",
+"form_id": 3551,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"wc3 back support.obs": {
+"observation_id": 1414,
+"created": true,
+"verbatim": "scoped"
+},
+"wc3 back support.adj": {
+"adjudication_id": 1437,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"wc3 back support.al": {
+"term_id": "TERM-293",
+"alias": "back support",
+"language": "en",
+"route": "observation",
+"form_id": 3552,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-383"
+],
+"seed_matches": [],
+"dry_run": false
+},
+"sl7 door viewers.obs": {
+"observation_id": 1415,
+"created": true,
+"verbatim": "scoped"
+},
+"sl7 door viewers.adj": {
+"adjudication_id": 1438,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sl7 door viewers.al": {
+"term_id": "TERM-363",
+"alias": "door viewers",
+"language": "en",
+"route": "observation",
+"form_id": 3553,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ad6 reinforcement to accommodate the future installation of grab bars.obs": {
+"observation_id": 1416,
+"created": true,
+"verbatim": "scoped"
+},
+"ad6 reinforcement to accommodate the future installation of grab bars.adj": {
+"adjudication_id": 1439,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ad6 reinforcement to accommodate the future installation of grab bars.al": {
+"term_id": "TERM-270",
+"alias": "reinforcement to accommodate the future installation of grab bars",
+"language": "en",
+"route": "observation",
+"form_id": 3554,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

@@ -1,0 +1,760 @@
+@uu1 12-1 (2)
+Q Byggverk for publikum og arbeidsbygninger skal|personer med funksjonsnedsettelse.
+S T017 f § skal være universelt utformet slik det følger av bestemmelsene i forskriften
+C buildings for the public and workplaces in Norway, unless the building or a part of it is by its function unsuited to disabled people
+R own
+E Buildings for the public and workplaces shall be of universal design as follows from the provisions of the regulation, unless the building or parts of the building are by their function unsuited to persons with disabilities.
+
+@bo1 12-2 (1)
+Q Boenheter i en bygning med krav om heis skal ha|bestemmelser i forskriften.
+S T352 q § skal ha alle hovedfunksjoner på boenhetens inngangsplan
+S T068 q § Inngangsplanet skal være tilgjengelig for personer med funksjonsnedsettelse
+C homes in a building in Norway that must have a lift; half of the homes of up to 50 m2 need not meet the demand for an accessible home
+R own
+L MOB d465 A-REACH § c § tilgjengelig for personer med funksjonsnedsettelse § All main rooms on the floor one enters, so that no stair is needed
+E Dwelling units in a building required to have a lift shall have all main functions on the dwelling unit's entrance level. The entrance level shall be accessible to persons with disabilities as follows from provisions of the regulation.
+
+@bo2 12-2 (2)
+Q I en bygning med krav om heis, jf.|§ 12-9 første ledd.
+S T068 q § minst 50 prosent av boenhetene på inntil 50 m
+C buildings in Norway that must have a lift; exception for small homes: at least half of those of up to 50 m2 must be accessible and have the accessible bathroom
+R own
+L MOB d465 A-REACH § c § tilgjengelig boenhet § The accessible home is the one a wheelchair user can live in
+E In a building required to have a lift, cf. § 12-3, it is nevertheless sufficient that at least 50 per cent of the dwelling units of up to 50 m2 usable floor area (BRA) meet the requirement for an accessible dwelling unit and the requirement for the design of bathroom and toilet in § 12-9 first paragraph.
+
+@bo3 12-2 (3)
+Q Boenheter i en bygning uten krav om heis som|§ 8-5 annet ledd.
+S T068 q § skal være tilgjengelig på inngangsplanet
+C homes in a building in Norway that need not have a lift, if they have all main rooms on the building's entrance floor; not where the way on foot to the building meets the terms of the exception in § 8-5
+R own
+L MOB d465 A-REACH § c § tilgjengelig på inngangsplanet § The accessible home is the one a wheelchair user can live in
+E Dwelling units in a building not required to have a lift which have all main functions on the building's entrance level shall be accessible on the entrance level as follows from provisions of the regulation, unless the pedestrian access meets the condition for exception in § 8-5 second paragraph.
+
+@li1 12-3 (1)
+Q Det er krav om heis i byggverk for publikum og|løfteplattform erstatte heis.
+S T014 q § krav om heis i byggverk for publikum og i arbeidsbygninger med to etasjer eller flere
+S T481 q § kan løfteplattform erstatte heis § § § § up to three storeys and little traffic
+C buildings for the public and workplaces in Norway, with two storeys or more
+R own
+L MOB d465 A-REACH § c § heis § {ty}
+E A lift is required in buildings for the public and in workplaces with two storeys or more. In buildings with up to three storeys and with little passenger traffic a lifting platform may replace a lift.
+
+@li2 12-3 (1) a
+Q I byggverk med tre etasjer eller flere skal minst én|1,1 m x 2,1 m.
+S P94 n § 1.1 § m § >= § 1,1 m § width
+S P94 n § 2.1 § m § >= § 2,1 m § depth
+C buildings for the public and workplaces in Norway with three storeys or more; at least one lift car, inside
+R own
+L MOB d465 A-REACH § c § innvendig størrelse § {lim}
+E In buildings with three storeys or more at least one lift car shall have an inside size of minimum 1.1 m x 2.1 m.
+
+@li3 12-3 (1) b
+Q I byggverk med to etasjer skal minst én|1,1 m x 1,6 m.
+S P94 n § 1.1 § m § >= § 1,1 m § width
+S P94 n § 1.6 § m § >= § 1,6 m § depth
+C buildings for the public and workplaces in Norway with two storeys; at least one lift car, inside
+R own
+L MOB d465 A-REACH § c § innvendig størrelse § {lim}
+E In buildings with two storeys at least one lift car shall have an inside size of minimum 1.1 m x 1.6 m.
+
+@li4 12-3 (1) c
+Q Løfteplattformer skal ha innvendig størrelse på|1,1 m x 1,6 m.
+S P95 n § 1.1 § m § >= § 1,1 m § width
+S P95 n § 1.6 § m § >= § 1,6 m § length
+C lifting platform in a building for the public or a workplace in Norway, inside; allowed in place of a lift up to three storeys with little traffic
+R own
+L MOB d465 A-REACH § c § innvendig størrelse § {lim}
+E Lifting platforms shall have an inside size of minimum 1.1 m x 1.6 m.
+
+@li5 12-3 (2)
+Q Det er krav om heis i bygninger med tre etasjer|maksimalt betjene seks boenheter.
+S T014 q § krav om heis i bygninger med tre etasjer eller flere som har boenhet
+S T481 q § Løfteplattform kan erstatte heis i bygninger med tre etasjer som har boenhet § § § § three storeys; one platform for at most six homes
+C buildings with homes in Norway, three storeys or more; not small houses with one home, nor where the way from the entrance to the home goes over at most one storey
+R own
+L MOB d465 A-REACH § c § heis § {ty}
+E A lift is required in buildings with three storeys or more that have a dwelling unit. A lifting platform may replace a lift in buildings with three storeys that have a dwelling unit. The lifting platform shall serve at most six dwelling units.
+
+@li6 12-3 (2) a
+Q Minst én heisstol skal ha innvendig størrelse på|1,1 m x 2,1 m.
+S P94 n § 1.1 § m § >= § 1,1 m § width
+S P94 n § 2.1 § m § >= § 2,1 m § depth
+C buildings with homes in Norway that must have a lift, three storeys or more; at least one lift car, inside
+R own
+L MOB d465 A-REACH § c § innvendig størrelse § {lim}
+E At least one lift car shall have an inside size of minimum 1.1 m x 2.1 m.
+
+@li7b 12-3 (2) b
+Q Løfteplattformer skal ha innvendig størrelse på minimum 1,1 m x 1,4 m.
+S P95 n § 1.1 § m § >= § 1,1 m § width
+S P95 n § 1.4 § m § >= § 1,4 m § length
+C lifting platform in a building with homes in Norway, inside; allowed in place of a lift in three storeys, for at most six homes
+R own
+L MOB d465 A-REACH § c § innvendig størrelse § {lim}
+E Lifting platforms shall have an inside size of minimum 1.1 m x 1.4 m.
+
+@en1 12-4 (1)
+Q Inngangspartier skal være godt synlige,|enkelt å bruke.
+S T552 q § godt synlige, sentralt plasserte og oversiktlige i forhold til atkomst
+S T552 q § sikkert og enkelt å bruke
+C way into any building in Norway
+R own
+E Entrance areas shall be clearly visible, centrally placed and easy to survey in relation to the approach. The entrance area shall be safe and simple to use.
+
+@en2 12-4 (2) a
+Q Inngangspartier skal ha belysning slik at|omliggende flater.
+S T469 q § belysning slik at inngangsparti og hovedinngangsdør er synlig i forhold til omliggende flater
+C way into {uu}, and into {tb}
+R own
+L BLIND b210 A-NOSIGHT § c § synlig i forhold til omliggende flater § {lv}
+E Entrance areas shall have lighting such that the entrance area and the main entrance door are visible in relation to the surrounding surfaces.
+
+@en3 12-4 (2) b
+Q Det skal være et visuelt og taktilt oppmerksomhetsfelt|hovedinngangsdører.
+S T010 q § visuelt og taktilt oppmerksomhetsfelt foran hovedinngangsdører
+C in front of the main entrance doors of {uu}, and of {tb}; no measure is given
+R own
+L BLIND b210 A-NOSIGHT § c § visuelt og taktilt oppmerksomhetsfelt § {fi}
+E There shall be a visual and tactile attention field in front of main entrance doors.
+
+@en4 12-4 (2) c
+Q Inngangspartier skal være trinnfrie.|
+S T022 q § trinnfrie
+C way into {uu}, and into {tb}
+R own
+L MOB d465 A-REACH § c § trinnfrie § {ty}
+E Entrance areas shall be step-free.
+
+@en5 12-4 (2) d
+Q Utenfor hovedinngangsdører skal det være et horisontalt|dørens slagradius.
+S P48 n § 1.5 § m § >= § 1,5 m § width
+S P48 n § 1.5 § m § >= § 1,5 m § length
+C level ground outside the main entrance door of {uu}, and of {tb}; before a hinged door it lies clear of the swing of the leaf
+R own
+L MOB d465 A-REACH § c § horisontalt felt § {lim}
+E Outside main entrance doors there shall be a horizontal field of minimum 1.5 m x 1.5 m. If the door is side-hung, the field shall lie outside the door's swing radius.
+
+@en6 12-4 (2) e
+Q Betjening for automatisk døråpner skal plasseres|sammenstøt med døren.
+S T130 q § plasseres slik at den er tilgjengelig for personer i rullestol og slik at en unngår sammenstøt med døren
+C control of an automatic opener at the way into {uu}, and into {tb}
+R own
+L MOB d465 A-REACH § n § personer i rullestol
+E The control for an automatic door opener shall be placed so that it is accessible to persons in a wheelchair and so that collision with the door is avoided.
+
+@ro0 12-7 (2)
+Q Rom for varig opphold skal ha høyde minimum 2,4 m.|
+S T544 q § minimum 2,4 m
+C rooms of a home in Norway in which people stay for long; other rooms at least 2.2 m, as do holiday homes with one home and small detached houses; parts of a room may be lower where its use does not suffer
+R own
+E Rooms for permanent occupancy shall have a height of minimum 2.4 m.
+
+@ro1 12-7 (4) a
+Q Rom skal ha trinnfri tilgang og snuareal for rullestol.|
+S T022 q § trinnfri tilgang
+S P48 q § snuareal for rullestol § § § § no measure is given
+C rooms on the entrance floor of an accessible home in Norway
+R own
+L MOB d465 A-REACH § n § rullestol
+E Rooms shall have step-free access and a turning area for a wheelchair.
+
+@ro2 12-7 (4) b
+Q Rom skal utformes slik at personer i rullestol kan|tilfredsstillende måte.
+S T068 q § slik at personer i rullestol kan betjene nødvendige funksjoner på en tilfredsstillende måte
+C rooms on the entrance floor of an accessible home in Norway
+R own
+L MOB d465 A-REACH § n § personer i rullestol
+E Rooms shall be designed so that persons in a wheelchair can operate necessary functions in a satisfactory way.
+
+@ro3 12-7 (4) c
+Q Rom for varig opphold skal ha fri passasje|møbleringssone.
+S P48 n § 0.9 § m § >= § 0,9 m
+C free passage to the door and the window, outside the zone for furniture, in rooms for long stay on the entrance floor of an accessible home in Norway; width
+R own
+L MOB d465 A-REACH § c § fri passasje § {lim}
+E Rooms for permanent occupancy shall have a free passage of minimum 0.9 m to door and window outside the furnishing zone.
+
+@ro4 12-7 (5) b
+Q trinnfri tilgang og snuareal for rullestol. Areal|tilfredsstillende måte.
+S T022 q § trinnfri tilgang
+S P48 q § snuareal for rullestol § § § § no measure is given
+S P48 q § Areal for rullestol skal plasseres slik at personer i rullestol kan betjene nødvendige funksjoner på en tilfredsstillende måte
+C rooms and other places where people stay in {uu}
+R own
+L MOB d465 A-REACH § n § personer i rullestol
+E step-free access and a turning area for a wheelchair. Space for a wheelchair shall be placed so that persons in a wheelchair can operate necessary functions in a satisfactory way.
+
+@ro5 12-7 (5) a
+Q utforming og størrelse slik at likestilt deltakelse er mulig|
+S T017 q § utforming og størrelse slik at likestilt deltakelse er mulig
+C rooms and other places where people stay in {uu}
+R own
+E design and size such that participation on equal terms is possible
+
+@ro6 12-7 (6)
+Q I byggverk med krav om universell utforming skal det være resepsjon|hovedatkomsten.
+S T226 q § lette å finne og sentralt plasserte i forhold til hovedatkomsten
+C receptions and information boards in {uu}, where they are needed
+R own
+E In buildings with a requirement for universal design there shall be a reception or information board where this is necessary. Receptions and information boards shall be easy to find and centrally placed in relation to the main access.
+
+@ro7 12-7 (7)
+Q I byggverk med krav om universell utforming, som har mange rom|være universelt utformet.
+S T017 q § tilstrekkelig at 1/10 av rommene er universelt utformet
+C {uu}, with many rooms of the same function, as in a hotel; not where the use makes it needful that more or all rooms are of universal design
+R own
+E In buildings with a requirement for universal design that have many rooms with the same function, it is sufficient that 1/10 of the rooms are of universal design in accordance with provisions of the regulation. This does not, however, apply where the intended use indicates that more or all rooms shall be of universal design.
+
+@ha1 12-8 (1) a
+Q fri passasje på minimum 0,9 m utenfor møbleringssonen|
+S P48 n § 0.9 § m § >= § 0,9 m
+C hall or way into an accessible home in Norway; width of the free passage outside the zone for furniture
+R own
+L MOB d465 A-REACH § c § fri passasje § {lim}
+E free passage of minimum 0.9 m outside the furnishing zone
+
+@ha2 12-8 (1) b
+Q plass til snuareal for rullestol utenfor dørens slagradius.|
+S P48 q § snuareal for rullestol utenfor dørens slagradius
+C hall or way into an accessible home in Norway; no measure is given
+R own
+L MOB d465 A-REACH § n § rullestol
+E room for a turning area for a wheelchair outside the door's swing radius.
+
+@ha3 12-8 (2)
+Q For byggverk med krav om universell utforming skal minst 1/10 av garderobene|1,2 m.
+S P25 n § 1.2 § m § <= § 1,2 m
+C height at which cloakroom fittings are worked, in at least one tenth of the cloakrooms of {uu}
+R own
+L MOB d465 A-REACH § c § betjeningshøyde § {ty}
+L LPA d445 A-SIZE § c § betjeningshøyde § An upper limit on height serves people of short stature
+E For buildings with a requirement for universal design at least 1/10 of the cloakrooms shall have an operating height of maximum 1.2 m.
+
+@ba1 12-9 (1) a
+Q Størrelsen og planløsningen skal være slik at det er fri gulvplass til snuareal for rullestol foran toalettet, minimum|ved siden av toalettet.
+S P48 q § fri gulvplass til snuareal for rullestol foran toalettet § § § § in front of the toilet; no measure is given
+S P48 n § 0.9 § m § >= § 0,9 m § free floor on one side of the toilet, width
+S P48 n § 0.2 § m § >= § 0,2 m § free floor on the other side of the toilet, width
+S P48 n § 0.9 § m § >= § 0,9 m § free passage to the place beside the toilet, width
+C at least one bathroom and toilet of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted
+R own
+L MOB d465 A-REACH § n § rullestol
+L MOB d530 A-SELFCARE § c § toalettet § A person moves over to the toilet from a wheelchair
+E The size and layout shall be such that there is free floor space for a turning area for a wheelchair in front of the toilet, minimum 0.9 m free floor space on one side of the toilet and minimum 0.2 m on the other side. There shall be a free passage width of minimum 0.9 m up to the free space beside the toilet.
+
+@ba2 12-9 (1) b
+Q Det skal være mulighet for trinnfri dusjsone.|fram til dusjsonen.
+S T189 q § mulighet for trinnfri dusjsone
+S P48 n § 0.9 § m § >= § 0,9 m § free passage to the shower, width
+C at least one bathroom of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted
+R own
+L MOB d510 A-SELFCARE § c § trinnfri dusjsone § A shower without a step can be entered with a wheelchair or by people who walk with difficulty
+E There shall be the possibility of a step-free shower zone. There shall be a free passage width of minimum 0.9 m up to the shower zone.
+
+@ba3 12-9 (1) c
+Q Vegg i dusj- og toalettsonen skal gi festemulighet|utstyr.
+S T270 q § skal gi festemulighet for ettermontering av nødvendig utstyr
+C walls at the shower and the toilet in at least one bathroom of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted
+R own
+L MOB d530 A-STABLE § c § ettermontering av nødvendig utstyr § {hr}
+E Walls in the shower and toilet zone shall allow fixing for later installation of necessary equipment.
+
+@bb0 12-9 (2)
+Q I byggverk med krav om universell utforming skal, i etasjer|i samsvar med følgende:
+S T072 q § 1/10 og minst ett være utformet i samsvar med følgende
+C share of the bathrooms or toilets on each storey that has any, in {uu}
+R own
+L MOB d530 A-SELFCARE § c § bad eller toalett § The rules that follow give room to a person in a wheelchair
+E In buildings with a requirement for universal design, on storeys that have a bathroom or toilet, 1/10 and at least one shall be designed in accordance with the following:
+
+@bb1 12-9 (2) a
+Q Gulvet og veggene skal ha synlig kontrast.|gulvet og veggen.
+S P8 q § Gulvet og veggene skal ha synlig kontrast
+S T466 q § Fastmontert utstyr skal ha synlig kontrast til gulvet og veggen
+C at least one, and one tenth, of the bathrooms or toilets on a storey of {uu}; no figure is given
+R own
+L BLIND b210 A-NOSIGHT § c § synlig kontrast § {lv}
+E The floor and the walls shall have a visible contrast. Fixed equipment shall have a visible contrast to the floor and the wall.
+
+@bb2 12-9 (2) b
+Q Størrelsen og planløsningen skal være slik at det er fri gulvplass til snuareal for rullestol foran toalettet og minimum|på begge sider.
+S P48 q § fri gulvplass til snuareal for rullestol foran toalettet § § § § in front of the toilet; no measure is given
+S P48 n § 0.9 § m § >= § 0,9 m § free floor on both sides of the toilet, width of each
+S P48 n § 0.9 § m § >= § 0,9 m § free passage to the place beside the toilet, width
+S T008 q § Toalettet skal ha håndstøtte på begge sider § § § § rails at the toilet; neither height nor distance is given
+C at least one, and one tenth, of the bathrooms or toilets on a storey of {uu}
+R own
+L MOB d465 A-REACH § n § rullestol
+L MOB d530 A-SELFCARE § c § toalettet § A person moves over to the toilet from a wheelchair, from either side
+E The size and layout shall be such that there is free floor space for a turning area for a wheelchair in front of the toilet and minimum 0.9 m free floor space on both sides of the toilet. There shall be a free passage width of minimum 0.9 m up to the free space beside the toilet. The toilet shall have a hand support on both sides.
+
+@bb3 12-9 (2) c
+Q Det skal være tilstrekkelig fri plass under servanten.|
+S P28 q § tilstrekkelig fri plass under servanten
+C at least one, and one tenth, of the bathrooms or toilets on a storey of {uu}; no measure is given
+R own
+L MOB d465 A-REACH § c § fri plass under servanten § The legs of a person in a wheelchair go under the washbasin
+E There shall be sufficient free space under the washbasin.
+
+@bb4 12-9 (2) d
+Q Dusjsonen skal være trinnfri og minimum|nødvendig utstyr.
+S T189 q § Dusjsonen skal være trinnfri
+S P103 n § 1.6 § m § >= § 1,6 m § one side of the shower
+S P103 n § 1.3 § m § >= § 1,3 m § the other side of the shower
+S T290 q § Dusjhodet skal være regulerbart i høyden
+S T270 q § dusjsonen skal gi festemulighet for montering av nødvendig utstyr
+C at least one, and one tenth, of the bathrooms on a storey of {uu}
+R own
+L MOB d510 A-SELFCARE § c § trinnfri § A shower without a step, with room, can be used in a wheelchair or on a shower chair
+E The shower zone shall be step-free and minimum 1.6 m x 1.3 m. The shower head shall be adjustable in height and the shower zone shall allow fixing for installation of necessary equipment.
+
+@st1 12-10 (3)
+Q Boenheter med krav om tilgjengelighet skal ha|bruk av rullestol.
+S T349 q § trinnfri atkomst til oppbevaringsplass eller bod
+S T349 q § skal være tilgjengelig ved bruk av rullestol
+C storage place or storeroom of a home in Norway that must be accessible
+R own
+L MOB d465 A-REACH § n § rullestol
+E Dwelling units with a requirement for accessibility shall have step-free access to a storage place or storeroom. The necessary storage place or storeroom shall be accessible when using a wheelchair.
+
+@bl1 12-11 (3) a
+Q Atkomster til balkong, terrasse, uteplass og lignende|inngangsplan.
+S T022 q § skal være trinnfrie i arbeids- og publikumsbygninger og på boenhetens inngangsplan
+C ways to a balcony, terrace or place outdoors in {uu}, and on the entrance floor of the homes in {tb}
+R own
+L MOB d465 A-REACH § c § trinnfrie § {ty}
+E Accesses to balcony, terrace, outdoor place and the like shall be step-free in workplaces and buildings for the public and on the dwelling unit's entrance level.
+
+@bl2 12-11 (3) b
+Q Balkonger, terrasser og lignende skal ha fri gulvplass|rullestol.
+S P48 q § fri gulvplass som gir plass til snuareal for rullestol
+C balconies and terraces in {uu}, and in {tb}; no measure is given
+R own
+L MOB d465 A-REACH § n § rullestol
+E Balconies, terraces and the like shall have free floor space that gives room for a turning area for a wheelchair.
+
+@wa1 12-12 (2)
+Q Felles avfallssystem for boligbygninger med krav|1,2 m.
+S P25 n § 1.2 § m § <= § 1,2 m § height of the opening into which waste is thrown
+S T426 q § lett tilgjengelig, ha trinnfri atkomst
+C shared waste system of {uu}, and of {tb}
+R own
+L MOB d465 A-REACH § c § innkasthøyde § {ty}
+L LPA d445 A-SIZE § c § innkasthøyde § An upper limit on height serves people of short stature
+E A shared waste system for residential buildings with a requirement for accessible dwelling units and for buildings with a requirement for universal design shall be easily accessible, have step-free access and have an insertion height of maximum 1.2 m.
+
+@do0 12-13 (1)
+Q Dør, port og lignende skal være lett å se og bruke|utstyr.
+S T469 q § lett å se og bruke
+C doors and gates in any building in Norway
+R own
+E Doors, gates and the like shall be easy to see and use, and shall be designed so that they do not harm persons, livestock or equipment.
+
+@do1 12-13 (2) a
+Q Inngangsdør og dører i kommunikasjonsveier|1,16 m.
+S P9 n § 0.86 § m § >= § 0,86 m § entrance door and doors on the ways through a building
+S P9 n § 1.16 § m § >= § 1,16 m § entrance door and doors on the ways, in a building meant for many people
+C {by}; free width
+R own
+L MOB d465 A-REACH § c § fri bredde § {lim}
+E The entrance door and doors in communication routes shall have a free width of minimum 0.86 m. In buildings intended for many persons the free width shall be minimum 1.16 m.
+
+@do2 12-13 (2) b
+Q Dører internt i boenheter skal ha fri bredde|0,76 m.
+S P9 n § 0.76 § m § >= § 0,76 m
+C doors inside a home in Norway; free width
+R own
+L MOB d465 A-REACH § c § fri bredde § {lim}
+E Doors inside dwelling units shall have a free width of minimum 0.76 m.
+
+@do3 12-13 (2) c
+Q Dører internt i byggverk med krav om universell utforming|0,76 m.
+S P9 n § 0.86 § m § >= § 0,86 m § doors inside the building
+S P9 n § 0.76 § m § >= § 0,76 m § door to the bathroom of those rooms for the night that need not be of universal design
+C {uu}; free width
+R own
+L MOB d465 A-REACH § c § fri bredde § {lim}
+E Doors inside buildings with a requirement for universal design shall have a free width of minimum 0.86 m. A door to a bathroom in rooms for overnight stay that are exempt from the requirement for universal design under § 12-7 seventh paragraph shall have a free width of minimum 0.76 m.
+
+@do4 12-13 (2) e
+Q Dører skal ha fri høyde på minimum 2,0 m.|
+S P11 n § 2.0 § m § >= § 2,0 m
+C under a door frame in any building in Norway
+R own
+L TALL d450 A-SIZE § c § fri høyde § Tall people pass under it
+E Doors shall have a free height of minimum 2.0 m.
+
+@do5 12-13 (3) a
+Q Dører som er beregnet for manuell åpning|30 N.
+S P6 n § 30 § N § <= § 30 N
+C doors opened by hand, to and on the ways in and the ways of escape of {tb}; in {uu}, only the doors to and on the main way in and the main way of escape
+R own
+L MOB d445 A-REACH § c § åpningskraft § {ty}
+L LMB d445 A-PRECISION § c § åpningskraft § {gr}
+E Doors intended for manual opening, to and in access and escape routes, shall be able to be opened with an opening force of maximum 30 N.
+
+@do6 12-13 (3) b
+Q Automatisk døråpner skal monteres utenfor|innvendig hjørne.
+S P25 r § 0.8 to 1.2 § m § between § mellom 0,8 m og 1,2 m
+S T130 q § monteres utenfor dørens slagradius
+S P88 q § i tilstrekkelig avstand fra innvendig hjørne § § § § no measure is given
+C control of an automatic door opener in {tb}, and in {uu}
+R own
+L MOB d465 A-REACH § c § betjeningshøyde § {ty}
+E An automatic door opener shall be mounted outside the door's swing radius. It shall be clearly visible and be placed with an operating height between 0.8 m and 1.2 m above the floor. The door opener shall be placed at a sufficient distance from an inside corner.
+
+@do7 12-13 (3) c
+Q Terskler skal være trinnfrie.|
+S T022 q § Terskler skal være trinnfrie
+C thresholds in {tb}, and in {uu}; no height is given
+R own
+L MOB d465 A-REACH § c § trinnfrie § {ty}
+E Thresholds shall be step-free.
+
+@do8 12-13 (3) d
+Q Ved skyvedør og sidehengslet dør skal|automatisk døråpner.
+S P30 q § tilstrekkelig fri sideplass til at personer i rullestol kan åpne og lukke døren
+C beside sliding and hinged doors in {tb}, and in {uu}; not at doors with an automatic opener; no measure is given
+R own
+L MOB d465 A-REACH § n § personer i rullestol
+E At a sliding door and a side-hung door there shall be sufficient free side space for persons in a wheelchair to be able to open and close the door. The requirement does not apply to doors that have an automatic door opener.
+
+@do9 12-13 (4) b
+Q Dører skal være synlige i forhold til|minimum 0,4.
+S P8 q § Luminanskontrasten skal være på minimum 0,4
+C doors against the walls around them in {uu}; on a scale of 0 to 1, the formula is not named
+R own
+L BLIND b210 A-NOSIGHT § c § synlige i forhold til omliggende vegger § {lv}
+E Doors shall be visible in relation to the surrounding walls. The luminance contrast shall be minimum 0.4.
+
+@tr0 12-14 (1)
+Q Trapper skal være lette og sikre å gå i.|
+S T198 q § lette og sikre å gå i
+C any stair in Norway
+R own
+L MOB d450 A-STABLE § c § lette og sikre å gå i § {walk}
+E Stairs shall be easy and safe to walk on.
+
+@tr1 12-14 (1) a
+Q Trappen skal ha sikker avgrensing og håndløper på begge sider.|
+S T134 q § håndløper på begge sider
+C any stair in Norway; not where a handrail stands in the way to seats in a stand, nor stairs used only to run the building
+R own
+L MOB d450 A-STABLE § c § håndløper på begge sider § {hr}
+E The stair shall have a safe boundary and a handrail on both sides.
+
+@tr2 12-14 (1) b
+Q Minst én håndløper skal være med overkant mellom|trinnet.
+S P32 r § 0.8 to 0.9 § m § between § mellom 0,8 m og 0,9 m
+C at least one handrail of any stair in Norway; upper edge above the floor or step; main stairs that serve more than one home, and those of {uu}, have rules of their own
+R own
+L MOB d450 A-STABLE § c § håndløper § {hr}
+E At least one handrail shall have its upper edge between 0.8 m and 0.9 m above the floor or the step.
+
+@tr3 12-14 (1) c
+Q Trappen skal ha jevn stigning og samme høyde på|lengde.
+S P71 q § jevn stigning og samme høyde på opptrinn i hele trappens lengde
+C any stair in Norway; no height is given
+R own
+L MOB d450 A-STABLE § c § jevn stigning § {walk}
+L BLIND d450 A-NOSIGHT § c § samme høyde på opptrinn § A step unlike the others cannot be foreseen by a person who does not see it
+E The stair shall have an even gradient and the same riser height along the whole length of the stair.
+
+@tr4 12-14 (1) d
+Q Inntrinn i ganglinjen skal være minimum 0,25 m.|dybde på inntrinn.
+S P70 n § 0.25 § m § >= § 0,25 m § in the walking line
+S P70 q § Trapper med rette løp skal ha samme dybde på inntrinn § § § § straight flights
+C any stair in Norway
+R own
+L MOB d450 A-STABLE § c § Inntrinn i ganglinjen § {walk}
+E The tread in the walking line shall be minimum 0.25 m. Stairs with straight flights shall have the same tread depth.
+
+@tr5 12-14 (1) e
+Q Repos skal ha tilstrekkelig størrelse til å|3,3 m.
+S P126 n § 3.3 § m § <= § 3,3 m § a landing is needed where the difference in height is greater
+S T092 q § tilstrekkelig størrelse til å hindre og stanse fall
+C any stair in Norway
+R own
+L MOB d450 A-STABLE § c § hindre og stanse fall § {walk}
+E Landings shall be of sufficient size to prevent and stop falls. There shall be a landing at height differences of more than 3.3 m.
+
+@tr6 12-14 (1) f
+Q Trapperom skal ha god belysning slik at trappetrinn er synlige.|
+S T469 q § god belysning slik at trappetrinn er synlige
+C stairwell of any building in Norway; no level of light is given
+R own
+L BLIND b210 A-NOSIGHT § c § trappetrinn er synlige § {fall}
+E Stairwells shall have good lighting so that the steps are visible.
+
+@tr7 12-14 (1) g
+Q Inntrinn skal ha sklisikker overflate.|
+S T263 q § sklisikker overflate
+C treads of any stair in Norway
+R own
+L MOB d450 A-STABLE § c § sklisikker § {walk}
+E Treads shall have a slip-resistant surface.
+
+@tr8 12-14 (1) h
+Q Trapper med rette løp skal ha bredde på trappeløpet|2,0 m.
+S P72 n § 0.90 § m § >= § 0,90 m § not inside a home
+S P11 n § 2.1 § m § >= § 2,1 m § not inside a home; free height
+S P72 n § 0.80 § m § >= § 0,80 m § inside a home
+S P11 n § 2.0 § m § >= § 2,0 m § inside a home; free height
+C stairs with straight flights in Norway; main stairs that serve more than one home, and those of {uu}, are wider
+R own
+E Stairs with straight flights shall have a flight width of minimum 0.90 m and a free height of minimum 2.1 m. Stairs with straight flights inside a dwelling unit shall have a flight width of minimum 0.80 m and a free height of minimum 2.0 m.
+
+@tr9 12-14 (1) i
+Q Trapper som ikke har rette løp, skal ha|bokstav h.
+S P72 q § minimum 0,10 m bredere enn kravet i bokstav h
+C stairs whose flights are not straight, in Norway; added to 0.90 m, or to 0.80 m inside a home
+R own
+E Stairs that do not have straight flights shall have a flight width that is minimum 0.10 m wider than the requirement in letter h.
+
+@ts1 12-14 (2) a
+Q Bredden på trappeløpet i trapp med rette løp skal være minimum 1,10 m|2,1 m.
+S P72 n § 1.10 § m § >= § 1,10 m
+S P11 n § 2.1 § m § >= § 2,1 m § free height
+C main stair with straight flights that serves more than one home, in Norway
+R own
+E The width of the flight in a stair with straight flights shall be minimum 1.10 m and the free height shall be minimum 2.1 m.
+
+@ts2 12-14 (2) b 1
+Q være i én høyde med overkant 0,8 m eller|forkant
+S P32 n § 0.8 § m § = § 0,8 m § one rail only
+S P32 n § 0.9 § m § = § 0,9 m § the upper of two rails
+S P32 n § 0.7 § m § = § 0,7 m § the lower of two rails
+C main stair that serves more than one home, and of {uu}; upper edge of the rail, measured from the front edge of the tread; either one rail or two
+R own
+L MOB d450 A-STABLE § c § Håndløperen § {hr}
+E be at one height with the upper edge 0.8 m or at two heights with the upper edge 0.9 m and 0.7 m respectively, measured from the front edge of the tread
+
+@ts3 12-14 (2) b 2
+Q føres utover øverste og nederste trinn med avrundet avslutning|
+S T134 q § føres utover øverste og nederste trinn med avrundet avslutning
+C handrail of a main stair that serves more than one home, and of {uu}; there it goes at least 0.3 m beyond
+R own
+L MOB d450 A-STABLE § c § Håndløperen § {hr}
+L BLIND d460 A-TACTILE § c § føres utover øverste og nederste trinn § A rail that runs on tells the hand where the stair begins and ends
+E be carried beyond the top and bottom step with a rounded end
+
+@ts4 12-14 (2) b 3
+Q følge trappeløpet, og rundt på mellomrepos.|
+S T134 q § følge trappeløpet, og rundt på mellomrepos
+C handrail of a main stair that serves more than one home, and of {uu}
+R own
+L MOB d450 A-STABLE § c § Håndløperen § {hr}
+L BLIND d460 A-TACTILE § c § rundt på mellomrepos § A rail without a break leads the hand from flight to flight
+E follow the flight, and round on intermediate landings.
+
+@ts5 12-14 (2) c
+Q Inntrinn skal markeres slik at det|dybde.
+S P8 q § luminanskontrast på minimum 0,8 i forhold til trinnfargen § § § § against the colour of the step; on a scale of 0 to 1, the formula is not named
+S P52 n § 0.04 § m § <= § 0,04 m § depth of the mark on the tread, over the whole width of the step
+C mark on the steps of a main stair that serves more than one home, and of {uu}
+R own
+L BLIND b210 A-NOSIGHT § c § luminanskontrast § {lv}
+E Treads shall be marked so that a luminance contrast of minimum 0.8 in relation to the step colour is achieved. The marking on the tread shall be across the whole width of the step in maximum 0.04 m depth.
+
+@ts6 12-14 (2) d
+Q Dybden på repos skal være minimum 1,5 m|veggen.
+S P35 n § 1.5 § m § >= § 1,5 m
+C landing of a main stair that serves more than one home, and of {uu}; from the edge of the step, or from the railing, to the wall opposite
+R own
+L MOB d450 A-STABLE § c § Dybden på repos § {walk}
+E The depth of landings shall be minimum 1.5 m from the step edge or from the railing to the opposite wall.
+
+@ts7 12-14 (2) e
+Q For svingt trapp skal inntrinn i den indre|0,20 m.
+S P70 n § 0.15 § m § >= § 0,15 m
+S P70 n § 0.20 § m § >= § 0,20 m § on a way of escape for many people
+C tread in the inner walking line of a winding main stair that serves more than one home, and of {uu}
+R own
+L MOB d450 A-STABLE § c § svingt trapp § {walk}
+E For a winding stair the tread in the inner walking line shall be minimum 0.15 m. For a winding stair in an escape route for many persons the smallest tread in the inner walking line shall be minimum 0.20 m.
+
+@tu1 12-14 (3) a
+Q Hovedtrapp med rette løp skal ha|1,20 m.
+S P72 n § 1.20 § m § >= § 1,20 m
+C main stair with straight flights in {uu}
+R own
+E A main stair with straight flights shall have a flight width of minimum 1.20 m.
+
+@tu2 12-14 (3) b
+Q Håndløperen skal ha luminanskontrast på minimum 0,8|avrundet avslutning.
+S P8 q § Håndløperen skal ha luminanskontrast på minimum 0,8 i forhold til bakgrunnen § § § § the handrail against what is behind it; on a scale of 0 to 1, the formula is not named
+S T218 q § Ved begynnelsen av hver etasje skal etasjeangivelse markeres § § § § number of the storey, at the start of each
+S P50 n § 0.3 § m § >= § 0,3 m § beyond the top and the bottom step
+C stairs of {uu}
+R own
+L BLIND b210 A-NOSIGHT § c § luminanskontrast § {lv}
+E The handrail shall have a luminance contrast of minimum 0.8 in relation to the background. At the beginning of each storey the storey indication shall be marked. The handrail shall be carried minimum 0.3 m past the top and bottom step with a rounded end.
+
+@tu3 12-14 (3) c
+Q Det skal være et farefelt foran det øverste|bakgrunnen.
+S T010 q § farefelt foran det øverste trappetrinnet og et oppmerksomhetsfelt foran og inntil det nederste trinnet i hele trappens bredde § § § § no depth is given
+S P8 q § luminanskontrast på minimum 0,8 i forhold til bakgrunnen § § § § the fields against the floor; on a scale of 0 to 1, the formula is not named
+C fields to be felt and seen at the stairs of {uu}
+R own
+L BLIND b210 A-NOSIGHT § c § merkes taktilt og visuelt § {fi}
+E There shall be a hazard field in front of the top step and an attention field in front of and adjoining the bottom step across the whole width of the stair. The hazard field and the attention field shall be marked tactilely and visually with a luminance contrast of minimum 0.8 in relation to the background.
+
+@tu4 12-14 (4)
+Q I bygning med krav om tilgjengelig boenhet og i byggverk med krav om universell utforming skal håndløperen|godt grep.
+S T134 q § håndløperen utformes slik at den gir et godt grep
+C handrail in {tb}, and in {uu}; no shape or size is given
+R own
+L MOB d450 A-STABLE § c § godt grep § {hr}
+L LMB d440 A-PRECISION § c § godt grep § A shape that is easy to hold serves hands with little strength
+E In a building with a requirement for accessible dwelling units and in buildings with a requirement for universal design the handrail shall be designed so that it gives a good grip.
+
+@ra1 12-15 (2)
+Q Rekkverk i trapper og ramper skal ha høyde|repos.
+S P117 n § 0.9 § m § >= § 0,9 m
+C railings of stairs and ramps in any building in Norway, above the floor or step, those on landings included
+R own
+E Railings in stairs and ramps shall have a height of minimum 0.9 m above floor or step. The height requirement also applies to railings on intermediate landings and return railings on landings.
+
+@ra2 12-15 (3) a
+Q minimum 1,2 m der nivåforskjellen er mer enn 10,0 m|
+S P117 n § 1.2 § m § >= § 1,2 m
+C railings of balconies, terraces, stands and passages in Norway, where the drop is more than 10.0 m
+R own
+E minimum 1.2 m where the difference in level is more than 10.0 m
+
+@ra3 12-15 (3) b
+Q minimum 1,0 m der nivåforskjellen er inntil 10,0 m.|
+S P117 n § 1.0 § m § >= § 1,0 m
+C railings of balconies, terraces, stands and passages in Norway, where the drop is up to 10.0 m; below 3.0 m the drop may be secured in another way
+R own
+E minimum 1.0 m where the difference in level is up to 10.0 m.
+
+@ra4 12-15 (5)
+Q Åpninger i rekkverket skal være maksimum 0,10 m|0,05 m.
+S P118 n § 0.10 § m § <= § 0,10 m § up to a height of at least 0.75 m; where the railing is higher than 1.0 m, up to 0.25 m below its top
+S T411 q § Den horisontale avstanden mellom en bygningsdel og det utenpåliggende rekkverket skal være maksimum 0,05 m § § § § gap between the building and a railing set outside it
+C railings in any building in Norway
+R own
+E Openings in the railing shall be maximum 0.10 m up to a height of minimum 0.75 m. For railings over 1.0 m, openings in the railing shall be maximum 0.10 m up to a height of minimum 0.25 m below the top of the railing. The horizontal distance between a building part and the railing outside it shall be maximum 0.05 m.
+
+@rm1 12-16 (1)
+Q Rampe skal ha en bredde som er tilpasset|0,9 m.
+S P4 n § 0.9 § m § >= § 0,9 m
+C width of a ramp in any building in Norway, to be fitted to the expected traffic
+R own
+L MOB d465 A-REACH § c § bredde § {lim}
+E A ramp shall have a width adapted to the expected transport. The minimum width shall be 0.9 m.
+
+@rm2 12-16 (2)
+Q Rampe skal ha jevnt og sklisikkert dekke|1,5 m.
+S T263 q § jevnt og sklisikkert dekke § § § § surface
+S P3 n § 1:12 § rise:run ratio § <= § 1:12 § stretches shorter than 3.0 m only; otherwise at most 1:15
+S P35 n § 1.5 § m § >= § 1,5 m § level place to rest, for every 1.0 m of height
+C ramp in any building in Norway
+R own
+L MOB d465 A-REACH § c § stigning § {ty}
+E A ramp shall have an even and slip-resistant surface and a gradient of maximum 1:15. For stretches under 3.0 m the gradient may be maximum 1:12. For every 1.0 m difference in height there shall be a horizontal resting landing with a length of minimum 1.5 m.
+
+@rm3 12-16 (3)
+Q Ramper skal ha håndløper på begge sider|godt grep.
+S T134 q § håndløper på begge sider
+S P32 n § 0.8 § m § = § 0,8 m § one rail only; upper edge above the surface
+S P32 n § 0.9 § m § = § 0,9 m § the upper of two rails; upper edge above the surface
+S P32 n § 0.7 § m § = § 0,7 m § the lower of two rails; upper edge above the surface
+S T134 q § utformet slik at den gir godt grep § § § § no shape or size is given
+C handrails on both sides of a ramp in any building in Norway, either one rail or two
+R own
+L MOB d450 A-STABLE § c § Håndløperen § {hr}
+E Ramps shall have a handrail on both sides at one height with the upper edge 0.8 m above the surface, or at two heights with the upper edge 0.9 m and 0.7 m above the surface respectively. The handrail shall have contrast to the wall and the railing. The handrail shall be designed so that it gives a good grip.
+
+@rm3b 12-16 (3)
+Q Håndløperen skal ha kontrast til veggen og rekkverket.|
+S P8 q § kontrast til veggen og rekkverket
+C handrail of a ramp in any building in Norway; no figure is given
+R own
+L BLIND b210 A-NOSIGHT § c § kontrast § {lv}
+E The handrail shall have contrast to the wall and the railing.
+
+@rm4 12-16 (4)
+Q I byggverk med krav om universell utforming skal rampens begynnelse|bakgrunn.
+S P8 q § luminanskontrast på minimum 0,8 mellom markering og bakgrunn § § § § on a scale of 0 to 1, the formula is not named
+S T513 q § rampens begynnelse være markert i hele rampens bredde
+C mark where a ramp begins, in {uu}
+R own
+L BLIND b210 A-NOSIGHT § c § luminanskontrast § {lv}
+E In buildings with a requirement for universal design the beginning of the ramp shall be marked across the whole width of the ramp with a luminance contrast of minimum 0.8 between marking and background.
+
+@gl1 12-17 (2)
+Q Glassfelt i inngangsparti og kommunikasjonsvei|nærliggende glassfelt.
+S P38 n § 0.9 § m § = § 0,9 m § centre of the lower mark
+S P38 n § 1.5 § m § = § 1,5 m § centre of the upper mark
+S T253 q § kontrastmerket med glassmarkør, som er synlig fra begge sider og i to høyder
+S T253 q § Mønsteret i glassmarkøren i døren skal være forskjellig fra glassmarkøren i nærliggende glassfelt § § § § glass in a door beside other glass
+C glass that people may walk into, at the way in and on the ways through any building in Norway
+R own
+L BLIND b210 A-NOSIGHT § c § fare for sammenstøt § {fall}
+E Glazed areas in entrance areas and communication routes where there may be a danger of collision shall be contrast-marked with a glass marker that is visible from both sides and at two heights, with centres 0.9 m and 1.5 m above the floor. The pattern of the glass marker in the door shall be different from the glass marker in nearby glazed areas.
+
+@sg1 12-18 (1)
+Q Skilt, styrings- og betjeningspanel, håndtak, armaturer og lignende skal være enkle|betjene.
+S T167 q § enkle å forstå og betjene
+C signs, control panels, handles and taps in any building in Norway
+R own
+E Signs, control and operating panels, handles, taps and the like shall be simple to understand and operate.
+
+@sg2 12-18 (2)
+Q Informasjon skal være lett å lese og|kan erstatte lyd.
+S P8 q § luminanskontrast minimum 0,8 § § § § lettering against its background; on a scale of 0 to 1, the formula is not named
+S T128 q § Viktig informasjon skal være tilgjengelig med tekst og lyd. Taktile tegn kan erstatte lyd
+C information on signs and panels in any building in Norway
+R own
+L BLIND b210 A-NOSIGHT § c § lett å lese og oppfatte § {lv}
+E Information shall be easy to read and perceive. There shall be a visible contrast between the text and the background, with a luminance contrast of minimum 0.8. Important information shall be available with text and sound. Tactile signs may replace sound.
+
+@sg3 12-18 (3) a
+Q Betjeningspaneler skal være plassert med|gulvet.
+S P25 r § 0.8 to 1.2 § m § between § mellom 0,8 m og 1,2 m
+C control panels in {tb}, and in {uu}; above the finished floor
+R own
+L MOB d465 A-REACH § c § betjeningshøyde § {ty}
+L LPA d445 A-SIZE § c § betjeningshøyde § An upper limit on height serves people of short stature
+E Control panels shall be placed with an operating height between 0.8 m and 1.2 m above the finished floor.
+
+@sg4 12-18 (3) b
+Q Håndtak skal være plassert med betjeningshøyde|enkle å bruke.
+S P25 r § 0.8 to 1.2 § m § between § mellom 0,8 m og 1,2 m
+S P6 q § ha en betjeningskraft slik at de er enkle å bruke § § § § no force is given
+S T004 q § utformet med funksjonelt grep
+C handles in {tb}, and in {uu}
+R own
+L MOB d465 A-REACH § c § betjeningshøyde § {ty}
+L LMB d445 A-PRECISION § c § funksjonelt grep § {gr}
+E Handles shall be placed with an operating height between 0.8 m and 1.2 m, be designed with a functional grip and have an operating force such that they are simple to use.
+
+@sg5 12-18 (3) c
+Q Armaturen på servanter og i dusjer skal|tilgjengelig boenhet.
+S T191 q § skal kunne betjenes med én hånd
+S T023 q § Armaturen i dusjen skal ha termostat
+C taps at washbasins and in showers of {uu}; not asked for in homes
+R own
+L LMB d445 A-PRECISION § c § betjenes med én hånd § {gr}
+E The tap at washbasins and in showers shall be operable with one hand. The tap in the shower shall have a thermostat. The requirements do not apply to a building with a requirement for accessible dwelling units.
+
+@sg6 12-18 (3) d
+Q Der det etter forskriften skal være åpningsbare vinduer|byggverk for publikum.
+S T167 q § skal minst ett vindu kunne betjenes med én hånd
+S P6 q § Hendelen skal kreve liten betjeningskraft § § § § no force is given
+S P25 q § plassert slik at den kan nås fra sittende stilling § § § § no height is given
+C at least one window, where the regulation asks for windows that open, in {tb}, and in workplaces; not in buildings for the public
+R own
+L MOB d465 A-REACH § c § nås fra sittende stilling § {re}
+L LMB d445 A-PRECISION § c § betjenes med én hånd § {gr}
+E Where under the regulation there shall be windows that can be opened, at least one window shall be operable with one hand. The handle shall require little operating force and be placed so that it can be reached from a sitting position. The requirements do not apply to buildings for the public.
+
+@sg7 12-18 (3) e
+Q I rom og andre oppholdsarealer, der|funksjonsnedsettelse.
+S T268 q § tilstrekkelig antall stikkontakter plasseres slik at de kan betjenes av personer med funksjonsnedsettelse
+C rooms where people stay in {tb}, and in {uu}, where it is safe; no height is given
+R own
+L MOB d465 A-REACH § c § personer med funksjonsnedsettelse § {re}
+E In rooms and other areas for occupancy, where it is justifiable for safety, a sufficient number of socket outlets shall be placed so that they can be operated by persons with disabilities.

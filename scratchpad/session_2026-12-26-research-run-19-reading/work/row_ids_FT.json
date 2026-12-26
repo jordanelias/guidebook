@@ -1,0 +1,587 @@
+{
+"bo2b": {
+"extraction_id": 6523,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-068",
+"lens": [
+{
+"link_id": 22282,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22283,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22284,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "minst 50 prosent av boenhetene på inntil 50 m 2 BRA oppfyller kravet om tilgjengelig boenhet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"bo2b.en": {
+"translation_id": 3952,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"wa2": {
+"extraction_id": 6524,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-559",
+"lens": [
+{
+"link_id": 22285,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22286,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22287,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "lett tilgjengelig, ha trinnfri atkomst",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"wa2.en": {
+"translation_id": 3953,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"do0b": {
+"extraction_id": 6525,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "lett å se og bruke",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"do0b.en": {
+"translation_id": 3954,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"do6b.1": {
+"extraction_id": 6526,
+"ref_id": "REF-01233",
+"parameter_id": 89,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22288,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22289,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22290,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "i tilstrekkelig avstand fra innvendig hjørne",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"do6b.1.en": {
+"translation_id": 3955,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"do6b.2": {
+"extraction_id": 6527,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 22291,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22292,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22293,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Den skal være godt synlig",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"do6b.2.en": {
+"translation_id": 3956,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tr6b": {
+"extraction_id": 6528,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 22294,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22295,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22296,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "god belysning slik at trappetrinn er synlige",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"tr6b.en": {
+"translation_id": 3957,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tu2b": {
+"extraction_id": 6529,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Ved begynnelsen av hver etasje skal etasjeangivelse markeres",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"tu2b.en": {
+"translation_id": 3958,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tu2c": {
+"extraction_id": 6530,
+"ref_id": "REF-01233",
+"parameter_id": 50,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22297,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22298,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22299,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.3",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"tu2c.BLIND": {
+"link_id": 22300,
+"extraction_id": 6530,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"tu2c.d460": {
+"link_id": 22301,
+"extraction_id": 6530,
+"lens": "icf_code",
+"code": "d460",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"tu2c.A-TACTILE": {
+"link_id": 22302,
+"extraction_id": 6530,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEAFBLIND",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"tu2c.en": {
+"translation_id": 3959,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"sg2b": {
+"extraction_id": 6531,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 22303,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 22304,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 22305,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Viktig informasjon skal være tilgjengelig med tekst og lyd. Taktile tegn kan erstatte lyd",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"sg2b.BLIND": {
+"link_id": 22306,
+"extraction_id": 6531,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"sg2b.b210": {
+"link_id": 22307,
+"extraction_id": 6531,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"sg2b.A-NOSIGHT": {
+"link_id": 22308,
+"extraction_id": 6531,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"sg2b.en": {
+"translation_id": 3960,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"sg2c": {
+"extraction_id": 6532,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-500",
+"lens": [
+{
+"link_id": 22309,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22310,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22311,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "lett å lese og oppfatte",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"sg2c.en": {
+"translation_id": 3961,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"sg4b": {
+"extraction_id": 6533,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 22312,
+"lens": "identity_code",
+"code": "LMB"
+},
+{
+"link_id": 22313,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 22314,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"LMB"
+],
+"claim_type": "qualitative",
+"claimed_value": "utformet med funksjonelt grep",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"sg4b.en": {
+"translation_id": 3962,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"sg5b": {
+"extraction_id": 6534,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-023",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Armaturen i dusjen skal ha termostat",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"sg5b.en": {
+"translation_id": 3963,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

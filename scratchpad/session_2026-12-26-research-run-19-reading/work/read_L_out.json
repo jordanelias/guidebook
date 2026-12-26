@@ -1,0 +1,462 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/read_L.json",
+ "rows": [
+  {
+   "id": 6088,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The proposal is for accessible (hc) toilets: the sentence that opens it reads \"at flest mulig skal kunne bruke et hc-toalett i arbeids- og publikumsbygninger ... foreslår jeg følgende ytelseskrav\". The setting says any toilet.",
+     "correct": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017"
+    }
+   ]
+  },
+  {
+   "id": 6089,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The proposal is for accessible (hc) toilets: the sentence that opens it reads \"at flest mulig skal kunne bruke et hc-toalett i arbeids- og publikumsbygninger ... foreslår jeg følgende ytelseskrav\". The setting says any toilet.",
+     "correct": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017"
+    }
+   ]
+  },
+  {
+   "id": 6090,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The proposal is for accessible (hc) toilets: the sentence that opens it reads \"at flest mulig skal kunne bruke et hc-toalett i arbeids- og publikumsbygninger ... foreslår jeg følgende ytelseskrav\". The setting says any toilet.",
+     "correct": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017"
+    }
+   ]
+  },
+  {
+   "id": 6091,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The proposal is for accessible (hc) toilets: the sentence that opens it reads \"at flest mulig skal kunne bruke et hc-toalett i arbeids- og publikumsbygninger ... foreslår jeg følgende ytelseskrav\". The setting says any toilet.",
+     "correct": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; measured from the centre of one rail to the centre of the other"
+    }
+   ]
+  },
+  {
+   "id": 6092,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The proposal is for accessible (hc) toilets: the sentence that opens it reads \"at flest mulig skal kunne bruke et hc-toalett i arbeids- og publikumsbygninger ... foreslår jeg følgende ytelseskrav\". The setting says any toilet.",
+     "correct": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; at least as far as the front edge of the toilet"
+    }
+   ]
+  },
+  {
+   "id": 6093,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The proposal is for accessible (hc) toilets: the sentence that opens it reads \"at flest mulig skal kunne bruke et hc-toalett i arbeids- og publikumsbygninger ... foreslår jeg følgende ytelseskrav\". The setting says any toilet.",
+     "correct": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; adjustable rails in place of fixed ones; best for schools, nursing homes and hotel rooms, says page 2"
+    }
+   ]
+  },
+  {
+   "id": 6094,
+   "ok": true
+  },
+  {
+   "id": 6095,
+   "ok": true
+  },
+  {
+   "id": 6096,
+   "ok": true
+  },
+  {
+   "id": 6097,
+   "ok": true
+  },
+  {
+   "id": 6098,
+   "ok": true
+  },
+  {
+   "id": 6099,
+   "ok": true
+  },
+  {
+   "id": 6100,
+   "ok": true
+  },
+  {
+   "id": 6101,
+   "ok": true
+  },
+  {
+   "id": 6102,
+   "ok": true
+  },
+  {
+   "id": 6103,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The source describes the rails shown as good examples; it asks for nothing in this sentence. It is the favourable finding beside the harms of pictures 1-4.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 6104,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The passage gives a figure, and it is stored as words",
+     "correct": "80"
+    },
+    {
+     "field": "unit",
+     "problem": "Empty, though the quote gives cm",
+     "correct": "cm"
+    },
+    {
+     "field": "comparator",
+     "problem": "\"nesten 80 cm\" is nearly 80 cm; empty. value_as_written should keep \"nesten 80 cm\"",
+     "correct": "approx"
+    }
+   ]
+  },
+  {
+   "id": 6105,
+   "ok": true
+  },
+  {
+   "id": 6106,
+   "ok": true
+  },
+  {
+   "id": 6107,
+   "ok": true
+  },
+  {
+   "id": 6108,
+   "ok": true
+  },
+  {
+   "id": 6109,
+   "ok": true
+  },
+  {
+   "id": 6110,
+   "ok": true
+  },
+  {
+   "id": 6111,
+   "ok": true
+  },
+  {
+   "id": 6112,
+   "ok": true
+  },
+  {
+   "id": 6113,
+   "ok": true
+  },
+  {
+   "id": 6114,
+   "ok": true
+  },
+  {
+   "id": 6115,
+   "ok": true
+  },
+  {
+   "id": 6116,
+   "ok": true
+  },
+  {
+   "id": 6117,
+   "ok": true
+  },
+  {
+   "id": 6118,
+   "ok": true
+  },
+  {
+   "id": 6119,
+   "ok": true
+  },
+  {
+   "id": 6120,
+   "ok": true
+  },
+  {
+   "id": 6121,
+   "ok": true
+  },
+  {
+   "id": 6122,
+   "ok": true
+  },
+  {
+   "id": 6123,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "A reported comparison (wall-mounted rails are safer and work better than toilet-mounted ones), not a request; the favourable finding beside the harms of rows 6117-6119.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 6124,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Does not say what is especially important: the robust design and solid mounting of the rails. The value begins after that subject, so the row does not say it anywhere but in the quote.",
+     "correct": "robust design and solid mounting of the rails at toilets of buildings for the public with many users a day, hospitals above all, as a patient argues"
+    }
+   ]
+  },
+  {
+   "id": 6125,
+   "ok": true
+  },
+  {
+   "id": 6126,
+   "ok": true
+  },
+  {
+   "id": 6127,
+   "ok": true
+  },
+  {
+   "id": 6128,
+   "ok": true
+  },
+  {
+   "id": 6129,
+   "ok": true
+  },
+  {
+   "id": 6130,
+   "ok": true
+  },
+  {
+   "id": 6131,
+   "ok": true
+  },
+  {
+   "id": 6132,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Byggforsk only recommends this type (\"Vi anbefaler en type som ...\"), beside its \"må\" for the wheelchair (row 6133); the level is left out.",
+     "correct": "toilet by the building research guide Byggforsk 879.201, as the tribunal quotes it; a recommendation"
+    }
+   ]
+  },
+  {
+   "id": 6133,
+   "ok": true
+  },
+  {
+   "id": 6134,
+   "ok": true
+  },
+  {
+   "id": 6135,
+   "ok": true
+  },
+  {
+   "id": 6136,
+   "ok": true
+  },
+  {
+   "id": 6137,
+   "ok": true
+  },
+  {
+   "id": 6138,
+   "ok": true
+  },
+  {
+   "id": 6139,
+   "ok": true
+  },
+  {
+   "id": 6140,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the building type and which rooms: the clause opens \"I byggverk med krav om universell utforming skal, i etasjer som har bad og toalett, 1/10 og minst ett av disse være universelt utformet i samsvar med følgende\". As written the size reads as holding for every shower.",
+     "correct": "shower in a bathroom that must be of universal design (buildings under that duty: one in ten, and at least one, on each floor with bath and toilet) by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; one side"
+    }
+   ]
+  },
+  {
+   "id": 6141,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the building type and which rooms: the clause opens \"I byggverk med krav om universell utforming skal, i etasjer som har bad og toalett, 1/10 og minst ett av disse være universelt utformet i samsvar med følgende\". As written the size reads as holding for every shower.",
+     "correct": "shower in a bathroom that must be of universal design (buildings under that duty: one in ten, and at least one, on each floor with bath and toilet) by the Norwegian rules of 2010, as the tribunal quotes them; replaced by those of 2017; the other side"
+    }
+   ]
+  },
+  {
+   "id": 6142,
+   "ok": true
+  },
+  {
+   "id": 6143,
+   "ok": true
+  },
+  {
+   "id": 6144,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "§ 12-9 second paragraph, opening",
+   "page": 8,
+   "quote": "I byggverk med krav om universell utforming skal, i etasjer som har bad og toalett, 1/10 og minst ett av disse være universelt utformet",
+   "what": "TEK 10: share of accessible bathrooms and toilets on each floor: one in ten and at least one"
+  },
+  {
+   "clause": "The tribunal's assessment",
+   "page": 10,
+   "quote": "A har pekt på at hun og mange med henne har behov for at håndstøttene har en minstehøyde på 0,80-0,85 meter over gulvet",
+   "what": "Rail height as a minimum, needed by the complainant and many others; row 6120 holds only her own need, not as a minimum"
+  },
+  {
+   "clause": "The complainant's arguments",
+   "page": 6,
+   "quote": "Ukentlig tilsyn av håndstøttene gir ingen garanti for at det ikke kan oppstå farlige situasjoner dersom toalettskålen plutselig løsner fra gulvet grunnet overbelastning",
+   "what": "Harm: the bowl can come loose suddenly from overload; weekly checks are no guarantee"
+  },
+  {
+   "clause": "The complainant's arguments",
+   "page": 6,
+   "quote": "de tåler ikke intensiv bruk uten å bli slarkete",
+   "what": "Harm: hospital rails loosen with intensive use; stands only inside the quote of rows 6117-6119"
+  },
+  {
+   "clause": "The complainant's arguments",
+   "page": 6,
+   "quote": "de utsetter toalettskålens gulvfeste for stor belastning og de har en tendens til å tippe opp",
+   "what": "Harm: hospital rails overload the floor fixing and tip up; stands only inside the quote of rows 6117-6119"
+  },
+  {
+   "clause": "Submission, first paragraph",
+   "page": 1,
+   "quote": "Vegg i dusj og toalettsone skal gi festemulighet for ettermontering av nødvendig utstyr",
+   "what": "TEK 10 § 12-9 1c, homes: walls in shower and toilet zone must take later fittings. Row 6101 holds only that public buildings are left out"
+  },
+  {
+   "clause": "Submission, first paragraph",
+   "page": 1,
+   "quote": "er heller ikke lagt til i forslaget til TEK 17",
+   "what": "The 2017 proposal also leaves the wall duty out for workplaces and public buildings, the submission's main complaint; neither value nor setting of row 6101 says so"
+  },
+  {
+   "clause": "Submission",
+   "page": 1,
+   "quote": "armstøtter i offentlig miljø skal tilfredsstille mange ulike behov og må tåle mye større belastning enn i boliger",
+   "what": "Rails in public places must bear much greater load than in homes; only in part of the setting of row 6101"
+  },
+  {
+   "clause": "Submission",
+   "page": 1,
+   "quote": "eier av et bygg ofte avfeier ønsket om veggmonterte armstøtter ved toalett med at \"det er umulig (les dyrt)\" fordi veggen ikke tåler det",
+   "what": "Finding with harm: for want of a requirement, owners refuse wall-mounted rails because the wall cannot bear them"
+  },
+  {
+   "clause": "Submission",
+   "page": 1,
+   "quote": "de kun passer en begrenset del av målgruppen",
+   "what": "Finding with harm: cheap all-in-one rails fixed to the toilet suit only a limited part of the target group"
+  },
+  {
+   "clause": "Pictures of support rails",
+   "page": 3,
+   "quote": "Den ene er heldigvis uten støtteben, den andre har dessverre det men her henger toalettrullen fint",
+   "what": "A support leg under the rail is unwelcome; the toilet roll hung on the good wall rail is well placed"
+  },
+  {
+   "clause": "Pictures of support rails, picture 4",
+   "page": 3,
+   "quote": "De stikker i oppfelt tilstand ut på siden av toalettskålen slik at det er vanskelig å få posisjonert rullestol tett inntil for sideveis forflytning",
+   "what": "Harm: the rails of picture 4 also block a wheelchair from coming close; only the sticking out is in the setting of row 6111"
+  },
+  {
+   "clause": "§ 12-9 second paragraph a",
+   "page": 8,
+   "quote": "Gulv og vegg skal ha synlig fargekontrast. Fastmontert utstyr skal ha synlig fargekontrast til gulv/vegg.",
+   "what": "TEK 10: visible colour contrast of floor, wall and fixed fittings (people with low vision)"
+  },
+  {
+   "clause": "§ 12-9 second paragraph c",
+   "page": 8,
+   "quote": "Det skal være tilstrekkelig fri plass under servant",
+   "what": "TEK 10: enough free space under the washbasin"
+  },
+  {
+   "clause": "§ 12-9 second paragraph d",
+   "page": 8,
+   "quote": "Dusjsone skal være trinnfri",
+   "what": "TEK 10: step-free shower zone; only in the quote of rows 6140-6141"
+  },
+  {
+   "clause": "§ 12-9 second paragraph d",
+   "page": 8,
+   "quote": "Dusjhode skal være høyderegulerbart og dusjsone skal ha veggmontert utstyr",
+   "what": "TEK 10: height-adjustable shower head and wall-mounted shower equipment"
+  },
+  {
+   "clause": "Guide H-2/2011",
+   "page": 9,
+   "quote": "Utstyr som såpedispensere, håndtørker, speil og lignende må monteres slik at det kan betjenes både fra sittende og stående stilling",
+   "what": "Soap dispenser, hand dryer, mirror and the like usable seated and standing"
+  },
+  {
+   "clause": "Guide H-2/2011",
+   "page": 9,
+   "quote": "Kravet om fri plass på begge sider av toalettet gjør det mulig å komme til fra begge sider",
+   "what": "Why free space on both sides: approach from either side"
+  },
+  {
+   "clause": "Guide H-2/2011",
+   "page": 9,
+   "quote": "Fast innredning som for eksempel servant kan ikke plasseres i areal avsatt til passasjebredde",
+   "what": "No fixed fitting in the 0.9 m passage"
+  },
+  {
+   "clause": "The tribunal's assessment",
+   "page": 9,
+   "quote": "Toalettene er plassert slik at det ikke er mulig å montere håndstøtter på veggen. Plasseringen er valgt for å lette assistansen til pasienter som har behov for hjelp ved toalettbesøk",
+   "what": "Conflict: toilets placed for assistance cannot have wall-mounted rails"
+  },
+  {
+   "clause": "The complainant's arguments",
+   "page": 6,
+   "quote": "optimal plassering bør vurderes i hvert tilfelle",
+   "what": "Why TEK 10 sets no rail height: best placing judged case by case (sentence begins on PDF p. 5)"
+  }
+ ]
+}

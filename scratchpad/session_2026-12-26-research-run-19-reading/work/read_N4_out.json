@@ -1,0 +1,756 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/read_N4.json",
+ "rows": [
+  {
+   "id": 6427,
+   "ok": true
+  },
+  {
+   "id": 6428,
+   "ok": true
+  },
+  {
+   "id": 6429,
+   "ok": true
+  },
+  {
+   "id": 6430,
+   "ok": true
+  },
+  {
+   "id": 6431,
+   "ok": true
+  },
+  {
+   "id": 6432,
+   "ok": true
+  },
+  {
+   "id": 6433,
+   "ok": true
+  },
+  {
+   "id": 6434,
+   "ok": true
+  },
+  {
+   "id": 6435,
+   "ok": true
+  },
+  {
+   "id": 6436,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "Lever handles or automatic taps concern people with little use of their hands, as linked in 6520; only wheelchair groups, on 'knee space', are linked.",
+     "correct": "add LMB, d445, A-PRECISION (context): 'lever handles'"
+    }
+   ]
+  },
+  {
+   "id": 6437,
+   "ok": true
+  },
+  {
+   "id": 6438,
+   "ok": true
+  },
+  {
+   "id": 6439,
+   "ok": true
+  },
+  {
+   "id": 6440,
+   "ok": true
+  },
+  {
+   "id": 6441,
+   "ok": true
+  },
+  {
+   "id": 6442,
+   "ok": true
+  },
+  {
+   "id": 6443,
+   "ok": true
+  },
+  {
+   "id": 6444,
+   "ok": true
+  },
+  {
+   "id": 6445,
+   "ok": true
+  },
+  {
+   "id": 6446,
+   "ok": true
+  },
+  {
+   "id": 6447,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition 'if electrical receptacles are provided'; 'where there is one' refers to the work surface.",
+     "correct": "work surface beside a barrier-free sink in a classroom laboratory of buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, where there is one; socket outlets, if any are provided: at least one of them"
+    }
+   ]
+  },
+  {
+   "id": 6448,
+   "ok": true
+  },
+  {
+   "id": 6449,
+   "ok": true
+  },
+  {
+   "id": 6450,
+   "ok": true
+  },
+  {
+   "id": 6451,
+   "ok": true
+  },
+  {
+   "id": 6452,
+   "ok": true
+  },
+  {
+   "id": 6453,
+   "ok": true
+  },
+  {
+   "id": 6454,
+   "ok": true
+  },
+  {
+   "id": 6455,
+   "ok": true
+  },
+  {
+   "id": 6456,
+   "ok": true
+  },
+  {
+   "id": 6457,
+   "ok": true
+  },
+  {
+   "id": 6458,
+   "ok": true
+  },
+  {
+   "id": 6459,
+   "ok": true
+  },
+  {
+   "id": 6460,
+   "ok": true
+  },
+  {
+   "id": 6461,
+   "ok": true
+  },
+  {
+   "id": 6462,
+   "ok": true
+  },
+  {
+   "id": 6463,
+   "ok": true
+  },
+  {
+   "id": 6464,
+   "ok": true
+  },
+  {
+   "id": 6465,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "MOB, d465 and A-REACH rest on 'door viewers', which is another figure; the lock worked with one hand does not concern eye height or reach.",
+     "correct": "keep only LMB, d445, A-PRECISION"
+    }
+   ]
+  },
+  {
+   "id": 6466,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "LMB, d445 and A-PRECISION rest on 'operable with one hand', which is said of the lock, not of the door viewer.",
+     "correct": "keep only MOB, d465, A-REACH"
+    }
+   ]
+  },
+  {
+   "id": 6467,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "LMB, d445 and A-PRECISION rest on the lock; MOB, d465 and A-REACH rest on a basis that speaks of the lower viewer only, and this is the upper one at 1450 to 1550 mm.",
+     "correct": "no group"
+    }
+   ]
+  },
+  {
+   "id": 6468,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; switches, thermostats and intercoms, above the floor"
+    }
+   ]
+  },
+  {
+   "id": 6469,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; socket outlets, above the finished floor; one in the bathroom and one at the work surface have places of their own"
+    }
+   ]
+  },
+  {
+   "id": 6470,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.) The setting does not say what is operable with one hand.",
+     "correct": "homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; switches, thermostats and intercoms"
+    },
+    {
+     "field": "groups",
+     "problem": "'operable with one hand' concerns people with limited use of their hands, as linked in 6465; no such group is linked.",
+     "correct": "add LMB, d445, A-PRECISION (context): 'operable with one hand'"
+    }
+   ]
+  },
+  {
+   "id": 6471,
+   "ok": true
+  },
+  {
+   "id": 6472,
+   "ok": true
+  },
+  {
+   "id": 6473,
+   "ok": true
+  },
+  {
+   "id": 6474,
+   "ok": true
+  },
+  {
+   "id": 6475,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "one bathroom in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; shortest side, where the door opens outward; floor of at least 3.7 m2"
+    }
+   ]
+  },
+  {
+   "id": 6476,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "one bathroom in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; shortest side, where the door opens inward; floor of at least 4.0 m2"
+    }
+   ]
+  },
+  {
+   "id": 6477,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "socket outlet for a razor in one bathroom in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+    }
+   ]
+  },
+  {
+   "id": 6478,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.) Leaves out the exception in the same clause: in a U-shaped kitchen the least distance is 1500 mm.",
+     "correct": "between the counters of a kitchen and whatever stands opposite, in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; not in a U-shaped kitchen, where it is 1500 mm"
+    }
+   ]
+  },
+  {
+   "id": 6479,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "between the counters of a kitchen and whatever stands opposite, in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; in a U-shaped kitchen"
+    }
+   ]
+  },
+  {
+   "id": 6480,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "clear floor at each range, cooktop, oven, refrigerator or freezer, dishwasher and other large appliance of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; one side"
+    }
+   ]
+  },
+  {
+   "id": 6481,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "clear floor at each range, cooktop, oven, refrigerator or freezer, dishwasher and other large appliance of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; the other side"
+    }
+   ]
+  },
+  {
+   "id": 6482,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; size of the surface"
+    }
+   ]
+  },
+  {
+   "id": 6483,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; above the floor"
+    }
+   ]
+  },
+  {
+   "id": 6484,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor, one side"
+    }
+   ]
+  },
+  {
+   "id": 6485,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor, the other side, of which 480 mm may lie under the surface"
+    }
+   ]
+  },
+  {
+   "id": 6486,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, width"
+    }
+   ]
+  },
+  {
+   "id": 6487,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, depth"
+    }
+   ]
+  },
+  {
+   "id": 6488,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, height"
+    }
+   ]
+  },
+  {
+   "id": 6489,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "at least one work surface of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+    }
+   ]
+  },
+  {
+   "id": 6490,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "space for the toes under the base cabinets of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; depth"
+    }
+   ]
+  },
+  {
+   "id": 6491,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "space for the toes under the base cabinets of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; height"
+    }
+   ]
+  },
+  {
+   "id": 6492,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; rim above the floor"
+    }
+   ]
+  },
+  {
+   "id": 6493,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, width"
+    }
+   ]
+  },
+  {
+   "id": 6494,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the knees, depth"
+    }
+   ]
+  },
+  {
+   "id": 6495,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the toes, width"
+    }
+   ]
+  },
+  {
+   "id": 6496,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the toes, depth"
+    }
+   ]
+  },
+  {
+   "id": 6497,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; space for the toes, height"
+    }
+   ]
+  },
+  {
+   "id": 6498,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor, one side"
+    }
+   ]
+  },
+  {
+   "id": 6499,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor, the other side, of which 480 mm may lie under the work surface"
+    }
+   ]
+  },
+  {
+   "id": 6500,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+    },
+    {
+     "field": "groups",
+     "problem": "Lever handles or automatic taps concern people with little use of their hands, as linked in 6520; only wheelchair groups, on 'knee space', are linked.",
+     "correct": "add LMB, d445, A-PRECISION (context): 'lever handles'"
+    }
+   ]
+  },
+  {
+   "id": 6501,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "sink of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+    }
+   ]
+  },
+  {
+   "id": 6502,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "upper cabinet of the kitchen in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead, where there are any; one shelf"
+    }
+   ]
+  },
+  {
+   "id": 6503,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "handles of doors and drawers of the kitchen cabinets in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+    },
+    {
+     "field": "subject",
+     "problem": "The source says 'easily graspable'; it does not say D-shaped.",
+     "correct": "operable control"
+    }
+   ]
+  },
+  {
+   "id": 6504,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause covers 'a suite of care or residential occupancy'; the setting names homes only and leaves out suites of care, a building type. (Sentence (2) on the sleeping area alone is limited to residential occupancy.)",
+     "correct": "handles of doors and drawers of the kitchen cabinets in homes and suites of care that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+    },
+    {
+     "field": "subject",
+     "problem": "The clause says where the handles sit, not that they are D-shaped.",
+     "correct": "storage reached from a wheelchair"
+    }
+   ]
+  },
+  {
+   "id": 6505,
+   "ok": true
+  },
+  {
+   "id": 6506,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The clause asks for an entrance easily accessed and capable of being made barrier-free; it states no level threshold, and the setting itself says the threshold rule does not bind.",
+     "correct": "entrance area"
+    }
+   ]
+  },
+  {
+   "id": 6507,
+   "ok": true
+  },
+  {
+   "id": 6508,
+   "ok": true
+  },
+  {
+   "id": 6509,
+   "ok": true
+  },
+  {
+   "id": 6510,
+   "ok": true
+  },
+  {
+   "id": 6511,
+   "ok": true
+  },
+  {
+   "id": 6512,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 3.8.4.1 (3): existing buildings are exempt except for additions, alterations and conversions. 6511, from the same article, says 'new or altered'.",
+     "correct": "toilet in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; to any wall or other fixture"
+    }
+   ]
+  },
+  {
+   "id": 6513,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 3.8.4.1 (3): existing buildings are exempt except for additions, alterations and conversions. 6511, from the same article, says 'new or altered'.",
+     "correct": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; free of the swing of the door, one side"
+    }
+   ]
+  },
+  {
+   "id": 6514,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 3.8.4.1 (3): existing buildings are exempt except for additions, alterations and conversions. 6511, from the same article, says 'new or altered'.",
+     "correct": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; free of the swing of the door, the other side"
+    }
+   ]
+  },
+  {
+   "id": 6515,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 3.8.4.1 (3): existing buildings are exempt except for additions, alterations and conversions. 6511, from the same article, says 'new or altered'.",
+     "correct": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; before the washbasin and centred on it, one side"
+    }
+   ]
+  },
+  {
+   "id": 6516,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 3.8.4.1 (3): existing buildings are exempt except for additions, alterations and conversions. 6511, from the same article, says 'new or altered'.",
+     "correct": "clear floor in the bathroom on the entry level of homes in buildings in Nova Scotia of more than three homes and more than 3 storeys, new or altered, on storeys with a barrier-free path of travel; the two spaces may overlap; before the washbasin and centred on it, the other side"
+    }
+   ]
+  },
+  {
+   "id": 6517,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 3.8.4.4 (4): duplex receptacles over a kitchen counter need not comply with this Subsection.",
+     "correct": "controls in homes in Nova Scotia that must be adaptable, new or altered: switches, thermostats, outlets, but not those over a kitchen counter; door handles, locks, taps and shower heads need only allow such hardware to be fitted"
+    },
+    {
+     "field": "value",
+     "problem": "The value holds only the second of two ways and drops 'with one hand' and the closed fist.",
+     "correct": "with one hand, using i) a closed fist position, or ii) another method of operation that does not require tight grasping, pinching or twisting of the wrist"
+    }
+   ]
+  },
+  {
+   "id": 6518,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 3.8.4.4 (4): duplex receptacles over a kitchen counter need not comply with this Subsection. 3.8.4.6 (3) relieves door handles, locks, taps and shower heads of Clause (2)(a) only (one hand, no tight grasp), not of Clause (2)(b), the 22 N limit. The setting claims a relief from the force limit that the source does not give.",
+     "correct": "controls in homes in Nova Scotia that must be adaptable, new or altered: switches, thermostats, outlets, but not those over a kitchen counter; door handles, locks, taps and shower heads too"
+    }
+   ]
+  },
+  {
+   "id": 6519,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 3.8.4.4 (4): duplex receptacles over a kitchen counter need not comply with this Subsection.",
+     "correct": "controls in homes in Nova Scotia that must be adaptable, new or altered, centre line above the finished floor; not an outlet that may be set elsewhere than on a wall or that is over a kitchen counter"
+    }
+   ]
+  },
+  {
+   "id": 6520,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The sentence is cut before its condition: the hardware must conform to 3.8.4.6 (2) (one hand, closed fist or no tight grasp, at most 22 N). As cut, any 'hardware' would do. The quote is cut at the same place.",
+     "correct": "shall be equipped with lever-type faucets or hardware conforming to Sentence 3.8.4.6.(2)"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "3.8.4.4 (3)",
+   "page": null,
+   "quote": "An electrical rough-in shall be located below the counter top to allow for the installation of an electrical receptacle",
+   "what": "Adaptable homes: wiring prepared below the kitchen worktop, so that a socket outlet can later be set at its front or side."
+  },
+  {
+   "clause": "3.8.3.25 (1) h vii",
+   "page": null,
+   "quote": "the clear floor spaces required for the fixtures in Subclauses (iv), (v) and (vi) are permitted to overlap,",
+   "what": "Bathroom of a barrier-free sleeping unit: the clear floor at toilet, washbasin and shower or bathtub may overlap. The same permission for homes stands in the setting of 6513 to 6516."
+  }
+ ]
+}

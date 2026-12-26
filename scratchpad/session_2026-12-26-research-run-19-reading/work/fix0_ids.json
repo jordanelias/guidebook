@@ -1,0 +1,25 @@
+{
+"li7.1": {
+"extraction_id": 5956,
+"retired": true,
+"retired_at": "2026-12-26 04:32",
+"dry_run": false
+},
+"li7.2": {
+"extraction_id": 5957,
+"retired": true,
+"retired_at": "2026-12-26 04:32",
+"dry_run": false
+},
+"scan1": {
+"table": "source_scans",
+"scan_id": 239,
+"was": {
+"notes": "Read on 2026-12-26: chapter 12 of the regulation, paragraphs 12-1 to 12-18, as the page of Lovdata prints them; the rest of the page is menus. Paragraph 12-6 is held as a source of its own (REF-01083), and two figures of 12-16, the slope of 1:15 and the height of 1.0 m between landings, under REF-01012; none of them is recorded again here. The authority's guide to the regulation is another document and was not read. Left out because they are about safety or use in general and not about disability: glass that must not break or be fallen through (12-17), child locks on windows, sorting of waste, the area of storerooms (12-10), doors of saunas and cold rooms."
+},
+"now": {
+"notes": "Read on 2026-12-26: chapter 12 of the regulation, paragraphs 12-1 to 12-18, as the page of Lovdata prints them; the rest of the page is menus. Paragraph 12-6 is held as a source of its own (REF-01083), and two figures of 12-16, the slope of 1:15 and the height of 1.0 m between landings, under REF-01012; none of them is recorded again here. The authority's guide to the regulation is another document and was not read. Left out because they are about safety or use in general and not about disability: glass that must not break or be fallen through (12-17), child locks on windows, sorting of waste, the area of storerooms (12-10), doors of saunas and cold rooms. By paragraph 1-2 of the regulation most of the chapter does not bind detached homes of up to 30 m2 and holiday homes with one home, and in homes for students built by student welfare bodies or let to students for 20 years it is enough that a fifth of the homes are accessible, with an accessible toilet for visitors on every storey where the building must have a lift."
+},
+"dry_run": false
+}
+}

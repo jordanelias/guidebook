@@ -1,0 +1,630 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/read_N3.json",
+ "rows": [
+  {
+   "id": 6333,
+   "ok": true
+  },
+  {
+   "id": 6334,
+   "ok": true
+  },
+  {
+   "id": 6335,
+   "ok": true
+  },
+  {
+   "id": 6336,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The term is defined as valves and pipes behind a toilet against which a leaning back comes to rest; the clause is about how the flush is worked (automatic).",
+     "correct": "a term for how a flush is worked (automatic, or by a control within reach); not \"flush valves and related plumbing\""
+    },
+    {
+     "field": "setting",
+     "problem": "Automatic is one of two permitted ways; the setting presents it as the only one.",
+     "correct": "flush of a urinal for people with limited mobility in buildings that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead; one of two ways, the other being a flush that works with a closed fist, 900 mm to 1100 mm above the floor"
+    }
+   ]
+  },
+  {
+   "id": 6337,
+   "ok": true
+  },
+  {
+   "id": 6338,
+   "ok": true
+  },
+  {
+   "id": 6339,
+   "ok": true
+  },
+  {
+   "id": 6340,
+   "ok": true
+  },
+  {
+   "id": 6341,
+   "ok": true
+  },
+  {
+   "id": 6342,
+   "ok": true
+  },
+  {
+   "id": 6343,
+   "ok": true
+  },
+  {
+   "id": 6344,
+   "ok": true
+  },
+  {
+   "id": 6345,
+   "ok": true
+  },
+  {
+   "id": 6346,
+   "ok": true
+  },
+  {
+   "id": 6347,
+   "ok": true
+  },
+  {
+   "id": 6348,
+   "ok": true
+  },
+  {
+   "id": 6349,
+   "ok": true
+  },
+  {
+   "id": 6350,
+   "ok": true
+  },
+  {
+   "id": 6351,
+   "ok": true
+  },
+  {
+   "id": 6352,
+   "ok": true
+  },
+  {
+   "id": 6353,
+   "ok": true
+  },
+  {
+   "id": 6354,
+   "ok": true
+  },
+  {
+   "id": 6355,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The term \"mirror\" is defined as a mirror inside a lift car; this is a washroom mirror tilted for a seated person.",
+     "correct": "mirror over the whole wall or leaning forward at a washbasin"
+    }
+   ]
+  },
+  {
+   "id": 6356,
+   "ok": true
+  },
+  {
+   "id": 6357,
+   "ok": true
+  },
+  {
+   "id": 6358,
+   "ok": true
+  },
+  {
+   "id": 6359,
+   "ok": true
+  },
+  {
+   "id": 6360,
+   "ok": true
+  },
+  {
+   "id": 6361,
+   "ok": true
+  },
+  {
+   "id": 6362,
+   "ok": true
+  },
+  {
+   "id": 6363,
+   "ok": true
+  },
+  {
+   "id": 6364,
+   "ok": true
+  },
+  {
+   "id": 6365,
+   "ok": true
+  },
+  {
+   "id": 6366,
+   "ok": true
+  },
+  {
+   "id": 6367,
+   "ok": true
+  },
+  {
+   "id": 6368,
+   "ok": true
+  },
+  {
+   "id": 6369,
+   "ok": true
+  },
+  {
+   "id": 6370,
+   "ok": true
+  },
+  {
+   "id": 6371,
+   "ok": true
+  },
+  {
+   "id": 6372,
+   "ok": true
+  },
+  {
+   "id": 6373,
+   "ok": true
+  },
+  {
+   "id": 6374,
+   "ok": true
+  },
+  {
+   "id": 6375,
+   "ok": true
+  },
+  {
+   "id": 6376,
+   "ok": true
+  },
+  {
+   "id": 6377,
+   "ok": true
+  },
+  {
+   "id": 6378,
+   "ok": true
+  },
+  {
+   "id": 6379,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "\"clean shelf\" is defined as a shelf reached from the toilet, for catheters; the clause is about recessed soap holders in a shower.",
+     "correct": "a term for a soap holder in a shower; not \"clean shelf\""
+    }
+   ]
+  },
+  {
+   "id": 6380,
+   "ok": true
+  },
+  {
+   "id": 6381,
+   "ok": true
+  },
+  {
+   "id": 6382,
+   "ok": true
+  },
+  {
+   "id": 6383,
+   "ok": true
+  },
+  {
+   "id": 6384,
+   "ok": true
+  },
+  {
+   "id": 6385,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"home\" leaves out building types: 3.8.2.8.(14) says a suite of residential occupancy required to be barrier-free, and 3.8.3.25.(1)(h)(vi) applies this article to bathtubs in barrier-free sleeping units of roofed accommodation (hotels, motels), 3.8.3.26.(3)(e) to suites of care.",
+     "correct": "room with an accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead; diameter"
+    }
+   ]
+  },
+  {
+   "id": 6386,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"home\" leaves out building types: 3.8.2.8.(14) says a suite of residential occupancy required to be barrier-free, and 3.8.3.25.(1)(h)(vi) applies this article to bathtubs in barrier-free sleeping units of roofed accommodation (hotels, motels), 3.8.3.26.(3)(e) to suites of care.",
+     "correct": "accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead"
+    }
+   ]
+  },
+  {
+   "id": 6387,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"home\" leaves out building types: 3.8.2.8.(14) says a suite of residential occupancy required to be barrier-free, and 3.8.3.25.(1)(h)(vi) applies this article to bathtubs in barrier-free sleeping units of roofed accommodation (hotels, motels), 3.8.3.26.(3)(e) to suites of care.",
+     "correct": "accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead; clear floor beside the whole length of the bath, width"
+    }
+   ]
+  },
+  {
+   "id": 6388,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"home\" leaves out building types: 3.8.2.8.(14) says a suite of residential occupancy required to be barrier-free, and 3.8.3.25.(1)(h)(vi) applies this article to bathtubs in barrier-free sleeping units of roofed accommodation (hotels, motels), 3.8.3.26.(3)(e) to suites of care.",
+     "correct": "accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead"
+    }
+   ]
+  },
+  {
+   "id": 6389,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"home\" leaves out building types: 3.8.2.8.(14) says a suite of residential occupancy required to be barrier-free, and 3.8.3.25.(1)(h)(vi) applies this article to bathtubs in barrier-free sleeping units of roofed accommodation (hotels, motels), 3.8.3.26.(3)(e) to suites of care.",
+     "correct": "taps of an accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead; they must work with a closed fist"
+    }
+   ]
+  },
+  {
+   "id": 6390,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"home\" leaves out building types: 3.8.2.8.(14) says a suite of residential occupancy required to be barrier-free, and 3.8.3.25.(1)(h)(vi) applies this article to bathtubs in barrier-free sleeping units of roofed accommodation (hotels, motels), 3.8.3.26.(3)(e) to suites of care.",
+     "correct": "grab bars of an accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead; each of three bars"
+    }
+   ]
+  },
+  {
+   "id": 6391,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"home\" leaves out building types: 3.8.2.8.(14) says a suite of residential occupancy required to be barrier-free, and 3.8.3.25.(1)(h)(vi) applies this article to bathtubs in barrier-free sleeping units of roofed accommodation (hotels, motels), 3.8.3.26.(3)(e) to suites of care.",
+     "correct": "grab bars of an accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead; lower end of the two upright bars, one at each end of the bath"
+    }
+   ]
+  },
+  {
+   "id": 6392,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"home\" leaves out building types: 3.8.2.8.(14) says a suite of residential occupancy required to be barrier-free, and 3.8.3.25.(1)(h)(vi) applies this article to bathtubs in barrier-free sleeping units of roofed accommodation (hotels, motels), 3.8.3.26.(3)(e) to suites of care.",
+     "correct": "grab bars of an accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead; the level bar along the bath"
+    },
+    {
+     "field": "quote",
+     "problem": "The quote stops before the level bar; it holds only the two upright bars, so the figure for the level bar is not in it.",
+     "correct": "one of which is located horizontally along the length of the bathtub at 180 mm to 280 mm above the bathtub rim,"
+    },
+    {
+     "field": "groups",
+     "problem": "The basis quotes the upright bars, not the level bar this row is about.",
+     "correct": "same three groups, on the words 'located horizontally along the length of the bathtub'"
+    }
+   ]
+  },
+  {
+   "id": 6393,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"home\" leaves out building types: 3.8.2.8.(14) says a suite of residential occupancy required to be barrier-free, and 3.8.3.25.(1)(h)(vi) applies this article to bathtubs in barrier-free sleeping units of roofed accommodation (hotels, motels), 3.8.3.26.(3)(e) to suites of care.",
+     "correct": "grab bars of an accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead; the two upright bars"
+    }
+   ]
+  },
+  {
+   "id": 6394,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"home\" leaves out building types: 3.8.2.8.(14) says a suite of residential occupancy required to be barrier-free, and 3.8.3.25.(1)(h)(vi) applies this article to bathtubs in barrier-free sleeping units of roofed accommodation (hotels, motels), 3.8.3.26.(3)(e) to suites of care.",
+     "correct": "accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead"
+    }
+   ]
+  },
+  {
+   "id": 6395,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"home\" leaves out building types: 3.8.2.8.(14) says a suite of residential occupancy required to be barrier-free, and 3.8.3.25.(1)(h)(vi) applies this article to bathtubs in barrier-free sleeping units of roofed accommodation (hotels, motels), 3.8.3.26.(3)(e) to suites of care.",
+     "correct": "accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead"
+    },
+    {
+     "field": "groups",
+     "problem": "The links rest on \"slip-resistant\" (people who walk with difficulty, A-STABLE), which concerns the bath floor, not the shower head.",
+     "correct": "MOB, d510, A-REACH (context): 'hand-held shower head' -- as in the shower rows 6376 and 6377"
+    }
+   ]
+  },
+  {
+   "id": 6396,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"home\" leaves out building types: 3.8.2.8.(14) says a suite of residential occupancy required to be barrier-free, and 3.8.3.25.(1)(h)(vi) applies this article to bathtubs in barrier-free sleeping units of roofed accommodation (hotels, motels), 3.8.3.26.(3)(e) to suites of care.",
+     "correct": "accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead"
+    },
+    {
+     "field": "groups",
+     "problem": "The links rest on \"slip-resistant\" (people who walk with difficulty, A-STABLE), which concerns the bath floor, not the shower head.",
+     "correct": "MOB, d510, A-REACH (context): 'hand-held shower head' -- as in the shower rows 6376 and 6377"
+    }
+   ]
+  },
+  {
+   "id": 6397,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "3.8.2.9.(1) opens \"In a building of assembly occupancy\"; the setting leaves out that building type, so a meeting room in an office building would seem to be covered.",
+     "correct": "halls, meeting rooms and theatres of more than 100 m2, and all classrooms and court rooms, in a building of assembly occupancy that must be barrier-free in Nova Scotia, if the standard CSA B651 is not followed instead"
+    }
+   ]
+  },
+  {
+   "id": 6398,
+   "ok": true
+  },
+  {
+   "id": 6399,
+   "ok": true
+  },
+  {
+   "id": 6400,
+   "ok": true
+  },
+  {
+   "id": 6401,
+   "ok": true
+  },
+  {
+   "id": 6402,
+   "ok": true
+  },
+  {
+   "id": 6403,
+   "ok": true
+  },
+  {
+   "id": 6404,
+   "ok": true
+  },
+  {
+   "id": 6405,
+   "ok": true
+  },
+  {
+   "id": 6406,
+   "ok": true
+  },
+  {
+   "id": 6407,
+   "ok": true
+  },
+  {
+   "id": 6408,
+   "ok": true
+  },
+  {
+   "id": 6409,
+   "ok": true
+  },
+  {
+   "id": 6410,
+   "ok": true
+  },
+  {
+   "id": 6411,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception \"unless a portable unit is available for use\" for camping accommodation, that this and the hotel case (ii) hang on having to provide barrier-free suites, the publicly accessible place, and the CSA B651 alternative that the sister rows carry.",
+     "correct": "buildings in Nova Scotia, if the standard CSA B651 is not followed instead, in a publicly accessible place: with 4 or more public telephones inside and outside; or with any telephones in a Group A, B, D or E building above 600 m2; in a hotel or motel above 600 m2 or that must have a barrier-free suite; and in camping accommodation that must have barrier-free suites, unless a portable unit is available"
+    }
+   ]
+  },
+  {
+   "id": 6412,
+   "ok": true
+  },
+  {
+   "id": 6413,
+   "ok": true
+  },
+  {
+   "id": 6414,
+   "ok": true
+  },
+  {
+   "id": 6415,
+   "ok": true
+  },
+  {
+   "id": 6416,
+   "ok": true
+  },
+  {
+   "id": 6417,
+   "ok": true
+  },
+  {
+   "id": 6418,
+   "ok": true
+  },
+  {
+   "id": 6419,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The value breaks off before the second half of the duty, which row 6417 keeps for the wheelchair places.",
+     "correct": "provide a choice of viewing location on every level with a barrier-free path of travel and a clear view of the event taking place"
+    }
+   ]
+  },
+  {
+   "id": 6420,
+   "ok": true
+  },
+  {
+   "id": 6421,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Wrong condition: Note 4 to Table 3.8.3.1 says emergency showers and eye wash stations must comply with these regulations where installed even if the CSA standard is used for the design. Also 3.8.2.13.(1) limits the duty to an area where a barrier-free path of travel is required.",
+     "correct": "station for washing the eyes in an emergency, in buildings that must be barrier-free in Nova Scotia, in an area where a barrier-free path of travel is required, also when the standard CSA B651 is followed for the rest; clear floor in front, width"
+    }
+   ]
+  },
+  {
+   "id": 6422,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Wrong condition: Note 4 to Table 3.8.3.1 says emergency showers and eye wash stations must comply with these regulations where installed even if the CSA standard is used for the design. Also 3.8.2.13.(1) limits the duty to an area where a barrier-free path of travel is required.",
+     "correct": "station for washing the eyes in an emergency, in buildings that must be barrier-free in Nova Scotia, in an area where a barrier-free path of travel is required, also when the standard CSA B651 is followed for the rest; clear floor in front, length"
+    }
+   ]
+  },
+  {
+   "id": 6423,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Wrong condition: Note 4 to Table 3.8.3.1 says emergency showers and eye wash stations must comply with these regulations where installed even if the CSA standard is used for the design. Also 3.8.2.13.(1) limits the duty to an area where a barrier-free path of travel is required.",
+     "correct": "station for washing the eyes in an emergency, in buildings that must be barrier-free in Nova Scotia, in an area where a barrier-free path of travel is required, also when the standard CSA B651 is followed for the rest; height of the spray heads above the floor"
+    }
+   ]
+  },
+  {
+   "id": 6424,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Wrong condition: Note 4 to Table 3.8.3.1 says emergency showers and eye wash stations must comply with these regulations where installed even if the CSA standard is used for the design. Also 3.8.2.13.(1) limits the duty to an area where a barrier-free path of travel is required.",
+     "correct": "station for washing the eyes in an emergency, in buildings that must be barrier-free in Nova Scotia, in an area where a barrier-free path of travel is required, also when the standard CSA B651 is followed for the rest"
+    }
+   ]
+  },
+  {
+   "id": 6425,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Wrong condition: Note 4 to Table 3.8.3.1 says emergency showers and eye wash stations must comply with these regulations where installed even if the CSA standard is used for the design. Also 3.8.2.13.(1) limits the duty to an area where a barrier-free path of travel is required.",
+     "correct": "clear floor centred under an emergency shower in buildings that must be barrier-free in Nova Scotia, in an area where a barrier-free path of travel is required, also when the standard CSA B651 is followed for the rest; one side"
+    }
+   ]
+  },
+  {
+   "id": 6426,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Wrong condition: Note 4 to Table 3.8.3.1 says emergency showers and eye wash stations must comply with these regulations where installed even if the CSA standard is used for the design. Also 3.8.2.13.(1) limits the duty to an area where a barrier-free path of travel is required.",
+     "correct": "clear floor centred under an emergency shower in buildings that must be barrier-free in Nova Scotia, in an area where a barrier-free path of travel is required, also when the standard CSA B651 is followed for the rest; the other side"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "3.8.3.17 (3)",
+   "page": null,
+   "quote": "If individual shower stalls are provided for use by residents and patients in buildings of Group B, Division 2, 3 or 4, care, treatment or home-type care occupancies , they shall conform to the requirements of Sentence (1) except where a) common showers are provided in conformance with Sentence (1), or b) common bathtubs equipped with hoist mechanisms to accommodate residents and patients are available.",
+   "what": "Duty and exception for residents' and patients' own showers in care buildings; no shower row carries the exception"
+  },
+  {
+   "clause": "3.8.3.19 (2)",
+   "page": null,
+   "quote": "Assistive listening systems or adaptive technologies required by Sentence 3.8.2.9.(2) shall provide for the clear communication required for the exchange of information, goods or services.",
+   "what": "What a listening system at a service counter must achieve"
+  },
+  {
+   "clause": "3.8.3.21 (5)",
+   "page": null,
+   "quote": "Where public telephones are provided, at least one electrical receptacle shall be provided within 500 mm of one of the public telephones.",
+   "what": "Socket near a public telephone, at most 500 mm away"
+  },
+  {
+   "clause": "3.8.3.22 (1) a",
+   "page": null,
+   "quote": "at least one designated space shall be clear and level for each increment of 200 seats and the remaining designated spaces shall be level and have removable seats,",
+   "what": "Number of wheelchair places kept clear and level (one per 200 seats); the rest level with removable seats"
+  },
+  {
+   "clause": "3.8.3.22 (1) d",
+   "page": null,
+   "quote": "they shall be located adjoining a barrier-free path of travel without infringing on egress from any row of seating or any aisle requirements,",
+   "what": "Wheelchair places adjoin the barrier-free path and do not hinder the way out; also binds waiting rooms through (2) b"
+  },
+  {
+   "clause": "3.8.3.22 (2) a",
+   "page": null,
+   "quote": "be clear and level, and",
+   "what": "Wheelchair places in waiting rooms are clear and level"
+  },
+  {
+   "clause": "3.8.3.22 (3) a",
+   "page": null,
+   "quote": "be located adjoining an aisle without infringing on egress from any row of seating or any aisle requirements,",
+   "what": "Adaptable seats stand beside an aisle; the words are in the quote of 6418 but no row holds them"
+  },
+  {
+   "clause": "3.8.3.23 (1) a and (2) a",
+   "page": null,
+   "quote": "be located along the barrier-free path of travel,",
+   "what": "Eye wash stations and emergency showers stand along the barrier-free path of travel"
+  },
+  {
+   "clause": "3.8.3.16 (1) h",
+   "page": null,
+   "quote": "in an area that is accessible to persons in wheelchairs.",
+   "what": "Towels or hand dryer stand where a person in a wheelchair can come; neither 6352 nor 6353 says so outside the quote"
+  }
+ ]
+}

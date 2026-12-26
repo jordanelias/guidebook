@@ -1,0 +1,199 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/again_T.json",
+ "rows": [
+  {
+   "id": 6001,
+   "ok": true
+  },
+  {
+   "id": 6524,
+   "ok": true
+  },
+  {
+   "id": 6007,
+   "ok": true
+  },
+  {
+   "id": 6010,
+   "ok": true
+  },
+  {
+   "id": 6012,
+   "ok": true
+  },
+  {
+   "id": 6525,
+   "ok": true
+  },
+  {
+   "id": 6526,
+   "ok": true
+  },
+  {
+   "id": 6527,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The figure is that the door opener shall be clearly visible. The three links rest on 'betjeningshøyde', the words of the other requirement in the same sentence, and the group that visibility plainly concerns is missing.",
+     "correct": "BLIND, b210, A-NOSIGHT (context): 'godt synlig' -- what is clearly visible is found by people who see badly; without MOB, d465 and A-REACH"
+    }
+   ]
+  },
+  {
+   "id": 6020,
+   "ok": true
+  },
+  {
+   "id": 6022,
+   "ok": true
+  },
+  {
+   "id": 6023,
+   "ok": true
+  },
+  {
+   "id": 6024,
+   "ok": true
+  },
+  {
+   "id": 6025,
+   "ok": true
+  },
+  {
+   "id": 6026,
+   "ok": true
+  },
+  {
+   "id": 6027,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is defined as a level platform between successive ramp runs, sized for rest, turning or retreat. § 12-14 (1) e is on landings of stairs, sized to prevent and stop falls.",
+     "correct": "stair landing"
+    }
+   ]
+  },
+  {
+   "id": 6029,
+   "ok": true
+  },
+  {
+   "id": 6030,
+   "ok": true
+  },
+  {
+   "id": 6031,
+   "ok": true
+  },
+  {
+   "id": 6034,
+   "ok": true
+  },
+  {
+   "id": 6036,
+   "ok": true
+  },
+  {
+   "id": 6048,
+   "ok": true
+  },
+  {
+   "id": 6051,
+   "ok": true
+  },
+  {
+   "id": 6052,
+   "ok": true
+  },
+  {
+   "id": 6053,
+   "ok": true
+  },
+  {
+   "id": 6528,
+   "ok": true
+  },
+  {
+   "id": 6529,
+   "ok": true
+  },
+  {
+   "id": 6530,
+   "ok": true
+  },
+  {
+   "id": 6054,
+   "ok": true
+  },
+  {
+   "id": 6531,
+   "ok": true
+  },
+  {
+   "id": 6532,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The clause asks that information be easy to read and perceive (\"Informasjon skal være lett å lese og oppfatte\"); it says nothing of letters or typeface, while the subject is defined as the kind of letters on a sign or display.",
+     "correct": "information that is easy to read and perceive"
+    }
+   ]
+  },
+  {
+   "id": 6533,
+   "ok": true
+  },
+  {
+   "id": 6534,
+   "ok": true
+  },
+  {
+   "id": 6523,
+   "ok": true
+  },
+  {
+   "id": 5944,
+   "ok": true
+  },
+  {
+   "id": 5952,
+   "ok": true
+  },
+  {
+   "id": 5958,
+   "ok": true
+  },
+  {
+   "id": 5959,
+   "ok": true
+  },
+  {
+   "id": 5966,
+   "ok": true
+  },
+  {
+   "id": 5971,
+   "ok": true
+  },
+  {
+   "id": 5972,
+   "ok": true
+  },
+  {
+   "id": 5973,
+   "ok": true
+  },
+  {
+   "id": 5974,
+   "ok": true
+  },
+  {
+   "id": 5976,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

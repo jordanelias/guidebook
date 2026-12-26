@@ -1,0 +1,362 @@
+@cr3b 3.8.3.4 (2) c
+Q have a smooth transition from the ramp and adjacent|surfaces
+S P112 q § have a smooth transition from the ramp and adjacent surfaces
+C surface of a curb ramp, its flared sides included, at {bf}
+R own
+L MOB d465 A-REACH § c § smooth transition § {ty}
+
+@sn5b 3.8.3.9 (4) e
+Q be colour-contrasted with the background|
+S T378 q § be colour-contrasted with the background
+C floor plan on the wall of {bf}, with exits and ways out; no figure is given
+R own
+L BLIND b210 A-NOSIGHT § c § colour-contrasted § {lv}
+
+@wc2b 3.8.3.14 (1) b
+Q flush automatically or be equipped with a flushing|transfer side, and
+S T167 q § is located no more than 350 mm from the transfer side § § § § the control, if the flush is not automatic
+S T167 q § flush automatically or be equipped with a flushing control
+C flush of a toilet for disabled people in {bf}; a control must work with a closed fist
+R own
+L MOB d530 A-REACH § c § transfer side § {re}
+
+@ur2b 3.8.3.15 (2) e
+Q have a flush valve that i) is automatic, or|above the floor, and
+S T167 q § is automatic, or ii) complies with Clause 3.8.3.8.(1)(b)
+C flush of a urinal for people with limited mobility in {bf}: automatic, or worked with a closed fist
+R own
+L MOB d445 A-REACH § n § limited mobility
+
+@mi2 3.8.3.16 (2)
+Q mounted with their bottom edge not more than|person in a wheelchair.
+S T454 q § fixed in an inclined position so as to be usable by a person in a wheelchair
+C at least one mirror in a barrier-free washroom of {bf}; one of two ways, the other being an upright mirror whose lower edge is at most 1100 mm above the floor
+R own
+L MOB d465 A-REACH § n § person in a wheelchair
+
+@sh11b 3.8.3.17 (1) j
+Q have recessed soap holders that can be reached from a seated position.|
+S V:soap q § recessed soap holders that can be reached from a seated position
+C barrier-free shower in {bf}
+R own
+L MOB d510 A-REACH § c § seated position § {re}
+
+@bt4b 3.8.3.18 (1) f iv
+Q one of which is located horizontally along the length of the bathtub|bathtub rim,
+S P135 r § 180 to 280 § mm § between § 180 mm to 280 mm
+C the level grab bar of an accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead
+R own
+L MOB d510 A-STABLE § c § located horizontally along the length of the bathtub § {hr}
+
+@bt5b 3.8.3.18 (1) h
+Q be equipped with a hand-held shower head with not less than|2030 mm.
+S T290 q § a hand-held shower head with not less than 1800 mm of flexible hose
+S P25 q § used in a fixed position at a height of 1200 mm to 2030 mm
+C accessible bathtub in a barrier-free home, care suite or hotel sleeping unit in Nova Scotia, if the standard CSA B651 is not followed instead
+R own
+L MOB d510 A-REACH § c § hand-held shower head § {re}
+
+@ws3b 3.8.3.22 (3)
+Q be located adjoining an aisle without infringing on egress|taking place.
+S V:seat q § provide a choice of viewing location on every level with a barrier-free path of travel and a clear view of the event taking place
+S V:seat q § be located adjoining an aisle without infringing on egress from any row of seating or any aisle requirements
+C adaptable seats in a hall with more than 25 fixed seats, in {bf}
+R own
+L MOB d420 A-STABLE § c § removable armrest § A person sits down from the side
+
+@sl7b 3.8.3.25 (1) j iii
+Q has door viewers installed at a height between 1050 mm|finished floor.
+S P25 r § 1450 to 1550 § mm § between § between 1450 mm and 1550 mm
+C upper door viewer in the entrance door of a barrier-free sleeping unit in a hotel or other lodging in {bf}; above the finished floor; there is a lower one too
+R own
+
+@ki7b 3.8.3.26 (4) g
+Q with handles that are easily graspable, and ii)|upper cabinets, and
+S T167 q § with handles that are easily graspable
+S T349 q § mounted at the top of base cabinets and bottom of upper cabinets
+C handles of doors and drawers of the kitchen cabinets in {care}
+R own
+L LMB d440 A-PRECISION § c § easily graspable § {gr}
+L MOB d465 A-REACH § c § top of base cabinets and bottom of upper cabinets § {re}
+
+@ad2b 3.8.4.2 (3)
+Q The entrance door to a building described in Clause|parking area.
+S T552 q § easily accessed and capable of being made barrier-free from a sidewalk or parking area
+C entrance door of detached, semi-detached, row and other small houses in Nova Scotia, new or altered; the threshold rule of 13 mm does not bind it
+R own
+L MOB d465 A-REACH § c § capable of being made barrier-free § {ty}
+
+@ad10b 3.8.4.6 (2)
+Q all controls in a dwelling unit shall be operable|22 N.
+S T167 q § with one hand, using i) a closed fist position, or ii) another method of operation that does not require tight grasping, pinching or twisting of the wrist
+C controls in {ad}: switches, thermostats, outlets, but not those over a kitchen counter; door handles, locks, taps and shower heads need only allow such hardware to be fitted
+R own
+L LMB d445 A-PRECISION § c § does not require tight grasping § {gr}
+
+@ad12b 3.8.4.4 (1)
+Q shall be equipped with lever-type faucets or hardware|3.8.4.6.(2).
+S T191 q § shall be equipped with lever-type faucets or hardware conforming to Sentence 3.8.4.6.(2)
+C kitchen sinks of {ad}; washbasins too, by 3.8.4.5 (1); the sentence it names asks for work with one hand, without a tight grasp, by at most 22 N
+R own
+L LMB d445 A-PRECISION § c § lever-type § {gr}
+
+@ad13 3.8.4.4 (3)
+Q An electrical rough-in shall be located below the counter top|electrical receptacle
+S T268 q § An electrical rough-in shall be located below the counter top to allow for the installation of an electrical receptacle
+C kitchen of {ad}: wiring made ready, so that an outlet can later be set at the front or side of the worktop
+R own
+L MOB d465 A-REACH § c § below the counter top § {re}
+
+@sl5b 3.8.3.25 (1) h vii
+Q the clear floor spaces required for the fixtures|permitted to overlap,
+S P48 q § are permitted to overlap
+C clear floor at toilet, washbasin, mirror, and shower or bathtub, in the bathroom of a barrier-free sleeping unit in a hotel or other lodging in {bf}
+R own
+L MOB d465 A-REACH § n § persons in wheelchairs
+
+@m1 3.8.2.1 (5)
+Q Where an alteration on the entrance level is made|3.8.3.4.(3).
+S T455 q § one sleeping unit conforming to Article 3.8.3.25., b) a barrier-free entrance designed in accordance with Subsection 3.8.3., c) a barrier-free path of travel
+C houses in Nova Scotia that lodge no more than 10 people, the owner's family included, when an alteration on the entrance level adds sleeping places; a parking stall for each such unit too
+R own
+L MOB d465 A-REACH § c § barrier-free entrance § {ty}
+
+@m2 3.8.2.2 (4)
+Q If a walkway or pedestrian bridge connects two barrier-free|shall be barrier-free
+S T048 q § the path of travel from one storey to the other storey by means of a walkway or bridge shall be barrier-free
+C {b2}
+R own
+L MOB d465 A-REACH § c § walkway or bridge § {ty}
+
+@m3 3.8.2.2 (7)
+Q vision glass or transparent doors and panels|by the Code.
+S T149 q § vision glass or transparent doors and panels complying with Article 3.3.1.20. shall be used
+C barrier-free entrances of {b2}, places of detention excepted
+R own
+
+@m4 3.8.2.3 (1)
+Q a barrier-free path of travel from the entrances required|floor areas
+S T048 q § shall be provided throughout the entrance storey and within all normally occupied floor areas
+C {b2}; not to rooms for services and machines, nor to a storey above or below without a lift unless it is 600 m2 or more, holds what the entrance storey lacks, or has a hall of more than 100 m2, nor within homes unless they must be barrier-free
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § {ty}
+
+@m5 3.8.2.4 (2)
+Q The route from the escalator or inclined moving walk|appropriate signs.
+S T028 q § shall be clearly indicated by appropriate signs
+C way from an escalator or inclined moving walk to the barrier-free path between storeys, in {b2}
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § {ty}
+
+@m6 3.8.2.5 (1)
+Q A direct exterior barrier-free path of travel|a public thoroughfare.
+S T048 q § A direct exterior barrier-free path of travel
+C between a barrier-free entrance and the barrier-free parking, the place where vehicles set people down, and the street, at {b2}
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § {ty}
+
+@m7 3.8.2.5 (2)
+Q a barrier-free path of travel that complies with Subsection 3.8.3. shall be provided between each parking level|storage garage
+S T048 q § between each parking level with barrier-free parking and all other parts of the building
+C garages of {b2}
+R own
+L MOB d465 A-REACH § c § barrier-free parking § {ty}
+
+@m8 3.8.2.8 (2)
+Q at least one water-closet stall shall be barrier-free|
+S T072 q § at least one water-closet stall shall be barrier-free
+C washroom with more than two toilets, or more than one toilet and a urinal, on a barrier-free storey of {b2}; not within a home or a suite of care, except one that must itself be barrier-free
+R own
+L MOB d530 A-SELFCARE § c § water-closet stall § {ty}
+
+@m9 3.8.2.8 (4)
+Q at least one barrier-free water closet shall be provided|entrance storey
+S T072 q § at least one barrier-free water closet shall be provided in the entrance storey
+C {b2} that must have toilets; not where a barrier-free path leads to barrier-free toilets elsewhere in the building, nor where the toilets are for homes only
+R own
+L MOB d530 A-SELFCARE § c § barrier-free water closet § {ty}
+
+@m10 3.8.2.8 (6)
+Q at least one urinal for persons with limited mobility|10 urinals.
+S T072 q § at least one urinal for persons with limited mobility conforming to Subsection 3.8.3. shall be provided for every 10 urinals
+C barrier-free washroom with urinals in {b2}
+R own
+L MOB d530 A-STABLE § n § persons with limited mobility
+
+@m11 3.8.2.8 (12)
+Q at least one shower stall in each group of showers|Subsection 3.8.3.
+S T496 q § at least one shower stall in each group of showers shall comply with Subsection 3.8.3.
+C {b2} with showers; not within a suite of care or a home
+R own
+L MOB d510 A-SELFCARE § c § shower stall § {ty}
+
+@m12 3.8.2.8 (13)
+Q At each location where a showering facility is provided|shall be provided.
+S T496 q § at least one universal dressing and shower room conforming to Subsection 3.8.3. shall be provided
+C showers for the public, customers or employees in {b2}
+R own
+L MOB d510 A-SELFCARE § c § universal dressing and shower room § {ty}
+
+@m13 3.8.2.8 (16)
+Q Where laboratory sinks are installed in classrooms|Subsection 3.8.3.
+S T190 q § one in 20 sinks or part thereof, but not less than 1
+C laboratory sinks in classrooms of {b2}
+R own
+L MOB d465 A-REACH § c § laboratory sinks § {ty}
+
+@m14 3.8.2.10 (1)
+Q shall be installed to indicate the location of a)|Article 3.3.1.7.
+S T462 q § barrier-free entrances
+S T019 q § barrier-free washrooms, c) barrier-free showers, d) barrier-free elevators, e) barrier-free parking spaces, f) facilities for persons with hearing disabilities
+C signs that must show these places in {b2}
+R own
+L MOB d465 A-REACH § c § barrier-free entrances § {ty}
+L DEAF b230 A-NOSOUND § n § persons with hearing disabilities
+
+@m15 3.8.2.10 (2)
+Q Where a washroom is not designed to accommodate|barrier-free facilities.
+S T499 q § signs providing visual and tactile information in accordance with Subsection 3.8.3. shall be installed to indicate the location of barrier-free facilities
+C at a washroom that disabled people cannot use, on a barrier-free storey of {b2}
+R own
+L MOB d465 A-REACH § n § persons with physical disabilities
+L BLIND b210 A-TACTILE § c § visual and tactile information § {fi}
+
+@m16 3.8.3.3 (1) c
+Q have a level area conforming to Clause 3.8.3.5.(1)(c) adjacent to each entrance doorway|
+S T204 q § have a level area conforming to Clause 3.8.3.5.(1)(c) adjacent to each entrance doorway
+C walk outdoors on a barrier-free path of travel to {bf}; the clause it names asks for 1700 mm by 1700 mm
+R own
+L MOB d465 A-REACH § c § level area § {lim}
+
+@m17 3.8.3.4 (1) b
+Q a curb ramp complying with Sentence (2), where there are curbs|pull-up space
+S T140 q § a curb ramp complying with Sentence (2), where there are curbs between the access aisle and the vehicle pull-up space
+C place outdoors where vehicles set people down, if there is one, at {bf}
+R own
+L MOB d465 A-REACH § c § curb ramp § {ty}
+
+@m18 3.8.3.4 (3) d
+Q be clearly marked as being for the use|physical disabilities,
+S T027 q § be clearly marked as being for the use of persons with physical disabilities
+C parking stall for disabled people at {bf}
+R own
+L MOB d465 A-REACH § n § persons with physical disabilities
+
+@m19 3.8.3.6 (6) a ii
+Q are marked with the International Symbol of Access|
+S T130 q § are marked with the International Symbol of Access
+C control of a power-operated door in {bf}, where the door does not open by itself
+R own
+L MOB d465 A-REACH § c § International Symbol of Access § The symbol tells wheelchair users which control is meant
+
+@m21 3.8.3.6 (13)
+Q Only the active leaf in a multiple-leaf door|this Article.
+S T387 q § Only the active leaf in a multiple-leaf door in a barrier-free path of travel need conform to the requirements of this Article
+C doors on a barrier-free path of travel in {bf}: width, force, floor space and closing time are asked of the active leaf only
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § {ty}
+
+@m22 3.8.3.8 (1) a i
+Q be in or adjacent to the barrier-free path of travel,|
+S T167 q § be in or adjacent to the barrier-free path of travel
+C controls on a barrier-free storey of {bf}, unless a rule of their own says otherwise
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § {re}
+
+@m23 3.8.3.9 (2) a
+Q have Braille and tactile characters in accordance with|Clauses 4.5.6.2 and 4.5.6.3
+S T499 q § have Braille and tactile characters
+C tactile signs at doors in {bf}; letter forms by the clauses of CSA B651, which were not read
+R own
+L BLIND b210 A-TACTILE § n § Braille
+
+@m24 3.8.3.10 (2) a
+Q be located along the barrier-free path of travel|
+S V:fount q § be located along the barrier-free path of travel
+C drinking fountain on a barrier-free storey of {bf}
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § {ty}
+
+@m25 3.8.3.11 (1)
+Q shall be equipped with controls that a) activate automatically|3.8.3.8.(1)(b).
+S T167 q § activate automatically, or b) comply with Clause 3.8.3.8.(1)(b)
+C station for filling water bottles in {bf}; by the clause it names, worked with one closed fist and at most 22 N
+R own
+L LMB d445 A-PRECISION § c § controls § {gr}
+
+@m26 3.8.3.11 (2) a
+Q be located along the barrier-free path of travel|
+S T167 q § be located along the barrier-free path of travel
+C station for filling water bottles on a barrier-free storey of {bf}
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § {ty}
+
+@m27 3.8.3.14 (1) d
+Q where it has a tank, have a securely attached tank top|
+S T293 q § have a securely attached tank top
+C toilet with a tank for disabled people in {bf}; the clause gives no reason
+R own
+L MOB d530 A-STABLE § c § securely attached § {hr}
+
+@m28 3.8.3.15 (1) c
+Q centred within the stall|
+S T009 q § centred within the stall
+C toilet in a stall for people with limited mobility in {bf}
+R own
+L MOB d530 A-STABLE § n § limited mobility
+
+@m29 3.8.3.17 (3)
+Q If individual shower stalls are provided for use by residents|are available.
+S T496 q § they shall conform to the requirements of Sentence (1) except where a) common showers are provided in conformance with Sentence (1), or b) common bathtubs equipped with hoist mechanisms to accommodate residents and patients are available
+C showers of residents and patients in buildings of care and treatment that must be barrier-free in Nova Scotia
+R own
+L MOB d510 A-SELFCARE § c § hoist mechanisms § A person who cannot stand is washed lying or sitting
+
+@m30 3.8.3.19 (2)
+Q shall provide for the clear communication|services.
+S T399 q § shall provide for the clear communication required for the exchange of information, goods or services
+C listening system or adaptive technology at a service counter in {bf}
+R own
+L DEAF b230 A-NOSOUND § c § clear communication § The system serves people who hear badly
+
+@m31 3.8.3.21 (5)
+Q Where public telephones are provided, at least one electrical|public telephones.
+S T268 q § at least one electrical receptacle shall be provided within 500 mm of one of the public telephones
+C public telephones in {bf}
+R own
+L DEAF b230 A-NOSOUND § c § electrical receptacle § A device for writing over the telephone line needs current
+
+@m32 3.8.3.22 (1) a
+Q at least one designated space shall be clear and level|removable seats
+S T364 q § at least one designated space shall be clear and level for each increment of 200 seats and the remaining designated spaces shall be level and have removable seats
+C places for wheelchairs in a hall of {bf}
+R own
+L MOB d465 A-REACH § c § designated space § {ty}
+
+@m33 3.8.3.22 (1) d
+Q they shall be located adjoining a barrier-free path of travel|aisle requirements
+S T364 q § located adjoining a barrier-free path of travel without infringing on egress from any row of seating or any aisle requirements
+C places for wheelchairs in a hall, and in waiting rooms, of {bf}
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § {ty}
+
+@m34 3.8.3.22 (2) a
+Q be clear and level|
+S T364 q § be clear and level
+C places for wheelchairs in waiting rooms of {bf}
+R own
+L MOB d465 A-REACH § c § clear and level § {ty}
+
+@m35 3.8.3.23 (1) a
+Q be located along the barrier-free path of travel|
+S T167 q § be located along the barrier-free path of travel
+C stations for washing the eyes, and emergency showers by sentence (2) a, in {b2}, in an area where a barrier-free path is required; also where the standard CSA B651 is followed
+R own
+L MOB d465 A-REACH § c § barrier-free path of travel § {ty}
+
+@m36 3.8.3.16 (1) h
+Q in an area that is accessible to persons in wheelchairs.|
+S T429 q § in an area that is accessible to persons in wheelchairs
+C towels or hand dryer in a barrier-free washroom of {bf}
+R own
+L MOB d465 A-REACH § n § persons in wheelchairs
