@@ -1,0 +1,173 @@
+{
+"C": {
+"ref_id": "REF-01264",
+"linked_slug": "accessible-circulation-geometry",
+"local_ref_id": "IT-301",
+"dry_run": false
+},
+"S": {
+"ref_id": "REF-01265",
+"linked_slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "CH-304",
+"dry_run": false
+},
+"kC": {
+"candidate_id": "959",
+"dry_run": false
+},
+"cC": {
+"candidate_id": 959,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01264",
+"suggested_slug": "accessible-circulation-geometry",
+"edge_owed": "db.py link-admission --exec-id 711 --ref-id REF-01264 --reason ... --session ..."
+},
+"lC": {
+"exec_id": 711,
+"ref_id": "REF-01264",
+"changed": true,
+"edge_added": true,
+"candidates": [
+959
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"uC": {
+"ref_id": "REF-01264",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Attini, Marino"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Prelato, Sergio"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Esposito, Nunziante"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Ferroni, Elena"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Fornaro, Giuseppe"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Marini, Fabrizio"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Perfler, Hubert"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Di Maglie, Angelo"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Leporini, Barbara"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Naccarato, Massimiliano"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Biglia, Vittorino"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Frasson, Samuele"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Squeglia, Raffaele"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Manfrino, Fulvia"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Chissotti, Luciano"
+}
+],
+"dry_run": false
+},
+"sC": {
+"ref_id": "REF-01264",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "IT-302",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "It says how the top and foot of a stair, a ramp at a kerb and a rail are to be marked for people who see little or nothing.",
+"dry_run": false
+},
+"sC2": {
+"ref_id": "REF-01264",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "IT-303",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The whole handbook is by and for blind and partially sighted people.",
+"dry_run": false
+},
+"cS": {
+"candidate_id": 951,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01265",
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility",
+"edge_owed": "db.py link-admission --exec-id 702 --ref-id REF-01265 --reason ... --session ..."
+},
+"lS": {
+"exec_id": 702,
+"ref_id": "REF-01265",
+"changed": true,
+"edge_added": true,
+"candidates": [
+951
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"tC": {
+"translation_id": 5483,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tS": {
+"translation_id": 5484,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}
