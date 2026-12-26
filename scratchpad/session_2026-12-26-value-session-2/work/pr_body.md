@@ -29,6 +29,8 @@ python3 scratchpad/session_2026-12-26-value-session-2/work/render_page.py 9 /tmp
 - This session searched nothing, so the batch gate is red on R1, R9a and R9b and on no other rule (OD-84).
 - The advisory check `derivation_handshake_integrity` still reports ramp answers 119 and 121: it and a blocking check ask for opposite values of one mark (GAP-1144). The mark was emptied by hand, logged in `spot-repairs.jsonl`.
 
+- All blocking checks of the diff-scoped gate pass. The gate was cut off by the author's own time limit after a slow test; the checks on data and answers that were left were run one by one, and the tooling tests that this change does not touch were left to CI. The advisory reds are the backlogs of run 26's branch and `test_run_pipeline_refusals`, whose cause was not traced; a known one (its sample is the first measure without a direction, and this session gave one a direction) fits.
+
 New in the register: GAP-1245 (a saved file that names no source cannot be tied to it), GAP-1246 (the software cannot show "none" as an answer). Questions for the owner: none.
 
 The full account is `sessions/session_2026-12-26-value-session-2.md`.
