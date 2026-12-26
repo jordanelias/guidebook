@@ -1,0 +1,100 @@
+{
+"d1294": {
+"finding_id": 1294,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226235349_2026-12-26-research-run-35-circulation-stairs-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"disposed_at": "2026-12-26 23:53"
+},
+"d1295": {
+"finding_id": 1295,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226235349_2026-12-26-research-run-35-circulation-stairs-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"disposed_at": "2026-12-26 23:53"
+},
+"d1298": {
+"finding_id": 1298,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226235349_2026-12-26-research-run-35-circulation-stairs-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"disposed_at": "2026-12-26 23:53"
+},
+"d1299": {
+"finding_id": 1299,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226235349_2026-12-26-research-run-35-circulation-stairs-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"disposed_at": "2026-12-26 23:53"
+},
+"d1300": {
+"finding_id": 1300,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226235349_2026-12-26-research-run-35-circulation-stairs-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"disposed_at": "2026-12-26 23:53"
+},
+"d1301": {
+"finding_id": 1301,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226235349_2026-12-26-research-run-35-circulation-stairs-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"disposed_at": "2026-12-26 23:53"
+},
+"d1307": {
+"finding_id": 1307,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226235349_2026-12-26-research-run-35-circulation-stairs-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"disposed_at": "2026-12-26 23:53"
+},
+"d1308": {
+"finding_id": 1308,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226235349_2026-12-26-research-run-35-circulation-stairs-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"disposed_at": "2026-12-26 23:53"
+},
+"d1312": {
+"finding_id": 1312,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "The mark stays: it is the one these runs are told to use where the publisher refuses and no open copy could be had here. The critic is right that the paper is free to read elsewhere, so a new gap keeps it in sight with its address.",
+"disposed_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"disposed_at": "2026-12-26 23:53"
+},
+"d1314": {
+"finding_id": 1314,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "The pointer stays: every section of the 2017 edition is either replaced or moved to another book, so none of it is in force by itself, and a source can only be set aside whole. GAP-1358 now says what would be lost: 39 rows, of which three figures have no equal in the 2023 edition. No answer shown today uses them.",
+"disposed_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"disposed_at": "2026-12-26 23:53"
+},
+"d1316": {
+"finding_id": 1316,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226235349_2026-12-26-research-run-35-circulation-stairs-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"disposed_at": "2026-12-26 23:53"
+},
+"d1317": {
+"finding_id": 1317,
+"disposition": "REJECTED",
+"disposition_ref": "The report was true when it was written: the five rows did wait for another reader, who then read them. Nothing in the database is wrong. That a bare 'ok' says little is GAP-1354 already.",
+"disposed_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"disposed_at": "2026-12-26 23:53"
+},
+"d1318": {
+"finding_id": 1318,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226235349_2026-12-26-research-run-35-circulation-stairs-da.sql",
+"disposed_by_session": "session_2026-12-26-research-run-35-circulation-stairs-da",
+"disposed_at": "2026-12-26 23:53"
+},
+"close": {
+"pass_id": 64,
+"closed_at": "2026-12-26 23:53",
+"findings": 25,
+"unresolved": {},
+"database_only": {}
+}
+}

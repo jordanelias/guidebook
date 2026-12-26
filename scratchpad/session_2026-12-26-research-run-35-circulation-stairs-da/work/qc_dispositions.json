@@ -1,0 +1,54 @@
+{
+"1294": {
+"disposition": "REPAIRED",
+"reason": "Accepted in part. Rows 10960, 11007, 11008 and 11190 no longer have the links named. Row 11070 keeps its link to people with a cognitive impairment, for the sentence just after its quote names them; its reason now says so. The reasons on the rows of chapter 4 now say that the chapter describes these people and lists what they need."
+},
+"1295": {
+"disposition": "REPAIRED",
+"reason": "The five are retyped: 4043 and 4065 as wider, 4080, 4088 and 4089 as narrower. No verb withdraws a name. The notes say that 4088 and 4089 are clauses."
+},
+"1298": {
+"disposition": "REPAIRED",
+"reason": "GAP-1342 now names the fourth difference, 225 by 225 cm in the table on page 19 against 250 by 250 cm on page 58. Gate 66 stands: it gives the larger figure, of the chapter."
+},
+"1299": {
+"disposition": "REPAIRED",
+"reason": "Søren Ginnerup, who made the drawings and the cover photograph, is credited, and the ISBN is stored."
+},
+"1300": {
+"disposition": "REPAIRED",
+"reason": "Danske Handicaporganisationer, Dansk Handicap Forbund, Dansk Blindesamfund and Ældresagen are credited as contributors, and the note on the source says who sat for which."
+},
+"1301": {
+"disposition": "REPAIRED",
+"reason": "The notes on REF-01270 and REF-01271 now name the makers they share with each other and with REF-01266 and REF-01268, and say that agreement between them is not agreement of separate makers."
+},
+"1307": {
+"disposition": "REPAIRED",
+"reason": "The notes on searches 722 and 733 are corrected: one paper of the Copenhagen council, and a list that does not show the subject of its hits."
+},
+"1308": {
+"disposition": "REPAIRED",
+"reason": "The reason on all links of section 5.5 now says that the advice is for people who have some sight left. The need code itself covers low vision, so the links stay."
+},
+"1312": {
+"disposition": "PROVISIONAL-DISPUTED",
+"reason": "The mark stays: it is the one these runs are told to use where the publisher refuses and no open copy could be had here. The critic is right that the paper is free to read elsewhere, so a new gap keeps it in sight with its address."
+},
+"1314": {
+"disposition": "PROVISIONAL-DISPUTED",
+"reason": "The pointer stays: every section of the 2017 edition is either replaced or moved to another book, so none of it is in force by itself, and a source can only be set aside whole. GAP-1358 now says what would be lost: 39 rows, of which three figures have no equal in the 2023 edition. No answer shown today uses them."
+},
+"1316": {
+"disposition": "REPAIRED",
+"reason": "The order cannot be changed. The notes on searches 732 to 736 now say that the report had been fetched first and that nothing had been admitted yet."
+},
+"1317": {
+"disposition": "REJECTED",
+"reason": "The report was true when it was written: the five rows did wait for another reader, who then read them. Nothing in the database is wrong. That a bare 'ok' says little is GAP-1354 already."
+},
+"1318": {
+"disposition": "REPAIRED",
+"reason": "Relation 1562 now quotes whole words, TERM-619 has a definition that states no demand, and the note on REF-01271 says that its pages are pages of the PDF. The areas of REF-01269 stay as they are: both sides are on record and no figure is wrong."
+}
+}
