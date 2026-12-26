@@ -1,0 +1,90 @@
+{
+"gT": {
+"gap_id": "GAP-1316",
+"dry_run": false
+},
+"d1220": {
+"finding_id": 1220,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226200541_2026-12-26-value-session-3.sql",
+"disposed_by_session": "session_2026-12-26-value-session-3",
+"disposed_at": "2026-12-26 20:05"
+},
+"d1221": {
+"finding_id": 1221,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226200541_2026-12-26-value-session-3.sql",
+"disposed_by_session": "session_2026-12-26-value-session-3",
+"disposed_at": "2026-12-26 20:05"
+},
+"d1222": {
+"finding_id": 1222,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226200541_2026-12-26-value-session-3.sql",
+"disposed_by_session": "session_2026-12-26-value-session-3",
+"disposed_at": "2026-12-26 20:05"
+},
+"d1223": {
+"finding_id": 1223,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226200541_2026-12-26-value-session-3.sql",
+"disposed_by_session": "session_2026-12-26-value-session-3",
+"disposed_at": "2026-12-26 20:05"
+},
+"d1224": {
+"finding_id": 1224,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226200541_2026-12-26-value-session-3.sql",
+"disposed_by_session": "session_2026-12-26-value-session-3",
+"disposed_at": "2026-12-26 20:05"
+},
+"d1225": {
+"finding_id": 1225,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226200541_2026-12-26-value-session-3.sql",
+"disposed_by_session": "session_2026-12-26-value-session-3",
+"disposed_at": "2026-12-26 20:05"
+},
+"d1226": {
+"finding_id": 1226,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226200541_2026-12-26-value-session-3.sql",
+"disposed_by_session": "session_2026-12-26-value-session-3",
+"disposed_at": "2026-12-26 20:05"
+},
+"d1227": {
+"finding_id": 1227,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226200541_2026-12-26-value-session-3.sql",
+"disposed_by_session": "session_2026-12-26-value-session-3",
+"disposed_at": "2026-12-26 20:05"
+},
+"d1229": {
+"finding_id": 1229,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226200541_2026-12-26-value-session-3.sql",
+"disposed_by_session": "session_2026-12-26-value-session-3",
+"disposed_at": "2026-12-26 20:05"
+},
+"d1228": {
+"finding_id": 1228,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted, not disputed: the sentence is the engine's and is registered as a fault of the software; the question beside the answer says first that the agency prefers the figure, and now why its mark is weaker",
+"disposed_by_session": "session_2026-12-26-value-session-3",
+"disposed_at": "2026-12-26 20:05"
+},
+"d1230": {
+"finding_id": 1230,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Disputed in part: the rule asks for a recorded source that connects the group to the measure, not for a separate one; a review of wheelchair users connects them to what it measured. The two links that name each other's source rest on different sentences of each",
+"disposed_by_session": "session_2026-12-26-value-session-3",
+"disposed_at": "2026-12-26 20:05"
+},
+"close": {
+"pass_id": 60,
+"closed_at": "2026-12-26 20:05",
+"findings": 18,
+"unresolved": {},
+"database_only": {}
+}
+}
