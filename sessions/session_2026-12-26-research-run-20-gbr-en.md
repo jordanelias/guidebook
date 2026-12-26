@@ -49,6 +49,7 @@ In the register (`python3 scripts/db.py issues --open`). To be mended between ru
 - **the text taken from a PDF leaves out every line that is a picture, without a word** (`scripts/research/full_text.py`). A count over the PDFs held finds the same kind of picture on many pages of REF-01015 (the edition of 2010) and on 27 pages of REF-00139; whether those are text was not looked at. In the others there are few or none;
 - `log-search` takes the word "None" as what was expected of a search, and no verb corrects it;
 - a statement on a provision still cannot be marked verified (GAP-1054);
+- one case of the test of refusals is red since quantity 8 has a direction: the test then takes another quantity as its sample and meets a gap it has written itself (GAP-1094). The refusal is right and no row is at fault;
 - the Internet Archive is closed to this environment by its network rules, so the way round a page that refuses is not to be had.
 
 **Slips of this session.** The script that logs the searches stored "None" in place of the six expectations written before them. They were put back by hand from the harness's log (`spot-repairs.jsonl`). For the same reason the check on searches says that no plan came first: the plans were fired through a short name that the check does not know. They stand in `commands.jsonl`, seconds before the searches.
