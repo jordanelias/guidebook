@@ -23,3 +23,11 @@ Figures of ramp slope (3), turning circle (5), contrast (8), door width (9) and 
 - `work/qc_rows.json`: {"rows": [...]}, made with `one(id)` of `work/export.py`: every live row of this run still preliminary at the end except 9115, and every older figure whose read cells you changed.
 - `qc_apply.py` run with no failures.
 Final message, under 150 words: decisions by count, the gravest thing you corrected, anything only the owner can answer. Plain language in every text a reader may see. You have about 15 minutes; leave out what does not matter to a reader of the guidebook.
+
+**State you find and what the author found after the critic (to weigh, not to follow).** Adversarial pass 56; the critic is of another model.
+- 48: the rationale's last words ("more room serves more people") are the author's. A direction set from a source cannot be changed, but its reason can (`correct-cell`). Page 123 speaks of finding the way across very large floors, answered with guide lines. Does that make the quantity contested for blind people, or is it another quantity (a hall, not the room a person needs to move)? If you hold it contested or the direction too bold, say so and what a verb allows.
+- Authors: `correct-source --contributor 'corp|...'` may credit the five partners; the refusal, if any, tells the shape. Say in the source's note or the reading note that the Dutch is a translation (the credits page says so) and which kinds of association the five are, only as far as the text shows.
+- Aliases 3811, 3772, 3779, 3804: the author agrees. The place of 'strapontijnen' was mended for the row but not for the alias.
+- The 14 `condition_on`: six belong to three slopes (8852, 8854, 8856) withdrawn before the first migration and written again as 9169, 9171, 9173; only eight hang on live figures. The brief's "eight" meant those.
+- 1132 again: row 8431, and 8479 and 8710. The links without a source are thin by the skill's own word; that is what run 27's adjudicator chose. Judge whether anything is false.
+- REF-01004: the network rules of this environment refuse the Internet Archive (issue archive-blocked-by-network of run 27).

@@ -328,8 +328,8 @@
    "basis": "The evidence would carry a `stated` cell; an OPEN determination gate caps it at `provisional` until resolved. Resolve the gate to restore the cell, never re-run the engine to route around it."
   },
   "gap_register_id": null,
-  "specification_id": 195,
-  "convergence_id": 195,
+  "specification_id": 220,
+  "convergence_id": 220,
   "source_records": [
    {
     "ref_id": "REF-00139",

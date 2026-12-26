@@ -1,0 +1,2513 @@
+{
+"old8431": [
+[
+28648,
+"MOB",
+null,
+null
+],
+[
+28649,
+null,
+"d465",
+null
+],
+[
+28650,
+null,
+null,
+"A-REACH"
+]
+],
+"rl28648": {
+"link_id": 28648,
+"extraction_id": 8431,
+"retired": true,
+"dry_run": false
+},
+"nl8431.MOB": {
+"link_id": 31560,
+"extraction_id": 8431,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl28649": {
+"link_id": 28649,
+"extraction_id": 8431,
+"retired": true,
+"dry_run": false
+},
+"nl8431.d465": {
+"link_id": 31561,
+"extraction_id": 8431,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl28650": {
+"link_id": 28650,
+"extraction_id": 8431,
+"retired": true,
+"dry_run": false
+},
+"nl8431.A-REACH": {
+"link_id": 31562,
+"extraction_id": 8431,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8479": [
+[
+28798,
+"MOB",
+null,
+null
+],
+[
+28799,
+null,
+"d465",
+null
+],
+[
+28800,
+null,
+null,
+"A-REACH"
+]
+],
+"rl28798": {
+"link_id": 28798,
+"extraction_id": 8479,
+"retired": true,
+"dry_run": false
+},
+"nl8479.MOB": {
+"link_id": 31563,
+"extraction_id": 8479,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl28799": {
+"link_id": 28799,
+"extraction_id": 8479,
+"retired": true,
+"dry_run": false
+},
+"nl8479.d465": {
+"link_id": 31564,
+"extraction_id": 8479,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl28800": {
+"link_id": 28800,
+"extraction_id": 8479,
+"retired": true,
+"dry_run": false
+},
+"nl8479.A-REACH": {
+"link_id": 31565,
+"extraction_id": 8479,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8755": [
+[
+29818,
+"MOB",
+null,
+null
+],
+[
+29819,
+null,
+"d465",
+null
+],
+[
+29820,
+null,
+null,
+"A-REACH"
+]
+],
+"rl29818": {
+"link_id": 29818,
+"extraction_id": 8755,
+"retired": true,
+"dry_run": false
+},
+"nl8755.MOB": {
+"link_id": 31566,
+"extraction_id": 8755,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"rl29819": {
+"link_id": 29819,
+"extraction_id": 8755,
+"retired": true,
+"dry_run": false
+},
+"nl8755.d465": {
+"link_id": 31567,
+"extraction_id": 8755,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"rl29820": {
+"link_id": 29820,
+"extraction_id": 8755,
+"retired": true,
+"dry_run": false
+},
+"nl8755.A-REACH": {
+"link_id": 31568,
+"extraction_id": 8755,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"old8869": [
+[
+30269,
+"MOB",
+null,
+null
+],
+[
+30270,
+null,
+"d465",
+null
+],
+[
+30271,
+null,
+null,
+"A-REACH"
+]
+],
+"rl30269": {
+"link_id": 30269,
+"extraction_id": 8869,
+"retired": true,
+"dry_run": false
+},
+"nl8869.MOB": {
+"link_id": 31569,
+"extraction_id": 8869,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30270": {
+"link_id": 30270,
+"extraction_id": 8869,
+"retired": true,
+"dry_run": false
+},
+"nl8869.d465": {
+"link_id": 31570,
+"extraction_id": 8869,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30271": {
+"link_id": 30271,
+"extraction_id": 8869,
+"retired": true,
+"dry_run": false
+},
+"nl8869.A-REACH": {
+"link_id": 31571,
+"extraction_id": 8869,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8808": [
+[
+30048,
+"MOB",
+null,
+null
+],
+[
+30049,
+null,
+"d465",
+null
+],
+[
+30050,
+null,
+null,
+"A-REACH"
+]
+],
+"rl30048": {
+"link_id": 30048,
+"extraction_id": 8808,
+"retired": true,
+"dry_run": false
+},
+"nl8808.MOB": {
+"link_id": 31572,
+"extraction_id": 8808,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30049": {
+"link_id": 30049,
+"extraction_id": 8808,
+"retired": true,
+"dry_run": false
+},
+"nl8808.d465": {
+"link_id": 31573,
+"extraction_id": 8808,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30050": {
+"link_id": 30050,
+"extraction_id": 8808,
+"retired": true,
+"dry_run": false
+},
+"nl8808.A-REACH": {
+"link_id": 31574,
+"extraction_id": 8808,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8867": [
+[
+30263,
+"MOB",
+null,
+null
+],
+[
+30264,
+null,
+"d465",
+null
+],
+[
+30265,
+null,
+null,
+"A-REACH"
+]
+],
+"rl30263": {
+"link_id": 30263,
+"extraction_id": 8867,
+"retired": true,
+"dry_run": false
+},
+"nl8867.MOB": {
+"link_id": 31575,
+"extraction_id": 8867,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30264": {
+"link_id": 30264,
+"extraction_id": 8867,
+"retired": true,
+"dry_run": false
+},
+"nl8867.d465": {
+"link_id": 31576,
+"extraction_id": 8867,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30265": {
+"link_id": 30265,
+"extraction_id": 8867,
+"retired": true,
+"dry_run": false
+},
+"nl8867.A-REACH": {
+"link_id": 31577,
+"extraction_id": 8867,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8900": [
+[
+30379,
+"MOB",
+null,
+null
+],
+[
+30380,
+null,
+"d465",
+null
+],
+[
+30381,
+null,
+null,
+"A-REACH"
+]
+],
+"rl30379": {
+"link_id": 30379,
+"extraction_id": 8900,
+"retired": true,
+"dry_run": false
+},
+"nl8900.MOB": {
+"link_id": 31578,
+"extraction_id": 8900,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30380": {
+"link_id": 30380,
+"extraction_id": 8900,
+"retired": true,
+"dry_run": false
+},
+"nl8900.d465": {
+"link_id": 31579,
+"extraction_id": 8900,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30381": {
+"link_id": 30381,
+"extraction_id": 8900,
+"retired": true,
+"dry_run": false
+},
+"nl8900.A-REACH": {
+"link_id": 31580,
+"extraction_id": 8900,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8901": [
+[
+30384,
+"MOB",
+null,
+null
+],
+[
+30385,
+null,
+"d465",
+null
+],
+[
+30386,
+null,
+null,
+"A-REACH"
+]
+],
+"rl30384": {
+"link_id": 30384,
+"extraction_id": 8901,
+"retired": true,
+"dry_run": false
+},
+"nl8901.MOB": {
+"link_id": 31581,
+"extraction_id": 8901,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30385": {
+"link_id": 30385,
+"extraction_id": 8901,
+"retired": true,
+"dry_run": false
+},
+"nl8901.d465": {
+"link_id": 31582,
+"extraction_id": 8901,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30386": {
+"link_id": 30386,
+"extraction_id": 8901,
+"retired": true,
+"dry_run": false
+},
+"nl8901.A-REACH": {
+"link_id": 31583,
+"extraction_id": 8901,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8904": [
+[
+30400,
+null,
+"d465",
+null
+],
+[
+30401,
+null,
+null,
+"A-REACH"
+]
+],
+"rl30400": {
+"link_id": 30400,
+"extraction_id": 8904,
+"retired": true,
+"dry_run": false
+},
+"rl30401": {
+"link_id": 30401,
+"extraction_id": 8904,
+"retired": true,
+"dry_run": false
+},
+"old8771": [
+[
+29882,
+"MOB",
+null,
+null
+],
+[
+29883,
+null,
+"d445",
+null
+],
+[
+29884,
+null,
+null,
+"A-REACH"
+]
+],
+"rl29882": {
+"link_id": 29882,
+"extraction_id": 8771,
+"retired": true,
+"dry_run": false
+},
+"nl8771.MOB": {
+"link_id": 31584,
+"extraction_id": 8771,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-00468",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"LPA",
+"MOB"
+],
+"dry_run": false
+},
+"rl29883": {
+"link_id": 29883,
+"extraction_id": 8771,
+"retired": true,
+"dry_run": false
+},
+"nl8771.d445": {
+"link_id": 31585,
+"extraction_id": 8771,
+"lens": "icf_code",
+"code": "d445",
+"basis": "context",
+"connection_ref_id": "REF-00468",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"LPA",
+"MOB"
+],
+"dry_run": false
+},
+"rl29884": {
+"link_id": 29884,
+"extraction_id": 8771,
+"retired": true,
+"dry_run": false
+},
+"nl8771.A-REACH": {
+"link_id": 31586,
+"extraction_id": 8771,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-00468",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"LPA",
+"MOB"
+],
+"dry_run": false
+},
+"old8722": [
+[
+29703,
+"MOB",
+null,
+null
+],
+[
+29704,
+null,
+"d465",
+null
+],
+[
+29705,
+null,
+null,
+"A-REACH"
+]
+],
+"rl29703": {
+"link_id": 29703,
+"extraction_id": 8722,
+"retired": true,
+"dry_run": false
+},
+"nl8722.MOB": {
+"link_id": 31587,
+"extraction_id": 8722,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl29704": {
+"link_id": 29704,
+"extraction_id": 8722,
+"retired": true,
+"dry_run": false
+},
+"nl8722.d465": {
+"link_id": 31588,
+"extraction_id": 8722,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl29705": {
+"link_id": 29705,
+"extraction_id": 8722,
+"retired": true,
+"dry_run": false
+},
+"nl8722.A-REACH": {
+"link_id": 31589,
+"extraction_id": 8722,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8723": [
+[
+29706,
+"MOB",
+null,
+null
+],
+[
+29707,
+null,
+"d465",
+null
+],
+[
+29708,
+null,
+null,
+"A-REACH"
+]
+],
+"rl29706": {
+"link_id": 29706,
+"extraction_id": 8723,
+"retired": true,
+"dry_run": false
+},
+"nl8723.MOB": {
+"link_id": 31590,
+"extraction_id": 8723,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl29707": {
+"link_id": 29707,
+"extraction_id": 8723,
+"retired": true,
+"dry_run": false
+},
+"nl8723.d465": {
+"link_id": 31591,
+"extraction_id": 8723,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl29708": {
+"link_id": 29708,
+"extraction_id": 8723,
+"retired": true,
+"dry_run": false
+},
+"nl8723.A-REACH": {
+"link_id": 31592,
+"extraction_id": 8723,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8780": [
+[
+29933,
+"MOB",
+null,
+null
+],
+[
+29934,
+null,
+"d465",
+null
+],
+[
+29935,
+null,
+null,
+"A-REACH"
+]
+],
+"rl29933": {
+"link_id": 29933,
+"extraction_id": 8780,
+"retired": true,
+"dry_run": false
+},
+"nl8780.MOB": {
+"link_id": 31593,
+"extraction_id": 8780,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-00468",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"LPA",
+"MOB"
+],
+"dry_run": false
+},
+"rl29934": {
+"link_id": 29934,
+"extraction_id": 8780,
+"retired": true,
+"dry_run": false
+},
+"nl8780.d465": {
+"link_id": 31594,
+"extraction_id": 8780,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-00468",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"LPA",
+"MOB"
+],
+"dry_run": false
+},
+"rl29935": {
+"link_id": 29935,
+"extraction_id": 8780,
+"retired": true,
+"dry_run": false
+},
+"nl8780.A-REACH": {
+"link_id": 31595,
+"extraction_id": 8780,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-00468",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"LPA",
+"MOB"
+],
+"dry_run": false
+},
+"old8927": [
+[
+30480,
+"MOB",
+null,
+null
+],
+[
+30481,
+null,
+"d465",
+null
+],
+[
+30482,
+null,
+null,
+"A-REACH"
+]
+],
+"rl30480": {
+"link_id": 30480,
+"extraction_id": 8927,
+"retired": true,
+"dry_run": false
+},
+"nl8927.MOB": {
+"link_id": 31596,
+"extraction_id": 8927,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30481": {
+"link_id": 30481,
+"extraction_id": 8927,
+"retired": true,
+"dry_run": false
+},
+"nl8927.d465": {
+"link_id": 31597,
+"extraction_id": 8927,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30482": {
+"link_id": 30482,
+"extraction_id": 8927,
+"retired": true,
+"dry_run": false
+},
+"nl8927.A-REACH": {
+"link_id": 31598,
+"extraction_id": 8927,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8878": [
+[
+30298,
+"MOB",
+null,
+null
+],
+[
+30299,
+null,
+"d465",
+null
+],
+[
+30300,
+null,
+null,
+"A-REACH"
+]
+],
+"rl30298": {
+"link_id": 30298,
+"extraction_id": 8878,
+"retired": true,
+"dry_run": false
+},
+"nl8878.MOB": {
+"link_id": 31599,
+"extraction_id": 8878,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30299": {
+"link_id": 30299,
+"extraction_id": 8878,
+"retired": true,
+"dry_run": false
+},
+"nl8878.d465": {
+"link_id": 31600,
+"extraction_id": 8878,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30300": {
+"link_id": 30300,
+"extraction_id": 8878,
+"retired": true,
+"dry_run": false
+},
+"nl8878.A-REACH": {
+"link_id": 31601,
+"extraction_id": 8878,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8879": [
+[
+30301,
+"MOB",
+null,
+null
+],
+[
+30302,
+null,
+"d465",
+null
+],
+[
+30303,
+null,
+null,
+"A-REACH"
+]
+],
+"rl30301": {
+"link_id": 30301,
+"extraction_id": 8879,
+"retired": true,
+"dry_run": false
+},
+"nl8879.MOB": {
+"link_id": 31602,
+"extraction_id": 8879,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30302": {
+"link_id": 30302,
+"extraction_id": 8879,
+"retired": true,
+"dry_run": false
+},
+"nl8879.d465": {
+"link_id": 31603,
+"extraction_id": 8879,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30303": {
+"link_id": 30303,
+"extraction_id": 8879,
+"retired": true,
+"dry_run": false
+},
+"nl8879.A-REACH": {
+"link_id": 31604,
+"extraction_id": 8879,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old9113": [
+[
+31109,
+"MOB",
+null,
+null
+],
+[
+31110,
+null,
+"d465",
+null
+],
+[
+31111,
+null,
+null,
+"A-REACH"
+]
+],
+"rl31109": {
+"link_id": 31109,
+"extraction_id": 9113,
+"retired": true,
+"dry_run": false
+},
+"nl9113.MOB": {
+"link_id": 31605,
+"extraction_id": 9113,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BLIND",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"LPA",
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"rl31110": {
+"link_id": 31110,
+"extraction_id": 9113,
+"retired": true,
+"dry_run": false
+},
+"nl9113.d465": {
+"link_id": 31606,
+"extraction_id": 9113,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BLIND",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"LPA",
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"rl31111": {
+"link_id": 31111,
+"extraction_id": 9113,
+"retired": true,
+"dry_run": false
+},
+"nl9113.A-REACH": {
+"link_id": 31607,
+"extraction_id": 9113,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BLIND",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"LPA",
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"old8793": [
+[
+29987,
+"MOB",
+null,
+null
+],
+[
+29988,
+null,
+"d465",
+null
+],
+[
+29989,
+null,
+null,
+"A-REACH"
+]
+],
+"rl29987": {
+"link_id": 29987,
+"extraction_id": 8793,
+"retired": true,
+"dry_run": false
+},
+"nl8793.MOB": {
+"link_id": 31608,
+"extraction_id": 8793,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"rl29988": {
+"link_id": 29988,
+"extraction_id": 8793,
+"retired": true,
+"dry_run": false
+},
+"nl8793.d465": {
+"link_id": 31609,
+"extraction_id": 8793,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"rl29989": {
+"link_id": 29989,
+"extraction_id": 8793,
+"retired": true,
+"dry_run": false
+},
+"nl8793.A-REACH": {
+"link_id": 31610,
+"extraction_id": 8793,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"old8758": [
+[
+29837,
+"MOB",
+null,
+null
+],
+[
+29838,
+null,
+"d465",
+null
+],
+[
+29839,
+null,
+null,
+"A-REACH"
+]
+],
+"rl29837": {
+"link_id": 29837,
+"extraction_id": 8758,
+"retired": true,
+"dry_run": false
+},
+"nl8758.MOB": {
+"link_id": 31611,
+"extraction_id": 8758,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl29838": {
+"link_id": 29838,
+"extraction_id": 8758,
+"retired": true,
+"dry_run": false
+},
+"nl8758.d465": {
+"link_id": 31612,
+"extraction_id": 8758,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl29839": {
+"link_id": 29839,
+"extraction_id": 8758,
+"retired": true,
+"dry_run": false
+},
+"nl8758.A-REACH": {
+"link_id": 31613,
+"extraction_id": 8758,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8794": [
+[
+29992,
+"MOB",
+null,
+null
+],
+[
+29993,
+null,
+"d465",
+null
+],
+[
+29994,
+null,
+null,
+"A-REACH"
+]
+],
+"rl29992": {
+"link_id": 29992,
+"extraction_id": 8794,
+"retired": true,
+"dry_run": false
+},
+"nl8794.MOB": {
+"link_id": 31614,
+"extraction_id": 8794,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl29993": {
+"link_id": 29993,
+"extraction_id": 8794,
+"retired": true,
+"dry_run": false
+},
+"nl8794.d465": {
+"link_id": 31615,
+"extraction_id": 8794,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl29994": {
+"link_id": 29994,
+"extraction_id": 8794,
+"retired": true,
+"dry_run": false
+},
+"nl8794.A-REACH": {
+"link_id": 31616,
+"extraction_id": 8794,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8892": [
+[
+30343,
+"MOB",
+null,
+null
+],
+[
+30344,
+null,
+"d465",
+null
+],
+[
+30345,
+null,
+null,
+"A-REACH"
+]
+],
+"rl30343": {
+"link_id": 30343,
+"extraction_id": 8892,
+"retired": true,
+"dry_run": false
+},
+"nl8892.MOB": {
+"link_id": 31617,
+"extraction_id": 8892,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30344": {
+"link_id": 30344,
+"extraction_id": 8892,
+"retired": true,
+"dry_run": false
+},
+"nl8892.d465": {
+"link_id": 31618,
+"extraction_id": 8892,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30345": {
+"link_id": 30345,
+"extraction_id": 8892,
+"retired": true,
+"dry_run": false
+},
+"nl8892.A-REACH": {
+"link_id": 31619,
+"extraction_id": 8892,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8897": [
+[
+30367,
+null,
+"d465",
+null
+],
+[
+30368,
+null,
+null,
+"A-REACH"
+]
+],
+"rl30367": {
+"link_id": 30367,
+"extraction_id": 8897,
+"retired": true,
+"dry_run": false
+},
+"nl8897.d465": {
+"link_id": 31620,
+"extraction_id": 8897,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30368": {
+"link_id": 30368,
+"extraction_id": 8897,
+"retired": true,
+"dry_run": false
+},
+"nl8897.A-REACH": {
+"link_id": 31621,
+"extraction_id": 8897,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old8898": [
+[
+30372,
+null,
+"d465",
+null
+],
+[
+30373,
+null,
+null,
+"A-REACH"
+]
+],
+"rl30372": {
+"link_id": 30372,
+"extraction_id": 8898,
+"retired": true,
+"dry_run": false
+},
+"nl8898.d465": {
+"link_id": 31622,
+"extraction_id": 8898,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30373": {
+"link_id": 30373,
+"extraction_id": 8898,
+"retired": true,
+"dry_run": false
+},
+"nl8898.A-REACH": {
+"link_id": 31623,
+"extraction_id": 8898,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"old9155": [
+[
+31260,
+"DEAF",
+null,
+null
+],
+[
+31261,
+null,
+"b230",
+null
+],
+[
+31262,
+null,
+null,
+"A-NOSOUND"
+]
+],
+"rl31260": {
+"link_id": 31260,
+"extraction_id": 9155,
+"retired": true,
+"dry_run": false
+},
+"nl9155.DEAF": {
+"link_id": 31624,
+"extraction_id": 9155,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"rl31261": {
+"link_id": 31261,
+"extraction_id": 9155,
+"retired": true,
+"dry_run": false
+},
+"nl9155.b230": {
+"link_id": 31625,
+"extraction_id": 9155,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"rl31262": {
+"link_id": 31262,
+"extraction_id": 9155,
+"retired": true,
+"dry_run": false
+},
+"nl9155.A-NOSOUND": {
+"link_id": 31626,
+"extraction_id": 9155,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"set9114": {
+"table": "source_value_extractions",
+"extraction_id": 9114,
+"was": {
+"setting": "fixed to a wall or shelf, at most 45 cm to the side of the basin and 60 cm from its front; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; button and nozzle of a soap dispenser at a washbasin or shower seat; 70 cm at a bath; the summary list says at most 90 cm"
+},
+"now": {
+"setting": "ideally fixed to a wall or shelf; at most 45 cm sideways from the centre line of the basin or shower seat, and at most 60 cm from the front of the basin or 20 cm from the front of the shower seat; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; button and nozzle of a soap dispenser at a washbasin or shower seat; 70 cm at a bath; the summary list says at most 90 cm"
+},
+"dry_run": false
+},
+"dir48": {
+"table": "base_parameters",
+"parameter_id": 48,
+"was": {
+"direction_rationale": "The guide says that the dimensions of the clear passage and of the manoeuvring spaces must be increased because of the space that a wheelchair and its operation take up (page 13), and says the same for people who walk with an aid and people who do not see: more room serves more people."
+},
+"now": {
+"direction_rationale": "The guide says that the dimensions of the clear passage and of the manoeuvring spaces must be increased because of the space that a wheelchair and its operation take up (page 13), and lists the same need for people who walk with an aid (page 14) and for people who see little or nothing (pages 16 and 17). This is about the room a person needs to move, not about the size of a hall or a home. The guide wants turning spaces to overlap so that a room does not grow too large (page 38), and says that people can lose their way altogether on very large floors, for which it asks for guide lines (page 123)."
+},
+"dry_run": false
+},
+"corp": {
+"ref_id": "REF-01254",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "ANLH"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "AMT Concept"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Atingo"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "ASPH"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Plain-Pied"
+}
+],
+"dry_run": false
+},
+"note": {
+"ref_id": "REF-01254",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 700
+},
+"scan": {
+"table": "source_scans",
+"scan_id": 278,
+"was": {
+"notes": "Read whole on 2026-12-26, 165 pages, of which nine are blank. The drawings of pages 55 and 73 and the tables of pages 127 and 131 were opened as images; the other drawings were not, and repeat measures of the text where they were looked at. The printed page is one less than the page of the file. The guide says in general that it rests on the knowledge of the collective, on examples and on ISO 21542, and never which measure comes from where. It repeats its general measures on nearly every sheet: they are recorded once, where they are given, and again only where a sheet differs. Places where it disagrees with itself: free width of the way to an entrance 150 cm or 120 cm; round furniture 120 cm or 90 cm; room beside a shower seat 135 cm, 125 cm, 145 cm and once 35 cm; tap hole of a washbasin at most 50 cm or 30 cm from the front; rail in a wardrobe 110 to 1130 cm in the text and 110 to 130 cm in the list. Not recorded: the share of adapted rooms of each kind beyond the first, load of rails and seats, size of washbasins, fire resistance."
+},
+"now": {
+"notes": "Read whole on 2026-12-26, 165 pages, of which nine are blank. The drawings of pages 55 and 73 and the tables of pages 127 and 131 were opened as images; the other drawings were not, and repeat measures of the text where they were looked at. The printed page is one less than the page of the file. The guide says in general that it rests on the knowledge of the collective, on examples and on ISO 21542, and never which measure comes from where. It repeats its general measures on nearly every sheet: they are recorded once, where they are given, and again only where a sheet differs. Places where it disagrees with itself: free width of the way to an entrance 150 cm or 120 cm; round furniture 120 cm or 90 cm; room beside a shower seat 135 cm, 125 cm, 145 cm and once 35 cm; tap hole of a washbasin at most 50 cm or 30 cm from the front; rail in a wardrobe 110 to 1130 cm in the text and 110 to 130 cm in the list. Not recorded: the share of adapted rooms of each kind beyond the first, load of rails and seats, size of washbasins, fire resistance. The Dutch text that was read is itself a translation (page 46), by all signs from French; the French text was not read, so that a place where the guide disagrees with itself may be a slip of the translation."
+},
+"dry_run": false
+},
+"pop4-BAR": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01254-BAR",
+"was": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective whose members represent the different kinds of disability wrote the guide from what they know."
+},
+"now": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective worked with it on the guide. By its own words the 19 are more or less closely involved in questions of access and represent the different kinds of disability. The guide rests on what the collective knows, on examples and on the standard ISO 21542."
+},
+"dry_run": false
+},
+"popBLIND": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01254-BLIND",
+"was": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective whose members represent the different kinds of disability wrote the guide from what they know."
+},
+"now": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective worked with it on the guide. By its own words the 19 are more or less closely involved in questions of access and represent the different kinds of disability. The guide rests on what the collective knows, on examples and on the standard ISO 21542."
+},
+"dry_run": false
+},
+"pop4-COM": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01254-COM",
+"was": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective whose members represent the different kinds of disability wrote the guide from what they know."
+},
+"now": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective worked with it on the guide. By its own words the 19 are more or less closely involved in questions of access and represent the different kinds of disability. The guide rests on what the collective knows, on examples and on the standard ISO 21542."
+},
+"dry_run": false
+},
+"pop-DEAF": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01254-DEAF",
+"was": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective whose members represent the different kinds of disability wrote the guide from what they know."
+},
+"now": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective worked with it on the guide. By its own words the 19 are more or less closely involved in questions of access and represent the different kinds of disability. The guide rests on what the collective knows, on examples and on the standard ISO 21542."
+},
+"dry_run": false
+},
+"pop4-EPI": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01254-EPI",
+"was": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective whose members represent the different kinds of disability wrote the guide from what they know."
+},
+"now": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective worked with it on the guide. By its own words the 19 are more or less closely involved in questions of access and represent the different kinds of disability. The guide rests on what the collective knows, on examples and on the standard ISO 21542."
+},
+"dry_run": false
+},
+"pop54-ID": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01254-ID",
+"was": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective whose members represent the different kinds of disability wrote the guide from what they know."
+},
+"now": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective worked with it on the guide. By its own words the 19 are more or less closely involved in questions of access and represent the different kinds of disability. The guide rests on what the collective knows, on examples and on the standard ISO 21542."
+},
+"dry_run": false
+},
+"pop4-LMB": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01254-LMB",
+"was": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective whose members represent the different kinds of disability wrote the guide from what they know."
+},
+"now": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective worked with it on the guide. By its own words the 19 are more or less closely involved in questions of access and represent the different kinds of disability. The guide rests on what the collective knows, on examples and on the standard ISO 21542."
+},
+"dry_run": false
+},
+"pop4-LPA": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01254-LPA",
+"was": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective whose members represent the different kinds of disability wrote the guide from what they know."
+},
+"now": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective worked with it on the guide. By its own words the 19 are more or less closely involved in questions of access and represent the different kinds of disability. The guide rests on what the collective knows, on examples and on the standard ISO 21542."
+},
+"dry_run": false
+},
+"pop4-MOB": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01254-MOB",
+"was": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective whose members represent the different kinds of disability wrote the guide from what they know."
+},
+"now": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective worked with it on the guide. By its own words the 19 are more or less closely involved in questions of access and represent the different kinds of disability. The guide rests on what the collective knows, on examples and on the standard ISO 21542."
+},
+"dry_run": false
+},
+"pop-PAIN": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01254-PAIN",
+"was": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective whose members represent the different kinds of disability wrote the guide from what they know."
+},
+"now": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective worked with it on the guide. By its own words the 19 are more or less closely involved in questions of access and represent the different kinds of disability. The guide rests on what the collective knows, on examples and on the standard ISO 21542."
+},
+"dry_run": false
+},
+"pop4-SCI": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01254-SCI",
+"was": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective whose members represent the different kinds of disability wrote the guide from what they know."
+},
+"now": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective worked with it on the guide. By its own words the 19 are more or less closely involved in questions of access and represent the different kinds of disability. The guide rests on what the collective knows, on examples and on the standard ISO 21542."
+},
+"dry_run": false
+},
+"pop4-VES": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01254-VES",
+"was": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective whose members represent the different kinds of disability wrote the guide from what they know."
+},
+"now": {
+"study_population": "Nobody is said to have been tested or asked. Five of the 19 associations of a Belgian collective worked with it on the guide. By its own words the 19 are more or less closely involved in questions of access and represent the different kinds of disability. The guide rests on what the collective knows, on examples and on the standard ISO 21542."
+},
+"dry_run": false
+},
+"al3811": {
+"table": "term_aliases",
+"form_id": 3811,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"al3772": {
+"table": "term_aliases",
+"form_id": 3772,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"al3804": {
+"table": "term_aliases",
+"form_id": 3804,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+},
+"n1004": {
+"ref_id": "REF-01004",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 170
+},
+"title": {
+"translation_id": 4598,
+"status": "reviewed",
+"dry_run": false
+}
+}
