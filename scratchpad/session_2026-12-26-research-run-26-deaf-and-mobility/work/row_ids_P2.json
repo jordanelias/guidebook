@@ -1,0 +1,152 @@
+{
+"p25": {
+"extraction_id": 8384,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-585",
+"lens": [
+{
+"link_id": 28457,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28458,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 28459,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "fitted to the bottom of the door to prevent damage by a wheelchair",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"p93": {
+"extraction_id": 8385,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-586",
+"lens": [
+{
+"link_id": 28460,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28461,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 28462,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "A pullout board should be provided below the work surface where cupboards restrict the wheelchair user's access to work surfaces",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"p96": {
+"extraction_id": 8386,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-587",
+"lens": [
+{
+"link_id": 28463,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28464,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 28465,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Cupboard doors should swing open through 180 degrees",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"p96b": {
+"extraction_id": 8387,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-587",
+"lens": [
+{
+"link_id": 28466,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 28467,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 28468,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "A cupboard with a 90-degree opening is a hazard, especially for visually impaired people",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1056
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+}
+}

@@ -1,0 +1,86 @@
+{
+"E": {
+"ref_id": "REF-01242",
+"linked_slug": "assistive-listening-systems",
+"local_ref_id": "EU-301",
+"dry_run": false
+},
+"H": {
+"ref_id": "REF-01243",
+"linked_slug": "assistive-listening-systems",
+"local_ref_id": "AL-301",
+"dry_run": false
+},
+"B": {
+"ref_id": "REF-01244",
+"linked_slug": "luminance-contrast-lrv-evidence-base",
+"local_ref_id": "LC-301",
+"dry_run": false
+},
+"cE": {
+"candidate_id": 796,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01242",
+"suggested_slug": "assistive-listening-systems",
+"edge_owed": "db.py link-admission --exec-id 601 --ref-id REF-01242 --reason ... --session ..."
+},
+"lE": {
+"exec_id": 601,
+"ref_id": "REF-01242",
+"changed": true,
+"edge_added": true,
+"candidates": [
+796
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"kB": {
+"candidate_id": "858",
+"dry_run": false
+},
+"cB": {
+"candidate_id": 858,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01244",
+"suggested_slug": "luminance-contrast-lrv-evidence-base",
+"edge_owed": "db.py link-admission --exec-id 646 --ref-id REF-01244 --reason ... --session ..."
+},
+"lB": {
+"exec_id": 646,
+"ref_id": "REF-01244",
+"changed": true,
+"edge_added": true,
+"candidates": [
+858
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"kH": {
+"candidate_id": "859",
+"dry_run": false
+},
+"lH": {
+"exec_id": 643,
+"ref_id": "REF-01243",
+"changed": true,
+"edge_added": true,
+"candidates": [
+859
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+}
+}

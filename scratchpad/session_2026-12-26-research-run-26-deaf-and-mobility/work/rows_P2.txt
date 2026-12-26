@@ -1,0 +1,28 @@
+@p25 10 3.1 General requirements
+Q Kick plates should be 350mm high|damage by a wheelchair.
+S V:kick q § fitted to the bottom of the door to prevent damage by a wheelchair
+C {g}; every door; the plate should be 350 mm high
+R own
+L MOB d465 A-REACH § n § damage by a wheelchair
+
+@p93 24 6.1 General kitchen considerations
+Q A pullout board should be provided|for wheelchair users.
+S V:board q § A pullout board should be provided below the work surface where cupboards restrict the wheelchair user's access to work surfaces
+C {g}; kitchen in which cupboards stand under the worktop or there is too little room for one that suits every task
+R own
+L MOB d630 A-REACH § n § wheelchair user
+
+@p96 25 6.1 General kitchen considerations
+Q Cupboard doors should swing open through 180 degrees.
+S V:cup q § Cupboard doors should swing open through 180 degrees
+C {g}; kitchen cupboards
+R own
+{Lk}
+
+@p96b 25 6.1 General kitchen considerations
+Q A cupboard with a 90-degree opening is a hazard, especially for visually impaired|people.
+S V:cup q § A cupboard with a 90-degree opening is a hazard, especially for visually impaired people
+C {g}; kitchen cupboards whose doors open only to a right angle
+R f § ca § self § - § su § nd
+H A cupboard with a 90-degree opening § A cupboard with a 90-degree opening is a hazard § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § visually impaired people

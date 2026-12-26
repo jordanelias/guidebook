@@ -1,0 +1,13 @@
+@q1 2 2
+Q Jos korkeusero on enintään 1 000 millimetriä
+S T090 q § enintään 1 000 millimetriä
+C whole difference in height up to which a ramp may slope by up to 8 percent instead of 5; {bfi}
+R d § ca § self § - § su § nd
+E If the difference in height is at most 1 000 millimetres
+
+@q2 5 2
+Q Jos 1 momentissa tarkoitettu kulkuväylä|1 500 millimetriä
+S P4 n § 1500 § mm § < § 1 500 § the width below which the way must have a turning place at least every 15 m; not a width the decree asks for
+C way inside a building other than a home, or in the common rooms of a residential building; not small houses; {bfi}
+R d § ca § self § - § su § nd
+E If the way meant in paragraph 1 is less than 1 500 millimetres wide

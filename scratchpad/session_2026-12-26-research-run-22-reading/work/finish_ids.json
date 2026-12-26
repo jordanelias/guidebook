@@ -1,0 +1,107 @@
+{
+"d1024": {
+"finding_id": 1024,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"d1025": {
+"finding_id": 1025,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"d1026": {
+"finding_id": 1026,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"d1027": {
+"finding_id": 1027,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"d1028": {
+"finding_id": 1028,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"d1029": {
+"finding_id": 1029,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"d1030": {
+"finding_id": 1030,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"d1031": {
+"finding_id": 1031,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"d1032": {
+"finding_id": 1032,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"d1033": {
+"finding_id": 1033,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"d1034": {
+"finding_id": 1034,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"d1035": {
+"finding_id": 1035,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"d1036": {
+"finding_id": 1036,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"d1037": {
+"finding_id": 1037,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-22-reading",
+"disposed_at": "2026-12-26 09:10"
+},
+"close": {
+"pass_id": 49,
+"closed_at": "2026-12-26 09:10",
+"findings": 21,
+"unresolved": {},
+"database_only": {}
+}
+}

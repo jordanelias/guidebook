@@ -1,0 +1,146 @@
+{
+"t1102": {
+"extraction_id": 1102,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t1116": {
+"extraction_id": 1116,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t1128": {
+"extraction_id": 1128,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t1141": {
+"extraction_id": 1141,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t1143": {
+"extraction_id": 1143,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t1179": {
+"extraction_id": 1179,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t1205": {
+"extraction_id": 1205,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t1382": {
+"extraction_id": 1382,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t598": {
+"extraction_id": 598,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t668": {
+"extraction_id": 668,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t669": {
+"extraction_id": 669,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t670": {
+"extraction_id": 670,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t671": {
+"extraction_id": 671,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t1725": {
+"extraction_id": 1725,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t2238": {
+"extraction_id": 2238,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t2240": {
+"extraction_id": 2240,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t2241": {
+"extraction_id": 2241,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t2248": {
+"extraction_id": 2248,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+}
+}

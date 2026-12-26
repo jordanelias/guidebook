@@ -1,0 +1,62 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-2/work/read_D.json",
+ "rows": [
+  {
+   "id": 988,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The 1.00 m route and the 0.90 m door narrowing come from A2.3 (2), which opens 'Im Falle des Bewegens in Fluchtrichtung ohne Begegnung'. The setting drops that condition; where people with disabilities meet on the route, the same clause asks for 1.50 m instead.",
+     "correct": "clear opening of a hinged door on an escape route for people who use a walking aid or a wheelchair, in a German workplace; for escape routes that serve up to 20 people and where people do not meet others coming the other way: the route itself is to be 1.00 m wide, and a door may narrow it to no less than 0.90 m; where people with disabilities meet on the route it is to be 1.50 m wide"
+    }
+   ]
+  },
+  {
+   "id": 3099,
+   "ok": true
+  },
+  {
+   "id": 3100,
+   "ok": true
+  },
+  {
+   "id": 3101,
+   "ok": true
+  },
+  {
+   "id": 3106,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting reads as if the turning was done while making lunch. Table V, 'Floor space turning' (PDF p. 25), says: 'No participants turned around 180 or 360 degrees during the activity. When requested, turning required much precision, several maneuverings.' The ratings of this feature therefore rest on turning on request.",
+     "correct": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; clear floor where turning is needed; nobody turned 180 or 360 degrees while making lunch, and turning was tried on request: as observed, one had no problem, three a minor one and six a severe one; by their own account two had none, two a minor one, five a severe one and one could not turn"
+    }
+   ]
+  },
+  {
+   "id": 3107,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting reads as if the turning was done while making lunch. Table V, 'Floor space turning' (PDF p. 25), says: 'No participants turned around 180 or 360 degrees during the activity. When requested, turning required much precision, several maneuverings.' The ratings of this feature therefore rest on turning on request.",
+     "correct": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; clear floor where turning is needed; nobody turned 180 or 360 degrees while making lunch, and turning was tried on request: as observed, nine had no problem and one a minor one; by their own account eight had none and two a severe one"
+    }
+   ]
+  },
+  {
+   "id": 4180,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The passage reports that 44 percent of pushing trials through this door were at 'maximal effort' or 'impossible' and names the 6 mm threshold as one of the causes: a finding that the door fails or shuts out wheeled mobility users, but the harm mark is 0. Rows 3099 and 3106 carry the mark for the same kind of rating.",
+     "correct": "1"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

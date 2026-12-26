@@ -1,0 +1,904 @@
+@p1 5 Introduction
+Q If alterations are planned to a disabled person's home|included as part of the planning process.
+S T322 q § it is also particularly important that their views, and the views of their carers, are included as part of the planning process
+C alterations to the home of a disabled person; guide of 2006 by the occupational therapists of an English city
+R own
+L MOB d465 A-REACH § c § problems experienced by wheelchair users § The guide is for homes of wheelchair users, whose own views are to shape the plan
+
+@p2 6 1.1 Turning space
+Q For standard wheelchairs to turn through 360 degrees the space required|is 1500mm x 1500mm
+S P5 n § 1500 § mm § = § 1500mm x 1500mm
+C {g}; standard wheelchair, width and length; many chairs, for example with a reclining back or raised leg rests, take more room
+R own
+L MOB d465 A-REACH § n § standard wheelchairs
+
+@p3 6 1.1 Turning space
+Q There are many different types and sizes of manual and electric|elevating leg-rests.
+S P5 q § some of which are modified and will take up greater space than already described
+C {g}; wheelchairs with a reclining back or raised leg rests, against the 1500 by 1500 mm given for a standard wheelchair
+R f § ca § self § - § su § nd
+H 1500mm x 1500mm § some of which are modified and will take up greater space than already described § own_sample § inferred
+L MOB d465 A-REACH § n § electric wheelchairs
+
+@p4 7 2.1 Entrance requirements
+Q Where possible, there should be level access to the property.
+S T022 q § there should be level access to the property
+C {g}; way in from outside, where possible; a ramp is the second choice
+R own
+{Lr}
+
+@p5 7 2.1 Entrance requirements
+Q For ramped access, the gradient should ideally not be steeper than 1:20.|if there is no alternative.
+S P3 n § 1:20 § rise:run ratio § <= § should ideally not be steeper than 1:20 § ideally
+S P3 n § 1:12 § rise:run ratio § <= § up to 1:12 § acceptable only if there is no alternative
+C {g}; ramp to the entrance
+R own
+{Ls}
+
+@p6 7 2.1 Entrance requirements
+Q The clear width of the ramp should be a minimum of 1000mm.
+S P4 n § 1000 § mm § >= § a minimum of 1000mm
+C {g}; clear width of a ramp to the entrance
+R own
+{Lr}
+
+@p7 7 2.1 Entrance requirements
+Q Short, steep ramps should be avoided|push them.
+S P3 q § Short, steep ramps should be avoided because they can cause the wheelchair to overbalance or the wheelchair user/assistant to lose control of the speed at which the wheelchair descends
+C {g}; short steep ramp to the entrance, going down and going up; no slope is named
+R f § ca § self § - § su § nd
+H Short, steep ramps § Short, steep ramps should be avoided because they can cause the wheelchair to overbalance § unnamed § unnamed
+L MOB d465 A-EFFORT § n § wheelchair user/assistant
+
+@p8 7 2.1 Entrance requirements
+Q Resting areas must be at least the width of the ramp|every 18m for 1:20 gradient.
+S P35 n § 1200 § mm § >= § a minimum of 1200mm long § § § length, as wide as the ramp
+S P12 n § 5 § m § <= § every five metres § ramp of 1:12
+S P12 n § 10 § m § <= § every 10 metres § ramp of 1:15
+S P12 n § 18 § m § <= § every 18m § ramp of 1:20
+C {g}; level resting place on a long ramp to the entrance
+R own
+{Lr}
+
+@p9 7 2.1 Entrance requirements
+Q There should be a platform directly outside the front door|from where the door swings.
+S P35 n § 1500 § mm § = § 1500mm x 1500mm § length and width; longer by the width of the door where it opens outwards
+S P30 n § 300 § mm § = § 300mm to the side from where the door swings
+C {g}; level platform outside the front door at a ramp
+R own
+{Lr}
+
+@p10 7 2.1 Entrance requirements
+Q There should be a level area of 1500 x 1000mm at the foot of the ramp.
+S P35 n § 1500 § mm § = § 1500 x 1000mm § the longer side; the drawing shows it along the ramp
+S P48 n § 1000 § mm § = § 1500 x 1000mm § the shorter side, as wide as the ramp in the drawing
+C {g}; level place at the foot of a ramp to the entrance
+R own
+{Lr}
+
+@p11 7 2.1 Entrance requirements
+Q If the door opens outwards the platform will need to be increased|at 90 degrees to the door.
+S P35 q § the platform will need to be increased by the width of the door
+C {g}; platform of 1500 by 1500 mm outside the front door at a ramp, where the door opens outwards, above all where the ramp runs along the building
+R own
+{Lr}
+
+@p12 7 2.1 Entrance requirements
+Q All platforms should have slight falls away|should not exceed 1:50.
+S P111 n § 1:50 § rise:run ratio § <= § should not exceed 1:50
+C {g}; platform of a ramp, sloping away from the building so that rain runs off
+R own
+{Ls}
+
+@p13 8 2.1 Entrance requirements
+Q 2400mm (if door opens outwards)
+S P35 n § 2400 § mm § = § 2400mm § § read from the drawing
+C {g}; platform outside the front door at a ramp, where the door opens outwards
+R own
+{Lr}
+
+@p14 8 2.1 Entrance requirements
+Q Both ramp and platform should have a raised kerb|slipping over the edge.
+S P36 n § 100 § mm § >= § a minimum height of 100mm
+C {g}; raised edge along a ramp to the entrance and its platform
+R own
+L MOB d465 A-STABLE § n § prevent the wheelchair slipping over the edge
+
+@p15 8 2.1 Entrance requirements
+Q The upstand should be differentiated from the ramp by colour contrast.
+S T450 q § The upstand should be differentiated from the ramp by colour contrast
+C {g}; raised edge along a ramp to the entrance; no measure of the contrast is given
+R own
+{Lb}
+
+@p16 8 2.1 Entrance requirements
+Q The handrail alongside the ramp will be at a vertical height|safety.
+S P32 n § 900 § mm § = § 900mm § § to the top of the rail
+S P50 n § 300 § mm § = § 300mm § § past the end of the ramp
+S P32 n § 550 § mm § = § 550mm § § second, lower rail
+C {g}; handrail of a ramp to the entrance
+R own
+L MOB d465 A-STABLE § n § wheelchair safety
+
+@p17 8 2.1 Entrance requirements
+Q The rails should have a positive stop|ground level.
+S T134 q § The rails should have a positive stop, preferably turned down and terminated at ground level
+C {g}; end of the handrails of a ramp to the entrance
+R own
+{Lr}
+
+@p18 9 2.1 Entrance requirements
+Q The ramp should be slip-resistant|flush with the finished surface.
+S T263 q § The ramp should be slip-resistant and made of concrete with a lightly roughened surface to aid grip
+S T194 q § Any inspection or access covers must be flush with the finished surface
+C {g}; surface of a ramp to the entrance
+R own
+{Ls}
+
+@p19 9 2.1 Entrance requirements
+Q The front gate should have a clear opening width of 850mm minimum|lever action.
+S P9 n § 850 § mm § >= § 850mm minimum § clear opening of the gate
+S T022 q § no steps from the pavement to negotiate
+S T167 q § The latch should be large and easy to operate, i.e. lever action
+C {g}; front gate, which should not be spring-loaded
+R own
+{Lr}
+
+@p20 9 2.1 Entrance requirements
+Q Lighting should be provided at the top and bottom of each flight of the ramp.
+S T262 q § Lighting should be provided at the top and bottom of each flight of the ramp
+C {g}; ramp to the entrance
+R own
+{Lr}
+
+@p21 9 2.1 Entrance requirements
+Q A patio area should be provided outside secondary external doors|with adjacent garden.
+S P48 n § 3 § m § >= § a minimum of 3m x 3m § width and length
+S T546 q § where practical, it should be linked to a main path to provide a safe means of escape for a wheelchair user in an emergency
+S T022 q § the patio area should be level and adjacent to the door
+C {g}; paved place outside a second outer door
+R own
+L MOB d465 A-REACH § n § wheelchair user
+
+@p22 9 2.1 Entrance requirements
+Q Where a significant change of level is unavoidable|risk of the wheelchair rolling.
+S P36 n § 100 § mm § = § 100mm
+C {g}; raised edge of a paved place outside, where a change of level cannot be avoided and a wheelchair could roll over it
+R own
+L MOB d465 A-STABLE § n § risk of the wheelchair rolling
+
+@p23 10 3.1 General requirements
+Q All doors should be suitable for pulls or grab rails|other door furniture.
+S T131 q § All doors should be suitable for pulls or grab rails, needed to assist opening and closing
+C {g}; every door
+R own
+{Lh}
+
+@p24 10 3.1 General requirements
+Q All doors should swing beyond 90 degrees|past the door swing.
+S T406 q § All doors should swing beyond 90 degrees
+S P48 q § Space must be provided to manoeuvre the wheelchair past the door swing
+C {g}; every door, with door stops where a wall or another door needs them
+R own
+L MOB d465 A-REACH § n § manoeuvre the wheelchair
+
+@p26 10 3.1 General requirements
+Q Door furniture should contrast in colour with the door.
+S T465 q § Door furniture should contrast in colour with the door
+C {g}; handles and other fittings of every door; no measure of the contrast is given
+R own
+{Lb}
+
+@p27 10 3.2 Entrance doors
+Q Entrance doors should be 1000mm door set.|900mm wide.
+S P151 n § 1000 § mm § = § 1000mm door set § door with its frame, as sold
+S P9 n § 840 § mm § >= § a minimum clear opening width of 840mm § clear opening, the least
+S P9 n § 900 § mm § = § 900mm wide § opening of the door, ideally
+C {g}; entrance door
+R own
+{Lr}
+
+@p28 10 3.2 Entrance doors
+Q There should be a clear space of a minimum of 300mm|e.g. a wall.
+S P30 n § 300 § mm § >= § a minimum of 300mm
+C {g}; entrance door, from the opening edge of the door to the nearest thing beside it
+R own
+{Lr}
+
+@p29 10 3.2 Entrance doors
+Q Thresholds of external doors should be flush.|are most suitable.
+S T022 q § Thresholds of external doors should be flush
+S P24 n § 15 § mm § <= § no more than 15mm high § where a threshold cannot be avoided; bevelled
+C {g}; outer door
+R own
+L MOB d465 A-REACH § n § prevent the wheelchair from jarring
+
+@p31 11 3.2 Entrance doors
+Q Fully glazed doors are not appropriate.|above the floor
+S T149 q § Fully glazed doors are not appropriate
+S P114 n § 500 § mm § <= § between 500mm and 1500mm § lower end of the part of the door that can be seen through, which reaches up to 1500 mm
+C {g}; entrance door with a panel to see through
+R own
+{Lh}
+
+@p32 11 3.2 Entrance doors
+Q The door furniture selected should offer maximum security|at height of 1000mm
+S T004 q § The door handle should be a lever type and easy to operate
+S P25 n § 1000 § mm § = § 1000mm
+C {g}; handle of an entrance door
+R own
+L MOB d440 A-PRECISION § n § people with limited control or strength in their hands
+
+@p33 11 3.2 Entrance doors
+Q The door must be suitable for use with electric door release|door entry system.
+S T360 q § The door must be suitable for use with electric door release to allow future fitting of door entry system
+C {g}; entrance door
+R own
+{Lh}
+
+@p34 12 3.2 Entrance doors
+Q If a door entry system is installed|between 750mm and 1000mm.
+S P31 n § 200 § mm § <= § within 200mm of the doorframe
+S P25 r § 750 to 1000 § mm § between § between 750mm and 1000mm
+C {g}; pad of a door entry system, on the latch side of the entrance door
+R own
+{Lh}
+
+@p35 12 3.2 Entrance doors
+Q The doorbell should be positioned at a height of 1000mm.|1000mm and 1400mm.
+S P25 n § 1000 § mm § = § 1000mm § doorbell
+S T363 q § Two spy hole viewers should be fitted at heights of 1000mm and 1400mm
+C {g}; entrance door
+R own
+{Lh}
+
+@p36 12 3.2 Entrance doors
+Q The letterbox should be at a height|opened fully.
+S P25 r § 700 to 1000 § mm § between § between 700mm and 1000mm § letterbox
+C {g}; entrance door; a wire basket with a lifting lid behind it, easy to get at and not stopping the door from opening fully
+R own
+{Lh}
+
+@p37 12 3.3 Internal doors
+Q There should be a minimum opening width of 840mm.|architrave of the doorframe.
+S P9 n § 840 § mm § >= § a minimum opening width of 840mm § the least
+S P9 n § 900 § mm § = § 900mm wide § ideally; clear, with nothing of the frame in it
+C {g}; door inside the home
+R own
+{Lr}
+
+@p38 12 3.3 Internal doors
+Q There should be a clear space of 300mm between the opening edge|e.g. a wall.
+S P30 n § 300 § mm § = § 300mm
+C {g}; door inside the home, from the opening edge of the door to the nearest thing beside it
+R own
+{Lr}
+
+@p39 12 3.3 Internal doors
+Q Where self-closing doors, such as fire doors|detection system.
+S T132 q § they should have a delayed self-closing mechanism to allow time for the wheelchair to pass through the doorway before the door closes
+S P6 n § 15 § N § <= § should not exceed 15N § spring of the door; or a device that holds the door open and lets go when there is fire
+C {g}; self-closing door inside the home, only where it is absolutely necessary
+R own
+L MOB d465 A-REACH § n § allow time for the wheelchair to pass
+
+@p40 12 3.3 Internal doors
+Q Rising butt hinges can assist wheelchair users|is not installed.
+S T252 q § Rising butt hinges can assist wheelchair users to close the door behind them
+C {g}; door inside the home that does not close by itself
+R own
+L MOB d465 A-REACH § n § wheelchair users
+
+@p41 12 3.3 Internal doors
+Q Thresholds should not generally be provided at internal door openings as
+S T022 q § Thresholds should not generally be provided at internal door openings
+C {g}; doors inside the home, because thresholds get in the way of a wheelchair; the door of a shower room is the exception, with a strip with a rubber insert
+R own
+{Lr}
+
+@p42 13 3.4 Sliding doors
+Q Where sliding doors are provided|open and closed positions.
+S T250 q § they must operate smoothly and easily
+S P9 n § 850 § mm § >= § A minimum clear opening of 850mm § clear opening
+S P25 n § 800 § mm § = § 800mm from the ground § handle
+S T472 q § An easy to grip vertical handrail
+C {g}; sliding door; it must stop where fingers have room between handle and frame, open and shut
+R own
+{Lh}
+
+@p43 14 4 Bathroom and toilet
+Q Ideally the disabled person should have access to bathing and toilet|should have both.
+S T009 q § Ideally the disabled person should have access to bathing and toilet facilities in the same room
+S T009 q § properties built or refurbished to wheelchair accessible standards should have both
+C {g}; bath, shower and toilet, ideally in one room, with both a bath and a shower because what a person can do may change
+R own
+L MOB d510 A-SELFCARE § n § wheelchair user
+
+@p44 14 4.1 General bathroom considerations
+Q All rooms used for bathing and/or toileting|i.e. 900mm.
+S P48 n § 1500 § mm § = § 1500mm x 1500mm § width and length; longer by the width of the door, 900 mm, where the door opens into it
+C {g}; clear floor in every room with a bath, shower or toilet
+R own
+L MOB d465 A-REACH § n § room to manoeuvre a wheelchair
+
+@p45 14 4.1 General bathroom considerations
+Q The doorway should be a 1000mm door set|both inside and outside.
+S P151 n § 1000 § mm § = § 1000mm door set § door with its frame, as sold
+S P9 n § 900 § mm § = § a clear opening width of 900mm § clear opening
+S T192 q § either opening outwards, or a sliding door with the door hung on the outside of the bathroom
+S T192 q § operable from both inside and outside
+C {g}; door of a bathroom or toilet
+R own
+{Lr}
+
+@p46 15 4.1 General bathroom considerations
+Q The ceiling light should be a closed diffuser type|entrance to the room.
+S P25 r § 900 to 1000 § mm § between § 900-1000mm high § outside the room; a switch inside must be a pull cord by the building regulations
+C {g}; light switch of a bathroom
+R own
+{Lh}
+
+@p47 15 4.1 General bathroom considerations
+Q Under floor heating or pipe work should be avoided|rails into the floor
+S T319 q § Under floor heating or pipe work should be avoided as this may interfere with fixing of rails into the floor
+C {g}; bathroom
+R own
+{Lt}
+
+@p48 15 4.1 General bathroom considerations
+Q Plastic rails should be fitted in preference|colour and luminance.
+S T008 q § Plastic rails should be fitted in preference to metal rails
+S T008 q § All rails should have a non-slip surface and should contrast with background in both colour and luminance
+C {g}; support rails in a bathroom or toilet; no measure of the contrast is given
+R own
+{Lt}
+
+@p49 15 4.2 Toilets
+Q A wash down toilet with low level cistern and spatula flush is preferable
+S T167 q § low level cistern and spatula flush is preferable
+C {g}; flush of a toilet
+R own
+{Lg}
+
+@p50 15 4.2 Toilets
+Q There should be a minimum gap of 500mm between the wall and centre|from the wheelchair.
+S P81 n § 500 § mm § >= § a minimum gap of 500mm § to the wall that carries a rail
+S P81 n § 1000 § mm § >= § 1000mm from centre of the pan § to the nearest thing on the open side
+S P48 n § 1200 § mm § >= § a minimum of 1200mm § from the front of the pan to the nearest thing before it
+C {g}; toilet to which a person moves over sideways or from the front
+R own
+L MOB d420 A-SELFCARE § n § transfers from the wheelchair
+
+@p51 16 4.2 Toilets
+Q There should be a minimum of 800 mm from the front|by sliding across.
+S P55 n § 800 § mm § >= § a minimum of 800 mm
+C {g}; front of the toilet from the wall behind it, so that a person can slide across from a wheelchair beside it
+R own
+L MOB d420 A-SELFCARE § n § good positioning of the wheelchair
+
+@p52 16 4.2 Toilets
+Q The overall height of the toilet pan, including the seat|may be used.
+S P54 n § 480 § mm § = § 480mm § § top of the seat
+S T239 q § a raised toilet seat may be used
+C {g}; toilet to which a person moves over from a wheelchair
+R own
+L MOB d420 A-SELFCARE § n § sideways transfer from the wheelchair
+
+@p53 16 4.2 Toilets
+Q An S trap waste should be fitted|accessibility.
+S T405 q § An S trap waste should be fitted as a P trap running 90 degrees to the toilet would prevent the fitting of a toilet frame and restrict wheelchair accessibility
+C {g}; waste pipe of a toilet
+R own
+L MOB d420 A-SELFCARE § n § restrict wheelchair accessibility
+
+@p54 16 4.2 Toilets
+Q 2200mm|Diagram 4. Toilet and rails
+S P91 n § 2200 § mm § = § 2200mm § length, from the wall behind the toilet to the wall before it
+S P91 n § 1500 § mm § = § 1500mm § width, 500 mm to one side of the middle of the toilet and 1000 mm to the other
+S P127 n § 800 § mm § = § 800mm § fold-down rail beside the toilet, out from the wall behind it
+C {g}; room with a toilet only, read from the drawing
+R own
+{Lt}
+
+@p55 17 4.2 Toilets
+Q An L shaped rail should be fitted to the nearest side wall|height of 700mm from the floor.
+S P87 n § 700 § mm § = § 700mm from the floor
+C {g}; L-shaped rail on the side wall next to the toilet, 200 mm in from the wall behind in the drawing
+R own
+{Lt}
+
+@p56 17 4.2 Toilets
+Q A drop-down rail should be fitted to the back wall|with leg support.
+S P87 n § 700 § mm § = § 700mm from the floor § 320 mm from the middle line of the toilet
+S T008 q § This rail can be pushed up out of the way when the person needs to transfer from the wheelchair sideways onto the toilet
+S T008 q § It is preferable for the drop-down rail to be single-hinge type with leg support
+C {g}; fold-down rail on the open side of the toilet
+R own
+L MOB d420 A-SELFCARE § n § transfer from the wheelchair
+
+@p57 17 4.2 Toilets
+Q There should be a minimum space of 640mm|between these.
+S P56 n § 640 § mm § >= § a minimum space of 640mm § § between the inside edges
+C {g}; rails on both sides of a toilet that stands midway between them
+R own
+{Lt}
+
+@p58 17 4.2 Toilets
+Q If a high-level cistern is being fitted|created.
+S T293 q § a horizontal rail should also be fixed to the back wall so the toilet lid stays in an upright position and a backrest is created
+C {g}; toilet with its cistern high on the wall
+R own
+{Lt}
+
+@p59 17 4.2 Toilets
+Q 800mm|Diagram 5. Toilet and rails
+S P127 n § 600 § mm § = § 600mm § level part and upright part alike
+C {g}; L-shaped rail on the side wall next to the toilet, read from the drawing
+R own
+{Lt}
+
+@p60 18 4.2 Toilets
+Q Sanitary ware should contrast in colour and luminance to walls and floors.
+S T466 q § Sanitary ware should contrast in colour and luminance to walls and floors
+C {g}; toilet, basin and bath; no measure of the contrast is given
+R own
+{Lb}
+
+@p61 18 4.2 Toilets
+Q The toilet roll holder should be positioned below|locking mechanism fitted.
+S T424 q § The toilet roll holder should be positioned below the L shaped rail
+S T424 q § It should be a loose-leaf type, or have a locking mechanism fitted
+C {g}; toilet
+R own
+{Lt}
+
+@p62 18 4.3 Wash hand basins
+Q The basin should have a shallow fronted bowl|where space allows.
+S P98 r § 770 to 800 § mm § between § 770-800mm above floor level
+C {g}; basin with a shallow front, better on a bracket that can be set higher or lower
+R own
+{Lh}
+
+@p63 18 4.3 Wash hand basins
+Q Neatly installed flexible supply|if required.
+S T265 q § flexible supply and waste pipes should be used to allow for subsequent height adjustment
+C {g}; pipes of a washbasin
+R own
+{Lh}
+
+@p64 18 4.3 Wash hand basins
+Q Taps should be single lever mixer type.
+S T191 q § Taps should be single lever mixer type
+C {g}; washbasin
+R own
+{Lg}
+
+@p65 18 4.3 Wash hand basins
+Q There must be a 1200mm space in front of the basin|wheelchair footplates.
+S P48 n § 1200 § mm § = § 1200mm § from the front of the basin
+S P47 q § Pipes/ducting should not obstruct the wheelchair footplates
+C {g}; washbasin, for coming straight at it in a wheelchair with the knees under it
+R own
+L MOB d465 A-REACH § n § straight wheelchair approach
+
+@p66 18 4.3 Wash hand basins
+Q Hot water from basin should not exceed 41˚C at outlet.
+S T023 q § Hot water from basin should not exceed 41˚C at outlet
+C {g}; tap of a washbasin
+R own
+L MOB d510 A-SELFCARE § c § problems experienced by wheelchair users § The guide is for homes of wheelchair users, some of whom do not feel heat or cannot draw back quickly
+
+@p67 18 4.3 Wash hand basins
+Q Washbasin should contrast in colour|surfaces around them.
+S T466 q § Washbasin should contrast in colour and luminance with the walls and surfaces around them
+C {g}; washbasin; no measure of the contrast is given
+R own
+{Lb}
+
+@p68 18 4.4 Baths
+Q If a bath is specified, it should be standard size|some bath equipment.
+S T557 q § it should be standard size (1700mm x 700mm x 500mm high) and made of pressed steel
+S T557 q § Acrylic baths are not suitable for the fitting of some bath equipment
+C {g}; bath
+R own
+{Lt}
+
+@p69 19 4.4 Baths
+Q General rules about circulation space apply|free from obstructions.
+S P48 n § 1500 § mm § >= § at least 1500mm x 1500mm § width and length
+C {g}; clear floor in a bathroom with a bath
+R own
+{Lr}
+
+@p70 19 4.4 Baths
+Q Grab rails should be fitted to suit the needs of each individual client.|installed.
+S T008 q § Grab rails should be fitted to suit the needs of each individual client
+S T270 q § The wall by the bath should be constructed so nylon/plastic rails can be installed
+C {g}; bath
+R own
+{Lt}
+
+@p71 19 4.4 Baths
+Q Where the bath meets the wall|50mm wide.
+S T557 q § The rim of the bath should therefore be at least 50mm wide
+C {g}; rim of a bath along the wall, so that a board laid across the bath to sit on rests safely
+R own
+{Lt}
+
+@p72 19 4.4 Baths
+Q Taps should be lever or half lever type mixer taps|in the front corner.
+S T191 q § Taps should be lever or half lever type mixer taps and should be situated where they are easily accessible, for example in the front corner
+C {g}; bath
+R own
+{Lg}
+
+@p73 20 5.1 Shower requirements
+Q A level access shower is recommended.
+S T189 q § A level access shower is recommended
+C {g}; shower
+R own
+{Lr}
+
+@p74 20 5.1 Shower requirements
+Q The shower should be laid with a 1:40 fall|slip-resistant covering.
+S P111 n § 1:40 § rise:run ratio § = § 1:40 fall
+S T263 q § the floor must be covered with either non-slip tiles or Altro-type slip-resistant covering
+C {g}; floor of a shower that is one with the floor of the room, sloping to the drain
+R own
+{Lr}
+
+@p75 20 5.1 Shower requirements
+Q Shower where the tray is laid flush|1000mm x 1000mm.
+S P103 n § 1000 § mm § >= § the ideal minimum size is 1000mm x 1000mm § width and length
+C {g}; shower tray laid level with the floor around it, ideally
+R own
+{Lr}
+
+@p76 20 5.1 Shower requirements
+Q Where a shower tray is installed|slip-resistant flooring.
+S T263 q § the surrounding floor should be covered with Altro-type slip-resistant flooring
+C {g}; floor around a shower tray
+R own
+{Lr}
+
+@p77 20 5.1 Shower requirements
+Q Half height shower screens contain splashes|make access easier.
+S T475 q § Half height shower screens contain splashes and enable the disabled person to be assisted while showering
+S T475 q § Doors should be hinged to make access easier
+C {g}; screens and doors of a shower
+R own
+L MOB d510 A-SELFCARE § n § disabled person to be assisted
+
+@p78 21 5.1 Shower requirements
+Q A sturdy curtain rail should be securely fixed|from a seated position.
+S T291 q § The curtain should be 1800mm long, heavy duty with a weighted bottom seam just touching the floor, so it can be easily pulled from a seated position
+C {g}; shower
+R own
+L MOB d510 A-REACH § n § seated position
+
+@p79 21 5.1 Shower requirements
+Q A wall fixed shower seat with backrest should be provided.|should be 500mm from the
+S T383 q § A wall fixed shower seat with backrest should be provided
+S P115 n § 450 § mm § >= § at least 450mm wide x 450mm deep § width and depth
+S P88 n § 500 § mm § = § 500mm from the § § above the floor
+C {g}; seat in a shower; 500 mm clear between the wall and the middle of the seat
+R own
+{Lt}
+
+@p80 22 5.1 Shower requirements
+Q Shower controls, and an adjustable height showerhead|lowest point.
+S T290 q § The showerhead should be fitted on a 1000mm sliding bar so the shower can be used while seated or standing
+S P25 n § 750 § mm § = § 750mm from the floor § lowest point of the bar on which the shower head slides
+C {g}; shower with a seat; head on a hose 1500 mm long
+R own
+L MOB d510 A-REACH § n § while seated or standing
+
+@p81 22 5.1 Shower requirements
+Q Controls should be fitted between 750mm and 1000mm|adjacent to the seat.
+S P25 r § 750 to 1000 § mm § between § between 750mm and 1000mm from the floor
+S P89 n § 500 § mm § = § 500mm in from the corner
+C {g}; shower controls, on the wall next to the shower seat; the drawing of the bathroom on p. 17 shows 700 mm for shower controls
+R own
+{Lh}
+
+@p82 22 5.1 Shower requirements
+Q The shower should be fitted with an anti-scald|lever type.
+S T023 q § anti-scald thermostatically controlled device and must have a safety cut out at 43 ˚C
+S T167 q § The controls should be touch sensitive or lever type
+C {g}; shower
+R own
+{Lg}
+
+@p83 22 5.1 Shower requirements
+Q Two 600mm (preferably plastic) rails|luminance to walls.
+S P127 n § 600 § mm § = § Two 600mm (preferably plastic) rails
+S T008 q § Rails should contrast in colour and luminance to walls
+C {g}; support rails in a shower, placed as the person needs them
+R own
+{Lt}
+
+@p84 22 5.1 Shower requirements
+Q The controls should be no more than 1200mm high.
+S P25 n § 1200 § mm § <= § no more than 1200mm high
+C {g}; controls of a shower over a bath, within easy reach of a person sitting on a board across the bath
+R own
+{Lh}
+
+@p85 23 6 Kitchens
+Q The most important thing to consider|use the kitchen.
+S T190 q § the height, depth and extent of clear space below work surfaces can affect how far a wheelchair user can reach
+C {g}; kitchen
+R own
+L MOB d630 A-REACH § n § wheelchair user
+
+@p86 23 6 Kitchens
+Q It must be easy to move saucepans|between these units.
+S T348 q § It must be easy to move saucepans between the sink and the hob so a worktop and unobstructed knee space is needed between these units
+C {g}; worktop between sink and hob
+R own
+{Lk}
+
+@p87 23 6.1 General kitchen considerations
+Q The kitchen area should have clear circulation space|and a wall.
+S P48 n § 1500 § mm § = § 1500mm x 1500mm § width and length
+C {g}; clear floor of a kitchen, between facing units or between units and a wall
+R own
+{Lr}
+
+@p88 23 6.1 General kitchen considerations
+Q A knee recess, the depth of the work surface|freezers or ovens.
+S P60 n § 800 § mm § >= § at least 800mm wide § below or beside the main places of work: hob, sink and where food is prepared
+S P60 n § 600 § mm § >= § at least 600mm wide § to one side of refrigerator, washing machine, freezer or oven, where possible
+S P47 q § the depth of the work surface
+C {g}; clear space for the knees in a kitchen
+R own
+L MOB d630 A-REACH § n § knee recesses for wheelchair users
+
+@p89 23 6.1 General kitchen considerations
+Q The height of work surfaces and wall-mounted units should be easily adjustable.
+S T265 q § The height of work surfaces and wall-mounted units should be easily adjustable
+C {g}; kitchen
+R own
+{Lk}
+
+@p90 24 6.1 General kitchen considerations
+Q Where possible, work surfaces should be continuous|is minimised.
+S T348 q § work surfaces should be continuous and designed so travel between the main appliances and task areas is minimised
+C {g}; kitchen, where possible
+R own
+{Lk}
+
+@p91 24 6.1 General kitchen considerations
+Q When fixed, the height of the work surface|lower than this.
+S P29 n § 800 § mm § = § 800mm § usual height; some people need it lower
+S P28 n § 760 § mm § = § 760mm § clear height for the knees
+C {g}; kitchen worktop whose height cannot be changed
+R own
+L MOB d630 A-REACH § n § wheelchair users
+
+@p92 24 6.1 General kitchen considerations
+Q The work surface should be 600mm deep|can be used.
+S P26 n § 600 § mm § = § 600mm deep
+S T467 q § rounded front edge profile
+C {g}; kitchen worktop, smooth so that things with suction pads hold on it
+R own
+{Lk}
+
+@p94 24 6.1 General kitchen considerations
+Q To be fully accessible for a wheelchair user|above the floor.
+S P25 n § 1150 § mm § <= § no higher than 1150mm
+C {g}; shelves above a kitchen worktop
+R own
+L MOB d445 A-REACH § n § wheelchair user
+
+@p95 25 6.1 General kitchen considerations
+Q The base of wall units should be 350mm from top of work surfaces.|at least one wall unit.
+S T240 q § Door handles should be easy grip D handles and located at base of wall units
+S T349 q § A pull-down storage basket should be included in at least one wall unit
+C {g}; kitchen wall units, whose base should be 350 mm above the worktop
+R own
+{Lk}
+
+@p97 25 6.1 General kitchen considerations
+Q A carousel shelf unit should be provided|floor-mounted units.
+S T349 q § A carousel shelf unit should be provided to enable access to corner base units
+S T349 q § A moveable trolley, consisting of drawers or open containers, provides flexible accessible storage where space is limited
+C {g}; kitchen storage
+R own
+{Lk}
+
+@p98 25 6.1 General kitchen considerations
+Q The underside of an exposed sink should be heat insulated|900mm wide.
+S T376 q § The underside of an exposed sink should be heat insulated to avoid the possibility of burns to knees and legs
+S P60 n § 900 § mm § >= § not less than 900mm wide
+C {g}; kitchen sink with room for the knees beneath
+R own
+L MOB d630 A-REACH § c § knee recess § The guide is for homes of wheelchair users; a person who sits brings the legs under the sink
+
+@p99 25 6.1 General kitchen considerations
+Q A swivel neck mixer tap, with clear markings|sink bowl.
+S T494 q § clear markings to indicate hot and cold settings for the benefit of visually impaired people
+C {g}; tap of a kitchen sink
+R own
+L BLIND b210 A-NOSIGHT § n § visually impaired people
+
+@p100 25 6.1 General kitchen considerations
+Q The tap should have a quarter turn lever operation|full water flow.
+S T191 q § The tap should have a quarter turn lever operation from off to full water flow
+C {g}; tap of a kitchen sink, within easy reach, if need be at the side of the bowl
+R own
+{Lg}
+
+@p101 26 6.2 Appliances
+Q have a work surface on at least one|support surface for pans
+S T346 q § have a work surface on at least one but preferably on both sides, providing a support surface for pans
+C {g}; hob
+R own
+{Lk}
+
+@p102 26 6.2 Appliances
+Q have knee space underneath|to sink
+S T190 q § have knee space underneath and clear knee space round to sink
+C {g}; hob
+R own
+{Lk}
+
+@p103 26 6.2 Appliances
+Q have an extractor hood fitted|900mm from floor
+S P25 n § 900 § mm § <= § no higher than 900mm from floor
+C {g}; controls of the extractor hood over a hob
+R own
+{Lh}
+
+@p104 26 6.2 Appliances
+Q be set in a housing unit that allows for height adjustment|access for wheelchair users
+S T265 q § be set in a housing unit that allows for height adjustment
+S T347 q § have a pullout board under the work surface on the opening side of oven
+S T347 q § have a reversible side-hung door opening to 180 degrees - the swing of the door should not impede access for wheelchair users
+C {g}; oven
+R own
+L MOB d630 A-REACH § n § access for wheelchair users
+
+@p105 26 6.2 Appliances
+Q be at the same height as the work surface|1150mm from the floor
+S T347 q § be at the same height as the work surface at its mid level point
+S P25 n § 1050 § mm § <= § no higher than 1050mm from the floor § controls
+S P25 n § 1150 § mm § <= § no higher than 1150mm from the floor § display panel
+C {g}; oven
+R own
+{Lh}
+
+@p106 27 6.3 Switches, sockets and controls
+Q Where a clear space has been provided under a work surface|above floor level.
+S P25 n § 1000 § mm § <= § no higher than 1000mm above floor level § § to the middle of the socket
+C {g}; switched socket on the wall behind a kitchen worktop with room for the knees
+R own
+{Lh}
+
+@p107 27 6.3 Switches, sockets and controls
+Q Where no space has been provided beneath a work surface|edge of work surface.
+S P26 n § 150 § mm § <= § 150mm back from the front edge of work surface § or no more than 100 mm above the worktop
+C {g}; switched socket at a kitchen worktop without room for the knees
+R own
+{Lh}
+
+@p108 27 6.3 Switches, sockets and controls
+Q Switches and controls in the kitchen|900mm from floor level.
+S P25 n § 900 § mm § = § 900mm from floor level
+C {g}; switches and controls on a kitchen wall with no worktop before them
+R own
+L MOB d445 A-REACH § n § wheelchair users
+
+@p109 27 6.4 Windows
+Q Wheelchair users should be able to reach|within reach.
+S T167 q § Wheelchair users should be able to reach the opening and closing mechanism of the window from a seated position
+C {g}; kitchen window; otherwise a fan, or a control that comes down within reach
+R own
+L MOB d445 A-REACH § n § Wheelchair users
+
+@p110 28 6.5 Flooring
+Q Flooring should be slip resistant and contrast|with wall surfaces.
+S T263 q § Flooring should be slip resistant
+S T466 q § contrast in colour and luminance with wall surfaces
+C {g}; kitchen floor; no measure of the contrast is given
+R own
+L MOB d465 A-STABLE § c § problems experienced by wheelchair users § A wheel or a foot slips on a wet kitchen floor
+L BLIND b210 A-NOSIGHT § n § visually impaired people
+
+@p111 28 6.5 Flooring
+Q Bold patterns and shiny floor and wall surfaces|visually impaired people.
+S T153 q § Bold patterns and shiny floor and wall surfaces, which can produce reflections and glare, should be avoided as they can be confusing to visually impaired people
+C {g}; kitchen floor and walls
+R f § ca § self § - § su § nd
+H Bold patterns and shiny floor and wall surfaces § they can be confusing to visually impaired people § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § visually impaired people
+
+@p112 28 6.6 Lighting
+Q General lighting in a kitchen should be in the range|to avoid glare.
+S T213 q § General lighting in a kitchen should be in the range 150 lux to 300 lux
+S T195 q § Lighting that creates glare reflections or shadows on the work surfaces and sink should be avoided and any task lighting under work surfaces should be well diffused to avoid glare
+C {g}; kitchen
+R own
+{Lb}
+
+@p113 30 7.1 General requirements
+Q All outlets, switches and controls, including two-way switching|with door handles.
+S T167 q § positioned consistently in relation to doorways and corners, and in a logical sequence so they are easy to follow through the building
+S T167 q § To make light switches easy to find they should be aligned horizontally with door handles
+C {g}; sockets, switches and controls in every room
+R own
+{Lb}
+
+@p114 30 7.1 General requirements
+Q All outlets, switches and controls should be at least 350mm|room corners.
+S P89 n § 350 § mm § >= § at least 350mm
+C {g}; sockets, switches and controls in every room
+R own
+{Lh}
+
+@p115 30 7.1 General requirements
+Q Electrical sockets, telephone points and TV sockets|1000mm from the floor.
+S P25 n § 900 § mm § = § 900mm above the floor § sockets for current, telephone and television, and controls that need fine movements of the hand
+S P25 n § 1000 § mm § = § 1000mm from the floor § switches of appliances wired in for good
+C {g}; every room
+R own
+{Lh}
+
+@p116 30 7.1 General requirements
+Q Meters should be mounted between 1200mm-1400mm from the floor.
+S P25 r § 1200 to 1400 § mm § between § between 1200mm-1400mm from the floor
+C {g}; meters
+R own
+{Lh}
+
+@p117 31 8.1 Heights of window sill and transoms
+Q The solid wall or panel below a window that opens|below eye level.
+S P63 n § 800 § mm § <= § no higher than 800mm
+C {g}; wall or panel below a window that opens; the part that opens should be no lower than 800 mm, for safety; the guide says that the British standard BS 6180 asks for this height
+R c § ca § - § BS 6180 § su § nd
+L MOB d465 A-REACH § n § wheelchair users and seated people
+
+@p118 31 8.1 Heights of window sill and transoms
+Q When the window is closed, the glazing line|above floor level.
+S P63 n § 900 § mm § <= § no more than 900mm above floor level § lower edge of the glass when the window is shut
+C {g}; window
+R own
+{Lr}
+
+@p119 31 8.1 Heights of window sill and transoms
+Q Where windows open outwards onto pedestrian routes|avoid collision.
+S P77 n § 100 § mm § <= § limited to 100mm
+C {g}; window that opens outwards over a way for people on foot
+R own
+L BLIND b210 A-NOSIGHT § c § avoid collision § A person who does not see walks into an open window that the cane does not meet
+
+@p120 31 8.2 Window controls
+Q Windows should have easily accessible fastenings|preferable to knobs.
+S P25 r § 800 to 1000 § mm § between § between 800mm and 1000mm from floor level
+S T167 q § it should be possible for the controls to be operated with a clenched fist
+S T167 q § It should not be necessary to use both hands simultaneously to operate the controls
+S T004 q § Lever handles are preferable to knobs
+C {g}; fastenings of windows
+R own
+{Lg}
+
+@p121 32 8.2 Window controls
+Q The torque force required to operate a lever handle|rectangular cross section.
+S T004 q § should not exceed: a) 8 Nm to depress and 5.5 Nm to lift a handle with an oval cross section; b) 4 Nm to both depress and lift a handle with a rectangular cross section
+C {g}; turning force of the lever handle of a window
+R own
+{Lg}
+
+@p122 32 8.2 Window controls
+Q Powered window systems or window winders|above a sink.
+S T144 q § Powered window systems or window winders should be used for windows that are inconveniently positioned
+C {g}; windows such as those above a sink
+R own
+{Lh}
+
+@p123 32 8.2 Window controls
+Q Window controls should contrast in colour|visually impaired people.
+S T466 q § Window controls should contrast in colour and luminance with their background for the benefit of visually impaired people
+C {g}; no measure of the contrast is given
+R own
+L BLIND b210 A-NOSIGHT § n § visually impaired people

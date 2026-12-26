@@ -1,0 +1,81 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-25-reading/work/last.json",
+ "rows": [
+  {
+   "id": 7604,
+   "ok": true
+  },
+  {
+   "id": 7624,
+   "ok": true
+  },
+  {
+   "id": 7808,
+   "ok": true
+  },
+  {
+   "id": 7875,
+   "ok": true
+  },
+  {
+   "id": 7890,
+   "ok": true
+  },
+  {
+   "id": 8041,
+   "ok": true
+  },
+  {
+   "id": 8044,
+   "ok": true
+  },
+  {
+   "id": 8054,
+   "ok": true
+  },
+  {
+   "id": 8055,
+   "ok": true
+  },
+  {
+   "id": 8070,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out two conditions of the article. (a) Paragraph 1 item 2: where the building has no rooms of this kind (a public toilet building, for instance), the way to the wheelchair toilet, and from the wheelchair parking (item 3), runs from or to the street (当該建築物に利用居室が設けられていないときは、道等。次号において同じ). (b) Paragraph 3: where the lie of the land makes the rules for the path on the site hard to meet, the way counts from the building's vehicle porch (当該建築物の車寄せ) and not from the street.",
+     "correct": "building: at least one way each from the street to the rooms people use (from the building's vehicle porch instead, where the lie of the land makes the rules for the path on the site hard to meet), from those rooms to the toilet for wheelchair users, and from the parking for wheelchair users to the rooms; where the building has no such rooms, the street takes their place in the last two; in a public covered walkway, every way through it; for the way from the street to the rooms only, where the rooms lie only on the ground floor and the storey directly above or below, the way up or down between them is left out; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+    }
+   ]
+  },
+  {
+   "id": 8099,
+   "ok": true
+  },
+  {
+   "id": 8104,
+   "ok": true
+  },
+  {
+   "id": 8030,
+   "ok": true
+  },
+  {
+   "id": 8106,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The passage stands under the heading 'Other features', the one after 'Audible Beaconing'.",
+     "correct": "Other features"
+    },
+    {
+     "field": "groups",
+     "problem": "The figure is more time to cross; no link says so. The run's like rows on time to cross (7861, 7862, 8090) carry A-TIME.",
+     "correct": "add A-TIME (context): 'additional time to cross the street'"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

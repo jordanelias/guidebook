@@ -1,0 +1,38 @@
+{
+"c1": {
+"extraction_id": 8106,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-342",
+"lens": [
+{
+"link_id": 27615,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27616,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27617,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "additional time to cross the street",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+}
+}

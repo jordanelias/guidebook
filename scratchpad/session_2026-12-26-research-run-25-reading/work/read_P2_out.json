@@ -1,0 +1,586 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-25-reading/work/read_P2.json",
+ "rows": [
+  {
+   "id": 7885,
+   "ok": true
+  },
+  {
+   "id": 7886,
+   "ok": true
+  },
+  {
+   "id": 7887,
+   "ok": true
+  },
+  {
+   "id": 7888,
+   "ok": true
+  },
+  {
+   "id": 7889,
+   "ok": true
+  },
+  {
+   "id": 7890,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "R209.6 excepts benches that are part of tables complying with R209.4; the setting does not say so.",
+     "correct": "bench at a bus or tram stop, not one that is part of an accessible table; at a bench without ends, such as a round one, the space is part of the bench or at most 455 mm from its front; new or altered"
+    }
+   ]
+  },
+  {
+   "id": 7891,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "R209.6 excepts benches that are part of tables complying with R209.4; the setting does not say so.",
+     "correct": "at least half of the benches of each group in a street, and never fewer than one, not at bus or tram stops and not part of an accessible table; at a bench without ends the space is part of the bench or at most 455 mm from its front; new or altered"
+    }
+   ]
+  },
+  {
+   "id": 7892,
+   "ok": true
+  },
+  {
+   "id": 7893,
+   "ok": true
+  },
+  {
+   "id": 7894,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Exception 2 excepts bays exclusively for commercial vehicles; goods vehicles are only one kind of these.",
+     "correct": "parking in a street that is paid for or marked out; the table asks for one accessible bay in up to 25, two in 26 to 50, and 4 percent above 200; not bays for residents, commercial vehicles or police only; new or altered"
+    }
+   ]
+  },
+  {
+   "id": 7895,
+   "ok": true
+  },
+  {
+   "id": 7896,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Exception 2 (at most 2.7 m left, measured from the kerb line to the edge of the public right-of-way) holds only in alterations, and both exceptions also require a curb ramp or blended transition serving the crossing. As worded, a new bay could use the 2.7 m exception.",
+     "correct": "accessible parking bay along the kerb; it may be the size of the bays beside it only in alterations: where the bays but not the way beside them are altered, or where at most 2.7 m would be left between the kerb line and the edge of the public land; it must then be the one nearest the crossing, and the crossing must have a dropped kerb; new or altered; length"
+    }
+   ]
+  },
+  {
+   "id": 7897,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Exception 2 (at most 2.7 m left, measured from the kerb line to the edge of the public right-of-way) holds only in alterations, and both exceptions also require a curb ramp or blended transition serving the crossing. As worded, a new bay could use the 2.7 m exception.",
+     "correct": "accessible parking bay along the kerb; it may be the size of the bays beside it only in alterations: where the bays but not the way beside them are altered, or where at most 2.7 m would be left between the kerb line and the edge of the public land; it must then be the one nearest the crossing, and the crossing must have a dropped kerb; new or altered; width"
+    }
+   ]
+  },
+  {
+   "id": 7898,
+   "ok": true
+  },
+  {
+   "id": 7899,
+   "ok": true
+  },
+  {
+   "id": 7900,
+   "ok": true
+  },
+  {
+   "id": 7901,
+   "ok": true
+  },
+  {
+   "id": 7902,
+   "ok": true
+  },
+  {
+   "id": 7903,
+   "ok": true
+  },
+  {
+   "id": 7904,
+   "ok": true
+  },
+  {
+   "id": 7905,
+   "ok": true
+  },
+  {
+   "id": 7906,
+   "ok": true
+  },
+  {
+   "id": 7907,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "R311 applies to accessible passenger loading zones (one in every 30 m, R212.1), not to every loading zone; the sister rows 7905 and 7906 say 'accessible place'.",
+     "correct": "strip beside an accessible place in a street for letting people in and out of cars; new or altered; width; as long as the place where the vehicle stops, level with it and out of the traffic"
+    }
+   ]
+  },
+  {
+   "id": 7908,
+   "ok": true
+  },
+  {
+   "id": 7909,
+   "ok": true
+  },
+  {
+   "id": 7910,
+   "ok": true
+  },
+  {
+   "id": 7911,
+   "ok": true
+  },
+  {
+   "id": 7912,
+   "ok": true
+  },
+  {
+   "id": 7913,
+   "ok": true
+  },
+  {
+   "id": 7914,
+   "ok": true
+  },
+  {
+   "id": 7915,
+   "ok": true
+  },
+  {
+   "id": 7916,
+   "ok": true
+  },
+  {
+   "id": 7917,
+   "ok": true
+  },
+  {
+   "id": 7918,
+   "ok": true
+  },
+  {
+   "id": 7919,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "R404.7 applies where the space is confined on all or part of three sides, not only when wholly shut in on three.",
+     "correct": "free space for one wheelchair before a button, bench or other fitting in a street, new or altered; width, where it is shut in on all or part of three sides, deeper than 610 mm and entered facing forward"
+    }
+   ]
+  },
+  {
+   "id": 7920,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "R404.7 applies where the space is confined on all or part of three sides, not only when wholly shut in on three.",
+     "correct": "free space for one wheelchair before a button, bench or other fitting in a street, new or altered; width, where it is shut in on all or part of three sides, deeper than 380 mm and entered sideways"
+    }
+   ]
+  },
+  {
+   "id": 7921,
+   "ok": true
+  },
+  {
+   "id": 7922,
+   "ok": true
+  },
+  {
+   "id": 7923,
+   "ok": true
+  },
+  {
+   "id": 7924,
+   "ok": true
+  },
+  {
+   "id": 7925,
+   "ok": true
+  },
+  {
+   "id": 7926,
+   "ok": true
+  },
+  {
+   "id": 7927,
+   "ok": true
+  },
+  {
+   "id": 7928,
+   "ok": true
+  },
+  {
+   "id": 7929,
+   "ok": true
+  },
+  {
+   "id": 7930,
+   "ok": true
+  },
+  {
+   "id": 7931,
+   "ok": true
+  },
+  {
+   "id": 7932,
+   "ok": true
+  },
+  {
+   "id": 7933,
+   "ok": true
+  },
+  {
+   "id": 7934,
+   "ok": true
+  },
+  {
+   "id": 7935,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception in the same clause is left out: 915 mm is allowed, also between handrails, where the ramp only serves a building entrance.",
+     "correct": "ramp in a street or public way, new or altered; not a dropped kerb and not a pavement that follows the slope of the street; also between handrails; 915 mm is enough where the ramp serves nothing but the entrance of a building"
+    }
+   ]
+  },
+  {
+   "id": 7936,
+   "ok": true
+  },
+  {
+   "id": 7937,
+   "ok": true
+  },
+  {
+   "id": 7938,
+   "ok": true
+  },
+  {
+   "id": 7939,
+   "ok": true
+  },
+  {
+   "id": 7940,
+   "ok": true
+  },
+  {
+   "id": 7941,
+   "ok": true
+  },
+  {
+   "id": 7942,
+   "ok": true
+  },
+  {
+   "id": 7943,
+   "ok": true
+  },
+  {
+   "id": 7944,
+   "ok": true
+  },
+  {
+   "id": 7945,
+   "ok": true
+  },
+  {
+   "id": 7946,
+   "ok": true
+  },
+  {
+   "id": 7947,
+   "ok": true
+  },
+  {
+   "id": 7948,
+   "ok": true
+  },
+  {
+   "id": 7949,
+   "ok": true
+  },
+  {
+   "id": 7950,
+   "ok": true
+  },
+  {
+   "id": 7951,
+   "ok": true
+  },
+  {
+   "id": 7952,
+   "ok": true
+  },
+  {
+   "id": 7953,
+   "ok": true
+  },
+  {
+   "id": 7954,
+   "ok": true
+  },
+  {
+   "id": 7955,
+   "ok": true
+  },
+  {
+   "id": 7956,
+   "ok": true
+  },
+  {
+   "id": 7957,
+   "ok": true
+  },
+  {
+   "id": 7958,
+   "ok": true
+  },
+  {
+   "id": 7959,
+   "ok": true
+  },
+  {
+   "id": 7960,
+   "ok": true
+  },
+  {
+   "id": 7961,
+   "ok": true
+  },
+  {
+   "id": 7962,
+   "ok": true
+  },
+  {
+   "id": 7963,
+   "ok": true
+  },
+  {
+   "id": 7964,
+   "ok": true
+  },
+  {
+   "id": 7965,
+   "ok": true
+  },
+  {
+   "id": 7966,
+   "ok": true
+  },
+  {
+   "id": 7967,
+   "ok": true
+  },
+  {
+   "id": 7968,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "R203.6.1.1",
+   "page": null,
+   "quote": "Where pedestrian crossing is prohibited, curb ramps or blended transitions shall not be provided, and the pedestrian circulation path shall be either (a) separated from the roadway with landscaping or other non-prepared surface or (b) separated from the roadway by a detectable vertical edge treatment with a bottom edge 15 inches maximum above the pedestrian circulation path .",
+   "what": "No dropped kerb, and a separation a cane can find, at corners where crossing is prohibited"
+  },
+  {
+   "clause": "R203.6.1.2",
+   "page": null,
+   "quote": "At a mid-block or roundabout crosswalk , curb ramps or blended transitions shall be provided on both ends of the crosswalk .",
+   "what": "Dropped kerbs at both ends of crossings between junctions and at roundabouts; row 7968 covers corners only"
+  },
+  {
+   "clause": "R203.6.1.4",
+   "page": null,
+   "quote": "At perpendicular and angled on-street parking spaces, and at passenger loading zones , a curb ramp or blended transition shall be provided if needed to connect the access aisle to a pedestrian access route .",
+   "what": "Dropped kerb joining accessible bays and loading zones to the accessible way (R203.6.1.3 says the same for bays along the kerb)"
+  },
+  {
+   "clause": "R203.4",
+   "page": null,
+   "quote": "A pedestrian access route complying with R302 shall be provided within and for the full length of a crosswalk , including medians and pedestrian refuge islands .",
+   "what": "Accessible way over the full length of a crossing (R203.3: within sidewalks and shared use paths)"
+  },
+  {
+   "clause": "R204.1",
+   "page": null,
+   "quote": "When a pedestrian circulation path is temporarily not accessible due to construction, maintenance operations, closure, or other similar conditions, an alternate pedestrian access route must be provided and comply with R303 and R402.",
+   "what": "Duty to provide an accessible way round works; excepted where technically infeasible, when other means of access are permitted"
+  },
+  {
+   "clause": "R204.2",
+   "page": null,
+   "quote": "Where accessible transit stops are temporarily not accessible due to construction, maintenance operations, or other similar conditions, alternate transit stops complying with R309 shall be provided.",
+   "what": "Accessible replacement stop during works"
+  },
+  {
+   "clause": "R205.4",
+   "page": null,
+   "quote": "Pedestrian at-grade rail crossings located within a street at a crosswalk shall not have detectable warning surfaces adjacent to the railway.",
+   "what": "Where warning domes must not be laid at rails"
+  },
+  {
+   "clause": "R205.6",
+   "page": null,
+   "quote": "Boarding and alighting areas at sidewalk or street -level transit stops for rail vehicles that are not protected by screens or guards along the side of the boarding and alighting areas facing the rail vehicles shall have detectable warning surfaces complying with R305.1 and R305.2.7.",
+   "what": "Warning domes at street-level tram stops"
+  },
+  {
+   "clause": "R206.2",
+   "page": null,
+   "quote": "Pedestrian signal heads must have a pedestrian push button complying with R307, except for R307.7, or passive detection or pretimed operation that activates audible and vibrotactile indications complying with R308.",
+   "what": "Every pedestrian signal head must give sound and vibration: the scoping duty itself"
+  },
+  {
+   "clause": "R209.2",
+   "page": null,
+   "quote": "Drinking fountains shall comply with sections 602.1 through 602.6 of Appendix D to 36 CFR part 1191 (ADA & ABA Accessibility Guidelines).",
+   "what": "Accessible drinking fountains"
+  },
+  {
+   "clause": "R209.4",
+   "page": null,
+   "quote": "At least 5 percent of tables at each group of adjacent tables, but no fewer than one, shall comply with section 902 of Appendix D to 36 CFR part 1191 (ADA & ABA Accessibility Guidelines).",
+   "what": "Share of accessible tables"
+  },
+  {
+   "clause": "R209.5",
+   "page": null,
+   "quote": "Sales or service counters shall comply with section 904.4 of Appendix D to 36 CFR part 1191 (ADA & ABA Accessibility Guidelines).",
+   "what": "Accessible counters in a street"
+  },
+  {
+   "clause": "R210.2",
+   "page": null,
+   "quote": "Where provided at transit stops and transit shelters , fare vending machines shall comply with R403 and section 707 of Appendix D to 36 CFR part 1191 (ADA & ABA Accessibility Guidelines), except for 707.2 and 707.3.",
+   "what": "Accessible ticket machines at stops"
+  },
+  {
+   "clause": "R213.1",
+   "page": null,
+   "quote": "Stairs and escalators shall not be part of pedestrian access routes .",
+   "what": "Stairs may not form part of the accessible way"
+  },
+  {
+   "clause": "R309.1.1",
+   "page": null,
+   "quote": "Boarding and alighting areas at sidewalk or street -level transit stops must serve each accessible vehicle entry and exit",
+   "what": "Boarding area at each accessible vehicle door"
+  },
+  {
+   "clause": "R309.2.1",
+   "page": null,
+   "quote": "Transit shelters shall be connected by pedestrian access routes complying with R302 to boarding and alighting areas complying with R309.1.1 or boarding platform s complying with R309.1.2.",
+   "what": "Accessible way from shelter to boarding area"
+  },
+  {
+   "clause": "R309.2.3",
+   "page": null,
+   "quote": "Where provided, environmental controls within transit shelters shall be proximity-actuated.",
+   "what": "Heating or light controls in shelters worked without touch"
+  },
+  {
+   "clause": "R310.5.5",
+   "page": null,
+   "quote": "Perpendicular or angled on-street parking spaces shall be identified by signs displaying the International Symbol of Accessibility complying with R411.",
+   "what": "Accessible bays must carry the symbol sign (R310.2.5 likewise for bays along the kerb); the rows hold only its height"
+  },
+  {
+   "clause": "R310.5.1",
+   "page": null,
+   "quote": "The access aisle surface shall be marked to discourage parking in the access aisle.",
+   "what": "Marking of the strip beside a bay (R311.3.2 likewise at loading zones)"
+  },
+  {
+   "clause": "R310.5.2",
+   "page": null,
+   "quote": "Access aisles shall be located at the same level as the parking space they serve and shall not encroach on the traveled way .",
+   "what": "Strip beside a bay level with the bay and out of the traffic"
+  },
+  {
+   "clause": "R311.3.1",
+   "page": null,
+   "quote": "The center 50 percent of the length of the sidewalk , or other surface, adjacent to an accessible passenger loading zone shall be free of obstructions and comply with R302.6.",
+   "what": "Clear pavement beside an accessible loading zone; row 7898 holds only the parking bay"
+  },
+  {
+   "clause": "R402.5",
+   "page": null,
+   "quote": "Protruding objects shall not reduce the clear width required for pedestrian access routes .",
+   "what": "Objects may not narrow the accessible way"
+  },
+  {
+   "clause": "R403.2",
+   "page": null,
+   "quote": "A clear space complying with R404 shall be provided at operable parts .",
+   "what": "Wheelchair space before every button or handle; the rows hold only its size"
+  },
+  {
+   "clause": "R404.5",
+   "page": null,
+   "quote": "Clear spaces shall not be located on curb ramp runs or flares.",
+   "what": "Where the wheelchair space may not lie"
+  },
+  {
+   "clause": "R405.2.4",
+   "page": null,
+   "quote": "Space extending greater than 6 inches (150 mm) beyond the available knee clearance at 9 inches above the ground surface shall not be considered toe clearance.",
+   "what": "150 mm limit on toe space beyond the knee space"
+  },
+  {
+   "clause": "R407.6",
+   "page": null,
+   "quote": "Ramps shall have landings at the top and the bottom of each ramp run.",
+   "what": "Duty to provide landings"
+  },
+  {
+   "clause": "R408.4",
+   "page": null,
+   "quote": "Treads shall be permitted to have a slope not steeper than 1:48 (2.1%).",
+   "what": "Largest slope of a stair tread"
+  },
+  {
+   "clause": "R408.5",
+   "page": null,
+   "quote": "The radius of curvature at the leading edge of the tread shall be ½ inch (13 mm) maximum.",
+   "what": "Rounding of the step edge; the clause also limits riser slope to 30 degrees"
+  },
+  {
+   "clause": "R409.8",
+   "page": null,
+   "quote": "Handrail gripping surfaces and any surfaces adjacent to them shall be free of sharp or abrasive elements and shall have rounded edges.",
+   "what": "Safe surface of handrails"
+  },
+  {
+   "clause": "R411.2",
+   "page": null,
+   "quote": "The symbol shall contrast with its background with either a light symbol on a dark background or a dark symbol on a light background.",
+   "what": "Contrast, and non-glare finish, of the wheelchair symbol"
+  }
+ ]
+}

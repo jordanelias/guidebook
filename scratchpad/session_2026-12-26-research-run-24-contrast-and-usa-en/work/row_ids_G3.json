@@ -1,0 +1,146 @@
+{
+"j1": {
+"extraction_id": 7803,
+"ref_id": "REF-01247",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26630,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26631,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26632,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "extra dimension should be provided to allow uninterrupted ﬂow in all directions",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"j2": {
+"extraction_id": 7804,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-574",
+"lens": [
+{
+"link_id": 26633,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26634,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26635,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Placing windows at the end of building corridors reduces the sense of conﬁnement and provides a sense of openness and connection to the outdoors",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"j3": {
+"extraction_id": 7805,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 26636,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26637,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26638,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Columns should be placed in a repetitive manner to provide interlocutors with vertical cues",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j4": {
+"extraction_id": 7806,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-553",
+"lens": [
+{
+"link_id": 26639,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26640,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26641,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Textured edges on the ground plane at transitions between diﬀerent paths can provide subtle clues to the presence of thresholds, entrances and decision points",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+}
+}

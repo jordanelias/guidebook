@@ -1,0 +1,7 @@
+@j12 Discussion
+Q Background noise is a significant factor|distance between communicators
+S P14 q § either to avoid attending events or to participate by using any strategy that might be helpful in reducing the distance between communicators
+C events where there is noise in the background; people who wear hearing aids; the two most usual ways they deal with it; the passage names no source for it
+R f § un § - § - § su § nd
+H Background noise § The two most typical behaviors are either to avoid attending events § unnamed § unnamed
+L DEAF b230 A-NOSOUND § c § satisfaction with HAs § Said of people who wear hearing aids

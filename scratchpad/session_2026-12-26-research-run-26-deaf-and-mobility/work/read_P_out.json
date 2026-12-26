@@ -1,0 +1,507 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-26-deaf-and-mobility/work/read_P.json",
+ "rows": [
+  {
+   "id": 8197,
+   "ok": true
+  },
+  {
+   "id": 8198,
+   "ok": true
+  },
+  {
+   "id": 8199,
+   "ok": true
+  },
+  {
+   "id": 8200,
+   "ok": true
+  },
+  {
+   "id": 8201,
+   "ok": true
+  },
+  {
+   "id": 8202,
+   "ok": true
+  },
+  {
+   "id": 8203,
+   "ok": true
+  },
+  {
+   "id": 8204,
+   "ok": true
+  },
+  {
+   "id": 8205,
+   "ok": true
+  },
+  {
+   "id": 8206,
+   "ok": true
+  },
+  {
+   "id": 8207,
+   "ok": true
+  },
+  {
+   "id": 8208,
+   "ok": true
+  },
+  {
+   "id": 8209,
+   "ok": true
+  },
+  {
+   "id": 8210,
+   "ok": true
+  },
+  {
+   "id": 8211,
+   "ok": true
+  },
+  {
+   "id": 8212,
+   "ok": true
+  },
+  {
+   "id": 8213,
+   "ok": true
+  },
+  {
+   "id": 8214,
+   "ok": true
+  },
+  {
+   "id": 8215,
+   "ok": true
+  },
+  {
+   "id": 8216,
+   "ok": true
+  },
+  {
+   "id": 8217,
+   "ok": true
+  },
+  {
+   "id": 8218,
+   "ok": true
+  },
+  {
+   "id": 8219,
+   "ok": true
+  },
+  {
+   "id": 8220,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting is the same as that of the 900 mm rail, so 550 mm reads as a second height for the same handrail. The source calls it an additional rail, and the drawing shows it as the lower of two.",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; additional, lower rail of a ramp to the entrance, besides the handrail at 900 mm"
+    }
+   ]
+  },
+  {
+   "id": 8221,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-REACH rests on 'the measure decides whether a wheelchair can pass, turn or come close'; the closed or turned-down end of a handrail is no such measure. The neighbouring handrail rows (8218 to 8220) carry A-STABLE.",
+     "correct": "A-STABLE in place of A-REACH"
+    }
+   ]
+  },
+  {
+   "id": 8222,
+   "ok": true
+  },
+  {
+   "id": 8223,
+   "ok": true
+  },
+  {
+   "id": 8224,
+   "ok": true
+  },
+  {
+   "id": 8225,
+   "ok": true
+  },
+  {
+   "id": 8226,
+   "ok": true
+  },
+  {
+   "id": 8227,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-REACH rests on 'the measure decides whether a wheelchair can pass, turn or come close'; lighting at the ends of a ramp flight is no such measure.",
+     "correct": "A-STABLE in place of A-REACH"
+    }
+   ]
+  },
+  {
+   "id": 8228,
+   "ok": true
+  },
+  {
+   "id": 8229,
+   "ok": true
+  },
+  {
+   "id": 8230,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause opens 'Wherever possible'; neither the value nor the setting keeps this condition (row 8200 does).",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; paved place outside a second outer door, wherever possible"
+    }
+   ]
+  },
+  {
+   "id": 8231,
+   "ok": true
+  },
+  {
+   "id": 8232,
+   "ok": true
+  },
+  {
+   "id": 8233,
+   "ok": true
+  },
+  {
+   "id": 8234,
+   "ok": true
+  },
+  {
+   "id": 8235,
+   "ok": true
+  },
+  {
+   "id": 8236,
+   "ok": true
+  },
+  {
+   "id": 8237,
+   "ok": true
+  },
+  {
+   "id": 8238,
+   "ok": true
+  },
+  {
+   "id": 8239,
+   "ok": true
+  },
+  {
+   "id": 8240,
+   "ok": true
+  },
+  {
+   "id": 8241,
+   "ok": true
+  },
+  {
+   "id": 8242,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sentence is about fully glazed doors; 'with a panel to see through' belongs to the next sentence and states the opposite case.",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; entrance door glazed over its whole face; a door with a panel to see through may be used"
+    },
+    {
+     "field": "groups",
+     "problem": "d445 (hand and arm use) rests on 'whether a person who sits reaches it'; nothing is reached for in the glazing of a door.",
+     "correct": "drop d445; d465, as for the other rows on glazed doors"
+    }
+   ]
+  },
+  {
+   "id": 8243,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d445 (hand and arm use) rests on 'whether a person who sits reaches it'; the figure is the lower edge of what can be seen through, not a thing reached for.",
+     "correct": "d465 in place of d445, as for the other rows on the height of a vision panel"
+    }
+   ]
+  },
+  {
+   "id": 8244,
+   "ok": true
+  },
+  {
+   "id": 8245,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The figure is the height of the handle in a home for wheelchair users; only the grip of weak hands is linked, which concerns the type of handle (row 8244). The other reach heights at this door carry the reach need.",
+     "correct": "add A-REACH and d445 (context: 'problems experienced by wheelchair users')"
+    }
+   ]
+  },
+  {
+   "id": 8246,
+   "ok": true
+  },
+  {
+   "id": 8247,
+   "ok": true
+  },
+  {
+   "id": 8248,
+   "ok": true
+  },
+  {
+   "id": 8249,
+   "ok": true
+  },
+  {
+   "id": 8250,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d445 (hand and arm use) rests on 'whether a person who sits reaches it'; a spyhole is looked through, and its height serves the eye.",
+     "correct": "d465 in place of d445, as for the other rows on spyholes"
+    }
+   ]
+  },
+  {
+   "id": 8251,
+   "ok": true
+  },
+  {
+   "id": 8252,
+   "ok": true
+  },
+  {
+   "id": 8253,
+   "ok": true
+  },
+  {
+   "id": 8254,
+   "ok": true
+  },
+  {
+   "id": 8255,
+   "ok": true
+  },
+  {
+   "id": 8256,
+   "ok": true
+  },
+  {
+   "id": 8257,
+   "ok": true
+  },
+  {
+   "id": 8258,
+   "ok": true
+  },
+  {
+   "id": 8259,
+   "ok": true
+  },
+  {
+   "id": 8260,
+   "ok": true
+  },
+  {
+   "id": 8261,
+   "ok": true
+  },
+  {
+   "id": 8262,
+   "ok": true
+  },
+  {
+   "id": 8263,
+   "ok": true
+  },
+  {
+   "id": 8264,
+   "ok": true
+  },
+  {
+   "id": 8265,
+   "ok": true
+  },
+  {
+   "id": 8266,
+   "ok": true
+  },
+  {
+   "id": 8267,
+   "ok": true
+  },
+  {
+   "id": 8268,
+   "ok": true
+  },
+  {
+   "id": 8269,
+   "ok": true
+  },
+  {
+   "id": 8270,
+   "ok": true
+  },
+  {
+   "id": 8271,
+   "ok": true
+  },
+  {
+   "id": 8272,
+   "ok": true
+  },
+  {
+   "id": 8273,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The words ask for contrast in colour and luminance; the other contrast rows of this source (8217, 8235, 8292) carry the groups who see badly, this one does not.",
+     "correct": "add BLIND, b210, A-NOSIGHT (context: 'visually impaired people')"
+    }
+   ]
+  },
+  {
+   "id": 8274,
+   "ok": true
+  },
+  {
+   "id": 8275,
+   "ok": true
+  },
+  {
+   "id": 8276,
+   "ok": true
+  },
+  {
+   "id": 8277,
+   "ok": true
+  },
+  {
+   "id": 8278,
+   "ok": true
+  },
+  {
+   "id": 8279,
+   "ok": true
+  },
+  {
+   "id": 8280,
+   "ok": true
+  },
+  {
+   "id": 8281,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The sentence also says that a P trap at 90 degrees to the toilet 'would prevent the fitting of a toilet frame and restrict wheelchair accessibility'. That is a finding of harm, and no row carries the mark.",
+     "correct": "keep the claim 'An S trap waste should be fitted' and add a finding with harm_finding 1: 'a P trap running 90 degrees to the toilet would prevent the fitting of a toilet frame and restrict wheelchair accessibility'"
+    },
+    {
+     "field": "subject",
+     "problem": "The provision is defined as valves and pipes against which the back of a person who leans back can come to rest; the source speaks of the run of the waste pipe, which takes the room of a toilet frame and a wheelchair.",
+     "correct": "a provision for the waste pipe of a toilet, or a definition widened to pipes that stand in the way of a frame or wheelchair"
+    }
+   ]
+  },
+  {
+   "id": 8282,
+   "ok": true
+  },
+  {
+   "id": 8283,
+   "ok": true
+  },
+  {
+   "id": 8284,
+   "ok": true
+  },
+  {
+   "id": 8285,
+   "ok": true
+  },
+  {
+   "id": 8286,
+   "ok": true
+  },
+  {
+   "id": 8287,
+   "ok": true
+  },
+  {
+   "id": 8288,
+   "ok": true
+  },
+  {
+   "id": 8289,
+   "ok": true
+  },
+  {
+   "id": 8290,
+   "ok": true
+  },
+  {
+   "id": 8291,
+   "ok": true
+  },
+  {
+   "id": 8292,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "3.3 Internal doors",
+   "page": 11,
+   "quote": "they inhibit free movement in a wheelchair",
+   "what": "Harm finding on thresholds inside the home: the reason for row 8258, whose quote breaks off at the page end; no row carries it with the harm mark."
+  },
+  {
+   "clause": "2.1 Entrance requirements",
+   "page": 5,
+   "quote": "Resting areas must be at least the width of the ramp",
+   "what": "Least width of the resting place, as wide as the ramp; only its length is held (row 8205)."
+  },
+  {
+   "clause": "1.1 Turning space",
+   "page": 4,
+   "quote": "Additional space is needed at each side of the chair to enable the user to propel it manually.",
+   "what": "Room beside the chair for the hands; no figure."
+  },
+  {
+   "clause": "3.2 Entrance doors",
+   "page": 9,
+   "quote": "The door furniture selected should offer maximum security while being easy to operate by people with limited control or strength in their hands.",
+   "what": "Duty for all fittings of the entrance door, naming the group; held only as context in rows 8244 and 8245, which are about the handle."
+  },
+  {
+   "clause": "3.3 Internal doors",
+   "page": 10,
+   "quote": "Reduced swing doors should be considered where space is tight.",
+   "what": "Door type for tight places."
+  },
+  {
+   "clause": "2.1 Entrance requirements, Diagram 2",
+   "page": 6,
+   "quote": "900mm",
+   "what": "Second 900 mm in the drawing: upright arrow beside the front door from the ground to about the handle. It seems to be a handle height, against the 1000 mm of p. 9 (row 8245). The drawing does not name it."
+  }
+ ]
+}

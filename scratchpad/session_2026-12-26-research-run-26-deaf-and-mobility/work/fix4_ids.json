@@ -1,0 +1,112 @@
+{
+"s8149": {
+"table": "source_value_extractions",
+"extraction_id": 8149,
+"was": {
+"setting": "the lift that serves the storeys with toilets, parking and other places for wheelchair users, where many people use it; by paragraph 4 also every lift used by the general public, whichever storeys it serves; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width of the lift car"
+},
+"now": {
+"setting": "the lift that serves the storeys with rooms used by many people, with toilets, parking and other places for wheelchair users, and with an exit straight to the ground, where many people use it; by paragraph 4 also every lift used by the general public, whichever storeys it serves; not the lifts of special construction or use in article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width of the lift car"
+},
+"dry_run": false
+},
+"s8151": {
+"table": "source_value_extractions",
+"extraction_id": 8151,
+"was": {
+"setting": "controls inside and in front of the lift that serves the storeys with places for wheelchair users; no height is given; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "controls inside and in front of the lift that serves the storeys with rooms used by many people, with toilets, parking and other places for wheelchair users, and with an exit straight to the ground; no height is given; not the lifts of special construction or use in article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8152": {
+"table": "source_value_extractions",
+"extraction_id": 8152,
+"was": {
+"setting": "the lift that serves the storeys with places for wheelchair users, where the general public uses it, and the lift on the way to the wheelchair places of a theatre; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width of the lift car"
+},
+"now": {
+"setting": "the lift that serves the storeys with rooms used by many people, with toilets, parking and other places for wheelchair users, and with an exit straight to the ground, where the general public uses it, and the lift on the way to the wheelchair places of a theatre; not the lifts of special construction or use in article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width of the lift car"
+},
+"dry_run": false
+},
+"s8153": {
+"table": "source_value_extractions",
+"extraction_id": 8153,
+"was": {
+"setting": "the lift that serves the storeys with places for wheelchair users, where the general public uses it, and the lift on the way to the wheelchair places of a theatre; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; lift car and shaft"
+},
+"now": {
+"setting": "the lift that serves the storeys with rooms used by many people, with toilets, parking and other places for wheelchair users, and with an exit straight to the ground, where the general public uses it, and the lift on the way to the wheelchair places of a theatre; not the lifts of special construction or use in article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; lift car and shaft"
+},
+"dry_run": false
+},
+"s8154": {
+"table": "source_value_extractions",
+"extraction_id": 8154,
+"was": {
+"setting": "floor before the lift that serves the storeys with places for wheelchair users, where the general public uses it, and before the lift on the way to the wheelchair places of a theatre; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width and depth; level"
+},
+"now": {
+"setting": "floor before the lift that serves the storeys with rooms used by many people, with toilets, parking and other places for wheelchair users, and with an exit straight to the ground, where the general public uses it, and before the lift on the way to the wheelchair places of a theatre; not the lifts of special construction or use in article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width and depth; level"
+},
+"dry_run": false
+},
+"s8155": {
+"table": "source_value_extractions",
+"extraction_id": 8155,
+"was": {
+"setting": "the lift that serves the storeys with places for wheelchair users, where the general public or mainly blind people use it; not where the minister has found that blind people are not hindered; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "the lift that serves the storeys with rooms used by many people, with toilets, parking and other places for wheelchair users, and with an exit straight to the ground, where the general public or mainly blind people use it; not where the minister has found that blind people are not hindered; not the lifts of special construction or use in article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8156": {
+"table": "source_value_extractions",
+"extraction_id": 8156,
+"was": {
+"setting": "the lift that serves the storeys with places for wheelchair users, where the general public or mainly blind people use it; not where the minister has found that blind people are not hindered; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "the lift that serves the storeys with rooms used by many people, with toilets, parking and other places for wheelchair users, and with an exit straight to the ground, where the general public or mainly blind people use it; not where the minister has found that blind people are not hindered; not the lifts of special construction or use in article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8157": {
+"table": "source_value_extractions",
+"extraction_id": 8157,
+"was": {
+"setting": "the lift that serves the storeys with places for wheelchair users, where the general public or mainly blind people use it; not where the minister has found that blind people are not hindered; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; where there are controls for wheelchair users and others, it holds for the others"
+},
+"now": {
+"setting": "the lift that serves the storeys with rooms used by many people, with toilets, parking and other places for wheelchair users, and with an exit straight to the ground, where the general public or mainly blind people use it; not where the minister has found that blind people are not hindered; not the lifts of special construction or use in article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; where there are controls for wheelchair users and others, it holds for the others"
+},
+"dry_run": false
+},
+"s8158": {
+"table": "source_value_extractions",
+"extraction_id": 8158,
+"was": {
+"setting": "the lift that serves the storeys with places for wheelchair users, where the general public or mainly blind people use it; not where the minister has found that blind people are not hindered; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "the lift that serves the storeys with rooms used by many people, with toilets, parking and other places for wheelchair users, and with an exit straight to the ground, where the general public or mainly blind people use it; not where the minister has found that blind people are not hindered; not the lifts of special construction or use in article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8418": {
+"table": "source_value_extractions",
+"extraction_id": 8418,
+"was": {
+"setting": "the lift that serves the storeys with toilets, parking and other places for wheelchair users, where many people use it; by paragraph 4 also every lift used by the general public, whichever storeys it serves; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "the lift that serves the storeys with rooms used by many people, with toilets, parking and other places for wheelchair users, and with an exit straight to the ground, where many people use it; by paragraph 4 also every lift used by the general public, whichever storeys it serves; not the lifts of special construction or use in article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+}
+}

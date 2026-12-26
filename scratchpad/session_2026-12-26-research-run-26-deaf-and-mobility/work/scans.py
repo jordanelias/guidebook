@@ -1,0 +1,23 @@
+"""Clause inventories, population grades and the full readings. Resumable: scan_ids.json."""
+import hashlib
+from lib import *
+r = Run("scan_ids"); D = f"{R}/retrieval-log/{S}/"; sp = lambda s: re.sub(r"\s+", " ", s).strip()
+r("pmB", "add-population-match", "--ref-id", "REF-01250", "--target-population", "DEAF", "--study-population", "46 listeners in Australia: 28 people with hearing loss in both ears, 25 of them regular hearing aid wearers, aged 29 to 80, and 18 people with normal hearing", "--sample-size", 46, "--match-grade", "EXACT", "--mismatch-note", "People who hear with difficulty and speak, mostly older. Deaf people who sign and people with cochlear implants were not tested. A room made by loudspeakers in a laboratory, not a real one.")
+r("pmP", "add-population-match", "--ref-id", "REF-01251", "--target-population", "MOB", "--study-population", "Nobody is said to have been asked: a guide by the occupational therapists of a city council for homes of wheelchair users.", "--match-grade", "PROXY", "--mismatch-note", "Written for wheelchair users out of the work of therapists, building rules, a British standard of 2001 and the briefs of housing providers; it names no user who was asked and no test.")
+r("pmV", "add-population-match", "--ref-id", "REF-01251", "--target-population", "BLIND", "--study-population", "Nobody is said to have been asked: a guide by the occupational therapists of a city council for homes of wheelchair users.", "--match-grade", "PROXY", "--mismatch-note", "People who see badly are named in passing, for contrast, glare and cupboard doors; the guide is written for wheelchair users.")
+HB = ["Abstract", "I. Introduction", "A. Participants", "B. Hearing aids", "C. Environment and stimuli", "D. Procedures", "A. SRTs in standard and complex environments", "B. Hearing aid benefits", "C. Relationship between objective and subjective measures", "IV. Discussion", "Acknowledgments"]
+FI = {"REF-00991": ("f181ff86846ef53b", r"(?m)^第([一二三四五六七八九十]+条(?:の二)?)()$", "Read whole on 2026-12-26 in the text that the Japanese law service serves today, the same bytes as on 2026-11-20. The standard for buildings whose owner asks to have the plan approved under article 17 of the Barrier-Free Act: higher than the binding order (REF-00990) and voluntary. Not recorded: which parts of an altered building it covers (article 17), the readings for special and agreed buildings (articles 18 and 19) and the rules on coming into force. What the minister lays down in notices (the wheelchair places of theatres, bathrooms, lifts of special kinds, exceptions) is named and not held."),
+ "REF-01250": ("488eb340804cb57f", r"(?m)^(" + "|".join(map(re.escape, HB)) + r")()$", "Read whole on 2026-12-26 in the author's manuscript on the web page. Its question is how to test hearing, not how to build. Not recorded: how the threshold in each room depends on age and hearing, the questionnaire, the directivity of the aids. The figures are pictures and no value was measured off them."),
+ "REF-01251": ("3175c27581c8efa1", r"(?m)^\[PDF page (\d+) of \d+\]()$", "Read whole on 2026-12-26, 34 pages; pages 2 and 33 of the file are blank, and the drawings of pages 6, 14, 15, 17, 19 and 27 of the guide were opened as images. Printed in August 2006; whether the council still uses it is not known, and the rules it rests on have changed since. Not recorded: what it says of costs, heating, drains and ventilation, the number and width of places for appliances, and the measures named in the gap filed with this reading. The drawing of the bathroom gives 700 mm for the shower controls where the text gives 750 to 1000 mm.")}
+for ref, (f, pat, note) in FI.items():
+    b = open(D + f + "-full-text.txt", "rb").read(); raw = b.decode(); m = list(re.finditer(pat, raw)); cl = []; seen = set()
+    for x, y in zip(m, m[1:] + [None]):
+        if x[1] == "Acknowledgments": continue
+        if ref == "REF-00991" and "附 則" in sp(raw[:x.start()]).replace("附　則", "附 則"): break
+        loc = f"第{x[1]}" if ref == "REF-00991" else f"PDF page {x[1]}" if ref == "REF-01251" else x[1]
+        if loc in seen: continue
+        t = sp(raw[x.end() if ref == "REF-01251" else x.start():y.start() if y else len(raw)])
+        if t: seen.add(loc); cl.append(dict(locator_scheme="section", loc_section=loc, clause_text=t))
+    json.dump(cl, open(f"{W}/clauses_{ref}.json", "w"), ensure_ascii=False, indent=0); print(ref, len(cl))
+    r(ref, "record-scan", "--ref-id", ref, "--mode", "catalogue", "--text-scope", "full", "--file-sha256", hashlib.sha256(b).hexdigest(), "--method", "full-read", "--open-pass-done", "--clauses", f"{W}/clauses_{ref}.json", "--notes", note)
+r.end()

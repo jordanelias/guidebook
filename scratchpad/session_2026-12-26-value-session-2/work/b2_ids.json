@@ -1,0 +1,90 @@
+{
+"g10": {
+"gate_id": 10,
+"parameter_id": 9,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-2",
+"dry_run": false
+},
+"g13": {
+"gate_id": 13,
+"parameter_id": 24,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-2",
+"dry_run": false
+},
+"g14": {
+"gate_id": 14,
+"parameter_id": 24,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-2",
+"dry_run": false
+},
+"g15": {
+"gate_id": 15,
+"parameter_id": 24,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-2",
+"dry_run": false
+},
+"q9": {
+"gate_id": 16,
+"parameter_id": 9,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q9w": {
+"gate_id": 17,
+"parameter_id": 9,
+"identity_code": null,
+"icf_code": "d450",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q24": {
+"gate_id": 18,
+"parameter_id": 24,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q24w": {
+"gate_id": 19,
+"parameter_id": 24,
+"identity_code": null,
+"icf_code": "d450",
+"needs_code": "A-STABLE",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q24b": {
+"gate_id": 20,
+"parameter_id": 24,
+"identity_code": "BLIND",
+"icf_code": "b210",
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+}
+}

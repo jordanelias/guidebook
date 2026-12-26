@@ -1,0 +1,692 @@
+{
+"nodes.obs": {
+"observation_id": 1498,
+"created": true,
+"verbatim": "scoped"
+},
+"nodes": {
+"term_id": "TERM-573",
+"canonical_en": "conversation nodes",
+"adjudication_id": 1521,
+"from_surface_form": "conversation nodes",
+"from_ref_id": "REF-01247",
+"form_id": 3625,
+"form": "conversation nodes",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"nodes.d": {
+"term_id": "TERM-573",
+"canonical_en": "conversation nodes",
+"declined": true,
+"reason": "A place and how it is laid out, not a quantity.",
+"created_by_session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+"dry_run": false
+},
+"visual.obs": {
+"observation_id": 1499,
+"created": true,
+"verbatim": "scoped"
+},
+"visual": {
+"term_id": "TERM-574",
+"canonical_en": "Visual connection",
+"adjudication_id": 1522,
+"from_surface_form": "Visual connection",
+"from_ref_id": "REF-01247",
+"form_id": 3626,
+"form": "Visual connection",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"visual.d": {
+"term_id": "TERM-574",
+"canonical_en": "Visual connection",
+"declined": true,
+"reason": "What people can see from where they are, not a quantity.",
+"created_by_session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+"dry_run": false
+},
+"G g1 Primary corridors.obs": {
+"observation_id": 1500,
+"created": true,
+"verbatim": "scoped"
+},
+"G g1 Primary corridors.adj": {
+"adjudication_id": 1523,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g1 Primary corridors.al": {
+"term_id": "TERM-048",
+"alias": "Primary corridors",
+"language": "en",
+"route": "observation",
+"form_id": 3627,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g2 Sidewalks and paths.obs": {
+"observation_id": 1501,
+"created": true,
+"verbatim": "scoped"
+},
+"G g2 Sidewalks and paths.adj": {
+"adjudication_id": 1524,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g2 Sidewalks and paths.al": {
+"term_id": "TERM-048",
+"alias": "Sidewalks and paths",
+"language": "en",
+"route": "observation",
+"form_id": 3628,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g9 hold opens.obs": {
+"observation_id": 1502,
+"created": true,
+"verbatim": "scoped"
+},
+"G g9 hold opens.adj": {
+"adjudication_id": 1525,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"G g10 corners.obs": {
+"observation_id": 1503,
+"created": true,
+"verbatim": "scoped"
+},
+"G g10 corners.adj": {
+"adjudication_id": 1526,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g10 corners.al": {
+"term_id": "TERM-568",
+"alias": "corners",
+"language": "en",
+"route": "observation",
+"form_id": 3629,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g14 Wider landings.obs": {
+"observation_id": 1504,
+"created": true,
+"verbatim": "scoped"
+},
+"G g14 Wider landings.adj": {
+"adjudication_id": 1527,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g14 Wider landings.al": {
+"term_id": "TERM-562",
+"alias": "Wider landings",
+"language": "en",
+"route": "observation",
+"form_id": 3630,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g16 automatic sliding doors.obs": {
+"observation_id": 1505,
+"created": true,
+"verbatim": "scoped"
+},
+"G g16 automatic sliding doors.adj": {
+"adjudication_id": 1528,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g16 automatic sliding doors.al": {
+"term_id": "TERM-130",
+"alias": "automatic sliding doors",
+"language": "en",
+"route": "observation",
+"form_id": 3631,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g17 Airlocks and vestibules.obs": {
+"observation_id": 1506,
+"created": true,
+"verbatim": "scoped"
+},
+"G g17 Airlocks and vestibules.adj": {
+"adjudication_id": 1529,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"G g18 Curbs.obs": {
+"observation_id": 1507,
+"created": true,
+"verbatim": "scoped"
+},
+"G g18 Curbs.adj": {
+"adjudication_id": 1530,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g18 Curbs.al": {
+"term_id": "TERM-172",
+"alias": "Curbs",
+"language": "en",
+"route": "observation",
+"form_id": 3632,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g20 Textured warning strips.obs": {
+"observation_id": 1508,
+"created": true,
+"verbatim": "scoped"
+},
+"G g20 Textured warning strips.adj": {
+"adjudication_id": 1531,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g20 Textured warning strips.al": {
+"term_id": "TERM-010",
+"alias": "Textured warning strips",
+"language": "en",
+"route": "observation",
+"form_id": 3633,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g26 Reflective surfaces.obs": {
+"observation_id": 1509,
+"created": true,
+"verbatim": "scoped"
+},
+"G g26 Reflective surfaces.adj": {
+"adjudication_id": 1532,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g26 Reflective surfaces.al": {
+"term_id": "TERM-569",
+"alias": "Reflective surfaces",
+"language": "en",
+"route": "observation",
+"form_id": 3634,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g28 Floor surfaces that allow for some degree of noticable vibration.obs": {
+"observation_id": 1510,
+"created": true,
+"verbatim": "scoped"
+},
+"G g28 Floor surfaces that allow for some degree of noticable vibration.adj": {
+"adjudication_id": 1533,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g28 Floor surfaces that allow for some degree of noticable vibration.al": {
+"term_id": "TERM-570",
+"alias": "Floor surfaces that allow for some degree of noticable vibration",
+"language": "en",
+"route": "observation",
+"form_id": 3635,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g30 Mechanical vibrations.obs": {
+"observation_id": 1511,
+"created": true,
+"verbatim": "scoped"
+},
+"G g30 Mechanical vibrations.adj": {
+"adjudication_id": 1534,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g30 Mechanical vibrations.al": {
+"term_id": "TERM-157",
+"alias": "Mechanical vibrations",
+"language": "en",
+"route": "observation",
+"form_id": 3636,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g31 strobes.obs": {
+"observation_id": 1512,
+"created": true,
+"verbatim": "scoped"
+},
+"G g31 strobes.adj": {
+"adjudication_id": 1535,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g31 strobes.al": {
+"term_id": "TERM-013",
+"alias": "strobes",
+"language": "en",
+"route": "observation",
+"form_id": 3637,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g32 Shaking devices.obs": {
+"observation_id": 1513,
+"created": true,
+"verbatim": "scoped"
+},
+"G g32 Shaking devices.adj": {
+"adjudication_id": 1536,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g32 Shaking devices.al": {
+"term_id": "TERM-026",
+"alias": "Shaking devices",
+"language": "en",
+"route": "observation",
+"form_id": 3638,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g35 Round tables.obs": {
+"observation_id": 1514,
+"created": true,
+"verbatim": "scoped"
+},
+"G g35 Round tables.adj": {
+"adjudication_id": 1537,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g35 Round tables.al": {
+"term_id": "TERM-306",
+"alias": "Round tables",
+"language": "en",
+"route": "observation",
+"form_id": 3639,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g37 “horseshoe” seating arrangement.obs": {
+"observation_id": 1515,
+"created": true,
+"verbatim": "scoped"
+},
+"G g37 “horseshoe” seating arrangement.adj": {
+"adjudication_id": 1538,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g37 “horseshoe” seating arrangement.al": {
+"term_id": "TERM-303",
+"alias": "“horseshoe” seating arrangement",
+"language": "en",
+"route": "observation",
+"form_id": 3640,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g38 written text (CART).obs": {
+"observation_id": 1516,
+"created": true,
+"verbatim": "scoped"
+},
+"G g38 written text (CART).adj": {
+"adjudication_id": 1539,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g38 written text (CART).al": {
+"term_id": "TERM-025",
+"alias": "written text (CART)",
+"language": "en",
+"route": "observation",
+"form_id": 3641,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g42 backgrounds to sign language.obs": {
+"observation_id": 1517,
+"created": true,
+"verbatim": "scoped"
+},
+"G g42 backgrounds to sign language.adj": {
+"adjudication_id": 1540,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g42 backgrounds to sign language.al": {
+"term_id": "TERM-298",
+"alias": "backgrounds to sign language",
+"language": "en",
+"route": "observation",
+"form_id": 3642,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g43 Glare on surfaces.obs": {
+"observation_id": 1518,
+"created": true,
+"verbatim": "scoped"
+},
+"G g43 Glare on surfaces.adj": {
+"adjudication_id": 1541,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"G g48 adjustable shades.obs": {
+"observation_id": 1519,
+"created": true,
+"verbatim": "scoped"
+},
+"G g48 adjustable shades.adj": {
+"adjudication_id": 1542,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g48 adjustable shades.al": {
+"term_id": "TERM-163",
+"alias": "adjustable shades",
+"language": "en",
+"route": "observation",
+"form_id": 3643,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g55 reverberation.obs": {
+"observation_id": 1520,
+"created": true,
+"verbatim": "scoped"
+},
+"G g55 reverberation.adj": {
+"adjudication_id": 1543,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g55 reverberation.al": {
+"term_id": "TERM-007",
+"alias": "reverberation",
+"language": "en",
+"route": "observation",
+"form_id": 3644,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g53 background noise.obs": {
+"observation_id": 1521,
+"created": true,
+"verbatim": "scoped"
+},
+"G g53 background noise.adj": {
+"adjudication_id": 1544,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g53 background noise.al": {
+"term_id": "TERM-096",
+"alias": "background noise",
+"language": "en",
+"route": "observation",
+"form_id": 3645,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g58 Electromagnetic (EM) fields.obs": {
+"observation_id": 1522,
+"created": true,
+"verbatim": "scoped"
+},
+"G g58 Electromagnetic (EM) fields.adj": {
+"adjudication_id": 1545,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g58 Electromagnetic (EM) fields.al": {
+"term_id": "TERM-398",
+"alias": "Electromagnetic (EM) fields",
+"language": "en",
+"route": "observation",
+"form_id": 3646,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g61 Horizontal Datum.obs": {
+"observation_id": 1523,
+"created": true,
+"verbatim": "scoped"
+},
+"G g61 Horizontal Datum.adj": {
+"adjudication_id": 1546,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g61 Horizontal Datum.al": {
+"term_id": "TERM-217",
+"alias": "Horizontal Datum",
+"language": "en",
+"route": "observation",
+"form_id": 3647,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"G g64 Glass elevators.obs": {
+"observation_id": 1524,
+"created": true,
+"verbatim": "scoped"
+},
+"G g64 Glass elevators.adj": {
+"adjudication_id": 1547,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"G g64 Glass elevators.al": {
+"term_id": "TERM-014",
+"alias": "Glass elevators",
+"language": "en",
+"route": "observation",
+"form_id": 3648,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A a4 contrast provided.obs": {
+"observation_id": 1525,
+"created": true,
+"verbatim": "scoped"
+},
+"A a4 contrast provided.adj": {
+"adjudication_id": 1548,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A a4 contrast provided.al": {
+"term_id": "TERM-011",
+"alias": "contrast provided",
+"language": "en",
+"route": "observation",
+"form_id": 3649,
+"alias_type": "BROADER",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A a14 size of the door frame.obs": {
+"observation_id": 1526,
+"created": true,
+"verbatim": "scoped"
+},
+"A a14 size of the door frame.adj": {
+"adjudication_id": 1549,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"W w1 slopes.obs": {
+"observation_id": 1527,
+"created": true,
+"verbatim": "scoped"
+},
+"W w1 slopes.adj": {
+"adjudication_id": 1550,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"W w1 slopes.al": {
+"term_id": "TERM-001",
+"alias": "slopes",
+"language": "en",
+"route": "observation",
+"form_id": 3650,
+"alias_type": "SYNONYM",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"W w1 plateau.obs": {
+"observation_id": 1528,
+"created": true,
+"verbatim": "scoped"
+},
+"W w1 plateau.adj": {
+"adjudication_id": 1551,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"W w1 plateau.al": {
+"term_id": "TERM-092",
+"alias": "plateau",
+"language": "en",
+"route": "observation",
+"form_id": 3651,
+"alias_type": "SYNONYM",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"W w9 up-slope propulsion.obs": {
+"observation_id": 1529,
+"created": true,
+"verbatim": "scoped"
+},
+"W w9 up-slope propulsion.adj": {
+"adjudication_id": 1552,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"W w9 up-slope propulsion.al": {
+"term_id": "TERM-093",
+"alias": "up-slope propulsion",
+"language": "en",
+"route": "observation",
+"form_id": 3652,
+"alias_type": "NARROWER",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

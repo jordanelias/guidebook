@@ -1,0 +1,559 @@
+{
+"role712": {
+"extraction_id": 712,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"role713": {
+"extraction_id": 713,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"rt342": {
+"extraction_id": 342,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"rr342": {
+"extraction_id": 342,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01040",
+"changed": true,
+"dry_run": false
+},
+"mp342": {
+"extraction_id": 342,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"dc342": {
+"extraction_id": 342,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"en342": {
+"translation_id": 320,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"rt343": {
+"extraction_id": 343,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"rr343": {
+"extraction_id": 343,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01040",
+"changed": true,
+"dry_run": false
+},
+"mp343": {
+"extraction_id": 343,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"dc343": {
+"extraction_id": 343,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"st343": {
+"table": "source_value_extractions",
+"extraction_id": 343,
+"was": {
+"setting": "circulation area (Bewegungsfläche) of the infrastructure of a building with barrier-free dwellings, for change of direction and manoeuvring; a square of 150 cm by 150 cm (side length), not a circle"
+},
+"now": {
+"setting": "circulation area (Bewegungsfläche) of the shared ways of a building with barrier-free dwellings, up to the entrance of the dwellings, for change of direction and manoeuvring; a square of 150 cm by 150 cm (side length), not a circle"
+},
+"dry_run": false
+},
+"en343": {
+"translation_id": 321,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"rt344": {
+"extraction_id": 344,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"rr344": {
+"extraction_id": 344,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01040",
+"changed": true,
+"dry_run": false
+},
+"mp344": {
+"extraction_id": 344,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"dc344": {
+"extraction_id": 344,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"en344": {
+"translation_id": 322,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"rt298": {
+"extraction_id": 298,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"rr298": {
+"extraction_id": 298,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01017",
+"changed": true,
+"dry_run": false
+},
+"ec298": {
+"extraction_id": 298,
+"field": "echo_of",
+"old": null,
+"new": "Tillgänglighetsförordningen, 5 § 2 mom.",
+"changed": true,
+"dry_run": false
+},
+"mp298": {
+"extraction_id": 298,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"dc298": {
+"extraction_id": 298,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"st298": {
+"table": "source_value_extractions",
+"extraction_id": 298,
+"was": {
+"setting": "interior connecting route narrower than 1 500 mm, at intervals of at most 15 m"
+},
+"now": {
+"setting": "connecting route inside a building other than a home, or in the common rooms of a residential building, that is narrower than 1 500 mm: a turning space at intervals of 15 m; the guide gives the decree's words ('minst 15 meters mellanrum', at least 15 metres apart, where the decree itself in Finnish has at most 15)"
+},
+"dry_run": false
+},
+"en298": {
+"translation_id": 276,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"rt299": {
+"extraction_id": 299,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"rr299": {
+"extraction_id": 299,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01017",
+"changed": true,
+"dry_run": false
+},
+"ec299": {
+"extraction_id": 299,
+"field": "echo_of",
+"old": null,
+"new": "Tillgänglighetsförordningen, 6 § 2 mom.",
+"changed": true,
+"dry_run": false
+},
+"mp299": {
+"extraction_id": 299,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"dc299": {
+"extraction_id": 299,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"st299": {
+"table": "source_value_extractions",
+"extraction_id": 299,
+"was": {
+"setting": "hall and kitchen of a dwelling in a building that also needs a lift"
+},
+"now": {
+"setting": "hall and kitchen of a home in a residential building that by 7 § must have a lift besides stairs; the guide gives the decree's words and says that the space makes them fit for people who use a wheelchair or a wheeled walking aid"
+},
+"dry_run": false
+},
+"en299": {
+"translation_id": 277,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"rt308": {
+"extraction_id": 308,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"rr308": {
+"extraction_id": 308,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01017",
+"changed": true,
+"dry_run": false
+},
+"ec308": {
+"extraction_id": 308,
+"field": "echo_of",
+"old": null,
+"new": "Tillgänglighetsförordningen, 6 § 3 mom.",
+"changed": true,
+"dry_run": false
+},
+"mp308": {
+"extraction_id": 308,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"dc308": {
+"extraction_id": 308,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"st308": {
+"table": "source_value_extractions",
+"extraction_id": 308,
+"was": {
+"setting": "hall and kitchen of a service or supported dwelling"
+},
+"now": {
+"setting": "hall and kitchen of a home meant for service housing or supported living of people with a mobility or functional impairment, whatever the number of storeys; the guide gives the decree's words"
+},
+"dry_run": false
+},
+"en308": {
+"translation_id": 286,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"rt315": {
+"extraction_id": 315,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"ec315": {
+"extraction_id": 315,
+"field": "echo_of",
+"old": null,
+"new": "Code de construction du Québec, 3.8.3.2. 1) b)",
+"changed": true,
+"dry_run": false
+},
+"mp315": {
+"extraction_id": 315,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"dc315": {
+"extraction_id": 315,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"st315": {
+"table": "source_value_extractions",
+"extraction_id": 315,
+"was": {
+"setting": "each side of any door giving access to a suite of art. 3.8.2.12 (circle)"
+},
+"now": {
+"setting": "each side of any door that gives access to a suite of article 3.8.2.12. (in hotels and motels, the suites that must be barrier-free, at least 10 percent); the guide gives the building code's words"
+},
+"dry_run": false
+},
+"en315": {
+"translation_id": 293,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"rt270": {
+"extraction_id": 270,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"rr270": {
+"extraction_id": 270,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01044",
+"changed": true,
+"dry_run": false
+},
+"mp270": {
+"extraction_id": 270,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"dc270": {
+"extraction_id": 270,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"st270": {
+"table": "source_value_extractions",
+"extraction_id": 270,
+"was": {
+"setting": "landing in front of a lift adapted for persons with reduced mobility"
+},
+"now": {
+"setting": "landing of a lift adapted to people with reduced mobility, in a building in Brussels that must be accessible"
+},
+"dry_run": false
+},
+"en270": {
+"translation_id": 248,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"rt274": {
+"extraction_id": 274,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"rr274": {
+"extraction_id": 274,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01045",
+"changed": true,
+"dry_run": false
+},
+"mp274": {
+"extraction_id": 274,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"dc274": {
+"extraction_id": 274,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"st274": {
+"table": "source_value_extractions",
+"extraction_id": 274,
+"was": {
+"setting": "turning space in an indoor corridor narrower than 150 cm"
+},
+"now": {
+"setting": "corridor inside a building in Taiwan narrower than 150 cm: a turning space every 10 m, and at its end or within 350 cm of the end"
+},
+"dry_run": false
+},
+"en274": {
+"translation_id": 252,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"rt292": {
+"extraction_id": 292,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"rr292": {
+"extraction_id": 292,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01046",
+"changed": true,
+"dry_run": false
+},
+"mp292": {
+"extraction_id": 292,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"dc292": {
+"extraction_id": 292,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"st292": {
+"table": "source_value_extractions",
+"extraction_id": 292,
+"was": {
+"setting": "lobbies, corridors and clearances"
+},
+"now": {
+"setting": "lobbies, corridors and passages of a building in Wallonia that must be accessible; clear of any door swing; the text does not say that the figure is a diameter"
+},
+"dry_run": false
+},
+"en292": {
+"translation_id": 270,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"rt306": {
+"extraction_id": 306,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"rr306": {
+"extraction_id": 306,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01046",
+"changed": true,
+"dry_run": false
+},
+"mp306": {
+"extraction_id": 306,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"dc306": {
+"extraction_id": 306,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"st306": {
+"table": "source_value_extractions",
+"extraction_id": 306,
+"was": {
+"setting": "rest landing at the end of a sloped section"
+},
+"now": {
+"setting": "level resting place at each end of a slope, in a building in Wallonia that must be accessible; the text does not say that the figure is a diameter"
+},
+"dry_run": false
+},
+"en306": {
+"translation_id": 284,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}
