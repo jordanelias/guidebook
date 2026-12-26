@@ -1,0 +1,66 @@
+{
+"a1": {
+"candidate_id": "819",
+"dry_run": false
+},
+"a2": {
+"candidate_id": "820",
+"dry_run": false
+},
+"a3": {
+"candidate_id": "821",
+"dry_run": false
+},
+"a4": {
+"candidate_id": "822",
+"dry_run": false
+},
+"a5": {
+"candidate_id": "823",
+"dry_run": false
+},
+"a6": {
+"candidate_id": "824",
+"dry_run": false
+},
+"b1": {
+"candidate_id": "825",
+"dry_run": false
+},
+"b2": {
+"candidate_id": "826",
+"dry_run": false
+},
+"c1": {
+"candidate_id": "827",
+"dry_run": false
+},
+"c2": {
+"candidate_id": "828",
+"dry_run": false
+},
+"d1": {
+"candidate_id": "829",
+"dry_run": false
+},
+"d2": {
+"candidate_id": "830",
+"dry_run": false
+},
+"d3": {
+"candidate_id": "831",
+"dry_run": false
+},
+"e1": {
+"candidate_id": "832",
+"dry_run": false
+},
+"e2": {
+"candidate_id": "833",
+"dry_run": false
+},
+"f1": {
+"candidate_id": "834",
+"dry_run": false
+}
+}

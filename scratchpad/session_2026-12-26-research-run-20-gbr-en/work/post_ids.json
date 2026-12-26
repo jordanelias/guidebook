@@ -1,0 +1,491 @@
+{
+"st10 going of each step.obs": {
+"observation_id": 1421,
+"created": true,
+"verbatim": "scoped"
+},
+"st10 going of each step.adj": {
+"adjudication_id": 1444,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"st10 going of each step.al": {
+"term_id": "TERM-206",
+"alias": "going of each step",
+"language": "en",
+"route": "observation",
+"form_id": 3559,
+"alias_type": "SYNONYM",
+"jurisdiction": "IRL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"st9 rise of each step.obs": {
+"observation_id": 1422,
+"created": true,
+"verbatim": "scoped"
+},
+"st9 rise of each step.adj": {
+"adjudication_id": 1445,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"st9 rise of each step.al": {
+"term_id": "TERM-207",
+"alias": "rise of each step",
+"language": "en",
+"route": "observation",
+"form_id": 3560,
+"alias_type": "SYNONYM",
+"jurisdiction": "IRL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"st6 rise of a flight.obs": {
+"observation_id": 1423,
+"created": true,
+"verbatim": "scoped"
+},
+"st6 rise of a flight.adj": {
+"adjudication_id": 1446,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"st6 rise of a flight.al": {
+"term_id": "TERM-439",
+"alias": "rise of a flight",
+"language": "en",
+"route": "observation",
+"form_id": 3561,
+"alias_type": "SYNONYM",
+"jurisdiction": "IRL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sd1 setting down area.obs": {
+"observation_id": 1424,
+"created": true,
+"verbatim": "scoped"
+},
+"sd1 setting down area.adj": {
+"adjudication_id": 1447,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sd1 setting down area.al": {
+"term_id": "TERM-403",
+"alias": "setting down area",
+"language": "en",
+"route": "observation",
+"form_id": 3562,
+"alias_type": "BROADER",
+"jurisdiction": "IRL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"pk3 access zone.obs": {
+"observation_id": 1425,
+"created": true,
+"verbatim": "scoped"
+},
+"pk3 access zone.adj": {
+"adjudication_id": 1448,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"pk3 access zone.al": {
+"term_id": "TERM-359",
+"alias": "access zone",
+"language": "en",
+"route": "observation",
+"form_id": 3563,
+"alias_type": "SYNONYM",
+"jurisdiction": "IRL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"pk8 designated parking space.obs": {
+"observation_id": 1426,
+"created": true,
+"verbatim": "scoped"
+},
+"pk8 designated parking space.adj": {
+"adjudication_id": 1449,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"pk8 designated parking space.al": {
+"term_id": "TERM-027",
+"alias": "designated parking space",
+"language": "en",
+"route": "observation",
+"form_id": 3564,
+"alias_type": "SYNONYM",
+"jurisdiction": "IRL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"gd1 manifestation on the glass.obs": {
+"observation_id": 1427,
+"created": true,
+"verbatim": "scoped"
+},
+"gd1 manifestation on the glass.adj": {
+"adjudication_id": 1450,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"gd1 manifestation on the glass.al": {
+"term_id": "TERM-253",
+"alias": "manifestation on the glass",
+"language": "en",
+"route": "observation",
+"form_id": 3565,
+"alias_type": "SYNONYM",
+"jurisdiction": "IRL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"id1 changing places toilet.obs": {
+"observation_id": 1428,
+"created": true,
+"verbatim": "scoped"
+},
+"id1 changing places toilet.adj": {
+"adjudication_id": 1451,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"id1 changing places toilet.al": {
+"term_id": "TERM-058",
+"alias": "changing places toilet",
+"language": "en",
+"route": "observation",
+"form_id": 3566,
+"alias_type": "SYNONYM",
+"jurisdiction": "IRL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sg16 colostomy changing surface.obs": {
+"observation_id": 1429,
+"created": true,
+"verbatim": "scoped"
+},
+"sg16 colostomy changing surface.adj": {
+"adjudication_id": 1452,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sg16 colostomy changing surface.al": {
+"term_id": "TERM-425",
+"alias": "colostomy changing surface",
+"language": "en",
+"route": "observation",
+"form_id": 3567,
+"alias_type": "NARROWER",
+"jurisdiction": "IRL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ba2 transfer seat.obs": {
+"observation_id": 1430,
+"created": true,
+"verbatim": "scoped"
+},
+"ba2 transfer seat.adj": {
+"adjudication_id": 1453,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ba2 transfer seat.al": {
+"term_id": "TERM-445",
+"alias": "transfer seat",
+"language": "en",
+"route": "observation",
+"form_id": 3568,
+"alias_type": "SYNONYM",
+"jurisdiction": "IRL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ba1 tip- up seat.obs": {
+"observation_id": 1431,
+"created": true,
+"verbatim": "scoped"
+},
+"ba1 tip- up seat.adj": {
+"adjudication_id": 1454,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ba1 drop down support rails.obs": {
+"observation_id": 1432,
+"created": true,
+"verbatim": "scoped"
+},
+"ba1 drop down support rails.adj": {
+"adjudication_id": 1455,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ba1 drop down support rails.al": {
+"term_id": "TERM-008",
+"alias": "drop down support rails",
+"language": "en",
+"route": "observation",
+"form_id": 3569,
+"alias_type": "NARROWER",
+"jurisdiction": "IRL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"cu5 Cubicles with extra space.obs": {
+"observation_id": 1433,
+"created": true,
+"verbatim": "scoped"
+},
+"cu5 Cubicles with extra space.adj": {
+"adjudication_id": 1456,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"au7 clear space allowance for an occupied wheelchair.obs": {
+"observation_id": 1434,
+"created": true,
+"verbatim": "scoped"
+},
+"au7 clear space allowance for an occupied wheelchair.adj": {
+"adjudication_id": 1457,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"au7 clear space allowance for an occupied wheelchair.al": {
+"term_id": "TERM-168",
+"alias": "clear space allowance for an occupied wheelchair",
+"language": "en",
+"route": "observation",
+"form_id": 3570,
+"alias_type": "NARROWER",
+"jurisdiction": "IRL",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ls accessible-circulation-geometry": {
+"ref_id": "REF-01018",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "IE-02",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Widths of routes, corridors and doors, landings, turning and passing places.",
+"dry_run": false
+},
+"m229": {
+"extraction_id": 229,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"s229": {
+"extraction_id": 229,
+"field": "setting",
+"old": null,
+"new": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight with a going of up to 10 m, at 1:20",
+"changed": true,
+"dry_run": false
+},
+"m230": {
+"extraction_id": 230,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"s230": {
+"extraction_id": 230,
+"field": "setting",
+"old": null,
+"new": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight with a going of up to 5 m, at up to 1:15",
+"changed": true,
+"dry_run": false
+},
+"m231": {
+"extraction_id": 231,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"s231": {
+"extraction_id": 231,
+"field": "setting",
+"old": null,
+"new": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight with a going of up to 2 m, at up to 1:12",
+"changed": true,
+"dry_run": false
+},
+"u81": {
+"extraction_id": 81,
+"field": "claimed_unit",
+"old": "rise:run ratio (preferred maximum; relaxed to 1:12 where site constraints require it, for flights not exceeding 2000mm going)",
+"new": "rise:run ratio",
+"changed": true,
+"dry_run": false
+},
+"s81": {
+"extraction_id": 81,
+"field": "setting",
+"old": null,
+"new": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; preferred maximum; where the site demands it, up to 1:12 if no flight is longer than 2000 mm",
+"changed": true,
+"dry_run": false
+},
+"cc126": {
+"table": "source_value_extractions",
+"extraction_id": 126,
+"was": {
+"setting": "ramp"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; at up to 1:15, where the going of the flight is up to 5 m; between 2 and 10 m the gradient may be interpolated"
+},
+"dry_run": false
+},
+"cc127": {
+"table": "source_value_extractions",
+"extraction_id": 127,
+"was": {
+"setting": "ramp"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; at up to 1:12, where the going of the flight is up to 2 m; between 2 and 10 m the gradient may be interpolated"
+},
+"dry_run": false
+},
+"cc132": {
+"table": "source_value_extractions",
+"extraction_id": 132,
+"was": {
+"setting": "ramp"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight at up to 1:20; between 2 and 10 m the gradient may be interpolated"
+},
+"dry_run": false
+},
+"cc133": {
+"table": "source_value_extractions",
+"extraction_id": 133,
+"was": {
+"setting": "ramp"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight at up to 1:15; between 2 and 10 m the gradient may be interpolated"
+},
+"dry_run": false
+},
+"cc134": {
+"table": "source_value_extractions",
+"extraction_id": 134,
+"was": {
+"setting": "ramp"
+},
+"now": {
+"setting": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight at up to 1:12; between 2 and 10 m the gradient may be interpolated"
+},
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1078",
+"dry_run": false
+},
+"ls jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01018",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "IE-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Ireland's guidance on access to and use of buildings, edition 2022, read whole on 2026-12-26.",
+"dry_run": false
+},
+"ls accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01018",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "IE-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Toilets, cubicles, urinals, shower rooms, bathrooms and Changing Places toilets with their rails and drawings (1.4, 2.4, 3.4).",
+"dry_run": false
+},
+"ls stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01018",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "IE-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Ramps, steps, stairs, handrails, thresholds, with the reasons given for them (1.1.3, 1.2.3, 1.3.4).",
+"dry_run": false
+},
+"ls reach-range-and-accessible-controls": {
+"ref_id": "REF-01018",
+"slug": "reach-range-and-accessible-controls",
+"local_ref_id": "IE-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Heights of handles, switches, outlets, lift buttons and alarm cords (1.2.4, 1.3.4, 1.5.7).",
+"dry_run": false
+},
+"ls residential-dar-provisions-priority-register": {
+"ref_id": "REF-01018",
+"slug": "residential-dar-provisions-priority-register",
+"local_ref_id": "IE-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What a new home must have so that disabled visitors can use it (section 3).",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1079",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1080",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-1081",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-1082",
+"dry_run": false
+}
+}

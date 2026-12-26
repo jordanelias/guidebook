@@ -1,0 +1,10 @@
+"""The full reading of REF-01018 and its clause inventory, one entry a page from the requirement to the last section. Resumable: scan_ids.json."""
+import hashlib
+from lib import *
+r = Run("scan_ids"); f = f"{R}/retrieval-log/{S}/e6042db0542ad404-page-text.txt"; t = open(f, encoding="utf8").read()
+p = re.split(r"\[PDF page (\d+) of \d+\]\n", t); sp = lambda s: re.sub(r"\s+", " ", s).strip()
+cl = [dict(locator_scheme="page", loc_section="Section 1" if 31 <= int(p[i]) <= 136 else "Section 2" if 137 <= int(p[i]) <= 155 else "Section 3" if int(p[i]) >= 156 else "General", loc_paragraph=f"PDF p. {p[i]}", clause_text=sp(p[i + 1])) for i in range(1, len(p), 2) if 12 <= int(p[i]) <= 170]
+json.dump(cl, open(W + "/clauses_REF-01018.json", "w"), ensure_ascii=False, indent=0); print(len(cl))
+r("scan", "record-scan", "--ref-id", "REF-01018", "--mode", "catalogue", "--text-scope", "full", "--file-sha256", hashlib.sha256(open(f, "rb").read()).hexdigest(), "--method", "full-read", "--open-pass-done", "--clauses", W + "/clauses_REF-01018.json", "--notes",
+ "Read whole on 2026-12-26, 180 pages. In the held PDF the lettered lists, the headings and most of the reasons are pictures, so the text saved before lacked them; this text was put together from the text layer, from OCR of the pictures checked against the pages, and from the labels of the drawings read by eye. The document is guidance on the least provision that meets the requirements of Part M; it may be met in other ways. It applies to works from 1 January 2024. Section 1 is for buildings other than homes and the common parts of blocks of flats, new and existing; section 2 gives smaller measures for existing ones where the full measure is not practicable; section 3 is for homes, so that visitors can use them, and for the common parts of duplex buildings. Extensions and alterations of existing homes are not bound. Parts used only to inspect, repair or maintain a building are not bound. What it leaves to other documents (BS 8300:2009, TGD B and K, the guide on streetscapes) was not read. Lists of standards and publications (pages 171 to 180) are not in the inventory.")
+r.end()

@@ -1,0 +1,5110 @@
+{
+"gen1": {
+"extraction_id": 6637,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-090",
+"lens": [
+{
+"link_id": 22710,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22711,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22712,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Changes in level are difficult for many people to negotiate",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+827
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"gen1.BLIND": {
+"link_id": 22713,
+"extraction_id": 6637,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"gen1.b210": {
+"link_id": 22714,
+"extraction_id": 6637,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"gen2.1": {
+"extraction_id": 6638,
+"ref_id": "REF-01018",
+"parameter_id": 66,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22715,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22716,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22717,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1:50",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"gen2.2": {
+"extraction_id": 6639,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 22718,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22719,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22720,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Level access routes accommodate the widest range of abilities and should be provided",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"gen3": {
+"extraction_id": 6640,
+"ref_id": "REF-01018",
+"parameter_id": 66,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22721,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22722,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22723,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1:20",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"gen4.1": {
+"extraction_id": 6641,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 22724,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22725,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22726,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a stepped access route should be provided in addition to a ramped access route",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"gen4.1.BLIND": {
+"link_id": 22727,
+"extraction_id": 6641,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"gen4.1.b210": {
+"link_id": 22728,
+"extraction_id": 6641,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"gen4.2": {
+"extraction_id": 6642,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 22729,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22730,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22731,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Some people find it easier to use a flight of steps rather than to travel on a ramp",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"gen4.2.BLIND": {
+"link_id": 22732,
+"extraction_id": 6642,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"gen4.2.b210": {
+"link_id": 22733,
+"extraction_id": 6642,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"haz1.1": {
+"extraction_id": 6643,
+"ref_id": "REF-01018",
+"parameter_id": 77,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22734,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22735,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22736,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "100",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"haz1.2": {
+"extraction_id": 6644,
+"ref_id": "REF-01018",
+"parameter_id": 78,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22737,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22738,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22739,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "300",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"haz1.3": {
+"extraction_id": 6645,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-246",
+"lens": [
+{
+"link_id": 22740,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22741,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22742,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "hazard protection should be provided",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"haz2.1": {
+"extraction_id": 6646,
+"ref_id": "REF-01018",
+"parameter_id": 11,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22743,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22744,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22745,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "2100",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"haz2.2": {
+"extraction_id": 6647,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-246",
+"lens": [
+{
+"link_id": 22746,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22747,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22748,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the area should be protected by guarding, planting or other suitable barrier incorporating low level cane detection",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"haz3.1": {
+"extraction_id": 6648,
+"ref_id": "REF-01018",
+"parameter_id": 11,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22749,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22750,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22751,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "2100",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"haz3.2": {
+"extraction_id": 6649,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-547",
+"lens": [
+{
+"link_id": 22752,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22753,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22754,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "The underside of stairs, ramps or similar features that restrict headroom below this level should be enclosed",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"haz4": {
+"extraction_id": 6650,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-246",
+"lens": [
+{
+"link_id": 22755,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22756,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22757,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "they can be a tripping hazard",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+828
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"haz5": {
+"extraction_id": 6651,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 22758,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22759,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22760,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "should be located at or beyond the boundaries of the access route",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"haz6.1": {
+"extraction_id": 6652,
+"ref_id": "REF-01018",
+"parameter_id": 123,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22761,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22762,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22763,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "1000",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"haz6.2": {
+"extraction_id": 6653,
+"ref_id": "REF-01018",
+"parameter_id": 123,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22764,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22765,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22766,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "should not be linked with chains",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"haz6.3": {
+"extraction_id": 6654,
+"ref_id": "REF-01018",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22767,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22768,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22769,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "should contrast visually with their background",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"haz6h": {
+"extraction_id": 6655,
+"ref_id": "REF-01018",
+"parameter_id": 123,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22770,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22771,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22772,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "These can be hazardous to people with vision impairment",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+829
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"haz7.1": {
+"extraction_id": 6656,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 22773,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22774,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22775,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "providing a separate pedestrian route",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"haz7.2": {
+"extraction_id": 6657,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 22776,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22777,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22778,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "tactile paving should be used to provide warning and guidance",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"lit1": {
+"extraction_id": 6658,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 22779,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22780,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "a minimum illuminance of 20 lux on level and gently sloped access routes, with a minimum illuminance of 100 lux on ramps or steps",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"gra": {
+"extraction_id": 6659,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-138",
+"lens": [
+{
+"link_id": 22781,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22782,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22783,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "should be positioned beyond the boundaries of the access route. Where this is not feasible they should be flush with the surrounding surface",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"gra.BLIND": {
+"link_id": 22784,
+"extraction_id": 6659,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"gra.b210": {
+"link_id": 22785,
+"extraction_id": 6659,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"gra.A-NOSIGHT": {
+"link_id": 22786,
+"extraction_id": 6659,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"tap.1": {
+"extraction_id": 6660,
+"ref_id": "REF-01018",
+"parameter_id": 78,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22787,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22788,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22789,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"tap.2": {
+"extraction_id": 6661,
+"ref_id": "REF-01018",
+"parameter_id": 77,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22790,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22791,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22792,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "100",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"sur.1": {
+"extraction_id": 6662,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 22793,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22794,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22795,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "The surface should be firm, reasonably smooth and durable",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"sur.2": {
+"extraction_id": 6663,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 22796,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22797,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22798,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "slip resistant, especially when wet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"lev0": {
+"extraction_id": 6664,
+"ref_id": "REF-01018",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22799,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22800,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22801,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1:40",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"lev1": {
+"extraction_id": 6665,
+"ref_id": "REF-01018",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22802,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22803,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22804,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"lev2.1": {
+"extraction_id": 6666,
+"ref_id": "REF-01018",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22805,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22806,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22807,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2000",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"lev2.2": {
+"extraction_id": 6667,
+"ref_id": "REF-01018",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22808,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22809,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22810,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1800",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"lev2.3": {
+"extraction_id": 6668,
+"ref_id": "REF-01018",
+"parameter_id": 65,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22811,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22812,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22813,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "25",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"lev2.4": {
+"extraction_id": 6669,
+"ref_id": "REF-01018",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22814,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22815,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22816,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1800",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"slo1": {
+"extraction_id": 6670,
+"ref_id": "REF-01018",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22817,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22818,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22819,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"slo2": {
+"extraction_id": 6671,
+"ref_id": "REF-01018",
+"parameter_id": 65,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22820,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22821,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22822,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Passing places are not required if the access route is a minimum width of 1800 mm or if the access route is less than 25 m long",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"slo3": {
+"extraction_id": 6672,
+"ref_id": "REF-01018",
+"parameter_id": 13,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22823,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22824,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22825,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "500",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"slo4": {
+"extraction_id": 6673,
+"ref_id": "REF-01018",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22826,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22827,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22828,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1800",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"slo5.1": {
+"extraction_id": 6674,
+"ref_id": "REF-01018",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22829,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22830,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22831,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"slo5.2": {
+"extraction_id": 6675,
+"ref_id": "REF-01018",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22832,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22833,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22834,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1800",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"ram0.1": {
+"extraction_id": 6676,
+"ref_id": "REF-01018",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22835,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22836,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22837,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a person using or pushing a wheelchair may not have sufficient strength to travel up the ramp",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+830
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"ram0.2": {
+"extraction_id": 6677,
+"ref_id": "REF-01018",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22838,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22839,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22840,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "danger of falling forwards going downhill or backwards when going uphill if the gradient is too steep",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+831
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"ram1": {
+"extraction_id": 6678,
+"ref_id": "REF-01018",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22841,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22842,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22843,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"ram2": {
+"extraction_id": 6679,
+"ref_id": "REF-01018",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22844,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22845,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22846,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1800",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"ram2b": {
+"extraction_id": 6680,
+"ref_id": "REF-01018",
+"parameter_id": 66,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22847,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22848,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22849,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1:50",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"ram3.1": {
+"extraction_id": 6681,
+"ref_id": "REF-01018",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22850,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22851,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22852,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"ram3.2": {
+"extraction_id": 6682,
+"ref_id": "REF-01018",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22853,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22854,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22855,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1800",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"ram4.1": {
+"extraction_id": 6683,
+"ref_id": "REF-01018",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22856,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22857,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22858,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1200",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"ram4.2": {
+"extraction_id": 6684,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 22859,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22860,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22861,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "should be provided on both sides",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"ram5.1": {
+"extraction_id": 6685,
+"ref_id": "REF-01018",
+"parameter_id": 36,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22862,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22863,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22864,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "100",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"ram5.1.BLIND": {
+"link_id": 22865,
+"extraction_id": 6685,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"ram5.1.b210": {
+"link_id": 22866,
+"extraction_id": 6685,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"ram5.2": {
+"extraction_id": 6686,
+"ref_id": "REF-01018",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22867,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22868,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22869,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "It should contrast visually with the surface of the ramp and landing",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"ram5.2.BLIND": {
+"link_id": 22870,
+"extraction_id": 6686,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"ram5.2.b210": {
+"link_id": 22871,
+"extraction_id": 6686,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"ram6": {
+"extraction_id": 6687,
+"ref_id": "REF-01018",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22872,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22873,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22874,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "1200 to 2500",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"ram7": {
+"extraction_id": 6688,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 22875,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22876,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22877,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "An alternative means of access for wheelchair users should be provided e.g. a platform lift, where the ramp is 1:20 or greater and the total rise of the ramp is greater than 2000 mm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"ram7h": {
+"extraction_id": 6689,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-090",
+"lens": [
+{
+"link_id": 22878,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22879,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22880,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ramps simply become too tiring for wheelchair users",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+832
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"ram8": {
+"extraction_id": 6690,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 22881,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22882,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22883,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Some people find it easier to use a flight of steps rather than to travel on a ramp",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"ram8.BLIND": {
+"link_id": 22884,
+"extraction_id": 6690,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"ram8.b210": {
+"link_id": 22885,
+"extraction_id": 6690,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"st1": {
+"extraction_id": 6691,
+"ref_id": "REF-01018",
+"parameter_id": 72,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22886,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22887,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22888,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1200",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"st2": {
+"extraction_id": 6692,
+"ref_id": "REF-01018",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22889,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22890,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22891,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1200",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"st3": {
+"extraction_id": 6693,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 22892,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22893,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22894,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Tactile hazard warning surfaces should be incorporated at both the top and bottom landings",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"st3h": {
+"extraction_id": 6694,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 22895,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22896,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22897,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "People with vision impairment risk tripping or losing their balance if there is no warning that steps provide a change in level",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+833
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"st4.1": {
+"extraction_id": 6695,
+"ref_id": "REF-01018",
+"parameter_id": 53,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22898,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22899,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22900,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "400",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"st4.2": {
+"extraction_id": 6696,
+"ref_id": "REF-01018",
+"parameter_id": 73,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22901,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22902,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22903,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "400",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"st5": {
+"extraction_id": 6697,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 22904,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22905,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "There should be no single steps",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"st5.MOB": {
+"link_id": 22906,
+"extraction_id": 6697,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"st5.d450": {
+"link_id": 22907,
+"extraction_id": 6697,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"st5.A-STABLE": {
+"link_id": 22908,
+"extraction_id": 6697,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"st6.1": {
+"extraction_id": 6698,
+"ref_id": "REF-01018",
+"parameter_id": 126,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22909,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22910,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22911,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"st6.2": {
+"extraction_id": 6699,
+"ref_id": "REF-01018",
+"parameter_id": 70,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22912,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22913,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22914,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "350",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"st6b": {
+"extraction_id": 6700,
+"ref_id": "REF-01018",
+"parameter_id": 70,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22915,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22916,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22917,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "A greater going allows people with mobility difficulties or vision impairment to place their feet square on a step",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"st6b.BLIND": {
+"link_id": 22918,
+"extraction_id": 6700,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"st6b.b210": {
+"link_id": 22919,
+"extraction_id": 6700,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"st7.1": {
+"extraction_id": 6701,
+"ref_id": "REF-01018",
+"parameter_id": 52,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22920,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22921,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22922,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "50 to 65",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"st7.2": {
+"extraction_id": 6702,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-381",
+"lens": [
+{
+"link_id": 22923,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22924,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22925,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "should contrast visually with the remainder of the tread",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"st8": {
+"extraction_id": 6703,
+"ref_id": "REF-01018",
+"parameter_id": 33,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22926,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22927,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22928,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Projecting step nosings can cause people to trip or catch their feet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+834
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"st9": {
+"extraction_id": 6704,
+"ref_id": "REF-01018",
+"parameter_id": 71,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22929,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22930,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22931,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "150 to 180",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"st9h": {
+"extraction_id": 6705,
+"ref_id": "REF-01018",
+"parameter_id": 71,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22932,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22933,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22934,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Excessively high risers may result in strain being placed on knee and/or hip joints when descending",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+835
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"st10.1": {
+"extraction_id": 6706,
+"ref_id": "REF-01018",
+"parameter_id": 70,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22935,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22936,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22937,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "300 to 450",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"st10.2": {
+"extraction_id": 6707,
+"ref_id": "REF-01018",
+"parameter_id": 70,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22938,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22939,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22940,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "A larger going helps avoid accidents on a stair particularly on descent",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"st11": {
+"extraction_id": 6708,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-135",
+"lens": [
+{
+"link_id": 22941,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22942,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22943,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Tapered treads and open risers should not be used",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"st12.1": {
+"extraction_id": 6709,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 22944,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22945,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22946,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a continuous handrail on each side of flights and landings",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"st12.2": {
+"extraction_id": 6710,
+"ref_id": "REF-01018",
+"parameter_id": 72,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22947,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22948,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22949,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1000",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"st13": {
+"extraction_id": 6711,
+"ref_id": "REF-01018",
+"parameter_id": 72,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22950,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22951,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22952,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "1000 to 2000",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"st14": {
+"extraction_id": 6712,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 22953,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22954,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22955,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "slip resistant, especially when wet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"st15.1": {
+"extraction_id": 6713,
+"ref_id": "REF-01018",
+"parameter_id": 73,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22956,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22957,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22958,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "400",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"st15.2": {
+"extraction_id": 6714,
+"ref_id": "REF-01018",
+"parameter_id": 53,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22959,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22960,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22961,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "800",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"st15.3": {
+"extraction_id": 6715,
+"ref_id": "REF-01018",
+"parameter_id": 53,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22962,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22963,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22964,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "400",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"st15.4": {
+"extraction_id": 6716,
+"ref_id": "REF-01018",
+"parameter_id": 53,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22965,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22966,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22967,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "800",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"st15.5": {
+"extraction_id": 6717,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 22968,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22969,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22970,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "to extend at least 400 mm at each side of stairs",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"st16": {
+"extraction_id": 6718,
+"ref_id": "REF-01018",
+"parameter_id": 117,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22971,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22972,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22973,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1100",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"st17": {
+"extraction_id": 6719,
+"ref_id": "REF-01018",
+"parameter_id": 19,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22974,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22975,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 22976,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "6",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"st18": {
+"extraction_id": 6720,
+"ref_id": "REF-01018",
+"parameter_id": 33,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22977,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22978,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22979,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "25",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"hr1.1": {
+"extraction_id": 6721,
+"ref_id": "REF-01018",
+"parameter_id": 32,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22980,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22981,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22982,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "900 to 1000",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"hr1.2": {
+"extraction_id": 6722,
+"ref_id": "REF-01018",
+"parameter_id": 32,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22983,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22984,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22985,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "900 to 1100",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"hr1.3": {
+"extraction_id": 6723,
+"ref_id": "REF-01018",
+"parameter_id": 32,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22986,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22987,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22988,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "600 to 700",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"hr2": {
+"extraction_id": 6724,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 22989,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22990,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22991,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the handrails should be continuous across flights and landings, except where broken by side access routes on landings",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"hr3.1": {
+"extraction_id": 6725,
+"ref_id": "REF-01018",
+"parameter_id": 50,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22992,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22993,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22994,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "300",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"hr3.2": {
+"extraction_id": 6726,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 22995,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22996,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 22997,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "terminate in a closed end which does not project into a route of travel",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"hr4": {
+"extraction_id": 6727,
+"ref_id": "REF-01018",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22998,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 22999,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "should contrast visually without being highly reflective",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"hr5.1": {
+"extraction_id": 6728,
+"ref_id": "REF-01018",
+"parameter_id": 51,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23000,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23001,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 23002,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "40 to 50",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"hr5.2": {
+"extraction_id": 6729,
+"ref_id": "REF-01018",
+"parameter_id": 51,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23003,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23004,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 23005,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"hr6": {
+"extraction_id": 6730,
+"ref_id": "REF-01018",
+"parameter_id": 69,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23006,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23007,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 23008,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "50 to 60",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"hr7": {
+"extraction_id": 6731,
+"ref_id": "REF-01018",
+"parameter_id": 69,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23009,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23010,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 23011,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"pc1": {
+"extraction_id": 6732,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 23012,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 23013,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 23014,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "tactile paving and dropped kerbs should be provided at controlled and uncontrolled pedestrian crossings",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"pc1.MOB": {
+"link_id": 23015,
+"extraction_id": 6732,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"pc1.d465": {
+"link_id": 23016,
+"extraction_id": 6732,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"pc1.A-REACH": {
+"link_id": 23017,
+"extraction_id": 6732,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"pk1": {
+"extraction_id": 6733,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 23018,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23019,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23020,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "at least 5% of the total number of spaces should be designated car parking spaces, with a minimum provision of at least one such space",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pk2": {
+"extraction_id": 6734,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 23021,
+"lens": "identity_code",
+"code": "LMB"
+},
+{
+"link_id": 23022,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 23023,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"LMB"
+],
+"claim_type": "qualitative",
+"claimed_value": "can be difficult to reach and manipulate by some drivers",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+836
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pk2.MOB": {
+"link_id": 23024,
+"extraction_id": 6734,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"LMB",
+"MOB"
+],
+"dry_run": false
+},
+"pk2.d470": {
+"link_id": 23025,
+"extraction_id": 6734,
+"lens": "icf_code",
+"code": "d470",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"LMB",
+"MOB"
+],
+"identities_written": [
+"LMB",
+"MOB"
+],
+"dry_run": false
+},
+"pk2.A-REACH": {
+"link_id": 23026,
+"extraction_id": 6734,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"LMB",
+"MOB"
+],
+"identities_written": [
+"LMB",
+"MOB"
+],
+"dry_run": false
+},
+"pk3.1": {
+"extraction_id": 6735,
+"ref_id": "REF-01018",
+"parameter_id": 97,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23027,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23028,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23029,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1200",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pk3.2": {
+"extraction_id": 6736,
+"ref_id": "REF-01018",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23030,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23031,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23032,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "should contrast visually with the adjoining surfaces to ensure it is kept clear",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"pk4": {
+"extraction_id": 6737,
+"ref_id": "REF-01018",
+"parameter_id": 11,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23033,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23034,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23035,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2600",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"pk5.1": {
+"extraction_id": 6738,
+"ref_id": "REF-01018",
+"parameter_id": 148,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23036,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23037,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23038,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the parking bay(s) located closest to the accessible entrance(s)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pk5.2": {
+"extraction_id": 6739,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-204",
+"lens": [
+{
+"link_id": 23039,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23040,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23041,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "should be on firm, level13 ground",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pk6": {
+"extraction_id": 6740,
+"ref_id": "REF-01018",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23042,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23043,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 23044,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Dropped kerbs should be provided",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pk7.1": {
+"extraction_id": 6741,
+"ref_id": "REF-01018",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23045,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23046,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 23047,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1850",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"pk7.2": {
+"extraction_id": 6742,
+"ref_id": "REF-01018",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23048,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23049,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 23050,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2100",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"pk7.3": {
+"extraction_id": 6743,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-468",
+"lens": [
+{
+"link_id": 23051,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23052,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 23053,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "The supporting plinth should not project in front of the face of the machine in a way that prevents its convenient use",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pk7.4": {
+"extraction_id": 6744,
+"ref_id": "REF-01018",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23054,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23055,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 23056,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1200",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pk7a.1": {
+"extraction_id": 6745,
+"ref_id": "REF-01018",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23057,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23058,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 23059,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "750",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"pk7a.2": {
+"extraction_id": 6746,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-468",
+"lens": [
+{
+"link_id": 23060,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23061,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 23062,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "situated adjacent to the designated parking bays",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"pk8.1": {
+"extraction_id": 6747,
+"ref_id": "REF-01018",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23063,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23064,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23065,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "4800",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pk8.2": {
+"extraction_id": 6748,
+"ref_id": "REF-01018",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23066,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23067,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23068,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2400",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"pk8.3": {
+"extraction_id": 6749,
+"ref_id": "REF-01018",
+"parameter_id": 90,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23069,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23070,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23071,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1200",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pk8.4": {
+"extraction_id": 6750,
+"ref_id": "REF-01018",
+"parameter_id": 97,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23072,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23073,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23074,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1200",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"pk9.1": {
+"extraction_id": 6751,
+"ref_id": "REF-01018",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23075,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23076,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23077,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "7000",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"pk9.2": {
+"extraction_id": 6752,
+"ref_id": "REF-01018",
+"parameter_id": 128,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23078,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23079,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23080,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "3600",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pk10.1": {
+"extraction_id": 6753,
+"ref_id": "REF-01018",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23081,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23082,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23083,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5800",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"pk10.2": {
+"extraction_id": 6754,
+"ref_id": "REF-01018",
+"parameter_id": 97,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23084,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23085,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23086,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2000",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"sd1": {
+"extraction_id": 6755,
+"ref_id": "REF-01018",
+"parameter_id": 113,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23087,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23088,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 23089,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a setting down area provided at, or adjacent to, at least one accessible entrance",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"sd2": {
+"extraction_id": 6756,
+"ref_id": "REF-01018",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 23090,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 23091,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 23092,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "should be level14 with the carriageway at that point to facilitate wheelchair users. Otherwise dropped kerbs should be provided",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+}
+}

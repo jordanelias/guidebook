@@ -1,0 +1,120 @@
+35 Diagram 1|(g) The access
+Where a door opens into an access route, provide guarding with cane detection at ground level
+36 Diagram 2|(i) Dished
+Hazard such as a balcony. Hazard such as an open window. 2100 mm (min) unobstructed headroom. Where the projection into an access route is more than 100 mm, guarding should be provided with cane detection at ground level.
+Hazard such as a building projection or telephone booth. Cane detection required where an object projects into an access route between 300 mm and 2100 mm above the ground by more than 100 mm, or by more than 100 mm in front of its base.
+Guarding should be provided each side of the obstruction in addition to cane detection. 100 mm (max) between the front face of an object and the tapping rail. Tapping rail, with its underside 150 mm (max) above floor/ ground level, to provide cane detection.
+41 Diagram 3|34
+(a graph of the gradient against the going of a flight; its labels are not transcribed)
+44 Diagram 4a|37
+1100 mm high guarding on open sides of landings (a handrail may form the top of the guarding). Closed end to handrail at top and bottom of steps. Handrail should be continuous. Handrail to be terminated in a way that reduces the risk of clothing being caught. Contrasting material on tread.
+'Corduroy' hazard warning surface at top and bottom of stairs to extend at least 400 mm at each side of stairs and to stop 400mm from nosing (Refer to Diagram 4b for acceptable courduroy profile).
+At the top: 800 mm when the approach is straight on and 400 mm when a conscious turn is needed to reach the step. At the bottom: 800 mm (min) tactile warning surface. 1200 mm (min) bottom landing.
+45 Diagram 4b|38
+20 mm rib. 30 mm gap. Rib profile: 20 mm, 6 mm. 'Corduroy' hazard warning surface (with 8 ribs).
+NOTE: Full details on the use of tactile paving are in 'Good Practice Guidlines on Accessibility of Streetscapes'
+46 Diagram 5|39
+Steps without projecting or overhanging nosings are preferred. 300 mm to 450 mm. 150 mm to 180 mm. 25 mm (max) overlap. 60° (min). NOTE: Rise and going dimensions apply to all step profiles
+47 Diagram 6|1.1.3.6
+900 mm to 1000 mm above pitch line. 900 mm to 1100 mm. 300 mm (min). Tactile warning surface: 400 mm, 800 mm. 1500 mm (max)*. * Refer to 1.1.3.5 (g) for exception. Refer to Diagram 7 for handrail design
+49 Diagram 7|42
+(Note TGD B Method of Measurement) 50-60 mm. Circular handrail 40-50 mm diameter. Non-circular handrail preferably 50 mm wide x 38 mm deep with rounded edges, 15 mm (min) radius. 50 mm (min). 50 mm (max). Handrail end turned to wall. Handrail end turned down: 300 mm (min), 150 mm (min).
+52 Diagram 8|45
+1200 mm (min) wide dropped kerb to access route. 4800 mm (min) x 2400 mm (min) designated parking space. 6000 mm (min). 1200 mm (min) marked access zone to rear and side of designated parking space clear of driving aisle. Access Symbol: 2500 mm, 1200 mm. Extract from the 'Traffic Signs Manual'
+53 Diagram 9|1.1.6
+7000 mm (min) (See Note). 3600 mm (min) (allows safety zone to be either on kerbside or driving aisle side). Dropped kerb (with blister tactile paving); See 'Good Practice Guidlines on Accessibility of Streetscapes'. Access Symbol: 2500 mm, 1200 mm.
+NOTE: Where designated parallel parking bays are provided in series, or in combination with standard parking bays, an additional 2000 mm buffer zone should be provided at the rear of the designated space. The length of the designated parking bay may be reduced to 5800 mm long in this instance.
+60 Diagram 10|53
+Wall partition or other obstruction: 300 mm (min)* unless door is power operated. *increases to 600 mm (min) in the case of a changing places toilet.
+(i) Effective clear width (door stop to projecting ironmongery). (ii) Effective clear width (door stop to door leaf). (iii) Effective clear width for sliding door (door stop to door leaf).
+Minimum zone of visibility (max interuption of 350 mm vertically within this zone): 500 mm, 1500 mm. Minimum zone of visibility 500 mm, 800 mm and 1150 mm, 1500 mm. Not greater than 350 mm. 100 mm (min).
+66 Diagram 11|59
+DL1 and DL2 = door leaf dimensions of the doors to the lobby. DP1 and DP2 = door projection into the lobby (normally door leaf size). L = minimum length of lobby, or length up to door leaf for side entry lobby. "a" = at least 300 mm wheelchair access space (can be increased to reduce L).
+1570 mm = length of occupied wheelchair with a companion pushing (or a large scooter).
+b) No return wall within 600 mm of the doorway to enable a wheelchair user to manoeuvre into a position straight onto the door.
+NB: For every 100 mm increase above 300 mm in the dimension "a" (which gives a greater overlap of the wheelchair footprint over the door swing), there can be a corresponding reduction of 100 mm in the dimension L, up to a maximum of 600 mm reduction. Lobby dimensions should be clear of any elements that project into the lobby
+75 Diagram 12|68
+300 mm (min), or 600 mm (min) in the case of a changing places toilet, unless the door is power operated. Recessed door (depth of recess to be not less than width of door leaf).
+Turning circle of 1800 mm (min) diameter at a corridor junction acts as a passing place and allows a wheelchair user to turn and return in the other direction. Elements such as columns, radiators etc; should be recessed.
+900 mm (min) clear space where a door to an accessible WC, or changing places toilet, opens towards a corridor that is not a major access route* or an escape route**.
+Passing place - 1800 mm x 1800 mm (min) at 20 m max centres, at junctions, at ends of corridors, and opposite a sliding door, or inward opening door, to a changing places toilet. 1200 mm (min).
+80 Diagram 13|1.3.4.3
+Range for centre lines of landing call buttons: 900 mm, 1200 mm. Range for centre lines of lift car controls: 900 mm, 1200 mm. 500 mm. Landing call buttons with tactile identification. Sign showing storey with tactile identification. Lift car controls with tactile identification.
+Unobstructed wheelchair turning space 1800 mm (min), 1800 mm (min). 800 mm (min). 1100 mm (min), 1400 mm (min). *Bottom edge of mirror should be between 900 mm to 950 mm from lift car floor. handrail.
+83 Diagram 14|1.3.4.4
+Refer to Diagram 7 for handrail design. 900 to 1000 mm above pitch line. 900 mm to 1100 mm. 300 mm (min). 1800 mm (max).
+95 Diagram 15a|88
+1800 mm (min) by 2500 mm (min). 2300 mm (min) for larger washbasin. Additional width required for larger washbasin (provide mirror, paper towel dispenser and soap dispenser alongside) 500 mm (min). 1800 mm x 1800 mm (min) wheel chair turning space.
+Horizontal grab rail 600 mm, 200 to 250 mm from the wall behind the WC, 50 to 60 mm. Centre of WC to the wall 500 mm. Centre of WC to the drop-down rail 320 mm. Drop-down rail to the vertical grab rail 150 mm. 970 mm. 750 mm. 140-160 mm. 2 No. clothes hooks fixed at 1050 mm and 1400 mm above floor level. Alternative position for alarm pull cord.
+NOTE: Example layout shown is for right-hand transfer to WC. The overall dimensions should exclude such items as heat emitters, skirting boards, tiles and boxing in of pipework. Adjustments in room sizes will be needed to accommodate these items. * The tap on the hand rinse basin should be positioned on the side closest to the WC.
+** Where high or low level cisterns are used, a rail with a padded back rest and a separate colostomy changing shelf 125 mm to 150 mm deep x 400 mm (min) wide with its surface 950 mm above floor level should be provided. Where a flat topped close-coupled cistern is used, the cistern should be adequate to also act as a back rest.
+96 Diagram 15b|89
+1500 mm (min) by 2200 mm (min). 2000 mm (min) for larger washbasin. 1500 mm x 1500 mm (min) wheel chair turning space. Centre of WC to the wall on the open side 1000 mm (min). Centre of WC to the wall 500 mm. Centre of WC to the drop-down rail 320 mm. Drop-down rail to the vertical grab rail 150 mm. 970 mm. 750 mm. 140-160 mm. Horizontal grab rail 600 mm, 200 - 250 mm from the wall behind the WC, 50 to 60 mm.
+97 Diagram 16|90
+Alarm pull cord with two red bangles one at 100 mm, the other at 800 mm to 1000 mm above floor level. Sanitary dispenser with coin slot between 750 mm and 1000 mm above the floor. Shelf 800 -1000 mm. Hand rinse basin 720 - 740 mm.
+Grab rails each side of the basin 500 -700 mm. Grab rail behind the WC, centre 1100 mm, 300 mm above and 300 mm below. Horizontal grab rail 680 mm. WC 480 mm**. Alarm pull cord 100 mm (max).
+KEY: HD = Possible position for automatic hand dryer. SD = Soap dispenser. PT = Paper towel dispenser. TP = Toilet paper dispenser. AR = Alarm reset button.
+NOTE: Height of drop-down rails to be the same as the other horizontal grab rails. *The tap on the hand rinse basin should be positioned on the side closest to the WC. **Height subject to manufacturing tolerance of WC pan.
+98 Diagram 17|91
+Mirror above basin, with base corresponding with top of wash basin. 1800 mm (min). 600 - 700 mm. 600 mm grab rail each side of mirror. Centre of vertical grab rail 1100 mm. Automatic hand dryer, Shaver point 800-1000mm. Height to rim of basin: A. 780-800 mm B. 720-740 mm
+a) In bathrooms and shower rooms. Location of independent washbasin, mirror and grab rails (not assocaiated with a corner WC), for wheel chair users and ambulant disabled people. A. For ambulant disabled people only. B. For both ambulant disabled people and wheelchair users.
+b) In a unisex accessible WC. Long mirror 600 mm, 1800 mm (min). Long mirror located away from washbasin suitable for wheelchair users and ambulant disabled people (mirror and associated fittings used within a unisex WC compartment or within a seperate sex facility serving a range of compartments)
+99 Diagram 18|1.4.6 Cubicles
+Inward opening door. Clothes hook at 1400 mm above floor level. Ø 450 mm (min) space clear of door swing
+102 Diagram 19|95
+a) Elevation. 600 mm long vertical grab rail (on each wall face). 600 mm horizontal grab rail (or set at 15°) on each wall face. Horizontal grab rail 680 mm. Vertical grab rail 800 mm to 1400 mm. Height of toilet seat 480 mm*. Clothes hooks 1050 mm, 1400 mm. 2100 mm (min) unobstructed height.
+b) Cubicle for ambulant disabled people (See 1.4.6.2). 1500 mm (min) (if door opens outwards). 800 - 900 mm. Grab rail past the front of the WC 200 mm. 750 mm (min) activity space (clear of door swing). Outward opening door should not project into a circulation route.
+c) Enlarged cubicle (See 1.4.6.3). 1500 mm (min) (if door opens outwards). 1200 mm (min). 450-500 mm. Vertical grab rail. 750 mm (min) activity space (clear of door swing).
+NOTE: *Height subject to manufacturing tolerance of WC pan.
+104 Diagram 20|97
+A = Suitable for ambulant disabled people. 600 mm long grab rail for standing users. 500 mm. 760 mm between the grab rails. 360 mm (min).
+B = Suitable for wheelchair users. 900 mm long grab rail for wheelchair users. 380 mm (max). 900 mm between the grab rails. 360 mm (min). 900 mm x 1400 mm wheelchair space (measured from front face of outlet).
+line of top fixing for vertical grab rails 1400 mm. NOTE: Wall space kept free of pipework to 200 mm above floor level unless urinal projects more than the minimum 360 mm from the wall
+106 Diagram 21|99
+2500 mm (min) by 2500 mm (min). 1800 mm x 1800 mm (min) wheelchair turning space. 2100 mm (min) unobstructed height. Detachable shower head should have an adjustable range 1050 to 1850 mm above floor level. Height range for shower controls 750 mm to 1000 mm above floor level.
+Tip-up seat 480 mm. Drop-down rail 680 mm. Tip-up seat 650 mm deep. Centre of the seat to the wall 500 mm, to the drop-down rail 320 mm. Horizontal grab rail 600 mm. Shower curtain/enclosure 1200 mm. Fall of floor (not greater than 1:50). Towel rail at 800 mm above floor level. 2 No. Clothes hooks (at 1050 mm and 1400 mm above floor level).
+NOTE: Example layout shown is for left-hand transfer to WC and shower seat. *A shower enclosure should be easy to use and not impinge on the transfer or turning space when fully open.
+107 Diagram 22|100
+2700 mm (min) by 2600 mm (min). 1800 mm x 1800 mm (min) wheelchair turning space. Larger washbasin with depth (front to back) no greater than 450 mm. Bath transfer seat 400 mm (min). Towel rail at 800 mm above floor level. 2 No. clothes hooks, at 1400 mm and 1050 mm above the floor.
+**200 mm wall recess required with 450 mm deep washbasin to facilitate frontal transfer to WC
+108 Diagram 23|101
+Bath rim 480 mm*. 150 mm (min)*. NOTE: * To meet both these criteria, a shallower than normal bath may be necessary. Horizontal grab rail 75 -100 mm above the bath. Vertical grab rail 500mm (min) length, 200 mm above the bath, 600 mm from the end of the bath. Alternatively rail partially cranked at max. 13° to horizontal.
+50-60 mm clearance between wall and handrail. Purpose made transfer seat at head of bath 400 mm (min) depth. Proprietary transfer seat supported on bath rim. Mixer tap.
+110 Diagram 24|103
+2200 mm (min) by 2000 mm (min). 2100 mm (min) unobstructed height. Tip-up seat 480 mm. Drop-down rail 680 mm. Vertical grab rail length 600 mm (min). Tip-up seat 650 mm deep. Centre of the seat to the wall 500 mm, to the drop-down rail 320 mm. Horizontal grab rail 600 mm. 2 No. clothes hooks at 1400 mm and 1050 mm above floor level. Towel rail at 800 mm above floor level.
+111 Diagram 25|104
+2200 mm (min) by 2000 mm (min). 2100 mm (min) unobstructed height. Detachable shower head should have an adjustable range 1050 to 1850 mm above floor level. Height range for shower controls 750 to 1000 mm above floor level. Tip-up seat 480 mm. Drop-down rail 680 mm. Tip-up seat 650 mm deep. Shower curtain/enclosure 1200 mm. Fall of floor 1:50 or less steep. Additional tip-up seat for users when drying.
+117 Diagram 26|110
+4200 mm (min) by 3000 mm (min). 2000 mm x 1800 mm (min) wheel chair turning space. 1000 mm (min) effective clear width. 600 mm (min) between door edge and any wall partition or other obstruction unless the door is power operated. 900 mm (min) clear space to each side of WC pan. 900 mm (min) clear space between edge of WC pan and wall. Centre of the wash hand basin to the wall 1000 mm (min).
+Sanitary disposal unit large enough to accommodate adult sized incontinence pads. Full room cover tracked hoist system. Retractable privacy screen. Optional showering unit with min. 2 m hose. 2 No. clothes hooks fixed at 1050mm and 1400 mm above floor level.
+118 Diagram 27(a)|111
+Drop-down rails 640 mm apart. Vertical grab rails 940 mm apart. Drop-down rail 680 mm. Vertical grab rail, centre 1100 mm, 300 mm above and 300 mm below. WC 480 mm**. Colostomy changing shelf 950 mm. Drop-down rail past the front of the WC 50-100 mm. Drop-down rail (one of which incorporates a toilet roll holder). 100 mm (max).
+900 mm (min) clear space to each side of WC pan. 900 mm (min) clear between edge of WC pan and wall. Outline of circulation space around WC 2350 mm.
+119 Diagram 27(b)|112
+600 mm long grab rail 100 mm to each side of basin. Grab rail, centre 1100 mm. Outline of circulation space around basin** 1350 mm, 1550 mm. Min 1000 mm. HD 800 - 1000 mm. PT 800 - 1000 mm. SD 1000 mm (max). Mirror above basin 900 mm (max), 1800 mm (min). Long mirror 600 mm, 1800 mm (min).
+*The washbasin should have a minimum range of height adjustment of 600 mm to 850 mm above floor level.
+120 Diagram 27(c)|113
+Detachable shower head should have an adjustable range 1050 to 1850mm above floor level. Height range for shower controls 750 to 1000mm above floor level. 2400 mm (min) ceiling height. Outline of circulation space in front of changing bench 1100 mm.
+*The changing bench should have a minimum range of height adjustment of 450 mm to 900 mm above floor level. **Downlighters not to be fitted directly above the last 600 mm of the head or foot of the bench. ***A wall mounted wide paper roll dispenser should be provided between 900 mm and 1000 mm above floor level.
+125 Diagram 28|118
+(a plan of a lecture hall with wheelchair spaces at the ends of rows and beside a demonstration table; no dimension)
+126 Diagram 29|119
+2000 mm (min). aisle dimension*. 1400 mm x 900 mm nominal wheelchair spaces. More seats can be removed if necessary to create more wheelchair space. * Refer to Part B/ TGD B for guidance on fire escape provisions
+128 Diagram 30|1.5.6
+Clear space under worktop. 150 mm deep sink bowl. 800 mm. Work surface not more than 850 mm above floor level. 1800 mm x 1800 mm (min) wheel chair turning space. Refrigerator under worktop.
+130 Diagram 31|1.5.7
+Beside the bed 1800 mm (min) by 1800 mm (min). Between the beds 700 mm (min). 1200 mm (min). 300 mm (min). Effective clear width (See Table 2)
+132 Diagram 32|125
+Upper limit for all controls/outlets 1400 mm. Range for meter indicators 1200 mm to 1400 mm. Range for light switches 900 mm to 1200 mm. Range for controls needing precise hand movement 750 mm to 1200 mm. Range for permanently wired switches 400 mm to 1200 mm. Range for socket outlets 400 mm to 1200 mm. Lower limit for telephone and TV sockets 400 mm
+152 Diagram 33|145
+600 mm long vertical grab rail (on each wall face). 600 mm horizontal grab rail (or set at 15°) on each wall face. Horizontal grab rail 680 mm. Vertical grab rail 800 mm to 1400 mm. Height of toilet seat 480 mm*. 2100 mm (min) unobstructed height. 1000 mm (min). 450 mm Diameter. Inward-opening door with effective clear width of at least 800 mm. Length of cubicle depends on projection of WC pan from rear wall and direction of door swing. 2 No. clothes hook set at 1050 mm and 1400 mm above floor level.
+160 Diagram 34|153
+280 mm (min). 100 - 150 mm. 15-25 mm. 60° (min). a) Steps without projecting or overhanging nosings are preferred. NOTE: Rise and going dimensions apply to all step profiles
+165 Diagram 35|158
+800 mm (min) corridor width with short obstruction. No obstruction here. 900 mm (min) corridor width. 775 mm (min) effective clear width (measured as per (a) above). 800 mm (min) effective clear width (measured as per (a) above). *Unobstructed length of 1200 mm (min) complying with unobstructed corridor width. b) Visitability requirements of internal doors
+168 Diagram 36|161
+OPTION (A) 1450 mm (min) by 1450 mm (min). Clear area totally within cubicle 750 mm (min) by 1200 mm (min). Centre of WC to the wall 400 mm (min). Clear head height 2100 mm (min).
+OPTION (B) 1400 mm (min) by 1550 mm (min). Clear area totally within cubicle 1200 mm (min) by 750 mm (min). Centre of WC to the wall 400 mm (min). Clear head height 2100 mm (min).
+NOTE: Washbasin may be located either within the space containing the WC or in an area adjacent to that space (Refer to Technical Guidance Document G). The washbasin should be located so as not to impede access.
+169 Diagram 37|162
+Clear head height 2100 mm (min) in this zone. Centre of WC to the wall 450 mm (min), 450 mm (min). In front of the WC 750 mm (min). 200 mm (min). Effective clear width of door should be in accordance with Table 4 (measured as per Diagram 33)

@@ -1,0 +1,535 @@
+@x1 140 2.1.3.2 (a)
+Q (a) Where it is not practicable to provide the minimum clear width|less than 1000 mm;
+S P4 n § 1000 § mm § >= § § as wide as can be
+C level or gently sloped route (2.1.3.3 (a)) to {ex}
+R own
+L MOB d465 A-REACH § c § minimum clear width § {ty}
+
+@x2 141 2.1.3.3 (d)
+Q (d) Where it is not practicable to provide the dimensions|less than 1300 mm long;
+S P35 n § 1500 § mm § >= § 1500 mm wide x 1500 mm long § top and bottom landing; as wide as long
+S P35 n § 1300 § mm § >= § not less than 1300 mm long § top and bottom landing onto which a door opens, clear of its swing
+C gently sloped route to {ex}
+R own
+L MOB d465 A-REACH § n § wheelchair turning
+
+@x3 141 2.1.3.3 (e)
+Q (e) Where it is not practicable to provide the length|clear of the door swing;
+S P35 n § 1000 § mm § >= § not less than 1000 mm long § landing on the way
+S P35 n § 1300 § mm § >= § at least 1300 mm clear of the door swing § landing onto which a door opens
+C gently sloped route to {ex}; also where the landing cannot serve as a passing place (f)
+R own
+L MOB d465 A-REACH § c § landing § {ty}
+
+@x4 141 2.1.3.4 (a)
+Q (a) Where it is not practicable to provide the minimum clear width (between walls, upstands or kerbs) in 1.1.3.4,|1000 mm;
+S P4 n § 1000 § mm § >= § § between the handrails
+C ramp at {ex}
+R own
+L MOB d465 A-REACH § c § unobstructed width § {ty}
+
+@x5 142 2.1.3.4 (b)
+Q (b) Where it is not practicable to provide ramp gradients|is permitted);
+S P12 n § 10 § m § <= § § at 1:20
+S P3 n § 1:12 § rise:run ratio § <= § § if no flight is longer than 4500 mm
+S P12 n § 4500 § mm § <= § § at 1:12; between the two it may be interpolated
+C ramp at {ex}, outside or inside (2.3.4.4 (b))
+R own
+L MOB d465 A-EFFORT § c § ramp gradients § {ty}
+
+@x6 142 2.1.3.4 (c)
+Q (c) Where it is not practicable to provide the stated dimensions|other obstructions;
+S P35 n § 1500 § mm § >= § 1500 mm wide x 1500 mm long § top and bottom landing; as wide as long
+S P35 n § 1300 § mm § >= § at least 1300 mm long § top and bottom landing onto which a door opens, clear of its swing
+C ramp at {ex}, outside or inside (2.3.4.4 (c))
+R own
+L MOB d465 A-REACH § n § a wheelchair turning
+
+@x7 142 2.1.3.4 (d)
+Q (d) Where it is not practicable to provide the length|clear of the door swing;
+S P35 n § 1000 § mm § >= § not less than 1000 mm long § landing between flights
+S P35 n § 1300 § mm § >= § at least 1300 mm clear of the door swing § landing onto which a door opens
+C ramp outside {ex}; also where the landing cannot serve as a passing place (e)
+R own
+L MOB d465 A-REACH § c § landing § {ty}
+
+@x8 142 2.1.3.4 (f)
+Q (f) If edge protection exists on the open side|75 mm high;
+S P36 n § 75 § mm § >=
+C upstand or kerb already there on a ramp or landing, outside or inside (2.3.4.4 (f)), {ex}
+R own
+L MOB d465 A-STABLE § c § edge protection § It keeps wheels and feet from going over the edge
+
+@x9 142 2.1.3.5 (a)
+Q (a) Where it is not practicable to provide the minimum clear width (between walls, upstands or kerbs) in 1.1.3.5,|1000 mm;
+S P72 n § 1000 § mm § >= § § between the handrails
+C steps outside {ex}, and stairs inside it (2.3.4.3 (a))
+R own
+L MOB d450 A-STABLE § c § handrails § {walk}
+
+@x10 142 2.1.3.5 (b)
+Q (b) Where it is not practicable to provide the length|gate swings;
+S P35 n § 1000 § mm § >= § § clear of door and gate swings
+C steps outside {ex}, and stairs inside it (2.3.4.3 (b)): landing
+R own
+L MOB d450 A-STABLE § c § length of landings § {walk}
+
+@x11 142 2.1.3.5 (c)
+Q (c) Where it is not practicable to provide steps|less than 280 mm;
+S P70 n § 280 § mm § >=
+C steps outside {ex}
+R own
+L MOB d450 A-STABLE § c § steps with the stated goings § {walk}
+
+@x12 143 2.1.3.6 (a)
+Q (a) It may not be practicable to provide the heights|surface of the landing;
+S P32 r § 840 to 1000 § mm § between § between 840 to 1000 mm § above the slope or the pitch line of the steps
+S P32 r § 840 to 1100 § mm § between § between 840 mm and 1100 mm § above a landing
+C handrail already there on a ramp or steps, {ex}
+R own
+L MOB d450 A-STABLE § c § handrails § {hr}
+
+@x13 143 2.1.3.6 (b)-(c)
+Q (b) It may not be practicable to provide the clearance|less than 30 mm;
+S P69 n § 45 § mm § >= § § from the wall
+S P69 n § 30 § mm § >= § § between a cranked support and the underside of the rail
+C handrail already there on a ramp or steps, {ex}
+R own
+L MOB d440 A-STABLE § c § handrail § {hr}
+
+@x14 143 2.1.3.5 (d)
+Q (d) Where it is not practicable to provide a stepped approach|(and 2.1.3 where necessary).
+S T140 q § retain the existing steps and install an external platform lift
+C steps to {ex}; the other choices are a new approach that is level, sloped or ramped, or another main entrance
+R own
+L MOB d465 A-REACH § c § accessible § {ty}
+
+@x15 144 2.1.5
+Q Where on-site car parking is provided and it is not practicable|should be provided.
+S T027 q § as many as possible should be provided but at least one. Alternatively a setting down area should be provided
+C designated parking bays at {ex}
+R own
+L MOB d470 A-REACH § c § designated car parking spaces § The spaces are for holders of a disabled person's parking permit
+
+@x16 145 2.2.2
+Q Where it is not practicable for each of the applicable|made accessible.
+S T462 q § At least one entrance should be made accessible
+C entrances of {ex}
+R own
+L MOB d465 A-REACH § c § accessible § {ty}
+
+@x17 145 2.2.3
+Q Where it is not practicable to provide the dimensions of the landing|1500 mm deep.
+S P48 n § 1500 § mm § >= § 1500 mm wide x 1500 mm deep § level landing in front of the door; each side
+C accessible entrance of {ex}
+R own
+L MOB d465 A-REACH § c § landing in front of every accessible entrance § {ty}
+
+@x18 145 2.2.4 (a)
+Q (a) Where it is not practicable to provide an entrance door|should be provided.
+S P9 n § 750 § mm § >=
+C entrance door of {ex}; where the front with its doors is replaced, the full width is due
+R own
+L MOB d465 A-REACH § c § effective clear width § {ty}
+
+@x19 145 2.2.4 (b)
+Q (b) Where it is not practicable to provide the minimum vertical zone|from the floor.
+S P114 n § 900 § mm § <= § between 900 mm and 1500 mm § lower edge of the zone one can see through; it reaches to 1500 mm
+C door of {ex}
+R own
+L MOB d465 A-REACH § c § zone of visibility § {seat}
+
+@x20 146 2.2.5
+Q Where in an existing building, an entrance lobby is provided|accommodate a wheelchair.
+S P48 q § at least equal to the effective clear width of the door + 300 mm and the length sufficient to accommodate a wheelchair
+C lobby with automatic doors at the entrance of {ex}, and inside it (2.3.3.4)
+R own
+L MOB d465 A-REACH § n § wheelchair
+
+@x21 147 2.3.3.2
+Q The guidance in 1.3.3.2 should be followed except|less than 750 mm.
+S P9 n § 750 § mm § >=
+C door inside {ex}, to accessible toilets (2.4.3 (b), not a Changing Places toilet) and to accessible bedrooms (2.5.6)
+R own
+L MOB d465 A-REACH § c § effective clear width § {ty}
+
+@x22 147 2.3.3.3 (a)
+Q (a) Where it is not practicable to maintain|this corridor width;
+S P4 n § 1000 § mm § >= § § nothing stands out into it
+C corridor in {ex}
+R own
+L MOB d465 A-REACH § c § clear corridor width § {ty}
+
+@x23 147 2.3.3.3 (c)
+Q (c) Where it is not practicable to provide the length of rest area|than 1000 mm;
+S P35 n § 1000 § mm § >= § § level place to rest
+C corridor in {ex} with a slope between 1:50 and 1:20
+R own
+L MOB d465 A-EFFORT § c § rest area § {rest}
+
+@x24 148 2.3.4.1
+Q The guidance in 1.3.4.1 should be followed except where it is not|accessible level(s).
+S T481 q § an enclosed vertical lifting platform should be provided
+C {ex} without room for a passenger lift; otherwise the same services stand on the accessible level
+R own
+L MOB d465 A-REACH § c § accessible level § {ty}
+
+@x25 148 2.3.4.1.1 (d)-(e)
+Q (d) The minimum clear dimensions of a platform lift|800 mm;
+S P95 n § 1100 § mm § >= § 1100 mm wide § width
+S P95 n § 1400 § mm § >= § 1400 mm deep § depth
+S P9 n § 800 § mm § >= § § door or opening
+C lifting platform in {ex}
+R own
+L MOB d465 A-REACH § c § platform lift § {ty}
+
+@x26 149 2.3.4.1.1 (f)-(g)
+Q (f) Controls for lifting platforms should be located|any return wall.
+S P25 r § 800 to 1200 § mm § between § between 800 mm and 1200 mm § on the platform
+S P89 n § 400 § mm § >= § minimum of 400 mm from any return wall § on the platform
+S P25 r § 900 to 1100 § mm § between § between 900 mm and 1100 mm § on the landing
+S P89 n § 500 § mm § >= § minimum of 500 mm from any return wall § on the landing
+C controls of a lifting platform in {ex}
+R own
+L MOB d465 A-REACH § c § Controls § {re}
+
+@x27 149 2.3.4.2 (a)
+Q (a) Where it is not practicable to provide the manoeuvring space|1500 mm deep;
+S P48 n § 1500 § mm § >= § 1500 mm wide and 1500 mm deep § width and depth
+C in front of a passenger lift, {ex}
+R own
+L MOB d465 A-REACH § c § manoeuvring space § {ty}
+
+@x28 149 2.3.4.2 (b)
+Q (b) Where it is not practicable to provide a larger lift|should be provided.
+S P94 n § 1100 § mm § >= § 1100 mm wide § width
+S P94 n § 1400 § mm § >= § 1400 mm deep § depth
+C passenger lift in public parts of {ex}, in place of the larger car
+R own
+L MOB d465 A-REACH § c § internal dimensions of a lift car § {ty}
+
+@x29 149 2.3.4.3 (c)
+Q (c) Where it is not practicable to provide steps with the going|less than 250 mm.
+S P70 n § 250 § mm § >=
+C stairs inside {ex}
+R own
+L MOB d450 A-STABLE § n § steps with the going
+
+@x30 149 2.3.4.3
+Q Where a lifting device is provided in accordance with|is not necessary.
+S T198 q § an internal stairs suitable for ambulant disabled people is not necessary
+C existing buildings other than homes, or common parts of existing flats, Ireland, with a lift or lifting platform to every floor
+R own
+L MOB d450 - § n § ambulant disabled people
+
+@x31 150 2.3.4.4 (a)
+Q (a) Where it is not practicable to provide the minimum clear width in 1.1.3.4,|1000 mm;
+S P4 n § 1000 § mm § >= § § between the handrails
+C ramp inside {ex}
+R own
+L MOB d465 A-REACH § c § unobstructed width § {ty}
+
+@x32 150 2.3.4.4 (d)
+Q (d) Where it is not practicable to provide the length of an intermediate landing|other obstructions;
+S P35 n § 1000 § mm § >= § § landing between flights, clear of door swings; also where it cannot serve as a passing place (e)
+C ramp inside {ex}
+R own
+L MOB d465 A-REACH § c § landing § {ty}
+
+@x33 151 2.4.3 (a)
+Q (a) Where there is more than one WC facility|which has a WC facility;
+S T072 q § at least one accessible unisex WC should be provided on each accessible floor which has a WC facility
+C existing buildings other than homes, Ireland, with toilets in several places
+R own
+L MOB d530 A-SELFCARE § c § accessible unisex WC § {ty}
+
+@x34 151 2.4.3 (c)
+Q (c) Where it is not practicable to provide a wheelchair accessible|(refer to Diagram 15b);
+S P5 n § 1500 § mm § >= § minimum turning space of 1500 mm x 1500 mm § drawn as a square; each side
+C wheelchair-accessible toilet of {ex}
+R own
+L MOB d465 A-REACH § n § wheelchair accessible
+
+@x35 151 2.4.3 (e)
+Q (e) Where it is not practicable to provide a changing places toilet|must be provided.
+S T058 q § an alternative room size and layout may be used. In such an alternative room, the wheelchair turning space described in 1.4.10(b) must be provided
+C Changing Places toilet of {ex}; the free floor round each piece of equipment stays as drawn
+R own
+L MOB d465 A-REACH § n § wheelchair turning space
+
+@x36 152 2.4.3 (d) Diagram-33
+Q 600 mm long vertical grab rail (on each wall face).|at least 800 mm.
+S P91 n § 1000 § mm § >= § 1000 mm (min) § width
+S P48 n § 450 § mm § = § 450 mm Diameter § diameter of the free floor between the pan and the swing of the door
+S P87 n § 680 § mm § = § Horizontal grab rail 680 mm § level rail
+S P54 n § 480 § mm § = § 480 mm § subject to the tolerance of the maker of the pan
+S P9 n § 800 § mm § >= § at least 800 mm § door that opens inward
+C toilet cubicle for disabled people who walk, {ex}; read from the drawing
+R own
+L MOB d530 A-STABLE § c § grab rail § {hr}
+
+@x37 153 2.5.5 (b)
+Q (b) Where it is not practicable to provide the minimum clear manoeuvring|route;
+S P48 n § 1500 § mm § >= § 1500 mm x 1500 mm § each side
+C before a counter or bar, outside the ways through, {ex}
+R own
+L MOB d465 A-REACH § c § manoeuvring space § {ty}
+
+@x38 153 2.5.5 (c)
+Q (c) Where it is not practicable to provide a working surface|above the floor;
+S P29 n § 850 § mm § <=
+S T226 q § as wide as possible but at least 900 mm long
+C part of a bar or serving counter, {ex}
+R own
+L MOB d465 A-REACH § n § wheelchair users
+
+@h1 157 3.1.2.1 (a)
+Q (a) The clear opening width of at least one point|slipping;
+S P9 n § 900 § mm § >= § minimum of 900 mm § opening at the edge of the plot
+S P4 n § 900 § mm § >= § clear width of at least 900 mm § route from there
+S T194 q § a firm and even surface, which is suitable for people using wheelchairs or other mobility aids and reduces the risk of slipping
+C route to {hm}
+R own
+L MOB d465 A-REACH § n § people using wheelchairs or other mobility aids
+
+@h2 158 3.1.2.1 (b)-(c)
+Q (b) The approach may, in whole or in part,|to the approach.
+S T237 q § the driveway should be at least 3600 mm wide so as to allow adequate access width beside parked cars
+S P36 n § 100 § mm § >= § at least 100 mm high § kerb on an open side where the ground beside is not graded to the route
+C route to {hm}, where it runs along a driveway or has an open side
+R own
+L MOB d465 A-REACH § c § access width § {ty}
+
+@h3 158 3.1.2.1 (d)
+Q (d) The minimum headroom provided on an approach route|enclosed.
+S P11 n § 2100 § mm § >=
+C route to {hm}
+R own
+L BLIND b210 A-NOSIGHT § c § headroom § {fall}
+
+@h4 158 3.1.2.2
+Q A level approach route accommodates the widest|considered to be level.
+S P66 n § 1:50 § rise:run ratio § <= § § steepest slope still called level
+S T048 q § A level approach route accommodates the widest range of abilities
+C route to {hm}
+R own
+L MOB d465 A-REACH § c § level approach § {ty}
+
+@h5 158 3.1.2.3
+Q Access routes of 1:20 or less steep are preferred.|
+S P66 n § 1:20 § rise:run ratio § <= § § where the site allows no level route; preferred
+C route to {hm}
+R own
+L MOB d465 A-REACH § c § Access routes § {ty}
+
+@h6 158 3.1.2.4
+Q Where a ramped access route is necessary due to site constraints|considered to be a ramp.
+S P3 n § 1:12 § rise:run ratio § <= § not exceeding 1:12 § the shallowest that can be had
+C ramp to {hm}
+R own
+L MOB d465 A-EFFORT § c § ramped access route § {ty}
+
+@h7 159 3.1.2.4 (b)
+Q (b) The length of all landings should be not less than|opens onto it
+S P35 n § 1200 § mm § >= § § clear of door and gate swings
+C ramp to {hm}
+R own
+L MOB d465 A-REACH § c § landings § {ty}
+
+@h8 159 3.1.2.4 (c)-(d)
+Q (c) Where the gradient is between 1:20 and not exceeding 1:15|maximum 5 m.
+S P12 n § 10 § m § <= § maximum 10 m § between 1:20 and 1:15
+S P12 n § 5 § m § <= § maximum 5 m § between 1:15 and 1:12
+C ramp to {hm}
+R own
+L MOB d465 A-EFFORT § c § length between level landings § {rest}
+
+@h9 159 3.1.2.5 (a)-(c)
+Q (a) It should have a minimum unobstructed width of not less than 900 mm|other obstructions;
+S P72 n § 900 § mm § >= § 900 mm between handrails § between handrails
+S P126 n § 1800 § mm § <= § not more than 1800 mm
+S P35 n § 900 § mm § >= § at least 900 mm long § landing, clear of door swings
+C steps to {hm}, where the site allows no level, sloped or ramped way
+R own
+L MOB d450 A-STABLE § c § handrails § {walk}
+
+@h10 160 3.1.2.5 (d)-(e)
+Q the rise of each step should be uniform and be between 100 mm|280 mm;
+S P71 r § 100 to 150 § mm § between § between 100 mm and 150 mm
+S P70 n § 280 § mm § >= § not less than 280 mm
+C steps to {hm}
+R own
+L MOB d450 A-STABLE § c § rise of each step § {walk}
+
+@h11 160 3.1.2.5 (f)
+Q (f) The use of tapered steps should be avoided|lead to falls.
+S P70 q § the varying tread width of a tapered step can cause people to misjudge distances and can lead to falls
+C steps to {hm}, and stairs inside it (3.3.2.2 (f)); where they are needed they stand at the foot of the flight, going at least 280 mm at 270 mm from the narrow edge
+R f ca self - su nd
+L MOB d450 A-STABLE § c § lead to falls § {walk}
+L BLIND b210 - § c § misjudge distances § {fall}
+H tapered steps § the varying tread width of a tapered step can cause people to misjudge distances and can lead to falls § unnamed § unnamed
+
+@h12 160 3.1.2.5 (g)
+Q (g) There should be a suitable continuous handrail,|need not be provided.
+S T134 q § on both sides of the flights and intermediate landings, if the flight comprises three or more risers
+C steps to {hm}, unless their goings are 750 mm or more
+R own
+L MOB d450 A-STABLE § c § handrail § {hr}
+
+@h13 160 3.1.2.5 (d) Diagram-34
+Q 280 mm (min). 100 - 150 mm. 15-25 mm.|are preferred.
+S P33 r § 15 to 25 § mm § between § 15-25 mm § where a nosing projects at all
+C steps to {hm}, examples; read from the drawing
+R own
+L MOB d450 A-STABLE § c § overhanging nosings § {walk}
+
+@h14 161 3.2.2 (a)-(c)
+Q (a) There should be a clear level area at least 1200 mm wide|800 mm;
+S P48 n § 1200 § mm § >= § at least 1200 mm wide and at least 1200 mm deep § level area before the door, width and depth
+S P24 n § 15 § mm § <= § maximum threshold height of 15 mm § exposed edges chamfered or rounded; the document calls this level
+S P9 n § 800 § mm § >= § should be 800 mm § entrance door
+C accessible entrance of {hm}
+R own
+L MOB d465 A-REACH § c § level entry § {ty}
+
+@h15 161 3.2.2
+Q The accessible entrance should be suitable for use by wheelchair users.|
+S T462 q § The accessible entrance should be suitable for use by wheelchair users
+C {hm}; the main entrance, or another in the public part of the plot
+R own
+L MOB d465 A-REACH § n § wheelchair users
+
+@h16 163 3.3.2.1 Table-5
+Q 775 mm 1,050 mm (900 mm if approached head on)|than 900 mm
+S P9 n § 775 § mm § >= § § with a corridor of 1050 mm, or 900 mm where the door is met head on
+S P9 n § 800 § mm § >= § § with a corridor of 900 mm
+S P4 n § 900 § mm § >= § width of not less than 900 mm § corridor
+C doors and corridors to the living rooms on the entrance storey of {hm}, or on the storey of the main living room
+R own
+L MOB d465 A-REACH § c § Minimum Effective Clear Width § {ty}
+
+@h17 163 3.3.2.1
+Q Localised permanent obstructions, such as radiators,|opposite a door.
+S P4 n § 800 § mm § >= § at least 800 mm § beside a short obstruction that does not stand opposite a door
+C corridor on the entrance storey of {hm}
+R own
+L MOB d465 A-REACH § c § unobstructed width § {ty}
+
+@h18 163 3.3.2.1
+Q Saddle boards, where provided, should be bevelled,|10 mm.
+S P24 n § 10 § mm § <= § maximum upstand of 10 mm § bevelled board under a door inside
+C {hm}
+R own
+L MOB d465 A-REACH § c § upstand § {ty}
+
+@h19 164 3.3.2.1
+Q Doors to rooms (other than cloak rooms,|width of 750 mm.
+S P9 n § 750 § mm § >=
+C doors to rooms of {hm} that are reached by steps or stairs only
+R own
+L MOB d450 - § c § effective clear width § {walk}
+
+@h20 164 3.3.2.1
+Q Door handles should be located at a height of between|above floor level.
+S P25 r § 800 to 1200 § mm § between § between 800 mm and 1200 mm § 900 mm preferred
+C door handles in {hm}
+R own
+L MOB d465 A-REACH § c § Door handles § {re}
+
+@h21 164 3.3.2.1
+Q Where a stepped change of level is provided within the storey,|negotiate the step(s).
+S T140 q § at least one habitable room and a room containing a WC can be accessed from the accessible entrance without the need to negotiate the step(s)
+C entrance storey of {hm}
+R own
+L MOB d465 A-REACH § c § accessed from the accessible entrance § {ty}
+
+@h22 166 3.3.2.2 (a)-(e)
+Q (a) It should have a minimum unobstructed width of not less than 900 mm|less than 280 mm;
+S P72 n § 900 § mm § >= § 900 mm between handrails § between handrails
+S P126 n § 1800 § mm § <= § not more than 1800 mm
+S P35 n § 900 § mm § >= § at least 900 mm long § landing
+S P71 n § 175 § mm § <= § not more than 175 mm
+S P70 n § 280 § mm § >= § not less than 280 mm
+C stairs of {hm} that lead to the main living room, where the entrance storey has no living room
+R own
+L MOB d450 A-STABLE § c § handrails § {walk}
+
+@h23 167 3.4.2
+Q A clear space of 750 mm by 1200 mm,|wheelchair to the WC.
+S P48 n § 750 § mm § = § 750 mm by 1200 mm § one side
+S P48 n § 1200 § mm § = § 750 mm by 1200 mm § other side
+C free floor beside the toilet on the entrance storey, or on that of the main living room, {hm}
+R own
+L MOB d420 A-SELFCARE § n § people using wheelchairs
+
+@h24 167 3.4.2
+Q The size and layout of the bathroom or WC compartment,|wheelchair inside.
+S T009 q § a wheelchair can be fully contained within the compartment and the door closed with the wheelchair inside
+C toilet on the entrance storey, or on that of the main living room, {hm}
+R own
+L MOB d465 A-SELFCARE § n § wheelchair
+
+@h25 167 3.4.2
+Q A WC should be provided at entry level|negotiate steps.
+S T437 q § A WC should be provided at entry level or, where there is no habitable room at this level, in the storey containing the main living room
+C {hm}
+R own
+L MOB d530 A-SELFCARE § c § without the need to negotiate steps § {ty}
+
+@h26 167 3.4.2
+Q The general headroom available in the WC compartment|2100 mm minimum.
+S P11 n § 2100 § mm § >= § § lower in parts, within the limits of Diagram 36
+C toilet on the entrance storey, or on that of the main living room, {hm}
+R own
+
+@h27 168 3.4.2 Diagram-36
+Q OPTION (A) 1450 mm (min) by 1450 mm (min).|wall 400 mm (min).
+S P91 n § 1450 § mm § >= § 1450 mm (min) by 1450 mm (min) § each side
+S P81 n § 400 § mm § >= § Centre of WC to the wall 400 mm (min) § to the side wall
+C toilet for visitors in {hm}, option A of two examples, the free floor beside the toilet; read from the drawing
+R own
+L MOB d465 A-SELFCARE § c § Clear area totally within cubicle § A wheelchair stands there with the door closed
+
+@h28 168 3.4.2 Diagram-36
+Q OPTION (B) 1400 mm (min) by 1550 mm (min).|2100 mm (min).
+S P91 n § 1400 § mm § >= § 1400 mm (min) § one side
+S P91 n § 1550 § mm § >= § 1550 mm (min) § other side
+C toilet for visitors in {hm}, option B of two examples, the free floor before the toilet; read from the drawing
+R own
+L MOB d465 A-SELFCARE § c § Clear area totally within cubicle § A wheelchair stands there with the door closed
+
+@h29 169 3.4.3
+Q However, the use of a door opening wider|facilitating wheelchair access.
+S T192 q § the use of a door opening wider than the minimum, an outward opening door, a folding door or a sliding door will generally assist in facilitating wheelchair access
+C toilet of a small new home, Ireland, whose storey with the toilet is under 45 m2
+R own
+L MOB d465 A-REACH § n § wheelchair access
+
+@h30 169 3.4.3 Diagram-37
+Q Centre of WC to the wall 450 mm (min),|In front of the WC 750 mm (min).
+S P81 n § 450 § mm § >= § 450 mm (min) § to the wall on either side
+S P48 n § 750 § mm § >= § In front of the WC 750 mm (min) § free floor before the toilet
+C toilet of a small new home, Ireland, whose storey with the toilet is under 45 m2, an example; read from the drawing
+R own
+L MOB d530 A-SELFCARE § n § facilitating wheelchair access
+
+@h31 170 3.5.2
+Q Electric light switches in accessible areas should be located|900 mm and 1200 mm above floor level.
+S P25 r § 900 to 1200 § mm § between § between 900 mm to 1200 mm § light switches, and doorbells, entry phones and intercoms at the entrance
+C {hm}, parts that visitors use
+R own
+L MOB d465 A-REACH § c § light switches § {re}
+
+@h32 170 3.5.2
+Q Switches and socket outlets for lighting and other equipment|finished floor level.
+S P25 r § 400 to 1200 § mm § between § between 400 mm and 1200 mm
+C switches and socket outlets in the parts of {hm} that visitors use; not outlets of appliances that stay connected
+R own
+L MOB d465 A-REACH § c § socket outlets § {re}
+
+@h33 169 3.4.3
+Q The minimum headroom available in the WC compartment|front of the pan.
+S P11 n § 2100 § mm § >= § § from the front of the pan
+C toilet of a small new home, Ireland, whose storey with the toilet is under 45 m2
+R own
