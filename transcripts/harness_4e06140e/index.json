@@ -54,5 +54,19 @@
     "bytes": 713480,
     "agent_id_prefix": "a26f31bb",
     "file": "2026-12-26T01-16-54_other_a26f31bb.jsonl"
+  },
+  {
+    "started": "2026-12-26T01:23:10",
+    "role": "other",
+    "bytes": 1910986,
+    "agent_id_prefix": "a8c6795b",
+    "file": "2026-12-26T01-23-10_other_a8c6795b.jsonl"
+  },
+  {
+    "started": "2026-12-26T01:29:49",
+    "role": "other",
+    "bytes": 2049312,
+    "agent_id_prefix": "a3b108ce",
+    "file": "2026-12-26T01-29-49_other_a3b108ce.jsonl"
   }
 ]

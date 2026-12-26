@@ -99,30 +99,6 @@
 "changed": true,
 "dry_run": false
 },
-"v5374": {
-"extraction_id": 5374,
-"field": "extraction_status",
-"old": "preliminary",
-"new": "verified",
-"changed": true,
-"dry_run": false
-},
-"v5375": {
-"extraction_id": 5375,
-"field": "extraction_status",
-"old": "preliminary",
-"new": "verified",
-"changed": true,
-"dry_run": false
-},
-"v5378": {
-"extraction_id": 5378,
-"field": "extraction_status",
-"old": "preliminary",
-"new": "verified",
-"changed": true,
-"dry_run": false
-},
 "v5382": {
 "extraction_id": 5382,
 "field": "extraction_status",
@@ -762,22 +738,6 @@
 "changed": true,
 "dry_run": false
 },
-"v5602": {
-"extraction_id": 5602,
-"field": "extraction_status",
-"old": "preliminary",
-"new": "verified",
-"changed": true,
-"dry_run": false
-},
-"v5603": {
-"extraction_id": 5603,
-"field": "extraction_status",
-"old": "preliminary",
-"new": "verified",
-"changed": true,
-"dry_run": false
-},
 "v5631": {
 "extraction_id": 5631,
 "field": "extraction_status",
@@ -796,6 +756,61 @@
 },
 "v5638": {
 "extraction_id": 5638,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv3637": {
+"translation_id": 3637,
+"status": "reviewed",
+"dry_run": false
+},
+"rv3638": {
+"translation_id": 3638,
+"status": "reviewed",
+"dry_run": false
+},
+"rv3639": {
+"translation_id": 3639,
+"status": "reviewed",
+"dry_run": false
+},
+"v5374": {
+"extraction_id": 5374,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5375": {
+"extraction_id": 5375,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5378": {
+"extraction_id": 5378,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5602": {
+"extraction_id": 5602,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5603": {
+"extraction_id": 5603,
 "field": "extraction_status",
 "old": "preliminary",
 "new": "verified",

@@ -1,0 +1,50 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-17-low-vision-and-failures/work/again_4.json",
+ "rows": [
+  {
+   "id": 5581,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 1-2 (4) and (5) are left out: chapter 12 binds temporary buildings and structures only as far as it fits; '30 m2' lacks that it is usable floor area (BRA); farm buildings rest on (1) d, which is not cited. The quote, the English and the lack of a group are right.",
+     "correct": "communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2)"
+    }
+   ]
+  },
+  {
+   "id": 5582,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "As 5581. The quote, the English and the groups are right.",
+     "correct": "communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2)"
+    }
+   ]
+  },
+  {
+   "id": 5652,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "As 5581. The quote, the English and the groups are right; the marking is a second demand and has a row of its own now.",
+     "correct": "differences of level on communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2); they are to be marked as well as lit"
+    }
+   ]
+  },
+  {
+   "id": 5653,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "As 5581. The quote, the English and the groups are right.",
+     "correct": "openings in floors on communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2); the clause does not say how they are secured"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

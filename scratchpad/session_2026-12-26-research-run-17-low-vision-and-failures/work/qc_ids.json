@@ -1,0 +1,513 @@
+{
+"r699": {
+"table": "extraction_relations",
+"relation_id": 699,
+"was": {
+"to_kind": "unnamed",
+"to_label": "buildings lit below the lighting code"
+},
+"now": {
+"to_kind": "own_sample",
+"to_label": "light levels in various buildings"
+},
+"dry_run": false
+},
+"r719": {
+"table": "extraction_relations",
+"relation_id": 719,
+"was": {
+"to_kind": "unnamed",
+"to_label": "platforms and raised seating without tactile indicators"
+},
+"now": {
+"to_kind": "standard",
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009), Table D3.1: no access asked for to platforms and raised seating without wheelchair seating"
+},
+"dry_run": false
+},
+"r720": {
+"table": "extraction_relations",
+"relation_id": 720,
+"was": {
+"to_kind": "unnamed",
+"to_label": "exemptions from tactile indicators and contrast"
+},
+"now": {
+"to_kind": "standard",
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009): exemptions from tactile indicators and luminance contrast"
+},
+"dry_run": false
+},
+"r721": {
+"table": "extraction_relations",
+"relation_id": 721,
+"was": {
+"to_kind": "unnamed",
+"to_label": "pool ramps without tactile indicators"
+},
+"now": {
+"to_kind": "standard",
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009): no tactile indicators asked for at swimming pool ramps"
+},
+"dry_run": false
+},
+"r724": {
+"table": "extraction_relations",
+"relation_id": 724,
+"was": {
+"to_kind": "unnamed",
+"to_label": "car park without a way on foot to the entrance"
+},
+"now": {
+"to_kind": "standard",
+"to_label": "Draft Premises Standards"
+},
+"dry_run": false
+},
+"r725": {
+"table": "extraction_relations",
+"relation_id": 725,
+"was": {
+"to_kind": "unnamed",
+"to_label": "solid arrows on tactile signs"
+},
+"now": {
+"to_kind": "standard",
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009), D4.6 (h): solid arrows"
+},
+"dry_run": false
+},
+"r726": {
+"table": "extraction_relations",
+"relation_id": 726,
+"was": {
+"to_kind": "unnamed",
+"to_label": "braille too close to raised letters"
+},
+"now": {
+"to_kind": "standard",
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009), D4.6 (c): distance of braille from raised letters, not including descenders"
+},
+"dry_run": false
+},
+"r727": {
+"table": "extraction_relations",
+"relation_id": 727,
+"was": {
+"to_kind": "unnamed",
+"to_label": "access rules without help in finding the way"
+},
+"now": {
+"to_kind": "standard",
+"to_label": "Draft Standards"
+},
+"dry_run": false
+},
+"r741": {
+"table": "extraction_relations",
+"relation_id": 741,
+"was": {
+"to_kind": "unnamed",
+"to_label": "tactile indicators and contrast in parts of a building only"
+},
+"now": {
+"to_kind": "standard",
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009): limits on tactile indicators and contrast in Class 3 buildings"
+},
+"dry_run": false
+},
+"r742": {
+"table": "extraction_relations",
+"relation_id": 742,
+"was": {
+"to_kind": "unnamed",
+"to_label": "stair nosings without a contrast strip"
+},
+"now": {
+"to_kind": "standard",
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009): exemptions from contrast strips on stair nosings"
+},
+"dry_run": false
+},
+"r744": {
+"table": "extraction_relations",
+"relation_id": 744,
+"was": {
+"to_kind": "unnamed",
+"to_label": "marks asked for on accessways only"
+},
+"now": {
+"to_kind": "standard",
+"to_label": "Draft Disability (Access to Premises - Buildings) Standards (Australia, 2009), D3.12: marks asked for on glass on accessways only"
+},
+"dry_run": false
+},
+"r715": {
+"table": "extraction_relations",
+"relation_id": 715,
+"was": {
+"to_kind": "unnamed"
+},
+"now": {
+"to_kind": null
+},
+"dry_run": false
+},
+"rp715": {
+"relation_id": 715,
+"repointed_from_label": "lift car of 1.4 by 1.1 m",
+"to_extraction_id": 5516,
+"dry_run": false
+},
+"r715b": {
+"relation_id": 746,
+"from_extraction_id": 5518,
+"relation": "insufficient",
+"dry_run": false
+},
+"s5581": {
+"table": "source_value_extractions",
+"extraction_id": 5581,
+"was": {
+"setting": "communication routes in buildings under the regulation, farm buildings and those for animals included; not detached dwellings of one unit on one storey up to 30 m2 without a basement and nowhere higher than 4.5 m above the ground, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3))"
+},
+"now": {
+"setting": "communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2)"
+},
+"dry_run": false
+},
+"s5582": {
+"table": "source_value_extractions",
+"extraction_id": 5582,
+"was": {
+"setting": "communication routes in buildings under the regulation, farm buildings and those for animals included; not detached dwellings of one unit on one storey up to 30 m2 without a basement and nowhere higher than 4.5 m above the ground, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3))"
+},
+"now": {
+"setting": "communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2)"
+},
+"dry_run": false
+},
+"s5652": {
+"table": "source_value_extractions",
+"extraction_id": 5652,
+"was": {
+"setting": "differences of level on communication routes, in buildings under the regulation, farm buildings and those for animals included; not detached dwellings of one unit on one storey up to 30 m2 without a basement and nowhere higher than 4.5 m above the ground, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3)); they are to be marked as well as lit"
+},
+"now": {
+"setting": "differences of level on communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2); they are to be marked as well as lit"
+},
+"dry_run": false
+},
+"s5653": {
+"table": "source_value_extractions",
+"extraction_id": 5653,
+"was": {
+"setting": "openings in floors on communication routes, in buildings under the regulation, farm buildings and those for animals included; not detached dwellings of one unit on one storey up to 30 m2 without a basement and nowhere higher than 4.5 m above the ground, one-unit holiday homes, or lodgings for mountain farming, reindeer herding or forestry (§ 1-2 (2) and (3)); the clause does not say how they are secured"
+},
+"now": {
+"setting": "openings in floors on communication routes of buildings and other works under the regulation, farm buildings included; some small dwellings, holiday homes and lodgings are exempt, and temporary buildings and structures other than buildings are bound only as far as the rule fits (§ 1-2); the clause does not say how they are secured"
+},
+"dry_run": false
+},
+"e5374": {
+"extraction_id": 5374,
+"field": "echo_of",
+"old": null,
+"new": "Guidance on the Use of Tactile Paving Surfaces (REF-01070)",
+"changed": true,
+"dry_run": false
+},
+"o5374": {
+"extraction_id": 5374,
+"field": "root_ref_id",
+"old": "REF-01223",
+"new": "REF-01070",
+"changed": true,
+"dry_run": false
+},
+"p5374": {
+"extraction_id": 5374,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"e5375": {
+"extraction_id": 5375,
+"field": "echo_of",
+"old": null,
+"new": "Guidance on the Use of Tactile Paving Surfaces (REF-01070)",
+"changed": true,
+"dry_run": false
+},
+"o5375": {
+"extraction_id": 5375,
+"field": "root_ref_id",
+"old": "REF-01223",
+"new": "REF-01070",
+"changed": true,
+"dry_run": false
+},
+"p5375": {
+"extraction_id": 5375,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"e5654": {
+"extraction_id": 5654,
+"field": "echo_of",
+"old": null,
+"new": "Guidance on the Use of Tactile Paving Surfaces (REF-01070)",
+"changed": true,
+"dry_run": false
+},
+"o5654": {
+"extraction_id": 5654,
+"field": "root_ref_id",
+"old": "REF-01223",
+"new": "REF-01070",
+"changed": true,
+"dry_run": false
+},
+"p5654": {
+"extraction_id": 5654,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"e5378": {
+"extraction_id": 5378,
+"field": "echo_of",
+"old": null,
+"new": "Guidance on the Use of Tactile Paving Surfaces (REF-01070)",
+"changed": true,
+"dry_run": false
+},
+"o5378": {
+"extraction_id": 5378,
+"field": "root_ref_id",
+"old": "REF-01223",
+"new": "REF-01070",
+"changed": true,
+"dry_run": false
+},
+"p5378": {
+"extraction_id": 5378,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"e5602": {
+"extraction_id": 5602,
+"field": "echo_of",
+"old": null,
+"new": "Guidance on the Use of Tactile Paving Surfaces (REF-01070)",
+"changed": true,
+"dry_run": false
+},
+"o5602": {
+"extraction_id": 5602,
+"field": "root_ref_id",
+"old": "REF-01223",
+"new": "REF-01070",
+"changed": true,
+"dry_run": false
+},
+"p5602": {
+"extraction_id": 5602,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"e5603": {
+"extraction_id": 5603,
+"field": "echo_of",
+"old": null,
+"new": "Guidance on the Use of Tactile Paving Surfaces (REF-01070)",
+"changed": true,
+"dry_run": false
+},
+"o5603": {
+"extraction_id": 5603,
+"field": "root_ref_id",
+"old": "REF-01223",
+"new": "REF-01070",
+"changed": true,
+"dry_run": false
+},
+"p5603": {
+"extraction_id": 5603,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"a158": {
+"table": "term_aliases",
+"form_id": 158,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"c774": {
+"candidate_id": 774,
+"was": "EXHAUSTED",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "accessible-design-failures-poor-performance"
+},
+"c633": {
+"candidate_id": 633,
+"was": "EXHAUSTED",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "visual-impairment-built-environment"
+},
+"l774": {
+"table": "search_candidates",
+"candidate_id": 774,
+"was": {
+"locator_status": "UNVERIFIED"
+},
+"now": {
+"locator_status": "RESOLVED"
+},
+"dry_run": false
+},
+"l617": {
+"table": "search_candidates",
+"candidate_id": 617,
+"was": {
+"locator_status": "UNVERIFIED"
+},
+"now": {
+"locator_status": "RESOLVED"
+},
+"dry_run": false
+},
+"l616": {
+"table": "search_candidates",
+"candidate_id": 616,
+"was": {
+"locator_status": "UNVERIFIED"
+},
+"now": {
+"locator_status": "RESOLVED"
+},
+"dry_run": false
+},
+"l618": {
+"table": "search_candidates",
+"candidate_id": 618,
+"was": {
+"locator_status": "UNVERIFIED"
+},
+"now": {
+"locator_status": "RESOLVED"
+},
+"dry_run": false
+},
+"l647": {
+"table": "search_candidates",
+"candidate_id": 647,
+"was": {
+"locator_status": "UNVERIFIED"
+},
+"now": {
+"locator_status": "RESOLVED"
+},
+"dry_run": false
+},
+"con73": {
+"table": "connections",
+"con_id": "CON-0073",
+"was": {
+"description": "In a lift the size of the car decides what else must be there. A car of 1.4 by 1.1 m does not let a wheelchair turn, so the controls stand at least 400 mm from the front corner and between 900 and 1400 mm high; for smaller cars the handbook adds a mirror at the back with its lower edge at 600 mm."
+},
+"now": {
+"description": "In a lift the size of the car and the place of the controls are to be read together. RNIB's handbook asks for a car of at least 1.4 by 1.1 m and says that a wheelchair user has too little space there to turn conveniently. On its next page, and without tying the two together, it asks that the control panel stand at least 400 mm from the front wall, between 900 and 1400 mm high, because a panel close to the corner can be out of reach. That the distance matters all the more to a person who cannot turn is our reading. For smaller cars (1400 by 1000 mm) it says that a mirror at the back may be needed, with its lower edge at 600 mm."
+},
+"dry_run": false
+},
+"gap1024": {
+"gap_id": "GAP-1024",
+"appended": true,
+"status": "OPEN",
+"chars": 1634
+},
+"s5607": {
+"table": "source_value_extractions",
+"extraction_id": 5607,
+"was": {
+"setting": "platform lights with a sharp cut-off, and strong shadows in buildings"
+},
+"now": {
+"setting": "platform lights with a sharp cut-off"
+},
+"dry_run": false
+},
+"r729": {
+"table": "extraction_relations",
+"relation_id": 729,
+"was": {
+"to_label": "strong shadows and sharp cut-off of light"
+},
+"now": {
+"to_label": "platform lights with a sharp cut-off"
+},
+"dry_run": false
+},
+"shadow": {
+"extraction_id": 5657,
+"ref_id": "REF-01223",
+"parameter_id": null,
+"provision_term_id": "TERM-170",
+"lens": [
+{
+"link_id": 19555,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 19556,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 19557,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "can cause blind and partially sighted people to walk into walls",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+747
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+}
+}

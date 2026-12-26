@@ -1,0 +1,42 @@
+{
+ "880": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. All 64 were judged one by one (work/qc_relations.txt). 12 are changed: 10 name or point to the Australian draft standards of 2009, 1 is RNIB's own measuring of light, and 1 now points to the lift rows 5516 and 5517 (a second relation was added). The other 52 name nothing, by their passages, and stay. For 699 the referent is not the CIBSE recommendations: they are the yardstick the measured buildings miss."
+ },
+ "881": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The settings of 5581, 5582, 5652 and 5653 now give the whole of paragraph 1-2 in one short formula, with the condition of (4) and (5) that the critic missed in them."
+ },
+ "882": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The four rows were read by the adjudicator (work/again_4_out.json) and rewritten; they are in the packet for the last reader (work/qc_rows.json), who also reviews translations 3637 and 3638. They stay preliminary until then."
+ },
+ "883": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted for all six. Each figure was checked in the British guidance (REF-01070) and stands there; the drawing on p. 42 of the handbook is Figure 17 of the guidance. The six rows name it and point to it as their origin. They are preliminary again."
+ },
+ "884": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted for form 158, now BROADER. Disputed for the other three: an alias is the phrase alone, without its sentence, and BROADER says that it covers more than the term. That is true of 'pull cord', 'glazed surfaces' and 'ledelinje', and their adjudications say so."
+ },
+ "885": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The five words were read in the regulation itself and are attested 'instrument'. No verb corrects this cell; changed by hand and logged. The kind of use is empty on every alias from tier 6 and stays so."
+ },
+ "886": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. 774 and 633 are open again: neither the age of a code nor a title is a reason to settle a lead. 617 has its address confirmed. 768 stands: the page saved is a list of campaigns and not the page sought, and the Internet Archive has no copy (asked on 2026-12-26)."
+ },
+ "887": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The connection no longer says that the size of the car is the reason for the place of the controls, and marks what is our reading."
+ },
+ "888": {
+  "disposition": "REJECTED",
+  "reason": "In this table a direction marked with a reason for deferral means that it was not searched, and the reason says so. The two works named in the submission are named in its note as not looked for; no title of the report of 2004 is in hand, so no lead can be written for it."
+ },
+ "889": {
+  "disposition": "REJECTED",
+  "reason": "This is what the verb is made to do: a seed alias that is met in a source takes the place and country where it was met. Another country's use of the phrase is a row of its own."
+ }
+}

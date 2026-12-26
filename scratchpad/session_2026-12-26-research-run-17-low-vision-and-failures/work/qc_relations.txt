@@ -1,0 +1,66 @@
+The 64 relations of run 17, each judged from its own passage by the adjudicator, 2026-12-26. "Nothing named" = stated and to_kind stay `unnamed`:
+the passage says what falls short and names no rule, no earlier work, no sample of its own and no figure we hold as a row.
+682 Nothing named: what a cane cannot find; the 300 mm is the row itself, not a referent.
+683 Nothing named: "excessive" slope. The 1:50 in the sentence before is what the handbook asks for, not what falls short.
+684 Nothing named: gravel paths in general.
+685 Nothing named: a road raised to the footway, in general.
+686 Nothing named: a kind of bollard; the 1 m asked for later is the remedy.
+687 Nothing named: a kind of litter basket.
+688 Nothing named: a branch over a path.
+689 Nothing named: fallen leaves.
+690 Nothing named: open spaces without landmarks.
+691 Nothing named: shared streets as a kind; no guidance on them is cited.
+692 Nothing named: kinds of crossing. RNIB's report of 2021 is the origin of the statement (echo_of), not what falls short.
+693 Nothing named: cycle tracks behind bus stops, as a kind.
+694 Nothing named: hire bicycles left lying.
+695 Nothing named: "too many examples of buildings"; no sample is described.
+696 Nothing named: a kind of door.
+697 Nothing named: a kind of door.
+698 Nothing named: a kind of door.
+699 CHANGED to own_sample, named. What falls short is the light RNIB itself measured "in various buildings". The CIBSE recommendations are the yardstick those buildings miss, not the thing found wanting.
+700 Nothing named: uneven light in general.
+701 Nothing named: shiny surfaces in general.
+702 Nothing named. Its row 5445 is withdrawn; left as it is.
+703 Nothing named: "the worst way to light it", an example thought up.
+704 Nothing named: "a fashion"; no product or rule.
+705 Nothing named: narrow spotlights alone.
+706 Nothing named: a distance under 1.5 m; the 1.5 m is in no row (no parameter, GAP-1018).
+707 Nothing named: daylight.
+708 Nothing named: mirrors of full height.
+709 Nothing named: patterned floors.
+710 Nothing named: a door and wall thought up as an example.
+711 Nothing named: loud music, no level.
+712 Nothing named: glossy finishes.
+713 Nothing named: places without sound or smell.
+714 Nothing named: a kind of card reader.
+715 CHANGED to the rows themselves. "This size" is the car of 1.4 by 1.1 m of the sentence before, held as 5516 and 5517: one relation to each.
+716 Nothing named: mirrored walls.
+717 Nothing named: moving walkways as a kind.
+718 Nothing named: "common practice in housing design"; no sample is described.
+719 CHANGED to standard, inferred. The passage is on the exemption of the draft standards, Table D3.1; the sentence quoted does not name it.
+720 CHANGED to standard, inferred. "To this extent" points back to the exemptions of the current draft standards.
+721 CHANGED to standard, inferred. The sentence begins with the exemption for pool ramps, in a list of the draft's exemptions.
+722 Nothing named: glass as such; the draft's clause is the subject of other rows (744).
+723 Nothing named: injuries known to the organisation, not described as a sample.
+724 CHANGED to standard, named: "no requirement in the Draft Premises Standards".
+725 CHANGED to standard, inferred. Comment on clause D4.6 (h) of the draft, named in the heading only.
+726 CHANGED to standard, inferred. Comment on clause D4.6 (c) of the draft, named in the heading only.
+727 CHANGED to standard, named: "the current Draft Standards do not provide".
+728 Nothing named: a trend in new toilets, which the source says the draft does not cover; seen by the organisation, no sample described.
+729 Nothing named: platform lights. Label and quote now speak of the platform only; the shadows have their own row.
+730 Nothing named: a lamp in a dark room, an example.
+731 Nothing named: a picture's caption, a kind of stairwell.
+732 Nothing named: patterned floors.
+733 Nothing named: wallpapers.
+734 Nothing named: a handle that must be searched for.
+735 Nothing named: signs against the light.
+736 Nothing named: sign boards.
+737 Nothing named: "close to the corner"; the 400 mm (5527) is the remedy.
+738 Nothing named: lit side panels.
+739 Nothing named: controls that must be read.
+740 Nothing named: one hotel notice, told as an example.
+741 CHANGED to standard, inferred. "This" is the draft's limit on access in Class 3 buildings.
+742 CHANGED to standard, inferred. As 720, for the contrast strips.
+743 Nothing named: glass as such.
+744 CHANGED to standard, inferred. "The requirement" is the draft's Part D3.12.
+745 Nothing named: a future in which car parks are not thought of; no rule is named.
