@@ -16,7 +16,8 @@ git fetch -q --prune origin && for b in $(git for-each-ref --format='%(refname:s
 ```
 
 If either prints any line, or cannot be read, stop: say which pull request waits to be merged or which branch is at work,
-and write nothing. Otherwise take your own branch, whatever branch the session was given (this file is the permission):
+and write nothing. One exception: a pull request or branch that your brief names as a finished session's, waiting on its
+tests, is not a run at work; take your own branch from that branch, not from `origin/main`. Otherwise take your own branch, whatever branch the session was given (this file is the permission):
 `git switch -c claude/research-run-$(date -u +%Y%m%d-%H%M) origin/main`, and run `bash .claude/hooks/ensure-deps.sh`.
 
 **1. Open.** `python3 scripts/db.py next-run` only reads: run it to learn what the run takes, then
@@ -27,6 +28,9 @@ hours is taken for abandoned. Read `db.py issues --open --match <verb>` for the 
 `add-alias`, `add-candidate`, `log-search`, `relate-extraction`, `record-translation`), not the whole list. Look a table's columns up before
 the first SELECT on it:
 `python3 -c "import sqlite3,sys;print([r[1] for r in sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True).execute('select * from pragma_table_info(?)',(sys.argv[1],))])" <table>`.
+
+Runs 19, 22, 25 and so on (every third; owner, 2026-12-26, OD-188) are reading runs: they read what was found and not yet
+read, national codes and disabled people's own work first, and search only what the queue still owes, once each.
 
 **2. Take the work.** `python3 scripts/db.py next-run`. It is derived from the search log; nobody keeps a list. In this order:
 
@@ -112,7 +116,10 @@ retrieved; it is first in line the next time the topic is taken.
   `retire-extraction`, then write the row again.
 - Each identity group that figures of a tier 1 to 3 source are linked to has a grade for that source (`add-population-match`, which takes
   identity codes); the grade says who was studied, whatever the link's basis.
-- A source whose grade waits on an open OD question is not regraded by a later run.
+- A source whose grade waits on an open OD question is not regraded by a later run. OD-177 to OD-182 are answered (ledger,
+  2026-12-26): a figure a source takes from a rule or standard is recorded with the rule named in the row (`echo_of`, the
+  root cells), because it carries the rule's grade unless a study confirms it; a professional body's statement is tier 2
+  where it names its studies or gives its results and tier 5 where it does not; an unreviewed conference paper is grey.
 - Translations are reviewed by a second instance. An English text the reviewer changed is recorded as a new translation in the reviewer's
   name and reviewed by another instance; the script that applies a review copies verdicts and writes no wording or reason of its own.
   Figures are written preliminary and every one is read against the source by the `second-reader` agent
