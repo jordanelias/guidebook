@@ -1,0 +1,118 @@
+{
+"V": {
+"ref_id": "REF-01255",
+"linked_slug": "accessible-circulation-geometry",
+"local_ref_id": "BE-305",
+"dry_run": false
+},
+"I": {
+"ref_id": "REF-01256",
+"linked_slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "BE-306",
+"dry_run": false
+},
+"kV": {
+"candidate_id": "939",
+"dry_run": false
+},
+"cV": {
+"candidate_id": 939,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01255",
+"suggested_slug": "accessible-circulation-geometry",
+"edge_owed": "db.py link-admission --exec-id 682 --ref-id REF-01255 --reason ... --session ..."
+},
+"lV": {
+"exec_id": 682,
+"ref_id": "REF-01255",
+"changed": true,
+"edge_added": true,
+"candidates": [
+939
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"kI": {
+"candidate_id": "940",
+"dry_run": false
+},
+"cI": {
+"candidate_id": 940,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01256",
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility",
+"edge_owed": "db.py link-admission --exec-id 687 --ref-id REF-01256 --reason ... --session ..."
+},
+"lI": {
+"exec_id": 687,
+"ref_id": "REF-01256",
+"changed": true,
+"edge_added": true,
+"candidates": [
+940
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"uV": {
+"ref_id": "REF-01255",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Belgische Confederatie voor Blinden en Slechtzienden vzw"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Blindenzorg Licht en Liefde"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Nationale Vereniging voor de Huisvesting van Personen met een Handicap vzw"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Espace Mobilité"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Maatschappij voor het intercommunaal vervoer te Brussel"
+}
+],
+"dry_run": false
+},
+"sV": {
+"ref_id": "REF-01255",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "BE-307",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Its chapters 2 and 4 are on slopes, kerbs and small changes of level for people who use a wheelchair.",
+"dry_run": false
+},
+"tV": {
+"translation_id": 5116,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tI": {
+"translation_id": 5117,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

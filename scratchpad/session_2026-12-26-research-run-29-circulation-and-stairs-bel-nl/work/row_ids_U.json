@@ -1,0 +1,2781 @@
+{
+"c1": {
+"extraction_id": 9289,
+"ref_id": "REF-01255",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31784,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31785,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31786,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.50",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"c1.en": {
+"translation_id": 5170,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c1b": {
+"extraction_id": 9290,
+"ref_id": "REF-01255",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31787,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31788,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31789,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.50",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c1b.en": {
+"translation_id": 5171,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c3": {
+"extraction_id": 9291,
+"ref_id": "REF-01255",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31790,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31791,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31792,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"c3.en": {
+"translation_id": 5172,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4.1": {
+"extraction_id": 9292,
+"ref_id": "REF-01255",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31793,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31794,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31795,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"c4.1.en": {
+"translation_id": 5173,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4.2": {
+"extraction_id": 9293,
+"ref_id": "REF-01255",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31796,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31797,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31798,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c4.2.en": {
+"translation_id": 5174,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4r": {
+"extraction_id": 9294,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-092",
+"lens": [
+{
+"link_id": 31799,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31800,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31801,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Op het einde van de helling moet een rustpunt voorzien worden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c4r.en": {
+"translation_id": 5175,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4a": {
+"extraction_id": 9295,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 31802,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31803,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31804,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moet een andere weg voorzien en aangeduid worden om de autonomie van de PBM te waarborgen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c4a.en": {
+"translation_id": 5176,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4b.1": {
+"extraction_id": 9296,
+"ref_id": "REF-01255",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31805,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31806,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31807,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "7",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"c4b.2": {
+"extraction_id": 9297,
+"ref_id": "REF-01255",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31808,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31809,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31810,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c4b.3": {
+"extraction_id": 9298,
+"ref_id": "REF-01255",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31811,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31812,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31813,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "8",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"c4b.4": {
+"extraction_id": 9299,
+"ref_id": "REF-01255",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31814,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31815,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31816,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c4b.5": {
+"extraction_id": 9300,
+"ref_id": "REF-01255",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31817,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31818,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31819,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "12",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"c4b.6": {
+"extraction_id": 9301,
+"ref_id": "REF-01255",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31820,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31821,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31822,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"c5": {
+"extraction_id": 9302,
+"ref_id": "REF-01255",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31823,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31824,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31825,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"c5.en": {
+"translation_id": 5177,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c5b": {
+"extraction_id": 9303,
+"ref_id": "REF-01255",
+"parameter_id": 112,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31826,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31827,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31828,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c5b.en": {
+"translation_id": 5178,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c6": {
+"extraction_id": 9304,
+"ref_id": "REF-01255",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31829,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31830,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31831,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "finding",
+"comparator": ">",
+"relation_ids": [
+1209
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c6.en": {
+"translation_id": 5179,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c6b": {
+"extraction_id": 9305,
+"ref_id": "REF-01255",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31832,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31833,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31834,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "finding",
+"comparator": ">",
+"relation_ids": [
+1210
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c6b.en": {
+"translation_id": 5180,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c6c": {
+"extraction_id": 9306,
+"ref_id": "REF-01255",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31835,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31836,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31837,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Om rechtdoor te kunnen blijven rijden moet de PBM continu weerwerk bieden aan deze bijkomende kracht",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1211
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c6c.en": {
+"translation_id": 5181,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c7": {
+"extraction_id": 9307,
+"ref_id": "REF-01255",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31838,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31839,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31840,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c7.en": {
+"translation_id": 5182,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c7b": {
+"extraction_id": 9308,
+"ref_id": "REF-01255",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31841,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31842,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31843,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+1212
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"c7b.en": {
+"translation_id": 5183,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c8a": {
+"extraction_id": 9309,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-579",
+"lens": [
+{
+"link_id": 31844,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31845,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31846,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "In geval van een smal trottoir wordt een verlaging van het trottoir aanbevolen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c8a.en": {
+"translation_id": 5184,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c8b": {
+"extraction_id": 9310,
+"ref_id": "REF-01255",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31847,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31848,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31849,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "8",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"c8b.en": {
+"translation_id": 5185,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c8c": {
+"extraction_id": 9311,
+"ref_id": "REF-01255",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31850,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31851,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31852,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "12",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"c8c.en": {
+"translation_id": 5186,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c8c2": {
+"extraction_id": 9312,
+"ref_id": "REF-01255",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31853,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31854,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31855,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "8",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"c8c2.en": {
+"translation_id": 5187,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c8d": {
+"extraction_id": 9313,
+"ref_id": "REF-01255",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31856,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31857,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31858,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "12",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"c8d.en": {
+"translation_id": 5188,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c8e": {
+"extraction_id": 9314,
+"ref_id": "REF-01255",
+"parameter_id": 66,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31859,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31860,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31861,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c8e.en": {
+"translation_id": 5189,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c8f": {
+"extraction_id": 9315,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 31862,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31863,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31864,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "moeten een andere kleur krijgen om te vermijden dat personen met een visuele handicap zouden vallen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c8f.en": {
+"translation_id": 5190,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c9": {
+"extraction_id": 9316,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 31865,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31866,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 31867,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "kunnen grote hinder opleveren voor personen met beperkte mobiliteit",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1213
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c9.en": {
+"translation_id": 5191,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c9b.1": {
+"extraction_id": 9317,
+"ref_id": "REF-01255",
+"parameter_id": 112,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31868,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31869,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31870,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c9b.1.en": {
+"translation_id": 5192,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c9b.2": {
+"extraction_id": 9318,
+"ref_id": "REF-01255",
+"parameter_id": 112,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31871,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31872,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31873,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c9b.2.en": {
+"translation_id": 5193,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c9c": {
+"extraction_id": 9319,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 31874,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31875,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31876,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "blokkeren de wielen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1214
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c9c.en": {
+"translation_id": 5194,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c9d": {
+"extraction_id": 9320,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 31877,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31878,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31879,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "vermoeiend voor rolstoelgebruikers die hierdoor het risico lopen te vallen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1215
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c9d.en": {
+"translation_id": 5195,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c9e.1": {
+"extraction_id": 9321,
+"ref_id": "REF-01255",
+"parameter_id": 39,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31880,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31881,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31882,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c9e.1.en": {
+"translation_id": 5196,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c9e.2": {
+"extraction_id": 9322,
+"ref_id": "REF-01255",
+"parameter_id": 39,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31883,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31884,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31885,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c9e.2.en": {
+"translation_id": 5197,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c9f": {
+"extraction_id": 9323,
+"ref_id": "REF-01255",
+"parameter_id": 112,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31886,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31887,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31888,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c9f.en": {
+"translation_id": 5198,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c9g": {
+"extraction_id": 9324,
+"ref_id": "REF-01255",
+"parameter_id": 39,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31889,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31890,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31891,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c9g.en": {
+"translation_id": 5199,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c9h": {
+"extraction_id": 9325,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-138",
+"lens": [
+{
+"link_id": 31892,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31893,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31894,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "loodrecht of schuin ten opzichte van de looprichting geplaatst",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c9h.en": {
+"translation_id": 5200,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c9i": {
+"extraction_id": 9326,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 31895,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31896,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31897,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "omdat de wielen van een rolstoel hierin geblokkeerd kunnen raken",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1216
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c9i.en": {
+"translation_id": 5201,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t1": {
+"extraction_id": 9327,
+"ref_id": "REF-01255",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31898,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31899,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31900,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "finding",
+"comparator": "<",
+"relation_ids": [
+1217
+],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"t1.en": {
+"translation_id": 5202,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t2": {
+"extraction_id": 9328,
+"ref_id": "REF-01255",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31901,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31902,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31903,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [
+1218
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"t2.en": {
+"translation_id": 5203,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t3": {
+"extraction_id": 9329,
+"ref_id": "REF-01255",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31904,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31905,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31906,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [
+1219
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"t3.en": {
+"translation_id": 5204,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t4": {
+"extraction_id": 9330,
+"ref_id": "REF-01255",
+"parameter_id": 66,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31907,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31908,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31909,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "8",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [
+1220
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"t4.en": {
+"translation_id": 5205,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t5": {
+"extraction_id": 9331,
+"ref_id": "REF-01255",
+"parameter_id": 66,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31910,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31911,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31912,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"t5.en": {
+"translation_id": 5206,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t6": {
+"extraction_id": 9332,
+"ref_id": "REF-01255",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31913,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31914,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31915,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"t6.en": {
+"translation_id": 5207,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1": {
+"extraction_id": 9333,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-302",
+"lens": [
+{
+"link_id": 31916,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31917,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 31918,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Het licht moet goed zijn om de gezichtsuitdrukkingen en handgebaren goed te kunnen interpreteren",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d1.en": {
+"translation_id": 5208,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1b": {
+"extraction_id": 9334,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-050",
+"lens": [
+{
+"link_id": 31919,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31920,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 31921,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "moeilijk om in een te lawaaierige omgeving geluiden en woorden te begrijpen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1221
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d1b.en": {
+"translation_id": 5209,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1c": {
+"extraction_id": 9335,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-512",
+"lens": [
+{
+"link_id": 31922,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31923,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 31924,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Gesproken informatieboodschappen moeten een visuele transcriptie krijgen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d1c.en": {
+"translation_id": 5210,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1d": {
+"extraction_id": 9336,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 31925,
+"lens": "identity_code",
+"code": "DEAFBLIND"
+},
+{
+"link_id": 31926,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAFBLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "is tastbare informatie een belangrijke aanvulling",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d1d.en": {
+"translation_id": 5211,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d2.1": {
+"extraction_id": 9337,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 31927,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31928,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31929,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "moeten voldoende breed zijn en een vrije doorgang hebben zonder hindernissen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d2.1.en": {
+"translation_id": 5212,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d2.2": {
+"extraction_id": 9338,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 31930,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31931,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31932,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ze moeten effen, gelijk, zonder onderbreking en slipvrij zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"d2.2.en": {
+"translation_id": 5213,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d2b": {
+"extraction_id": 9339,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 31933,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31934,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31935,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een PBM loopt meer risico om te vallen als de trottoirs verzakt zijn, gaten vertonen of oneffenheden in het wegdek hebben",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1222
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"d2b.en": {
+"translation_id": 5214,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d2c": {
+"extraction_id": 9340,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-246",
+"lens": [
+{
+"link_id": 31936,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31937,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31938,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "vormen een gevaar",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1223
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d2c.en": {
+"translation_id": 5215,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d2d": {
+"extraction_id": 9341,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 31939,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31940,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31941,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "moet uit de loopzone verwijderd worden en eventueel op een zelfde strook van het trottoir geplaatst worden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"d2d.en": {
+"translation_id": 5216,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d3": {
+"extraction_id": 9342,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 31942,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31943,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31944,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "bedoeld om de slechtzienden te waarschuwen voor een gevaar, bijvoorbeeld een oversteekplaats, een trap of een perronrand",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"d3.en": {
+"translation_id": 5217,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d3b": {
+"extraction_id": 9343,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 31945,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31946,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31947,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "De noppen moeten geschrankt worden aangebracht anders kan de blinde zich vergissen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"d3b.en": {
+"translation_id": 5218,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d3c": {
+"extraction_id": 9344,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 31948,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31949,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "belangrijk voor slechtzienden omdat ze door middel van het contrast de perronrand aanduidt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"d3c.en": {
+"translation_id": 5219,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d4": {
+"extraction_id": 9345,
+"ref_id": "REF-01255",
+"parameter_id": 125,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31950,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31951,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31952,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "40",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d4.en": {
+"translation_id": 5220,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d4b": {
+"extraction_id": 9346,
+"ref_id": "REF-01255",
+"parameter_id": 125,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31953,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31954,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31955,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "15 to 45",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d4b.en": {
+"translation_id": 5221,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d4c": {
+"extraction_id": 9347,
+"ref_id": "REF-01255",
+"parameter_id": 121,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31956,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31957,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31958,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "60",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d4c.en": {
+"translation_id": 5222,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d5": {
+"extraction_id": 9348,
+"ref_id": "REF-01255",
+"parameter_id": 120,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31959,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31960,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31961,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "60",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d5.en": {
+"translation_id": 5223,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d5b": {
+"extraction_id": 9349,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 31962,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31963,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31964,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "de geleidelijn de gidslijn overlapt over een afstand van minimum 1,2m",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"d5b.en": {
+"translation_id": 5224,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d5c": {
+"extraction_id": 9350,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-579",
+"lens": [
+{
+"link_id": 31965,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31966,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31967,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "kunnen het voorwiel van de rolstoel blokkeren",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1224
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"d5c.en": {
+"translation_id": 5225,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d5d": {
+"extraction_id": 9351,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-553",
+"lens": [
+{
+"link_id": 31968,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31969,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "een verschil in legplan van de verharding tussen het trottoir en het fietspad ook de aandacht trekken",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d5d.en": {
+"translation_id": 5226,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4b.1.en": {
+"translation_id": 5279,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4b.2.en": {
+"translation_id": 5280,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4b.3.en": {
+"translation_id": 5281,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4b.4.en": {
+"translation_id": 5282,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4b.5.en": {
+"translation_id": 5283,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4b.6.en": {
+"translation_id": 5284,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

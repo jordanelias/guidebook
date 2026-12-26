@@ -1,0 +1,2289 @@
+{
+"a1": {
+"extraction_id": 9237,
+"ref_id": "REF-01255",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31630,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31631,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31632,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.50",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a1.en": {
+"translation_id": 5118,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a1h": {
+"extraction_id": 9238,
+"ref_id": "REF-01255",
+"parameter_id": 11,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31633,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31634,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31635,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "2.20",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a1h.en": {
+"translation_id": 5119,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a2": {
+"extraction_id": 9239,
+"ref_id": "REF-01255",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31636,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31637,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31638,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.20",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a2.en": {
+"translation_id": 5120,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a3": {
+"extraction_id": 9240,
+"ref_id": "REF-01255",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31639,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31640,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31641,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.50",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a3.en": {
+"translation_id": 5121,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a5": {
+"extraction_id": 9241,
+"ref_id": "REF-01255",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31642,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31643,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31644,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.18",
+"figure_role": "finding",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a5.en": {
+"translation_id": 5122,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a5b": {
+"extraction_id": 9242,
+"ref_id": "REF-01255",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31645,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31646,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31647,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "0.06 to 0.12",
+"figure_role": "finding",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a5b.en": {
+"translation_id": 5123,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a6.1": {
+"extraction_id": 9243,
+"ref_id": "REF-01255",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31648,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31649,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31650,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "8",
+"figure_role": "finding",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a6.1.en": {
+"translation_id": 5124,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a6.2": {
+"extraction_id": 9244,
+"ref_id": "REF-01255",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31651,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31652,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31653,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "12",
+"figure_role": "finding",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a6.2.en": {
+"translation_id": 5125,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a6b": {
+"extraction_id": 9245,
+"ref_id": "REF-01255",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31654,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31655,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31656,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a6b.en": {
+"translation_id": 5126,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a6c": {
+"extraction_id": 9246,
+"ref_id": "REF-01255",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31657,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31658,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31659,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "3",
+"figure_role": "finding",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a6c.en": {
+"translation_id": 5127,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a7": {
+"extraction_id": 9247,
+"ref_id": "REF-01255",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31660,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31661,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31662,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "strengere normen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1202
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a7.en": {
+"translation_id": 5128,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a8": {
+"extraction_id": 9248,
+"ref_id": "REF-01255",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31663,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31664,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31665,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "finding",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a8.en": {
+"translation_id": 5129,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a9": {
+"extraction_id": 9249,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-579",
+"lens": [
+{
+"link_id": 31666,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31667,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31668,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "dat een rolstoelgebruiker kantelt of geblokkeerd raakt als hij de stoep afrijdt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1203
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a9.en": {
+"translation_id": 5130,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a10": {
+"extraction_id": 9250,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 31669,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31670,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31671,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "gebruiken meestal de gevels om zich te laten leiden",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a10.en": {
+"translation_id": 5131,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a10b": {
+"extraction_id": 9251,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 31672,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31673,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31674,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Elk obstakel langs de rooilijn vormt een belemmering voor de vrije doorgang",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1204
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a10b.en": {
+"translation_id": 5132,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a11": {
+"extraction_id": 9252,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-579",
+"lens": [
+{
+"link_id": 31675,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31676,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31677,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "ongeschikt of ongemakkelijk voor rolstoelgebruikers",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1205
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a11.en": {
+"translation_id": 5133,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a12": {
+"extraction_id": 9253,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 31678,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31679,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 31680,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Treden kunnen onbruikbaar zijn voor PBM",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1206
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a12.en": {
+"translation_id": 5134,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a12b": {
+"extraction_id": 9254,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 31681,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31682,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 31683,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moeten dus vermeden worden op voetgangerswegen of er moet op zijn minst een alternatieve oplossing geboden worden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a12b.en": {
+"translation_id": 5135,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a14": {
+"extraction_id": 9255,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 31684,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31685,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 31686,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "is de halte bereikbaar via een helling",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a14.en": {
+"translation_id": 5136,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a15.1": {
+"extraction_id": 9256,
+"ref_id": "REF-01255",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31687,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31688,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31689,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.20",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a15.1.en": {
+"translation_id": 5137,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a15.2": {
+"extraction_id": 9257,
+"ref_id": "REF-01255",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31690,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31691,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31692,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.80",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a15.2.en": {
+"translation_id": 5138,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a16": {
+"extraction_id": 9258,
+"ref_id": "REF-01255",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31693,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31694,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31695,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a16.en": {
+"translation_id": 5139,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a17.1": {
+"extraction_id": 9259,
+"ref_id": "REF-01255",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31696,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31697,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31698,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "finding",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a17.1.en": {
+"translation_id": 5140,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a17.2": {
+"extraction_id": 9260,
+"ref_id": "REF-01255",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31699,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31700,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31701,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "finding",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a17.2.en": {
+"translation_id": 5141,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a17b": {
+"extraction_id": 9261,
+"ref_id": "REF-01255",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31702,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31703,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31704,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.50",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a17b.en": {
+"translation_id": 5142,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a18": {
+"extraction_id": 9262,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 31705,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31706,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31707,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "moeten uitgerust worden met voorzieningen voor blinden en slechtzienden",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a18.en": {
+"translation_id": 5143,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a18b": {
+"extraction_id": 9263,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-342",
+"lens": [
+{
+"link_id": 31708,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31709,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31710,
+"lens": "needs_code",
+"code": "A-TIME"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "over te steken met een snelheid van 1,20m/s",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a18b.en": {
+"translation_id": 5144,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a18c": {
+"extraction_id": 9264,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-342",
+"lens": [
+{
+"link_id": 31711,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31712,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31713,
+"lens": "needs_code",
+"code": "A-TIME"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "een algemene snelheid van de voetgangers te hanteren van 1 m/s",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a18c.en": {
+"translation_id": 5145,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a19": {
+"extraction_id": 9265,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-420",
+"lens": [
+{
+"link_id": 31714,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31715,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31716,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Het is wenselijk dat de omgelegde doorgang toegankelijk is voor de personen met beperkte mobiliteit",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a19.en": {
+"translation_id": 5146,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a19b": {
+"extraction_id": 9266,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-420",
+"lens": [
+{
+"link_id": 31717,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31718,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "het meest geschikt voor slechtzienden omdat ze een goed kleurcontrast bieden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a19b.en": {
+"translation_id": 5147,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a19c": {
+"extraction_id": 9267,
+"ref_id": "REF-01255",
+"parameter_id": 78,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31719,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31720,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31721,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a19c.en": {
+"translation_id": 5148,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b1a": {
+"extraction_id": 9268,
+"ref_id": "REF-01255",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31722,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31723,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31724,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "70 to 75",
+"figure_role": "finding",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b1a.en": {
+"translation_id": 5149,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b1b": {
+"extraction_id": 9269,
+"ref_id": "REF-01255",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31725,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31726,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31727,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b1b.en": {
+"translation_id": 5150,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b1c": {
+"extraction_id": 9270,
+"ref_id": "REF-01255",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31728,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31729,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31730,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b1c.en": {
+"translation_id": 5151,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b1d": {
+"extraction_id": 9271,
+"ref_id": "REF-01255",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31731,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31732,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31733,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"b1d.en": {
+"translation_id": 5152,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b1e": {
+"extraction_id": 9272,
+"ref_id": "REF-01255",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31734,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31735,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31736,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "131",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"b1e.en": {
+"translation_id": 5153,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b1f": {
+"extraction_id": 9273,
+"ref_id": "REF-01255",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31737,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31738,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31739,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "86 to 88",
+"figure_role": "finding",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"b1f.en": {
+"translation_id": 5154,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b2a": {
+"extraction_id": 9274,
+"ref_id": "REF-01255",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31740,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31741,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31742,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"b2a.en": {
+"translation_id": 5155,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b2": {
+"extraction_id": 9275,
+"ref_id": "REF-01255",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31743,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31744,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31745,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "80 to 90",
+"figure_role": "finding",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b2.en": {
+"translation_id": 5156,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b3": {
+"extraction_id": 9276,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-019",
+"lens": [
+{
+"link_id": 31746,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31747,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 31748,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "essentieel om duidelijke en voor iedereen zichtbare pictogrammen te gebruiken",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b3.en": {
+"translation_id": 5157,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b4": {
+"extraction_id": 9277,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 31749,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31750,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "aan de hand van contrasten in kleur of in vorm of dankzij voelbare verschillen op de grond",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b4.en": {
+"translation_id": 5158,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b4b": {
+"extraction_id": 9278,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 31751,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31752,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31753,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "aan de hand van auditieve en tactiele informatie en dankzij kleurcontrasten",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b4b.en": {
+"translation_id": 5159,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b4c": {
+"extraction_id": 9279,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-246",
+"lens": [
+{
+"link_id": 31754,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31755,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31756,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "om herkenningspunten te vinden tussen 0 en 10cm boven de grond",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b4c.en": {
+"translation_id": 5160,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b5": {
+"extraction_id": 9280,
+"ref_id": "REF-01255",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31757,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31758,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31759,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"b5.en": {
+"translation_id": 5161,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b5b": {
+"extraction_id": 9281,
+"ref_id": "REF-01255",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31760,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31761,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31762,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "110",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"b5b.en": {
+"translation_id": 5162,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b6": {
+"extraction_id": 9282,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 31763,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31764,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31765,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "natuurlijke doorlopende elementen zoals gevels, muren, boordstenen, omheiningen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b6.en": {
+"translation_id": 5163,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b6b": {
+"extraction_id": 9283,
+"ref_id": "REF-01255",
+"parameter_id": 78,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31766,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31767,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31768,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b6b.en": {
+"translation_id": 5164,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b7": {
+"extraction_id": 9284,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 31769,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31770,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31771,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "als er geen gidslijnen aanwezig zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b7.en": {
+"translation_id": 5165,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b8": {
+"extraction_id": 9285,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 31772,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31773,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31774,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "slechts nodig daar waar het bij gebrek aan een gidslijn gevaarlijk of onveilig is",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b8.en": {
+"translation_id": 5166,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b9": {
+"extraction_id": 9286,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-436",
+"lens": [
+{
+"link_id": 31775,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31776,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31777,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Hoe schuiner de oversteekplaats, hoe schuiner ook de reliëftegels aangelegd worden ten opzichte van de stoeprand",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1207
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b9.en": {
+"translation_id": 5167,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b10": {
+"extraction_id": 9287,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 31778,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31779,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31780,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een lengte van 1,20m is het absolute minimum om zich te kunnen oriënteren",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b10.en": {
+"translation_id": 5168,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b11": {
+"extraction_id": 9288,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-540",
+"lens": [
+{
+"link_id": 31781,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31782,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31783,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "deze tegels zo veel mogelijk vermeden worden",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1208
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b11.en": {
+"translation_id": 5169,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "started": "2026-12-26T16:54:34",
+    "role": "other",
+    "bytes": 1748712,
+    "agent_id_prefix": "a7fac520",
+    "file": "2026-12-26T16-54-34_other_a7fac520.jsonl"
+  },
+  {
+    "started": "2026-12-26T16:54:34",
+    "role": "other",
+    "bytes": 1741760,
+    "agent_id_prefix": "a8584b43",
+    "file": "2026-12-26T16-54-34_other_a8584b43.jsonl"
+  },
+  {
+    "started": "2026-12-26T16:54:34",
+    "role": "other",
+    "bytes": 2357960,
+    "agent_id_prefix": "a997dbb6",
+    "file": "2026-12-26T16-54-34_other_a997dbb6.jsonl"
+  }
+]

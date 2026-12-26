@@ -1,0 +1,20 @@
+{
+"c1": {
+"relation_id": 1231,
+"from_extraction_id": 9296,
+"relation": "condition_on",
+"dry_run": false
+},
+"c3": {
+"relation_id": 1232,
+"from_extraction_id": 9298,
+"relation": "condition_on",
+"dry_run": false
+},
+"c5": {
+"relation_id": 1233,
+"from_extraction_id": 9300,
+"relation": "condition_on",
+"dry_run": false
+}
+}

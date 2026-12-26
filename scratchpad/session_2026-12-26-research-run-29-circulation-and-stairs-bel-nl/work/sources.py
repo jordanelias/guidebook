@@ -1,0 +1,21 @@
+"""Two admissions, each through the search that listed it. Resumable: source_ids.json."""
+from lib import *
+r = Run("source_ids"); ex = json.load(open(W + "/search_ids.json"))
+A, B = "accessible-circulation-geometry", "stair-ramp-threshold-biomechanics-accessibility"
+C = ["--url-accessed", "2026-12-26", "--verification-status", "VERIFIED", "--verification-method", "direct-render", "--lang-detected", "NL", "--lang-detection-method", "native_title_verified", "--jurisdiction", "BEL", "--evidence-type", "national_fw", "--source-type", "guideline", "--metadata-quality", "COMPLETE", "--doi-resolution-outcome", "NO-MATCH"]
+UV = "https://assets.vlaanderen.be/image/upload/v1694436129/Vademecum_PBM_in_de_openbare_ruimte_1_z6tbkt.pdf"; UI = "https://publicaties.vlaanderen.be/view-file/69669"
+TV = "Vademecum personen met beperkte mobiliteit in de openbare ruimte"; TI = "Oplossingen die personen met een verstandelijk of cognitieve beperking en gedragsproblemen helpen om zo lang mogelijk thuis te wonen"
+v = r("V", "add-source", *C, "--slug", A, "--year", 2008, "--title", TV, "--author", "corp|Ministerie van het Brussels Hoofdstedelijk Gewest", "--publisher", "Ministerie van het Brussels Hoofdstedelijk Gewest", "--pages", 74, "--url", UV, "--local-ref-id", "BE-305")
+i = r("I", "add-source", *C, "--slug", B, "--year", 2020, "--title", TI, "--author", "corp|Toegankelijk Vlaanderen", "--publisher", "Toegankelijk Vlaanderen", "--pages", 13, "--url", UI, "--local-ref-id", "BE-306")
+NV = "Read whole on 2026-12-26: handbook of the Brussels region (May 2008) on pavements, crossings and stops for people with reduced mobility. It reports the region's rules and adds advice that asks for more. It thanks the Belgian confederation of blind and partially sighted people, Blindenzorg Licht en Liefde and the national association for housing disabled people, among others, for taking part in drawing it up; its page foot names the confederation too. It names no study of its own."
+NI = "Read whole on 2026-12-26: 13 pages of Inter, the Flemish agency for accessibility, on aids and changes to the home for people with an intellectual or cognitive disability and behaviour that is hard to live with. Advice in words, almost without measures; it names no study and nobody who was asked."
+for z, k, slug, t, u, n, e in ((v, "V", A, TV, UV, NV, ex["a2"]), (i, "I", B, TI, UI, NI, ex["b4"])):
+    if not z: continue
+    d = r("k" + k, "add-candidate", "--exec-id", e["exec_id"], "--found-under-slug", slug, "--suggested-slug", slug, "--disposition", "ADMITTED", "--title", t, "--locator", u, "--locator-status", "RESOLVED", "--tier-guess", 5, "--notes", n, "--surfaced-in", e["art"], "--surfaced-quote", u)
+    if d: r("c" + k, "resolve-candidate", "--candidate-id", d["candidate_id"], "--disposition", "ADMITTED", "--redescription", n, "--admitted-ref-id", z["ref_id"]); r("l" + k, "link-admission", "--exec-id", e["exec_id"], "--ref-id", z["ref_id"], "--reason", "This search listed it; it was fetched, read and admitted in the same run.")
+if v:
+    r("uV", "correct-source", "--ref-id", v["ref_id"], *[y for x in ("corp|Belgische Confederatie voor Blinden en Slechtzienden vzw", "corp|Blindenzorg Licht en Liefde", "corp|Nationale Vereniging voor de Huisvesting van Personen met een Handicap vzw", "corp|Espace Mobilité", "corp|Maatschappij voor het intercommunaal vervoer te Brussel") for y in ("--contributor", x)])
+    r("sV", "link-source-slug", "--ref-id", v["ref_id"], "--slug", B, "--rationale", "Its chapters 2 and 4 are on slopes, kerbs and small changes of level for people who use a wheelchair.", "--local-ref-id", "BE-307")
+    for ref, k, t in ((v, "V", "Handbook on persons with reduced mobility in public space"), (i, "I", "Solutions that help persons with an intellectual or cognitive disability and behavioural problems to live at home as long as possible")):
+        if ref: r("t" + k, "record-translation", "--source-table", "evidence_sources", "--source-column", "pub_title", "--source-row-id", ref["ref_id"], "--target-language", "EN", "--stage", "judgment", "--text", t, "--translator-kind", "model", "--translator-name", "Claude, author instance of run 29")
+r.end(); print(v and v.get("ref_id"), i and i.get("ref_id"))

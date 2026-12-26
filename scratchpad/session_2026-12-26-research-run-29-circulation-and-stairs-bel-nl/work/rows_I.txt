@@ -1,0 +1,176 @@
+@i1 4 2 Meer dan alleen woningaanpassing en hulpmiddelen
+Q bijvoorbeeld een bekleding van een slaapkamermuur|tegen stoot.
+S N:pad q § een bekleding van een slaapkamermuur om te voorkomen dat iemand zich pijn doet als hij daar met zijn hoofd tegen stoot
+C wall of a bedroom; {ih}
+R own
+{Li}
+{Lj}
+{Lm}
+E for example a covering on a bedroom wall to keep someone from hurting themselves if they knock their head against it.
+
+@i2 8 3.2 Hygiëne
+Q Een thermostatische zelfsluitende mengkraan|verbrand je je niet.
+S T023 q § Dankzij de regelbare temperatuur verbrand je je niet
+C mixer tap that keeps the water at the temperature set and shuts itself off after a time that can be set; {ih}
+R own
+{Li}
+{Lj}
+{Lm}
+E A thermostatic self-closing mixer tap with an adjustable time limit makes it safer to wash yourself or someone else. Thanks to the adjustable temperature you do not burn yourself.
+
+@i3 8 3.2 Hygiëne
+Q Contrasterende kleuren voor muren, deuren|van je situatie maakt.
+S T466 q § maken het makkelijker om ze te herkennen en te gebruiken
+C walls, doors and objects at home, such as the toilet door in a clear colour or a red toilet seat; which colours is left to the person's situation; {ih}
+R own
+L ID b117 A-PLAIN § c § verstandelijke of cognitieve beperking § A clear colour helps the person know the thing again
+{Lj}
+{Lm}
+E Contrasting colours for walls, doors or objects make it easier to recognize and use them. For example, paint the door to the toilet in a clear colour. Or put a red toilet seat on the toilet bowl. Which colours you choose and where you use them is a choice best made to suit your situation.
+
+@i4 8 3.2 Hygiëne
+Q Gewone verzorgingskussens zijn meestal|genoeg zorgruimte.
+S T289 q § Gewone verzorgingskussens zijn meestal niet groot genoeg om grotere kinderen, jongeren of volwassenen te verzorgen
+C cushion to be cared for lying down, at home; one the size of a single bed gives enough room; {ih}
+R {rf}
+L ID d510 A-SELFCARE § c § verstandelijke of cognitieve beperking § For people who are washed and changed by someone else
+H Gewone verzorgingskussens § zijn meestal niet groot genoeg om grotere kinderen, jongeren of volwassenen te verzorgen § unnamed § unnamed
+E Ordinary changing cushions are mostly not big enough to care for bigger children, young people or adults. With a changing cushion the size of a single bed you have enough room for care.
+
+@i5 10 3.4 Bewegen en dagbesteding
+Q Aan een trap geeft een extra trapleuning|heel wat vlotter.
+S T134 q § geeft een extra trapleuning extra ondersteuning en een veilig gevoel
+C stair at home; {ih}
+R own
+L ID d450 A-STABLE § c § verstandelijke of cognitieve beperking § A second rail steadies a person who is unsure on a stair
+{Lj}
+{Lm}
+E On a stair, an extra handrail gives extra support and a feeling of safety. You take the stair a good deal more easily that way.
+
+@i6 10 3.4 Bewegen en dagbesteding
+Q Een traplift met fixatiemogelijkheid|veilig vastmaakt.
+S T481 q § een oplossing voor mensen die bang zijn om de trap te nemen of dat niet alleen kunnen
+C lift along a stair at home, on which the person mostly has to be strapped in; {ih}
+R own
+L ID d460 A-REACH § c § verstandelijke of cognitieve beperking § It brings a person upstairs who does not dare or manage the stair
+{Lj}
+{Lm}
+E A stairlift on which one can be strapped in is a solution for people who are afraid to take the stairs or cannot do so alone. Thanks to a stairlift you make a storey reachable after all. It is then mostly necessary to strap the user in safely.
+
+@i7 11 4.1 Slapen – zitten – rusten
+Q Gebruik akoestische isolatie|te beperken.
+S P45 q § om geluidsoverlast voor medebewoners te beperken
+C room at home of a person who makes noise, for the sake of those they live with; no level is given; {ih}
+R own
+{Li}
+E Use acoustic insulation of a room to limit noise nuisance for the others who live there.
+
+@i8 11 4.1 Slapen – zitten – rusten
+Q Beveilig onderdelen van de woning|buiten de slaapkamer.
+S T284 q § plaats elektriciteitsbediening niet in maar buiten de slaapkamer
+C electric controls where they are a danger to the person's safety; windows are locked in the same sentence; it takes control away from the person, on which the text is silent; {ih}
+R own
+{Li}
+{Lj}
+{Lm}
+E Secure parts of the home that are a danger to safety. For example, close off windows with locks and place electric controls outside the bedroom, not in it.
+
+@i9 11 4.1 Slapen – zitten – rusten
+Q Voor mensen die met deuren slaan|hang- en sluitwerk.
+S T560 q § kan je de deuren verstevigen met aangepast hang- en sluitwerk
+C doors at home for people who slam them; {ih}
+R own
+{Li}
+{Lj}
+{Lm}
+E For people who slam doors, you can strengthen the doors with adapted hinges and locks.
+
+@i10 11 4.1 Slapen – zitten – rusten
+Q In sommige gevallen brengt een aparte|en verwarmingstoestellen.
+S N:pad q § met bijvoorbeeld stootvaste bepleistering op basis van glasvezel of bepolstering
+C separate, safe room at home, needed in some cases; soft covering of floors, doors, walls, furniture and heaters; {ih}
+R own
+{Li}
+{Lj}
+{Lm}
+E In some cases a separate room in the home, fitted out safely and to last, offers a way out, with for example impact-resistant plaster based on glass fibre, or padding. Padding is a covering with a soft material. You can use it for floors, doors and walls or furniture and heaters.
+
+@i11 11 4.2 Hygiëne, eten en drinken
+Q De weg naar het toilet vind je makkelijker|naar de slaapkamer.
+S T214 q § De weg naar het toilet vind je makkelijker met aangepaste routeverlichting
+C at home at night, from the bedroom to the toilet and back; {ih}
+R own
+L ID b117 A-PLAIN § c § verstandelijke of cognitieve beperking § The light shows the way without having to remember it
+L BRAIN - - § c § niet-aangeboren hersenletsel § The introduction names people with a brain injury among those meant
+{Lm}
+E You find the way to the toilet more easily with adapted route lighting. The lighting makes sure that at night you can see well where you have to walk, for example to get to the toilet and back again to the bedroom.
+
+@i12 11 4.2 Hygiëne, eten en drinken
+Q Met contrastrijke kleuren maak je|en de toiletbril zijn.
+S T466 q § Met contrastrijke kleuren maak je het makkelijker om te zien waar de toiletdeur en de toiletbril zijn
+C toilet at home; {ih}
+R own
+L ID b117 A-PLAIN § c § verstandelijke of cognitieve beperking § A clear colour helps the person know the thing again
+{Lj}
+{Lm}
+E With high-contrast colours you make it easier to see where the toilet door and the toilet seat are.
+
+@i13 11 4.2 Hygiëne, eten en drinken
+Q Voor sommige mensen uit de doelgroep is het beter|mee blijven spelen.
+S T284 q § is het beter om de spoelknop en de lichtschakelaar buiten de toiletruimte te plaatsen
+C toilet at home, for some people only, who would go on playing with them; it takes control away from the person, on which the text is silent; {ih}
+R own
+{Li}
+{Lj}
+{Lm}
+E For some people of the target group it is better to place the flush button and the light switch outside the toilet room. That way you prevent them from going on playing with them.
+
+@i14 12 4.2 Hygiëne, eten en drinken
+Q Voor meer rust tijdens het eten|met weinig prikkels.
+S T297 q § kan je kiezen om een deel van de eetruimte visueel of akoestisch af te schermen
+C place to eat at home; {ih}
+R own
+L ID b156 A-STIMULUS § c § verstandelijke of cognitieve beperking § A screened place lets less sight and sound through
+L BRAIN - - § c § niet-aangeboren hersenletsel § The introduction names people with a brain injury among those meant
+{Lm}
+E For more calm during meals you can choose to screen off part of the eating area visually or acoustically. That way you eat there with few stimuli.
+
+@i15 12 4.3 Bewegen – dagbesteding
+Q Een aparte ruimte om te snoezelen|hang- en sluitwerk.
+S T012 q § Een aparte ruimte om te snoezelen en te spelen helpt om veilig de dag door te brengen
+C at home; the doors strengthened, the room padded and made to last where needed; {ih}
+R own
+L ID b156 A-STIMULUS § c § verstandelijke of cognitieve beperking § A room of its own for gentle sights, sounds and touch
+{Lj}
+{Lm}
+E A separate room for sensory rest and play helps to spend the day safely. Here too it may be necessary to make that room extra durable and safe with adapted materials and padding, and to strengthen the doors with adapted hinges and locks.
+
+@i16 13 4.3 Bewegen – dagbesteding
+Q Buiten spelen of tijd doorbrengen|kan weglopen.
+S N:fence q § als er een stevige en veilige omheining is zodat je niet zomaar kan weglopen
+C garden at home; {ih}
+R own
+{Li}
+{Lj}
+{Lm}
+E Playing outside or spending time in the garden is possible if there is a sturdy and safe fence so that you cannot simply run off.
+
+@i17 13 4.3 Bewegen – dagbesteding
+Q Met een systeem voor toegangscontrole|uit de doelgroep.
+S T360 q § Met een systeem voor toegangscontrole in de woning beslis je wie in of uit de woning mag
+C at home; a carer runs it and decides, not the person who lives there; the text speaks of safety and not of the person's own say; {ih}
+R own
+{Li}
+{Lj}
+{Lm}
+E With a system for access control in the home you decide who may go in or out of the home. A family carer or care provider manages the system. That way you make the home safer for the resident from the target group.
+
+@i18 7 3.1 Slapen, zitten en rusten
+Q Een alarmsysteem met bewegingsdetectie|zitten of staan.
+S T491 q § Een optische sensor geeft een waarschuwingssignaal als iemand gaat zitten of staan
+C bedroom at home; it warns the person who helps, so that they can step in before a fall; {ih}
+R own
+{Li}
+{Lj}
+{Lm}
+E An alarm system with motion detection works with sensors. An infrared sensor notices body heat. A signal follows when there is movement. An optical sensor gives a warning signal when someone sits down or stands up.
