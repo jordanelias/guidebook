@@ -2008,6 +2008,34 @@ def governing_refs(conn, specification_id) -> list:
         (specification_id,))]
 
 
+#: The convergence roles that count a source as evidence for an answer; 'down_weighted' and 'discounted' record how it
+#: was weighed, not that the answer rests on it.
+EVIDENCE_AXIS_ROLES = ("clinical", "co1", "co2")
+
+
+def unverified_behind(conn, parameter_id, governing, cited, figure_ids, shows_value) -> set:
+    """The sources an answer RESTS ON that are not VERIFIED: the one meaning of `specifications.has_unverified_sources`
+    (GAP-1144), read by the engine that writes it and by the check that holds it.
+
+    An answer rests on: `governing`, the sources whose figures it is taken from; `cited`, the sources its convergence
+    record counts as evidence (`EVIDENCE_AXIS_ROLES`: a proxy's direction findings, a supporting study); where a value is
+    shown, the source the parameter's direction was read from, which decides which figure that is; and the work a
+    governing figure (`figure_ids`) is rooted in. A source that was gathered and set aside is none of these: it stays
+    in the provenance junction with its reason, and saying an answer rests on it would be false."""
+    refs = set(governing) | set(cited)
+    if shows_value and "direction_ref_id" in columns(conn, "base_parameters"):
+        refs |= {r[0] for r in conn.execute(
+            "SELECT direction_ref_id FROM base_parameters WHERE parameter_id = ?", (parameter_id,))}
+    ids = list(figure_ids)
+    if ids and "root_ref_id" in columns(conn, "source_value_extractions"):
+        refs |= {r[0] for r in conn.execute(
+            f"SELECT root_ref_id FROM source_value_extractions WHERE extraction_id IN ({','.join('?' * len(ids))})", ids)}
+    refs = sorted(refs - {None})
+    return {r[0] for r in conn.execute(
+        f"SELECT ref_id FROM evidence_sources WHERE ref_id IN ({','.join('?' * len(refs))}) "
+        "AND COALESCE(verification_status, '') <> 'VERIFIED'", refs)} if refs else set()
+
+
 def determinations_resting_on(conn, ref_id) -> list:
     """The LIVE determinations that rest on source `ref_id`, as sorted, distinct
     (junction, specification_id) pairs. Empty when none does.

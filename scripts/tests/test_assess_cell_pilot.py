@@ -31,6 +31,8 @@ from assess_cell import (  # noqa: E402
     NOT_PUBLISHABLE_METHODS, RULE_VERSION, STORED_ANSWER, OpenQuestion, Refusal, derivation_handshake, determine, gap_account, population_match,
     scan_command, stale_determinations, validate_lens)
 import dbcore  # noqa: E402
+sys.path.insert(1, os.path.join(REPO_ROOT, "scripts"))
+from validate_verification_consistency import _check as _consistency_check  # noqa: E402
 from schemas.enums import EvidenceMarker  # noqa: E402
 from schemas.evidence_state import ConvergenceAssessment, EvidenceStateRecord  # noqa: E402
 
@@ -759,6 +761,70 @@ def _store(c, d, version=RULE_VERSION):
               + ")", (version, d["value_note"], *[d[f] for f in STORED_ANSWER]))
 
 
+def _check_says(c, d):
+    """The blocking check's violations over the engine's answer `d`, written into `c` as main() writes its junctions
+    (the answer, its governing sources, its convergence sources and every figure's role). The writes are undone."""
+    c.execute("SAVEPOINT check_says")
+    for ddl in ("specifications (specification_id INT, parameter_id INT, identity_code TEXT, icf_code TEXT, "
+                "needs_code TEXT, state TEXT, has_unverified_sources INT, retired_at TEXT, convergence_id INT, "
+                "value_min REAL, value_max REAL)",
+                "specification_source_links (specification_id INT, ref_id TEXT, role TEXT)",
+                "convergence_sources (convergence_id INT, ref_id TEXT, role TEXT)",
+                "specification_extraction_links (specification_id INT, extraction_id INT, role TEXT)"):
+        c.execute("CREATE TABLE " + ddl)
+    c.execute("INSERT INTO specifications VALUES (1, ?, 'MOB', NULL, NULL, ?, ?, NULL, 1, ?, ?)",
+              (d["parameter_id"], d["state"], d["has_unverified_sources"], d["value_min"], d["value_max"]))
+    c.executemany("INSERT INTO specification_source_links VALUES (1, ?, 'governing')", [(r,) for r in d["governing_refs"]])
+    for role, key in (("clinical", "clinical"), ("co1", "co1"), ("co2", "co2"), ("down_weighted", "downw"),
+                      ("discounted", "disc")):
+        c.executemany("INSERT INTO convergence_sources VALUES (1, ?, ?)",
+                      [(r, role) for r in (d["convergence"] or {}).get(key) or []])
+    c.executemany("INSERT INTO specification_extraction_links VALUES (1, ?, ?)",
+                  [(l["extraction_id"], l["role"]) for l in d["links"]])
+    errors, _n = _consistency_check(c)
+    c.execute("ROLLBACK TO check_says")
+    c.execute("RELEASE check_says")
+    return errors
+
+
+def unverified_basis_cases():
+    """GAP-1144: one meaning for has_unverified_sources, held by the engine and the blocking check alike: a source the
+    answer rests on is not VERIFIED. What reaches the guidebook without these: a value shown as resting on verified
+    sources when its direction or its figure's origin is unverified, or the reverse, emptied by hand session after
+    session."""
+    study = {"tier": 2, "evidence_type": "sr_meta", "claimed_value": "5", "claimed_unit": "%", "comparator": "<="}
+    rule = {"tier": 6, "evidence_type": "code", "claimed_value": "8", "claimed_unit": "%", "comparator": "<=",
+            "verification_status": "UNVERIFIED", "ref_id": "REF-RULE"}
+    mob = {"identity_code": "MOB"}
+    # The direction decides which figure is shown, so the source it was read from is behind the value.
+    c = synth_db([study, rule], direction="lower_is_better")
+    c.execute("ALTER TABLE base_parameters ADD COLUMN direction_ref_id TEXT")
+    c.execute("UPDATE base_parameters SET direction_ref_id = 'REF-RULE'")
+    d = determine(c, 1, mob, "syn-slug", "unverified-direction-source")
+    expect("GAP-1144: a value read by an unverified source's direction is flagged, and the check agrees",
+           d["value_max"] == 5.0 and d["has_unverified_sources"] == 1 and _check_says(c, d) == [],
+           f"{d['value_max']} {d['has_unverified_sources']} {_check_says(c, d)}")
+    # A figure the study takes from an unverified rule rests on that rule.
+    c = synth_db([study, rule], direction="lower_is_better")
+    c.execute("ALTER TABLE source_value_extractions ADD COLUMN root_ref_id TEXT")
+    c.execute("UPDATE source_value_extractions SET root_ref_id = 'REF-RULE' WHERE ref_id <> 'REF-RULE'")
+    d = determine(c, 1, mob, "syn-slug", "unverified-root")
+    expect("GAP-1144: a value rooted in an unverified work is flagged, and the check agrees",
+           d["has_unverified_sources"] == 1 and _check_says(c, d) == [],
+           f"{d['has_unverified_sources']} {_check_says(c, d)}")
+    codes = [{"tier": 6, "evidence_type": "code", "jurisdiction": j} for j in ("US", "GB")]
+    finding = {"tier": 1, "evidence_type": "clinical", "ref_id": "REF-FIND-1", "figure_role": "finding",
+               "claim_type": "qualitative", "claimed_value": "discomfort rises with gradient",
+               "extraction_method": "full", "verification_status": "UNVERIFIED"}
+    for what, extra, proxy in (("proxy's direction finding", {}, 1),
+                               ("Co-1 finding a floor claim examined", {"evidence_type": "co1"}, 0)):
+        c = synth_db(codes + [dict(finding, **extra)])
+        d = determine(c, 1, mob, "syn-slug", "unverified-finding")
+        expect(f"GAP-1144: an unverified {what} is flagged, and the check agrees (red: the check calls it stale)",
+               d["rests_on_proxy_inference"] == proxy and d["has_unverified_sources"] == 1 and _check_says(c, d) == [],
+               f"{d['rests_on_proxy_inference']} {d['has_unverified_sources']} {_check_says(c, d)}")
+
+
 def value_choice_cases():
     """Which value is shown (workplan/2026-12-26-answers-into-tools/VALUE-CHOICE-PLAN.md Part 7). A figure that asks
     more than the answer, from a source that does not fix the state, is held and named; it takes the answer only through
@@ -988,13 +1054,14 @@ def main():
     expect("all-disqualified => pending", d["state"] == "pending", d["state"])
     expect("all_sources_disqualified flag set", d["all_sources_disqualified"] == 1)
 
-    # 5. UNVERIFIED present -> has_unverified_sources (§2.8)
-    d = determine(synth_db([{"tier": 2, "evidence_type": "sr_meta"},
-                            {"tier": 6, "evidence_type": "code",
-                             "verification_status": "UNVERIFIED"}],
-                           row_lens=({"identity_code": "DEM"},)),
-                  1, {"identity_code": "DEM"}, "syn-slug", "unverified-present")
-    expect("UNVERIFIED => has_unverified_sources=1", d["has_unverified_sources"] == 1)
+    # 5. has_unverified_sources says what the ANSWER RESTS ON (GAP-1144). An unverified code beside a study is set aside:
+    # the value is not taken from it, so the answer does not rest on it, and the blocking check says the same.
+    _c = synth_db([{"tier": 2, "evidence_type": "sr_meta"},
+                   {"tier": 6, "evidence_type": "code", "verification_status": "UNVERIFIED"}],
+                  row_lens=({"identity_code": "DEM"},))
+    d = determine(_c, 1, {"identity_code": "DEM"}, "syn-slug", "unverified-present")
+    expect("GAP-1144: an unverified source set aside is not flagged (red: 1)", d["has_unverified_sources"] == 0)
+    expect("GAP-1144: ...and the blocking check agrees with the engine", _check_says(_c, d) == [], str(_check_says(_c, d)))
     expect("anchored despite unverified T6", d["state"] == "stated", d["state"])
 
     # 5b. A cell stated in NO identity lens leaves population-directness NOT_ASSESSED.
@@ -2758,6 +2825,7 @@ def main():
     od180_od187_cases()
     limit_side_cases()
     value_choice_cases()
+    unverified_basis_cases()
 
     if FAILED:
         print(f"\nFAIL: {len(FAILED)} test(s): {FAILED}")
