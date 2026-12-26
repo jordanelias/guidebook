@@ -46,7 +46,7 @@ Figures and statements without a group: 83, by the command in `research-run.md` 
 
 **Next:** run 31 is a reading run. After it `next-run` names REF-00522 to clear, then room to move along ways, and stairs, ramps and thresholds, both in Italian.
 
-**Test suites.** @@TESTS@@
+**Test suites.** The diff-scoped gate ran whole on the closed run and passes: 70 checks green, every blocking check among them. The one commit after it changes wording in the record and this text only. 10 advisory or informational checks are red: the nine of run 29 (`scan_debt`, `verified_scan_integrity`, `citation_mining_backlog_t2`, `author_fidelity`, `skill_vocabulary_audit`, `retired_vocabulary`, `code_value_identity_audit`, `translation_pointer_audit`, `test_translations`), of which I looked for this run's rows in the printed output and found none, and `test_run_pipeline_refusals`, which this run's new source sets off (GAP-1298).
 
 The record is `sessions/session_2026-12-26-research-run-30-che-it.md`.
 
