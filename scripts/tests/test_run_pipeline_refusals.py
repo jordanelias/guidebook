@@ -640,6 +640,48 @@ else:
     record("V06c", "a packet whose setting differs from the row is refused naming it; one lacking a read cell is refused naming "
            "it; a packet of another shape is refused",
            "setting was" in (r[7] or "") and "lacks comparator" in (r[8] or "") and "holds no row with id" in (r[9] or ""), r[7:])
+    with tempfile.TemporaryDirectory() as _d:
+        dbcore.REPO_ROOT = pathlib.Path(_d)
+        (pathlib.Path(_d) / "scratchpad").mkdir()
+        _put = lambda name, **body: (pathlib.Path(_d) / "scratchpad" / name).write_text(json.dumps(body))  # noqa: E731
+        _mark = lambda reason: refusal(db.amend_extraction, full_row, "extraction_status", "verified",  # noqa: E731
+                                       reason, session=S, dry_run=True)
+        _right = {"packet": "scratchpad/packet.json", "rows": [{"id": full_row, "ok": True}]}
+        _put("packet.json", rows=[_now])
+        _put("read.json", **_right)
+        _put("faulted.json", packet="scratchpad/packet.json",
+             rows=[{"id": full_row, "ok": False, "faults": [{"field": "value"}]}])
+        _put("unsure.json", packet="scratchpad/packet.json", rows=[{"id": full_row, "ok": None, "why": "no page"}])
+        r = [_mark("Second reader: scratchpad/read.json, scratchpad/faulted.json."),
+             _mark("Second reader: scratchpad/faulted.json, scratchpad/read.json."),
+             _mark("Second reader: scratchpad/unsure.json, scratchpad/read.json.")]
+        record("V06d", "a favourable report does not carry a row another named report faults, in either order; a report "
+               "that could not check it faults nothing",
+               "faults this figure" in (r[0] or "") and "faults this figure" in (r[1] or "") and r[2] is None, r)
+        _put("read.json", packet="scratchpad/packet.json",
+             rows=[{"id": full_row, "ok": True, "faults": [{"field": "setting"}]}])
+        x = _mark("Second reader: scratchpad/read.json.")
+        record("V06e", "`ok: true` carrying faults is refused", x and "faults this figure" in x, x)
+        _put("read.json", **_right)
+        _put("packet.json", rows=[{k: v for k, v in _now.items() if k != "echo_of"}])
+        x = _mark("Second reader: scratchpad/read.json.")
+        record("V06f", "a packet lacking an origin cell is refused naming it", x and "lacks echo_of" in x, x)
+    dbcore.REPO_ROOT = _root
+    with scratch() as c:
+        # HAND: the row is marked and in no live determination; then each origin cell is changed by the verb.
+        _status = lambda: c.execute("SELECT extraction_status FROM source_value_extractions "  # noqa: E731
+                                    "WHERE extraction_id=?", (full_row,)).fetchone()[0]
+        hand("UPDATE specifications SET retired_at='2026-01-01 00:00', retirement_reason='HAND: fixture' "
+             "WHERE retired_at IS NULL")
+        got = []
+        for _field, _value in (("echo_of", "A named building code"), ("root_type", "untraced"),
+                               ("root_ref_id", FULL_REF)):
+            hand("UPDATE source_value_extractions SET extraction_status='verified', echo_of=NULL, root_type=NULL, "
+                 "root_ref_id=NULL WHERE extraction_id=?", full_row)
+            _, err = ok(db.amend_extraction, full_row, _field, _value, "probe", session=S, dry_run=False)
+            got.append(err or _status())
+        record("V06g", "a change to echo_of, root_type or root_ref_id puts a verified figure back to preliminary",
+               got == ["preliminary"] * 3, got)
 any_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND parameter_id<=? AND "
                  "retired_at IS NULL LIMIT 1", FULL_REF, FULL_CV)
 held = scalar("SELECT extraction_method FROM source_value_extractions WHERE extraction_id=?", any_row)
@@ -763,9 +805,10 @@ with scratch() as c:
     # HAND: a parameter with no direction whose live value rows all set a least value.
     pj = c.execute("SELECT x.parameter_id FROM source_value_extractions x JOIN base_parameters p USING (parameter_id) "
                    "WHERE x.retired_at IS NULL AND p.status='active' AND x.figure_role IN ('claim','derived') "
-                   "AND x.claim_type IN ('numerical','range') ORDER BY x.parameter_id LIMIT 1").fetchone()
+                   "AND x.claim_type IN ('numerical','range') AND x.parameter_id NOT IN (SELECT parameter_id FROM "
+                   "conflicts WHERE parameter_id IS NOT NULL) ORDER BY x.parameter_id LIMIT 1").fetchone()
     if pj is None:
-        for t_ in ("D04", "D05", "D06", "D07", "D08", "D09", "D10"):
+        for t_ in ("D04", "D05", "D06", "D07", "D08", "D09", "D10", "D11", "D12"):
             skip(t_, "no active parameter holds a live value-supplying figure")
     else:
         pj = pj[0]
@@ -787,10 +830,31 @@ with scratch() as c:
                r and "OD-187" in r and "other side" in r, r)
         r = refusal(db.set_parameter_direction, direction="contested", our_judgment=True, dry_run=True, **J)
         record("D05", "--our-judgment is refused for contested", r and "names that source" in r, r)
+        hand("INSERT INTO conflicts (conflict_id, domain, parameter_id, identity_code_a, identity_code_b, status, "
+             "created_at, created_by_session, updated_at, updated_by_session) VALUES "
+             "('CONF-9999', 'HAND: fixture', ?, 'BLIND', 'MOB', 'ACTIVE', 't', ?, 't', ?)", pj, S, S)
+        r = [refusal(db.set_parameter_direction, direction="higher_is_better", our_judgment=True, dry_run=True, **J)]
+        hand("UPDATE conflicts SET status='RESOLVED-CONSENSUS' WHERE conflict_id='CONF-9999'")
+        r.append(refusal(db.set_parameter_direction, direction="higher_is_better", our_judgment=True, dry_run=True, **J))
+        hand("UPDATE conflicts SET status='RETIRED' WHERE conflict_id='CONF-9999'")
+        record("D11", "--our-judgment is refused while a conflict not withdrawn names the parameter, and names it",
+               all(x and "CONF-9999" in x for x in r), r)
         res, err = ok(db.set_parameter_direction, direction="higher_is_better", our_judgment=True, dry_run=False, **J)
         got = _stored()
         record("D06", "--our-judgment is accepted where every figure sets the limit on that side; no source is stored",
                res is not None and got == ("higher_is_better", None), err or got)
+        sys.path.insert(0, os.path.join(REPO, "scripts", "generate"))
+        import coverage_dashboard_build as dash  # noqa: PLC0415
+
+        def _counted():
+            behind = dash.build(c, pathlib.Path(REPO), db, dbcore, "test")["data/behind.json"]
+            return pj in next(v for k, v in behind.items() if k.endswith("is the project's own judgment"))["got"]
+        got = [_counted()]
+        hand("UPDATE conflicts SET status='ACTIVE' WHERE conflict_id='CONF-9999'")
+        got.append(_counted())
+        hand("UPDATE conflicts SET status='RETIRED' WHERE conflict_id='CONF-9999'")
+        record("D12", "the dashboard counts a judged direction only while the engine would use it",
+               got == [True, False], got)
         r = refusal(db.set_parameter_direction, direction="higher_is_better", our_judgment=True, dry_run=True, **J)
         record("D07", "a second judgment over a judgment is refused", r and "already carries" in r, r)
         # HAND again, so D10 and D08 stand on a judged direction whatever D06 did.

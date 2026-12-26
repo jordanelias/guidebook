@@ -52,11 +52,11 @@ Look a table's columns up with `PRAGMA table_info` before a SELECT on it. The da
 Write tool: write your answer file with one Bash command.
 
 **The packet** is a JSON file under `scratchpad/<session>/`, `{"rows": [ ... ]}`, one object per figure or statement, holding `id`
-(the `extraction_id`) and the six cells as stored, under the column names `claimed_value`, `claimed_unit`,
-`value_as_written`, `comparator`, `figure_role`, `setting` (JSON `null` where empty), and beside them the quote, its
-place, the subject, the English, the group links with their bases, the relations, `echo_of`, `root_type`, `root_ref_id`,
+(the `extraction_id`) and the nine cells as stored, under the column names `claimed_value`, `claimed_unit`,
+`value_as_written`, `comparator`, `figure_role`, `setting`, `echo_of`, `root_type`, `root_ref_id` (JSON `null` where
+empty), and beside them the quote, its place, the subject, the English, the group links with their bases, the relations,
 `measurement_paradigm`, `device_class` and `harm_finding`. A statement about a provision carries no number: its packet
-row holds, beside the id and the six cells, `quote` (the statement's words as stored) and `subject` (the name of the
+row holds, beside the id and the nine cells, `quote` (the statement's words as stored) and `subject` (the name of the
 provision it is filed under), with the provision's definition. Find it right only if the source says those words at that
 place and they are about that provision.
 

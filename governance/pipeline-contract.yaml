@@ -86,12 +86,13 @@ stages:
     criterion: 'A parameter''s accessibility direction is recorded from an admitted source that
       holds an extraction for the parameter (base_parameters.direction_ref_id, migration 122),
       or is the project''s own judgment where no source states it, every figure held sets the
-      limit on the same side and no source says the opposite (owner 2026-12-26, OD-187). The
+      limit on the same side, no source says the opposite (owner 2026-12-26, OD-187) and no recorded
+      conflict names the parameter. The
       empty direction_ref_id is what marks a judgment (derive: SELECT parameter_id FROM
       base_parameters WHERE accessibility_direction IS NOT NULL AND direction_ref_id IS NULL).
       Held by the writer (db.py set-parameter-direction refuses a direction with neither, a
       source with no row for the parameter, and a judgment the figures do not bear,
-      dbcore.limit_side) and re-asked by the determination engine on every run.'
+      dbcore.judgment_bar) and re-asked by the determination engine on every run.'
     references: 'references/project-standards.md, "Owner rulings 2026-10-30" ACTION (6) ("with its
       direction recorded from an admitted source and not hand-set"), superseded as to "not
       hand-set" by "Owner rulings 2026-12-26" OD-187; scripts/tests/

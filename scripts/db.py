@@ -3290,8 +3290,9 @@ def main():
     p_spd.add_argument("--our-judgment", dest="our_judgment", action="store_true",
                        help="no source states the direction: record the project's own judgment (owner 2026-12-26, "
                             "OD-187). Refused unless every figure held for the parameter sets the limit on the side "
-                            "given, and for `contested`. --rationale is the written reason; direction_ref_id stays "
-                            "empty, which is what marks the direction as ours")
+                            "given, where a conflict not withdrawn names the parameter, and for `contested`. "
+                            "--rationale is the written reason; direction_ref_id stays empty, which is what marks the "
+                            "direction as ours")
     p_spd.add_argument("--session", required=True)
     p_spd.add_argument("--dry-run", action="store_true")
 
@@ -9791,7 +9792,8 @@ def set_parameter_direction(*, parameter_id: int, direction: str, rationale: str
     the direction. Where no source does, `our_judgment` records the project's own: "only where every rule found sets
     the limit on the same side and no source says the opposite, with the reason written and marked as our judgment".
     The first half is computed (`dbcore.limit_side`) and the direction must be that side; the second is read by the
-    session and its second reader, and `rationale` is the written reason. The mark is the empty `direction_ref_id`:
+    session and its second reader, and `rationale` is the written reason. A conflict recorded on the parameter and not
+    withdrawn bars the judgment (`dbcore.judgment_bar`): it says groups need opposite things. The mark is the empty `direction_ref_id`:
     a direction that names no source is the project's, and nothing else is stored to say so. `contested` is never
     ours: it records that a source says the opposite for some people, so it names that source. A direction that
     names no source gives way to a source's statement (the same call with `ref_id`), once no live determination
@@ -9811,8 +9813,8 @@ def set_parameter_direction(*, parameter_id: int, direction: str, rationale: str
         raise Refusal(
             "give exactly one of --ref-id and --our-judgment. --ref-id names the admitted source whose extraction for "
             "this parameter states which way is better (ledger 2026-10-30, ACTION 6). --our-judgment is for a parameter "
-            "no source states it for, where every figure held sets the limit on the same side and no source says the "
-            "opposite (owner 2026-12-26, OD-187). Nothing was written.")
+            "no source states it for, where every figure held sets the limit on the same side, no source says the "
+            "opposite and no conflict names the parameter (owner 2026-12-26, OD-187). Nothing was written.")
     if our_judgment and direction == "contested":
         raise Refusal(
             "--our-judgment with --direction contested is refused: `contested` records that a source says the opposite "
@@ -9853,7 +9855,14 @@ def set_parameter_direction(*, parameter_id: int, direction: str, rationale: str
                 + ". Nothing was written.")
         dbcore.check_declared(conn, "base_parameters", "accessibility_direction",
                               direction, "set-parameter-direction")
-        if our_judgment and dbcore.limit_side(conn, parameter_id) != direction:
+        bar = dbcore.judgment_bar(conn, parameter_id, direction) if our_judgment else None
+        if bar and dbcore.limit_side(conn, parameter_id) == direction:     # the figures pass: a conflict stops it
+            raise Refusal(
+                f"--our-judgment {direction} for parameter {parameter_id} ({row['canonical_en']!r}) is refused: {bar}, "
+                f"so the project says no one direction (owner 2026-12-26, OD-187). Where a source says the opposite for "
+                f"some group, record `contested` from it (--ref-id); a conflict wrongly filed is withdrawn with "
+                f"`db.py update-conflict --status RETIRED`. Nothing was written.")
+        if bar:
             raise Refusal(
                 f"--our-judgment {direction} for parameter {parameter_id} ({row['canonical_en']!r}) is refused: the "
                 f"project says a direction itself only where every figure held sets the limit on that side (owner "
@@ -14607,8 +14616,10 @@ def _refuse_copy_after_amend(conn, row, field, value):
                       f"code with add-lens-link on one of them, and retire the other. Nothing was written.")
 
 
-#: The cells a second reader holds against the source: a change to one makes a verified figure unread again.
-_READ_CELLS = {"claimed_value", "claimed_unit", "value_as_written", "comparator", "figure_role", "setting"}
+#: The cells a second reader holds against the source: a change to one makes a verified figure unread again. The three
+#: origin cells are among them because they decide the circle a figure shows (OD-180).
+_READ_CELLS = {"claimed_value", "claimed_unit", "value_as_written", "comparator", "figure_role", "setting",
+               "echo_of", "root_type", "root_ref_id"}
 
 
 def _unread(row, fields):
@@ -14620,11 +14631,13 @@ def _unread(row, fields):
 
 def _read_as_right(reason, row, shown=None):
     """None when `reason` names a reader's report under scratchpad/ that calls this figure right and names the packet
-    the reader was given, whose read cells (_READ_CELLS) equal the row as it stands; else the sentence saying why not.
+    the reader was given, whose read cells (_READ_CELLS) equal the row as it stands, and no report it names faults the
+    row (`"ok": false`, or any `faults`, beside `"ok": true` too); else the sentence saying why not.
     `shown` is what else the packet must hold, as {packet key: value}: for a statement about a provision, its words
     and the provision it is filed under (owner 2026-12-26, OD-191; `amend_extraction` builds it)."""
     want = {**{c: row[c] for c in _READ_CELLS}, **(shown or {})}
     why = "no report named in --reason calls this figure right"
+    right = False
     for f in re.findall(r"scratchpad/[\w./-]+\.json\b", reason):
         if ".." in f or not (dbcore.REPO_ROOT / f).is_file():
             continue
@@ -14634,8 +14647,12 @@ def _read_as_right(reason, row, shown=None):
             why = f"{f} is not JSON"
             continue
         rows = said.get("rows") if isinstance(said, dict) else None
-        if not any(isinstance(r, dict) and r.get("id") == row["extraction_id"] and r.get("ok") is True
-                   for r in (rows if isinstance(rows, list) else [])):
+        mine = [r for r in (rows if isinstance(rows, list) else [])
+                if isinstance(r, dict) and r.get("id") == row["extraction_id"]]
+        if any(r.get("ok") is False or r.get("faults") for r in mine):
+            return (f"{f} faults this figure: correct it, have it read again, and name only reports that find the row "
+                    f"as it stands right")
+        if not any(r.get("ok") is True for r in mine):
             continue
         p = said.get("packet")
         if not (isinstance(p, str) and re.fullmatch(r"scratchpad/[\w./-]+\.json", p) and ".." not in p
@@ -14656,10 +14673,11 @@ def _read_as_right(reason, row, shown=None):
         bad = next((c for c in sorted(want) if c not in obj
                     or (None if obj[c] is None else str(obj[c])) != (None if want[c] is None else str(want[c]))), None)
         if bad is None:
-            return None
+            right = True        # the other reports named are still asked whether they fault it
+            continue
         why = (f"{p} lacks {bad}" if bad not in obj else
                f"{bad} was {obj[bad]!r} when it was read and is {want[bad]!r} now: it is read again as it stands")
-    return why
+    return None if right else why
 
 
 def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
@@ -14754,7 +14772,7 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
                               f"not write it has read it against the source as it stands and found it right. One read as wrong is "
                               f"corrected and read again. "
                               f'The report also names the packet the reader was given ("packet": "scratchpad/<session>/<file>.json"), '
-                              f"whose row holds id and the six read cells under their column names"
+                              f"whose row holds id and the read cells under their column names ({', '.join(sorted(_READ_CELLS))})"
                               + ("" if shown is None else ", and for a statement about a provision `quote` (its words, the "
                                  "row's claim_text) and `subject` (the name of the provision it is filed under)")
                               + f". Here: {why}. "

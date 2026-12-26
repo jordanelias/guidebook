@@ -1246,3 +1246,21 @@ authority on wording.
              "  NOT " + cover.format(full="") + " "
              "FROM source_value_extractions x "
 ````
+
+---
+
+## After the critic (coordinating session, 2026-12-26)
+
+The critic of the first build sustained findings; findings 1 to 9 of its hand-back were repaired before the pull request. Not built, each to be entered in the issue register by the next data step:
+
+- A derived figure does not look through its inputs for a rule-taken one.
+- Equal evidence split across one source or two gives different marks.
+- `set-parameter-direction --ref-id` accepts a source that only sets a limit, and `contested` from one source.
+- A one-character reason is accepted for a judged direction.
+- A study-typed row that names another work could still confirm a rule-taken figure if an edge were filed from it (row 218 is such a row).
+- Rows 5279, 5937 and 5938 name another work, are typed as a study's own and get no unsettled-origin note.
+- The verified check sees only the reports named in `--reason`.
+- A judged direction's reason is copied into `value_note`, a second home for it (rule 5).
+- The refusal tests keep database copies in `/tmp` when they fail; they filled the disk once.
+
+Data steps, in the first research run after the merge: D1; D3 (name only the report that found the row right); and D2 for rows 218, 1108, 1109, 1115 and 4155 first, which show the full mark today.

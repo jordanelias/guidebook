@@ -835,6 +835,22 @@ def limit_side(conn, parameter_id):
     return sides.pop() if len(sides) == 1 else None
 
 
+def judgment_bar(conn, parameter_id, direction):
+    """Why the project cannot say `direction` for the parameter itself, else None (OD-187). A `conflicts` row that is
+    not withdrawn says groups of disabled people need opposite things of it, so no one direction serves them; a settled
+    conflict still says so, hence only RETIRED and SUPERSEDED rows are passed over. Then `limit_side`. One definition,
+    read by `db.py set-parameter-direction` when it writes, by `assess_cell` every time it computes and by the
+    dashboard when it counts."""
+    named = [] if not conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='conflicts'").fetchone() else [
+        c for (c,) in conn.execute("SELECT conflict_id FROM conflicts WHERE parameter_id = ? AND status NOT IN "
+                                   "('RETIRED', 'SUPERSEDED') ORDER BY 1", (parameter_id,))]
+    if named:
+        return f"{', '.join(named)} records that groups of disabled people need opposite things of this parameter"
+    if limit_side(conn, parameter_id) != direction:
+        return "not every figure held sets the limit on that side"
+    return None
+
+
 def comparator_refusal(figure_role, claim_type, comparator):
     """The sentence that refuses a value-supplying numerical row with no comparator, else None. One definition
     for `add-extraction` and for `amend-extraction --field figure_role` (a `finding` row amended to `claim`)."""

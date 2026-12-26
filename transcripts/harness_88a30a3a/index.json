@@ -93,7 +93,7 @@
   {
     "started": "2026-12-26T03:14:30",
     "role": "other",
-    "bytes": 1797660,
+    "bytes": 4242975,
     "agent_id_prefix": "a44b80e5",
     "file": "2026-12-26T03-14-30_other_a44b80e5.jsonl"
   },
@@ -114,7 +114,7 @@
   {
     "started": "2026-12-26T04:08:15",
     "role": "other",
-    "bytes": 1040538,
+    "bytes": 1042128,
     "agent_id_prefix": "a9711357",
     "file": "2026-12-26T04-08-15_other_a9711357.jsonl"
   }
