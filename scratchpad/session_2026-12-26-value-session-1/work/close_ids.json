@@ -1,0 +1,65 @@
+{
+"GAP-1130": {
+"closed": "GAP-1130",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 08:06",
+"resolved_by_session": "session_2026-12-26-value-session-1",
+"resolution_kind": "reason",
+"resolution_ref": "The refusal was right: the stamp was written in another shape than the database's",
+"dry_run": false
+},
+"GAP-1131": {
+"closed": "GAP-1131",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 08:06",
+"resolved_by_session": "session_2026-12-26-value-session-1",
+"resolution_kind": "reason",
+"resolution_ref": "The refusal was right: the text named held 6 of 68 pages; the whole text was used",
+"dry_run": false
+},
+"GAP-1132": {
+"closed": "GAP-1132",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 08:06",
+"resolved_by_session": "session_2026-12-26-value-session-1",
+"resolution_kind": "reason",
+"resolution_ref": "The refusal was right: an unnamed referent is stated as unnamed",
+"dry_run": false
+},
+"GAP-1133": {
+"closed": "GAP-1133",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 08:06",
+"resolved_by_session": "session_2026-12-26-value-session-1",
+"resolution_kind": "reason",
+"resolution_ref": "The refusal was right: the harm mark waits on the relation, which was written first at the second call",
+"dry_run": false
+},
+"GAP-1134": {
+"closed": "GAP-1134",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 08:06",
+"resolved_by_session": "session_2026-12-26-value-session-1",
+"resolution_kind": "reason",
+"resolution_ref": "The refusal was right: the gap was filed with the open one named as a different matter",
+"dry_run": false
+},
+"GAP-1135": {
+"closed": "GAP-1135",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 08:06",
+"resolved_by_session": "session_2026-12-26-value-session-1",
+"resolution_kind": "reason",
+"resolution_ref": "The refusal was right: the gap was filed with the open one named as a different matter",
+"dry_run": false
+},
+"GAP-1136": {
+"closed": "GAP-1136",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 08:06",
+"resolved_by_session": "session_2026-12-26-value-session-1",
+"resolution_kind": "reason",
+"resolution_ref": "The refusal was right: a trial call",
+"dry_run": false
+}
+}
