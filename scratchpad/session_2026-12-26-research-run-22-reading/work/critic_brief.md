@@ -2,7 +2,7 @@
 
 Attack the committed state at HEAD of the current branch. Read `.claude/commands/research-run.md` (sections 3 to 7b) and `.claude/skills/run-pipeline/SKILL.md` sections 3 to 5 for what the rows are held to. The database is `data/guidebook.db`, opened read-only. D = `scratchpad/session_2026-12-26-research-run-22-reading/`, R = `-log/session_2026-12-26-research-run-22-reading/`.
 
-**A. This run's rows** (`created_by_session` = 'session_2026-12-26-research-run-22-reading'), a reading run:
+**A. This run's rows** (migration `data_20261226085036_2026-12-26-research-run-22-reading`) (`created_by_session` = 'session_2026-12-26-research-run-22-reading'), a reading run:
 - REF-01017, the Finnish decree 241/2017 (held before, now read whole; text R/a3ea3b94554704d2-full-text.txt; the amending decree R/68d1924313aab75c.xml): is any figure or duty missing or wrong, are the settings true to section 1 (which buildings each section binds), do the groups follow from the text? The source's note on currency was rewritten.
 - REF-01240 and REF-01241, two statements of the Canadian Association of the Deaf (R/1079f923f2f766e0-full-text.txt, R/270f164452554551-full-text.txt): grade (tier 2 by OD-176), byline, year, who was heard, roles and harm marks.
 - **Start with the cells no second reader was asked about:** the alias types with their adjudications, `stated` and `to_kind` of the relations, the new terms (TERM-564 to TERM-570) and quantities (152, 153), the topic links, the gaps GAP-1146 to GAP-1149, the notes on searches 636 to 638 against the saved lists, the three candidates, the population grades, the connecting source (REF-00468, REF-01161, REF-01186) named on context links.
