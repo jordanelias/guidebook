@@ -1,0 +1,45 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-value-session-1",
+ "artifact": "sessions/session_2026-12-26-value-session-1.md",
+ "doctrine_sha": "64b31c7",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-value-session-1.md",
+   "reason": "The record covers one value session: held figures on door width, visual contrast and ramp slope read again and repaired, every changed row read by another instance, the answers computed by the engine, one independent critic (adversarial pass 48) and the repairs it led to."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The author took a figure of an organisation of disabled people out of door width on a wrong reading of its drawing; the critic found it and the answer changed from 860 to 900 mm."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The answers shown do not always follow the owner's answer of 2026-11-14, because the engine takes the figure from the strongest kind of source alone; it is said beside each answer and registered."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The author adjudicated the critic's findings; no further instance did."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The readings of five codes for door width were made by searching the whole text for the words for door, not by reading end to end; they are recorded so."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The repaired answers were read by no second critic."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The critic was an instance of the same model as the author."
+  }
+ ],
+ "bias_direction": "The door figures rest on wheelchair and scooter users in the United States and Norway and on blind people who are guided in the United Kingdom; people who walk with difficulty, fat people and people who use larger chairs are little heard, and no source names disabled people as its authors.",
+ "independent_reviewer_counterclaim": "The strongest objection is that a wider rule is known and held, and the reader still meets the narrower figure first.",
+ "verdict": "DEVIATION-LOGGED"
+}
