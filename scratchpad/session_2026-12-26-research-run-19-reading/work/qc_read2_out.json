@@ -1,0 +1,224 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/qc_read2.json",
+ "rows": [
+  {
+   "id": 6094,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The four sources recommend ('anbefaler') wall-hung supports and give the height for those. The setting leaves out that the rails are wall-hung and that the level is a recommendation ('asks for' reads as a duty).",
+     "correct": "rails fixed to the wall beside a toilet; a recommendation of the Norwegian standard NS 11001-1:2009, as the submission reports it, which says the same of Byggforsk 879.201, the guide of the association of disabled people and the old guide to the rules of 1997"
+    }
+   ]
+  },
+  {
+   "id": 6095,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "As in 6094: the distance is given for wall-hung supports, and as a recommendation; the setting says neither.",
+     "correct": "rails fixed to the wall beside a toilet; a recommendation of the Norwegian standard NS 11001-1:2009, as the submission reports it, which says the same of Byggforsk 879.201, the guide of the association of disabled people and the old guide to the rules of 1997; measured from the centre of one rail to the centre of the other"
+    }
+   ]
+  },
+  {
+   "id": 6096,
+   "ok": true
+  },
+  {
+   "id": 6097,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says it of most such rails ('De fleste slike armstøtter'); value and setting together say it of all.",
+     "correct": "most rails fixed to the toilet itself, as makers sell them, in public places; no height is given"
+    }
+   ]
+  },
+  {
+   "id": 6101,
+   "ok": true
+  },
+  {
+   "id": 6102,
+   "ok": true
+  },
+  {
+   "id": 6103,
+   "ok": true
+  },
+  {
+   "id": 6105,
+   "ok": true
+  },
+  {
+   "id": 6109,
+   "ok": true
+  },
+  {
+   "id": 6111,
+   "ok": true
+  },
+  {
+   "id": 6125,
+   "ok": true
+  },
+  {
+   "id": 6127,
+   "ok": true
+  },
+  {
+   "id": 6134,
+   "ok": true
+  },
+  {
+   "id": 6259,
+   "ok": true
+  },
+  {
+   "id": 6260,
+   "ok": true
+  },
+  {
+   "id": 6261,
+   "ok": true
+  },
+  {
+   "id": 6262,
+   "ok": true
+  },
+  {
+   "id": 6263,
+   "ok": true
+  },
+  {
+   "id": 6264,
+   "ok": true
+  },
+  {
+   "id": 6265,
+   "ok": true
+  },
+  {
+   "id": 6266,
+   "ok": true
+  },
+  {
+   "id": 6267,
+   "ok": true
+  },
+  {
+   "id": 6528,
+   "ok": true
+  },
+  {
+   "id": 6531,
+   "ok": true
+  },
+  {
+   "id": 6536,
+   "ok": true
+  },
+  {
+   "id": 6537,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says owners often do this ('ofte avfeier'); the setting says it without that limit.",
+     "correct": "workplaces and buildings for the public in Norway: owners often refuse rails fixed to the wall, because no rule asked that the wall be able to carry them"
+    }
+   ]
+  },
+  {
+   "id": 6538,
+   "ok": true
+  },
+  {
+   "id": 6541,
+   "ok": true
+  },
+  {
+   "id": 6543,
+   "ok": true
+  },
+  {
+   "id": 6544,
+   "ok": true
+  },
+  {
+   "id": 6546,
+   "ok": true
+  },
+  {
+   "id": 6547,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The toilet roll hangs well on the second rail only, the one with the support leg ('den andre har dessverre det men her henger toalettrullen fint'). The setting leaves open which rail is meant.",
+     "correct": "rail fixed to the wall, one of two shown as good examples: the one with a support leg, which the writer regrets"
+    }
+   ]
+  },
+  {
+   "id": 6556,
+   "ok": true
+  },
+  {
+   "id": 6557,
+   "ok": true
+  },
+  {
+   "id": 6610,
+   "ok": true
+  },
+  {
+   "id": 6611,
+   "ok": true
+  },
+  {
+   "id": 6623,
+   "ok": true
+  },
+  {
+   "id": 6629,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'no size is given' holds for this letter only. § 12-14 (2) d gives a landing depth of at least 1.5 m for main stairs that serve more than one home, and § 12-14 (3) carries that paragraph over to buildings that must be universally designed.",
+     "correct": "stairs in Norway; no size is given in this letter; for main stairs that serve more than one home, and in buildings that must be universally designed, (2) d asks for a depth of at least 1.5 m; not stairs used only to run the building, unless they are part of the escape route; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+    }
+   ]
+  },
+  {
+   "id": 6631,
+   "ok": true
+  },
+  {
+   "id": 6632,
+   "ok": true
+  },
+  {
+   "id": 6633,
+   "ok": true
+  },
+  {
+   "id": 6634,
+   "ok": true
+  },
+  {
+   "id": 6635,
+   "ok": true
+  },
+  {
+   "id": 6636,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

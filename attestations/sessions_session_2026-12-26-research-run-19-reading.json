@@ -1,0 +1,49 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-19-reading",
+ "artifact": "sessions/session_2026-12-26-research-run-19-reading.md",
+ "doctrine_sha": "8550484",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-19-reading.md",
+   "reason": "The record covers one reading run: three sources read whole and judged, six web searches planned before they were fired, every row read by another instance, one independent critic (adversarial pass 45), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "REF-01018, which the queue names first, was not read: the brief named three other sources and they fill the limit."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Euan's Guide's survey of 2020 could not be had; one wheelchair user's submission was read in its place, from a country and language other than the topic's."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Of the first reading's rows 162 of 582 were faulted in some cell, above all settings that left out an exception."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The meaning of \"step-free\" in the Norwegian regulation was missed by the author, the first readers and the critic, and found by the adjudicator."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Nine cells were changed by hand, because no verb corrects them; all are logged. Five of them mended slips of this session's own scripts."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The rows on Nova Scotia were sampled and not read whole by the critic and the adjudicator; the second readers read all of them."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The repairs were read by other instances but not by a second critic."
+  }
+ ],
+ "bias_direction": "Two of the three sources are building codes: what they hold is what a government asks for, drawn from the figure of a wheelchair user, and names no study. The third is one person's experience and one patient's complaint, which say how rails fail and not how often.",
+ "independent_reviewer_counterclaim": "The strongest objection is that rows of the Norwegian code claimed to bind any building where the regulation itself leaves out holiday homes and small detached homes.",
+ "verdict": "DEVIATION-LOGGED"
+}

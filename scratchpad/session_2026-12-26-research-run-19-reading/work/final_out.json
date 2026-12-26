@@ -1,0 +1,88 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/final.json",
+ "rows": [
+  {
+   "id": 5962,
+   "ok": true
+  },
+  {
+   "id": 5967,
+   "ok": true
+  },
+  {
+   "id": 5971,
+   "ok": true
+  },
+  {
+   "id": 5984,
+   "ok": true
+  },
+  {
+   "id": 5995,
+   "ok": true
+  },
+  {
+   "id": 6000,
+   "ok": true
+  },
+  {
+   "id": 6002,
+   "ok": true
+  },
+  {
+   "id": 6017,
+   "ok": true
+  },
+  {
+   "id": 6089,
+   "ok": true
+  },
+  {
+   "id": 6090,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Point 5 of the same quoted list allows adjustable rails instead, for the best fit; the fixed figure does not hold for them, and the setting does not say so (minor: row 6093 holds point 5).",
+     "correct": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; adjustable rails may be used instead"
+    }
+   ]
+  },
+  {
+   "id": 6091,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Point 5 of the same quoted list allows adjustable rails instead, for the best fit; the fixed figure does not hold for them, and the setting does not say so (minor: row 6093 holds point 5).",
+     "correct": "accessible toilet in workplaces and buildings for the public; what a wheelchair user with long experience proposes for the Norwegian rules of 2017; measured from the centre of one rail to the centre of the other; adjustable rails may be used instead"
+    }
+   ]
+  },
+  {
+   "id": 6094,
+   "ok": true
+  },
+  {
+   "id": 6095,
+   "ok": true
+  },
+  {
+   "id": 6097,
+   "ok": true
+  },
+  {
+   "id": 6537,
+   "ok": true
+  },
+  {
+   "id": 6547,
+   "ok": true
+  },
+  {
+   "id": 6629,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

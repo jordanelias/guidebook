@@ -1,0 +1,93 @@
+{
+"d943": {
+"finding_id": 943,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226045931_2026-12-26-research-run-19-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-19-reading",
+"disposed_at": "2026-12-26 04:59"
+},
+"d944": {
+"finding_id": 944,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226045931_2026-12-26-research-run-19-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-19-reading",
+"disposed_at": "2026-12-26 04:59"
+},
+"d945": {
+"finding_id": 945,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226045931_2026-12-26-research-run-19-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-19-reading",
+"disposed_at": "2026-12-26 04:59"
+},
+"d946": {
+"finding_id": 946,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226045931_2026-12-26-research-run-19-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-19-reading",
+"disposed_at": "2026-12-26 04:59"
+},
+"d947": {
+"finding_id": 947,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226045931_2026-12-26-research-run-19-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-19-reading",
+"disposed_at": "2026-12-26 04:59"
+},
+"d948": {
+"finding_id": 948,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226045931_2026-12-26-research-run-19-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-19-reading",
+"disposed_at": "2026-12-26 04:59"
+},
+"d949": {
+"finding_id": 949,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226045931_2026-12-26-research-run-19-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-19-reading",
+"disposed_at": "2026-12-26 04:59"
+},
+"d951": {
+"finding_id": 951,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226045931_2026-12-26-research-run-19-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-19-reading",
+"disposed_at": "2026-12-26 04:59"
+},
+"d952": {
+"finding_id": 952,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226045931_2026-12-26-research-run-19-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-19-reading",
+"disposed_at": "2026-12-26 04:59"
+},
+"d953": {
+"finding_id": 953,
+"disposition": "REJECTED",
+"disposition_ref": "The relations hang on withdrawn rows and are not shown without them; no verb withdraws a relation. Entered in issues.jsonl.",
+"disposed_by_session": "session_2026-12-26-research-run-19-reading",
+"disposed_at": "2026-12-26 04:59"
+},
+"d954": {
+"finding_id": 954,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226045931_2026-12-26-research-run-19-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-19-reading",
+"disposed_at": "2026-12-26 04:59"
+},
+"d955": {
+"finding_id": 955,
+"disposition": "REJECTED",
+"disposition_ref": "The reason given for finding 921 says openly that the fault was real and was met. A finding's outcome is never changed by hand, and no cell of the guidebook depends on it.",
+"disposed_by_session": "session_2026-12-26-research-run-19-reading",
+"disposed_at": "2026-12-26 04:59"
+},
+"close": {
+"pass_id": 45,
+"closed_at": "2026-12-26 04:59",
+"findings": 24,
+"unresolved": {},
+"database_only": {}
+}
+}

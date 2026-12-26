@@ -4119,5 +4119,329 @@
 "translation_id": 4000,
 "status": "reviewed",
 "dry_run": false
+},
+"v5981.qc_read1": {
+"extraction_id": 5981,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5982.qc_read1": {
+"extraction_id": 5982,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5983.qc_read1": {
+"extraction_id": 5983,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v5985.qc_read1": {
+"extraction_id": 5985,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6007.qc_read1": {
+"extraction_id": 6007,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6008.qc_read1": {
+"extraction_id": 6008,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6009.qc_read1": {
+"extraction_id": 6009,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6026.qc_read1": {
+"extraction_id": 6026,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6030.qc_read1": {
+"extraction_id": 6030,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6031.qc_read1": {
+"extraction_id": 6031,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6032.qc_read1": {
+"extraction_id": 6032,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6033.qc_read1": {
+"extraction_id": 6033,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6034.qc_read1": {
+"extraction_id": 6034,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6059.qc_read1": {
+"extraction_id": 6059,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6061.qc_read1": {
+"extraction_id": 6061,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6062.qc_read1": {
+"extraction_id": 6062,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6064.qc_read1": {
+"extraction_id": 6064,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6065.qc_read1": {
+"extraction_id": 6065,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6066.qc_read1": {
+"extraction_id": 6066,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6068.qc_read1": {
+"extraction_id": 6068,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6076.qc_read1": {
+"extraction_id": 6076,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6125.qc_read2": {
+"extraction_id": 6125,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6127.qc_read2": {
+"extraction_id": 6127,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6259.qc_read2": {
+"extraction_id": 6259,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6260.qc_read2": {
+"extraction_id": 6260,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6261.qc_read2": {
+"extraction_id": 6261,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6262.qc_read2": {
+"extraction_id": 6262,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6264.qc_read2": {
+"extraction_id": 6264,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6265.qc_read2": {
+"extraction_id": 6265,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6266.qc_read2": {
+"extraction_id": 6266,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6267.qc_read2": {
+"extraction_id": 6267,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6623.qc_read2": {
+"extraction_id": 6623,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6633.qc_read2": {
+"extraction_id": 6633,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4002": {
+"translation_id": 4002,
+"status": "reviewed",
+"dry_run": false
+},
+"v6634.qc_read2": {
+"extraction_id": 6634,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4003": {
+"translation_id": 4003,
+"status": "reviewed",
+"dry_run": false
+},
+"rv4004": {
+"translation_id": 4004,
+"status": "reviewed",
+"dry_run": false
+},
+"v6636.qc_read2": {
+"extraction_id": 6636,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4005": {
+"translation_id": 4005,
+"status": "reviewed",
+"dry_run": false
+},
+"v6094.final": {
+"extraction_id": 6094,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6095.final": {
+"extraction_id": 6095,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v6097.final": {
+"extraction_id": 6097,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
 }
 }

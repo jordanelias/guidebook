@@ -19,3 +19,10 @@ You wrote none of the run's rows. Decide each of the critic's points (`scratchpa
 - `work/qc_rows.json`: {"rows": [...]} of the rows you wrote or whose words you changed, made with `one(id)` of `work/export.py`, for the last reader (an empty list if none).
 - The run of `qc_apply.py` with no failures.
 Final message, under 150 words: decisions by count, the gravest thing you corrected, anything only the owner can answer. Plain language in every text a reader may see. You have about 15 minutes; leave out what does not matter to a reader of the guidebook.
+
+**Notes from the author of the rows, for you to weigh, not to follow.**
+- Finding 943 is right that some rows say "any building in Norway". If you add the exception of § 1-2, use one short phrase, and only on rows whose paragraph § 1-2 lists as not binding (holiday homes with one home, detached one-storey homes of up to 30 m2, farm buildings); that student homes need only a fifth may stay in the note of the reading (source_scans) or go into the rows it cuts, as you judge best for a reader. A corrected setting makes the row preliminary again; that is right.
+- Finding 945: no unit holds a contrast on a 0 to 1 scale with no formula; rows 420, 421 and 423 keep an older unit. The register of gaps has the matter (GAP-1041).
+- Rows 6259 to 6267, 6610, 6611 and 6632 (or the id of the row under tag m26b in `work/row_ids_HN.json`) were corrected after their last reading: put them into `work/qc_rows.json` with yours. Rows 6629 and 6631 too.
+- The setting of the rows from § 12-14 is repeated by tag in `work/row_ids_T.json` and `row_ids_FT.json`.
+- The version read (last amended FOR-2026-09-11-1792, in force 1 October 2026; Nova Scotia as consolidated to N.S. Reg. 78/2026) can go into the columns `code_currency_*` or `pub_year_note` through `amend-source` or `correct-source` if a verb takes them (`--help`).

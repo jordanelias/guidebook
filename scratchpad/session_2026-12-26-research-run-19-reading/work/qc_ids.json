@@ -1,0 +1,2925 @@
+{
+"s5943": {
+"table": "source_value_extractions",
+"extraction_id": 5943,
+"was": {
+"setting": "homes in a building in Norway that need not have a lift, if they have all main rooms on the building's entrance floor; not where the way on foot to the building meets the terms of the exception in § 8-5"
+},
+"now": {
+"setting": "homes in a building in Norway that need not have a lift, if they have all main rooms on the building's entrance floor; not where the way on foot to the building meets the terms of the exception in § 8-5; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s5962": {
+"table": "source_value_extractions",
+"extraction_id": 5962,
+"was": {
+"setting": "way into buildings for the public and workplaces in Norway, which must be of universal design, and into buildings in Norway with homes that must be accessible"
+},
+"now": {
+"setting": "way into buildings for the public and workplaces in Norway, which must be of universal design, and into buildings in Norway with homes that must be accessible; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"dry_run": false
+},
+"s5967": {
+"table": "source_value_extractions",
+"extraction_id": 5967,
+"was": {
+"setting": "rooms on the entrance floor of an accessible home in Norway"
+},
+"now": {
+"setting": "rooms on the entrance floor of an accessible home in Norway; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"dry_run": false
+},
+"s5971": {
+"table": "source_value_extractions",
+"extraction_id": 5971,
+"was": {
+"setting": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; where many rooms have the same function, one tenth of them is enough unless the use calls for more"
+},
+"now": {
+"setting": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; where many rooms have the same function, one tenth of them is enough unless the use calls for more; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"dry_run": false
+},
+"s5980": {
+"table": "source_value_extractions",
+"extraction_id": 5980,
+"was": {
+"setting": "at least one bathroom and toilet of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; in front of the toilet; no measure is given"
+},
+"now": {
+"setting": "at least one bathroom and toilet of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; in front of the toilet; no measure is given; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s5981": {
+"table": "source_value_extractions",
+"extraction_id": 5981,
+"was": {
+"setting": "at least one bathroom and toilet of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; free floor on one side of the toilet, width"
+},
+"now": {
+"setting": "at least one bathroom and toilet of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; free floor on one side of the toilet, width; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s5982": {
+"table": "source_value_extractions",
+"extraction_id": 5982,
+"was": {
+"setting": "at least one bathroom and toilet of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; free floor on the other side of the toilet, width"
+},
+"now": {
+"setting": "at least one bathroom and toilet of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; free floor on the other side of the toilet, width; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s5983": {
+"table": "source_value_extractions",
+"extraction_id": 5983,
+"was": {
+"setting": "at least one bathroom and toilet of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; free passage to the place beside the toilet, width"
+},
+"now": {
+"setting": "at least one bathroom and toilet of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; free passage to the place beside the toilet, width; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s5984": {
+"table": "source_value_extractions",
+"extraction_id": 5984,
+"was": {
+"setting": "at least one bathroom of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted"
+},
+"now": {
+"setting": "at least one bathroom of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; a threshold of up to 25 mm counts as step-free (§ 1-3); not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s5985": {
+"table": "source_value_extractions",
+"extraction_id": 5985,
+"was": {
+"setting": "at least one bathroom of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; free passage to the shower, width"
+},
+"now": {
+"setting": "at least one bathroom of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; free passage to the shower, width; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s5986": {
+"table": "source_value_extractions",
+"extraction_id": 5986,
+"was": {
+"setting": "walls at the shower and the toilet in at least one bathroom of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted"
+},
+"now": {
+"setting": "walls at the shower and the toilet in at least one bathroom of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s5995": {
+"table": "source_value_extractions",
+"extraction_id": 5995,
+"was": {
+"setting": "at least one, and one tenth, of the bathrooms on a storey of buildings for the public and workplaces in Norway, which must be of universal design"
+},
+"now": {
+"setting": "at least one, and one tenth, of the bathrooms on a storey of buildings for the public and workplaces in Norway, which must be of universal design; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"dry_run": false
+},
+"s6000": {
+"table": "source_value_extractions",
+"extraction_id": 6000,
+"was": {
+"setting": "storage place or storeroom of a home in Norway that must be accessible"
+},
+"now": {
+"setting": "storage place or storeroom of a home in Norway that must be accessible; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"dry_run": false
+},
+"s6002": {
+"table": "source_value_extractions",
+"extraction_id": 6002,
+"was": {
+"setting": "ways to a balcony, terrace or place outdoors in buildings for the public and workplaces in Norway, which must be of universal design, and on the entrance floor of the homes in buildings in Norway with homes that must be accessible"
+},
+"now": {
+"setting": "ways to a balcony, terrace or place outdoors in buildings for the public and workplaces in Norway, which must be of universal design, and on the entrance floor of the homes in buildings in Norway with homes that must be accessible; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"dry_run": false
+},
+"s6007": {
+"table": "source_value_extractions",
+"extraction_id": 6007,
+"was": {
+"setting": "buildings in Norway; free width; entrance door and doors on the ways through a building; in a building meant for many people 1.16 m"
+},
+"now": {
+"setting": "buildings in Norway; free width; entrance door and doors on the ways through a building; in a building meant for many people 1.16 m; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6008": {
+"table": "source_value_extractions",
+"extraction_id": 6008,
+"was": {
+"setting": "buildings in Norway; free width; entrance door and doors on the ways, in a building meant for many people"
+},
+"now": {
+"setting": "buildings in Norway; free width; entrance door and doors on the ways, in a building meant for many people; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6009": {
+"table": "source_value_extractions",
+"extraction_id": 6009,
+"was": {
+"setting": "doors inside a home in Norway; free width"
+},
+"now": {
+"setting": "doors inside a home in Norway; free width; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6017": {
+"table": "source_value_extractions",
+"extraction_id": 6017,
+"was": {
+"setting": "thresholds in buildings in Norway with homes that must be accessible, and in buildings for the public and workplaces in Norway, which must be of universal design; no height is given"
+},
+"now": {
+"setting": "thresholds in buildings in Norway with homes that must be accessible, and in buildings for the public and workplaces in Norway, which must be of universal design; a threshold of up to 25 mm counts as step-free (§ 1-3)"
+},
+"dry_run": false
+},
+"s6026": {
+"table": "source_value_extractions",
+"extraction_id": 6026,
+"was": {
+"setting": "any stair in Norway; a landing is needed where the difference in height is greater; not stairs used only to run the building, unless they are part of the escape route"
+},
+"now": {
+"setting": "stairs in Norway; a landing is needed where the difference in height is greater; not stairs used only to run the building, unless they are part of the escape route; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6029": {
+"table": "source_value_extractions",
+"extraction_id": 6029,
+"was": {
+"setting": "treads of any stair in Norway; not stairs used only to run the building, unless they are part of the escape route"
+},
+"now": {
+"setting": "treads of stairs in Norway; not stairs used only to run the building, unless they are part of the escape route; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6030": {
+"table": "source_value_extractions",
+"extraction_id": 6030,
+"was": {
+"setting": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; not inside a home; not stairs used only to run the building, unless they are part of the escape route"
+},
+"now": {
+"setting": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; not inside a home; not stairs used only to run the building, unless they are part of the escape route; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6031": {
+"table": "source_value_extractions",
+"extraction_id": 6031,
+"was": {
+"setting": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; not inside a home; free height; not stairs used only to run the building, unless they are part of the escape route"
+},
+"now": {
+"setting": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; not inside a home; free height; not stairs used only to run the building, unless they are part of the escape route; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6032": {
+"table": "source_value_extractions",
+"extraction_id": 6032,
+"was": {
+"setting": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; inside a home"
+},
+"now": {
+"setting": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; inside a home; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6033": {
+"table": "source_value_extractions",
+"extraction_id": 6033,
+"was": {
+"setting": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; inside a home; free height"
+},
+"now": {
+"setting": "stairs with straight flights in Norway; main stairs that serve more than one home, and those of buildings for the public and workplaces in Norway, which must be of universal design, are wider; inside a home; free height; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6034": {
+"table": "source_value_extractions",
+"extraction_id": 6034,
+"was": {
+"setting": "stairs whose flights are not straight, in Norway; added to 0.90 m, or to 0.80 m inside a home; not stairs used only to run the building, unless they are part of the escape route"
+},
+"now": {
+"setting": "stairs whose flights are not straight, in Norway; added to 0.90 m, or to 0.80 m inside a home; not stairs used only to run the building, unless they are part of the escape route; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6059": {
+"table": "source_value_extractions",
+"extraction_id": 6059,
+"was": {
+"setting": "width of a ramp in any building in Norway, to be fitted to the expected traffic"
+},
+"now": {
+"setting": "width of a ramp in buildings in Norway, to be fitted to the expected traffic; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6060": {
+"table": "source_value_extractions",
+"extraction_id": 6060,
+"was": {
+"setting": "ramp in any building in Norway; surface"
+},
+"now": {
+"setting": "ramp in buildings in Norway; surface; not farm buildings, holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6061": {
+"table": "source_value_extractions",
+"extraction_id": 6061,
+"was": {
+"setting": "ramp in any building in Norway; stretches shorter than 3.0 m only; otherwise at most 1:15"
+},
+"now": {
+"setting": "ramp in buildings in Norway; stretches shorter than 3.0 m only; otherwise at most 1:15; not farm buildings, holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6062": {
+"table": "source_value_extractions",
+"extraction_id": 6062,
+"was": {
+"setting": "ramp in any building in Norway; level place to rest, for every 1.0 m of height"
+},
+"now": {
+"setting": "ramp in buildings in Norway; level place to rest, for every 1.0 m of height; not farm buildings, holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6063": {
+"table": "source_value_extractions",
+"extraction_id": 6063,
+"was": {
+"setting": "handrails on both sides of a ramp in any building in Norway, either one rail or two"
+},
+"now": {
+"setting": "handrails on both sides of a ramp in buildings in Norway, either one rail or two; not farm buildings, holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6064": {
+"table": "source_value_extractions",
+"extraction_id": 6064,
+"was": {
+"setting": "handrails on both sides of a ramp in any building in Norway, either one rail or two; one rail only; upper edge above the surface"
+},
+"now": {
+"setting": "handrails on both sides of a ramp in buildings in Norway, either one rail or two; one rail only; upper edge above the surface; not farm buildings, holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6065": {
+"table": "source_value_extractions",
+"extraction_id": 6065,
+"was": {
+"setting": "handrails on both sides of a ramp in any building in Norway, either one rail or two; the upper of two rails; upper edge above the surface"
+},
+"now": {
+"setting": "handrails on both sides of a ramp in buildings in Norway, either one rail or two; the upper of two rails; upper edge above the surface; not farm buildings, holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6066": {
+"table": "source_value_extractions",
+"extraction_id": 6066,
+"was": {
+"setting": "handrails on both sides of a ramp in any building in Norway, either one rail or two; the lower of two rails; upper edge above the surface"
+},
+"now": {
+"setting": "handrails on both sides of a ramp in buildings in Norway, either one rail or two; the lower of two rails; upper edge above the surface; not farm buildings, holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6067": {
+"table": "source_value_extractions",
+"extraction_id": 6067,
+"was": {
+"setting": "handrails on both sides of a ramp in any building in Norway, either one rail or two; no shape or size is given"
+},
+"now": {
+"setting": "handrails on both sides of a ramp in buildings in Norway, either one rail or two; no shape or size is given; not farm buildings, holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6068": {
+"table": "source_value_extractions",
+"extraction_id": 6068,
+"was": {
+"setting": "handrail of a ramp in any building in Norway; no figure is given"
+},
+"now": {
+"setting": "handrail of a ramp in buildings in Norway; no figure is given; not farm buildings, holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6075": {
+"table": "source_value_extractions",
+"extraction_id": 6075,
+"was": {
+"setting": "signs, control panels, handles and taps in any building in Norway"
+},
+"now": {
+"setting": "signs, control panels, handles and taps in buildings in Norway; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6076": {
+"table": "source_value_extractions",
+"extraction_id": 6076,
+"was": {
+"setting": "information on signs and panels in any building in Norway; lettering against its background; on a scale of 0 to 1, the formula is not named"
+},
+"now": {
+"setting": "information on signs and panels in buildings in Norway; lettering against its background; on a scale of 0 to 1, the formula is not named; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6528": {
+"table": "source_value_extractions",
+"extraction_id": 6528,
+"was": {
+"setting": "stairwell in buildings in Norway; no level of light is given; not stairs used only to run the building, unless they are part of the escape route"
+},
+"now": {
+"setting": "stairwell in buildings in Norway; no level of light is given; not stairs used only to run the building, unless they are part of the escape route; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6531": {
+"table": "source_value_extractions",
+"extraction_id": 6531,
+"was": {
+"setting": "information on signs and panels in buildings in Norway"
+},
+"now": {
+"setting": "information on signs and panels in buildings in Norway; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6629": {
+"table": "source_value_extractions",
+"extraction_id": 6629,
+"was": {
+"setting": "any stair in Norway; no size is given; not stairs used only to run the building, unless they are part of the escape route"
+},
+"now": {
+"setting": "stairs in Norway; no size is given; not stairs used only to run the building, unless they are part of the escape route; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"s6631": {
+"table": "source_value_extractions",
+"extraction_id": 6631,
+"was": {
+"setting": "information on signs and panels in buildings in Norway"
+},
+"now": {
+"setting": "information on signs and panels in buildings in Norway; not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+},
+"dry_run": false
+},
+"n24": {
+"extraction_id": 6633,
+"ref_id": "REF-01233",
+"parameter_id": 24,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22620,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22621,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22622,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "25",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"n24.en": {
+"translation_id": 4002,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n112": {
+"extraction_id": 6634,
+"ref_id": "REF-01233",
+"parameter_id": 112,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 22623,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22624,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22625,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "25",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"n112.en": {
+"translation_id": 4003,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"stud": {
+"extraction_id": 6635,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-068",
+"lens": [
+{
+"link_id": 22626,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 22627,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 22628,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "tilstrekkelig at 20 prosent av boenhetene oppfyller kravene til tilgjengelig boenhet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"stud.en": {
+"translation_id": 4004,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"scan": {
+"table": "source_scans",
+"scan_id": 239,
+"was": {
+"notes": "Read on 2026-12-26: chapter 12 of the regulation, paragraphs 12-1 to 12-18, as the page of Lovdata prints them; the rest of the page is menus. Paragraph 12-6 is held as a source of its own (REF-01083), and two figures of 12-16, the slope of 1:15 and the height of 1.0 m between landings, under REF-01012; none of them is recorded again here. The authority's guide to the regulation is another document and was not read. Left out because they are about safety or use in general and not about disability: glass that must not break or be fallen through (12-17), child locks on windows, sorting of waste, the area of storerooms (12-10), doors of saunas and cold rooms. By paragraph 1-2 of the regulation most of the chapter does not bind detached homes of up to 30 m2 and holiday homes with one home, and in homes for students built by student welfare bodies or let to students for 20 years it is enough that a fifth of the homes are accessible, with an accessible toilet for visitors on every storey where the building must have a lift. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-19-reading: rewritten: The scope of the whole instrument stands in paragraph 1-2, read after the chapter."
+},
+"now": {
+"notes": "Read on 2026-12-26: chapter 12 of the regulation, paragraphs 12-1 to 12-18, as the page of Lovdata prints them; the rest of the page is menus. Paragraph 12-6 is held as a source of its own (REF-01083), and two figures of 12-16, the slope of 1:15 and the height of 1.0 m between landings, under REF-01012; none of them is recorded again here. The authority's guide to the regulation is another document and was not read. Left out because they are about safety or use in general and not about disability: glass that must not break or be fallen through (12-17), child locks on windows, sorting of waste, the area of storerooms (12-10), doors of saunas and cold rooms. Read with it: paragraph 1-2, on what the rules bind, and letter m of paragraph 1-3, which says what step-free means (up to 25 mm). By paragraph 1-2 most of the chapter does not bind detached one-storey homes of up to 30 m2 and holiday homes with one home, nor farm buildings, and it binds temporary buildings only as far as it fits; where a room of a home is changed from additional to main use, the demands of 12-2 and 12-9 fall away (homes applied for before 1 July 2011). The rows name the first two exceptions where they cut a rule. In homes for students built by student welfare bodies with a state grant, or let to students for 20 years, a fifth of the homes must be accessible; visitors must have an accessible toilet on every storey where the building must have a lift. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-19-reading: rewritten: The scope of the whole instrument stands in paragraph 1-2, read after the chapter."
+},
+"dry_run": false
+},
+"cnREF-01233": {
+"ref_id": "REF-01233",
+"field": "code_currency_notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 102
+},
+"csREF-01233": {
+"ref_id": "REF-01233",
+"field": "code_currency_status",
+"changed": true,
+"was_chars": 0,
+"now_chars": 16
+},
+"cnREF-01234": {
+"ref_id": "REF-01234",
+"field": "code_currency_notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 267
+},
+"csREF-01234": {
+"ref_id": "REF-01234",
+"field": "code_currency_status",
+"changed": true,
+"was_chars": 0,
+"now_chars": 16
+},
+"g423": {
+"gap_id": "GAP-423",
+"appended": true,
+"status": "CLOSED-FIXED",
+"chars": 910
+},
+"g1057": {
+"gap_id": "GAP-1057",
+"appended": true,
+"status": "OPEN",
+"chars": 1246
+},
+"g1041": {
+"gap_id": "GAP-1041",
+"appended": true,
+"status": "OPEN",
+"chars": 1843
+},
+"lx20858": {
+"link_id": 20858,
+"extraction_id": 6088,
+"retired": true,
+"dry_run": false
+},
+"ln6088MOB": {
+"link_id": 22629,
+"extraction_id": 6088,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20859": {
+"link_id": 20859,
+"extraction_id": 6088,
+"retired": true,
+"dry_run": false
+},
+"ln6088d530": {
+"link_id": 22630,
+"extraction_id": 6088,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20860": {
+"link_id": 20860,
+"extraction_id": 6088,
+"retired": true,
+"dry_run": false
+},
+"ln6088A-STABLE": {
+"link_id": 22631,
+"extraction_id": 6088,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20861": {
+"link_id": 20861,
+"extraction_id": 6089,
+"retired": true,
+"dry_run": false
+},
+"ln6089MOB": {
+"link_id": 22632,
+"extraction_id": 6089,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20862": {
+"link_id": 20862,
+"extraction_id": 6089,
+"retired": true,
+"dry_run": false
+},
+"ln6089d530": {
+"link_id": 22633,
+"extraction_id": 6089,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20863": {
+"link_id": 20863,
+"extraction_id": 6089,
+"retired": true,
+"dry_run": false
+},
+"ln6089A-STABLE": {
+"link_id": 22634,
+"extraction_id": 6089,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20864": {
+"link_id": 20864,
+"extraction_id": 6090,
+"retired": true,
+"dry_run": false
+},
+"ln6090MOB": {
+"link_id": 22635,
+"extraction_id": 6090,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20865": {
+"link_id": 20865,
+"extraction_id": 6090,
+"retired": true,
+"dry_run": false
+},
+"ln6090d530": {
+"link_id": 22636,
+"extraction_id": 6090,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20866": {
+"link_id": 20866,
+"extraction_id": 6090,
+"retired": true,
+"dry_run": false
+},
+"ln6090A-STABLE": {
+"link_id": 22637,
+"extraction_id": 6090,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20867": {
+"link_id": 20867,
+"extraction_id": 6091,
+"retired": true,
+"dry_run": false
+},
+"ln6091MOB": {
+"link_id": 22638,
+"extraction_id": 6091,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20868": {
+"link_id": 20868,
+"extraction_id": 6091,
+"retired": true,
+"dry_run": false
+},
+"ln6091d530": {
+"link_id": 22639,
+"extraction_id": 6091,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20869": {
+"link_id": 20869,
+"extraction_id": 6091,
+"retired": true,
+"dry_run": false
+},
+"ln6091A-STABLE": {
+"link_id": 22640,
+"extraction_id": 6091,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20870": {
+"link_id": 20870,
+"extraction_id": 6092,
+"retired": true,
+"dry_run": false
+},
+"ln6092MOB": {
+"link_id": 22641,
+"extraction_id": 6092,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20871": {
+"link_id": 20871,
+"extraction_id": 6092,
+"retired": true,
+"dry_run": false
+},
+"ln6092d530": {
+"link_id": 22642,
+"extraction_id": 6092,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20872": {
+"link_id": 20872,
+"extraction_id": 6092,
+"retired": true,
+"dry_run": false
+},
+"ln6092A-STABLE": {
+"link_id": 22643,
+"extraction_id": 6092,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20873": {
+"link_id": 20873,
+"extraction_id": 6093,
+"retired": true,
+"dry_run": false
+},
+"ln6093MOB": {
+"link_id": 22644,
+"extraction_id": 6093,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20874": {
+"link_id": 20874,
+"extraction_id": 6093,
+"retired": true,
+"dry_run": false
+},
+"ln6093d530": {
+"link_id": 22645,
+"extraction_id": 6093,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20875": {
+"link_id": 20875,
+"extraction_id": 6093,
+"retired": true,
+"dry_run": false
+},
+"ln6093A-STABLE": {
+"link_id": 22646,
+"extraction_id": 6093,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20876": {
+"link_id": 20876,
+"extraction_id": 6094,
+"retired": true,
+"dry_run": false
+},
+"ln6094MOB": {
+"link_id": 22647,
+"extraction_id": 6094,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20877": {
+"link_id": 20877,
+"extraction_id": 6094,
+"retired": true,
+"dry_run": false
+},
+"ln6094d530": {
+"link_id": 22648,
+"extraction_id": 6094,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20878": {
+"link_id": 20878,
+"extraction_id": 6094,
+"retired": true,
+"dry_run": false
+},
+"ln6094A-STABLE": {
+"link_id": 22649,
+"extraction_id": 6094,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20879": {
+"link_id": 20879,
+"extraction_id": 6095,
+"retired": true,
+"dry_run": false
+},
+"ln6095MOB": {
+"link_id": 22650,
+"extraction_id": 6095,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20880": {
+"link_id": 20880,
+"extraction_id": 6095,
+"retired": true,
+"dry_run": false
+},
+"ln6095d530": {
+"link_id": 22651,
+"extraction_id": 6095,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20881": {
+"link_id": 20881,
+"extraction_id": 6095,
+"retired": true,
+"dry_run": false
+},
+"ln6095A-STABLE": {
+"link_id": 22652,
+"extraction_id": 6095,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20882": {
+"link_id": 20882,
+"extraction_id": 6096,
+"retired": true,
+"dry_run": false
+},
+"ln6096MOB": {
+"link_id": 22653,
+"extraction_id": 6096,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20883": {
+"link_id": 20883,
+"extraction_id": 6096,
+"retired": true,
+"dry_run": false
+},
+"ln6096d530": {
+"link_id": 22654,
+"extraction_id": 6096,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20884": {
+"link_id": 20884,
+"extraction_id": 6096,
+"retired": true,
+"dry_run": false
+},
+"ln6096A-STABLE": {
+"link_id": 22655,
+"extraction_id": 6096,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20885": {
+"link_id": 20885,
+"extraction_id": 6097,
+"retired": true,
+"dry_run": false
+},
+"ln6097MOB": {
+"link_id": 22656,
+"extraction_id": 6097,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"TALL",
+"MOB"
+],
+"dry_run": false
+},
+"lx20886": {
+"link_id": 20886,
+"extraction_id": 6097,
+"retired": true,
+"dry_run": false
+},
+"ln6097d530": {
+"link_id": 22657,
+"extraction_id": 6097,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"TALL",
+"MOB"
+],
+"dry_run": false
+},
+"lx20887": {
+"link_id": 20887,
+"extraction_id": 6097,
+"retired": true,
+"dry_run": false
+},
+"ln6097A-STABLE": {
+"link_id": 22658,
+"extraction_id": 6097,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"TALL",
+"MOB"
+],
+"dry_run": false
+},
+"lx20904": {
+"link_id": 20904,
+"extraction_id": 6101,
+"retired": true,
+"dry_run": false
+},
+"ln6101MOB": {
+"link_id": 22659,
+"extraction_id": 6101,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20905": {
+"link_id": 20905,
+"extraction_id": 6101,
+"retired": true,
+"dry_run": false
+},
+"ln6101d530": {
+"link_id": 22660,
+"extraction_id": 6101,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20906": {
+"link_id": 20906,
+"extraction_id": 6101,
+"retired": true,
+"dry_run": false
+},
+"ln6101A-STABLE": {
+"link_id": 22661,
+"extraction_id": 6101,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20907": {
+"link_id": 20907,
+"extraction_id": 6102,
+"retired": true,
+"dry_run": false
+},
+"ln6102MOB": {
+"link_id": 22662,
+"extraction_id": 6102,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20908": {
+"link_id": 20908,
+"extraction_id": 6102,
+"retired": true,
+"dry_run": false
+},
+"ln6102d530": {
+"link_id": 22663,
+"extraction_id": 6102,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20909": {
+"link_id": 20909,
+"extraction_id": 6102,
+"retired": true,
+"dry_run": false
+},
+"ln6102A-STABLE": {
+"link_id": 22664,
+"extraction_id": 6102,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20910": {
+"link_id": 20910,
+"extraction_id": 6103,
+"retired": true,
+"dry_run": false
+},
+"ln6103MOB": {
+"link_id": 22665,
+"extraction_id": 6103,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20911": {
+"link_id": 20911,
+"extraction_id": 6103,
+"retired": true,
+"dry_run": false
+},
+"ln6103d530": {
+"link_id": 22666,
+"extraction_id": 6103,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20912": {
+"link_id": 20912,
+"extraction_id": 6103,
+"retired": true,
+"dry_run": false
+},
+"ln6103A-STABLE": {
+"link_id": 22667,
+"extraction_id": 6103,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20916": {
+"link_id": 20916,
+"extraction_id": 6105,
+"retired": true,
+"dry_run": false
+},
+"ln6105MOB": {
+"link_id": 22668,
+"extraction_id": 6105,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20917": {
+"link_id": 20917,
+"extraction_id": 6105,
+"retired": true,
+"dry_run": false
+},
+"ln6105d530": {
+"link_id": 22669,
+"extraction_id": 6105,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20918": {
+"link_id": 20918,
+"extraction_id": 6105,
+"retired": true,
+"dry_run": false
+},
+"ln6105A-STABLE": {
+"link_id": 22670,
+"extraction_id": 6105,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20928": {
+"link_id": 20928,
+"extraction_id": 6109,
+"retired": true,
+"dry_run": false
+},
+"ln6109MOB": {
+"link_id": 22671,
+"extraction_id": 6109,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20929": {
+"link_id": 20929,
+"extraction_id": 6109,
+"retired": true,
+"dry_run": false
+},
+"ln6109d530": {
+"link_id": 22672,
+"extraction_id": 6109,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20930": {
+"link_id": 20930,
+"extraction_id": 6109,
+"retired": true,
+"dry_run": false
+},
+"ln6109A-STABLE": {
+"link_id": 22673,
+"extraction_id": 6109,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20934": {
+"link_id": 20934,
+"extraction_id": 6111,
+"retired": true,
+"dry_run": false
+},
+"ln6111MOB": {
+"link_id": 22674,
+"extraction_id": 6111,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20935": {
+"link_id": 20935,
+"extraction_id": 6111,
+"retired": true,
+"dry_run": false
+},
+"ln6111d530": {
+"link_id": 22675,
+"extraction_id": 6111,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20936": {
+"link_id": 20936,
+"extraction_id": 6111,
+"retired": true,
+"dry_run": false
+},
+"ln6111A-STABLE": {
+"link_id": 22676,
+"extraction_id": 6111,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22320": {
+"link_id": 22320,
+"extraction_id": 6536,
+"retired": true,
+"dry_run": false
+},
+"ln6536MOB": {
+"link_id": 22677,
+"extraction_id": 6536,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22321": {
+"link_id": 22321,
+"extraction_id": 6536,
+"retired": true,
+"dry_run": false
+},
+"ln6536d530": {
+"link_id": 22678,
+"extraction_id": 6536,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22322": {
+"link_id": 22322,
+"extraction_id": 6536,
+"retired": true,
+"dry_run": false
+},
+"ln6536A-STABLE": {
+"link_id": 22679,
+"extraction_id": 6536,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22323": {
+"link_id": 22323,
+"extraction_id": 6537,
+"retired": true,
+"dry_run": false
+},
+"ln6537MOB": {
+"link_id": 22680,
+"extraction_id": 6537,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22324": {
+"link_id": 22324,
+"extraction_id": 6537,
+"retired": true,
+"dry_run": false
+},
+"ln6537d530": {
+"link_id": 22681,
+"extraction_id": 6537,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22325": {
+"link_id": 22325,
+"extraction_id": 6537,
+"retired": true,
+"dry_run": false
+},
+"ln6537A-STABLE": {
+"link_id": 22682,
+"extraction_id": 6537,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22326": {
+"link_id": 22326,
+"extraction_id": 6538,
+"retired": true,
+"dry_run": false
+},
+"ln6538MOB": {
+"link_id": 22683,
+"extraction_id": 6538,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22327": {
+"link_id": 22327,
+"extraction_id": 6538,
+"retired": true,
+"dry_run": false
+},
+"ln6538d530": {
+"link_id": 22684,
+"extraction_id": 6538,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22328": {
+"link_id": 22328,
+"extraction_id": 6538,
+"retired": true,
+"dry_run": false
+},
+"ln6538A-STABLE": {
+"link_id": 22685,
+"extraction_id": 6538,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22335": {
+"link_id": 22335,
+"extraction_id": 6541,
+"retired": true,
+"dry_run": false
+},
+"ln6541MOB": {
+"link_id": 22686,
+"extraction_id": 6541,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22336": {
+"link_id": 22336,
+"extraction_id": 6541,
+"retired": true,
+"dry_run": false
+},
+"ln6541d530": {
+"link_id": 22687,
+"extraction_id": 6541,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22337": {
+"link_id": 22337,
+"extraction_id": 6541,
+"retired": true,
+"dry_run": false
+},
+"ln6541A-STABLE": {
+"link_id": 22688,
+"extraction_id": 6541,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22341": {
+"link_id": 22341,
+"extraction_id": 6543,
+"retired": true,
+"dry_run": false
+},
+"ln6543MOB": {
+"link_id": 22689,
+"extraction_id": 6543,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22342": {
+"link_id": 22342,
+"extraction_id": 6543,
+"retired": true,
+"dry_run": false
+},
+"ln6543d530": {
+"link_id": 22690,
+"extraction_id": 6543,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22343": {
+"link_id": 22343,
+"extraction_id": 6543,
+"retired": true,
+"dry_run": false
+},
+"ln6543A-STABLE": {
+"link_id": 22691,
+"extraction_id": 6543,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22344": {
+"link_id": 22344,
+"extraction_id": 6544,
+"retired": true,
+"dry_run": false
+},
+"ln6544MOB": {
+"link_id": 22692,
+"extraction_id": 6544,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22345": {
+"link_id": 22345,
+"extraction_id": 6544,
+"retired": true,
+"dry_run": false
+},
+"ln6544d530": {
+"link_id": 22693,
+"extraction_id": 6544,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22346": {
+"link_id": 22346,
+"extraction_id": 6544,
+"retired": true,
+"dry_run": false
+},
+"ln6544A-STABLE": {
+"link_id": 22694,
+"extraction_id": 6544,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22350": {
+"link_id": 22350,
+"extraction_id": 6546,
+"retired": true,
+"dry_run": false
+},
+"ln6546MOB": {
+"link_id": 22695,
+"extraction_id": 6546,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22351": {
+"link_id": 22351,
+"extraction_id": 6546,
+"retired": true,
+"dry_run": false
+},
+"ln6546d530": {
+"link_id": 22696,
+"extraction_id": 6546,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22352": {
+"link_id": 22352,
+"extraction_id": 6546,
+"retired": true,
+"dry_run": false
+},
+"ln6546A-STABLE": {
+"link_id": 22697,
+"extraction_id": 6546,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22353": {
+"link_id": 22353,
+"extraction_id": 6547,
+"retired": true,
+"dry_run": false
+},
+"ln6547MOB": {
+"link_id": 22698,
+"extraction_id": 6547,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22354": {
+"link_id": 22354,
+"extraction_id": 6547,
+"retired": true,
+"dry_run": false
+},
+"ln6547d530": {
+"link_id": 22699,
+"extraction_id": 6547,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22355": {
+"link_id": 22355,
+"extraction_id": 6547,
+"retired": true,
+"dry_run": false
+},
+"ln6547A-STABLE": {
+"link_id": 22700,
+"extraction_id": 6547,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22590": {
+"link_id": 22590,
+"extraction_id": 6623,
+"retired": true,
+"dry_run": false
+},
+"ln6623MOB": {
+"link_id": 22701,
+"extraction_id": 6623,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22591": {
+"link_id": 22591,
+"extraction_id": 6623,
+"retired": true,
+"dry_run": false
+},
+"ln6623d530": {
+"link_id": 22702,
+"extraction_id": 6623,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx22592": {
+"link_id": 22592,
+"extraction_id": 6623,
+"retired": true,
+"dry_run": false
+},
+"ln6623A-STABLE": {
+"link_id": 22703,
+"extraction_id": 6623,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20986": {
+"link_id": 20986,
+"extraction_id": 6127,
+"retired": true,
+"dry_run": false
+},
+"ln6127MOB": {
+"link_id": 22704,
+"extraction_id": 6127,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20987": {
+"link_id": 20987,
+"extraction_id": 6127,
+"retired": true,
+"dry_run": false
+},
+"ln6127d530": {
+"link_id": 22705,
+"extraction_id": 6127,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"lx20988": {
+"link_id": 20988,
+"extraction_id": 6127,
+"retired": true,
+"dry_run": false
+},
+"ln6127A-SELFCARE": {
+"link_id": 22706,
+"extraction_id": 6127,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"relinked": {},
+"a6090extraction_status": {
+"extraction_id": 6090,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"a6091extraction_status": {
+"extraction_id": 6091,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"a6092extraction_status": {
+"extraction_id": 6092,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"a6094extraction_status": {
+"extraction_id": 6094,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"a6095extraction_status": {
+"extraction_id": 6095,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"a6097extraction_status": {
+"extraction_id": 6097,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"a6125extraction_status": {
+"extraction_id": 6125,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"a6127extraction_status": {
+"extraction_id": 6127,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"a6623extraction_status": {
+"extraction_id": 6623,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"conf": {
+"updated": "CONF-0010"
+},
+"a6094echo_of": {
+"extraction_id": 6094,
+"field": "echo_of",
+"old": "REN Veiledning til TEK 97; NS 11001-1:2009 (printed \"NS 1001-1:2009\"); Byggforsk 879.201; Norges Handikapforbund, Toalett og bad, detaljer som teller",
+"new": "NS 11001-1:2009",
+"changed": true,
+"dry_run": false
+},
+"s6094": {
+"table": "source_value_extractions",
+"extraction_id": 6094,
+"was": {
+"setting": "toilet; what four Norwegian guides ask for, as the submission reports them"
+},
+"now": {
+"setting": "toilet; what the Norwegian standard NS 11001-1:2009 asks for, as the submission reports it, which says the same of Byggforsk 879.201, the guide of the association of disabled people and the old guide to the rules of 1997"
+},
+"dry_run": false
+},
+"a6095echo_of": {
+"extraction_id": 6095,
+"field": "echo_of",
+"old": "REN Veiledning til TEK 97; NS 11001-1:2009 (printed \"NS 1001-1:2009\"); Byggforsk 879.201; Norges Handikapforbund, Toalett og bad, detaljer som teller",
+"new": "NS 11001-1:2009",
+"changed": true,
+"dry_run": false
+},
+"s6095": {
+"table": "source_value_extractions",
+"extraction_id": 6095,
+"was": {
+"setting": "toilet; what four Norwegian guides ask for, as the submission reports them; measured from the centre of one rail to the centre of the other"
+},
+"now": {
+"setting": "toilet; what the Norwegian standard NS 11001-1:2009 asks for, as the submission reports it, which says the same of Byggforsk 879.201, the guide of the association of disabled people and the old guide to the rules of 1997; measured from the centre of one rail to the centre of the other"
+},
+"dry_run": false
+},
+"a6096echo_of": {
+"extraction_id": 6096,
+"field": "echo_of",
+"old": "REN Veiledning til TEK 97; NS 11001-1:2009 (printed \"NS 1001-1:2009\"); Byggforsk 879.201; Norges Handikapforbund, Toalett og bad, detaljer som teller",
+"new": "Norges Handikapforbund",
+"changed": true,
+"dry_run": false
+},
+"s6096": {
+"table": "source_value_extractions",
+"extraction_id": 6096,
+"was": {
+"setting": "toilet; what four Norwegian guides ask for, as the submission reports them"
+},
+"now": {
+"setting": "toilet; what the guide of the Norwegian association of disabled people asks for, as the submission reports it, which says the same of the standard NS 11001-1:2009, Byggforsk 879.201 and the old guide to the rules of 1997"
+},
+"dry_run": false
+},
+"a6125root_type": {
+"extraction_id": 6125,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"grey": {
+"ref_id": "REF-01235",
+"field": "grey_reason",
+"changed": true,
+"was_chars": 82,
+"now_chars": 214
+},
+"s6134": {
+"table": "source_value_extractions",
+"extraction_id": 6134,
+"was": {
+"setting": "accessible toilets of a hospital in Norway that met the building rules of 2010; the tribunal found no breach of the law"
+},
+"now": {
+"setting": "accessible toilets of a hospital in Norway that met the building rules of 2010; the tribunal's own words of 2013; it found no breach of the law"
+},
+"dry_run": false
+},
+"s6556": {
+"table": "source_value_extractions",
+"extraction_id": 6556,
+"was": {
+"setting": "toilets of a hospital in Norway, set away from the walls"
+},
+"now": {
+"setting": "toilets of a hospital in Norway, set away from the walls; what the tribunal found in 2013"
+},
+"dry_run": false
+},
+"s6557": {
+"table": "source_value_extractions",
+"extraction_id": 6557,
+"was": {
+"setting": "toilets of a hospital in Norway, set away from the walls"
+},
+"now": {
+"setting": "toilets of a hospital in Norway, set away from the walls; what the tribunal found in 2013"
+},
+"dry_run": false
+},
+"gtrib": {
+"gap_id": "GAP-1060",
+"dry_run": false
+},
+"al3558": {
+"table": "term_aliases",
+"form_id": 3558,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+},
+"al3548": {
+"table": "term_aliases",
+"form_id": 3548,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"t179": {
+"term_id": "TERM-179",
+"field": "definition",
+"changed": true
+},
+"c522": {
+"table": "search_candidates",
+"candidate_id": 522,
+"was": {
+"locator_status": "UNVERIFIED"
+},
+"now": {
+"locator_status": "RESOLVED"
+},
+"dry_run": false
+},
+"rv3996": {
+"translation_id": 3996,
+"status": "reviewed",
+"dry_run": false
+},
+"rv3997": {
+"translation_id": 3997,
+"status": "reviewed",
+"dry_run": false
+},
+"rv3999": {
+"translation_id": 3999,
+"status": "reviewed",
+"dry_run": false
+},
+"rv4001": {
+"translation_id": 4001,
+"status": "reviewed",
+"dry_run": false
+}
+}

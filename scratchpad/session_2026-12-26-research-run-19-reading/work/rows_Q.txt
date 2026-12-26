@@ -1,0 +1,7 @@
+@q1 10 Decision 41/2012 of the equality tribunal, the tribunal's assessment
+Q Støttene bør rekke fram til forkanten av klosettskålen|850 mm.
+S P127 n § 850 § mm § =
+C folding rails fixed to the wall beside a toilet, by the building research guide Byggforsk 879.201, as the tribunal quotes it; a recommendation; how far they reach forward, to the front edge of the bowl
+R f § ca § - § Byggforsk 879.201 § su § nd
+L MOB d530 A-SELFCARE § c § rullestolen når den rygges inn § A wheelchair is backed in beside the toilet, and the rail holds the person who moves over
+E The supports should reach to the front edge of the toilet bowl, that is 850 mm.

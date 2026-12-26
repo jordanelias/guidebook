@@ -1,0 +1,269 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-19-reading/work/qc_read1.json",
+ "rows": [
+  {
+   "id": 5943,
+   "ok": true
+  },
+  {
+   "id": 5962,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 1-3 m sets a condition the setting drops: between 20 mm and 25 mm a threshold counts as step-free only with a bevelled edge no steeper than 45 degrees. As written the setting says any threshold up to 25 mm passes. Also § 1-3 f limits 'inngangsparti' to the access area at the main entrance door; 'way into' reads as every entrance.",
+     "correct": "area at the main entrance door of buildings for the public and workplaces in Norway, which must be of universal design, and of buildings in Norway with homes that must be accessible; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+    }
+   ]
+  },
+  {
+   "id": 5967,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 1-3 m sets a condition the setting drops: between 20 mm and 25 mm a threshold counts as step-free only with a bevelled edge no steeper than 45 degrees. As written the setting says any threshold up to 25 mm passes.",
+     "correct": "rooms on the entrance floor of an accessible home in Norway; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+    }
+   ]
+  },
+  {
+   "id": 5971,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 1-3 m sets a condition the setting drops: between 20 mm and 25 mm a threshold counts as step-free only with a bevelled edge no steeper than 45 degrees. As written the setting says any threshold up to 25 mm passes.",
+     "correct": "rooms and other places where people stay in buildings for the public and workplaces in Norway, which must be of universal design; where many rooms have the same function, one tenth of them is enough unless the use calls for more; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+    }
+   ]
+  },
+  {
+   "id": 5980,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The value is the wheelchair turning area (snuareal) in front of the toilet; the definition of 'movement space' itself says that the space for a full turn is the turning circle.",
+     "correct": "turning circle"
+    }
+   ]
+  },
+  {
+   "id": 5981,
+   "ok": true
+  },
+  {
+   "id": 5982,
+   "ok": true
+  },
+  {
+   "id": 5983,
+   "ok": true
+  },
+  {
+   "id": 5984,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 1-3 m sets a condition the setting drops: between 20 mm and 25 mm a threshold counts as step-free only with a bevelled edge no steeper than 45 degrees. As written the setting says any threshold up to 25 mm passes.",
+     "correct": "at least one bathroom of a home in Norway; where the building must have a lift, half of the homes of up to 50 m2 are excepted; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3); not holiday homes with one home, nor detached one-storey homes of up to 30 m2 (§ 1-2)"
+    }
+   ]
+  },
+  {
+   "id": 5985,
+   "ok": true
+  },
+  {
+   "id": 5986,
+   "ok": true
+  },
+  {
+   "id": 5995,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 1-3 m sets a condition the setting drops: between 20 mm and 25 mm a threshold counts as step-free only with a bevelled edge no steeper than 45 degrees. As written the setting says any threshold up to 25 mm passes.",
+     "correct": "at least one, and one tenth, of the bathrooms on a storey of buildings for the public and workplaces in Norway, which must be of universal design; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+    }
+   ]
+  },
+  {
+   "id": 6000,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 1-3 m sets a condition the setting drops: between 20 mm and 25 mm a threshold counts as step-free only with a bevelled edge no steeper than 45 degrees. As written the setting says any threshold up to 25 mm passes.",
+     "correct": "storage place or storeroom of a home in Norway that must be accessible; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+    }
+   ]
+  },
+  {
+   "id": 6002,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 1-3 m sets a condition the setting drops: between 20 mm and 25 mm a threshold counts as step-free only with a bevelled edge no steeper than 45 degrees. As written the setting says any threshold up to 25 mm passes.",
+     "correct": "ways to a balcony, terrace or place outdoors in buildings for the public and workplaces in Norway, which must be of universal design, and on the entrance floor of the homes in buildings in Norway with homes that must be accessible; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+    }
+   ]
+  },
+  {
+   "id": 6007,
+   "ok": true
+  },
+  {
+   "id": 6008,
+   "ok": true
+  },
+  {
+   "id": 6009,
+   "ok": true
+  },
+  {
+   "id": 6017,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§ 1-3 m sets a condition the setting drops: between 20 mm and 25 mm a threshold counts as step-free only with a bevelled edge no steeper than 45 degrees. As written the setting says any threshold up to 25 mm passes.",
+     "correct": "thresholds in buildings in Norway with homes that must be accessible, and in buildings for the public and workplaces in Norway, which must be of universal design; a threshold of up to 25 mm counts as step-free, but one between 20 mm and 25 mm only if it has a sloped edge no steeper than 45 degrees (§ 1-3)"
+    }
+   ]
+  },
+  {
+   "id": 6026,
+   "ok": true
+  },
+  {
+   "id": 6029,
+   "ok": true
+  },
+  {
+   "id": 6030,
+   "ok": true
+  },
+  {
+   "id": 6031,
+   "ok": true
+  },
+  {
+   "id": 6032,
+   "ok": true
+  },
+  {
+   "id": 6033,
+   "ok": true
+  },
+  {
+   "id": 6034,
+   "ok": true
+  },
+  {
+   "id": 6059,
+   "ok": true
+  },
+  {
+   "id": 6060,
+   "ok": true
+  },
+  {
+   "id": 6061,
+   "ok": true
+  },
+  {
+   "id": 6062,
+   "ok": true
+  },
+  {
+   "id": 6063,
+   "ok": true
+  },
+  {
+   "id": 6064,
+   "ok": true
+  },
+  {
+   "id": 6065,
+   "ok": true
+  },
+  {
+   "id": 6066,
+   "ok": true
+  },
+  {
+   "id": 6067,
+   "ok": true
+  },
+  {
+   "id": 6068,
+   "ok": true
+  },
+  {
+   "id": 6075,
+   "ok": true
+  },
+  {
+   "id": 6076,
+   "ok": true
+  },
+  {
+   "id": 6088,
+   "ok": true
+  },
+  {
+   "id": 6089,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "PDF p. 1 says points 1-4 agree with earlier recommendations and names them (guide to TEK 97, NS 11001-1:2009, Byggforsk 879.201, the Handikapforbund's guide), all recommending wall-hung supports; p. 3 repeats 'montert på vegg som anbefalt i NS 11001-1:2009'. The cell is empty.",
+     "correct": "NS 11001-1:2009"
+    }
+   ]
+  },
+  {
+   "id": 6090,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "PDF p. 1 says points 1-4 agree with earlier recommendations and names them (guide to TEK 97, NS 11001-1:2009, Byggforsk 879.201, the Handikapforbund's guide), all giving 80 cm; p. 10 quotes Byggforsk 879.201 for 800 mm. The cell is empty.",
+     "correct": "Byggforsk 879.201"
+    }
+   ]
+  },
+  {
+   "id": 6091,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "PDF p. 1 says points 1-4 agree with earlier recommendations and names them (guide to TEK 97, NS 11001-1:2009, Byggforsk 879.201, the Handikapforbund's guide), all giving 60 cm between centres; p. 10 quotes Byggforsk 879.201 for 0,6 m. The cell is empty.",
+     "correct": "Byggforsk 879.201"
+    }
+   ]
+  },
+  {
+   "id": 6092,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "PDF p. 1 says points 1-4 agree with earlier recommendations and names them (guide to TEK 97, NS 11001-1:2009, Byggforsk 879.201, the Handikapforbund's guide). The cell is empty. Byggforsk 879.201, quoted on p. 10, gives the reach to the front edge; none of the quoted passages shows the 10 cm limit, so its exact origin among the four is not shown.",
+     "correct": "Byggforsk 879.201"
+    }
+   ]
+  },
+  {
+   "id": 6093,
+   "ok": true
+  }
+ ],
+ "missing": []
+}
