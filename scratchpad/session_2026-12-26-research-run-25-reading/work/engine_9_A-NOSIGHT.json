@@ -50,7 +50,7 @@
   "pending_for_direction": false,
   "has_unverified_sources": 0,
   "all_sources_disqualified": 0,
-  "derivation_sha": "6f1dcf9dd63bbbce1d403254c414edf5909ed91eaee446d1719f30e1eb0c485d",
+  "derivation_sha": "fdfb2ada3e66d54f86db5e6d1c55a51cb3ccabe99248fb2fe5c8864bb3b09114",
   "n_sources": 1,
   "n_extractions_in_lens": 3,
   "n_extractions_outside_lens": 136,
@@ -90,8 +90,8 @@
   },
   "confidence": null,
   "gap_register_id": null,
-  "specification_id": 70,
-  "convergence_id": 70,
+  "specification_id": 81,
+  "convergence_id": 81,
   "source_records": [
    {
     "ref_id": "REF-01223",

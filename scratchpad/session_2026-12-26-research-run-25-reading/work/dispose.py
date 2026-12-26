@@ -5,6 +5,7 @@ sys.path.insert(0, R + "/scripts/audit"); import refusal_register as rr; os.chdi
 rs = [json.loads(l) for l in open(f"scratchpad/{S}/refusals.jsonl")]; done = {r["refusal_id"] for r in rs if "sentence" not in r}; n = 0
 def how(x):
     s = x["sentence"]
+    if "WITHHELD-FOR-OWNER" in s: return ["waived", "--reason", "The refusal was right: a finding withheld for the owner is not disposed by a run; the adjudicator's view stands in qc-report.md."]
     if "add-gap: open gap" in s: return ["retried"]
     if s in PROBE: return ["waived", "--reason", "A verb or tool tried out on a throwaway copy."]
     return ["retried"]

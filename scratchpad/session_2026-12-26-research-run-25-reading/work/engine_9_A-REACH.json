@@ -3,7 +3,7 @@
   "value_min": 900.0,
   "value_max": 900.0,
   "value_unit": "mm",
-  "value_note": "composed from 3 of 7 governing claims: 4 state no parsable numeric bound (\"une norme standard qu'il faut adapter en fonction de ses besoins\", 'det fria passagem\u00e5ttet i d\u00f6rr\u00f6ppningen avses n\u00e4r d\u00f6rren \u00e4r \u00f6ppen 90 grader', 'la porte d\u2019entr\u00e9e devra \u00eatre large et facile \u00e0 man\u0153uvrer', 'there is no need to put an upper limit on the size of doors in regulations at this time') and contribute to the cell's STATE but not to this interval; value presented in 3 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in mm, the canonical unit of its kind, converted from the stated 'cm', 'm', 'mm'",
+  "value_note": "composed from 3 of 7 governing claims: 4 state no parsable numeric bound (\"une norme standard qu'il faut adapter en fonction de ses besoins\", 'det fria passagem\u00e5ttet i d\u00f6rr\u00f6ppningen avses n\u00e4r d\u00f6rren \u00e4r \u00f6ppen 90 grader', 'la porte d\u2019entr\u00e9e devra \u00eatre large et facile \u00e0 man\u0153uvrer', 'there is no need to put an upper limit on the size of doors in regulations at this time') and contribute to the cell's STATE but not to this interval; value presented in 3 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in mm, the canonical unit of its kind, converted from the stated 'cm', 'm', 'mm'; 11 figure(s) from 7 source(s) are more accommodating than this answer and are held beside it, not judged to be the same case as this answer (REF-00987, REF-00992, REF-01018, REF-01044, REF-01176, REF-01233, REF-01234); the furthest is 1160 mm (extraction 6008)",
   "value_notations": [
    {
     "notation": "mm",
@@ -164,7 +164,7 @@
   "pending_for_direction": false,
   "has_unverified_sources": 0,
   "all_sources_disqualified": 0,
-  "derivation_sha": "9c04c0276b502f97c9699458ab687619aaf8e08668e9c539ba4f41d78b4a0a91",
+  "derivation_sha": "f758527e814ecf210b36c1c753d0018b30a1963311dc1e488b234ba8d59033a6",
   "n_sources": 26,
   "n_extractions_in_lens": 131,
   "n_extractions_outside_lens": 8,
@@ -259,8 +259,8 @@
   },
   "confidence": null,
   "gap_register_id": null,
-  "specification_id": 73,
-  "convergence_id": 73,
+  "specification_id": 84,
+  "convergence_id": 84,
   "source_records": [
    {
     "ref_id": "REF-00139",

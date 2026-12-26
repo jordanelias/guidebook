@@ -64,7 +64,7 @@
   "pending_for_direction": false,
   "has_unverified_sources": 0,
   "all_sources_disqualified": 0,
-  "derivation_sha": "aed63aed715a9c997915fa4d362c83ef183b978065193cfcbbd6ae20d0287550",
+  "derivation_sha": "9c6e33e2661cd8cd167b5a31523fea0c54aaed23e7200b20f2e3abd8d4fb6be7",
   "n_sources": 4,
   "n_extractions_in_lens": 4,
   "n_extractions_outside_lens": 135,
@@ -112,8 +112,8 @@
    "basis": "Regulatory-stratum synthesis (1 T4-5 and 3 T6 source(s)). NOT an evidence-anchored best practice: no anchoring dimension exists."
   },
   "gap_register_id": null,
-  "specification_id": 68,
-  "convergence_id": 68,
+  "specification_id": 79,
+  "convergence_id": 79,
   "source_records": [
    {
     "ref_id": "REF-00139",

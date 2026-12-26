@@ -29,7 +29,7 @@ for k in before:
 from hand import hand
 for k in before:
     p, code = k.split("|"); z = con().execute("select specification_id, has_unverified_sources from specifications where retired_at is null and parameter_id=? and coalesce(identity_code,icf_code,needs_code)=?", (p, code)).fetchone()
-    if z and z[1] and not before[k]["has_unverified_sources"]: hand("engine-flags-unverified-beyond-basis", "specifications", "specification_id", z[0], "has_unverified_sources", 0, "The answer was worked out again and the engine set the flag again, though no source the answer rests on is unverified (GAP-1144); it stood emptied by hand on the answer before. Solution: the engine to read the governing sources only.")
+    if z and z[1] and not before[k]["has_unverified_sources"]: hand("engine-flags-unverified-beyond-basis", "specifications", "specification_id", z[0], "has_unverified_sources", 0, "The answer was worked out again and the engine set the flag again, though no source that governs the value is unverified (GAP-1144); it stood emptied by hand on the answer before. Solution: the engine to read the governing sources only.")
 after = snap(); r.end(); lines = []
 for k in before:
     a = json.loads(json.dumps(after.get(k))); b = before[k]

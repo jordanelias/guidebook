@@ -14,5 +14,5 @@ for i, (ok, f) in sorted(last.items()):
     why = f"Read against the source by an instance that had not written it: scratchpad/{S}/work/{f}_out.json"
     if row[1] == "preliminary": r(f"v{i}.{f}", "amend-extraction", "--extraction-id", i, "--field", "extraction_status", "--value", "verified", "--reason", why)
     for t, in c.execute("select translation_id from translations where reviewed_at is null and superseded_by_translation_id is null and source_table='source_value_extractions' and source_column='claim_text' and source_row_key=?", (str(i),)).fetchall():
-        r(f"rv{t}", "review-translation", "--translation-id", t, "--verdict", "reviewed", "--reviewer-kind", "model", "--reviewer-name", "Claude, second reading instance of run 25", "--reason", why)
+        r(f"rv{t}", "review-translation", "--translation-id", t, "--verdict", "reviewed", "--reviewer-kind", "model", "--reviewer-name", "Claude, last reading instance of run 25", "--reason", why)
 print("not right on last reading", bad); r.end()

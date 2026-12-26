@@ -158,7 +158,7 @@
   "pending_for_direction": false,
   "has_unverified_sources": 0,
   "all_sources_disqualified": 0,
-  "derivation_sha": "14b8af34edcae55e7f5842bd6e3e2b41640596842b55db2174cd9f6ab795ef6c",
+  "derivation_sha": "f71cd55b11e5d406930752cf489206e6eb56ae9b3ff41e2d87c7fd6f87079b45",
   "n_sources": 11,
   "n_extractions_in_lens": 66,
   "n_extractions_outside_lens": 187,
@@ -238,8 +238,8 @@
    "basis": "The evidence would carry a `stated` cell; an OPEN determination gate caps it at `provisional` until resolved. Resolve the gate to restore the cell, never re-run the engine to route around it."
   },
   "gap_register_id": null,
-  "specification_id": 76,
-  "convergence_id": 76,
+  "specification_id": 87,
+  "convergence_id": 87,
   "source_records": [
    {
     "ref_id": "REF-01025",

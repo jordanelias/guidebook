@@ -3,7 +3,7 @@
   "value_min": null,
   "value_max": 5.0,
   "value_unit": "%",
-  "value_note": "composed from 6 of 7 unconditioned governing claims: 1 state no parsable numeric bound ('Stigningsforholdet 1:8,57 frar\u00e5des') and contribute to the cell's STATE but not to this interval; value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in %, the canonical unit of its kind, converted from the stated '%', 'rise:run ratio'; 3 conditioned claim(s) are branches, not the headline",
+  "value_note": "composed from 6 of 7 unconditioned governing claims: 1 state no parsable numeric bound ('Stigningsforholdet 1:8,57 frar\u00e5des') and contribute to the cell's STATE but not to this interval; value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in %, the canonical unit of its kind, converted from the stated '%', 'rise:run ratio'; 3 conditioned claim(s) are branches, not the headline; 1 figure(s) from 1 source(s) are more accommodating than this answer and are held beside it, not judged to be the same case as this answer (REF-01072); the furthest is 4 % (extraction 4800)",
   "value_notations": [
    {
     "notation": "%",
@@ -215,7 +215,7 @@
   "pending_for_direction": false,
   "has_unverified_sources": 1,
   "all_sources_disqualified": 0,
-  "derivation_sha": "8b629ec5d5c10a98e0a85bb9a5b70c706df2248e61e9d539f711524c98895c33",
+  "derivation_sha": "88d23b2ecf64c271995279b31ef487af713499ed06026278f7f8f1117cf03743",
   "n_sources": 44,
   "n_extractions_in_lens": 247,
   "n_extractions_outside_lens": 6,
@@ -327,8 +327,8 @@
    "basis": "The evidence would carry a `stated` cell; an OPEN determination gate caps it at `provisional` until resolved. Resolve the gate to restore the cell, never re-run the engine to route around it."
   },
   "gap_register_id": null,
-  "specification_id": 75,
-  "convergence_id": 75,
+  "specification_id": 86,
+  "convergence_id": 86,
   "source_records": [
    {
     "ref_id": "REF-00139",
@@ -848,8 +848,8 @@
    },
    {
     "ref_id": "REF-01248",
-    "tier": 5,
-    "evidence_type": "national_fw",
+    "tier": 6,
+    "evidence_type": "code",
     "grain": "code",
     "grain_why": "default map",
     "scale_directness": "NON-ANCHORING",

@@ -1,0 +1,19 @@
+{
+"x": {
+"extraction_id": 8106,
+"retired": true,
+"retired_at": "2026-12-26 12:34",
+"dry_run": false
+},
+"s8070": {
+"table": "source_value_extractions",
+"extraction_id": 8070,
+"was": {
+"setting": "building: at least one way each from the street to the rooms people use, from those rooms to the toilet for wheelchair users, and from the parking for wheelchair users to the rooms; in a public covered walkway, every way through it; for the way from the street to the rooms only, where the rooms lie only on the ground floor and the storey directly above or below, the way up or down between them is left out; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "building: at least one way each from the street to the rooms people use (from the building's vehicle porch instead, where the lie of the land makes the rules for the path on the site hard to meet), from those rooms to the toilet for wheelchair users, and from the parking for wheelchair users to the rooms; where the building has no such rooms, the street takes their place in the last two; in a public covered walkway, every way through it; for the way from the street to the rooms only, where the rooms lie only on the ground floor and the storey directly above or below, the way up or down between them is left out; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"dry_run": false
+}
+}

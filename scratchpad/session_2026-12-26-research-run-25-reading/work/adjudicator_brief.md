@@ -22,3 +22,13 @@ Figures of ramp slope (quantity 3) and door width (quantity 9) are locked by the
 - `qc_apply.py` run with no failures.
 Final message, under 150 words: decisions by count, the gravest thing you corrected, anything only the owner can answer. Plain language in every text a reader may see. You have about 15 minutes; leave out what does not matter to a reader of the guidebook.
 
+
+**The critic left unread, and you read, in this order:** `scripts/migrations/data_20261226091017_2026-12-26-research-run-22-reading.sql` whole, against the saved texts under `retrieval-log/session_2026-12-26-research-run-22-reading/` (the Canadian statements REF-01240 and REF-01241 were never checked by any critic); run 24's `data_20261226103618` and `data_20261226103635` with `work/qc_apply.py` of that session; then this run's alias types and adjudications, quantities 155 to 159, reasons and connection sources of the context links, harm marks. Say what you read whole and what you sampled.
+
+**What the author found after the critic (to weigh, not to follow).**
+- 1077 (tier of REF-01248): the board's own pages, fetched after the critic and saved as `retrieval-log/session_2026-12-26-research-run-25-reading/f5cfeb8bc975217b.html` and `b0666ca69ea4f611.html`, say that the General Services Administration adopted the guidelines on 3 July 2024 as part of the enforceable standards for federal buildings and grounds, and the Department of Transportation on 18 December 2024 for new and altered transit stops. If you hold that this makes the source tier 6 (`amend-source --field evidence_type --replacement code`, source_type with it if the verb asks), do it, and put right what says otherwise: GAP-1216, the note on the reading (`source_scans`), candidate 886, and row p1 (extraction 7808), whose setting says that they bind nobody until adopted: the sentence is true of the guidelines and incomplete today. The figures of quantities 3 and 9 are locked; the tier of their source changes what the answers list, so say whether to work them out again (the author will).
+- 1079 (hand changes in no table): `load-issues` files them when the run closes, after you; it did so in every run.
+- 1080: is there a verb for `pub_year_note` (`amend-source --help`, `correct-source --help`)? If none, it is a hand fix within section 4.
+- 1082: `rename-term` takes the words of a source only. The labels were cut from the source's words because the writer asks it.
+- 1085: findings on answers point at a row number; the question they raise lives in the ledger and is not the run's to settle.
+- main now holds schema 182 (`relate-extraction --relation same_case_as`). The author sees no figure of this run that asks for it: no new figure on ramp slope or door width is gentler or wider than the answer.

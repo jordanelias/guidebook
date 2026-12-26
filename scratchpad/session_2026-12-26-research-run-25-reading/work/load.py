@@ -29,7 +29,7 @@ def sp(t): return re.sub(r"\s+", " ", re.sub("[\u200b\u2060]", "", t)).strip()
 def ab(t): return re.sub(r"\{(\w+)\}", lambda m: PH[m[1]], t)
 name, ref = sys.argv[1:3]; ctxonly = sys.argv[3:] == ["ctx"]; dry = int(sys.argv[4]) if sys.argv[3:4] == ["--dry"] else 0
 raw = open(f"{R}/retrieval-log/{F[ref]}-full-text.txt", encoding="utf8").read(); PG, HD = {}, {}
-HEADS = {"Accessible Pedestrian Signals (APS)": "head", "New kinds of APS": "new", "Pushbutton locator tones.": "tone", "Tactile arrows.": "arrow", "Audible walk indications.": "walk", "Vibrotactile walk indications.": "vibro", "Automatic volume adjustment.": "volume", "Audible Beaconing": "beacon", "Location is Important!": "place", "Using APS effectively": "using", "Accessible Countdown Sidebar": "count", "Bibliography:": "bib"}
+HEADS = {"Accessible Pedestrian Signals (APS)": "head", "New kinds of APS": "new", "Pushbutton locator tones.": "tone", "Tactile arrows.": "arrow", "Audible walk indications.": "walk", "Vibrotactile walk indications.": "vibro", "Automatic volume adjustment.": "volume", "Audible Beaconing": "beacon", "Other features": "other", "Location is Important!": "place", "Using APS effectively": "using", "Accessible Countdown Sidebar": "count", "Bibliography:": "bib"}
 PAT = {"REF-00990": r"(?m)^第([一二三四五六七八九十]+)条()$", "REF-01248": r"(?m)^(?:§ )?(R?\d+(?:\.\d+)+|R\d+)\.? ([A-Z].*)$", "REF-01249": r"(?m)^(" + "|".join(map(re.escape, HEADS)) + r")()$"}[ref]
 m = list(re.finditer(PAT, raw))
 for x, y in zip(m, m[1:] + [None]):

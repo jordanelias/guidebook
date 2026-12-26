@@ -2676,5 +2676,119 @@
 "new": "verified",
 "changed": true,
 "dry_run": false
+},
+"v7604.last": {
+"extraction_id": 7604,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7624.last": {
+"extraction_id": 7624,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7808.last": {
+"extraction_id": 7808,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7875.last": {
+"extraction_id": 7875,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7890.last": {
+"extraction_id": 7890,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4202": {
+"translation_id": 4202,
+"status": "reviewed",
+"dry_run": false
+},
+"v8041.last": {
+"extraction_id": 8041,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v8044.last": {
+"extraction_id": 8044,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v8054.last": {
+"extraction_id": 8054,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v8055.last": {
+"extraction_id": 8055,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v8099.last": {
+"extraction_id": 8099,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v8104.last": {
+"extraction_id": 8104,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v8070.last_2": {
+"extraction_id": 8070,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4200": {
+"translation_id": 4200,
+"status": "reviewed",
+"dry_run": false
+},
+"v8107.last_2": {
+"extraction_id": 8107,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
 }
 }
