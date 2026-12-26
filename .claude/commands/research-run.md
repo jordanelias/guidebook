@@ -117,8 +117,11 @@ retrieved; it is first in line the next time the topic is taken.
   check).
 - Mint the terms and parameters a reading found (`add-term`, `add-parameter`) before `record-scan --mode catalogue`: a catalogue reading
   covers the parameters that existed when it was recorded.
-- A wrong quote, or a qualitative value that should be other words of the quote, is not corrected in place and not by hand:
-  `retire-extraction`, then write the row again.
+- A figure's wrong quote, or a qualitative value that should be other words of the quote, is not corrected in place and not by hand:
+  `retire-extraction`, then write the row again. The copied words of a clause, an observed phrase or a relation are corrected from
+  the saved file with `correct-cell`.
+- Where `full_text.py` says a page's text is likely incomplete, read that page's image (`page_image.py`) before recording what the
+  source says there or that it says nothing.
 - Each identity group that figures of a tier 1 to 3 source are linked to has a grade for that source (`add-population-match`, which takes
   identity codes); the grade says who was studied, whatever the link's basis.
 - A source whose grade waits on an open OD question is not regraded by a later run. OD-177 to OD-182 are answered (ledger,

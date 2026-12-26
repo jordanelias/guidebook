@@ -439,6 +439,27 @@ try:
                                           "Fourth paragraph, other section.", "Figure caption text.",
                                           "Methods", "Setting", "Results"]),
            h5.stdout + h5.stderr + h5w.stderr + repr(h5lines))
+    # H06 (GAP-1087, GAP-1090): a line that is a picture is not in the text, and the page still has text. A logo at one
+    # place on every page and a picture under words of the text layer are not such lines.
+    if have_mupdf:
+        doc = pymupdf.open()
+        shade = lambda g: pymupdf.Pixmap(pymupdf.csGRAY, 4, 4, bytes([g]) * 16, False)  # noqa: E731
+        for n in range(1, 5):
+            page = doc.new_page()
+            page.insert_text((72, 100), f"Fixture picture page {n}.")
+            page.insert_image((72, 20, 200, 40), pixmap=shade(10), keep_proportion=False)        # the logo
+        doc[1].insert_image((72, 200, 400, 212), pixmap=shade(60), keep_proportion=False)        # a lost line
+        doc[1].insert_image((72, 300, 100, 312), pixmap=shade(70), keep_proportion=False)        # too short to be one
+        doc[1].insert_image((72, 320, 400, 700), pixmap=shade(80), keep_proportion=False)        # too tall: a figure
+        doc[2].insert_image((60, 88, 300, 104), pixmap=shade(90), keep_proportion=False)         # under the page's text
+        pic_body = doc.tobytes()
+        put("fixture-pictures.pdf", pic_body, REF_X)
+        h6 = run("--ref-id", REF_X, "--session", S, "--artefact", "fixture-pictures.pdf", "--dry-run",
+                 script="research/full_text.py")
+        record("H06", "full_text.py names the pages, and how many on each, whose lines are pictures the text leaves "
+               "out; a logo on every page and a picture under text are not counted",
+               h6.returncode == 0 and "TEXT LIKELY INCOMPLETE on 1 page(s)" in h6.stdout
+               and "Page (pictures): 2 (1) --" in h6.stdout, h6.stdout + h6.stderr)
     s10 = attempt(scan, sc(text_scope="full", file_sha256=FULL_SHA, open_pass_done=True), S)
     record("S10", "'full' over the whole derived text lands, 3 of 3",
            s10.get("pages_read") == 3 and s10.get("pages_total") == 3, s10)
@@ -1562,32 +1583,39 @@ try:
             seed_row(T27[0], "t26 pair", lang=db._alias_language(sqlite3.connect(DB), LJ_TWO[0]), jur=LJ_TWO[1])
             kw2 = dict(language=LJ_TWO[0], source_url="https://example.org/t26", source_clause="2.3",
                        attestation="instrument")
-            c16 = [refusal(aliasfn, T27[5], None, "SYNONYM", S, alias="t26 legacy", **base_kw),
-                   refusal(aliasfn, T27[0], None, "SYNONYM", S, alias="t26 pair", jurisdiction=LJ_TWO[2], **kw2),
-                   ]
+            legacy = refusal(aliasfn, T27[5], None, "SYNONYM", S, alias="t26 legacy", **base_kw)
+            # a seed held for another jurisdiction is not promoted and not in the way (GAP-1062): a new row, on both
+            # routes, a source with NO jurisdiction included
+            held_rows = lambda term, form: q(  # noqa: E731
+                "SELECT attestation, jurisdiction FROM term_aliases WHERE term_id=? AND alias=? ORDER BY form_id", term, form)
+            c16 = [attempt(aliasfn, T27[0], None, "SYNONYM", S, alias="t26 pair", jurisdiction=LJ_TWO[2], **kw2)]
+            beside = [held_rows(T27[0], "t26 pair")]
             seed_row(T27[5], "corridor route", jur="TASK-FIXTURE-J")
-            c16.append(refusal(aliasfn, T27[5], make_obs(T27[5], "corridor route", "PDF page 2 / T026j"),
-                               "SYNONYM", S))
-            # a source with NO jurisdiction does not promote a row that carries one
+            c16.append(attempt(aliasfn, T27[5], make_obs(T27[5], "corridor route", "PDF page 2 / T026j"), "SYNONYM", S))
+            beside.append(held_rows(T27[5], "corridor route"))
             seed_row(T27[5], "door leaf", jur=REF_A_ROW[3] or "US")
             o_nj = make_obs(T27[5], "door leaf", "PDF page 1 / T026n")
             x("UPDATE evidence_sources SET jurisdiction=NULL WHERE ref_id=?", REF_A)
-            c16.append(refusal(aliasfn, T27[5], o_nj, "SYNONYM", S))
+            c16.append(attempt(aliasfn, T27[5], o_nj, "SYNONYM", S))
             x("UPDATE evidence_sources SET jurisdiction=? WHERE ref_id=?", REF_A_ROW[3], REF_A)
+            beside.append(held_rows(T27[5], "door leaf"))
             SD2 = "session_2026-11-13-t026-promoter"
             p16 = attempt(aliasfn, T27[0], None, "SYNONYM", SD2, alias="t26 pair", jurisdiction=LJ_TWO[1], **kw2)
             row16 = q("SELECT attestation, jurisdiction, created_by_session, updated_by_session FROM term_aliases "
-                      "WHERE term_id=? AND alias='t26 pair'", T27[0])
+                      "WHERE term_id=? AND alias='t26 pair' AND jurisdiction=?", T27[0], LJ_TWO[1])
             g16 = run("--session", SD2, script="audit/research_batch_dod.py")
-            record("T026-16", "promotion is refused for a legacy TRANSLATION row and for a held jurisdiction "
-                   "that is not the attesting one (both routes, a source with none included); a promotion "
-                   "keeps created_by_session, sets updated_by_session, and R11's scope counts it",
-                   c16[0] and "legacy type" in c16[0] and c16[1] and "jurisdiction" in c16[1]
-                   and c16[2] and "jurisdiction" in c16[2] and c16[3] and "jurisdiction" in c16[3]
+            record("T026-16", "promotion is refused for a legacy TRANSLATION row; a seed held for a jurisdiction that is "
+                   "not the attesting one (both routes, a source with none included) is left as it stands and the "
+                   "occurrence is a new row (GAP-1062); a promotion keeps created_by_session, sets "
+                   "updated_by_session, and R11's scope counts it",
+                   legacy and "legacy type" in legacy and all(r_.get("form_id") and not r_.get("promoted") for r_ in c16)
+                   and beside == [[("model_seed", LJ_TWO[1]), ("instrument", LJ_TWO[2])],
+                                  [("model_seed", "TASK-FIXTURE-J"), ("other_source", REF_A_ROW[3])],
+                                  [("model_seed", REF_A_ROW[3] or "US"), ("other_source", None)]]
                    and p16.get("promoted") is True
                    and row16 == [("instrument", LJ_TWO[1], T26S, SD2)]
                    and "1 alias(es) written by this batch" in g16.stdout,
-                   (c16, p16, row16, g16.stdout[-400:]))
+                   (legacy, c16, beside, p16, row16, g16.stdout[-400:]))
 
             # T026-17 (finding 10), as T-028 leaves it: the junction points by form_id, so a corrected
             # spelling is still the form the search fired, and a vanished form is refused.

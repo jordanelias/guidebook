@@ -210,9 +210,9 @@ record("IR-13", "refused: a type no writer gives, one outside the CHECK, the val
        "itself), an unknown row, no reason, another table", all(w in (s or "") for w, s in zip(wants, said)), said)
 cl = q("SELECT clause_id, loc_section FROM source_clauses WHERE loc_section IS NOT NULL AND loc_paragraph IS NOT NULL LIMIT 1")[0]
 db.correct_cell("source_clauses", cl[0], {"loc_section": "TASK-FIXTURE section", "loc_paragraph": None}, "misread", S)
-record("IR-14", "two labels of a clause move together, one of them emptied; its text is not correctable",
+record("IR-14", "two labels of a clause move together, one of them emptied; which reading it is from is not correctable",
        q("SELECT loc_section, loc_paragraph FROM source_clauses WHERE clause_id=?", cl[0]) == [("TASK-FIXTURE section", None)]
-       and "not correctable" in refusal(db.correct_cell, "source_clauses", cl[0], {"clause_text": "x"}, "r", S))
+       and "not correctable" in refusal(db.correct_cell, "source_clauses", cl[0], {"scan_id": "1"}, "r", S))
 ran = q("SELECT exec_id FROM search_executions WHERE results_found > 0 LIMIT 1")[0][0]
 filed = q("SELECT e.exec_id FROM search_executions e JOIN search_candidates c USING (exec_id) WHERE e.slug IS NOT NULL LIMIT 1")[0][0]
 zero = q("SELECT exec_id FROM search_executions WHERE absence_class='wrong_index' AND deferred_reason IS NULL AND "
@@ -275,6 +275,106 @@ record("IR-28", "a figure's setting and place are corrected in place, the old wo
        "emptied cell, its value, its quote, a harm flag with nothing said to fall short", now[:2] == ("right", "9") and f"setting {was!r} -> 'right'" in now[2]
        and all(w in (s or "") for w, s in zip(("was retired", "never emptied", "not correctable", "not correctable", "already", "what fell short"), said)), (now, said))
 
+# ---- copied words, and the cells no verb reached (GAP-1049, 1050, 1055, 1064, 1074, 1075, 1086, 1091, 1093) ------------
+
+
+def scoped(text, ref):
+    return bool(text) and db._saved_text_has(text, ref)
+
+
+def shorter(text):
+    """The text less its last word: still a passage of the same file."""
+    return text.rsplit(None, 1)[0]
+
+
+clid, ref, words = next(r for r in q(
+    "SELECT c.clause_id, s.ref_id, c.clause_text FROM source_clauses c JOIN source_scans s USING (scan_id) WHERE "
+    "length(c.clause_text) > 80 AND c.clause_id NOT IN (SELECT clause_id FROM source_value_extractions WHERE clause_id "
+    "IS NOT NULL) ORDER BY c.clause_id") if scoped(r[2], r[1]))
+bad = refusal(db.correct_cell, "source_clauses", clid, {"clause_text": "TASK-FIXTURE words no file holds"}, "r", S)
+db.correct_cell("source_clauses", clid, {"clause_text": shorter(words)}, "TASK-FIXTURE cut", S)
+now, note = q("SELECT clause_text, notes FROM source_clauses WHERE clause_id=?", clid)[0]
+used, claim = next((r for r in q(
+    "SELECT c.clause_id, x.claim_text FROM source_clauses c JOIN source_scans s USING (scan_id) JOIN "
+    "source_value_extractions x ON x.clause_id=c.clause_id WHERE x.retired_at IS NULL AND x.claim_text IS NOT NULL "
+    "ORDER BY c.clause_id")))
+held_words, held_ref = q("SELECT c.clause_text, s.ref_id FROM source_clauses c JOIN source_scans s USING (scan_id) "
+                         "WHERE c.clause_id=?", used)[0]
+drops = refusal(db.correct_cell, "source_clauses", used, {"clause_text": claim[:len(claim) // 2]}, "r", S)
+record("IR-35", "a clause's words are corrected to another passage of the file read, the old words not copied into its "
+       "note (they are never shown); refused: words the file does not hold, and words that drop a figure's quote",
+       "not a passage" in (bad or "") and now == shorter(words) and "clause_text rewritten" in note and words not in note
+       and "not inside" in (drops or ""), (bad, note, drops))
+
+oid, ref, form, quote = next(r for r in q(
+    "SELECT observation_id, ref_id, surface_form, context_quote FROM observed_terms WHERE context_quote IS NOT NULL "
+    "ORDER BY observation_id") if scoped(r[3], r[1]) and retrieval_log.phrase_in_quote(r[2], shorter(r[3]))
+    and len(r[3]) > 80)
+said = [refusal(db.correct_cell, "observed_terms", oid, {"context_quote": v}, "r", S)
+        for v in (f"{form} TASK-FIXTURE words no file holds", None, next(
+            w for w in quote.split() if len(w) > 3 and not retrieval_log.phrase_in_quote(form, w)))]
+db.correct_cell("observed_terms", oid, {"context_quote": shorter(quote)}, "TASK-FIXTURE", S)
+now, note = q("SELECT context_quote, notes FROM observed_terms WHERE observation_id=?", oid)[0]
+record("IR-36", "an observed phrase's quote is corrected to words saved for its source, the old quote kept in its "
+       "notes; refused: words no file holds, an emptied quote, words without the phrase",
+       all(w in (s or "") for w, s in zip(("not in a file saved", "not in a file saved", "does not occur inside"), said))
+       and now == shorter(quote) and repr(quote) in note, (said, now, note))
+
+rel, ref, quote = next(r for r in q(
+    "SELECT r.relation_id, x.ref_id, r.quote FROM extraction_relations r JOIN source_value_extractions x ON "
+    "x.extraction_id=r.from_extraction_id WHERE r.to_label IS NOT NULL AND r.to_kind <> 'unnamed' ORDER BY 1")
+    if scoped(r[2], r[1]) and len(r[2]) > 40)
+hand("UPDATE extraction_relations SET stated='inferred', to_label='TASK-FIXTURE referent' WHERE relation_id=?", rel)
+said = [refusal(db.correct_cell, "extraction_relations", rel, v, "r", S) for v in (
+    {"quote": "TASK-FIXTURE words no file holds"}, {"stated": "named"}, {"stated": "nope"},
+    {"to_kind": "unnamed"}, {"to_kind": None})]
+db.correct_cell("extraction_relations", rel, {"quote": shorter(quote), "stated": "unnamed", "to_kind": "unnamed"},
+                "TASK-FIXTURE", S)
+now = q("SELECT quote, stated, to_kind, notes FROM extraction_relations WHERE relation_id=?", rel)[0]
+row_edge = q("SELECT relation_id FROM extraction_relations WHERE to_extraction_id IS NOT NULL LIMIT 1")[0][0]
+said.append(refusal(db.correct_cell, "extraction_relations", row_edge, {"to_kind": "standard"}, "r", S))
+record("IR-37", "a relation's quote, stated and to_kind are corrected, together where the schema ties them; refused: a "
+       "quote no file holds, named where the quote lacks the label, a word outside the CHECK, unnamed against a stated "
+       "referent, a label left without a kind, a kind on a row referent",
+       now[:3] == (shorter(quote), "unnamed", "unnamed") and "'inferred' -> 'unnamed'" in now[3]
+       and all(w in (s or "") for w, s in zip(("not in a file saved", "does not hold that label", "does not accept",
+                                               "schema refuses", "row referent", "row referent"), said)), (now, said))
+
+gap = q("SELECT gap_id FROM gaps LIMIT 1")[0][0]
+db.correct_cell("gaps", gap, {"section": "TASK-FIXTURE section"}, "TASK-FIXTURE", S)
+cand = q("SELECT candidate_id FROM search_candidates WHERE tier_guess=5 LIMIT 1")[0][0]
+word = refusal(db.correct_cell, "search_candidates", cand, {"tier_guess": "Co-1"}, "r", S)
+high = refusal(db.correct_cell, "search_candidates", cand, {"tier_guess": "9"}, "r", S)
+db.correct_cell("search_candidates", cand, {"tier_guess": "3"}, "TASK-FIXTURE", S)
+three = q("SELECT tier_guess FROM search_candidates WHERE candidate_id=?", cand)
+db.correct_cell("search_candidates", cand, {"tier_guess": None}, "TASK-FIXTURE", S)
+record("IR-38", "a gap's section and a candidate's guessed tier are corrected or the guess emptied; a tier that is no "
+       "number from 1 to 6 is refused",
+       q("SELECT section FROM gaps WHERE gap_id=?", gap) == [("TASK-FIXTURE section",)] and three == [(3,)]
+       and q("SELECT tier_guess FROM search_candidates WHERE candidate_id=?", cand) == [(None,)]
+       and "schema refuses" in (word or "") and "schema refuses" in (high or ""), (word, high))
+
+mid, ref = q("SELECT match_id, ref_id FROM evidence_population_match WHERE study_population IS NOT NULL LIMIT 1")[0]
+db.correct_cell("evidence_population_match", mid, {"study_population": "TASK-FIXTURE people"}, "TASK-FIXTURE", S)
+now = q("SELECT study_population, mismatch_note FROM evidence_population_match WHERE match_id=?", mid)[0]
+pref, pwords = q("SELECT x.ref_id, l.basis_text FROM v_live_lens_links l JOIN source_value_extractions x USING "
+                 "(extraction_id) WHERE l.basis='study_participants' LIMIT 1")[0]
+rows = [m for (m,) in q("SELECT match_id FROM evidence_population_match WHERE ref_id=?", pref)]
+for m in rows[1:]:
+    hand("UPDATE evidence_population_match SET study_population='TASK-FIXTURE other' WHERE match_id=?", m)
+hand("UPDATE evidence_population_match SET study_population=? WHERE match_id=?", pwords, rows[0])
+drops = refusal(db.correct_cell, "evidence_population_match", rows[0], {"study_population": "TASK-FIXTURE nobody"}, "r", S)
+record("IR-39", "a study population is corrected; refused where it drops the words a live lens link rests on",
+       now[0] == "TASK-FIXTURE people" and "study_population" in now[1] and "which the new text drops" in (drops or ""),
+       (now, drops))
+
+con = q("SELECT conflict_id FROM conflicts LIMIT 1")[0][0]
+blank = refusal(db.update_conflict, con, S, domain="  ")
+db.update_conflict(con, S, domain="TASK-FIXTURE domain")
+record("IR-40", "update-conflict corrects a conflict's domain and refuses a blank one",
+       q("SELECT domain FROM conflicts WHERE conflict_id=?", con) == [("TASK-FIXTURE domain",)] and "blank" in (blank or ""),
+       blank)
+
 # ---- the smaller writer repairs ---------------------------------------------------------------------------------------
 par, = q("SELECT parameter_id FROM base_parameters WHERE status='active' AND parameter_id NOT IN "
          "(SELECT parameter_id FROM gaps WHERE parameter_id IS NOT NULL) AND parameter_id NOT IN "
@@ -315,7 +415,7 @@ record("IR-34", "add-gap takes each twin named with its own --distinct-from",
        filed3.returncode == 0 and q("SELECT COUNT(*) FROM gaps")[0][0] == n_gaps + 1, filed3.stderr[-400:])
 
 plan = ["log-search", "--slug", other, "--language", "EN", "--engine", "web", "--depth-method", "scoping", "--query-text",
-        "TASK-FIXTURE", "--prior-expectation", "none"]
+        "TASK-FIXTURE", "--prior-expectation", "nothing expected"]
 p1, p2 = cli(*plan, "--dry-run"), cli(*plan)
 record("IR-19", "the plan of a search (--dry-run) needs no absence class; the logged row still does",
        p1.returncode == 0 and p2.returncode != 0 and "--absence-class" in p2.stderr, (p1.stderr, p2.stderr))
