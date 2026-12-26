@@ -52,7 +52,7 @@ Three searches in English for the international standards body ISO, one of each 
 
 ## What was not done, and why
 
-- **Rule R1 fails for this run:** the two statements were admitted before its own searches for disabled people's work. Both are such work, found by such a search in run 16.
+- **Rule R1 fails for this run:** the two statements were admitted before its own searches for disabled people's work. Both are such work, found by run 16's search for it (search 575), and the database says so. No exemption was written, on the coordinating session's word; the check is being corrected so that it reads that link.
 - The Finnish decrees on handrails, guards, outer doors and exits, and the ministry's guide (GAP-1147); the Canadian codes and standards on alarms (GAP-1148).
 - No direction was set: no sentence read says that more or less of a measure is better for disabled people.
 - No page was rendered. Economics was not searched or recorded.
