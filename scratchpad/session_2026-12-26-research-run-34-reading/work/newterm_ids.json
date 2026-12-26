@@ -1,0 +1,132 @@
+{
+"oload": {
+"observation_id": 1931,
+"created": true,
+"verbatim": "scoped"
+},
+"tload": {
+"term_id": "TERM-609",
+"canonical_en": "toilet strong enough for a heavy person",
+"adjudication_id": 1961,
+"from_surface_form": "belastning på mindst 375 kg",
+"from_ref_id": "REF-01269",
+"form_id": 4011,
+"form": "belastning på mindst 375 kg",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dload": {
+"term_id": "TERM-609",
+"canonical_en": "toilet strong enough for a heavy person",
+"declined": true,
+"reason": "A load in kilograms; no unit of weight is held, and it is told in words.",
+"created_by_session": "session_2026-12-26-research-run-34-reading",
+"dry_run": false
+},
+"obasin": {
+"observation_id": 1932,
+"created": true,
+"verbatim": "scoped"
+},
+"tbasin": {
+"term_id": "TERM-610",
+"canonical_en": "washbasin that people lean on",
+"adjudication_id": 1962,
+"from_surface_form": "Håndvasken benyttes ofte som støtte",
+"from_ref_id": "REF-01269",
+"form_id": 4012,
+"form": "Håndvasken benyttes ofte som støtte",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dbasin": {
+"term_id": "TERM-610",
+"canonical_en": "washbasin that people lean on",
+"declined": true,
+"reason": "A load in kilograms; no unit of weight is held, and it is told in words.",
+"created_by_session": "session_2026-12-26-research-run-34-reading",
+"dry_run": false
+},
+"ofloor": {
+"observation_id": 1933,
+"created": true,
+"verbatim": "scoped"
+},
+"tfloor": {
+"term_id": "TERM-611",
+"canonical_en": "floor strong enough for heavy people and aids",
+"adjudication_id": 1963,
+"from_surface_form": "punktbelastningen fra en bariatrisk person",
+"from_ref_id": "REF-01269",
+"form_id": 4013,
+"form": "punktbelastningen fra en bariatrisk person",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dfloor": {
+"term_id": "TERM-611",
+"canonical_en": "floor strong enough for heavy people and aids",
+"declined": true,
+"reason": "How it is built, not a quantity that a source sets.",
+"created_by_session": "session_2026-12-26-research-run-34-reading",
+"dry_run": false
+},
+"ostore": {
+"observation_id": 1934,
+"created": true,
+"verbatim": "scoped"
+},
+"ocharge": {
+"observation_id": 1935,
+"created": true,
+"verbatim": "scoped"
+},
+"tcharge": {
+"term_id": "TERM-612",
+"canonical_en": "charging point for electric cars",
+"adjudication_id": 1964,
+"from_surface_form": "El-lade standere",
+"from_ref_id": "REF-01268",
+"form_id": 4014,
+"form": "El-lade standere",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dcharge": {
+"term_id": "TERM-612",
+"canonical_en": "charging point for electric cars",
+"declined": true,
+"reason": "Room and step-free access, no figure given.",
+"created_by_session": "session_2026-12-26-research-run-34-reading",
+"dry_run": false
+},
+"tstore": {
+"term_id": "TERM-613",
+"canonical_en": "storage for mobility and lifting aids",
+"adjudication_id": 1965,
+"from_surface_form": "opbevaring til hjælpemidler",
+"from_ref_id": "REF-01269",
+"form_id": 4015,
+"form": "opbevaring til hjælpemidler",
+"form_language": "da",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dstore": {
+"term_id": "TERM-613",
+"canonical_en": "storage for mobility and lifting aids",
+"declined": true,
+"reason": "The source gives no size.",
+"created_by_session": "session_2026-12-26-research-run-34-reading",
+"dry_run": false
+}
+}

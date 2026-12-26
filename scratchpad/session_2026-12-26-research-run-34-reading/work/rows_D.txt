@@ -1,0 +1,246 @@
+@h1 7 The_council_of_disabled_people,_aims_for_local_plans
+Q Alle handicapparkeringspladser i kommune skal have fast, jævn belægning i form af fliser, asfalt eller beton.
+C {da}; parking bays for disabled people
+R {own}
+S T194 q § skal have fast, jævn belægning i form af fliser, asfalt eller beton
+L MOB d465 A-REACH § c § handicapparkeringspladser § The bays are for people with a disabled parking permit, many of whom use a wheelchair or walk with difficulty
+E All disabled parking bays in the municipality must have a firm, even surface of slabs, asphalt or concrete.
+
+@hc1 7 The_council_of_disabled_people,_aims_for_local_plans
+Q Alle kanter og kantsten med tilknytning til fortove, stier og gangbaner
+C {da}; kerbs that people on foot or wheels cross
+R {cd}
+S P3 q § kantsten med tilknytning til fortove, stier og gangbaner
+{Hw}
+E All edges and kerbs connected with pavements, paths and footways
+
+@h2 7 The_council_of_disabled_people,_aims_for_local_plans
+Q Alle kanter og kantsten med tilknytning til fortove, stier og gangbaner skal udføres med nedsænket kantsten og en niveaufri udligning (nul kant) med lav hældning på 5-10%.
+C {da}; slope of the short ramp at a dropped kerb with no edge; the model wording on page 18 asks for at most 5 percent
+R {own}
+S P3 r § 5 to 10 § % § between § 5-10%
+{Hw}
+K hc1 § named
+E All edges and kerbs connected with pavements, paths and footways must be made with a dropped kerb and a step-free transition (zero edge) with a low slope of 5-10%.
+
+@h3 17 Parking
+Q skal der anlægges minimum én plads, der er 3,5 m bred og 5 m lang og minimum én plads, der er 4,5 m bred og 9 m lang.
+C {dh}; parking bays for cars with a disabled parking permit
+R {own}
+S P96 n § 3.5 § m § >= § 3,5 m § width of one bay at least, 5 m long
+S P96 n § 5 § m § >= § § length of the bay 3.5 m wide
+S P96 n § 4.5 § m § >= § 4,5 m § width of one more bay at least, 9 m long, with room for a lift at the side or back of the car
+S P96 n § 9 § m § >= § § length of the bay 4.5 m wide, with room for a lift at the back of the car
+{Hp}
+E there must be made at least one bay that is 3.5 m wide and 5 m long and at least one bay that is 4.5 m wide and 9 m long.
+
+@h4 17 Parking,_small_car_parks
+Q Pladsen skal være min 4,5 m bred og 5 m lang med ekstra plads på 3 m bagud til en eventuel lift.
+C {dh}; small car park with one bay for a car with a disabled parking permit
+R {own}
+S P96 n § 4.5 § m § >= § 4,5 m § width
+S P96 n § 5 § m § >= § § length, without the 3 m behind
+S P97 n § 3 § m § >= § § length of the free room behind the bay for a lift
+{Hp}
+E The bay must be at least 4.5 m wide and 5 m long with extra room of 3 m behind for a possible lift.
+
+@h5 17 Parking
+Q Pladserne skal skiltes og brugsarealet skal være tydeligt markeret i/på belægningen, så andre biler ikke parkerer for tæt på bilerne med handicapparkeringstilladelse.
+C {dh}; parking bays for cars with a disabled parking permit
+R {own}
+S T027 q § Pladserne skal skiltes og brugsarealet skal være tydeligt markeret i/på belægningen
+{Hp}
+E The bays must be signed and the area in use must be clearly marked in/on the paving, so that other cars do not park too close to the cars with a disabled parking permit.
+
+@h6 17 Parking
+Q Ved parkeringsarealer, hvor belægningen er grus, græs eller anden løs belægning, skal det sikres, at der er parkeringspladser med jævn, fast og intakt belægning
+C {dh}; car park of gravel, grass or other loose surface; bays for cars with a disabled parking permit
+R {own}
+S T194 q § skal det sikres, at der er parkeringspladser med jævn, fast og intakt belægning
+{Hp}
+E In car parks where the surface is gravel, grass or another loose surface, it must be ensured that there are bays with an even, firm and intact surface
+
+@h7 17 Parking
+Q skal anlægges med en jævn, fast og vandret belægning – dog tillades en hældning på op til 25 ‰
+C {dh}; parking bay for a car with a disabled parking permit; only as far as ordinary drainage needs it; 25 per thousand is 2.5 percent, and no unit for per thousand is held
+R {own}
+S P111 q § dog tillades en hældning på op til 25 ‰
+{Hp}
+E must be made with an even, firm and level surface – though a slope of up to 25 ‰ is allowed
+
+@h8 17 Paths_and_ways_to_a_building
+Q Adgangsveje frem til indgange skal være minimum 130 cm, 150 cm eller 180 cm brede afhængig af hyppigheden af trafik på området
+C {dh}; way to the entrance of a building, the width chosen by how much traffic there is
+R {own}
+S P4 n § 130 § cm § >= § § the least of three widths
+S P4 n § 150 § cm § >= § § the middle one of three widths
+S P4 n § 180 § cm § >= § § the greatest of three widths
+{Hw}
+E Access ways up to entrances must be at least 130 cm, 150 cm or 180 cm wide depending on how much traffic there is in the area
+
+@h9 17 Paths_and_ways_to_a_building
+Q Gangbanen skal være sammenhængende med ens belægning i hele bredden, så hjælpemidler kan benyttes enten på hjul eller i forening med en gående person.
+C {dh}; footway to a building, of asphalt, concrete, cement or slabs with an even surface
+R {own}
+S T194 q § skal være sammenhængende med ens belægning i hele bredden
+{Hw}
+L MOB d450 - § c § gående person § It is also for people who walk with an aid
+E The footway must be continuous with the same surface over its whole width, so that aids can be used either on wheels or together with a walking person.
+
+@h10 17 Paths_and_ways_to_a_building
+Q Gangbanen skal være tydelig og både visuelt og taktilt adskilt fra den øvrige belægning eller alternativt være forsynet med ledelinjer og opmærksomhedsfelter
+C {dh}; footway to a building
+R {own}
+S T450 q § både visuelt og taktilt adskilt fra den øvrige belægning
+S T010 q § eller alternativt være forsynet med ledelinjer og opmærksomhedsfelter
+{Hb}
+E The footway must be clear and both visually and tactilely separated from the other paving, or alternatively be provided with guide lines and attention fields
+
+@h11 17 Paths_and_ways_to_a_building
+Q Der må ikke anvendes chaussesten, brosten eller anden belægning med ujævn overflade på stisystemet rundt på området og frem til områdets faciliteter og bygninger.
+C {dh}; paths round a site and to its buildings
+R {own}
+S T194 q § Der må ikke anvendes chaussesten, brosten eller anden belægning med ujævn overflade
+{Hw}
+E Setts, cobbles or other paving with an uneven surface must not be used on the paths round the area and up to the area's facilities and buildings.
+
+@h12 17 Paths_and_ways_to_a_building
+Q Stisystemet skal have et logisk, intuitivt forløb og sikre adgang og orientering frem til områdets funktioner.
+C {dh}; paths round a site and to its entrances; the same means of finding the way throughout
+R {own}
+S T028 q § skal have et logisk, intuitivt forløb
+{Hb}
+L - d460 A-LOWLOAD § c § Orientering og wayfinding skal være let forståelig og intuitiv § A plain course asks little of memory and attention
+E The path system must have a logical, intuitive course and secure access and orientation up to the area's functions.
+
+@hc2 18 Paths_and_ways_to_a_building
+Q Alle kantsten og anden niveauspring ved begyndelsen af en sti eller en adgangsvej
+C {dh}; kerbs and other steps in level where a path or way begins
+R {cd}
+S P3 q § ved begyndelsen af en sti eller en adgangsvej
+{Hw}
+E All kerbs and other changes of level at the beginning of a path or an access way
+
+@h13 18 Paths_and_ways_to_a_building
+Q Alle kantsten og anden niveauspring ved begyndelsen af en sti eller en adgangsvej skal være nedsænket og anlagt med en rampe/udligning med en maks. hældning på 5 %.
+C {dh}; slope of the short ramp where a kerb or other step in level is lowered at the start of a path; page 7 of the same guide names 5 to 10 percent
+R {own}
+S P3 n § 5 § % § <=
+{Hw}
+K hc2 § named
+E All kerbs and other changes of level at the beginning of a path or an access way must be lowered and made with a ramp/transition with a max. slope of 5 %.
+
+@h14 18 Paths_and_ways_to_a_building
+Q Der skal anlægges opmærksomhedsfelter før udligningerne, som både taktilt og visuelt adskiller sig fra den øvrige belægning af hensyn til orienteringen
+C {dh}; before the short ramp of a dropped kerb
+R {own}
+S T010 q § Der skal anlægges opmærksomhedsfelter før udligningerne
+{Hb}
+E Attention fields must be laid before the transitions, which differ both tactilely and visually from the other paving for the sake of orientation
+
+@h15 18 Entrances
+Q Foran indgangsdøre, porte og låger skal der være anlagt et opmærksomhedsfelt i hele døren/lågens bredde, som er taktilt og visuelt anderledes end den øvrige belægning.
+C {dh}; before entrance doors, gates and wicket gates
+R {own}
+S T010 q § et opmærksomhedsfelt i hele døren/lågens bredde
+{Hb}
+E In front of entrance doors, gates and wickets there must be an attention field over the whole width of the door/gate, which is tactilely and visually different from the other paving.
+
+@h16 18 Entrances
+Q Hvis man ønsker at vælge en skraberist som opmærksomhedsfelt, skal risten være nedsænket i belægningen, så der ikke opstår kanter eller niveauspring, og hulstørrelsen skal maks. være 0,9 cm på den ene led
+C {dh}; grating for shoes that serves as the field to be felt before a door; clear size of its holes in one direction
+R {own}
+S P39 n § 0.9 § cm § <= § 0,9 cm
+S T138 q § skal risten være nedsænket i belægningen, så der ikke opstår kanter eller niveauspring
+{Hw}
+E If one wishes to choose a shoe-scraper grating as the attention field, the grating must be sunk into the paving so that no edges or changes of level arise, and the size of the holes must be max. 0.9 cm in one direction
+
+@h17 18 Entrances
+Q skal der anlægges en vandret flade svarende til krav i bygningsreglementet, så det er muligt at stå/holde med sine
+C {dh}; before entry panels and at all entrances and gates, and where people work entry systems, letter boxes and waste sorting; its size is left to the building regulations
+R {own}
+S T204 q § skal der anlægges en vandret flade
+{Hw}
+E a level area corresponding to the requirements of the building regulations must be made, so that it is possible to stand/stop with one's
+
+@h18 18 Lighting
+Q trapper og ramper skal være tydeligere belyst end det øvrige område
+C {dh}; outdoor lighting along paths to entrances; the sentence names entrances too
+R {own}
+S T469 q § skal være tydeligere belyst end det øvrige område
+L BLIND b210 - § c § synsnedsættelse § A person who sees little sees them by their light
+E stairs and ramps must be more clearly lit than the rest of the area
+
+@h19 18 Lighting
+Q Belysning skal være nedadvendt og må ikke virke blændende
+C {dh}; outdoor lighting
+R {own}
+S T195 q § må ikke virke blændende
+L BLIND b210 - § c § synsnedsættelse § A person who sees little is easily dazzled
+E Lighting must point downwards and must not dazzle
+
+@h20 18 Wayfinding
+Q En inkluderende orientering og wayfinding skal indeholde flere virkemidler, som kan opfattes med forskellige sanser og evner.
+C {dh}; outdoor area and way to buildings; colours, letters, numbers, raised patterns, braille, sound, pictograms, guide lines and fields to be felt are named
+R {own}
+S T028 q § skal indeholde flere virkemidler, som kan opfattes med forskellige sanser og evner
+{Hb}
+L DEAF b230 A-NOSOUND § c § Døve og hørehæmmede § What is told by more than one sense does not rest on sound alone
+E Inclusive orientation and wayfinding must contain several means that can be perceived with different senses and abilities.
+
+@h21 13 Municipal_plans
+Q vejkrydsninger for gående skal anlægges med nedsænket kantsten og suppleres med opmærksomheds- og retningsfelter ved alle nye overgange og hver gang man graver en eksisterende overgang op
+C {da}; crossings for people on foot, each time one is made or dug up
+R {own}
+S T010 q § suppleres med opmærksomheds- og retningsfelter
+{Hb}
+{Hw}
+E road crossings for people on foot must be made with a dropped kerb and supplemented with attention and direction fields at all new crossings and every time an existing crossing is dug up
+
+@h22 16 Caption
+Q At færdes over sand og blød belægning er vanskeligt for mange.
+C {da}; beach and other soft ground; a firm path makes it easier to come to sea and beach
+R {hf}
+S T194 q § At færdes over sand og blød belægning er vanskeligt for mange
+H sand and soft paving § At færdes over sand og blød belægning er vanskeligt for mange § unnamed § unnamed
+{Hw}
+E Moving over sand and soft paving is difficult for many.
+
+@h23 5 Caption
+Q En skranke hvor både gæster og medarbejdere kan være berørt af et handicap. En skranke i to højder gør det lettere at kommunikere i øjenhøjde.
+C {da}; counter where a guest or a member of staff may be disabled
+R {own}
+S T226 q § En skranke i to højder gør det lettere at kommunikere i øjenhøjde
+{Hw}
+E A counter where both guests and staff may be affected by a disability. A counter in two heights makes it easier to communicate at eye level.
+
+@h24 10 The_role_of_the_user_representatives
+Q Brugerinvolveringen bør være dækkende for de fleste brugere. Er gruppen for lille eller for dårligt repræsenteret, giver brugerinvolveringen et mangelfuldt resultat for bygherre.
+C {da}; disabled people heard when a building is planned; focus on needs and functions and not on solutions
+R {own}
+S T322 q § bør være dækkende for de fleste brugere
+E The involvement of users should cover most users. If the group is too small or too poorly represented, the involvement gives an inadequate result for the client.
+
+@h25 10 The_role_of_the_user_representatives
+Q Brugerinddragelse er ikke en ”blåstempling” af byggeriet og brugere bør ikke inddrages som ”gidsler”, der ”godkender” et projekt.
+C {da}; disabled people heard when a building is planned; it goes together with a review of access by outside professionals
+R {own}
+S T322 q § brugere bør ikke inddrages som ”gidsler”, der ”godkender” et projekt
+E The involvement of users is not a "stamp of approval" on the building, and users should not be drawn in as "hostages" who "approve" a project.
+
+@h26 15 Local_plans
+Q Hvis der f.eks. er omtalt et antal parkeringspladser i en lokalplan, men ikke er omtalt handicapparkeringspladser, kan man ikke senere kræve, at der anlægges handicapparkeringspladser
+C {da}; local plan that names parking bays and none for disabled people; it stands above the building regulations, even when an office becomes a clinic open to the public
+R {hf}
+S T027 q § kan man ikke senere kræve, at der anlægges handicapparkeringspladser
+H local plan that names parking bays and none for disabled people § kan man ikke senere kræve, at der anlægges handicapparkeringspladser § unnamed § unnamed
+{Hp}
+E If, for example, a number of parking bays is mentioned in a local plan but disabled parking bays are not mentioned, one cannot later demand that disabled parking bays be made
+
+@h27 19 Caption
+Q El-lade standere skal indrettes, så de kan bruges af biler med handicapparkeringstilladelse. Det betyder god plads til at færdes forbi parkerede biler til og fra ladestanderen samt niveaufri adgang.
+C {da}; charging points for electric cars
+R {own}
+S T:charge q § god plads til at færdes forbi parkerede biler til og fra ladestanderen samt niveaufri adgang
+{Hp}
+E Electric charging points must be laid out so that they can be used by cars with a disabled parking permit. This means plenty of room to move past parked cars to and from the charging point, and step-free access.

@@ -4,15 +4,21 @@ Block: @tag article place | Q quote start|end | C setting | R role words | L ide
 R: own = the document's own demand (claim, committee assertion, itself the root, stated and not measured, no device); otherwise role § root type § root ref § echo of § paradigm § device.
 {..} stands for a phrase of AB, chosen row by row to save typing. Usage: load.py FILE REF [--dry N | ctx]"""
 from lib import *
-F = {"REF-01266": S + "/tibs", "REF-01267": S + "/630a0ce5415bf152"}
-AB = dict(dc="derived_calculation", stc="static_turning_circle", mp="measurement_primary", c="claim", f="finding", d="condition", ca="committee_assertion", un="untraced", su="stated_unmeasured", nd="not_device_scoped", ip="instrumented_physical_measurement", fo="field_observation")
-PH = {'ud': 'outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody', 'sb': 'larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody', 'bo': 'homes, Denmark; advice of the Danish association of the blind that binds nobody',
- 'own': 'c § ca § self § - § su § nd', 'hf': 'f § un § - § - § su § nd',
- 'Lb': 'L BLIND b210 A-NOSIGHT § c § blinde og svagsynede § A person who sees little or nothing finds the way, the thing or the danger by it § REF-01266',
- 'Lv': 'L BLIND b210 - § c § svagsynede § A person who sees little sees it, or not, by its light, colour and contrast § REF-01266',
- 'Ld': 'L DEAFBLIND b230 A-TACTILE § c § hørehandicap § A person who neither sees nor hears well takes in the signal by touch § REF-01266',
- 'Lw': 'L MOB d465 A-REACH § c § mobility device § It decides whether a wheelchair or scooter and a helper have room § REF-00468'}
-def sp(t): return re.sub(r"\s+", " ", re.sub("[\u200b\u2060]", "", t)).strip()
+F = {"REF-01269": S + "/c0c043b0b5fec5b5", "REF-01268": S + "/e1df6b51cc65193c"}
+AB = dict(dc="derived_calculation", stc="static_turning_circle", mp="measurement_primary", c="claim", f="finding", d="condition", ca="committee_assertion", un="untraced", su="stated_unmeasured", nd="not_device_scoped", sw="swept_path_dynamic", fo="field_observation", bm="bariatric_manual", wr="walker_rollator", mx="mixed", ip="instrumented_physical_measurement")
+G = "advice for very heavy people, Denmark (2012), that binds nobody"
+PH = {'vo': 'bedroom or hospital ward; ' + G + '; tried in a full-size model with men of 205 to 300 kg', 'vb': 'bathroom; ' + G + '; tried in a full-size model with men of 205 to 300 kg', 'vk': 'hospital wards and homes; ' + G,
+ 'own': 'own', 't': 'c § mp § self § - § fo § nd', 'tr': 'c § mp § self § - § fo § wr', 'tb': 'c § mp § self § - § fo § bm', 'tm': 'c § mp § self § - § fo § mx', 'sb': 'c § mp § self § - § sw § bm', 'sm': 'c § mp § self § - § sw § mx', 'fm': 'f § mp § self § - § sw § mx', 'f0': 'f § mp § self § - § sw § nd', 'fb': 'f § mp § self § - § sw § bm', 'cd': 'd § ca § self § - § su § nd', 'hf': 'f § un § - § - § su § nd',
+ 'B': 'L BAR - A-SIZE § c § svært overvægtige personer § The guide tests and advises for very heavy people § REF-01269',
+ 'Bn': 'L BAR - A-SIZE § n § bariatriske person',
+ 'W': 'L MOB d465 A-REACH § c § kørestol § It decides whether a person moved on wheels, in a wheelchair or a like chair, gets through or round § REF-01269',
+ 'R': 'L MOB d450 - § c § rollator § It is the room a person who walks with a rollator needs § REF-01269',
+ 'K': 'L - d450 - § c § uden hjælpemiddel § It is the room a person who walks without an aid needs § REF-01269',
+ 'T': 'L MOB d420 - § c § behov for fysisk hjælp til forflytning § It is the room in which a person is helped from one seat or bed to another § REF-01269',
+ 'O': 'L - d530 A-SELFCARE § c § toilet § It decides whether the toilet can be used § REF-01269', 'V': 'L - d510 A-SELFCARE § c § håndvask § It decides whether a person can wash there § REF-01269', 'U': 'L - d510 A-SELFCARE § c § brusebad § It decides whether a person can shower there § REF-01269',
+ 'dh': 'model wording for a local plan, Denmark (2025), by local branches of the disabled people\'s organisations; an example to adapt, that binds nobody', 'da': 'local plans in Denmark (2025); advice of local branches of the disabled people\'s organisations that binds nobody',
+ 'Hw': 'L MOB d465 A-REACH § c § hjælpemidler på hjul § It decides whether people who use aids with wheels can get there and use it', 'Hb': 'L BLIND b210 A-NOSIGHT § c § helt uden syn § People who see little or nothing find the way by it', 'Hp': 'L MOB d465 A-REACH § c § handicapparkeringstilladelse § The bay is for drivers with a disabled parking permit; the extra room is for a lift on the car'}
+def sp(t): return re.sub(r"\s+", " ", re.sub("\u00ad\\s*", "", t)).strip()
 def ab(t): return re.sub(r"\{(\w+)\}", lambda m: PH[m[1]], t)
 name, ref = sys.argv[1:3]; ctxonly = sys.argv[3:] == ["ctx"]; dry = int(sys.argv[4]) if sys.argv[3:4] == ["--dry"] else 0
 raw = open(f"{R}/retrieval-log/{F[ref]}-full-text.txt", encoding="utf8").read(); PG, HD = {}, {}
@@ -35,7 +41,7 @@ def place(pg, at):
     if "/" in pg: return ["--source-section", f"{z}; page {pg.split('/')[-1]}"]
     p = "p. " + pg
     return ["--source-section", f"{z}, {p}", "--locator-scheme", "section", "--loc-section", z, "--loc-paragraph", p]
-n = 0; miss = []; ctx = {}
+later = []; n = 0; miss = []; ctx = {}
 for blk in re.split(r"\n\s*\n", open(f"{W}/rows_{name}.txt", encoding="utf8").read().strip()):
     ls = [ab(l) for l in blk.split("\n") if l.strip()]; tag, pg, *at = ls[0][1:].split(); c = {}
     for l in ls[1:]: c.setdefault(l[0], []).append([x.strip() for x in re.split(r"\s§(?!:)", l[2:])] if l[0] in "SRLH" else l[2:].strip())
@@ -69,6 +75,11 @@ for blk in re.split(r"\n\s*\n", open(f"{W}/rows_{name}.txt", encoding="utf8").re
         for x in L[1:]:
             for f, v in fl(x):
                 if v not in seen: seen.add(v); r(f"{t}.{v}", "add-lens-link", "--extraction-id", o["extraction_id"], f, v, *warr(x))
-        if "E" in c: r(f"{t}.en", "record-translation", "--source-table", "source_value_extractions", "--source-column", "claim_text", "--source-row-id", o["extraction_id"], "--target-language", "EN", "--stage", "judgment", "--text", c["E"][0], "--translator-kind", "model", "--translator-name", os.environ.get("WHO", "Claude, author instance of run 33"))
+        for k in c.get("K", []): later.append((t, o["extraction_id"], k, q))
+        if "E" in c: r(f"{t}.en", "record-translation", "--source-table", "source_value_extractions", "--source-column", "claim_text", "--source-row-id", o["extraction_id"], "--target-language", "EN", "--stage", "judgment", "--text", c["E"][0], "--translator-kind", "model", "--translator-name", os.environ.get("WHO", "Claude, author instance of run 34"))
+for t, i, k, q in later:   # K line: tag of the condition row § stated
+    tg, st = [x.strip() for x in k.split("§")]; o = r.d.get(tg)
+    if o: r(f"{t}.on.{tg}", "relate-extraction", "--from", i, "--relation", "condition_on", "--to-extraction", o["extraction_id"], "--stated", st, "--quote", q)
+    else: miss.append(f"{t}: no condition row {tg}")
 d = json.load(open(W + "/ctx.json")) if os.path.exists(W + "/ctx.json") else {}; d[name] = ctx; json.dump(d, open(W + "/ctx.json", "w"), ensure_ascii=False)
 print("rows", n, "problems", len(miss)); print("\n".join(miss)); r.end()
