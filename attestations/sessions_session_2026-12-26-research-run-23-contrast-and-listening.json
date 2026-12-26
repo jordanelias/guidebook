@@ -2,7 +2,7 @@
  "schema_version": "1.0",
  "session": "session_2026-12-26-research-run-23-contrast-and-listening",
  "artifact": "sessions/session_2026-12-26-research-run-23-contrast-and-listening.md",
- "doctrine_sha": "97594a10",
+ "doctrine_sha": "97594a1",
  "rules_in_scope": ["adherence-logging-and-attestation"],
  "per_rule_status": {
   "adherence-logging-and-attestation": {

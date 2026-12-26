@@ -96,3 +96,4 @@
 {"kind": "disposition", "refusal_id": "473ea106b32f48abb811d687d23ba8cb", "as": "retried", "gap_id": null, "reason": null, "ts": "2026-12-26 09:51:39.155671"}
 {"kind": "disposition", "refusal_id": "0f77715fcd4942d88408121e3b2fb3e5", "as": "retried", "gap_id": null, "reason": null, "ts": "2026-12-26 09:51:39.156588"}
 {"kind": "disposition", "refusal_id": "ad78fd83fd644c42985929fa3e80a876", "as": "retried", "gap_id": null, "reason": null, "ts": "2026-12-26 09:51:39.157465"}
+{"refusal_id": "877d7eff7cf94bffbc3ae5d379e6cb1f", "ts": "2026-12-26 09:53:56.031344", "session": "session_2026-12-26-research-run-23-contrast-and-listening", "script": "scripts/research/retrieval_log.py", "verb": "retrieval_log", "argv": ["--verify-authors"], "sentence": "retrieval_log.py: error: --session is required (or --verify-authors --all-sessions)", "db": "data/guidebook.db"}
