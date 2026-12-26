@@ -1,0 +1,31 @@
+{
+"rows": [
+{
+"id": 7807,
+"ref": "REF-01247",
+"subject": "ramp",
+"definition": "An inclined walking or wheeling surface, built as a discrete element, that bridges a level difference on a route. Excludes the running slope of paths, walkways and trails.",
+"claimed_value": "Ramps can help ease the ﬂow of conversation, minimizing hazards and inconvenience",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University; change of level on a way; as against stairs; not where the ramp is too narrow or has excessive switchbacks (3.2.5)",
+"quote": "Ramps can help ease the ﬂow of conversation, minimizing hazards and inconvenience.",
+"where": "3.2 p. 68",
+"english": null,
+"groups": [
+"DEAF (context): 'When people engaged in signed conversation' -- The passage is on people who sign while they walk",
+"d350 (context): 'When people engaged in signed conversation' -- The passage is on people who sign while they walk",
+"A-NOSOUND (context): 'When people engaged in signed conversation' -- The passage is on people who sign while they walk"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01247",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

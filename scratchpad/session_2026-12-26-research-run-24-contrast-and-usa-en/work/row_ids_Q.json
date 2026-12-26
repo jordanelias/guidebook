@@ -1,0 +1,38 @@
+{
+"q1": {
+"extraction_id": 7807,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 26661,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26662,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26663,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ramps can help ease the ﬂow of conversation, minimizing hazards and inconvenience",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+}
+}

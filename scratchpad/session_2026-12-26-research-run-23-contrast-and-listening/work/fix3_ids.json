@@ -1,0 +1,109 @@
+{
+"s7666": {
+"table": "source_value_extractions",
+"extraction_id": 7666,
+"was": {
+"setting": "stair closed during repair or upkeep: the only case in which the barrier with its low bar is asked for; minimum criterion, new buildings and renovation"
+},
+"now": {
+"setting": "stair closed during repair or upkeep: the case in which a barrier across it is asked for; its low bar is asked for only where the barrier is made of two horizontal bars; minimum criterion, new buildings and renovation"
+},
+"dry_run": false
+},
+"w7671": {
+"extraction_id": 7671,
+"field": "source_section",
+"old": null,
+"new": "ASR V3a.2, Anhang A1.7 (12), p. 12 (PDF p. 12)",
+"changed": true,
+"dry_run": false
+},
+"s7673": {
+"table": "source_value_extractions",
+"extraction_id": 7673,
+"was": {
+"setting": "sports buildings for professionals and for everyday sport, by the act on sports facilities; the doors of the toilet rooms meant for people who use a sports wheelchair; other toilet rooms keep 0.9 m"
+},
+"now": {
+"setting": "sports buildings for professionals and for everyday sport, by the act on sports facilities; the doors of the toilet rooms meant for people who use a sports wheelchair; where the toilet for disabled people is set up together with the general toilet room, the general toilet room is meant; other toilet rooms keep 0.9 m"
+},
+"dry_run": false
+},
+"s7675": {
+"table": "source_value_extractions",
+"extraction_id": 7675,
+"was": {
+"setting": "sign in a building; the greatest distance from which letters 300 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"now": {
+"setting": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 300 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"dry_run": false
+},
+"s7676": {
+"table": "source_value_extractions",
+"extraction_id": 7676,
+"was": {
+"setting": "sign in a building; the greatest distance from which letters 200 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"now": {
+"setting": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 200 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"dry_run": false
+},
+"s7677": {
+"table": "source_value_extractions",
+"extraction_id": 7677,
+"was": {
+"setting": "sign in a building; the greatest distance from which letters 150 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"now": {
+"setting": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 150 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"dry_run": false
+},
+"s7678": {
+"table": "source_value_extractions",
+"extraction_id": 7678,
+"was": {
+"setting": "sign in a building; the greatest distance from which letters 100 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"now": {
+"setting": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 100 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"dry_run": false
+},
+"s7679": {
+"table": "source_value_extractions",
+"extraction_id": 7679,
+"was": {
+"setting": "sign in a building; the greatest distance from which letters 75 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"now": {
+"setting": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 75 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"dry_run": false
+},
+"s7680": {
+"table": "source_value_extractions",
+"extraction_id": 7680,
+"was": {
+"setting": "sign in a building; the greatest distance from which letters 50 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"now": {
+"setting": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 50 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"dry_run": false
+},
+"s7681": {
+"table": "source_value_extractions",
+"extraction_id": 7681,
+"was": {
+"setting": "sign in a building; the greatest distance from which letters 25 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"now": {
+"setting": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 25 mm high are to be read; minimum criterion, new buildings and renovation"
+},
+"dry_run": false
+}
+}

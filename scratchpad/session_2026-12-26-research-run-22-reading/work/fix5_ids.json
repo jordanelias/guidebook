@@ -1,0 +1,167 @@
+{
+"s7551": {
+"table": "source_value_extractions",
+"extraction_id": 7551,
+"was": {
+"setting": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (a home on the third floor or higher); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work; diameter of the free space"
+},
+"now": {
+"setting": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (one where some home is entered on the third storey or higher, counting the entrance storey as the first); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work; diameter of the free space"
+},
+"dry_run": false
+},
+"s7552": {
+"table": "source_value_extractions",
+"extraction_id": 7552,
+"was": {
+"setting": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (a home on the third floor or higher); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work"
+},
+"now": {
+"setting": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (one where some home is entered on the third storey or higher, counting the entrance storey as the first); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work"
+},
+"dry_run": false
+},
+"s7553": {
+"table": "source_value_extractions",
+"extraction_id": 7553,
+"was": {
+"setting": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (a home on the third floor or higher); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work"
+},
+"now": {
+"setting": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (one where some home is entered on the third storey or higher, counting the entrance storey as the first); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work"
+},
+"dry_run": false
+},
+"s7562": {
+"table": "source_value_extractions",
+"extraction_id": 7562,
+"was": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7563": {
+"table": "source_value_extractions",
+"extraction_id": 7563,
+"was": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7564": {
+"table": "source_value_extractions",
+"extraction_id": 7564,
+"was": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); diameter of the free space"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); diameter of the free space"
+},
+"dry_run": false
+},
+"s7565": {
+"table": "source_value_extractions",
+"extraction_id": 7565,
+"was": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7566": {
+"table": "source_value_extractions",
+"extraction_id": 7566,
+"was": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); free space on both sides of the toilet, or in two toilets close together one with the free space on the left and one on the right"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); free space on both sides of the toilet, or in two toilets close together one with the free space on the left and one on the right"
+},
+"dry_run": false
+},
+"s7567": {
+"table": "source_value_extractions",
+"extraction_id": 7567,
+"was": {
+"setting": "accessible toilet in a building other than a home, instead of free space on both sides of one toilet; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29, instead of free space on both sides of one toilet; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7568": {
+"table": "source_value_extractions",
+"extraction_id": 7568,
+"was": {
+"setting": "accessible toilet in a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7569": {
+"table": "source_value_extractions",
+"extraction_id": 7569,
+"was": {
+"setting": "accessible toilet in a building other than a home; the alarm only if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; the alarm only if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7570": {
+"table": "source_value_extractions",
+"extraction_id": 7570,
+"was": {
+"setting": "accessible toilet in a building other than a home; the alarm only if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; the alarm only if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7572": {
+"table": "source_value_extractions",
+"extraction_id": 7572,
+"was": {
+"setting": "changing rooms, washing rooms, saunas and pools in buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "changing rooms, washing rooms, saunas and pools that suit disabled people, in buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"dry_run": false
+},
+"s7558": {
+"table": "source_value_extractions",
+"extraction_id": 7558,
+"was": {
+"setting": "residential building in Finland that must have a lift and has homes only for students in education that entitles to study support or only for people aged 18 to 29; the other homes need no accessible wash room"
+},
+"now": {
+"setting": "residential building in Finland that has homes only for students in education that entitles to study support or only for people aged 18 to 29; the other homes need no accessible wash room"
+},
+"dry_run": false
+},
+"s7559": {
+"table": "source_value_extractions",
+"extraction_id": 7559,
+"was": {
+"setting": "residential building in Finland that must have a lift and has homes only for students in education that entitles to study support or only for people aged 18 to 29; the other homes need no accessible wash room"
+},
+"now": {
+"setting": "residential building in Finland that has homes only for students in education that entitles to study support or only for people aged 18 to 29; the other homes need no accessible wash room"
+},
+"dry_run": false
+}
+}

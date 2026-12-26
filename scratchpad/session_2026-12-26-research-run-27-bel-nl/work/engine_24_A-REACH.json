@@ -1,0 +1,323 @@
+[
+ {
+  "value_min": null,
+  "value_max": 13.0,
+  "value_unit": "mm",
+  "value_note": "the figure is taken from a building rule or standard, and no study is recorded as confirming it; the figure shown (extraction 2379, extraction 6214), in place of 15 mm, was judged by a session to be the same case as the answer it replaces (extraction 5421); the judgment and its reason are recorded; 3 figure(s) from 2 source(s) are more accommodating than this answer and are held beside it, not judged to be the same case as this answer (REF-01018, REF-01178); the furthest is 5 mm (extraction 2758, extraction 3082)",
+  "value_notations": [
+   {
+    "notation": "mm",
+    "min": null,
+    "max": "13",
+    "min_mark": null,
+    "max_mark": "stated",
+    "stated": true,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": "REF-01120",
+  "direction_is_our_judgment": false,
+  "direction_lapsed": null,
+  "direction_lapsed_why": null,
+  "rule_graded": [],
+  "parameter_id": 24,
+  "lens": {
+   "identity_code": null,
+   "icf_code": null,
+   "needs_code": "A-REACH"
+  },
+  "lens_key": "A-REACH",
+  "slug": "threshold-and-level-access",
+  "note": "",
+  "state": "stated",
+  "design_scale": "universal",
+  "tier_basis": "T2",
+  "governing_refs": [
+   "REF-00987",
+   "REF-01203",
+   "REF-01223",
+   "REF-01234"
+  ],
+  "supporting_refs": [],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25cb",
+  "excluded_not_publishable": [],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "thin_extractions": [
+   2039,
+   2380,
+   2760,
+   3082,
+   3909,
+   4520,
+   6361,
+   6633,
+   7212,
+   7219,
+   8623
+  ],
+  "n_findings_left_out": 0,
+  "excluded_unusable": [],
+  "pending_for_direction": false,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "46266251a2923c6010b37189fc1a4f70e90615759844a12a9f3d51820576a8b0",
+  "n_sources": 15,
+  "n_extractions_in_lens": 36,
+  "n_extractions_outside_lens": 7,
+  "unkeyed_models": [
+   "identity_code",
+   "icf_code"
+  ],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-00987",
+   "REF-00992",
+   "REF-01017",
+   "REF-01018",
+   "REF-01031",
+   "REF-01032",
+   "REF-01120",
+   "REF-01178",
+   "REF-01192",
+   "REF-01203",
+   "REF-01223",
+   "REF-01233",
+   "REF-01234",
+   "REF-01251",
+   "REF-01252"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
+  "gates": [
+   {
+    "gate_id": 22,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "No threshold at all is better still: the British handbook asks for that first. Where there is one, the American rule allows 13 mm, with the part above 6.4 mm bevelled. An Australian rule for homes takes a level one, one of 5 mm with a rounded or bevelled edge, or a short ramp, and allows 15 mm at an outside door where these would let water in. Even a low threshold may be a barrier. In an American study of people in wheelchairs and on scooters, 44 percent of the tries at pushing through a door with a threshold of 6 mm took the greatest effort or failed, against 6 percent at a door with none; in pulling it was 18 percent against 11. The door with the threshold was also narrower and had a closer, so the threshold's own part is not known. In a Danish test one of 25 mm stopped three of ten people in wheelchairs and one of ten with a rollator. The French association of disabled people APF warns that a small one can catch what is fitted under a wheelchair."
+   }
+  ],
+  "convergence": {
+   "status": "single_axis",
+   "clinical": [
+    "REF-01203",
+    "REF-01223"
+   ],
+   "co1": [],
+   "co2": [],
+   "downw": [
+    "REF-01203",
+    "REF-01223",
+    "REF-01251"
+   ],
+   "disc": [
+    "REF-00987",
+    "REF-00992",
+    "REF-01017",
+    "REF-01018",
+    "REF-01031",
+    "REF-01032",
+    "REF-01120",
+    "REF-01178",
+    "REF-01192",
+    "REF-01233",
+    "REF-01234",
+    "REF-01252"
+   ],
+   "rationale": "single evidence axis: clinical",
+   "synth": null
+  },
+  "confidence": null,
+  "gap_register_id": null,
+  "specification_id": 178,
+  "convergence_id": 178,
+  "source_records": [
+   {
+    "ref_id": "REF-00987",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-00992",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01017",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01018",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01031",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01032",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01120",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01178",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01192",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01203",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01223",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01233",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01234",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01251",
+    "tier": 3,
+    "evidence_type": "grey",
+    "grain": "specific",
+    "grain_why": "default map",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01252",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   }
+  ]
+ }
+]

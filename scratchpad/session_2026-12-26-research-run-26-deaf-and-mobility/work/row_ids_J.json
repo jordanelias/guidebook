@@ -1,0 +1,3913 @@
+{
+"j1.1": {
+"extraction_id": 8108,
+"ref_id": "REF-00991",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27623,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27624,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27625,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j1.1.en": {
+"translation_id": 4203,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j1.2": {
+"extraction_id": 8109,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [
+{
+"link_id": 27626,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27627,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27628,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "自動的に開閉する構造その他の車椅子使用者が容易に開閉して通過できる構造",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j1.2.en": {
+"translation_id": 4204,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j1.3": {
+"extraction_id": 8110,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 27629,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27630,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27631,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "その前後に高低差がないこと",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j1.3.en": {
+"translation_id": 4205,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j2.1": {
+"extraction_id": 8111,
+"ref_id": "REF-00991",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27632,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27633,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27634,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j2.1.en": {
+"translation_id": 4206,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j2.2": {
+"extraction_id": 8112,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 27635,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27636,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27637,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "戸を設ける場合には、自動的に開閉する構造とし",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j2.2.en": {
+"translation_id": 4207,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j2.3": {
+"extraction_id": 8113,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 27638,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27639,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27640,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "その前後に高低差がないこと",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j2.3.en": {
+"translation_id": 4208,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j3.1": {
+"extraction_id": 8114,
+"ref_id": "REF-00991",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27641,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27642,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27643,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "180",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j3.1.en": {
+"translation_id": 4209,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j3.2": {
+"extraction_id": 8115,
+"ref_id": "REF-00991",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27644,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27645,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27646,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "140",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j3.2.en": {
+"translation_id": 4210,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j3.3": {
+"extraction_id": 8116,
+"ref_id": "REF-00991",
+"parameter_id": 65,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27647,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27648,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27649,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j3.3.en": {
+"translation_id": 4211,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j4": {
+"extraction_id": 8117,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 27650,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27651,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27652,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "粗面とし、又は滑りにくい材料で仕上げる",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j4.en": {
+"translation_id": 4212,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j5": {
+"extraction_id": 8118,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 27653,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27654,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 27655,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAFBLIND",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "点状ブロック等を敷設すること",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j5.en": {
+"translation_id": 4213,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j6.1": {
+"extraction_id": 8119,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [
+{
+"link_id": 27656,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27657,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27658,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "自動的に開閉する構造その他の車椅子使用者が容易に開閉して通過できる構造",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j6.1.en": {
+"translation_id": 4214,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j6.2": {
+"extraction_id": 8120,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 27659,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27660,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27661,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "その前後に高低差がないこと",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"j6.2.en": {
+"translation_id": 4215,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j7": {
+"extraction_id": 8121,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-251",
+"lens": [
+{
+"link_id": 27662,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27663,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 27664,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "当該戸の開閉により高齢者、障害者等の通行の安全上支障がないよう必要な措置を講ずること",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j7.en": {
+"translation_id": 4216,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j8": {
+"extraction_id": 8122,
+"ref_id": "REF-00991",
+"parameter_id": 77,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27665,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27666,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27667,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "突出物を設けないこと",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j8.en": {
+"translation_id": 4217,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j9": {
+"extraction_id": 8123,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-052",
+"lens": [
+{
+"link_id": 27668,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27669,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27670,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "休憩の用に供する設備を適切な位置に設けること",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j9.en": {
+"translation_id": 4218,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j10": {
+"extraction_id": 8124,
+"ref_id": "REF-00991",
+"parameter_id": 72,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27671,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27672,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27673,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "140",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j10.en": {
+"translation_id": 4219,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j11": {
+"extraction_id": 8125,
+"ref_id": "REF-00991",
+"parameter_id": 71,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27674,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27675,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27676,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "16",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j11.en": {
+"translation_id": 4220,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j12": {
+"extraction_id": 8126,
+"ref_id": "REF-00991",
+"parameter_id": 70,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27677,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27678,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27679,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "30",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j12.en": {
+"translation_id": 4221,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j13": {
+"extraction_id": 8127,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 27680,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27681,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27682,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "両側に手すりを設けること",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j13.en": {
+"translation_id": 4222,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j14": {
+"extraction_id": 8128,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 27683,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27684,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27685,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "粗面とし、又は滑りにくい材料で仕上げる",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j14.en": {
+"translation_id": 4223,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j15": {
+"extraction_id": 8129,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-381",
+"lens": [
+{
+"link_id": 27686,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27687,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27688,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "踏面の端部とその周囲の部分との色の明度、色相又は彩度の差が大きいこと",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j15.en": {
+"translation_id": 4224,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j16": {
+"extraction_id": 8130,
+"ref_id": "REF-00991",
+"parameter_id": 33,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27689,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27690,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27691,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "段鼻の突き出しその他のつまずきの原因となるものを設けない構造",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j16.en": {
+"translation_id": 4225,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j17": {
+"extraction_id": 8131,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 27692,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27693,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 27694,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAFBLIND",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "点状ブロック等を敷設すること",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j17.en": {
+"translation_id": 4226,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j18": {
+"extraction_id": 8132,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 27695,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27696,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27697,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "主たる階段は、回り階段でないこと",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j18.en": {
+"translation_id": 4227,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j19": {
+"extraction_id": 8133,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 27698,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27699,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27700,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "階段に代わり、又はこれに併設する傾斜路又はエレベーターその他の昇降機",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j19.en": {
+"translation_id": 4228,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j20.1": {
+"extraction_id": 8134,
+"ref_id": "REF-00991",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27701,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27702,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27703,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"j20.1.en": {
+"translation_id": 4229,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j20.2": {
+"extraction_id": 8135,
+"ref_id": "REF-00991",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27704,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27705,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27706,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"j20.2.en": {
+"translation_id": 4230,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j21": {
+"extraction_id": 8136,
+"ref_id": "REF-00991",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27707,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27708,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27709,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1:12",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j21.en": {
+"translation_id": 4231,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j22": {
+"extraction_id": 8137,
+"ref_id": "REF-00991",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27710,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27711,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27712,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j22.en": {
+"translation_id": 4232,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j23": {
+"extraction_id": 8138,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 27713,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27714,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27715,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "両側に手すりを設けること",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j23.en": {
+"translation_id": 4233,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j24": {
+"extraction_id": 8139,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 27716,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27717,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27718,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "粗面とし、又は滑りにくい材料で仕上げる",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"j24.en": {
+"translation_id": 4234,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j25": {
+"extraction_id": 8140,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 27719,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27720,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27721,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "その前後の廊下等との色の明度、色相又は彩度の差が大きいことによりその存在を容易に識別できる",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j25.en": {
+"translation_id": 4235,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j26": {
+"extraction_id": 8141,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 27722,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27723,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 27724,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAFBLIND",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "点状ブロック等を敷設すること",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"j26.en": {
+"translation_id": 4236,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j27": {
+"extraction_id": 8142,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 27725,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27726,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27727,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "両側に手すりを設けなければならない",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"j27.en": {
+"translation_id": 4237,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j28": {
+"extraction_id": 8143,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 27728,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27729,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27730,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "第一号に規定する階ごとに一以上設けなければならない",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j28.en": {
+"translation_id": 4238,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j29": {
+"extraction_id": 8144,
+"ref_id": "REF-00991",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27731,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27732,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27733,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"j29.en": {
+"translation_id": 4239,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j30": {
+"extraction_id": 8145,
+"ref_id": "REF-00991",
+"parameter_id": 94,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27734,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27735,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27736,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "135",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j30.en": {
+"translation_id": 4240,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j31": {
+"extraction_id": 8146,
+"ref_id": "REF-00991",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27737,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27738,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27739,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j31.en": {
+"translation_id": 4241,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j32": {
+"extraction_id": 8147,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-495",
+"lens": [
+{
+"link_id": 27740,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 27741,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 27742,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "籠が停止する予定の階及び籠の現在位置を表示する装置",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j32.en": {
+"translation_id": 4242,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j33": {
+"extraction_id": 8148,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-220",
+"lens": [
+{
+"link_id": 27743,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 27744,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 27745,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "到着する籠の昇降方向を表示する装置",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j33.en": {
+"translation_id": 4243,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j34.1": {
+"extraction_id": 8149,
+"ref_id": "REF-00991",
+"parameter_id": 94,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27746,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27747,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27748,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "140",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j34.1.en": {
+"translation_id": 4244,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j34.2": {
+"extraction_id": 8150,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 27749,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27750,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27751,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "車椅子の転回に支障がない構造",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j34.2.en": {
+"translation_id": 4245,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j35": {
+"extraction_id": 8151,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 27752,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27753,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 27754,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "車椅子使用者が利用しやすい位置に制御装置を設けること",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j35.en": {
+"translation_id": 4246,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j36": {
+"extraction_id": 8152,
+"ref_id": "REF-00991",
+"parameter_id": 94,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27755,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27756,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27757,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "160",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"j36.en": {
+"translation_id": 4247,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j37": {
+"extraction_id": 8153,
+"ref_id": "REF-00991",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27758,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27759,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27760,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"j37.en": {
+"translation_id": 4248,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j38": {
+"extraction_id": 8154,
+"ref_id": "REF-00991",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27761,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27762,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27763,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "180",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j38.en": {
+"translation_id": 4249,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j39.1": {
+"extraction_id": 8155,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-219",
+"lens": [
+{
+"link_id": 27764,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27765,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27766,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "籠が到着する階",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j39.1.en": {
+"translation_id": 4250,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j39.2": {
+"extraction_id": 8156,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-477",
+"lens": [
+{
+"link_id": 27767,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27768,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27769,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "籠及び昇降路の出入口の戸の閉鎖を音声により知らせる装置",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j39.2.en": {
+"translation_id": 4251,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j40": {
+"extraction_id": 8157,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-221",
+"lens": [
+{
+"link_id": 27770,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27771,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27772,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "点字その他国土交通大臣が定める方法により視覚障害者が円滑に操作することができる構造",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j40.en": {
+"translation_id": 4252,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j41": {
+"extraction_id": 8158,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-220",
+"lens": [
+{
+"link_id": 27773,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27774,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27775,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "到着する籠の昇降方向を音声により知らせる装置",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j41.en": {
+"translation_id": 4253,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j42": {
+"extraction_id": 8159,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 27776,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27777,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 27778,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "車椅子使用者用便房を一以上",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j42.en": {
+"translation_id": 4254,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j43.1": {
+"extraction_id": 8160,
+"ref_id": "REF-00991",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27779,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27780,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27781,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"j43.1.en": {
+"translation_id": 4255,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j43.2": {
+"extraction_id": 8161,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [
+{
+"link_id": 27782,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27783,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27784,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "自動的に開閉する構造その他の車椅子使用者が容易に開閉して通過できる構造",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"j43.2.en": {
+"translation_id": 4256,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j43.3": {
+"extraction_id": 8162,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 27785,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27786,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27787,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "その前後に高低差がないこと",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"j43.3.en": {
+"translation_id": 4257,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j44": {
+"extraction_id": 8163,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 27788,
+"lens": "identity_code",
+"code": "COM"
+},
+{
+"link_id": 27789,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 27790,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"COM"
+],
+"claim_type": "qualitative",
+"claimed_value": "高齢者、障害者等が円滑に利用することができる構造の水洗器具を設けた便房",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j44.en": {
+"translation_id": 4258,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j45": {
+"extraction_id": 8164,
+"ref_id": "REF-00991",
+"parameter_id": 136,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27791,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27792,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 27793,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "35",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j45.en": {
+"translation_id": 4259,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j46": {
+"extraction_id": 8165,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-364",
+"lens": [
+{
+"link_id": 27794,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27795,
+"lens": "icf_code",
+"code": "d920"
+},
+{
+"link_id": 27796,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "車椅子使用者が舞台等を容易に視認できる構造である",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j46.en": {
+"translation_id": 4260,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j47": {
+"extraction_id": 8166,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-364",
+"lens": [
+{
+"link_id": 27797,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27798,
+"lens": "icf_code",
+"code": "d920"
+},
+{
+"link_id": 27799,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "二箇所以上に分散して設けなければならない",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j47.en": {
+"translation_id": 4261,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j48": {
+"extraction_id": 8167,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-455",
+"lens": [
+{
+"link_id": 27800,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27801,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27802,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "車椅子使用者用客室",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j48.en": {
+"translation_id": 4262,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j49.1": {
+"extraction_id": 8168,
+"ref_id": "REF-00991",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27803,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27804,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27805,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"j49.1.en": {
+"translation_id": 4263,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j49.2": {
+"extraction_id": 8169,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [
+{
+"link_id": 27806,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27807,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27808,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "自動的に開閉する構造その他の車椅子使用者が容易に開閉して通過できる構造",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"j49.2.en": {
+"translation_id": 4264,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j49.3": {
+"extraction_id": 8170,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 27809,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27810,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27811,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "その前後に高低差がないこと",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"j49.3.en": {
+"translation_id": 4265,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j50.1": {
+"extraction_id": 8171,
+"ref_id": "REF-00991",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27812,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27813,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 27814,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"j50.1.en": {
+"translation_id": 4266,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j50.2": {
+"extraction_id": 8172,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [
+{
+"link_id": 27815,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27816,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 27817,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "自動的に開閉する構造その他の車椅子使用者が容易に開閉して通過できる構造",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"j50.2.en": {
+"translation_id": 4267,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j50.3": {
+"extraction_id": 8173,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 27818,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27819,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 27820,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "その前後に高低差がないこと",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"j50.3.en": {
+"translation_id": 4268,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j50.4": {
+"extraction_id": 8174,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 27821,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27822,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 27823,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "車椅子使用者が円滑に利用することができるものとして国土交通大臣が定める構造の浴室等",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"j50.4.en": {
+"translation_id": 4269,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j51": {
+"extraction_id": 8175,
+"ref_id": "REF-00991",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27824,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27825,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27826,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "180",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"j51.en": {
+"translation_id": 4270,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j52": {
+"extraction_id": 8176,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 27827,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27828,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27829,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "粗面とし、又は滑りにくい材料で仕上げる",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"j52.en": {
+"translation_id": 4271,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j53.1": {
+"extraction_id": 8177,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [
+{
+"link_id": 27830,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27831,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27832,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "自動的に開閉する構造その他の車椅子使用者が容易に開閉して通過できる構造",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"j53.1.en": {
+"translation_id": 4272,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j53.2": {
+"extraction_id": 8178,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 27833,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27834,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27835,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "その前後に高低差がないこと",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"j53.2.en": {
+"translation_id": 4273,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j54.1": {
+"extraction_id": 8179,
+"ref_id": "REF-00991",
+"parameter_id": 72,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27836,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27837,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27838,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "140",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j54.1.en": {
+"translation_id": 4274,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j54.2": {
+"extraction_id": 8180,
+"ref_id": "REF-00991",
+"parameter_id": 71,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27839,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27840,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27841,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "16",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j54.2.en": {
+"translation_id": 4275,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j54.3": {
+"extraction_id": 8181,
+"ref_id": "REF-00991",
+"parameter_id": 70,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27842,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27843,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27844,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "30",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j54.3.en": {
+"translation_id": 4276,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j54.4": {
+"extraction_id": 8182,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 27845,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27846,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27847,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "両側に手すりを設けること",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"j54.4.en": {
+"translation_id": 4277,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j54.5": {
+"extraction_id": 8183,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-381",
+"lens": [
+{
+"link_id": 27848,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27849,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27850,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "踏面の端部とその周囲の部分との色の明度、色相又は彩度の差が大きいこと",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j54.5.en": {
+"translation_id": 4278,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j54.6": {
+"extraction_id": 8184,
+"ref_id": "REF-00991",
+"parameter_id": 33,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27851,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27852,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27853,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "段鼻の突き出しその他のつまずきの原因となるものを設けない構造",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j54.6.en": {
+"translation_id": 4279,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j55": {
+"extraction_id": 8185,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 27854,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27855,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27856,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "段に代わり、又はこれに併設する傾斜路又はエレベーターその他の昇降機",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j55.en": {
+"translation_id": 4280,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j56.1": {
+"extraction_id": 8186,
+"ref_id": "REF-00991",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27857,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27858,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27859,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"j56.1.en": {
+"translation_id": 4281,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j56.2": {
+"extraction_id": 8187,
+"ref_id": "REF-00991",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27860,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27861,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27862,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"j56.2.en": {
+"translation_id": 4282,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j57": {
+"extraction_id": 8188,
+"ref_id": "REF-00991",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27863,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27864,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27865,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1:15",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"j57.en": {
+"translation_id": 4283,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j58": {
+"extraction_id": 8189,
+"ref_id": "REF-00991",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 27866,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27867,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27868,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j58.en": {
+"translation_id": 4284,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j59.1": {
+"extraction_id": 8190,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 27869,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27870,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27871,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "両側に手すりを設けること",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"j59.1.en": {
+"translation_id": 4285,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j59.2": {
+"extraction_id": 8191,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 27872,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27873,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27874,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "その前後の通路との色の明度、色相又は彩度の差が大きいことによりその存在を容易に識別できる",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"j59.2.en": {
+"translation_id": 4286,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j60": {
+"extraction_id": 8192,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 27875,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27876,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27877,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "車椅子使用者用駐車施設",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j60.en": {
+"translation_id": 4287,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j61": {
+"extraction_id": 8193,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-233",
+"lens": [
+{
+"link_id": 27878,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27879,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 27880,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "当該エレベーターその他の昇降機、便所又は駐車施設があることを表示する標識",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j61.en": {
+"translation_id": 4288,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j62": {
+"extraction_id": 8194,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-463",
+"lens": [
+{
+"link_id": 27881,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27882,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 27883,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "配置を表示した案内板その他の設備",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j62.en": {
+"translation_id": 4289,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j63": {
+"extraction_id": 8195,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-222",
+"lens": [
+{
+"link_id": 27884,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27885,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27886,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "点字その他国土交通大臣が定める方法により視覚障害者に示すための設備",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j63.en": {
+"translation_id": 4290,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j64": {
+"extraction_id": 8196,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 27887,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27888,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 27889,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAFBLIND",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "視覚障害者移動等円滑化経路にしなければならない",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"j64.en": {
+"translation_id": 4291,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

@@ -1,0 +1,346 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-27-bel-nl/work/read_H1.json",
+ "rows": [
+  {
+   "id": 8560,
+   "ok": true
+  },
+  {
+   "id": 8561,
+   "ok": true
+  },
+  {
+   "id": 8562,
+   "ok": true
+  },
+  {
+   "id": 8563,
+   "ok": true
+  },
+  {
+   "id": 8564,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The sentence gives a plain upper limit, but the row holds it as words, so the figure is lost.",
+     "correct": "5"
+    },
+    {
+     "field": "unit",
+     "problem": "The unit is empty; the source writes kgF. (If the unit list holds only N, the row may have to stay as words.)",
+     "correct": "kgF"
+    },
+    {
+     "field": "comparator",
+     "problem": "'< of = 5kgF' is at most.",
+     "correct": "<="
+    }
+   ]
+  },
+  {
+   "id": 8565,
+   "ok": true
+  },
+  {
+   "id": 8566,
+   "ok": true
+  },
+  {
+   "id": 8567,
+   "ok": true
+  },
+  {
+   "id": 8568,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is defined as the handle of a sliding door. The source speaks of a hinged door ('Het moet een vleugeldeur zijn', same list) and of the doors along the way.",
+     "correct": "vertical bar handle, with a definition that covers hinged doors too, not only sliding ones"
+    },
+    {
+     "field": "setting",
+     "problem": "It says 'the same is asked of the doors along the way' without naming the door the sentence is about.",
+     "correct": "entrance door of the building; the same is asked of the doors along the way and in the home; shared parts of a block of flats with homes for people who use a wheelchair; common frame of reference of the Brussels region (2025)"
+    }
+   ]
+  },
+  {
+   "id": 8569,
+   "ok": true
+  },
+  {
+   "id": 8570,
+   "ok": true
+  },
+  {
+   "id": 8571,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception is left out: in a low-energy home an edge of up to 2 cm, rounded or bevelled, is allowed. 'level otherwise' has nothing to refer to.",
+     "correct": "entrance door of the building, a hinged door; only in a low-energy home may an edge of up to 2 cm stand, rounded or bevelled; the front door of the home has the same rule; shared parts of a block of flats with homes for people who use a wheelchair; common frame of reference of the Brussels region (2025)"
+    }
+   ]
+  },
+  {
+   "id": 8572,
+   "ok": true
+  },
+  {
+   "id": 8573,
+   "ok": true
+  },
+  {
+   "id": 8574,
+   "ok": true
+  },
+  {
+   "id": 8575,
+   "ok": true
+  },
+  {
+   "id": 8576,
+   "ok": true
+  },
+  {
+   "id": 8577,
+   "ok": true
+  },
+  {
+   "id": 8578,
+   "ok": true
+  },
+  {
+   "id": 8579,
+   "ok": true
+  },
+  {
+   "id": 8580,
+   "ok": true
+  },
+  {
+   "id": 8581,
+   "ok": true
+  },
+  {
+   "id": 8582,
+   "ok": true
+  },
+  {
+   "id": 8583,
+   "ok": true
+  },
+  {
+   "id": 8584,
+   "ok": true
+  },
+  {
+   "id": 8585,
+   "ok": true
+  },
+  {
+   "id": 8586,
+   "ok": true
+  },
+  {
+   "id": 8587,
+   "ok": true
+  },
+  {
+   "id": 8588,
+   "ok": true
+  },
+  {
+   "id": 8589,
+   "ok": true
+  },
+  {
+   "id": 8590,
+   "ok": true
+  },
+  {
+   "id": 8591,
+   "ok": true
+  },
+  {
+   "id": 8592,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The sentence is about moving about the whole home without differences in level, not about the entry at a doorway, which is how the provision is defined; the doorways have their own sentence on page 39.",
+     "correct": "Changes in level"
+    }
+   ]
+  },
+  {
+   "id": 8593,
+   "ok": true
+  },
+  {
+   "id": 8594,
+   "ok": true
+  },
+  {
+   "id": 8595,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "160 x 160 cm is the space for the lift shaft ('de toekomstige koker'); the subject is defined as the clear width or depth of a lift car. The setting itself says 'not of the car'.",
+     "correct": "dimensions of the lift shaft"
+    }
+   ]
+  },
+  {
+   "id": 8596,
+   "ok": true
+  },
+  {
+   "id": 8597,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The turning space is to be clear also of any other doors that open onto the hall; the words are cut before that and the setting does not say it.",
+     "correct": "hall inside the front door, clear also of the swing of any other doors that open onto it; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)"
+    }
+   ]
+  },
+  {
+   "id": 8598,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'beside the wardrobe of the hall' reads as a place; the source says the storage space comes on top of the cloakroom ('een bijkomende ruimte van de vestiaire').",
+     "correct": "in addition to the cloakroom of the hall, best in or near the hall, with a turning space in front of it; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)"
+    }
+   ]
+  },
+  {
+   "id": 8599,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis says it concerns how a person cooks; the passage is about the washing machine and the dryer. d630 (preparing meals) is not warranted.",
+     "correct": "replace d630 by d640 (doing housework); basis for all three links: it concerns how a person does the laundry from a wheelchair"
+    }
+   ]
+  },
+  {
+   "id": 8600,
+   "ok": true
+  },
+  {
+   "id": 8601,
+   "ok": true
+  },
+  {
+   "id": 8602,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The accepted alternative is left out, which changes when the height holds.",
+     "correct": "studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); switches, thermostats and the like; a remote alternative (mobile phone application, home automation) is accepted instead"
+    }
+   ]
+  },
+  {
+   "id": 8603,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The accepted alternative is left out, which changes when the distance holds.",
+     "correct": "studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); switches, thermostats and the like; a remote alternative (mobile phone application, home automation) is accepted instead"
+    }
+   ]
+  },
+  {
+   "id": 8604,
+   "ok": true
+  },
+  {
+   "id": 8605,
+   "ok": true
+  },
+  {
+   "id": 8606,
+   "ok": true
+  },
+  {
+   "id": 8607,
+   "ok": true
+  },
+  {
+   "id": 8608,
+   "ok": true
+  },
+  {
+   "id": 8609,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Inleiding",
+   "page": 2,
+   "quote": "veiligheid, dagelijkse autonomie en dus levenskwaliteit rechtstreeks afhangen van de manier waarop hun woning is ontworpen",
+   "what": "finding: safety, daily autonomy and quality of life of disabled people depend directly on how their home is designed"
+  },
+  {
+   "clause": "Inleiding",
+   "page": 2,
+   "quote": "Deze situatie creëert onzekerheid voor bewoners",
+   "what": "finding, harm: the lack of a common standard creates uncertainty for residents"
+  },
+  {
+   "clause": "Definities, een woning conform aan de GSV",
+   "page": 4,
+   "quote": "De toegankelijkheid is niet voorzien binnen de woning.",
+   "what": "finding: a home that only meets the regional building regulation is accessible as far as its front door, not inside"
+  },
+  {
+   "clause": "Deel I, Criteriafiche 2",
+   "page": 11,
+   "quote": "In de aanpasbare versie mogen de draairuimtes voorbehouden worden.",
+   "what": "in a home to be adapted later the turning spaces may be reserved, that is, filled with furniture until the change (defined on pages 5 and 8); this differs from part II"
+  },
+  {
+   "clause": "Criteriafiche 0, deuren aanwezig in de verplaatsingsruimtes",
+   "page": 26,
+   "quote": "is er een draairuimte met een diameter van 150 cm buiten de straal van de deurvleugel",
+   "what": "turning space of 150 cm on both sides of the shared doors along the way, with 50 cm of wall on the handle side; the rows name the entrance door only"
+  },
+  {
+   "clause": "Criteriafiche 0, de gangen",
+   "page": 26,
+   "quote": "De verplaatsingen moeten zonder niveauverschillen kunnen gebeuren.",
+   "what": "shared corridors without differences in level; held for the inside of the home only"
+  },
+  {
+   "clause": "Criteriafiche 0, aanvullende informatie",
+   "page": 26,
+   "quote": "Indien de afvalruimte uitgerust is met containers (Molok), moeten deze toegankelijk zijn",
+   "what": "refuse containers are to be accessible"
+  },
+  {
+   "clause": "Criteriafiche 1",
+   "page": 27,
+   "quote": "Het werkgewicht van de deur is < of = 5kgF.",
+   "what": "the same force limit for the front door of the adapted home; row 8564 names the entrance door of the building only, and part I (page 10) does not ask it of the front door of an adaptable home"
+  },
+  {
+   "clause": "Criteriafiche 7",
+   "page": 32,
+   "quote": "Een draairuimte is aanwezig in de kamer om het meubilair en de uitrusting te kunnen gebruiken, alsook het eventuele centrale eiland.",
+   "what": "turning space in the kitchen, also for a central island; the drawings on page 33 give 150 cm"
+  }
+ ]
+}

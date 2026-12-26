@@ -1,0 +1,310 @@
+{
+"g1": {
+"extraction_id": 8703,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-058",
+"lens": [
+{
+"link_id": 29498,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29499,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29500,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ruimte is minstens 12 m² groot",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"g1.en": {
+"translation_id": 4572,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g2": {
+"extraction_id": 8704,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-058",
+"lens": [
+{
+"link_id": 29501,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29502,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29503,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De locatie van een changing place moet zo gekozen worden dat gebruikers er gemakkelijk toegang toe hebben",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"g2.en": {
+"translation_id": 4573,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g3": {
+"extraction_id": 8705,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-362",
+"lens": [
+{
+"link_id": 29504,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29505,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29506,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "mag dit de gebruiksruimtes rondom de verschillende toestellen niet hinderen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g3.en": {
+"translation_id": 4574,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g4": {
+"extraction_id": 8706,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-417",
+"lens": [
+{
+"link_id": 29507,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29508,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29509,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "alarm - trekkoord",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g4.en": {
+"translation_id": 4575,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g5": {
+"extraction_id": 8707,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-058",
+"lens": [
+{
+"link_id": 29510,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29511,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29512,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "gordijn of scherm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"g5.en": {
+"translation_id": 4576,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g6": {
+"extraction_id": 8708,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-426",
+"lens": [
+{
+"link_id": 29513,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29514,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29515,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "vuilbak voor incontinentiemateriaal",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g6.en": {
+"translation_id": 4577,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g7": {
+"extraction_id": 8709,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-224",
+"lens": [
+{
+"link_id": 29516,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29517,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29518,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "lichaamshoge spiegel",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g7.en": {
+"translation_id": 4578,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

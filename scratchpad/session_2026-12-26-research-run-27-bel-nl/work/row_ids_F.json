@@ -1,0 +1,608 @@
+{
+"f1": {
+"extraction_id": 8689,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-068",
+"lens": [
+{
+"link_id": 29456,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29457,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29458,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "veiligheid, dagelijkse autonomie en dus levenskwaliteit rechtstreeks afhangen van de manier waarop hun woning is ontworpen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"f1.en": {
+"translation_id": 4558,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f2": {
+"extraction_id": 8690,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-068",
+"lens": [
+{
+"link_id": 29459,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29460,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29461,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Deze situatie creëert onzekerheid voor bewoners",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1106
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"f2.en": {
+"translation_id": 4559,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f3": {
+"extraction_id": 8691,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-068",
+"lens": [
+{
+"link_id": 29462,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29463,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29464,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De toegankelijkheid is niet voorzien binnen de woning",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1107
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"f3.en": {
+"translation_id": 4560,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f4": {
+"extraction_id": 8692,
+"ref_id": "REF-01252",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29465,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29466,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29467,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "In de aanpasbare versie mogen de draairuimtes voorbehouden worden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"f4.en": {
+"translation_id": 4561,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f5": {
+"extraction_id": 8693,
+"ref_id": "REF-01252",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29468,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29469,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29470,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"f5.en": {
+"translation_id": 4562,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f6": {
+"extraction_id": 8694,
+"ref_id": "REF-01252",
+"parameter_id": 112,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29471,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29472,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29473,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De verplaatsingen moeten zonder niveauverschillen kunnen gebeuren",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"f6.en": {
+"translation_id": 4563,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f7": {
+"extraction_id": 8695,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-559",
+"lens": [
+{
+"link_id": 29474,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29475,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29476,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moeten deze toegankelijk zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"f7.en": {
+"translation_id": 4564,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f8.1": {
+"extraction_id": 8696,
+"ref_id": "REF-01252",
+"parameter_id": 6,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29477,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29478,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29479,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Het werkgewicht van de deur is < of = 5kgF",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"f8.1.en": {
+"translation_id": 4565,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f8.2": {
+"extraction_id": 8697,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 29480,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29481,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29482,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moet de automatisering van de deur ingepland worden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"f8.2.en": {
+"translation_id": 4566,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f9": {
+"extraction_id": 8698,
+"ref_id": "REF-01252",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29483,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29484,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29485,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een draairuimte is aanwezig in de kamer om het meubilair en de uitrusting te kunnen gebruiken",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"f9.en": {
+"translation_id": 4567,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f10": {
+"extraction_id": 8699,
+"ref_id": "REF-01252",
+"parameter_id": 112,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29486,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29487,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29488,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De verplaatsingen moeten zonder niveauverschillen kunnen gebeuren",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"f10.en": {
+"translation_id": 4568,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f11": {
+"extraction_id": 8700,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-589",
+"lens": [
+{
+"link_id": 29489,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29490,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29491,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Er wordt een stopcontact dicht bij de toiletpot geplaatst om een Japans WC te kunnen installeren",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"f11.en": {
+"translation_id": 4569,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f12": {
+"extraction_id": 8701,
+"ref_id": "REF-01252",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29492,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29493,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29494,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"f12.en": {
+"translation_id": 4570,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f13": {
+"extraction_id": 8702,
+"ref_id": "REF-01252",
+"parameter_id": 24,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29495,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29496,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29497,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"f13.en": {
+"translation_id": 4571,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

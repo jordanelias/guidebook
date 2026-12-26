@@ -1,0 +1,82 @@
+@b1 5 Discussion,
+Q Surprisingly, target–background contrast|these low-vision subjects.
+S P8 q § target–background contrast did not signiﬁcant- ly inﬂuence the performance of these low-vision subjects
+C {low}; grey shapes before a grey wall and floor (contrast 0.25) or black ones (0.82); how the contrast was reckoned is not said there; seen from 5, 10 and 20 ft under ceiling light
+R f § measurement_primary § self § - § field_observation § nd
+L BLIND b210 A-NOSIGHT § n § low-vision subjects
+
+@b2 1 Introduction,
+Q The effects of target–background contrast|lighting arrangement.
+S P8 q § The effects of target–background contrast were greater than the effects of lighting arrangement
+C sighted people whose sight was blurred by goggles, looking at a step or a ramp from 5 to 20 ft; an earlier study of the same group (Legge and others 2010), not people with low vision
+R f § measurement_primary § - § Legge and others 2010, Visual accessibility of ramps and steps § field_observation § nd
+L BLIND b210 A-NOSIGHT § c § blurry vision § Goggles stood in for low vision, to learn what people who see badly make out
+
+@b3 4 Results,
+Q A step up was more recognizable than|the riser.
+S V:recog q § A step up was more recognizable than a step down for both groups
+S T536 q § perhaps because of the high contrast between the top of the step and the riser § § § § the authors' guess at why the step up was seen better, not a thing they tested
+C {low}; and 48 sighted people with goggles that blurred their sight
+R f § measurement_primary § self § - § field_observation § nd
+L BLIND b210 A-NOSIGHT § c § both groups § One of the two groups is the people with low vision
+
+@b4 5 Results,
+Q the highest percentage of off- diagonal cells occurred|LV ¼ 13.8%).
+S V:recog q § viewed the ramp down target and confused it for ﬂat (NV ¼ 22.6%, LV ¼ 17.6%), or viewed the ramp up target and confused it for ﬂat (NV ¼ 22.7%, LV ¼ 13.8%)
+C {low}; LV are the people with low vision, NV sighted people with goggles that blurred their sight; share of the showings of that ramp that were taken for level ground
+R f § measurement_primary § self § - § field_observation § nd
+H ramp down § viewed the ramp down target and confused it for ﬂat § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § low-vision (LV)
+
+@b5 4 Results,
+Q Figure 4 shows that both low-vision subjects|5 and 10 ft.
+S V:recog q § performed better at the shorter distances (5 and 10 ft) than the longest distance (20 ft; P < 0.01)
+C {low}; seen standing still, under ceiling light
+R f § measurement_primary § self § - § field_observation § nd
+L BLIND b210 A-NOSIGHT § n § low-vision subjects
+
+@b6 5 Results,
+Q subjects with low vision performed better with|(P < 0.05).
+S V:recog q § subjects with low vision performed better with far-window lighting than with overhead or near-window lighting. However, this difference was only signiﬁcant for the subjects with normal vision wearing blur goggles
+C {low}; a light box stood for a window at the near left, a window at the far left, or the ceiling lights were on; seen from 10 ft
+R f § measurement_primary § self § - § field_observation § nd
+L BLIND b210 A-NOSIGHT § n § subjects with low vision
+
+@b7 5 Results,
+Q A paired samples t-test comparing performance|P < 0.01 (Fig. 7).
+S V:recog q § recog- nized ramps and steps signiﬁcantly more accurately in locomotion trials (81% correct) than in stationary trials (68% correct)
+C 13 people with moderate to severe low vision, in their 60s or younger; a grey walkway with rails in a room without windows, on which one 7 inch step or a ramp of 7 inches over 8 ft was shown; judged from 10 ft, after walking towards it from 20 ft or standing still
+R f § measurement_primary § self § - § field_observation § nd
+L BLIND b210 A-NOSIGHT § n § low-vision subjects
+
+@b8 5 Discussion,
+Q In particular, walking provided a strong advantage|to miss!
+S V:recog q § step down, the most dangerous target to miss
+C {low}
+R f § measurement_primary § self § - § field_observation § nd
+H step down § step down, the most dangerous target to miss § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § for people with low vision § The sentence before says whom walking helps to see a hazard
+
+@b9 6 Discussion,
+Q Eighty-ﬁve percent of low-vision subjects|stationary viewing.
+S V:recog q § Eighty-ﬁve percent of low-vision subjects successfully identi- ﬁed step down after walking, while only 66% did so with stationary viewing
+C 13 people with moderate to severe low vision, in their 60s or younger; one 7 inch step down on a grey walkway with rails; judged from 10 ft, after walking towards it from 20 ft or standing still
+R f § measurement_primary § self § - § field_observation § nd
+H step down § only 66% did so with stationary viewing § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § low-vision subjects
+
+@b10 2 Introduction,
+Q Contrary to expectation, a coarse texture pattern|from performance.
+S T153 q § a coarse texture pattern on the ground plane detracted from performance
+C sighted people whose sight was blurred by goggles, looking at a step or a ramp; an earlier study of the same group (Bochsler and others 2012), not people with low vision
+R f § measurement_primary § - § Bochsler and others 2012, Seeing steps and ramps with simulated low acuity § field_observation § nd
+H a coarse texture pattern on the ground plane § a coarse texture pattern on the ground plane detracted from performance § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § low-acuity viewing § Goggles stood in for low vision, to learn what people who see badly make out
+
+@b11 1 Introduction,
+Q Obstacles on the ground or discontinuities|low vision.
+S V:recog q § discontinuities in the ground plane, such as steps, pose hazards for people with low vision
+C ground on which people walk; general statement, for which no source is named
+R f § un § - § - § su § nd
+H steps § discontinuities in the ground plane, such as steps, pose hazards for people with low vision § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § people with low vision

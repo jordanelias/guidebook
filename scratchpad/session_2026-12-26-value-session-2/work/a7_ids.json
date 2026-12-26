@@ -1,0 +1,98 @@
+{
+"s342": {
+"table": "source_value_extractions",
+"extraction_id": 342,
+"was": {
+"setting": "circulation area (Bewegungsfläche) of the infrastructure of a publicly accessible building, for change of direction and manoeuvring; a square of 150 cm by 150 cm (side length), not a circle"
+},
+"now": {
+"setting": "circulation area (Bewegungsfläche) of the infrastructure of a publicly accessible building, for change of direction and manoeuvring, unless a later section names another measure or the use needs one (sports wheelchairs, for example); a square of 150 cm by 150 cm (side length), not a circle"
+},
+"dry_run": false
+},
+"s343": {
+"table": "source_value_extractions",
+"extraction_id": 343,
+"was": {
+"setting": "circulation area (Bewegungsfläche) of the shared ways of a building with barrier-free dwellings, up to the entrance of the dwellings, for change of direction and manoeuvring; a square of 150 cm by 150 cm (side length), not a circle"
+},
+"now": {
+"setting": "circulation area (Bewegungsfläche) of the shared ways of a building with barrier-free dwellings, up to the entrance of the dwellings, for change of direction and manoeuvring, unless a later section names another measure or the use needs one; a square of 150 cm by 150 cm (side length), not a circle"
+},
+"dry_run": false
+},
+"c306": {
+"extraction_id": 306,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"s2758": {
+"table": "source_value_extractions",
+"extraction_id": 2758,
+"was": {
+"setting": "entrance door of a home, rounded or bevelled lip"
+},
+"now": {
+"setting": "the entrance door of a home that must have the clear width (at least one), rounded or bevelled lip; one way among others: a level threshold, a ramped one no steeper than 1:8, or, where these would let water in, a raised sill with a lip of up to 15 mm"
+},
+"dry_run": false
+},
+"s2379": {
+"table": "source_value_extractions",
+"extraction_id": 2379,
+"was": {
+"setting": "door on an accessible route"
+},
+"now": {
+"setting": "door on an accessible route; above 6.4 mm bevelled no steeper than 1:2; an existing or altered threshold may be 19 mm high if bevelled on each side no steeper than 1:2"
+},
+"dry_run": false
+},
+"s1808": {
+"table": "source_value_extractions",
+"extraction_id": 1808,
+"was": {
+"setting": "toilet and bathroom in a building for the public or a workplace: in front of the toilet and the washbasin; room for a manual and a powered wheelchair. The building rule quoted on page 2 has 1.5 m (extraction 1797)"
+},
+"now": {
+"setting": "toilet and bathroom of universal design in a building for the public or a workplace: in front of the toilet and the washbasin; room for a manual and a powered wheelchair; recommended by the Norwegian disabled people's organisation NHF. The building rule quoted on page 2 has 1.5 m (extraction 1797)"
+},
+"dry_run": false
+},
+"s2366": {
+"table": "source_value_extractions",
+"extraction_id": 2366,
+"was": {
+"setting": "opening more than 610 mm deep"
+},
+"now": {
+"setting": "opening more than 610 mm deep; in alterations the stop on the latch side may project up to 16 mm into it"
+},
+"dry_run": false
+},
+"s2415": {
+"table": "source_value_extractions",
+"extraction_id": 2415,
+"was": {
+"setting": "passenger lift with a door in the middle"
+},
+"now": {
+"setting": "passenger lift with a door in the middle, in a car 2030 mm wide and 1295 mm deep; in the deeper cars of the same table a door anywhere has 915 mm"
+},
+"dry_run": false
+},
+"s6780": {
+"table": "source_value_extractions",
+"extraction_id": 6780,
+"was": {
+"setting": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; outside doors, and lobby doors at the entrance, of buildings used by the general public (among them day centres, hotels, institutional buildings, places of assembly, shops, shopping centres, and office buildings with a net floor area per floor above 200 m2)"
+},
+"now": {
+"setting": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; outside doors, and lobby doors at the entrance, of buildings used by the general public (among them day centres, hotels, institutional buildings, places of assembly, shops, shopping centres, and office buildings with a net floor area per floor above 200 m2); in an existing building where this is not practicable, not less than 750 mm, unless the frontage and entrance doors are being replaced"
+},
+"dry_run": false
+}
+}

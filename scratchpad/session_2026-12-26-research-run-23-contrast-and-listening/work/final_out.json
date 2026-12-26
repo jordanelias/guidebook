@@ -1,0 +1,192 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-23-contrast-and-listening/work/final.json",
+ "rows": [
+  {
+   "id": 7643,
+   "ok": true
+  },
+  {
+   "id": 7654,
+   "ok": true
+  },
+  {
+   "id": 7657,
+   "ok": true
+  },
+  {
+   "id": 7661,
+   "ok": true
+  },
+  {
+   "id": 7662,
+   "ok": true
+  },
+  {
+   "id": 7663,
+   "ok": true
+  },
+  {
+   "id": 7664,
+   "ok": true
+  },
+  {
+   "id": 7665,
+   "ok": true
+  },
+  {
+   "id": 7666,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Says the barrier asked for has a low bar. 4.8 asks for a barrier whenever the stair is out of use; the low bar (at most 40 mm above the floor) only 'Lorsque la barrière est constituée de deux barres horizontales'.",
+     "correct": "stair closed during repair or upkeep: the case in which a barrier across it is asked for; its low bar is asked for only where the barrier is made of two horizontal bars; minimum criterion, new buildings and renovation"
+    }
+   ]
+  },
+  {
+   "id": 7667,
+   "ok": true
+  },
+  {
+   "id": 7668,
+   "ok": true
+  },
+  {
+   "id": 7669,
+   "ok": true
+  },
+  {
+   "id": 7670,
+   "ok": true
+  },
+  {
+   "id": 7671,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The place is empty.",
+     "correct": "ASR V3a.2, Anhang A1.7 (12), p. 12 (PDF p. 12)"
+    }
+   ]
+  },
+  {
+   "id": 7672,
+   "ok": true
+  },
+  {
+   "id": 7673,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the parenthesis of (나) that says which door is meant: '장애인용 변기ㆍ세면대가 설치된 화장실이 일반 화장실과 함께 설치된 경우에는 일반 화장실을 말한다'.",
+     "correct": "sports buildings for professionals and for everyday sport, by the act on sports facilities; the doors of the toilet rooms meant for people who use a sports wheelchair; where the toilet for disabled people is set up together with the general toilet room, the general toilet room is meant; other toilet rooms keep 0.9 m"
+    }
+   ]
+  },
+  {
+   "id": 7674,
+   "ok": true
+  },
+  {
+   "id": 7675,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception on the same page (6.2): 'Lorsque l’affichage est électronique, la hauteur minimale des caractères doit être augmentée d’au moins 35%.' On an electronic sign the letter height named does not suffice for this distance.",
+     "correct": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 300 mm high are to be read; minimum criterion, new buildings and renovation"
+    }
+   ]
+  },
+  {
+   "id": 7676,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception on the same page (6.2): 'Lorsque l’affichage est électronique, la hauteur minimale des caractères doit être augmentée d’au moins 35%.' On an electronic sign the letter height named does not suffice for this distance.",
+     "correct": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 200 mm high are to be read; minimum criterion, new buildings and renovation"
+    }
+   ]
+  },
+  {
+   "id": 7677,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception on the same page (6.2): 'Lorsque l’affichage est électronique, la hauteur minimale des caractères doit être augmentée d’au moins 35%.' On an electronic sign the letter height named does not suffice for this distance.",
+     "correct": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 150 mm high are to be read; minimum criterion, new buildings and renovation"
+    }
+   ]
+  },
+  {
+   "id": 7678,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception on the same page (6.2): 'Lorsque l’affichage est électronique, la hauteur minimale des caractères doit être augmentée d’au moins 35%.' On an electronic sign the letter height named does not suffice for this distance.",
+     "correct": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 100 mm high are to be read; minimum criterion, new buildings and renovation"
+    }
+   ]
+  },
+  {
+   "id": 7679,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception on the same page (6.2): 'Lorsque l’affichage est électronique, la hauteur minimale des caractères doit être augmentée d’au moins 35%.' On an electronic sign the letter height named does not suffice for this distance.",
+     "correct": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 75 mm high are to be read; minimum criterion, new buildings and renovation"
+    }
+   ]
+  },
+  {
+   "id": 7680,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception on the same page (6.2): 'Lorsque l’affichage est électronique, la hauteur minimale des caractères doit être augmentée d’au moins 35%.' On an electronic sign the letter height named does not suffice for this distance.",
+     "correct": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 50 mm high are to be read; minimum criterion, new buildings and renovation"
+    }
+   ]
+  },
+  {
+   "id": 7681,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception on the same page (6.2): 'Lorsque l’affichage est électronique, la hauteur minimale des caractères doit être augmentée d’au moins 35%.' On an electronic sign the letter height named does not suffice for this distance.",
+     "correct": "sign in a building, not an electronic one (there the letters must be at least 35% higher); the greatest distance from which letters 25 mm high are to be read; minimum criterion, new buildings and renovation"
+    }
+   ]
+  },
+  {
+   "id": 7682,
+   "ok": true
+  },
+  {
+   "id": 2749,
+   "ok": true
+  },
+  {
+   "id": 2750,
+   "ok": true
+  },
+  {
+   "id": 3039,
+   "ok": true
+  },
+  {
+   "id": 3040,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

@@ -1,0 +1,95 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-22-reading/work/last.json",
+ "rows": [
+  {
+   "id": 671,
+   "ok": true
+  },
+  {
+   "id": 7551,
+   "ok": true
+  },
+  {
+   "id": 7552,
+   "ok": true
+  },
+  {
+   "id": 7553,
+   "ok": true
+  },
+  {
+   "id": 7558,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The words \"the other homes need no accessible wash room\" are not in the source and say too much: 9 § 3 mom. lifts only paragraph 1. Paragraph 2 (homes for service living or supported living of a disabled person: free space 1 500 mm) stays in force in such a building.",
+     "correct": "residential building in Finland that has homes only for students in education that entitles to study support or only for people aged 18 to 29; the rule of paragraph 1 for every home (free space of 1300 mm) does not apply there"
+    }
+   ]
+  },
+  {
+   "id": 7559,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The words \"the other homes need no accessible wash room\" are not in the source and say too much: 9 § 3 mom. lifts only paragraph 1. Paragraph 2 (homes for service living or supported living of a disabled person: free space 1 500 mm) stays in force in such a building.",
+     "correct": "residential building in Finland that has homes only for students in education that entitles to study support or only for people aged 18 to 29; the rule of paragraph 1 for every home (free space of 1300 mm) does not apply there"
+    }
+   ]
+  },
+  {
+   "id": 7562,
+   "ok": true
+  },
+  {
+   "id": 7563,
+   "ok": true
+  },
+  {
+   "id": 7564,
+   "ok": true
+  },
+  {
+   "id": 7565,
+   "ok": true
+  },
+  {
+   "id": 7566,
+   "ok": true
+  },
+  {
+   "id": 7567,
+   "ok": true
+  },
+  {
+   "id": 7568,
+   "ok": true
+  },
+  {
+   "id": 7569,
+   "ok": true
+  },
+  {
+   "id": 7570,
+   "ok": true
+  },
+  {
+   "id": 7572,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The bracket \"of housing, the common rooms of blocks of flats, and buildings changed to housing\" names buildings 11 § does not reach: 11 § holds only for buildings other than residential ones, and no clause carries it over to housing (shared saunas of housing fall under 9 § 4 mom., which asks for no symbol). It also contradicts the opening of the setting.",
+     "correct": "changing rooms, washing rooms, saunas and pools that suit disabled people, in buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+    }
+   ]
+  },
+  {
+   "id": 7600,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

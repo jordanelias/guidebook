@@ -1,0 +1,560 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-26-deaf-and-mobility/work/read_J.json",
+ "rows": [
+  {
+   "id": 248,
+   "ok": true
+  },
+  {
+   "id": 249,
+   "ok": true
+  },
+  {
+   "id": 8108,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause also excludes 次項に規定するもの, the ground-level entrance of paragraph 2, for which a stricter rule holds. The setting names the other exclusions and drops this one.",
+     "correct": "entrances and doors used by many people, but not the entrance leading straight outdoors at ground level that has its own rule in paragraph 2 (120 cm, automatic door), nor those of lifts, toilets and bathrooms; of several side by side only one need meet it; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width"
+    }
+   ]
+  },
+  {
+   "id": 8109,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause also excludes 次項に規定するもの, the ground-level entrance of paragraph 2, for which a stricter rule holds. The setting names the other exclusions and drops this one.",
+     "correct": "entrances and doors used by many people, but not the entrance leading straight outdoors at ground level that has its own rule in paragraph 2 (120 cm, automatic door), nor those of lifts, toilets and bathrooms; of several side by side only one need meet it; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  },
+  {
+   "id": 8110,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause also excludes 次項に規定するもの, the ground-level entrance of paragraph 2, for which a stricter rule holds. The setting names the other exclusions and drops this one.",
+     "correct": "entrances and doors used by many people, but not the entrance leading straight outdoors at ground level that has its own rule in paragraph 2 (120 cm, automatic door), nor those of lifts, toilets and bathrooms; of several side by side only one need meet it; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  },
+  {
+   "id": 8111,
+   "ok": true
+  },
+  {
+   "id": 8112,
+   "ok": true
+  },
+  {
+   "id": 8113,
+   "ok": true
+  },
+  {
+   "id": 8114,
+   "ok": true
+  },
+  {
+   "id": 8115,
+   "ok": true
+  },
+  {
+   "id": 8116,
+   "ok": true
+  },
+  {
+   "id": 8117,
+   "ok": true
+  },
+  {
+   "id": 8118,
+   "ok": true
+  },
+  {
+   "id": 8119,
+   "ok": true
+  },
+  {
+   "id": 8120,
+   "ok": true
+  },
+  {
+   "id": 8121,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The parameter is defined as the arc of a leaf kept clear of the place where a person IN THE ROOM stands or sits. Item 5 is about a side door that opens towards the corridor and the safety of people passing along it.",
+     "correct": "a provision on a door that opens into a circulation route (safe passage past it), not the use of the room"
+    }
+   ]
+  },
+  {
+   "id": 8122,
+   "ok": true
+  },
+  {
+   "id": 8123,
+   "ok": true
+  },
+  {
+   "id": 8124,
+   "ok": true
+  },
+  {
+   "id": 8125,
+   "ok": true
+  },
+  {
+   "id": 8126,
+   "ok": true
+  },
+  {
+   "id": 8127,
+   "ok": true
+  },
+  {
+   "id": 8128,
+   "ok": true
+  },
+  {
+   "id": 8129,
+   "ok": true
+  },
+  {
+   "id": 8130,
+   "ok": true
+  },
+  {
+   "id": 8131,
+   "ok": true
+  },
+  {
+   "id": 8132,
+   "ok": true
+  },
+  {
+   "id": 8133,
+   "ok": true
+  },
+  {
+   "id": 8134,
+   "ok": true
+  },
+  {
+   "id": 8135,
+   "ok": true
+  },
+  {
+   "id": 8136,
+   "ok": true
+  },
+  {
+   "id": 8137,
+   "ok": true
+  },
+  {
+   "id": 8138,
+   "ok": true
+  },
+  {
+   "id": 8139,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis says 'people who walk with difficulty slip or trip', which is walking, but the ICF link is d465 (moving around using equipment). The same rule in 8117, 8128 and 8176 carries d450 for the same reason. The clause itself names no group.",
+     "correct": "d450 in place of d465"
+    }
+   ]
+  },
+  {
+   "id": 8140,
+   "ok": true
+  },
+  {
+   "id": 8141,
+   "ok": true
+  },
+  {
+   "id": 8142,
+   "ok": true
+  },
+  {
+   "id": 8143,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Article 7 paragraph 1 takes the lifts of article 8 (special construction or special use, as the minister lays down) out of the whole article (以下この条において同じ). The setting does not say so.",
+     "correct": "where there are lifts used by many people, other than those of special construction or use under article 8: at least one that stops at every storey with rooms people use, a toilet, parking, guest room or bathroom for wheelchair users, or their places in a theatre, and at the entrance storey; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  },
+  {
+   "id": 8144,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Article 7 paragraph 1 takes the lifts of article 8 (special construction or special use, as the minister lays down) out of the whole article (以下この条において同じ). The setting does not say so. It says 'every'.",
+     "correct": "every lift used by many people, except those of special construction or use under article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; lift car and shaft"
+    }
+   ]
+  },
+  {
+   "id": 8145,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Article 7 paragraph 1 takes the lifts of article 8 (special construction or special use, as the minister lays down) out of the whole article (以下この条において同じ). The setting does not say so. It says 'every'.",
+     "correct": "every lift used by many people, except those of special construction or use under article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; depth of the lift car"
+    }
+   ]
+  },
+  {
+   "id": 8146,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Article 7 paragraph 1 takes the lifts of article 8 (special construction or special use, as the minister lays down) out of the whole article (以下この条において同じ). The setting does not say so.",
+     "correct": "floor before a lift used by many people, except those of special construction or use under article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width and depth; level"
+    }
+   ]
+  },
+  {
+   "id": 8147,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Article 7 paragraph 1 takes the lifts of article 8 (special construction or special use, as the minister lays down) out of the whole article (以下この条において同じ). The setting does not say so. It says 'every'.",
+     "correct": "every lift used by many people, except those of special construction or use under article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  },
+  {
+   "id": 8148,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Article 7 paragraph 1 takes the lifts of article 8 (special construction or special use, as the minister lays down) out of the whole article (以下この条において同じ). The setting does not say so.",
+     "correct": "floor before a lift used by many people, except those of special construction or use under article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  },
+  {
+   "id": 8149,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Paragraph 4 lays items 1 and 2 of paragraph 3 (car width 140 cm, wheelchair can turn) on every lift used by many and unspecified persons, not only the one provided under paragraph 1. The setting confines the rule to the latter.",
+     "correct": "the lift that serves the storeys with toilets, parking and other places for wheelchair users, where many people use it; by paragraph 4 also every lift used by the general public, whichever storeys it serves; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width of the lift car"
+    }
+   ]
+  },
+  {
+   "id": 8150,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Paragraph 4 lays items 1 and 2 of paragraph 3 (car width 140 cm, wheelchair can turn) on every lift used by many and unspecified persons, not only the one provided under paragraph 1. The setting confines the rule to the latter.",
+     "correct": "the lift that serves the storeys with toilets, parking and other places for wheelchair users, where many people use it; by paragraph 4 also every lift used by the general public, whichever storeys it serves; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  },
+  {
+   "id": 8151,
+   "ok": true
+  },
+  {
+   "id": 8152,
+   "ok": true
+  },
+  {
+   "id": 8153,
+   "ok": true
+  },
+  {
+   "id": 8154,
+   "ok": true
+  },
+  {
+   "id": 8155,
+   "ok": true
+  },
+  {
+   "id": 8156,
+   "ok": true
+  },
+  {
+   "id": 8157,
+   "ok": true
+  },
+  {
+   "id": 8158,
+   "ok": true
+  },
+  {
+   "id": 8159,
+   "ok": true
+  },
+  {
+   "id": 8160,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The hotel half comes from article 10 paragraph 2 item 2, whose proviso lifts the rule where the storey of the guest room has one or more toilets used by many and unspecified persons. The setting drops that exception.",
+     "correct": "entrance of the cubicle for wheelchair users and of the toilet room it stands in, in toilets used by many people and in hotel guest rooms for wheelchair users, there not where the storey has a toilet for the general public (one each for men and women where divided); the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width"
+    }
+   ]
+  },
+  {
+   "id": 8161,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The hotel half comes from article 10 paragraph 2 item 2, whose proviso lifts the rule where the storey of the guest room has one or more toilets used by many and unspecified persons. The setting drops that exception.",
+     "correct": "entrance of the cubicle for wheelchair users and of the toilet room it stands in, in toilets used by many people and in hotel guest rooms for wheelchair users, there not where the storey has a toilet for the general public (one each for men and women where divided); the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  },
+  {
+   "id": 8162,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The hotel half comes from article 10 paragraph 2 item 2, whose proviso lifts the rule where the storey of the guest room has one or more toilets used by many and unspecified persons. The setting drops that exception.",
+     "correct": "entrance of the cubicle for wheelchair users and of the toilet room it stands in, in toilets used by many people and in hotel guest rooms for wheelchair users, there not where the storey has a toilet for the general public (one each for men and women where divided); the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  },
+  {
+   "id": 8163,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "COM is the code for complex, energy-limiting conditions (dysautonomia, long COVID, ME/CFS). The clause names only 高齢者、障害者等 and a flushing fitting they can use smoothly; the basis speaks of people who empty and wash a bag, whom neither the clause nor COM names. The context link is not borne out by the clause.",
+     "correct": "remove COM; the clause names elderly and disabled people in general (d530 and A-SELFCARE stand)"
+    }
+   ]
+  },
+  {
+   "id": 8164,
+   "ok": true
+  },
+  {
+   "id": 8165,
+   "ok": true
+  },
+  {
+   "id": 8166,
+   "ok": true
+  },
+  {
+   "id": 8167,
+   "ok": true
+  },
+  {
+   "id": 8168,
+   "ok": true
+  },
+  {
+   "id": 8169,
+   "ok": true
+  },
+  {
+   "id": 8170,
+   "ok": true
+  },
+  {
+   "id": 8171,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Article 13 asks for one or more EACH where the bathrooms are divided into those for men and for women; the setting states only one.",
+     "correct": "bathroom of a hotel guest room for wheelchair users, not needed where the building has one for the general public to use; by article 13 also at least one of the bathrooms used by many people in any building, one each for men and women where they are divided; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width"
+    }
+   ]
+  },
+  {
+   "id": 8172,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Article 13 asks for one or more EACH where the bathrooms are divided into those for men and for women; the setting states only one.",
+     "correct": "bathroom of a hotel guest room for wheelchair users, not needed where the building has one for the general public to use; by article 13 also at least one of the bathrooms used by many people in any building, one each for men and women where they are divided; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  },
+  {
+   "id": 8173,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Article 13 asks for one or more EACH where the bathrooms are divided into those for men and for women; the setting states only one.",
+     "correct": "bathroom of a hotel guest room for wheelchair users, not needed where the building has one for the general public to use; by article 13 also at least one of the bathrooms used by many people in any building, one each for men and women where they are divided; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  },
+  {
+   "id": 8174,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Article 13 asks for one or more EACH where the bathrooms are divided into those for men and for women; the setting states only one.",
+     "correct": "bathroom of a hotel guest room for wheelchair users, not needed where the building has one for the general public to use; by article 13 also at least one of the bathrooms used by many people in any building, one each for men and women where they are divided; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  },
+  {
+   "id": 8175,
+   "ok": true
+  },
+  {
+   "id": 8176,
+   "ok": true
+  },
+  {
+   "id": 8177,
+   "ok": true
+  },
+  {
+   "id": 8178,
+   "ok": true
+  },
+  {
+   "id": 8179,
+   "ok": true
+  },
+  {
+   "id": 8180,
+   "ok": true
+  },
+  {
+   "id": 8181,
+   "ok": true
+  },
+  {
+   "id": 8182,
+   "ok": true
+  },
+  {
+   "id": 8183,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The figure is the colour contrast that makes steps easy to tell apart. The links (MOB, d450, A-STABLE) rest on つまずき, which belongs to item ヘ (nosings), not to ホ. The same rule for stairs, 8129, is linked to people who see badly.",
+     "correct": "BLIND, b210, A-NOSIGHT (context: 段を容易に識別できる), as in 8129"
+    }
+   ]
+  },
+  {
+   "id": 8184,
+   "ok": true
+  },
+  {
+   "id": 8185,
+   "ok": true
+  },
+  {
+   "id": 8186,
+   "ok": true
+  },
+  {
+   "id": 8187,
+   "ok": true
+  },
+  {
+   "id": 8188,
+   "ok": true
+  },
+  {
+   "id": 8189,
+   "ok": true
+  },
+  {
+   "id": 8190,
+   "ok": true
+  },
+  {
+   "id": 8191,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The colour contrast of the ramp is item 6 ホ, not ニ (handrails).",
+     "correct": "第十一条 1-6ホ"
+    },
+    {
+     "field": "setting",
+     "problem": "The 16 cm and 1:20 conditions belong to the handrails of ニ. ホ holds for every ramp on the paths, without them.",
+     "correct": "ramps on paths on the plot of a building used by many people; every such ramp, whatever its height and gradient; no measure of the difference is given; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    },
+    {
+     "field": "groups",
+     "problem": "The links (MOB, d450, A-STABLE) rest on 両側に手すり, the words of the handrail rule ニ. This row is about seeing the ramp; the same rule indoors, 8140, is linked to people who see badly.",
+     "correct": "BLIND, b210, A-NOSIGHT (context: 容易に識別できる), as in 8140"
+    }
+   ]
+  },
+  {
+   "id": 8192,
+   "ok": true
+  },
+  {
+   "id": 8193,
+   "ok": true
+  },
+  {
+   "id": 8194,
+   "ok": true
+  },
+  {
+   "id": 8195,
+   "ok": true
+  },
+  {
+   "id": 8196,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "第十一条 3",
+   "page": null,
+   "quote": "この場合において、勾配が十二分の一を超える傾斜がある部分には、両側に手すりを設けなければならない。",
+   "what": "Handrails on both sides of a ramp steeper than 1:12 on a path on the plot, where the minister has lifted the width, gradient and landing rules; the outdoor twin of row 8142."
+  },
+  {
+   "clause": "第十条 2-2 イ",
+   "page": null,
+   "quote": "便所内に車椅子使用者用便房を設けること。",
+   "what": "The toilet of a hotel guest room for wheelchair users has a toilet cubicle for wheelchair users, except where the storey has a toilet for the general public. Rows 8160-8162 hold only its entrance."
+  },
+  {
+   "clause": "第十四条 2",
+   "page": null,
+   "quote": "前項の標識は、当該標識に表示すべき内容が容易に識別できるもの（当該内容が日本産業規格Ｚ八二一〇に定められているときは、これに適合するもの）でなければならない。",
+   "what": "What the sign shows is easy to make out, and follows JIS Z 8210 where that standard covers it; row 8193 holds only that the sign is there and where."
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+"d1096": {
+"finding_id": 1096,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "True of the stored most value, not of the figure. The drawing (REF-01156, page 4, looked at) gives 0.9 m for the open door in three places and says neither at least nor at most, so the figure is rightly stored as exact. The software turns an exact figure into both a least and a most value; nobody says that a wider door is worse. That fault is held as GAP-1138 and is registered again. No code is changed in a research run.",
+"disposed_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"disposed_at": "2026-12-26 13:34"
+},
+"d1097": {
+"finding_id": 1097,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "True, and a fault of the software: one fixed sentence names three causes. For the four sources named the cause is the tier alone. Registered for repair (exclusion-reason-names-three-causes). That guidance of tier 2 goes before tier 3 is the rule of the project and is not decided here.",
+"disposed_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"disposed_at": "2026-12-26 13:34"
+},
+"d1098": {
+"finding_id": 1098,
+"disposition": "REJECTED",
+"disposition_ref": "The origin of all four rows is typed as OD-180 asks: 1464 and 1488 name the French rule, 101 and 7502 the Spanish order. The software gives each the mark of a rule. The mark of the 5 % does not come from them but from the demand of a Swedish organisation in its own name (extraction 94, 1:20). The word 'stated' in the cell of the notations says that a source writes the figure in per cent, not how strong it is. No mark would change.",
+"disposed_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"disposed_at": "2026-12-26 13:34"
+},
+"d1099": {
+"finding_id": 1099,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226133409_2026-12-26-research-run-26-deaf-and-mobility.sql",
+"disposed_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"disposed_at": "2026-12-26 13:34"
+},
+"d1100": {
+"finding_id": 1100,
+"disposition": "REJECTED",
+"disposition_ref": "As findings 1050, 1063 and 1078. The mark speaks of the sources that govern the value, and all of them are verified, as the critic found too. Conditions that were only skimmed set no value. That the software sets the mark again each time is GAP-1144.",
+"disposed_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"disposed_at": "2026-12-26 13:34"
+},
+"d1101": {
+"finding_id": 1101,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226133409_2026-12-26-research-run-26-deaf-and-mobility.sql",
+"disposed_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"disposed_at": "2026-12-26 13:34"
+},
+"d1102": {
+"finding_id": 1102,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226133409_2026-12-26-research-run-26-deaf-and-mobility.sql",
+"disposed_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"disposed_at": "2026-12-26 13:34"
+},
+"close": {
+"pass_id": 53,
+"closed_at": "2026-12-26 13:34",
+"findings": 14,
+"unresolved": {},
+"database_only": {
+"1104": [
+"data/guidebook.db"
+],
+"1105": [
+"data/guidebook.db"
+]
+}
+}
+}

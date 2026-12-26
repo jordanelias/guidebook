@@ -1,0 +1,405 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-22-reading/work/again_F.json",
+ "rows": [
+  {
+   "id": 7510,
+   "ok": true
+  },
+  {
+   "id": 7511,
+   "ok": true
+  },
+  {
+   "id": 7512,
+   "ok": true
+  },
+  {
+   "id": 7513,
+   "ok": true
+  },
+  {
+   "id": 7514,
+   "ok": true
+  },
+  {
+   "id": 7515,
+   "ok": true
+  },
+  {
+   "id": 7516,
+   "ok": true
+  },
+  {
+   "id": 7517,
+   "ok": true
+  },
+  {
+   "id": 7518,
+   "ok": true
+  },
+  {
+   "id": 7519,
+   "ok": true
+  },
+  {
+   "id": 7520,
+   "ok": true
+  },
+  {
+   "id": 7521,
+   "ok": true
+  },
+  {
+   "id": 7522,
+   "ok": true
+  },
+  {
+   "id": 7523,
+   "ok": true
+  },
+  {
+   "id": 7524,
+   "ok": true
+  },
+  {
+   "id": 7525,
+   "ok": true
+  },
+  {
+   "id": 7526,
+   "ok": true
+  },
+  {
+   "id": 7527,
+   "ok": true
+  },
+  {
+   "id": 7528,
+   "ok": true
+  },
+  {
+   "id": 7529,
+   "ok": true
+  },
+  {
+   "id": 7530,
+   "ok": true
+  },
+  {
+   "id": 7531,
+   "ok": true
+  },
+  {
+   "id": 7532,
+   "ok": true
+  },
+  {
+   "id": 7533,
+   "ok": true
+  },
+  {
+   "id": 7534,
+   "ok": true
+  },
+  {
+   "id": 7535,
+   "ok": true
+  },
+  {
+   "id": 7536,
+   "ok": true
+  },
+  {
+   "id": 7537,
+   "ok": true
+  },
+  {
+   "id": 7538,
+   "ok": true
+  },
+  {
+   "id": 7539,
+   "ok": true
+  },
+  {
+   "id": 7540,
+   "ok": true
+  },
+  {
+   "id": 7541,
+   "ok": true
+  },
+  {
+   "id": 7542,
+   "ok": true
+  },
+  {
+   "id": 7543,
+   "ok": true
+  },
+  {
+   "id": 7544,
+   "ok": true
+  },
+  {
+   "id": 7545,
+   "ok": true
+  },
+  {
+   "id": 7546,
+   "ok": true
+  },
+  {
+   "id": 7547,
+   "ok": true
+  },
+  {
+   "id": 7548,
+   "ok": true
+  },
+  {
+   "id": 7549,
+   "ok": true
+  },
+  {
+   "id": 7550,
+   "ok": true
+  },
+  {
+   "id": 7551,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "7 § 1 mom., to which the clause points, counts the entrance storey ('sisääntulon kerrostaso mukaan lukien kolmannessa'). 'Third floor' without that can be read one storey higher; row 7541 has the full condition.",
+     "correct": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (one where some home is entered on the third storey or higher, counting the entrance storey as the first); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work; diameter of the free space"
+    }
+   ]
+  },
+  {
+   "id": 7552,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "7 § 1 mom., to which the clause points, counts the entrance storey ('sisääntulon kerrostaso mukaan lukien kolmannessa'). 'Third floor' without that can be read one storey higher; row 7541 has the full condition.",
+     "correct": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (one where some home is entered on the third storey or higher, counting the entrance storey as the first); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work"
+    }
+   ]
+  },
+  {
+   "id": 7553,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "7 § 1 mom., to which the clause points, counts the entrance storey ('sisääntulon kerrostaso mukaan lukien kolmannessa'). 'Third floor' without that can be read one storey higher; row 7541 has the full condition.",
+     "correct": "toilet and wash room, at least one in each home, in a residential building in Finland that must have a lift (one where some home is entered on the third storey or higher, counting the entrance storey as the first); not in buildings only for students or for people aged 18 to 29; new buildings and changes of use to housing as far as suits the building and the work"
+    }
+   ]
+  },
+  {
+   "id": 7554,
+   "ok": true
+  },
+  {
+   "id": 7555,
+   "ok": true
+  },
+  {
+   "id": 7556,
+   "ok": true
+  },
+  {
+   "id": 7557,
+   "ok": true
+  },
+  {
+   "id": 7558,
+   "ok": true
+  },
+  {
+   "id": 7559,
+   "ok": true
+  },
+  {
+   "id": 7560,
+   "ok": true
+  },
+  {
+   "id": 7561,
+   "ok": true
+  },
+  {
+   "id": 7562,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "9 § 3 mom. also requires a toilet 'as laid down in section 10' in the common rooms of residential buildings only for students or people aged 18 to 29 ('yleisissä tiloissa on oltava 10 §:n mukainen wc-tila'). The setting confines the duty to buildings other than homes and leaves this building type out; the section 9(2) rows (7554 to 7557) list theirs.",
+     "correct": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    }
+   ]
+  },
+  {
+   "id": 7563,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "9 § 3 mom. also requires a toilet 'as laid down in section 10' in the common rooms of residential buildings only for students or people aged 18 to 29 ('yleisissä tiloissa on oltava 10 §:n mukainen wc-tila'). The setting confines the duty to buildings other than homes and leaves this building type out; the section 9(2) rows (7554 to 7557) list theirs.",
+     "correct": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    }
+   ]
+  },
+  {
+   "id": 7564,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "9 § 3 mom. also requires a toilet 'as laid down in section 10' in the common rooms of residential buildings only for students or people aged 18 to 29 ('yleisissä tiloissa on oltava 10 §:n mukainen wc-tila'). The setting confines the duty to buildings other than homes and leaves this building type out; the section 9(2) rows (7554 to 7557) list theirs.",
+     "correct": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); diameter of the free space"
+    }
+   ]
+  },
+  {
+   "id": 7565,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "9 § 3 mom. also requires a toilet 'as laid down in section 10' in the common rooms of residential buildings only for students or people aged 18 to 29 ('yleisissä tiloissa on oltava 10 §:n mukainen wc-tila'). The setting confines the duty to buildings other than homes and leaves this building type out; the section 9(2) rows (7554 to 7557) list theirs.",
+     "correct": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    }
+   ]
+  },
+  {
+   "id": 7566,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "9 § 3 mom. also requires a toilet 'as laid down in section 10' in the common rooms of residential buildings only for students or people aged 18 to 29 ('yleisissä tiloissa on oltava 10 §:n mukainen wc-tila'). The setting confines the duty to buildings other than homes and leaves this building type out; the section 9(2) rows (7554 to 7557) list theirs.",
+     "correct": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); free space on both sides of the toilet, or in two toilets close together one with the free space on the left and one on the right"
+    }
+   ]
+  },
+  {
+   "id": 7567,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "9 § 3 mom. also requires a toilet 'as laid down in section 10' in the common rooms of residential buildings only for students or people aged 18 to 29 ('yleisissä tiloissa on oltava 10 §:n mukainen wc-tila'). The setting confines the duty to buildings other than homes and leaves this building type out; the section 9(2) rows (7554 to 7557) list theirs.",
+     "correct": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29, instead of free space on both sides of one toilet; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    }
+   ]
+  },
+  {
+   "id": 7568,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "9 § 3 mom. also requires a toilet 'as laid down in section 10' in the common rooms of residential buildings only for students or people aged 18 to 29 ('yleisissä tiloissa on oltava 10 §:n mukainen wc-tila'). The setting confines the duty to buildings other than homes and leaves this building type out; the section 9(2) rows (7554 to 7557) list theirs.",
+     "correct": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    }
+   ]
+  },
+  {
+   "id": 7569,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "9 § 3 mom. also requires a toilet 'as laid down in section 10' in the common rooms of residential buildings only for students or people aged 18 to 29 ('yleisissä tiloissa on oltava 10 §:n mukainen wc-tila'). The setting confines the duty to buildings other than homes and leaves this building type out; the section 9(2) rows (7554 to 7557) list theirs.",
+     "correct": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; the alarm only if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    }
+   ]
+  },
+  {
+   "id": 7570,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "9 § 3 mom. also requires a toilet 'as laid down in section 10' in the common rooms of residential buildings only for students or people aged 18 to 29 ('yleisissä tiloissa on oltava 10 §:n mukainen wc-tila'). The setting confines the duty to buildings other than homes and leaves this building type out; the section 9(2) rows (7554 to 7557) list theirs.",
+     "correct": "accessible toilet in a building other than a home, and in the common rooms of a residential building only for students or people aged 18 to 29; the alarm only if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    }
+   ]
+  },
+  {
+   "id": 7571,
+   "ok": true
+  },
+  {
+   "id": 7572,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only the spaces that suit disabled people must bear the symbol ('Liikkumis- ja toimimisesteisille henkilöille soveltuvat tilat'); the setting reads as if all changing rooms, saunas and pools must. Row 7573 has it right.",
+     "correct": "changing rooms, washing rooms, saunas and pools that suit disabled people, in buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    }
+   ]
+  },
+  {
+   "id": 7573,
+   "ok": true
+  },
+  {
+   "id": 7574,
+   "ok": true
+  },
+  {
+   "id": 7575,
+   "ok": true
+  },
+  {
+   "id": 7576,
+   "ok": true
+  },
+  {
+   "id": 7577,
+   "ok": true
+  },
+  {
+   "id": 7578,
+   "ok": true
+  },
+  {
+   "id": 7579,
+   "ok": true
+  },
+  {
+   "id": 7580,
+   "ok": true
+  },
+  {
+   "id": 7581,
+   "ok": true
+  },
+  {
+   "id": 7617,
+   "ok": true
+  },
+  {
+   "id": 7618,
+   "ok": true
+  },
+  {
+   "id": 7619,
+   "ok": true
+  },
+  {
+   "id": 80,
+   "ok": true
+  },
+  {
+   "id": 250,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

@@ -1,0 +1,669 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-26-deaf-and-mobility/work/read_Q.json",
+ "rows": [
+  {
+   "id": 8293,
+   "ok": true
+  },
+  {
+   "id": 8294,
+   "ok": true
+  },
+  {
+   "id": 8295,
+   "ok": true
+  },
+  {
+   "id": 8296,
+   "ok": true
+  },
+  {
+   "id": 8297,
+   "ok": true
+  },
+  {
+   "id": 8298,
+   "ok": true
+  },
+  {
+   "id": 8299,
+   "ok": true
+  },
+  {
+   "id": 8300,
+   "ok": true
+  },
+  {
+   "id": 8301,
+   "ok": true
+  },
+  {
+   "id": 8302,
+   "ok": true
+  },
+  {
+   "id": 8303,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence asks for nothing: it reports that acrylic baths fall short (some bath equipment cannot be fitted to them). The demand is the sentence before it.",
+     "correct": "finding"
+    },
+    {
+     "field": "harm",
+     "problem": "Says a thing fails for its purpose; the favourable statement (pressed steel) is row 8302.",
+     "correct": "harm_finding = 1"
+    }
+   ]
+  },
+  {
+   "id": 8304,
+   "ok": true
+  },
+  {
+   "id": 8305,
+   "ok": true
+  },
+  {
+   "id": 8306,
+   "ok": true
+  },
+  {
+   "id": 8307,
+   "ok": true
+  },
+  {
+   "id": 8308,
+   "ok": true
+  },
+  {
+   "id": 8309,
+   "ok": true
+  },
+  {
+   "id": 8310,
+   "ok": true
+  },
+  {
+   "id": 8311,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The link basis (a measure decides whether a wheelchair can pass, turn or come close; A-REACH) does not fit slip resistance. Row 8363, the same subject, rightly uses A-STABLE with a slipping basis.",
+     "correct": "MOB, d465, A-STABLE; basis: a wheel or a foot slips on a wet shower floor"
+    }
+   ]
+  },
+  {
+   "id": 8312,
+   "ok": true
+  },
+  {
+   "id": 8313,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The link basis (a measure decides whether a wheelchair can pass, turn or come close; A-REACH) does not fit slip resistance. Row 8363, the same subject, rightly uses A-STABLE with a slipping basis.",
+     "correct": "MOB, d465, A-STABLE; basis: a wheel or a foot slips on a wet shower floor"
+    }
+   ]
+  },
+  {
+   "id": 8314,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The words report what half-height screens do; the source does not ask for them.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 8315,
+   "ok": true
+  },
+  {
+   "id": 8316,
+   "ok": true
+  },
+  {
+   "id": 8317,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Guide p. 20: \"There should be at least a 500mm space between the wall and the centre of the seat.\" The setting drops \"at least\".",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; seat in a shower; at least 500 mm between the wall and the middle of the seat"
+    }
+   ]
+  },
+  {
+   "id": 8318,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Guide p. 20: \"There should be at least a 500mm space between the wall and the centre of the seat.\" The setting drops \"at least\".",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; seat in a shower; at least 500 mm between the wall and the middle of the seat; width and depth"
+    }
+   ]
+  },
+  {
+   "id": 8319,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Guide p. 20: \"There should be at least a 500mm space between the wall and the centre of the seat.\" The setting drops \"at least\".",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; seat in a shower; at least 500 mm between the wall and the middle of the seat"
+    },
+    {
+     "field": "where",
+     "problem": "The quote breaks off at \"500mm from the\"; the word that makes it a height (\"floor\") is the first of p. 20.",
+     "correct": "5.1 Shower requirements, pp. 19-20; quote to run on to \"floor.\""
+    }
+   ]
+  },
+  {
+   "id": 8320,
+   "ok": true
+  },
+  {
+   "id": 8321,
+   "ok": true
+  },
+  {
+   "id": 8322,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Diagram 6 is a plan: its 700 mm runs along the wall from the corner at the foot of the bath to the controls of a shower over the bath. It is no height and not this shower, so it does not bear on a height of 750-1000 mm.",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; shower controls, on the wall next to the shower seat"
+    }
+   ]
+  },
+  {
+   "id": 8323,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Diagram 6 shows a shower over a bath, not the shower with a seat; as written the two figures look like a contradiction.",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; shower controls, on the wall next to the shower seat; the plan of the bathroom on p. 17 shows 700 mm from the corner for the controls of a shower over a bath"
+    }
+   ]
+  },
+  {
+   "id": 8324,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis (little strength or use of the hands; d440, A-PRECISION) does not fit protection from scalding. Row 8300, the same subject, has the fitting one.",
+     "correct": "MOB, d510, A-SELFCARE; basis: some wheelchair users do not feel heat or cannot draw back quickly"
+    }
+   ]
+  },
+  {
+   "id": 8325,
+   "ok": true
+  },
+  {
+   "id": 8326,
+   "ok": true
+  },
+  {
+   "id": 8327,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The statement concerns contrast in colour and luminance, found by people who see badly; rows 8301 and 8383 link them, this row does not.",
+     "correct": "add BLIND, b210, A-NOSIGHT (context)"
+    }
+   ]
+  },
+  {
+   "id": 8328,
+   "ok": true
+  },
+  {
+   "id": 8329,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence reports what the clear space does to reach and use; it asks for nothing.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 8330,
+   "ok": true
+  },
+  {
+   "id": 8331,
+   "ok": true
+  },
+  {
+   "id": 8332,
+   "ok": true
+  },
+  {
+   "id": 8333,
+   "ok": true
+  },
+  {
+   "id": 8334,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The depth is asked only of the recess below or adjacent to key task areas; the 600 mm recess beside appliances has no depth given.",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; clear space for the knees in a kitchen; below or beside the main places of work: hob, sink and where food is prepared"
+    }
+   ]
+  },
+  {
+   "id": 8335,
+   "ok": true
+  },
+  {
+   "id": 8336,
+   "ok": true
+  },
+  {
+   "id": 8337,
+   "ok": true
+  },
+  {
+   "id": 8338,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The same sentence says \"usually\" and \"some people may need surfaces lower than this\"; row 8337 carries this, this row does not.",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; kitchen worktop whose height cannot be changed; clear height for the knees; goes with the usual worktop height of 800 mm; some people need it lower"
+    }
+   ]
+  },
+  {
+   "id": 8339,
+   "ok": true
+  },
+  {
+   "id": 8340,
+   "ok": true
+  },
+  {
+   "id": 8341,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The paragraph before accepts higher shelves for carers or other family members and items used less frequently; the figure holds for what is to be \"fully accessible\".",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; shelves above a kitchen worktop, for full access by a wheelchair user; higher shelves may hold things used less often, by carers or family"
+    }
+   ]
+  },
+  {
+   "id": 8342,
+   "ok": true
+  },
+  {
+   "id": 8343,
+   "ok": true
+  },
+  {
+   "id": 8344,
+   "ok": true
+  },
+  {
+   "id": 8345,
+   "ok": true
+  },
+  {
+   "id": 8346,
+   "ok": true
+  },
+  {
+   "id": 8347,
+   "ok": true
+  },
+  {
+   "id": 8348,
+   "ok": true
+  },
+  {
+   "id": 8349,
+   "ok": true
+  },
+  {
+   "id": 8350,
+   "ok": true
+  },
+  {
+   "id": 8351,
+   "ok": true
+  },
+  {
+   "id": 8352,
+   "ok": true
+  },
+  {
+   "id": 8353,
+   "ok": true
+  },
+  {
+   "id": 8354,
+   "ok": true
+  },
+  {
+   "id": 8355,
+   "ok": true
+  },
+  {
+   "id": 8356,
+   "ok": true
+  },
+  {
+   "id": 8357,
+   "ok": true
+  },
+  {
+   "id": 8358,
+   "ok": true
+  },
+  {
+   "id": 8359,
+   "ok": true
+  },
+  {
+   "id": 8360,
+   "ok": true
+  },
+  {
+   "id": 8361,
+   "ok": true
+  },
+  {
+   "id": 8362,
+   "ok": true
+  },
+  {
+   "id": 8363,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "\"Visually impaired people\" belongs to the next sentence, on patterns and glare; nothing ties slip resistance to them.",
+     "correct": "MOB, d465, A-STABLE only"
+    },
+    {
+     "field": "setting",
+     "problem": "The remark on contrast has nothing to do with slip resistance.",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; kitchen floor"
+    }
+   ]
+  },
+  {
+   "id": 8364,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The MOB, d465, A-STABLE link rests on slipping on a wet floor, which is the other half of the sentence and not contrast.",
+     "correct": "BLIND, b210, A-NOSIGHT only"
+    }
+   ]
+  },
+  {
+   "id": 8365,
+   "ok": true
+  },
+  {
+   "id": 8366,
+   "ok": true
+  },
+  {
+   "id": 8367,
+   "ok": true
+  },
+  {
+   "id": 8368,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis speaks of what stands out in colour and lightness; the passage speaks of consistent position and alignment, not contrast.",
+     "correct": "same groups; basis: a person who sees badly or not at all finds a switch by its being in the same place in every room"
+    }
+   ]
+  },
+  {
+   "id": 8369,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis speaks of what stands out in colour and lightness; the passage speaks of consistent position and alignment, not contrast.",
+     "correct": "same groups; basis: a person who sees badly or not at all finds a switch by its being in the same place in every room"
+    }
+   ]
+  },
+  {
+   "id": 8370,
+   "ok": true
+  },
+  {
+   "id": 8371,
+   "ok": true
+  },
+  {
+   "id": 8372,
+   "ok": true
+  },
+  {
+   "id": 8373,
+   "ok": true
+  },
+  {
+   "id": 8374,
+   "ok": true
+  },
+  {
+   "id": 8375,
+   "ok": true
+  },
+  {
+   "id": 8376,
+   "ok": true
+  },
+  {
+   "id": 8377,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A height at which fastenings are reached is linked only through strength and use of the hands; every other reach height in the packet has the reach basis.",
+     "correct": "MOB, d445, A-REACH; basis: the measure decides whether a person who sits reaches it"
+    }
+   ]
+  },
+  {
+   "id": 8378,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sentence opens \"Ideally, the need for finger dexterity should be avoided so ...\"; the level is lost from both value and setting.",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; fastenings of windows; ideally"
+    }
+   ]
+  },
+  {
+   "id": 8379,
+   "ok": true
+  },
+  {
+   "id": 8380,
+   "ok": true
+  },
+  {
+   "id": 8381,
+   "ok": true
+  },
+  {
+   "id": 8382,
+   "ok": true
+  },
+  {
+   "id": 8383,
+   "ok": true
+  },
+  {
+   "id": 8384,
+   "ok": true
+  },
+  {
+   "id": 8385,
+   "ok": true
+  },
+  {
+   "id": 8386,
+   "ok": true
+  },
+  {
+   "id": 8387,
+   "ok": true
+  },
+  {
+   "id": 8388,
+   "ok": false,
+   "faults": [
+    {
+     "field": "measured",
+     "problem": "Nothing was measured with instruments in a room: the reverberation time is that of a room simulated in, and predicted by, the ODEON software (Table 1), \"not verified by direct comparison with a real room\".",
+     "correct": "stated_unmeasured"
+    }
+   ]
+  },
+  {
+   "id": 8389,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The quoted sentence says speech was consistently harder to follow in the cafeteria, especially for the poorer listeners: the same finding that row 8394 marks as harm. This is its figure.",
+     "correct": "harm_finding = 1"
+    }
+   ]
+  },
+  {
+   "id": 8390,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The 1.48 dB is of the 18 listeners with normal hearing; it is the comparison figure and is not about people with hearing loss.",
+     "correct": "no group"
+    }
+   ]
+  },
+  {
+   "id": 8391,
+   "ok": true
+  },
+  {
+   "id": 8392,
+   "ok": true
+  },
+  {
+   "id": 8393,
+   "ok": true
+  },
+  {
+   "id": 8394,
+   "ok": true
+  },
+  {
+   "id": 8395,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "Says reverberation may worsen the effect of hearing loss on following speech in noise: a thing that harms.",
+     "correct": "harm_finding = 1"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "5.1 Showers over baths",
+   "page": 20,
+   "quote": "The shower should be fitted with a safety cut out at 43 ˚C. Two 600mm rails, which contrast in colour and luminance to the walls, should be positioned according to the needs of the disabled person.",
+   "what": "shower over a bath: safety cut-out at 43 degrees and two contrasting rails of 600 mm; rows 8324, 8326 and 8327 cover only the shower without a bath"
+  },
+  {
+   "clause": "5.1 Showers over baths",
+   "page": 20,
+   "quote": "Shower controls and a removable adjustable height showerhead with 1500mm hose should be positioned within easy reach on adjacent wall, when sitting on a bath board.",
+   "what": "shower over a bath: adjustable, removable shower head within reach of a seated person"
+  },
+  {
+   "clause": "5.1 Shower seat",
+   "page": 20,
+   "quote": "There should be at least a 500mm space between the wall and the centre of the seat.",
+   "what": "distance of the middle of the shower seat from the side wall, >= 500 mm; held only in the setting of other rows"
+  },
+  {
+   "clause": "6.2 Hob",
+   "page": 24,
+   "quote": "be insulated on the underside",
+   "what": "hob over the knees: insulation against burns"
+  },
+  {
+   "clause": "6.2 Hob",
+   "page": 24,
+   "quote": "have a means of indicating if the rings are still hot",
+   "what": "hob: warning of hot rings"
+  },
+  {
+   "clause": "6.2 Hob",
+   "page": 24,
+   "quote": "have positive controls at the front of the hotplate",
+   "what": "hob: controls at the front, reached without leaning over the rings"
+  },
+  {
+   "clause": "6.2 Oven",
+   "page": 24,
+   "quote": "have slide-out non-tilt shelves",
+   "what": "oven: shelves that slide out and do not tip"
+  },
+  {
+   "clause": "6.2 Oven",
+   "page": 24,
+   "quote": "have markings that are clear and easy to understand",
+   "what": "oven: markings"
+  },
+  {
+   "clause": "6.2 Fridge/freezer",
+   "page": 25,
+   "quote": "Wall units, switches, sockets and controls should not be fitted over a fridge/freezer.",
+   "what": "controls and storage kept out of a place that cannot be reached"
+  },
+  {
+   "clause": "8.1 Heights of window sill and transoms",
+   "page": 29,
+   "quote": "For safety reasons, the part of the window that opens should be no lower than 800mm above the floor. Safety glass should be used in any windows below 800mm from the floor.",
+   "what": "lowest height of the opening part, >= 800 mm, held only in the setting of row 8374; safety glass below it not held"
+  }
+ ]
+}

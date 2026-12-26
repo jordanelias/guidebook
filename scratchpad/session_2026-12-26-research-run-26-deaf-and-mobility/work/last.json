@@ -1,0 +1,158 @@
+{
+"rows": [
+{
+"id": 8150,
+"ref": "REF-00991",
+"subject": "accessible lift",
+"definition": "Elevator meeting accessibility standards",
+"claimed_value": "車椅子の転回に支障がない構造",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "the lift that serves the storeys with toilets, parking and other places for wheelchair users, where many people use it; by paragraph 4 also every lift used by the general public, whichever storeys it serves; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others",
+"quote": "籠の幅は、百四十センチメートル以上とすること。 二 籠は、車椅子の転回に支障がない構造とすること。",
+"where": "第七条 3-1",
+"english": "The width of the car shall be 140 centimetres or more. (2) The car shall be of a construction in which the turning of a wheelchair is not hindered.",
+"groups": [
+"MOB (named_in_text): '車椅子'",
+"d465 (named_in_text): '車椅子'",
+"A-REACH (named_in_text): '車椅子'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00991",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 8397,
+"ref": "REF-00991",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"claimed_value": "両側に手すりを設けなければならない",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "ramp steeper than 1:12 on a path on the plot of a building used by many people, in a part where the minister has found that wheelchair users are not hindered and the rules on width, slope and landings therefore do not apply; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others",
+"quote": "この場合において、勾配が十二分の一を超える傾斜がある部分には、両側に手すりを設けなければならない。",
+"where": "第十一条 3",
+"english": "In this case, in a sloped part whose gradient exceeds 1/12, handrails shall be provided on both sides.",
+"groups": [
+"MOB (context): '両側に手すり' -- People who walk unsteadily hold on",
+"d450 (context): '両側に手すり' -- People who walk unsteadily hold on",
+"A-STABLE (context): '両側に手すり' -- People who walk unsteadily hold on"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00991",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 8408,
+"ref": "REF-01251",
+"subject": "anti-scald valve",
+"definition": "Thermostatic mixing valve limiting water temperature",
+"claimed_value": "The shower should be fitted with a safety cut out at 43 ˚C",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; shower over a bath, which a therapist may recommend in some cases",
+"quote": "The shower should be fitted with a safety cut out at 43 ˚C. Two 600mm rails, which contrast in colour and luminance to the walls, should be positioned according to the needs of the disabled person.",
+"where": "5.1 Shower requirements, p. 20",
+"english": null,
+"groups": [
+"d510 (context): 'problems experienced by wheelchair users' -- The guide is for homes of wheelchair users, some of whom do not feel heat or cannot draw back quickly",
+"A-SELFCARE (context): 'problems experienced by wheelchair users' -- The guide is for homes of wheelchair users, some of whom do not feel heat or cannot draw back quickly",
+"MOB (context): 'problems experienced by wheelchair users' -- The guide is for homes of wheelchair users, some of whom do not feel heat or cannot draw back quickly"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01251",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 8414,
+"ref": "REF-01250",
+"subject": "signal-to-noise ratio",
+"definition": "How far the level of speech or another wanted sound lies above the level of the noise around it.",
+"claimed_value": "4.17",
+"claimed_unit": "dB",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "laboratory test: a cafeteria with an echo of about 0.5 s and seven conversations around the listener, set against a room without echo with babble from four loudspeakers, noise at 65 dB in both; speech understood half the time; 28 people with hearing loss, without their hearing aids: how much louder, on average, speech had to be, against the noise, in the cafeteria than in the room without echo; a difference between two rooms, not a level to be reached; echo and talk around the listener were changed together, so the part of each is not known",
+"quote": "SRTs were consistently higher in the complex environment (all points lie above the diagonal) especially for the poorer listeners (gradient of the least-squares fit is 1.5 dB/dB). Averaged across listeners within a group, the mean increase in SRT in the complex environment was 1.48 dB (NH) and 4.17 dB (HI).",
+"where": "A. SRTs in standard and complex environments",
+"english": null,
+"groups": [
+"DEAF (context): 'hearing-impaired' -- The figure is that of the people with hearing loss in the test",
+"b230 (context): 'hearing-impaired' -- The figure is that of the people with hearing loss in the test",
+"A-NOSOUND (context): 'hearing-impaired' -- The figure is that of the people with hearing loss in the test"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "complex environment",
+"stated": "named",
+"quote": "SRTs were consistently higher in the complex environment (all points lie above the diagonal) especially for the poorer listeners"
+},
+{
+"relation": "condition_on",
+"to_extraction_id": 8388,
+"to_label": null,
+"stated": "named",
+"quote": "In the complex environment, a large reverberant room (dimensions 15 × 8.5 × 2.8 m) with a reverberation time (T 30 ) of approximately 0.5 s was simulated"
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01250",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 8415,
+"ref": "REF-01250",
+"subject": "signal-to-noise ratio",
+"definition": "How far the level of speech or another wanted sound lies above the level of the noise around it.",
+"claimed_value": "1.48",
+"claimed_unit": "dB",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "laboratory test: a cafeteria with an echo of about 0.5 s and seven conversations around the listener, set against a room without echo with babble from four loudspeakers, noise at 65 dB in both; speech understood half the time; 18 people without hearing loss, set beside those with it: how much louder, on average, speech had to be, against the noise, in the cafeteria than in the room without echo; a difference between two rooms, not a level to be reached",
+"quote": "SRTs were consistently higher in the complex environment (all points lie above the diagonal) especially for the poorer listeners (gradient of the least-squares fit is 1.5 dB/dB). Averaged across listeners within a group, the mean increase in SRT in the complex environment was 1.48 dB (NH) and 4.17 dB (HI).",
+"where": "A. SRTs in standard and complex environments",
+"english": null,
+"groups": [],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 8388,
+"to_label": null,
+"stated": "named",
+"quote": "In the complex environment, a large reverberant room (dimensions 15 × 8.5 × 2.8 m) with a reverberation time (T 30 ) of approximately 0.5 s was simulated"
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01250",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

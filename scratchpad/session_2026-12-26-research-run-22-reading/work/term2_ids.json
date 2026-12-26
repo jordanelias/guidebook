@@ -1,0 +1,807 @@
+{
+"FI c2 käyttäjän ja avustajan sukupuoli.obs": {
+"observation_id": 1447,
+"created": true,
+"verbatim": "scoped"
+},
+"gender": {
+"term_id": "TERM-564",
+"canonical_en": "room usable by disabled person and helper of any gender",
+"adjudication_id": 1470,
+"from_surface_form": "käyttäjän ja avustajan sukupuoli",
+"from_ref_id": "REF-01017",
+"form_id": 3582,
+"form": "käyttäjän ja avustajan sukupuoli",
+"form_language": "fi",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"gender.d": {
+"term_id": "TERM-564",
+"canonical_en": "room usable by disabled person and helper of any gender",
+"declined": true,
+"reason": "A provision, present or absent; it is not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-22-reading",
+"dry_run": false
+},
+"FI h1 pukuhuone-, pesu-, sauna- ja uima-allastiloista.obs": {
+"observation_id": 1448,
+"created": true,
+"verbatim": "scoped"
+},
+"wash": {
+"term_id": "TERM-565",
+"canonical_en": "changing rooms, saunas and pools usable by disabled people",
+"adjudication_id": 1471,
+"from_surface_form": "pukuhuone-, pesu-, sauna- ja uima-allastiloista",
+"from_ref_id": "REF-01017",
+"form_id": 3583,
+"form": "pukuhuone-, pesu-, sauna- ja uima-allastiloista",
+"form_language": "fi",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"wash.d": {
+"term_id": "TERM-565",
+"canonical_en": "changing rooms, saunas and pools usable by disabled people",
+"declined": true,
+"reason": "A provision, present or absent; its floor space and rails are recorded under quantities held.",
+"created_by_session": "session_2026-12-26-research-run-22-reading",
+"dry_run": false
+},
+"FI c5 etäisyydelle takaseinästä.obs": {
+"observation_id": 1449,
+"created": true,
+"verbatim": "scoped"
+},
+"backwall": {
+"term_id": "TERM-566",
+"canonical_en": "distance of the toilet from the wall behind it",
+"adjudication_id": 1472,
+"from_surface_form": "etäisyydelle takaseinästä",
+"from_ref_id": "REF-01017",
+"form_id": 3584,
+"form": "etäisyydelle takaseinästä",
+"form_language": "fi",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"backwall.p": {
+"parameter_id": 152,
+"term_id": "TERM-566",
+"canonical_en": "distance of the toilet from the wall behind it",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1472,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2017/241/fin@",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "10 § 2 mom., Wc-tila muussa kuin asuinrakennuksessa",
+"quantity_kind_ref_id": "REF-01017",
+"quantity_kind_quote": "Wc-istuin on sijoitettava 200–300 millimetrin etäisyydelle takaseinästä.",
+"dry_run": false
+},
+"FI i2 vähintään 15 metrin välein kääntymistila.obs": {
+"observation_id": 1450,
+"created": true,
+"verbatim": "scoped"
+},
+"turnint": {
+"term_id": "TERM-567",
+"canonical_en": "interval between turning spaces",
+"adjudication_id": 1473,
+"from_surface_form": "vähintään 15 metrin välein kääntymistila",
+"from_ref_id": "REF-01017",
+"form_id": 3585,
+"form": "vähintään 15 metrin välein kääntymistila",
+"form_language": "fi",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"turnint.p": {
+"parameter_id": 153,
+"term_id": "TERM-567",
+"canonical_en": "interval between turning spaces",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1473,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2017/241/fin@",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "5 § 2 mom., Rakennuksen sisäinen kulkuväylä",
+"quantity_kind_ref_id": "REF-01017",
+"quantity_kind_quote": "Jos 1 momentissa tarkoitettu kulkuväylä on leveydeltään alle 1 500 millimetriä, kulkuväylällä on oltava vähintään 15 metrin välein kääntymistila, jonka halkaisija on vähintään 1 500 millimetriä.",
+"dry_run": false
+},
+"U u8 rounded and sloped corners.obs": {
+"observation_id": 1451,
+"created": true,
+"verbatim": "scoped"
+},
+"corner": {
+"term_id": "TERM-568",
+"canonical_en": "rounded and sloped corners",
+"adjudication_id": 1474,
+"from_surface_form": "rounded and sloped corners",
+"from_ref_id": "REF-01240",
+"form_id": 3586,
+"form": "rounded and sloped corners",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"corner.d": {
+"term_id": "TERM-568",
+"canonical_en": "rounded and sloped corners",
+"declined": true,
+"reason": "A provision, present or absent; the source gives no measure.",
+"created_by_session": "session_2026-12-26-research-run-22-reading",
+"dry_run": false
+},
+"U u9 windows and mirrors throughout the interior.obs": {
+"observation_id": 1452,
+"created": true,
+"verbatim": "scoped"
+},
+"windows": {
+"term_id": "TERM-569",
+"canonical_en": "windows and mirrors throughout the interior",
+"adjudication_id": 1475,
+"from_surface_form": "windows and mirrors throughout the interior",
+"from_ref_id": "REF-01240",
+"form_id": 3587,
+"form": "windows and mirrors throughout the interior",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"windows.d": {
+"term_id": "TERM-569",
+"canonical_en": "windows and mirrors throughout the interior",
+"declined": true,
+"reason": "A provision, present or absent; the source gives no measure.",
+"created_by_session": "session_2026-12-26-research-run-22-reading",
+"dry_run": false
+},
+"U u10 flooring with enough “give”.obs": {
+"observation_id": 1453,
+"created": true,
+"verbatim": "scoped"
+},
+"floor": {
+"term_id": "TERM-570",
+"canonical_en": "flooring with enough “give”",
+"adjudication_id": 1476,
+"from_surface_form": "flooring with enough “give”",
+"from_ref_id": "REF-01240",
+"form_id": 3588,
+"form": "flooring with enough “give”",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"floor.d": {
+"term_id": "TERM-570",
+"canonical_en": "flooring with enough “give”",
+"declined": true,
+"reason": "A property the source gives no measure for.",
+"created_by_session": "session_2026-12-26-research-run-22-reading",
+"dry_run": false
+},
+"FI w1 kulkuväylä.obs": {
+"observation_id": 1454,
+"created": true,
+"verbatim": "scoped"
+},
+"w1 kulkuväylä.adj": {
+"adjudication_id": 1477,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"w1 kulkuväylä.al": {
+"term_id": "TERM-048",
+"alias": "kulkuväylä",
+"language": "fi",
+"route": "observation",
+"form_id": 3589,
+"alias_type": "SYNONYM",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI w2 kulkuväylän kaltevuus.obs": {
+"observation_id": 1455,
+"created": true,
+"verbatim": "scoped"
+},
+"w2 kulkuväylän kaltevuus.adj": {
+"adjudication_id": 1478,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"w2 kulkuväylän kaltevuus.al": {
+"term_id": "TERM-199",
+"alias": "kulkuväylän kaltevuus",
+"language": "fi",
+"route": "observation",
+"form_id": 3590,
+"alias_type": "SYNONYM",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI r1 luiskan.obs": {
+"observation_id": 1456,
+"created": true,
+"verbatim": "scoped"
+},
+"r1 luiskan.adj": {
+"adjudication_id": 1479,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"r1 luiskan.al": {
+"term_id": "TERM-089",
+"alias": "luiskan",
+"language": "fi",
+"route": "observation",
+"form_id": 3591,
+"alias_type": "SYNONYM",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI r1 suojareuna.obs": {
+"observation_id": 1457,
+"created": true,
+"verbatim": "scoped"
+},
+"r1 suojareuna.adj": {
+"adjudication_id": 1480,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"r1 suojareuna.al": {
+"term_id": "TERM-119",
+"alias": "suojareuna",
+"language": "fi",
+"route": "observation",
+"form_id": 3592,
+"alias_type": "BROADER",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI r3 luiskan kaltevuus.obs": {
+"observation_id": 1458,
+"created": true,
+"verbatim": "scoped"
+},
+"r3 luiskan kaltevuus.adj": {
+"adjudication_id": 1481,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"FI r4 välitasanne.obs": {
+"observation_id": 1459,
+"created": true,
+"verbatim": "scoped"
+},
+"r4 välitasanne.adj": {
+"adjudication_id": 1482,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"r4 välitasanne.al": {
+"term_id": "TERM-092",
+"alias": "välitasanne",
+"language": "fi",
+"route": "observation",
+"form_id": 3593,
+"alias_type": "SYNONYM",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI r4 yhtäjaksoisen luiskan korkeusero.obs": {
+"observation_id": 1460,
+"created": true,
+"verbatim": "scoped"
+},
+"r4 yhtäjaksoisen luiskan korkeusero.adj": {
+"adjudication_id": 1483,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"r4 yhtäjaksoisen luiskan korkeusero.al": {
+"term_id": "TERM-095",
+"alias": "yhtäjaksoisen luiskan korkeusero",
+"language": "fi",
+"route": "observation",
+"form_id": 3594,
+"alias_type": "SYNONYM",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI pa1 autopaikkoja.obs": {
+"observation_id": 1461,
+"created": true,
+"verbatim": "scoped"
+},
+"pa1 autopaikkoja.adj": {
+"adjudication_id": 1484,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"pa1 autopaikkoja.al": {
+"term_id": "TERM-027",
+"alias": "autopaikkoja",
+"language": "fi",
+"route": "observation",
+"form_id": 3595,
+"alias_type": "BROADER",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI d1 oven vapaan leveyden.obs": {
+"observation_id": 1462,
+"created": true,
+"verbatim": "scoped"
+},
+"d1 oven vapaan leveyden.adj": {
+"adjudication_id": 1485,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"d1 oven vapaan leveyden.al": {
+"term_id": "TERM-021",
+"alias": "oven vapaan leveyden",
+"language": "fi",
+"route": "observation",
+"form_id": 3596,
+"alias_type": "SYNONYM",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI t2 kynnys.obs": {
+"observation_id": 1463,
+"created": true,
+"verbatim": "scoped"
+},
+"t2 kynnys.adj": {
+"adjudication_id": 1486,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"t2 kynnys.al": {
+"term_id": "TERM-107",
+"alias": "kynnys",
+"language": "fi",
+"route": "observation",
+"form_id": 3597,
+"alias_type": "BROADER",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI i2 kääntymistila.obs": {
+"observation_id": 1464,
+"created": true,
+"verbatim": "scoped"
+},
+"i2 kääntymistila.adj": {
+"adjudication_id": 1487,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"FI l1 hissi.obs": {
+"observation_id": 1465,
+"created": true,
+"verbatim": "scoped"
+},
+"l1 hissi.adj": {
+"adjudication_id": 1488,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"l1 hissi.al": {
+"term_id": "TERM-014",
+"alias": "hissi",
+"language": "fi",
+"route": "observation",
+"form_id": 3598,
+"alias_type": "BROADER",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI l3 hissin korin.obs": {
+"observation_id": 1466,
+"created": true,
+"verbatim": "scoped"
+},
+"l3 hissin korin.adj": {
+"adjudication_id": 1489,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"l3 hissin korin.al": {
+"term_id": "TERM-356",
+"alias": "hissin korin",
+"language": "fi",
+"route": "observation",
+"form_id": 3599,
+"alias_type": "BROADER",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI c6 turvahälytysyhteys.obs": {
+"observation_id": 1467,
+"created": true,
+"verbatim": "scoped"
+},
+"c6 turvahälytysyhteys.adj": {
+"adjudication_id": 1490,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"c6 turvahälytysyhteys.al": {
+"term_id": "TERM-417",
+"alias": "turvahälytysyhteys",
+"language": "fi",
+"route": "observation",
+"form_id": 3600,
+"alias_type": "BROADER",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI h4 henkilöiden nostoon tarkoitetulla, itsenäisesti käytettävissä olevalla laitteella.obs": {
+"observation_id": 1468,
+"created": true,
+"verbatim": "scoped"
+},
+"h4 henkilöiden nostoon tarkoitetulla, itsenäisesti käytettävissä olevalla laitteella.adj": {
+"adjudication_id": 1491,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"FI a1 induktiosilmukka.obs": {
+"observation_id": 1469,
+"created": true,
+"verbatim": "scoped"
+},
+"a1 induktiosilmukka.adj": {
+"adjudication_id": 1492,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"FI a1 äänensiirtojärjestelmä.obs": {
+"observation_id": 1470,
+"created": true,
+"verbatim": "scoped"
+},
+"a1 äänensiirtojärjestelmä.adj": {
+"adjudication_id": 1493,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a1 äänensiirtojärjestelmä.al": {
+"term_id": "TERM-399",
+"alias": "äänensiirtojärjestelmä",
+"language": "fi",
+"route": "observation",
+"form_id": 3601,
+"alias_type": "SYNONYM",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI a2 pyörätuolipaikkoja.obs": {
+"observation_id": 1471,
+"created": true,
+"verbatim": "scoped"
+},
+"a2 pyörätuolipaikkoja.adj": {
+"adjudication_id": 1494,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a2 pyörätuolipaikkoja.al": {
+"term_id": "TERM-364",
+"alias": "pyörätuolipaikkoja",
+"language": "fi",
+"route": "observation",
+"form_id": 3602,
+"alias_type": "SYNONYM",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"FI g1 majoitustilan.obs": {
+"observation_id": 1472,
+"created": true,
+"verbatim": "scoped"
+},
+"g1 majoitustilan.adj": {
+"adjudication_id": 1495,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"g1 majoitustilan.al": {
+"term_id": "TERM-455",
+"alias": "majoitustilan",
+"language": "fi",
+"route": "observation",
+"form_id": 3603,
+"alias_type": "BROADER",
+"jurisdiction": "FIN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"U u3 voice-only security systems.obs": {
+"observation_id": 1473,
+"created": true,
+"verbatim": "scoped"
+},
+"u3 voice-only security systems.adj": {
+"adjudication_id": 1496,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"u3 voice-only security systems.al": {
+"term_id": "TERM-360",
+"alias": "voice-only security systems",
+"language": "en",
+"route": "observation",
+"form_id": 3604,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"U u11 shake-awake alarms.obs": {
+"observation_id": 1474,
+"created": true,
+"verbatim": "scoped"
+},
+"u11 shake-awake alarms.adj": {
+"adjudication_id": 1497,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"u11 shake-awake alarms.al": {
+"term_id": "TERM-026",
+"alias": "shake-awake alarms",
+"language": "en",
+"route": "observation",
+"form_id": 3605,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"U u11 flashing door-knockers and phone-ringers.obs": {
+"observation_id": 1475,
+"created": true,
+"verbatim": "scoped"
+},
+"u11 flashing door-knockers and phone-ringers.adj": {
+"adjudication_id": 1498,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"u11 flashing door-knockers and phone-ringers.al": {
+"term_id": "TERM-169",
+"alias": "flashing door-knockers and phone-ringers",
+"language": "en",
+"route": "observation",
+"form_id": 3606,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"U u11 two-way light-switches.obs": {
+"observation_id": 1476,
+"created": true,
+"verbatim": "scoped"
+},
+"u11 two-way light-switches.adj": {
+"adjudication_id": 1499,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"u11 two-way light-switches.al": {
+"term_id": "TERM-284",
+"alias": "two-way light-switches",
+"language": "en",
+"route": "observation",
+"form_id": 3607,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"U u6 Wallpaper patterns.obs": {
+"observation_id": 1477,
+"created": true,
+"verbatim": "scoped"
+},
+"u6 Wallpaper patterns.adj": {
+"adjudication_id": 1500,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"u6 Wallpaper patterns.al": {
+"term_id": "TERM-153",
+"alias": "Wallpaper patterns",
+"language": "en",
+"route": "observation",
+"form_id": 3608,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A a2 visual or vibrating alerts.obs": {
+"observation_id": 1478,
+"created": true,
+"verbatim": "scoped"
+},
+"a2 visual or vibrating alerts.adj": {
+"adjudication_id": 1501,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"A a9 Visual alarm signals.obs": {
+"observation_id": 1479,
+"created": true,
+"verbatim": "scoped"
+},
+"a9 Visual alarm signals.adj": {
+"adjudication_id": 1502,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a9 Visual alarm signals.al": {
+"term_id": "TERM-013",
+"alias": "Visual alarm signals",
+"language": "en",
+"route": "observation",
+"form_id": 3609,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A a9 Vibrating or tactile alerts.obs": {
+"observation_id": 1480,
+"created": true,
+"verbatim": "scoped"
+},
+"a9 Vibrating or tactile alerts.adj": {
+"adjudication_id": 1503,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"a9 Vibrating or tactile alerts.al": {
+"term_id": "TERM-026",
+"alias": "Vibrating or tactile alerts",
+"language": "en",
+"route": "observation",
+"form_id": 3610,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A a7 smoke alarm.obs": {
+"observation_id": 1481,
+"created": true,
+"verbatim": "scoped"
+},
+"a7 smoke alarm.adj": {
+"adjudication_id": 1504,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"r3 luiskan kaltevuus.al": {
+"term_id": "TERM-001",
+"alias": "luiskan kaltevuus",
+"language": "fi",
+"route": "observation",
+"form_id": 438,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"i2 kääntymistila.al": {
+"term_id": "TERM-003",
+"alias": "kääntymistila",
+"language": "fi",
+"route": "observation",
+"form_id": 444,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"a1 induktiosilmukka.al": {
+"term_id": "TERM-006",
+"alias": "induktiosilmukka",
+"language": "fi",
+"route": "observation",
+"form_id": 452,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

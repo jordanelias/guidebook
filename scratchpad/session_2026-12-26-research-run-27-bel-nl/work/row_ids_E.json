@@ -1,0 +1,1482 @@
+{
+"e1.1": {
+"extraction_id": 8658,
+"ref_id": "REF-00995",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29360,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29361,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29362,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"e1.1.en": {
+"translation_id": 4527,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e1.2": {
+"extraction_id": 8659,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-092",
+"lens": [
+{
+"link_id": 29363,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29364,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29365,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Dit om de nodige rustpunten te voorzien door te vermijden dat een helling te lang aanhoudt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e1.2.en": {
+"translation_id": 4528,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e2": {
+"extraction_id": 8660,
+"ref_id": "REF-00995",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29366,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29367,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29368,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+1097
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"e2.en": {
+"translation_id": 4529,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e3": {
+"extraction_id": 8661,
+"ref_id": "REF-00995",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29369,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29370,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29371,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"e3.en": {
+"translation_id": 4530,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e4": {
+"extraction_id": 8662,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 29372,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29373,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29374,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "wordt voor kleinere niveauverschillen geen leuning vereist, aangezien een leuning in dergelijke omstandigheden volgens experts eerder een obstakel dan een hulpmiddel vormt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1098
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"e4.en": {
+"translation_id": 4531,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e5.1": {
+"extraction_id": 8663,
+"ref_id": "REF-00995",
+"parameter_id": 50,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29375,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 29376,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 29377,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "40",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"e5.1.en": {
+"translation_id": 4532,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e5.2": {
+"extraction_id": 8664,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 29378,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 29379,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 29380,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Voor personen met een visuele handicap is het belangrijk dat de leuningen als geleiding doorlopen over de tussenbordessen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"e5.2.en": {
+"translation_id": 4533,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e6": {
+"extraction_id": 8665,
+"ref_id": "REF-00995",
+"parameter_id": 72,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29381,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29382,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 29383,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "100",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e6.en": {
+"translation_id": 4534,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e7": {
+"extraction_id": 8666,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 29384,
+"lens": "identity_code",
+"code": "BRAIN"
+},
+{
+"link_id": 29385,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 29386,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BRAIN"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een leuning aan één zijde volstaat niet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1099
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"e7.MOB": {
+"link_id": 29387,
+"extraction_id": 8666,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BRAIN",
+"MOB"
+],
+"dry_run": false
+},
+"e7.en": {
+"translation_id": 4535,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e8.1": {
+"extraction_id": 8667,
+"ref_id": "REF-00995",
+"parameter_id": 94,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29388,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29389,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29390,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.40",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+1100
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e8.1.en": {
+"translation_id": 4536,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e8.2": {
+"extraction_id": 8668,
+"ref_id": "REF-00995",
+"parameter_id": 94,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29391,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29392,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29393,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.10",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+1101
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e8.2.en": {
+"translation_id": 4537,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e9": {
+"extraction_id": 8669,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-481",
+"lens": [
+{
+"link_id": 29394,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29395,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 29396,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Trapplateauliften worden niet aanzien als een volwaardig alternatief voor een verticale lift omdat ze niet voor iedereen bruikbaar zijn",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1102
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e9.VES": {
+"link_id": 29397,
+"extraction_id": 8669,
+"lens": "identity_code",
+"code": "VES",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"VES"
+],
+"dry_run": false
+},
+"e9.b235": {
+"link_id": 29398,
+"extraction_id": 8669,
+"lens": "icf_code",
+"code": "b235",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"VES"
+],
+"dry_run": false
+},
+"e9.en": {
+"translation_id": 4538,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e10": {
+"extraction_id": 8670,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 29399,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29400,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29401,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "dit is enkel mogelijk als de deuren automatisch openen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e10.en": {
+"translation_id": 4539,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e11": {
+"extraction_id": 8671,
+"ref_id": "REF-00995",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29402,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29403,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29404,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"e11.en": {
+"translation_id": 4540,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e12": {
+"extraction_id": 8672,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-387",
+"lens": [
+{
+"link_id": 29405,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29406,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29407,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een persoon in een rolstoel kan immers slechts 1 deurblad zelfstandig openen en open houden om er doorheen te rijden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e12.en": {
+"translation_id": 4541,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e13": {
+"extraction_id": 8673,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-192",
+"lens": [
+{
+"link_id": 29408,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29409,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29410,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Dit om in noodgevallen de toegang te kunnen verzekeren tot het lokaal",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e13.en": {
+"translation_id": 4542,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e14": {
+"extraction_id": 8674,
+"ref_id": "REF-00995",
+"parameter_id": 29,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29411,
+"lens": "identity_code",
+"code": "LPA"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"LPA"
+],
+"claim_type": "numerical",
+"claimed_value": "110",
+"figure_role": "finding",
+"comparator": "<=",
+"relation_ids": [
+1103
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e14.MOB": {
+"link_id": 29412,
+"extraction_id": 8674,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"LPA",
+"MOB"
+],
+"dry_run": false
+},
+"e14.d445": {
+"link_id": 29413,
+"extraction_id": 8674,
+"lens": "icf_code",
+"code": "d445",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"LPA",
+"MOB"
+],
+"dry_run": false
+},
+"e14.A-REACH": {
+"link_id": 29414,
+"extraction_id": 8674,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"LPA",
+"MOB"
+],
+"dry_run": false
+},
+"e14.en": {
+"translation_id": 4543,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e15": {
+"extraction_id": 8675,
+"ref_id": "REF-00995",
+"parameter_id": 55,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29415,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29416,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29417,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "zodat deze op een vlotte manier van zijn rolstoel naar de toiletpot kan schuiven en terug",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e15.en": {
+"translation_id": 4544,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e16": {
+"extraction_id": 8676,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 29418,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 29419,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Deze wastafel moet dus in de ruimte van het aangepast toilet zelf voorzien worden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e16.en": {
+"translation_id": 4545,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e17": {
+"extraction_id": 8677,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-093",
+"lens": [
+{
+"link_id": 29420,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29421,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29422,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De overbrugging van een dergelijk klein niveauverschil door enkel een helling is immers in principe voor iedereen haalbaar",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e17.en": {
+"translation_id": 4546,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e18": {
+"extraction_id": 8678,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 29423,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 29424,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 29425,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Geleidelijnen zijn gewenst daar waar een gidslijn ontbreekt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e18.en": {
+"translation_id": 4547,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e19": {
+"extraction_id": 8679,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 29426,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 29427,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 29428,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Deze bepalingen werden niet overgenomen omdat zij niet op plan afleesbaar zijn",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e19.en": {
+"translation_id": 4548,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e20": {
+"extraction_id": 8680,
+"ref_id": "REF-00995",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29429,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29430,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29431,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Op die manier kan echter geen vrije draairuimte voor elke deur, zelfs als ze niet de gang indraaien, gegarandeerd worden",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1104
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"e20.en": {
+"translation_id": 4549,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e21": {
+"extraction_id": 8681,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-075",
+"lens": [
+{
+"link_id": 29432,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 29433,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 29434,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "enkel de handicaps, die de bewegingsvrijheid van de personen die erdoor getroffen zijn, ernstig belemmeren' in aanmerking kwamen voor de toepassing van de wet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1105
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e21.en": {
+"translation_id": 4550,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e22": {
+"extraction_id": 8682,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 29435,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29436,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 29437,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Alle treden moeten over een zo gelijkvormig mogelijke op- en aantrede beschikken",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e22.en": {
+"translation_id": 4551,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e23": {
+"extraction_id": 8683,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 29438,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29439,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 29440,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De som van tweemaal de optrede en eenmaal de aantrede van elke trede moet tussen 57 cm en 63 cm bedragen of een veelvoud daarvan",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e23.en": {
+"translation_id": 4552,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e24": {
+"extraction_id": 8684,
+"ref_id": "REF-00995",
+"parameter_id": 111,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29441,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29442,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29443,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Het draaivlak van een deur moet vlak zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"e24.en": {
+"translation_id": 4553,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e25": {
+"extraction_id": 8685,
+"ref_id": "REF-00995",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29444,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29445,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29446,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moet de buitenste rand van de vrije en vlakke draairuimte aan de trekzijde van de deur, het draaivlak van de deur raken",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"e25.en": {
+"translation_id": 4554,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e26": {
+"extraction_id": 8686,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 29447,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29448,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29449,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moet vlak bij de ingang van de vakantiewoning in een aangepaste parkeerplaats worden voorzien",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e26.en": {
+"translation_id": 4555,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e27": {
+"extraction_id": 8687,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-355",
+"lens": [
+{
+"link_id": 29450,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29451,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29452,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "dient de vergunningsaanvrager het advies in te winnen van een door de Vlaamse Regering erkende instantie over de toegankelijkheid van de handelingen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e27.en": {
+"translation_id": 4556,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e28": {
+"extraction_id": 8688,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-565",
+"lens": [
+{
+"link_id": 29453,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29454,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29455,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moet minstens vier procent van het totale aantal kleedruimtes of pashokjes na de handelingen aan de bepalingen van artikel 12 en van artikelen 22 tot en met 26 voldoen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e28.en": {
+"translation_id": 4557,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

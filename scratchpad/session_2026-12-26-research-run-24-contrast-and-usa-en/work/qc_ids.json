@@ -1,0 +1,123 @@
+{
+"t530": {
+"ref_id": "REF-00530",
+"field": "scope",
+"changed": true,
+"was_chars": 13,
+"now_chars": 12,
+"tier_was": 3,
+"tier_now": 1
+},
+"p530": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-06-visua-REF-00530-BLIND",
+"was": {
+"mismatch_note": "Read whole on 2026-12-26: 13 people with vision impairment, aged 22 to 87 in its table, and 15 sighted people of 20 to 39. Two of the 13 fall in the class of no impairment by their better eye. They rated drawn objects on a tablet, not real ones, and the authors say that applying the results to real places remains to be shown. It serves people with low vision, not people who see nothing. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-24-contrast-and-usa-en: rewritten: The note spoke of the abstract only; the whole text is read now. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-24-contrast-and-usa-en: study_population 'participants with and without vision impairment rating simulated building elements on an iPad (sample size not stated in the abstract)' -> '13 participants with a vision impairment aged 22 to 87 and 15 with normal vision aged 20 to 39, rating drawn building elements on an iPad': The cell spoke of the abstract; the whole text gives the numbers (4.1, tables 2 and 3)."
+},
+"now": {
+"mismatch_note": "Read whole on 2026-12-26: 13 people with vision impairment, aged 22 to 87 in its table 3 (its text, 4.1, says 22 to 83), and 15 sighted people of 20 to 39. Two of the 13 fall in the class of no impairment by their better eye. They rated drawn objects on a tablet, not real ones, and the authors say that applying the results to real places remains to be shown. It serves people with low vision, not people who see nothing. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-24-contrast-and-usa-en: rewritten: The note spoke of the abstract only; the whole text is read now. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-24-contrast-and-usa-en: study_population 'participants with and without vision impairment rating simulated building elements on an iPad (sample size not stated in the abstract)' -> '13 participants with a vision impairment aged 22 to 87 and 15 with normal vision aged 20 to 39, rating drawn building elements on an iPad': The cell spoke of the abstract; the whole text gives the numbers (4.1, tables 2 and 3)."
+},
+"dry_run": false
+},
+"p1247": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01247-DEAF",
+"was": {
+"mismatch_note": "Made with deaf people who mostly sign, at one university; older people who lose their hearing late and people who are both deaf and blind are named and hardly served. It reports what these people want of a building and no test of it."
+},
+"now": {
+"mismatch_note": "Made with deaf people who mostly sign, at one university. People who lose their hearing in the course of life are only defined in its glossary (p. 20, 'Deafened'); old people are not spoken of. The needs of people who are both deaf and blind are left to future research, by its own words. It reports what these people want of a building and no test of it."
+},
+"dry_run": false
+},
+"c1247": {
+"ref_id": "REF-01247",
+"field": "co1_provenance",
+"changed": true,
+"was_chars": 649,
+"now_chars": 981
+},
+"n1247": {
+"ref_id": "REF-01247",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 175
+},
+"e989": {
+"table": "extraction_relations",
+"relation_id": 989,
+"was": {
+"stated": "named"
+},
+"now": {
+"stated": "inferred"
+},
+"dry_run": false
+},
+"e1007": {
+"table": "extraction_relations",
+"relation_id": 1007,
+"was": {
+"stated": "named"
+},
+"now": {
+"stated": "inferred"
+},
+"dry_run": false
+},
+"e958": {
+"table": "extraction_relations",
+"relation_id": 958,
+"was": {
+"stated": "named"
+},
+"now": {
+"stated": "inferred"
+},
+"dry_run": false
+},
+"e959": {
+"table": "extraction_relations",
+"relation_id": 959,
+"was": {
+"stated": "named"
+},
+"now": {
+"stated": "inferred"
+},
+"dry_run": false
+},
+"x7727": {
+"extraction_id": 7727,
+"retired": true,
+"retired_at": "2026-12-26 10:33",
+"dry_run": false
+},
+"a217": {
+"table": "term_aliases",
+"form_id": 3647,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+},
+"d157": {
+"term_id": "TERM-157",
+"field": "definition",
+"changed": true
+},
+"g418": {
+"gap_id": "GAP-418",
+"appended": true,
+"status": "OPEN",
+"chars": 9444
+},
+"c661": {
+"candidate_id": "903",
+"dry_run": false
+}
+}

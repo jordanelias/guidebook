@@ -1,0 +1,13 @@
+{
+"s7807": {
+"table": "source_value_extractions",
+"extraction_id": 7807,
+"was": {
+"setting": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University; change of level on a way; as against stairs"
+},
+"now": {
+"setting": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University; change of level on a way; as against stairs; not where the ramp is too narrow or has excessive switchbacks (3.2.5)"
+},
+"dry_run": false
+}
+}

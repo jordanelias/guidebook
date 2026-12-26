@@ -1,0 +1,116 @@
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:finlex="http://data.finlex.fi/schema/finlex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <act contains="originalVersion" name="main">
+        <meta>
+            <identification source="#organization_fi.finlex">
+                <FRBRWork>
+                    <FRBRthis value="/akn/fi/act/statute/2024/683/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute/2024/683"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/683/alkup"/>
+                    <FRBRdate date="2024-11-28" name="dateIssued"/>
+                    <FRBRdate date="2024-12-02" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.parliament"/>
+                    <FRBRcountry value="fi"/>
+                    <FRBRsubtype value="statute"/>
+                    <FRBRnumber value="683"/>
+                    <FRBRprescriptive value="true"/>
+                    <FRBRauthoritative value="true"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/fi/act/statute/2024/683/fin@/!main"/>
+                    <FRBRuri value="/akn/fi/act/statute/2024/683/fin@"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/683/alkup/fin"/>
+                    <FRBRdate date="2024-11-28" name="dateIssued"/>
+                    <FRBRdate date="2024-12-02" name="datePublished"/>
+                    <FRBRauthor as="#role_author" href="#organization_fi.parliament"/>
+                    <FRBRlanguage language="fin"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/fi/act/statute/2024/683/fin@/!main.xml"/>
+                    <FRBRuri value="/akn/fi/act/statute/2024/683/fin@.akn"/>
+                    <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2024/683/alkup/fin/xml"/>
+                    <FRBRdate date="2025-02-21" name="dateProduced"/>
+                    <FRBRdate date="2024-12-02" name="datePublished"/>
+                    <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
+                    <FRBRformat value="xml"/>
+                </FRBRManifestation>
+            </identification>
+            <references source="#organization_fi.finlex">
+                <TLCOrganization eId="organization_fi.finlex" href="/akn/ontology/organization/fi.finlex" showAs="Finlex"/>
+                <TLCRole eId="role_author" href="/akn/ontology/role/author" showAs="Tekijä"/>
+                <TLCRole eId="role_editor" href="/akn/ontology/role/editor" showAs="Toimittaja"/>
+                <TLCConcept eId="decree" href="/akn/ontology/concept/statute/type-statute.decree" showAs="Asetus"/>
+                <TLCConcept eId="amending-statute" href="/akn/ontology/concept/statute/category-statute.amending-statute" showAs="Muutossäädös"/>
+            </references>
+            <proprietary source="#organization_fi.finlex">
+                <finlex:typeStatute refersTo="#decree"/>
+                <finlex:categoryStatute refersTo="#amending-statute"/>
+                <finlex:documentYear>2024</finlex:documentYear>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docNumber>683/2024</docNumber>
+                <docTitle>Valtioneuvoston asetus rakennuksen esteettömyydestä annetun valtioneuvoston asetuksen 1 §:n muuttamisesta</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="enactingClause">
+                <p>Valtioneuvoston päätöksen mukaisesti </p>
+                <blockContainer>
+                    <block name="substitutions">
+                        <i>muutetaan</i>
+                         rakennuksen esteettömyydestä annetun valtioneuvoston asetuksen (
+                        <affectedDocument href="/akn/fi/act/statute/2017/241">241/2017</affectedDocument>
+                        ) 1 § seuraavasti:
+                    </block>
+                </blockContainer>
+            </formula>
+        </preamble>
+        <body>
+            <hcontainer finlex:outline="Säädöksen teksti" name="statuteProvisionsWrapper">
+                <section>
+                    <num>1 §</num>
+                    <heading>Soveltamisala</heading>
+                    <subsection>
+                        <content>
+                            <p>Tätä asetusta sovelletaan rakentamislain (751/2023) 42 §:n mukaan luvanvaraiseen uuden hallinto-, palvelu-, toimisto-, liike-, varasto-, tuotanto- ja asuinrakennuksen rakentamiseen. Pientalon rakentamiseen sovelletaan kuitenkin ainoastaan 2–4 §:ää ja varasto- ja tuotantorakennuksen rakentamiseen ainoastaan 2–5, 8, 10 ja 11 §:ää.</p>
+                        </content>
+                    </subsection>
+                    <subsection>
+                        <content>
+                            <p>Tätä asetusta sovelletaan myös rakentamislain 42 §:n mukaan luvanvaraiseen hallinto-, palvelu-, toimisto-, liike-, varasto- ja tuotantorakennuksen sekä asuinkerrostalon yleisten tilojen korjaus- ja muutostyöhön, laajentamiseen, kerrosalaan laskettavan tilan lisäämiseen ja rakennuksen käyttötarkoituksen muutokseen hallinto-, palvelu-, toimisto-, liike- tai asuinkäyttöön siltä osin kuin esteettömyyden parantaminen on rakennuksen ominaisuudet sekä toimenpiteen laatu ja laajuus huomioon ottaen tarkoituksenmukaista. Varasto- ja tuotantorakennuksessa tehtäviin edellä tarkoitettuihin toimenpiteisiin sovelletaan kuitenkin ainoastaan 2–5, 8, 10 ja 11 §:ää.</p>
+                        </content>
+                    </subsection>
+                    <subsection>
+                        <content>
+                            <p>Mitä tässä asetuksessa säädetään tiettyyn käyttöön tarkoitetusta rakennuksesta, koskee myös vastaavaan käyttöön tarkoitettua muussa rakennuksessa olevaa tilaa.</p>
+                        </content>
+                    </subsection>
+                </section>
+            </hcontainer>
+            <hcontainer name="entryIntoForceStart"/>
+            <hcontainer eId="entryIntoForce" name="entryIntoForce">
+                <content>
+                    <p>Tämä asetus tulee voimaan 1 päivänä tammikuuta 2025.</p>
+                </content>
+            </hcontainer>
+            <hcontainer finlex:outline="Esityöt ja allekirjoitukset" name="conclusions">
+                <hcontainer finlex:outline="Allekirjoitukset" name="signatures">
+                    <content>
+                        <p>Helsingissä 28.11.2024</p>
+                        <p>
+                            <signature>
+                                <role refersTo="">Ympäristö- ja ilmastoministeri</role>
+                                <person refersTo="">Kai Mykkänen</person>
+                            </signature>
+                            <signature>
+                                <role refersTo="">Lainsäädäntöneuvos</role>
+                                <person refersTo="">Matleena Haapala</person>
+                            </signature>
+                        </p>
+                    </content>
+                </hcontainer>
+            </hcontainer>
+        </body>
+    </act>
+</akomaNtoso>

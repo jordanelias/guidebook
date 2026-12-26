@@ -1,0 +1,18 @@
+{
+"rs17": {
+"specification_id": 17,
+"parameter_id": 8,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs15": {
+"specification_id": 15,
+"parameter_id": 8,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+}
+}

@@ -1,0 +1,312 @@
+{
+"m1": {
+"extraction_id": 8711,
+"ref_id": "REF-00995",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29523,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29524,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29525,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"m1.en": {
+"translation_id": 4584,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m2": {
+"extraction_id": 8712,
+"ref_id": "REF-00995",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29526,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29527,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29528,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"m2.en": {
+"translation_id": 4585,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m3": {
+"extraction_id": 8713,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 29529,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 29530,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 29531,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "bestaat het gevaar dat de helling te laat opgemerkt wordt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1108
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"m3.en": {
+"translation_id": 4586,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m4": {
+"extraction_id": 8714,
+"ref_id": "REF-00995",
+"parameter_id": null,
+"provision_term_id": "TERM-192",
+"lens": [
+{
+"link_id": 29532,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29533,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29534,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "zou de toegang tot het vertrek bij een naar binnen opendraaiende deur verhinderd worden",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1109
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m4.en": {
+"translation_id": 4587,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m5": {
+"extraction_id": 8715,
+"ref_id": "REF-00995",
+"parameter_id": 141,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29535,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29536,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29537,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "wat niet mogelijk is indien de wastafel te dicht tegen een hoek geplaatst wordt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1110
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m5.en": {
+"translation_id": 4588,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m6": {
+"extraction_id": 8716,
+"ref_id": "REF-00995",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29538,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29539,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29540,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "maar wordt niets bepaald over de breedte ervan",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1111
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"m6.en": {
+"translation_id": 4589,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m7": {
+"extraction_id": 8717,
+"ref_id": "REF-00995",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29541,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29542,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29543,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "zodat de rolstoelgebruiker zijn rolstoel naast de deur kan opstellen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m7.en": {
+"translation_id": 4590,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

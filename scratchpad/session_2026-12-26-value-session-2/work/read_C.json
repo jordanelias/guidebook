@@ -1,0 +1,173 @@
+{
+"rows": [
+{
+"id": 306,
+"ref": "REF-01046",
+"subject": "turning circle",
+"definition": "Space for wheelchair 360° rotation",
+"claimed_value": "1.5",
+"claimed_unit": "m",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "level resting place at each end of a slope on the way of access from the street and the car park (at least one) of a building in Wallonia that must be accessible; the text does not say that the figure is a diameter",
+"quote": "un palier de repos horizontal pourvu d’une aire de manœuvre de 1,5 mètre est obligatoire",
+"where": "RGB art. 415/1, 4°",
+"english": "a horizontal resting landing with a manoeuvring area of 1.5 metres is obligatory",
+"groups": [
+"MOB (context): 'aire de manœuvre' -- the clause states a width or space, so moving around using equipment",
+"d465 (context): 'aire de manœuvre' -- the clause states a width or space, so moving around using equipment",
+"A-REACH (context): 'aire de manœuvre' -- the clause states a width or space, so moving around using equipment"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01046",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 7012,
+"ref": "REF-01018",
+"subject": "turning circle",
+"definition": "Space for wheelchair 360° rotation",
+"claimed_value": "1800",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland, just inside the door; drawn as a rectangle; short side; the drawing makes it the least (Diagram 26)",
+"quote": "(b) An 1800 mm x 2000 mm wheelchair turning space, that is free from obstruction, should be provided directly inside the door to the changing places toilet;",
+"where": "1.4.10 (b), Changing Places Toilets, PDF p. 112",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'wheelchair turning space'",
+"d465 (named_in_text): 'wheelchair turning space'",
+"A-REACH (named_in_text): 'wheelchair turning space'"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 8430,
+"to_label": null,
+"stated": "inferred",
+"quote": "(b) An 1800 mm x 2000 mm wheelchair turning space, that is free from obstruction, should be provided directly inside the door to the changing places toilet;"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01018",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 7013,
+"ref": "REF-01018",
+"subject": "turning circle",
+"definition": "Space for wheelchair 360° rotation",
+"claimed_value": "2000",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland, just inside the door; drawn as a rectangle; long side; the drawing makes it the least (Diagram 26)",
+"quote": "(b) An 1800 mm x 2000 mm wheelchair turning space, that is free from obstruction, should be provided directly inside the door to the changing places toilet;",
+"where": "1.4.10 (b), Changing Places Toilets, PDF p. 112",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'wheelchair turning space'",
+"d465 (named_in_text): 'wheelchair turning space'",
+"A-REACH (named_in_text): 'wheelchair turning space'"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 8430,
+"to_label": null,
+"stated": "inferred",
+"quote": "(b) An 1800 mm x 2000 mm wheelchair turning space, that is free from obstruction, should be provided directly inside the door to the changing places toilet;"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01018",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 2415,
+"ref": "REF-00987",
+"subject": "door width",
+"definition": "Width left to pass through when an accessible door stands open, clear of its leaf",
+"claimed_value": "1065",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "passenger lift with a door in the middle, in a car 2030 mm wide and 1295 mm deep; in the deeper cars of the same table a door anywhere has 915 mm; in an existing lift a power-operated car door with a clear width of 815 mm is permitted (407.3.6, exception)",
+"quote": "Centered 42 inches (1065 mm) 80 inches (2030 mm) 51 inches (1295 mm) 54 inches (1370 mm)",
+"where": "2010 ADA Standards for Accessible Design, Table 407.4.1, printed p. 138 (PDF p. 142)",
+"english": null,
+"groups": [
+"MOB (context): 'Centered 42 inches (1065 mm) 80 inches (2030 mm) 51' -- Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"d465 (context): 'Centered 42 inches (1065 mm) 80 inches (2030 mm) 51' -- Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"A-REACH (context): 'Centered 42 inches (1065 mm) 80 inches (2030 mm) 51' -- Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 8421,
+"to_label": null,
+"stated": "inferred",
+"quote": "Inside dimensions of elevator cars and clear width of elevator doors shall comply with Table 407.4.1."
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00987",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 3189,
+"ref": "REF-01031",
+"subject": "threshold height",
+"definition": "Vertical height of a raised threshold or lower door stop above the floor it crosses.",
+"claimed_value": "2",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "entrance where a fire door or the like makes a sill unavoidable",
+"quote": "방화문 등의 설치로 문턱이나 높이차이를 두는 것이 부득이한 경우에는 문턱이나 높이차이가 2센티미터 이하가 되도록 해야 한다.",
+"where": "별표 1, 6.가.(4), PDF p. 4",
+"english": "where a sill or difference in level cannot be avoided because of a fire door or the like, it shall be at most 2 cm.",
+"groups": [
+"MOB (context): '문턱이나 높이차이가 2센티미터 이하' -- A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm",
+"d465 (context): '문턱이나 높이차이가 2센티미터 이하' -- A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm",
+"A-REACH (context): '문턱이나 높이차이가 2센티미터 이하' -- A raised threshold stops the small wheels of a chair or a walking frame: in the Danish kitchen test people could not push over one of 2.5 cm",
+"d450 (context): '문턱이나 높이차이가 2센티미터 이하' -- People who walk with difficulty meet a raised threshold with the foot; in the Danish kitchen test some held on to the door frame to get over it",
+"A-STABLE (context): '문턱이나 높이차이가 2센티미터 이하' -- People who walk with difficulty meet a raised threshold with the foot; in the Danish kitchen test some held on to the door frame to get over it"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 3188,
+"to_label": null,
+"stated": "named",
+"quote": "방화문 등의 설치로 문턱이나 높이차이를 두는 것이 부득이한 경우에는 문턱이나 높이차이가 2센티미터 이하가 되도록 해야 한다."
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01031",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

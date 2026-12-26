@@ -1,0 +1,481 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-27-bel-nl/work/read_H2.json",
+ "rows": [
+  {
+   "id": 8610,
+   "ok": true
+  },
+  {
+   "id": 8611,
+   "ok": true
+  },
+  {
+   "id": 8612,
+   "ok": true
+  },
+  {
+   "id": 8613,
+   "ok": true
+  },
+  {
+   "id": 8614,
+   "ok": true
+  },
+  {
+   "id": 8615,
+   "ok": true
+  },
+  {
+   "id": 8616,
+   "ok": true
+  },
+  {
+   "id": 8617,
+   "ok": true
+  },
+  {
+   "id": 8618,
+   "ok": true
+  },
+  {
+   "id": 8619,
+   "ok": true
+  },
+  {
+   "id": 8620,
+   "ok": true
+  },
+  {
+   "id": 8621,
+   "ok": true
+  },
+  {
+   "id": 8622,
+   "ok": true
+  },
+  {
+   "id": 8623,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause goes on (p. 34, again p. 79): 'In het geval van een douchebak mag er geen overlappingszone zijn met de overzetruimte van het toilet.' The tray is accepted only on that condition too, and the setting leaves it out.",
+     "correct": "shower to be reached without a step; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); rim of an extra flat shower tray, where the shower is not laid level with the floor; where there is a tray, it may not overlap the transfer space beside the toilet"
+    }
+   ]
+  },
+  {
+   "id": 8624,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause goes on (p. 34, again p. 79): 'In het geval van een douchebak mag er geen overlappingszone zijn met de overzetruimte van het toilet.' The tray is accepted only on that condition too, and the setting leaves it out.",
+     "correct": "shower to be reached without a step; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); where there is a tray, it may not overlap the transfer space beside the toilet"
+    }
+   ]
+  },
+  {
+   "id": 8625,
+   "ok": true
+  },
+  {
+   "id": 8626,
+   "ok": true
+  },
+  {
+   "id": 8627,
+   "ok": true
+  },
+  {
+   "id": 8628,
+   "ok": true
+  },
+  {
+   "id": 8629,
+   "ok": true
+  },
+  {
+   "id": 8630,
+   "ok": true
+  },
+  {
+   "id": 8631,
+   "ok": true
+  },
+  {
+   "id": 8632,
+   "ok": true
+  },
+  {
+   "id": 8633,
+   "ok": true
+  },
+  {
+   "id": 8634,
+   "ok": true
+  },
+  {
+   "id": 8635,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The check list for the adapted home (p. 79) accepts a range: 'De standaard is 50 cm inclusief de wc-bril. Een speelruimte van 48 tot 52 cm wordt getolereerd.' The setting does not say so.",
+     "correct": "toilet; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); top of the seat; the list for checking the home accepts 48 to 52 cm"
+    }
+   ]
+  },
+  {
+   "id": 8636,
+   "ok": true
+  },
+  {
+   "id": 8637,
+   "ok": true
+  },
+  {
+   "id": 8638,
+   "ok": true
+  },
+  {
+   "id": 8639,
+   "ok": true
+  },
+  {
+   "id": 8640,
+   "ok": true
+  },
+  {
+   "id": 8641,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "In both drawings on p. 35 the figure 35 cm stands only on the arrow from the middle line of the toilet to the free-standing (drop-down) rail. The arrow to the rail on the side wall is as long, but carries no figure. 'both rails' is a reading of the drawing, not its words. The same drawing of the transfer space on p. 5 also gives 35 cm for the free rail only.",
+     "correct": "example drawing of an adapted bathroom, read from the image of the page; no sentence asks for it; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); free-standing rail beside the toilet, on the side where a person moves over; the arrow to the rail on the wall is drawn as long but has no figure"
+    }
+   ]
+  },
+  {
+   "id": 8642,
+   "ok": true
+  },
+  {
+   "id": 8643,
+   "ok": true
+  },
+  {
+   "id": 8644,
+   "ok": true
+  },
+  {
+   "id": 8645,
+   "ok": true
+  },
+  {
+   "id": 8646,
+   "ok": true
+  },
+  {
+   "id": 8647,
+   "ok": true
+  },
+  {
+   "id": 8648,
+   "ok": true
+  },
+  {
+   "id": 8649,
+   "ok": true
+  },
+  {
+   "id": 8650,
+   "ok": true
+  },
+  {
+   "id": 8651,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The source gives a number, and the subject measures it (how far a door can be swung open), but the row stores the sentence and no value, unit or comparator. The check list has it as a measure too: 'kan deze dan 180° worden geopend' (pp. 74, 77, 84).",
+     "correct": "180"
+    },
+    {
+     "field": "unit",
+     "problem": "Empty although the source gives degrees.",
+     "correct": "°"
+    },
+    {
+     "field": "comparator",
+     "problem": "Empty although the source gives a plain point.",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 8652,
+   "ok": true
+  },
+  {
+   "id": 8653,
+   "ok": true
+  },
+  {
+   "id": 8654,
+   "ok": true
+  },
+  {
+   "id": 8655,
+   "ok": true
+  },
+  {
+   "id": 8656,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is a toilet seat fixed so that it does not slide. The sentence is about a socket near the toilet, for a Japanese toilet to be fitted later; it says nothing about how a seat is fixed.",
+     "correct": "socket outlet beside the toilet, for a toilet that washes the user (no such provision is among the terms; not toilet seat)"
+    }
+   ]
+  },
+  {
+   "id": 8657,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The same words stand for the doors inside the adapted home: kitchen (p. 74), bathroom (p. 77), any other interior door (p. 84). The setting limits it to the front doors.",
+     "correct": "handle of the front door of the building and of the home, and of the doors inside the adapted home, which is to be easy to grasp; shared parts of a block of flats with homes for people who use a wheelchair; common frame of reference of the Brussels region (2025)"
+    }
+   ]
+  },
+  {
+   "id": 8537,
+   "ok": true
+  },
+  {
+   "id": 8538,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence asks for nothing: it reports that Changing Places meet the need / that a hoist helps with transfers. It is the favourable side of the finding in 8537. What the source asks for is on p. 5 (rows 8549, 8550). As a finding with no study named, root_type would be untraced, as in 8537.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 8539,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence asks for nothing: it reports that Changing Places meet the need / that a hoist helps with transfers. It is the favourable side of the finding in 8537. What the source asks for is on p. 5 (rows 8549, 8550). As a finding with no study named, root_type would be untraced, as in 8537.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 8540,
+   "ok": true
+  },
+  {
+   "id": 8541,
+   "ok": true
+  },
+  {
+   "id": 8542,
+   "ok": true
+  },
+  {
+   "id": 8543,
+   "ok": true
+  },
+  {
+   "id": 8544,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "'dient ... aanwezig te zijn' is an obligation, not advice; 'should' weakens it.",
+     "correct": "Disinfecting (hand) gel must moreover be present."
+    }
+   ]
+  },
+  {
+   "id": 8545,
+   "ok": true
+  },
+  {
+   "id": 8546,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "'dient ... te worden opgehangen' is an obligation; 'should be displayed' weakens it beside 'must' for 'moet' in the same quote.",
+     "correct": "If a personal alarm system is present, a procedure must always be linked to it so that the call is always answered (e.g. by a desk clerk, caretaker …). - If the answering of the call cannot be guaranteed at all times, the number of the emergency services (112) must be put up where it is clearly visible."
+    }
+   ]
+  },
+  {
+   "id": 8547,
+   "ok": true
+  },
+  {
+   "id": 8548,
+   "ok": true
+  },
+  {
+   "id": 8549,
+   "ok": true
+  },
+  {
+   "id": 8550,
+   "ok": true
+  },
+  {
+   "id": 8551,
+   "ok": true
+  },
+  {
+   "id": 8552,
+   "ok": true
+  },
+  {
+   "id": 8553,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The next line of the quote is an exception to this minimum, and the setting does not name it.",
+     "correct": "free height below the ceiling; toilet room with an adult changing bench and a hoist; advice of the Flemish agency for accessibility (2025), which binds nobody; because of the ceiling hoist; 230 cm perhaps accepted, for instance in altered buildings or mobile units, if the changing bench can be raised and lowered"
+    }
+   ]
+  },
+  {
+   "id": 8554,
+   "ok": true
+  },
+  {
+   "id": 8555,
+   "ok": true
+  },
+  {
+   "id": 8556,
+   "ok": true
+  },
+  {
+   "id": 8557,
+   "ok": true
+  },
+  {
+   "id": 8558,
+   "ok": true
+  },
+  {
+   "id": 8559,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "REF-01252 Checklist badkamer 3",
+   "page": 79,
+   "quote": "Een speelruimte van 48 tot 52 cm wordt getolereerd.",
+   "what": "Accepted range of the toilet seat height, 48 to 52 cm"
+  },
+  {
+   "clause": "REF-01252 Criteriafiche 8",
+   "page": 34,
+   "quote": "In het geval van een douchebak mag er geen overlappingszone zijn met de overzetruimte van het toilet.",
+   "what": "Shower tray may not overlap the transfer space beside the toilet"
+  },
+  {
+   "clause": "REF-01252 Checklist badkamer 4",
+   "page": 61,
+   "quote": "Is er een draairuimte van 150 cm in het vertrek ? JA",
+   "what": "Turning circle of 150 cm in the bathroom (drawing p. 35: Min 150 cm); packet holds only the unnumbered one at the washbasin"
+  },
+  {
+   "clause": "REF-01252 Checklist badkamer 4",
+   "page": 61,
+   "quote": "gemeten vanaf de as van de toiletpot. De vloer moet een antisliplaag hebben.",
+   "what": "Non-slip floor of the transfer spaces beside toilet and shower, not of the shower alone"
+  },
+  {
+   "clause": "REF-01252 Criteriafiche 8",
+   "page": 35,
+   "quote": "35 cm",
+   "what": "Drawing: free-standing rail 35 cm from the middle line of the shower seat; packet has only the toilet"
+  },
+  {
+   "clause": "REF-01252 Checklist privé buitenruimte",
+   "page": 83,
+   "quote": "Indien de doorgang over een uitsteek van 5 cm loopt, werd de plaatsing van een drempelbrug ingepland ?",
+   "what": "The check list of the ADAPTED home also reckons with a 5 cm rise and a threshold ramp with 150 cm turning space outside, against p. 38 (row 8647: no difference in level)"
+  },
+  {
+   "clause": "REF-01252 Checklist keuken 3",
+   "page": 76,
+   "quote": "De coating moet hittebestendig zijn",
+   "what": "Worktop surface must resist heat; the same page also accepts a remote control for the cooker hood (row 8619 names only switch or worktop)"
+  },
+  {
+   "clause": "REF-01252 Checklist deuren",
+   "page": 72,
+   "quote": "Als er een vloerrail is, moet deze verzonken zijn (PMR-rail).",
+   "what": "Floor rail of a sliding door must be sunk into the floor (all interior doors)"
+  },
+  {
+   "clause": "REF-01252 Criteriafiche 9",
+   "page": 37,
+   "quote": "Minstens 50 cm voor de tweede persoon",
+   "what": "Drawing: at least 50 cm beside the double bed for the second person"
+  },
+  {
+   "clause": "REF-01253 2 Structuur en dimensionering",
+   "page": 5,
+   "quote": "Ruimte is minstens 12 m² groot.",
+   "what": "Minimum floor area of 12 square metres: the only plain requirement on size, held only in the settings of 8547 and 8548"
+  },
+  {
+   "clause": "REF-01253 2 Structuur en dimensionering",
+   "page": 5,
+   "quote": "De changing place is minstens uitgerust met een vrijstaand toilet",
+   "what": "Free-standing toilet as required equipment (rows exist only for bench and hoist)"
+  },
+  {
+   "clause": "REF-01253 2 Locatie",
+   "page": 4,
+   "quote": "De locatie van een changing place moet zo gekozen worden dat gebruikers er gemakkelijk toegang toe hebben",
+   "what": "Location easy to reach, near parking"
+  },
+  {
+   "clause": "REF-01253 2 Technieken",
+   "page": 5,
+   "quote": "mag dit de gebruiksruimtes rondom de verschillende toestellen niet hinderen",
+   "what": "Heater may not stand in the space around the fittings"
+  },
+  {
+   "clause": "REF-01253 3 Ontwerptekeningen",
+   "page": 6,
+   "quote": "alarm - trekkoord",
+   "what": "Drawings: alarm cord beside the toilet, a second alarm point by the bench (p. 6), reset by the door"
+  },
+  {
+   "clause": "REF-01253 3 Ontwerptekeningen",
+   "page": 6,
+   "quote": "gordijn of scherm",
+   "what": "Drawings: curtain or screen between toilet and rest of room, for privacy from assistants"
+  },
+  {
+   "clause": "REF-01253 3 Ontwerptekeningen",
+   "page": 6,
+   "quote": "vuilbak voor incontinentiemateriaal",
+   "what": "Drawings: bin for incontinence material; full-length mirror (lichaamshoge spiegel)"
+  }
+ ]
+}

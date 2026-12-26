@@ -1,0 +1,21 @@
+@c1 srt
+Q SRTs were consistently higher in the complex environment|1.48 dB (NH) and 4.17 dB (HI).
+S P107 n § 4.17 § dB § = § 4.17 dB (HI)
+C {cafe}; 28 people with hearing loss, without their hearing aids: how much louder speech had to be, against the noise, in the cafeteria than in the room without echo; a difference between two rooms, not a level to be reached; echo and talk around the listener were changed together, so the part of each is not known
+R f § mp § self § - § ip § nd
+H complex environment § SRTs were consistently higher in the complex environment (all points lie above the diagonal) especially for the poorer listeners § own_sample § named
+L DEAF b230 A-NOSOUND § c § hearing-impaired § The figure is that of the people with hearing loss in the test
+
+@c2 srt
+Q SRTs were consistently higher in the complex environment|1.48 dB (NH) and 4.17 dB (HI).
+S P107 n § 1.48 § dB § = § 1.48 dB (NH)
+C {cafe}; 18 people without hearing loss, set beside those with it: how much louder speech had to be, against the noise, in the cafeteria than in the room without echo; a difference between two rooms, not a level to be reached
+R f § mp § self § - § ip § nd
+
+@c3 disc
+Q the presence of reverberation may exacerbate the effect of hearing loss|reported previously
+S P7 q § the presence of reverberation may exacerbate the effect of hearing loss on speech perception in noise
+C one of four explanations the authors offer for what they saw in the cafeteria; reported from earlier studies, not tested by itself here
+R f § un § - § Harris and Reitz 1985; Nabelek 1988; Harris and Swenson 1990 § su § nd
+H the presence of reverberation § the presence of reverberation may exacerbate the effect of hearing loss on speech perception in noise § prior_source § named
+L DEAF b230 A-NOSOUND § n § hearing loss

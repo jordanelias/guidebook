@@ -1,0 +1,404 @@
+@j1 九
+Q 床面積（増築若しくは改築又は用途の変更の場合にあっては|五十平方メートル）とする。
+S T075 f § 合計二千平方メートル
+C which Japanese buildings must meet the order: buildings of the listed kinds used by the general public or mainly by old or disabled people, from this floor area up; public toilets from 50 square metres; a local rule may set a lower size
+R own
+E The total floor area (in the case of an extension, a rebuilding or a change of use, the floor area of the part concerned; the same applies in paragraph 2 of the next article) of 2000 square metres (50 square metres for the public toilets listed in Article 5 item 18 (called "public toilets" in paragraph 2 of the next article)).
+
+@j2 十一 1
+Q 表面は、粗面とし、又は滑りにくい材料で仕上げること。
+S T263 q § 粗面とし、又は滑りにくい材料で仕上げる
+C corridors and the like; {bj}
+R own
+L MOB d450 A-STABLE § c § 滑りにくい材料 § {walk}
+E The surface shall be rough or finished with a material that is not slippery.
+
+@j3 十一 2
+Q 階段又は傾斜路（階段に代わり|敷設すること。
+S T010 q § 視覚障害者に対し段差又は傾斜の存在の警告を行うために、点状ブロック等
+S T450 q § 周囲の床面との色の明度、色相又は彩度の差が大きいことにより容易に識別できる
+C part of a corridor next to the top of a stair or of a ramp that replaces or accompanies one, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; {bj}
+R own
+L BLIND d460 A-TACTILE § n § 視覚障害者
+E In the part of a corridor etc. close to the upper end of a stair or a ramp (limited to one that replaces a stair or is provided beside one) (limited to a part used by many and unspecified persons or used mainly by visually disabled persons), dotted blocks etc. (blocks laid on the floor surface and the like, on which dot-shaped projections are provided and which can easily be distinguished because the difference in lightness, hue or saturation of colour from the surrounding floor surface is large; the same applies below) shall be laid to warn visually disabled persons of the presence of a step or slope.
+
+@j4 十二 1
+Q 踊場を除き、手すりを設けること。
+S T134 q § 踊場を除き、手すりを設けること
+C stairs; {bj}
+R own
+L MOB d450 A-STABLE § c § 手すり § {hold}
+E Handrails shall be provided, except on landings.
+
+@j5 十二 2
+Q 表面は、粗面とし、又は滑りにくい材料で仕上げること。
+S T263 q § 粗面とし、又は滑りにくい材料で仕上げる
+C stairs; {bj}
+R own
+L MOB d450 A-STABLE § c § 滑りにくい材料 § {walk}
+E The surface shall be rough or finished with a material that is not slippery.
+
+@j6 十二 3
+Q 踏面の端部とその周囲の部分との色|識別できるものとすること。
+S T381 q § 踏面の端部とその周囲の部分との色の明度、色相又は彩度の差が大きいこと
+C stairs; no measure of the difference is given; {bj}
+R own
+L BLIND b210 A-NOSIGHT § c § 段を容易に識別できる § {see}
+E The steps shall be made easy to distinguish by a large difference in lightness, hue or saturation of colour between the edge of the tread and the part around it.
+
+@j7 十二 4
+Q 段鼻の突き出しその他のつまずきの原因となるものを設けない構造とすること。
+S P33 q § 段鼻の突き出しその他のつまずきの原因となるものを設けない構造
+C stairs; {bj}
+R own
+L MOB d450 A-STABLE § c § つまずき § {walk}
+E It shall be of a construction without projecting nosings or other things that cause tripping.
+
+@j8 十二 5
+Q 段がある部分の上端に近接する踊場の部分|敷設すること。
+S T010 q § 視覚障害者に対し警告を行うために、点状ブロック等を敷設すること
+C landing next to the top of a flight of stairs, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; {bj}
+R own
+L BLIND d460 A-TACTILE § n § 視覚障害者
+E In the part of a landing close to the upper end of a part with steps (limited to a part used by many and unspecified persons or used mainly by visually disabled persons), dotted blocks etc. shall be laid to warn visually disabled persons.
+
+@j9 十二 6
+Q 主たる階段は、回り階段でないこと。|この限りでない。
+S T198 q § 主たる階段は、回り階段でないこと
+C main stairs; a winding stair is allowed where there is hardly room for another; {bj}
+R own
+L MOB d450 A-STABLE § c § 回り階段 § {walk}
+E The main stair shall not be a winding stair. However, this does not apply where it is difficult to secure the space to provide a stair other than a winding stair.
+
+@j10 十三 1
+Q 配が十二分の一を超え|手すりを設けること。
+S T134 q § 傾斜がある部分には、手すりを設けること
+C ramp that replaces a stair or stands beside one, where it is steeper than 1:12 or rises more than 16 cm; {bj}
+R own
+L MOB d450 A-STABLE § c § 手すり § {hold}
+E In a sloped part whose gradient exceeds 1/12 or whose height exceeds 16 centimetres, handrails shall be provided.
+
+@j11 十三 2
+Q 表面は、粗面とし、又は滑りにくい材料で仕上げること。
+S T263 q § 粗面とし、又は滑りにくい材料で仕上げる
+C ramp that replaces a stair or stands beside one; {bj}
+R own
+L MOB d465 A-STABLE § c § 傾斜路 § {walk}
+E The surface shall be rough or finished with a material that is not slippery.
+
+@j12 十三 3
+Q その前後の廊下等との色の明度|識別できるものとすること。
+S T571 q § その前後の廊下等との色の明度、色相又は彩度の差が大きいことによりその存在を容易に識別できる
+C ramp that replaces a stair or stands beside one; no measure of the difference is given; {bj}
+R own
+L BLIND b210 A-NOSIGHT § c § 容易に識別できる § {see}
+E Its presence shall be made easy to distinguish by a large difference in lightness, hue or saturation of colour from the corridor etc. before and after it.
+
+@j13 十三 4
+Q 傾斜がある部分の上端に近接する踊場の部分|敷設すること。
+S T010 q § 視覚障害者に対し警告を行うために、点状ブロック等を敷設すること
+C landing next to the top of a ramp that replaces a stair or stands beside one, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; {bj}
+R own
+L BLIND d460 A-TACTILE § n § 視覚障害者
+E In the part of a landing close to the upper end of a sloped part (limited to a part used by many and unspecified persons or used mainly by visually disabled persons), dotted blocks etc. shall be laid to warn visually disabled persons.
+
+@j14 十四 2
+Q 前項の規定により便所を設ける階においては|設けなければならない。
+S T009 q § 車椅子使用者用便房
+C each storey that must have toilets, at least one toilet room of that storey, more on storeys above 10000 square metres; not at the ground floor where another stands near the entrance, nor where the minister has found that wheelchair users are not hindered; {bj}
+R own
+L MOB d530 A-SELFCARE § n § 車椅子使用者
+E On a storey where toilets are provided under the preceding paragraph, in 1 or more of the toilets (where the floor area of the storey exceeds ten thousand square metres, the number or more that the Minister of Land, Infrastructure, Transport and Tourism determines according to that floor area) one or more toilet cubicles for wheelchair users (toilet cubicles of a construction that the Minister determines as one that persons using a wheelchair (called "wheelchair users" below) can use smoothly; the same applies below) (where such cubicles are divided into those for men and those for women, one or more of each; the same applies below in this paragraph) shall be provided.
+
+@j15 十四 3
+Q 前項に定めるもののほか|設けなければならない。
+S T009 q § 高齢者、障害者等が円滑に利用することができる構造の水洗器具を設けた便房
+C at least one of the toilet rooms that a building must have, beside the cubicle for wheelchair users; what the fitting is, the order does not say; {bj}
+R own
+L COM d530 A-SELFCARE § c § 高齢者、障害者等が円滑に利用することができる構造の水洗器具 § A cubicle with its own water fitting beside the one for wheelchair users serves people who empty and wash a bag or need other care at the toilet
+E In addition to what is provided in the preceding paragraph, in one or more of the toilets provided under paragraph 1, one or more cubicles (where such cubicles are divided into those for men and those for women, one or more of each) equipped with flushing fittings of a construction that elderly persons, disabled persons etc. can use smoothly shall be provided.
+
+@j16 十四 4
+Q 前二項に定めるもののほか|設けなければならない。
+S P136 n § 35 § cm § <= § § height of the rim
+C hung urinal, one way of meeting the rule that at least one toilet room with urinals has one that stands on the floor, a hung one this low, or the like; {bj}
+R own
+L MOB d530 A-REACH § c § 受け口の高さ § A low rim can be used by a person who sits or is short
+E In addition to what is provided in the preceding 2 paragraphs, in one or more of the toilets provided under paragraph 1 that have urinals for men, one or more floor-standing urinals, wall-hung urinals (limited to those whose rim is 35 centimetres high or lower) or urinals similar to these shall be provided.
+
+@j17 十五
+Q 劇場等の客席には、次の各号に掲げる場合|設けなければならない。
+S T364 q § 車椅子使用者用部分
+C seating of theatres, cinemas, halls and the like: at least two places up to 400 seats, above that one for each 200 seats, rounded up; {bj}
+R own
+L MOB d920 A-REACH § n § 車椅子使用者
+E In the seating of theatres etc., parts for wheelchair users (places that conform to standards that the Minister of Land, Infrastructure, Transport and Tourism determines so that wheelchair users can use them smoothly, such as that the turning of a wheelchair is not hindered; the same applies in Article 19 paragraph 1 item 1) of the number given in each of the following items or more shall be provided according to the cases listed in those items.
+
+@j18 十六
+Q ホテル又は旅館には、客室の総数が五十以上の場合は|設けなければならない。
+S T455 q § 車椅子使用者が円滑に利用できる客室
+C hotel or inn with 50 guest rooms or more: one room in a hundred, rounded up; {bj}
+R own
+L MOB d465 A-REACH § n § 車椅子使用者
+E In a hotel or inn, where the total number of guest rooms is 50 or more, guest rooms that wheelchair users can use smoothly (called "guest rooms for wheelchair users" below) shall be provided in the number, or more, obtained by multiplying the total number of guest rooms by 1/100 (where that number has a fraction of less than 1, the number with the fraction rounded up).
+
+@j19 十六 2-1ロ
+Q 車椅子使用者用便房及び当該便房が設けられている便所の出入口は|高低差がないこと。
+S P9 n § 80 § cm § >= § § width
+S T560 q § 自動的に開閉する構造その他の車椅子使用者が容易に開閉して通過できる構造
+S T022 q § その前後に高低差がないこと
+C entrance of the toilet, and by 2-2ロ of the bathroom or shower room, in a hotel guest room for wheelchair users; not needed where the same storey has a public toilet, or the building a public bathroom, for wheelchair users; {bj}
+R own
+L MOB d465 A-REACH § n § 車椅子使用者
+E The entrance of a toilet cubicle for wheelchair users and of the toilet in which that cubicle is provided shall be as follows. (1) The width shall be 80 centimetres or more. (2) Where a door is provided, it shall be of a construction that opens and closes automatically or of another construction that wheelchair users can easily open, close and pass through, and there shall be no difference in level before and behind it.
+
+@j20 十七 1
+Q 表面は、粗面とし、又は滑りにくい材料で仕上げること。
+S T263 q § 粗面とし、又は滑りにくい材料で仕上げる
+C paths on the plot of a building; {bj}
+R own
+L MOB d450 A-STABLE § c § 滑りにくい材料 § {walk}
+E The surface shall be rough or finished with a material that is not slippery.
+
+@j21 十七 2
+Q 段がある部分は、次に掲げるものであること。|設けない構造とすること。
+S T134 q § 手すりを設けること
+S T381 q § 踏面の端部とその周囲の部分との色の明度、色相又は彩度の差が大きいこと
+S P33 q § 段鼻の突き出しその他のつまずきの原因となるものを設けない構造
+C steps on paths on the plot of a building; no measure of the difference is given; {bj}
+R own
+L MOB d450 A-STABLE § c § つまずき § {walk}
+L BLIND b210 A-NOSIGHT § c § 段を容易に識別できる § {see}
+E The parts with steps shall be as follows. (a) Handrails shall be provided. (b) The steps shall be made easy to distinguish by a large difference in lightness, hue or saturation of colour between the edge of the tread and the part around it. (c) It shall be of a construction without projecting nosings or other things that cause tripping.
+
+@j22 十七 3
+Q 傾斜路は、次に掲げるものであること。|識別できるものとすること。
+S T134 q § 傾斜がある部分には、手すりを設けること
+S T571 q § その前後の通路との色の明度、色相又は彩度の差が大きいことによりその存在を容易に識別できる
+C ramps on paths on the plot of a building; handrails where the ramp is steeper than 1:12, or rises more than 16 cm and is steeper than 1:20; {bj}
+R own
+L MOB d450 A-STABLE § c § 手すり § {hold}
+L BLIND b210 A-NOSIGHT § c § 容易に識別できる § {see}
+E Ramps shall be as follows. (a) In a sloped part whose gradient exceeds 1/12, or whose height exceeds 16 centimetres and whose gradient exceeds 1/20, handrails shall be provided. (b) Its presence shall be made easy to distinguish by a large difference in lightness, hue or saturation of colour from the passage before and after it.
+
+@j23 十八
+Q 不特定かつ多数の者が利用し、又は主として高齢者、障害者等が利用する駐車場には|設けなければならない。
+S T027 q § 車椅子使用者用駐車施設
+C car parks: two in a hundred bays up to 200, above that one in a hundred and two more, rounded up; not in a car park worked by machines that has a place where wheelchair users can get in and out, nor where the minister has found that they are not hindered; {bj}
+R own
+L MOB d465 A-REACH § n § 車椅子使用者
+E In a car park used by many and unspecified persons or used mainly by elderly persons, disabled persons etc., parking facilities for wheelchair users (parking facilities that wheelchair users can use smoothly; the same applies below) of the number given in each of the following items or more shall be provided according to the cases listed in those items.
+
+@j24 十八 2
+Q 車椅子使用者用駐車施設は、次に掲げるものでなければならない。|位置に設けること。
+S P96 n § 350 § cm § >= § § width
+S P148 q § 経路の長さができるだけ短くなる位置に設けること
+C parking bay for wheelchair users; the way meant is the one from the bay to the rooms people use; {bj}
+R own
+L MOB d465 A-REACH § n § 車椅子使用者
+E Parking facilities for wheelchair users shall be as follows. (1) The width shall be 350 centimetres or more. (2) They shall be provided at a place where the length of the route provided for in paragraph 1 item 3 of the next article is as short as possible.
+
+@j25 十九 2-1
+Q 当該移動等円滑化経路上に階段又は段を設けないこと。|この限りでない。
+S T140 q § 傾斜路又はエレベーターその他の昇降機を併設する場合
+C accessible route of a building; {bj}
+R own
+L MOB d465 A-REACH § c § 階段又は段を設けない § A wheelchair cannot pass steps
+E No stair or step shall be provided on the smooth-movement route concerned. However, this does not apply where a ramp, or a lift or other hoisting device, is provided beside it.
+
+@j26 十九 2-2
+Q 当該移動等円滑化経路を構成する出入口は|高低差がないこと。
+S P9 n § 80 § cm § >= § § width
+S T560 q § 自動的に開閉する構造その他の車椅子使用者が容易に開閉して通過できる構造
+S T022 q § その前後に高低差がないこと
+C entrances and doors on the accessible route of a building; {bj}
+R own
+L MOB d465 A-REACH § n § 車椅子使用者
+E The entrances that form part of the smooth-movement route concerned shall be as follows. (a) The width shall be 80 centimetres or more. (b) Where a door is provided, it shall be of a construction that opens and closes automatically or of another construction that wheelchair users can easily open, close and pass through, and there shall be no difference in level before and behind it.
+
+@j27 十九 2-3
+Q 当該移動等円滑化経路を構成する廊下等は|高低差がないこと。
+S P4 n § 120 § cm § >= § § width; 90 cm in small buildings brought under the rules by a local rule
+S P153 n § 50 § m § <= § § places where a wheelchair can turn
+S T560 q § 自動的に開閉する構造その他の車椅子使用者が容易に開閉して通過できる構造
+S T022 q § その前後に高低差がないこと
+C corridors on the accessible route of a building; {bj}
+R own
+L MOB d465 A-REACH § n § 車椅子使用者
+E The corridors etc. that form part of the smooth-movement route concerned shall, in addition to complying with Article 11, be as follows. (a) The width shall be 120 centimetres or more. (b) Places where the turning of a wheelchair is not hindered shall be provided within every 50 metres. (c) Where a door is provided, it shall be of a construction that opens and closes automatically or of another construction that wheelchair users can easily open, close and pass through, and there shall be no difference in level before and behind it.
+
+@j28 十九 2-4イ
+Q 幅は、階段に代わるものにあっては百二十センチメートル以上|九十センチメートル以上とすること。
+S P4 n § 120 § cm § >= § § ramp that replaces a stair; 90 cm in small buildings brought under the rules by a local rule
+S P4 n § 90 § cm § >= § § ramp beside a stair
+C width of a ramp on the accessible route of a building; {bj}
+R own
+L MOB d465 A-REACH § c § 傾斜路 § {pass} § REF-00468
+E The width shall be 120 centimetres or more for one that replaces a stair, and 90 centimetres or more for one provided beside a stair.
+
+@j29 十九 2-4ハ
+Q 高さが七十五センチメートルを超えるものにあっては|踊場を設けること。
+S P35 n § 150 § cm § >= § § one for every 75 cm of height
+C landing on a ramp higher than 75 cm that replaces a stair or stands beside one, on the accessible route of a building; {bj}
+R own
+L MOB d465 A-REACH § c § 傾斜路 § {pass} § REF-00468
+E In the case of one whose height exceeds 75 centimetres, a landing with a tread depth of 150 centimetres or more shall be provided within every 75 centimetres of height.
+
+@j30 十九 2-5ロ
+Q 籠及び昇降路の出入口の幅は、八十センチメートル以上とすること。
+S P9 n § 80 § cm § >= § § lift car and shaft
+C passenger lift on the accessible route of a building; {bj}
+R own
+L MOB d465 A-REACH § c § エレベーター § {pass} § REF-00468
+E The width of the entrances of the car and of the lift shaft shall be 80 centimetres or more.
+
+@j31 十九 2-5ハ
+Q 籠の奥行きは、百三十五センチメートル以上とすること。
+S P94 n § 135 § cm § >= § § depth of the lift car
+C passenger lift on the accessible route of a building; {bj}
+R own
+L MOB d465 A-REACH § c § 籠の奥行き § {pass} § REF-00468
+E The depth of the car shall be 135 centimetres or more.
+
+@j32 十九 2-5ニ
+Q 乗降ロビーは、高低差がないものとし|百五十センチメートル以上とすること。
+S P48 n § 150 § cm § >= § § width and depth; level
+C floor before a passenger lift on the accessible route of a building; {bj}
+R own
+L MOB d465 A-REACH § c § 乗降ロビー § {pass} § REF-00468
+E The lobby for getting on and off shall have no difference in level, and its width and depth shall be 150 centimetres or more.
+
+@j33 十九 2-5ホ
+Q 籠内及び乗降ロビーには|制御装置を設けること。
+S T167 q § 車椅子使用者が利用しやすい位置に制御装置を設けること
+C controls inside and in front of a passenger lift on the accessible route of a building; no height is given; {bj}
+R own
+L MOB d445 A-REACH § n § 車椅子使用者
+E In the car and in the lobby for getting on and off, control devices shall be provided at a position that wheelchair users can easily use.
+
+@j34 十九 2-5ヘ
+Q 籠内に、籠が停止する予定の階及び籠の現在位置を表示する装置を設けること。
+S T495 q § 籠が停止する予定の階及び籠の現在位置を表示する装置
+C passenger lift on the accessible route of a building; {bj}
+R own
+L DEAF b230 A-NOSOUND § c § 表示する装置 § A person who does not hear a spoken floor sees it shown
+E In the car, a device that shows the floors at which the car is to stop and the present position of the car shall be provided.
+
+@j35 十九 2-5ト
+Q 乗降ロビーに、到着する籠の昇降方向を表示する装置を設けること。
+S T220 q § 到着する籠の昇降方向を表示する装置
+C floor before a passenger lift on the accessible route of a building; {bj}
+R own
+L DEAF b230 A-NOSOUND § c § 表示する装置 § A person who does not hear a spoken direction sees it shown
+E In the lobby for getting on and off, a device that shows the direction in which the arriving car travels shall be provided.
+
+@j36 十九 2-5チ
+Q 不特定かつ多数の者が利用する建築物（床面積の合計が二千平方メートル以上|支障がない構造とすること。
+S P94 n § 140 § cm § >= § § width of the lift car
+S T014 q § 車椅子の転回に支障がない構造
+C passenger lift on the accessible route of a building of 2000 square metres or more that the general public uses; {bj}
+R own
+L MOB d465 A-REACH § n § 車椅子
+E A lift that forms part of the smooth-movement route of a building used by many and unspecified persons (limited to a building whose total floor area is 2000 square metres or more) shall, in addition to what is provided in (a) to (c), (e) and (f), be as follows. (1) The width of the car shall be 140 centimetres or more. (2) The car shall be of a construction in which the turning of a wheelchair is not hindered.
+
+@j37 十九 2-5リ
+Q 籠内に、籠が到着する階並びに籠及び昇降路の出入口の戸の閉鎖を音声により知らせる装置を設けること。
+S T219 q § 籠が到着する階
+S T477 q § 籠及び昇降路の出入口の戸の閉鎖を音声により知らせる装置
+C {lb}
+R own
+L BLIND b210 A-NOSIGHT § c § 主として視覚障害者が利用するエレベーター § {hear}
+E In the car, a device that announces by voice the floor at which the car arrives and the closing of the doors of the entrances of the car and the lift shaft shall be provided.
+
+@j38 十九 2-5リ
+Q 籠内及び乗降ロビーに設ける制御装置（車椅子使用者|構造とすること。
+S T221 q § 点字その他国土交通大臣が定める方法により視覚障害者が円滑に操作することができる構造
+C {lb}; where there are controls for wheelchair users and others, it holds for the others
+R own
+L BLIND b210 A-TACTILE § n § 視覚障害者
+E The control devices provided in the car and in the lobby for getting on and off (where control devices are provided both at a position that wheelchair users can easily use and at another position, limited to those provided at that other position) shall be of a construction that visually disabled persons can operate smoothly by braille or another method that the Minister of Land, Infrastructure, Transport and Tourism determines.
+
+@j39 十九 2-5リ
+Q 籠内又は乗降ロビーに、到着する籠の昇降方向を音声により知らせる装置を設けること。
+S T220 q § 到着する籠の昇降方向を音声により知らせる装置
+C {lb}
+R own
+L BLIND b210 A-NOSIGHT § c § 主として視覚障害者が利用するエレベーター § {hear}
+E In the car or in the lobby for getting on and off, a device that announces by voice the direction in which the arriving car travels shall be provided.
+
+@j40 十九 2-7
+Q 当該移動等円滑化経路を構成する敷地内の通路は|高低差がないこと。
+S P4 n § 120 § cm § >= § § width; 90 cm in small buildings brought under the rules by a local rule
+S P153 n § 50 § m § <= § § places where a wheelchair can turn
+S T560 q § 自動的に開閉する構造その他の車椅子使用者が容易に開閉して通過できる構造
+S T022 q § その前後に高低差がないこと
+C paths on the plot of a building, on its accessible route; where the lie of the land makes it hard, only from the place where cars set people down; {bj}
+R own
+L MOB d465 A-REACH § n § 車椅子使用者
+E The passages on the plot that form part of the smooth-movement route concerned shall, in addition to complying with Article 17, be as follows. (a) The width shall be 120 centimetres or more. (b) Places where the turning of a wheelchair is not hindered shall be provided within every 50 metres. (c) Where a door is provided, it shall be of a construction that opens and closes automatically or of another construction that wheelchair users can easily open, close and pass through, and there shall be no difference in level before and behind it.
+
+@j41 十九 2-7ニ(1)
+Q 幅は、段に代わるものにあっては百二十センチメートル以上|九十センチメートル以上とすること。
+S P4 n § 120 § cm § >= § § ramp that replaces steps; 90 cm in small buildings brought under the rules by a local rule
+S P4 n § 90 § cm § >= § § ramp beside steps
+C width of a ramp on a path on the plot of a building, on its accessible route; where the lie of the land makes it hard, only from the place where cars set people down; {bj}
+R own
+L MOB d465 A-REACH § c § 傾斜路 § {pass} § REF-00468
+E The width shall be 120 centimetres or more for one that replaces steps, and 90 centimetres or more for one provided beside steps.
+
+@j42 十九 2-7ニ(3)
+Q 高さが七十五センチメートルを超えるもの（勾配が二十分の一を超えるものに限る。）|踊場を設けること。
+S P35 n § 150 § cm § >= § § one for every 75 cm of height
+C landing on a ramp steeper than 1:20 and higher than 75 cm on a path on the plot of a building, on its accessible route; where the lie of the land makes it hard, only from the place where cars set people down; {bj}
+R own
+L MOB d465 A-REACH § c § 傾斜路 § {pass} § REF-00468
+E In the case of one whose height exceeds 75 centimetres (limited to those whose gradient exceeds 1/20), a landing with a tread depth of 150 centimetres or more shall be provided within every 75 centimetres of height.
+
+@j43 二十
+Q 移動等円滑化の措置がとられたエレベーター|設けなければならない。
+S T233 q § 当該エレベーターその他の昇降機、便所又は駐車施設があることを表示する標識
+C near lifts, toilets and parking places made accessible; {bj}
+R own
+L MOB d460 A-PLAIN § c § 移動等円滑化の措置がとられた § A sign tells where the lift, toilet or parking place that one can use is
+E In the vicinity of lifts and other hoisting devices, toilets or parking facilities for which smooth-movement measures have been taken, signs showing that there are such lifts and other hoisting devices, toilets or parking facilities shall be provided, as determined by ordinance of the Ministry of Land, Infrastructure, Transport and Tourism.
+
+@j44 二十一 1
+Q 建築物又はその敷地には、当該建築物又はその敷地内の移動等円滑化の措置がとられたエレベーターその他の昇降機、便所又は駐車施設の配置を表示した|設けなければならない。
+S T463 q § 配置を表示した案内板その他の設備
+C building or its plot, showing where its accessible lifts, toilets and parking places lie; not where they can be seen at once or where there is an information desk; {bj}
+R own
+L MOB d460 A-PLAIN § c § 移動等円滑化の措置がとられた § The board tells where the lift, toilet or parking place that one can use is
+E In a building or on its plot, a guide board or other equipment showing the location of the lifts and other hoisting devices, toilets or parking facilities in that building or on its plot for which smooth-movement measures have been taken shall be provided.
+
+@j45 二十一 2
+Q 建築物又はその敷地には、当該建築物又はその敷地内の移動等円滑化の措置がとられたエレベーターその他の昇降機又は便所|設けなければならない。
+S T222 q § 点字その他国土交通大臣が定める方法により視覚障害者に示すための設備
+C building or its plot, showing where its accessible lifts and toilets lie; not where there is an information desk; {bj}
+R own
+L BLIND b210 A-TACTILE § n § 視覚障害者
+E In a building or on its plot, equipment shall be provided to show visually disabled persons, by braille or another method that the Minister of Land, Infrastructure, Transport and Tourism determines, the location of the lifts and other hoisting devices or toilets in that building or on its plot for which smooth-movement measures have been taken.
+
+@j46 二十二 2-1
+Q 当該視覚障害者移動等円滑化経路に、視覚障害者の誘導|設備を設けること。
+S T010 q § 線状ブロック等
+S T443 q § 音声その他の方法により視覚障害者を誘導する設備
+C at least one way from the street to the board in braille or the information desk of a building; one of the two is enough; not in a wind lobby where one goes straight on; {bj}
+R own
+L BLIND d460 A-TACTILE § n § 視覚障害者
+E On the smooth-movement route for visually disabled persons concerned, in order to guide visually disabled persons, line-shaped blocks etc. (blocks laid on the floor surface and the like, on which line-shaped projections are provided and which can easily be distinguished because the difference in lightness, hue or saturation of colour from the surrounding floor surface is large) and dotted blocks etc. shall be laid in a suitable combination, or equipment that guides visually disabled persons by voice or another method shall be provided.
+
+@j47 二十二 2-2
+Q 当該視覚障害者移動等円滑化経路を構成する敷地内の通路|定める部分を除く。）
+S T010 q § 視覚障害者に対し警告を行うために、点状ブロック等を敷設すること
+C path on the plot of a building on the way for blind people from the street to the board in braille or the information desk: where it lies near a road for vehicles, and at the top of steps or a slope; {bj}
+R own
+L BLIND d460 A-TACTILE § n § 視覚障害者
+E In the following parts of the passages on the plot that form part of the smooth-movement route for visually disabled persons concerned, dotted blocks etc. shall be laid to warn visually disabled persons: (a) a part close to a carriageway; (b) a part close to the upper end of a part with steps or of a sloped part (except a part that the Minister of Land, Infrastructure, Transport and Tourism determines as one that does not hinder the use by visually disabled persons).
+
+@j48 二十六
+Q 並びに同項第七号ニ（１）中|「九十センチメートル」と
+S P4 n § 90 § cm § >= § § in place of 120 cm
+C corridors, ramps that replace stairs or steps, and paths on the plot, on the accessible route of small buildings (under 500 square metres) that a local rule brings under the order
+R own
+L MOB d465 A-REACH § c § 移動等円滑化経路 § {pass} § REF-00468
+E and, in item 7 (d) (1) of the same paragraph, "120 centimetres or more for one that replaces steps, and 90 centimetres or more for one provided beside steps" is to be read as "90 centimetres"

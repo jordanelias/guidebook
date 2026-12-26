@@ -1,0 +1,136 @@
+{
+"dir5": {
+"parameter_id": 5,
+"canonical_en": "turning circle",
+"accessibility_direction": "higher_is_better",
+"direction_rationale": "The report measured the room that 339 people in wheelchairs and on scooters needed for a full turn: 'The 360-degree turning diameter would have to be increased to 2500 mm (a little over 98 in.) to accommodate our entire study sample' (PDF p. 65, extraction 193), and fewer than half of the wheelchair users managed the American 1525 mm (extraction 4082). A larger space lets more people turn. REF-01018 says the same of toilets: 1800 mm is adequate for many wheelchairs, 'however some powered wheelchairs and scooters may require larger turning spaces' (extraction 6884). Neither names anyone whom a larger space serves worse. Confirmed by a second reader (scratchpad/session_2026-12-26-value-session-2/work/read_A_out.json, direction).",
+"direction_ref_id": "REF-00468",
+"dry_run": false
+},
+"w1800": {
+"relation_id": 1083,
+"from_extraction_id": 6883,
+"relation": "same_case_as",
+"dry_run": false
+},
+"w1700": {
+"relation_id": 1084,
+"from_extraction_id": 6307,
+"relation": "same_case_as",
+"dry_run": false
+},
+"t5": {
+"relation_id": 1085,
+"from_extraction_id": 2758,
+"relation": "same_case_as",
+"dry_run": false
+},
+"t13": {
+"relation_id": 1086,
+"from_extraction_id": 2379,
+"relation": "same_case_as",
+"dry_run": false
+},
+"t13c": {
+"relation_id": 1087,
+"from_extraction_id": 6214,
+"relation": "same_case_as",
+"dry_run": false
+},
+"g7": {
+"gate_id": 7,
+"parameter_id": 9,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-2",
+"dry_run": false
+},
+"q9": {
+"gate_id": 10,
+"parameter_id": 9,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q5": {
+"gate_id": 11,
+"parameter_id": 5,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q5s": {
+"gate_id": 12,
+"parameter_id": 5,
+"identity_code": null,
+"icf_code": null,
+"needs_code": "A-SIZE",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q24": {
+"gate_id": 13,
+"parameter_id": 24,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q24w": {
+"gate_id": 14,
+"parameter_id": 24,
+"identity_code": null,
+"icf_code": "d450",
+"needs_code": "A-STABLE",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"q24b": {
+"gate_id": 15,
+"parameter_id": 24,
+"identity_code": "BLIND",
+"icf_code": "b210",
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"gW": {
+"gap_id": "GAP-1238",
+"dry_run": false
+},
+"gR": {
+"gap_id": "GAP-1239",
+"dry_run": false
+},
+"g1122": {
+"closed": "GAP-1122",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-26 14:07",
+"resolved_by_session": "session_2026-12-26-value-session-2",
+"resolution_kind": "reason",
+"resolution_ref": "Value session 2 read each rule that asks for more than 900 mm against its source and recorded, figure by figure, the kind of door it holds for; none is about the same door as the figure shown, and the question beside the answer names them all",
+"dry_run": false
+}
+}

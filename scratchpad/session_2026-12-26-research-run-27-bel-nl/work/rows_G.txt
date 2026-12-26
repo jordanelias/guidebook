@@ -1,0 +1,59 @@
+@g1 5 2_Structuur_en_dimensionering
+Q Ruimte is minstens 12 m² groot.
+S T058 q § Ruimte is minstens 12 m² groot
+C {cp}
+R own
+{Lc}
+E The room is at least 12 m² in size.
+
+@g2 4 2_Changing_place
+Q De locatie van een changing place|nabijheid parkeerplaats
+S T058 q § De locatie van een changing place moet zo gekozen worden dat gebruikers er gemakkelijk toegang toe hebben
+C {cp}
+R own
+{Lc}
+E The location of a changing place must be chosen so that users have easy access to it, taking account of aspects such as maintenance, payment, access control, accessibility, proximity of a parking place
+
+@g3 5 2_Technieken
+Q Indien een bijkomend verwarmingselement|niet hinderen.
+S T362 q § mag dit de gebruiksruimtes rondom de verschillende toestellen niet hinderen
+C heater; {cp}
+R own
+{Lc}
+E If an additional heating element has to be provided, it may not obstruct the spaces for use around the various fittings.
+
+@g4 6 3_Ontwerptekeningen
+V The words stand in a drawing, not in the text of the file; read from the page image 577baa38f49dd79a.p0005.png
+Q alarm - trekkoord
+S T417 q § alarm - trekkoord
+C pull cord beside the toilet; two more points of the alarm are drawn, one by the bench and one by the door to switch it off; {ex}
+R own
+{Lc}
+E alarm - pull cord
+
+@g5 6 3_Ontwerptekeningen
+V The words stand in a drawing, not in the text of the file; read from the page image 577baa38f49dd79a.p0005.png
+Q gordijn of scherm
+S T058 q § gordijn of scherm
+C between the toilet and the rest of the room; {ex}
+R own
+{Lc}
+E curtain or screen
+
+@g6 6 3_Ontwerptekeningen
+V The words stand in a drawing, not in the text of the file; read from the page image 577baa38f49dd79a.p0005.png
+Q vuilbak voor incontinentiemateriaal
+S T426 q § vuilbak voor incontinentiemateriaal
+C beside the washbasin and the bench; {ex}
+R own
+{Lc}
+E bin for incontinence material
+
+@g7 6 3_Ontwerptekeningen
+V The words stand in a drawing, not in the text of the file; read from the page image 577baa38f49dd79a.p0005.png
+Q lichaamshoge spiegel
+S T224 q § lichaamshoge spiegel
+C on the wall beside the door; {ex}
+R own
+{Lc}
+E full-length mirror

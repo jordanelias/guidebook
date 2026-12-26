@@ -1,0 +1,166 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-27-bel-nl/work/last.json",
+ "rows": [
+  {
+   "id": 30,
+   "ok": true
+  },
+  {
+   "id": 252,
+   "ok": true
+  },
+  {
+   "id": 8467,
+   "ok": true
+  },
+  {
+   "id": 8470,
+   "ok": true
+  },
+  {
+   "id": 8471,
+   "ok": true
+  },
+  {
+   "id": 8599,
+   "ok": true
+  },
+  {
+   "id": 8602,
+   "ok": true
+  },
+  {
+   "id": 8603,
+   "ok": true
+  },
+  {
+   "id": 8641,
+   "ok": true
+  },
+  {
+   "id": 8658,
+   "ok": true
+  },
+  {
+   "id": 8659,
+   "ok": true
+  },
+  {
+   "id": 8660,
+   "ok": true
+  },
+  {
+   "id": 8661,
+   "ok": true
+  },
+  {
+   "id": 8663,
+   "ok": true
+  },
+  {
+   "id": 8664,
+   "ok": true
+  },
+  {
+   "id": 8670,
+   "ok": true
+  },
+  {
+   "id": 8674,
+   "ok": true
+  },
+  {
+   "id": 8675,
+   "ok": true
+  },
+  {
+   "id": 8680,
+   "ok": true
+  },
+  {
+   "id": 8684,
+   "ok": true
+  },
+  {
+   "id": 8685,
+   "ok": true
+  },
+  {
+   "id": 8686,
+   "ok": true
+  },
+  {
+   "id": 8687,
+   "ok": true
+  },
+  {
+   "id": 8697,
+   "ok": true
+  },
+  {
+   "id": 8701,
+   "ok": true
+  },
+  {
+   "id": 8702,
+   "ok": true
+  },
+  {
+   "id": 8703,
+   "ok": true
+  },
+  {
+   "id": 8711,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§2 goes on: where the combination of slopes goes with a change of direction, the landing is 150 by 150 cm at the turn. The setting gives 120 by 150 cm with no such exception.",
+     "correct": "landing of 120 by 150 cm where two slopes meet, on a ramp steeper than four percent; where the ramp also changes direction there, 150 by 150 cm; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; the longer side, taken as the length; the article does not say which side lies along the ramp, and its report gives 150 cm as the length for the like landing of paragraph 4"
+    }
+   ]
+  },
+  {
+   "id": 8712,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "§4 goes on: where the ramp changes direction, the landing is 150 by 150 cm at the turn. The setting says '120 cm wide' with no such exception.",
+     "correct": "landing of a ramp steeper than four percent that bridges more than 50 cm or is longer than 10 m; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; the length, as the report to the rule says; 120 cm wide; 150 by 150 cm where the ramp changes direction"
+    }
+   ]
+  },
+  {
+   "id": 8713,
+   "ok": true
+  },
+  {
+   "id": 8714,
+   "ok": true
+  },
+  {
+   "id": 8715,
+   "ok": true
+  },
+  {
+   "id": 8716,
+   "ok": true
+  },
+  {
+   "id": 8717,
+   "ok": true
+  }
+ ],
+ "missing": [],
+ "titles": [
+  {
+   "id": 4582,
+   "ok": true
+  },
+  {
+   "id": 4583,
+   "ok": true
+  }
+ ]
+}

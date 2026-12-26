@@ -1,0 +1,911 @@
+{
+"w1": {
+"extraction_id": 8072,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27507,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27508,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27509,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "must have a pedestrian push button complying with R307, except for R307.7, or passive detection or pretimed operation that activates audible and vibrotactile indications complying with R308",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"w2": {
+"extraction_id": 8073,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-420",
+"lens": [
+{
+"link_id": 27510,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27511,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27512,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "an alternate pedestrian access route must be provided and comply with R303 and R402",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"w3": {
+"extraction_id": 8074,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-579",
+"lens": [
+{
+"link_id": 27513,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27514,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27515,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall be provided on both ends of the crosswalk",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"w4.1": {
+"extraction_id": 8075,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-579",
+"lens": [
+{
+"link_id": 27516,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27517,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27518,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall not be provided",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"w4.2": {
+"extraction_id": 8076,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 27519,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27520,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27521,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "separated from the roadway by a detectable vertical edge treatment with a bottom edge 15 inches maximum above the pedestrian circulation path",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"w5": {
+"extraction_id": 8077,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 27522,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27523,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 27524,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAFBLIND",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall have detectable warning surfaces complying with R305.1 and R305.2.5",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"w6": {
+"extraction_id": 8078,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 27525,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27526,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 27527,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAFBLIND",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall have detectable warning surfaces complying with R305.1 and R305.2.7",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"w7": {
+"extraction_id": 8079,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 27528,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27529,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27530,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall not be part of pedestrian access routes",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"w8": {
+"extraction_id": 8080,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 27531,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27532,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27533,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall be identified by signs displaying the International Symbol of Accessibility complying with R411",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"w9": {
+"extraction_id": 8081,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 27534,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27535,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27536,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall be identified by signs displaying the International Symbol of Accessibility complying with R411",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"w10": {
+"extraction_id": 8082,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 27537,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27538,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27539,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall be free of obstructions",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"w11": {
+"extraction_id": 8083,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 27540,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27541,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27542,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall not reduce the clear width required for pedestrian access routes",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"w12": {
+"extraction_id": 8084,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-204",
+"lens": [
+{
+"link_id": 27543,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27544,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27545,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall be provided at operable parts",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w13": {
+"extraction_id": 8085,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-092",
+"lens": [
+{
+"link_id": 27546,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27547,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27548,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall have landings at the top and the bottom of each ramp run",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"w14": {
+"extraction_id": 8086,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-444",
+"lens": [
+{
+"link_id": 27549,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27550,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27551,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "must serve each accessible vehicle entry and exit",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"w15": {
+"extraction_id": 8087,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 27552,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27553,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 27554,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAFBLIND",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall have detectable warning surfaces complying with R305.1 and R305.2.4",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"w16": {
+"extraction_id": 8088,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 27555,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27556,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27557,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a pedestrian access route shall be provided so that a pedestrian not crossing the street may bypass the blended transition",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w17": {
+"extraction_id": 8089,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27558,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27559,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27560,
+"lens": "needs_code",
+"code": "A-TIME"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "an additional pedestrian push button or passive detection device shall be provided on the pedestrian refuge island",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"w17.BLIND": {
+"link_id": 27561,
+"extraction_id": 8089,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"w17.d460": {
+"link_id": 27562,
+"extraction_id": 8089,
+"lens": "icf_code",
+"code": "d460",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"w18": {
+"extraction_id": 8090,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-342",
+"lens": [
+{
+"link_id": 27563,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27564,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 27565,
+"lens": "needs_code",
+"code": "A-TIME"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a sign so indicating shall be mounted adjacent to or integral with the pedestrian push button",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w19": {
+"extraction_id": 8091,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27566,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27567,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27568,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall be parallel to its associated crosswalk",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"w20.1": {
+"extraction_id": 8092,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27569,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27570,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27571,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall activate a speech message that communicates the operating mode of the traffic control signal",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"w20.2": {
+"extraction_id": 8093,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-576",
+"lens": [
+{
+"link_id": 27572,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27573,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27574,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall remain active",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"w21": {
+"extraction_id": 8094,
+"ref_id": "REF-01248",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 27575,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 27576,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 27577,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "shall be level and flush with the top of rail at the outer edges of the rails",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+}
+}

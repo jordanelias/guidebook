@@ -1,0 +1,79 @@
+{
+"d1062": {
+"finding_id": 1062,
+"disposition": "REJECTED",
+"disposition_ref": "The figures are findings: the authors say what people preferred, call easily visible for all perhaps over ambitious, and leave the setting of a minimum to further studies. What they do ask for, some increase on 30 percent, is held as a claim (7693). The percent cannot be set beside points of reflectance, and GAP-418 records this, so it is not true that nothing does. The answers list every figure held and say why each is set aside.",
+"disposed_by_session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+"disposed_at": "2026-12-26 10:35"
+},
+"d1063": {
+"finding_id": 1063,
+"disposition": "REJECTED",
+"disposition_ref": "As finding 1050 in run 23: the mark is about the sources that govern the value shown, and none of these is unverified. Figures 44 and 83 are conditions, special cases beside the value and not the value. That the software sets the mark again is GAP-1144.",
+"disposed_by_session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+"disposed_at": "2026-12-26 10:35"
+},
+"d1064": {
+"finding_id": 1064,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted, not mended: figures 44 and 83 are older rows that no second reader has read, and they stand among the conditions of the answer on ramp slope. They do not change the value shown. They are to be read against their sources. The new term Casual Seating was read by the adjudicator, and its row 7790 by a second reader.",
+"disposed_by_session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+"disposed_at": "2026-12-26 10:35"
+},
+"d1066": {
+"finding_id": 1066,
+"disposition": "REJECTED",
+"disposition_ref": "The tool rightly refuses a tie that runs both ways. Each depth names its width in its setting, so a reader is told, and no answer is worked out for that quantity. The riser rows of the Portuguese stairs are conditions, which need no condition of their own.",
+"disposed_by_session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+"disposed_at": "2026-12-26 10:35"
+},
+"d1069": {
+"finding_id": 1069,
+"disposition": "REJECTED",
+"disposition_ref": "The row does not repeat the rule: it holds what this study found 30 percent to do, easily visible for people with no or mild impairment. That is its own measurement, and people with mild impairment are among those it names. The setting says that 30 percent is what standards ask for.",
+"disposed_by_session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+"disposed_at": "2026-12-26 10:35"
+},
+"close": {
+"pass_id": 51,
+"closed_at": "2026-12-26 10:35",
+"findings": 16,
+"unresolved": {},
+"database_only": {}
+},
+"d1061": {
+"finding_id": 1061,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226103618_2026-12-26-research-run-24-contrast-and-usa-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+"disposed_at": "2026-12-26 10:36"
+},
+"d1065": {
+"finding_id": 1065,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226103618_2026-12-26-research-run-24-contrast-and-usa-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+"disposed_at": "2026-12-26 10:36"
+},
+"d1067": {
+"finding_id": 1067,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226103618_2026-12-26-research-run-24-contrast-and-usa-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+"disposed_at": "2026-12-26 10:36"
+},
+"d1068": {
+"finding_id": 1068,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226103618_2026-12-26-research-run-24-contrast-and-usa-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+"disposed_at": "2026-12-26 10:36"
+},
+"d1070": {
+"finding_id": 1070,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226103618_2026-12-26-research-run-24-contrast-and-usa-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+"disposed_at": "2026-12-26 10:36"
+}
+}

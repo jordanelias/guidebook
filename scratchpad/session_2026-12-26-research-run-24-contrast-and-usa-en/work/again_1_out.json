@@ -1,0 +1,245 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-24-contrast-and-usa-en/work/again_1.json",
+ "rows": [
+  {
+   "id": 7683,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The source says \"about 60%\", an approximate figure; \"=\" states it as a plain point.",
+     "correct": "approx"
+    }
+   ]
+  },
+  {
+   "id": 7684,
+   "ok": true
+  },
+  {
+   "id": 7685,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The source says \"just around 70%\", an approximate figure; \"=\" states it as a plain point.",
+     "correct": "approx"
+    }
+   ]
+  },
+  {
+   "id": 7686,
+   "ok": true
+  },
+  {
+   "id": 7687,
+   "ok": true
+  },
+  {
+   "id": 7688,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The source says \"about 80%\", an approximate figure; \"=\" states it as a plain point.",
+     "correct": "approx"
+    }
+   ]
+  },
+  {
+   "id": 7689,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The source says \"about 40%\", an approximate figure; \"=\" states it as a plain point.",
+     "correct": "approx"
+    }
+   ]
+  },
+  {
+   "id": 7690,
+   "ok": true
+  },
+  {
+   "id": 7691,
+   "ok": true
+  },
+  {
+   "id": 7692,
+   "ok": true
+  },
+  {
+   "id": 7694,
+   "ok": true
+  },
+  {
+   "id": 7695,
+   "ok": true
+  },
+  {
+   "id": 7696,
+   "ok": true
+  },
+  {
+   "id": 7697,
+   "ok": true
+  },
+  {
+   "id": 7705,
+   "ok": true
+  },
+  {
+   "id": 7710,
+   "ok": true
+  },
+  {
+   "id": 7719,
+   "ok": true
+  },
+  {
+   "id": 7725,
+   "ok": true
+  },
+  {
+   "id": 7730,
+   "ok": true
+  },
+  {
+   "id": 7735,
+   "ok": true
+  },
+  {
+   "id": 7736,
+   "ok": true
+  },
+  {
+   "id": 7780,
+   "ok": true
+  },
+  {
+   "id": 7782,
+   "ok": true
+  },
+  {
+   "id": 7783,
+   "ok": true
+  },
+  {
+   "id": 7784,
+   "ok": true
+  },
+  {
+   "id": 7785,
+   "ok": true
+  },
+  {
+   "id": 7786,
+   "ok": true
+  },
+  {
+   "id": 7787,
+   "ok": true
+  },
+  {
+   "id": 7788,
+   "ok": true
+  },
+  {
+   "id": 7789,
+   "ok": true
+  },
+  {
+   "id": 7790,
+   "ok": true
+  },
+  {
+   "id": 7791,
+   "ok": true
+  },
+  {
+   "id": 7792,
+   "ok": true
+  },
+  {
+   "id": 7793,
+   "ok": true
+  },
+  {
+   "id": 7794,
+   "ok": true
+  },
+  {
+   "id": 7795,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "5.2 does not say that fluorescent lights emit distracting levels; it says only that the placement of this equipment, along with fluorescent lights, should be monitored closely. The page also says that newer hearing devices are increasingly immune, which limits when the statement holds.",
+     "correct": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University; projectors, screens, printers and other equipment of a university; their placement, and that of fluorescent lights, is to be watched closely; the guide says newer hearing devices are increasingly immune to such interference"
+    }
+   ]
+  },
+  {
+   "id": 7796,
+   "ok": true
+  },
+  {
+   "id": 7797,
+   "ok": true
+  },
+  {
+   "id": 7798,
+   "ok": true
+  },
+  {
+   "id": 7799,
+   "ok": true
+  },
+  {
+   "id": 7800,
+   "ok": true
+  },
+  {
+   "id": 7801,
+   "ok": true
+  },
+  {
+   "id": 7802,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause opens with \"Major circulation routes such as building corridors, campus walks and public sidewalks\"; the setting narrows it to corridors.",
+     "correct": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University; drinking fountain or telephone booth beside a major route (corridor, campus walk or public sidewalk), out of the clear way"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "3.2.4",
+   "page": 69,
+   "quote": "When stairs empty into a circulation path like a corridor or campus pathway, extra dimension should be provided to allow uninterrupted ﬂow in all directions.",
+   "what": "REF-01247: extra room where a stair ends in a route"
+  },
+  {
+   "clause": "2.3.2",
+   "page": 50,
+   "quote": "Placing windows at the end of building corridors reduces the sense of conﬁnement and provides a sense of openness and connection to the outdoors.",
+   "what": "REF-01247: windows at the end of corridors"
+  },
+  {
+   "clause": "3.4.2",
+   "page": 72,
+   "quote": "Columns should be placed in a repetitive manner to provide interlocutors with vertical cues to which they may use as a visual anchor while walking and signing.",
+   "what": "REF-01247: repeated columns as a visual guide along a route"
+  },
+  {
+   "clause": "3.3.4",
+   "page": 71,
+   "quote": "Textured edges on the ground plane at transitions between diﬀerent paths can provide subtle clues to the presence of thresholds, entrances and decision points.",
+   "what": "REF-01247: texture of the ground at changes of path (no measure given here)"
+  }
+ ]
+}

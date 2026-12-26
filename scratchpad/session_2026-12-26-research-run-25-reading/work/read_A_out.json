@@ -1,0 +1,308 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-25-reading/work/read_A.json",
+ "rows": [
+  {
+   "id": 8037,
+   "ok": true
+  },
+  {
+   "id": 8038,
+   "ok": true
+  },
+  {
+   "id": 8039,
+   "ok": true
+  },
+  {
+   "id": 8040,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"the parts that it should have\" is not said: the source names \"important features that you should be aware of\". Only the place beside the crossing is something \"supposed to be\".",
+     "correct": "signal built into the push button of a street crossing: the features that the chapter tells its readers to know of; it is supposed to stand near the crossing it speaks for; before 2012"
+    },
+    {
+     "field": "role",
+     "problem": "The value lists features the chapter describes; it does not ask for them here (\"features that you should be aware of\").",
+     "correct": "finding"
+    },
+    {
+     "field": "groups",
+     "problem": "The quote names tactile arrows and vibrotactile walk indications; the access need for touch is not linked (it is on 8050).",
+     "correct": "add A-TACTILE"
+    }
+   ]
+  },
+  {
+   "id": 8041,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception two sentences on: \"These tones will continue all the time, except during the WALK interval.\"",
+     "correct": "tone by which the push button of a street crossing is found; the chapter says what is supposed to be, by a standard it does not name here; before 2012; at all times except while the signal says walk"
+    }
+   ]
+  },
+  {
+   "id": 8042,
+   "ok": true
+  },
+  {
+   "id": 8043,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence says what a quieter tone does; it asks for nothing.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 8044,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "\"is supposed to be installed\" is the same wording that rows 8041, 8042 and 8047 carry as an unnamed standard; here echo_of is empty and the figure passes as the chapter's own.",
+     "correct": "a standard the passage does not name (\"is supposed to be installed\")"
+    },
+    {
+     "field": "groups",
+     "problem": "The passage is about an arrow to be felt (\"tactile arrow\"); the access need for touch is not linked (it is on 8050).",
+     "correct": "add A-TACTILE"
+    }
+   ]
+  },
+  {
+   "id": 8045,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage is about an arrow to be felt (\"tactile arrow\"); the access need for touch is not linked (it is on 8050).",
+     "correct": "add A-TACTILE"
+    }
+   ]
+  },
+  {
+   "id": 8046,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception given in the same section: at an \"exclusive pedestrian phase\" the regulations can allow either a speech message \"for all crossings\" or the rapid tick for all crossings.",
+     "correct": "two push buttons on one street corner, beside the crossings they speak for; before 2012; except where all crossings have walk at the same time, when a spoken message or ticking may serve for all"
+    }
+   ]
+  },
+  {
+   "id": 8047,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception given in the same section: at an \"exclusive pedestrian phase\" the rapid tick \"may be installed for all crossings\", with no separation named.",
+     "correct": "two push buttons on one street corner, beside the crossings they speak for; before 2012; for a ticking sound to say walk; closer together a spoken message is needed; except where all crossings have walk at the same time, when ticking may serve for all"
+    }
+   ]
+  },
+  {
+   "id": 8048,
+   "ok": true
+  },
+  {
+   "id": 8049,
+   "ok": true
+  },
+  {
+   "id": 8050,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The passage describes how the device works (\"vibrates\"); it does not ask for it.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 8051,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The passage describes how the device works (\"responds to sound around it\"); it does not ask for it.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 8052,
+   "ok": true
+  },
+  {
+   "id": 8053,
+   "ok": true
+  },
+  {
+   "id": 8054,
+   "ok": true
+  },
+  {
+   "id": 8055,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage is about an arrow to be felt (\"tactile arrow\"); the access need for touch is not linked (it is on 8050).",
+     "correct": "add A-TACTILE"
+    },
+    {
+     "field": "echo_of",
+     "problem": "The section opens \"(adapted from Barlow, J.M., and Franck, L. (2005) Crossroads ...)\"; the row passes as the chapter's own.",
+     "correct": "Barlow, J.M., and Franck, L. (2005) Crossroads: Modern interactive intersections and Accessible Pedestrian Signals (the section is adapted from it)"
+    }
+   ]
+  },
+  {
+   "id": 8056,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The section opens \"(adapted from Barlow, J.M., and Franck, L. (2005) Crossroads ...)\"; the row passes as the chapter's own.",
+     "correct": "Barlow, J.M., and Franck, L. (2005) Crossroads: Modern interactive intersections and Accessible Pedestrian Signals (the section is adapted from it)"
+    }
+   ]
+  },
+  {
+   "id": 8057,
+   "ok": true
+  },
+  {
+   "id": 8058,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The sentence says the countdown may harm the ability to hear cars; the like sentence in 8061 is marked.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 8059,
+   "ok": true
+  },
+  {
+   "id": 8060,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out when it holds: \"by persons who approach during the flashing Don’t Walk interval\".",
+     "correct": "voice that counts down the seconds left to cross a street, for people who come up while the signal flashes don't walk; the authors' first reason against it; before 2012"
+    }
+   ]
+  },
+  {
+   "id": 8061,
+   "ok": true
+  },
+  {
+   "id": 8062,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition \"without access to the accompanying visual orange hand, signifying wait\".",
+     "correct": "voice that counts down the seconds left to cross a street, taken for the time until one may start by people who cannot see the hand sign that says wait; reported cases that the chapter does not name"
+    }
+   ]
+  },
+  {
+   "id": 8063,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The sentence says the countdown may fail to give usable information; not marked, though the other reasons against it (8060, 8061, 8062) are.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 8064,
+   "ok": true
+  },
+  {
+   "id": 8065,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The value stops at \"to\" and does not say to what the sounds should be restricted.",
+     "correct": "APS sounds should be restricted to: a) an audible equivalent to the visual WALK display, signifying the beginning of the pedestrian phase, b) pushbutton locator tones, providing information about the location of the pushbuttons, possibly with options for boosting the volume to provide directional information, and c) pushbutton information messages, which provide information about the street names, and special signalization or geometric situations"
+    },
+    {
+     "field": "setting",
+     "problem": "Leaves out that the view holds only \"at least until there is further research\", and \"special signalization or geometric situations\" beside the street names.",
+     "correct": "sounds of a signal at a street crossing: one for walk, the tone by which the button is found, which may be made louder to guide people across, and messages on street names and unusual signals or layouts; the authors' view, at least until there is further research, on which blind people do not agree, as the chapter says; before 2012"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Accessible Countdown Sidebar",
+   "page": null,
+   "quote": "However, if that street has eight travel lanes, the pedestrian traveling at 3.5 feet per second will not have time to reach the far side of the street before the end of the flashing don’t walk interval.",
+   "what": "walking speed 3.5 ft/s; a heard \"20\" seconds misleads at eight lanes; harm (part of reason 5)"
+  },
+  {
+   "clause": "Accessible Countdown Sidebar",
+   "page": null,
+   "quote": "4. Additional cognitive processing may be required to interpret a verbal message, such as an audible countdown.",
+   "what": "the authors' fourth reason; the only one of the six with no row"
+  },
+  {
+   "clause": "Accessible Countdown Sidebar",
+   "page": null,
+   "quote": "It is unlikely that countdown messages at an elevated volume will work as well, because speech is not as localizable as a percussive tone, nor as detectable and intelligible in traffic sounds.",
+   "what": "spoken countdown falls short of the louder locator tone (8064) as guidance"
+  },
+  {
+   "clause": "Audible Beaconing",
+   "page": null,
+   "quote": "It is activated only when pedestrians hold the pushbutton in for more than a second.",
+   "what": "press of more than 1 second to get the louder guiding tone; the same press may give more time to cross (\"Other features\")"
+  },
+  {
+   "clause": "Audible walk indications.",
+   "page": null,
+   "quote": "When the visual WALK sign is on, the recommended standard for the audible equivalent now is a rapid ticking or beeping sound.",
+   "what": "the recommended walk sound itself, which 8046 to 8049 presuppose"
+  },
+  {
+   "clause": "Audible walk indications.",
+   "page": null,
+   "quote": "Figuring out when to cross at an “exclusive pedestrian phase”, sometimes called a scramble light, can be confusing. Here the regulations can allow for a speech message which announces “WALK sign is on for all crossings”, or the rapid tick sound may be installed for all crossings.",
+   "what": "rule and difficulty where all crossings walk at once"
+  },
+  {
+   "clause": "New kinds of APS",
+   "page": null,
+   "quote": "APS provide information only about the status of the signal, so the APS Walk sound tells you that the Walk signal is on, NOT that it is safe to cross. Cars can still be turning across the crosswalk, or running a red light.",
+   "what": "limit of the signal; danger"
+  },
+  {
+   "clause": "Using APS effectively",
+   "page": null,
+   "quote": "The pushbutton locator tone on the destination curb may be audible as you approach the last lane of the street, but may not be audible from the middle of the street.",
+   "what": "where the far tone may not be heard"
+  }
+ ]
+}

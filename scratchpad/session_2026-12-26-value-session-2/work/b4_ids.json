@@ -1,0 +1,131 @@
+{
+"c1240": {
+"closed": "GAP-1240",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 14:18",
+"resolved_by_session": "session_2026-12-26-value-session-2",
+"resolution_kind": "reason",
+"resolution_ref": "The refusal was right: the output of a trial run on a throwaway copy was cut short",
+"dry_run": false
+},
+"c1241": {
+"closed": "GAP-1241",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 14:18",
+"resolved_by_session": "session_2026-12-26-value-session-2",
+"resolution_kind": "reason",
+"resolution_ref": "The refusal was right: a trial on a throwaway copy; the marks of its sources differ and the owner's rule is built only for sources that are all verified",
+"dry_run": false
+},
+"c1242": {
+"closed": "GAP-1242",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 14:18",
+"resolved_by_session": "session_2026-12-26-value-session-2",
+"resolution_kind": "reason",
+"resolution_ref": "The refusal was right: the source was not read to the end, so the row stays read once (GAP-1239)",
+"dry_run": false
+},
+"c1243": {
+"closed": "GAP-1243",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 14:18",
+"resolved_by_session": "session_2026-12-26-value-session-2",
+"resolution_kind": "reason",
+"resolution_ref": "The refusal was right: the source was not read to the end, so the row stays read once (GAP-1239)",
+"dry_run": false
+},
+"c1244": {
+"closed": "GAP-1244",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 14:18",
+"resolved_by_session": "session_2026-12-26-value-session-2",
+"resolution_kind": "reason",
+"resolution_ref": "The refusal was right: the label is not the source's own word; the call was corrected and succeeded",
+"dry_run": false
+},
+"d1110": {
+"finding_id": 1110,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226141818_2026-12-26-value-session-2.sql",
+"disposed_by_session": "session_2026-12-26-value-session-2",
+"disposed_at": "2026-12-26 14:18"
+},
+"d1111": {
+"finding_id": 1111,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226141818_2026-12-26-value-session-2.sql",
+"disposed_by_session": "session_2026-12-26-value-session-2",
+"disposed_at": "2026-12-26 14:18"
+},
+"d1112": {
+"finding_id": 1112,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226141818_2026-12-26-value-session-2.sql",
+"disposed_by_session": "session_2026-12-26-value-session-2",
+"disposed_at": "2026-12-26 14:18"
+},
+"d1113": {
+"finding_id": 1113,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226141818_2026-12-26-value-session-2.sql",
+"disposed_by_session": "session_2026-12-26-value-session-2",
+"disposed_at": "2026-12-26 14:18"
+},
+"d1114": {
+"finding_id": 1114,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226141818_2026-12-26-value-session-2.sql",
+"disposed_by_session": "session_2026-12-26-value-session-2",
+"disposed_at": "2026-12-26 14:18"
+},
+"d1115": {
+"finding_id": 1115,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226141818_2026-12-26-value-session-2.sql",
+"disposed_by_session": "session_2026-12-26-value-session-2",
+"disposed_at": "2026-12-26 14:18"
+},
+"d1116": {
+"finding_id": 1116,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226141818_2026-12-26-value-session-2.sql",
+"disposed_by_session": "session_2026-12-26-value-session-2",
+"disposed_at": "2026-12-26 14:18"
+},
+"d1119": {
+"finding_id": 1119,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226141818_2026-12-26-value-session-2.sql",
+"disposed_by_session": "session_2026-12-26-value-session-2",
+"disposed_at": "2026-12-26 14:18"
+},
+"d1117": {
+"finding_id": 1117,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted, not disputed; no cell was changed. The outcome stands, the reason does not: the handbook's own most value is 1:20, the same as the answer, and the 1:25 is named in the question beside it. The reason stood in a brief and in no row",
+"disposed_by_session": "session_2026-12-26-value-session-2",
+"disposed_at": "2026-12-26 14:18"
+},
+"d1118": {
+"finding_id": 1118,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted, not disputed; no cell was changed. The answers and their questions are rightly keyed; the page script left the question out, and shows it now",
+"disposed_by_session": "session_2026-12-26-value-session-2",
+"disposed_at": "2026-12-26 14:18"
+},
+"d1120": {
+"finding_id": 1120,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted, not disputed; no cell was changed. The condition was read and found right; it stays read once because its source was not read to the end, which GAP-1239 holds as owed",
+"disposed_by_session": "session_2026-12-26-value-session-2",
+"disposed_at": "2026-12-26 14:18"
+},
+"close": {
+"pass_id": 54,
+"closed_at": "2026-12-26 14:18",
+"findings": 20,
+"unresolved": {},
+"database_only": {}
+}
+}

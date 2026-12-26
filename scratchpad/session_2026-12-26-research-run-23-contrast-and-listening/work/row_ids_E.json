@@ -1,0 +1,276 @@
+{
+"e1": {
+"extraction_id": 7627,
+"ref_id": "REF-01242",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 26139,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26140,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26141,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "providing access to hearing loops is essential for safeguarding inclusive hearing access across Europe",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e1.A-AT": {
+"link_id": 26142,
+"extraction_id": 7627,
+"lens": "needs_code",
+"code": "A-AT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"e2": {
+"extraction_id": 7628,
+"ref_id": "REF-01242",
+"parameter_id": null,
+"provision_term_id": "TERM-399",
+"lens": [
+{
+"link_id": 26143,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26144,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26145,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "maintain existing hearing loops and assistive listening systems",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e3": {
+"extraction_id": 7629,
+"ref_id": "REF-01242",
+"parameter_id": null,
+"provision_term_id": "TERM-322",
+"lens": [
+{
+"link_id": 26146,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26147,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26148,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "consult with hard of hearing organisations prior to refurbishment and installation plans",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e4": {
+"extraction_id": 7630,
+"ref_id": "REF-01242",
+"parameter_id": null,
+"provision_term_id": "TERM-399",
+"lens": [
+{
+"link_id": 26149,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26150,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26151,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "continue the inclusion of existing assistive listening systems in accessibility requirements",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e5": {
+"extraction_id": 7631,
+"ref_id": "REF-01242",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 26152,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26153,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26154,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "removing telecoils from hearing devices too early risks cutting off access to proven systems",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+965
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e7": {
+"extraction_id": 7632,
+"ref_id": "REF-01242",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 26155,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26156,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26157,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "offering access to clear, reliable sound in public spaces offering a hearing loop",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"e6": {
+"extraction_id": 7649,
+"ref_id": "REF-01242",
+"parameter_id": null,
+"provision_term_id": "TERM-399",
+"lens": [
+{
+"link_id": 26206,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26207,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26208,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "is not ready",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+967
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+}
+}

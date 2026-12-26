@@ -1,0 +1,254 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-22-reading/work/read_F1.json",
+ "rows": [
+  {
+   "id": 7510,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Stores and factories are bound only by sections 2-5, 8, 10 and 11, so section 6 (the other rooms of a building must suit disabled people) does not bind them either. The setting leaves that section out of its list.",
+     "correct": "what the Finnish decree binds: small houses only by the sections on the way to the building, its entrance and its doors; stores and factories not by those on the other rooms of a building (6), lifts in homes (7), wash rooms in homes (9), halls (12) and guest rooms (13)"
+    }
+   ]
+  },
+  {
+   "id": 7511,
+   "ok": true
+  },
+  {
+   "id": 7512,
+   "ok": true
+  },
+  {
+   "id": 7513,
+   "ok": true
+  },
+  {
+   "id": 7514,
+   "ok": true
+  },
+  {
+   "id": 7515,
+   "ok": true
+  },
+  {
+   "id": 7516,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The same words 'helposti havaittava' and 'luistamaton' carry BLIND, d460, A-NOSIGHT, d450 and A-STABLE on rows 7512 and 7513; here only the wheelchair links stand, though the passage concerns the other groups just as plainly.",
+     "correct": "add BLIND, d460, A-NOSIGHT (context: 'helposti havaittava') and d450, A-STABLE (context: 'luistamaton')"
+    }
+   ]
+  },
+  {
+   "id": 7517,
+   "ok": true
+  },
+  {
+   "id": 7518,
+   "ok": true
+  },
+  {
+   "id": 7519,
+   "ok": true
+  },
+  {
+   "id": 7520,
+   "ok": true
+  },
+  {
+   "id": 7521,
+   "ok": true
+  },
+  {
+   "id": 7522,
+   "ok": true
+  },
+  {
+   "id": 7523,
+   "ok": true
+  },
+  {
+   "id": 7524,
+   "ok": true
+  },
+  {
+   "id": 7525,
+   "ok": true
+  },
+  {
+   "id": 7526,
+   "ok": true
+  },
+  {
+   "id": 7527,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The subject is defined as measured from the handle; the decree measures from the opening side of the door ('ulko-oven avautumispuolen etaisyys'), not from the handle. The setting does not say so, and the figure reads differently.",
+     "correct": "outer door of a building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, only the common rooms of blocks of flats); from an inside corner of the wall or another fixed obstacle, on the outer side of the door; measured from the opening side of the door, not from the handle"
+    }
+   ]
+  },
+  {
+   "id": 7528,
+   "ok": true
+  },
+  {
+   "id": 7529,
+   "ok": true
+  },
+  {
+   "id": 7530,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'of housing, only the common rooms of blocks of flats' is not what 1 § 2 mom. says: the decree also binds a change of a building's use to housing ('kayttotarkoituksen muutokseen ... asuinkayttoon'), and this row concerns doors of homes.",
+     "correct": "door or opening on a way inside a building, door from the stairwell to a flat, and door of the wash room of homes for assisted living and of an accessible toilet; outer doors and exits have a decree of their own; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    }
+   ]
+  },
+  {
+   "id": 7531,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'of housing, only the common rooms of blocks of flats' is not what 1 § 2 mom. says: the decree also binds a change of a building's use to housing ('kayttotarkoituksen muutokseen ... asuinkayttoon'), and this row concerns doors of homes.",
+     "correct": "door or opening to a room: in buildings other than homes to every room; in homes to the living rooms, the spaces needed to live there and those that serve the building; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    }
+   ]
+  },
+  {
+   "id": 7532,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'of housing, only the common rooms of blocks of flats' is not what 1 § 2 mom. says: the decree also binds a change of a building's use to housing ('kayttotarkoituksen muutokseen ... asuinkayttoon'), and this row concerns doors of homes.",
+     "correct": "any door; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    }
+   ]
+  },
+  {
+   "id": 7533,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'of housing, only the common rooms of blocks of flats' is not what 1 § 2 mom. says: the decree also binds a change of a building's use to housing ('kayttotarkoituksen muutokseen ... asuinkayttoon'), and this row concerns doors of homes.",
+     "correct": "threshold or difference in level at a door, only where sound, moisture or a like condition makes one necessary; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); not on the outer side of the door to a home's own outdoor space, where the difference may be more than 20 mm if it can reasonably be removed (a row of its own)"
+    },
+    {
+     "field": "setting",
+     "problem": "The exception in the next sentence of 4 § 3 mom. is left out: on the outer side of the door to a home's own outdoor space the difference may be more than 20 mm.",
+     "correct": "threshold or difference in level at a door, only where sound, moisture or a like condition makes one necessary; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing); not on the outer side of the door to a home's own outdoor space, where the difference may be more than 20 mm if it can reasonably be removed (a row of its own)"
+    }
+   ]
+  },
+  {
+   "id": 7534,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'of housing, only the common rooms of blocks of flats' is not what 1 § 2 mom. says: the decree also binds a change of a building's use to housing ('kayttotarkoituksen muutokseen ... asuinkayttoon'), and this row concerns doors of homes.",
+     "correct": "threshold at a door, only where sound, moisture or a like condition makes one necessary; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    },
+    {
+     "field": "setting",
+     "problem": "Only the threshold ('kynnys') must be shaped so that it can be crossed; the setting adds 'or difference in level', which the source says of the 20 mm only.",
+     "correct": "threshold at a door, only where sound, moisture or a like condition makes one necessary; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    }
+   ]
+  },
+  {
+   "id": 7535,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'of housing, only the common rooms of blocks of flats' is not what 1 § 2 mom. says: the decree also binds a change of a building's use to housing ('kayttotarkoituksen muutokseen ... asuinkayttoon'), and this row concerns doors of homes.",
+     "correct": "door between a home and its own outdoor space (balcony, terrace), on the outer side; in a small house only on the floor one enters; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+    }
+   ]
+  },
+  {
+   "id": 7536,
+   "ok": true
+  },
+  {
+   "id": 7537,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d465 (moving around using equipment) is linked on the basis that people who walk with difficulty slip or trip; that basis is walking, d450, as rows 7512 and 7513 have it.",
+     "correct": "d450 (context) in place of d465 on that basis; d465 only with a wheelchair basis of its own"
+    }
+   ]
+  },
+  {
+   "id": 7538,
+   "ok": true
+  },
+  {
+   "id": 7539,
+   "ok": true
+  },
+  {
+   "id": 7540,
+   "ok": true
+  },
+  {
+   "id": 7541,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The lift is required where a home is on the third storey counted with the entrance storey ('sisaantulon kerrostaso mukaan lukien kolmannessa'); 'third floor' alone can be read one storey higher. The duty then holds for every home in that building, not only for the high one. For a change of use it holds only as far as is appropriate.",
+     "correct": "any home in a residential building in Finland that must have a lift (one where some home is entered on the third storey or higher, counting the entrance storey as the first); new buildings, and changes of use to housing as far as suits the building and the work; diameter, in the hall and in the kitchen"
+    }
+   ]
+  },
+  {
+   "id": 7542,
+   "ok": true
+  },
+  {
+   "id": 7543,
+   "ok": true
+  },
+  {
+   "id": 7617,
+   "ok": true
+  },
+  {
+   "id": 80,
+   "ok": true
+  },
+  {
+   "id": 250,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "1 § 3 mom.",
+   "page": null,
+   "quote": "Mitä tässä asetuksessa säädetään tiettyyn käyttöön tarkoitetusta rakennuksesta, koskee myös vastaavaan käyttöön tarkoitettua muussa rakennuksessa olevaa tilaa.",
+   "what": "What the decree says of a building for a given use also binds a space for that use in another building (e.g. a shop in a block of flats)."
+  },
+  {
+   "clause": "1 § 2 mom., last sentence",
+   "page": null,
+   "quote": "Varasto- ja tuotantorakennuksessa tehtäviin edellä tarkoitettuihin toimenpiteisiin sovelletaan kuitenkin ainoastaan 2–5, 8, 10 ja 11 §:ää.",
+   "what": "Alterations of storage and production buildings are bound only by sections 2-5, 8, 10 and 11; row 7510 holds this for new ones only."
+  }
+ ]
+}

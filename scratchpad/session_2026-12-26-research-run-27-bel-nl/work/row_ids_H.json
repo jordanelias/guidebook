@@ -1,0 +1,4223 @@
+{
+"h1": {
+"extraction_id": 8560,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-068",
+"lens": [
+{
+"link_id": 29063,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29064,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29065,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een woning die in het ene project als “aangepast” wordt gepresenteerd, voldoet niet noodzakelijk aan dezelfde normen in een ander project",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1096
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h1.en": {
+"translation_id": 4429,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h2.1": {
+"extraction_id": 8561,
+"ref_id": "REF-01252",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29066,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29067,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29068,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "95",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h2.1.en": {
+"translation_id": 4430,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h2.2": {
+"extraction_id": 8562,
+"ref_id": "REF-01252",
+"parameter_id": 151,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29069,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29070,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29071,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "103",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h2.2.en": {
+"translation_id": 4431,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h3": {
+"extraction_id": 8563,
+"ref_id": "REF-01252",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29072,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29073,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29074,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h3.en": {
+"translation_id": 4432,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h4.1": {
+"extraction_id": 8564,
+"ref_id": "REF-01252",
+"parameter_id": 6,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29075,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29076,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29077,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Het werkgewicht van de deur is < of = 5kgF",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h4.1.en": {
+"translation_id": 4433,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h4.2": {
+"extraction_id": 8565,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 29078,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29079,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29080,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moet de automatisering van de deur ingepland worden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h4.2.en": {
+"translation_id": 4434,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h5": {
+"extraction_id": 8566,
+"ref_id": "REF-01252",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29081,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29082,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29083,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h5.en": {
+"translation_id": 4435,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h6.1": {
+"extraction_id": 8567,
+"ref_id": "REF-01252",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29084,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29085,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29086,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h6.1.en": {
+"translation_id": 4436,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h6.2": {
+"extraction_id": 8568,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-472",
+"lens": [
+{
+"link_id": 29087,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29088,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29089,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Het is aan te raden om voor een verticale handgreep te kiezen, zodat hij door alle bewoners kan worden gebruikt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h6.2.en": {
+"translation_id": 4437,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h7": {
+"extraction_id": 8569,
+"ref_id": "REF-01252",
+"parameter_id": 44,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29090,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29091,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29092,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "25",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h7.en": {
+"translation_id": 4438,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h8.1": {
+"extraction_id": 8570,
+"ref_id": "REF-01252",
+"parameter_id": 24,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29093,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29094,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29095,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h8.1.en": {
+"translation_id": 4439,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h8.2": {
+"extraction_id": 8571,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 29096,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29097,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29098,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De deuropening mag geen niveauverschil hebben",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h8.2.en": {
+"translation_id": 4440,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h9": {
+"extraction_id": 8572,
+"ref_id": "REF-01252",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29099,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29100,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29101,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h9.en": {
+"translation_id": 4441,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h10.1": {
+"extraction_id": 8573,
+"ref_id": "REF-01252",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29102,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29103,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29104,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "85",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h10.1.en": {
+"translation_id": 4442,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h10.2": {
+"extraction_id": 8574,
+"ref_id": "REF-01252",
+"parameter_id": 151,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29105,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29106,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29107,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "93",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h10.2.en": {
+"translation_id": 4443,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h11.1": {
+"extraction_id": 8575,
+"ref_id": "REF-01252",
+"parameter_id": 94,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29108,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29109,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29110,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "110",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h11.1.en": {
+"translation_id": 4444,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h11.2": {
+"extraction_id": 8576,
+"ref_id": "REF-01252",
+"parameter_id": 94,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29111,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29112,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29113,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "140",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h11.2.en": {
+"translation_id": 4445,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h11.3": {
+"extraction_id": 8577,
+"ref_id": "REF-01252",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29114,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29115,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29116,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h11.3.en": {
+"translation_id": 4446,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h11.4": {
+"extraction_id": 8578,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-382",
+"lens": [
+{
+"link_id": 29117,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29118,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29119,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De deur heeft een contactgevoelige rand",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h11.4.en": {
+"translation_id": 4447,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h12.1": {
+"extraction_id": 8579,
+"ref_id": "REF-01252",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29120,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29121,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29122,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "80 to 90",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h12.1.en": {
+"translation_id": 4448,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h12.2": {
+"extraction_id": 8580,
+"ref_id": "REF-01252",
+"parameter_id": 89,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29123,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29124,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29125,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h12.2.en": {
+"translation_id": 4449,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h13.1": {
+"extraction_id": 8581,
+"ref_id": "REF-01252",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29126,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29127,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29128,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "80 to 90",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h13.1.en": {
+"translation_id": 4450,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h13.2": {
+"extraction_id": 8582,
+"ref_id": "REF-01252",
+"parameter_id": 89,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29129,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29130,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29131,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h13.2.en": {
+"translation_id": 4451,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h14": {
+"extraction_id": 8583,
+"ref_id": "REF-01252",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29132,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29133,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29134,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "330",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h14.en": {
+"translation_id": 4452,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h15.1": {
+"extraction_id": 8584,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-158",
+"lens": [
+{
+"link_id": 29135,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29136,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29137,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moet het ook mogelijk zijn voor de personen met beperkte mobiliteit om er materiaal veilig onder te brengen: idealiter een gesloten box",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h15.1.en": {
+"translation_id": 4453,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h15.2": {
+"extraction_id": 8585,
+"ref_id": "REF-01252",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29138,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29139,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29140,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "110",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h15.2.en": {
+"translation_id": 4454,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h15.3": {
+"extraction_id": 8586,
+"ref_id": "REF-01252",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29141,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29142,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29143,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "130",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h15.3.en": {
+"translation_id": 4455,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h16.1": {
+"extraction_id": 8587,
+"ref_id": "REF-01252",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29144,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29145,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29146,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"h16.1.en": {
+"translation_id": 4456,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h16.2": {
+"extraction_id": 8588,
+"ref_id": "REF-01252",
+"parameter_id": 89,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29147,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29148,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29149,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h16.2.en": {
+"translation_id": 4457,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h17": {
+"extraction_id": 8589,
+"ref_id": "REF-01252",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29150,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29151,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29152,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "95",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"h17.en": {
+"translation_id": 4458,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h18": {
+"extraction_id": 8590,
+"ref_id": "REF-01252",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29153,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29154,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29155,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "aan de binnenkant kan de lengte worden genomen tussen de muur van de ingangsdeur en het centrale deel van de handgreep",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h18.en": {
+"translation_id": 4459,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h19": {
+"extraction_id": 8591,
+"ref_id": "REF-01252",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29156,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29157,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29158,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h19.en": {
+"translation_id": 4460,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h20.1": {
+"extraction_id": 8592,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 29159,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29160,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29161,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De verplaatsingen moeten zonder niveauverschillen kunnen gebeuren",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h20.1.en": {
+"translation_id": 4461,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h20.2": {
+"extraction_id": 8593,
+"ref_id": "REF-01252",
+"parameter_id": 112,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29162,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29163,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29164,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "mogen er geen uitsteeksels zijn in de vloer door de verschillende vloerbekledingen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h20.2.en": {
+"translation_id": 4462,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h21.1": {
+"extraction_id": 8594,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 29165,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29166,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29167,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moet het mogelijk zijn om later een huislift te plaatsen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h21.1.en": {
+"translation_id": 4463,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h21.2": {
+"extraction_id": 8595,
+"ref_id": "REF-01252",
+"parameter_id": 94,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29168,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29169,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29170,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "160",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h21.2.en": {
+"translation_id": 4464,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h22.1": {
+"extraction_id": 8596,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-552",
+"lens": [
+{
+"link_id": 29171,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29172,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29173,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een inkomhal is verplicht",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h22.1.en": {
+"translation_id": 4465,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h22.2": {
+"extraction_id": 8597,
+"ref_id": "REF-01252",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29174,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29175,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29176,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Er moet voorzien worden in een draairuimte in de inkomhal, buiten de straal van de deurvleugel",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h22.2.en": {
+"translation_id": 4466,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h23": {
+"extraction_id": 8598,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-158",
+"lens": [
+{
+"link_id": 29177,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29178,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29179,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Deze opbergruimte moet minstens 100 cm breed en 60 cm diep zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h23.en": {
+"translation_id": 4467,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h24": {
+"extraction_id": 8599,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-084",
+"lens": [
+{
+"link_id": 29180,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29181,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 29182,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De twee toestellen moeten zich naast elkaar bevinden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h24.en": {
+"translation_id": 4468,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h25.1": {
+"extraction_id": 8600,
+"ref_id": "REF-01252",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29183,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29184,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29185,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"h25.1.en": {
+"translation_id": 4469,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h25.2": {
+"extraction_id": 8601,
+"ref_id": "REF-01252",
+"parameter_id": 89,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29186,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29187,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29188,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"h25.2.en": {
+"translation_id": 4470,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h26.1": {
+"extraction_id": 8602,
+"ref_id": "REF-01252",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29189,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29190,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29191,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "80 to 90",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"h26.1.en": {
+"translation_id": 4471,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h26.2": {
+"extraction_id": 8603,
+"ref_id": "REF-01252",
+"parameter_id": 89,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29192,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29193,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29194,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"h26.2.en": {
+"translation_id": 4472,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h26.3": {
+"extraction_id": 8604,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-271",
+"lens": [
+{
+"link_id": 29195,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29196,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29197,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een alternatief op afstand wordt geaccepteerd: toepassing op GSM, domotica, enz.",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h26.3.en": {
+"translation_id": 4473,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h27": {
+"extraction_id": 8605,
+"ref_id": "REF-01252",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29198,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29199,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29200,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h27.en": {
+"translation_id": 4474,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h28.1": {
+"extraction_id": 8606,
+"ref_id": "REF-01252",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29201,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29202,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29203,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h28.1.en": {
+"translation_id": 4475,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h28.2": {
+"extraction_id": 8607,
+"ref_id": "REF-01252",
+"parameter_id": 63,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29204,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29205,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29206,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h28.2.en": {
+"translation_id": 4476,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h28.3": {
+"extraction_id": 8608,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-316",
+"lens": [
+{
+"link_id": 29207,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29208,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29209,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De beglazing is zo geplaatst dat een persoon in een rolstoel naar buiten kan kijken",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h28.3.en": {
+"translation_id": 4477,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h29.1": {
+"extraction_id": 8609,
+"ref_id": "REF-01252",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29210,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29211,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 29212,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "75",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h29.1.en": {
+"translation_id": 4478,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h29.2": {
+"extraction_id": 8610,
+"ref_id": "REF-01252",
+"parameter_id": 29,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29213,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29214,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 29215,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h29.2.en": {
+"translation_id": 4479,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h30.1": {
+"extraction_id": 8611,
+"ref_id": "REF-01252",
+"parameter_id": 93,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29216,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29217,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 29218,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "360",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h30.1.en": {
+"translation_id": 4480,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h30.2": {
+"extraction_id": 8612,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-348",
+"lens": [
+{
+"link_id": 29219,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29220,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 29221,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Deze uitrusting moet zo geplaatst kunnen worden dat iemand in een rolstoel pannen kan hanteren zonder ze te hoeven dragen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h30.2.en": {
+"translation_id": 4481,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h31": {
+"extraction_id": 8613,
+"ref_id": "REF-01252",
+"parameter_id": 26,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29222,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29223,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29224,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h31.en": {
+"translation_id": 4482,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h32.1": {
+"extraction_id": 8614,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-190",
+"lens": [
+{
+"link_id": 29225,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29226,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 29227,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "is vrij van elk obstakel eronder (geen kastjes)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h32.1.en": {
+"translation_id": 4483,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h32.2": {
+"extraction_id": 8615,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-376",
+"lens": [
+{
+"link_id": 29228,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29229,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 29230,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De buitenkant van de spoelbakken is aan de onderkant thermisch geïsoleerd om de dijen van rolstoelgebruikers te beschermen tegen de hitte",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h32.2.en": {
+"translation_id": 4484,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h33.1": {
+"extraction_id": 8616,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-191",
+"lens": [
+{
+"link_id": 29231,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29232,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 29233,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De kranen zijn hendel- of zwanenhalsmengkranen die draaibaar zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h33.1.en": {
+"translation_id": 4485,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h33.2": {
+"extraction_id": 8617,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-023",
+"lens": [
+{
+"link_id": 29234,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29235,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 29236,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Thermostatische mengkranen zijn aanbevolen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h33.2.en": {
+"translation_id": 4486,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h34": {
+"extraction_id": 8618,
+"ref_id": "REF-01252",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29237,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29238,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 29239,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "75",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h34.en": {
+"translation_id": 4487,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h35": {
+"extraction_id": 8619,
+"ref_id": "REF-01252",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29240,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29241,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29242,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"h35.en": {
+"translation_id": 4488,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h36.1": {
+"extraction_id": 8620,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-250",
+"lens": [
+{
+"link_id": 29243,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29244,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29245,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Het moet bij voorkeur een schuifdeur zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h36.1.en": {
+"translation_id": 4489,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h36.2": {
+"extraction_id": 8621,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-192",
+"lens": [
+{
+"link_id": 29246,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29247,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29248,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "als het een vleugeldeur is, moet ze naar buiten toe openen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h36.2.en": {
+"translation_id": 4490,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h37.1": {
+"extraction_id": 8622,
+"ref_id": "REF-01252",
+"parameter_id": 111,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29249,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29250,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29251,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h37.1.en": {
+"translation_id": 4491,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h37.2": {
+"extraction_id": 8623,
+"ref_id": "REF-01252",
+"parameter_id": 24,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29252,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29253,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29254,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h37.2.en": {
+"translation_id": 4492,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h37.3": {
+"extraction_id": 8624,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-189",
+"lens": [
+{
+"link_id": 29255,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29256,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29257,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een extra platte douchebak is aanvaardbaar als deze geen uitstekende rand van meer dan 1 cm creëert",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h37.3.en": {
+"translation_id": 4493,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h38.1": {
+"extraction_id": 8625,
+"ref_id": "REF-01252",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29258,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29259,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29260,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "130",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"h38.1.en": {
+"translation_id": 4494,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h38.2": {
+"extraction_id": 8626,
+"ref_id": "REF-01252",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29261,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29262,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29263,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "110",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"h38.2.en": {
+"translation_id": 4495,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h39": {
+"extraction_id": 8627,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 29264,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29265,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29266,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Er moet een antislipvloer aangelegd worden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h39.en": {
+"translation_id": 4496,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h40": {
+"extraction_id": 8628,
+"ref_id": "REF-01252",
+"parameter_id": 124,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29267,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29268,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29269,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h40.en": {
+"translation_id": 4497,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h41.1": {
+"extraction_id": 8629,
+"ref_id": "REF-01252",
+"parameter_id": 103,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29270,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29271,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29272,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h41.1.en": {
+"translation_id": 4498,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h41.2": {
+"extraction_id": 8630,
+"ref_id": "REF-01252",
+"parameter_id": 103,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29273,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29274,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29275,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h41.2.en": {
+"translation_id": 4499,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h42.1": {
+"extraction_id": 8631,
+"ref_id": "REF-01252",
+"parameter_id": 89,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29276,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29277,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29278,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "40 to 60",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"h42.1.en": {
+"translation_id": 4500,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h42.2": {
+"extraction_id": 8632,
+"ref_id": "REF-01252",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29279,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29280,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29281,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "90 to 95",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"h42.2.en": {
+"translation_id": 4501,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h43.1": {
+"extraction_id": 8633,
+"ref_id": "REF-01252",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29282,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29283,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29284,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "130",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"h43.1.en": {
+"translation_id": 4502,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h43.2": {
+"extraction_id": 8634,
+"ref_id": "REF-01252",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29285,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29286,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29287,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "110",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"h43.2.en": {
+"translation_id": 4503,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h44.1": {
+"extraction_id": 8635,
+"ref_id": "REF-01252",
+"parameter_id": 54,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29288,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29289,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29290,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h44.1.en": {
+"translation_id": 4504,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h44.2": {
+"extraction_id": 8636,
+"ref_id": "REF-01252",
+"parameter_id": 61,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29291,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29292,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29293,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h44.2.en": {
+"translation_id": 4505,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h45.1": {
+"extraction_id": 8637,
+"ref_id": "REF-01252",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29294,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29295,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29296,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "75",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h45.1.en": {
+"translation_id": 4506,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h45.2": {
+"extraction_id": 8638,
+"ref_id": "REF-01252",
+"parameter_id": 60,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29297,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29298,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29299,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "60",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h45.2.en": {
+"translation_id": 4507,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h45.3": {
+"extraction_id": 8639,
+"ref_id": "REF-01252",
+"parameter_id": 89,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29300,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29301,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29302,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"h45.3.en": {
+"translation_id": 4508,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h45.4": {
+"extraction_id": 8640,
+"ref_id": "REF-01252",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29303,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29304,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29305,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De lavabo moet voorzien zijn van een draairuimte. Deze mag ook voortlopen onder de lavabo",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"h45.4.en": {
+"translation_id": 4509,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h46": {
+"extraction_id": 8641,
+"ref_id": "REF-01252",
+"parameter_id": 134,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29306,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29307,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29308,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "35",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h46.en": {
+"translation_id": 4510,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h47": {
+"extraction_id": 8642,
+"ref_id": "REF-01252",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29309,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29310,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29311,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"h47.en": {
+"translation_id": 4511,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h48": {
+"extraction_id": 8643,
+"ref_id": "REF-01252",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29312,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29313,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29314,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "60",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"h48.en": {
+"translation_id": 4512,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h49": {
+"extraction_id": 8644,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-349",
+"lens": [
+{
+"link_id": 29315,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29316,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29317,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Minstens één opbergruimte moet toegankelijk zijn met een draairuimte van 150 cm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h49.en": {
+"translation_id": 4513,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h50": {
+"extraction_id": 8645,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-234",
+"lens": [
+{
+"link_id": 29318,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29319,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29320,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moeten minstens de hoofdkamer en een bijkamer aangepast zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h50.en": {
+"translation_id": 4514,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h51": {
+"extraction_id": 8646,
+"ref_id": "REF-01252",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29321,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29322,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29323,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "95",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"h51.en": {
+"translation_id": 4515,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h52": {
+"extraction_id": 8647,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 29324,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29325,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29326,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De deuropening mag geen niveauverschil hebben",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h52.en": {
+"translation_id": 4516,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h53": {
+"extraction_id": 8648,
+"ref_id": "REF-01252",
+"parameter_id": 24,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29327,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29328,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29329,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h53.en": {
+"translation_id": 4517,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h54": {
+"extraction_id": 8649,
+"ref_id": "REF-01252",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29330,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29331,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29332,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "85",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"h54.en": {
+"translation_id": 4518,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h55.1": {
+"extraction_id": 8650,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-250",
+"lens": [
+{
+"link_id": 29333,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29334,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29335,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De voorkeur gaat naar schuifdeuren om ruimte te besparen in de woning",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h55.1.en": {
+"translation_id": 4519,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h55.2": {
+"extraction_id": 8651,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-406",
+"lens": [
+{
+"link_id": 29336,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29337,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29338,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Indien het vleugeldeuren zijn, hebben ze een straal van 180°",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h55.2.en": {
+"translation_id": 4520,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h56.1": {
+"extraction_id": 8652,
+"ref_id": "REF-01252",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29339,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29340,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29341,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"h56.1.en": {
+"translation_id": 4521,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h56.2": {
+"extraction_id": 8653,
+"ref_id": "REF-01252",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29342,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29343,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29344,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h56.2.en": {
+"translation_id": 4522,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h57": {
+"extraction_id": 8654,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-071",
+"lens": [
+{
+"link_id": 29345,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29346,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29347,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "zonder de draagstructuren aan te passen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h57.en": {
+"translation_id": 4523,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h58": {
+"extraction_id": 8655,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-068",
+"lens": [
+{
+"link_id": 29348,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29349,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29350,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moeten het toilet en de badkamer zich op dezelfde verdieping bevinden als de aanpasbare slaapkamer",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h58.en": {
+"translation_id": 4524,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h59": {
+"extraction_id": 8656,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-432",
+"lens": [
+{
+"link_id": 29351,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29352,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29353,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Er wordt een stopcontact dicht bij de toiletpot geplaatst om een Japans WC te kunnen installeren",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h59.en": {
+"translation_id": 4525,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h60": {
+"extraction_id": 8657,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-004",
+"lens": [
+{
+"link_id": 29354,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29355,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 29356,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Bolvormige handgrepen zijn te vermijden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h60.en": {
+"translation_id": 4526,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

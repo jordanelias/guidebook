@@ -1,0 +1,167 @@
+{
+"s7558": {
+"table": "source_value_extractions",
+"extraction_id": 7558,
+"was": {
+"setting": "residential building in Finland that has homes only for students in education that entitles to study support or only for people aged 18 to 29; the other homes need no accessible wash room"
+},
+"now": {
+"setting": "residential building in Finland that has homes only for students in education that entitles to study support or only for people aged 18 to 29; the rule of paragraph 1 for every home (free space of 1300 mm) does not apply there"
+},
+"dry_run": false
+},
+"s7559": {
+"table": "source_value_extractions",
+"extraction_id": 7559,
+"was": {
+"setting": "residential building in Finland that has homes only for students in education that entitles to study support or only for people aged 18 to 29; the other homes need no accessible wash room"
+},
+"now": {
+"setting": "residential building in Finland that has homes only for students in education that entitles to study support or only for people aged 18 to 29; the rule of paragraph 1 for every home (free space of 1300 mm) does not apply there"
+},
+"dry_run": false
+},
+"s7572": {
+"table": "source_value_extractions",
+"extraction_id": 7572,
+"was": {
+"setting": "changing rooms, washing rooms, saunas and pools that suit disabled people, in buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "changing rooms, washing rooms, saunas and pools that suit disabled people, in buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+},
+"dry_run": false
+},
+"b7549": {
+"table": "source_value_extractions",
+"extraction_id": 7549,
+"was": {
+"setting": "difference in level smaller than the height of a storey inside a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "difference in level smaller than the height of a storey inside a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+},
+"dry_run": false
+},
+"b7550": {
+"table": "source_value_extractions",
+"extraction_id": 7550,
+"was": {
+"setting": "difference in level of a storey or more inside a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "difference in level of a storey or more inside a building other than a home; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+},
+"dry_run": false
+},
+"b7571": {
+"table": "source_value_extractions",
+"extraction_id": 7571,
+"was": {
+"setting": "changing rooms, washing rooms, saunas and pools in buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "changing rooms, washing rooms, saunas and pools in buildings other than homes; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+},
+"dry_run": false
+},
+"b7573": {
+"table": "source_value_extractions",
+"extraction_id": 7573,
+"was": {
+"setting": "changing rooms, washing rooms, saunas and pools for disabled people in buildings other than homes, if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "changing rooms, washing rooms, saunas and pools for disabled people in buildings other than homes, if the building has a system of supervision; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+},
+"dry_run": false
+},
+"b7574": {
+"table": "source_value_extractions",
+"extraction_id": 7574,
+"was": {
+"setting": "at least one set of changing and washing rooms in swimming halls, spas, service centres, schools and like buildings; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "at least one set of changing and washing rooms in swimming halls, spas, service centres, schools and like buildings; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+},
+"dry_run": false
+},
+"b7575": {
+"table": "source_value_extractions",
+"extraction_id": 7575,
+"was": {
+"setting": "swimming pool in swimming halls, spas, service centres, schools and like buildings; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "swimming pool in swimming halls, spas, service centres, schools and like buildings; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+},
+"dry_run": false
+},
+"b7576": {
+"table": "source_value_extractions",
+"extraction_id": 7576,
+"was": {
+"setting": "stand, auditorium, hall for feasts, meetings or meals, classroom or like room, or place where the public is served, that has a sound system; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "stand, auditorium, hall for feasts, meetings or meals, classroom or like room, or place where the public is served, that has a sound system; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+},
+"dry_run": false
+},
+"b7577": {
+"table": "source_value_extractions",
+"extraction_id": 7577,
+"was": {
+"setting": "stand, auditorium, hall, classroom or like room, or place where the public is served, with fixed seats; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "stand, auditorium, hall, classroom or like room, or place where the public is served, with fixed seats; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+},
+"dry_run": false
+},
+"b7578": {
+"table": "source_value_extractions",
+"extraction_id": 7578,
+"was": {
+"setting": "stand, auditorium, hall, classroom or like room, or place where the public is served, with fixed seats; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "stand, auditorium, hall, classroom or like room, or place where the public is served, with fixed seats; not small houses, stores or factories; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+},
+"dry_run": false
+},
+"b7579": {
+"table": "source_value_extractions",
+"extraction_id": 7579,
+"was": {
+"setting": "hotel or like building; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "hotel or like building; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+},
+"dry_run": false
+},
+"b7580": {
+"table": "source_value_extractions",
+"extraction_id": 7580,
+"was": {
+"setting": "guest rooms for disabled people in a hotel or like building; the wash rooms not fitted out must be such that they can be; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "guest rooms for disabled people in a hotel or like building; the wash rooms not fitted out must be such that they can be; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+},
+"dry_run": false
+},
+"b7581": {
+"table": "source_value_extractions",
+"extraction_id": 7581,
+"was": {
+"setting": "guest rooms for disabled people in a hotel or like building; the wash rooms not fitted out must be such that they can be; buildings in Finland, new ones, and altered ones as far as suits the building and the work (of housing, the common rooms of blocks of flats, and buildings changed to housing)"
+},
+"now": {
+"setting": "guest rooms for disabled people in a hotel or like building; the wash rooms not fitted out must be such that they can be; buildings in Finland, new ones, and altered ones as far as suits the building and the work"
+},
+"dry_run": false
+}
+}

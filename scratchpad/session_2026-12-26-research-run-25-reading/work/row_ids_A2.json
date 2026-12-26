@@ -1,0 +1,412 @@
+{
+"b20": {
+"extraction_id": 8095,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-577",
+"lens": [
+{
+"link_id": 27578,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27579,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27580,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "not as important to them, because of the possible negative effect on their ability to hear cars",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1045
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"b24": {
+"extraction_id": 8096,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-577",
+"lens": [
+{
+"link_id": 27581,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27582,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27583,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Additional cognitive processing may be required to interpret a verbal message",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1046
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"b25.1": {
+"extraction_id": 8097,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-577",
+"lens": [
+{
+"link_id": 27584,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27585,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27586,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "may not provide information that is usable or advantageous",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1047
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"b25.2": {
+"extraction_id": 8098,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-551",
+"lens": [
+{
+"link_id": 27587,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27588,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27589,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the pedestrian traveling at 3.5 feet per second will not have time to reach the far side of the street before the end of the flashing don’t walk interval",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1048
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b26": {
+"extraction_id": 8099,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-577",
+"lens": [
+{
+"link_id": 27590,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27591,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27592,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "unlikely that countdown messages at an elevated volume will work as well",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1049
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"b27": {
+"extraction_id": 8100,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27593,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27594,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27595,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "a) an audible equivalent to the visual WALK display, signifying the beginning of the pedestrian phase, b) pushbutton locator tones, providing information about the location of the pushbuttons, possibly with options for boosting the volume to provide directional information, and c) pushbutton information messages, which provide information about the street names, and special signalization or geometric situations",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 13,
+"dry_run": false
+},
+"b1": {
+"extraction_id": 8101,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27596,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27597,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27598,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "activated only when pedestrians hold the pushbutton in for more than a second",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 14,
+"dry_run": false
+},
+"b2": {
+"extraction_id": 8102,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27599,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27600,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27601,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "a rapid ticking or beeping sound",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 15,
+"dry_run": false
+},
+"b3": {
+"extraction_id": 8103,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27602,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27603,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27604,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the regulations can allow for a speech message which announces “WALK sign is on for all crossings”, or the rapid tick sound may be installed for all crossings",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 16,
+"dry_run": false
+},
+"b4": {
+"extraction_id": 8104,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 27605,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27606,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27607,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "tells you that the Walk signal is on, NOT that it is safe to cross",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1050
+],
+"siblings_for_this_subject": 17,
+"dry_run": false
+},
+"b5": {
+"extraction_id": 8105,
+"ref_id": "REF-01249",
+"parameter_id": null,
+"provision_term_id": "TERM-576",
+"lens": [
+{
+"link_id": 27608,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 27609,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 27610,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "may not be audible from the middle of the street",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1051
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+}
+}

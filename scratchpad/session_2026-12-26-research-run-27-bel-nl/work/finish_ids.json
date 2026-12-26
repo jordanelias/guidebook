@@ -1,0 +1,100 @@
+{
+"d1130": {
+"finding_id": 1130,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226152343_2026-12-26-research-run-27-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"disposed_at": "2026-12-26 15:23"
+},
+"d1131": {
+"finding_id": 1131,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226152343_2026-12-26-research-run-27-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"disposed_at": "2026-12-26 15:23"
+},
+"d1132": {
+"finding_id": 1132,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226152343_2026-12-26-research-run-27-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"disposed_at": "2026-12-26 15:23"
+},
+"d1133": {
+"finding_id": 1133,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "The setting of the 900 mm says that it is a toilet door, and the question beside the answer says so first. A condition was tried on a trial copy: the software then shows at least 860 mm, a narrower door that its own source shows to stop the widest wheelchairs. Nothing held says that a wheelchair needs less room at a toilet door than at another. The Brussels guide itself gives entrance and inside doors different widths; the Norwegian drawing makes no such difference. That 900 mm also shows as a most value is a fault of the software (GAP-1138).",
+"disposed_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"disposed_at": "2026-12-26 15:23"
+},
+"d1134": {
+"finding_id": 1134,
+"disposition": "REJECTED",
+"disposition_ref": "As findings 1050, 1063, 1078 and 1100. The mark speaks of the sources that govern the value, and the critic found all of them verified. The study of 2009 stands openly in the question beside the answer. The hand change is logged; that the software sets the mark again is GAP-1144.",
+"disposed_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"disposed_at": "2026-12-26 15:23"
+},
+"d1135": {
+"finding_id": 1135,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226152343_2026-12-26-research-run-27-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"disposed_at": "2026-12-26 15:23"
+},
+"d1136": {
+"finding_id": 1136,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226152343_2026-12-26-research-run-27-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"disposed_at": "2026-12-26 15:23"
+},
+"d1137": {
+"finding_id": 1137,
+"disposition": "REJECTED",
+"disposition_ref": "The record does not rest on the new attempt. It rests on the seven routes that failed in September and the owner's ruling of 2026-09-25 to give up for now what cannot be had from anywhere; the new attempt is told as it was.",
+"disposed_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"disposed_at": "2026-12-26 15:23"
+},
+"d1138": {
+"finding_id": 1138,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226152343_2026-12-26-research-run-27-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"disposed_at": "2026-12-26 15:23"
+},
+"d1139": {
+"finding_id": 1139,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226152343_2026-12-26-research-run-27-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"disposed_at": "2026-12-26 15:23"
+},
+"d1140": {
+"finding_id": 1140,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226152343_2026-12-26-research-run-27-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"disposed_at": "2026-12-26 15:23"
+},
+"d1141": {
+"finding_id": 1141,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226152343_2026-12-26-research-run-27-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"disposed_at": "2026-12-26 15:23"
+},
+"d1142": {
+"finding_id": 1142,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226152343_2026-12-26-research-run-27-bel-nl.sql",
+"disposed_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"disposed_at": "2026-12-26 15:23"
+},
+"close": {
+"pass_id": 55,
+"closed_at": "2026-12-26 15:23",
+"findings": 22,
+"unresolved": {},
+"database_only": {}
+}
+}

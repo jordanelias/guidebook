@@ -1,0 +1,74 @@
+{
+"rows": [
+{
+"id": 8199,
+"ref": "REF-01251",
+"subject": "turning circle",
+"definition": "Space for wheelchair 360° rotation",
+"claimed_value": "some of which are modified and will take up greater space than already described",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; wheelchairs with a reclining back or raised leg rests, against the 1500 by 1500 mm given for a standard wheelchair",
+"quote": "There are many different types and sizes of manual and electric wheelchairs, some of which are modified and will take up greater space than already described, for example those with reclining backrests or elevating leg-rests.",
+"where": "1.1 Turning space, p. 4",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'electric wheelchairs'",
+"d465 (named_in_text): 'electric wheelchairs'",
+"A-REACH (named_in_text): 'electric wheelchairs'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": 8198,
+"to_label": null,
+"stated": "inferred",
+"quote": "some of which are modified and will take up greater space than already described"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01251",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 8417,
+"ref": "REF-01251",
+"subject": "level threshold",
+"definition": "Zero-step entry at doorway",
+"claimed_value": "they inhibit free movement in a wheelchair",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; thresholds at doors inside the home, except shower room doors, which should have a threshold strip with a rubber insert (the sentence begins on the page before)",
+"quote": "they inhibit free movement in a wheelchair.",
+"where": "3.3 Internal doors, p. 11",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'movement in a wheelchair'",
+"d465 (named_in_text): 'movement in a wheelchair'",
+"A-REACH (named_in_text): 'movement in a wheelchair'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "thresholds at internal door openings",
+"stated": "unnamed",
+"quote": "they inhibit free movement in a wheelchair"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01251",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+}
+]
+}

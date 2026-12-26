@@ -1,0 +1,342 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-26-deaf-and-mobility/work/again_1.json",
+ "rows": [
+  {
+   "id": 8108,
+   "ok": true
+  },
+  {
+   "id": 8109,
+   "ok": true
+  },
+  {
+   "id": 8110,
+   "ok": true
+  },
+  {
+   "id": 8121,
+   "ok": true
+  },
+  {
+   "id": 8139,
+   "ok": true
+  },
+  {
+   "id": 8143,
+   "ok": true
+  },
+  {
+   "id": 8144,
+   "ok": true
+  },
+  {
+   "id": 8145,
+   "ok": true
+  },
+  {
+   "id": 8146,
+   "ok": true
+  },
+  {
+   "id": 8147,
+   "ok": true
+  },
+  {
+   "id": 8148,
+   "ok": true
+  },
+  {
+   "id": 8149,
+   "ok": true
+  },
+  {
+   "id": 8150,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "the words of the value stand in item 2 of paragraph 3; item 1 is the car width of 140 cm",
+     "correct": "第七条 3-2"
+    }
+   ]
+  },
+  {
+   "id": 8160,
+   "ok": true
+  },
+  {
+   "id": 8161,
+   "ok": true
+  },
+  {
+   "id": 8162,
+   "ok": true
+  },
+  {
+   "id": 8163,
+   "ok": true
+  },
+  {
+   "id": 8171,
+   "ok": true
+  },
+  {
+   "id": 8172,
+   "ok": true
+  },
+  {
+   "id": 8173,
+   "ok": true
+  },
+  {
+   "id": 8174,
+   "ok": true
+  },
+  {
+   "id": 8183,
+   "ok": true
+  },
+  {
+   "id": 8220,
+   "ok": true
+  },
+  {
+   "id": 8221,
+   "ok": true
+  },
+  {
+   "id": 8227,
+   "ok": true
+  },
+  {
+   "id": 8230,
+   "ok": true
+  },
+  {
+   "id": 8242,
+   "ok": true
+  },
+  {
+   "id": 8243,
+   "ok": true
+  },
+  {
+   "id": 8245,
+   "ok": true
+  },
+  {
+   "id": 8250,
+   "ok": true
+  },
+  {
+   "id": 8273,
+   "ok": true
+  },
+  {
+   "id": 8311,
+   "ok": true
+  },
+  {
+   "id": 8313,
+   "ok": true
+  },
+  {
+   "id": 8314,
+   "ok": true
+  },
+  {
+   "id": 8317,
+   "ok": true
+  },
+  {
+   "id": 8318,
+   "ok": true
+  },
+  {
+   "id": 8319,
+   "ok": true
+  },
+  {
+   "id": 8322,
+   "ok": true
+  },
+  {
+   "id": 8323,
+   "ok": true
+  },
+  {
+   "id": 8324,
+   "ok": true
+  },
+  {
+   "id": 8327,
+   "ok": true
+  },
+  {
+   "id": 8329,
+   "ok": true
+  },
+  {
+   "id": 8334,
+   "ok": true
+  },
+  {
+   "id": 8338,
+   "ok": true
+  },
+  {
+   "id": 8341,
+   "ok": true
+  },
+  {
+   "id": 8363,
+   "ok": true
+  },
+  {
+   "id": 8364,
+   "ok": true
+  },
+  {
+   "id": 8368,
+   "ok": true
+  },
+  {
+   "id": 8369,
+   "ok": true
+  },
+  {
+   "id": 8377,
+   "ok": true
+  },
+  {
+   "id": 8378,
+   "ok": true
+  },
+  {
+   "id": 8388,
+   "ok": true
+  },
+  {
+   "id": 8396,
+   "ok": true
+  },
+  {
+   "id": 8397,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"allowed only where the minister has found ...\" is not what article 11 says. Paragraph 2 also lifts the slope limit (item 6 ro) where the terrain makes it difficult, so a steeper ramp is not allowed only by the minister's finding. The handrail duty of paragraph 3 (\"in this case\") belongs to the parts the minister has determined.",
+     "correct": "ramp steeper than 1:12 on a path on the plot of a building used by many people, in a part where the minister has found that wheelchair users are not hindered and the rules on width, slope and landings therefore do not apply; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  },
+  {
+   "id": 8398,
+   "ok": true
+  },
+  {
+   "id": 8399,
+   "ok": true
+  },
+  {
+   "id": 8400,
+   "ok": true
+  },
+  {
+   "id": 8401,
+   "ok": true
+  },
+  {
+   "id": 8402,
+   "ok": true
+  },
+  {
+   "id": 8403,
+   "ok": true
+  },
+  {
+   "id": 8404,
+   "ok": true
+  },
+  {
+   "id": 8405,
+   "ok": true
+  },
+  {
+   "id": 8406,
+   "ok": true
+  },
+  {
+   "id": 8407,
+   "ok": true
+  },
+  {
+   "id": 8408,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "the rails in the setting belong to the next sentence (row 8409) and say nothing about the cut-out at 43 °C",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; shower over a bath, which a therapist may recommend in some cases"
+    },
+    {
+     "field": "groups",
+     "problem": "the basis (moving over to the toilet, bath or shower seat and holding on) and the link d420 are about rails, not about scalding water; row 8324, the same device in a shower, carries the right ones",
+     "correct": "MOB, d510, A-SELFCARE (context), basis as in row 8324: some wheelchair users do not feel heat or cannot draw back quickly; no d420"
+    }
+   ]
+  },
+  {
+   "id": 8409,
+   "ok": true
+  },
+  {
+   "id": 8410,
+   "ok": true
+  },
+  {
+   "id": 8411,
+   "ok": true
+  },
+  {
+   "id": 8412,
+   "ok": true
+  },
+  {
+   "id": 8413,
+   "ok": true
+  },
+  {
+   "id": 8414,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "the figure is a mean across the listeners of the group (\"Averaged across listeners within a group, the mean increase\"); the setting does not say so, and the source says the increase was larger for the poorer listeners",
+     "correct": "laboratory test: a cafeteria with an echo of about 0.5 s and seven conversations around the listener, set against a room without echo with babble from four loudspeakers, noise at 65 dB in both; speech understood half the time; 28 people with hearing loss, without their hearing aids: how much louder, on average, speech had to be, against the noise, in the cafeteria than in the room without echo; a difference between two rooms, not a level to be reached; echo and talk around the listener were changed together, so the part of each is not known"
+    }
+   ]
+  },
+  {
+   "id": 8415,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "the figure is a mean across the listeners of the group (\"Averaged across listeners within a group, the mean increase\"); the setting does not say so, and the source says the increase was larger for the poorer listeners",
+     "correct": "laboratory test: a cafeteria with an echo of about 0.5 s and seven conversations around the listener, set against a room without echo with babble from four loudspeakers, noise at 65 dB in both; speech understood half the time; 18 people without hearing loss, set beside those with it: how much louder, on average, speech had to be, against the noise, in the cafeteria than in the room without echo; a difference between two rooms, not a level to be reached"
+    }
+   ]
+  },
+  {
+   "id": 8416,
+   "ok": true
+  },
+  {
+   "id": 8417,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

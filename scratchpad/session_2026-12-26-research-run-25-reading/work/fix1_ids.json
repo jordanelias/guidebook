@@ -1,0 +1,648 @@
+{
+"s8040": {
+"table": "source_value_extractions",
+"extraction_id": 8040,
+"was": {
+"setting": "signal built into the push button of a street crossing: the parts that it should have, beside the crossing it speaks for; before 2012"
+},
+"now": {
+"setting": "signal built into the push button of a street crossing: the features that the chapter tells its readers to know of; it is supposed to stand near the crossing it speaks for; before 2012"
+},
+"dry_run": false
+},
+"r8040": {
+"extraction_id": 8040,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s8041": {
+"table": "source_value_extractions",
+"extraction_id": 8041,
+"was": {
+"setting": "tone by which the push button of a street crossing is found; the chapter says what is supposed to be, by a standard it does not name here; before 2012"
+},
+"now": {
+"setting": "tone by which the push button of a street crossing is found; the chapter says what is supposed to be, by a standard it does not name here; before 2012; at all times except while the signal says walk"
+},
+"dry_run": false
+},
+"r8043": {
+"extraction_id": 8043,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"e8044": {
+"extraction_id": 8044,
+"field": "echo_of",
+"old": null,
+"new": "a standard the passage does not name (\"is supposed to be installed\")",
+"changed": true,
+"dry_run": false
+},
+"s8046": {
+"table": "source_value_extractions",
+"extraction_id": 8046,
+"was": {
+"setting": "two push buttons on one street corner, beside the crossings they speak for; before 2012"
+},
+"now": {
+"setting": "two push buttons on one street corner, beside the crossings they speak for; before 2012; except where all crossings have walk at the same time, when a spoken message or ticking may serve for all"
+},
+"dry_run": false
+},
+"s8047": {
+"table": "source_value_extractions",
+"extraction_id": 8047,
+"was": {
+"setting": "two push buttons on one street corner, beside the crossings they speak for; before 2012; for a ticking sound to say walk; closer together a spoken message is needed"
+},
+"now": {
+"setting": "two push buttons on one street corner, beside the crossings they speak for; before 2012; for a ticking sound to say walk; closer together a spoken message is needed; except where all crossings have walk at the same time, when ticking may serve for all"
+},
+"dry_run": false
+},
+"r8050": {
+"extraction_id": 8050,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"r8051": {
+"extraction_id": 8051,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"e8055": {
+"extraction_id": 8055,
+"field": "echo_of",
+"old": null,
+"new": "Barlow, J.M., and Franck, L. (2005) Crossroads: Modern interactive intersections and Accessible Pedestrian Signals (the section is adapted from it)",
+"changed": true,
+"dry_run": false
+},
+"e8056": {
+"extraction_id": 8056,
+"field": "echo_of",
+"old": null,
+"new": "Barlow, J.M., and Franck, L. (2005) Crossroads: Modern interactive intersections and Accessible Pedestrian Signals (the section is adapted from it)",
+"changed": true,
+"dry_run": false
+},
+"x8058": {
+"extraction_id": 8058,
+"retired": true,
+"retired_at": "2026-12-26 12:18",
+"dry_run": false
+},
+"s8060": {
+"table": "source_value_extractions",
+"extraction_id": 8060,
+"was": {
+"setting": "voice that counts down the seconds left to cross a street; the authors' first reason against it; before 2012"
+},
+"now": {
+"setting": "voice that counts down the seconds left to cross a street, for people who come up while the signal flashes don't walk; the authors' first reason against it; before 2012"
+},
+"dry_run": false
+},
+"s8062": {
+"table": "source_value_extractions",
+"extraction_id": 8062,
+"was": {
+"setting": "voice that counts down the seconds left to cross a street, taken for the time until one may start; reported cases that the chapter does not name"
+},
+"now": {
+"setting": "voice that counts down the seconds left to cross a street, taken for the time until one may start by people who cannot see the hand sign that says wait; reported cases that the chapter does not name"
+},
+"dry_run": false
+},
+"x8063": {
+"extraction_id": 8063,
+"retired": true,
+"retired_at": "2026-12-26 12:18",
+"dry_run": false
+},
+"x8065": {
+"extraction_id": 8065,
+"retired": true,
+"retired_at": "2026-12-26 12:18",
+"dry_run": false
+},
+"s7969": {
+"table": "source_value_extractions",
+"extraction_id": 7969,
+"was": {
+"setting": "which Japanese buildings must meet the order: buildings of the listed kinds used by the general public or mainly by old or disabled people, from this floor area up; public toilets from 50 square metres; a local rule may set a lower size"
+},
+"now": {
+"setting": "which Japanese buildings must meet the order: buildings of the listed kinds used by the general public or mainly by old or disabled people, from this floor area up; public toilets from 50 square metres; a local rule may set a lower size; for an extension, rebuilding or change of use, only the floor area of that part counts"
+},
+"dry_run": false
+},
+"x7979": {
+"extraction_id": 7979,
+"retired": true,
+"retired_at": "2026-12-26 12:18",
+"dry_run": false
+},
+"s7992": {
+"table": "source_value_extractions",
+"extraction_id": 7992,
+"was": {
+"setting": "steps on paths on the plot of a building; no measure of the difference is given; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "steps on paths on the plot of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"dry_run": false
+},
+"s7994": {
+"table": "source_value_extractions",
+"extraction_id": 7994,
+"was": {
+"setting": "steps on paths on the plot of a building; no measure of the difference is given; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "steps on paths on the plot of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"dry_run": false
+},
+"s7996": {
+"table": "source_value_extractions",
+"extraction_id": 7996,
+"was": {
+"setting": "ramps on paths on the plot of a building; handrails where the ramp is steeper than 1:12, or rises more than 16 cm and is steeper than 1:20; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "ramps on paths on the plot of a building; no measure of the difference is given; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"dry_run": false
+},
+"s8000": {
+"table": "source_value_extractions",
+"extraction_id": 8000,
+"was": {
+"setting": "accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; where the rooms people use lie only on the ground floor and the storey directly above or below, the way between those storeys is not part of the accessible route to the rooms"
+},
+"dry_run": false
+},
+"s8011": {
+"table": "source_value_extractions",
+"extraction_id": 8011,
+"was": {
+"setting": "passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; lift car and shaft"
+},
+"now": {
+"setting": "passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; lift car and shaft; not the lifts of special construction or use that the minister names (item 6)"
+},
+"dry_run": false
+},
+"s8012": {
+"table": "source_value_extractions",
+"extraction_id": 8012,
+"was": {
+"setting": "passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; depth of the lift car"
+},
+"now": {
+"setting": "passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; depth of the lift car; not the lifts of special construction or use that the minister names (item 6)"
+},
+"dry_run": false
+},
+"s8013": {
+"table": "source_value_extractions",
+"extraction_id": 8013,
+"was": {
+"setting": "floor before a passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; width and depth; level"
+},
+"now": {
+"setting": "floor before a passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; width and depth; level; not the lifts of special construction or use that the minister names (item 6)"
+},
+"dry_run": false
+},
+"s8014": {
+"table": "source_value_extractions",
+"extraction_id": 8014,
+"was": {
+"setting": "controls inside and in front of a passenger lift on the accessible route of a building; no height is given; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "controls inside and in front of a passenger lift on the accessible route of a building; no height is given; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+},
+"dry_run": false
+},
+"s8015": {
+"table": "source_value_extractions",
+"extraction_id": 8015,
+"was": {
+"setting": "passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+},
+"dry_run": false
+},
+"s8016": {
+"table": "source_value_extractions",
+"extraction_id": 8016,
+"was": {
+"setting": "floor before a passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "floor before a passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+},
+"dry_run": false
+},
+"s8017": {
+"table": "source_value_extractions",
+"extraction_id": 8017,
+"was": {
+"setting": "passenger lift on the accessible route of a building of 2000 square metres or more that the general public uses; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; width of the lift car"
+},
+"now": {
+"setting": "passenger lift on the accessible route of a building of 2000 square metres or more that the general public uses; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; width of the lift car; not the lifts of special construction or use that the minister names (item 6)"
+},
+"dry_run": false
+},
+"s8018": {
+"table": "source_value_extractions",
+"extraction_id": 8018,
+"was": {
+"setting": "passenger lift on the accessible route of a building of 2000 square metres or more that the general public uses; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "passenger lift on the accessible route of a building of 2000 square metres or more that the general public uses; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+},
+"dry_run": false
+},
+"s8019": {
+"table": "source_value_extractions",
+"extraction_id": 8019,
+"was": {
+"setting": "passenger lift on the accessible route of a building, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; buildings in Japan of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "passenger lift on the accessible route of a building, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; buildings in Japan of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+},
+"dry_run": false
+},
+"s8020": {
+"table": "source_value_extractions",
+"extraction_id": 8020,
+"was": {
+"setting": "passenger lift on the accessible route of a building, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; buildings in Japan of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "passenger lift on the accessible route of a building, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; buildings in Japan of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+},
+"dry_run": false
+},
+"s8021": {
+"table": "source_value_extractions",
+"extraction_id": 8021,
+"was": {
+"setting": "passenger lift on the accessible route of a building, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; buildings in Japan of 2000 square metres or more, new, extended or changed in use; where there are controls for wheelchair users and others, it holds for the others"
+},
+"now": {
+"setting": "passenger lift on the accessible route of a building, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; buildings in Japan of 2000 square metres or more, new, extended or changed in use; where there are controls for wheelchair users and others, it holds for the others; not the lifts of special construction or use that the minister names (item 6)"
+},
+"dry_run": false
+},
+"s8022": {
+"table": "source_value_extractions",
+"extraction_id": 8022,
+"was": {
+"setting": "passenger lift on the accessible route of a building, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; buildings in Japan of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "passenger lift on the accessible route of a building, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; buildings in Japan of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+},
+"dry_run": false
+},
+"s8033": {
+"table": "source_value_extractions",
+"extraction_id": 8033,
+"was": {
+"setting": "at least one way from the street to the board in braille or the information desk of a building; one of the two is enough; not in a wind lobby where one goes straight on; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "at least one way from the street to the board in braille or the information desk of a building; one of the two is enough; not in a wind lobby where one goes straight on; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; way used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered"
+},
+"dry_run": false
+},
+"s8034": {
+"table": "source_value_extractions",
+"extraction_id": 8034,
+"was": {
+"setting": "at least one way from the street to the board in braille or the information desk of a building; one of the two is enough; not in a wind lobby where one goes straight on; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "at least one way from the street to the board in braille or the information desk of a building; one of the two is enough; not in a wind lobby where one goes straight on; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; way used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered"
+},
+"dry_run": false
+},
+"s8035": {
+"table": "source_value_extractions",
+"extraction_id": 8035,
+"was": {
+"setting": "path on the plot of a building on the way for blind people from the street to the board in braille or the information desk: where it lies near a road for vehicles, and at the top of steps or a slope; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "path on the plot of a building on the way for blind people from the street to the board in braille or the information desk: where it lies near a road for vehicles, and at the top of steps or a slope; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; way used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered"
+},
+"dry_run": false
+},
+"x8036": {
+"extraction_id": 8036,
+"retired": true,
+"retired_at": "2026-12-26 12:18",
+"dry_run": false
+},
+"s7825": {
+"table": "source_value_extractions",
+"extraction_id": 7825,
+"was": {
+"setting": "accessible way for people on foot in a street, new or altered, and other surfaces that must be accessible; none at all on dropped kerbs, ramps, stair treads, parking bays and the strips beside them; upright edge"
+},
+"now": {
+"setting": "accessible way for people on foot in a street, new or altered, and other surfaces that must be accessible; none at all on dropped kerbs, places where a pavement runs down flush to the road, ramps, stair treads, parking bays, places where vehicles stop to let people in and out, and the strips beside them; upright edge"
+},
+"dry_run": false
+},
+"s7826": {
+"table": "source_value_extractions",
+"extraction_id": 7826,
+"was": {
+"setting": "accessible way for people on foot in a street, new or altered, and other surfaces that must be accessible; none at all on dropped kerbs, ramps, stair treads, parking bays and the strips beside them; edge bevelled no steeper than 1:2, from 6.4 mm up; a greater change of level is to be sloped at most 1:12, and above 150 mm to be a ramp"
+},
+"now": {
+"setting": "accessible way for people on foot in a street, new or altered, and other surfaces that must be accessible; none at all on dropped kerbs, places where a pavement runs down flush to the road, ramps, stair treads, parking bays, places where vehicles stop to let people in and out, and the strips beside them; edge bevelled no steeper than 1:2, from 6.4 mm up; a greater change of level is to be sloped at most 1:12, and above 150 mm to be a ramp"
+},
+"dry_run": false
+},
+"s7827": {
+"table": "source_value_extractions",
+"extraction_id": 7827,
+"was": {
+"setting": "accessible way for people on foot in a street, new or altered; gratings and joints, not the gaps beside rails; longer openings are allowed if they lie across the main direction of travel"
+},
+"now": {
+"setting": "accessible way for people on foot in a street, new or altered; gratings and joints, not the gaps beside rails; longer openings are allowed if they lie across the main direction of travel, but not where several directions of travel cross"
+},
+"dry_run": false
+},
+"s7829": {
+"table": "source_value_extractions",
+"extraction_id": 7829,
+"was": {
+"setting": "crossing for people on foot over rails at their own level; new or altered; gap beside the rail, tracks not under the federal rules for railway tracks, such as may hold for trams"
+},
+"now": {
+"setting": "crossing for people on foot over rails at their own level; new or altered; gap beside the rail, tracks not under the federal rules for railway tracks"
+},
+"dry_run": false
+},
+"s7838": {
+"table": "source_value_extractions",
+"extraction_id": 7838,
+"was": {
+"setting": "free area at the foot of a dropped kerb whose slope runs towards the street, inside the crossing and outside the lanes of vehicles and cycles; new or altered; length and width; on a path shared with cyclists as wide as the path"
+},
+"now": {
+"setting": "free area at the foot of a dropped kerb whose slope runs towards the street, inside the crossing and outside the lanes of vehicles and cycles that run parallel to the crossing; new or altered; length and width; on a path shared with cyclists as wide as the path"
+},
+"dry_run": false
+},
+"s7839": {
+"table": "source_value_extractions",
+"extraction_id": 7839,
+"was": {
+"setting": "free area at the foot of a dropped kerb whose slope runs towards the street, inside the crossing and outside the lanes of vehicles and cycles; new or altered; slope in the direction of travel"
+},
+"now": {
+"setting": "free area at the foot of a dropped kerb whose slope runs towards the street, inside the crossing and outside the lanes of vehicles and cycles that run parallel to the crossing; new or altered; slope in the direction of travel"
+},
+"dry_run": false
+},
+"s7864": {
+"table": "source_value_extractions",
+"extraction_id": 7864,
+"was": {
+"setting": "way for people on foot along a roundabout, where it does not lie against the kerb; the planted strip at least 610 mm wide; new or altered"
+},
+"now": {
+"setting": "way for people on foot along a roundabout, where it does not lie against the kerb and people are not meant to cross; the planted strip at least 610 mm wide; new or altered"
+},
+"dry_run": false
+},
+"s7875": {
+"table": "source_value_extractions",
+"extraction_id": 7875,
+"was": {
+"setting": "push button for people on foot at a street crossing; new or altered; the tone by which the button is found, louder than the sound around it and at most this much louder"
+},
+"now": {
+"setting": "push button for people on foot at a street crossing; new or altered; the tone by which the button is found, louder than the sound around it and at most this much louder; A-weighted"
+},
+"dry_run": false
+},
+"s7882": {
+"table": "source_value_extractions",
+"extraction_id": 7882,
+"was": {
+"setting": "signalled crossing; new or altered; the sound that says walk, louder than the sound around it and at most this much louder; more is allowed where a long press on the button calls for a guiding sound"
+},
+"now": {
+"setting": "signalled crossing; new or altered; the sound that says walk, louder than the sound around it and at most this much louder; more is allowed where a long press on the button calls for a guiding sound; A-weighted"
+},
+"dry_run": false
+},
+"s7890": {
+"table": "source_value_extractions",
+"extraction_id": 7890,
+"was": {
+"setting": "bench at a bus or tram stop; at a bench without ends, such as a round one, the space is part of the bench or at most 455 mm from its front; new or altered"
+},
+"now": {
+"setting": "bench at a bus or tram stop, not one that is part of an accessible table; at a bench without ends, such as a round one, the space is part of the bench or at most 455 mm from its front; new or altered"
+},
+"dry_run": false
+},
+"s7891": {
+"table": "source_value_extractions",
+"extraction_id": 7891,
+"was": {
+"setting": "at least half of the benches of each group in a street, and never fewer than one, not at bus or tram stops; at a bench without ends the space is part of the bench or at most 455 mm from its front; new or altered"
+},
+"now": {
+"setting": "at least half of the benches of each group in a street, and never fewer than one, not at bus or tram stops and not part of an accessible table; at a bench without ends the space is part of the bench or at most 455 mm from its front; new or altered"
+},
+"dry_run": false
+},
+"s7894": {
+"table": "source_value_extractions",
+"extraction_id": 7894,
+"was": {
+"setting": "parking in a street that is paid for or marked out; the table asks for one accessible bay in up to 25, two in 26 to 50, and 4 percent above 200; not bays for residents, goods vehicles or police only; new or altered"
+},
+"now": {
+"setting": "parking in a street that is paid for or marked out; the table asks for one accessible bay in up to 25, two in 26 to 50, and 4 percent above 200; not bays for residents, commercial vehicles or police only; new or altered"
+},
+"dry_run": false
+},
+"s7896": {
+"table": "source_value_extractions",
+"extraction_id": 7896,
+"was": {
+"setting": "accessible parking bay along the kerb; it may be the size of the bays beside it where only the bays are altered, or where at most 2.7 m would be left beside it, if it is the one nearest the crossing; new or altered; length"
+},
+"now": {
+"setting": "accessible parking bay along the kerb; it may be the size of the bays beside it only in alterations: where the bays but not the way beside them are altered, or where at most 2.7 m would be left between the kerb line and the edge of the public land; it must then be the one nearest the crossing, and the crossing must have a dropped kerb; new or altered; length"
+},
+"dry_run": false
+},
+"s7897": {
+"table": "source_value_extractions",
+"extraction_id": 7897,
+"was": {
+"setting": "accessible parking bay along the kerb; it may be the size of the bays beside it where only the bays are altered, or where at most 2.7 m would be left beside it, if it is the one nearest the crossing; new or altered; width"
+},
+"now": {
+"setting": "accessible parking bay along the kerb; it may be the size of the bays beside it only in alterations: where the bays but not the way beside them are altered, or where at most 2.7 m would be left between the kerb line and the edge of the public land; it must then be the one nearest the crossing, and the crossing must have a dropped kerb; new or altered; width"
+},
+"dry_run": false
+},
+"s7907": {
+"table": "source_value_extractions",
+"extraction_id": 7907,
+"was": {
+"setting": "strip beside a place in a street for letting people in and out of cars; new or altered; width; as long as the place where the vehicle stops, level with it and out of the traffic"
+},
+"now": {
+"setting": "strip beside an accessible place in a street for letting people in and out of cars; new or altered; width; as long as the place where the vehicle stops, level with it and out of the traffic"
+},
+"dry_run": false
+},
+"s7919": {
+"table": "source_value_extractions",
+"extraction_id": 7919,
+"was": {
+"setting": "free space for one wheelchair before a button, bench or other fitting in a street, new or altered; width, where it is shut in on three sides, deeper than 610 mm and entered facing forward"
+},
+"now": {
+"setting": "free space for one wheelchair before a button, bench or other fitting in a street, new or altered; width, where it is shut in on all or part of three sides, deeper than 610 mm and entered facing forward"
+},
+"dry_run": false
+},
+"s7920": {
+"table": "source_value_extractions",
+"extraction_id": 7920,
+"was": {
+"setting": "free space for one wheelchair before a button, bench or other fitting in a street, new or altered; width, where it is shut in on three sides, deeper than 380 mm and entered sideways"
+},
+"now": {
+"setting": "free space for one wheelchair before a button, bench or other fitting in a street, new or altered; width, where it is shut in on all or part of three sides, deeper than 380 mm and entered sideways"
+},
+"dry_run": false
+},
+"s7935": {
+"table": "source_value_extractions",
+"extraction_id": 7935,
+"was": {
+"setting": "ramp in a street or public way, new or altered; not a dropped kerb and not a pavement that follows the slope of the street; also between handrails"
+},
+"now": {
+"setting": "ramp in a street or public way, new or altered; not a dropped kerb and not a pavement that follows the slope of the street; also between handrails; 915 mm is enough where the ramp serves nothing but the entrance of a building"
+},
+"dry_run": false
+},
+"g8040": {
+"link_id": 27480,
+"extraction_id": 8040,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"g8044": {
+"link_id": 27481,
+"extraction_id": 8044,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"g8045": {
+"link_id": 27482,
+"extraction_id": 8045,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"g8055": {
+"link_id": 27483,
+"extraction_id": 8055,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+}
+}

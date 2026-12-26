@@ -1,0 +1,180 @@
+{
+"k59": {
+"extraction_id": 8396,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 28535,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 28536,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 28537,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "その前後の通路との色の明度、色相又は彩度の差が大きいことによりその存在を容易に識別できる",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"k59.en": {
+"translation_id": 4292,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k1": {
+"extraction_id": 8397,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 28538,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28539,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 28540,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "両側に手すりを設けなければならない",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"k1.en": {
+"translation_id": 4293,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k2": {
+"extraction_id": 8398,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 28541,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28542,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 28543,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "便所内に車椅子使用者用便房を設けること",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"k2.en": {
+"translation_id": 4294,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k3": {
+"extraction_id": 8399,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-233",
+"lens": [
+{
+"link_id": 28544,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28545,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 28546,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "当該標識に表示すべき内容が容易に識別できるもの",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"k3.en": {
+"translation_id": 4295,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

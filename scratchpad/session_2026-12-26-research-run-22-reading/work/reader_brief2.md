@@ -1,0 +1,4 @@
+# Second round, run 22
+
+As in reader_brief.md in this folder (read it for the files), but the packets are again_F (all rows of REF-01017, after their settings were corrected: the words on housing now read "of housing, the common rooms of blocks of flats, and buildings changed to housing") and again_C (rows of REF-01240 and REF-01241 corrected or added, and five rows of older sources: 2240 and 2241 of REF-01173, 1382 of REF-01139, 1725 of REF-01156, 671 of REF-01119, whose files the first brief gives).
+In again_F the rows 80 and 7617 say the same thing on purpose. Do not raise under `missing` what was raised and answered: sections 1 to 14 are taken in. In 671 the origin is now "untraced", because the table names no standard; `echo_of` still names the standard as an inference: say if it is to be emptied.

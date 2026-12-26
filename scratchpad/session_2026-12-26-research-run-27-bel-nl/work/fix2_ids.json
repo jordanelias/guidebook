@@ -1,0 +1,447 @@
+{
+"gone8462": {
+"extraction_id": 8462,
+"retired": true,
+"retired_at": "2026-12-26 14:58",
+"dry_run": false
+},
+"gone8466": {
+"extraction_id": 8466,
+"retired": true,
+"retired_at": "2026-12-26 14:58",
+"dry_run": false
+},
+"set8467": {
+"table": "source_value_extractions",
+"extraction_id": 8467,
+"was": {
+"setting": "ramp that bridges more than 50 cm, or is longer than 10 m and steeper than four percent; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; where the ramp changes direction; landing of 150 by 150 cm"
+},
+"now": {
+"setting": "ramp steeper than four percent (for the 50 cm limb, by the report to the rule) that bridges more than 50 cm or is longer than 10 m; by the report, one landing for every 50 cm bridged or after every 10 m; where the ramp changes direction; landing of 150 by 150 cm; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set252": {
+"table": "source_value_extractions",
+"extraction_id": 252,
+"was": {
+"setting": "level difference a ramp steeper than four percent may bridge before it needs a landing; the clause can also be read as the whole height of the ramp, while its report asks for a landing for every 50 cm; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "level difference that a ramp steeper than four percent and no longer than 10 m may bridge before it needs a landing; the clause can also be read as the whole height of the ramp, while its report asks for a landing for every 50 cm; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set8658": {
+"table": "source_value_extractions",
+"extraction_id": 8658,
+"was": {
+"setting": "landing of a ramp, for every 50 cm of level difference or after 10 m; the article itself asks for 120 by 150 cm; from the report that explains the Flemish rule; no study is named; length"
+},
+"now": {
+"setting": "landing of a ramp steeper than four percent, for every 50 cm of level difference or after 10 m; the article itself asks for 120 by 150 cm; from the report that explains the Flemish rule; no study is named; length"
+},
+"dry_run": false
+},
+"set8659": {
+"table": "source_value_extractions",
+"extraction_id": 8659,
+"was": {
+"setting": "landing of a ramp, for every 50 cm of level difference or after 10 m; the article itself asks for 120 by 150 cm; from the report that explains the Flemish rule; no study is named"
+},
+"now": {
+"setting": "landing of a ramp steeper than four percent, for every 50 cm of level difference or after 10 m; the article itself asks for 120 by 150 cm; from the report that explains the Flemish rule; no study is named"
+},
+"dry_run": false
+},
+"rt8660": {
+"extraction_id": 8660,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"echo8660": {
+"extraction_id": 8660,
+"field": "echo_of",
+"old": null,
+"new": "Koninklijk Besluit van 9 mei 1977",
+"changed": true,
+"dry_run": false
+},
+"cmp8661": {
+"extraction_id": 8661,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"set8663": {
+"table": "source_value_extractions",
+"extraction_id": 8663,
+"was": {
+"setting": "handrail of a ramp; if it begins only where the ramp begins, the ramp may be noticed too late; from the report that explains the Flemish rule; no study is named; at the start and the end of the ramp, for people who do not see it"
+},
+"now": {
+"setting": "handrail of a ramp steeper than four percent that bridges more than 25 cm; if it begins only where the ramp begins, the ramp may be noticed too late; from the report that explains the Flemish rule; no study is named; at the start and the end of the ramp, for people who do not see it"
+},
+"dry_run": false
+},
+"cmp8663": {
+"extraction_id": 8663,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"set8664": {
+"table": "source_value_extractions",
+"extraction_id": 8664,
+"was": {
+"setting": "handrail of a ramp; if it begins only where the ramp begins, the ramp may be noticed too late; from the report that explains the Flemish rule; no study is named"
+},
+"now": {
+"setting": "handrail of a ramp steeper than four percent that bridges more than 25 cm; if it begins only where the ramp begins, the ramp may be noticed too late; from the report that explains the Flemish rule; no study is named"
+},
+"dry_run": false
+},
+"set8670": {
+"table": "source_value_extractions",
+"extraction_id": 8670,
+"was": {
+"setting": "door of a lift; a person who cannot turn in the car rides in or out backwards; from the report that explains the Flemish rule; no study is named"
+},
+"now": {
+"setting": "door of a lift in a closed shaft; a person who cannot turn in the car rides in or out backwards; from the report that explains the Flemish rule; no study is named"
+},
+"dry_run": false
+},
+"rt8674": {
+"extraction_id": 8674,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"echo8674": {
+"extraction_id": 8674,
+"field": "echo_of",
+"old": null,
+"new": "Belgian law of 17 July 1975 and its decree of 9 May 1977",
+"changed": true,
+"dry_run": false
+},
+"set8675": {
+"table": "source_value_extractions",
+"extraction_id": 8675,
+"was": {
+"setting": "toilet for disabled people, whose front stands at least 70 cm from the wall behind it, so that the seat of a wheelchair beside it comes level with it; from the report that explains the Flemish rule; no study is named"
+},
+"now": {
+"setting": "toilet for disabled people, whose front stands at least 70 cm from the wall behind it, so that the seat of a wheelchair beside it comes in line with it, front to back; from the report that explains the Flemish rule; no study is named"
+},
+"dry_run": false
+},
+"set8680": {
+"table": "source_value_extractions",
+"extraction_id": 8680,
+"was": {
+"setting": "corridor of 120 cm over its whole length with a turning place only at its end, as the province of West Flanders allowed; as the Flemish government judged it in 2009; no study is named"
+},
+"now": {
+"setting": "corridor of 120 cm over its whole length with a turning place only at its end, as the province of West Flanders allowed where no door swings into the corridor; as the Flemish government judged it in 2009; no study is named"
+},
+"dry_run": false
+},
+"set8684": {
+"table": "source_value_extractions",
+"extraction_id": 8684,
+"was": {
+"setting": "floor over which a door swings, doors to closed stairwells excepted; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "floor over which a door swings; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set8685": {
+"table": "source_value_extractions",
+"extraction_id": 8685,
+"was": {
+"setting": "where the turning space of 150 cm lies at a door opened by hand: against the swing on the side one pulls, against the closed leaf on the side one pushes; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "where the turning space of 150 cm lies at a door opened by hand, doors to closed stairwells excepted: against the swing on the side one pulls, against the closed leaf on the side one pushes; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set8686": {
+"table": "source_value_extractions",
+"extraction_id": 8686,
+"was": {
+"setting": "holiday home for disabled people; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "holiday home that is an adapted unit of tourist lodging with more than ten units after the works; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set8687": {
+"table": "source_value_extractions",
+"extraction_id": 8687,
+"was": {
+"setting": "building or group of buildings with at least 7500 square metres open to the public; under paragraph 1 also a public authority's building that departs from the rule; the permit may be given without the advice if it does not come within thirty days"
+},
+"now": {
+"setting": "new building or group of buildings with at least 7500 square metres open to the public after the works, or an extension that carries the area over 7500 square metres or a multiple of it; under paragraph 1 also a public authority's building that departs from the rule; the permit may be given without the advice if it does not come within thirty days"
+},
+"dry_run": false
+},
+"set8602": {
+"table": "source_value_extractions",
+"extraction_id": 8602,
+"was": {
+"setting": "studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); switches, thermostats and the like; a remote alternative (mobile phone application, home automation) is accepted instead"
+},
+"now": {
+"setting": "studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); switches, thermostats and the like, after they have been adapted; a remote alternative (mobile phone application, home automation) is accepted instead"
+},
+"dry_run": false
+},
+"set8603": {
+"table": "source_value_extractions",
+"extraction_id": 8603,
+"was": {
+"setting": "studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); switches, thermostats and the like; a remote alternative (mobile phone application, home automation) is accepted instead"
+},
+"now": {
+"setting": "studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); switches, thermostats and the like, after they have been adapted; a remote alternative (mobile phone application, home automation) is accepted instead"
+},
+"dry_run": false
+},
+"set8641": {
+"table": "source_value_extractions",
+"extraction_id": 8641,
+"was": {
+"setting": "example drawing of an adapted bathroom, read from the image of the page; no sentence asks for it; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); free-standing rail beside the toilet, on the side where a person moves over; the arrow to the rail on the wall is drawn as long but has no figure"
+},
+"now": {
+"setting": "example drawing of an adapted bathroom, read from the image of the page; no sentence asks for it; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); rail beside the toilet, drawn from the wall behind it, on the side where a person moves over; the arrow to the rail on the wall is drawn as long but has no figure"
+},
+"dry_run": false
+},
+"set8697": {
+"table": "source_value_extractions",
+"extraction_id": 8697,
+"was": {
+"setting": "front door of the home; where more force is needed the door is to open by itself; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)"
+},
+"now": {
+"setting": "front door of the home; only where the working weight of the door is more than 5 kgF; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)"
+},
+"dry_run": false
+},
+"set8701": {
+"table": "source_value_extractions",
+"extraction_id": 8701,
+"was": {
+"setting": "drawing of a bedroom for two; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); beside the bed, on the side of the second person"
+},
+"now": {
+"setting": "example drawing of a bedroom for two; no sentence asks for it; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); beside the bed, on the side of the second person"
+},
+"dry_run": false
+},
+"cmp8702": {
+"extraction_id": 8702,
+"field": "comparator",
+"old": "<=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"set8703": {
+"table": "source_value_extractions",
+"extraction_id": 8703,
+"was": {
+"setting": "toilet room with an adult changing bench and a hoist; advice of the Flemish agency for accessibility (2025), which binds nobody"
+},
+"now": {
+"setting": "toilet room with an adult changing bench and a hoist; advice of the Flemish agency for accessibility (2025), which binds nobody; a smaller room or one of other proportions only if it is shown that the spaces for use around the fittings can be guaranteed; 300 by 400 cm preferred"
+},
+"dry_run": false
+},
+"w252": {
+"extraction_id": 252,
+"field": "source_section",
+"old": "Flemish decree of 2009, Art. 19 § 4",
+"new": "Artikel 19 §4",
+"changed": true,
+"dry_run": false
+},
+"b8470BLIND": {
+"link_id": 29544,
+"extraction_id": 8470,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"b8470A-TACTILE": {
+"link_id": 29545,
+"extraction_id": 8470,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"DEAFBLIND",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"b8471BLIND": {
+"link_id": 29546,
+"extraction_id": 8471,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"b8471A-TACTILE": {
+"link_id": 29547,
+"extraction_id": 8471,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"DEAFBLIND",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"rl29180": {
+"link_id": 29180,
+"extraction_id": 8599,
+"retired": true,
+"dry_run": false
+},
+"nl29180": {
+"link_id": 29548,
+"extraction_id": 8599,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl29182": {
+"link_id": 29182,
+"extraction_id": 8599,
+"retired": true,
+"dry_run": false
+},
+"nl29182": {
+"link_id": 29549,
+"extraction_id": 8599,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"en8675": {
+"translation_id": 4591,
+"status": "translated",
+"supersedes": 4544,
+"dry_run": false
+},
+"en30": {
+"translation_id": 4592,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-value-session-2",
+ "artifact": "sessions/session_2026-12-26-value-session-2.md",
+ "doctrine_sha": "64b31c7",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-value-session-2.md",
+   "reason": "The record covers one value session: held figures on door width judged one by one, ramp slope worked out again, turning circle and threshold height taken to an answer, every changed row read by another instance, one independent critic (adversarial pass 54) and the repairs it led to."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The author judged an Australian threshold of 5 mm the same case as a British one of 15 mm although a second reader's correction showed the clause that spoke against it; the critic found it and the answer changed from 5 to 13 mm."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The author adjudicated the critic's findings; no further instance did, though another instance read the repaired rows and questions."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The critic was an instance of the same model as the author."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The critic did not check run 25's reasons for leaving figures out one by one, and no critic has read this session's repairs."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Two marks on ramp answers were emptied by hand again because two checks ask for opposite values."
+  }
+ ],
+ "bias_direction": "The answers on turning and thresholds rest on rules; the studies held are of wheelchair and scooter users in the United States and of thirty older people in one Danish kitchen. People who walk with difficulty, fat people and blind people are little heard.",
+ "independent_reviewer_counterclaim": "The strongest objection is that the 900 mm shown for wheelchair users is a toilet door's, while entrances are where the wider rules are.",
+ "verdict": "DEVIATION-LOGGED"
+}

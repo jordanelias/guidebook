@@ -1,0 +1,149 @@
+@w1 R206.2
+Q Where pedestrian signal heads are provided at crosswalks|indications complying with R308.
+S T336 q § must have a pedestrian push button complying with R307, except for R307.7, or passive detection or pretimed operation that activates audible and vibrotactile indications complying with R308
+C every signal at a street crossing that shows people on foot when to walk; {al}
+R own
+{Lg}
+
+@w2 R204.1
+Q When a pedestrian circulation path is temporarily|shall be permitted.
+S T420 q § an alternate pedestrian access route must be provided and comply with R303 and R402
+C way for people on foot in a street that is closed for a time by works, upkeep or the like; another means of access where such a way cannot be built
+R own
+{Lw}
+
+@w3 R203.6.1.2
+Q At a mid-block or roundabout crosswalk|both ends of the crosswalk .
+S V:ramp q § shall be provided on both ends of the crosswalk
+C crossing between junctions or at a roundabout; a pavement that runs down flush to the road may take the place of a dropped kerb; {al}
+R own
+{Lw}
+
+@w4 R203.6.1.1
+Q Where pedestrian crossing is prohibited, curb ramps|above the pedestrian circulation path .
+S V:ramp q § shall not be provided
+S T217 q § separated from the roadway by a detectable vertical edge treatment with a bottom edge 15 inches maximum above the pedestrian circulation path
+C street corner where people may not cross; a planted or other unpaved strip may take the place of the upright edge; {al}
+R own
+{Lc}
+
+@w5 R205.4
+Q Pedestrian at-grade rail crossings not located within a street|adjacent to the railway.
+S T010 q § shall have detectable warning surfaces complying with R305.1 and R305.2.5
+C crossing over rails at their own level that does not lie in a street; at one inside a street crossing there is to be none beside the rails; {al}
+R own
+{Lb}
+
+@w6 R205.6
+Q Boarding and alighting areas at sidewalk or street|R305.2.7.
+S T010 q § shall have detectable warning surfaces complying with R305.1 and R305.2.7
+C place at street level where people board trams, along the side of the tram, unless screens or guards protect it; {al}
+R own
+{Lb}
+
+@w7 R213.1
+Q Stairs and escalators shall not be part of pedestrian access routes .
+S T140 q § shall not be part of pedestrian access routes
+C {way}
+R own
+{Lw}
+
+@w8 R310.5.5
+Q Perpendicular or angled on-street parking spaces shall be identified|complying with R411.
+S T027 q § shall be identified by signs displaying the International Symbol of Accessibility complying with R411
+C accessible parking bay at right angles or at a slant to the kerb; {al}
+R own
+{Lp}
+
+@w9 R310.2.5
+Q Parallel on-street parking spaces shall be identified|complying with R411.
+S T027 q § shall be identified by signs displaying the International Symbol of Accessibility complying with R411
+C accessible parking bay along the kerb; {al}
+R own
+{Lp}
+
+@w10 R311.3.1
+Q The center 50 percent of the length of the sidewalk|comply with R302.6.
+S T237 q § shall be free of obstructions
+C pavement beside an accessible place for letting people in and out of cars, the middle half of its length; {al}
+R own
+{Lp}
+
+@w11 R402.5
+Q Protruding objects shall not reduce the clear width required for pedestrian access routes .
+S T237 q § shall not reduce the clear width required for pedestrian access routes
+C {way}
+R own
+{Lw}
+
+@w12 R403.2
+Q A clear space complying with R404 shall be provided at operable parts .
+S T204 q § shall be provided at operable parts
+C button, handle or other part that a person on foot works in a street; {al}
+R own
+{Lw}
+
+@w13 R407.6
+Q Ramps shall have landings at the top and the bottom of each ramp run.
+S T092 q § shall have landings at the top and the bottom of each ramp run
+C {rp}
+R own
+{Lw}
+
+@w14 R309.1.1
+Q Boarding and alighting areas at sidewalk or street|vehicle entry and exit
+S T444 q § must serve each accessible vehicle entry and exit
+C place at street level where people board a bus or tram; {al}
+R own
+{Lw}
+
+@w15 R205.3
+Q Cut-through pedestrian refuge islands shall have|R305.2.4.
+S T010 q § shall have detectable warning surfaces complying with R305.1 and R305.2.4
+C refuge island cut through at the level of the road; {al}
+R own
+{Lb}
+
+@w16 R304.4.3
+Q Where a blended transition serving more than one|may bypass the blended transition .
+S T048 q § a pedestrian access route shall be provided so that a pedestrian not crossing the street may bypass the blended transition
+C corner where the pavement runs down flush to the road for more than one way and slopes more than 1:48 in the direction of travel; {al}
+R own
+{Lt}
+
+@w17 R306.2
+Q Where the pedestrian clearance time is calculated to a pedestrian refuge island|provided on the pedestrian refuge island .
+S T336 q § an additional pedestrian push button or passive detection device shall be provided on the pedestrian refuge island
+C signalled crossing whose time to cross is reckoned only as far as the refuge island; {al}
+R own
+L MOB d450 A-TIME § c § pedestrian clearance time § {slow}
+L BLIND d460 A-TIME § c § pedestrian clearance time § {cross}
+
+@w18 R307.3
+Q If additional crossing time is provided by means|integral with the pedestrian push button.
+S T342 q § a sign so indicating shall be mounted adjacent to or integral with the pedestrian push button
+C signalled crossing where a press of one second or more on the button gives more time to cross; {al}
+R own
+L MOB d450 A-TIME § c § additional crossing time § {slow}
+
+@w19 R307.5
+Q The face of the push button shall be parallel to its associated crosswalk .
+S T336 q § shall be parallel to its associated crosswalk
+C push button for people on foot at a street crossing; {al}
+R own
+L BLIND b210 A-TACTILE § c § face of the push button § The flat face that a hand feels tells a person who does not see which way the crossing runs
+
+@w20 R307.8.4
+Q When the traffic control signal is operating in a flashing mode|operating mode of the traffic control signal.
+S T336 q § shall activate a speech message that communicates the operating mode of the traffic control signal
+S V:tone q § shall remain active
+C signalled crossing while the traffic lights only flash; no message is needed where the press itself brings the lights back to work; {al}
+R own
+{Lg}
+
+@w21 R302.6.4.1
+Q Where a pedestrian access route crosses rails at grade|aligned with the top of rail.
+S T194 q § shall be level and flush with the top of rail at the outer edges of the rails
+C accessible way that crosses rails at their own level; {al}
+R own
+{Lw}

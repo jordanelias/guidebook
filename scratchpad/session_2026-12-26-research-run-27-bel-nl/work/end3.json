@@ -1,0 +1,88 @@
+{
+"rows": [
+{
+"id": 8455,
+"ref": "REF-00995",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"claimed_value": "ofwel met een trap in combinatie met een helling, ofwel met een trap in combinatie met een lift, ofwel met een helling in combinatie met een lift",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "level difference of more than 18 cm; a lift may be left out, on a reasoned request, in some buildings for industry and crafts and in small tourist lodgings of at most two storeys; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule",
+"quote": "Niveauverschillen van meer dan 18 cm moeten overbrugd worden, ofwel met een trap in combinatie met een helling, ofwel met een trap in combinatie met een lift, ofwel met een helling in combinatie met een lift.",
+"where": "Artikel 18 lid 2",
+"english": "Level differences of more than 18 cm shall be bridged either with a stair in combination with a ramp, or with a stair in combination with a lift, or with a ramp in combination with a lift.",
+"groups": [
+"MOB (context): 'rolstoelgebruiker' -- A person in a wheelchair cannot take the stair and needs a ramp or a lift",
+"d465 (context): 'rolstoelgebruiker' -- A person in a wheelchair cannot take the stair and needs a ramp or a lift",
+"A-REACH (context): 'rolstoelgebruiker' -- A person in a wheelchair cannot take the stair and needs a ramp or a lift",
+"d450 (context): 'personen met evenwichtsstoornissen of mensen met een heupprothese' -- Some people with a balance disorder or a hip replacement cannot walk up a ramp and need a stair or a lift beside it",
+"A-STABLE (context): 'personen met evenwichtsstoornissen of mensen met een heupprothese' -- Some people with a balance disorder or a hip replacement cannot walk up a ramp and need a stair or a lift beside it"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00995",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 8535,
+"ref": "REF-00995",
+"subject": "slip-resistant surface",
+"definition": "A floor or paving that does not become slippery, wet or dry.",
+"claimed_value": "De douchezone moet bovendien een slipvrij oppervlak hebben",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "shower room for disabled people; with a turning space; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule",
+"quote": "Een doucheruimte is pas aangepast als het een vlakke drempelloze ruimte is en als de ruimte voorzien is van een vrije en vlakke draairuimte. De douchezone moet bovendien een slipvrij oppervlak hebben, dat gelijkloopt met de vloer en dat maximaal twee procent helt.",
+"where": "Artikel 31/1",
+"english": "A shower room is adapted only if it is a level space without a threshold and if the room is provided with a free and level turning space. The shower area shall moreover have a non-slip surface that is flush with the floor and slopes at most two per cent.",
+"groups": [
+"MOB (context): 'rolstoelgebruiker' -- A wheel or a foot slips on a wet floor",
+"d465 (context): 'rolstoelgebruiker' -- A wheel or a foot slips on a wet floor",
+"A-REACH (context): 'rolstoelgebruiker' -- A wheel or a foot slips on a wet floor",
+"d450 (context): 'slipvrij oppervlak' -- A foot slips on a wet floor"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00995",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 8604,
+"ref": "REF-01252",
+"subject": "home automation",
+"definition": "A system by which doors, shutters, lights, heating and alarms of a home are worked from one device.",
+"claimed_value": "Een alternatief op afstand wordt geaccepteerd: toepassing op GSM, domotica, enz.",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "in place of switches, thermostats and the like at 80 to 90 cm above the floor and 50 cm from an inside corner; studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)",
+"quote": "op een hoogte van 80 tot 90 cm boven de vloer y op een afstand van 50 cm van een holle hoek Een alternatief op afstand wordt geaccepteerd: toepassing op GSM, domotica, enz.",
+"where": "Criteriafiche 5, p. 30",
+"english": "at a height of 80 to 90 cm above the floor; at a distance of 50 cm from an inside corner A remote alternative is accepted: mobile phone application, home automation, etc.",
+"groups": [
+"MOB (context): 'rolstoelgebruiker' -- A person who cannot reach the switch works it from a phone or another device",
+"d445 (context): 'rolstoelgebruiker' -- A person who cannot reach the switch works it from a phone or another device",
+"A-REACH (context): 'rolstoelgebruiker' -- A person who cannot reach the switch works it from a phone or another device"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01252",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

@@ -1,0 +1,444 @@
+{
+"b1": {
+"extraction_id": 7642,
+"ref_id": "REF-01244",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26185,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26186,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26187,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "target–background contrast did not signiﬁcant- ly inﬂuence the performance of these low-vision subjects",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b2": {
+"extraction_id": 7643,
+"ref_id": "REF-01244",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26188,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26189,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26190,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "The effects of target–background contrast were greater than the effects of lighting arrangement",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b3.1": {
+"extraction_id": 7644,
+"ref_id": "REF-01244",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 26191,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26192,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26193,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "A step up was more recognizable than a step down for both groups",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b3.2": {
+"extraction_id": 7645,
+"ref_id": "REF-01244",
+"parameter_id": null,
+"provision_term_id": "TERM-536",
+"lens": [
+{
+"link_id": 26194,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26195,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26196,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "perhaps because of the high contrast between the top of the step and the riser",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b5": {
+"extraction_id": 7646,
+"ref_id": "REF-01244",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 26197,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26198,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26199,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "performed better at the shorter distances (5 and 10 ft) than the longest distance (20 ft; P < 0.01)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b6": {
+"extraction_id": 7647,
+"ref_id": "REF-01244",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 26200,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26201,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26202,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "subjects with low vision performed better with far-window lighting than with overhead or near-window lighting. However, this difference was only signiﬁcant for the subjects with normal vision wearing blur goggles",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b7": {
+"extraction_id": 7648,
+"ref_id": "REF-01244",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 26203,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26204,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26205,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "recog- nized ramps and steps signiﬁcantly more accurately in locomotion trials (81% correct) than in stationary trials (68% correct)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"b4": {
+"extraction_id": 7651,
+"ref_id": "REF-01244",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 26212,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26213,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26214,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "viewed the ramp down target and confused it for ﬂat (NV ¼ 22.6%, LV ¼ 17.6%), or viewed the ramp up target and confused it for ﬂat (NV ¼ 22.7%, LV ¼ 13.8%)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+969
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"b8": {
+"extraction_id": 7652,
+"ref_id": "REF-01244",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 26215,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26216,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26217,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "step down, the most dangerous target to miss",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+970
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"b9": {
+"extraction_id": 7653,
+"ref_id": "REF-01244",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 26218,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26219,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26220,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Eighty-ﬁve percent of low-vision subjects successfully identi- ﬁed step down after walking, while only 66% did so with stationary viewing",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+971
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"b10": {
+"extraction_id": 7654,
+"ref_id": "REF-01244",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 26221,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26222,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26223,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "a coarse texture pattern on the ground plane detracted from performance",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+972
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b11": {
+"extraction_id": 7655,
+"ref_id": "REF-01244",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 26224,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26225,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26226,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "discontinuities in the ground plane, such as steps, pose hazards for people with low vision",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+973
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+}
+}

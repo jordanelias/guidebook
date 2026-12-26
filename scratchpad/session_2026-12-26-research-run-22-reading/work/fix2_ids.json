@@ -1,0 +1,59 @@
+{
+"s2240": {
+"table": "source_value_extractions",
+"extraction_id": 2240,
+"was": {
+"setting": "one side of a bathroom of a dwelling with a washing machine; leaves room for a wheelchair on either side of the toilet, and for a helper"
+},
+"now": {
+"setting": "one side of a bathroom of a dwelling with a combined washing and drying machine, the machine placed on a wall at right angles to that of the washbasin; makes it possible to free room, when needed, for a wheelchair on either side of the toilet, and gives room for a helper"
+},
+"dry_run": false
+},
+"s2241": {
+"table": "source_value_extractions",
+"extraction_id": 2241,
+"was": {
+"setting": "the other side of a bathroom of a dwelling with a washing machine; leaves room for a wheelchair on either side of the toilet, and for a helper"
+},
+"now": {
+"setting": "the other side of a bathroom of a dwelling with a combined washing and drying machine, the machine placed on a wall at right angles to that of the washbasin; makes it possible to free room, when needed, for a wheelchair on either side of the toilet, and gives room for a helper"
+},
+"dry_run": false
+},
+"s1382": {
+"table": "source_value_extractions",
+"extraction_id": 1382,
+"was": {
+"setting": "buttons in a lift car; minimum criterion, new buildings and renovation"
+},
+"now": {
+"setting": "buttons in a lift car; minimum criterion, new buildings and renovation; the source marks the uncontracted braille (C), taken from the Quebec Construction Code of 2000, and does not so mark its place"
+},
+"dry_run": false
+},
+"e1725": {
+"extraction_id": 1725,
+"field": "echo_of",
+"old": "NS 11001-1:2009",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"r1725": {
+"extraction_id": 1725,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01156",
+"changed": true,
+"dry_run": false
+},
+"t671": {
+"extraction_id": 671,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+}
+}

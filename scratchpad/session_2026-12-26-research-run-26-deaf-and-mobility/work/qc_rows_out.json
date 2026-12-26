@@ -1,0 +1,56 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-26-deaf-and-mobility/work/qc_rows.json",
+ "rows": [
+  {
+   "id": 94,
+   "ok": true
+  },
+  {
+   "id": 447,
+   "ok": true
+  },
+  {
+   "id": 8151,
+   "ok": true
+  },
+  {
+   "id": 8180,
+   "ok": true
+  },
+  {
+   "id": 8199,
+   "ok": false,
+   "faults": [
+    {
+     "field": "measured",
+     "problem": "device_class is not_device_scoped, but the sentence names the devices: 'many different types and sizes of manual and electric wheelchairs'",
+     "correct": "mixed"
+    }
+   ]
+  },
+  {
+   "id": 8222,
+   "ok": true
+  },
+  {
+   "id": 8417,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "leaves out the exception in the very next sentence: 'Shower room doors are the exception and should have a threshold strip with rubber insert, bedded in mastic.'",
+     "correct": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; thresholds at doors inside the home, except shower room doors, which should have a threshold strip with a rubber insert (the sentence begins on the page before)"
+    }
+   ]
+  },
+  {
+   "id": 8418,
+   "ok": true
+  },
+  {
+   "id": 8419,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

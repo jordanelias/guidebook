@@ -1,0 +1,69 @@
+{
+"d1077": {
+"finding_id": 1077,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226123500_2026-12-26-research-run-25-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-25-reading",
+"disposed_at": "2026-12-26 12:35"
+},
+"d1078": {
+"finding_id": 1078,
+"disposition": "REJECTED",
+"disposition_ref": "As findings 1050 and 1063. The mark is about the sources that govern the value shown, and none of those is unverified. The two figures of unverified sources beside answer 64 (44 and 83) are conditions, not the value. That the software sets the mark again is GAP-1144. The critic is right that the words of the log, 'no source the answer rests on', are loose; 'no source that governs the value' is what is meant.",
+"disposed_by_session": "session_2026-12-26-research-run-25-reading",
+"disposed_at": "2026-12-26 12:35"
+},
+"d1079": {
+"finding_id": 1079,
+"disposition": "REJECTED",
+"disposition_ref": "The hand changes are filed in the database when the run closes (load-issues), after the critic and the adjudicator, as in runs 22 and 24. Until then the log is spot-repairs.jsonl, which holds every one of them with the value before and after.",
+"disposed_by_session": "session_2026-12-26-research-run-25-reading",
+"disposed_at": "2026-12-26 12:35"
+},
+"d1080": {
+"finding_id": 1080,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226123500_2026-12-26-research-run-25-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-25-reading",
+"disposed_at": "2026-12-26 12:35"
+},
+"d1082": {
+"finding_id": 1082,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226123500_2026-12-26-research-run-25-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-25-reading",
+"disposed_at": "2026-12-26 12:35"
+},
+"d1083": {
+"finding_id": 1083,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226123500_2026-12-26-research-run-25-reading.sql",
+"disposed_by_session": "session_2026-12-26-research-run-25-reading",
+"disposed_at": "2026-12-26 12:35"
+},
+"d1084": {
+"finding_id": 1084,
+"disposition": "REJECTED",
+"disposition_ref": "Each row fits what the database holds. There is no quantity for a difference in level (TERM-090 is a term without one), so the 1000 mm of 7625 stands in words; the width of a way is a quantity, so the 1500 mm of 7626 stands as a figure. Both are marked as conditions, which are never taken as a value, and the setting of 7626 says that it is not a width the decree asks for.",
+"disposed_by_session": "session_2026-12-26-research-run-25-reading",
+"disposed_at": "2026-12-26 12:35"
+},
+"d1085": {
+"finding_id": 1085,
+"disposition": "REJECTED",
+"disposition_ref": "Nothing is lost. The question of findings 1005 and 1006 does not live on the answers they name but in GAP-1137, which is open and names both the door width and the ramp slope. Every working-out makes new rows, so a finding always points at the row it attacked.",
+"disposed_by_session": "session_2026-12-26-research-run-25-reading",
+"disposed_at": "2026-12-26 12:35"
+},
+"close": {
+"pass_id": 52,
+"closed_at": "2026-12-26 12:35",
+"findings": 19,
+"unresolved": {},
+"database_only": {
+"1087": [
+"data/guidebook.db"
+]
+}
+}
+}

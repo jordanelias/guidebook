@@ -1,0 +1,13 @@
+@a15 4 1
+Q There is some basis for a minimum Michelson contrast of 30%|at 80% contrast.
+S P8 n § 30 § % § >= § minimum Michelson contrast of 30%
+C reading of printed text, not finding elements of a building: contrast at which reading falls to half its best speed; readers differed widely, from 10 to 80 percent, and the authors doubt that it carries over to the edges of larger objects
+R f § un § - § Rubin and Legge 1989, Psychophysics of reading VI: the role of contrast in low vision; Legge and others 1987, Psychophysics of reading V: the role of contrast in normal vision § su § nd
+L BLIND b210 - § c § sufficient contrast for people with a vision impairment § The section opens with whom the contrast is for
+
+@a16 26 5.3
+Q Studies have suggested that color contrast does help|visual space
+S P8 q § color contrast does help in the recognition of the elements in the visual space
+C reported from an earlier study on sight and daily activities; the article itself tried grey pictures only
+R f § un § - § Haymes and others 2002, Relationship between vision impairment and ability to perform activities of daily living § su § nd
+L BLIND b210 - § c § people with a vision impairment § The article is on people with a vision impairment and what lets them see elements of a building

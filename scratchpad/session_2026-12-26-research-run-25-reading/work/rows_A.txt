@@ -1,0 +1,198 @@
+@a1 head
+Q overhead cuckoo-chirp type signals that have been installed|no longer the recommended standard in the US.
+S T336 q § no longer the recommended standard in the US
+C signals over a street crossing that tell one direction from the other by two bird calls; before 2012
+R f § un § - § research completed since 1988, including an ACB survey in 1998 § su § nd
+{Ab}
+
+@a2 head
+Q First, we learned that the cuckoo-chirp signals resulted|people made incorrect decisions.
+S T336 q § cuckoo-chirp signals resulted in incorrect decisions about which street had the walk signal
+C street crossing whose two directions are told apart by two different tones; found in tests and a survey since 1988 that the chapter does not describe
+R f § un § - § research completed since 1988, including an ACB survey in 1998, described in Accessible Pedestrian Signals: A Guide to Best Practice, Appendix C § su § nd
+H “two-tone” systems of signals § First, we learned that the cuckoo-chirp signals resulted in incorrect decisions about which street had the walk signal § unnamed § unnamed
+{Ab}
+
+@a3 head
+Q There was no advantage to overhead mounted signals|disturbing to neighbors.
+S T336 q § no advantage to overhead mounted signals, in terms of providing directional guidance for crossing
+C sound signal hung over a street crossing, against one at the push button; from tests that the chapter does not describe
+R f § un § - § research completed since 1988, including an ACB survey in 1998, described in Accessible Pedestrian Signals: A Guide to Best Practice, Appendix C § su § nd
+{Ab}
+
+@a4 new
+Q They are a part of the pushbutton|automatic volume adjustment.
+S T336 q § pushbutton locator tones, audible and vibrotactile walk indications, tactile arrows, and automatic volume adjustment
+C signal built into the push button of a street crossing: the parts that it should have, beside the crossing it speaks for; before 2012
+R own
+{Ab}
+
+@a5 tone
+Q The pushbutton locator tones repeat constantly at once per second|whichever is less.
+S V:tone q § repeat constantly at once per second
+S P:heard r § 6 to 12 § ft § between § § or as far as the building line, if that is less
+C tone by which the push button of a street crossing is found; the chapter says what is supposed to be, by a standard it does not name here; before 2012
+R c § ca § - § a standard the passage does not name ("are supposed to be") § su § nd
+{Ab}
+
+@a6 tone
+Q The quieter locator tone allows you to hear traffic sounds better.
+S V:tone q § quieter locator tone allows you to hear traffic sounds better
+C tone by which the push button of a street crossing is found, not meant to be heard much before the corner or all the way across
+R own
+{Ab}
+
+@a7 arrow
+Q There is a raised tactile arrow either on the pushbutton|direction of travel on the crosswalk.
+S T337 q § supposed to be installed so that it lines up with the direction of travel on the crosswalk
+C push button of a street crossing; the arrow on the button itself or on its housing; before 2012
+R own
+{Ab}
+
+@a8 arrow
+Q Beginning in early 2012, the Manual of Uniform|tactile arrow on the pushbutton.
+S T337 q § new APS installations have a tactile arrow on the pushbutton
+C push button of a street crossing, newly installed from 2012 on, in the United States; what the chapter says of a rule then to come
+R f § ca § - § Manual of Uniform Traffic Control Devices (MUTCD) § su § nd
+{Ab}
+
+@a9 walk
+Q The rapid tick is supposed to be used at locations|which street has the walk.
+S T336 q § If it’s impossible to separate the pushbuttons 10 feet or more, a speech message is needed in order to tell which street has the walk
+S P:apart n § 10 § ft § >= § § for a ticking sound to say walk; closer together a spoken message is needed
+C two push buttons on one street corner, beside the crossings they speak for; before 2012
+R c § ca § - § a standard the passage does not name ("is supposed to be used") § su § nd
+{Ab}
+
+@a10 walk
+Q These requirements are based on research that found the rapid tick|listening to the rapid tick indications.
+S T336 q § the rapid tick to be more detectable in traffic noise and to result in more accurate and faster decisions by pedestrians who were blind
+C sound that says walk at a street crossing: rapid ticking against a spoken message; the tests are described elsewhere
+R f § un § - § research described in Accessible Pedestrian Signals: A Guide to Best Practice, Appendix C § su § nd
+L BLIND b210 A-NOSIGHT § n § pedestrians who were blind
+
+@a11 walk
+Q Speech messages seem very user-friendly|listening to the rapid tick indications.
+S T336 q § have to be louder to be detected and understood, require users to understand English and know the street names, and result in somewhat slower crossing decisions
+C spoken message that says walk at a street crossing, against rapid ticking; the tests are described elsewhere
+R f § un § - § research described in Accessible Pedestrian Signals: A Guide to Best Practice, Appendix C § su § nd
+H Speech messages § Speech messages seem very user-friendly, but have to be louder to be detected and understood § unnamed § unnamed
+{Ab}
+
+@a12 vibro
+Q The arrow, on the pushbutton or the pushbutton housing, vibrates|in order to feel it.
+S T336 q § vibrates for the entire time the visual Walk or ‘walking man’ symbol is displayed
+C signalled street crossing; it is felt only while the hand lies on the arrow
+R own
+{Ab}
+L DEAFBLIND b230 A-TACTILE § c § Vibrotactile walk indications § {db}
+
+@a13 volume
+Q A pushbutton-integrated APS also responds to sound around it|when traffic is quieter.
+S T336 q § getting louder when traffic is loud and quieter when traffic is quieter
+C sound of a push button at a street crossing; before 2012
+R own
+{Ab}
+
+@a14 place
+Q The ideal location of pushbutton-integrated APS|two pushbuttons on one pole.
+S T336 q § on two separated poles, rather than with two pushbuttons on one pole
+C push buttons for the two crossings of one street corner
+R own
+{Ab}
+
+@a15 place
+Q The US Access Board’s draft guidelines call for|farthest from the parallel street.
+S T336 q § installed on a pole on the side of the ramp landing, farthest from the parallel street
+C push button of a street crossing; what the chapter reports of the draft of the federal guidelines, before 2012
+R f § ca § - § draft guidelines of the US Access Board for the public right-of-way § su § nd
+{Ab}
+
+@a16 place
+Q The location of APS is not very consistent now|as well as features.
+S T336 q § not very consistent now
+C where push buttons stand at street crossings in the United States, before 2012
+R f § un § self § - § su § nd
+H consistency in installation as well as features § The location of APS is not very consistent now, but we need to work toward consistency in installation as well as features § standard § inferred
+{Ab}
+
+@a17 using
+Q The arrows should be, but are not always|direction to cross.
+S T337 q § should be, but are not always, aligned with the direction of travel on the crosswalk
+C arrow to be felt on the push button of a street crossing; before 2012
+R f § un § self § - § su § nd
+H aligned with the direction of travel on the crosswalk § The arrows should be, but are not always, aligned with the direction of travel on the crosswalk § standard § inferred
+{Ab}
+
+@a18 using
+Q Because dog guides are trained to avoid obstacles|teaching the dog to locate the pole.
+S T336 q § may be reluctant to approach poles that support pedestrian pushbuttons
+C push button on a pole at a street crossing, for people who go with a guide dog
+R f § un § self § - § su § nd
+L BLIND b210 A-AT § n § dog guides
+
+@a19 count
+Q There is no consensus at this time within the blind|completing the crossing.
+S V:count q § no consensus at this time within the blind and visually impaired community
+C whether a signal should say aloud how many seconds are left to cross a street; before 2012
+R f § un § self § - § su § nd
+L BLIND b210 A-NOSIGHT § n § blind and visually impaired community
+
+@a20 count
+Q Some advocates believe that only during the WALK interval|ability to hear cars.
+S V:count q § not as important to them, because of the possible negative effect on their ability to hear cars
+C voice that counts down the seconds left to cross a street; one of two views among people who speak for blind people, as the chapter reports it
+R f § un § self § - § su § nd
+{Ab}
+
+@a21 count
+Q On the other hand, there are advocates who believe|surprised by the ending of the cycle.
+S V:count q § they have the right to all the same information that is made available to persons who are sighted, such as the length of time remaining during the pedestrian clearance interval
+C voice that counts down the seconds left to cross a street; the other of two views among people who speak for blind people, as the chapter reports it, who also hold that it helps to walk straight across
+R f § un § self § - § su § nd
+{Ab}
+
+@a22 count
+Q 1. The speech message of the audible countdown might be mistaken|flashing Don’t Walk.
+S V:count q § might be mistaken for the Walk signal
+C voice that counts down the seconds left to cross a street; the authors' first reason against it; before 2012
+R f § un § self § - § su § nd
+H speech message of the audible countdown § The speech message of the audible countdown might be mistaken for the Walk signal by persons who approach during the flashing Don’t Walk interval § unnamed § unnamed
+{Ab}
+
+@a23 count
+Q The audible message could distract them from hearing traffic|while in the street.
+S V:count q § could distract them from hearing traffic, particularly quiet vehicles
+C voice that counts down the seconds left to cross a street, loud enough to be heard all the way across; the authors' second reason against it; before 2012
+R f § un § self § - § su § nd
+H audible countdown § The audible message could distract them from hearing traffic, particularly quiet vehicles § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § Pedestrians who are blind generally want to be able to hear traffic while crossing the street § The sentence before it says who is meant
+
+@a24 count
+Q 3. Pedestrians who have vision impairments, without access|conflicting traffic commenced.
+S V:count q § resulting in their beginning to cross just as conflicting traffic commenced
+C voice that counts down the seconds left to cross a street, taken for the time until one may start; reported cases that the chapter does not name
+R f § un § - § reports the chapter does not name ("have been reported") § su § nd
+H countdown § have been reported to assume that the countdown was counting down the time until the beginning of the walk interval § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § Pedestrians who have vision impairments
+
+@a25 count
+Q 5. Pedestrians with visual impairments are not usually able|usable or advantageous.
+S V:count q § may not provide information that is usable or advantageous
+C voice that counts down the seconds left to cross a street that the person has not crossed before; before 2012
+R f § un § self § - § su § nd
+L BLIND b210 A-NOSIGHT § n § Pedestrians with visual impairments
+
+@a26 count
+Q It has been documented that providing a louder locator tone|(Scott, Barlow, Bentzen, Bond, and Grubbe, 2008).
+S V:tone q § improves accuracy for pedestrians who are blind in completing crossings within the crosswalk
+C louder tone from the far end of a crossing while the signal flashes don't walk, given when the button is held down
+R f § mp § - § Scott, Barlow, Bentzen, Bond, and Grubbe, 2008, Accessible Pedestrian Signals at complex intersections: Effects on blind pedestrians § su § nd
+L BLIND b210 A-NOSIGHT § n § pedestrians who are blind
+
+@a27 count
+Q For all of these reasons, at least until there is further research|special signalization or geometric situations.
+S V:count q § APS sounds should be restricted to
+C sounds of a signal at a street crossing: one for walk, the tone by which the button is found, which may be made louder to guide people across, and street names; the authors' view, on which blind people do not agree, as the chapter says; before 2012
+R own
+{Ab}

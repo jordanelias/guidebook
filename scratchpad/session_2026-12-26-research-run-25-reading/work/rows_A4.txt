@@ -1,0 +1,7 @@
+@c2 other
+Q Some additional features may be provided, activated by|additional time to cross the street.
+S T342 q § additional time to cross the street
+C signalled street crossing whose push button gives more when it is held down for over a second; one of three things it may then give; before 2012
+R f § un § self § - § su § nd
+{Ab}
+L BLIND d460 A-TIME § c § additional time to cross the street § People who do not see start later and cannot judge how far it still is

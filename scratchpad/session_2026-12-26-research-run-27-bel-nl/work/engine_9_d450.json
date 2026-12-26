@@ -1,0 +1,177 @@
+[
+ {
+  "value_min": 900.0,
+  "value_max": null,
+  "value_unit": "mm",
+  "value_note": "value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in mm, the canonical unit of its kind, converted from the stated 'cm', 'mm'; the figure is taken from a building rule or standard, and no study is recorded as confirming it",
+  "value_notations": [
+   {
+    "notation": "mm",
+    "min": "900",
+    "max": null,
+    "min_mark": "converted",
+    "max_mark": null,
+    "stated": false,
+    "exact": true
+   },
+   {
+    "notation": "cm",
+    "min": "90",
+    "max": null,
+    "min_mark": "stated",
+    "max_mark": null,
+    "stated": true,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "higher_is_better",
+  "direction_ref_id": "REF-00468",
+  "direction_is_our_judgment": false,
+  "direction_lapsed": null,
+  "direction_lapsed_why": null,
+  "rule_graded": [],
+  "parameter_id": 9,
+  "lens": {
+   "identity_code": null,
+   "icf_code": "d450",
+   "needs_code": null
+  },
+  "lens_key": "d450",
+  "slug": "threshold-door-hardware",
+  "note": "",
+  "state": "stated",
+  "design_scale": "universal",
+  "tier_basis": "T4-6-only(regulatory_stratum_only)",
+  "governing_refs": [
+   "REF-00139",
+   "REF-01018",
+   "REF-01120",
+   "REF-01234"
+  ],
+  "supporting_refs": [],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 1,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25cb",
+  "excluded_not_publishable": [],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "thin_extractions": [
+   7220
+  ],
+  "n_findings_left_out": 0,
+  "excluded_unusable": [],
+  "pending_for_direction": false,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "2ce10c26dea735e60aa1598e1c805e6bcf894c0cacefbb0dbf005a322faad832",
+  "n_sources": 4,
+  "n_extractions_in_lens": 4,
+  "n_extractions_outside_lens": 160,
+  "unkeyed_models": [
+   "identity_code",
+   "needs_code"
+  ],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-00139",
+   "REF-01018",
+   "REF-01120",
+   "REF-01234"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "This is a floor claim: overturned if the cited editions are superseded. It never becomes a best-practice claim by more codes agreeing; only T1/Co-1/T2/Co-2 evidence can do that (\u00a72.7).",
+  "gates": [
+   {
+    "gate_id": 17,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "The 900 mm is from a German rule for workplaces, for a door on an escape route that people with a walking aid or a wheelchair use. It holds for up to 20 people and where nobody comes the other way; for more people the route may not be narrowed below 1000 mm, and where people with disabilities meet it is to be 1500 mm wide. The other rules held for people who walk with difficulty are for toilet stalls (800 and 850 mm) and for rooms of a home reached by stairs (750 mm). No study held says how wide a door these people need: in a Danish test two of ten people with a rollator had slight trouble at a kitchen door of 850 mm."
+   }
+  ],
+  "convergence": {
+   "status": "single_axis",
+   "clinical": [],
+   "co1": [],
+   "co2": [],
+   "downw": [],
+   "disc": [
+    "REF-00139",
+    "REF-01018",
+    "REF-01120",
+    "REF-01234"
+   ],
+   "rationale": "regulatory stratum only (T4-6): convergence-not-evidence (tier-system.md \u00a73). Code-only determination, stated at its tier's marker (owner 2026-12-14, OD-96); 1 T4-5 and 3 T6 source(s)",
+   "synth": null
+  },
+  "confidence": {
+   "present": [
+    "Tier 4-5 standards (1)",
+    "Tier 6 statutory codes (3)"
+   ],
+   "absent": [
+    "No Tier 1 clinical",
+    "No Co-1",
+    "No Tier 2 synthesis",
+    "No Co-2 CPG",
+    "No Tier 3 clinical"
+   ],
+   "basis": "Regulatory-stratum synthesis (1 T4-5 and 3 T6 source(s)). NOT an evidence-anchored best practice: no anchoring dimension exists."
+  },
+  "gap_register_id": null,
+  "specification_id": 161,
+  "convergence_id": 161,
+  "source_records": [
+   {
+    "ref_id": "REF-00139",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01018",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01120",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01234",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   }
+  ]
+ }
+]

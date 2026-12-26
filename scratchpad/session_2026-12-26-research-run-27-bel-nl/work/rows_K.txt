@@ -1,0 +1,7 @@
+@k1 26 0
+Q Het is aan te raden om voor een verticale handgreep|80 cm boven de vloer bevindt.
+S T004 q § Het is aan te raden om voor een verticale handgreep te kiezen, zodat hij door alle bewoners kan worden gebruikt
+C handle of the entrance door of the building, in place of a J-shaped one; the same is asked of the doors along the way and in the home; {sh}
+R own
+{Lh}
+E It is advisable to choose a vertical handle, so that it can be used by all residents. In that case the handle shall be placed so that it is 80 cm above the floor.

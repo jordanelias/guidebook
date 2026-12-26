@@ -1,0 +1,17 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-24-contrast-and-usa-en/work/last.json",
+ "rows": [
+  {
+   "id": 7807,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The same section limits this benefit: 3.2.5 (p. 69) says the purpose of a ramp 'is defeated, however, by ramps that are too narrow or conﬁgured with excessive switchbacks', and p. 62 says 'Depending on their configuration, ramps and stairs can create major mobility problems'. The setting gives the benefit for any ramp.",
+     "correct": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University; change of level on a way; as against stairs; not where the ramp is too narrow or has excessive switchbacks (3.2.5)"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

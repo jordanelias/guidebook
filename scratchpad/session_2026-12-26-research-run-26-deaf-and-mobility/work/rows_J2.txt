@@ -1,0 +1,31 @@
+@k59 十一 1-6ホ
+Q その前後の通路との色の明度|識別できるものとすること。
+S T571 q § その前後の通路との色の明度、色相又は彩度の差が大きいことによりその存在を容易に識別できる
+C every ramp on a path on the plot of a building used by many people, whatever its height and slope; no measure of the difference is given; {gj}
+R own
+L BLIND b210 A-NOSIGHT § c § 容易に識別できる § {see}
+E Its presence shall be made easy to distinguish by a large difference in lightness, hue or saturation of colour from the passage before and after it.
+
+@k1 十一 3
+Q この場合において、勾配が十二分の一を超える傾斜がある部分には、両側に手すりを設けなければならない。
+S T134 q § 両側に手すりを設けなければならない
+C ramp steeper than 1:12 on a path on the plot of a building, allowed only where the minister has found that wheelchair users are not hindered; {gj}
+R own
+L MOB d450 A-STABLE § c § 両側に手すり § {hold}
+E In this case, in a sloped part whose gradient exceeds 1/12, handrails shall be provided on both sides.
+
+@k2 十 2-2イ
+Q 便所内に車椅子使用者用便房を設けること。
+S T009 q § 便所内に車椅子使用者用便房を設けること
+C toilet of a hotel guest room for wheelchair users; not where the storey has a toilet for the general public, one each for men and women where they are divided; {gj}
+R own
+L MOB d530 A-SELFCARE § n § 車椅子使用者
+E A toilet cubicle for wheelchair users shall be provided in the toilet.
+
+@k3 十四 2
+Q 前項の標識は、当該標識に表示すべき内容が容易に識別できるもの|でなければならない。
+S T233 q § 当該標識に表示すべき内容が容易に識別できるもの
+C signs that tell where accessible lifts, toilets and parking places are; the Japanese industrial standard Z 8210 holds where it has a sign for it; {gj}
+R own
+L MOB d460 A-PLAIN § c § 容易に識別できる § A plain sign tells where the lift, toilet or parking place that one can use is
+E The signs in the preceding paragraph shall be ones whose content is easy to make out (where that content is laid down in Japanese Industrial Standard Ｚ八二一〇, ones that conform to it).

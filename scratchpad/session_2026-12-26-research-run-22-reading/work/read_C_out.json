@@ -1,0 +1,270 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-22-reading/work/read_C.json",
+ "rows": [
+  {
+   "id": 7582,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence says what the association wants ('We should be able to board ...'), as the next sentence does (7583, rightly a claim), and the setting itself says 'what the association asks'. It reports no measured or stated failing.",
+     "correct": "claim"
+    },
+    {
+     "field": "harm",
+     "problem": "The sentence does not say that announcements by loudspeaker hurt, endanger or shut anyone out; it asks for boarding without that worry. The mark belongs with a finding only.",
+     "correct": "0"
+    },
+    {
+     "field": "value",
+     "problem": "Cut off from 'We should be able to', the words read as if people now board without worry.",
+     "correct": "We should be able to board airplanes and trains without worrying about gate changes or delays in boarding which are announced over the PA system"
+    }
+   ]
+  },
+  {
+   "id": 7583,
+   "ok": true
+  },
+  {
+   "id": 7584,
+   "ok": true
+  },
+  {
+   "id": 7585,
+   "ok": true
+  },
+  {
+   "id": 7586,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source does not limit this to rooms where people sign; it says 'environmental factors' and 'Deaf people'. 'Communicate' also takes in lip-reading, which the provision's own definition names.",
+     "correct": "lighting, as an environmental factor, wherever Deaf people communicate; the association's reading of the principle of tolerance for error; Canada"
+    }
+   ]
+  },
+  {
+   "id": 7587,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source does not limit this to rooms where people sign; it says 'environmental factors' and 'Deaf people'. The visual noise, eye strain and fatigue are stated without tying them to signing.",
+     "correct": "wallpaper, curtains and wall paint, as environmental factors, no kind of room named; the association's reading of the principle of tolerance for error; Canada"
+    }
+   ]
+  },
+  {
+   "id": 7588,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source does not limit this to rooms where people sign; it says 'environmental factors' and 'Deaf people'. The visual noise, eye strain and fatigue are stated without tying them to signing.",
+     "correct": "wall paint colours, as an environmental factor, no kind of room named; which colours is not said; the association's reading of the principle of tolerance for error; Canada"
+    }
+   ]
+  },
+  {
+   "id": 7589,
+   "ok": true
+  },
+  {
+   "id": 7590,
+   "ok": true
+  },
+  {
+   "id": 7591,
+   "ok": true
+  },
+  {
+   "id": 7592,
+   "ok": true
+  },
+  {
+   "id": 7593,
+   "ok": true
+  },
+  {
+   "id": 7594,
+   "ok": true
+  },
+  {
+   "id": 7595,
+   "ok": true
+  },
+  {
+   "id": 7596,
+   "ok": true
+  },
+  {
+   "id": 7597,
+   "ok": true
+  },
+  {
+   "id": 7598,
+   "ok": true
+  },
+  {
+   "id": 7599,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage is on every person who cannot rely on audible alarms. The paper names Deaf-Blind people among those it speaks for (title; THE ISSUE: 'an unequal and unsafe emergency notification system for Deaf, deafened, Deaf-Blind, Hard of Hearing ... individuals'), and rows 7602, 7607, 7612 and 7616 are linked on that ground.",
+     "correct": "add DEAFBLIND and A-TACTILE (context), as in row 7612"
+    }
+   ]
+  },
+  {
+   "id": 7600,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sentence also says 'national standards' do not mandate it, and that some provisions for visual alarms exist in certain jurisdictions and building types; the setting names the two codes only.",
+     "correct": "homes and places for the public; national standards, the National Building Code and the National Fire Code of Canada as they stood in December 2024; some provisions for visual alarms exist in certain jurisdictions and building types"
+    },
+    {
+     "field": "groups",
+     "problem": "The passage speaks of vibrating alerts too. The paper names Deaf-Blind people among those it speaks for (title; THE ISSUE: 'an unequal and unsafe emergency notification system for Deaf, deafened, Deaf-Blind, Hard of Hearing ... individuals'), and rows 7602, 7607, 7612 and 7616 are linked on that ground.",
+     "correct": "add DEAFBLIND and A-TACTILE (context), as in row 7612"
+    }
+   ]
+  },
+  {
+   "id": 7601,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage is on every person who cannot hear alarms, and follows directly on the sentence that names Deaf-Blind people. The paper names Deaf-Blind people among those it speaks for (title; THE ISSUE: 'an unequal and unsafe emergency notification system for Deaf, deafened, Deaf-Blind, Hard of Hearing ... individuals'), and rows 7602, 7607, 7612 and 7616 are linked on that ground.",
+     "correct": "add DEAFBLIND and A-TACTILE (context), as in row 7612"
+    }
+   ]
+  },
+  {
+   "id": 7602,
+   "ok": true
+  },
+  {
+   "id": 7603,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage speaks of vibrating alerts too. The paper names Deaf-Blind people among those it speaks for (title; THE ISSUE: 'an unequal and unsafe emergency notification system for Deaf, deafened, Deaf-Blind, Hard of Hearing ... individuals'), and rows 7602, 7607, 7612 and 7616 are linked on that ground.",
+     "correct": "add DEAFBLIND and A-TACTILE (context), as in row 7612"
+    }
+   ]
+  },
+  {
+   "id": 7604,
+   "ok": true
+  },
+  {
+   "id": 7605,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage speaks of vibrating features too. The paper names Deaf-Blind people among those it speaks for (title; THE ISSUE: 'an unequal and unsafe emergency notification system for Deaf, deafened, Deaf-Blind, Hard of Hearing ... individuals'), and rows 7602, 7607, 7612 and 7616 are linked on that ground.",
+     "correct": "add DEAFBLIND and A-TACTILE (context), as in row 7612"
+    }
+   ]
+  },
+  {
+   "id": 7606,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The sentence just before is on 'the safety of DDDBHHD+ individuals during emergencies'. The paper names Deaf-Blind people among those it speaks for (title; THE ISSUE: 'an unequal and unsafe emergency notification system for Deaf, deafened, Deaf-Blind, Hard of Hearing ... individuals'), and rows 7602, 7607, 7612 and 7616 are linked on that ground.",
+     "correct": "add DEAFBLIND and A-TACTILE (context), as in row 7612"
+    }
+   ]
+  },
+  {
+   "id": 7607,
+   "ok": true
+  },
+  {
+   "id": 7608,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "This row holds the visual signal (strobes) only. DEAFBLIND and A-TACTILE rest on the words 'Vibrating or tactile alerts', which are row 7607's item; a strobe is not felt, so the basis does not warrant the link here.",
+     "correct": "remove DEAFBLIND and A-TACTILE; keep DEAF, b230, A-NOSOUND"
+    }
+   ]
+  },
+  {
+   "id": 7609,
+   "ok": true
+  },
+  {
+   "id": 7610,
+   "ok": true
+  },
+  {
+   "id": 7611,
+   "ok": true
+  },
+  {
+   "id": 7612,
+   "ok": true
+  },
+  {
+   "id": 7613,
+   "ok": true
+  },
+  {
+   "id": 7614,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage asks for visual/vibrating alarms, as 7612 does. The paper names Deaf-Blind people among those it speaks for (title; THE ISSUE: 'an unequal and unsafe emergency notification system for Deaf, deafened, Deaf-Blind, Hard of Hearing ... individuals'), and rows 7602, 7607, 7612 and 7616 are linked on that ground.",
+     "correct": "add DEAFBLIND and A-TACTILE (context), as in row 7612"
+    }
+   ]
+  },
+  {
+   "id": 7615,
+   "ok": true
+  },
+  {
+   "id": 7616,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "REF-01241, OUR RECOMMENDATIONS, 2",
+   "page": null,
+   "quote": "Any building intended to serve or accommodate people who may not receive audible alerts",
+   "what": "The third of the four places where audio + visual alarms, and where appropriate vibrating devices, are asked for. The other three have rows (7609, 7610, 7611); this one stands only in their setting."
+  },
+  {
+   "clause": "REF-01241, BACKGROUND, 1",
+   "page": null,
+   "quote": "Ontario , for example, introduced requirements for visual fire alarms in certain multi-unit residential buildings in 2015.",
+   "what": "The favourable case beside the findings that national codes fall short; no row holds it."
+  },
+  {
+   "clause": "REF-01241, BACKGROUND, 2",
+   "page": null,
+   "quote": "Visual (strobe) devices are covered separately under CAN/ULC-S526 , but this standard is not uniformly referenced in federal or provincial codes for residential environments.",
+   "what": "The shortfall for the visual device standard; 7605 holds only its counterpart, CAN/ULC-S531."
+  },
+  {
+   "clause": "REF-01240, Perceptible Information",
+   "page": null,
+   "quote": "The principle applies to all information. Non-Deaf people have no right to decide what information Deaf people will be allowed to receive in accessible format; if they get the full information, then we must get it, too. Anything less is discrimination.",
+   "what": "The duty that Deaf people get the full information; 7585 holds only the forms it may take."
+  }
+ ]
+}

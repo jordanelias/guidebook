@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-25-reading",
+ "artifact": "sessions/session_2026-12-26-research-run-25-reading.md",
+ "doctrine_sha": "c9d8c0d",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-25-reading.md",
+   "reason": "The record covers one reading run: three sources read whole and judged, no keyword search, eleven live answers worked out again, every row marked verified read by another instance, one independent critic of another model (adversarial pass 52), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The run made no search for disabled people's own work of its own; the searches of earlier sessions stand for it, and the written exemption of the check on R1 was used to say so."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The critic read one of run 22's two repair migrations only in parts and none of run 24's; the adjudicator read most of the rest, not the lists of figures behind the answers."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The American guidelines were first filed as binding nobody without a look at whether they had been adopted; the pages were fetched only after the critic objected."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Eight cells on worked-out answers were changed by hand and logged, six of them on answers that were then replaced."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The lead on autistic people's own work could not be read; an archived copy was not fetched because the environment's safety check refused it."
+  }
+ ],
+ "bias_direction": "Two of the three sources are rules, which give least measures and name few groups; blind people speak through two mobility teachers writing for their organisation; wheelchair users stand in most rows by inference from the measure.",
+ "independent_reviewer_counterclaim": "The strongest objection was that the American street guidelines stood a tier too low on a condition, adoption, that the run said it had not checked.",
+ "verdict": "DEVIATION-LOGGED"
+}

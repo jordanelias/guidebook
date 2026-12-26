@@ -1,0 +1,283 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-2/work/read_A.json",
+ "rows": [
+  {
+   "id": 8420,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'where a person is inside the opening for longer' is a reason the source does not give; 404.2.3 states only the depth.",
+     "correct": "opening more than 610 mm deep; for a shallower door opening the same rule asks for 815 mm"
+    },
+    {
+     "field": "subject",
+     "problem": "The definition filed under measures a reveal, from the wall face to the door leaf. 404.2.3 measures the depth of the whole opening one passes through ('Openings more than 24 inches (610 mm) deep').",
+     "correct": "depth of the opening passed through, whole thickness, not the distance from wall face to door"
+    }
+   ]
+  },
+  {
+   "id": 8421,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'other doors in the same rules have 815 mm' is not so: openings deeper than 610 mm have 915 mm (404.2.3) and side doors of platform lifts 1065 mm (410.6). The table also has a third case besides middle and side: 'Any' door location, 915 mm, in the deeper cars.",
+     "correct": "passenger lift: the table gives the clear width of the lift's door together with the inside measures of the car, by where the door stands (in the middle, to one side, or anywhere in the deeper cars); the usual door opening in the same rules has 815 mm"
+    }
+   ]
+  },
+  {
+   "id": 8422,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'where a wheelchair must turn to come in or go out' is the recorder's reason; 410.6 gives none.",
+     "correct": "platform lift with its door or gate in the side; a door at the end has 815 mm"
+    }
+   ]
+  },
+  {
+   "id": 8423,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'every other entrance and door used by many people has 90 cm by paragraph 1' claims too much: paragraph 1 leaves out doors of lift cars and shafts, toilets and bathrooms, and where two or more entrances stand side by side asks it of one at least. The 80 cm holds for the compartment for wheelchair users and for the entrance of the toilet that contains it (art. 9 (1) ii).",
+     "correct": "one at least of the entrances used by many people that lead straight outdoors at ground level, in the higher standard of Japan; the other entrances and doors used by many people have 90 cm by paragraph 1 (not those of lifts, toilets and bathrooms; of entrances side by side, one at least), and the doors of a toilet compartment for wheelchair users, and of the toilet that holds it, 80 cm"
+    }
+   ]
+  },
+  {
+   "id": 8424,
+   "ok": true
+  },
+  {
+   "id": 8425,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out note (b), which says what 'used by the general public' means and so when the 1000 mm holds: office buildings count only with a net floor area per floor over 200 m2. And not all other doors of the table have 800 or 825 mm: the door of a Changing Places toilet has 1000 mm.",
+     "correct": "outside doors, and lobby doors at the entrance, of buildings that the general public uses, Ireland (among them day centres, hotels, institutional buildings, places of assembly, shops, shopping centres, and office buildings with a net floor area per floor above 200 m2); for the other doors the table has 800 or 825 mm, by the way one comes to them, and 1000 mm for the door of a Changing Places toilet"
+    }
+   ]
+  },
+  {
+   "id": 8426,
+   "ok": true
+  },
+  {
+   "id": 8427,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the emergency exits, which art. 6 par. 1 puts under the same rule ('Les sorties de secours repondent aux memes caracteristiques que la porte d'entree'). As written, the relation from 267 says the 0.95 m holds only for one entrance door, which is too narrow.",
+     "correct": "one entrance door at least, and the emergency exits, of a building in Brussels that must be accessible; the doors inside the same building have 0.85 m"
+    }
+   ]
+  },
+  {
+   "id": 8428,
+   "ok": true
+  },
+  {
+   "id": 8429,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'where a wheelchair must turn to come in or go out' is not in the source; 3.8.3.7 (1) c gives no reason.",
+     "correct": "platform lift in Nova Scotia with its door or gate at either end of the long side; a door on the short side has 850 mm"
+    }
+   ]
+  },
+  {
+   "id": 712,
+   "ok": true
+  },
+  {
+   "id": 713,
+   "ok": true
+  },
+  {
+   "id": 342,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "4.1 makes these areas the basis only 'soweit nicht in nachfolgenden Abschnitten andere Masse genannt werden oder nutzungsbedingt erforderlich sind (z. B. fuer Sportrollstuehle)'; the setting leaves this exception out.",
+     "correct": "circulation area (Bewegungsfläche) of the infrastructure of a publicly accessible building, for change of direction and manoeuvring, unless a later section names another measure or the use needs one (sports wheelchairs, for example); a square of 150 cm by 150 cm (side length), not a circle"
+    }
+   ]
+  },
+  {
+   "id": 343,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "4.1 makes these areas the basis only 'soweit nicht in nachfolgenden Abschnitten andere Masse genannt werden oder nutzungsbedingt erforderlich sind'; the setting leaves this exception out.",
+     "correct": "circulation area (Bewegungsfläche) of the shared ways of a building with barrier-free dwellings, up to the entrance of the dwellings, for change of direction and manoeuvring, unless a later section names another measure or the use needs one; a square of 150 cm by 150 cm (side length), not a circle"
+    }
+   ]
+  },
+  {
+   "id": 344,
+   "ok": true
+  },
+  {
+   "id": 298,
+   "ok": true
+  },
+  {
+   "id": 299,
+   "ok": true
+  },
+  {
+   "id": 308,
+   "ok": true
+  },
+  {
+   "id": 315,
+   "ok": true
+  },
+  {
+   "id": 270,
+   "ok": true
+  },
+  {
+   "id": 274,
+   "ok": true
+  },
+  {
+   "id": 292,
+   "ok": true
+  },
+  {
+   "id": 306,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The clause says 'pourvu d'une aire de manoeuvre de 1,5 metre est obligatoire', a plain figure with no 'minimum'; the same chapter writes 'minimum' where it means it (art. 415/2, 415/11).",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 5421,
+   "ok": true
+  },
+  {
+   "id": 2758,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "5 mm is one of the ways 2.2 allows, not the limit in every case: the threshold may instead be level, or have a ramp no steeper than 1:8 within the door jamb, and where none of these keeps the weather out, an outside door with a raised sill may have a lip of up to 15 mm (2.2 (a), (c), (d)). The clause concerns the one entrance door that 2.1 asks for.",
+     "correct": "the entrance door of a home that must have the clear width (at least one), rounded or bevelled lip; one way among others: a level threshold, a ramped one no steeper than 1:8, or, where these would let water in, a raised sill with a lip of up to 15 mm"
+    }
+   ]
+  },
+  {
+   "id": 2379,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception of the same clause is left out: an existing or altered threshold may be 19 mm high if bevelled on both sides no steeper than 1:2 (row 2380). Above 6.4 mm the edge must be bevelled (303, to which the clause points).",
+     "correct": "door on an accessible route; above 6.4 mm bevelled no steeper than 1:2; an existing or altered threshold may be 19 mm high if bevelled on each side no steeper than 1:2"
+    }
+   ]
+  },
+  {
+   "id": 1808,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The level is missing: 1.6 m is what the disabled people's organisation NHF recommends ('NHF anbefaler snusirkel-diameter 1,6 m', page image p0003, PDF p. 4), for toilets of universal design, above the 1.5 m that the building rule requires.",
+     "correct": "toilet and bathroom of universal design in a building for the public or a workplace: in front of the toilet and the washbasin; room for a manual and a powered wheelchair; recommended by the Norwegian disabled people's organisation NHF. The building rule quoted on page 2 has 1.5 m (extraction 1797)"
+    }
+   ]
+  },
+  {
+   "id": 2610,
+   "ok": true
+  },
+  {
+   "id": 2366,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Exception 1 of 404.2.3 is left out: in alterations a projection of up to 16 mm into the required clear width is permitted for the latch side stop.",
+     "correct": "opening more than 610 mm deep; in alterations the stop on the latch side may project up to 16 mm into it"
+    }
+   ]
+  },
+  {
+   "id": 2415,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Table 407.4.1 ties the 1065 mm to a car 2030 mm wide and 1295 mm deep. In its deeper cars (1370 by 2030 mm, 1525 by 1525 mm) the door may stand anywhere, the middle included, and has 915 mm; so a door in the middle does not always need 1065 mm.",
+     "correct": "passenger lift with a door in the middle, in a car 2030 mm wide and 1295 mm deep; in the deeper cars of the same table a door anywhere has 915 mm"
+    }
+   ]
+  },
+  {
+   "id": 2418,
+   "ok": true
+  },
+  {
+   "id": 2442,
+   "ok": true
+  },
+  {
+   "id": 8111,
+   "ok": true
+  },
+  {
+   "id": 175,
+   "ok": true
+  },
+  {
+   "id": 6780,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception for existing buildings is left out: where the width is not practicable in an existing building it may be as little as 750 mm, unless the frontage and entrance doors are being replaced (2.2.4 (a); row 7158).",
+     "correct": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; outside doors, and lobby doors at the entrance, of buildings used by the general public (among them day centres, hotels, institutional buildings, places of assembly, shops, shopping centres, and office buildings with a net floor area per floor above 200 m2); in an existing building where this is not practicable, not less than 750 mm, unless the frontage and entrance doors are being replaced"
+    }
+   ]
+  },
+  {
+   "id": 6781,
+   "ok": true
+  },
+  {
+   "id": 267,
+   "ok": true
+  },
+  {
+   "id": 6008,
+   "ok": true
+  },
+  {
+   "id": 6241,
+   "ok": true
+  }
+ ],
+ "missing": [],
+ "direction": {
+  "ok": true,
+  "why": "REF-00468 states it. PDF p. 65: 'The 360-degree turning diameter would have to be increased to 2500 mm (a little over 98 in.) to accommodate our entire study sample', after saying that less than 50% of manual and powered chair users and no scooter user turned within the U.S. diameter. PDF p. 102: scooters need the largest turning spaces, manual chairs the least, and serving the 95th percentile would increase the current requirement by 575 mm (power chairs) or more (scooters). Limits: 2500 mm covers that report's own sample; the comparison sample (UDI, open floor) needed about 4200 mm. Nowhere do the two pages, or REF-01018 1.4.2 and 1.4.5, say that a larger turning space serves any disabled people worse; a word search of both whole texts found no such statement either. The only reservation in REF-00468 is the impact on space and cost (p. 102, and p. 87), not harm to a group. REF-01018 points the same way: 1800 x 1800 mm 'will be adequate for many wheelchairs, however some powered wheelchairs and scooters may require larger turning spaces' (this stands in 1.4.3, not 1.4.2, PDF p. 85), and more than 1500 x 1500 mm 'should be considered' where space permits (1.4.3.1 (a))."
+ }
+}

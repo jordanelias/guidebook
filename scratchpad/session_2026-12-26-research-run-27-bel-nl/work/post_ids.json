@@ -1,0 +1,65 @@
+{
+"c1": {
+"candidate_id": "928",
+"dry_run": false
+},
+"c2": {
+"candidate_id": "929",
+"dry_run": false
+},
+"c3": {
+"candidate_id": "930",
+"dry_run": false
+},
+"c4": {
+"candidate_id": "931",
+"dry_run": false
+},
+"c5": {
+"candidate_id": "932",
+"dry_run": false
+},
+"c6": {
+"candidate_id": "933",
+"dry_run": false
+},
+"c7": {
+"candidate_id": "934",
+"dry_run": false
+},
+"c8": {
+"candidate_id": "935",
+"dry_run": false
+},
+"c9": {
+"candidate_id": "936",
+"dry_run": false
+},
+"c10": {
+"candidate_id": "937",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1247",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1248",
+"dry_run": false
+},
+"bD": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"bH": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"bC": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+}
+}

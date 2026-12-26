@@ -1,0 +1,31 @@
+@n1 26 0
+Q De deur heeft een vrije doorgang van 95 cm|103 cm, opening van 110 cm.
+S T462 q § De deur heeft een vrije doorgang van 95 cm
+C entrance door of a block of flats with homes for people who use a wheelchair; the doors along the way have 85 cm; common frame of reference of the Brussels region (2025)
+R d § ca § - § - § su § nd
+{Lr}
+E The door has a clear passage of 95 cm, door leaf 103 cm, opening of 110 cm.
+
+@n2 27 1
+Q De deur heeft een vrije doorgang van 95 cm|opening van 110 cm.
+S T462 q § De deur heeft een vrije doorgang van 95 cm
+C front door of a home for a person who uses a wheelchair; the doors inside the home have 85 cm; common frame of reference of the Brussels region (2025)
+R d § ca § - § - § su § nd
+{Lr}
+E The door has a clear passage of 95 cm, door leaf 103 cm, opening of 110 cm.
+
+@n3 38 10
+Q De deur heeft een vrije doorgang van 95 cm|opening van 110 cm.
+S T560 q § De deur heeft een vrije doorgang van 95 cm
+C door from a home to its terrace, balcony or garden; the doors inside the home have 85 cm; common frame of reference of the Brussels region (2025)
+R d § ca § - § - § su § nd
+{Lr}
+E The door has a clear passage of 95 cm, door leaf 103 cm, opening of 110 cm.
+
+@n4 34 8
+Q Een extra platte douchebak is aanvaardbaar|creëert.
+S T189 q § Een extra platte douchebak is aanvaardbaar als deze geen uitstekende rand van meer dan 1 cm creëert
+C rim of a shower tray in the bathroom of a home for a person who uses a wheelchair, not a threshold in a doorway; common frame of reference of the Brussels region (2025)
+R d § ca § - § - § su § nd
+{Lr}
+E An extra flat shower tray is acceptable if it creates no projecting edge of more than 1 cm.

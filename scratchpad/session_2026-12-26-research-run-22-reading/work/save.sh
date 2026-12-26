@@ -1,0 +1,2 @@
+cd /home/user/guidebook; S=$(cat scratchpad/CURRENT); python3 scripts/preserve_transcripts.py >/dev/null; python3 scratchpad/$S/work/mask.py | grep -v "invalid 0"
+git add transcripts/harness_0fa40cfc* scratchpad/$S retrieval-log/$S ':!retrieval-log/*/1102e5a073676187.html' ':!retrieval-log/*/70ab572d4bc7b704.html' ':!retrieval-log/*/fde8bb8c4aa3fe5a.pdf' ':!retrieval-log/*/1b210df8cc1fce69.pdf' ':!retrieval-log/*/d92caf664475da15.html' ':!retrieval-log/*/625b46448ea8c2dc.html' ':!retrieval-log/*/97302d48553378da.html'

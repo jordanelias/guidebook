@@ -1,0 +1,79 @@
+{
+"d1045": {
+"finding_id": 1045,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226095112_2026-12-26-research-run-23-contrast-and-listening.sql",
+"disposed_by_session": "session_2026-12-26-research-run-23-contrast-and-listening",
+"disposed_at": "2026-12-26 09:51"
+},
+"d1046": {
+"finding_id": 1046,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226095112_2026-12-26-research-run-23-contrast-and-listening.sql",
+"disposed_by_session": "session_2026-12-26-research-run-23-contrast-and-listening",
+"disposed_at": "2026-12-26 09:51"
+},
+"d1047": {
+"finding_id": 1047,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226095112_2026-12-26-research-run-23-contrast-and-listening.sql",
+"disposed_by_session": "session_2026-12-26-research-run-23-contrast-and-listening",
+"disposed_at": "2026-12-26 09:51"
+},
+"d1048": {
+"finding_id": 1048,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226095112_2026-12-26-research-run-23-contrast-and-listening.sql",
+"disposed_by_session": "session_2026-12-26-research-run-23-contrast-and-listening",
+"disposed_at": "2026-12-26 09:51"
+},
+"d1049": {
+"finding_id": 1049,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226095112_2026-12-26-research-run-23-contrast-and-listening.sql",
+"disposed_by_session": "session_2026-12-26-research-run-23-contrast-and-listening",
+"disposed_at": "2026-12-26 09:51"
+},
+"d1050": {
+"finding_id": 1050,
+"disposition": "REJECTED",
+"disposition_ref": "The two cells are right as they stand: no source that governs answers 29 to 39 is unverified (read in the provenance of each). That the engine will set the mark again when it next works the answers out is true and is GAP-1144, a fault of the software and not of the repair.",
+"disposed_by_session": "session_2026-12-26-research-run-23-contrast-and-listening",
+"disposed_at": "2026-12-26 09:51"
+},
+"d1051": {
+"finding_id": 1051,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "Accepted, not mended: no verb withdraws a relation, and rows are not deleted by hand. The rows 7651 and 7658 themselves are withdrawn. It waits on GAP-1076.",
+"disposed_by_session": "session_2026-12-26-research-run-23-contrast-and-listening",
+"disposed_at": "2026-12-26 09:51"
+},
+"d1052": {
+"finding_id": 1052,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226095112_2026-12-26-research-run-23-contrast-and-listening.sql",
+"disposed_by_session": "session_2026-12-26-research-run-23-contrast-and-listening",
+"disposed_at": "2026-12-26 09:51"
+},
+"d1053": {
+"finding_id": 1053,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226095112_2026-12-26-research-run-23-contrast-and-listening.sql",
+"disposed_by_session": "session_2026-12-26-research-run-23-contrast-and-listening",
+"disposed_at": "2026-12-26 09:51"
+},
+"d1054": {
+"finding_id": 1054,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226095112_2026-12-26-research-run-23-contrast-and-listening.sql",
+"disposed_by_session": "session_2026-12-26-research-run-23-contrast-and-listening",
+"disposed_at": "2026-12-26 09:51"
+},
+"close": {
+"pass_id": 50,
+"closed_at": "2026-12-26 09:51",
+"findings": 16,
+"unresolved": {},
+"database_only": {}
+}
+}

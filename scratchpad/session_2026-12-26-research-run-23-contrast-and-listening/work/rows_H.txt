@@ -1,0 +1,71 @@
+@h1 Results
+Q For all outcomes measure, all participants|with t-coil input.
+S T006 q § all participants produced significantly higher speech perception scores ( p < .001), higher confidence ( p < .001), and less effort ( p < .001) with t-coil input
+C {hall}, two of them with a separate loop receiver; loop against the microphone of the aid; speech at 70 dB, in quiet and in babble 10 dB softer at the middle of the seats
+R f § measurement_primary § self § - § field_observation § nd
+L DEAF b230 A-NOSOUND § c § with t-coil input § {ha}
+
+@h2 Results Table 1
+Q Speech test scores with microphone|98.63 ± 3.05
+S T006 q § Speech test scores with t-coil M ± SD 84.44 ± 19.79 78.70 ± 20.61 97.73 ± 4.22 98.63 ± 3.05
+C {hall}, two of them with a separate loop receiver; mean share of words or sentences heard rightly, in percent, in this order: single words in quiet, single words in noise, sentences in quiet, sentences in noise; the noise 10 dB softer than the speech at the middle of the seats
+R f § measurement_primary § self § - § field_observation § nd
+L DEAF b230 A-NOSOUND § c § with t-coil § {ha}
+
+@h3 Conclusion
+Q The use of t-coils should be recommended for most HAs users.|
+S T006 q § The use of t-coils should be recommended for most HAs users
+C hearing loops and the telecoil in the hearing aid together; people who use hearing aids; what the authors conclude from a test with 12 older people
+R c § measurement_primary § self § - § su § nd
+L DEAF b230 A-NOSOUND § n § HAs users
+
+@h4 Conclusion
+Q advocating the services and policy-making decisions|public areas.
+S T006 q § increase the number of hearing loop systems installed in public areas
+C public areas in the United States; what audiologists are to argue for
+R c § measurement_primary § self § - § su § nd
+L DEAF b230 A-NOSOUND § c § hearing loop systems § {ha}
+
+@h5 Method
+Q The strength of the loop system met|tested-seating locations.
+S T006 q § within ±3 dB in all tested-seating locations
+C {hall}; field strength of the loop measured at six seats, against the standard of 2012 the authors name
+R f § measurement_primary § self § - § instrumented_physical_measurement § nd
+L DEAF b230 A-NOSOUND § c § strength of the loop system § {ha}
+
+@h6 Introduction
+Q A one-decibel improvement in SNR corresponds|( Christensen, 2000 ).
+S P107 q § A one-decibel improvement in SNR corresponds to improvement by 6 to 12 percentage points in speech intelligibility in background noise
+C speech heard in background noise; taken from Christensen 2000
+R f § un § - § Christensen 2000 § su § nd
+L DEAF b230 A-NOSOUND § c § speech intelligibility in background noise § Said of older adults with hearing loss, who need speech further above the noise
+
+@h7 Introduction
+Q In general, the average SNR required|( Killion, 1997 ).
+S P107 q § the average SNR required to achieve a 50% word recognition score increases with increasing HL
+C speech heard in noise by people with hearing loss (HL); taken from Killion 1997
+R f § un § - § Killion 1997 § su § nd
+L DEAF b230 A-NOSOUND § n § with increasing HL
+
+@h8 Discussion
+Q In 1992, Ross found that any trivial|throughout the meeting area.
+S T396 q § any trivial change in distance can significantly reduce the received level of speech
+C meeting area, auditorium or lecture hall, speech without a listening system; taken from Ross 1992
+R f § un § - § Ross 1992 § su § nd
+L DEAF b230 A-NOSOUND § c § received level of speech § Said of older people with hearing loss in a meeting area or lecture hall
+
+@h9 Introduction
+Q These barriers pose serious problems even|mild HL
+S T050 q § These barriers pose serious problems even for listeners with mild HL
+C noisy places, with hearing aids alone
+R f § un § - § - § su § nd
+H noisy environments § barriers to listening to and understanding speech perception remain in noisy environments § unnamed § unnamed
+L DEAF b230 A-NOSOUND § n § listeners with mild HL
+
+@h10 Discussion
+Q despite the limitations of the hearing loop system|marginal sound quality)
+S T398 q § electromagnetic interference
+C hearing loops, heard through the telecoil of the hearing aid; also named: larger hearing aids and marginal sound quality
+R f § un § - § - § su § nd
+H the t-coil § the limitations of the hearing loop system (e.g., high cost) and the t-coil (e.g., electromagnetic interference § unnamed § unnamed
+L DEAF b230 A-NOSOUND § c § the t-coil § {ha}

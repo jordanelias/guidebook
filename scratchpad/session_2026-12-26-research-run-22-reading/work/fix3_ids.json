@@ -1,0 +1,26 @@
+{
+"a": {
+"extraction_id": 1725,
+"field": "root_ref_id",
+"old": "REF-01156",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"b": {
+"extraction_id": 1725,
+"field": "echo_of",
+"old": null,
+"new": "NS 11001-1:2009",
+"changed": true,
+"dry_run": false
+},
+"c": {
+"extraction_id": 1725,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+}
+}

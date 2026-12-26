@@ -1,0 +1,230 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-27-bel-nl/work/qc_read.json",
+ "rows": [
+  {
+   "id": 988,
+   "ok": true
+  },
+  {
+   "id": 8442,
+   "ok": true
+  },
+  {
+   "id": 8448,
+   "ok": true
+  },
+  {
+   "id": 8450,
+   "ok": true
+  },
+  {
+   "id": 8453,
+   "ok": true
+  },
+  {
+   "id": 8454,
+   "ok": true
+  },
+  {
+   "id": 8455,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The reason given for d450 and A-STABLE ('People who walk unsteadily hold on, tire or trip') is not what the source says and does not explain the link. The report on article 18 names people with balance disorders or a hip replacement because they may be unable to walk up a ramp, as they cannot bend the leg or lean the body; that is why a ramp alone does not do above 18 cm. The link itself stands.",
+     "correct": "d450 and A-STABLE (context), reason: Some people with a balance disorder or a hip replacement cannot walk up a ramp and need a stair or a lift beside it"
+    }
+   ]
+  },
+  {
+   "id": 8456,
+   "ok": true
+  },
+  {
+   "id": 8465,
+   "ok": true
+  },
+  {
+   "id": 8469,
+   "ok": true
+  },
+  {
+   "id": 8489,
+   "ok": true
+  },
+  {
+   "id": 8491,
+   "ok": true
+  },
+  {
+   "id": 8494,
+   "ok": true
+  },
+  {
+   "id": 8495,
+   "ok": true
+  },
+  {
+   "id": 8496,
+   "ok": true
+  },
+  {
+   "id": 8497,
+   "ok": true
+  },
+  {
+   "id": 8498,
+   "ok": true
+  },
+  {
+   "id": 8504,
+   "ok": true
+  },
+  {
+   "id": 8525,
+   "ok": true
+  },
+  {
+   "id": 8526,
+   "ok": true
+  },
+  {
+   "id": 8534,
+   "ok": true
+  },
+  {
+   "id": 8535,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The reason says 'A wheel or a foot slips on a wet floor', so it speaks of a person on foot too, but only wheelchair groups are linked; a slippery shower floor plainly concerns a person who walks.",
+     "correct": "Add d450 (context), reason: A foot slips on a wet floor; keep MOB and d465"
+    }
+   ]
+  },
+  {
+   "id": 8536,
+   "ok": true
+  },
+  {
+   "id": 8560,
+   "ok": true
+  },
+  {
+   "id": 8578,
+   "ok": true
+  },
+  {
+   "id": 8583,
+   "ok": true
+  },
+  {
+   "id": 8593,
+   "ok": true
+  },
+  {
+   "id": 8594,
+   "ok": true
+  },
+  {
+   "id": 8598,
+   "ok": true
+  },
+  {
+   "id": 8604,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting does not say what the remote control stands in for. The source accepts it only as the alternative to placing equipment such as switches and thermostats at 80 to 90 cm above the floor and 50 cm from an inside corner.",
+     "correct": "in place of switches, thermostats and the like at 80 to 90 cm above the floor and 50 cm from an inside corner; studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)"
+    }
+   ]
+  },
+  {
+   "id": 8622,
+   "ok": true
+  },
+  {
+   "id": 8623,
+   "ok": true
+  },
+  {
+   "id": 8624,
+   "ok": true
+  },
+  {
+   "id": 8645,
+   "ok": true
+  },
+  {
+   "id": 8650,
+   "ok": true
+  },
+  {
+   "id": 8651,
+   "ok": true
+  },
+  {
+   "id": 8654,
+   "ok": true
+  },
+  {
+   "id": 8662,
+   "ok": true
+  },
+  {
+   "id": 8684,
+   "ok": true
+  },
+  {
+   "id": 8686,
+   "ok": true
+  },
+  {
+   "id": 8688,
+   "ok": true
+  },
+  {
+   "id": 8690,
+   "ok": true
+  },
+  {
+   "id": 8691,
+   "ok": true
+  },
+  {
+   "id": 8694,
+   "ok": true
+  },
+  {
+   "id": 8695,
+   "ok": true
+  },
+  {
+   "id": 8699,
+   "ok": true
+  },
+  {
+   "id": 8716,
+   "ok": true
+  },
+  {
+   "id": 8721,
+   "ok": true
+  }
+ ],
+ "missing": [],
+ "titles": [
+  {
+   "id": 4597,
+   "ok": true
+  }
+ ],
+ "question": {
+  "id": 21,
+  "ok": false,
+  "problem": "'the American rule allows 13 mm' leaves out its condition: above 6.4 mm the edge must be bevelled no steeper than 1:2 (row 2379). The text gives the like condition for the Australian 5 mm, so a reader would take a square 13 mm edge to be allowed. Correct: 'the American rule allows 13 mm, with the part above 6.4 mm bevelled'. All other figures and statements agree with the study, the Danish test, the Australian rule, the British handbook and the APF row."
+ }
+}

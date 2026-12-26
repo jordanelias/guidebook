@@ -1,0 +1,56 @@
+{
+"c306": {
+"extraction_id": 306,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"s306": {
+"table": "source_value_extractions",
+"extraction_id": 306,
+"was": {
+"setting": "level resting place at each end of a slope, in a building in Wallonia that must be accessible; the text does not say that the figure is a diameter"
+},
+"now": {
+"setting": "level resting place at each end of a slope on the way of access from the street and the car park (at least one) of a building in Wallonia that must be accessible; the text does not say that the figure is a diameter"
+},
+"dry_run": false
+},
+"s2415": {
+"table": "source_value_extractions",
+"extraction_id": 2415,
+"was": {
+"setting": "passenger lift with a door in the middle, in a car 2030 mm wide and 1295 mm deep; in the deeper cars of the same table a door anywhere has 915 mm"
+},
+"now": {
+"setting": "passenger lift with a door in the middle, in a car 2030 mm wide and 1295 mm deep; in the deeper cars of the same table a door anywhere has 915 mm; in an existing lift a power-operated car door with a clear width of 815 mm is permitted (407.3.6, exception)"
+},
+"dry_run": false
+},
+"c7012": {
+"extraction_id": 7012,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"c7013": {
+"extraction_id": 7013,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"role3189": {
+"extraction_id": 3189,
+"field": "figure_role",
+"old": "condition",
+"new": "claim",
+"changed": true,
+"dry_run": false
+}
+}

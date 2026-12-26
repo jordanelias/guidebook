@@ -1,0 +1,363 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-27-bel-nl/work/read_D2.json",
+ "rows": [
+  {
+   "id": 8486,
+   "ok": true
+  },
+  {
+   "id": 8487,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list of doors taken out leaves out two kinds named in article 5: rooms in rooming houses (kamerwoningen) and rooms of boarding schools (internaten). For their doors 85 cm may suffice too.",
+     "correct": "free and level passage of an entrance or doorway, after finishing; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; 105 cm before finishing; not the entrance doors of flats, of rooms in rooming houses and student houses, and of rooms in care and welfare institutions, boarding schools and prisons, in larger buildings, where 85 cm may suffice"
+    }
+   ]
+  },
+  {
+   "id": 8488,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out rooms in rooming houses (kamerwoningen, article 5 paragraph 2), which are not only student rooms.",
+     "correct": "free and level passage of an entrance or doorway, after finishing; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; entrance door of a flat, a room in a rooming house or student house, or a room of a care or welfare institution, boarding school or prison, in larger buildings; 100 cm before finishing"
+    }
+   ]
+  },
+  {
+   "id": 8489,
+   "ok": true
+  },
+  {
+   "id": 8490,
+   "ok": true
+  },
+  {
+   "id": 8491,
+   "ok": true
+  },
+  {
+   "id": 8492,
+   "ok": true
+  },
+  {
+   "id": 8493,
+   "ok": true
+  },
+  {
+   "id": 8494,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of article 27 paragraph 3: where fewer places are newly laid out than six per cent of the total, the duty is limited to the new places.",
+     "correct": "car park that belongs to a building, by number of places; from five places on they are also reserved; beyond a hundred, one more for every fifty; where the newly laid places are fewer than six per cent of all places, the duty is limited to the new places; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+    }
+   ]
+  },
+  {
+   "id": 8495,
+   "ok": true
+  },
+  {
+   "id": 8496,
+   "ok": true
+  },
+  {
+   "id": 8497,
+   "ok": true
+  },
+  {
+   "id": 8498,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The source writes the number in words; value_as_written is empty, while the like rows 8491 and 8526 carry it.",
+     "correct": "value_as_written = twee procent"
+    }
+   ]
+  },
+  {
+   "id": 8499,
+   "ok": true
+  },
+  {
+   "id": 8500,
+   "ok": true
+  },
+  {
+   "id": 8501,
+   "ok": true
+  },
+  {
+   "id": 8502,
+   "ok": true
+  },
+  {
+   "id": 8503,
+   "ok": true
+  },
+  {
+   "id": 8504,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of article 29 paragraph 3: where fewer seats are built, rebuilt or added than the spaces to be reserved, the duty is limited to those seats.",
+     "correct": "wheelchair place among fixed seats of a hall or outdoor stand, on a level floor, with a turning space next to it; from fifty seats on, one more place for every fifty seats; where fewer seats are built, altered or added than the places required, the duty is limited to those seats; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+    }
+   ]
+  },
+  {
+   "id": 8505,
+   "ok": true
+  },
+  {
+   "id": 8506,
+   "ok": true
+  },
+  {
+   "id": 8507,
+   "ok": false,
+   "faults": [
+    {
+     "field": "quote",
+     "problem": "The English holds two sentences, the quote only the first; the second (at least one, whatever the total) is missing from the quote.",
+     "correct": "Bij handelingen aan publiek toegankelijke kleedruimtes of pashokjes moet minstens vier procent van het totale aantal kleedruimtes of pashokjes na de handelingen aan de bepalingen van artikel 12 en van artikelen 22 tot en met 26 voldoen. Ongeacht het totale aantal kleedruimtes of pashokjes na de handelingen moet minstens één kleedruimte of pashokje aan de bepalingen van artikel 12 en van artikelen 22 tot en met 26 voldoen."
+    },
+    {
+     "field": "setting",
+     "problem": "Leaves out two exceptions of article 29/1: the one for each sex is not required where the adapted room for both lies in a zone reserved for neither; and where fewer rooms are built or altered than four per cent of the total, the duty is limited to those.",
+     "correct": "changing rooms and fitting cubicles, at least one, and one each where men and women have their own, unless the adapted one lies where both may go; where fewer are built or altered than four per cent of all, the duty is limited to those; turning space, doors and free wall beside them; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+    }
+   ]
+  },
+  {
+   "id": 8508,
+   "ok": true
+  },
+  {
+   "id": 8509,
+   "ok": true
+  },
+  {
+   "id": 8510,
+   "ok": true
+  },
+  {
+   "id": 8511,
+   "ok": true
+  },
+  {
+   "id": 8512,
+   "ok": true
+  },
+  {
+   "id": 8513,
+   "ok": true
+  },
+  {
+   "id": 8514,
+   "ok": true
+  },
+  {
+   "id": 8515,
+   "ok": true
+  },
+  {
+   "id": 8516,
+   "ok": true
+  },
+  {
+   "id": 8517,
+   "ok": true
+  },
+  {
+   "id": 8518,
+   "ok": true
+  },
+  {
+   "id": 8519,
+   "ok": true
+  },
+  {
+   "id": 8520,
+   "ok": true
+  },
+  {
+   "id": 8521,
+   "ok": true
+  },
+  {
+   "id": 8522,
+   "ok": true
+  },
+  {
+   "id": 8523,
+   "ok": true
+  },
+  {
+   "id": 8524,
+   "ok": true
+  },
+  {
+   "id": 8525,
+   "ok": true
+  },
+  {
+   "id": 8526,
+   "ok": true
+  },
+  {
+   "id": 8527,
+   "ok": true
+  },
+  {
+   "id": 8528,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The source asks for a shower seat (douchezitje) and says nothing of it folding up or being fixed to the wall; it only speaks of the wall against which the seat is placed.",
+     "correct": "a shower seat as such, not a fold-down one (or say in the setting: the source does not say that the seat folds up)"
+    }
+   ]
+  },
+  {
+   "id": 8529,
+   "ok": true
+  },
+  {
+   "id": 8530,
+   "ok": true
+  },
+  {
+   "id": 8531,
+   "ok": true
+  },
+  {
+   "id": 8532,
+   "ok": true
+  },
+  {
+   "id": 8533,
+   "ok": true
+  },
+  {
+   "id": 8534,
+   "ok": true
+  },
+  {
+   "id": 8535,
+   "ok": true
+  },
+  {
+   "id": 8536,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of article 4 paragraph 3, second sentence: where fewer units of a kind are built or altered than four per cent of the total of that kind, the duty is limited to those units.",
+     "correct": "hotel or other tourist lodging with more than ten rooms or units after the works, of each kind on which works are done; where the units built or altered are fewer than four per cent of that kind, the duty is limited to those units; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The source writes the number in words; value_as_written is empty.",
+     "correct": "value_as_written = vijf procent"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Says that every ramp steeper than 4 per cent needs a landing and rails. In article 19 an intermediate landing is needed only over 50 cm of rise, over 10 m of length, or where ramps are combined or turn; a handrail only over 25 cm of rise.",
+     "correct": "slope of an access path in the direction of walking above which article 19 applies (turning spaces and width; landings and rails according to the level difference, length and turns); gentler ones need no rails or landings; from the report that explains the rule; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "ok": true
+  },
+  {
+   "id": 252,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of the clause that the gradient is more than four per cent (row 118 from the same sentence carries it). The words about what the report says of a landing for every 50 cm could not be checked: the saved text of the report breaks off in article 19 at the list of gradients.",
+     "correct": "level difference a ramp steeper than four per cent may bridge before it needs a landing; the clause can also be read as the whole height of the ramp, while its report speaks of a landing for every 50 cm; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Artikel 20 §3",
+   "page": null,
+   "quote": "De som van tweemaal de optrede en eenmaal de aantrede van elke trede moet tussen 57 cm en 63 cm bedragen of een veelvoud daarvan.",
+   "what": "Stair step rule: twice the riser plus the tread between 57 and 63 cm, or a multiple; read_D1 holds the riser and the tread only."
+  },
+  {
+   "clause": "Artikel 20 §3",
+   "page": null,
+   "quote": "Alle treden moeten over een zo gelijkvormig mogelijke op- en aantrede beschikken.",
+   "what": "All steps as uniform as possible in riser and tread."
+  },
+  {
+   "clause": "Artikel 24 lid 2",
+   "page": null,
+   "quote": "Het draaivlak van een deur moet vlak zijn.",
+   "what": "The floor swept by a door shall be level."
+  },
+  {
+   "clause": "Artikel 24 lid 3",
+   "page": null,
+   "quote": "Bij manueel te bedienen deuren moet de buitenste rand van de vrije en vlakke draairuimte aan de trekzijde van de deur, het draaivlak van de deur raken en moet de buitenste rand van de vrije en vlakke draairuimte aan de duwzijde van de deur, het gesloten deurvlak raken.",
+   "what": "Where the turning space lies at a door opened by hand: touching the swing on the pull side, the closed leaf on the push side."
+  },
+  {
+   "clause": "Artikel 27 lid 5",
+   "page": null,
+   "quote": "voorbehouden worden voor personen met een handicap, conform het koninklijk besluit",
+   "what": "Reserved places are kept for disabled people and signed under the road traffic rules."
+  },
+  {
+   "clause": "Artikel 31 3°d",
+   "page": null,
+   "quote": "Als het douchezitje in een inwendige hoek is geplaatst, moet de afstand tussen de as van het douchezitje en de inwendige hoek minstens 45 cm bedragen;",
+   "what": "Axis of the shower seat at least 45 cm from the inside corner; it stands only in the setting of 8528 to 8530, while the like figure for the washbasin has its own row (8524)."
+  },
+  {
+   "clause": "Artikel 32 lid 1",
+   "page": null,
+   "quote": "Het toilet, de wastafel en de doucheruimte die ter beschikking staan van de gebruiker van een aangepaste accommodatie, als vermeld in artikel 4, moeten aan de bepalingen van dit hoofdstuk voldoen.",
+   "what": "Toilet, washbasin and shower of an adapted guest unit shall comply."
+  },
+  {
+   "clause": "Artikel 32 lid 2",
+   "page": null,
+   "quote": "Als de aangepaste accommodatie een vakantiewoning betreft, moet vlak bij de ingang van de vakantiewoning in een aangepaste parkeerplaats worden voorzien, overeenkomstig artikel 27.",
+   "what": "Adapted parking place close to the entrance of an adapted holiday home."
+  },
+  {
+   "clause": "Artikel 34 §2",
+   "page": null,
+   "quote": "dient de vergunningsaanvrager het advies in te winnen van een door de Vlaamse Regering erkende instantie over de toegankelijkheid van de handelingen.",
+   "what": "Duty to seek accessibility advice from a recognised body: buildings of 7500 m2 or more, and (paragraph 1) public-authority buildings that depart from the rule."
+  }
+ ]
+}

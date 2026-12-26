@@ -1,0 +1,110 @@
+{
+"GAP-1151": {
+"closed": "GAP-1151",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 09:10",
+"resolved_by_session": "session_2026-12-26-research-run-22-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The author's rows file held a section sign inside a value and was cut wrongly by the author's script.",
+"dry_run": false
+},
+"GAP-1152": {
+"closed": "GAP-1152",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 09:10",
+"resolved_by_session": "session_2026-12-26-research-run-22-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The guard is right: an answer must not change unseen. That it also locks figures the answer sets aside is GAP-1163.",
+"dry_run": false
+},
+"GAP-1153": {
+"closed": "GAP-1153",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 09:10",
+"resolved_by_session": "session_2026-12-26-research-run-22-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The guard is right: an answer must not change unseen. That it also locks figures the answer sets aside is GAP-1163.",
+"dry_run": false
+},
+"GAP-1154": {
+"closed": "GAP-1154",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 09:10",
+"resolved_by_session": "session_2026-12-26-research-run-22-reading",
+"resolution_kind": "reason",
+"resolution_ref": "A test of the verb with words no source holds; it rightly refused.",
+"dry_run": false
+},
+"GAP-1155": {
+"closed": "GAP-1155",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 09:10",
+"resolved_by_session": "session_2026-12-26-research-run-22-reading",
+"resolution_kind": "reason",
+"resolution_ref": "A slip in a test: t2 is a tier and not a kind of evidence.",
+"dry_run": false
+},
+"GAP-1156": {
+"closed": "GAP-1156",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 09:10",
+"resolved_by_session": "session_2026-12-26-research-run-22-reading",
+"resolution_kind": "reason",
+"resolution_ref": "A test that the word None is refused; it is.",
+"dry_run": false
+},
+"GAP-1157": {
+"closed": "GAP-1157",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 09:10",
+"resolved_by_session": "session_2026-12-26-research-run-22-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The source holds the same file twice; the tool rightly asks which.",
+"dry_run": false
+},
+"GAP-1158": {
+"closed": "GAP-1158",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 09:10",
+"resolved_by_session": "session_2026-12-26-research-run-22-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The gap named was read; the new one is another matter and was filed with --distinct-from.",
+"dry_run": false
+},
+"GAP-1159": {
+"closed": "GAP-1159",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 09:10",
+"resolved_by_session": "session_2026-12-26-research-run-22-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The gap named was read; the new one is another matter and was filed with --distinct-from.",
+"dry_run": false
+},
+"GAP-1160": {
+"closed": "GAP-1160",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 09:10",
+"resolved_by_session": "session_2026-12-26-research-run-22-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The gap named was read; the new one is another matter and was filed with --distinct-from.",
+"dry_run": false
+},
+"GAP-1161": {
+"closed": "GAP-1161",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 09:10",
+"resolved_by_session": "session_2026-12-26-research-run-22-reading",
+"resolution_kind": "reason",
+"resolution_ref": "A condition needs a row to point to; the row was written.",
+"dry_run": false
+},
+"GAP-1162": {
+"closed": "GAP-1162",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 09:10",
+"resolved_by_session": "session_2026-12-26-research-run-22-reading",
+"resolution_kind": "reason",
+"resolution_ref": "Dated lines must stay; the note was written again with them.",
+"dry_run": false
+}
+}

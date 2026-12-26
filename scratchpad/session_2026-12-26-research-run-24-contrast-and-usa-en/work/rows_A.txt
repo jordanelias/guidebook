@@ -1,0 +1,97 @@
+@a1 25 5.1
+Q The contrast preferred by the control group for the doorframe|it was about 60%.
+S P8 n § 60 § % § = § about 60% § door frame, to be easily visible for the people with low vision whose contrast sensitivity was poorest
+S P8 n § 20 § % § = § 20% § door frame, to be easily visible for the 15 sighted people
+C {ipad}; {scale}
+R f § measurement_primary § self § - § field_observation § nd
+L BLIND b210 - § n § low vision group
+
+@a2 25 5.1
+Q Figure 4 shows that much the same can be said about the door handle|which is significantly more than for the door frame.
+S P8 n § 70 § % § = § just around 70% § door handle, light switch and stair nosing, to be easily visible, ranked by contrast sensitivity
+C {ipad}; {scale}; said of those with a vision impairment
+R f § measurement_primary § self § - § field_observation § nd
+L BLIND b210 - § n § those with a vision impairment
+
+@a3 25 5.1
+Q The horizontally defined items (stair nosings and door handle)|more vertical elements.
+S P8 q § The horizontally defined items (stair nosings and door handle) appeared to be more difficult to see than the elements that had more vertical elements
+C {ipad}; what the authors saw in their results
+R f § measurement_primary § self § - § field_observation § nd
+L BLIND b210 - § c § those with a vision impairment § The sentence compares the elements that the people with vision impairment and the sighted people rated
+
+@a4 25 5.1
+Q The contrast provided should be greater than|to be rated “easily visible”.
+S P8 q § should be greater than that for “poorly visible” and need not exceed that necessary for the feature to be rated “easily visible”
+C {ipad}; how the authors would set a contrast from such ratings; whose rating is to decide is not said there
+R c § measurement_primary § self § - § field_observation § nd
+L BLIND b210 - § c § those with a vision impairment § The rule is drawn from their ratings and those of sighted people
+
+@a5 26 5.2
+Q These three features all require much the same contrast|more than for the door frame.
+S P8 n § 80 § % § = § about 80% § door handle, light switch and stair nosing, to be easily visible, ranked by sharpness of sight
+C {ipad}; {scale}; said of those with a vision impairment
+R f § measurement_primary § self § - § field_observation § nd
+L BLIND b210 - § n § those with a vision impairment
+
+@a6 26 5.2
+Q To accommodate those with mild, moderate and severe impairment|light switch and stair nosings.
+S P8 n § 40 § % § = § about 40% § door frame
+S P8 n § 60 § % § = § 60% § door handle, light switch and stair nosing
+C {ipad}; to be easily visible for people with mild, moderate and severe vision impairment, up to a logMAR visual acuity of 1.3, so not for those whose sight is worse; {scale}
+R f § measurement_primary § self § - § field_observation § nd
+L BLIND b210 - § n § mild, moderate and severe impairment
+
+@a7 26 5.2
+Q The present requirement of 30% would provide easily visible elements|so it does offer some assistance.
+S P8 n § 30 § % § = § 30%
+C {ipad}; {scale}; the contrast that standards now ask for: easily visible up to a logMAR visual acuity of 0.35 (none or mild impairment), better than poorly visible up to 1.2
+R f § measurement_primary § self § - § field_observation § nd
+L BLIND b210 - § n § mild or no vision impairment
+
+@a8 26 5.2
+Q It is also worth noting from Figure 5 that the contrast of 30%|no more than “Poorly visible”.
+S P8 q § what they see as “Extremely easily visible” is, for those with a severe vision impairment, no more than “Poorly visible”
+C {ipad}; at the contrast of 30% that standards now ask for
+R f § measurement_primary § self § - § field_observation § nd
+H contrast of 30% § the contrast of 30% is close to the “Extremely easily visible” value for those with normal visual acuity § standard § named
+L BLIND b210 - § n § those with a severe vision impairment
+
+@a9 27 6
+Q The aim to make all the elements easily visible|would seem appropriate.
+S P8 q § some increase (not a decrease) on the present, 30%, requirement and official encouragement to provide installations that exceed this requirement would seem appropriate
+C elements of buildings such as door frames, door handles, light switches and stair nosings; the authors add that whether results from drawn pictures hold in real places is open to debate
+R c § measurement_primary § self § - § field_observation § nd
+L BLIND b210 - § n § anyone with a vision impairment
+
+@a10 4 1
+Q However, the method of calculating luminance contrast varies|the same color combinations
+S P8 q § the consistency of the 30% requirement does not mean that the requirements are all met with the same color combinations
+C standards on access to buildings and on tactile paving; the standards compared are not named there
+R f § un § - § reference 25 of the article § su § nd
+
+@a11 4 1
+Q A basis for this, frequently used, minimum value of contrast of 30%|the development of the requirement.
+S P8 q § A basis for this, frequently used, minimum value of contrast of 30% cannot be found in the literature, even in a history of the development of the requirement
+C standards on access to buildings and on tactile paving; what the authors found when they looked for the origin of the 30% they ask for
+R f § un § - § reference 14 of the article, for the history § su § nd
+
+@a12 10 3.6
+Q Studies have found that there is higher risk of falls|stepping up.
+S T198 q § there is higher risk of falls in stepping down than stepping up
+C stairs; two earlier studies, which the article names by number only at this place
+R f § un § - § references 6 and 24 of the article § su § nd
+H stepping down § there is higher risk of falls in stepping down § unnamed § unnamed
+
+@a13 27 5.3
+Q The results support that the requirements for contrast are written as luminance contrast|loss of color vision.
+S P8 q § The results support that the requirements for contrast are written as luminance contrast
+C {ipad}; difference in lightness and not in colour alone
+R c § measurement_primary § self § - § field_observation § nd
+L BLIND b210 - § n § some causes of vision impairment
+
+@a14 9 3.6
+Q For example, Australian Standards suggests the standard size|50mm width frame or border.
+S P151 n § 920 § mm § = § 920 mm § width of the door
+C the size of door from which the pictures of the study were drawn
+R f § ca § - § Australian Standards (not named further) § su § nd

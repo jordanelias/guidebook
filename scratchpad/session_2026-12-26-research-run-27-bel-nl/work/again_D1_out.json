@@ -1,0 +1,279 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-27-bel-nl/work/again_D1.json",
+ "rows": [
+  {
+   "id": 8658,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out a condition: the report opens article 19 by saying the provision applies only to paths steeper than 4 % in the direction of travel; article 19 §4 says the same of the 10 m.",
+     "correct": "landing of a ramp steeper than four percent, for every 50 cm of level difference or after 10 m; the article itself asks for 120 by 150 cm; from the report that explains the Flemish rule; no study is named; length"
+    }
+   ]
+  },
+  {
+   "id": 8659,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out a condition: the report opens article 19 by saying the provision applies only to paths steeper than 4 % in the direction of travel; article 19 §4 says the same of the 10 m.",
+     "correct": "landing of a ramp steeper than four percent, for every 50 cm of level difference or after 10 m; the article itself asks for 120 by 150 cm; from the report that explains the Flemish rule; no study is named"
+    }
+   ]
+  },
+  {
+   "id": 8660,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The figure is not the report's own: it is quoted from the earlier Belgian rule, which the quote names. Rows 8667 and 8668 name EN 81-70 in the same case.",
+     "correct": "Koninklijk Besluit van 9 mei 1977"
+    },
+    {
+     "field": "root_type",
+     "problem": "With the earlier rule named, the figure comes from a law, not from an untraced origin.",
+     "correct": "committee_assertion"
+    }
+   ]
+  },
+  {
+   "id": 8661,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The passage explains why \"de minimale afmetingen van deze draairuimte\" were raised; 150 by 150 cm is the least size, not a plain point.",
+     "correct": ">="
+    }
+   ]
+  },
+  {
+   "id": 8662,
+   "ok": true
+  },
+  {
+   "id": 8663,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out when the rail is asked for: only on a ramp that bridges more than 25 cm (report on article 19, article 19 §9), and the provision applies only above 4 %.",
+     "correct": "handrail of a ramp steeper than four percent that bridges more than 25 cm; if it begins only where the ramp begins, the ramp may be noticed too late; from the report that explains the Flemish rule; no study is named; at the start and the end of the ramp, for people who do not see it"
+    },
+    {
+     "field": "comparator",
+     "problem": "The same paragraph of the report asks that the rail run on \"minstens 40 cm horizontaal\"; the 40 cm explained here is that least length.",
+     "correct": ">="
+    }
+   ]
+  },
+  {
+   "id": 8664,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out when the rail is asked for: only on a ramp that bridges more than 25 cm (report on article 19, article 19 §9), and the provision applies only above 4 %.",
+     "correct": "handrail of a ramp steeper than four percent that bridges more than 25 cm; if it begins only where the ramp begins, the ramp may be noticed too late; from the report that explains the Flemish rule; no study is named"
+    }
+   ]
+  },
+  {
+   "id": 8665,
+   "ok": true
+  },
+  {
+   "id": 8666,
+   "ok": true
+  },
+  {
+   "id": 8667,
+   "ok": true
+  },
+  {
+   "id": 8668,
+   "ok": true
+  },
+  {
+   "id": 8669,
+   "ok": true
+  },
+  {
+   "id": 8670,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition that opens the passage: automatic doors are asked for only \"in het geval de lift in een afgesloten koker is geplaatst\"; vertical platform lifts are not covered.",
+     "correct": "door of a lift in a closed shaft; a person who cannot turn in the car rides in or out backwards; from the report that explains the Flemish rule; no study is named"
+    }
+   ]
+  },
+  {
+   "id": 8671,
+   "ok": true
+  },
+  {
+   "id": 8672,
+   "ok": true
+  },
+  {
+   "id": 8673,
+   "ok": true
+  },
+  {
+   "id": 8674,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The figure is not the report's own: it is quoted from the earlier Belgian rule, which the quote names. Rows 8667 and 8668 name EN 81-70 in the same case.",
+     "correct": "the old Belgian legislation (law of 17 July 1975 and Royal Decree of 9 May 1977)"
+    },
+    {
+     "field": "root_type",
+     "problem": "With the earlier rule named, the figure comes from a law, not from an untraced origin.",
+     "correct": "committee_assertion"
+    }
+   ]
+  },
+  {
+   "id": 8675,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "\"op dezelfde lijn komt als de zitting\" speaks of the 70 cm in depth: the two seats stand in line, front to back. \"Roughly level with\" reads as equal height, which the source does not say. The setting (\"comes level with it\") has the same slip.",
+     "correct": "... comes with the seat of his wheelchair roughly in line with the seat of the toilet, ..."
+    },
+    {
+     "field": "setting",
+     "problem": "\"comes level with it\" reads as equal height; the source means alignment front to back.",
+     "correct": "toilet for disabled people, whose front stands at least 70 cm from the wall behind it, so that the seat of a wheelchair beside it comes in line with it, front to back; from the report that explains the Flemish rule; no study is named"
+    }
+   ]
+  },
+  {
+   "id": 8676,
+   "ok": true
+  },
+  {
+   "id": 8677,
+   "ok": true
+  },
+  {
+   "id": 8678,
+   "ok": true
+  },
+  {
+   "id": 8679,
+   "ok": true
+  },
+  {
+   "id": 8680,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition on which West Flanders allowed 120 cm: only if the doors do not swing into the corridor.",
+     "correct": "corridor of 120 cm over its whole length with a turning place only at its end, as the province of West Flanders allowed where no door swings into the corridor; as the Flemish government judged it in 2009; no study is named"
+    }
+   ]
+  },
+  {
+   "id": 8681,
+   "ok": true
+  },
+  {
+   "id": 8682,
+   "ok": true
+  },
+  {
+   "id": 8683,
+   "ok": true
+  },
+  {
+   "id": 8684,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Claims an exception the source does not state for this duty. In article 24 the exclusion of closed stairwells stands in the first paragraph and governs the turning space; \"Het draaivlak van een deur moet vlak zijn\" has no exception.",
+     "correct": "floor over which a door swings; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+    }
+   ]
+  },
+  {
+   "id": 8685,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception: doors to closed stairwells need no turning space (article 24, first paragraph), so the place of it is not ruled for them.",
+     "correct": "where the turning space of 150 cm lies at a door opened by hand, doors to closed stairwells excepted: against the swing on the side one pulls, against the closed leaf on the side one pushes; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+    }
+   ]
+  },
+  {
+   "id": 8686,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition of article 4 §3, to which article 32 points: adapted units are asked for only where the lodging has more than ten units after the works.",
+     "correct": "holiday home that is an adapted unit of tourist lodging with more than ten units after the works; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+    }
+   ]
+  },
+  {
+   "id": 8687,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the duty holds for new building and for extension only, and for an extension only if it carries the area over 7500 square metres or a multiple of it.",
+     "correct": "new building or group of buildings with at least 7500 square metres open to the public after the works, or an extension that carries the area over 7500 square metres or a multiple of it; under paragraph 1 also a public authority's building that departs from the rule; the permit may be given without the advice if it does not come within thirty days"
+    }
+   ]
+  },
+  {
+   "id": 8688,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Verslag, artikel 19",
+   "page": null,
+   "quote": "Indien de leuning pas aan het begin van de helling zou starten, bestaat het gevaar dat de helling te laat opgemerkt wordt.",
+   "what": "Harm finding for blind people: a rail that starts only where the ramp starts. It stands only inside the quote and setting of the claims 8663 and 8664, without a harm row."
+  },
+  {
+   "clause": "Verslag, artikel 26",
+   "page": null,
+   "quote": "Indien de persoon in nood zich immers liggend voor de deur zou bevinden, zou de toegang tot het vertrek bij een naar binnen opendraaiende deur verhinderd worden.",
+   "what": "Harm finding: a door that opens inwards keeps help from a person who has fallen. It stands only inside the quote of claim 8673, without a harm row."
+  },
+  {
+   "clause": "Verslag, artikel 31",
+   "page": null,
+   "quote": "zodat een rolstoelgebruiker voldoende plaats heeft om zich centraal voor de wastafel op te stellen, wat niet mogelijk is indien de wastafel te dicht tegen een hoek geplaatst wordt.",
+   "what": "Harm finding: a washbasin too close to a corner cannot be used from a wheelchair; the reason for the 50 cm of row 8524."
+  },
+  {
+   "clause": "Verslag, artikel 19",
+   "page": null,
+   "quote": "maar wordt niets bepaald over de breedte ervan. Dit is echter ook nodig om er voor te zorgen dat het hellend vlak in elke situatie bruikbaar is en om te vermijden dat mensen in een rolstoel achterwaarts de helling moeten afrijden",
+   "what": "Finding that the Brussels and West Flanders rules fall short: they fix the length of the landing (150 cm) but not its width, so wheelchair users may have to go down backwards."
+  },
+  {
+   "clause": "Verslag, artikel 25",
+   "page": null,
+   "quote": "moet doorlopen, zodat de rolstoelgebruiker zijn rolstoel naast de deur kan opstellen. Bij automatisch openende deuren is dit niet nodig",
+   "what": "The reason for the free wall beside the handle (row 8492), and that automatic doors do not need it."
+  }
+ ]
+}

@@ -1,0 +1,911 @@
+{
+"rd.obs": {
+"observation_id": 1497,
+"created": true,
+"verbatim": "scoped"
+},
+"rd": {
+"term_id": "TERM-572",
+"canonical_en": "reading distance",
+"adjudication_id": 1520,
+"from_surface_form": "distance de lecture",
+"from_ref_id": "REF-01139",
+"form_id": 3624,
+"form": "distance de lecture",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"rd.p": {
+"parameter_id": 154,
+"term_id": "TERM-572",
+"canonical_en": "reading distance",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1520,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://santemonteregie.qc.ca/sites/default/files/2022/04/amenagements_interieurs.pdf",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Fiche 6, 6.2, tableau 1",
+"quantity_kind_ref_id": "REF-01139",
+"quantity_kind_quote": "9,00 m (30') 300 mm (12\")",
+"dry_run": false
+},
+"r1": {
+"extraction_id": 7662,
+"ref_id": "REF-01032",
+"parameter_id": 71,
+"provision_term_id": null,
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "0.10",
+"figure_role": "condition",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"r1.en": {
+"translation_id": 4106,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r1>4262": {
+"relation_id": 979,
+"from_extraction_id": 4262,
+"relation": "condition_on",
+"dry_run": false
+},
+"r2": {
+"extraction_id": 7663,
+"ref_id": "REF-01032",
+"parameter_id": 71,
+"provision_term_id": null,
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "0.125",
+"figure_role": "condition",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"r2.en": {
+"translation_id": 4107,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r2>4263": {
+"relation_id": 980,
+"from_extraction_id": 4263,
+"relation": "condition_on",
+"dry_run": false
+},
+"r3": {
+"extraction_id": 7664,
+"ref_id": "REF-01032",
+"parameter_id": 71,
+"provision_term_id": null,
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "range",
+"claimed_value": "0.125 to 0.15",
+"figure_role": "condition",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"r3.en": {
+"translation_id": 4108,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r3>4264": {
+"relation_id": 981,
+"from_extraction_id": 4264,
+"relation": "condition_on",
+"dry_run": false
+},
+"r4": {
+"extraction_id": 7665,
+"ref_id": "REF-01032",
+"parameter_id": 71,
+"provision_term_id": null,
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "0.15",
+"figure_role": "condition",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"r4.en": {
+"translation_id": 4109,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r4>4265": {
+"relation_id": 982,
+"from_extraction_id": 4265,
+"relation": "condition_on",
+"dry_run": false
+},
+"b": {
+"extraction_id": 7666,
+"ref_id": "REF-01139",
+"parameter_id": null,
+"provision_term_id": "TERM-420",
+"lens": [
+{
+"link_id": 26247,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26248,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26249,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Lorsque les escaliers sont hors d’usage",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.en": {
+"translation_id": 4110,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b>1413": {
+"relation_id": 983,
+"from_extraction_id": 1413,
+"relation": "condition_on",
+"dry_run": false
+},
+"a": {
+"extraction_id": 7667,
+"ref_id": "REF-00987",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 26250,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26251,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26252,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "where such slopes are necessary due to space limitations",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a>2392": {
+"relation_id": 984,
+"from_extraction_id": 2392,
+"relation": "condition_on",
+"dry_run": false
+},
+"a>2393": {
+"relation_id": 985,
+"from_extraction_id": 2393,
+"relation": "condition_on",
+"dry_run": false
+},
+"l": {
+"extraction_id": 7668,
+"ref_id": "REF-01178",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 26253,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26254,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26255,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "The access path may incorporate one step ramp",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l>2751": {
+"relation_id": 986,
+"from_extraction_id": 2751,
+"relation": "condition_on",
+"dry_run": false
+},
+"l>2748": {
+"relation_id": 987,
+"from_extraction_id": 2748,
+"relation": "condition_on",
+"dry_run": false
+},
+"i": {
+"extraction_id": 7669,
+"ref_id": "REF-01028",
+"parameter_id": null,
+"provision_term_id": "TERM-197",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "una isleta intermedia a las calzadas del itinerario vehicular",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i.en": {
+"translation_id": 4111,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i>3040": {
+"relation_id": 988,
+"from_extraction_id": 3040,
+"relation": "condition_on",
+"dry_run": false
+},
+"i2": {
+"extraction_id": 7670,
+"ref_id": "REF-01028",
+"parameter_id": 122,
+"provision_term_id": null,
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "1.50",
+"figure_role": "condition",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"i2.en": {
+"translation_id": 4112,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i2>3040": {
+"relation_id": 989,
+"from_extraction_id": 3040,
+"relation": "condition_on",
+"dry_run": false
+},
+"s": {
+"extraction_id": 7671,
+"ref_id": "REF-01120",
+"parameter_id": 24,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26256,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26257,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26258,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Dieser Höhenunterschied ist durch Schrägen anzugleichen",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"s.en": {
+"translation_id": 4113,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k1": {
+"extraction_id": 7672,
+"ref_id": "REF-01031",
+"parameter_id": null,
+"provision_term_id": "TERM-016",
+"lens": [
+{
+"link_id": 26259,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26260,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26261,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "경기용 휠체어 사용자를 위한 출입구(문)",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"k1.en": {
+"translation_id": 4114,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k1>3186": {
+"relation_id": 990,
+"from_extraction_id": 3186,
+"relation": "condition_on",
+"dry_run": false
+},
+"k2": {
+"extraction_id": 7673,
+"ref_id": "REF-01031",
+"parameter_id": null,
+"provision_term_id": "TERM-016",
+"lens": [
+{
+"link_id": 26262,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26263,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26264,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "경기용 휠체어 사용자를 위한 화장실 출입구(문)",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"k2.en": {
+"translation_id": 4115,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k2>3288": {
+"relation_id": 991,
+"from_extraction_id": 3288,
+"relation": "condition_on",
+"dry_run": false
+},
+"k3": {
+"extraction_id": 7674,
+"ref_id": "REF-01031",
+"parameter_id": null,
+"provision_term_id": "TERM-016",
+"lens": [
+{
+"link_id": 26265,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26266,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26267,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "경기용 휠체어 사용자를 위한 화장실 대변기",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"k3.en": {
+"translation_id": 4116,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k3>3300": {
+"relation_id": 992,
+"from_extraction_id": 3300,
+"relation": "condition_on",
+"dry_run": false
+},
+"rd.scan": {
+"scan_id": 265,
+"ref_id": "REF-01139",
+"catalogue_version": 154,
+"file": "session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt",
+"pages_read": 52,
+"pages_total": 52,
+"text_scope": "full",
+"dry_run": false
+},
+"s>492": {
+"relation_id": 993,
+"from_extraction_id": 492,
+"relation": "condition_on",
+"dry_run": false
+},
+"b5>2603": {
+"relation_id": 994,
+"from_extraction_id": 2603,
+"relation": "condition_on",
+"dry_run": false
+},
+"b5>2605": {
+"relation_id": 995,
+"from_extraction_id": 2605,
+"relation": "condition_on",
+"dry_run": false
+},
+"b5>2607": {
+"relation_id": 996,
+"from_extraction_id": 2607,
+"relation": "condition_on",
+"dry_run": false
+},
+"d1255": {
+"extraction_id": 7675,
+"ref_id": "REF-01139",
+"parameter_id": 154,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26268,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26269,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26270,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "9.00",
+"figure_role": "condition",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d1255.en": {
+"translation_id": 4117,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1255>1255": {
+"relation_id": 997,
+"from_extraction_id": 1255,
+"relation": "condition_on",
+"dry_run": false
+},
+"d1256": {
+"extraction_id": 7676,
+"ref_id": "REF-01139",
+"parameter_id": 154,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26271,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26272,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26273,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "6.00",
+"figure_role": "condition",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d1256.en": {
+"translation_id": 4118,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1256>1256": {
+"relation_id": 998,
+"from_extraction_id": 1256,
+"relation": "condition_on",
+"dry_run": false
+},
+"d1257": {
+"extraction_id": 7677,
+"ref_id": "REF-01139",
+"parameter_id": 154,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26274,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26275,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26276,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "4.60",
+"figure_role": "condition",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"d1257.en": {
+"translation_id": 4119,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1257>1257": {
+"relation_id": 999,
+"from_extraction_id": 1257,
+"relation": "condition_on",
+"dry_run": false
+},
+"d1258": {
+"extraction_id": 7678,
+"ref_id": "REF-01139",
+"parameter_id": 154,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26277,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26278,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26279,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "3.00",
+"figure_role": "condition",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"d1258.en": {
+"translation_id": 4120,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1258>1258": {
+"relation_id": 1000,
+"from_extraction_id": 1258,
+"relation": "condition_on",
+"dry_run": false
+},
+"d1259": {
+"extraction_id": 7679,
+"ref_id": "REF-01139",
+"parameter_id": 154,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26280,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26281,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26282,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "2.30",
+"figure_role": "condition",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"d1259.en": {
+"translation_id": 4121,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1259>1259": {
+"relation_id": 1001,
+"from_extraction_id": 1259,
+"relation": "condition_on",
+"dry_run": false
+},
+"d1260": {
+"extraction_id": 7680,
+"ref_id": "REF-01139",
+"parameter_id": 154,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26283,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26284,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26285,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "1.50",
+"figure_role": "condition",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"d1260.en": {
+"translation_id": 4122,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1260>1260": {
+"relation_id": 1002,
+"from_extraction_id": 1260,
+"relation": "condition_on",
+"dry_run": false
+},
+"d1261": {
+"extraction_id": 7681,
+"ref_id": "REF-01139",
+"parameter_id": 154,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26286,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26287,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26288,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "0.76",
+"figure_role": "condition",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"d1261.en": {
+"translation_id": 4123,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1261>1261": {
+"relation_id": 1003,
+"from_extraction_id": 1261,
+"relation": "condition_on",
+"dry_run": false
+}
+}

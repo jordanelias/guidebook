@@ -1,0 +1,44 @@
+{
+"k1": {
+"extraction_id": 8710,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-004",
+"lens": [
+{
+"link_id": 29520,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29521,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29522,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Het is aan te raden om voor een verticale handgreep te kiezen, zodat hij door alle bewoners kan worden gebruikt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"k1.en": {
+"translation_id": 4579,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

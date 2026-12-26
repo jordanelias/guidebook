@@ -1,0 +1,24 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-23-contrast-and-listening",
+ "artifact": "sessions/session_2026-12-26-research-run-23-contrast-and-listening.md",
+ "doctrine_sha": "97594a1",
+ "rules_in_scope": ["adherence-logging-and-attestation"],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-23-contrast-and-listening.md",
+   "reason": "The record covers one research run: three sources read whole and judged, thirteen web searches planned and logged one at a time, special-case figures of older sources tied to their conditions on the coordinating session's word, two live answers worked out again, every row marked verified read by another instance, one independent critic of another model (adversarial pass 50), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {"rule": "adherence-logging-and-attestation", "reason": "The queue's first source, REF-00983, could not be read whole: it is sold, and the session's permission check refused a look in the Internet Archive."},
+  {"rule": "adherence-logging-and-attestation", "reason": "The author recorded two findings of earlier studies on sighted people in goggles as this study's own measurements on people with low vision; the critic found it and it is repaired."},
+  {"rule": "adherence-logging-and-attestation", "reason": "The rows that tie older figures to their conditions were written after the critic and were read by the adjudicator and a second reader, not by a critic."},
+  {"rule": "adherence-logging-and-attestation", "reason": "The critic did not read the earlier migrations its brief named; the adjudicator read four of the seven whole and sampled three."},
+  {"rule": "adherence-logging-and-attestation", "reason": "Answers were retired and worked out again, as the run's brief orders where a new figure turns check K02 red."}
+ ],
+ "bias_direction": "Small groups of people chosen by researchers: older hearing aid users of one community, and people with low vision under 70; blind people, deaf people who sign and people with implants are not among them.",
+ "independent_reviewer_counterclaim": "The strongest objection was that a finding about sighted people behind goggles entered the evidence on contrast for people with low vision.",
+ "verdict": "DEVIATION-LOGGED"
+}

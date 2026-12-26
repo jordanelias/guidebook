@@ -1,0 +1,174 @@
+{
+"n1": {
+"extraction_id": 8718,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-462",
+"lens": [
+{
+"link_id": 29550,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29551,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29552,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De deur heeft een vrije doorgang van 95 cm",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"n1.en": {
+"translation_id": 4593,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n2": {
+"extraction_id": 8719,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-462",
+"lens": [
+{
+"link_id": 29553,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29554,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29555,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De deur heeft een vrije doorgang van 95 cm",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"n2.en": {
+"translation_id": 4594,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n3": {
+"extraction_id": 8720,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [
+{
+"link_id": 29556,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29557,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29558,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De deur heeft een vrije doorgang van 95 cm",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"n3.en": {
+"translation_id": 4595,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n4": {
+"extraction_id": 8721,
+"ref_id": "REF-01252",
+"parameter_id": null,
+"provision_term_id": "TERM-189",
+"lens": [
+{
+"link_id": 29559,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29560,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29561,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een extra platte douchebak is aanvaardbaar als deze geen uitstekende rand van meer dan 1 cm creëert",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"n4.en": {
+"translation_id": 4596,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

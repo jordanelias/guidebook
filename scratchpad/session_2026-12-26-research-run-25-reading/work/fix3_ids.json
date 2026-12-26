@@ -1,0 +1,112 @@
+{
+"s22": {
+"table": "source_value_extractions",
+"extraction_id": 22,
+"was": {
+"setting": "ramp on the accessible route of a building, in place of a stair or beside one; a ramp rising 16 cm or less may be steeper (1:8)"
+},
+"now": {
+"setting": "ramp on the accessible route of a building, in place of a stair or beside one; a ramp rising 16 cm or less may be steeper (1:8); buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"dry_run": false
+},
+"22.d465": {
+"link_id": 27611,
+"extraction_id": 22,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"22.A-EFFORT": {
+"link_id": 27612,
+"extraction_id": 22,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"s23": {
+"table": "source_value_extractions",
+"extraction_id": 23,
+"was": {
+"setting": "ramp on the accessible route of a building, in place of a stair or beside one, rising 16 cm or less"
+},
+"now": {
+"setting": "ramp on the accessible route of a building, in place of a stair or beside one, rising 16 cm or less; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"dry_run": false
+},
+"23.d465": {
+"link_id": 27613,
+"extraction_id": 23,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"23.A-EFFORT": {
+"link_id": 27614,
+"extraction_id": 23,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"k": {
+"relation_id": 1052,
+"from_extraction_id": 8069,
+"relation": "condition_on",
+"dry_run": false
+}
+}

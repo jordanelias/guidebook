@@ -1,0 +1,101 @@
+@s1 16 4.2 Toilets
+Q An S trap waste should be fitted|accessibility.
+S V:trap q § An S trap waste should be fitted
+C {g}; toilet
+R own
+L MOB d420 A-SELFCARE § n § wheelchair accessibility
+
+@s2 16 4.2 Toilets
+Q a P trap running 90 degrees to the|accessibility.
+S V:trap q § would prevent the fitting of a toilet frame and restrict wheelchair accessibility
+C {g}; waste pipe that leaves the toilet sideways, at a right angle
+R f § ca § self § - § su § nd
+H a P trap running 90 degrees to the toilet § restrict wheelchair accessibility § unnamed § unnamed
+L MOB d420 A-SELFCARE § n § wheelchair accessibility
+
+@s3 18 4.4 Baths
+Q Acrylic baths are not suitable for|some bath equipment.
+S T557 q § Acrylic baths are not suitable for the fitting of some bath equipment
+C {g}; bath
+R f § ca § self § - § su § nd
+H Acrylic baths § Acrylic baths are not suitable for the fitting of some bath equipment § unnamed § unnamed
+{Lt}
+
+@s4 13 3.3 Internal doors
+Q they inhibit free movement in a wheelchair.
+S T022 q § they inhibit free movement in a wheelchair
+C {g}; thresholds at doors inside the home (the sentence begins on the page before)
+R f § ca § self § - § su § nd
+H thresholds at internal door openings § they inhibit free movement in a wheelchair § own_sample § inferred
+L MOB d465 A-REACH § n § movement in a wheelchair
+
+@s5 7 2.1 Entrance requirements
+Q Resting areas must be at least the width of the ramp
+S P48 q § at least the width of the ramp
+C {g}; width of a level resting place on a long ramp to the entrance
+R own
+{Lr}
+
+@s6 6 1.1 Turning space
+Q Additional space is needed at each side of the chair|manually.
+S P48 q § Additional space is needed at each side of the chair to enable the user to propel it manually
+C {g}; room beside a wheelchair for the hands of a person who pushes it alone; no measure is given
+R own
+L MOB d465 A-REACH § n § enable the user to propel it manually
+
+@s7 11 3.2 Entrance doors
+Q The door furniture selected should offer|strength in their hands.
+S T167 q § easy to operate by people with limited control or strength in their hands
+C {g}; every fitting of the entrance door, which is also to be secure
+R own
+L MOB d440 A-PRECISION § n § people with limited control or strength in their hands
+
+@s8 12 3.3 Internal doors
+Q Reduced swing doors should be considered where space is tight.
+S T251 q § Reduced swing doors should be considered where space is tight
+C {g}; door inside the home
+R own
+{Lr}
+
+@s9 22 5.1 Shower requirements
+Q Shower controls and a removable adjustable height showerhead|on a bath board.
+S T290 q § a removable adjustable height showerhead with 1500mm hose should be positioned within easy reach on adjacent wall, when sitting on a bath board
+C {g}; shower over a bath, which a therapist may recommend in some cases
+R own
+{Lh}
+
+@s10 22 5.1 Shower requirements
+Q The shower should be fitted with a safety cut out at 43 ˚C.|needs of the disabled person.
+S T023 q § The shower should be fitted with a safety cut out at 43 ˚C
+S P127 n § 600 § mm § = § Two 600mm rails
+C {g}; shower over a bath; rails that stand out from the walls in colour and luminance, placed as the person needs them
+R own
+{Lt}
+
+@s11 26 6.2 Appliances
+Q be insulated on the underside
+S T376 q § be insulated on the underside
+C {g}; hob with room for the knees beneath
+R own
+L MOB d630 A-SELFCARE § c § problems experienced by wheelchair users § A person who sits has the legs under the hob and can be burned, some without feeling it
+
+@s12 26 6.2 Appliances
+Q have positive controls at the front of the hotplate
+S T167 q § have positive controls at the front of the hotplate
+C {g}; hob
+R own
+{Lh}
+
+@s13 26 6.2 Appliances
+Q have slide-out non-tilt shelves
+S T347 q § have slide-out non-tilt shelves
+C {g}; oven
+R own
+{Lk}
+
+@s14 27 6.2 Appliances
+Q Wall units, switches, sockets and controls should not be fitted|fridge/freezer.
+S T167 q § Wall units, switches, sockets and controls should not be fitted over a fridge/freezer
+C {g}; kitchen wall above a refrigerator or freezer
+R own
+{Lh}

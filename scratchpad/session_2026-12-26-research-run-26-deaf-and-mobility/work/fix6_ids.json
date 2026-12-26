@@ -1,0 +1,21 @@
+{
+"s8417": {
+"table": "source_value_extractions",
+"extraction_id": 8417,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; thresholds at doors inside the home (the sentence begins on the page before)"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; thresholds at doors inside the home, except shower room doors, which should have a threshold strip with a rubber insert (the sentence begins on the page before)"
+},
+"dry_run": false
+},
+"d8199": {
+"extraction_id": 8199,
+"field": "device_class",
+"old": "not_device_scoped",
+"new": "mixed",
+"changed": true,
+"dry_run": false
+}
+}

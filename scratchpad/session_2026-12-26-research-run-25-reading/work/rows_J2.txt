@@ -1,0 +1,47 @@
+@k10 十三 1
+Q 勾 こう 配が十二分の一を超え|手すりを設けること。
+S T134 q § 傾斜がある部分には、手すりを設けること
+C ramp that replaces a stair or stands beside one, where it is steeper than 1:12 or rises more than 16 cm; {bj}
+R own
+L MOB d450 A-STABLE § c § 手すり § {hold}
+E In a sloped part whose gradient exceeds 1/12 or whose height exceeds 16 centimetres, handrails shall be provided.
+
+@k48 二十六
+Q 同号イ及び第七号イ中「百二十センチメートル」|「九十センチメートル」と
+S P4 n § 90 § cm § >= § § in place of 120 cm
+C corridors, ramps that replace stairs or steps, and paths on the plot, on the accessible route of small buildings (under 500 square metres) that a local rule brings under the order; not public toilets
+R own
+L MOB d465 A-REACH § c § 移動等円滑化経路 § {pass} § REF-00468
+E "120 centimetres" in (a) of the same item and in item 7 (a), "120 centimetres or more for one that replaces a stair, and 90 centimetres for one provided beside a stair" in item 4 (a) of the same paragraph, and "120 centimetres or more for one that replaces steps, and 90 centimetres for one provided beside steps" in item 7 (d) (1) of the same paragraph are to be read as "90 centimetres"
+
+@k1 十九 2-7ニ(2)
+Q 傾斜路は、次に掲げるものであること。 （１） 幅は、段に代わるもの|八分の一を超えないこと。
+S P3 n § 1:12 § rise:run ratio § <= § § rising more than 16 cm
+C ramp on a path on the plot of a building, on its accessible route; where the lie of the land makes it hard, only from the place where cars set people down; {bj}
+R own
+L MOB d465 A-EFFORT § c § 傾斜路 § Concerns people who push or drive a wheelchair or walk with difficulty: a slope costs effort and is hard to control § REF-01161
+E Ramps shall be as follows. (1) The width shall be 120 centimetres or more for one that replaces steps, and 90 centimetres or more for one provided beside steps. (2) The gradient shall not exceed 1/12. However, for one with a height of 16 centimetres or less, it shall not exceed 1/8.
+
+@k1b 十九 2-7ニ(2)
+Q 傾斜路は、次に掲げるものであること。 （１） 幅は、段に代わるもの|八分の一を超えないこと。
+S P3 n § 1:8 § rise:run ratio § <= § § rising 16 cm or less
+C ramp on a path on the plot of a building, on its accessible route; where the lie of the land makes it hard, only from the place where cars set people down; {bj}
+R d § ca § self § - § su § nd
+L MOB d465 A-EFFORT § c § 傾斜路 § Concerns people who push or drive a wheelchair or walk with difficulty: a slope costs effort and is hard to control § REF-01161
+E Ramps shall be as follows. (1) The width shall be 120 centimetres or more for one that replaces steps, and 90 centimetres or more for one provided beside steps. (2) The gradient shall not exceed 1/12. However, for one with a height of 16 centimetres or less, it shall not exceed 1/8.
+
+@k2 十九 1
+Q 次の各号に掲げる場合には、当該各号に定める経路のうち一以上|しなければならない。
+S T140 q § 高齢者、障害者等が円滑に利用できる経路
+C building: at least one way each from the street to the rooms people use, from those rooms to the toilet for wheelchair users, and from the parking for wheelchair users to the rooms; where the rooms lie only on the ground floor and the storey directly above or below, the way up or down between them is left out; {bj}
+R own
+L MOB d465 A-REACH § c § 移動等円滑化経路 § A wheelchair user needs a way without steps to the rooms, toilet and parking
+E In the cases listed in the following items, one or more (in the case listed in item 4, all) of the routes provided for in each item shall be made routes that elderly persons, disabled persons etc. can use smoothly (called "smooth-movement routes" below in this article and in Article 26 paragraph 1).
+
+@k3 十九 2-5イ
+Q 籠（人を乗せ昇降する部分をいう。|停止すること。
+S T014 q § 利用居室、車椅子使用者用便房又は車椅子使用者用駐車施設がある階及び地上階に停止すること
+C passenger lift on the accessible route of a building, not a lift of special construction or use, which follows the minister's own notice; {bj}
+R own
+L MOB d465 A-REACH § n § 車椅子使用者
+E The car (the part that carries people up and down; the same applies below in this item) shall stop at the storeys where there are rooms for use, toilet cubicles for wheelchair users or parking facilities for wheelchair users, and at the ground floor.

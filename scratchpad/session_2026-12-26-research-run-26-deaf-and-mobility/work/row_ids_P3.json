@@ -1,0 +1,567 @@
+{
+"s1": {
+"extraction_id": 8400,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-588",
+"lens": [
+{
+"link_id": 28547,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28548,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 28549,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "An S trap waste should be fitted",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s2": {
+"extraction_id": 8401,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-588",
+"lens": [
+{
+"link_id": 28550,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28551,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 28552,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "would prevent the fitting of a toilet frame and restrict wheelchair accessibility",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1062
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"s3": {
+"extraction_id": 8402,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-557",
+"lens": [
+{
+"link_id": 28553,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28554,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 28555,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Acrylic baths are not suitable for the fitting of some bath equipment",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1063
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"s5": {
+"extraction_id": 8403,
+"ref_id": "REF-01251",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 28556,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28557,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 28558,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "at least the width of the ramp",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"s6": {
+"extraction_id": 8404,
+"ref_id": "REF-01251",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 28559,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28560,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 28561,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Additional space is needed at each side of the chair to enable the user to propel it manually",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"s7": {
+"extraction_id": 8405,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 28562,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28563,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 28564,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "easy to operate by people with limited control or strength in their hands",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"s8": {
+"extraction_id": 8406,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-251",
+"lens": [
+{
+"link_id": 28565,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28566,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 28567,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Reduced swing doors should be considered where space is tight",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s9": {
+"extraction_id": 8407,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-290",
+"lens": [
+{
+"link_id": 28568,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28569,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 28570,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a removable adjustable height showerhead with 1500mm hose should be positioned within easy reach on adjacent wall, when sitting on a bath board",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"s10.1": {
+"extraction_id": 8408,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-023",
+"lens": [
+{
+"link_id": 28571,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28572,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 28573,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "The shower should be fitted with a safety cut out at 43 ˚C",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"s10.2": {
+"extraction_id": 8409,
+"ref_id": "REF-01251",
+"parameter_id": 127,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 28574,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28575,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 28576,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "600",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"s11": {
+"extraction_id": 8410,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-376",
+"lens": [
+{
+"link_id": 28577,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28578,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 28579,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "be insulated on the underside",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"s12": {
+"extraction_id": 8411,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 28580,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28581,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 28582,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "have positive controls at the front of the hotplate",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"s13": {
+"extraction_id": 8412,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-347",
+"lens": [
+{
+"link_id": 28583,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28584,
+"lens": "icf_code",
+"code": "d630"
+},
+{
+"link_id": 28585,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "have slide-out non-tilt shelves",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"s14": {
+"extraction_id": 8413,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 28586,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28587,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 28588,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Wall units, switches, sockets and controls should not be fitted over a fridge/freezer",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"s4": {
+"extraction_id": 8417,
+"ref_id": "REF-01251",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 28595,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28596,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 28597,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "they inhibit free movement in a wheelchair",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1068
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+}
+}

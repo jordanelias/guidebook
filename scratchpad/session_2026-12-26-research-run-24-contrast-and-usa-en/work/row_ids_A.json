@@ -1,0 +1,442 @@
+{
+"a1.1": {
+"extraction_id": 7683,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26292,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26293,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "60",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a1.2": {
+"extraction_id": 7684,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26294,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26295,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "20",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a2": {
+"extraction_id": 7685,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26296,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26297,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "70",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a3": {
+"extraction_id": 7686,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26298,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26299,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "The horizontally defined items (stair nosings and door handle) appeared to be more difficult to see than the elements that had more vertical elements",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a4": {
+"extraction_id": 7687,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26300,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26301,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "should be greater than that for “poorly visible” and need not exceed that necessary for the feature to be rated “easily visible”",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"a5": {
+"extraction_id": 7688,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26302,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26303,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"a6.1": {
+"extraction_id": 7689,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26304,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26305,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "40",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"a6.2": {
+"extraction_id": 7690,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26306,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26307,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "60",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"a7": {
+"extraction_id": 7691,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26308,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26309,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "30",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"a8": {
+"extraction_id": 7692,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26310,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26311,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "what they see as “Extremely easily visible” is, for those with a severe vision impairment, no more than “Poorly visible”",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1008
+],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"a9": {
+"extraction_id": 7693,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26312,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26313,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "some increase (not a decrease) on the present, 30%, requirement and official encouragement to provide installations that exceed this requirement would seem appropriate",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"a10": {
+"extraction_id": 7694,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "the consistency of the 30% requirement does not mean that the requirements are all met with the same color combinations",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 13,
+"dry_run": false
+},
+"a11": {
+"extraction_id": 7695,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "A basis for this, frequently used, minimum value of contrast of 30% cannot be found in the literature, even in a history of the development of the requirement",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 14,
+"dry_run": false
+},
+"a12": {
+"extraction_id": 7696,
+"ref_id": "REF-00530",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "there is higher risk of falls in stepping down than stepping up",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1009
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a13": {
+"extraction_id": 7697,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26314,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26315,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "The results support that the requirements for contrast are written as luminance contrast",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 15,
+"dry_run": false
+},
+"a14": {
+"extraction_id": 7698,
+"ref_id": "REF-00530",
+"parameter_id": 151,
+"provision_term_id": null,
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "920",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+}
+}

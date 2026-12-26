@@ -1,0 +1,130 @@
+{
+"s8397": {
+"table": "source_value_extractions",
+"extraction_id": 8397,
+"was": {
+"setting": "ramp steeper than 1:12 on a path on the plot of a building, allowed only where the minister has found that wheelchair users are not hindered; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "ramp steeper than 1:12 on a path on the plot of a building used by many people, in a part where the minister has found that wheelchair users are not hindered and the rules on width, slope and landings therefore do not apply; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8408": {
+"table": "source_value_extractions",
+"extraction_id": 8408,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; shower over a bath; rails that stand out from the walls in colour and luminance, placed as the person needs them"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; shower over a bath, which a therapist may recommend in some cases"
+},
+"dry_run": false
+},
+"s8414": {
+"table": "source_value_extractions",
+"extraction_id": 8414,
+"was": {
+"setting": "laboratory test: a cafeteria with an echo of about 0.5 s and seven conversations around the listener, set against a room without echo with babble from four loudspeakers, noise at 65 dB in both; speech understood half the time; 28 people with hearing loss, without their hearing aids: how much louder speech had to be, against the noise, in the cafeteria than in the room without echo; a difference between two rooms, not a level to be reached; echo and talk around the listener were changed together, so the part of each is not known"
+},
+"now": {
+"setting": "laboratory test: a cafeteria with an echo of about 0.5 s and seven conversations around the listener, set against a room without echo with babble from four loudspeakers, noise at 65 dB in both; speech understood half the time; 28 people with hearing loss, without their hearing aids: how much louder, on average, speech had to be, against the noise, in the cafeteria than in the room without echo; a difference between two rooms, not a level to be reached; echo and talk around the listener were changed together, so the part of each is not known"
+},
+"dry_run": false
+},
+"s8415": {
+"table": "source_value_extractions",
+"extraction_id": 8415,
+"was": {
+"setting": "laboratory test: a cafeteria with an echo of about 0.5 s and seven conversations around the listener, set against a room without echo with babble from four loudspeakers, noise at 65 dB in both; speech understood half the time; 18 people without hearing loss, set beside those with it: how much louder speech had to be, against the noise, in the cafeteria than in the room without echo; a difference between two rooms, not a level to be reached"
+},
+"now": {
+"setting": "laboratory test: a cafeteria with an echo of about 0.5 s and seven conversations around the listener, set against a room without echo with babble from four loudspeakers, noise at 65 dB in both; speech understood half the time; 18 people without hearing loss, set beside those with it: how much louder, on average, speech had to be, against the noise, in the cafeteria than in the room without echo; a difference between two rooms, not a level to be reached"
+},
+"dry_run": false
+},
+"a8408.d510": {
+"link_id": 28598,
+"extraction_id": 8408,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8408.A-SELFCARE": {
+"link_id": 28573,
+"extraction_id": 8408,
+"retired": true,
+"dry_run": false
+},
+"a8408.A-SELFCARE": {
+"link_id": 28599,
+"extraction_id": 8408,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8408.MOB": {
+"link_id": 28571,
+"extraction_id": 8408,
+"retired": true,
+"dry_run": false
+},
+"a8408.MOB": {
+"link_id": 28600,
+"extraction_id": 8408,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8408.d420": {
+"link_id": 28572,
+"extraction_id": 8408,
+"retired": true,
+"dry_run": false
+},
+"x8150": {
+"extraction_id": 8150,
+"retired": true,
+"retired_at": "2026-12-26 13:21",
+"dry_run": false
+}
+}

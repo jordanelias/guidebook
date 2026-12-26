@@ -1,0 +1,222 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-27-bel-nl/work/again_H.json",
+ "rows": [
+  {
+   "id": 8564,
+   "ok": true
+  },
+  {
+   "id": 8571,
+   "ok": true
+  },
+  {
+   "id": 8597,
+   "ok": true
+  },
+  {
+   "id": 8598,
+   "ok": true
+  },
+  {
+   "id": 8599,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The MOB and A-SELFCARE links rest on 'It concerns how a person cooks from a wheelchair'; the passage is about the washing machine and dryer, not cooking. The groups themselves fit; the basis is wrong.",
+     "correct": "It concerns how a person does the laundry from a wheelchair"
+    }
+   ]
+  },
+  {
+   "id": 8602,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says the apparatus is to be placed so 'na aanpassing' (after adaptation), p. 30 and again in the checklist p. 71; the setting leaves this condition out.",
+     "correct": "studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); switches, thermostats and the like, after they have been adapted; a remote alternative (mobile phone application, home automation) is accepted instead"
+    }
+   ]
+  },
+  {
+   "id": 8603,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says the apparatus is to be placed so 'na aanpassing' (after adaptation), p. 30 and again in the checklist p. 71; the setting leaves this condition out.",
+     "correct": "studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); switches, thermostats and the like, after they have been adapted; a remote alternative (mobile phone application, home automation) is accepted instead"
+    }
+   ]
+  },
+  {
+   "id": 8623,
+   "ok": true
+  },
+  {
+   "id": 8624,
+   "ok": true
+  },
+  {
+   "id": 8635,
+   "ok": true
+  },
+  {
+   "id": 8641,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The page image (p. 35, and p. 5) shows the rail with its base against the wall behind the toilet, at the strengthened part of that wall; nothing calls or shows it free-standing.",
+     "correct": "example drawing of an adapted bathroom, read from the image of the page; no sentence asks for it; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); rail beside the toilet, drawn from the wall behind it, on the side where a person moves over; the arrow to the rail on the wall is drawn as long but has no figure"
+    }
+   ]
+  },
+  {
+   "id": 8651,
+   "ok": true
+  },
+  {
+   "id": 8657,
+   "ok": true
+  },
+  {
+   "id": 8538,
+   "ok": true
+  },
+  {
+   "id": 8539,
+   "ok": true
+  },
+  {
+   "id": 8544,
+   "ok": true
+  },
+  {
+   "id": 8546,
+   "ok": true
+  },
+  {
+   "id": 8553,
+   "ok": true
+  },
+  {
+   "id": 8689,
+   "ok": true
+  },
+  {
+   "id": 8690,
+   "ok": true
+  },
+  {
+   "id": 8691,
+   "ok": true
+  },
+  {
+   "id": 8692,
+   "ok": true
+  },
+  {
+   "id": 8693,
+   "ok": true
+  },
+  {
+   "id": 8694,
+   "ok": true
+  },
+  {
+   "id": 8695,
+   "ok": true
+  },
+  {
+   "id": 8696,
+   "ok": true
+  },
+  {
+   "id": 8697,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'where more force is needed' does not say more than what; the condition is a working weight above 5 kgF, and this row's value does not hold it.",
+     "correct": "front door of the home; only where the working weight of the door is more than 5 kgF; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)"
+    }
+   ]
+  },
+  {
+   "id": 8698,
+   "ok": true
+  },
+  {
+   "id": 8699,
+   "ok": true
+  },
+  {
+   "id": 8700,
+   "ok": true
+  },
+  {
+   "id": 8701,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The page heads the drawings 'Voorbeelden van indelingen' (examples of layouts) and no sentence of sheet 9 asks for the 50 cm; the setting does not say it is an example.",
+     "correct": "example drawing of a bedroom for two; no sentence asks for it; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); beside the bed, on the side of the second person"
+    }
+   ]
+  },
+  {
+   "id": 8702,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "Page 83 says 'een uitsteek van 5 cm', a plain figure. 'Not more than 5 cm' stands only in the sheet and checklist of the adaptable home (pp. 22 and 64), not for the adapted home of this row.",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 8703,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception that follows is left out: 'Indien de ruimte kleiner of anders gedimensioneerd is, moet worden aangetoond dat de verschillende gebruiksruimtes rondom de toestellen kunnen worden gegarandeerd' (p. 5).",
+     "correct": "toilet room with an adult changing bench and a hoist; advice of the Flemish agency for accessibility (2025), which binds nobody; a smaller room or one of other proportions only if it is shown that the spaces for use around the fittings can be guaranteed; 300 by 400 cm preferred"
+    }
+   ]
+  },
+  {
+   "id": 8704,
+   "ok": true
+  },
+  {
+   "id": 8705,
+   "ok": true
+  },
+  {
+   "id": 8706,
+   "ok": true
+  },
+  {
+   "id": 8707,
+   "ok": true
+  },
+  {
+   "id": 8708,
+   "ok": true
+  },
+  {
+   "id": 8709,
+   "ok": true
+  },
+  {
+   "id": 8710,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

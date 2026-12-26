@@ -1,0 +1,1576 @@
+{
+"s8108": {
+"table": "source_value_extractions",
+"extraction_id": 8108,
+"was": {
+"setting": "entrances and doors used by many people, but not those of lifts, toilets and bathrooms; of several side by side only one need meet it; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width"
+},
+"now": {
+"setting": "entrances and doors used by many people, but not the entrance leading straight outdoors at ground level that has its own rule in paragraph 2 (120 cm, automatic door), nor those of lifts, toilets and bathrooms; of several side by side only one need meet it; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width"
+},
+"dry_run": false
+},
+"s8109": {
+"table": "source_value_extractions",
+"extraction_id": 8109,
+"was": {
+"setting": "entrances and doors used by many people, but not those of lifts, toilets and bathrooms; of several side by side only one need meet it; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "entrances and doors used by many people, but not the entrance leading straight outdoors at ground level that has its own rule in paragraph 2 (120 cm, automatic door), nor those of lifts, toilets and bathrooms; of several side by side only one need meet it; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8110": {
+"table": "source_value_extractions",
+"extraction_id": 8110,
+"was": {
+"setting": "entrances and doors used by many people, but not those of lifts, toilets and bathrooms; of several side by side only one need meet it; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "entrances and doors used by many people, but not the entrance leading straight outdoors at ground level that has its own rule in paragraph 2 (120 cm, automatic door), nor those of lifts, toilets and bathrooms; of several side by side only one need meet it; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8143": {
+"table": "source_value_extractions",
+"extraction_id": 8143,
+"was": {
+"setting": "where there are lifts used by many people: at least one that stops at every storey with rooms people use, a toilet, parking, guest room or bathroom for wheelchair users, or their places in a theatre, and at the entrance storey; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "where there are lifts used by many people, other than those of special construction or use under article 8: at least one that stops at every storey with rooms people use, a toilet, parking, guest room or bathroom for wheelchair users, or their places in a theatre, and at the entrance storey; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8144": {
+"table": "source_value_extractions",
+"extraction_id": 8144,
+"was": {
+"setting": "every passenger lift used by many people; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; lift car and shaft"
+},
+"now": {
+"setting": "every lift used by many people, except those of special construction or use under article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; lift car and shaft"
+},
+"dry_run": false
+},
+"s8145": {
+"table": "source_value_extractions",
+"extraction_id": 8145,
+"was": {
+"setting": "every passenger lift used by many people; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; depth of the lift car"
+},
+"now": {
+"setting": "every lift used by many people, except those of special construction or use under article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; depth of the lift car"
+},
+"dry_run": false
+},
+"s8146": {
+"table": "source_value_extractions",
+"extraction_id": 8146,
+"was": {
+"setting": "floor before a passenger lift used by many people; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width and depth; level"
+},
+"now": {
+"setting": "floor before a lift used by many people, except those of special construction or use under article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width and depth; level"
+},
+"dry_run": false
+},
+"s8147": {
+"table": "source_value_extractions",
+"extraction_id": 8147,
+"was": {
+"setting": "every passenger lift used by many people; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "every lift used by many people, except those of special construction or use under article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8148": {
+"table": "source_value_extractions",
+"extraction_id": 8148,
+"was": {
+"setting": "floor before a passenger lift used by many people; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "floor before a lift used by many people, except those of special construction or use under article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8149": {
+"table": "source_value_extractions",
+"extraction_id": 8149,
+"was": {
+"setting": "the lift that serves the storeys with toilets, parking and other places for wheelchair users, where many people use it; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width of the lift car"
+},
+"now": {
+"setting": "the lift that serves the storeys with toilets, parking and other places for wheelchair users, where many people use it; by paragraph 4 also every lift used by the general public, whichever storeys it serves; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width of the lift car"
+},
+"dry_run": false
+},
+"s8150": {
+"table": "source_value_extractions",
+"extraction_id": 8150,
+"was": {
+"setting": "the lift that serves the storeys with toilets, parking and other places for wheelchair users, where many people use it; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "the lift that serves the storeys with toilets, parking and other places for wheelchair users, where many people use it; by paragraph 4 also every lift used by the general public, whichever storeys it serves; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8160": {
+"table": "source_value_extractions",
+"extraction_id": 8160,
+"was": {
+"setting": "entrance of the cubicle for wheelchair users and of the toilet room it stands in, in toilets used by many people and in hotel guest rooms for wheelchair users; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width"
+},
+"now": {
+"setting": "entrance of the cubicle for wheelchair users and of the toilet room it stands in, in toilets used by many people and in hotel guest rooms for wheelchair users, there not where the storey has a toilet for the general public (one each for men and women where divided); the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width"
+},
+"dry_run": false
+},
+"s8161": {
+"table": "source_value_extractions",
+"extraction_id": 8161,
+"was": {
+"setting": "entrance of the cubicle for wheelchair users and of the toilet room it stands in, in toilets used by many people and in hotel guest rooms for wheelchair users; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "entrance of the cubicle for wheelchair users and of the toilet room it stands in, in toilets used by many people and in hotel guest rooms for wheelchair users, there not where the storey has a toilet for the general public (one each for men and women where divided); the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8162": {
+"table": "source_value_extractions",
+"extraction_id": 8162,
+"was": {
+"setting": "entrance of the cubicle for wheelchair users and of the toilet room it stands in, in toilets used by many people and in hotel guest rooms for wheelchair users; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "entrance of the cubicle for wheelchair users and of the toilet room it stands in, in toilets used by many people and in hotel guest rooms for wheelchair users, there not where the storey has a toilet for the general public (one each for men and women where divided); the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8171": {
+"table": "source_value_extractions",
+"extraction_id": 8171,
+"was": {
+"setting": "bathroom of a hotel guest room for wheelchair users, not needed where the building has one for the general public to use; by article 13 also at least one of the bathrooms used by many people in any building; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width"
+},
+"now": {
+"setting": "bathroom of a hotel guest room for wheelchair users, not needed where the building has one for the general public to use; by article 13 also at least one of the bathrooms used by many people in any building, one each for men and women where they are divided; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others; width"
+},
+"dry_run": false
+},
+"s8172": {
+"table": "source_value_extractions",
+"extraction_id": 8172,
+"was": {
+"setting": "bathroom of a hotel guest room for wheelchair users, not needed where the building has one for the general public to use; by article 13 also at least one of the bathrooms used by many people in any building; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "bathroom of a hotel guest room for wheelchair users, not needed where the building has one for the general public to use; by article 13 also at least one of the bathrooms used by many people in any building, one each for men and women where they are divided; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8173": {
+"table": "source_value_extractions",
+"extraction_id": 8173,
+"was": {
+"setting": "bathroom of a hotel guest room for wheelchair users, not needed where the building has one for the general public to use; by article 13 also at least one of the bathrooms used by many people in any building; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "bathroom of a hotel guest room for wheelchair users, not needed where the building has one for the general public to use; by article 13 also at least one of the bathrooms used by many people in any building, one each for men and women where they are divided; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"s8174": {
+"table": "source_value_extractions",
+"extraction_id": 8174,
+"was": {
+"setting": "bathroom of a hotel guest room for wheelchair users, not needed where the building has one for the general public to use; by article 13 also at least one of the bathrooms used by many people in any building; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"now": {
+"setting": "bathroom of a hotel guest room for wheelchair users, not needed where the building has one for the general public to use; by article 13 also at least one of the bathrooms used by many people in any building, one each for men and women where they are divided; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+},
+"dry_run": false
+},
+"x8191": {
+"extraction_id": 8191,
+"retired": true,
+"retired_at": "2026-12-26 13:18",
+"dry_run": false
+},
+"s8220": {
+"table": "source_value_extractions",
+"extraction_id": 8220,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; handrail of a ramp to the entrance"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; additional, lower rail of a ramp to the entrance, besides the handrail at 900 mm"
+},
+"dry_run": false
+},
+"s8230": {
+"table": "source_value_extractions",
+"extraction_id": 8230,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; paved place outside a second outer door"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; paved place outside a second outer door, wherever possible"
+},
+"dry_run": false
+},
+"s8242": {
+"table": "source_value_extractions",
+"extraction_id": 8242,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; entrance door with a panel to see through"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; entrance door glazed over its whole face; a door with a panel to see through may be used"
+},
+"dry_run": false
+},
+"x8281": {
+"extraction_id": 8281,
+"retired": true,
+"retired_at": "2026-12-26 13:18",
+"dry_run": false
+},
+"x8303": {
+"extraction_id": 8303,
+"retired": true,
+"retired_at": "2026-12-26 13:18",
+"dry_run": false
+},
+"r8314": {
+"extraction_id": 8314,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s8317": {
+"table": "source_value_extractions",
+"extraction_id": 8317,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; seat in a shower; 500 mm clear between the wall and the middle of the seat"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; seat in a shower; at least 500 mm between the wall and the middle of the seat"
+},
+"dry_run": false
+},
+"s8318": {
+"table": "source_value_extractions",
+"extraction_id": 8318,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; seat in a shower; 500 mm clear between the wall and the middle of the seat; width and depth"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; seat in a shower; at least 500 mm between the wall and the middle of the seat; width and depth"
+},
+"dry_run": false
+},
+"s8319": {
+"table": "source_value_extractions",
+"extraction_id": 8319,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; seat in a shower; 500 mm clear between the wall and the middle of the seat"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; seat in a shower; at least 500 mm between the wall and the middle of the seat; above the floor, the word that ends the sentence at the top of p. 20"
+},
+"dry_run": false
+},
+"s8322": {
+"table": "source_value_extractions",
+"extraction_id": 8322,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; shower controls, on the wall next to the shower seat; the drawing of the bathroom on p. 17 shows 700 mm for shower controls"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; shower controls, on the wall next to the shower seat"
+},
+"dry_run": false
+},
+"s8323": {
+"table": "source_value_extractions",
+"extraction_id": 8323,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; shower controls, on the wall next to the shower seat; the drawing of the bathroom on p. 17 shows 700 mm for shower controls"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; shower controls, on the wall next to the shower seat; the plan of the bathroom on p. 17 shows 700 mm from the corner for the controls of a shower over a bath"
+},
+"dry_run": false
+},
+"r8329": {
+"extraction_id": 8329,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s8334": {
+"table": "source_value_extractions",
+"extraction_id": 8334,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; clear space for the knees in a kitchen"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; clear space for the knees in a kitchen; below or beside the main places of work: hob, sink and where food is prepared"
+},
+"dry_run": false
+},
+"s8338": {
+"table": "source_value_extractions",
+"extraction_id": 8338,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; kitchen worktop whose height cannot be changed; clear height for the knees"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; kitchen worktop whose height cannot be changed; clear height for the knees; goes with the usual worktop height of 800 mm; some people need it lower"
+},
+"dry_run": false
+},
+"s8341": {
+"table": "source_value_extractions",
+"extraction_id": 8341,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; shelves above a kitchen worktop"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; shelves above a kitchen worktop, for full access by a wheelchair user; higher shelves may hold things used less often, by carers or family"
+},
+"dry_run": false
+},
+"s8363": {
+"table": "source_value_extractions",
+"extraction_id": 8363,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; kitchen floor; no measure of the contrast is given"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; kitchen floor"
+},
+"dry_run": false
+},
+"s8378": {
+"table": "source_value_extractions",
+"extraction_id": 8378,
+"was": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; fastenings of windows"
+},
+"now": {
+"setting": "home of a wheelchair user; guide of 2006 by the occupational therapists of an English city; fastenings of windows; ideally"
+},
+"dry_run": false
+},
+"m8388": {
+"extraction_id": 8388,
+"field": "measurement_paradigm",
+"old": "instrumented_physical_measurement",
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"x8389": {
+"extraction_id": 8389,
+"retired": true,
+"retired_at": "2026-12-26 13:18",
+"dry_run": false
+},
+"x8390": {
+"extraction_id": 8390,
+"retired": true,
+"retired_at": "2026-12-26 13:18",
+"dry_run": false
+},
+"x8395": {
+"extraction_id": 8395,
+"retired": true,
+"retired_at": "2026-12-26 13:18",
+"dry_run": false
+},
+"a8139.d450": {
+"link_id": 28490,
+"extraction_id": 8139,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8139.d465": {
+"link_id": 27717,
+"extraction_id": 8139,
+"retired": true,
+"dry_run": false
+},
+"d8163.COM": {
+"link_id": 27788,
+"extraction_id": 8163,
+"retired": true,
+"dry_run": false
+},
+"a8183.BLIND": {
+"link_id": 28491,
+"extraction_id": 8183,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"a8183.b210": {
+"link_id": 28492,
+"extraction_id": 8183,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"a8183.A-NOSIGHT": {
+"link_id": 28493,
+"extraction_id": 8183,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"d8183.MOB": {
+"link_id": 27848,
+"extraction_id": 8183,
+"retired": true,
+"dry_run": false
+},
+"d8183.d450": {
+"link_id": 27849,
+"extraction_id": 8183,
+"retired": true,
+"dry_run": false
+},
+"d8183.A-STABLE": {
+"link_id": 27850,
+"extraction_id": 8183,
+"retired": true,
+"dry_run": false
+},
+"a8221.A-STABLE": {
+"link_id": 28494,
+"extraction_id": 8221,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8221.MOB": {
+"link_id": 27962,
+"extraction_id": 8221,
+"retired": true,
+"dry_run": false
+},
+"a8221.MOB": {
+"link_id": 28495,
+"extraction_id": 8221,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8221.d465": {
+"link_id": 27963,
+"extraction_id": 8221,
+"retired": true,
+"dry_run": false
+},
+"a8221.d465": {
+"link_id": 28496,
+"extraction_id": 8221,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8221.A-REACH": {
+"link_id": 27964,
+"extraction_id": 8221,
+"retired": true,
+"dry_run": false
+},
+"a8227.A-STABLE": {
+"link_id": 28497,
+"extraction_id": 8227,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8227.MOB": {
+"link_id": 27980,
+"extraction_id": 8227,
+"retired": true,
+"dry_run": false
+},
+"a8227.MOB": {
+"link_id": 28498,
+"extraction_id": 8227,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8227.d465": {
+"link_id": 27981,
+"extraction_id": 8227,
+"retired": true,
+"dry_run": false
+},
+"a8227.d465": {
+"link_id": 28499,
+"extraction_id": 8227,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8227.A-REACH": {
+"link_id": 27982,
+"extraction_id": 8227,
+"retired": true,
+"dry_run": false
+},
+"a8242.d465": {
+"link_id": 28500,
+"extraction_id": 8242,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8242.MOB": {
+"link_id": 28025,
+"extraction_id": 8242,
+"retired": true,
+"dry_run": false
+},
+"a8242.MOB": {
+"link_id": 28501,
+"extraction_id": 8242,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8242.A-REACH": {
+"link_id": 28027,
+"extraction_id": 8242,
+"retired": true,
+"dry_run": false
+},
+"a8242.A-REACH": {
+"link_id": 28502,
+"extraction_id": 8242,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8242.d445": {
+"link_id": 28026,
+"extraction_id": 8242,
+"retired": true,
+"dry_run": false
+},
+"a8243.d465": {
+"link_id": 28503,
+"extraction_id": 8243,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8243.MOB": {
+"link_id": 28028,
+"extraction_id": 8243,
+"retired": true,
+"dry_run": false
+},
+"a8243.MOB": {
+"link_id": 28504,
+"extraction_id": 8243,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8243.A-REACH": {
+"link_id": 28030,
+"extraction_id": 8243,
+"retired": true,
+"dry_run": false
+},
+"a8243.A-REACH": {
+"link_id": 28505,
+"extraction_id": 8243,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8243.d445": {
+"link_id": 28029,
+"extraction_id": 8243,
+"retired": true,
+"dry_run": false
+},
+"a8250.d465": {
+"link_id": 28506,
+"extraction_id": 8250,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8250.MOB": {
+"link_id": 28049,
+"extraction_id": 8250,
+"retired": true,
+"dry_run": false
+},
+"a8250.MOB": {
+"link_id": 28507,
+"extraction_id": 8250,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8250.A-REACH": {
+"link_id": 28051,
+"extraction_id": 8250,
+"retired": true,
+"dry_run": false
+},
+"a8250.A-REACH": {
+"link_id": 28508,
+"extraction_id": 8250,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8250.d445": {
+"link_id": 28050,
+"extraction_id": 8250,
+"retired": true,
+"dry_run": false
+},
+"a8245.d445": {
+"link_id": 28509,
+"extraction_id": 8245,
+"lens": "icf_code",
+"code": "d445",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a8245.A-REACH": {
+"link_id": 28510,
+"extraction_id": 8245,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a8273.BLIND": {
+"link_id": 28511,
+"extraction_id": 8273,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"a8273.b210": {
+"link_id": 28512,
+"extraction_id": 8273,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"a8273.A-NOSIGHT": {
+"link_id": 28513,
+"extraction_id": 8273,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"a8327.BLIND": {
+"link_id": 28514,
+"extraction_id": 8327,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"a8327.b210": {
+"link_id": 28515,
+"extraction_id": 8327,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"a8327.A-NOSIGHT": {
+"link_id": 28516,
+"extraction_id": 8327,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"a8311.A-STABLE": {
+"link_id": 28517,
+"extraction_id": 8311,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8311.MOB": {
+"link_id": 28232,
+"extraction_id": 8311,
+"retired": true,
+"dry_run": false
+},
+"a8311.MOB": {
+"link_id": 28518,
+"extraction_id": 8311,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8311.d465": {
+"link_id": 28233,
+"extraction_id": 8311,
+"retired": true,
+"dry_run": false
+},
+"a8311.d465": {
+"link_id": 28519,
+"extraction_id": 8311,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8311.A-REACH": {
+"link_id": 28234,
+"extraction_id": 8311,
+"retired": true,
+"dry_run": false
+},
+"a8313.A-STABLE": {
+"link_id": 28520,
+"extraction_id": 8313,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8313.MOB": {
+"link_id": 28238,
+"extraction_id": 8313,
+"retired": true,
+"dry_run": false
+},
+"a8313.MOB": {
+"link_id": 28521,
+"extraction_id": 8313,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8313.d465": {
+"link_id": 28239,
+"extraction_id": 8313,
+"retired": true,
+"dry_run": false
+},
+"a8313.d465": {
+"link_id": 28522,
+"extraction_id": 8313,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8313.A-REACH": {
+"link_id": 28240,
+"extraction_id": 8313,
+"retired": true,
+"dry_run": false
+},
+"a8324.d510": {
+"link_id": 28523,
+"extraction_id": 8324,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a8324.A-SELFCARE": {
+"link_id": 28524,
+"extraction_id": 8324,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8324.MOB": {
+"link_id": 28271,
+"extraction_id": 8324,
+"retired": true,
+"dry_run": false
+},
+"a8324.MOB": {
+"link_id": 28525,
+"extraction_id": 8324,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8324.d440": {
+"link_id": 28272,
+"extraction_id": 8324,
+"retired": true,
+"dry_run": false
+},
+"d8324.A-PRECISION": {
+"link_id": 28273,
+"extraction_id": 8324,
+"retired": true,
+"dry_run": false
+},
+"d8363.BLIND": {
+"link_id": 28391,
+"extraction_id": 8363,
+"retired": true,
+"dry_run": false
+},
+"d8363.b210": {
+"link_id": 28392,
+"extraction_id": 8363,
+"retired": true,
+"dry_run": false
+},
+"d8363.A-NOSIGHT": {
+"link_id": 28393,
+"extraction_id": 8363,
+"retired": true,
+"dry_run": false
+},
+"d8364.MOB": {
+"link_id": 28394,
+"extraction_id": 8364,
+"retired": true,
+"dry_run": false
+},
+"d8364.d465": {
+"link_id": 28395,
+"extraction_id": 8364,
+"retired": true,
+"dry_run": false
+},
+"d8364.A-STABLE": {
+"link_id": 28396,
+"extraction_id": 8364,
+"retired": true,
+"dry_run": false
+},
+"d8368.BLIND": {
+"link_id": 28409,
+"extraction_id": 8368,
+"retired": true,
+"dry_run": false
+},
+"a8368.BLIND": {
+"link_id": 28526,
+"extraction_id": 8368,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"d8368.b210": {
+"link_id": 28410,
+"extraction_id": 8368,
+"retired": true,
+"dry_run": false
+},
+"a8368.b210": {
+"link_id": 28527,
+"extraction_id": 8368,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"d8368.A-NOSIGHT": {
+"link_id": 28411,
+"extraction_id": 8368,
+"retired": true,
+"dry_run": false
+},
+"a8368.A-NOSIGHT": {
+"link_id": 28528,
+"extraction_id": 8368,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"d8369.BLIND": {
+"link_id": 28412,
+"extraction_id": 8369,
+"retired": true,
+"dry_run": false
+},
+"a8369.BLIND": {
+"link_id": 28529,
+"extraction_id": 8369,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"d8369.b210": {
+"link_id": 28413,
+"extraction_id": 8369,
+"retired": true,
+"dry_run": false
+},
+"a8369.b210": {
+"link_id": 28530,
+"extraction_id": 8369,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"d8369.A-NOSIGHT": {
+"link_id": 28414,
+"extraction_id": 8369,
+"retired": true,
+"dry_run": false
+},
+"a8369.A-NOSIGHT": {
+"link_id": 28531,
+"extraction_id": 8369,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"a8377.d445": {
+"link_id": 28532,
+"extraction_id": 8377,
+"lens": "icf_code",
+"code": "d445",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a8377.A-REACH": {
+"link_id": 28533,
+"extraction_id": 8377,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8377.MOB": {
+"link_id": 28436,
+"extraction_id": 8377,
+"retired": true,
+"dry_run": false
+},
+"a8377.MOB": {
+"link_id": 28534,
+"extraction_id": 8377,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d8377.d440": {
+"link_id": 28437,
+"extraction_id": 8377,
+"retired": true,
+"dry_run": false
+},
+"d8377.A-PRECISION": {
+"link_id": 28438,
+"extraction_id": 8377,
+"retired": true,
+"dry_run": false
+}
+}

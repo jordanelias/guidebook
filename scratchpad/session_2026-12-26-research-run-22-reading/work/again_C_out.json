@@ -1,0 +1,102 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-22-reading/work/again_C.json",
+ "rows": [
+  {
+   "id": 7586,
+   "ok": true
+  },
+  {
+   "id": 7587,
+   "ok": true
+  },
+  {
+   "id": 7588,
+   "ok": true
+  },
+  {
+   "id": 7599,
+   "ok": true
+  },
+  {
+   "id": 7600,
+   "ok": true
+  },
+  {
+   "id": 7601,
+   "ok": true
+  },
+  {
+   "id": 7603,
+   "ok": true
+  },
+  {
+   "id": 7605,
+   "ok": true
+  },
+  {
+   "id": 7606,
+   "ok": true
+  },
+  {
+   "id": 7608,
+   "ok": true
+  },
+  {
+   "id": 7614,
+   "ok": true
+  },
+  {
+   "id": 7620,
+   "ok": true
+  },
+  {
+   "id": 7621,
+   "ok": true
+  },
+  {
+   "id": 7622,
+   "ok": true
+  },
+  {
+   "id": 7623,
+   "ok": true
+  },
+  {
+   "id": 7624,
+   "ok": true
+  },
+  {
+   "id": 2240,
+   "ok": true
+  },
+  {
+   "id": 2241,
+   "ok": true
+  },
+  {
+   "id": 1382,
+   "ok": true
+  },
+  {
+   "id": 1725,
+   "ok": true
+  },
+  {
+   "id": 671,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The table on p. 18 gives the formula with no standard beside it, though the same table names DIN 4109 beside another entry. The source names DIN 18041 only on p. 3 (to be observed for room acoustics) and p. 11 (its equation gives 0.35 s for about 50 cubic metres). This formula gives about 0.30 s at 50 cubic metres, so it is not shown to be that equation. The link is an inference, not the source's statement: empty it.",
+     "correct": null
+    },
+    {
+     "field": "comparator",
+     "problem": "The page (image p0017, printed p. 18) prints the sign for at most between Tm and the formula; the setting and the English say so, but the comparator is empty.",
+     "correct": "<="
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

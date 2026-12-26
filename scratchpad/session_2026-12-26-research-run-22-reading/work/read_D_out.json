@@ -1,0 +1,107 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-22-reading/work/read_D.json",
+ "rows": [
+  {
+   "id": 1102,
+   "ok": true
+  },
+  {
+   "id": 1116,
+   "ok": true
+  },
+  {
+   "id": 1128,
+   "ok": true
+  },
+  {
+   "id": 1141,
+   "ok": true
+  },
+  {
+   "id": 1143,
+   "ok": true
+  },
+  {
+   "id": 1179,
+   "ok": true
+  },
+  {
+   "id": 1205,
+   "ok": true
+  },
+  {
+   "id": 1382,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The value has two parts and the source sets its mark (C) only after the first, 'en braille intégral (C)'. The place of the braille (under the visual symbols and characters or directly to their left) carries no (C), so echo_of holds for the uncontracted braille alone; the setting does not say so.",
+     "correct": "buttons in a lift car; minimum criterion, new buildings and renovation; the source marks the uncontracted braille (C), taken from the Quebec Construction Code of 2000, and does not so mark its place"
+    }
+   ]
+  },
+  {
+   "id": 598,
+   "ok": true
+  },
+  {
+   "id": 668,
+   "ok": true
+  },
+  {
+   "id": 669,
+   "ok": true
+  },
+  {
+   "id": 670,
+   "ok": true
+  },
+  {
+   "id": 671,
+   "ok": null,
+   "why": "Quote, value, sign for at most (page image p0017), setting, subject and groups are right, and DIN 18041 is a standard. Whether the figure is taken from it cannot be settled from the source: the table on p. 18 names no standard beside the formula, and at 50 cubic metres the formula gives about 0.30 s, not the 0.35 s that p. 11 obtains with the equation of DIN 18041. The table is called a summary of the text, and p. 3 says DIN 18041 is to be observed, so echo_of is an inference, not the source's statement."
+  },
+  {
+   "id": 1725,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The booklet does not take this figure from NS 11001-1:2009. Page 3 says only that NHF's requirements build on the technical regulation and agree in the main with the Norwegian standard for universal design of buildings; page 2 says the details rest on members' experience and the organisation's work. The standard is named only in the reading list (p. 8), as NS 11001:2009, with no part number, and never beside the seat height. The standard is a rule, not a study, so root_type stands either way. If the link rests on another document that quotes the standard, this source does not show it.",
+     "correct": null
+    }
+   ]
+  },
+  {
+   "id": 2238,
+   "ok": true
+  },
+  {
+   "id": 2240,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition the size hangs on: the source gives 1700 x 3000 mm only for a combined washing and drying machine (kombimaskin) placed on a wall at right angles to that of the washbasin. The setting says only 'with a washing machine'.",
+     "correct": "one side of a bathroom of a dwelling with a combined washing and drying machine, the machine placed on a wall at right angles to that of the washbasin; makes it possible to free room, when needed, for a wheelchair on either side of the toilet, and gives room for a helper"
+    }
+   ]
+  },
+  {
+   "id": 2241,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition the size hangs on: the source gives 1700 x 3000 mm only for a combined washing and drying machine (kombimaskin) placed on a wall at right angles to that of the washbasin. The setting says only 'with a washing machine'.",
+     "correct": "the other side of a bathroom of a dwelling with a combined washing and drying machine, the machine placed on a wall at right angles to that of the washbasin; makes it possible to free room, when needed, for a wheelchair on either side of the toilet, and gives room for a helper"
+    }
+   ]
+  },
+  {
+   "id": 2248,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

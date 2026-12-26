@@ -1,0 +1,88 @@
+{
+"s7636": {
+"table": "source_value_extractions",
+"extraction_id": 7636,
+"was": {
+"setting": "public areas in the United States; what audiologists are to argue for"
+},
+"now": {
+"setting": "public areas, named without a country (the Discussion speaks of America); what the authors say audiologists can help to argue for"
+},
+"dry_run": false
+},
+"s7652": {
+"table": "source_value_extractions",
+"extraction_id": 7652,
+"was": {
+"setting": "16 people with moderate to severe low vision, in their 60s or younger; a grey walkway in a room without windows, on which one 7 inch step or a ramp of 7 inches over 8 ft was shown; they knew that one of five shapes was there and where to look"
+},
+"now": {
+"setting": "13 people with moderate to severe low vision, in their 60s or younger; a grey walkway with rails in a room without windows, 7 inch step down; judged from 10 ft, after walking towards it from 20 ft or standing still; that it is the most dangerous to miss is the authors' remark, not a thing they tested"
+},
+"dry_run": false
+},
+"m7645": {
+"extraction_id": 7645,
+"field": "measurement_paradigm",
+"old": "field_observation",
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"m7652": {
+"extraction_id": 7652,
+"field": "measurement_paradigm",
+"old": "field_observation",
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"x7640": {
+"extraction_id": 7640,
+"retired": true,
+"retired_at": "2026-12-26 09:34",
+"dry_run": false
+},
+"x7651": {
+"extraction_id": 7651,
+"retired": true,
+"retired_at": "2026-12-26 09:34",
+"dry_run": false
+},
+"a7631": {
+"link_id": 26227,
+"extraction_id": 7631,
+"lens": "needs_code",
+"code": "A-AT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"a7632": {
+"link_id": 26228,
+"extraction_id": 7632,
+"lens": "needs_code",
+"code": "A-AT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+}
+}

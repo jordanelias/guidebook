@@ -1,0 +1,58 @@
+{
+ "1024": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The slope of 8 percent now hangs on a row for the whole height difference of at most 1000 mm; the rise of 500 mm and the landing of 2000 mm hang on the 8 percent; the turning place and its interval hang on a row for a way narrower than 1500 mm. Two rows were added (7625 and 7626)."
+ },
+ "1025": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. On 7513 and 7516 the source is now REF-01237 (wheelchair users on uneven ways), on 7546 and 7547 REF-01223 (the lift car a wheelchair user can enter); 7518, 7521 and 7539 stand without a source, so they count as thin. On the widths, turning places and landings at doors REF-00468 was rightly named."
+ },
+ "1026": {
+  "disposition": "REPAIRED",
+  "reason": "Worked out again after the adjudication. Tried on a copy with these corrections: no shown value, mark or state changes."
+ },
+ "1027": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The figure stays: nearly every rule held under this quantity measures from the edge of the door. The definition of the term was too narrow and is rewritten; a gap tells that the German rows start from the handle."
+ },
+ "1028": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The booklet does not say that it takes the measures from a rule, so the name is taken out of echo_of on 1725, 1726 and 1809. The origin stays untraced, and the agreement with the rule is told in the notes."
+ },
+ "1029": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Relations 947, 950 and 951 name the rules or requirements that fall short, and so does 956, which has the same shape."
+ },
+ "1030": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted for the aliases 3582 to 3585, whose types are changed. Not for adjudication 1504: that a smoke alarm was not taken as a word for the height at which it hangs misleads no reader."
+ },
+ "1031": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The title of the paper names Deaf-Blind people and it asks for alerts that are felt, so the links stay, with reasons that say only that. The need for touch is taken off 7599, 7601 and 7606, whose sentences do not speak of it."
+ },
+ "1032": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The guess on 856 is emptied, as on 827 and 828, because none was read; the notes on 827 and 828 now give the owner's answer OD-181 as the ground."
+ },
+ "1033": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The study measured how many of its own people reach 1220 mm and work 22 N, so it tried the standard's own figure, unlike run 21's row 4177. All three rows now say that they confirm the standard."
+ },
+ "1034": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The note on GAP-1090 now answers what was left open on REF-00139 and says that REF-01015 was never read whole. The gap stays closed: the tool does what was asked."
+ },
+ "1035": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The note names those confident in written language and those who use their voices."
+ },
+ "1036": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted for candidates 761 and 762. Search 575 stays: the rows of the sources and the candidates carry the harm, and no verb sets it on a stored search."
+ },
+ "1037": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The clauses are the text of the file that was read and stay. The setting of 7511 now says which act the decree names since 1 January 2025."
+ }
+}

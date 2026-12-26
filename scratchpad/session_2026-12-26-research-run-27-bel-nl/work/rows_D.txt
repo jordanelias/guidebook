@@ -1,0 +1,536 @@
+@d0 T0
+Q Vooral bij gebrek aan sanctionering|nieuwste modellen van rolstoelen.
+S T075 q § Vooral bij gebrek aan sanctionering en controle bleef deze wet tot op heden in hoge mate dode letter
+C the Belgian law of 1975 on access for disabled people to buildings open to the public, as the Flemish government judged it in 2009 when it replaced it
+R f § un § - § - § su § nd
+{Lr}
+H wet van 1975 § Vooral bij gebrek aan sanctionering en controle bleef deze wet tot op heden in hoge mate dode letter § standard § inferred
+E Above all for want of penalties and control, this law has to this day remained largely a dead letter. Moreover, the standards of this law need to be brought up to date, since technology has not stood still since then, so that for example the dimensions laid down in it are no longer matched to, among other things, the newest models of wheelchairs.
+
+@d1 1 27°
+Q vrije en vlakke draairuimte : een ruimte|om van richting te veranderen;
+S P5 n § 150 § cm § >= § § in every part the rule covers (article 12)
+C measured after finishing and fitting out, outside the swing of doors, free of obstacles, level differences and steps; {fl}
+R own
+L MOB d465 A-REACH § n § rolstoelgebruiker
+E free and level turning space: a space, free of obstacles, level differences or steps, that has, at least after it has been finished and fixed fittings have been placed, a diameter of 150 cm, measured outside the swing of any doors, gates or barriers, and that a wheelchair user can use to change direction;
+
+@d2 12 §2
+Q in alle delen van een constructie waarop dit besluit van toepassing is, een vrije doorgangshoogte|geen werken aan gepland waren.
+S P11 n § 2.30 § m § >= § 2,30 meter
+C free height after finishing, except at entrances and doorways, and where it would cause a problem of construction on storeys above on which no works were planned; {fl}
+R own
+L BLIND b210 A-NOSIGHT § c § zij niet het risico lopen hun hoofd te stoten § The report to the rule says that blind people must be able to trust that they do not strike their heads
+L TALL - A-SIZE § c § grote mensen § The report to the rule says that the height matters to tall people
+E in all parts of a construction to which this decree applies, a free passage height of at least 2.30 metres, after finishing, shall be guaranteed. This obligation does not apply if carrying it out leads to a construction problem on storeys above on which no works were planned.
+
+@d3 T12
+Q Dit is belangrijk voor grote mensen|hun hoofd te stoten.
+S P11 q § Dit is belangrijk voor grote mensen, die een steeds groter deel van de bevolking uitmaken, alsook voor personen met een visuele handicap
+C why the Flemish rule asks for a free height; the report names 2.30 m, and 2.10 m at entrances and doorways
+R own
+L BLIND b210 A-NOSIGHT § n § personen met een visuele handicap
+L TALL - A-SIZE § n § grote mensen
+E This is important for tall people, who make up an ever larger part of the population, and also for people with a visual disability. For this last group it is important to know that they always have enough free height on their route, so that they do not run the risk of striking their heads.
+
+@d4 T12
+Q Deze ruimte heeft een rolstoelgebruiker nodig|van de functies van de constructie.
+S P5 q § Deze ruimte heeft een rolstoelgebruiker nodig om zelfstandig en comfortabel de deur te kunnen openen en sluiten
+C turning space with a diameter of at least 150 cm; why the Flemish rule asks for it
+R own
+L MOB d465 A-REACH § n § rolstoelgebruiker
+E A wheelchair user needs this space to be able to open and close the door independently and in comfort, so that she or he can move freely and independently to the various rooms and can make independent use of the functions of the construction.
+
+@d5 13
+Q Het traject naar de delen van een constructie|geleiding bij het lopen.
+S T028 q § Het traject naar de delen van een constructie die de publiek toegankelijke functie vervullen, moet met gids- of geleidelijnen aangeduid worden
+S T010 q § een speciaal voor de geleiding van blinden of slechtzienden aangebracht kunstmatig element
+C the way to the parts of a building that the public uses; either a line made for blind people or an element that is there anyway; {fl}
+R own
+L BLIND b210 A-TACTILE § n § blinden en slechtzienden
+E The route to the parts of a construction that serve the function open to the public shall be marked with guiding elements or guide lines. A guide line means an artificial element laid specially for guiding blind or partially sighted people, which blind and partially sighted people can use as a point of orientation or as uninterrupted guidance when walking.
+
+@d5b 13
+Q Met een gidslijn wordt een natuurlijk|geleiding bij het lopen.
+S T217 q § een natuurlijk in de ruimte aanwezig element
+C what may guide blind people on the way to the parts of a building that the public uses, in place of a line laid for them; {fl}
+R own
+L BLIND b210 A-TACTILE § n § blinden en slechtzienden
+E A guiding element means an element naturally present in the space which, although it was not placed specially for guiding blind or partially sighted people, can be used by blind and partially sighted people as a point of orientation or as uninterrupted guidance when walking.
+
+@d6 14 lid 1
+Q De breedte van een looppad|bedraagt minstens 150 cm.
+S P4 n § 150 § cm § >=
+C path that does not lie between inner walls, mostly the way to a building; paths on public land have a rule of their own; narrower for a stretch as the second paragraph allows; {fl}
+R own
+{Lr}
+E The width of a walkway that does not lie between inner walls and that does not fall under the provisions of the decree of the Flemish Government of 29 April 1997 laying down a general building regulation on ways for pedestrian traffic is at least 150 cm.
+
+@d7 14 lid 2
+Q In afwijking van het eerste lid|draairuimte wordt gezorgd.
+S P4 n § 90 § cm § >= § § over a length of at most 120 cm
+S P4 n § 120 § cm § >= § § over a length of more than 120 cm, with a free and level turning space at least every ten metres and at both ends
+S P153 n § 10 § m § <= § tien meter § where the path is narrowed over more than 120 cm; also at the start and the end
+C narrowing of a path that does not lie between inner walls; {fl}
+R own
+{Lr}
+E By way of derogation from the first paragraph, a narrowing of such a walkway is permitted in the following cases: 1° for a narrowing that extends over at most 120 cm: if a passage of at least 90 cm is guaranteed at that narrowing; 2° for a narrowing that extends over more than 120 cm: if a passage of at least 120 cm is guaranteed at that narrowing and a free and level turning space is provided at least every ten metres, and at the start and the end of the narrowing.
+
+@d8 T14
+Q Er wordt een minimale breedte van 150 cm geëist|persoon in een rolstoel te laten kruisen.
+S P5 n § 150 § cm § >= § § for a wheelchair user to be able to turn, called the absolute minimum
+S P4 n § 150 § cm § >= § § for two people to walk side by side, or a person on foot and one in a wheelchair to pass
+C why the Flemish rule asks for this width on a path outside inner walls; no study is named
+R own
+L MOB d465 A-REACH § n § rolstoelgebruiker
+E A minimum width of 150 cm is required because this is the absolute minimum for a wheelchair user to be able to turn and because it is the minimum width for letting two walking people walk side by side or for letting a walking person and a person in a wheelchair pass each other.
+
+@d9 15 lid 1
+Q De breedte van een looppad, gemeten tussen|van minstens 150 cm gegarandeerd wordt.
+S P4 n § 150 § cm § >=
+C corridor between inner walls, free and level width after finishing, skirtings and handrails taken off; 175 cm between unfinished walls; narrower for a stretch as the third paragraph allows; {fl}
+R own
+{Lr}
+E The width of a walkway, measured between unfinished inner walls, is at least 175 cm, so that after the walls have been finished, and including the space for skirtings and handrails, a free and level passage width of at least 150 cm is guaranteed.
+
+@d10 15 lid 3
+Q 1° bij een versmalling die zich over hoogstens 120 cm uitstrekt : als de breedte|draairuimte worden gezorgd.
+S P4 n § 90 § cm § >= § § over a length of at most 120 cm
+S P4 n § 120 § cm § >= § § over a length of more than 120 cm, with a free and level turning space at least every ten metres and at both ends
+S P153 n § 10 § m § <= § tien meter § where the corridor is narrowed over more than 120 cm; also at the start and the end
+C narrowing of a corridor between inner walls, measured after finishing; {fl}
+R own
+{Lr}
+E 1° for a narrowing that extends over at most 120 cm: if the width of the walkway, measured between the unfinished inner walls, is at least 115 cm, so that after the walls have been finished, and including the space for skirtings, a free and level passage width of at least 90 cm is always guaranteed; 2° for a narrowing that extends over more than 120 cm: if the width of the walkway, measured between the unfinished inner walls, is at least 145 cm, so that after the walls have been finished, and including the space for skirtings, a free and level passage width of at least 120 cm is guaranteed. In this last case a free and level turning space shall be provided at least every ten metres, and at the start and the end of the narrowing.
+
+@d11 16
+Q Een looppad mag alleen hellen|te verzekeren.
+S P66 q § Een looppad mag alleen hellen in de richting dwars op de normale looprichting
+C path or corridor; ramps have articles of their own; {fl}
+R own
+{Ls}
+E A walkway may slope only in the direction at right angles to the normal direction of walking, to ensure normal drainage.
+
+@d12 T16
+Q Dit betekent in concreto|normale looprichting.
+S P34 n § 2 § % § <=
+C path that does not lie between inner walls, for drainage; from the report that explains the rule, not from its article 16, which gives no figure; {fl}
+R own
+{Ls}
+E In practice this means a maximum slope of 2 % in the direction at right angles to the normal direction of walking.
+
+@d13 17
+Q Bij handelingen waarbij brandhaspels|muurvlak uitsteken.
+S P77 q § mogen die constructies het ongestoord gebruik van het looppad niet in het gedrang brengen
+S T215 q § kunnen die apparaten in een nis ingewerkt worden zodat ze niet buiten het afgewerkte muurvlak uitsteken
+C fire hoses, extinguishers and other things that stand out from a wall along a path or corridor; {fl}
+R own
+L BLIND b210 A-NOSIGHT § c § blinde en slechtziende personen die de wanden gebruiken als geleidelijn § The report to the rule says it was made for blind people, who follow the walls
+E In works in which fire hose reels, fire extinguishers or other constructions projecting from the wall are installed, those constructions may not compromise the undisturbed use of the walkway. To that end those appliances may be built into a recess so that they do not project beyond the finished face of the wall.
+
+@d14 18 lid 1
+Q Niveauverschillen tot en met 18 cm|binnen- en buitenruimtes.
+S P112 n § 2 § cm § <= § twee cm § out of doors or between indoors and outdoors, left without a ramp
+S T089 q § minstens met een helling overbrugd worden
+C level difference of up to 18 cm; indoors every one, however small, needs a ramp; {fl}
+R own
+{Lr}
+E Level differences of up to and including 18 cm shall, both indoors and outdoors, be bridged at least by a ramp, with the exception of level differences of up to two cm in outdoor spaces or level differences of up to two cm at a transition between indoor and outdoor spaces.
+
+@d15 18 lid 2
+Q Niveauverschillen van meer dan 18 cm|in combinatie met een lift.
+S T140 q § ofwel met een trap in combinatie met een helling, ofwel met een trap in combinatie met een lift, ofwel met een helling in combinatie met een lift
+C level difference of more than 18 cm; a lift may be left out, on a reasoned request, in some buildings for industry and crafts and in small tourist lodgings of at most two storeys; {fl}
+R own
+{Lr}
+{Lw}
+E Level differences of more than 18 cm shall be bridged either with a stair in combination with a ramp, or with a stair in combination with a lift, or with a ramp in combination with a lift.
+
+@d16 T18
+Q De overbrugging van niveauverschillen wordt|mensen met een beperking.
+S T090 q § De overbrugging van niveauverschillen wordt als één van de grootse knelpunten ervaren door mensen met een beperking
+C buildings open to the public, as the Flemish government judged it in 2009; no study is named
+R f § un § - § - § su § nd
+{Lr}
+H niveauverschillen § De overbrugging van niveauverschillen wordt als één van de grootse knelpunten ervaren § unnamed § unnamed
+E Bridging level differences is experienced by people with a disability as one of the greatest obstacles.
+
+@d17 T18
+Q De grens werd op 2 cm vastgelegd|overbrugd kan worden.
+S P112 n § 2 § cm § <= § § still crossed without help by most wheelchair users
+C level difference out of doors; why the Flemish rule sets this limit; no study is named
+R own
+L MOB d465 A-REACH § n § rolstoelgebruiker
+E The limit was set at 2 cm because this is the level difference that a wheelchair user can mostly still cross smoothly and independently.
+
+@d18 T18
+Q Daarentegen zal de overbrugging van niveauverschillen|voor iedere minder mobiele persoon een goede oplossing.
+S T093 q § Niet iedereen is immers fysiek in staat om hellingen op te lopen
+C ramp as the only way over a level difference of more than 18 cm; why the Flemish rule asks for a stair or lift beside it
+R f § un § - § - § su § nd
+L MOB d455 A-STABLE § n § mensen met een heupprothese
+L VES b235 § n § personen met evenwichtsstoornissen
+H helling § Een helling is dus niet voor iedere minder mobiele persoon een goede oplossing § unnamed § unnamed
+E By contrast, bridging level differences of more than 18 cm by a ramp alone will not be feasible for a number of people. Not everyone is physically able to walk up ramps. There are people with a disability who cannot bend their knees, legs or feet ... and/or cannot lean their whole body to take a ramp. Think here for example of people with balance disorders or people with a hip prosthesis. A ramp is therefore not a good solution for every person with reduced mobility.
+
+@d19 19 §1
+Q Het hellingspercentage bedraagt hoogstens|50 cm of groter.
+S P3 n § 10 § % § <= § tien procent § level difference of up to 10 cm; out of doors from 2 to 10 cm
+S P3 n § 8.3 § % § <= § 8,3 procent § level difference from 10 to 25 cm
+S P3 n § 6.25 § % § <= § 6,25 procent § level difference from 25 to 50 cm
+C ramp; {fl}
+R own
+{Ls}
+E The slope is at most: 1° ten per cent for level differences of up to 10 cm, or in the case of outdoor spaces for level differences of 2 up to and including 10 cm; 2° 8.3 per cent for level differences of 10 cm to 25 cm; 3° 6.25 per cent for level differences of 25 cm to 50 cm; 4° five per cent for level differences of 50 cm or more.
+
+@d20 19 §2
+Q Een combinatie van hellingen|ter hoogte van de richtingsverandering, vereist.
+S P35 n § 120 § cm § >= § § where two slopes meet; landing of 120 by 150 cm, without saying which side lies along the ramp
+S P35 n § 150 § cm § >= § § where the ramp changes direction; landing of 150 by 150 cm
+C landing between two ramps joined to one; {fl}
+R own
+{Lr}
+E A combination of ramps is permitted on condition that an intermediate landing of 120 cm by 150 cm is provided at the transition. If a combination of ramps goes together with a change of direction, an intermediate landing of 150 cm by 150 cm is required at the change of direction.
+
+@d21 19 §3
+Q Bij hellingen met een hellingspercentage van meer dan vier procent|met het oog op de afwatering.
+S P5 q § zowel bovenaan als onderaan voor een vrije en vlakke draairuimte worden gezorgd
+S P111 n § 2 § % § <= § twee procent § in one direction only, for drainage
+C turning space at the top and at the foot of a ramp steeper than four percent; {fl}
+R own
+{Lr}
+E For ramps with a slope of more than four per cent, a free and level turning space shall be provided both at the top and at the bottom. That turning space may slope at most two per cent in one direction for drainage.
+
+@d22 19 §4
+Q Bij een overbrugging van een niveauverschil van meer dan 50 cm|ter hoogte van de richtingsverandering, vereist.
+S P35 n § 120 § cm § >= § § landing of 120 by 150 cm, without saying which side lies along the ramp
+S P35 n § 150 § cm § >= § § where the ramp changes direction; landing of 150 by 150 cm
+C ramp that bridges more than 50 cm, or is longer than 10 m and steeper than four percent; {fl}
+R own
+{Lr}
+E Where a level difference of more than 50 cm is bridged, or for a ramp of more than 10 m with a slope of more than four per cent, an intermediate landing of 120 cm by 150 cm shall be provided. If the ramp changes direction, an intermediate landing of 150 cm by 150 cm is required at the change of direction.
+
+@d23 19 §5
+Q De breedte van een helling|van minstens 120 cm gegarandeerd wordt.
+S P4 n § 120 § cm § >=
+C ramp steeper than four percent, free and level width after finishing, skirtings and handrails taken off; 145 cm before finishing; {fl}
+R own
+{Lr}
+E The width of a ramp with a slope of more than four per cent is at least 145 cm, so that after any walls have been finished, and including the space for any skirtings and handrails, a free and level passage width of at least 120 cm is guaranteed.
+
+@d24 19 §7
+Q Als een helling een niveauverschil van meer dan 10 cm overbrugt|minstens 5 cm hoogte gezorgd worden.
+S P36 n § 5 § cm § >=
+C open sides of a ramp that bridges more than 10 cm, and of its landings, over the whole length; {fl}
+R own
+{Lr}
+E If a ramp bridges a level difference of more than 10 cm, a safeguard against rolling off at least 5 cm high shall be provided on the open sides of the ramp and on any intermediate landings, over the full length of the ramp.
+
+@d25 19 §9
+Q Aan de zijkanten van een helling die|naar de grond of naar de wand.
+S T134 q § aan beide zijden een leuning aangebracht worden, die doorloopt over eventuele tussenbordessen
+S P50 n § 40 § cm § >= § § horizontal, before the start and beyond the end of the ramp
+C ramp that bridges more than 25 cm; a rail that ends in the air is turned to the floor or the wall; {fl}
+R own
+{Lw}
+E At the sides of a ramp that bridges a level difference of more than 25 cm, a handrail shall be fitted on both sides, continuing across any intermediate landings. Before the start and at the end of the ramp the handrail shall run on horizontally for at least 40 cm. If the handrail stops in mid-air, it shall be rounded off towards the floor or towards the wall.
+
+@d26 20 §1
+Q Over de volledige lengte van de trappen|via de trap te verplaatsen.
+S P72 n § 100 § cm § >= § § between the handrails, after finishing; 125 cm between unfinished walls
+C stair and its landings, over the whole length; not in the shared parts of flats and student houses that have a lift as article 21 asks; {fl}
+R own
+{Lw}
+E Over the full length of the stairs and at any intermediate landings a width of at least 125 cm shall be provided, measured in each case between the unfinished inner walls, if present, so that after any walls have been finished a width of at least 100 cm between the handrails, free of obstacles, is guaranteed, which allows users to move along the stair without hindrance.
+
+@d27 20 §2
+Q Na ten hoogste 17 treden|100 cm diep gezorgd worden.
+S P35 n § 100 § cm § >= § § depth of the landing
+S T562 q § Na ten hoogste 17 treden moet voor een tussenbordes van minstens 100 cm diep gezorgd worden
+C stair, after 17 steps at most; not in the shared parts of flats and student houses that have a lift as article 21 asks; {fl}
+R own
+{Lw}
+E After at most 17 steps an intermediate landing at least 100 cm deep shall be provided.
+
+@d28 20 §3
+Q De optrede mag hoogstens 18 cm meten|of een veelvoud daarvan.
+S P71 n § 18 § cm § <=
+S P70 n § 23 § cm § >= § § from nosing to nosing on the walking line
+C steps of a stair, all as equal as possible; twice the riser and once the tread together 57 to 63 cm; not in the shared parts of flats and student houses that have a lift as article 21 asks; {fl}
+R own
+{Lw}
+E The riser may measure at most 18 cm and the going shall measure at least 23 cm. The sum of twice the riser and once the going of each step shall be between 57 cm and 63 cm or a multiple thereof.
+
+@d29 20 §4
+Q Aan beide zijden van de trap|naar de grond of naar de wand.
+S T134 q § Aan beide zijden van de trap moet een trapleuning aangebracht worden, die doorloopt ter hoogte van eventuele tussenbordessen
+S P50 n § 40 § cm § >= § § horizontal, before the start and beyond the end of the stair
+C stair; a rail that ends in the air is turned to the floor or the wall; not in the shared parts of flats and student houses that have a lift as article 21 asks; {fl}
+R own
+{Lw}
+E A handrail shall be fitted on both sides of the stair, continuing at any intermediate landings. Before the start and at the end of the stair the handrail shall run on horizontally for at least 40 cm. If the handrail stops in mid-air, it shall be rounded off towards the floor or towards the wall.
+
+@d30 21 §1
+Q Als een lift geïnstalleerd wordt|omschreven in de EN 81-70.
+S T014 q § Liften in een afgesloten koker moeten minstens liften zijn van het type 2 zoals omschreven in de EN 81-70
+C lift where one is installed; in a closed shaft, or else a vertical platform lift; {fl}
+R c § ca § - § EN 81-70 § su § nd
+{Lr}
+E If a lift is installed, it shall be in a closed shaft or shall be a vertical platform lift. Lifts in a closed shaft shall at least be lifts of type 2 as described in EN 81-70.
+
+@d31 21 §2
+Q Voor een lifttoegang|draairuimte zijn.
+S P5 q § Voor een lifttoegang moet een vrije en vlakke draairuimte zijn
+C in front of the entrance of a lift; the space has a diameter of 150 cm (article 1, 27°); {fl}
+R own
+{Lr}
+E In front of a lift entrance there shall be a free and level turning space.
+
+@d32 21 §3
+Q Liften die in een afgesloten koker geplaatst zijn|minstens 90 cm bedragen.
+S T130 q § Liften die in een afgesloten koker geplaatst zijn, moeten automatische deuren hebben
+S P9 n § 90 § cm § >= § § free and level passage
+C door of a lift in a closed shaft; {fl}
+R own
+{Lr}
+E Lifts placed in a closed shaft shall have automatic doors. The free and level passage width of the lift door shall be at least 90 cm.
+
+@d33 21 §4
+Q Bij verticale plateauliften|140 cm diep zijn.
+S P95 n § 100 § cm § >= § § width
+S P95 n § 140 § cm § >= § § depth
+C platform of a vertical platform lift; {fl}
+R own
+{Lr}
+E For vertical platform lifts the lifting platform shall be at least 100 cm wide and 140 cm deep.
+
+@d34 21 §5
+Q Over de volledige lengte van de plateaulift|gegarandeerd worden.
+S P9 n § 90 § cm § >= § § doors of a vertical platform lift, and the whole length of the lift
+C {fl}
+R own
+{Lr}
+E Over the full length of the platform lift, and at the passages of the doors, a free and level passage width of at least 90 cm shall be guaranteed.
+
+@d35 22 §1
+Q Voor toegangen of deuropeningen moet|gegarandeerd worden.
+S P11 n § 2.09 § m § >= § 2,09 meter
+C entrance or doorway, after finishing; {fl}
+R own
+L BLIND b210 A-NOSIGHT § c § zij niet het risico lopen hun hoofd te stoten § The report to the rule says that blind people must be able to trust that they do not strike their heads
+L TALL - A-SIZE § c § grote mensen § The report to the rule says that the height matters to tall people
+E For entrances or doorways a free passage height of at least 2.09 metres shall be guaranteed after finishing.
+
+@d36 22 §2
+Q De ruwbouwmaten van toegangen|minstens 85 cm gegarandeerd wordt.
+S P9 n § 90 § cm § >= § § 105 cm before finishing; not the doors of flats, student rooms and rooms of homes, care institutions and prisons
+S P9 n § 85 § cm § >= § § entrance door of a flat, a student room or a room of a care institution, boarding school or prison, in larger buildings; 100 cm before finishing
+C free and level passage of an entrance or doorway, after finishing; {fl}
+R own
+{Lr}
+E The structural dimensions of entrances or doorways shall be at least 105 cm wide, so that after finishing a free and level passage width of at least 90 cm is guaranteed. As regards the structural dimensions of entrance doors as referred to in article 5, paragraphs 1, 2 and 3, a minimum width of 100 cm may suffice, provided that after finishing a free and level passage width of at least 85 cm is guaranteed.
+
+@d37 23
+Q Bij elke draaideur|met een handicap garanderen.
+S T129 q § Bij elke draaideur, moet er gezorgd worden voor een alternatieve toegang of deur, die niet draait
+C revolving door, unless it has a mechanism that makes it usable for disabled people; {fl}
+R own
+{Lr}
+L BLIND b210 A-NOSIGHT § c § personen met een handicap § A blind person cannot judge when to step into a turning door
+E At every revolving door an alternative entrance or door that does not revolve shall be provided. This obligation does not apply to revolving doors that are fitted with mechanisms that guarantee their use by people with a disability.
+
+@d38 24
+Q Vóór en achter elke toegang of deur|mogen elkaar overlappen.
+S P5 q § Vóór en achter elke toegang of deur
+S P111 n § 2 § % § <= § twee procent § in one direction only, for drainage
+C turning space of 150 cm before and behind every entrance or door, those to closed stairwells excepted; the spaces of several doors may overlap; {fl}
+R own
+{Lr}
+E In front of and behind every entrance or door to which this decree applies, with the exclusion of entrances or doors to closed stairwells, a free and level turning space shall be provided, which may slope at most two per cent in one direction for drainage. The free and level turning spaces of several doors may overlap.
+
+@d39 25
+Q Bij een manueel te bedienen deur|minstens 50 cm gegarandeerd wordt.
+S P30 n § 50 § cm § >=
+C free wall and floor beside the handle side of a door opened by hand, after finishing; the article gives 45 cm before finishing; doors to closed stairwells excepted; {fl}
+R own
+{Lr}
+E At a door to be operated by hand, with the exclusion of entrances or doors to closed stairwells, a free and level width of wall and floor shall be provided beside the handle side, with a structural dimension of at least 45 cm, so that after finishing a free and level width of wall and floor of at least 50 cm is guaranteed.
+
+@d40 26
+Q Deuren die toegang verlenen|naar buiten opendraaien.
+S T192 q § moeten naar buiten opendraaien
+C door of a toilet, shower or changing room for disabled people; {fl}
+R own
+{Lt}
+E Doors that give access to adapted sanitary facilities, changing rooms or fitting cubicles shall open outwards.
+
+@d41 27 lid 1-2
+Q Als een constructie beschikt over één tot en met honderd|voorbehouden parkeerplaats zijn.
+S T027 q § moet minstens zes procent van het totale aantal parkeerplaatsen, en minstens één parkeerplaats, een aangepaste parkeerplaats zijn
+C car park that belongs to a building, by number of places; from five places on they are also reserved; beyond a hundred, one more for every fifty; {fl}
+R own
+{Lr}
+E If a construction has one up to and including a hundred parking places of its own, at least six per cent of the total number of parking places, and at least one parking place, shall be an adapted parking place. From five up to and including a hundred parking places of its own, the adapted parking places shall also be reserved parking places. If a construction has more than a hundred parking places of its own, one parking place shall in addition, for each extra tranche of fifty parking places, be an adapted and reserved parking place.
+
+@d42 27 lid 4
+Q 1° ze bevindt zich zo dicht mogelijk|niet meer dan twee procent.
+S P148 q § ze bevindt zich zo dicht mogelijk bij de toegankelijke ingang van de constructie of bij de voetgangersuitgang van de parkeervoorziening
+S P96 n § 350 § cm § >= § § width, for parking at right angles or at a slant
+S P96 n § 600 § cm § >= § § length, for parking along the kerb
+S P111 n § 2 § % § <= § twee procent § surface of the parking place
+C parking place for disabled people; {fl}
+R own
+{Lr}
+E 1° it is located as close as possible to the accessible entrance of the construction or to the pedestrian exit of the parking facility; 2° for perpendicular parking and angled parking the width of the adapted parking place is at least 350 cm and for parallel parking the length of the adapted parking place is at least 600 cm; 3° the surface of the adapted parking place slopes no more than two per cent.
+
+@d43 28
+Q Als een vast inrichtingselement|minstens 60 cm diep.
+S P5 q § moet vóór dat element voor een vrije en vlakke draairuimte worden gezorgd
+S P29 n § 80 § cm § <= § § top of the lowered part
+S P28 n § 70 § cm § >= § § below the lowered part
+S P60 n § 90 § cm § >= § § below the lowered part
+S P47 n § 60 § cm § >= § § below the lowered part
+C fixed desk or counter at which the public is received; {fl}
+R own
+{Lr}
+E If a fixed fitting intended for receiving the public, or a construction equated with it, is installed, a free and level turning space shall be provided in front of that element. On all elements as referred to in the first paragraph a lowered part shall be fitted. The height to the top of the lowered part is at most 80 cm. Below the lowered part there shall be an opening at least 70 cm high, at least 90 cm wide and at least 60 cm deep.
+
+@d44 29 lid 1
+Q moeten minstens twee vrije ruimtes gereserveerd worden|draairuimte voorzien worden.
+S T364 q § minstens twee vrije ruimtes gereserveerd worden voor personen met een handicap in elke ruimte met minder dan vijftig zitplaatsen waar een voorstelling wordt aangeboden
+S P48 n § 90 § cm § >= § § width
+S P48 n § 140 § cm § >= § § depth
+C wheelchair place among fixed seats of a hall or outdoor stand, on a level floor, with a turning space next to it; one more place for every fifty seats; {fl}
+R own
+L MOB d465 A-REACH § c § personen met een handicap § The place left free among fixed seats is where a person in a wheelchair sits § REF-00468
+E at least two free spaces shall be reserved for people with a disability in every room with fewer than fifty seats where a performance is offered. Each of those free spaces shall be at least 90 cm wide and at least 140 cm deep and shall be on a floor without level differences or slopes. On the access path to those free spaces, and adjoining them, a free and level turning space shall be provided.
+
+@d45 29/1
+Q Bij handelingen aan publiek toegankelijke kleedruimtes|en van artikelen 22 tot en met 26 voldoen.
+S T565 q § moet minstens vier procent van het totale aantal kleedruimtes of pashokjes na de handelingen aan de bepalingen van artikel 12 en van artikelen 22 tot en met 26 voldoen
+C changing rooms and fitting cubicles, at least one, and one each where men and women have their own; turning space, doors and free wall beside them; {fl}
+R own
+{Lr}
+E In works on changing rooms or fitting cubicles open to the public, at least four per cent of the total number of changing rooms or fitting cubicles after the works shall comply with the provisions of article 12 and of articles 22 up to and including 26. Whatever the total number of changing rooms or fitting cubicles after the works, at least one changing room or fitting cubicle shall comply with the provisions of article 12 and of articles 22 up to and including 26.
+
+@d46 29/2
+Q Bij handelingen aan publiek toegankelijke toiletten|en artikel 31/1.
+S T009 q § moet in elk sanitair blok minstens één toilet voldoen aan de bepalingen van artikel 12, 30, eerste lid en artikel 31
+S T496 q § moet in elk sanitair blok minstens één douche voldoen
+C toilets and showers open to the public, when they are built or altered; one for each sex where these are apart, unless the adapted one lies where both may go; {fl}
+R own
+{Lt}
+E In works on toilets open to the public, at least one toilet in each sanitary block shall comply with the provisions of articles 12, 30, first paragraph, and article 31, in particular 1° and 2°. In works on shower rooms open to the public, at least one shower in each sanitary block shall comply with the provisions of articles 12, 30, second and third paragraphs, article 31, in particular 1° and 3°, and article 31/1.
+
+@d47 30 lid 1
+Q De ruwbouwmaten van een aangepast toilet|korte zijde aangebracht worden.
+S P91 n § 1.65 § m § >= § 1,65 meter § short side
+S P91 n § 2.20 § m § >= § 2,20 meter § long side
+C toilet room for disabled people, after finishing; the door then stands in the short side; other shapes allowed where article 31 is met; {fl}
+R own
+{Lr}
+E The structural dimensions of an adapted toilet shall be at least 1.70 metres by 2.25 metres, so that after the walls have been finished, and including the space for skirtings, a room of at least 1.65 metres by 2.20 metres is guaranteed. At those minimum dimensions the door shall be placed in the short side.
+
+@d48 30 lid 2
+Q De ruwbouwmaten van een aangepaste doucheruimte|korte zijde aangebracht worden.
+S P91 n § 2.15 § m § >= § 2,15 meter § short side
+S P91 n § 2.35 § m § >= § 2,35 meter § long side
+C shower room for disabled people, with or without a washbasin, after finishing; the door then stands in the short side; other shapes allowed where article 31 is met; {fl}
+R own
+{Lr}
+E The structural dimensions of an adapted shower room, with or without a washbasin, shall be at least 2.20 metres by 2.40 metres, so that after the walls have been finished, and including the space for skirtings, a room of at least 2.15 metres by 2.35 metres is guaranteed. At those minimum dimensions the door shall be placed in the short side.
+
+@d49 30 lid 3
+Q De ruwbouwmaten van een aangepaste sanitaire voorziening met douche en toilet|korte zijde aangebracht worden.
+S P91 n § 2.35 § m § >= § 2,35 meter § short side
+S P91 n § 2.40 § m § >= § 2,40 meter § long side
+C room with shower and toilet for disabled people, with or without a washbasin, after finishing; the door then stands in the short side; other shapes allowed where article 31 is met; {fl}
+R own
+{Lr}
+E The structural dimensions of an adapted sanitary facility with shower and toilet, with or without a washbasin, shall be at least 2.40 metres by 2.45 metres, so that after the walls have been finished, and including the space for skirtings, a room of at least 2.35 metres by 2.40 metres is guaranteed. At those minimum dimensions the door shall be placed in the short side.
+
+@d50 31 1°
+Q ter hoogte van de wastafel, de toiletpot|vlakke draairuimte;
+S P5 q § ter hoogte van de wastafel, de toiletpot en de douchezone is een vrije en vlakke draairuimte
+C toilet or shower room for disabled people; the space below the washbasin may be counted in; {fl}
+R own
+{Lr}
+E at the washbasin, the toilet and the shower area there is a free and level turning space. The space below the adapted washbasin may be counted in determining the free and level turning space;
+
+@d51 31 2°a-c
+Q a) moet voor de toiletpot|minstens 90 cm breed zijn;
+S P48 n § 120 § cm § >= § § in front of the toilet
+S P48 n § 90 § cm § >= § § beside the toilet, on one side at least, to move over from a wheelchair
+S P61 n § 90 § cm § >= § § between toilet and washbasin
+C toilet room for disabled people, after finishing and fitting out; {fl}
+R own
+{Lt}
+{Lr}
+E a) in front of the toilet, after the room has been finished and fitted out, a free distance of at least 120 cm shall be guaranteed; b) there shall be a free transfer zone of at least 90 cm on at least one side of the toilet; c) the free passage between the toilet and the washbasin shall be at least 90 cm wide;
+
+@d52 31 2°d
+Q moet de afstand van de voorzijde van de toiletpot|minstens 70 cm bedragen;
+S P55 n § 70 § cm § >=
+C toilet room for disabled people; {fl}
+R own
+{Lt}
+E the distance from the front of the toilet to the wall behind it shall be at least 70 cm;
+
+@d53 31 2°e
+Q moet een wastafel aangebracht zijn|minstens 50 cm bedragen;
+S P28 n § 70 § cm § >= § § below the washbasin
+S P60 n § 90 § cm § >= § § below the washbasin
+S P47 n § 60 § cm § >= § § below the washbasin
+S P141 n § 50 § cm § >= § § where the washbasin stands in an inside corner
+C washbasin in a toilet room for disabled people; {fl}
+R own
+{Lr}
+E a washbasin shall be fitted below which there is a space at least 70 cm high, at least 90 cm wide and at least 60 cm deep. If the washbasin is placed in an inside corner, the distance between the axis of the washbasin and the inside corner shall be at least 50 cm;
+
+@d54 31 3°a-c
+Q a) moet de vloer van de douchezone|minstens 120 cm op 120 cm bedragen;
+S T189 q § moet de vloer van de douchezone drempelloos aansluiten op de vloer van de doucheruimte
+S P111 n § 2 § % § <= § twee procent § floor of the shower
+S P103 n § 120 § cm § >= § § each side of the shower floor
+C shower for disabled people, after finishing; {fl}
+R own
+{Lr}
+E a) the floor of the shower area shall join the floor of the shower room without a threshold; b) the floor of the shower area may slope at most two per cent; c) the floor area of the shower area shall, after the walls have been finished, be at least 120 cm by 120 cm;
+
+@d55 31 3°d
+Q moet een douchezitje van minstens|minstens 45 cm bedragen;
+S T254 q § moet een douchezitje van minstens 45 cm diep en 40 cm breed aanwezig zijn
+S P115 n § 45 § cm § >= § § depth
+S P115 n § 40 § cm § >= § § width
+C seat in a shower for disabled people; in an inside corner its middle line stands at least 45 cm from the corner; {fl}
+R own
+{Lt}
+E a shower seat at least 45 cm deep and 40 cm wide shall be present. If the shower seat is placed in an inside corner, the distance between the axis of the shower seat and the inside corner shall be at least 45 cm;
+
+@d56 31 3°e-g
+Q e) moet aan minstens één zijde van het douchezitje|geplaatst is.
+S P48 n § 90 § cm § >= § § beside the shower seat, on one side at least, to move over from a wheelchair
+S P48 n § 120 § cm § >= § § in front of the shower seat
+S P89 r § 45 to 55 § cm § between § tussen 45 cm en 55 cm § tap of the shower, from the wall on which the seat stands
+C shower for disabled people; {fl}
+R own
+{Lt}
+{Lr}
+E e) there shall be a free transfer zone of at least 90 cm on at least one side of the shower seat; f) there shall be a free space of at least 120 cm at the front of the shower seat; g) the shower tap shall be fitted at a distance between 45 cm and 55 cm from the wall against which the shower seat is placed.
+
+@d57 31/1
+Q Een doucheruimte is pas aangepast|maximaal twee procent helt.
+S T189 q § Een doucheruimte is pas aangepast als het een vlakke drempelloze ruimte is
+S T263 q § De douchezone moet bovendien een slipvrij oppervlak hebben
+C shower room for disabled people; with a turning space; {fl}
+R own
+{Lr}
+E A shower room is adapted only if it is a level space without a threshold and if the room is provided with a free and level turning space. The shower area shall moreover have a non-slip surface that is flush with the floor and slopes at most two per cent.
+
+@d58 4 §3
+Q moet minstens vier procent van elke accommodatievorm|artikel 30 tot en met 32.
+S T455 q § minstens vier procent van elke accommodatievorm waaraan handelingen worden uitgevoerd, met een minimum van één
+C hotel or other tourist lodging with more than ten rooms or units after the works, of each kind on which works are done; {fl}
+R own
+{Lr}
+E at least four per cent of each form of accommodation on which works are carried out, with a minimum of one, calculated on the total number of accommodations of that form after the works, shall also comply with the provisions of articles 22 up to and including 26 and of article 30 up to and including 32.

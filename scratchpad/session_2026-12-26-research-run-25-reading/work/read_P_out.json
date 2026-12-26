@@ -1,0 +1,482 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-25-reading/work/read_P.json",
+ "rows": [
+  {
+   "id": 7808,
+   "ok": true
+  },
+  {
+   "id": 7809,
+   "ok": true
+  },
+  {
+   "id": 7810,
+   "ok": true
+  },
+  {
+   "id": 7811,
+   "ok": true
+  },
+  {
+   "id": 7812,
+   "ok": true
+  },
+  {
+   "id": 7813,
+   "ok": true
+  },
+  {
+   "id": 7814,
+   "ok": true
+  },
+  {
+   "id": 7815,
+   "ok": true
+  },
+  {
+   "id": 7816,
+   "ok": true
+  },
+  {
+   "id": 7817,
+   "ok": true
+  },
+  {
+   "id": 7818,
+   "ok": true
+  },
+  {
+   "id": 7819,
+   "ok": true
+  },
+  {
+   "id": 7820,
+   "ok": true
+  },
+  {
+   "id": 7821,
+   "ok": true
+  },
+  {
+   "id": 7822,
+   "ok": true
+  },
+  {
+   "id": 7823,
+   "ok": true
+  },
+  {
+   "id": 7824,
+   "ok": true
+  },
+  {
+   "id": 7825,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list of places where no change of level is allowed leaves out blended transitions (R304.5.4: 'Surfaces of curb ramps and blended transitions ... changes in level are not permitted') and vehicle pull-up spaces of passenger loading zones (R311), so the row wrongly lets the figure hold there.",
+     "correct": "accessible way for people on foot in a street, new or altered, and other surfaces that must be accessible; none at all on dropped kerbs, places where a pavement runs down flush to the road, ramps, stair treads, parking bays, places where vehicles stop to let people in and out, and the strips beside them; upright edge"
+    }
+   ]
+  },
+  {
+   "id": 7826,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list of places where no change of level is allowed leaves out blended transitions (R304.5.4: 'Surfaces of curb ramps and blended transitions ... changes in level are not permitted') and vehicle pull-up spaces of passenger loading zones (R311), so the row wrongly lets the figure hold there.",
+     "correct": "accessible way for people on foot in a street, new or altered, and other surfaces that must be accessible; none at all on dropped kerbs, places where a pavement runs down flush to the road, ramps, stair treads, parking bays, places where vehicles stop to let people in and out, and the strips beside them; edge bevelled no steeper than 1:2, from 6.4 mm up; a greater change of level is to be sloped at most 1:12, and above 150 mm to be a ramp"
+    }
+   ]
+  },
+  {
+   "id": 7827,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The allowance for elongated openings has an exception that is left out: 'Except where multiple directions of travel intersect'.",
+     "correct": "accessible way for people on foot in a street, new or altered; gratings and joints, not the gaps beside rails; longer openings are allowed if they lie across the main direction of travel, but not where several directions of travel cross"
+    }
+   ]
+  },
+  {
+   "id": 7828,
+   "ok": true
+  },
+  {
+   "id": 7829,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source names no trams; the example is the recorder's own inference.",
+     "correct": "crossing for people on foot over rails at their own level; new or altered; gap beside the rail, tracks not under the federal rules for railway tracks"
+    }
+   ]
+  },
+  {
+   "id": 7830,
+   "ok": true
+  },
+  {
+   "id": 7831,
+   "ok": true
+  },
+  {
+   "id": 7832,
+   "ok": true
+  },
+  {
+   "id": 7833,
+   "ok": true
+  },
+  {
+   "id": 7834,
+   "ok": true
+  },
+  {
+   "id": 7835,
+   "ok": true
+  },
+  {
+   "id": 7836,
+   "ok": true
+  },
+  {
+   "id": 7837,
+   "ok": true
+  },
+  {
+   "id": 7838,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source keeps the area clear only of the lanes 'that run parallel to the crosswalk', not of all lanes.",
+     "correct": "free area at the foot of a dropped kerb whose slope runs towards the street, inside the crossing and outside the lanes of vehicles and cycles that run parallel to the crossing; new or altered; length and width; on a path shared with cyclists as wide as the path"
+    }
+   ]
+  },
+  {
+   "id": 7839,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source keeps the area clear only of the lanes 'that run parallel to the crosswalk', not of all lanes.",
+     "correct": "free area at the foot of a dropped kerb whose slope runs towards the street, inside the crossing and outside the lanes of vehicles and cycles that run parallel to the crossing; new or altered; slope in the direction of travel"
+    }
+   ]
+  },
+  {
+   "id": 7840,
+   "ok": true
+  },
+  {
+   "id": 7841,
+   "ok": true
+  },
+  {
+   "id": 7842,
+   "ok": true
+  },
+  {
+   "id": 7843,
+   "ok": true
+  },
+  {
+   "id": 7844,
+   "ok": true
+  },
+  {
+   "id": 7845,
+   "ok": true
+  },
+  {
+   "id": 7846,
+   "ok": true
+  },
+  {
+   "id": 7847,
+   "ok": true
+  },
+  {
+   "id": 7848,
+   "ok": true
+  },
+  {
+   "id": 7849,
+   "ok": true
+  },
+  {
+   "id": 7850,
+   "ok": true
+  },
+  {
+   "id": 7851,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A visual contrast (light-on-dark or dark-on-light) is found by sight; the passage does not warrant A-NOSIGHT (works without sight). BLIND and b210 stand, for low vision.",
+     "correct": "BLIND, b210 (drop A-NOSIGHT)"
+    }
+   ]
+  },
+  {
+   "id": 7852,
+   "ok": true
+  },
+  {
+   "id": 7853,
+   "ok": true
+  },
+  {
+   "id": 7854,
+   "ok": true
+  },
+  {
+   "id": 7855,
+   "ok": true
+  },
+  {
+   "id": 7856,
+   "ok": true
+  },
+  {
+   "id": 7857,
+   "ok": true
+  },
+  {
+   "id": 7858,
+   "ok": true
+  },
+  {
+   "id": 7859,
+   "ok": true
+  },
+  {
+   "id": 7860,
+   "ok": true
+  },
+  {
+   "id": 7861,
+   "ok": true
+  },
+  {
+   "id": 7862,
+   "ok": true
+  },
+  {
+   "id": 7863,
+   "ok": true
+  },
+  {
+   "id": 7864,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause's opening condition is left out: 'Where pedestrian crossing is not intended'.",
+     "correct": "way for people on foot along a roundabout, where it does not lie against the kerb and people are not meant to cross; the planted strip at least 610 mm wide; new or altered"
+    }
+   ]
+  },
+  {
+   "id": 7865,
+   "ok": true
+  },
+  {
+   "id": 7866,
+   "ok": true
+  },
+  {
+   "id": 7867,
+   "ok": true
+  },
+  {
+   "id": 7868,
+   "ok": true
+  },
+  {
+   "id": 7869,
+   "ok": true
+  },
+  {
+   "id": 7870,
+   "ok": true
+  },
+  {
+   "id": 7871,
+   "ok": true
+  },
+  {
+   "id": 7872,
+   "ok": true
+  },
+  {
+   "id": 7873,
+   "ok": true
+  },
+  {
+   "id": 7874,
+   "ok": true
+  },
+  {
+   "id": 7875,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source gives '5 dBA'; the unit cell holds dB and the setting does not say A-weighted, as the 100 dBA rows beside it do.",
+     "correct": "push button for people on foot at a street crossing; new or altered; the tone by which the button is found, louder than the sound around it and at most this much louder; A-weighted"
+    }
+   ]
+  },
+  {
+   "id": 7876,
+   "ok": true
+  },
+  {
+   "id": 7877,
+   "ok": true
+  },
+  {
+   "id": 7878,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The arrow is to be felt ('tactile arrow'); the need for touch is named by the passage and not linked.",
+     "correct": "add A-TACTILE"
+    }
+   ]
+  },
+  {
+   "id": 7879,
+   "ok": true
+  },
+  {
+   "id": 7880,
+   "ok": true
+  },
+  {
+   "id": 7881,
+   "ok": true
+  },
+  {
+   "id": 7882,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source gives '5 dBA'; the unit cell holds dB and the setting does not say A-weighted, as the 100 dBA rows beside it do.",
+     "correct": "signalled crossing; new or altered; the sound that says walk, louder than the sound around it and at most this much louder; more is allowed where a long press on the button calls for a guiding sound; A-weighted"
+    }
+   ]
+  },
+  {
+   "id": 7883,
+   "ok": true
+  },
+  {
+   "id": 7884,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "R206.2",
+   "page": null,
+   "quote": "Pedestrian signal heads must have a pedestrian push button complying with R307, except for R307.7, or passive detection or pretimed operation that activates audible and vibrotactile indications complying with R308.",
+   "what": "The duty itself: every crossing with pedestrian signal heads needs a sound and vibration signal. The rows hold only how the signal must behave."
+  },
+  {
+   "clause": "R204.1",
+   "page": null,
+   "quote": "When a pedestrian circulation path is temporarily not accessible due to construction, maintenance operations, closure, or other similar conditions, an alternate pedestrian access route must be provided and comply with R303 and R402.",
+   "what": "The duty to provide an accessible way round a closure; exception where technically infeasible, then other means of access. The rows hold only its details."
+  },
+  {
+   "clause": "R202.4",
+   "page": null,
+   "quote": "An alteration to pedestrian facilities or elements shall not decrease the accessibility of an existing pedestrian facility or element or an accessible connection to an adjacent building or site below the requirements in these guidelines.",
+   "what": "Alterations may not reduce access."
+  },
+  {
+   "clause": "R202.3",
+   "page": null,
+   "quote": "In alterations , where existing physical constraints make compliance with applicable requirements technically infeasible, compliance with these requirements is required to the maximum extent feasible.",
+   "what": "General limit on every figure in altered streets."
+  },
+  {
+   "clause": "R205.4",
+   "page": null,
+   "quote": "Pedestrian at-grade rail crossings located within a street at a crosswalk shall not have detectable warning surfaces adjacent to the railway.",
+   "what": "Where warning domes must not be laid, and (first sentence) where they must."
+  },
+  {
+   "clause": "R205.3",
+   "page": null,
+   "quote": "Cut-through pedestrian refuge islands shall have detectable warning surfaces complying with R305.1 and R305.2.4.",
+   "what": "The duty to lay warning domes on refuge islands; row 7855 holds only the place."
+  },
+  {
+   "clause": "R205.6",
+   "page": null,
+   "quote": "Boarding and alighting areas at sidewalk or street -level transit stops for rail vehicles that are not protected by screens or guards along the side of the boarding and alighting areas facing the rail vehicles shall have detectable warning surfaces complying with R305.1 and R305.2.7.",
+   "what": "Warning domes at pavement-level tram stops; row 7859 holds raised platforms only."
+  },
+  {
+   "clause": "R302.6.2",
+   "page": null,
+   "quote": "Changes in level greater than ½ inch (13 mm) up to 6 inches shall have a 1:12 (8.3%) maximum slope.",
+   "what": "Slope figure for changes of level of 13 to 150 mm; it stands only inside the setting of row 7826."
+  },
+  {
+   "clause": "R302.6.4.1",
+   "page": null,
+   "quote": "Where a pedestrian access route crosses rails at grade, the pedestrian access route surface shall be level and flush with the top of rail at the outer edges of the rails, and the surface between the rails shall be aligned with the top of rail.",
+   "what": "Surface level with the rails at a rail crossing."
+  },
+  {
+   "clause": "R304.4.3",
+   "page": null,
+   "quote": "Where a blended transition serving more than one pedestrian circulation path has a running slope greater than 1:48 (2.1%), a pedestrian access route shall be provided so that a pedestrian not crossing the street may bypass the blended transition .",
+   "what": "Level way past a corner that slopes to the road."
+  },
+  {
+   "clause": "R304.5.3",
+   "page": null,
+   "quote": "Perpendicular curb ramp runs, parallel curb ramp landings, and 48 inches (1220 mm) minimum width of blended transition s, except those at shared use paths , shall be contained wholly within the width of the crosswalks they serve.",
+   "what": "The dropped kerb must lie wholly within the crossing."
+  },
+  {
+   "clause": "R306.2",
+   "page": null,
+   "quote": "Where the pedestrian clearance time is calculated to a pedestrian refuge island , an additional pedestrian push button or passive detection device shall be provided on the pedestrian refuge island .",
+   "what": "A second push button for people who can cross only half the road at once."
+  },
+  {
+   "clause": "R307.3",
+   "page": null,
+   "quote": "If additional crossing time is provided by means of an extended pushbutton press, a sign so indicating shall be mounted adjacent to or integral with the pedestrian push button.",
+   "what": "Extra crossing time by a long press (one second or more) must be signed."
+  },
+  {
+   "clause": "R307.5",
+   "page": null,
+   "quote": "The face of the push button shall be parallel to its associated crosswalk .",
+   "what": "Button orientation, by which a blind person tells which crossing it serves."
+  },
+  {
+   "clause": "R307.8.4",
+   "page": null,
+   "quote": "When the traffic control signal is operating in a flashing mode, pedestrian push button locator tones shall remain active, and the pedestrian push button shall activate a speech message that communicates the operating mode of the traffic control signal.",
+   "what": "Tone and speech message when the lights only flash."
+  }
+ ]
+}

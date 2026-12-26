@@ -1,0 +1,103 @@
+{
+"pm REF-01240 DEAF": {
+"match_id": "session_2026-12-26-resea-REF-01240-DEAF",
+"dry_run": false
+},
+"pm REF-01241 DEAF": {
+"match_id": "session_2026-12-26-resea-REF-01241-DEAF",
+"dry_run": false
+},
+"pm REF-01241 DEAFBLIND": {
+"match_id": "session_2026-12-26-resea-REF-01241-DEAFBLIND",
+"dry_run": false
+},
+"REF-01017": {
+"scan_id": 259,
+"ref_id": "REF-01017",
+"catalogue_version": 153,
+"file": "session_2026-12-26-research-run-22-reading/a3ea3b94554704d2-full-text.txt",
+"pages_read": null,
+"pages_total": null,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+3247,
+3248,
+3249,
+3250,
+3251,
+3252,
+3253,
+3254,
+3255,
+3256,
+3257,
+3258,
+3259,
+3260,
+3261,
+3262,
+3263,
+3264,
+3265,
+3266,
+3267,
+3268,
+3269,
+3270,
+3271,
+3272,
+3273,
+3274,
+3275,
+3276,
+3277,
+3278,
+3279,
+3280,
+3281,
+3282,
+3283
+],
+"uncounted": true
+},
+"REF-01240": {
+"scan_id": 260,
+"ref_id": "REF-01240",
+"catalogue_version": 153,
+"file": "session_2026-12-26-research-run-22-reading/1079f923f2f766e0-full-text.txt",
+"pages_read": null,
+"pages_total": null,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+3284,
+3285,
+3286,
+3287,
+3288,
+3289,
+3290
+],
+"uncounted": true
+},
+"REF-01241": {
+"scan_id": 261,
+"ref_id": "REF-01241",
+"catalogue_version": 153,
+"file": "session_2026-12-26-research-run-22-reading/270f164452554551-full-text.txt",
+"pages_read": null,
+"pages_total": null,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+3291,
+3292,
+3293,
+3294,
+3295,
+3296
+],
+"uncounted": true
+}
+}

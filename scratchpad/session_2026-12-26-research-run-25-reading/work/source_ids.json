@@ -1,0 +1,96 @@
+{
+"P": {
+"ref_id": "REF-01248",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "US-302",
+"dry_run": false
+},
+"P.res": {
+"candidate_id": 886,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01248",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 658 --ref-id REF-01248 --reason ... --session ..."
+},
+"P.link": {
+"exec_id": 658,
+"ref_id": "REF-01248",
+"changed": true,
+"edge_added": true,
+"candidates": [
+886
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"P.ls": {
+"ref_id": "REF-01248",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "US-302",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Widths, slopes, dropped kerbs, landings, ramps and stairs of ways for people on foot along streets.",
+"dry_run": false
+},
+"P.ls2": {
+"ref_id": "REF-01248",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "US-302",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Tactile paving, signals to be heard and felt, objects in the way and signs, along streets.",
+"dry_run": false
+},
+"Ix": {
+"exec_id": 663,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"A": {
+"ref_id": "REF-01249",
+"linked_slug": "visual-impairment-built-environment",
+"local_ref_id": "US-303",
+"dry_run": false
+},
+"899": {
+"candidate_id": 899,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "visual-impairment-built-environment"
+},
+"A.c": {
+"candidate_id": "904",
+"dry_run": false
+},
+"A.res": {
+"candidate_id": 904,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01249",
+"suggested_slug": "visual-impairment-built-environment",
+"edge_owed": "db.py link-admission --exec-id 663 --ref-id REF-01249 --reason ... --session ..."
+},
+"A.link": {
+"exec_id": 663,
+"ref_id": "REF-01249",
+"changed": true,
+"edge_added": true,
+"candidates": [
+904
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+}
+}

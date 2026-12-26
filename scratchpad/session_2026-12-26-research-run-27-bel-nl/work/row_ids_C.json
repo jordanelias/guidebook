@@ -1,0 +1,1141 @@
+{
+"c1": {
+"extraction_id": 8537,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 28988,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28989,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 28990,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Voor deze doelgroep bieden aangepaste toiletten vaak te weinig functionaliteit",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1094
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c1.COM": {
+"link_id": 28991,
+"extraction_id": 8537,
+"lens": "identity_code",
+"code": "COM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"COM"
+],
+"dry_run": false
+},
+"c1.d530": {
+"link_id": 28992,
+"extraction_id": 8537,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"COM"
+],
+"dry_run": false
+},
+"c1.en": {
+"translation_id": 4406,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c2.1": {
+"extraction_id": 8538,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-058",
+"lens": [
+{
+"link_id": 28993,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28994,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 28995,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Changing places komen wel tegemoet aan deze behoeften omdat liggende verzorging mogelijk is",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c2.1.COM": {
+"link_id": 28996,
+"extraction_id": 8538,
+"lens": "identity_code",
+"code": "COM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"COM"
+],
+"dry_run": false
+},
+"c2.1.d530": {
+"link_id": 28997,
+"extraction_id": 8538,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"COM"
+],
+"dry_run": false
+},
+"c2.1.en": {
+"translation_id": 4407,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c2.2": {
+"extraction_id": 8539,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-474",
+"lens": [
+{
+"link_id": 28998,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28999,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29000,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een tillift ondersteunt bij het uitvoeren van transfers van de rolstoel naar de (sanitaire) toestellen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c2.2.COM": {
+"link_id": 29001,
+"extraction_id": 8539,
+"lens": "identity_code",
+"code": "COM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"COM"
+],
+"dry_run": false
+},
+"c2.2.d530": {
+"link_id": 29002,
+"extraction_id": 8539,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"COM"
+],
+"dry_run": false
+},
+"c2.2.en": {
+"translation_id": 4408,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c3": {
+"extraction_id": 8540,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-058",
+"lens": [
+{
+"link_id": 29003,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29004,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29005,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "voldoende ruimte voor de persoon met een beperking en maximaal twee assistenten/verzorgers",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c3.en": {
+"translation_id": 4409,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4": {
+"extraction_id": 8541,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-058",
+"lens": [
+{
+"link_id": 29006,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29007,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29008,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De changing place wordt dus altijd voorzien aanvullend op een aangepast toilet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c4.en": {
+"translation_id": 4410,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c5": {
+"extraction_id": 8542,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-058",
+"lens": [
+{
+"link_id": 29009,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29010,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29011,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Er is tot op heden dus geen wettelijke verplichting om een changing place te realiseren",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1095
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c5.en": {
+"translation_id": 4411,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c6": {
+"extraction_id": 8543,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-058",
+"lens": [
+{
+"link_id": 29012,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29013,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29014,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "in grote gebouwen met een publiek karakter en bij grote (tijdelijke) events een changing place te voorzien",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"c6.en": {
+"translation_id": 4412,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c7": {
+"extraction_id": 8544,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-427",
+"lens": [
+{
+"link_id": 29015,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29016,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29017,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Er dient bovendien desinfecterende (hand)gel aanwezig te zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c7.en": {
+"translation_id": 4413,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c8": {
+"extraction_id": 8545,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-431",
+"lens": [
+{
+"link_id": 29018,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29019,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29020,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De changing place moet goed worden onderhouden en dus op regelmatige basis gepoetst worden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c8.en": {
+"translation_id": 4414,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c9": {
+"extraction_id": 8546,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-417",
+"lens": [
+{
+"link_id": 29021,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29022,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29023,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moet hier steeds een procedure aan worden gekoppeld zodat de oproep steeds wordt beantwoord",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c9.en": {
+"translation_id": 4415,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c10.1": {
+"extraction_id": 8547,
+"ref_id": "REF-01253",
+"parameter_id": 91,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29024,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29025,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29026,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "300",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c10.1.en": {
+"translation_id": 4416,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c10.2": {
+"extraction_id": 8548,
+"ref_id": "REF-01253",
+"parameter_id": 91,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29027,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29028,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29029,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "400",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c10.2.en": {
+"translation_id": 4417,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c11.1": {
+"extraction_id": 8549,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-289",
+"lens": [
+{
+"link_id": 29030,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29031,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29032,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "verzorgingstafel (voor volwassenen)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c11.1.en": {
+"translation_id": 4418,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c11.2": {
+"extraction_id": 8550,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-474",
+"lens": [
+{
+"link_id": 29033,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29034,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29035,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "minstens uitgerust met een vrijstaand toilet, verzorgingstafel (voor volwassenen), tillift en een wastafel",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c11.2.en": {
+"translation_id": 4419,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c12": {
+"extraction_id": 8551,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-189",
+"lens": [
+{
+"link_id": 29036,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29037,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29038,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "wordt tevens een drempelloze douchezone voorzien",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c12.en": {
+"translation_id": 4420,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c13": {
+"extraction_id": 8552,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-270",
+"lens": [
+{
+"link_id": 29039,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29040,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29041,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Voldoende draagkrachtige wanden zodat beugels, de verzorgingstafel … veilig kunnen worden bevestigd",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c13.en": {
+"translation_id": 4421,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c14.1": {
+"extraction_id": 8553,
+"ref_id": "REF-01253",
+"parameter_id": 11,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29042,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29043,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29044,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "240",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c14.1.en": {
+"translation_id": 4422,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c14.2": {
+"extraction_id": 8554,
+"ref_id": "REF-01253",
+"parameter_id": 11,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29045,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29046,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29047,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "230",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c14.2.en": {
+"translation_id": 4423,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c15": {
+"extraction_id": 8555,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-315",
+"lens": [
+{
+"link_id": 29048,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29049,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29050,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "een goede mechanische ventilatie is essentieel",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c15.en": {
+"translation_id": 4424,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c16": {
+"extraction_id": 8556,
+"ref_id": "REF-01253",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 29051,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29052,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29053,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Zorg voor voldoende, egale verlichting",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c16.en": {
+"translation_id": 4425,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c17": {
+"extraction_id": 8557,
+"ref_id": "REF-01253",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29054,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29055,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 29056,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "180",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c17.en": {
+"translation_id": 4426,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c18": {
+"extraction_id": 8558,
+"ref_id": "REF-01253",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29057,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29058,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 29059,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c18.en": {
+"translation_id": 4427,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c19": {
+"extraction_id": 8559,
+"ref_id": "REF-01253",
+"parameter_id": 87,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 29060,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 29061,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 29062,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "85",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c19.en": {
+"translation_id": 4428,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

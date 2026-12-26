@@ -1,0 +1,316 @@
+{
+"w322": {
+"term_id": "TERM-322",
+"field": "definition",
+"changed": true
+},
+"B b7 recog- nized ramps and steps.obs": {
+"observation_id": 1482,
+"created": true,
+"verbatim": "scoped"
+},
+"E e1 hearing loops.obs": {
+"observation_id": 1483,
+"created": true,
+"verbatim": "scoped"
+},
+"e1 hearing loops.adj": {
+"adjudication_id": 1505,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"e1 hearing loops.al": {
+"term_id": "TERM-006",
+"alias": "hearing loops",
+"language": "en",
+"route": "observation",
+"form_id": 3612,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"E e2 assistive listening systems.obs": {
+"observation_id": 1484,
+"created": true,
+"verbatim": "scoped"
+},
+"e2 assistive listening systems.adj": {
+"adjudication_id": 1506,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"e2 assistive listening systems.al": {
+"term_id": "TERM-399",
+"alias": "assistive listening systems",
+"language": "en",
+"route": "observation",
+"form_id": 3613,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"E e6 Auracast™ audio streaming.obs": {
+"observation_id": 1485,
+"created": true,
+"verbatim": "scoped"
+},
+"e6 Auracast™ audio streaming.adj": {
+"adjudication_id": 1507,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"e6 Auracast™ audio streaming.al": {
+"term_id": "TERM-399",
+"alias": "Auracast™ audio streaming",
+"language": "en",
+"route": "observation",
+"form_id": 3614,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"E e1 telecoil feature.obs": {
+"observation_id": 1486,
+"created": true,
+"verbatim": "scoped"
+},
+"e1 telecoil feature.adj": {
+"adjudication_id": 1508,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"E e3 consult with hard of hearing organisations.obs": {
+"observation_id": 1487,
+"created": true,
+"verbatim": "scoped"
+},
+"e3 consult with hard of hearing organisations.adj": {
+"adjudication_id": 1509,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"e3 consult with hard of hearing organisations.al": {
+"term_id": "TERM-322",
+"alias": "consult with hard of hearing organisations",
+"language": "en",
+"route": "observation",
+"form_id": 3615,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H h4 hearing loop systems.obs": {
+"observation_id": 1488,
+"created": true,
+"verbatim": "scoped"
+},
+"h4 hearing loop systems.adj": {
+"adjudication_id": 1510,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"h4 hearing loop systems.al": {
+"term_id": "TERM-006",
+"alias": "hearing loop systems",
+"language": "en",
+"route": "observation",
+"form_id": 3616,
+"alias_type": "SYNONYM",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H h6 SNR.obs": {
+"observation_id": 1489,
+"created": true,
+"verbatim": "scoped"
+},
+"h6 SNR.adj": {
+"adjudication_id": 1511,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"h6 SNR.al": {
+"term_id": "TERM-374",
+"alias": "SNR",
+"language": "en",
+"route": "observation",
+"form_id": 3617,
+"alias_type": "SYNONYM",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H h8 distance.obs": {
+"observation_id": 1490,
+"created": true,
+"verbatim": "scoped"
+},
+"h8 distance.adj": {
+"adjudication_id": 1512,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"h8 distance.al": {
+"term_id": "TERM-396",
+"alias": "distance",
+"language": "en",
+"route": "observation",
+"form_id": 3618,
+"alias_type": "BROADER",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"H h10 electromagnetic interference.obs": {
+"observation_id": 1491,
+"created": true,
+"verbatim": "scoped"
+},
+"h10 electromagnetic interference.adj": {
+"adjudication_id": 1513,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"h10 electromagnetic interference.al": {
+"term_id": "TERM-398",
+"alias": "electromagnetic interference",
+"language": "en",
+"route": "observation",
+"form_id": 3619,
+"alias_type": "BROADER",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b1 target–background contrast.obs": {
+"observation_id": 1492,
+"created": true,
+"verbatim": "scoped"
+},
+"b1 target–background contrast.adj": {
+"adjudication_id": 1514,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"b1 target–background contrast.al": {
+"term_id": "TERM-011",
+"alias": "target–background contrast",
+"language": "en",
+"route": "observation",
+"form_id": 3620,
+"alias_type": "BROADER",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b3 contrast between the top of the step and the riser.obs": {
+"observation_id": 1493,
+"created": true,
+"verbatim": "scoped"
+},
+"b3 contrast between the top of the step and the riser.adj": {
+"adjudication_id": 1515,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"b3 contrast between the top of the step and the riser.al": {
+"term_id": "TERM-536",
+"alias": "contrast between the top of the step and the riser",
+"language": "en",
+"route": "observation",
+"form_id": 3621,
+"alias_type": "SYNONYM",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b10 coarse texture pattern on the ground plane.obs": {
+"observation_id": 1494,
+"created": true,
+"verbatim": "scoped"
+},
+"b10 coarse texture pattern on the ground plane.adj": {
+"adjudication_id": 1516,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"b10 coarse texture pattern on the ground plane.al": {
+"term_id": "TERM-153",
+"alias": "coarse texture pattern on the ground plane",
+"language": "en",
+"route": "observation",
+"form_id": 3622,
+"alias_type": "NARROWER",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b6 far-window lighting.obs": {
+"observation_id": 1495,
+"created": true,
+"verbatim": "scoped"
+},
+"b6 far-window lighting.adj": {
+"adjudication_id": 1517,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"rec0.adj": {
+"adjudication_id": 1518,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"B vis.obs": {
+"observation_id": 1496,
+"created": true,
+"verbatim": "scoped"
+},
+"recog": {
+"term_id": "TERM-571",
+"canonical_en": "visibility of ramps and steps",
+"adjudication_id": 1519,
+"from_surface_form": "visibility of ramps and steps",
+"from_ref_id": "REF-01244",
+"form_id": 3623,
+"form": "visibility of ramps and steps",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"recog.d": {
+"term_id": "TERM-571",
+"canonical_en": "visibility of ramps and steps",
+"declined": true,
+"reason": "What a person makes out, not a quantity a building can be given.",
+"created_by_session": "session_2026-12-26-research-run-23-contrast-and-listening",
+"dry_run": false
+}
+}

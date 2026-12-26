@@ -1,0 +1,74 @@
+{
+"rows": [
+{
+"id": 7657,
+"ref": "REF-01243",
+"subject": "speech intelligibility",
+"definition": "Proportion of speech content correctly understood by a listener in a given acoustic environment",
+"claimed_value": "have a considerable difficulty in separating desired speech from other sounds when they merge together",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "meeting area, auditorium or lecture hall; many old people with problems of hearing in the ear and the brain and of cognition; taken from Helfer 1991, Pichora-Fuller 2003 and Ross 1992",
+"quote": "many elder people with peripheral, central auditory and cognitive problems have a considerable difficulty in separating desired speech from other sounds when they merge together in a meeting area, an auditorium, or a lecture hall",
+"where": "Discussion",
+"english": null,
+"groups": [
+"DEAF (context): 'people with peripheral, central auditory and cognitive problems' -- Peripheral and central auditory problems are losses of hearing",
+"b230 (context): 'people with peripheral, central auditory and cognitive problems' -- Peripheral and central auditory problems are losses of hearing",
+"A-NOSOUND (context): 'people with peripheral, central auditory and cognitive problems' -- Peripheral and central auditory problems are losses of hearing"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "a meeting area, an auditorium, or a lecture hall",
+"stated": "unnamed",
+"quote": "have a considerable difficulty in separating desired speech from other sounds when they merge together in a meeting area, an auditorium, or a lecture hall"
+}
+],
+"echo_of": "Helfer 1991; Pichora-Fuller 2003; Ross 1992",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7661,
+"ref": "REF-01243",
+"subject": "indoor ambient noise level",
+"definition": null,
+"claimed_value": "either to avoid attending events or to participate by using any strategy that might be helpful in reducing the distance between communicators",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "events where there is noise in the background; people who wear hearing aids; the two most usual ways they deal with it; the passage names no source for it",
+"quote": "Background noise is a significant factor influencing satisfaction with HAs and the wearer’s behavior. The two most typical behaviors are either to avoid attending events or to participate by using any strategy that might be helpful in reducing the distance between communicators",
+"where": "Discussion",
+"english": null,
+"groups": [
+"DEAF (context): 'satisfaction with HAs' -- Said of people who wear hearing aids",
+"b230 (context): 'satisfaction with HAs' -- Said of people who wear hearing aids",
+"A-NOSOUND (context): 'satisfaction with HAs' -- Said of people who wear hearing aids"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Background noise",
+"stated": "unnamed",
+"quote": "The two most typical behaviors are either to avoid attending events"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+}
+]
+}

@@ -1,0 +1,162 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-27-bel-nl/work/again_D2.json",
+ "rows": [
+  {
+   "id": 8450,
+   "ok": true
+  },
+  {
+   "id": 8454,
+   "ok": true
+  },
+  {
+   "id": 8457,
+   "ok": true
+  },
+  {
+   "id": 8462,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "Landing length is measured in the direction of travel, and nothing in the source makes 120 cm that side. The rule leaves the sides open, and the only place the source says which is which, the report on article 19: 'moet een tussenbordes voorzien worden met een minimale lengte van 150 cm', said of the 120 by 150 cm landing of §4, makes 150 cm the length. For §2 this is an inference from §4.",
+     "correct": "landing width 120 cm (or landing length 150 cm)"
+    }
+   ]
+  },
+  {
+   "id": 8463,
+   "ok": true
+  },
+  {
+   "id": 8466,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "Landing length is measured in the direction of travel; for this very landing the report on article 19: 'moet een tussenbordes voorzien worden met een minimale lengte van 150 cm'. So 120 cm is the other side, not the length.",
+     "correct": "landing width 120 cm; as landing length the figure is 150 cm"
+    },
+    {
+     "field": "setting",
+     "problem": "'without saying which side lies along the ramp' is true of the article only; the report gives the length as at least 150 cm. By the report ('De bepaling is slechts van toepassing op toegangspaden met een helling groter dan 4 %') the whole article, so also the limb on more than 50 cm, holds only where the slope is steeper than four percent. The setting ties four percent to the 10 m limb only, while the rows on article 19 §2, §7 and §9 carry this limit. The report also asks for the landing for every 50 cm bridged or after 10 m of ramp.",
+     "correct": "ramp steeper than four percent (for the 50 cm limb, by the report to the rule) that bridges more than 50 cm or is longer than 10 m; by the report, one landing for every 50 cm bridged or after every 10 m; landing of 120 by 150 cm, by the report at least 150 cm long"
+    }
+   ]
+  },
+  {
+   "id": 8467,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "By the report ('De bepaling is slechts van toepassing op toegangspaden met een helling groter dan 4 %') the whole article, so also the limb on more than 50 cm, holds only where the slope is steeper than four percent. The setting ties four percent to the 10 m limb only, while the rows on article 19 §2, §7 and §9 carry this limit. The report also asks for the landing for every 50 cm bridged or after 10 m of ramp.",
+     "correct": "ramp steeper than four percent (for the 50 cm limb, by the report to the rule) that bridges more than 50 cm or is longer than 10 m; by the report, one landing for every 50 cm bridged or after every 10 m; where the ramp changes direction; landing of 150 by 150 cm"
+    }
+   ]
+  },
+  {
+   "id": 8469,
+   "ok": true
+  },
+  {
+   "id": 8470,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The report on article 19 names people with a visual impairment as the reason: 'Voor personen met een visuele handicap is het belangrijk dat de leuningen als geleiding doorlopen over de tussenbordessen.' The row's own words include the rail continuing over the landings, yet only the mobility groups are linked.",
+     "correct": "add the group of people with a visual impairment (blind and low vision), context: 'personen met een visuele handicap'"
+    }
+   ]
+  },
+  {
+   "id": 8471,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The report on article 19 names people with a visual impairment as the reason: 'Ook het laten doorlopen van de leuning over een lengte van 40 cm aan het begin en het einde van de helling is een maatregel ten behoeve van personen met een visuele handicap.' Only the mobility groups are linked.",
+     "correct": "add the group of people with a visual impairment (blind and low vision), context: 'personen met een visuele handicap'"
+    }
+   ]
+  },
+  {
+   "id": 8472,
+   "ok": true
+  },
+  {
+   "id": 8473,
+   "ok": true
+  },
+  {
+   "id": 8474,
+   "ok": true
+  },
+  {
+   "id": 8475,
+   "ok": true
+  },
+  {
+   "id": 8476,
+   "ok": true
+  },
+  {
+   "id": 8477,
+   "ok": true
+  },
+  {
+   "id": 8478,
+   "ok": true
+  },
+  {
+   "id": 8487,
+   "ok": true
+  },
+  {
+   "id": 8488,
+   "ok": true
+  },
+  {
+   "id": 8494,
+   "ok": true
+  },
+  {
+   "id": 8498,
+   "ok": true
+  },
+  {
+   "id": 8504,
+   "ok": true
+  },
+  {
+   "id": 8536,
+   "ok": true
+  },
+  {
+   "id": 30,
+   "ok": true
+  },
+  {
+   "id": 115,
+   "ok": true
+  },
+  {
+   "id": 252,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the other trigger in the same clause: a ramp longer than 10 m also needs a landing. Between four and five percent the 10 m limit is reached before 50 cm is bridged, so 50 cm is then not what may be bridged without a landing.",
+     "correct": "level difference a ramp steeper than four percent may bridge before it needs a landing, if it is no longer than 10 m; (rest as stored)"
+    },
+    {
+     "field": "where",
+     "problem": "The instrument is an order of the Flemish Government (besluit van de Vlaamse Regering), not a decree (decreet), which is an act of the Flemish Parliament.",
+     "correct": "Besluit van de Vlaamse Regering van 5 juni 2009, Artikel 19 §4"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

@@ -1,0 +1,324 @@
+{
+"rows": [
+{
+"id": 7631,
+"ref": "REF-01242",
+"subject": "hearing loop",
+"definition": "Audio frequency induction loop system for hearing aid users",
+"claimed_value": "removing telecoils from hearing devices too early risks cutting off access to proven systems",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "hearing aids made without a telecoil, while newer systems such as Auracast are not fully integrated and reliable (2025)",
+"quote": "Furthermore, removing telecoils from hearing devices too early risks cutting off access to proven systems before newer technologies like Auracast™ are fully integrated and reliable.",
+"where": "p. 1",
+"english": null,
+"groups": [
+"DEAF (context): 'access to proven systems' -- Said by an organisation of hard of hearing people about the hearing aids and listening systems they use",
+"b230 (context): 'access to proven systems' -- Said by an organisation of hard of hearing people about the hearing aids and listening systems they use",
+"A-NOSOUND (context): 'access to proven systems' -- Said by an organisation of hard of hearing people about the hearing aids and listening systems they use",
+"A-AT (context): 'removing telecoils from hearing devices' -- The loop reaches people through the coil in their own hearing aid"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "removing telecoils from hearing devices",
+"stated": "unnamed",
+"quote": "removing telecoils from hearing devices too early risks cutting off access to proven systems"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01242",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7632,
+"ref": "REF-01242",
+"subject": "hearing loop",
+"definition": "Audio frequency induction loop system for hearing aid users",
+"claimed_value": "offering access to clear, reliable sound in public spaces offering a hearing loop",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "public spaces that have a hearing loop; people whose hearing aid has a telecoil",
+"quote": "Telecoil is an essential accessibility feature for many users, offering access to clear, reliable sound in public spaces offering a hearing loop.",
+"where": "p. 1",
+"english": null,
+"groups": [
+"DEAF (context): 'access to clear, reliable sound' -- Said by an organisation of hard of hearing people about the hearing aids and listening systems they use",
+"b230 (context): 'access to clear, reliable sound' -- Said by an organisation of hard of hearing people about the hearing aids and listening systems they use",
+"A-NOSOUND (context): 'access to clear, reliable sound' -- Said by an organisation of hard of hearing people about the hearing aids and listening systems they use",
+"A-AT (context): 'Telecoil is an essential accessibility feature' -- The loop reaches people through the coil in their own hearing aid"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01242",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 7636,
+"ref": "REF-01243",
+"subject": "hearing loop",
+"definition": "Audio frequency induction loop system for hearing aid users",
+"claimed_value": "increase the number of hearing loop systems installed in public areas",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "public areas, named without a country (the Discussion speaks of America); what the authors say audiologists can help to argue for",
+"quote": "advocating the services and policy-making decisions to increase the number of hearing loop systems installed in public areas.",
+"where": "Conclusion",
+"english": null,
+"groups": [
+"DEAF (context): 'hearing loop systems' -- The people tested wear hearing aids; the loop carries the speech to the aid",
+"b230 (context): 'hearing loop systems' -- The people tested wear hearing aids; the loop carries the speech to the aid",
+"A-NOSOUND (context): 'hearing loop systems' -- The people tested wear hearing aids; the loop carries the speech to the aid"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01243",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 7645,
+"ref": "REF-01244",
+"subject": "visual contrast on stair risers",
+"definition": "The upright face of a step stands out from the tread by its lightness or colour.",
+"claimed_value": "perhaps because of the high contrast between the top of the step and the riser",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "16 people with moderate to severe low vision, in their 60s or younger; a grey walkway in a room without windows, on which one 7 inch step or a ramp of 7 inches over 8 ft was shown; they knew that one of five shapes was there and where to look; and 48 sighted people with goggles that blurred their sight; the authors' guess at why the step up was seen better, not a thing they tested",
+"quote": "A step up was more recognizable than a step down for both groups (P < 0.01), perhaps because of the high contrast between the top of the step and the riser.",
+"where": "Results, p. 291",
+"english": null,
+"groups": [
+"BLIND (context): 'both groups' -- One of the two groups is the people with low vision",
+"b210 (context): 'both groups' -- One of the two groups is the people with low vision",
+"A-NOSIGHT (context): 'both groups' -- One of the two groups is the people with low vision"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01244",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 7652,
+"ref": "REF-01244",
+"subject": "visibility of ramps and steps",
+"definition": "Whether a person who sees badly tells a step or a ramp ahead from level ground, and one from the other.",
+"claimed_value": "step down, the most dangerous target to miss",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "13 people with moderate to severe low vision, in their 60s or younger; a grey walkway with rails in a room without windows, 7 inch step down; judged from 10 ft, after walking towards it from 20 ft or standing still; that it is the most dangerous to miss is the authors' remark, not a thing they tested",
+"quote": "In particular, walking provided a strong advantage for step down, the most dangerous target to miss!",
+"where": "Discussion, p. 292",
+"english": null,
+"groups": [
+"BLIND (context): 'for people with low vision' -- The sentence before says whom walking helps to see a hazard",
+"b210 (context): 'for people with low vision' -- The sentence before says whom walking helps to see a hazard",
+"A-NOSIGHT (context): 'for people with low vision' -- The sentence before says whom walking helps to see a hazard"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "step down",
+"stated": "unnamed",
+"quote": "step down, the most dangerous target to miss"
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01244",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7656,
+"ref": "REF-01243",
+"subject": "distance between speaker and listener",
+"definition": "How near the person who speaks is to the person who listens.",
+"claimed_value": "any trivial change in distance can significantly reduce the received level of speech",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "meeting area (the passage speaks before of a meeting area, an auditorium or a lecture hall); taken from Ross 1992",
+"quote": "In 1992, Ross found that any trivial change in distance can significantly reduce the received level of speech as sound energy spreads and dissipates throughout the meeting area.",
+"where": "Discussion",
+"english": null,
+"groups": [
+"DEAF (context): 'received level of speech' -- Said of older people with hearing loss in a meeting area or lecture hall",
+"b230 (context): 'received level of speech' -- Said of older people with hearing loss in a meeting area or lecture hall",
+"A-NOSOUND (context): 'received level of speech' -- Said of older people with hearing loss in a meeting area or lecture hall"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "trivial change in distance",
+"stated": "unnamed",
+"quote": "any trivial change in distance can significantly reduce the received level of speech"
+}
+],
+"echo_of": "Ross 1992",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7657,
+"ref": "REF-01243",
+"subject": "speech intelligibility",
+"definition": "Proportion of speech content correctly understood by a listener in a given acoustic environment",
+"claimed_value": "have a considerable difficulty in separating desired speech from other sounds when they merge together",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "meeting area, auditorium or lecture hall; old people with loss of hearing in the ear or the brain, or with trouble of memory and attention; taken from Helfer 1991, Pichora-Fuller 2003 and Ross 1992",
+"quote": "many elder people with peripheral, central auditory and cognitive problems have a considerable difficulty in separating desired speech from other sounds when they merge together in a meeting area, an auditorium, or a lecture hall",
+"where": "Discussion",
+"english": null,
+"groups": [
+"DEAF (context): 'people with peripheral, central auditory and cognitive problems' -- Peripheral and central auditory problems are losses of hearing",
+"b230 (context): 'people with peripheral, central auditory and cognitive problems' -- Peripheral and central auditory problems are losses of hearing",
+"A-NOSOUND (context): 'people with peripheral, central auditory and cognitive problems' -- Peripheral and central auditory problems are losses of hearing"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "a meeting area, an auditorium, or a lecture hall",
+"stated": "unnamed",
+"quote": "have a considerable difficulty in separating desired speech from other sounds when they merge together in a meeting area, an auditorium, or a lecture hall"
+}
+],
+"echo_of": "Helfer 1991; Pichora-Fuller 2003; Ross 1992",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7658,
+"ref": "REF-01243",
+"subject": "speech intelligibility",
+"definition": "Proportion of speech content correctly understood by a listener in a given acoustic environment",
+"claimed_value": "avoid attending events",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "events where there is noise in the background; people who wear hearing aids; the passage names no source for it",
+"quote": "Background noise is a significant factor influencing satisfaction with HAs and the wearer’s behavior. The two most typical behaviors are either to avoid attending events or to participate by using any strategy that might be helpful in reducing the distance between communicators",
+"where": "Discussion",
+"english": null,
+"groups": [
+"DEAF (context): 'satisfaction with HAs' -- Said of people who wear hearing aids",
+"b230 (context): 'satisfaction with HAs' -- Said of people who wear hearing aids",
+"A-NOSOUND (context): 'satisfaction with HAs' -- Said of people who wear hearing aids"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Background noise",
+"stated": "unnamed",
+"quote": "The two most typical behaviors are either to avoid attending events"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7659,
+"ref": "REF-01244",
+"subject": "visibility of ramps and steps",
+"definition": "Whether a person who sees badly tells a step or a ramp ahead from level ground, and one from the other.",
+"claimed_value": "viewed the ramp down target and confused it for ﬂat",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "16 people with moderate to severe low vision, in their 60s or younger; a grey walkway in a room without windows, on which one 7 inch step or a ramp of 7 inches over 8 ft was shown; they knew that one of five shapes was there and where to look; share of the showings of a ramp that were taken for level ground: ramp down 17.6% and ramp up 13.8% by the people with low vision (LV), 22.6% and 22.7% by sighted people with goggles that blurred their sight (NV); seen standing still, from 5, 10 and 20 ft",
+"quote": "the highest percentage of off- diagonal cells occurred when the subject viewed the ramp down target and confused it for ﬂat (NV ¼ 22.6%, LV ¼ 17.6%), or viewed the ramp up target and confused it for ﬂat (NV ¼ 22.7%, LV ¼ 13.8%).",
+"where": "Results, p. 292",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'low-vision (LV)'",
+"b210 (named_in_text): 'low-vision (LV)'",
+"A-NOSIGHT (named_in_text): 'low-vision (LV)'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "ramp down",
+"stated": "unnamed",
+"quote": "viewed the ramp down target and confused it for ﬂat"
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01244",
+"measurement_paradigm": "field_observation",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7660,
+"ref": "REF-01244",
+"subject": "visibility of ramps and steps",
+"definition": "Whether a person who sees badly tells a step or a ramp ahead from level ground, and one from the other.",
+"claimed_value": "step up, step down, ramp up, ﬂat, and ramp down",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "16 people with moderate to severe low vision, in their 60s or younger; a grey walkway in a room without windows, on which one 7 inch step or a ramp of 7 inches over 8 ft was shown; they knew that one of five shapes was there and where to look; and 48 sighted people with goggles that blurred their sight; the shapes from the best to the worst recognised, seen standing still, from 5, 10 and 20 ft",
+"quote": "The order of target performance, from best to worst, was the same for the low-vision group and those wearing the blur goggles: step up, step down, ramp up, ﬂat, and ramp down",
+"where": "Results, p. 291",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'low-vision group'",
+"b210 (named_in_text): 'low-vision group'",
+"A-NOSIGHT (named_in_text): 'low-vision group'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01244",
+"measurement_paradigm": "field_observation",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

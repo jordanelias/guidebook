@@ -1,0 +1,1115 @@
+{
+"A a5 pushbutton locator tones.obs": {
+"observation_id": 1531,
+"created": true,
+"verbatim": "scoped"
+},
+"tone": {
+"term_id": "TERM-576",
+"canonical_en": "pushbutton locator tones",
+"adjudication_id": 1554,
+"from_surface_form": "pushbutton locator tones",
+"from_ref_id": "REF-01249",
+"form_id": 3654,
+"form": "pushbutton locator tones",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"tone.d": {
+"term_id": "TERM-576",
+"canonical_en": "pushbutton locator tones",
+"declined": true,
+"reason": "A sound and how it is made, not a quantity; how far it is heard and how loud it is are quantities of their own.",
+"created_by_session": "session_2026-12-26-research-run-25-reading",
+"dry_run": false
+},
+"A a22 audible countdown.obs": {
+"observation_id": 1532,
+"created": true,
+"verbatim": "scoped"
+},
+"count": {
+"term_id": "TERM-577",
+"canonical_en": "audible countdown",
+"adjudication_id": 1555,
+"from_surface_form": "audible countdown",
+"from_ref_id": "REF-01249",
+"form_id": 3655,
+"form": "audible countdown",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"count.d": {
+"term_id": "TERM-577",
+"canonical_en": "audible countdown",
+"declined": true,
+"reason": "Whether there is such a voice and what it does, not a quantity.",
+"created_by_session": "session_2026-12-26-research-run-25-reading",
+"dry_run": false
+},
+"P2 q10 passenger loading zone.obs": {
+"observation_id": 1533,
+"created": true,
+"verbatim": "scoped"
+},
+"zone": {
+"term_id": "TERM-578",
+"canonical_en": "passenger loading zone",
+"adjudication_id": 1556,
+"from_surface_form": "passenger loading zone",
+"from_ref_id": "REF-01248",
+"form_id": 3656,
+"form": "passenger loading zone",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"zone.d": {
+"term_id": "TERM-578",
+"canonical_en": "passenger loading zone",
+"declined": true,
+"reason": "Whether there is such a place, not a quantity; its measures are held as quantities of their own.",
+"created_by_session": "session_2026-12-26-research-run-25-reading",
+"dry_run": false
+},
+"P2 q69 curb ramp.obs": {
+"observation_id": 1534,
+"created": true,
+"verbatim": "scoped"
+},
+"ramp": {
+"term_id": "TERM-579",
+"canonical_en": "curb ramp",
+"adjudication_id": 1557,
+"from_surface_form": "curb ramp",
+"from_ref_id": "REF-01248",
+"form_id": 3657,
+"form": "curb ramp",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ramp.d": {
+"term_id": "TERM-579",
+"canonical_en": "curb ramp",
+"declined": true,
+"reason": "Whether and where there is one, not a quantity; its measures are held as quantities of their own.",
+"created_by_session": "session_2026-12-26-research-run-25-reading",
+"dry_run": false
+},
+"P p56 edge of the farthest associated crosswalk line.obs": {
+"observation_id": 1535,
+"created": true,
+"verbatim": "scoped"
+},
+"line": {
+"term_id": "TERM-580",
+"canonical_en": "farthest associated crosswalk line",
+"adjudication_id": 1558,
+"from_surface_form": "edge of the farthest associated crosswalk line",
+"from_ref_id": "REF-01248",
+"form_id": 3658,
+"form": "edge of the farthest associated crosswalk line",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"line.p": {
+"parameter_id": 155,
+"term_id": "TERM-580",
+"canonical_en": "farthest associated crosswalk line",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1558,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.access-board.gov/prowag/complete.html",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "R307.4",
+"quantity_kind_ref_id": "REF-01248",
+"quantity_kind_quote": "Pedestrian push buttons shall be located no greater than 5 feet from the side of a curb ramp run or the edge of the farthest associated crosswalk line from the center of the intersection.",
+"dry_run": false
+},
+"P p56 from the edge of the curb or pavement.obs": {
+"observation_id": 1536,
+"created": true,
+"verbatim": "scoped"
+},
+"kerb": {
+"term_id": "TERM-581",
+"canonical_en": "from the edge of the curb or pavement",
+"adjudication_id": 1559,
+"from_surface_form": "from the edge of the curb or pavement",
+"from_ref_id": "REF-01248",
+"form_id": 3659,
+"form": "from the edge of the curb or pavement",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"kerb.p": {
+"parameter_id": 156,
+"term_id": "TERM-581",
+"canonical_en": "from the edge of the curb or pavement",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1559,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.access-board.gov/prowag/complete.html",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "R307.4",
+"quantity_kind_ref_id": "REF-01248",
+"quantity_kind_quote": "Pedestrian push buttons shall be located between 1.5 and 10 feet from the edge of the curb or pavement.",
+"dry_run": false
+},
+"P p65 separation between pedestrian push buttons.obs": {
+"observation_id": 1537,
+"created": true,
+"verbatim": "scoped"
+},
+"apart": {
+"term_id": "TERM-582",
+"canonical_en": "separation between pedestrian push buttons",
+"adjudication_id": 1560,
+"from_surface_form": "separation between pedestrian push buttons",
+"from_ref_id": "REF-01248",
+"form_id": 3660,
+"form": "separation between pedestrian push buttons",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"apart.p": {
+"parameter_id": 157,
+"term_id": "TERM-582",
+"canonical_en": "separation between pedestrian push buttons",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1560,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.access-board.gov/prowag/complete.html",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "R307.4.1",
+"quantity_kind_ref_id": "REF-01248",
+"quantity_kind_quote": "Where two pedestrian push buttons are provided on the same corner, they shall be 10 feet or more apart.",
+"dry_run": false
+},
+"A a5 loud enough to be heard.obs": {
+"observation_id": 1538,
+"created": true,
+"verbatim": "scoped"
+},
+"heard": {
+"term_id": "TERM-583",
+"canonical_en": "loud enough to be heard",
+"adjudication_id": 1561,
+"from_surface_form": "loud enough to be heard",
+"from_ref_id": "REF-01249",
+"form_id": 3661,
+"form": "loud enough to be heard",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"heard.p": {
+"parameter_id": 158,
+"term_id": "TERM-583",
+"canonical_en": "loud enough to be heard",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1561,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.access-board.gov/prowag/complete.html",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "R307.8.2",
+"quantity_kind_ref_id": "REF-01248",
+"quantity_kind_quote": "shall be audible 6 to 12 feet from the push button , or to the building line, whichever is less",
+"dry_run": false
+},
+"P p50 walk interval.obs": {
+"observation_id": 1539,
+"created": true,
+"verbatim": "scoped"
+},
+"walk": {
+"term_id": "TERM-584",
+"canonical_en": "walk interval",
+"adjudication_id": 1562,
+"from_surface_form": "walk interval",
+"from_ref_id": "REF-01248",
+"form_id": 3662,
+"form": "walk interval",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"walk.p": {
+"parameter_id": 159,
+"term_id": "TERM-584",
+"canonical_en": "walk interval",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1562,
+"outcome": "NAMES-NEW",
+"quantity_kind": "time",
+"quantity_kind_source_url": "https://www.access-board.gov/prowag/complete.html",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "R306.2",
+"quantity_kind_ref_id": "REF-01248",
+"quantity_kind_quote": "The walk interval shall be 7 seconds minimum.",
+"dry_run": false
+},
+"dom": {
+"term_id": "TERM-583",
+"field": "domain",
+"changed": true
+},
+"P p3 pedestrian access routes.obs": {
+"observation_id": 1540,
+"created": true,
+"verbatim": "scoped"
+},
+"P p3 pedestrian access routes.adj": {
+"adjudication_id": 1563,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p3 pedestrian access routes.al": {
+"term_id": "TERM-048",
+"alias": "pedestrian access routes",
+"language": "en",
+"route": "observation",
+"form_id": 3663,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p4 shared use paths.obs": {
+"observation_id": 1541,
+"created": true,
+"verbatim": "scoped"
+},
+"P p4 shared use paths.adj": {
+"adjudication_id": 1564,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p4 shared use paths.al": {
+"term_id": "TERM-048",
+"alias": "shared use paths",
+"language": "en",
+"route": "observation",
+"form_id": 3664,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p7 grade of the pedestrian access route.obs": {
+"observation_id": 1542,
+"created": true,
+"verbatim": "scoped"
+},
+"P p7 grade of the pedestrian access route.adj": {
+"adjudication_id": 1565,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p7 grade of the pedestrian access route.al": {
+"term_id": "TERM-199",
+"alias": "grade of the pedestrian access route",
+"language": "en",
+"route": "observation",
+"form_id": 3665,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p10 cross slope.obs": {
+"observation_id": 1543,
+"created": true,
+"verbatim": "scoped"
+},
+"P p10 cross slope.adj": {
+"adjudication_id": 1566,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p10 cross slope.al": {
+"term_id": "TERM-117",
+"alias": "cross slope",
+"language": "en",
+"route": "observation",
+"form_id": 3666,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p6 passing spaces.obs": {
+"observation_id": 1544,
+"created": true,
+"verbatim": "scoped"
+},
+"P p6 passing spaces.adj": {
+"adjudication_id": 1567,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p6 passing spaces.al": {
+"term_id": "TERM-188",
+"alias": "passing spaces",
+"language": "en",
+"route": "observation",
+"form_id": 3667,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p17 Horizontal openings in ground surfaces.obs": {
+"observation_id": 1545,
+"created": true,
+"verbatim": "scoped"
+},
+"P p17 Horizontal openings in ground surfaces.adj": {
+"adjudication_id": 1568,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p17 Horizontal openings in ground surfaces.al": {
+"term_id": "TERM-122",
+"alias": "Horizontal openings in ground surfaces",
+"language": "en",
+"route": "observation",
+"form_id": 3668,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p18 flangeway gaps.obs": {
+"observation_id": 1546,
+"created": true,
+"verbatim": "scoped"
+},
+"P p18 flangeway gaps.adj": {
+"adjudication_id": 1569,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"P p27 clear area.obs": {
+"observation_id": 1547,
+"created": true,
+"verbatim": "scoped"
+},
+"P p27 clear area.adj": {
+"adjudication_id": 1570,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p27 clear area.al": {
+"term_id": "TERM-168",
+"alias": "clear area",
+"language": "en",
+"route": "observation",
+"form_id": 3669,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p30 side of the curb ramp shall be flared.obs": {
+"observation_id": 1548,
+"created": true,
+"verbatim": "scoped"
+},
+"P p30 side of the curb ramp shall be flared.adj": {
+"adjudication_id": 1571,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"P p45 detectable warning surfaces.obs": {
+"observation_id": 1549,
+"created": true,
+"verbatim": "scoped"
+},
+"P p45 detectable warning surfaces.adj": {
+"adjudication_id": 1572,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p45 detectable warning surfaces.al": {
+"term_id": "TERM-010",
+"alias": "detectable warning surfaces",
+"language": "en",
+"route": "observation",
+"form_id": 3670,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p49 pedestrian walking speed.obs": {
+"observation_id": 1550,
+"created": true,
+"verbatim": "scoped"
+},
+"P p49 pedestrian walking speed.adj": {
+"adjudication_id": 1573,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p49 pedestrian walking speed.al": {
+"term_id": "TERM-551",
+"alias": "pedestrian walking speed",
+"language": "en",
+"route": "observation",
+"form_id": 3671,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p49 pedestrian clearance time.obs": {
+"observation_id": 1551,
+"created": true,
+"verbatim": "scoped"
+},
+"P p49 pedestrian clearance time.adj": {
+"adjudication_id": 1574,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p49 pedestrian clearance time.al": {
+"term_id": "TERM-342",
+"alias": "pedestrian clearance time",
+"language": "en",
+"route": "observation",
+"form_id": 3672,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p53 detectable vertical edge treatment.obs": {
+"observation_id": 1552,
+"created": true,
+"verbatim": "scoped"
+},
+"P p53 detectable vertical edge treatment.adj": {
+"adjudication_id": 1575,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p53 detectable vertical edge treatment.al": {
+"term_id": "TERM-217",
+"alias": "detectable vertical edge treatment",
+"language": "en",
+"route": "observation",
+"form_id": 3673,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p62 tactile arrow.obs": {
+"observation_id": 1553,
+"created": true,
+"verbatim": "scoped"
+},
+"P p62 tactile arrow.adj": {
+"adjudication_id": 1576,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p62 tactile arrow.al": {
+"term_id": "TERM-337",
+"alias": "tactile arrow",
+"language": "en",
+"route": "observation",
+"form_id": 3674,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p63 Accessible pedestrian signals.obs": {
+"observation_id": 1554,
+"created": true,
+"verbatim": "scoped"
+},
+"P p63 Accessible pedestrian signals.adj": {
+"adjudication_id": 1577,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p63 Accessible pedestrian signals.al": {
+"term_id": "TERM-336",
+"alias": "Accessible pedestrian signals",
+"language": "en",
+"route": "observation",
+"form_id": 3675,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P2 q14 access aisles.obs": {
+"observation_id": 1555,
+"created": true,
+"verbatim": "scoped"
+},
+"P2 q14 access aisles.adj": {
+"adjudication_id": 1578,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P2 q14 access aisles.al": {
+"term_id": "TERM-359",
+"alias": "access aisles",
+"language": "en",
+"route": "observation",
+"form_id": 3676,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P2 q24 Vertical clearance.obs": {
+"observation_id": 1556,
+"created": true,
+"verbatim": "scoped"
+},
+"P2 q24 Vertical clearance.adj": {
+"adjudication_id": 1579,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P2 q24 Vertical clearance.al": {
+"term_id": "TERM-061",
+"alias": "Vertical clearance",
+"language": "en",
+"route": "observation",
+"form_id": 3677,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P2 q31 Toe clearance.obs": {
+"observation_id": 1557,
+"created": true,
+"verbatim": "scoped"
+},
+"P2 q31 Toe clearance.adj": {
+"adjudication_id": 1580,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P2 q31 Toe clearance.al": {
+"term_id": "TERM-166",
+"alias": "Toe clearance",
+"language": "en",
+"route": "observation",
+"form_id": 3678,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P2 q53 leading edge of each step tread.obs": {
+"observation_id": 1558,
+"created": true,
+"verbatim": "scoped"
+},
+"P2 q53 leading edge of each step tread.adj": {
+"adjudication_id": 1581,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"P2 q67 refuge.obs": {
+"observation_id": 1559,
+"created": true,
+"verbatim": "scoped"
+},
+"P2 q67 refuge.adj": {
+"adjudication_id": 1582,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P2 q67 refuge.al": {
+"term_id": "TERM-197",
+"alias": "refuge",
+"language": "en",
+"route": "observation",
+"form_id": 3679,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-074"
+],
+"seed_matches": [
+{
+"term_id": "TERM-074",
+"form_id": 1909
+}
+],
+"dry_run": false
+},
+"J j3 点状ブロック等.obs": {
+"observation_id": 1560,
+"created": true,
+"verbatim": "scoped"
+},
+"J j3 点状ブロック等.adj": {
+"adjudication_id": 1583,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j3 点状ブロック等.al": {
+"term_id": "TERM-010",
+"alias": "点状ブロック等",
+"language": "ja",
+"route": "observation",
+"form_id": 3680,
+"alias_type": "NARROWER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j46 線状ブロック等.obs": {
+"observation_id": 1561,
+"created": true,
+"verbatim": "scoped"
+},
+"J j46 線状ブロック等.adj": {
+"adjudication_id": 1584,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j46 線状ブロック等.al": {
+"term_id": "TERM-010",
+"alias": "線状ブロック等",
+"language": "ja",
+"route": "observation",
+"form_id": 3681,
+"alias_type": "NARROWER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j7 段鼻の突き出し.obs": {
+"observation_id": 1562,
+"created": true,
+"verbatim": "scoped"
+},
+"J j7 段鼻の突き出し.adj": {
+"adjudication_id": 1585,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j7 段鼻の突き出し.al": {
+"term_id": "TERM-116",
+"alias": "段鼻の突き出し",
+"language": "ja",
+"route": "observation",
+"form_id": 3682,
+"alias_type": "SYNONYM",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j9 回り階段.obs": {
+"observation_id": 1563,
+"created": true,
+"verbatim": "scoped"
+},
+"J j9 回り階段.adj": {
+"adjudication_id": 1586,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j9 回り階段.al": {
+"term_id": "TERM-198",
+"alias": "回り階段",
+"language": "ja",
+"route": "observation",
+"form_id": 3683,
+"alias_type": "NARROWER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j14 車椅子使用者用便房.obs": {
+"observation_id": 1564,
+"created": true,
+"verbatim": "scoped"
+},
+"J j14 車椅子使用者用便房.adj": {
+"adjudication_id": 1587,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j14 車椅子使用者用便房.al": {
+"term_id": "TERM-009",
+"alias": "車椅子使用者用便房",
+"language": "ja",
+"route": "observation",
+"form_id": 3684,
+"alias_type": "NARROWER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j16 受け口の高さ.obs": {
+"observation_id": 1565,
+"created": true,
+"verbatim": "scoped"
+},
+"J j16 受け口の高さ.adj": {
+"adjudication_id": 1588,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j16 受け口の高さ.al": {
+"term_id": "TERM-490",
+"alias": "受け口の高さ",
+"language": "ja",
+"route": "observation",
+"form_id": 3685,
+"alias_type": "SYNONYM",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j17 車椅子使用者用部分.obs": {
+"observation_id": 1566,
+"created": true,
+"verbatim": "scoped"
+},
+"J j17 車椅子使用者用部分.adj": {
+"adjudication_id": 1589,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j17 車椅子使用者用部分.al": {
+"term_id": "TERM-364",
+"alias": "車椅子使用者用部分",
+"language": "ja",
+"route": "observation",
+"form_id": 3686,
+"alias_type": "SYNONYM",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j18 車椅子使用者が円滑に利用できる客室.obs": {
+"observation_id": 1567,
+"created": true,
+"verbatim": "scoped"
+},
+"J j18 車椅子使用者が円滑に利用できる客室.adj": {
+"adjudication_id": 1590,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j18 車椅子使用者が円滑に利用できる客室.al": {
+"term_id": "TERM-455",
+"alias": "車椅子使用者が円滑に利用できる客室",
+"language": "ja",
+"route": "observation",
+"form_id": 3687,
+"alias_type": "SYNONYM",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j24 車椅子使用者用駐車施設.obs": {
+"observation_id": 1568,
+"created": true,
+"verbatim": "scoped"
+},
+"J j24 車椅子使用者用駐車施設.adj": {
+"adjudication_id": 1591,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j24 車椅子使用者用駐車施設.al": {
+"term_id": "TERM-027",
+"alias": "車椅子使用者用駐車施設",
+"language": "ja",
+"route": "observation",
+"form_id": 3688,
+"alias_type": "SYNONYM",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j27 車椅子の転回に支障がない場所.obs": {
+"observation_id": 1569,
+"created": true,
+"verbatim": "scoped"
+},
+"J j27 車椅子の転回に支障がない場所.adj": {
+"adjudication_id": 1592,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j27 車椅子の転回に支障がない場所.al": {
+"term_id": "TERM-567",
+"alias": "車椅子の転回に支障がない場所",
+"language": "ja",
+"route": "observation",
+"form_id": 3689,
+"alias_type": "BROADER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j31 籠の奥行き.obs": {
+"observation_id": 1570,
+"created": true,
+"verbatim": "scoped"
+},
+"J j31 籠の奥行き.adj": {
+"adjudication_id": 1593,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j31 籠の奥行き.al": {
+"term_id": "TERM-356",
+"alias": "籠の奥行き",
+"language": "ja",
+"route": "observation",
+"form_id": 3690,
+"alias_type": "NARROWER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j33 制御装置.obs": {
+"observation_id": 1571,
+"created": true,
+"verbatim": "scoped"
+},
+"J j33 制御装置.adj": {
+"adjudication_id": 1594,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j33 制御装置.al": {
+"term_id": "TERM-167",
+"alias": "制御装置",
+"language": "ja",
+"route": "observation",
+"form_id": 3691,
+"alias_type": "NARROWER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j43 標識.obs": {
+"observation_id": 1572,
+"created": true,
+"verbatim": "scoped"
+},
+"J j43 標識.adj": {
+"adjudication_id": 1595,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j43 標識.al": {
+"term_id": "TERM-233",
+"alias": "標識",
+"language": "ja",
+"route": "observation",
+"form_id": 3692,
+"alias_type": "BROADER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j44 案内板.obs": {
+"observation_id": 1573,
+"created": true,
+"verbatim": "scoped"
+},
+"J j44 案内板.adj": {
+"adjudication_id": 1596,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j44 案内板.al": {
+"term_id": "TERM-463",
+"alias": "案内板",
+"language": "ja",
+"route": "observation",
+"form_id": 3693,
+"alias_type": "SYNONYM",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A a7 raised tactile arrow.obs": {
+"observation_id": 1574,
+"created": true,
+"verbatim": "scoped"
+},
+"A a7 raised tactile arrow.adj": {
+"adjudication_id": 1597,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A a7 raised tactile arrow.al": {
+"term_id": "TERM-337",
+"alias": "raised tactile arrow",
+"language": "en",
+"route": "observation",
+"form_id": 3694,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A a2 cuckoo-chirp signals.obs": {
+"observation_id": 1575,
+"created": true,
+"verbatim": "scoped"
+},
+"A a2 cuckoo-chirp signals.adj": {
+"adjudication_id": 1598,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A a2 cuckoo-chirp signals.al": {
+"term_id": "TERM-336",
+"alias": "cuckoo-chirp signals",
+"language": "en",
+"route": "observation",
+"form_id": 3695,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A a10 rapid tick.obs": {
+"observation_id": 1576,
+"created": true,
+"verbatim": "scoped"
+},
+"A a10 rapid tick.adj": {
+"adjudication_id": 1599,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"A a25 countdown.obs": {
+"observation_id": 1577,
+"created": true,
+"verbatim": "scoped"
+},
+"A a25 countdown.adj": {
+"adjudication_id": 1600,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A a25 countdown.al": {
+"term_id": "TERM-577",
+"alias": "countdown",
+"language": "en",
+"route": "observation",
+"form_id": 3696,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

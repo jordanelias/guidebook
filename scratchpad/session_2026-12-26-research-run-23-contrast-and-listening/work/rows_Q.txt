@@ -1,0 +1,6 @@
+@q1 Results Table 1
+Q Speech test scores with microphone|82.63 ± 26.39
+S T006 q § Speech test scores with microphone M ± SD 64.36 ± 26.34 24.84 ± 20.38 94.68 ± 12.27 82.63 ± 26.39
+C {hall}, two of them with a separate loop receiver; the same people hearing through the microphone of their hearing aid, without the loop, for comparison with the loop; mean share of words or sentences heard rightly, in percent, in this order: single words in quiet, single words in noise, sentences in quiet, sentences in noise; the noise 10 dB softer than the speech at the middle of the seats
+R f § measurement_primary § self § - § field_observation § nd
+L DEAF b230 A-NOSOUND § c § Speech test scores with microphone § {ha}

@@ -1,0 +1,66 @@
+{
+"pm REF-01242 DEAF": {
+"match_id": "session_2026-12-26-resea-REF-01242-DEAF",
+"dry_run": false
+},
+"pm REF-01243 DEAF": {
+"match_id": "session_2026-12-26-resea-REF-01243-DEAF",
+"dry_run": false
+},
+"pm REF-01244 BLIND": {
+"match_id": "session_2026-12-26-resea-REF-01244-BLIND",
+"dry_run": false
+},
+"REF-01242": {
+"scan_id": 262,
+"ref_id": "REF-01242",
+"catalogue_version": 153,
+"file": "session_2026-12-26-research-run-23-contrast-and-listening/e3738ed8b437e8ee-full-text.txt",
+"pages_read": 2,
+"pages_total": 2,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+3297,
+3298
+]
+},
+"REF-01243": {
+"scan_id": 263,
+"ref_id": "REF-01243",
+"catalogue_version": 153,
+"file": "session_2026-12-26-research-run-23-contrast-and-listening/b9a1ca4b23a5581c-full-text.txt",
+"pages_read": null,
+"pages_total": null,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+3299,
+3300,
+3301,
+3302,
+3303,
+3304
+],
+"uncounted": true
+},
+"REF-01244": {
+"scan_id": 264,
+"ref_id": "REF-01244",
+"catalogue_version": 153,
+"file": "session_2026-12-26-research-run-23-contrast-and-listening/a62cb7ae8d5158ae-full-text.txt",
+"pages_read": 7,
+"pages_total": 7,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+3305,
+3306,
+3307,
+3308,
+3309,
+3310,
+3311
+]
+}
+}

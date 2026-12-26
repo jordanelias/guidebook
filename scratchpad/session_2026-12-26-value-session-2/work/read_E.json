@@ -1,0 +1,137 @@
+{
+"rows": [
+{
+"id": 988,
+"ref": "REF-01120",
+"subject": "door width",
+"definition": "Width left to pass through when an accessible door stands open, clear of its leaf",
+"claimed_value": "90",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "clear opening of a hinged door on an escape route for people who use a walking aid or a wheelchair, in a German workplace; for escape routes that serve up to 20 people and where people do not meet others coming the other way: the route itself is to be 1.00 m wide, and a door may narrow it to no less than 0.90 m; where people with disabilities meet on the route it is to be 1.50 m wide",
+"quote": "Abb. 1: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Drehflügeltüren im Fluchtweg (Maße in cm): ≥90",
+"where": "Anhang A2.3, Abb. 1, S. 20",
+"english": "Fig. 1: Clear movement space and side approach in front of hinged doors on the escape route (dimensions in cm): ≥90",
+"groups": [
+"MOB (named_in_text): 'Gehhilfe'",
+"d450 (named_in_text): 'Gehhilfe'",
+"A-REACH (named_in_text): 'Gehhilfe'",
+"d465 (named_in_text): 'einen Rollstuhl benutzen'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01120",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 3106,
+"ref": "REF-01186",
+"subject": "turning circle",
+"definition": "Space for wheelchair 360° rotation",
+"claimed_value": "130",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; clear floor where turning is needed; nobody turned 180 or 360 degrees while making lunch, and turning was tried on request: as observed, one had no problem, three a minor one and six a severe one; by their own account two had none, two a minor one, five a severe one and one could not turn",
+"quote": "Floor space where turning is necessary 130 cm",
+"where": "Table I; Figure 3, p. 29; manuscript PDF p. 19",
+"english": null,
+"groups": [
+"MOB (context): 'Floor space where turning is necessary 130 cm' -- Tested with the ten wheelchair users of the thirty people tested, all with limited movement; the counts are in figures 1 to 3 and the notes",
+"d465 (context): 'Floor space where turning is necessary 130 cm' -- Tested with the ten wheelchair users of the thirty people tested, all with limited movement; the counts are in figures 1 to 3 and the notes",
+"A-REACH (context): 'Floor space where turning is necessary 130 cm' -- Tested with the ten wheelchair users of the thirty people tested, all with limited movement; the counts are in figures 1 to 3 and the notes"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Nordic Housing Enabler standard definition (Iwarsson and Slaug, 2008): floor space for turning 130 cm",
+"stated": "inferred",
+"quote": "accessibility problems were found for at least five participants for each of the 12 design features. One exception was door width, which was only reported to cause accessibility problems by four participants."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01186",
+"measurement_paradigm": "field_observation",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 3107,
+"ref": "REF-01186",
+"subject": "turning circle",
+"definition": "Space for wheelchair 360° rotation",
+"claimed_value": "130",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; clear floor where turning is needed; nobody turned 180 or 360 degrees while making lunch, and turning was tried on request: as observed, nine had no problem and one a minor one; by their own account eight had none and two a severe one",
+"quote": "Floor space where turning is necessary 130 cm",
+"where": "Table I; Figure 2, p. 28; manuscript PDF p. 19",
+"english": null,
+"groups": [
+"MOB (context): 'Floor space where turning is necessary 130 cm' -- Tested with the ten rollator users of the thirty people tested, all with limited movement; the counts are in figures 1 to 3 and the notes",
+"d465 (context): 'Floor space where turning is necessary 130 cm' -- Tested with the ten rollator users of the thirty people tested, all with limited movement; the counts are in figures 1 to 3 and the notes",
+"A-REACH (context): 'Floor space where turning is necessary 130 cm' -- Tested with the ten rollator users of the thirty people tested, all with limited movement; the counts are in figures 1 to 3 and the notes"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Nordic Housing Enabler standard definition (Iwarsson and Slaug, 2008): floor space for turning 130 cm",
+"stated": "inferred",
+"quote": "For those using a rollator, all 12 design features caused accessibility problems."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01186",
+"measurement_paradigm": "field_observation",
+"device_class": "walker_rollator",
+"harm_finding": 1
+},
+{
+"id": 4180,
+"ref": "REF-00468",
+"subject": "threshold height",
+"definition": "Vertical height of a raised threshold or lower door stop above the floor it crosses.",
+"claimed_value": "6",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "threshold of the door that was hardest to go through: 44 percent of pushing trials at maximal effort or impossible, against 11 percent at a door with 3 mm and 6 percent at one with none; the report names closer, threshold and narrow opening together as causes",
+"quote": "door 3 had a 6 mm (1/4 in.) threshold, and was the narrowest of the three doors (755 mm or 29.75 in.)",
+"where": "3.3.16, PDF p. 78 (report p. 74)",
+"english": null,
+"groups": [
+"MOB (study_participants): 'wheeled mobility device'",
+"d465 (study_participants): 'wheeled mobility device'",
+"A-REACH (study_participants): 'wheeled mobility device'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "door 3, with a threshold of 6 mm, a closer and the narrowest opening",
+"stated": "inferred",
+"quote": "door 3 had a 6 mm (1/4 in.) threshold, and was the narrowest of the three doors (755 mm or 29.75 in.)"
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-00468",
+"measurement_paradigm": "field_observation",
+"device_class": "mixed",
+"harm_finding": 1
+}
+]
+}

@@ -1,0 +1,58 @@
+{
+"rows": [
+{
+"id": 8711,
+"ref": "REF-00995",
+"subject": "landing length",
+"definition": "Usable length of a level landing, measured in the direction of travel.",
+"claimed_value": "150",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "landing of 120 by 150 cm where two slopes meet, on a ramp steeper than four percent; where the ramp also changes direction there, 150 by 150 cm; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; the longer side, taken as the length; the article does not say which side lies along the ramp, and its report gives 150 cm as the length for the like landing of paragraph 4",
+"quote": "Een combinatie van hellingen is toegestaan op voorwaarde dat gezorgd wordt voor een tussenbordes van 120 cm op 150 cm ter hoogte van de overgang.",
+"where": "Artikel 19 §2",
+"english": "A combination of ramps is permitted on condition that an intermediate landing of 120 cm by 150 cm is provided at the transition.",
+"groups": [
+"MOB (context): 'rolstoelgebruiker' -- It decides whether a wheelchair can pass, stand, turn or come close",
+"d465 (context): 'rolstoelgebruiker' -- It decides whether a wheelchair can pass, stand, turn or come close",
+"A-REACH (context): 'rolstoelgebruiker' -- It decides whether a wheelchair can pass, stand, turn or come close"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00995",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 8712,
+"ref": "REF-00995",
+"subject": "landing length",
+"definition": "Usable length of a level landing, measured in the direction of travel.",
+"claimed_value": "150",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "landing of a ramp steeper than four percent that bridges more than 50 cm or is longer than 10 m; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; the length, as the report to the rule says; 120 cm wide; 150 by 150 cm where the ramp changes direction",
+"quote": "Bij een overbrugging van een niveauverschil van meer dan 50 cm of een helling van meer dan 10 m met een hellingspercentage van meer dan vier procent, moet voor een tussenbordes van 120 cm op 150 cm gezorgd worden.",
+"where": "Artikel 19 §4",
+"english": "Where a level difference of more than 50 cm is bridged, or for a ramp of more than 10 m with a slope of more than four per cent, an intermediate landing of 120 cm by 150 cm shall be provided.",
+"groups": [
+"MOB (context): 'rolstoelgebruiker' -- It decides whether a wheelchair can pass, stand, turn or come close",
+"d465 (context): 'rolstoelgebruiker' -- It decides whether a wheelchair can pass, stand, turn or come close",
+"A-REACH (context): 'rolstoelgebruiker' -- It decides whether a wheelchair can pass, stand, turn or come close"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00995",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}
