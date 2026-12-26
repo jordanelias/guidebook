@@ -19,6 +19,7 @@ PH = {"bo": "building open to the public in Belgium, new or old; advice of five 
  "Lb": "L BLIND b210 A-NOSIGHT § c § blinden § A person who does not see must find it or be warned of it by touch or hearing",
  "Lv": "L BLIND b210 - § c § slechtziende § A person who sees little finds or reads it only if it stands out",
  "Ld": "L DEAF b230 A-NOSOUND § c § personen met een auditieve beperking § A person who does not hear must get it by sight",
+ "Lx": "L DEAF b230 A-AT § c § gehoorprothese § The sound reaches the person through the hearing aid",
  "Li": "L ID b117 A-PLAIN § c § personen met een verstandelijke beperking § It decides whether a person with an intellectual disability understands it"}
 def sp(t): return re.sub(r"\s+", " ", re.sub("[\u200b\u2060]", "", t)).strip()
 def ab(t): return re.sub(r"\{(\w+)\}", lambda m: PH[m[1]], t)

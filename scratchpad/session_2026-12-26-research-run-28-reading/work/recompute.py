@@ -1,4 +1,4 @@
-"""The answers on ramp slope, turning circle, door width and threshold height that new figures reach worked out again, so that they account for every figure held (check K02).
+"""The answers on ramp slope, turning circle, contrast, door width and threshold height that new figures reach worked out again, so that they account for every figure held (check K02).
 recompute.py open BEFORE.json   keeps the answers that new or changed figures reach and retires them (then their locked figures can be put right);
 recompute.py close BEFORE.json OUT.txt   works them out again and compares. The questions on the answers live on the quantity and its groups and stand untouched."""
 import sqlite3
@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 DB = os.environ["GUIDEBOOK_DB_PATH"]; Q = os.environ["Q"]; os.chdir(R); r = Run("recompute_ids"); BF = W + "/" + sys.argv[2]
 con = lambda: sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
 COLS = "state,marker,tier_basis,value_min,value_max,value_unit,value_note,value_notations,has_unverified_sources,all_sources_disqualified,regulatory_stratum_only,code_floor_only,rests_on_proxy_inference,derivation_paths,falsification_condition,functional_basis,design_scale,confidence_dimensions_present,confidence_dimensions_absent,confidence_synthesis_basis,gap_register_id,derivation_rationale,cultural_claim_anchor".split(",")
-WHICH = "parameter_id in (3,5,9,24)"  # every live answer of a quantity must account for every figure held (check K02), whatever its group
+WHICH = "parameter_id in (3,5,8,9,24)"  # every live answer of a quantity must account for every figure held (check K02), whatever its group
 def snap():
     c = con(); o = {}
     for i, p, a, b, n, *v in c.execute(f"select specification_id,parameter_id,identity_code,icf_code,needs_code,{','.join(COLS)} from specifications where retired_at is null and {WHICH}"):
@@ -18,10 +18,10 @@ def snap():
     return o
 if sys.argv[1] == "open":
     json.dump(snap(), open(BF, "w"), ensure_ascii=False)
-    for k, v in json.load(open(BF)).items(): r(f"rs{v['id']}", "retire-specification", "--specification-id", v["id"], "--reason", "Figures of three Belgian texts read whole (REF-00995, REF-01252, REF-01253) were added to this quantity or changed; the answer is worked out again so that it accounts for every figure held")
+    for k, v in json.load(open(BF)).items(): r(f"rs{v['id']}", "retire-specification", "--specification-id", v["id"], "--reason", "Figures of the Belgian design guide read whole (REF-01254) were added to this quantity or changed; the answer is worked out again so that it accounts for every figure held")
     r.end(); sys.exit()
 before = json.load(open(BF)); st = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"); gaps0 = {x[0] for x in con().execute("select gap_id from gaps")}
-SLUG = {3: "stair-ramp-threshold-biomechanics-accessibility", 5: "accessible-circulation-geometry", 9: "threshold-door-hardware", 24: "threshold-and-level-access"}
+SLUG = {3: "stair-ramp-threshold-biomechanics-accessibility", 8: "luminance-contrast-lrv-evidence-base", 5: "accessible-circulation-geometry", 9: "threshold-door-hardware", 24: "threshold-and-level-access"}
 for k in before:
     p, code = k.split("|"); l = "identity" if code.isupper() and "-" not in code else "needs" if "-" in code else "icf"
     x = subprocess.run(["python3", "scripts/assess/assess_cell.py", "--db", DB, "--emit-sql", f"{Q}/r_{p}_{code}.sql", "--parameter-id", p, "--slug", SLUG[int(p)], "--" + l, code, "--session", S, "--stamp", st, "--report-json", f"{W}/engine_{p}_{code}.json"], capture_output=True, text=True)
