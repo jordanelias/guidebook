@@ -1,0 +1,121 @@
+[
+ {
+  "value_min": 1850.0,
+  "value_max": null,
+  "value_unit": "mm",
+  "value_note": "the headline is in mm, the canonical unit of its kind, converted from the stated 'm'",
+  "value_notations": [
+   {
+    "notation": "m",
+    "min": "1.85",
+    "max": null,
+    "min_mark": "stated",
+    "max_mark": null,
+    "stated": true,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "higher_is_better",
+  "direction_ref_id": "REF-00468",
+  "direction_is_our_judgment": false,
+  "direction_lapsed": null,
+  "direction_lapsed_why": null,
+  "rule_graded": [],
+  "parameter_id": 5,
+  "lens": {
+   "identity_code": null,
+   "icf_code": null,
+   "needs_code": "A-SIZE"
+  },
+  "lens_key": "A-SIZE",
+  "slug": "accessible-circulation-geometry",
+  "note": "",
+  "state": "provisional",
+  "design_scale": "universal",
+  "tier_basis": "T3-only",
+  "governing_refs": [
+   "REF-01126"
+  ],
+  "supporting_refs": [],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25d0",
+  "excluded_not_publishable": [],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "thin_extractions": [],
+  "n_findings_left_out": 0,
+  "excluded_unusable": [],
+  "pending_for_direction": false,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "f3daca984f1ede581d70c87b883486941c4b4f925205bcf9f7bd90a9a380a579",
+  "n_sources": 1,
+  "n_extractions_in_lens": 9,
+  "n_extractions_outside_lens": 126,
+  "unkeyed_models": [
+   "identity_code",
+   "icf_code"
+  ],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-01126"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "Overturned if T1/Co-1/T2/Co-2 evidence emerges (cell upgrades to stated per \u00a72.7) or the T3 sources are retracted (cell downgrades to pending).",
+  "gates": [
+   {
+    "gate_id": 12,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "This figure is for the home of a person who uses a powered wheelchair or is pushed by a helper. It comes from one German study, which did not measure it: it enlarged the 1500 mm of the German standard in step with the larger turning circle of such chairs, which it puts at 1850 to 2100 mm."
+   }
+  ],
+  "convergence": {
+   "status": "single_axis",
+   "clinical": [
+    "REF-01126"
+   ],
+   "co1": [],
+   "co2": [],
+   "downw": [
+    "REF-01126"
+   ],
+   "disc": [],
+   "rationale": "single evidence axis: T3-clinical alone \u2014 'rarely the sole basis' (tier-system.md \u00a71); provisional per tier3-stated-threshold DR",
+   "synth": null
+  },
+  "confidence": {
+   "present": [
+    "Tier 3 lower-control primary clinical research"
+   ],
+   "absent": [
+    "No Tier 1 clinical",
+    "No Co-1",
+    "No Tier 2 synthesis",
+    "No Co-2 CPG"
+   ],
+   "basis": "Qualified synthesis from 1 T3-clinical sources on accessible-circulation-geometry"
+  },
+  "gap_register_id": null,
+  "specification_id": 185,
+  "convergence_id": 185,
+  "source_records": [
+   {
+    "ref_id": "REF-01126",
+    "tier": 3,
+    "evidence_type": "clinical",
+    "grain": "specific",
+    "grain_why": "default map",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   }
+  ]
+ }
+]

@@ -46,5 +46,41 @@
 "from_extraction_id": 8856,
 "relation": "condition_on",
 "dry_run": false
+},
+"L7l": {
+"relation_id": 1171,
+"from_extraction_id": 9169,
+"relation": "condition_on",
+"dry_run": false
+},
+"L8l": {
+"relation_id": 1172,
+"from_extraction_id": 9171,
+"relation": "condition_on",
+"dry_run": false
+},
+"L12l": {
+"relation_id": 1173,
+"from_extraction_id": 9173,
+"relation": "condition_on",
+"dry_run": false
+},
+"L7x": {
+"relation_id": 1174,
+"from_extraction_id": 9169,
+"relation": "condition_on",
+"dry_run": false
+},
+"L8x": {
+"relation_id": 1175,
+"from_extraction_id": 9171,
+"relation": "condition_on",
+"dry_run": false
+},
+"L12x": {
+"relation_id": 1176,
+"from_extraction_id": 9173,
+"relation": "condition_on",
+"dry_run": false
 }
 }

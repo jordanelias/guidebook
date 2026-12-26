@@ -1,0 +1,663 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-28-reading/work/read_1.json",
+ "rows": [
+  {
+   "id": 8722,
+   "ok": true
+  },
+  {
+   "id": 8723,
+   "ok": true
+  },
+  {
+   "id": 8724,
+   "ok": true
+  },
+  {
+   "id": 8725,
+   "ok": true
+  },
+  {
+   "id": 8726,
+   "ok": true
+  },
+  {
+   "id": 8727,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is defined as the way into a swimming pool; the sentence is about adapted routes in buildings that differ from the routes other people take.",
+     "correct": "circulation route"
+    }
+   ]
+  },
+  {
+   "id": 8728,
+   "ok": true
+  },
+  {
+   "id": 8729,
+   "ok": true
+  },
+  {
+   "id": 8730,
+   "ok": true
+  },
+  {
+   "id": 8731,
+   "ok": true
+  },
+  {
+   "id": 8732,
+   "ok": true
+  },
+  {
+   "id": 8733,
+   "ok": true
+  },
+  {
+   "id": 8734,
+   "ok": true
+  },
+  {
+   "id": 8735,
+   "ok": true
+  },
+  {
+   "id": 8736,
+   "ok": true
+  },
+  {
+   "id": 8737,
+   "ok": true
+  },
+  {
+   "id": 8738,
+   "ok": true
+  },
+  {
+   "id": 8739,
+   "ok": true
+  },
+  {
+   "id": 8740,
+   "ok": true
+  },
+  {
+   "id": 8741,
+   "ok": true
+  },
+  {
+   "id": 8742,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The provision is that the entrance is the same for all; the words held are about where the door stands and whether it is seen from the street.",
+     "correct": "identiek voor alle gebruikers"
+    }
+   ]
+  },
+  {
+   "id": 8743,
+   "ok": true
+  },
+  {
+   "id": 8744,
+   "ok": true
+  },
+  {
+   "id": 8745,
+   "ok": true
+  },
+  {
+   "id": 8746,
+   "ok": true
+  },
+  {
+   "id": 8747,
+   "ok": true
+  },
+  {
+   "id": 8748,
+   "ok": true
+  },
+  {
+   "id": 8749,
+   "ok": true
+  },
+  {
+   "id": 8750,
+   "ok": true
+  },
+  {
+   "id": 8751,
+   "ok": true
+  },
+  {
+   "id": 8752,
+   "ok": true
+  },
+  {
+   "id": 8753,
+   "ok": true
+  },
+  {
+   "id": 8754,
+   "ok": true
+  },
+  {
+   "id": 8755,
+   "ok": true
+  },
+  {
+   "id": 8756,
+   "ok": true
+  },
+  {
+   "id": 8757,
+   "ok": true
+  },
+  {
+   "id": 8758,
+   "ok": true
+  },
+  {
+   "id": 8759,
+   "ok": true
+  },
+  {
+   "id": 8760,
+   "ok": true
+  },
+  {
+   "id": 8761,
+   "ok": true
+  },
+  {
+   "id": 8762,
+   "ok": true
+  },
+  {
+   "id": 8763,
+   "ok": true
+  },
+  {
+   "id": 8764,
+   "ok": true
+  },
+  {
+   "id": 8765,
+   "ok": true
+  },
+  {
+   "id": 8766,
+   "ok": true
+  },
+  {
+   "id": 8767,
+   "ok": true
+  },
+  {
+   "id": 8768,
+   "ok": true
+  },
+  {
+   "id": 8769,
+   "ok": true
+  },
+  {
+   "id": 8770,
+   "ok": true
+  },
+  {
+   "id": 8771,
+   "ok": true
+  },
+  {
+   "id": 8772,
+   "ok": true
+  },
+  {
+   "id": 8773,
+   "ok": true
+  },
+  {
+   "id": 8774,
+   "ok": true
+  },
+  {
+   "id": 8775,
+   "ok": true
+  },
+  {
+   "id": 8776,
+   "ok": true
+  },
+  {
+   "id": 8777,
+   "ok": true
+  },
+  {
+   "id": 8778,
+   "ok": true
+  },
+  {
+   "id": 8779,
+   "ok": true
+  },
+  {
+   "id": 8780,
+   "ok": true
+  },
+  {
+   "id": 8781,
+   "ok": true
+  },
+  {
+   "id": 8782,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-NOSOUND (no reliance on sound, \"must get it by sight\") does not fit sound-absorbing materials, which help people hear.",
+     "correct": "drop A-NOSOUND; keep DEAF, b230, BLIND, b210, A-NOSIGHT"
+    }
+   ]
+  },
+  {
+   "id": 8783,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The guide asks for sound amplification for people with a hearing impairment only (p. 43); for people with a visual impairment it asks for acoustics, not for a loop. A-NOSOUND (no reliance on sound) does not fit a loop, which works through sound and a hearing aid.",
+     "correct": "drop BLIND, b210, A-NOSIGHT and A-NOSOUND; keep DEAF, b230; add A-AT"
+    }
+   ]
+  },
+  {
+   "id": 8784,
+   "ok": true
+  },
+  {
+   "id": 8785,
+   "ok": true
+  },
+  {
+   "id": 8786,
+   "ok": true
+  },
+  {
+   "id": 8787,
+   "ok": true
+  },
+  {
+   "id": 8788,
+   "ok": true
+  },
+  {
+   "id": 8789,
+   "ok": true
+  },
+  {
+   "id": 8790,
+   "ok": true
+  },
+  {
+   "id": 8791,
+   "ok": true
+  },
+  {
+   "id": 8792,
+   "ok": true
+  },
+  {
+   "id": 8793,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The guide gives closeness to the entrance as a need of blind people and people with low vision too (p. 51: \"Blinden of slechtzienden hebben een parkeerplaats dichtbij de toegang nodig\").",
+     "correct": "add BLIND, b210, A-NOSIGHT"
+    }
+   ]
+  },
+  {
+   "id": 8794,
+   "ok": true
+  },
+  {
+   "id": 8795,
+   "ok": true
+  },
+  {
+   "id": 8796,
+   "ok": true
+  },
+  {
+   "id": 8797,
+   "ok": true
+  },
+  {
+   "id": 8798,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is defined as the way into a swimming pool; the sentence says that disabled people use the same building entrance as everybody.",
+     "correct": "main entrance"
+    }
+   ]
+  },
+  {
+   "id": 8799,
+   "ok": true
+  },
+  {
+   "id": 8800,
+   "ok": true
+  },
+  {
+   "id": 8801,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in the next sentence of the clause: 120 cm over at most 50 cm of length.",
+     "correct": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; way to the entrance, the pavement before the building included, so that a wheelchair user can turn back at any point; exception: 120 cm at a narrow point at most 50 cm long, with a level turning space before and after it"
+    }
+   ]
+  },
+  {
+   "id": 8802,
+   "ok": true
+  },
+  {
+   "id": 8803,
+   "ok": true
+  },
+  {
+   "id": 8804,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition: only where the entrance lies 200 m or more from the pavement.",
+     "correct": "path to an entrance that lies 200 m or more from the pavement; outside the 150 cm of the way itself, on level ground; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 8805,
+   "ok": true
+  },
+  {
+   "id": 8806,
+   "ok": true
+  },
+  {
+   "id": 8807,
+   "ok": true
+  },
+  {
+   "id": 8808,
+   "ok": true
+  },
+  {
+   "id": 8809,
+   "ok": true
+  },
+  {
+   "id": 8810,
+   "ok": true
+  },
+  {
+   "id": 8811,
+   "ok": true
+  },
+  {
+   "id": 8812,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Does not say that this is the entrance door; for a double inner door the guide asks 85 cm per leaf (p. 60).",
+     "correct": "entrance door; emergency exits too (p. 39 and 101); building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; a double inner door has 85 cm per leaf (p. 60)"
+    }
+   ]
+  },
+  {
+   "id": 8813,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"everywhere else the guide asks for 220 cm\" is not so: an underground car park needs 240 cm (p. 53).",
+     "correct": "entrance door; page 101 gives the same for all doors; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; in a doorway; on ways, in corridors and under stairs the guide asks for 220 cm, in underground car parks 240 cm (p. 53)"
+    }
+   ]
+  },
+  {
+   "id": 8814,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 71 speaks of the door of an adapted toilet, not of doors to rooms in general; the like stands on the sheets for shower, bath and hygiene rooms.",
+     "correct": "door opened by hand; on both sides of the door of toilet, shower, bath and hygiene rooms (p. 71 to 77); building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; beside the handle of an entrance door"
+    }
+   ]
+  },
+  {
+   "id": 8815,
+   "ok": true
+  },
+  {
+   "id": 8816,
+   "ok": true
+  },
+  {
+   "id": 8817,
+   "ok": true
+  },
+  {
+   "id": 8818,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exceptions the same clause allows.",
+     "correct": "to be looked at again where many visitors are expected; kitchens and shops too; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; corridor or any way through the building, measured clear of fixed and movable obstacles, so that a wheelchair user can turn and people can pass each other; exceptions: 120 cm over at most 15 m where technical or architectural limits leave no 150 cm, and 90 cm over at most 50 cm beside a fire hose, technical cupboard or the like"
+    }
+   ]
+  },
+  {
+   "id": 8819,
+   "ok": true
+  },
+  {
+   "id": 8820,
+   "ok": true
+  },
+  {
+   "id": 8821,
+   "ok": true
+  },
+  {
+   "id": 8822,
+   "ok": true
+  },
+  {
+   "id": 8823,
+   "ok": true
+  },
+  {
+   "id": 8824,
+   "ok": true
+  },
+  {
+   "id": 8825,
+   "ok": true
+  },
+  {
+   "id": 8826,
+   "ok": true
+  },
+  {
+   "id": 8827,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is about a tactile sign beside a door; the sentence is the reason for free room beside the door handle.",
+     "correct": "handle-side door clearance"
+    }
+   ]
+  },
+  {
+   "id": 8828,
+   "ok": true
+  },
+  {
+   "id": 8829,
+   "ok": true
+  },
+  {
+   "id": 8830,
+   "ok": true
+  },
+  {
+   "id": 8831,
+   "ok": true
+  },
+  {
+   "id": 8832,
+   "ok": true
+  },
+  {
+   "id": 8833,
+   "ok": true
+  },
+  {
+   "id": 8834,
+   "ok": true
+  },
+  {
+   "id": 8835,
+   "ok": true
+  },
+  {
+   "id": 8836,
+   "ok": true
+  },
+  {
+   "id": 8837,
+   "ok": true
+  },
+  {
+   "id": 8838,
+   "ok": true
+  },
+  {
+   "id": 8839,
+   "ok": true
+  },
+  {
+   "id": 8840,
+   "ok": true
+  },
+  {
+   "id": 8841,
+   "ok": true
+  },
+  {
+   "id": 8842,
+   "ok": true
+  },
+  {
+   "id": 8843,
+   "ok": true
+  },
+  {
+   "id": 8844,
+   "ok": true
+  },
+  {
+   "id": 8845,
+   "ok": true
+  },
+  {
+   "id": 8846,
+   "ok": true
+  },
+  {
+   "id": 8847,
+   "ok": true
+  },
+  {
+   "id": 8848,
+   "ok": true
+  },
+  {
+   "id": 8849,
+   "ok": true
+  },
+  {
+   "id": 8850,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The figure is the greatest length of a 5 % ramp before a landing, not a colour of light.",
+     "correct": "ramp run length"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Criterium 2 - Vloer zonder belemmeringen",
+   "page": 34,
+   "quote": "bestaat het risico dat de wieltjes van een kinderwagen of van een rolstoel, hoge hakken of het uiteinde van wandelstokken of krukken vast komen te zitten.",
+   "what": "finding, harm: grooves that are too wide or lie the wrong way catch wheelchair castors and the tips of sticks and crutches; the reason for the 1 cm limit"
+  },
+  {
+   "clause": "Criterium 2 - Vloer zonder belemmeringen",
+   "page": 34,
+   "quote": "Daardoor bestaat het gevaar dat mensen ten val komen.",
+   "what": "finding, harm: smooth floors, worse in rain, make people fall"
+  },
+  {
+   "clause": "Criterium 3 - Zonder treden noch drempels en vlak",
+   "page": 35,
+   "quote": "Uiteraard kunnen rolstoelgebruikers treden of drempels die voor hen opduiken simpelweg niet overwinnen.",
+   "what": "finding, harm: steps and thresholds stop wheelchair users; 8754 holds only people who walk with aids, and 8800 holds the ban as a claim"
+  },
+  {
+   "clause": "Criterium 3 - Zonder treden noch drempels en vlak",
+   "page": 35,
+   "quote": "Personen met een visuele beperking lopen het risico om hun voet te verzwikken of te vallen, indien de trede of de drempel niet of niet duidelijk is aangegeven.",
+   "what": "finding, harm: an unmarked step or threshold, people with a visual impairment"
+  },
+  {
+   "clause": "Criterium 7 - Gebruik van de bedienings- en inrichtingselementen",
+   "page": 40,
+   "quote": "is het voor personen met een kleine gestalte of voor rolstoelgebruikers niet mogelijk om elementen die zich te hoog bevinden te gebruiken of soms zelfs niet om de eventuele informatie te lezen die ze bevatten",
+   "what": "finding, harm: controls placed too high shut out people of short stature and wheelchair users"
+  },
+  {
+   "clause": "Criterium 7 - Gebruik van de bedienings- en inrichtingselementen",
+   "page": 40,
+   "quote": "De tactiele bedieningselementen kunnen niet worden gebruikt door personen met een visuele beperking (en nog minder door blinden), omdat ze die slechts moeilijk kunnen lokaliseren.",
+   "what": "finding, harm: touch controls cannot be used by people with a visual impairment"
+  },
+  {
+   "clause": "Criterium 9 - Gebruikscomfort",
+   "page": 44,
+   "quote": "De richting van de vensters moet worden bestudeerd zodat de bewoners van het gebouw niet worden verblind. Anders moeten verduisteringsmiddelen worden voorzien.",
+   "what": "claim: windows placed so that daylight does not dazzle, or else blinds"
+  }
+ ]
+}

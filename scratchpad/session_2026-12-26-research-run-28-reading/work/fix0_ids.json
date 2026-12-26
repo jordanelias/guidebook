@@ -1,0 +1,44 @@
+{
+"e22.1": {
+"extraction_id": 8852,
+"retired": true,
+"retired_at": "2026-12-26 16:11",
+"dry_run": false
+},
+"e23.1": {
+"extraction_id": 8854,
+"retired": true,
+"retired_at": "2026-12-26 16:11",
+"dry_run": false
+},
+"e24.1": {
+"extraction_id": 8856,
+"retired": true,
+"retired_at": "2026-12-26 16:11",
+"dry_run": false
+},
+"e20.2": {
+"extraction_id": 8850,
+"retired": true,
+"retired_at": "2026-12-26 16:11",
+"dry_run": false
+},
+"e22.2": {
+"extraction_id": 8853,
+"retired": true,
+"retired_at": "2026-12-26 16:11",
+"dry_run": false
+},
+"e23.2": {
+"extraction_id": 8855,
+"retired": true,
+"retired_at": "2026-12-26 16:11",
+"dry_run": false
+},
+"e24.2": {
+"extraction_id": 8857,
+"retired": true,
+"retired_at": "2026-12-26 16:11",
+"dry_run": false
+}
+}

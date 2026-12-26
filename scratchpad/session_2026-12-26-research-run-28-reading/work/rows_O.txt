@@ -1,0 +1,16 @@
+@n7 109 Automaat / terminal / dispenser
+Q Mogelijkheid om de verrichtingen|biljetten te nemen
+S T087 q § Mogelijkheid om de verrichtingen te vertragen
+C cash machine, with 10 seconds to take the banknotes; {bo}
+R own
+L MOB d440 A-TIME § c § personen met een motorische beperking § Slow hands need more time
+L ID b117 § c § personen met een verstandelijke beperking § They need time to understand each step
+E Possibility of slowing down the operations • Decision time of 10 seconds to take the banknotes
+
+@n8 110 Automaat / terminal / dispenser
+Q Uitgerust met een ringleiding (inductielus), stemversterking
+S T273 q § stemversterking
+C public telephone; {bo}
+R own
+{Lx}
+E Equipped with an induction loop, voice amplification

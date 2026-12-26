@@ -2,7 +2,7 @@
 import glob, json, re
 S = open("scratchpad/CURRENT").read().strip()
 A = re.compile(r"[\w.%+-]+@(?:gmail|outlook|hotmail|yahoo|uzleuven)\S{0,2}\.[a-z]+")
-for f in glob.glob("transcripts/harness_f443a764*/**/*.jsonl", recursive=True) + glob.glob(f"scratchpad/{S}/*.jsonl"):
+for f in glob.glob("transcripts/harness_1a627075*/**/*.jsonl", recursive=True) + glob.glob(f"scratchpad/{S}/*.jsonl"):
     out, bad = [], 0
     for l in open(f, encoding="utf8"):
         m = A.sub("<masked>", l)

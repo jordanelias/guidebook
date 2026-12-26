@@ -1,0 +1,46 @@
+{
+"set9093": {
+"table": "source_value_extractions",
+"extraction_id": 9093,
+"was": {
+"setting": "every tap, of washbasin, bath and shower; at a washbasin a lever or a sensor, with the free end at most 30 cm from its front edge; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "every tap, of washbasin, bath and shower; where a bath or shower tap cannot be worked with the fist, one to which a thickening sleeve, a cord or another aid can be fitted; at a washbasin a lever or a sensor, with the free end at most 30 cm from its front edge; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set9115": {
+"table": "source_value_extractions",
+"extraction_id": 9115,
+"was": {
+"setting": "at a washbasin or shower seat; 70 cm at a bath; fixed to a wall or shelf, at most 45 cm to the side of the basin and 60 cm from its front; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "at a washbasin or shower seat; 70 cm at a bath; the summary list says at most 90 cm; ideally fixed to a wall or shelf, at most 45 cm to the side of the basin and 60 cm from its front; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set9166": {
+"table": "source_value_extractions",
+"extraction_id": 9166,
+"was": {
+"setting": "spaces for moving about, for coming close to furniture and for using fittings; the guide says the same for people who walk with an aid and for people who see badly (p. 14, 16 and 17); building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "spaces for moving about, for coming close to furniture and for using fittings; the guide says the same for people who walk with an aid and for blind people and people who see badly (p. 14, 16 and 17); building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set9167": {
+"table": "source_value_extractions",
+"extraction_id": 9167,
+"was": {
+"setting": "spaces for moving about, for coming close to furniture and for using fittings; the guide says the same for people who walk with an aid and for people who see badly (p. 14, 16 and 17); building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "spaces for moving about, for coming close to furniture and for using fittings; the guide says the same for people who walk with an aid and for blind people and people who see badly (p. 14, 16 and 17); building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+}
+}

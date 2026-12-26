@@ -1,0 +1,18 @@
+{
+"48": {
+"parameter_id": 48,
+"canonical_en": "movement space",
+"accessibility_direction": "higher_is_better",
+"direction_rationale": "The guide says that the dimensions of the clear passage and of the manoeuvring spaces must be increased because of the space that a wheelchair and its operation take up (page 13), and says the same for people who walk with an aid and people who do not see: more room serves more people.",
+"direction_ref_id": "REF-01254",
+"dry_run": false
+},
+"96": {
+"parameter_id": 96,
+"canonical_en": "dimensions of the designated parking bays",
+"accessibility_direction": "higher_is_better",
+"direction_rationale": "The guide says that wheelchair users need a wider or longer parking place than normal, because they put the wheelchair beside the driver's seat or ride into the car from behind (page 51).",
+"direction_ref_id": "REF-01254",
+"dry_run": false
+}
+}

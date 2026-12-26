@@ -1,0 +1,85 @@
+{
+"set9115": {
+"table": "source_value_extractions",
+"extraction_id": 9115,
+"was": {
+"setting": "at a washbasin or shower seat; 70 cm at a bath; the summary list says at most 90 cm; ideally fixed to a wall or shelf, at most 45 cm to the side of the basin and 60 cm from its front; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "at a washbasin or shower seat; 70 cm at a bath; the summary list says at most 90 cm; ideally fixed to a wall or shelf; at most 45 cm sideways from the centre line of the basin or shower seat, and at most 60 cm from the front of the basin or 20 cm from the front of the shower seat; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set9234": {
+"table": "source_value_extractions",
+"extraction_id": 9234,
+"was": {
+"setting": "public telephone; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"now": {
+"setting": "public telephone; 5 percent of them and at least one must be adapted; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+},
+"dry_run": false
+},
+"set9235": {
+"table": "source_value_extractions",
+"extraction_id": 9235,
+"was": {
+"setting": "controls worked by a light touch; the guide names no study"
+},
+"now": {
+"setting": "touch controls; the guide names no study"
+},
+"dry_run": false
+},
+"rl31551": {
+"link_id": 31551,
+"extraction_id": 9234,
+"retired": true,
+"dry_run": false
+},
+"rl31550": {
+"link_id": 31550,
+"extraction_id": 9234,
+"retired": true,
+"dry_run": false
+},
+"rl31549": {
+"link_id": 31549,
+"extraction_id": 9234,
+"retired": true,
+"dry_run": false
+},
+"nlDEAF": {
+"link_id": 31558,
+"extraction_id": 9234,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nlb230": {
+"link_id": 31559,
+"extraction_id": 9234,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+}
+}

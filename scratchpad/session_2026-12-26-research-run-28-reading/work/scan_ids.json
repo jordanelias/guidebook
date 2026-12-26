@@ -166,5 +166,15 @@
 4190,
 4191
 ]
+},
+"REF-01004": {
+"scan_id": 279,
+"ref_id": "REF-01004",
+"catalogue_version": 160,
+"file": "session_2026-12-26-research-run-28-reading/3dde0590360c1041.json",
+"pages_read": null,
+"pages_total": null,
+"text_scope": "abstract",
+"dry_run": false
 }
 }
