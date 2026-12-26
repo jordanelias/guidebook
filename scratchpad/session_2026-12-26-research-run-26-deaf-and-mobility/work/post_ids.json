@@ -1,0 +1,121 @@
+{
+"m1n": {
+"exec_id": 669,
+"appended": true,
+"chars": 427,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"c1": {
+"candidate_id": "910",
+"dry_run": false
+},
+"c2": {
+"candidate_id": "911",
+"dry_run": false
+},
+"c3": {
+"candidate_id": "912",
+"dry_run": false
+},
+"c4": {
+"candidate_id": "913",
+"dry_run": false
+},
+"c5": {
+"candidate_id": "914",
+"dry_run": false
+},
+"c6": {
+"candidate_id": "915",
+"dry_run": false
+},
+"c7": {
+"candidate_id": "916",
+"dry_run": false
+},
+"c8": {
+"candidate_id": "917",
+"dry_run": false
+},
+"d1": {
+"candidate_id": "918",
+"dry_run": false
+},
+"d2": {
+"candidate_id": "919",
+"dry_run": false
+},
+"d3": {
+"candidate_id": "920",
+"dry_run": false
+},
+"d4": {
+"candidate_id": "921",
+"dry_run": false
+},
+"d5": {
+"candidate_id": "922",
+"dry_run": false
+},
+"d6": {
+"candidate_id": "923",
+"dry_run": false
+},
+"d7": {
+"candidate_id": "924",
+"dry_run": false
+},
+"d8": {
+"candidate_id": "925",
+"dry_run": false
+},
+"n811": {
+"candidate_id": 811,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "jurisdiction-matrix-accessibility-standards"
+},
+"bB": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"fB": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"bP": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"fP": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1226",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1227",
+"dry_run": false
+},
+"a1217": {
+"gap_id": "GAP-1217",
+"appended": true,
+"status": "OPEN",
+"chars": 1388
+}
+}

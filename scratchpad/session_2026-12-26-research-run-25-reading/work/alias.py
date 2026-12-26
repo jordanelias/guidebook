@@ -1,0 +1,45 @@
+"""Phrases of the three sources, each alias type judged on its own line. Resumable: term2_ids.json."""
+from terms import obs, r
+L = [("P", "p3", "pedestrian access routes", "TERM-048", "NARROWER", "An accessible way within the way for people on foot, outdoors."),
+ ("P", "p4", "shared use paths", "TERM-048", "NARROWER", "A path that people on foot share with cyclists."),
+ ("P", "p7", "grade of the pedestrian access route", "TERM-199", "SYNONYM", "The slope of the way in the direction of travel."),
+ ("P", "p10", "cross slope", "TERM-117", "SYNONYM", "The slope across the direction of travel, as the guidelines define it."),
+ ("P", "p6", "passing spaces", "TERM-188", "BROADER", "The place itself; the term is the distance from one to the next."),
+ ("P", "p17", "Horizontal openings in ground surfaces", "TERM-122", "BROADER", "Joints as well as gratings; the term is the width of the openings."),
+ ("P", "p18", "flangeway gaps", "TERM-122", "-", "The gap beside a rail that the wheel of a train needs; neither a grating nor its width."),
+ ("P", "p27", "clear area", "TERM-168", "NARROWER", "The free area at the foot of a dropped kerb."),
+ ("P", "p30", "side of the curb ramp shall be flared", "TERM-538", "-", "A statement of what is asked for, not a name."),
+ ("P", "p45", "detectable warning surfaces", "TERM-010", "NARROWER", "Paving with domes that only warns; the term takes in paving that guides."),
+ ("P", "p49", "pedestrian walking speed", "TERM-551", "NARROWER", "The speed of people who walk."),
+ ("P", "p49", "pedestrian clearance time", "TERM-342", "NARROWER", "The part of the time that is meant for finishing the crossing."),
+ ("P", "p53", "detectable vertical edge treatment", "TERM-217", "NARROWER", "An upright edge along the street side that a cane finds."),
+ ("P", "p62", "tactile arrow", "TERM-337", "SYNONYM", "The arrow to be felt on a push button at a crossing."),
+ ("P", "p63", "Accessible pedestrian signals", "TERM-336", "SYNONYM", "Signals at a crossing that are heard and felt as well as seen."),
+ ("P2", "q14", "access aisles", "TERM-359", "SYNONYM", "The strip beside a parking bay in which a door opens and a wheelchair stands."),
+ ("P2", "q24", "Vertical clearance", "TERM-061", "SYNONYM", "The free height above a way."),
+ ("P2", "q31", "Toe clearance", "TERM-166", "BROADER", "The space for the feet under a fitting; the term is its depth."),
+ ("P2", "q53", "leading edge of each step tread", "TERM-175", "-", "The edge of the step, not the width of the stripe that marks it."),
+ ("P2", "q67", "refuge", "TERM-197", "SYNONYM", "The protected place in the middle of a road."),
+ ("J", "j3", "点状ブロック等", "TERM-010", "NARROWER", "Paving with dots that warns; the term takes in paving with lines that guides."),
+ ("J", "j46", "線状ブロック等", "TERM-010", "NARROWER", "Paving with lines that guides; the term takes in paving with dots that warns."),
+ ("J", "j7", "段鼻の突き出し", "TERM-116", "SYNONYM", "The projection of the nosing of a step."),
+ ("J", "j9", "回り階段", "TERM-198", "NARROWER", "A winding stair, one kind of stair."),
+ ("J", "j14", "車椅子使用者用便房", "TERM-009", "NARROWER", "A toilet cubicle for wheelchair users."),
+ ("J", "j16", "受け口の高さ", "TERM-490", "SYNONYM", "The height of the rim of a urinal, as the clause uses it."),
+ ("J", "j17", "車椅子使用者用部分", "TERM-364", "SYNONYM", "The places in the seating of a hall kept for wheelchair users."),
+ ("J", "j18", "車椅子使用者が円滑に利用できる客室", "TERM-455", "SYNONYM", "The guest room for wheelchair users, by the words of the order."),
+ ("J", "j24", "車椅子使用者用駐車施設", "TERM-027", "SYNONYM", "The parking bay for wheelchair users."),
+ ("J", "j27", "車椅子の転回に支障がない場所", "TERM-567", "BROADER", "The place where a wheelchair can turn; the term is the distance from one to the next."),
+ ("J", "j31", "籠の奥行き", "TERM-356", "NARROWER", "The depth of the lift car."),
+ ("J", "j33", "制御装置", "TERM-167", "NARROWER", "The controls of a lift."),
+ ("J", "j43", "標識", "TERM-233", "BROADER", "Any sign; here one that tells where a lift, toilet or parking place is."),
+ ("J", "j44", "案内板", "TERM-463", "SYNONYM", "A board that shows where things lie in a building."),
+ ("A", "a7", "raised tactile arrow", "TERM-337", "SYNONYM", "The arrow to be felt on a push button at a crossing."),
+ ("A", "a2", "cuckoo-chirp signals", "TERM-336", "NARROWER", "Signals over a crossing that tell the directions apart by two bird calls."),
+ ("A", "a10", "rapid tick", "TERM-336", "-", "One sound that a signal may make, not the signal or the crossing."),
+ ("A", "a25", "countdown", "TERM-577", "BROADER", "A countdown seen or heard; the term is the one that is heard.")]
+for f, tag, ph, term, ty, why in L:
+    o = obs(f, tag, ph)
+    if o and r(f"{f} {tag} {ph}.adj", "adjudicate-term", "--observation-id", o["observation_id"], "--outcome", "NAMES-EXISTING" if ty != "-" else "NOT-OURS", *(["--term-id", term] if ty != "-" else []), "--rationale", why) and ty != "-":
+        r(f"{f} {tag} {ph}.al", "add-alias", "--term-id", term, "--observation-id", o["observation_id"], "--alias-type", ty, "--attestation", "other_source")
+r.end()

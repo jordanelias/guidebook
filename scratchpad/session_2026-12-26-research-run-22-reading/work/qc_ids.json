@@ -1,0 +1,1439 @@
+{
+"c7520": {
+"relation_id": 957,
+"from_extraction_id": 7520,
+"relation": "condition_on",
+"dry_run": false
+},
+"c250": {
+"relation_id": 958,
+"from_extraction_id": 250,
+"relation": "condition_on",
+"dry_run": false
+},
+"c7521": {
+"relation_id": 959,
+"from_extraction_id": 7521,
+"relation": "condition_on",
+"dry_run": false
+},
+"c7538": {
+"relation_id": 960,
+"from_extraction_id": 7538,
+"relation": "condition_on",
+"dry_run": false
+},
+"c7539": {
+"relation_id": 961,
+"from_extraction_id": 7539,
+"relation": "condition_on",
+"dry_run": false
+},
+"u7513MOB": {
+"link_id": 25707,
+"extraction_id": 7513,
+"retired": true,
+"dry_run": false
+},
+"l7513MOB": {
+"link_id": 26112,
+"extraction_id": 7513,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01237",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"u7513d465": {
+"link_id": 25708,
+"extraction_id": 7513,
+"retired": true,
+"dry_run": false
+},
+"l7513d465": {
+"link_id": 26113,
+"extraction_id": 7513,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01237",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"u7513A-REACH": {
+"link_id": 25709,
+"extraction_id": 7513,
+"retired": true,
+"dry_run": false
+},
+"l7513A-REACH": {
+"link_id": 26114,
+"extraction_id": 7513,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01237",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"u7516MOB": {
+"link_id": 25721,
+"extraction_id": 7516,
+"retired": true,
+"dry_run": false
+},
+"l7516MOB": {
+"link_id": 26115,
+"extraction_id": 7516,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01237",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"u7516d465": {
+"link_id": 25722,
+"extraction_id": 7516,
+"retired": true,
+"dry_run": false
+},
+"l7516d465": {
+"link_id": 26116,
+"extraction_id": 7516,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01237",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"u7516A-REACH": {
+"link_id": 25723,
+"extraction_id": 7516,
+"retired": true,
+"dry_run": false
+},
+"l7516A-REACH": {
+"link_id": 26117,
+"extraction_id": 7516,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01237",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"u7546MOB": {
+"link_id": 25816,
+"extraction_id": 7546,
+"retired": true,
+"dry_run": false
+},
+"l7546MOB": {
+"link_id": 26118,
+"extraction_id": 7546,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01223",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7546d465": {
+"link_id": 25817,
+"extraction_id": 7546,
+"retired": true,
+"dry_run": false
+},
+"l7546d465": {
+"link_id": 26119,
+"extraction_id": 7546,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01223",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7546A-REACH": {
+"link_id": 25818,
+"extraction_id": 7546,
+"retired": true,
+"dry_run": false
+},
+"l7546A-REACH": {
+"link_id": 26120,
+"extraction_id": 7546,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01223",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7547MOB": {
+"link_id": 25819,
+"extraction_id": 7547,
+"retired": true,
+"dry_run": false
+},
+"l7547MOB": {
+"link_id": 26121,
+"extraction_id": 7547,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01223",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7547d465": {
+"link_id": 25820,
+"extraction_id": 7547,
+"retired": true,
+"dry_run": false
+},
+"l7547d465": {
+"link_id": 26122,
+"extraction_id": 7547,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01223",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7547A-REACH": {
+"link_id": 25821,
+"extraction_id": 7547,
+"retired": true,
+"dry_run": false
+},
+"l7547A-REACH": {
+"link_id": 26123,
+"extraction_id": 7547,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01223",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7518MOB": {
+"link_id": 25727,
+"extraction_id": 7518,
+"retired": true,
+"dry_run": false
+},
+"l7518MOB": {
+"link_id": 26124,
+"extraction_id": 7518,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7518d465": {
+"link_id": 25728,
+"extraction_id": 7518,
+"retired": true,
+"dry_run": false
+},
+"l7518d465": {
+"link_id": 26125,
+"extraction_id": 7518,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7518A-REACH": {
+"link_id": 25729,
+"extraction_id": 7518,
+"retired": true,
+"dry_run": false
+},
+"l7518A-REACH": {
+"link_id": 26126,
+"extraction_id": 7518,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7539MOB": {
+"link_id": 25795,
+"extraction_id": 7539,
+"retired": true,
+"dry_run": false
+},
+"l7539MOB": {
+"link_id": 26127,
+"extraction_id": 7539,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7539d465": {
+"link_id": 25796,
+"extraction_id": 7539,
+"retired": true,
+"dry_run": false
+},
+"l7539d465": {
+"link_id": 26128,
+"extraction_id": 7539,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7539A-REACH": {
+"link_id": 25797,
+"extraction_id": 7539,
+"retired": true,
+"dry_run": false
+},
+"l7539A-REACH": {
+"link_id": 26129,
+"extraction_id": 7539,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7521MOB": {
+"link_id": 25736,
+"extraction_id": 7521,
+"retired": true,
+"dry_run": false
+},
+"l7521MOB": {
+"link_id": 26130,
+"extraction_id": 7521,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7521d465": {
+"link_id": 25737,
+"extraction_id": 7521,
+"retired": true,
+"dry_run": false
+},
+"l7521d465": {
+"link_id": 26131,
+"extraction_id": 7521,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7521A-EFFORT": {
+"link_id": 25738,
+"extraction_id": 7521,
+"retired": true,
+"dry_run": false
+},
+"l7521A-EFFORT": {
+"link_id": 26132,
+"extraction_id": 7521,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"u7512d450": {
+"link_id": 25702,
+"extraction_id": 7512,
+"retired": true,
+"dry_run": false
+},
+"u7512A-STABLE": {
+"link_id": 25703,
+"extraction_id": 7512,
+"retired": true,
+"dry_run": false
+},
+"u7512BLIND": {
+"link_id": 25704,
+"extraction_id": 7512,
+"retired": true,
+"dry_run": false
+},
+"u7512d460": {
+"link_id": 25705,
+"extraction_id": 7512,
+"retired": true,
+"dry_run": false
+},
+"u7512A-NOSIGHT": {
+"link_id": 25706,
+"extraction_id": 7512,
+"retired": true,
+"dry_run": false
+},
+"t113": {
+"term_id": "TERM-113",
+"field": "definition",
+"changed": true
+},
+"g30": {
+"gap_id": "GAP-1150",
+"dry_run": false
+},
+"e1725": {
+"extraction_id": 1725,
+"field": "echo_of",
+"old": "NS 11001-1:2009",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"e1726": {
+"extraction_id": 1726,
+"field": "echo_of",
+"old": "SINTEF Byggforsk 879.201",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"e1809": {
+"extraction_id": 1809,
+"field": "echo_of",
+"old": "SINTEF Byggforsk 879.201",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"r950": {
+"table": "extraction_relations",
+"relation_id": 950,
+"was": {
+"to_label": "audible fire alarm signaling",
+"to_kind": "unnamed",
+"stated": "unnamed",
+"quote": "do not consistently require visual or vibrating alerts in most residential settings"
+},
+"now": {
+"to_label": "The NBC and NFC",
+"to_kind": "standard",
+"stated": "named",
+"quote": "The NBC and NFC emphasize audible fire alarm signaling, but do not consistently require visual or vibrating alerts in most residential settings."
+},
+"dry_run": false
+},
+"r947": {
+"table": "extraction_relations",
+"relation_id": 947,
+"was": {
+"to_kind": "unnamed",
+"stated": "unnamed"
+},
+"now": {
+"to_kind": "standard",
+"stated": "inferred"
+},
+"dry_run": false
+},
+"r951": {
+"table": "extraction_relations",
+"relation_id": 951,
+"was": {
+"to_label": "buildings primarily intended for people with hearing loss",
+"to_kind": "unnamed",
+"stated": "unnamed",
+"quote": "these provisions are limited and not universally applied"
+},
+"now": {
+"to_label": "Some visual alarm requirements",
+"to_kind": "standard",
+"stated": "named",
+"quote": "Some visual alarm requirements exist—for example, in buildings primarily intended for people with hearing loss—but these provisions are limited and not universally applied."
+},
+"dry_run": false
+},
+"r956": {
+"table": "extraction_relations",
+"relation_id": 956,
+"was": {
+"to_kind": "unnamed",
+"stated": "unnamed"
+},
+"now": {
+"to_kind": "standard",
+"stated": "named"
+},
+"dry_run": false
+},
+"a3585": {
+"table": "term_aliases",
+"form_id": 3585,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+},
+"a3582": {
+"table": "term_aliases",
+"form_id": 3582,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"a3583": {
+"table": "term_aliases",
+"form_id": 3583,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"a3584": {
+"table": "term_aliases",
+"form_id": 3584,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"b26081": {
+"table": "extraction_lens_links",
+"link_id": 26081,
+"was": {
+"basis_reason": "The paper names Deaf-Blind people among those it speaks for, whom only an alert that is felt reaches"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"u7599A-TACTILE": {
+"link_id": 26082,
+"extraction_id": 7599,
+"retired": true,
+"dry_run": false
+},
+"b26083": {
+"table": "extraction_lens_links",
+"link_id": 26083,
+"was": {
+"basis_reason": "The paper names Deaf-Blind people among those it speaks for, whom only an alert that is felt reaches"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26084": {
+"table": "extraction_lens_links",
+"link_id": 26084,
+"was": {
+"basis_reason": "The paper names Deaf-Blind people among those it speaks for, whom only an alert that is felt reaches"
+},
+"now": {
+"basis_reason": "The sentence asks for, or misses, an alert that can be felt; the title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26085": {
+"table": "extraction_lens_links",
+"link_id": 26085,
+"was": {
+"basis_reason": "The paper names Deaf-Blind people among those it speaks for, whom only an alert that is felt reaches"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"u7601A-TACTILE": {
+"link_id": 26086,
+"extraction_id": 7601,
+"retired": true,
+"dry_run": false
+},
+"b26007": {
+"table": "extraction_lens_links",
+"link_id": 26007,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26008": {
+"table": "extraction_lens_links",
+"link_id": 26008,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The sentence asks for, or misses, an alert that can be felt; the title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26087": {
+"table": "extraction_lens_links",
+"link_id": 26087,
+"was": {
+"basis_reason": "The paper names Deaf-Blind people among those it speaks for, whom only an alert that is felt reaches"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26088": {
+"table": "extraction_lens_links",
+"link_id": 26088,
+"was": {
+"basis_reason": "The paper names Deaf-Blind people among those it speaks for, whom only an alert that is felt reaches"
+},
+"now": {
+"basis_reason": "The sentence asks for, or misses, an alert that can be felt; the title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26089": {
+"table": "extraction_lens_links",
+"link_id": 26089,
+"was": {
+"basis_reason": "The paper names Deaf-Blind people among those it speaks for, whom only an alert that is felt reaches"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26090": {
+"table": "extraction_lens_links",
+"link_id": 26090,
+"was": {
+"basis_reason": "The paper names Deaf-Blind people among those it speaks for, whom only an alert that is felt reaches"
+},
+"now": {
+"basis_reason": "The sentence asks for, or misses, an alert that can be felt; the title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26091": {
+"table": "extraction_lens_links",
+"link_id": 26091,
+"was": {
+"basis_reason": "The paper names Deaf-Blind people among those it speaks for, whom only an alert that is felt reaches"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"u7606A-TACTILE": {
+"link_id": 26092,
+"extraction_id": 7606,
+"retired": true,
+"dry_run": false
+},
+"b26024": {
+"table": "extraction_lens_links",
+"link_id": 26024,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26025": {
+"table": "extraction_lens_links",
+"link_id": 26025,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The sentence asks for, or misses, an alert that can be felt; the title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26034": {
+"table": "extraction_lens_links",
+"link_id": 26034,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26035": {
+"table": "extraction_lens_links",
+"link_id": 26035,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The sentence asks for, or misses, an alert that can be felt; the title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26039": {
+"table": "extraction_lens_links",
+"link_id": 26039,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26040": {
+"table": "extraction_lens_links",
+"link_id": 26040,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The sentence asks for, or misses, an alert that can be felt; the title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26044": {
+"table": "extraction_lens_links",
+"link_id": 26044,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26045": {
+"table": "extraction_lens_links",
+"link_id": 26045,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The sentence asks for, or misses, an alert that can be felt; the title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26049": {
+"table": "extraction_lens_links",
+"link_id": 26049,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26050": {
+"table": "extraction_lens_links",
+"link_id": 26050,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The sentence asks for, or misses, an alert that can be felt; the title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26054": {
+"table": "extraction_lens_links",
+"link_id": 26054,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26055": {
+"table": "extraction_lens_links",
+"link_id": 26055,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The sentence asks for, or misses, an alert that can be felt; the title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26093": {
+"table": "extraction_lens_links",
+"link_id": 26093,
+"was": {
+"basis_reason": "The paper names Deaf-Blind people among those it speaks for, whom only an alert that is felt reaches"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26094": {
+"table": "extraction_lens_links",
+"link_id": 26094,
+"was": {
+"basis_reason": "The paper names Deaf-Blind people among those it speaks for, whom only an alert that is felt reaches"
+},
+"now": {
+"basis_reason": "The sentence asks for, or misses, an alert that can be felt; the title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26104": {
+"table": "extraction_lens_links",
+"link_id": 26104,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"b26105": {
+"table": "extraction_lens_links",
+"link_id": 26105,
+"was": {
+"basis_reason": "An alert that is felt also reaches people who neither see nor hear, whom the paper names among those it speaks for"
+},
+"now": {
+"basis_reason": "The sentence asks for, or misses, an alert that can be felt; the title of the paper names Deaf-Blind people among those it is meant to protect"
+},
+"dry_run": false
+},
+"t856": {
+"table": "search_candidates",
+"candidate_id": 856,
+"was": {
+"tier_guess": 5
+},
+"now": {
+"tier_guess": null
+},
+"dry_run": false
+},
+"k4132": {
+"relation_id": 962,
+"from_extraction_id": 4132,
+"relation": "confirms",
+"dry_run": false
+},
+"k4142": {
+"relation_id": 963,
+"from_extraction_id": 4142,
+"relation": "confirms",
+"dry_run": false
+},
+"k4250": {
+"relation_id": 964,
+"from_extraction_id": 4250,
+"relation": "confirms",
+"dry_run": false
+},
+"g1090": {
+"gap_id": "GAP-1090",
+"appended": true,
+"status": "CLOSED-FIXED",
+"chars": 763
+},
+"h761": {
+"table": "search_candidates",
+"candidate_id": 761,
+"was": {
+"harm_finding": 0
+},
+"now": {
+"harm_finding": "1"
+},
+"dry_run": false
+},
+"h762": {
+"table": "search_candidates",
+"candidate_id": 762,
+"was": {
+"harm_finding": 0
+},
+"now": {
+"harm_finding": "1"
+},
+"dry_run": false
+},
+"m1240": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01240-DEAF",
+"was": {
+"mismatch_note": "The association speaks for Deaf people who sign; people who are hard of hearing are not named."
+},
+"now": {
+"mismatch_note": "The association speaks for Deaf people: those who sign, those confident in written language and those who can use their voices. People who are hard of hearing are not named, and nobody is said to have been asked."
+},
+"dry_run": false
+},
+"s7511": {
+"table": "source_value_extractions",
+"extraction_id": 7511,
+"was": {
+"setting": "repairs, alterations, extensions, added floor area and changes of use in Finland that need a permit; in blocks of flats the common rooms"
+},
+"now": {
+"setting": "repairs, alterations, extensions, added floor area and changes of use in Finland that need a permit; in blocks of flats the common rooms; since 1 January 2025 the decree names the Building Act (751/2023), section 42, in place of the act in the quote, and the rest reads the same"
+},
+"dry_run": false
+},
+"g1149": {
+"gap_id": "GAP-1149",
+"appended": true,
+"status": "OPEN",
+"chars": 459
+},
+"p250": {
+"extraction_id": 250,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7512": {
+"extraction_id": 7512,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7513": {
+"extraction_id": 7513,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7516": {
+"extraction_id": 7516,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7518": {
+"extraction_id": 7518,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7520": {
+"extraction_id": 7520,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7521": {
+"extraction_id": 7521,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7538": {
+"extraction_id": 7538,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7539": {
+"extraction_id": 7539,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7546": {
+"extraction_id": 7546,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7547": {
+"extraction_id": 7547,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7599": {
+"extraction_id": 7599,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7600": {
+"extraction_id": 7600,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7601": {
+"extraction_id": 7601,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7602": {
+"extraction_id": 7602,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7603": {
+"extraction_id": 7603,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7604": {
+"extraction_id": 7604,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7605": {
+"extraction_id": 7605,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7606": {
+"extraction_id": 7606,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7607": {
+"extraction_id": 7607,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7609": {
+"extraction_id": 7609,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7610": {
+"extraction_id": 7610,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7611": {
+"extraction_id": 7611,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7612": {
+"extraction_id": 7612,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7613": {
+"extraction_id": 7613,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7614": {
+"extraction_id": 7614,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7622": {
+"extraction_id": 7622,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7624": {
+"extraction_id": 7624,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p4132": {
+"extraction_id": 4132,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p4142": {
+"extraction_id": 4142,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p4250": {
+"extraction_id": 4250,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"n827": {
+"table": "search_candidates",
+"candidate_id": 827,
+"was": {
+"notes": "Not read. FIRST TO READ of the occupational therapists' documents for the United Kingdom. The tier guessed, 5, is that of national guidance; this is a document of the occupational therapists' professional body, Co-2 if it is a guideline. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-20-gbr-en: rewritten: Adjudication, finding 974. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-22-reading: tier_guess 5 -> None: Adjudication of run 20, finding 974: tier 5 is that of codes and national guidance; this is a document of the occupational therapists' body, and the cell takes numbers only."
+},
+"now": {
+"notes": "Not read. FIRST TO READ of the occupational therapists' documents for the United Kingdom. A document of the occupational therapists' professional body: tier 2 if it names its studies or gives its results, tier 5 if it does not (OD-181). No tier is guessed before it is read. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-20-gbr-en: rewritten: Adjudication, finding 974. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-22-reading: tier_guess 5 -> None: Adjudication of run 20, finding 974: tier 5 is that of codes and national guidance; this is a document of the occupational therapists' body, and the cell takes numbers only."
+},
+"dry_run": false
+},
+"n828": {
+"table": "search_candidates",
+"candidate_id": 828,
+"was": {
+"notes": "Not read. The tier guessed, 5, is that of national guidance; this is a document of the occupational therapists' professional body, Co-2 if it is a guideline. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-20-gbr-en: rewritten: Adjudication, finding 974. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-22-reading: tier_guess 5 -> None: Adjudication of run 20, finding 974: tier 5 is that of codes and national guidance; this is a document of the occupational therapists' body, and the cell takes numbers only."
+},
+"now": {
+"notes": "Not read. A document of the occupational therapists' professional body: tier 2 if it names its studies or gives its results, tier 5 if it does not (OD-181). No tier is guessed before it is read. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-20-gbr-en: rewritten: Adjudication, finding 974. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-22-reading: tier_guess 5 -> None: Adjudication of run 20, finding 974: tier 5 is that of codes and national guidance; this is a document of the occupational therapists' body, and the cell takes numbers only."
+},
+"dry_run": false
+}
+}

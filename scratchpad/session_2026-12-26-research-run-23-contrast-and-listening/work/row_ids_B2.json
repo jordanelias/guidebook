@@ -1,0 +1,76 @@
+{
+"c4": {
+"extraction_id": 7659,
+"ref_id": "REF-01244",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 26238,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26239,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26240,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "viewed the ramp down target and confused it for ﬂat",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+977
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"c12": {
+"extraction_id": 7660,
+"ref_id": "REF-01244",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 26241,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26242,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26243,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "step up, step down, ramp up, ﬂat, and ramp down",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+}
+}

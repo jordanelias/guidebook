@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+ "artifact": "sessions/session_2026-12-26-research-run-24-contrast-and-usa-en.md",
+ "doctrine_sha": "788f3b8",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-24-contrast-and-usa-en.md",
+   "reason": "The record covers one research run: three sources read whole and judged, eight web searches planned and logged one at a time, six live answers worked out again, every row marked verified read by another instance, one independent critic of another model (adversarial pass 51), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The critic did not reach run 22's repairs nor several cells of this run that its brief put first; the adjudicator read them, one migration of run 22 only in samples."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The basis of the group links of seven rows was changed after their last reading; the adjudicator read them, not a second reader."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Two older conditions on the ramp answers (figures 44 and 83) have been read by no second reader; their sources are unverified."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Four cells on worked-out answers were changed by hand and logged, two of them on answers that were then replaced."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "No American occupational therapists' document and no American code was read; both were searched for."
+  }
+ ],
+ "bias_direction": "Deaf people who sign, at one American university, speak for deaf people here; people with low vision speak through thirteen people rating pictures on a tablet; wheelchair users through seventeen people with spinal cord injury able to climb a ramp alone.",
+ "independent_reviewer_counterclaim": "The strongest objection was that the one study of the contrast people with low vision want stood two tiers below a study of the same kind, and that this hid it from the answer.",
+ "verdict": "DEVIATION-LOGGED"
+}

@@ -1,0 +1,24 @@
+{
+"8030.en": {
+"translation_id": 4202,
+"status": "translated",
+"supersedes": 4183,
+"dry_run": false
+},
+"g2+": {
+"gap_id": "GAP-1214",
+"appended": true,
+"status": "OPEN",
+"chars": 2255
+},
+"gJ": {
+"gap_id": "GAP-1217",
+"dry_run": false
+},
+"us": {
+"gap_id": "GAP-1185",
+"appended": true,
+"status": "OPEN",
+"chars": 888
+}
+}

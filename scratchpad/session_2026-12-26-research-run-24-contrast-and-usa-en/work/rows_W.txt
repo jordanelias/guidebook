@@ -1,0 +1,79 @@
+@w1 I
+Q It specified that slopes should be less than 5%|every 2 and 0.5 m.
+S P3 n § 5 § % § < § less than 5% § general rule, with a level place every 10 m
+S P3 n § 8 § % § <= § up to 8 and 10% § tolerated only with a level place every 2 m
+S P3 n § 10 § % § <= § up to 8 and 10% § tolerated only with a level place every 0.5 m
+S P12 n § 10 § m § = § every 10 m § slope of less than 5 percent
+S P12 n § 2 § m § = § every 2 and 0.5 m § slope of up to 8 percent
+S P12 n § 0.5 § m § = § every 2 and 0.5 m § slope of up to 10 percent
+C public buildings in France, as this article reports the French law of 2005; the decree itself was not read for this row
+R f § ca § - § French accessibility act of 2005, as the article reports it § su § nd
+L MOB d465 A-REACH § c § accessible to persons in wheelchairs § The sentence before says for whom the law sets the slopes
+
+@w2 I
+Q It has been reported that a substantial number|ascend an 8% slope
+S P3 n § 8 § % § = § 8%
+C reported from two earlier studies (1989, 1997); people who push their own wheelchair
+R f § un § - § Sanford and others 1997, An analysis of the effects of ramp slope on people with mobility impairments; Sweeney and others 1989, Portable ramps for wheelchair users § su § manual_self_propelled
+H 8% slope § 85–88% of MWCUs can ascend an 8% slope § unnamed § unnamed
+L MOB d465 A-EFFORT § n § manual wheelchair users
+
+@w3 I
+Q The propulsion of a wheelchair up a 5% slope|maximal isometric propulsive force.
+S P3 n § 5 § % § = § 5% § takes 46 percent of the greatest force the user can bring to the wheels
+S P3 n § 10 § % § = § 10% § takes 61 percent of the greatest force the user can bring to the wheels
+C reported from an earlier study of access to ramps by manual wheelchair
+R f § un § - § Arabi and others 2004, Evaluation of minimal mechanical effort during the ramp access of manual wheelchair § su § manual_self_propelled
+L MOB d465 A-EFFORT § c § Manual wheelchairs (MWCs) are the principal mode of mobility for many people with lower limb disabilities § The user of the sentence is a person who pushes a manual wheelchair
+
+@w4 I
+Q Yang et al. (2012) showed that the total and tangential forces|a level surface.
+S P3 q § 2.09- to 2.38-times higher when pushing up a 3° slope in comparison to a level surface
+C reported from an earlier study; force on the hand rims of a manual wheelchair
+R f § un § - § Yang and others 2012, Effect of backrest height on wheelchair propulsion biomechanics for level and uphill conditions § su § manual_self_propelled
+L MOB d465 A-EFFORT § c § Manual wheelchairs (MWCs) are the principal mode of mobility for many people with lower limb disabilities § The forces are those with which a person pushes a manual wheelchair
+
+@w5 R
+Q All of the participants were able to propel|2.7°, 3.6° and 4.8°.
+S P3 q § able to propel their MWC on level ground and on the treadmill at 0°, as well as up slopes of 2.7°, 3.6° and 4.8°
+C {mill}; people who could already climb an access ramp by themselves and had no injury or pain of the arms, for trials of up to one minute
+R f § measurement_primary § self § - § instrumented_physical_measurement § manual_self_propelled
+L MOB d465 A-EFFORT § n § propel their MWC
+
+@w6 R
+Q The risk was high for the 4.8° slope|(49.7 ± 20.6%).
+S P3 q § The risk was high for the 4.8° slope
+C {mill}; risk of injury to the arms by an index the authors made; the article gives the level ground a higher number of the same index (64.5) and calls it a medium risk, which it does not explain
+R f § measurement_primary § self § - § instrumented_physical_measurement § manual_self_propelled
+H 4.8° slope § The risk was high for the 4.8° slope § unnamed § unnamed
+L MOB d465 A-EFFORT § c § quantify the risk level of musculoskeletal disorders of different slope propulsions in manual wheelchair users § The aim of the study says whose risk it is
+
+@w7 D
+Q This suggests that greater efforts are required|with the increasing slope.
+S P3 q § greater efforts are required to propulse the wheelchair from the smallest slope (2.7°), but that this effort does not increase further with the increasing slope
+C {mill}; index of the load on the joints of the arm, not a force measured in newtons
+R f § measurement_primary § self § - § instrumented_physical_measurement § manual_self_propelled
+L MOB d465 A-EFFORT § n § propulse the wheelchair
+
+@w8 D
+Q These results demonstrate that an increased risk of MD|became much steeper.
+S P3 q § firstly, when a slope was introduced; secondly, when the gradient became much steeper
+C {mill}; risk of injury to the arms (MD), 4.8 degrees being the steepest slope tried
+R f § measurement_primary § self § - § instrumented_physical_measurement § manual_self_propelled
+H a slope § an increased risk of MD occurred in two steps: firstly, when a slope was introduced § unnamed § unnamed
+L MOB d465 A-EFFORT § c § MD risk during propulsion on different angles of slopes § The risk is that of the people who push the wheelchairs
+
+@w9 D
+Q A study in paraplegic subjects carrying out ADL|persons with tetraplegia
+S T089 q § up-slope propulsion was one of the most painful activities
+C pain in the shoulder of people with paraplegia in daily activities, reported from an earlier study; worst for people with tetraplegia
+R f § un § - § Curtis and others 1995, Development of the Wheelchair User's Shoulder Pain Index § su § manual_self_propelled
+H up-slope propulsion § up-slope propulsion was one of the most painful activities § unnamed § unnamed
+L MOB d465 A-EFFORT § n § paraplegic subjects
+
+@w10 I
+Q It is thus not surprising that the velocity decreases|in comparison with level ground
+S P3 q § the velocity decreases by about 1.5 and 2.7 times for slopes of 3° and 6°, respectively, in comparison with level ground
+C reported from an earlier study of people who push their own wheelchair at a speed they choose
+R f § un § - § Richter and others 2007, Stroke pattern and handrim biomechanics for level and uphill wheelchair propulsion at self-selected speeds § su § manual_self_propelled
+L MOB d465 A-EFFORT § c § Manual wheelchairs (MWCs) are the principal mode of mobility for many people with lower limb disabilities § The speed is that of a person who pushes a manual wheelchair

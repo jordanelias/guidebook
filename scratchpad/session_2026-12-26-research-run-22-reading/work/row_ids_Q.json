@@ -1,0 +1,46 @@
+{
+"q1": {
+"extraction_id": 7625,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-090",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "enintään 1 000 millimetriä",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"q1.en": {
+"translation_id": 4104,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"q2": {
+"extraction_id": 7626,
+"ref_id": "REF-01017",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "condition",
+"comparator": "<",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"q2.en": {
+"translation_id": 4105,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

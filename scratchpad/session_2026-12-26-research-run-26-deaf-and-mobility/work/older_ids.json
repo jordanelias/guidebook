@@ -1,0 +1,58 @@
+{
+"m248": {
+"extraction_id": 248,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"s248": {
+"extraction_id": 248,
+"field": "setting",
+"old": null,
+"new": "ramp indoors higher than 75 cm that replaces a stair or stands beside one, used by many people; not where the minister has found that wheelchair users are not hindered; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others",
+"changed": true,
+"dry_run": false
+},
+"m249": {
+"extraction_id": 249,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"s249": {
+"extraction_id": 249,
+"field": "setting",
+"old": null,
+"new": "ramp steeper than 1:20 and higher than 75 cm on a path on the plot of a building used by many people; where the lie of the land makes it hard on the way from the street, only from the place where cars set people down; not where the minister has found that wheelchair users are not hindered; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others",
+"changed": true,
+"dry_run": false
+},
+"co b2.1": {
+"relation_id": 1058,
+"from_extraction_id": 8389,
+"relation": "condition_on",
+"dry_run": false
+},
+"co b2.2": {
+"relation_id": 1059,
+"from_extraction_id": 8390,
+"relation": "condition_on",
+"dry_run": false
+},
+"co b4.1": {
+"relation_id": 1060,
+"from_extraction_id": 8392,
+"relation": "condition_on",
+"dry_run": false
+},
+"co b5": {
+"relation_id": 1061,
+"from_extraction_id": 8394,
+"relation": "condition_on",
+"dry_run": false
+}
+}

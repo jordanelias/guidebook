@@ -1,0 +1,78 @@
+{
+"rs42": {
+"specification_id": 42,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs43": {
+"specification_id": 43,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs44": {
+"specification_id": 44,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs45": {
+"specification_id": 45,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs46": {
+"specification_id": 46,
+"parameter_id": 8,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs47": {
+"specification_id": 47,
+"parameter_id": 8,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"m380": {
+"extraction_id": 380,
+"field": "extraction_method",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"v380": {
+"extraction_id": 380,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"m391": {
+"extraction_id": 391,
+"field": "extraction_method",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"v391": {
+"extraction_id": 391,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+}
+}

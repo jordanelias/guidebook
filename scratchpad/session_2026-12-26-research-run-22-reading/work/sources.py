@@ -1,0 +1,10 @@
+"""Two admissions of this run, each through the search that first listed it, and the block of REF-00979. Resumable: source_ids.json."""
+from lib import *
+r = Run("source_ids")
+C = ["--url-accessed", "2026-12-26", "--verification-status", "VERIFIED", "--verification-method", "direct-render", "--lang-detected", "EN", "--lang-detection-method", "native_english", "--metadata-quality", "GREY", "--jurisdiction", "CAN", "--evidence-type", "standard_eb", "--scope", "national", "--source-type", "grey", "--author", "corp|Canadian Association of the Deaf – Association des Sourds du Canada", "--publisher", "Canadian Association of the Deaf – Association des Sourds du Canada"]
+u = r("U", "add-source", *C, "--year", 2015, "--title", os.environ["TU"], "--url", "https://cad-asc.ca/?p=1954", "--slug", "deaf-acoustic-built-environment", "--local-ref-id", "CA-302")
+a = r("A", "add-source", *C, "--year", 2024, "--title", os.environ["TA"], "--url", "https://cad-asc.ca/?p=14158", "--slug", "visual-fire-alarm-seizure-safety", "--local-ref-id", "CA-303")
+for z, c, s, d in ((u, 761, "U", "Read whole on 2026-12-26: the seven principles of universal design with what the association adds to each for Deaf people. No measure of a building."), (a, 762, "A", "Read whole on 2026-12-26: position paper asking that alarms can be heard, seen and felt, with the changes it wants in the national codes and the standard for smoke alarms.")):
+    if z: r("c" + s, "resolve-candidate", "--candidate-id", c, "--disposition", "ADMITTED", "--redescription", d, "--admitted-ref-id", z["ref_id"]); r("l" + s, "link-admission", "--exec-id", 575, "--ref-id", z["ref_id"], "--reason", "The lead was staged by this search and read and admitted in a later run.")
+r("B", "amend-source", "--ref-id", "REF-00979", "--field", "processing_blocked_reason", "--replacement", "paywalled", "--reason", "Asked for again on 2026-12-26: the journal answers 403, OpenAlex and Semantic Scholar list no free copy in any repository, the Internet Archive gave none. Only the abstract is read.")
+r.end(); print(u, a)

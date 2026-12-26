@@ -1,0 +1,82 @@
+{
+"u1": {
+"exec_id": 654,
+"slug": "mobility-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-24-contrast-and-usa-en/7efc984fd4b22d58.json"
+},
+"u2": {
+"exec_id": 655,
+"slug": "deaf-spatial-design",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-24-contrast-and-usa-en/0ebd110d6437caa0.json"
+},
+"u3": {
+"exec_id": 656,
+"slug": "neurodivergent-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-24-contrast-and-usa-en/43b132b9179dbbad.json"
+},
+"u4": {
+"exec_id": 657,
+"slug": "ot-cpg-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-24-contrast-and-usa-en/1cc1eadd27ee948b.json"
+},
+"u5": {
+"exec_id": 658,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-24-contrast-and-usa-en/815b97420e047b63.json"
+},
+"u6": {
+"exec_id": 659,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-24-contrast-and-usa-en/393651411f56a04f.json"
+},
+"u7": {
+"exec_id": 660,
+"slug": "accessible-bathroom-and-grab-bar",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-24-contrast-and-usa-en/34d970b299e17ad7.json"
+},
+"u8": {
+"exec_id": 661,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-24-contrast-and-usa-en/5171ab09f359b8f2.json"
+}
+}
