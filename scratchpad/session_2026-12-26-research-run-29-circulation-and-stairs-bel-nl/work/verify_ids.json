@@ -2399,5 +2399,58 @@
 "translation_id": 5301,
 "status": "reviewed",
 "dry_run": false
+},
+"v8558.qc_rows": {
+"extraction_id": 8558,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v8707.qc_rows": {
+"extraction_id": 8707,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9391.qc_rows": {
+"extraction_id": 9391,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9393.qc_rows": {
+"extraction_id": 9393,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9398.qc_rows": {
+"extraction_id": 9398,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9423.qc_rows": {
+"extraction_id": 9423,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv5302": {
+"translation_id": 5302,
+"status": "reviewed",
+"dry_run": false
 }
 }

@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+ "artifact": "sessions/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl.md",
+ "doctrine_sha": "38e40efd",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl.md",
+   "reason": "The record covers one run: twelve searches in Dutch for Belgium, one study read whole that had been read in its abstract only, a handbook of 74 pages and a guide of 13 pages admitted and judged, eight live answers worked out again, every row read by another instance, one independent critic of another model (adversarial pass 57), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "For circulation, the search for disabled people's own work ran last of the four kinds that rule R1 puts first; all ran before anything was admitted."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The searches for disabled people's own work and for occupational therapy bodies found nothing by them; the record says so and claims no absence."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The author's judgment on advice that takes control from a person was first written into cells that describe the source's case; the adjudicator moved it to the notes."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Two words remain filed under a wrong provision, because no verb withdraws one; a later adjudication says what holds."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Of run 28's repairs one correction script, the end of another and the repair of one finding were not read by the critic or the adjudicator."
+  }
+ ],
+ "bias_direction": "Most rows come from one handbook of a ministry on streets, which speaks of wheelchair users and blind people far more than of others; the guide on homes speaks to carers, not to the disabled people meant. Neither says that anyone was asked.",
+ "independent_reviewer_counterclaim": "The strongest objection was that advice which takes control from people with an intellectual disability stood without a mark, with the author's judgment in a cell meant for the source; the judgment was moved and marked as ours, and no harm mark was set, since the guide itself reports no harm.",
+ "verdict": "DEVIATION-LOGGED"
+}

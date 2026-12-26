@@ -1,0 +1,318 @@
+{
+"s9393": {
+"table": "source_value_extractions",
+"extraction_id": 9393,
+"was": {
+"setting": "electric controls where they are a danger to the person's safety; windows are locked in the same sentence; it takes control away from the person, on which the text is silent; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody"
+},
+"now": {
+"setting": "electric controls where they are a danger to the person's safety; windows are locked in the same sentence; the person can then not work them from inside the room; the text says nothing of what the person wants; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody"
+},
+"dry_run": false
+},
+"s9398": {
+"table": "source_value_extractions",
+"extraction_id": 9398,
+"was": {
+"setting": "toilet at home, for some people only, who would go on playing with them; it takes control away from the person, on which the text is silent; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody"
+},
+"now": {
+"setting": "toilet at home, for some people only, who would go on playing with them; the person can then not work them from inside the room; the text says nothing of what the person wants; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody"
+},
+"dry_run": false
+},
+"s9423": {
+"table": "source_value_extractions",
+"extraction_id": 9423,
+"was": {
+"setting": "at home; a carer runs it and decides, not the person who lives there; the text speaks of safety and not of the person's own say; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody"
+},
+"now": {
+"setting": "at home; a family carer or care provider runs it; it covers going out as well as coming in; the text gives safety as the reason and says nothing of what the person who lives there wants; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody"
+},
+"dry_run": false
+},
+"s9391": {
+"table": "source_value_extractions",
+"extraction_id": 9391,
+"was": {
+"setting": "lift along a stair at home, on which the person mostly has to be strapped in; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody"
+},
+"now": {
+"setting": "lift along a stair at home, on which the person mostly has to be strapped in; the text says nothing of whether the person agrees; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody"
+},
+"dry_run": false
+},
+"n9391": {
+"table": "source_value_extractions",
+"extraction_id": 9391,
+"was": {
+"notes": " || 2026-12-26 extraction_status SET preliminary -> verified (Read against the source by an instance that had not written it: scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/work/read_3_out.json) || CORRECTED 2026-12-26 by session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl: setting 'lift along a stair at home, on which the person mostly has to be strapped in; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody' -> 'lift along a stair at home, on which the person mostly has to be strapped in; the text says nothing of whether the person agrees; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody': Adjudicator of run 29: 1169: the setting held the recorder's judgment; it now says what the measure does and what the text leaves out, and the judgment stands in the note; extraction_status verified -> preliminary, to be read again"
+},
+"now": {
+"notes": "|| 2026-12-26 extraction_status SET preliminary -> verified (Read against the source by an instance that had not written it: scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/work/read_3_out.json) || CORRECTED 2026-12-26 by session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl: setting 'lift along a stair at home, on which the person mostly has to be strapped in; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody' -> 'lift along a stair at home, on which the person mostly has to be strapped in; the text says nothing of whether the person agrees; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody': Adjudicator of run 29: 1169: the setting held the recorder's judgment; it now says what the measure does and what the text leaves out, and the judgment stands in the note; extraction_status verified -> preliminary, to be read again || Judgment of this project, not of the source: advice that takes control away from the person. The source reports no harm, so the row carries no harm mark; what is owed is in GAP-1272."
+},
+"dry_run": false
+},
+"n9393": {
+"table": "source_value_extractions",
+"extraction_id": 9393,
+"was": {
+"notes": " || 2026-12-26 extraction_status SET preliminary -> verified (Read against the source by an instance that had not written it: scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/work/read_3_out.json) || CORRECTED 2026-12-26 by session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl: setting \"electric controls where they are a danger to the person's safety; windows are locked in the same sentence; it takes control away from the person, on which the text is silent; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody\" -> \"electric controls where they are a danger to the person's safety; windows are locked in the same sentence; the person can then not work them from inside the room; the text says nothing of what the person wants; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody\": Adjudicator of run 29: 1169: the setting held the recorder's judgment; it now says what the measure does and what the text leaves out, and the judgment stands in the note; extraction_status verified -> preliminary, to be read again"
+},
+"now": {
+"notes": "|| 2026-12-26 extraction_status SET preliminary -> verified (Read against the source by an instance that had not written it: scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/work/read_3_out.json) || CORRECTED 2026-12-26 by session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl: setting \"electric controls where they are a danger to the person's safety; windows are locked in the same sentence; it takes control away from the person, on which the text is silent; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody\" -> \"electric controls where they are a danger to the person's safety; windows are locked in the same sentence; the person can then not work them from inside the room; the text says nothing of what the person wants; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody\": Adjudicator of run 29: 1169: the setting held the recorder's judgment; it now says what the measure does and what the text leaves out, and the judgment stands in the note; extraction_status verified -> preliminary, to be read again || Judgment of this project, not of the source: advice that takes control away from the person. The source reports no harm, so the row carries no harm mark; what is owed is in GAP-1272."
+},
+"dry_run": false
+},
+"n9398": {
+"table": "source_value_extractions",
+"extraction_id": 9398,
+"was": {
+"notes": " || 2026-12-26 extraction_status SET preliminary -> verified (Read against the source by an instance that had not written it: scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/work/read_3_out.json) || CORRECTED 2026-12-26 by session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl: setting 'toilet at home, for some people only, who would go on playing with them; it takes control away from the person, on which the text is silent; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody' -> 'toilet at home, for some people only, who would go on playing with them; the person can then not work them from inside the room; the text says nothing of what the person wants; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody': Adjudicator of run 29: 1169: the setting held the recorder's judgment; it now says what the measure does and what the text leaves out, and the judgment stands in the note; extraction_status verified -> preliminary, to be read again"
+},
+"now": {
+"notes": "|| 2026-12-26 extraction_status SET preliminary -> verified (Read against the source by an instance that had not written it: scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/work/read_3_out.json) || CORRECTED 2026-12-26 by session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl: setting 'toilet at home, for some people only, who would go on playing with them; it takes control away from the person, on which the text is silent; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody' -> 'toilet at home, for some people only, who would go on playing with them; the person can then not work them from inside the room; the text says nothing of what the person wants; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody': Adjudicator of run 29: 1169: the setting held the recorder's judgment; it now says what the measure does and what the text leaves out, and the judgment stands in the note; extraction_status verified -> preliminary, to be read again || Judgment of this project, not of the source: advice that takes control away from the person. The source reports no harm, so the row carries no harm mark; what is owed is in GAP-1272."
+},
+"dry_run": false
+},
+"n9423": {
+"table": "source_value_extractions",
+"extraction_id": 9423,
+"was": {
+"notes": " || 2026-12-26 extraction_status SET preliminary -> verified (Read against the source by an instance that had not written it: scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/work/again_1_out.json) || CORRECTED 2026-12-26 by session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl: setting \"at home; a carer runs it and decides, not the person who lives there; the text speaks of safety and not of the person's own say; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody\" -> 'at home; a family carer or care provider runs it; it covers going out as well as coming in; the text gives safety as the reason and says nothing of what the person who lives there wants; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody': Adjudicator of run 29: 1169: the setting held the recorder's judgment; it now says what the measure does and what the text leaves out, and the judgment stands in the note; extraction_status verified -> preliminary, to be read again"
+},
+"now": {
+"notes": "|| 2026-12-26 extraction_status SET preliminary -> verified (Read against the source by an instance that had not written it: scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/work/again_1_out.json) || CORRECTED 2026-12-26 by session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl: setting \"at home; a carer runs it and decides, not the person who lives there; the text speaks of safety and not of the person's own say; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody\" -> 'at home; a family carer or care provider runs it; it covers going out as well as coming in; the text gives safety as the reason and says nothing of what the person who lives there wants; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody': Adjudicator of run 29: 1169: the setting held the recorder's judgment; it now says what the measure does and what the text leaves out, and the judgment stands in the note; extraction_status verified -> preliminary, to be read again || Judgment of this project, not of the source: advice that takes control away from the person. The source reports no harm, so the row carries no harm mark; what is owed is in GAP-1272."
+},
+"dry_run": false
+},
+"g1272": {
+"gap_id": "GAP-1272",
+"appended": true,
+"status": "OPEN",
+"chars": 719
+},
+"a1761": {
+"adjudication_id": 1788,
+"outcome": "NAMES-EXISTING",
+"contested": true
+},
+"a1758": {
+"adjudication_id": 1789,
+"outcome": "NOT-OURS",
+"contested": true
+},
+"al595": {
+"term_id": "TERM-595",
+"alias": "toegangscontrole",
+"language": "nl",
+"route": "observation",
+"form_id": 3866,
+"alias_type": "SYNONYM",
+"jurisdiction": "BEL",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-360"
+],
+"seed_matches": [],
+"dry_run": false
+},
+"a94": {
+"adjudication_id": 1790,
+"outcome": "NOT-OURS",
+"contested": true
+},
+"corp": {
+"ref_id": "REF-01255",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Regionale Commissie van Mobiliteit"
+}
+],
+"dry_run": false
+},
+"credit": {
+"ref_id": "REF-01255",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 1061
+},
+"pMOB": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01255-MOB",
+"was": {
+"mismatch_note": "Written for people who use a wheelchair; the national association for housing disabled people took part. What it said is not told."
+},
+"now": {
+"mismatch_note": "Written for people who use a wheelchair. The national association for housing disabled people took part, and drawings that carry measures are marked with its French initials (anlh); whether the measures come from people it asked or tested is not told."
+},
+"dry_run": false
+},
+"pBLIND": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01255-BLIND",
+"was": {
+"mismatch_note": "Written for them too; the Belgian confederation of blind and partially sighted people and Blindenzorg Licht en Liefde took part. What they said is not told."
+},
+"now": {
+"mismatch_note": "Written for them too. The Belgian confederation of blind and partially sighted people is named in the foot of each page and, with Blindenzorg Licht en Liefde, among those who took part. What they said is not told."
+},
+"dry_run": false
+},
+"dir34": {
+"table": "base_parameters",
+"parameter_id": 34,
+"was": {
+"direction_rationale": "The handbook says it of pavements for people who use a wheelchair (PDF page 22): a slope across of more than 2 percent is tiring and can tip a wheelchair over, more than 5 percent makes the pavement unusable, and the person must work against the slope all the way. It names no study and says nothing of a gain below 2 percent. No recorded source says that a steeper slope is better for any group; some people who see badly told a Scottish study (extraction 7389) that they can sometimes find their direction by a slope towards the road."
+},
+"now": {
+"direction_rationale": "The handbook says it of pavements for people who use a wheelchair (PDF page 22): a slope across of more than 2 percent is tiring and can tip a wheelchair over, more than 5 percent makes the pavement unusable, and the person must work against the slope all the way. It names no study, but measured results held here agree: in the studies gathered in a review (REF-01239) the force needed on the wheels rose with the slope across (0, 3 and 6 degrees, 25 wheelchair users), speed fell, and the force inside the shoulder on the lower side, as computed with a model, was greater at 1.4 degrees than on the level (7 people with spinal cord injury). Another guide (REF-01223, extraction 5362) says that too much slope across may lead a blind person off the way. No source held asks for a least slope or a steeper one for any group. Some people who see badly told a Scottish study (extraction 7389) that they can sometimes find their direction by a slope towards the road; it does not say that steeper is better. Many rules allow a slight slope only to let water run off."
+},
+"dry_run": false
+},
+"se681": {
+"exec_id": 681,
+"appended": true,
+"chars": 338,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"se684": {
+"exec_id": 684,
+"appended": true,
+"chars": 380,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"se689": {
+"exec_id": 689,
+"appended": true,
+"chars": 537,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"se690": {
+"exec_id": 690,
+"appended": true,
+"chars": 311,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s8558": {
+"table": "source_value_extractions",
+"extraction_id": 8558,
+"was": {
+"setting": "example drawing, said to be only an illustration; toilet room with an adult changing bench and a hoist; advice of the Flemish agency for accessibility (2025); lower coat hook, beside a higher one"
+},
+"now": {
+"setting": "example drawing, said to be only an illustration; toilet room with an adult changing bench and a hoist; advice of the Flemish agency for accessibility (2025); lower coat hook, beside a higher one at 140 cm"
+},
+"dry_run": false
+},
+"s8707": {
+"table": "source_value_extractions",
+"extraction_id": 8707,
+"was": {
+"setting": "between the toilet and the rest of the room; example drawing, said to be only an illustration; toilet room with an adult changing bench and a hoist; advice of the Flemish agency for accessibility (2025)"
+},
+"now": {
+"setting": "drawn between the door and the side of the room with the toilet; the drawing does not say what it screens; example drawing, said to be only an illustration; toilet room with an adult changing bench and a hoist; advice of the Flemish agency for accessibility (2025)"
+},
+"dry_run": false
+},
+"scan282": {
+"table": "source_scans",
+"scan_id": 282,
+"was": {
+"notes": "The whole article was read on 2026-12-26 from PubMed Central (PMC10035443), where only the abstract had been read before. It speaks of the slope of a treadmill and of no other quantity held here."
+},
+"now": {
+"notes": "The whole article was read on 2026-12-26 from PubMed Central (PMC10035443), where only the abstract had been read before. It speaks of the slope of a treadmill and of no other quantity held here. The authors say that a sloped treadmill is harder to walk on than a slope over the ground, and that their test says less of walking in real life; all taking part had mild multiple sclerosis and used no walking aid. Going down cost about 40 percent less than the level in healthy adults and about 30 percent less in people with multiple sclerosis; that figure has no row."
+},
+"dry_run": false
+},
+"t9424": {
+"translation_id": 5302,
+"status": "translated",
+"supersedes": 5301,
+"dry_run": false
+},
+"rel9372": {
+"table": "extraction_relations",
+"relation_id": 1228,
+"was": {
+"stated": "unnamed",
+"to_kind": "unnamed",
+"to_label": "Bij de voertuigen van het Brusselse netwerk is de afstand echter minimum 6,5cm"
+},
+"now": {
+"stated": "inferred",
+"to_kind": "standard",
+"to_label": "the European recommendation of less than 5 cm that the same page gives"
+},
+"dry_run": false
+},
+"rv5116": {
+"translation_id": 5116,
+"status": "reviewed",
+"dry_run": false
+},
+"rv5117": {
+"translation_id": 5117,
+"status": "reviewed",
+"dry_run": false
+},
+"rel9372back": {
+"table": "extraction_relations",
+"relation_id": 1228,
+"was": {
+"stated": "inferred",
+"to_kind": "standard",
+"to_label": "the European recommendation of less than 5 cm that the same page gives"
+},
+"now": {
+"stated": "unnamed",
+"to_kind": "unnamed",
+"to_label": "Bij de voertuigen van het Brusselse netwerk is de afstand echter minimum 6,5cm"
+},
+"dry_run": false
+},
+"g1272b": {
+"gap_id": "GAP-1272",
+"appended": true,
+"status": "OPEN",
+"chars": 994
+}
+}

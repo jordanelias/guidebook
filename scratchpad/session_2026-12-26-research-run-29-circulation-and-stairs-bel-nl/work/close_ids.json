@@ -1,0 +1,65 @@
+{
+"c1277": {
+"closed": "GAP-1277",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 17:34",
+"resolved_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"resolution_kind": "reason",
+"resolution_ref": "The source holds several files; the one to read was named and the call succeeded.",
+"dry_run": false
+},
+"c1278": {
+"closed": "GAP-1278",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 17:34",
+"resolved_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"resolution_kind": "reason",
+"resolution_ref": "The flag is given once for each term; the call was put right and succeeded.",
+"dry_run": false
+},
+"c1279": {
+"closed": "GAP-1279",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 17:34",
+"resolved_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"resolution_kind": "reason",
+"resolution_ref": "No such kind of measurement exists; the cell stays empty. The want of one is GAP-1284.",
+"dry_run": false
+},
+"c1280": {
+"closed": "GAP-1280",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 17:34",
+"resolved_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"resolution_kind": "reason",
+"resolution_ref": "No such kind of measurement exists; the cell stays empty. The want of one is GAP-1284.",
+"dry_run": false
+},
+"c1281": {
+"closed": "GAP-1281",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 17:34",
+"resolved_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"resolution_kind": "reason",
+"resolution_ref": "No such type exists; a later adjudication names the right term.",
+"dry_run": false
+},
+"c1282": {
+"closed": "GAP-1282",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 17:34",
+"resolved_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"resolution_kind": "reason",
+"resolution_ref": "The place is read from the observation; the call without it succeeded.",
+"dry_run": false
+},
+"c1283": {
+"closed": "GAP-1283",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 17:34",
+"resolved_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"resolution_kind": "reason",
+"resolution_ref": "A direction a source states is not replaced; its reason was amended with correct-cell.",
+"dry_run": false
+}
+}
