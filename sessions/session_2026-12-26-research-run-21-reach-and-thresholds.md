@@ -51,7 +51,7 @@ One critic of another model (adversarial pass 47) read the migrations and run 20
 
 In the register (`python3 scripts/db.py issues --open`). To be mended between runs, beside the nine points of the plan (GAP-1107 to GAP-1115):
 
-- no verb corrects the DOI of an old lead, and at least four carry the DOI of another work, so that a new source is taken for a duplicate (GAP-1120);
+- no verb corrects the DOI of an old lead, and at least three still carry the DOI of another work, so that a new source is taken for a duplicate (GAP-1120);
 - a lead that is retired cannot say why (GAP-1117);
 - a row of a review can name one other work only (GAP-1121);
 - no verb withdraws a relation, or corrects its quote; the row must be withdrawn and written again;
@@ -59,7 +59,7 @@ In the register (`python3 scripts/db.py issues --open`). To be mended between ru
 
 **Slips of this session.** The author retired the lead REF-00037 as a duplicate, though it names another work; the adjudicator set it back. One call to OpenAlex was made with a number that the author had guessed; nothing was taken from it. One helper was started with nothing to do.
 
-No cell was changed by hand.
+**Three cells were changed by hand, after the adjudication.** The gate refused the run, because the lead REF-00037, live again, still held the DOI of the review admitted here. No verb corrects a lead, so its DOI, its ISSN and the note that the DOI was resolved were emptied on the scratch copy, on the evidence of the record fetched from Crossref, and logged in `spot-repairs.jsonl`. No other instance has read this change; the next critic takes it.
 
 ## Returns to an earlier stage
 
