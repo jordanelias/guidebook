@@ -1,0 +1,721 @@
+{
+"rs287": {
+"specification_id": 287,
+"parameter_id": 30,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs288": {
+"specification_id": 288,
+"parameter_id": 30,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs289": {
+"specification_id": 289,
+"parameter_id": 30,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs290": {
+"specification_id": 290,
+"parameter_id": 30,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs299": {
+"specification_id": 299,
+"parameter_id": 66,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs300": {
+"specification_id": 300,
+"parameter_id": 66,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs301": {
+"specification_id": 301,
+"parameter_id": 66,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs307": {
+"specification_id": 307,
+"parameter_id": 34,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs308": {
+"specification_id": 308,
+"parameter_id": 34,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs309": {
+"specification_id": 309,
+"parameter_id": 34,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"w": {
+"relation_id": 1327,
+"withdrawn": true,
+"dry_run": false
+},
+"one": {
+"extraction_id": 9966,
+"ref_id": "REF-01161",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 34151,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 34152,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 34153,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "allerede ved en snubredde på 180 cm, at døren var \nvanskelig å åpne",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1329
+],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"one.en": {
+"translation_id": 5482,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"same": {
+"relation_id": 1330,
+"from_extraction_id": 2600,
+"relation": "same_case_as",
+"dry_run": false
+},
+"i9962": {
+"relation_id": 1331,
+"from_extraction_id": 9962,
+"relation": "insufficient",
+"dry_run": false
+},
+"h9962": {
+"table": "source_value_extractions",
+"extraction_id": 9962,
+"was": {
+"harm_finding": 0
+},
+"now": {
+"harm_finding": "1"
+},
+"dry_run": false
+},
+"n8757BLIND": {
+"link_id": 34154,
+"extraction_id": 8757,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"n8757b210": {
+"link_id": 34155,
+"extraction_id": 8757,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"n8757A-NOSIGHT": {
+"link_id": 34156,
+"extraction_id": 8757,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01139",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"n8758BLIND": {
+"link_id": 34157,
+"extraction_id": 8758,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-01223",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"n8758b210": {
+"link_id": 34158,
+"extraction_id": 8758,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-01223",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"n8758A-NOSIGHT": {
+"link_id": 34159,
+"extraction_id": 8758,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": "REF-01223",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"b33998": {
+"table": "extraction_lens_links",
+"link_id": 33998,
+"was": {
+"basis_reason": "People who walk with difficulty tire sooner going up: people with multiple sclerosis who walk without an aid felt walking up a slope as harder than on the level, and harder than other people did"
+},
+"now": {
+"basis_reason": "Going up a slope is harder for people who walk with difficulty: people with multiple sclerosis who walk without an aid felt it as harder than walking on the level, and harder than other people did"
+},
+"dry_run": false
+},
+"b34035": {
+"table": "extraction_lens_links",
+"link_id": 34035,
+"was": {
+"basis_reason": "People who walk with difficulty tire sooner going up: people with multiple sclerosis who walk without an aid felt walking up a slope as harder than on the level, and harder than other people did"
+},
+"now": {
+"basis_reason": "Going up a slope is harder for people who walk with difficulty: people with multiple sclerosis who walk without an aid felt it as harder than walking on the level, and harder than other people did"
+},
+"dry_run": false
+},
+"s9476": {
+"table": "source_value_extractions",
+"extraction_id": 9476,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; width of a ramp"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; width of a ramp"
+},
+"dry_run": false
+},
+"s9477": {
+"table": "source_value_extractions",
+"extraction_id": 9477,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; ramp"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; ramp"
+},
+"dry_run": false
+},
+"s9478": {
+"table": "source_value_extractions",
+"extraction_id": 9478,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; ramp"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; ramp"
+},
+"dry_run": false
+},
+"s9479": {
+"table": "source_value_extractions",
+"extraction_id": 9479,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; height gained by a ramp; preferably with a landing on the way"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; height gained by a ramp; preferably with a landing on the way"
+},
+"dry_run": false
+},
+"s9480": {
+"table": "source_value_extractions",
+"extraction_id": 9480,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; landing at the start and at the end of a ramp"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; landing at the start and at the end of a ramp"
+},
+"dry_run": false
+},
+"s9481": {
+"table": "source_value_extractions",
+"extraction_id": 9481,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; landing of a ramp where the direction changes, length and width"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; landing of a ramp where the direction changes, length and width"
+},
+"dry_run": false
+},
+"s9482": {
+"table": "source_value_extractions",
+"extraction_id": 9482,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; clear opening of a door as drawn"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; clear opening of a door as drawn"
+},
+"dry_run": false
+},
+"s9483": {
+"table": "source_value_extractions",
+"extraction_id": 9483,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; narrow place in a corridor, up to 0.60 m long"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; narrow place in a corridor, up to 0.60 m long"
+},
+"dry_run": false
+},
+"s9484": {
+"table": "source_value_extractions",
+"extraction_id": 9484,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; narrow place in a corridor, 0.60 to 2.00 m long"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; narrow place in a corridor, 0.60 to 2.00 m long"
+},
+"dry_run": false
+},
+"s9485": {
+"table": "source_value_extractions",
+"extraction_id": 9485,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; doors and passages"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; doors and passages"
+},
+"dry_run": false
+},
+"s9486": {
+"table": "source_value_extractions",
+"extraction_id": 9486,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; corridors and ways; near doors or passages the width of the corridor and that of the door or passage together make at least 2.00 m"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; corridors and ways; near doors or passages the width of the corridor and that of the door or passage together make at least 2.00 m"
+},
+"dry_run": false
+},
+"s9487": {
+"table": "source_value_extractions",
+"extraction_id": 9487,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; corridors and ways; allowed only with reservation, on what conditions the summary does not say"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; corridors and ways; allowed only with reservation, on what conditions the summary does not say"
+},
+"dry_run": false
+},
+"s9488": {
+"table": "source_value_extractions",
+"extraction_id": 9488,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; lift inside a building; width of the car"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; lift inside a building; width of the car"
+},
+"dry_run": false
+},
+"s9489": {
+"table": "source_value_extractions",
+"extraction_id": 9489,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; lift inside a building; depth of the car"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; lift inside a building; depth of the car"
+},
+"dry_run": false
+},
+"s9490": {
+"table": "source_value_extractions",
+"extraction_id": 9490,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; lift in a place used by many people; width of the car"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; lift in a place used by many people; width of the car"
+},
+"dry_run": false
+},
+"s9491": {
+"table": "source_value_extractions",
+"extraction_id": 9491,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; lift in a place used by many people; depth of the car"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; lift in a place used by many people; depth of the car"
+},
+"dry_run": false
+},
+"s9492": {
+"table": "source_value_extractions",
+"extraction_id": 9492,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; lift; allowed only with reservation, on what conditions the summary does not say; width of the car"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; lift; allowed only with reservation, on what conditions the summary does not say; width of the car"
+},
+"dry_run": false
+},
+"s9493": {
+"table": "source_value_extractions",
+"extraction_id": 9493,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; lift; allowed only with reservation, on what conditions the summary does not say; depth of the car"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; lift; allowed only with reservation, on what conditions the summary does not say; depth of the car"
+},
+"dry_run": false
+},
+"s9494": {
+"table": "source_value_extractions",
+"extraction_id": 9494,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; floor in front of a lift, length and width"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; floor in front of a lift, length and width"
+},
+"dry_run": false
+},
+"s9495": {
+"table": "source_value_extractions",
+"extraction_id": 9495,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; lift with doors on two adjoining sides; width and depth of the car"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; lift with doors on two adjoining sides; width and depth of the car"
+},
+"dry_run": false
+},
+"s9496": {
+"table": "source_value_extractions",
+"extraction_id": 9496,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; toilet for disabled people; in the drawing it lies between the two rooms with the other toilets, shares walls with them, and is entered by its own door from outside, not through either room"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; toilet for disabled people; in the drawing it lies between the two rooms with the other toilets, shares walls with them, and is entered by its own door from outside, not through either room"
+},
+"dry_run": false
+},
+"s9497": {
+"table": "source_value_extractions",
+"extraction_id": 9497,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; toilet for disabled people; length of the room"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; toilet for disabled people; length of the room"
+},
+"dry_run": false
+},
+"s9498": {
+"table": "source_value_extractions",
+"extraction_id": 9498,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; toilet for disabled people; the other side of the room"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; toilet for disabled people; the other side of the room"
+},
+"dry_run": false
+},
+"s9499": {
+"table": "source_value_extractions",
+"extraction_id": 9499,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; door of a toilet for disabled people"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; door of a toilet for disabled people"
+},
+"dry_run": false
+},
+"s9500": {
+"table": "source_value_extractions",
+"extraction_id": 9500,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; door of a toilet for disabled people"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; door of a toilet for disabled people"
+},
+"dry_run": false
+},
+"s9501": {
+"table": "source_value_extractions",
+"extraction_id": 9501,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; toilet for disabled people; read from the drawing, in centimetres; the text beside it only says 'fitted as indicated'; from the axis of the toilet to the side wall that carries the fixed rail"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; toilet for disabled people; read from the drawing, in centimetres; the text beside it only says 'fitted as indicated'; from the axis of the toilet to the side wall that carries the fixed rail"
+},
+"dry_run": false
+},
+"s9502": {
+"table": "source_value_extractions",
+"extraction_id": 9502,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; toilet for disabled people; read from the drawing, in centimetres; the text beside it only says 'fitted as indicated'; from the wall behind to the front of the toilet"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; toilet for disabled people; read from the drawing, in centimetres; the text beside it only says 'fitted as indicated'; from the wall behind to the front of the toilet"
+},
+"dry_run": false
+},
+"s9503": {
+"table": "source_value_extractions",
+"extraction_id": 9503,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; bathroom with a bath; the size named as the best; the floor is to measure at least 3.8 square metres, which a room of 1.8 by 1.8 m does not reach; length and width"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; bathroom with a bath; the size named as the best; the floor is to measure at least 3.8 square metres, which a room of 1.8 by 1.8 m does not reach; length and width"
+},
+"dry_run": false
+},
+"s9504": {
+"table": "source_value_extractions",
+"extraction_id": 9504,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; bathroom with a bath; the floor is to measure at least 3.8 square metres; any side of the room"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; bathroom with a bath; the floor is to measure at least 3.8 square metres; any side of the room"
+},
+"dry_run": false
+},
+"s9505": {
+"table": "source_value_extractions",
+"extraction_id": 9505,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; door of a bathroom"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; door of a bathroom"
+},
+"dry_run": false
+},
+"s9506": {
+"table": "source_value_extractions",
+"extraction_id": 9506,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; kitchen along one wall; free floor before the fittings; from the front of the fittings to the wall opposite, as drawn"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; kitchen along one wall; free floor before the fittings; from the front of the fittings to the wall opposite, as drawn"
+},
+"dry_run": false
+},
+"s9507": {
+"table": "source_value_extractions",
+"extraction_id": 9507,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; kitchen along one wall; free floor before the fittings; along the fittings, as drawn"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; kitchen along one wall; free floor before the fittings; along the fittings, as drawn"
+},
+"dry_run": false
+},
+"s9508": {
+"table": "source_value_extractions",
+"extraction_id": 9508,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; kitchen along one wall or with two facing rows; the drawing beside the text gives 50 to 90 cm"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; kitchen along one wall or with two facing rows; the drawing beside the text gives 50 to 90 cm"
+},
+"dry_run": false
+},
+"s9509": {
+"table": "source_value_extractions",
+"extraction_id": 9509,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; kitchen with two facing rows, between their fronts"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; kitchen with two facing rows, between their fronts"
+},
+"dry_run": false
+},
+"s9555": {
+"table": "source_value_extractions",
+"extraction_id": 9555,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; width of the landing at the start and at the end of a ramp"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; width of the landing at the start and at the end of a ramp"
+},
+"dry_run": false
+},
+"s9556": {
+"table": "source_value_extractions",
+"extraction_id": 9556,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the Swiss rules, made in 2020, gives it; lift; a preference; the shorter side of the car, as drawn"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, residential buildings and workplaces, as this summary of the Swiss rules, made in 2020, gives it; it names one norm for buildings, and does not say of each measure that it comes from there; lift; a preference; the shorter side of the car, as drawn"
+},
+"dry_run": false
+}
+}

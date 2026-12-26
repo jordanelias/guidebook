@@ -1,0 +1,44 @@
+{
+"s": {
+"table": "source_value_extractions",
+"extraction_id": 9966,
+"was": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; one user of a powered chair with little strength and reach in arms and hands, going through against the way the door swings (the door opens towards the person); a corridor of 180 cm leaves 50 cm beside the door; the same person had no such trouble with 45, 40 and 35 cm, and could not open the door with 30 cm or less; more than 50 cm was not tried; the authors say that this person needs doors that open by themselves"
+},
+"now": {
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; one user of a powered chair with little strength and reach in arms and hands, going through against the way the door swings (the door opens towards the person); a corridor of 180 cm leaves 50 cm beside the door; the same person had no trouble with 45 cm and less trouble with 40 and 35 cm, and could not open the door with 30 cm or less; more than 50 cm was not tried; the authors say that this person needs doors that open by themselves"
+},
+"dry_run": false
+},
+"n": {
+"link_id": 34160,
+"extraction_id": 9966,
+"lens": "icf_code",
+"code": "d445",
+"basis": "heading",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"w": {
+"relation_id": 1330,
+"withdrawn": true,
+"dry_run": false
+},
+"same": {
+"relation_id": 1332,
+"from_extraction_id": 2600,
+"relation": "same_case_as",
+"dry_run": false
+}
+}
