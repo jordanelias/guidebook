@@ -1,0 +1,215 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-30-che-it/work/p1.json",
+ "rows": [
+  {
+   "id": 9511,
+   "ok": true
+  },
+  {
+   "id": 9512,
+   "ok": true
+  },
+  {
+   "id": 9513,
+   "ok": true
+  },
+  {
+   "id": 9514,
+   "ok": true
+  },
+  {
+   "id": 9515,
+   "ok": true
+  },
+  {
+   "id": 9516,
+   "ok": true
+  },
+  {
+   "id": 9517,
+   "ok": true
+  },
+  {
+   "id": 9518,
+   "ok": true
+  },
+  {
+   "id": 9519,
+   "ok": true
+  },
+  {
+   "id": 9520,
+   "ok": true
+  },
+  {
+   "id": 9521,
+   "ok": true
+  },
+  {
+   "id": 9522,
+   "ok": true
+  },
+  {
+   "id": 9523,
+   "ok": true
+  },
+  {
+   "id": 9524,
+   "ok": true
+  },
+  {
+   "id": 9525,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The heading names visual and hearing disability. For a tactile guidance system on the ground sight is the function at issue, yet only b230 (hearing) is linked.",
+     "correct": "add b210 (named_in_text): 'Persone con disabilità visive e uditive'"
+    }
+   ]
+  },
+  {
+   "id": 9526,
+   "ok": true
+  },
+  {
+   "id": 9527,
+   "ok": true
+  },
+  {
+   "id": 9528,
+   "ok": true
+  },
+  {
+   "id": 9529,
+   "ok": true
+  },
+  {
+   "id": 9530,
+   "ok": true
+  },
+  {
+   "id": 9531,
+   "ok": true
+  },
+  {
+   "id": 9532,
+   "ok": true
+  },
+  {
+   "id": 9533,
+   "ok": true
+  },
+  {
+   "id": 9534,
+   "ok": true
+  },
+  {
+   "id": 9535,
+   "ok": true
+  },
+  {
+   "id": 9536,
+   "ok": true
+  },
+  {
+   "id": 9537,
+   "ok": true
+  },
+  {
+   "id": 9538,
+   "ok": true
+  },
+  {
+   "id": 9539,
+   "ok": true
+  },
+  {
+   "id": 9540,
+   "ok": true
+  },
+  {
+   "id": 9541,
+   "ok": true
+  },
+  {
+   "id": 9542,
+   "ok": true
+  },
+  {
+   "id": 9543,
+   "ok": true
+  },
+  {
+   "id": 9544,
+   "ok": true
+  },
+  {
+   "id": 9545,
+   "ok": true
+  },
+  {
+   "id": 9546,
+   "ok": true
+  },
+  {
+   "id": 9547,
+   "ok": true
+  },
+  {
+   "id": 9548,
+   "ok": true
+  },
+  {
+   "id": 9549,
+   "ok": true
+  },
+  {
+   "id": 9550,
+   "ok": true
+  },
+  {
+   "id": 9551,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The insufficient relation is copied from row 9550: its label and quote name missing emergency communication, not what this row says falls short.",
+     "correct": "to_label: 'le informazioni sono spesso esclusivamente acustiche'; relation quote: 'le informazioni sono spesso esclusivamente acustiche'"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Requisiti concreti, Persone con disabilità uditive",
+   "page": 2,
+   "quote": "Introdurre sistemi di allarme e d’emergenza visivi in modo capillare.",
+   "what": "visual fire alarm: visual alarm and emergency systems throughout, DEAF; no row holds 'in modo capillare' for alarms"
+  },
+  {
+   "clause": "Motivazione",
+   "page": 4,
+   "quote": "i sistemi di allarme non sono predisposti per diffondere segnali visivi o tattili",
+   "what": "finding with harm mark for deaf and deafblind people, about the alarm; the words stand only inside the quotes of 9550 and 9551"
+  },
+  {
+   "clause": "Requisiti concreti, Persone con disabilità visive",
+   "page": 4,
+   "quote": "Prevedere informazioni acustiche negli ascensori e in caso d’emergenza.",
+   "what": "acoustic information in an emergency, BLIND; row 9542 files the sentence under the lift only"
+  },
+  {
+   "clause": "Requisiti concreti, Persone con disabilità psichiche, neurodivergenze e disabilità cognitive",
+   "page": 3,
+   "quote": "Creare punti di contatto sicuri e facilmente accessibili.",
+   "what": "safe and easily accessible contact points, MH, NDV, ID"
+  },
+  {
+   "clause": "Requisiti concreti, Persone con disabilità visive e uditive",
+   "page": 3,
+   "quote": "Consentire un orientamento autonomo e una fruizione sicura degli edifici.",
+   "what": "finding one's way without help and using buildings safely, DEAFBLIND; asked again for blind people on p. 4"
+  }
+ ]
+}

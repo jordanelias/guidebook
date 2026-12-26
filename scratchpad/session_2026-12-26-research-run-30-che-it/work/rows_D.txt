@@ -1,0 +1,289 @@
+@a1 1 § 49 stk. 2 nr. 1
+Q Adgangs- og tilkørselsarealerne skal belyses.|Trapper og ramper skal belyses stærkest.
+C {si}; {dk}
+R own
+S T469 q § Trapper og ramper skal belyses stærkest
+L BLIND b210 - § c § brugerne ved egen hjælp § A person who sees little finds steps and slopes only when they are well lit
+L MOB d450 A-STABLE § c § brugerne ved egen hjælp § A person who walks with difficulty must see where the step or slope is
+E The access and driveway areas must be lit. Stairs and ramps must be lit most strongly.
+
+@a2 1 § 49 stk. 2 nr. 2
+Q Adgangsforhold fra vej og parkeringsarealer til ejendommen skal være mindst 1,3 m bredt og med jævn fast belægning.
+C {si}; {dk}
+R own
+S P4 n § 1.3 § m § >= § mindst 1,3 m
+S T194 q § jævn fast belægning
+{Dw}
+E Access from the road and parking areas to the property must be at least 1.3 m wide and have an even, firm surface.
+
+@a3 1 § 49 stk. 2 nr. 3
+Q Niveauforskelle i adgangsarealet skal udlignes i terræn eller ved rampe, der kan suppleres med trin med en stigning på højst 0,15 m og en grund på mindst 0,3 m.
+C {si}; {dk}
+R own
+S T140 q § skal udlignes i terræn eller ved rampe
+S P71 n § 0.15 § m § <= § højst 0,15 m § steps that stand beside a ramp and never replace it
+S P70 n § 0.3 § m § >= § mindst 0,3 m § steps that stand beside a ramp and never replace it
+{Dr}
+L MOB d450 A-STABLE § c § trin § A person who walks with difficulty may need the steps to be low and deep
+E Differences of level in the access area must be evened out in the terrain or by a ramp, which may be supplemented by steps with a rise of at most 0.15 m and a going of at least 0.3 m.
+
+@a3b 1 § 49 stk. 2 nr. 3
+Q For hver ende af rampen skal der være en vandret plads på mindst 1,3 x 1,3 m.
+C {si}; at each end of a ramp, length and width; {dk}
+R own
+S P35 n § 1.3 § m § >= § mindst 1,3 x 1,3 m
+{Dw}
+E At each end of the ramp there must be a level area of at least 1.3 x 1.3 m.
+
+@a5 1 § 49 stk. 2 nr. 5
+Q Gribeegnede håndlister skal opsættes i en højde på ca. 0,8 m i begge sider af ramper og trapper.
+C {si}; {dk}
+R own
+S P32 n § 0.8 § m § = § ca. 0,8 m § about this height, on ramps and stairs
+S T134 q § i begge sider af ramper og trapper
+{Ds}
+E Handrails that can be gripped must be put up at a height of about 0.8 m on both sides of ramps and stairs.
+
+@a6 1 § 49 stk. 2 nr. 6
+Q Gangarealerne til bebyggelsen skal anlægges med markant taktil adskillelse til andre trafikformer.
+C {si}; {dk}
+R own
+S T332 q § markant taktil adskillelse til andre trafikformer
+L BLIND b210 A-TACTILE § c § taktil adskillelse § A person who does not see tells by foot or cane where the way for walking ends
+E The walking areas to the buildings must be laid out with a marked tactile separation from other forms of traffic.
+
+@a7 1 § 49 stk. 2 nr. 7
+Q Ovenfor trapper skal der udføres et belægningsskift i farve og følbarhed 0,90 m før trappens begyndelse.|markeres med kontrastfarve.
+C {si}; {dk}
+R own
+S P73 n § 0.90 § m § = § 0,90 m før trappens begyndelse § at the top of stairs; the change of surface is made 0.90 m before the stair begins, and how deep it is the rule does not say
+S T381 q § markeres med kontrastfarve
+L BLIND b210 A-TACTILE § c § belægningsskift i farve og følbarhed § A person who sees little or nothing is warned of the stair by foot, cane or colour
+E Above stairs a change of surface in colour and feel must be made 0.90 m before the stair begins. The outermost part of treads and step edges must be marked with a contrasting colour.
+
+@b1 2 § 51 stk. 2 nr. 1
+Q Ved alle yderdøre skal der være niveaufri adgang til bygningen.|herunder til elevatorer i bygningens adgangsetage.
+C every outer door, escape, garden, balcony and terrace doors on the ground floor and doors to shared roof terraces reached by a lift included; differences of level are taken up outside the building; {dk}
+R own
+S T022 q § Ved alle yderdøre skal der være niveaufri adgang til bygningen
+{Dr}
+E At all outer doors there must be level access to the building. Any differences of level must be dealt with in the access area outside the building, including those to lifts on the building's entrance floor.
+
+@b2 2 § 51 stk. 2 nr. 2
+Q Uden for yderdøre skal der være et vandret, fast og plant areal på 1,5 m x 1,5 m målt fra dørens hængselside.|yderligere 20 cm langs bygningsfacaden.
+C level, firm and even area outside outer doors, length and width, measured from the hinge side of the door; where the door opens outwards, 20 cm more along the front of the building; {dk}
+R own
+S P48 n § 1.5 § m § = § 1,5 m x 1,5 m
+{Dw}
+E Outside outer doors there must be a level, firm and even area of 1.5 m x 1.5 m measured from the hinge side of the door. Where the door opens outwards, there must be a further 20 cm along the front of the building in the access way.
+
+@b3 2 § 51 stk. 2 nr. 3
+Q Dørtrin må højst være 2,5 cm.
+C outer doors, escape, garden, balcony and terrace doors on the ground floor and doors to shared roof terraces reached by a lift included; {dk}
+R own
+S P24 n § 2.5 § cm § <= § højst 2,5 cm
+{Dt}
+E Door sills may be at most 2.5 cm.
+
+@b4 2 § 51 stk. 2 nr. 5
+Q Arealet ud for yderdøre skal markeres taktilt eller ved anden farve end den omkringliggende belægning.
+C area outside outer doors; {dk}
+R own
+S T450 q § markeres taktilt eller ved anden farve
+{Db}
+E The area outside outer doors must be marked by touch or by a colour other than that of the surrounding surface.
+
+@b5 2 § 51 stk. 3
+Q For fritliggende enfamiliehuse er der alene krav om forberedelse til niveaufri adgang ved én af bygningens yderdøre i stueetagen.
+C detached one-family homes, Denmark; one outer door on the ground floor
+R own
+S T022 q § forberedelse til niveaufri adgang ved én af bygningens yderdøre
+L MOB d465 A-REACH § c § niveaufri adgang § A person who uses a wheelchair can later get in without rebuilding
+E For detached one-family homes the only requirement is that level access be prepared for at one of the building's outer doors on the ground floor.
+
+@b6 2 § 52
+Q Yderdøre skal have en fri passagebredde på mindst 0,77 m.
+C outer doors, escape, garden, balcony and terrace doors on the ground floor included; {df}
+R own
+S P9 n § 0.77 § m § >= § mindst 0,77 m
+{Dw}
+E Outer doors must have a clear passage width of at least 0.77 m.
+
+@b7 2 § 52
+Q På den side af døren, der åbner imod personen, skal der være mindst 0,50 m ved siden af døren modsat hængselsiden.
+C outer doors, on the side where the door opens towards the person; {df}
+R own
+S P30 n § 0.50 § m § >= § mindst 0,50 m
+{Dw}
+E On the side of the door that opens towards the person, there must be at least 0.50 m beside the door opposite the hinge side.
+
+@c1 2 § 56 nr. 1
+Q Der er direkte og uhindret adgang til elevatorer, beboelsesenheder og funktioner i erhvervsbyggerier samt til fællesarealer, herunder udendørs opholdsarealer på etagerne.
+C {cm}; {dk}
+R own
+S T048 q § direkte og uhindret adgang
+{Dr}
+E There is direct and unhindered access to lifts, dwelling units and functions in commercial buildings and to shared areas, including outdoor places to stay on the floors.
+
+@c2 2 § 56 nr. 2
+Q De har en tilstrækkelig bredde i forhold til anvendelsen, og skal kunne passeres uhindret i deres fulde bredde. Den fri bredde skal være mindst 1,30 m.
+C {cm}: lobbies, corridors, access galleries, the place before lifts, ramps and landings; free over their full width; {dk}
+R own
+S P4 n § 1.30 § m § >= § mindst 1,30 m
+{Dw}
+E They are wide enough for their use and must be passable without hindrance over their full width. The clear width must be at least 1.30 m.
+
+@c3 2 § 56 nr. 3
+Q De er markeret ved forskellige materialer, farver eller belysning.
+C {cm}; {dk}
+R own
+S T028 q § markeret ved forskellige materialer, farver eller belysning
+{Db}
+E They are marked by different materials, colours or lighting.
+
+@d1 3 § 56 nr. 4
+Q Eventuelle niveauspring og højdeforskelle skal udlignes med ramper.|for hver ende af rampen.
+C {cm}; at each end of a ramp, length and width; {dk}
+R own
+S P35 n § 1.30 § m § >= § mindst 1,30 m x 1,30 m
+{Dw}
+E Any changes and differences of level must be evened out with ramps. Ramps may not be made with a gradient greater than 1:20 (5 cm per m), and there must be a level area of at least 1.30 m x 1.30 m at each end of the ramp.
+
+@d2 3 § 56 nr. 4
+Q Ramper skal forsynes med håndlister i begge sider.|kan håndlister udelades.
+C {cm}; {dk}; rails may be left out on ramps of 1:25 or gentler
+R own
+S T134 q § Ramper skal forsynes med håndlister i begge sider
+{Ds}
+E Ramps must be fitted with handrails on both sides. On ramps with a gradient of 1:25 (4 cm per m) or less, handrails may be left out.
+
+@d3 3 § 56 nr. 5
+Q Døre i fælles adgangsveje skal have en fri passagebredde på mindst 0,77 m.
+C doors in a {cm}; {dk}
+R own
+S P9 n § 0.77 § m § >= § mindst 0,77 m
+{Dw}
+E Doors in shared access ways must have a clear passage width of at least 0.77 m.
+
+@d4 3 § 56 nr. 5
+Q På den side af døren, der åbner imod personen, skal der være mindst 0,50 m ved siden af døren modsat hængselsiden.
+C doors in a {cm}, on the side where the door opens towards the person; {dk}
+R own
+S P30 n § 0.50 § m § >= § mindst 0,50 m
+{Dw}
+E On the side of the door that opens towards the person, there must be at least 0.50 m beside the door opposite the hinge side.
+
+@d5 3 § 56 nr. 6
+Q Dørtrin må maksimalt være 2,50 cm i højden.
+C doors in a {cm}; {dk}
+R own
+S P24 n § 2.50 § cm § <= § maksimalt 2,50 cm
+{Dt}
+E Door sills may be at most 2.50 cm high.
+
+@e1 3 § 57 nr. 1
+Q Trappens fri bredde er mindst 1,0 m, og den fri højde målt i trappens ganglinje er mindst 2,10 m.
+C stairs in shared ways of a building; {ok}; {dk}
+R own
+S P72 n § 1.0 § m § >= § mindst 1,0 m
+S P11 n § 2.10 § m § >= § mindst 2,10 m § measured along the line on which people walk
+L MOB d450 A-STABLE § c § lette og sikre at gå på § It decides whether a person who walks with difficulty, or with a helper beside them, can use the stair
+E The clear width of the stair is at least 1.0 m, and the clear height measured along the walking line of the stair is at least 2.10 m.
+
+@e2 3 § 57 nr. 2
+Q Trappens stigning (lodrette højde på trinnet) må ikke være større end 0,18 m.
+C stairs in shared ways of a building; {ok}; {dk}
+R own
+S P71 n § 0.18 § m § <= § ikke større end 0,18 m
+L MOB d450 A-STABLE § c § lette og sikre at gå på § Lower steps are easier for a person who walks with difficulty
+E The rise of the stair (vertical height of the step) must not be greater than 0.18 m.
+
+@e3 3 § 57 nr. 3
+Q Grunden (trinnets vandrette dybde) på ligeløbs-, kvartog halvsvingstrapper ikke er mindre end 0,28 m. I beboelsesbygninger dog mindst 0,25 m.
+C straight, quarter-turn and half-turn stairs in shared ways of a building; {ok}; {dk}
+R own
+S P70 n § 0.28 § m § >= § ikke mindre end 0,28 m § not residential buildings, where 0.25 m is enough
+S P70 n § 0.25 § m § >= § mindst 0,25 m § residential buildings
+L MOB d450 A-STABLE § c § lette og sikre at gå på § A deeper step gives a person who walks with difficulty a surer hold
+E The going (the horizontal depth of the step) of straight, quarter-turn and half-turn stairs is not less than 0.28 m. In residential buildings, however, at least 0.25 m.
+
+@e4 3 § 57 nr. 4
+Q På spindel- og vindeltrapper må grunden ikke være mindre end 0,20 m.
+C spiral and helical stairs in shared ways of a building; {ok}; {dk}
+R own
+S P70 n § 0.20 § m § >= § ikke mindre end 0,20 m
+L MOB d450 A-STABLE § c § lette og sikre at gå på § A deeper step gives a person who walks with difficulty a surer hold
+E On spiral and helical stairs the going must not be less than 0.20 m.
+
+@f1 3 § 58 nr. 1
+Q Højden på værn eller rækværker er mindst 1,0 m.
+C guards of corridors, balconies, galleries, roof terraces and other raised places; {ok}; {dk}
+R own
+S P117 n § 1.0 § m § >= § mindst 1,0 m
+E The height of guards or railings is at least 1.0 m.
+
+@f2 3 § 58 nr. 2
+Q Højden på værn ved trapper og ramper er mindst 0,80 m og over trappereposser er mindst 0,90 m.
+C {ok}; measured above the front edges of the steps, the ramp or the floor; {dk}
+R own
+S P117 n § 0.80 § m § >= § mindst 0,80 m § guards of stairs and ramps
+S P117 n § 0.90 § m § >= § mindst 0,90 m § guards of stair landings
+E The height of guards at stairs and ramps is at least 0.80 m and above stair landings at least 0.90 m.
+
+@f3 3 § 58 nr. 3
+Q Højden på værn ved trapper med bredere lysning end 0,30 m, altangange og luftsluser er mindst 1,20 m.
+C guards of stairs with an open well wider than 0.30 m, of access galleries and of open-air lobbies; {ok}; {dk}
+R own
+S P117 n § 1.20 § m § >= § mindst 1,20 m
+E The height of guards at stairs with a well wider than 0.30 m, at access galleries and at open-air lobbies is at least 1.20 m.
+
+@f4 3 § 58 nr. 5
+Q Håndlister skal være nemme at gribe om og holde fast i.
+C corridors, stairs and ramps in shared ways of a building; {ok}; {dk}
+R own
+S T134 q § nemme at gribe om og holde fast i
+L MOB d450 A-STABLE § c § holde fast i § A person who walks with difficulty leans on the rail
+L - d445 - § c § nemme at gribe om § A weak hand must be able to close round the rail
+E Handrails must be easy to grip and to hold on to.
+
+@f5 3 § 59
+Q Værn skal udføres, så den indbyrdes afstand mellem alle typer balustre, både lodrette og vandrette ikke giver anledning til personskader.|klemme mellem balustre.
+C guards in shared ways of a building and at raised places; {dk}
+R own
+S T411 q § børn ikke må kunne klatre på værnet eller komme i klemme mellem balustre
+E Guards must be made so that the distance between balusters of all types, both vertical and horizontal, does not give rise to injury. In this connection particular regard must be had to children not being able to climb the guard or get caught between balusters.
+
+@g1 4 § 61 stk. 1
+Q Gange, trapper og ramper i fælles adgangsveje, hvor der ikke er opsat værn, skal forsynes med håndlister i begge sider|Håndlister skal føres ubrudt forbi repos og afsluttes vandret.
+C corridors, stairs and ramps in shared ways where no guard is put up, with regard to the building's design and use; {dk}
+R own
+S T134 q § føres ubrudt forbi repos og afsluttes vandret
+{Ds}
+L BLIND b210 A-TACTILE § c § føres ubrudt forbi repos § A person who does not see follows the rail by hand and feels where the stair ends
+E Corridors, stairs and ramps in shared access ways where no guard has been put up must be fitted with handrails on both sides, with regard to the building's design and use. The handrails must be easy to grip and to hold on to. Handrails must be carried unbroken past landings and end horizontally.
+
+@g2 4 § 61 stk. 2
+Q Håndlister skal opsættes i en højde på ca. 0,80 m.
+C corridors, stairs and ramps in shared ways of a building where no guard is put up; about this height; {dk}
+R own
+S P32 n § 0.80 § m § = § ca. 0,80 m
+{Ds}
+E Handrails must be put up at a height of about 0.80 m.
+
+@g3 4 § 62 stk. 1
+Q I offentligt tilgængelige bygninger med en borgerrettet servicefunktion, skal væsentlig information om orientering i og brug af bygningen være letlæselig og letforståelig.
+C buildings open to the public that serve citizens, Denmark; at the entrance and at toilets, lifts, stairs and main corridors
+R own
+S T086 q § letlæselig og letforståelig
+L BLIND b210 - § c § letlæselig § A person who sees little needs print that is easy to read
+L ID b117 A-PLAIN § c § letforståelig § A person who understands slowly needs plain wording and signs
+E In buildings open to the public with a service function for citizens, essential information on finding one's way in and using the building must be easy to read and easy to understand.
+
+@g4 4 § 62 stk. 3
+Q Informationen skal, under hensyn til bygningens anvendelse, være i form af punktskrift, lyd, piktogrammer, skrift og grafik i relief og ledelinjer.
+C buildings open to the public that serve citizens, Denmark, with regard to the building's use; at the entrance and at toilets, lifts, stairs and main corridors
+R own
+S T128 q § punktskrift, lyd, piktogrammer, skrift og grafik i relief og ledelinjer
+S T221 q § punktskrift
+L BLIND b210 A-NOSIGHT § c § punktskrift, lyd § A person who does not see reads by hand or listens
+E The information must, with regard to the building's use, be in the form of braille, sound, pictograms, writing and graphics in relief, and guide lines.
