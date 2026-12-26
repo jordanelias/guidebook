@@ -6,6 +6,8 @@ rs = [json.loads(l) for l in open(f"scratchpad/{S}/refusals.jsonl")]; done = {r[
 def how(x):
     s = x["sentence"]
     if "WITHHELD-FOR-OWNER" in s: return ["waived", "--reason", "The refusal was right: a finding withheld for the owner is not disposed by a run; the adjudicator's view stands in qc-report.md."]
+    if "subjective_rating" in s: return ["waived", "--reason", "The refusal was right: no such kind of measurement exists; the cell was left empty and the want of one is in issues.jsonl."]
+    if "convergence_assessment.convergence_id" in s: return ["waived", "--reason", "The migration was started at the working copy, which held the rows already, because the path variable was still set; it rolled back whole and ran on the real file."]
     if "add-gap: open gap" in s: return ["retried"]
     if s in PROBE: return ["waived", "--reason", "A verb or tool tried out on a throwaway copy."]
     return ["retried"]
