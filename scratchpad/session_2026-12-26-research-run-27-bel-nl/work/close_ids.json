@@ -1,0 +1,38 @@
+{
+"c1249": {
+"closed": "GAP-1249",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 15:23",
+"resolved_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"resolution_kind": "reason",
+"resolution_ref": "The form was held as a translation and was typed first, as the refusal asks; the call then succeeded.",
+"dry_run": false
+},
+"c1250": {
+"closed": "GAP-1250",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 15:23",
+"resolved_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"resolution_kind": "reason",
+"resolution_ref": "A dash is no comparator; the cell was corrected and the call succeeded.",
+"dry_run": false
+},
+"c1251": {
+"closed": "GAP-1251",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 15:23",
+"resolved_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"resolution_kind": "reason",
+"resolution_ref": "The flag names the translation it replaces; the call was corrected and succeeded.",
+"dry_run": false
+},
+"c1252": {
+"closed": "GAP-1252",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 15:23",
+"resolved_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"resolution_kind": "reason",
+"resolution_ref": "A trial call on a throwaway copy lacked the name of the topic; it was given and the call ran.",
+"dry_run": false
+}
+}

@@ -20,3 +20,14 @@ Figures of ramp slope (3), turning circle (5), door width (9) and threshold heig
 - `work/qc_rows.json`: {"rows": [...]}, made with `one(id)` of `work/export.py`: every live row of this run still preliminary at the end, and every older figure whose read cells you changed.
 - `qc_apply.py` run with no failures.
 Final message, under 150 words: decisions by count, the gravest thing you corrected, anything only the owner can answer. Plain language in every text a reader may see. You have about 15 minutes; leave out what does not matter to a reader of the guidebook.
+
+**State you find.** All live answers on quantities 3, 5, 9 and 24 are already withdrawn on the scratch copy (`work/before_2.json` keeps them), so figures there are free to be corrected; do not run `recompute.py`. The author works all of them out again after you.
+
+**What the author found after the critic (to weigh, not to follow).** Adversarial pass 55 or as numbered in `adversarial_passes`; the critic is of another model.
+- K02 (ten answers left behind) and C04 (no NO-MATCH recorded): both right. C04 is mended on the scratch copy; K02 will be when the author works out all answers. Population grades for the two new sources were added after the critic (`work/grades.py`).
+- 408 links with REF-00468: the study measured wheelchairs, their floor space, turning, doors, ramps and reach. For each of the 26 quantities ask whether it says anything of it. Where it does not, the link should stand without a connecting source (thin): `retire-lens-link` and `add-lens-link`, in bulk by quantity from a list you write out by reading. The one reason for all of them was copied by abbreviation; reword it where it does not fit (edge protection, floor slope, parking distance).
+- 1114, 900 mm: the owner's OD-180 and the engine's treatment of a point (GAP-1138) were weighed in runs 22 to 26. Is a condition row on 7509 (the door of a public toilet) right, and would the engine still answer? If it would leave the cell without an answer, say so and leave it.
+- `has_unverified_sources`: as findings 1050, 1063, 1078 and 1100 before, all rejected; GAP-1144.
+- R1 and the leads: the Belgian Disability Forum's draft of 2023 on article 9 (`https://bdf.belgium.be/media/static/files/import/werkdocumenten/art.09-toegankelijkheid-2023-11-08.odt`, listed by search 680, 404 on 2026-12-26) wants an `add-candidate`; `amend-search --append-note` on 678 for the query shape.
+- REF-00995's title and pages: is there a verb (`correct-source` takes only what a saved payload gives)? If none, by hand within the plan or a line in `issues.jsonl`.
+- 988 and gate 18 are value session 2's: correct by the source.

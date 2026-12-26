@@ -58,7 +58,8 @@
    6361,
    6633,
    7212,
-   7219
+   7219,
+   8623
   ],
   "n_findings_left_out": 0,
   "excluded_unusable": [],
@@ -95,12 +96,12 @@
   "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
   "gates": [
    {
-    "gate_id": 18,
+    "gate_id": 22,
     "verdict": "QUESTION",
     "trigger_tier": null,
     "binds": false,
     "question": true,
-    "why": "No threshold at all is better still: the British handbook asks for that first. Where there is one, the American rule allows 13 mm. An Australian rule for homes takes a level one, one of 5 mm with a rounded or bevelled edge, or a short ramp, and allows 15 mm at an outside door where these would let water in. Even a low threshold may be a barrier. In an American study of people in wheelchairs and on scooters, 44 percent of the tries at pushing through a door with a threshold of 6 mm took the greatest effort or failed, against 6 percent at a door with none; that door was also narrower and had a closer, so the threshold's own part is not known. In a Danish test one of 25 mm stopped three of ten people in wheelchairs and one of ten with a rollator. The French association of disabled people APF warns that a small one can catch what is fitted under a wheelchair."
+    "why": "No threshold at all is better still: the British handbook asks for that first. Where there is one, the American rule allows 13 mm, with the part above 6.4 mm bevelled. An Australian rule for homes takes a level one, one of 5 mm with a rounded or bevelled edge, or a short ramp, and allows 15 mm at an outside door where these would let water in. Even a low threshold may be a barrier. In an American study of people in wheelchairs and on scooters, 44 percent of the tries at pushing through a door with a threshold of 6 mm took the greatest effort or failed, against 6 percent at a door with none; in pulling it was 18 percent against 11. The door with the threshold was also narrower and had a closer, so the threshold's own part is not known. In a Danish test one of 25 mm stopped three of ten people in wheelchairs and one of ten with a rollator. The French association of disabled people APF warns that a small one can catch what is fitted under a wheelchair."
    }
   ],
   "convergence": {
@@ -135,8 +136,8 @@
   },
   "confidence": null,
   "gap_register_id": null,
-  "specification_id": 156,
-  "convergence_id": 156,
+  "specification_id": 179,
+  "convergence_id": 179,
   "source_records": [
    {
     "ref_id": "REF-00987",

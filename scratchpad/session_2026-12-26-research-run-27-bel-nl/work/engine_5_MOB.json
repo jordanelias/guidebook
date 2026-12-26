@@ -102,9 +102,7 @@
   ],
   "non_anchoring_on_tier": [],
   "needs_population_assessment": [
-   "REF-01234",
-   "REF-01252",
-   "REF-01253"
+   "REF-01234"
   ],
   "tier_inconsistent": [],
   "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
@@ -173,8 +171,8 @@
   },
   "confidence": null,
   "gap_register_id": null,
-  "specification_id": 151,
-  "convergence_id": 151,
+  "specification_id": 174,
+  "convergence_id": 174,
   "source_records": [
    {
     "ref_id": "REF-00139",
@@ -483,7 +481,7 @@
     "grain": "code",
     "grain_why": "default map",
     "scale_directness": "NON-ANCHORING",
-    "population_directness": "NOT_ASSESSED",
+    "population_directness": "PARTIAL",
     "conditioning": "NON-ANCHORING",
     "conditioning_before_tier_gate": "NON-ANCHORING",
     "tier_consistent": true
@@ -495,7 +493,7 @@
     "grain": "code",
     "grain_why": "default map",
     "scale_directness": "NON-ANCHORING",
-    "population_directness": "NOT_ASSESSED",
+    "population_directness": "PROXY",
     "conditioning": "NON-ANCHORING",
     "conditioning_before_tier_gate": "NON-ANCHORING",
     "tier_consistent": true

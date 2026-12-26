@@ -1,0 +1,37 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-27-bel-nl",
+ "artifact": "sessions/session_2026-12-26-research-run-27-bel-nl.md",
+ "doctrine_sha": "b2cdb4e8",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-27-bel-nl.md",
+   "reason": "The record covers one research run: eight searches planned, run and logged before anything was admitted, three sources read whole and judged, twenty-three live answers worked out again, every row read by another instance, one independent critic of another model (adversarial pass 55), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first migration went out with two blocking checks red (ten live answers not worked out again, no word on a missing DOI for the two new sources); both are mended in the second."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The critic did not reach run 26's repairs; the adjudicator read every change to an existing row and only counted the new rows."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Six cells were changed by hand and logged: four markers on worked-out answers, two of them on answers since replaced, and the title and pages of one source."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Two questions shown beside answers were reworded in a reader's words after the adjudication and were not read again."
+  }
+ ],
+ "bias_direction": "All rows come from public bodies writing for wheelchair users above all; deaf and blind people stand in them mainly through the report to the Flemish rule, and no text by an organisation of disabled people was read.",
+ "independent_reviewer_counterclaim": "The strongest objection was that ten live answers did not account for the new figures while the comparison said that nothing differed; it was right and is mended.",
+ "verdict": "DEVIATION-LOGGED"
+}

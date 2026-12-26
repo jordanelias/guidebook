@@ -1,7 +1,7 @@
 """After preserve_transcripts.py and before a commit: masks provider mail addresses in the copies to be committed; every line stays valid JSON."""
 import glob, json, re
 S = open("scratchpad/CURRENT").read().strip()
-A = re.compile(r"[\w.%+-]+@(?:gmail|outlook|hotmail|yahoo)\S{0,2}\.[a-z]+")
+A = re.compile(r"[\w.%+-]+@(?:gmail|outlook|hotmail|yahoo|uzleuven)\S{0,2}\.[a-z]+")
 for f in glob.glob("transcripts/harness_f443a764*/**/*.jsonl", recursive=True) + glob.glob(f"scratchpad/{S}/*.jsonl"):
     out, bad = [], 0
     for l in open(f, encoding="utf8"):

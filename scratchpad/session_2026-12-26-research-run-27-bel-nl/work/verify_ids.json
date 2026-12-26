@@ -3634,11 +3634,6 @@
 "status": "reviewed",
 "dry_run": false
 },
-"rv4584": {
-"translation_id": 4584,
-"status": "reviewed",
-"dry_run": false
-},
 "v8711.end": {
 "extraction_id": 8711,
 "field": "extraction_status",
@@ -3710,6 +3705,27 @@
 "rv4596": {
 "translation_id": 4596,
 "status": "reviewed",
+"dry_run": false
+},
+"rv4584": {
+"translation_id": 4584,
+"status": "reviewed",
+"dry_run": false
+},
+"v988.qc_read": {
+"extraction_id": 988,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v8604.end3": {
+"extraction_id": 8604,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
 "dry_run": false
 }
 }

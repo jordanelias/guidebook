@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 DB = os.environ["GUIDEBOOK_DB_PATH"]; Q = os.environ["Q"]; os.chdir(R); r = Run("recompute_ids"); BF = W + "/" + sys.argv[2]
 con = lambda: sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
 COLS = "state,marker,tier_basis,value_min,value_max,value_unit,value_note,value_notations,has_unverified_sources,all_sources_disqualified,regulatory_stratum_only,code_floor_only,rests_on_proxy_inference,derivation_paths,falsification_condition,functional_basis,design_scale,confidence_dimensions_present,confidence_dimensions_absent,confidence_synthesis_basis,gap_register_id,derivation_rationale,cultural_claim_anchor".split(",")
-WHICH = "(parameter_id=3 or (parameter_id in (5,9,24) and (identity_code='MOB' or icf_code='d465' or needs_code='A-REACH')))"
+WHICH = "parameter_id in (3,5,9,24)"  # every live answer of a quantity must account for every figure held (check K02), whatever its group
 def snap():
     c = con(); o = {}
     for i, p, a, b, n, *v in c.execute(f"select specification_id,parameter_id,identity_code,icf_code,needs_code,{','.join(COLS)} from specifications where retired_at is null and {WHICH}"):
