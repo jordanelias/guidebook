@@ -19,21 +19,20 @@ If either prints any line, or cannot be read, stop: say which pull request waits
 and write nothing. Otherwise take your own branch, whatever branch the session was given (this file is the permission):
 `git switch -c claude/research-run-$(date -u +%Y%m%d-%H%M) origin/main`, and run `bash .claude/hooks/ensure-deps.sh`.
 
-**1. Open.** `/session-open research-run-<what it takes>`. Copy the database to a scratch file and give `GUIDEBOOK_DB_PATH` on every
+**1. Open.** `python3 scripts/db.py next-run` only reads: run it to learn what the run takes, then
+`/session-open research-run-<number from your brief>-<what it takes>`. Copy the database to a scratch file and give `GUIDEBOOK_DB_PATH` on every
 call (`CLAUDE.md` section 4). **Claim the run before anything else:** commit the new session folder and `git push -u origin HEAD`;
 this is what step 0 of the next run sees. Push each later checkpoint too, so the claim stays fresh: one untouched for three
 hours is taken for abandoned. Read `db.py issues --open --match <verb>` for the verbs the run will use (`add-extraction`, `add-lens-link`,
 `add-alias`, `add-candidate`, `log-search`, `relate-extraction`, `record-translation`), not the whole list. Look a table's columns up before
 the first SELECT on it:
 `python3 -c "import sqlite3,sys;print([r[1] for r in sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True).execute('select * from pragma_table_info(?)',(sys.argv[1],))])" <table>`.
-Then run
-`/refresh-dashboard`, so that the owner's page shows everything merged before this run.
 
 **2. Take the work.** `python3 scripts/db.py next-run`. It is derived from the search log; nobody keeps a list. In this order:
 
 - clear_first: phrases never adjudicated are adjudicated (`db.py adjudicate-term`). Then the one source named is retrieved whole and
   read against every parameter (`/run-pipeline from-evidence <ref_id>`): figures `only skimmed` are checked against the full text and their method amended,
-  an open follow-up is resolved. A text that cannot be had takes `amend-source --field processing_blocked_reason`, and leaves the list.
+  an open follow-up is resolved. A text that cannot be had takes `amend-source --field processing_blocked_reason --replacement no-full-text` (`paywalled` where payment bars it), and leaves the list.
 - `items`: the run's own work. unread_leads are candidates already found for a topic; settle those before searching for more.
   A kind of search that no engine will serve is logged as deferred with the reason, and work from if_blocked is taken in its place; the
   queue then puts the item behind the others and tries it again later. Name anything under given_up in the record.
@@ -71,7 +70,12 @@ topic, not read.
 **5. Finish what is admitted** (`run-pipeline` sections 3 and 4, and 5 for links and conflicts between figures). Nothing admitted is left for the next run. In this routine:
 
 - No determination, no rendered page, no economics.
-- A parameter's direction is set only from a source that states it, never from an inference. If none does, leave it empty.
+- A parameter's direction is set only from a source that states it (`set-parameter-direction --ref-id`), never from an
+  inference; if none does, it stays empty. Before the critic, go through the sentences this run recorded for each parameter
+  that has none: one saying that wider, lower, gentler or lighter is better for disabled people states it. A stored reason
+  that begins "No direction is set" was true on its date only. A rule that only sets a least or a most value does not state
+  one. A direction cannot be changed once set: use `--dry-run`, and have the second reader confirm the sentence first. If
+  another source says the opposite for some group, record `contested`, with both groups and both sources in the reason.
 - A commissioned report that no one outside its authors reviewed is `grey` unless a disability institute published it
   (`governance/glossary.md`, **grey**). A disability institute's report is tier 2, filed as other
   disability organisations' guidance is (`standard_eb`), with a note that it is a research report (OD-175). A disability organisation's letter, policy

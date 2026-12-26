@@ -821,6 +821,8 @@ P-14 already do.
 
 ## (b) Questions only the owner can answer
 
+**The labels OD-184 to OD-188 below were never registered and now name other questions in the ledger. For the current questions read `workplan/2026-12-25-resume/PLAN.md`, section 6.**
+
 Highest number registered: OD-183 (the pull-request audit, #327: does `multilingual-research` stay). The five below are labelled OD-184 to OD-188
 here, are not registered, and take the next free numbers when put to the owner (the dashboard pull request, #329,
 registers OD-184). Looked up

@@ -10782,3 +10782,31 @@ SUPERSEDES: "Owner instruction 2026-12-25 (second)" as to research: its CONDITIO
 CONDITION: the orchestrating session after the review it was told to commission.
 ACTION: Commission the Opus review, act on it, resume research runs.
 DATE: 2026-12-25 — owner instruction, in session.
+
+## Registration 2026-12-25 — OD-186 to OD-191, put by the resume plan and its critic
+
+From `workplan/2026-12-25-resume/PLAN.md`, section 6, where each has its default while unanswered. The figures are that day's; `db.py next-run` and the database give today's.
+
+- **OD-186. Shall some sessions turn what is recorded into values now, or only when everything has been searched once?** You ruled "cover everything once first". That is some hundreds of research runs before any value is shown. Recommendation: after every five research runs, one session takes the parameters with most evidence, door width first, through to a value for you to look at. Default: no value is written.
+
+OD-186 STATUS: REFERRED BACK TO THE OWNER
+
+- **OD-187. Where no source says which way is better, may we say it ourselves?** Rules give "a door at least 85 cm wide" and do not say that wider is better, and until a direction is recorded no value can be shown. Recommendation: yes, where every rule found sets the limit on the same side and no source says the opposite, with the reason written and marked as our judgment; where a source says the opposite for some people, record that the groups differ and show no single value. Default: only from a source.
+
+OD-187 STATUS: REFERRED BACK TO THE OWNER
+
+- **OD-188. Is a country or topic covered when its sources were found, or when they were read?** Some count as covered with their national building rules found and unread. Recommendation: every third run reads what was found and searches almost nothing, national codes and disabled people's own work first; the first pass takes longer. Default: found is enough, and run 19 reads codes in any case.
+
+OD-188 STATUS: REFERRED BACK TO THE OWNER
+
+- **OD-189. Shall your e-mail address be removed from what is already public?** The audit of 25 December reports it in files on `main`; new copies are blocked. Removing it from today's files is simple; removing it from the history means rewriting the repository, which breaks existing links to commits. Recommendation: remove it from today's files and leave the history. Default: nothing is touched.
+
+OD-189 STATUS: REFERRED BACK TO THE OWNER
+
+- **OD-190. Will you make GitHub refuse a merge whose tests fail?** Six changes went in with failing checks. It is a setting only you can change (Settings, Branches, a rule for `main` that requires status checks). Recommendation: yes. Default: the merging session looks each time.
+
+OD-190 STATUS: REFERRED BACK TO THE OWNER
+
+- **OD-191. May a statement about what a building must provide be marked verified, as a figure can?** Today none can: every such statement stays preliminary even where its source was read whole and a second reader checked it, so a source holding only such statements never counts as covered. Recommendation: yes, once the second reader is shown the statement's words and the provision it is filed under (today the check compares neither). Default: they stay preliminary.
+
+OD-191 STATUS: REFERRED BACK TO THE OWNER
