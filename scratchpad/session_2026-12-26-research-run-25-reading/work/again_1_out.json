@@ -1,0 +1,456 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-25-reading/work/again_1.json",
+ "rows": [
+  {
+   "id": 22,
+   "ok": true
+  },
+  {
+   "id": 23,
+   "ok": true
+  },
+  {
+   "id": 7825,
+   "ok": true
+  },
+  {
+   "id": 7826,
+   "ok": true
+  },
+  {
+   "id": 7827,
+   "ok": true
+  },
+  {
+   "id": 7829,
+   "ok": true
+  },
+  {
+   "id": 7838,
+   "ok": true
+  },
+  {
+   "id": 7839,
+   "ok": true
+  },
+  {
+   "id": 7851,
+   "ok": true
+  },
+  {
+   "id": 7864,
+   "ok": true
+  },
+  {
+   "id": 7875,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out R307.8.3: where audible beaconing is used, the locator tone during the pedestrian change interval of the called phase shall be increased in volume, so the cap of 5 dBA does not hold then. The sister row 7882 carries its exception.",
+     "correct": "push button for people on foot at a street crossing; new or altered; the tone by which the button is found, louder than the sound around it and at most this much louder; A-weighted; where a guiding sound is used, the tone is to be made louder while the don't walk sign flashes (R307.8.3)"
+    }
+   ]
+  },
+  {
+   "id": 7878,
+   "ok": true
+  },
+  {
+   "id": 7882,
+   "ok": true
+  },
+  {
+   "id": 7890,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause goes on: 'Benches provided within transit shelters shall have clear space complying with R309.2.2', a different rule (space wholly inside the shelter, at one end of a seat or not overlapping the 455 mm before it). The setting lets the row stand for benches in shelters.",
+     "correct": "bench at a bus or tram stop, not one inside a shelter, which follows its own rule (R309.2.2), and not one that is part of an accessible table; at a bench without ends, such as a round one, the space is part of the bench or at most 455 mm from its front; new or altered"
+    }
+   ]
+  },
+  {
+   "id": 7891,
+   "ok": true
+  },
+  {
+   "id": 7894,
+   "ok": true
+  },
+  {
+   "id": 7896,
+   "ok": true
+  },
+  {
+   "id": 7897,
+   "ok": true
+  },
+  {
+   "id": 7907,
+   "ok": true
+  },
+  {
+   "id": 7919,
+   "ok": true
+  },
+  {
+   "id": 7920,
+   "ok": true
+  },
+  {
+   "id": 7935,
+   "ok": true
+  },
+  {
+   "id": 7969,
+   "ok": true
+  },
+  {
+   "id": 7970,
+   "ok": true
+  },
+  {
+   "id": 7972,
+   "ok": true
+  },
+  {
+   "id": 7974,
+   "ok": true
+  },
+  {
+   "id": 7980,
+   "ok": true
+  },
+  {
+   "id": 7991,
+   "ok": true
+  },
+  {
+   "id": 7992,
+   "ok": true
+  },
+  {
+   "id": 7993,
+   "ok": true
+  },
+  {
+   "id": 7994,
+   "ok": true
+  },
+  {
+   "id": 7995,
+   "ok": true
+  },
+  {
+   "id": 7996,
+   "ok": true
+  },
+  {
+   "id": 8000,
+   "ok": true
+  },
+  {
+   "id": 8011,
+   "ok": true
+  },
+  {
+   "id": 8012,
+   "ok": true
+  },
+  {
+   "id": 8013,
+   "ok": true
+  },
+  {
+   "id": 8014,
+   "ok": true
+  },
+  {
+   "id": 8015,
+   "ok": true
+  },
+  {
+   "id": 8016,
+   "ok": true
+  },
+  {
+   "id": 8017,
+   "ok": true
+  },
+  {
+   "id": 8018,
+   "ok": true
+  },
+  {
+   "id": 8019,
+   "ok": true
+  },
+  {
+   "id": 8020,
+   "ok": true
+  },
+  {
+   "id": 8021,
+   "ok": true
+  },
+  {
+   "id": 8022,
+   "ok": true
+  },
+  {
+   "id": 8030,
+   "ok": true
+  },
+  {
+   "id": 8033,
+   "ok": true
+  },
+  {
+   "id": 8034,
+   "ok": true
+  },
+  {
+   "id": 8035,
+   "ok": true
+  },
+  {
+   "id": 8040,
+   "ok": true
+  },
+  {
+   "id": 8041,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The chapter describes the tone ('repeat constantly at once per second'); 'are supposed to be' stands in the next sentence and concerns only how loud the tones are. Compare 8050 and 8051, likewise described, which are findings.",
+     "correct": "finding"
+    },
+    {
+     "field": "echo_of",
+     "problem": "The quoted ground ('are supposed to be') belongs to the loudness, not to the rate; the source states the rate as its own.",
+     "correct": null
+    },
+    {
+     "field": "setting",
+     "problem": "Says that the rate is 'supposed to be, by a standard it does not name'; the source does not say so of the rate.",
+     "correct": "tone by which the push button of a street crossing is found; at all times except while the signal says walk; before 2012"
+    }
+   ]
+  },
+  {
+   "id": 8043,
+   "ok": true
+  },
+  {
+   "id": 8044,
+   "ok": true
+  },
+  {
+   "id": 8045,
+   "ok": true
+  },
+  {
+   "id": 8046,
+   "ok": true
+  },
+  {
+   "id": 8047,
+   "ok": true
+  },
+  {
+   "id": 8050,
+   "ok": true
+  },
+  {
+   "id": 8051,
+   "ok": true
+  },
+  {
+   "id": 8055,
+   "ok": true
+  },
+  {
+   "id": 8056,
+   "ok": true
+  },
+  {
+   "id": 8060,
+   "ok": true
+  },
+  {
+   "id": 8062,
+   "ok": true
+  },
+  {
+   "id": 8066,
+   "ok": true
+  },
+  {
+   "id": 8067,
+   "ok": true
+  },
+  {
+   "id": 8068,
+   "ok": true
+  },
+  {
+   "id": 8069,
+   "ok": true
+  },
+  {
+   "id": 8070,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The last part drops the way between storeys from all the routes. In the source that exception stands in item 1 only (street to the rooms); the routes to the wheelchair toilet and from the wheelchair parking keep it. Item 4 (a public covered walkway: every way through it, not just one) is also missing, though the quote names it.",
+     "correct": "building: at least one way each from the street to the rooms people use, from those rooms to the toilet for wheelchair users, and from the parking for wheelchair users to the rooms; in a public covered walkway, every way through it; for the way from the street to the rooms only, where the rooms lie only on the ground floor and the storey directly above or below, the way up or down between them is left out; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+    }
+   ]
+  },
+  {
+   "id": 8071,
+   "ok": true
+  },
+  {
+   "id": 8072,
+   "ok": true
+  },
+  {
+   "id": 8073,
+   "ok": true
+  },
+  {
+   "id": 8074,
+   "ok": true
+  },
+  {
+   "id": 8075,
+   "ok": true
+  },
+  {
+   "id": 8076,
+   "ok": true
+  },
+  {
+   "id": 8077,
+   "ok": true
+  },
+  {
+   "id": 8078,
+   "ok": true
+  },
+  {
+   "id": 8079,
+   "ok": true
+  },
+  {
+   "id": 8080,
+   "ok": true
+  },
+  {
+   "id": 8081,
+   "ok": true
+  },
+  {
+   "id": 8082,
+   "ok": true
+  },
+  {
+   "id": 8083,
+   "ok": true
+  },
+  {
+   "id": 8084,
+   "ok": true
+  },
+  {
+   "id": 8085,
+   "ok": true
+  },
+  {
+   "id": 8086,
+   "ok": true
+  },
+  {
+   "id": 8087,
+   "ok": true
+  },
+  {
+   "id": 8088,
+   "ok": true
+  },
+  {
+   "id": 8089,
+   "ok": true
+  },
+  {
+   "id": 8090,
+   "ok": true
+  },
+  {
+   "id": 8091,
+   "ok": true
+  },
+  {
+   "id": 8092,
+   "ok": true
+  },
+  {
+   "id": 8093,
+   "ok": true
+  },
+  {
+   "id": 8094,
+   "ok": true
+  },
+  {
+   "id": 8095,
+   "ok": true
+  },
+  {
+   "id": 8096,
+   "ok": true
+  },
+  {
+   "id": 8097,
+   "ok": true
+  },
+  {
+   "id": 8098,
+   "ok": true
+  },
+  {
+   "id": 8099,
+   "ok": true
+  },
+  {
+   "id": 8100,
+   "ok": true
+  },
+  {
+   "id": 8101,
+   "ok": true
+  },
+  {
+   "id": 8102,
+   "ok": true
+  },
+  {
+   "id": 8103,
+   "ok": true
+  },
+  {
+   "id": 8104,
+   "ok": true
+  },
+  {
+   "id": 8105,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

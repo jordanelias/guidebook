@@ -1,0 +1,590 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-25-reading/work/read_J.json",
+ "rows": [
+  {
+   "id": 7969,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that for an extension, rebuilding or change of use only the floor area of that part counts towards the 2000 square metres.",
+     "correct": "which Japanese buildings must meet the order: buildings of the listed kinds used by the general public or mainly by old or disabled people, from this floor area up; public toilets from 50 square metres; a local rule may set a lower size; for an extension, rebuilding or change of use, only the floor area of that part counts"
+    }
+   ]
+  },
+  {
+   "id": 7970,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "滑りにくい is \"does not slip easily\", a matter of degree; \"not slippery\" says more than the Japanese.",
+     "correct": "The surface shall be rough or finished with a slip-resistant material (one that does not slip easily)."
+    }
+   ]
+  },
+  {
+   "id": 7971,
+   "ok": true
+  },
+  {
+   "id": 7972,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The value is the contrast in lightness, hue or saturation, by which the blocks are told apart by sight. A-TACTILE belongs to the dots (row 7971), and b210 is missing, which the other contrast rows (7975, 7981) carry.",
+     "correct": "BLIND, b210, A-NOSIGHT (context: 色の明度、色相又は彩度の差が大きい); drop A-TACTILE"
+    }
+   ]
+  },
+  {
+   "id": 7973,
+   "ok": true
+  },
+  {
+   "id": 7974,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "滑りにくい is \"does not slip easily\", a matter of degree; \"not slippery\" says more than the Japanese.",
+     "correct": "The surface shall be rough or finished with a slip-resistant material (one that does not slip easily)."
+    }
+   ]
+  },
+  {
+   "id": 7975,
+   "ok": true
+  },
+  {
+   "id": 7976,
+   "ok": true
+  },
+  {
+   "id": 7977,
+   "ok": true
+  },
+  {
+   "id": 7978,
+   "ok": true
+  },
+  {
+   "id": 7979,
+   "ok": false,
+   "faults": [
+    {
+     "field": "quote",
+     "problem": "The quote begins in the middle of the word 勾配 (split in the saved file by its reading, 勾 こう 配); the word for gradient is broken.",
+     "correct": "勾配が十二分の一を超え、又は高さが十六センチメートルを超える傾斜がある部分には、手すりを設けること。 (in the saved file: 勾 こう 配が…)"
+    }
+   ]
+  },
+  {
+   "id": 7980,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "滑りにくい is \"does not slip easily\", a matter of degree; \"not slippery\" says more than the Japanese.",
+     "correct": "The surface shall be rough or finished with a slip-resistant material (one that does not slip easily)."
+    },
+    {
+     "field": "groups",
+     "problem": "The basis given is that people who walk with difficulty slip, but the link is d465 (moving with equipment); the same rule in rows 7970, 7974, 7991 carries d450.",
+     "correct": "d450 in place of d465"
+    }
+   ]
+  },
+  {
+   "id": 7981,
+   "ok": true
+  },
+  {
+   "id": 7982,
+   "ok": true
+  },
+  {
+   "id": 7983,
+   "ok": true
+  },
+  {
+   "id": 7984,
+   "ok": true
+  },
+  {
+   "id": 7985,
+   "ok": true
+  },
+  {
+   "id": 7986,
+   "ok": true
+  },
+  {
+   "id": 7987,
+   "ok": true
+  },
+  {
+   "id": 7988,
+   "ok": true
+  },
+  {
+   "id": 7989,
+   "ok": true
+  },
+  {
+   "id": 7990,
+   "ok": true
+  },
+  {
+   "id": 7991,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "滑りにくい is \"does not slip easily\", a matter of degree; \"not slippery\" says more than the Japanese.",
+     "correct": "The surface shall be rough or finished with a slip-resistant material (one that does not slip easily)."
+    }
+   ]
+  },
+  {
+   "id": 7992,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"no measure of the difference is given\" belongs to the colour contrast of the step edges, not to this row; there is no difference here.",
+     "correct": "steps on paths on the plot of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+    },
+    {
+     "field": "groups",
+     "problem": "BLIND, b210 and A-NOSIGHT rest on 段を容易に識別できる, which is item ロ (contrast), not the handrail of item イ.",
+     "correct": "MOB, d450, A-STABLE only (as row 7973)"
+    }
+   ]
+  },
+  {
+   "id": 7993,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "MOB, d450 and A-STABLE rest on つまずき, which is item ハ (nosings), not the contrast of item ロ.",
+     "correct": "BLIND, b210, A-NOSIGHT only (as row 7975)"
+    }
+   ]
+  },
+  {
+   "id": 7994,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"no measure of the difference is given\" belongs to the colour contrast of the step edges, not to this row; there is no difference here.",
+     "correct": "steps on paths on the plot of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+    },
+    {
+     "field": "groups",
+     "problem": "BLIND, b210 and A-NOSIGHT rest on 段を容易に識別できる, which is item ロ (contrast), not the nosing of item ハ.",
+     "correct": "MOB, d450, A-STABLE only (as row 7976)"
+    }
+   ]
+  },
+  {
+   "id": 7995,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "BLIND, b210 and A-NOSIGHT rest on 容易に識別できる, which is item ロ (contrast), not the handrail of item イ.",
+     "correct": "MOB, d450, A-STABLE only (as row 7979)"
+    }
+   ]
+  },
+  {
+   "id": 7996,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "MOB, d450 and A-STABLE rest on 手すり, which is item イ, not the contrast of item ロ.",
+     "correct": "BLIND, b210, A-NOSIGHT only (as row 7981)"
+    },
+    {
+     "field": "setting",
+     "problem": "The condition for handrails (1:12, 16 cm, 1:20) is item イ; the contrast of item ロ holds for every ramp on the paths. As written it reads as a limit on the contrast.",
+     "correct": "ramps on paths on the plot of a building; no measure of the difference is given; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+    }
+   ]
+  },
+  {
+   "id": 7997,
+   "ok": true
+  },
+  {
+   "id": 7998,
+   "ok": true
+  },
+  {
+   "id": 7999,
+   "ok": true
+  },
+  {
+   "id": 8000,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Article 19 paragraph 1 item 1 takes the way up or down between the ground floor and the storey directly above or below out of the accessible route to the rooms, where rooms for the public lie on those storeys only; there no ramp or lift is asked for on that ground.",
+     "correct": "accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; where the rooms people use lie only on the ground floor and the storey directly above or below, the way between those storeys is not part of the accessible route to the rooms"
+    }
+   ]
+  },
+  {
+   "id": 8001,
+   "ok": true
+  },
+  {
+   "id": 8002,
+   "ok": true
+  },
+  {
+   "id": 8003,
+   "ok": true
+  },
+  {
+   "id": 8004,
+   "ok": true
+  },
+  {
+   "id": 8005,
+   "ok": true
+  },
+  {
+   "id": 8006,
+   "ok": true
+  },
+  {
+   "id": 8007,
+   "ok": true
+  },
+  {
+   "id": 8008,
+   "ok": true
+  },
+  {
+   "id": 8009,
+   "ok": true
+  },
+  {
+   "id": 8010,
+   "ok": true
+  },
+  {
+   "id": 8011,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Item 5 leaves out the lifts of item 6 (次号に規定するものを除く。以下この号において同じ): lifts of special construction or use follow the minister's own notice. The setting says every passenger lift.",
+     "correct": "passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; lift car and shaft; not the lifts of special construction or use that the minister names (item 6)"
+    }
+   ]
+  },
+  {
+   "id": 8012,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Item 5 leaves out the lifts of item 6 (次号に規定するものを除く。以下この号において同じ): lifts of special construction or use follow the minister's own notice. The setting says every passenger lift.",
+     "correct": "passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; depth of the lift car; not the lifts of special construction or use that the minister names (item 6)"
+    }
+   ]
+  },
+  {
+   "id": 8013,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Item 5 leaves out the lifts of item 6 (次号に規定するものを除く。以下この号において同じ): lifts of special construction or use follow the minister's own notice. The setting says every passenger lift.",
+     "correct": "floor before a passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; width and depth; level; not the lifts of special construction or use that the minister names (item 6)"
+    }
+   ]
+  },
+  {
+   "id": 8014,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Item 5 leaves out the lifts of item 6 (次号に規定するものを除く。以下この号において同じ): lifts of special construction or use follow the minister's own notice. The setting says every passenger lift.",
+     "correct": "controls inside and in front of a passenger lift on the accessible route of a building; no height is given; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+    }
+   ]
+  },
+  {
+   "id": 8015,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Item 5 leaves out the lifts of item 6 (次号に規定するものを除く。以下この号において同じ): lifts of special construction or use follow the minister's own notice. The setting says every passenger lift.",
+     "correct": "passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+    }
+   ]
+  },
+  {
+   "id": 8016,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Item 5 leaves out the lifts of item 6 (次号に規定するものを除く。以下この号において同じ): lifts of special construction or use follow the minister's own notice. The setting says every passenger lift.",
+     "correct": "floor before a passenger lift on the accessible route of a building; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+    }
+   ]
+  },
+  {
+   "id": 8017,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Item 5 leaves out the lifts of item 6 (次号に規定するものを除く。以下この号において同じ): lifts of special construction or use follow the minister's own notice. The setting says every passenger lift.",
+     "correct": "passenger lift on the accessible route of a building of 2000 square metres or more that the general public uses; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; width of the lift car; not the lifts of special construction or use that the minister names (item 6)"
+    }
+   ]
+  },
+  {
+   "id": 8018,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Item 5 leaves out the lifts of item 6 (次号に規定するものを除く。以下この号において同じ): lifts of special construction or use follow the minister's own notice. The setting says every passenger lift.",
+     "correct": "passenger lift on the accessible route of a building of 2000 square metres or more that the general public uses; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+    }
+   ]
+  },
+  {
+   "id": 8019,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Item 5 leaves out the lifts of item 6 (次号に規定するものを除く。以下この号において同じ): lifts of special construction or use follow the minister's own notice. The setting says every passenger lift.",
+     "correct": "passenger lift on the accessible route of a building, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; buildings in Japan of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+    }
+   ]
+  },
+  {
+   "id": 8020,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Item 5 leaves out the lifts of item 6 (次号に規定するものを除く。以下この号において同じ): lifts of special construction or use follow the minister's own notice. The setting says every passenger lift.",
+     "correct": "passenger lift on the accessible route of a building, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; buildings in Japan of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+    }
+   ]
+  },
+  {
+   "id": 8021,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Item 5 leaves out the lifts of item 6 (次号に規定するものを除く。以下この号において同じ): lifts of special construction or use follow the minister's own notice. The setting says every passenger lift.",
+     "correct": "passenger lift on the accessible route of a building, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; buildings in Japan of 2000 square metres or more, new, extended or changed in use; where there are controls for wheelchair users and others, it holds for the others; not the lifts of special construction or use that the minister names (item 6)"
+    }
+   ]
+  },
+  {
+   "id": 8022,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Item 5 leaves out the lifts of item 6 (次号に規定するものを除く。以下この号において同じ): lifts of special construction or use follow the minister's own notice. The setting says every passenger lift.",
+     "correct": "passenger lift on the accessible route of a building, used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered; buildings in Japan of 2000 square metres or more, new, extended or changed in use; not the lifts of special construction or use that the minister names (item 6)"
+    }
+   ]
+  },
+  {
+   "id": 8023,
+   "ok": true
+  },
+  {
+   "id": 8024,
+   "ok": true
+  },
+  {
+   "id": 8025,
+   "ok": true
+  },
+  {
+   "id": 8026,
+   "ok": true
+  },
+  {
+   "id": 8027,
+   "ok": true
+  },
+  {
+   "id": 8028,
+   "ok": true
+  },
+  {
+   "id": 8029,
+   "ok": true
+  },
+  {
+   "id": 8030,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "それぞれ (each, respectively) is not rendered: each lift, toilet or parking place has its own sign.",
+     "correct": "In the vicinity of lifts and other hoisting devices, toilets or parking facilities for which smooth-movement measures have been taken, signs showing that the lift or other hoisting device, toilet or parking facility concerned is there shall be provided for each respectively, as determined by ordinance of the Ministry of Land, Infrastructure, Transport and Tourism."
+    }
+   ]
+  },
+  {
+   "id": 8031,
+   "ok": true
+  },
+  {
+   "id": 8032,
+   "ok": true
+  },
+  {
+   "id": 8033,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the proviso of article 22 paragraph 1: not where the minister has found that blind people are not hindered; and that the way is one used by the general public or mainly by blind people.",
+     "correct": "at least one way from the street to the board in braille or the information desk of a building; one of the two is enough; not in a wind lobby where one goes straight on; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; way used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered"
+    }
+   ]
+  },
+  {
+   "id": 8034,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the proviso of article 22 paragraph 1: not where the minister has found that blind people are not hindered; and that the way is one used by the general public or mainly by blind people.",
+     "correct": "at least one way from the street to the board in braille or the information desk of a building; one of the two is enough; not in a wind lobby where one goes straight on; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; way used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered"
+    },
+    {
+     "field": "groups",
+     "problem": "The value is guidance by voice; A-TACTILE rests on the blocks (row 8033), not on it.",
+     "correct": "A-NOSIGHT in place of A-TACTILE"
+    }
+   ]
+  },
+  {
+   "id": 8035,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the proviso of article 22 paragraph 1: not where the minister has found that blind people are not hindered; and that the way is one used by the general public or mainly by blind people. Item 2 ロ has the like exception for the tops of steps and slopes.",
+     "correct": "path on the plot of a building on the way for blind people from the street to the board in braille or the information desk: where it lies near a road for vehicles, and at the top of steps or a slope; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use; way used by the general public or mainly by blind people; not where the minister has found that blind people are not hindered"
+    }
+   ]
+  },
+  {
+   "id": 8036,
+   "ok": false,
+   "faults": [
+    {
+     "field": "quote",
+     "problem": "The quote covers only ramps on paths (item 7 ニ(1)); the corridors, paths and ramps in place of stairs that the setting names stand in the words just before it.",
+     "correct": "同号イ及び第七号イ中「百二十センチメートル」とあり、同項第四号イ中「階段に代わるものにあっては百二十センチメートル以上、階段に併設するものにあっては九十センチメートル」とあり、並びに同項第七号ニ（１）中「段に代わるものにあっては百二十センチメートル以上、段に併設するものにあっては九十センチメートル」とあるのは「九十センチメートル」と"
+    },
+    {
+     "field": "english",
+     "problem": "To follow the longer quote.",
+     "correct": "\"120 centimetres\" in (a) of the same item and in item 7 (a), \"120 centimetres or more for one that replaces a stair, and 90 centimetres for one provided beside a stair\" in item 4 (a) of the same paragraph, and \"120 centimetres or more for one that replaces steps, and 90 centimetres for one provided beside steps\" in item 7 (d) (1) of the same paragraph are to be read as \"90 centimetres\". (As it stands the English also adds \"or more\" after the second 90, which is not inside the Japanese quotation marks.)"
+    },
+    {
+     "field": "setting",
+     "problem": "Article 10 paragraph 2 leaves public toilets out of these small buildings (公衆便所を除き).",
+     "correct": "corridors, ramps that replace stairs or steps, and paths on the plot, on the accessible route of small buildings (under 500 square metres) that a local rule brings under the order; in place of 120 cm; not public toilets"
+    }
+   ]
+  },
+  {
+   "id": 246,
+   "ok": true
+  },
+  {
+   "id": 247,
+   "ok": true
+  },
+  {
+   "id": 22,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Names no kind of building, size or occasion, which every other row of the order carries (article 9 and the opening of article 13); it reads as holding for any building.",
+     "correct": "ramp on the accessible route of a building, in place of a stair or beside one; a ramp rising 16 cm or less may be steeper (1:8); buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Names no kind of building, size or occasion, which every other row of the order carries (article 9 and the opening of article 13); it reads as holding for any building.",
+     "correct": "ramp on the accessible route of a building, in place of a stair or beside one, rising 16 cm or less; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "第十九条 2-7ニ(2)",
+   "page": null,
+   "quote": "勾配は、十二分の一を超えないこと。 ただし、高さが十六センチメートル以下のものにあっては、八分の一を超えないこと。",
+   "what": "Gradient of ramps on paths on the plot: at most 1:12, or 1:8 where the ramp rises 16 cm or less. Rows 22 and 23 hold only item 4 ロ (ramps in place of or beside a stair)."
+  },
+  {
+   "clause": "第十九条 1",
+   "page": null,
+   "quote": "次の各号に掲げる場合には、当該各号に定める経路のうち一以上（第四号に掲げる場合にあっては、その全て）を、高齢者、障害者等が円滑に利用できる経路（以下この条及び第二十六条第一項において「移動等円滑化経路」という。）にしなければならない。",
+   "what": "The duty itself to have at least one accessible route: street to rooms, rooms to the wheelchair toilet, wheelchair parking to rooms; with the exception for the storeys next to the ground floor."
+  },
+  {
+   "clause": "第十九条 2-5イ",
+   "page": null,
+   "quote": "籠（人を乗せ昇降する部分をいう。以下この号において同じ。）は、利用居室、車椅子使用者用便房又は車椅子使用者用駐車施設がある階及び地上階に停止すること。",
+   "what": "The lift stops at every storey with rooms for the public, a wheelchair toilet or wheelchair parking, and at the ground floor."
+  },
+  {
+   "clause": "第十五条 一、二",
+   "page": null,
+   "quote": "当該座席の数に二百分の一を乗じて得た数（その数に一未満の端数があるときは、その端数を切り上げた数）",
+   "what": "Number of wheelchair spaces: 2 up to 400 seats, above that 1/200 of the seats, rounded up. Held only in the setting of row 7986; the quote does not carry the figures."
+  },
+  {
+   "clause": "第十八条 1 一、二",
+   "page": null,
+   "quote": "当該駐車施設の数に百分の二を乗じて得た数（その数に一未満の端数があるときは、その端数を切り上げた数）",
+   "what": "Number of wheelchair parking bays: 2/100 up to 200 bays, above that 1/100 plus 2, rounded up. Held only in the setting of row 7997; the quote does not carry the figures."
+  },
+  {
+   "clause": "第十四条 1",
+   "page": null,
+   "quote": "これらの者が利用する階（当該階においてこれらの者が利用する部分の床面積、当該部分の利用方法その他の事情を勘案して国土交通大臣が定める階を除く。）の階数に相当する数（…）以上設けるものでなければならない。",
+   "what": "As many toilets, at least, as there are storeys that the public or old and disabled people use."
+  }
+ ]
+}
