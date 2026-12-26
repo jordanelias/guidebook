@@ -128,5 +128,15 @@
 "pub_year_note": "The document prints no year; 2020 is the year in which the file was made (28 May 2020, by the file's own record)."
 },
 "dry_run": false
+},
+"REF-01256b": {
+"scan_id": 283,
+"ref_id": "REF-01256",
+"catalogue_version": 160,
+"file": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/85c5a2ead7c3d47d-full-text.txt",
+"pages_read": 13,
+"pages_total": 13,
+"text_scope": "full",
+"dry_run": false
 }
 }

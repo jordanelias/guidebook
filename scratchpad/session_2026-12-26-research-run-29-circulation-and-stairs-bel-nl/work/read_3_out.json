@@ -1,0 +1,326 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/work/read_3.json",
+ "rows": [
+  {
+   "id": 9352,
+   "ok": true
+  },
+  {
+   "id": 9353,
+   "ok": true
+  },
+  {
+   "id": 9354,
+   "ok": true
+  },
+  {
+   "id": 9355,
+   "ok": true
+  },
+  {
+   "id": 9356,
+   "ok": true
+  },
+  {
+   "id": 9357,
+   "ok": true
+  },
+  {
+   "id": 9358,
+   "ok": true
+  },
+  {
+   "id": 9359,
+   "ok": true
+  },
+  {
+   "id": 9360,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "basis is wrong: the source describes a plate with a push button on the signal post, felt by hand, not found with the cane or the foot. The groups themselves are right",
+     "correct": "keep BLIND, b210, A-TACTILE; basis: 'A person who does not see feels it by hand on the plate at the signal post'"
+    }
+   ]
+  },
+  {
+   "id": 9361,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "basis is wrong: the source describes a plate with a push button on the signal post, felt by hand, not found with the cane or the foot. The groups themselves are right",
+     "correct": "keep BLIND, b210, A-TACTILE; basis: 'A person who does not see feels it by hand on the plate at the signal post'"
+    }
+   ]
+  },
+  {
+   "id": 9362,
+   "ok": true
+  },
+  {
+   "id": 9363,
+   "ok": true
+  },
+  {
+   "id": 9364,
+   "ok": true
+  },
+  {
+   "id": 9365,
+   "ok": true
+  },
+  {
+   "id": 9366,
+   "ok": true
+  },
+  {
+   "id": 9367,
+   "ok": true
+  },
+  {
+   "id": 9368,
+   "ok": true
+  },
+  {
+   "id": 9369,
+   "ok": true
+  },
+  {
+   "id": 9370,
+   "ok": true
+  },
+  {
+   "id": 9371,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "basis (pass, turn or meet another person) does not fit a gap between platform and vehicle; d465 follows from it. Sibling rows 9373 and 9377 carry d470",
+     "correct": "MOB, d470, A-REACH; basis: 'The gap decides whether a wheelchair gets into the vehicle'"
+    }
+   ]
+  },
+  {
+   "id": 9372,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "basis (pass, turn or meet another person) does not fit a gap between platform and vehicle; d465 follows from it. Sibling rows 9373 and 9377 carry d470",
+     "correct": "MOB, d470, A-REACH; basis: 'The gap decides whether a wheelchair gets into the vehicle'"
+    }
+   ]
+  },
+  {
+   "id": 9373,
+   "ok": true
+  },
+  {
+   "id": 9374,
+   "ok": true
+  },
+  {
+   "id": 9375,
+   "ok": true
+  },
+  {
+   "id": 9376,
+   "ok": true
+  },
+  {
+   "id": 9377,
+   "ok": true
+  },
+  {
+   "id": 9378,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "Chapter 7 is the handbook's own demand ('moet een doorgang van 1,5m vrij blijven') that gives the region's rule again; like 9362 and 9289 it is a claim with the rule in echo_of",
+     "correct": "claim"
+    },
+    {
+     "field": "setting",
+     "problem": "last part says the handbook only reports the rule; it asks for it itself",
+     "correct": "behind the shelter at a stop for public transport; in front of it a passage as wide as possible; the region's rule gives the same width; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9379,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The region's rule gives the same 1.20 m in front of the shelter, as the handbook itself reports in 2.8, p. 2.7 (PDF page 11; row 9256); the advice gives that figure again",
+     "correct": "Gewestelijke Stedenbouwkundige Verordening (2006), titel VII"
+    }
+   ]
+  },
+  {
+   "id": 9380,
+   "ok": true
+  },
+  {
+   "id": 9381,
+   "ok": true
+  },
+  {
+   "id": 9382,
+   "ok": true
+  },
+  {
+   "id": 9383,
+   "ok": true
+  },
+  {
+   "id": 9384,
+   "ok": true
+  },
+  {
+   "id": 9385,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage names 'PBM' and speaks of a protected route as well as guidance; its example (p. 7.17) is a slope of 9 percent, which concerns wheelchair users. Only blind people are linked",
+     "correct": "add MOB (named_in_text): 'PBM'"
+    }
+   ]
+  },
+  {
+   "id": 9386,
+   "ok": true
+  },
+  {
+   "id": 9387,
+   "ok": true
+  },
+  {
+   "id": 9388,
+   "ok": true
+  },
+  {
+   "id": 9389,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The source speaks of a loose care cushion (verzorgingskussen), its size, washability and firmness; the provision is a bench adjustable in height",
+     "correct": "a provision for a care cushion or lying surface for adults, or leave the row in a gap"
+    }
+   ]
+  },
+  {
+   "id": 9390,
+   "ok": true
+  },
+  {
+   "id": 9391,
+   "ok": true
+  },
+  {
+   "id": 9392,
+   "ok": true
+  },
+  {
+   "id": 9393,
+   "ok": true
+  },
+  {
+   "id": 9394,
+   "ok": true
+  },
+  {
+   "id": 9395,
+   "ok": true
+  },
+  {
+   "id": 9396,
+   "ok": true
+  },
+  {
+   "id": 9397,
+   "ok": true
+  },
+  {
+   "id": 9398,
+   "ok": true
+  },
+  {
+   "id": 9399,
+   "ok": true
+  },
+  {
+   "id": 9400,
+   "ok": true
+  },
+  {
+   "id": 9401,
+   "ok": true
+  },
+  {
+   "id": 9402,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is the device by which a visitor asks to be let in; the source speaks of control over who may go in or out, run by a carer, and names no visitor or call device",
+     "correct": "a provision for access control at the door of a home (who may go in or out)"
+    }
+   ]
+  },
+  {
+   "id": 9403,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is a sensor that keeps a power-operated door from closing on a person; the source describes an alarm that warns a carer when someone sits up or stands up, with no door in it",
+     "correct": "a provision for an alarm that warns a carer that a person gets up or moves"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "7.13 Haltes van openbaar vervoer, p. 7.10",
+   "page": 54,
+   "quote": "d’ en d < 5cm",
+   "what": "In the photograph d' is the height difference between platform and vehicle floor and d the horizontal gap; the European recommendation of less than 5 cm for the height difference has no row (9371 holds the horizontal gap)."
+  },
+  {
+   "clause": "7.13 Haltes van openbaar vervoer, p. 7.11",
+   "page": 55,
+   "quote": "Het hoogteverschil is ook essentieel om het in- en uitstappen mogelijk te maken.",
+   "what": "Height difference between platform and vehicle, essential for wheelchair users to get on and off."
+  },
+  {
+   "clause": "7.13 Haltes van openbaar vervoer, drawing, p. 7.13",
+   "page": 57,
+   "quote": "Helling max 6%",
+   "what": "Drawing: slope from the crossing up to a stop laid out as a platform, at most 6 percent (differs from the 5 percent general rule of chapter 4)."
+  },
+  {
+   "clause": "7.13 Haltes van openbaar vervoer, drawing, p. 7.13",
+   "page": 57,
+   "quote": "Zone toegankelijk voor PBM vrij van hindernissen",
+   "what": "Drawing: zones 150 (cm, unit not printed) wide kept free of obstacles for persons with reduced mobility at two of the bus doors."
+  },
+  {
+   "clause": "7.13 Haltes van openbaar vervoer, Vrije doorgang, p. 7.12",
+   "page": 56,
+   "quote": "De paaltjes langs de veiligheidsmarkering moeten zo geplaatst worden dat ze zich niet voor een deur bevinden of moeten vermeden worden.",
+   "what": "Bollards at a stop must not stand in front of a vehicle door."
+  },
+  {
+   "clause": "6.4 De verkeerslichten, p. 6.12",
+   "page": 38,
+   "quote": "Het geluids- en trilsysteem wordt conventioneel georiënteerd naar de as van de oversteekplaats zodat blinden of slechtzienden zich kunnen oriënteren.",
+   "what": "Sound and vibration at the signal post point along the axis of the crossing, so that blind and partially sighted people can orient themselves; the post stands in line with the studded tiles."
+  }
+ ]
+}

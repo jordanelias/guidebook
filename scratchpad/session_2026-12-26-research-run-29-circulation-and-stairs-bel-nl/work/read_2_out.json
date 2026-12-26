@@ -1,0 +1,380 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/work/read_2.json",
+ "rows": [
+  {
+   "id": 9289,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exceptions of the same page are left out: 1.20 m beside a short obstacle, 0.90 m at doors and between facilities.",
+     "correct": "pavement in every street; the region's rule asks for the same; locally it may narrow to 1.20 m beside an obstacle at most 0.50 m long where the way is less than 2 m wide, and to 0.90 m at entrance doors and between things such as bus shelters; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody; for people who use a wheelchair and people on foot to pass one another"
+    }
+   ]
+  },
+  {
+   "id": 9290,
+   "ok": true
+  },
+  {
+   "id": 9291,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause points to chapter 7.13, which narrows it at shelters: 1.2 m in front, 0.9 m only as an exception and on one side only (p. 7.12, PDF page 56).",
+     "correct": "locally only, at entrance doors and between things such as the shelters of public transport; the general width is 1.50 m; at a bus shelter chapter 7.13 asks for 1.2 m and allows 0.9 m only as an exception, on one side; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9292,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The greatest length that goes with 5 percent (10 m) and the resting point at the end are left out; so is the other route that a steeper slope calls for.",
+     "correct": "slope in the street or a ramp, the general rule, over a distance of at most 10 m and with a resting point at the end; steeper only where this is technically impossible, with another route provided and signposted, and then only over shorter lengths; the handbook takes over what the region's rules allow for ramps to buildings; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9293,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The slope at which 10 m holds (at most 5 percent) is left out, and the resting point at the end.",
+     "correct": "slope in the street or a ramp of at most 5 percent, the general rule, with a resting point at the end; steeper only where this is technically impossible, with another route provided and signposted, and then only over shorter lengths; the handbook takes over what the region's rules allow for ramps to buildings; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9294,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The region's rule for ramps already asks for a landing or resting point at both ends (chapter 2.9, PDF page 11, 'GSV'); the slope and length of the same sentence carry that echo, this duty does not. root_ref_id then REF-01044, as in rows 9292 and 9293.",
+     "correct": "Gewestelijke Stedenbouwkundige Verordening (2006), titel IV"
+    }
+   ]
+  },
+  {
+   "id": 9295,
+   "ok": true
+  },
+  {
+   "id": 9296,
+   "ok": true
+  },
+  {
+   "id": 9297,
+   "ok": true
+  },
+  {
+   "id": 9298,
+   "ok": true
+  },
+  {
+   "id": 9299,
+   "ok": true
+  },
+  {
+   "id": 9300,
+   "ok": true
+  },
+  {
+   "id": 9301,
+   "ok": true
+  },
+  {
+   "id": 9302,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Reads as if it held for every level difference; the same chapter allows 7, 8 and 12 percent over short lengths where 5 is technically impossible (p. 4.1), and chapter 4.3 allows 8 and 12 percent at the kerb of a crossing (p. 4.3).",
+     "correct": "sloped surface for every difference of level of more than 2 cm in the street; chapter 4.2 allows up to 7, 8 or 12 percent over short lengths where this is technically impossible, chapter 4.3 a slope of 8 or 12 percent at the kerb of a crossing; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9303,
+   "ok": true
+  },
+  {
+   "id": 9304,
+   "ok": true
+  },
+  {
+   "id": 9305,
+   "ok": true
+  },
+  {
+   "id": 9306,
+   "ok": true
+  },
+  {
+   "id": 9307,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The region's rule, as chapter 2.4 of this handbook gives it (PDF page 6), sets 2 cm for the edge from the gutter to the ROAD, measured from the bottom of the gutter, not for the kerb between gutter and pavement; 'the same' says too much.",
+     "correct": "kerb between the gutter and the pavement where people cross, bevelled in the drawings, which print less than 2 cm; the region's rule, as chapter 2.4 gives it, sets the same 2 cm at crossings for the edge from the gutter to the road; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9308,
+   "ok": true
+  },
+  {
+   "id": 9309,
+   "ok": true
+  },
+  {
+   "id": 9310,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The text gives a plain point ('een hellend vlak van 8%'), like the 12% of row 9311; no 'maximum' stands there or in the drawing.",
+     "correct": "="
+    },
+    {
+     "field": "echo_of",
+     "problem": "8 percent is the region's figure for the slope from pavement to road (chapter 2.4, PDF page 6, 'GSV'; row 9243). root_ref_id then null, as in rows 9243 and 9289.",
+     "correct": "Gewestelijke Stedenbouwkundige Verordening (2006), titel VII"
+    },
+    {
+     "field": "setting",
+     "problem": "The 120 cm are not level: drawing B marks 'Helling 2%' on them.",
+     "correct": "slope from the pavement down to the road at a crossing, only on a wide pavement: 220 cm in the drawing, 100 cm of slope and 120 cm of pavement left, which slopes 2 percent towards the road; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9311,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "12 percent over at most 0.50 m is the region's figure for the slope from pavement to road (chapter 2.4, PDF page 6, 'GSV'; row 9244), and the drawing prints the same 'max.50'. root_ref_id then null.",
+     "correct": "Gewestelijke Stedenbouwkundige Verordening (2006), titel VII"
+    },
+    {
+     "field": "setting",
+     "problem": "The drawing prints 'min.120', and the next paragraph (A+C) lets the kerb rise to 12 cm where the pavement comes down by at most 5 percent.",
+     "correct": "ready-made sloping kerb at a crossing where the pavement keeps its level, kerb at most 8 cm high, or up to 12 cm where the pavement also comes down by at most 5 percent; slope at most 50 cm long in the drawing, at least 120 cm of pavement left; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9312,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception of the next paragraph (A+C) is left out: up to 12 cm where the pavement also comes down by at most 5 percent.",
+     "correct": "height of the pavement at a crossing with a ready-made sloping kerb of 12 percent; where the pavement keeps its level; up to 12 cm where it also comes down by at most 5 percent; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9313,
+   "ok": true
+  },
+  {
+   "id": 9314,
+   "ok": true
+  },
+  {
+   "id": 9315,
+   "ok": true
+  },
+  {
+   "id": 9316,
+   "ok": true
+  },
+  {
+   "id": 9317,
+   "ok": true
+  },
+  {
+   "id": 9318,
+   "ok": true
+  },
+  {
+   "id": 9319,
+   "ok": true
+  },
+  {
+   "id": 9320,
+   "ok": true
+  },
+  {
+   "id": 9321,
+   "ok": true
+  },
+  {
+   "id": 9322,
+   "ok": true
+  },
+  {
+   "id": 9323,
+   "ok": true
+  },
+  {
+   "id": 9324,
+   "ok": true
+  },
+  {
+   "id": 9325,
+   "ok": true
+  },
+  {
+   "id": 9326,
+   "ok": true
+  },
+  {
+   "id": 9327,
+   "ok": true
+  },
+  {
+   "id": 9328,
+   "ok": true
+  },
+  {
+   "id": 9329,
+   "ok": true
+  },
+  {
+   "id": 9330,
+   "ok": true
+  },
+  {
+   "id": 9331,
+   "ok": true
+  },
+  {
+   "id": 9332,
+   "ok": true
+  },
+  {
+   "id": 9333,
+   "ok": true
+  },
+  {
+   "id": 9334,
+   "ok": true
+  },
+  {
+   "id": 9335,
+   "ok": true
+  },
+  {
+   "id": 9336,
+   "ok": true
+  },
+  {
+   "id": 9337,
+   "ok": true
+  },
+  {
+   "id": 9338,
+   "ok": true
+  },
+  {
+   "id": 9339,
+   "ok": true
+  },
+  {
+   "id": 9340,
+   "ok": true
+  },
+  {
+   "id": 9341,
+   "ok": true
+  },
+  {
+   "id": 9342,
+   "ok": true
+  },
+  {
+   "id": 9343,
+   "ok": true
+  },
+  {
+   "id": 9344,
+   "ok": true
+  },
+  {
+   "id": 9345,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Two exceptions left out: 35 or 45 cm where the kerb is 15 cm wide (same clause), and directly against the kerb where it is a ready-made sloping kerb (p. 6.4, PDF page 30).",
+     "correct": "studded tiles before a street crossing, on the line in which people cross, from the vertical edge of the pavement; ideal; 35 or 45 cm, by the size of the paving tiles, where the kerb is 15 cm wide; directly against the kerb where it is a ready-made sloping kerb; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9346,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Exception left out: with a ready-made sloping kerb the tiles lie directly against the kerb (p. 6.4, PDF page 30).",
+     "correct": "studded tiles before a street crossing, on the line in which people cross, from the edge of the kerb; exceptionally at most 60 cm; directly against the kerb where it is a ready-made sloping kerb; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9347,
+   "ok": true
+  },
+  {
+   "id": 9348,
+   "ok": true
+  },
+  {
+   "id": 9349,
+   "ok": true
+  },
+  {
+   "id": 9350,
+   "ok": true
+  },
+  {
+   "id": 9351,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "6.2, p. 6.4",
+   "page": 30,
+   "quote": "In geval van inritboordstenen wordt de waarschuwingsmarkering onmiddellijk tegen de boordsteen aangebracht.",
+   "what": "With a ready-made sloping kerb the warning tiles lie directly against the kerb (distance 0); the footnote mark 11 after inritboordstenen is left out of this quote."
+  },
+  {
+   "clause": "6.2 step 3, p. 6.5",
+   "page": 31,
+   "quote": "Als de waarschuwingsmarkering niet aan weerskanten van de geleidelijn minimum 60cm breder is",
+   "what": "The warning field must reach at least 60 cm beyond the guide line on both sides; otherwise the guide line is moved."
+  },
+  {
+   "clause": "6, p. 6.1",
+   "page": 27,
+   "quote": "Een goede verlichting en een goed onderhoud van de voetpaden verhoogt de bruikbaarheid en de veiligheid.",
+   "what": "Good lighting and upkeep of pavements make them more usable and safer; held only inside the setting of row 9339."
+  }
+ ],
+ "direction": {
+  "ok": true,
+  "why": "Yes, lower_is_better may be recorded with REF-01255. PDF page 22 does more than set a limit: above 2% a pavement is tiring and can tip a wheelchair over, above 5% it is unusable for wheelchairs; the drawing beside it shows the slope is the one across the pavement, and the box adds that on a greater slope the wheelchair is constantly pulled aside and the person must keep working against it. A larger slope is thus said to be worse, in steps, for disabled people; the table of PDF page 24 grades it the same way (up to 2 perfectly accessible, between 2 and 5 usable, 5 and more inaccessible). Limits to write in the rationale: it is said of wheelchair users on pavements, no study is named, and nothing is said about a gain below 2%. All 13 qualitative rows of parameter 34 were read. The same way: 4997 (too great a crossfall is a great nuisance, wheelchair users), 1063 (constant correction), 5362 (excessive crossfall may lead a BLIND person off the route), 7420, 7421, 7402 (forces rise with the grade), 7403 (speed falls with the grade), 7470, 8862 and 9202 (none on a ramp). Neutral: 4038 (which way it falls on a curved ramp) and 7822 (not above the street grade). Row 7389 (REF-01237, PDF p. 65) is no opposite statement: participants who see badly said it was 'sometimes possible' to orient themselves by a crossfall towards the carriageway. It says that a fall that can be noticed can serve as a cue, gives no slope, does not say that a steeper one is better, and the same report counts steep crossfalls among the key challenges (7421, people with reduced physical movement). So not 'contested', but the rationale should name 7389: a surface with no crossfall takes away a cue that some people who see badly use. No recorded source says for any group that a larger cross slope is better."
+ }
+}

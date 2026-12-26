@@ -1,0 +1,373 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/work/read_1.json",
+ "rows": [
+  {
+   "id": 9237,
+   "ok": true
+  },
+  {
+   "id": 9238,
+   "ok": true
+  },
+  {
+   "id": 9239,
+   "ok": true
+  },
+  {
+   "id": 9240,
+   "ok": true
+  },
+  {
+   "id": 9241,
+   "ok": true
+  },
+  {
+   "id": 9242,
+   "ok": true
+  },
+  {
+   "id": 9243,
+   "ok": true
+  },
+  {
+   "id": 9244,
+   "ok": true
+  },
+  {
+   "id": 9245,
+   "ok": true
+  },
+  {
+   "id": 9246,
+   "ok": true
+  },
+  {
+   "id": 9247,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The norms meant are the whole list above (slope, join with the pavement, 1 m passage, cross slope), and the pointer goes to chapter 4.1, which is about the free width (1.50 m), not slope. 'The handbook asks for less' is not said of the slope; chapter 4.3 itself still allows 8 and 12 percent.",
+     "correct": "transition from the pavement to the road; the region's rules listed just before allow a slope of 8 percent, and 12 percent over at most 0.50 m, and ask for a free passage of 1 m with a cross slope of at most 3 percent; the handbook recommends stricter norms for people who use a wheelchair, does not say which here, and points to chapter 4.1, on a free width of 1.50 m; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9248,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "This sentence carries no source in brackets, unlike its neighbours; the (GSV) stands with the numbered list before it. That the figure is the GSV's is not stated by the handbook (nor is it in 'the region's planning rules ... as this handbook reports them').",
+     "correct": null
+    }
+   ]
+  },
+  {
+   "id": 9249,
+   "ok": true
+  },
+  {
+   "id": 9250,
+   "ok": true
+  },
+  {
+   "id": 9251,
+   "ok": true
+  },
+  {
+   "id": 9252,
+   "ok": true
+  },
+  {
+   "id": 9253,
+   "ok": true
+  },
+  {
+   "id": 9254,
+   "ok": true
+  },
+  {
+   "id": 9255,
+   "ok": true
+  },
+  {
+   "id": 9256,
+   "ok": true
+  },
+  {
+   "id": 9257,
+   "ok": true
+  },
+  {
+   "id": 9258,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that 0.90 m is not the general width: the region's rule is 1.20 m, and chapter 7.13 of the handbook also asks for 1.2 m and accepts 0.9 m only by exception and on one side only.",
+     "correct": "between the shelter at a stop for public transport and the kerb; the region's rule is 1.20 m and allows 0.80 m where local circumstances make it necessary; chapter 7.13 asks for 1.2 m and accepts 0.9 m only by exception, on one side of the shelter; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9259,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that 5 percent holds only over a length of at most 10 m.",
+     "correct": "ramp that gives access to a public building, over a length of at most 10 m; where this is technically impossible 7 percent over 5 m, 8 percent over 2 m or 12 percent over 0.5 m; a level place 1.50 m long at both ends; Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them"
+    }
+   ]
+  },
+  {
+   "id": 9260,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the 10 m belongs to a slope of at most 5 percent.",
+     "correct": "ramp that gives access to a public building, at a slope of at most 5 percent; where this is technically impossible 7 percent over 5 m, 8 percent over 2 m or 12 percent over 0.5 m; a level place 1.50 m long at both ends; Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them"
+    }
+   ]
+  },
+  {
+   "id": 9261,
+   "ok": true
+  },
+  {
+   "id": 9262,
+   "ok": true
+  },
+  {
+   "id": 9263,
+   "ok": true
+  },
+  {
+   "id": 9264,
+   "ok": false,
+   "faults": [
+    {
+     "field": "root_type",
+     "problem": "The work named is the recommendations of an official body (25 November 2003), which chapter 2 lists among the official texts in force; it is a rule-making text, not an untraced figure. Row 9262 (IRIS plan) is rightly treated so.",
+     "correct": "committee_assertion"
+    }
+   ]
+  },
+  {
+   "id": 9265,
+   "ok": true
+  },
+  {
+   "id": 9266,
+   "ok": true
+  },
+  {
+   "id": 9267,
+   "ok": true
+  },
+  {
+   "id": 9268,
+   "ok": true
+  },
+  {
+   "id": 9269,
+   "ok": true
+  },
+  {
+   "id": 9270,
+   "ok": true
+  },
+  {
+   "id": 9271,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "In the drawing the 120 spans both people arm in arm, not the one who is led.",
+     "correct": "width that two people take up side by side, one led by the arm by the other, in a drawing without a source of the measurement; unit not printed, read as centimetres"
+    }
+   ]
+  },
+  {
+   "id": 9272,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'Pushed by hand' reads as pushed by someone else; the source says manually operated and the drawing shows the person with a hand on the wheel, nobody behind.",
+     "correct": "length of a person in a manual wheelchair who drives it with their own hands, seen from the side, feet included, in a drawing without a source of the measurement; unit not printed, read as centimetres"
+    }
+   ]
+  },
+  {
+   "id": 9273,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'Pushed by hand' reads as pushed by someone else; the drawing shows the person's own hands on the wheels, which is what the 6 to 7 cm on each side is for.",
+     "correct": "width of a person in a manual wheelchair who drives it with their own hands, 74 cm for the chair and 6 to 7 cm for the hand on each side, in a drawing without a source of the measurement; unit not printed, read as centimetres"
+    }
+   ]
+  },
+  {
+   "id": 9274,
+   "ok": true
+  },
+  {
+   "id": 9275,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the level: the source says 'idealiter' (ideally).",
+     "correct": "ideal height of the push button at a street crossing with traffic lights; streets and public space in the Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them"
+    }
+   ]
+  },
+  {
+   "id": 9276,
+   "ok": true
+  },
+  {
+   "id": 9277,
+   "ok": true
+  },
+  {
+   "id": 9278,
+   "ok": true
+  },
+  {
+   "id": 9279,
+   "ok": true
+  },
+  {
+   "id": 9280,
+   "ok": true
+  },
+  {
+   "id": 9281,
+   "ok": true
+  },
+  {
+   "id": 9282,
+   "ok": true
+  },
+  {
+   "id": 9283,
+   "ok": true
+  },
+  {
+   "id": 9284,
+   "ok": true
+  },
+  {
+   "id": 9285,
+   "ok": true
+  },
+  {
+   "id": 9286,
+   "ok": true
+  },
+  {
+   "id": 9287,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The passage speaks of going on after the street has been crossed; 'or before it' is not said here.",
+     "correct": "ribbed tiles or other line that a blind person finds with the cane to go on after crossing a street; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9288,
+   "ok": true
+  },
+  {
+   "id": 164,
+   "ok": true
+  },
+  {
+   "id": 165,
+   "ok": true
+  },
+  {
+   "id": 9404,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The 70 and 120 percent are the net energy cost per metre walked, oxygen at rest taken off (Table II: 0.14 to 0.24 and 0.13 to 0.29). 'Oxygen used' rose by other shares (O2 rate 13.04 to 18.29 and 12.67 to 22.32).",
+     "correct": "treadmill at a 5-degree slope, safety harness worn; 18 people with multiple sclerosis who walk without an aid (mean EDSS 2.9) and 23 healthy adults, each at their own comfortable speed for 6 minutes; energy cost per metre walked going up, oxygen used at rest taken off (Table II), against the level: it rose less in people with multiple sclerosis than in healthy adults, though they felt the effort as greater"
+    }
+   ]
+  },
+  {
+   "id": 9405,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage names low confidence in balance, and the authors tie it to fear of falling: A-STABLE (steady hold and footing) is plainly concerned and not linked.",
+     "correct": "add A-STABLE (named_in_text): 'low confidence level in their dynamic balance capabilities'"
+    }
+   ]
+  },
+  {
+   "id": 9406,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage is about walking speed and step length going down; it says nothing of effort (the workload in the next sentence is uphill, from other studies).",
+     "correct": "remove A-EFFORT; keep BRAIN and d450"
+    }
+   ]
+  },
+  {
+   "id": 9407,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "2.4 Stoepranden, 2°",
+   "page": 6,
+   "quote": "het oppervlak van het hellend vlak sluit aan op het niveau van het trottoir door een schuin vlak of een hellend vlak waarvan de helling de algemene helling van het trottoir met niet meer dan 8% overschrijdt",
+   "what": "GSV: where the slope joins the pavement, its slope exceeds the pavement's own by at most 8%"
+  },
+  {
+   "clause": "2.4 Stoepranden",
+   "page": 6,
+   "quote": "Aan de oversteekplaatsen voor voetgangers en fietsers mag zich geen rioolkolk bevinden.",
+   "what": "no drain at a crossing"
+  },
+  {
+   "clause": "2.11 Werven",
+   "page": 12,
+   "quote": "Alle werven moeten permanent afgebakend worden en er moet een vrije voetgangersdoorgang voorzien zijn.",
+   "what": "all works permanently fenced off and a free passage for people on foot provided"
+  },
+  {
+   "clause": "3.4.1 Gidslijnen en geleidelijnen",
+   "page": 17,
+   "quote": "Geleidelijnen worden gebruikt om personen met een visuele handicap naar een oversteekplaats voor voetgangers te leiden, naar een openbaar gebouw (als dat nodig is) of naar een wachtzone voor het openbaar vervoer (als dat nodig is).",
+   "what": "where a laid guide line should lead"
+  },
+  {
+   "clause": "3.5 Hoe steekt een blinde of slechtziende de straat over?",
+   "page": 19,
+   "quote": "Ze zijn in staat om zonder grote omweg hun traject te volgen over een lengte van ongeveer 20m.",
+   "what": "finding: blind and partially sighted people keep their course over about 20 m"
+  },
+  {
+   "clause": "3.5 Hoe steekt een blinde of slechtziende de straat over?",
+   "page": 19,
+   "quote": "De geleidelijn moet zo recht mogelijk zijn zodat rekening wordt gehouden met de logische looprichting van de voetganger.",
+   "what": "a laid guide line is as straight as possible"
+  }
+ ]
+}

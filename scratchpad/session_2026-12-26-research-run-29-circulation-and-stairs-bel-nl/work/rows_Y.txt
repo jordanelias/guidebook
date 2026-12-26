@@ -1,0 +1,19 @@
+@yi17 13 4.3 Bewegen – dagbesteding
+Q Met een systeem voor toegangscontrole|uit de doelgroep.
+S N:access q § Met een systeem voor toegangscontrole in de woning beslis je wie in of uit de woning mag
+C at home; a carer runs it and decides, not the person who lives there; the text speaks of safety and not of the person's own say; {ih}
+R own
+{Li}
+{Lj}
+{Lm}
+E With a system for access control in the home you decide who may go in or out of the home. A family carer or care provider manages the system. That way you make the home safer for the resident from the target group.
+
+@yi18 7 3.1 Slapen, zitten en rusten
+Q Een alarmsysteem met bewegingsdetectie|zitten of staan.
+S N:alarm q § Een optische sensor geeft een waarschuwingssignaal als iemand gaat zitten of staan
+C bedroom at home; it warns the person who helps, so that they can step in before a fall; {ih}
+R own
+{Li}
+{Lj}
+{Lm}
+E An alarm system with motion detection works with sensors. An infrared sensor notices body heat. A signal follows when there is movement. An optical sensor gives a warning signal when someone sits down or stands up.

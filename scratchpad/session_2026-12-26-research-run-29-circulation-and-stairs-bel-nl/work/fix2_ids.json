@@ -1,0 +1,76 @@
+{
+"role9275": {
+"extraction_id": 9275,
+"field": "figure_role",
+"old": "finding",
+"new": "claim",
+"changed": true,
+"dry_run": false
+},
+"set9275": {
+"table": "source_value_extractions",
+"extraction_id": 9275,
+"was": {
+"setting": "ideal height of the push button at a street crossing with traffic lights; streets and public space in the Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them"
+},
+"now": {
+"setting": "ideal height of the push button at a street crossing with traffic lights; the region's rule gives the same height; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9379": {
+"table": "source_value_extractions",
+"extraction_id": 9379,
+"was": {
+"setting": "in front of the shelter at a stop for public transport; where this cannot be had another place is to be considered; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody; for two people on foot to pass one another"
+},
+"now": {
+"setting": "in front of the shelter at a stop for public transport; where this cannot be had another place is to be considered, and where it is really not possible 0.9 m may by exception be left free, on one side only; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody; for two people on foot to pass one another"
+},
+"dry_run": false
+},
+"set9406": {
+"table": "source_value_extractions",
+"extraction_id": 9406,
+"was": {
+"setting": "walking down a slope over the ground, as this article reports a study of 2013 with people after a stroke and healthy people of like age; no slope is given"
+},
+"now": {
+"setting": "walking down a slope over the ground, as this article reports a study of 2013 with people after a stroke and matched healthy adults; no slope is given"
+},
+"dry_run": false
+},
+"set9411": {
+"table": "source_value_extractions",
+"extraction_id": 9411,
+"was": {
+"setting": "where a laid guide line leads: to a crossing, and where needed to a public building or the waiting place of public transport; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "where a laid guide line leads: to a crossing, and where needed to a public building or the waiting place of public transport; laid only where there is no natural line such as a wall or kerb, and needed only where that is dangerous or the space is confusing; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9418": {
+"table": "source_value_extractions",
+"extraction_id": 9418,
+"was": {
+"setting": "difference in height between the kerb or platform and a bus or tram; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "difference in height between the kerb or platform and a bus or tram; said together with the gap, which is crucial where the vehicle has no fold-out ramp; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9424": {
+"table": "source_value_extractions",
+"extraction_id": 9424,
+"was": {
+"setting": "bedroom at home; it warns the person who helps, so that they can step in before a fall; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody"
+},
+"now": {
+"setting": "at home, while the person rests or sleeps; it warns the person who helps, so that they can step in and a fall is less likely; it can be set to give no alarm when none is wanted, for example when the person gets up to go to the toilet; home of a person with an intellectual or cognitive disability whose behaviour is hard to live with; advice of the Flemish agency for accessibility (2020), which binds nobody"
+},
+"dry_run": false
+}
+}

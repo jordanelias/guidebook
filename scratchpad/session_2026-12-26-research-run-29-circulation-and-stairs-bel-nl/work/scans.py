@@ -15,4 +15,6 @@ for ref, (f, note) in FI.items():
 b = open(D + "8d9b7673bf7cd511-full-text.txt", "rb").read()
 r("REF-01035", "record-scan", "--ref-id", "REF-01035", "--mode", "catalogue", "--text-scope", "full", "--file-sha256", hashlib.sha256(b).hexdigest(), "--method", "full-read", "--notes", "The whole article was read on 2026-12-26 from PubMed Central (PMC10035443), where only the abstract had been read before. It speaks of the slope of a treadmill and of no other quantity held here.")
 r("year", "correct-cell", "--table", "evidence_sources", "--row", "REF-01256", "--set", "pub_year_note=The document prints no year; 2020 is the year in which the file was made (28 May 2020, by the file's own record).", "--reason", "So that nobody takes 2020 for a printed year")
+b = open(D + "85c5a2ead7c3d47d-full-text.txt", "rb").read()
+r("REF-01256b", "record-scan", "--ref-id", "REF-01256", "--mode", "catalogue", "--text-scope", "full", "--file-sha256", hashlib.sha256(b).hexdigest(), "--method", "full-read", "--notes", "The same reading, recorded again after two provisions had been added that it found (control of who goes in or out; alarm for a helper).")
 r.end()

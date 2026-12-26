@@ -1,0 +1,794 @@
+{
+"set9247": {
+"table": "source_value_extractions",
+"extraction_id": 9247,
+"was": {
+"setting": "slope from the pavement to the road; the region's rule allows 8 percent, and 12 percent over at most 0.50 m; the handbook asks for less for people who use a wheelchair; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "transition from the pavement to the road; the region's rules listed just before allow a slope of 8 percent, and 12 percent over at most 0.50 m, and ask for a free passage of 1 m with a cross slope of at most 3 percent; the handbook recommends stricter norms for people who use a wheelchair, does not say which here, and points to chapter 4.1, on a free width of 1.50 m; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9258": {
+"table": "source_value_extractions",
+"extraction_id": 9258,
+"was": {
+"setting": "between the shelter at a stop for public transport and the kerb; the region's rule allows 0.80 m where local circumstances make it necessary; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "between the shelter at a stop for public transport and the kerb; the region's rule is 1.20 m and allows 0.80 m where local circumstances make it necessary; chapter 7.13 asks for 1.2 m and accepts 0.9 m only by exception, on one side of the shelter; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9259": {
+"table": "source_value_extractions",
+"extraction_id": 9259,
+"was": {
+"setting": "ramp that gives access to a public building; where this is technically impossible 7 percent over 5 m, 8 percent over 2 m or 12 percent over 0.5 m; a level place 1.50 m long at both ends; Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them"
+},
+"now": {
+"setting": "ramp that gives access to a public building, over a length of at most 10 m; where this is technically impossible 7 percent over 5 m, 8 percent over 2 m or 12 percent over 0.5 m; a level place 1.50 m long at both ends; Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them"
+},
+"dry_run": false
+},
+"set9260": {
+"table": "source_value_extractions",
+"extraction_id": 9260,
+"was": {
+"setting": "ramp that gives access to a public building; where this is technically impossible 7 percent over 5 m, 8 percent over 2 m or 12 percent over 0.5 m; a level place 1.50 m long at both ends; Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them"
+},
+"now": {
+"setting": "ramp that gives access to a public building, at a slope of at most 5 percent; where this is technically impossible 7 percent over 5 m, 8 percent over 2 m or 12 percent over 0.5 m; a level place 1.50 m long at both ends; Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them"
+},
+"dry_run": false
+},
+"set9271": {
+"table": "source_value_extractions",
+"extraction_id": 9271,
+"was": {
+"setting": "width that a person takes up who is led by the arm by another, in a drawing without a source of the measurement; unit not printed, read as centimetres"
+},
+"now": {
+"setting": "width that two people take up side by side, one led by the arm by the other, in a drawing without a source of the measurement; unit not printed, read as centimetres"
+},
+"dry_run": false
+},
+"set9272": {
+"table": "source_value_extractions",
+"extraction_id": 9272,
+"was": {
+"setting": "length of a person in a wheelchair pushed by hand, seen from the side, feet included, in a drawing without a source of the measurement; unit not printed, read as centimetres"
+},
+"now": {
+"setting": "length of a person in a manual wheelchair who drives it with their own hands, seen from the side, feet included, in a drawing without a source of the measurement; unit not printed, read as centimetres"
+},
+"dry_run": false
+},
+"set9273": {
+"table": "source_value_extractions",
+"extraction_id": 9273,
+"was": {
+"setting": "width of a person in a wheelchair pushed by hand, 74 cm for the chair and 6 to 7 cm for the hand on each side, in a drawing without a source of the measurement; unit not printed, read as centimetres"
+},
+"now": {
+"setting": "width of a person in a manual wheelchair who drives it with their own hands, 74 cm for the chair and 6 to 7 cm for the hand on each side, in a drawing without a source of the measurement; unit not printed, read as centimetres"
+},
+"dry_run": false
+},
+"set9275": {
+"table": "source_value_extractions",
+"extraction_id": 9275,
+"was": {
+"setting": "push button at a street crossing with traffic lights; streets and public space in the Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them"
+},
+"now": {
+"setting": "ideal height of the push button at a street crossing with traffic lights; streets and public space in the Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them"
+},
+"dry_run": false
+},
+"set9287": {
+"table": "source_value_extractions",
+"extraction_id": 9287,
+"was": {
+"setting": "ribbed tiles or other line that a blind person finds with the cane after crossing a street or before it; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "ribbed tiles or other line that a blind person finds with the cane to go on after crossing a street; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9404": {
+"table": "source_value_extractions",
+"extraction_id": 9404,
+"was": {
+"setting": "treadmill at a 5-degree slope, safety harness worn; 18 people with multiple sclerosis who walk without an aid (mean EDSS 2.9) and 23 healthy adults, each at their own comfortable speed for 6 minutes; oxygen used going up, against the level: it rose less in people with multiple sclerosis than in healthy adults, though they felt the effort as greater"
+},
+"now": {
+"setting": "treadmill at a 5-degree slope, safety harness worn; 18 people with multiple sclerosis who walk without an aid (mean EDSS 2.9) and 23 healthy adults, each at their own comfortable speed for 6 minutes; energy cost per metre walked going up, oxygen used at rest taken off (Table II), against the level: it rose less in people with multiple sclerosis than in healthy adults, though they felt the effort as greater"
+},
+"dry_run": false
+},
+"set9289": {
+"table": "source_value_extractions",
+"extraction_id": 9289,
+"was": {
+"setting": "pavement in every street; the region's rule asks for the same; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody; for people who use a wheelchair and people on foot to pass one another"
+},
+"now": {
+"setting": "pavement in every street; the region's rule asks for the same; locally it may narrow to 1.20 m beside an obstacle at most 0.50 m long where the way is less than 2 m wide, and to 0.90 m at entrance doors and between things such as bus shelters; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody; for people who use a wheelchair and people on foot to pass one another"
+},
+"dry_run": false
+},
+"set9291": {
+"table": "source_value_extractions",
+"extraction_id": 9291,
+"was": {
+"setting": "locally only, at entrance doors and between things such as the shelters of public transport; the general width is 1.50 m; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "locally only, at entrance doors and between things such as the shelters of public transport; the general width is 1.50 m; at a bus shelter chapter 7.13 asks for 1.2 m and allows 0.9 m only as an exception, on one side; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9292": {
+"table": "source_value_extractions",
+"extraction_id": 9292,
+"was": {
+"setting": "slope in the street or a ramp, the general rule; steeper only where this is technically impossible, and then only over shorter lengths; the handbook takes over what the region's rules allow for ramps to buildings; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "slope in the street or a ramp, the general rule, over a distance of at most 10 m and with a resting point at the end; steeper only where this is technically impossible, with another route provided and signposted, and then only over shorter lengths; the handbook takes over what the region's rules allow for ramps to buildings; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9293": {
+"table": "source_value_extractions",
+"extraction_id": 9293,
+"was": {
+"setting": "slope in the street or a ramp, the general rule; steeper only where this is technically impossible, and then only over shorter lengths; the handbook takes over what the region's rules allow for ramps to buildings; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "slope in the street or a ramp of at most 5 percent, the general rule, with a resting point at the end; steeper only where this is technically impossible, with another route provided and signposted, and then only over shorter lengths; the handbook takes over what the region's rules allow for ramps to buildings; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9302": {
+"table": "source_value_extractions",
+"extraction_id": 9302,
+"was": {
+"setting": "sloped surface for every difference of level of more than 2 cm in the street; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "sloped surface for every difference of level of more than 2 cm in the street; chapter 4.2 allows up to 7, 8 or 12 percent over short lengths where this is technically impossible, chapter 4.3 a slope of 8 or 12 percent at the kerb of a crossing; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9307": {
+"table": "source_value_extractions",
+"extraction_id": 9307,
+"was": {
+"setting": "kerb between the gutter and the pavement where people cross, bevelled in the drawings, which print less than 2 cm; the region's rule asks for the same at crossings; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "kerb between the gutter and the pavement where people cross, bevelled in the drawings, which print less than 2 cm; chapter 2.4 sets the same 2 cm for the edge from the gutter to the road, without naming the rule it comes from; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9310": {
+"table": "source_value_extractions",
+"extraction_id": 9310,
+"was": {
+"setting": "slope from the pavement down to the road at a crossing, only on a wide pavement: 220 cm in the drawing, 100 cm of slope and 120 cm left level; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "slope from the pavement down to the road at a crossing, only on a wide pavement: 220 cm in the drawing, 100 cm of slope and 120 cm of pavement left, which slopes 2 percent towards the road; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9311": {
+"table": "source_value_extractions",
+"extraction_id": 9311,
+"was": {
+"setting": "ready-made sloping kerb at a crossing where the pavement keeps its level, kerb at most 8 cm high; slope at most 50 cm long in the drawing, 120 cm of pavement left; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "ready-made sloping kerb at a crossing where the pavement keeps its level, kerb at most 8 cm high, or up to 12 cm where the pavement also comes down by at most 5 percent; slope at most 50 cm long in the drawing, at least 120 cm of pavement left; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9312": {
+"table": "source_value_extractions",
+"extraction_id": 9312,
+"was": {
+"setting": "height of the pavement at a crossing with a ready-made sloping kerb of 12 percent; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "height of the pavement at a crossing with a ready-made sloping kerb of 12 percent; where the pavement keeps its level; up to 12 cm where it also comes down by at most 5 percent; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9345": {
+"table": "source_value_extractions",
+"extraction_id": 9345,
+"was": {
+"setting": "studded tiles before a street crossing, on the line in which people cross, from the vertical edge of the pavement; ideal; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "studded tiles before a street crossing, on the line in which people cross, from the vertical edge of the pavement; ideal; 35 or 45 cm, by the size of the paving tiles, where the kerb is 15 cm wide; directly against the kerb where it is a ready-made sloping kerb; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9346": {
+"table": "source_value_extractions",
+"extraction_id": 9346,
+"was": {
+"setting": "studded tiles before a street crossing, on the line in which people cross, from the edge of the kerb; exceptionally at most 60 cm; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"now": {
+"setting": "studded tiles before a street crossing, on the line in which people cross, from the edge of the kerb; exceptionally at most 60 cm; directly against the kerb where it is a ready-made sloping kerb; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"set9378": {
+"table": "source_value_extractions",
+"extraction_id": 9378,
+"was": {
+"setting": "behind the shelter at a stop for public transport; in front of it a passage as wide as possible; streets and public space in the Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them"
+},
+"now": {
+"setting": "behind the shelter at a stop for public transport; in front of it a passage as wide as possible; the region's rule gives the same width; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"root_ref_id9310": {
+"extraction_id": 9310,
+"field": "root_ref_id",
+"old": "REF-01255",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"echo_of9310": {
+"extraction_id": 9310,
+"field": "echo_of",
+"old": null,
+"new": "Gewestelijke Stedenbouwkundige Verordening (2006), titel VII",
+"changed": true,
+"dry_run": false
+},
+"root_ref_id9311": {
+"extraction_id": 9311,
+"field": "root_ref_id",
+"old": "REF-01255",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"echo_of9311": {
+"extraction_id": 9311,
+"field": "echo_of",
+"old": null,
+"new": "Gewestelijke Stedenbouwkundige Verordening (2006), titel VII",
+"changed": true,
+"dry_run": false
+},
+"root_ref_id9379": {
+"extraction_id": 9379,
+"field": "root_ref_id",
+"old": "REF-01255",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"echo_of9379": {
+"extraction_id": 9379,
+"field": "echo_of",
+"old": null,
+"new": "Gewestelijke Stedenbouwkundige Verordening (2006), titel VII",
+"changed": true,
+"dry_run": false
+},
+"root_ref_id9294": {
+"extraction_id": 9294,
+"field": "root_ref_id",
+"old": "REF-01255",
+"new": "REF-01044",
+"changed": true,
+"dry_run": false
+},
+"echo_of9294": {
+"extraction_id": 9294,
+"field": "echo_of",
+"old": null,
+"new": "Gewestelijke Stedenbouwkundige Verordening (2006), titel IV",
+"changed": true,
+"dry_run": false
+},
+"comparator9310": {
+"extraction_id": 9310,
+"field": "comparator",
+"old": "<=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"root_type9264": {
+"extraction_id": 9264,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"figure_role9378": {
+"extraction_id": 9378,
+"field": "figure_role",
+"old": "finding",
+"new": "claim",
+"changed": true,
+"dry_run": false
+},
+"echo_of9248": {
+"extraction_id": 9248,
+"field": "echo_of",
+"old": "Gewestelijke Stedenbouwkundige Verordening (2006), titel VII",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"figure_role9248": {
+"extraction_id": 9248,
+"field": "figure_role",
+"old": "finding",
+"new": "claim",
+"changed": true,
+"dry_run": false
+},
+"root_ref_id9248": {
+"extraction_id": 9248,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01255",
+"changed": true,
+"dry_run": false
+},
+"set9248": {
+"table": "source_value_extractions",
+"extraction_id": 9248,
+"was": {
+"setting": "edge from the gutter to the road at a crossing, bevelled or rounded, measured from the bottom of the gutter; streets and public space in the Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them"
+},
+"now": {
+"setting": "edge from the gutter to the road at a crossing, bevelled or rounded, measured from the bottom of the gutter; it stands among the region's rules, but no source is named for it; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody"
+},
+"dry_run": false
+},
+"echo_of9307": {
+"extraction_id": 9307,
+"field": "echo_of",
+"old": "Gewestelijke Stedenbouwkundige Verordening (2006), titel VII",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"root_ref_id9307": {
+"extraction_id": 9307,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01255",
+"changed": true,
+"dry_run": false
+},
+"rl32026": {
+"link_id": 32026,
+"extraction_id": 9371,
+"retired": true,
+"dry_run": false
+},
+"rl32027": {
+"link_id": 32027,
+"extraction_id": 9371,
+"retired": true,
+"dry_run": false
+},
+"rl32028": {
+"link_id": 32028,
+"extraction_id": 9371,
+"retired": true,
+"dry_run": false
+},
+"nl9371MOB": {
+"link_id": 32221,
+"extraction_id": 9371,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"nl9371d470": {
+"link_id": 32222,
+"extraction_id": 9371,
+"lens": "icf_code",
+"code": "d470",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"nl9371A-REACH": {
+"link_id": 32223,
+"extraction_id": 9371,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl32029": {
+"link_id": 32029,
+"extraction_id": 9372,
+"retired": true,
+"dry_run": false
+},
+"rl32030": {
+"link_id": 32030,
+"extraction_id": 9372,
+"retired": true,
+"dry_run": false
+},
+"rl32031": {
+"link_id": 32031,
+"extraction_id": 9372,
+"retired": true,
+"dry_run": false
+},
+"nl9372MOB": {
+"link_id": 32224,
+"extraction_id": 9372,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"nl9372d470": {
+"link_id": 32225,
+"extraction_id": 9372,
+"lens": "icf_code",
+"code": "d470",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"nl9372A-REACH": {
+"link_id": 32226,
+"extraction_id": 9372,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl31994": {
+"link_id": 31994,
+"extraction_id": 9360,
+"retired": true,
+"dry_run": false
+},
+"rl31995": {
+"link_id": 31995,
+"extraction_id": 9360,
+"retired": true,
+"dry_run": false
+},
+"rl31996": {
+"link_id": 31996,
+"extraction_id": 9360,
+"retired": true,
+"dry_run": false
+},
+"nl9360BLIND": {
+"link_id": 32227,
+"extraction_id": 9360,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"nl9360b210": {
+"link_id": 32228,
+"extraction_id": 9360,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"nl9360A-TACTILE": {
+"link_id": 32229,
+"extraction_id": 9360,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"rl31997": {
+"link_id": 31997,
+"extraction_id": 9361,
+"retired": true,
+"dry_run": false
+},
+"rl31998": {
+"link_id": 31998,
+"extraction_id": 9361,
+"retired": true,
+"dry_run": false
+},
+"rl31999": {
+"link_id": 31999,
+"extraction_id": 9361,
+"retired": true,
+"dry_run": false
+},
+"nl9361BLIND": {
+"link_id": 32230,
+"extraction_id": 9361,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"nl9361b210": {
+"link_id": 32231,
+"extraction_id": 9361,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"nl9361A-TACTILE": {
+"link_id": 32232,
+"extraction_id": 9361,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"nl9385MOB": {
+"link_id": 32233,
+"extraction_id": 9385,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"nl9385d465": {
+"link_id": 32234,
+"extraction_id": 9385,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"nl9385A-REACH": {
+"link_id": 32235,
+"extraction_id": 9385,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"nl9405A-STABLE": {
+"link_id": 32236,
+"extraction_id": 9405,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MS"
+],
+"dry_run": false
+},
+"rl32159": {
+"link_id": 32159,
+"extraction_id": 9406,
+"retired": true,
+"dry_run": false
+},
+"gone9402": {
+"extraction_id": 9402,
+"retired": true,
+"retired_at": "2026-12-26 17:17",
+"dry_run": false
+},
+"gone9403": {
+"extraction_id": 9403,
+"retired": true,
+"retired_at": "2026-12-26 17:17",
+"dry_run": false
+},
+"gone9389": {
+"extraction_id": 9389,
+"retired": true,
+"retired_at": "2026-12-26 17:17",
+"dry_run": false
+},
+"gap": {
+"gap_id": "GAP-1270",
+"appended": true,
+"status": "OPEN",
+"chars": 1182
+},
+"dir34": {
+"parameter_id": 34,
+"canonical_en": "cross slope",
+"accessibility_direction": "lower_is_better",
+"direction_rationale": "The handbook says it of pavements for people who use a wheelchair (PDF page 22): a slope across of more than 2 percent is tiring and can tip a wheelchair over, more than 5 percent makes the pavement unusable, and the person must work against the slope all the way. It names no study and says nothing of a gain below 2 percent. No recorded source says that a steeper slope is better for any group; some people who see badly told a Scottish study (extraction 7389) that they can sometimes find their direction by a slope towards the road.",
+"direction_ref_id": "REF-01255",
+"dry_run": false
+}
+}
