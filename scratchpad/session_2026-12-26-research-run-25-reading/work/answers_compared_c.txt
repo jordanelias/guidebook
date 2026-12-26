@@ -1,0 +1,12 @@
+9|d450 (36 -> 68): shown 900.0 None mm ○ stated; the same in every cell
+9|BLIND (37 -> 69): shown 1200.0 None mm ● stated; the same in every cell
+9|A-NOSIGHT (38 -> 70): shown 1200.0 None mm ● stated; the same in every cell
+9|b210 (39 -> 71): shown 1200.0 None mm ● stated; the same in every cell
+9|MOB (61 -> 72): shown 900.0 900.0 mm ● stated; the same in every cell
+9|A-REACH (62 -> 73): shown 900.0 900.0 mm ● stated; the same in every cell
+9|d465 (63 -> 74): shown 900.0 900.0 mm ● stated; the same in every cell
+3|MOB (64 -> 75): shown None 5.0 % ● provisional; the same in every cell
+3|A-REACH (65 -> 76): shown None 5.0 % ● provisional; the same in every cell
+3|A-EFFORT (66 -> 77): shown None 5.0 % ● provisional; the same in every cell
+3|d465 (67 -> 78): shown None 5.0 % ● provisional; the same in every cell
+new gaps: 

@@ -1,54 +1,86 @@
 {
-"rs54": {
-"specification_id": 54,
+"rs36": {
+"specification_id": 36,
 "parameter_id": 9,
 "was_state": "stated",
 "retired": true,
 "superseded_by": null,
 "note": "the cell is determinable again; the row stays as history"
 },
-"rs55": {
-"specification_id": 55,
+"rs37": {
+"specification_id": 37,
 "parameter_id": 9,
 "was_state": "stated",
 "retired": true,
 "superseded_by": null,
 "note": "the cell is determinable again; the row stays as history"
 },
-"rs56": {
-"specification_id": 56,
+"rs38": {
+"specification_id": 38,
 "parameter_id": 9,
 "was_state": "stated",
 "retired": true,
 "superseded_by": null,
 "note": "the cell is determinable again; the row stays as history"
 },
-"rs57": {
-"specification_id": 57,
+"rs39": {
+"specification_id": 39,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs61": {
+"specification_id": 61,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs62": {
+"specification_id": 62,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs63": {
+"specification_id": 63,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs64": {
+"specification_id": 64,
 "parameter_id": 3,
 "was_state": "provisional",
 "retired": true,
 "superseded_by": null,
 "note": "the cell is determinable again; the row stays as history"
 },
-"rs58": {
-"specification_id": 58,
+"rs65": {
+"specification_id": 65,
 "parameter_id": 3,
 "was_state": "provisional",
 "retired": true,
 "superseded_by": null,
 "note": "the cell is determinable again; the row stays as history"
 },
-"rs59": {
-"specification_id": 59,
+"rs66": {
+"specification_id": 66,
 "parameter_id": 3,
 "was_state": "provisional",
 "retired": true,
 "superseded_by": null,
 "note": "the cell is determinable again; the row stays as history"
 },
-"rs60": {
-"specification_id": 60,
+"rs67": {
+"specification_id": 67,
 "parameter_id": 3,
 "was_state": "provisional",
 "retired": true,
