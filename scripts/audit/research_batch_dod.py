@@ -343,7 +343,22 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
     co1_txt = _rows(cx, f"SELECT COUNT(*) FROM search_executions WHERE ("
                         + " OR ".join(["LOWER(query_text) LIKE ?"] * len(CO1_HINTS))
                         + f"){scope}", tuple(f"%{h}%" for h in CO1_HINTS) + sargs)[0][0]
-    if co1 == 0 and co1_src == 0 and co1_waiver == 0:
+    # COVERED BY EARLIER SEARCHES: a reading run admits under topics that other sessions searched. An admission is
+    # covered where its source is filed under a topic that had a search of EVERY stratum of R1's strata_order, not
+    # deferred, by any session, no later than the admission. The rule is about the topic, not about who searched it.
+    covered, admitted = set(), set()
+    if not allmode:
+        from db import research_config                                # noqa: E402 (one home of strata_order)
+        strata = research_config()["strata_order"]
+        covered = {r[0] for r in _rows(cx,
+            "SELECT e.ref_id FROM evidence_sources e JOIN source_slug_links l ON l.ref_id = e.ref_id "
+            "JOIN search_executions s ON s.slug = l.slug AND s.deferred_reason IS NULL AND s.created_at <= e.created_at "
+            f"AND s.target_evidence_type IN ({','.join('?' * len(strata))}) WHERE e.created_by_session = ? "
+            "GROUP BY e.ref_id, l.slug HAVING COUNT(DISTINCT s.target_evidence_type) = ?",
+            (*strata, session, len(strata)))}
+        admitted = {r[0] for r in _rows(cx, "SELECT ref_id FROM evidence_sources WHERE created_by_session = ?",
+                                        (session,))}
+    if co1 == 0 and co1_src == 0 and co1_waiver == 0 and not (admitted and admitted <= covered):
         fail("R1", f"NO Co-1/Co-2 pass: 0 searches targeted co1/co2 and 0 co1/co2 sources "
                    f"admitted ({co1_txt} query text merely MENTIONS lived experience — that is "
                    f"not a Co-1 pass). Co-1 is CO-PRIMARY with T1 (CRPD Art 4.3); "
@@ -360,8 +375,7 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
         # search of that stratum, not deferred, run no later than the admission (stamps are to the minute).
         late = []
         if not allmode and co1_waiver == 0:
-            from db import research_config                            # noqa: E402 (one home of strata_order)
-            for stratum in research_config()["strata_order"]:
+            for stratum in strata:
                 first = _rows(cx, "SELECT MIN(created_at) FROM search_executions WHERE "
                                   "target_evidence_type = ? AND deferred_reason IS NULL AND "
                                   "created_by_session = ?", (stratum, session))[0][0]
@@ -370,7 +384,8 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
                         "AND created_at < ? AND NOT EXISTS (SELECT 1 FROM search_admissions a JOIN "
                         "search_executions s ON s.exec_id = a.exec_id WHERE a.ref_id = e.ref_id AND "
                         "a.retired_at IS NULL AND s.target_evidence_type = ? AND s.deferred_reason IS NULL "
-                        "AND s.created_at <= e.created_at) ORDER BY ref_id", (session, first, stratum))]
+                        "AND s.created_at <= e.created_at) ORDER BY ref_id", (session, first, stratum))
+                    if r[0] not in covered]
                 if early:
                     late.append(f"{stratum} first searched {first}, after {len(early)} admission(s) "
                                 f"({', '.join(early[:3])}{', ...' if len(early) > 3 else ''})")
@@ -380,7 +395,7 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
                  len(late))
         else:
             ok("R1", f"{co1} co1/co2-targeted searches, {co1_src} co1/co2 sources, "
-                     f"{co1_waiver} reasoned waivers")
+                     f"{co1_waiver} reasoned waivers, {len(covered)} admission(s) covered by the topic's searches")
 
     # --- R2 citation mining on admitted anchors -----------------------------------------
     # HARDENED: the original was satisfied by a single stub row with mining_direction<>'none'
@@ -1653,6 +1668,24 @@ def selftest():
         cx.execute("INSERT INTO search_admissions (exec_id,ref_id,created_at,created_by_session,retired_at,"
                    "retired_by_session,retirement_reason) VALUES (?,?,'t',?,?,?,?)",
                    (found, "REF-" + sess, sess, retired, retired and sess, retired and "fixture"))
+    # COVERED (a reading run that searched nothing itself). Each session admits one source filed under its own topic,
+    # which an earlier session searched: all of strata_order before the admission keeps R1 silent; one stratum missing,
+    # or searched only after the admission, fires it once.
+    from db import research_config                                    # noqa: E402
+    strata = research_config()["strata_order"]
+    covered_cases = (("COVERED", [(x, "2026-12-16 06:00") for x in strata]),
+                     ("COVER-SHORT", [(x, "2026-12-16 06:00") for x in strata[:-1]]),
+                     ("COVER-AFTER", [(x, "2026-12-16 06:00") for x in strata[:-1]]
+                      + [(strata[-1], "2026-12-16 06:37")]))
+    for name, searches in covered_cases:
+        sess = "SELFTEST-R1-" + name
+        cx.execute("INSERT INTO evidence_sources (ref_id,tier,evidence_type,created_at,created_by_session) "
+                   "VALUES (?,6,'code','2026-12-16 06:36',?)", ("REF-" + sess, sess))
+        cx.execute("INSERT INTO source_slug_links (ref_id,slug,local_ref_id,created_at,created_by_session,updated_at,"
+                   "updated_by_session) VALUES (?,?,1,'t',?,'t',?)", ("REF-" + sess, name, sess, sess))
+        for stratum, when in searches:
+            cx.execute(search_sql.replace("VALUES ('s',", f"VALUES ('{name}',"),
+                       (stratum, None, "SELFTEST-EARLIER", when))
     cx.commit(); cx.close()
     # NOTE: inserts above are deliberately NOT wrapped in try/except. If the live schema changes
     # such that this corpus can no longer be built, the selftest must CRASH LOUDLY rather than
@@ -1680,7 +1713,7 @@ def selftest():
             audit(session="SELFTEST-NO-ADMISSIONS", capture={})
         zero_report = zero.getvalue()
         r1_late, r1_first = {}, {}
-        r1_linked = {name: {} for name, *_ in linked_cases}
+        r1_linked = {name: {} for name, *_ in (*linked_cases, *covered_cases)}
         with contextlib.redirect_stdout(io.StringIO()):
             audit(session="SELFTEST-R1-LATE", capture=r1_late)
             audit(session="SELFTEST-R1-FIRST", capture=r1_first)
@@ -1760,11 +1793,11 @@ def selftest():
               f"(got {r1_late.get('R1')}) and a co1 search before it must not (got {r1_first.get('R1')}); "
               f"see the R1 ORDER fixture in selftest().")
     for name, got in r1_linked.items():
-        want = None if name == "LINKED" else 1
+        want = None if name in ("LINKED", "COVERED") else 1
         if got.get("R1") != want:
             count_bad = True
             print(f"  **R1 LINKED ADMISSION WRONG** -- {name}: R1 count {got.get('R1')}, expected {want}; see the "
-                  f"LINKED ADMISSIONS fixture in selftest().")
+                  f"LINKED ADMISSIONS and COVERED fixtures in selftest().")
     # R2's zero-anchor pass must say it asserts nothing (R2-13): a session with no admissions.
     if "EXAMINED: 0 tier-1..3 anchors admitted, so this asserts nothing" not in zero_report:
         count_bad = True
