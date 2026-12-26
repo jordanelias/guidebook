@@ -1,0 +1,1925 @@
+{
+ "rows": [
+  {
+   "id": 94,
+   "parameter": "dimensions of the lift cars",
+   "definition": "Clear width or depth of a lift car.",
+   "already_recorded": "higher_is_better",
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 5518,
+     "ref_id": "REF-01223",
+     "filed_under": 94,
+     "quote": "This size does not allow for larger wheelchairs and there is insufficient space for wheelchair users to turn conveniently so a larger lift size is better.",
+     "place": "Lifts, PDF p. 82",
+     "setting": "lift car of 1.4 by 1.1 m",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": "Recorded already by run 17. Does the sentence bear it?"
+  },
+  {
+   "id": 9,
+   "parameter": "door width",
+   "definition": "Clear opening width of accessible door",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 4152,
+     "ref_id": "REF-00468",
+     "filed_under": 9,
+     "quote": "A wider clear opening than current ADA-ABA standards 815 mm (32 in.) would improve usability.",
+     "place": "4.3.9, PDF p. 114 (report p. 110)",
+     "setting": "clear opening of a doorway that the American standard asks for; the report says a wider one would be easier to use",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt"
+    },
+    {
+     "extraction_id": 4154,
+     "ref_id": "REF-00468",
+     "filed_under": 9,
+     "quote": "The findings demonstrate that wider doors are better for accessibility and there is no need to put an upper limit on the size of doors in regulations at this time, although doors wider than this could pose some problems.",
+     "place": "4.3.9, PDF p. 114 (report p. 110)",
+     "setting": "clear opening of a doorway, up to the 1040 mm tested",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt"
+    },
+    {
+     "extraction_id": 1657,
+     "ref_id": "REF-01105",
+     "filed_under": 9,
+     "quote": "Participant L6 also stated that he appreciated the beneﬁt of wider doorways for his visual and physical impairments.",
+     "place": "Title: Experiencing visual impairment in a lifetime home: an interpretative phenomenological inquiry; 3.2.2 Implications of positive building design features, printed p. 56 (PDF p. 12)",
+     "setting": "home built to the Lifetime Homes standards; one man who also has a physical impairment",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      },
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-16-research-run-3-lrv-contrast/857495d89c2c4c1a-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 1656,
+     "ref_id": "REF-01105",
+     "filed_under": "TERM-310",
+     "quote": "Criterion 6 of LTHS requires wider doorways; however, wide internal ﬁre doors are sometimes too heavy for occupants to open.",
+     "place": "Title: Experiencing visual impairment in a lifetime home: an interpretative phenomenological inquiry; 4 Discussion of findings, printed p. 62 (PDF p. 18)",
+     "setting": "inner doors of dwellings",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d445",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-EFFORT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-16-research-run-3-lrv-contrast/857495d89c2c4c1a-full-text.txt"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": 4,
+   "parameter": "corridor width",
+   "definition": "Clear width of accessible circulation route",
+   "already_recorded": null,
+   "proposed_direction": "contested",
+   "sentences": [
+    {
+     "extraction_id": 1599,
+     "ref_id": "REF-01147",
+     "filed_under": 4,
+     "quote": "Les couloirs doivent être larges. Même si on dit que 90 cm sont suffisants, il vaut mieux prévoir un passage utile plus large par exemple pour pouvoir opérer un demi-tour facilement ou croiser quelqu’un.",
+     "place": "Titre: Construction Maison Individuelle pour personne à mobilité réduite; 4. La circulation dans ma maison est-elle simple ?, p. 9 (PDF p. 9)",
+     "setting": "corridor inside a house",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/623448d55bcdd3e3-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 1265,
+     "ref_id": "REF-01139",
+     "filed_under": 4,
+     "quote": "Une zone de déplacement très large peut nuire à l’orientation.",
+     "place": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 3, 3.1 Concept de base, page 1 (PDF p. 19)",
+     "setting": "space in which people walk inside a building, for which the same item asks a free width of 1200 mm; no figure is given for what is very wide; minimum criterion, new buildings and renovation",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt"
+    }
+   ],
+   "note": "Wider better for a wheelchair user at home; very wide may harm finding the way for people with a visual impairment."
+  },
+  {
+   "id": 8,
+   "parameter": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 391,
+     "ref_id": "REF-00530",
+     "filed_under": 8,
+     "quote": "65% luminance contrast is necessary for all elements to be \"easily visible\".",
+     "place": "Abstract",
+     "setting": "Simulated door frames, door handles, light switches and stair nosings rated for visibility on an iPad by participants with and without vision impairment; the abstract names no population for this sentence. The quantity is luminance contrast, whose metric the abstract gives only for the 30% sentence (Michelson); it is not stated in light reflectance value points, so it is not the unit of the code rows on this parameter. The abstract itself says applicability to real life remains to be demonstrated.",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-16-research-lrv-contrast/8762e118792f2a59-full-text.txt"
+    },
+    {
+     "extraction_id": 380,
+     "ref_id": "REF-00530",
+     "filed_under": 8,
+     "quote": "30% Michelson contrast for building elements renders building elements only poorly visible for those with severe vision impairments.",
+     "place": "Abstract",
+     "setting": "Simulated door frames, door handles, light switches and stair nosings, for people with severe vision impairment; the metric is Michelson contrast, not a difference in light reflectance value points",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-16-research-lrv-contrast/8762e118792f2a59-full-text.txt"
+    },
+    {
+     "extraction_id": 1829,
+     "ref_id": "REF-01156",
+     "filed_under": 8,
+     "quote": "Kunne vært bedre: Kontrast mellom utstyr og vegg. Sterkere kontrast mellom gulv og vegg. Speil helt ned til vask.",
+     "place": "3 Toalett - gode løsninger, p. 5 (PDF p. 5)",
+     "setting": "toilet photographed as a good solution: what the booklet itself says could have been better",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 627,
+     "ref_id": "REF-01121",
+     "filed_under": "TERM-155",
+     "quote": "eine ruhige Gestaltung mit Vermeidung bestimmter, zumeist starker, greller oder kontrastierender Farben oder die Verwendung nur weniger Farben und Markierungen empfehlen.",
+     "place": "Barriere 10, S. 68 f. (PDF page 35): Vorschläge von Autist:innen zur barrieresensiblen Gestaltung – Ergebnis einer qualitativen Befragung",
+     "setting": "colour in texts, boards and markings in classrooms, not stated for building surfaces",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "AUT",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b156",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-STIMULUS"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-23-research-run-1-deu/4fe69f2d19d4a600-full-text.txt"
+    },
+    {
+     "extraction_id": 4932,
+     "ref_id": "REF-01207",
+     "filed_under": "TERM-153",
+     "quote": "Trop de contrastes créent de la confusion. N’utiliser les contrastes que comme supports d’information",
+     "place": "Utilisation d’un Colorimètre, PDF p. 41",
+     "setting": "homes for old people",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      },
+      {
+       "identity_code": "DEM",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b164",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-PLAIN"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-25-research-run-15-topics-fr/126f98ea2f747f04-full-text.txt"
+    }
+   ],
+   "note": "REF-00530, PDF p. 3 and p. 27, also says \"some increase (not a decrease) on the present, 30%, requirement\": read it there. Do rows 627 and 4932 concern the light-reflectance difference between surfaces, so that the direction is contested?"
+  },
+  {
+   "id": 7,
+   "parameter": "reverberation time",
+   "definition": "Time for sound to decay 60 dB (RT60)",
+   "already_recorded": null,
+   "proposed_direction": "contested",
+   "sentences": [
+    {
+     "extraction_id": 599,
+     "ref_id": "REF-01119",
+     "filed_under": 7,
+     "quote": "Deshalb sollte die Nachhallzeit im Büroraum eines hörgeschädigten Mitarbeiters so kurz wie möglich sein.",
+     "place": null,
+     "setting": "office of a hard-of-hearing employee; the reason given is the poor time resolution of the impaired ear",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "DEAF",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b230",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSOUND"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-23-research-run-1-deu/fe522f4c73909344-full-text.txt"
+    },
+    {
+     "extraction_id": 353,
+     "ref_id": "REF-00578",
+     "filed_under": 7,
+     "quote": "A further reduction in RT to 0.3 s provided additional benefit to the children with cochlear implants, with no further benefit or harm to those with typical hearing.",
+     "place": "Abstract",
+     "setting": "classroom listening conditions, RT 0.3, 0.6 and 0.9 s",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "DEAF",
+       "icf_code": null,
+       "needs_code": null
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-06-acoustics-research/00556c57c8e9f083.xml"
+    },
+    {
+     "extraction_id": 4252,
+     "ref_id": "REF-01194",
+     "filed_under": 7,
+     "quote": "Für alle Probandengruppen zeigte sich selbst bei geringen Nachhallzeiten bereits ein störender Effekt auf das Sprachverstehen, der sich mit zunehmender Nachhallzeit weiter verstärkte.",
+     "place": "Diskussion, PDF p. 2 (p. 328)",
+     "setting": "simulated empty lecture hall of 3520 m³ with steady noise of 65 dB and an echo of 350 and 500 ms, against none; cochlear implant users and hearing people alike; no longer echo and no quiet hall was tested",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "DEAF",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b230",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSOUND"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-13-topics-de/540d4520722a7012-full-text.txt"
+    },
+    {
+     "extraction_id": 1932,
+     "ref_id": "REF-01162",
+     "filed_under": 7,
+     "quote": "Særlig taleoppfattelsen hos personer med hørselstap påvirkes av økt etterklangstid",
+     "place": "Title: Lydkvalitet i bolig - Hvordan påvirker lydkvalitet i bolig personer med hørselsproblemer?; 3.1.3 Faktorer som kan påvirke opplevelsen av lydkvalitet i bolig for befolkningen generelt, printed p. 7 (PDF p. 19)",
+     "setting": "any room; the finding of another study",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "DEAF",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b230",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d310",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSOUND"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-7-topics-no/62d860caf9d9d014-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 452,
+     "ref_id": "REF-01060",
+     "filed_under": 7,
+     "quote": "Le temps de réverbération doit également refléter les dimensions de l’espace pour faciliter l’orientation et le déplacement des personnes malvoyantes, sachant que les surfaces trop absorbantes peuvent rendre difficile l’évaluation des distances par rapport aux murs et aux portes (Ryhl, 2013).",
+     "place": "Temps de réverbération (T60)",
+     "setting": "restated from Ryhl 2013; against a blanket 'shorter is always better'",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/0c1239350d1e01db-full-text.txt"
+    },
+    {
+     "extraction_id": 1551,
+     "ref_id": "REF-01060",
+     "filed_under": 7,
+     "quote": "on suppose souvent que des temps de réverbération plus courts sont toujours préférables, mais ce n’est pas tout à fait vrai",
+     "place": "6.1 b) Temps de réverbération (T60), p. 42 (PDF p. 45)",
+     "setting": "any room for speech: early reflections strengthen the voice (after Bradley 2009), and echoes tell the size of a room (after Ryhl 2013)",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/0c1239350d1e01db-full-text.txt"
+    },
+    {
+     "extraction_id": 2072,
+     "ref_id": "REF-00992",
+     "filed_under": 7,
+     "quote": "Good acoustic design should be employed to achieve an acoustic environment that is neither too reverberant nor too absorbent so that announcements and conversations can be heard clearly.",
+     "place": "Approved Document M Volume 2, para 3.13, printed p. 31 (PDF p. 33)",
+     "setting": "corridor in a building",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "DEAF",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b230",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSOUND"
+      }
+     ],
+     "file": "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt"
+    }
+   ],
+   "note": "Shorter better for hard-of-hearing people; surfaces that absorb too much make it hard for visually impaired people to judge distances. Is it contested by group?"
+  },
+  {
+   "id": 14,
+   "parameter": "indoor ambient noise level",
+   "definition": null,
+   "already_recorded": null,
+   "proposed_direction": "lower_is_better",
+   "sentences": [
+    {
+     "extraction_id": 2684,
+     "ref_id": "REF-01175",
+     "filed_under": 14,
+     "quote": "Bullret från ventilationen i rummen är lågt. Akustiknormen (ljudklass B) säger att bullret inte får vara högre än 30 dB(A) och 50 dB(C) i utrymmen för undervisning upp till 50 personer. Det är lägre (= bättre) i alla våra rum.",
+     "place": "Title: Minska bullret!; Bilaga 2 Normer och mätenheter, PDF p. 12",
+     "setting": "ventilation noise in the clinic's rooms; the levels measured are not given",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "DEAF",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b230",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSOUND"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/e4cf2c2b4bcb825e-full-text.txt"
+    },
+    {
+     "extraction_id": 3092,
+     "ref_id": "REF-01185",
+     "filed_under": 14,
+     "quote": "Particular attention must be given to low-frequency noise components arising from mechanical ventilation, heating, ICT equipment, and external machinery, as low- frequency noise contributes disproportionately to listening fatigue and upward spread of masking.",
+     "place": "Section A, 1, p. 2",
+     "setting": "room for teaching deaf children and young people, from nursery to college; no level is given for low frequencies",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "DEAF",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b230",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSOUND"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-11-topics-en/f8eefdfef9ed9d5c-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 5502,
+     "ref_id": "REF-01223",
+     "filed_under": 14,
+     "quote": "In office environments, the background noise level should be kept at around 55 db (maximum 70),",
+     "place": "Sound, PDF p. 75",
+     "setting": "background noise in offices; at most 70 dB; how it is weighted or measured is not said",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "approx",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6-full-text.txt"
+    }
+   ],
+   "note": "REF-01223 PDF p. 75 says the common sounds within buildings give people with sight loss clues and must not be suppressed or eliminated totally, and that ambient noise is best kept well below the limits: read the whole passage. Lower, contested, or unset?"
+  },
+  {
+   "id": 107,
+   "parameter": "signal-to-noise ratio",
+   "definition": "How far the level of speech or another wanted sound lies above the level of the noise around it.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 2683,
+     "ref_id": "REF-01175",
+     "filed_under": 107,
+     "quote": "Ju lägre SNR ju svårare blir det att uppfatta tal.",
+     "place": "Title: Minska bullret!; Bilaga 2 Normer och mätenheter, PDF p. 13",
+     "setting": "speech in noise",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "DEAF",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b230",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSOUND"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/e4cf2c2b4bcb825e-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 39,
+   "parameter": "grating opening width",
+   "definition": "Clear width of the openings of a floor grating, measured in one direction.",
+   "already_recorded": null,
+   "proposed_direction": "lower_is_better",
+   "sentences": [
+    {
+     "extraction_id": 1056,
+     "ref_id": "REF-01134",
+     "filed_under": 39,
+     "quote": "Spaltbreiten sollen möglichst nahe Null sein.",
+     "place": "Stellungnahme Inclusion Handicap, S. 6/6",
+     "setting": "words of the Swiss centre for barrier-free building (Fachstelle für Hindernisfreies Bauen, Beni Rüdisüli, printed in blue) added to a statement of Inclusion Handicap, 11 May 2016, on a planned station platform sloping 5 % along its whole length; joints in the surface of the platform, which was to be laid in prefabricated GRP or reinforced-concrete elements",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d450",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-3-parameter/b00b847dba17bba0-full-text.txt"
+    },
+    {
+     "extraction_id": 952,
+     "ref_id": "REF-01134",
+     "filed_under": 39,
+     "quote": "Keine Materiale mit Lochungen oder Schlitzen, dies verschlechtert die Taktilität zu Sicherheitslinie und bedeutet Verletzungsgefahr für die Füsse der Führhunde.",
+     "place": "Stellungnahme Inclusion Handicap, S. 6/6",
+     "setting": "words of the Swiss centre for barrier-free building (Fachstelle für Hindernisfreies Bauen, Beni Rüdisüli, printed in blue) added to a statement of Inclusion Handicap, 11 May 2016, on a planned station platform sloping 5 % along its whole length; surface of the platform",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d450",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-3-parameter/b00b847dba17bba0-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": "The page is a picture: the text file does not carry it. Page image retrieval-log/session_2026-12-24-research-run-3-parameter/b00b847dba17bba0.p0010.png"
+  },
+  {
+   "id": 34,
+   "parameter": "cross slope",
+   "definition": "Slope of a walking or wheeling surface at right angles to the direction of travel.",
+   "already_recorded": null,
+   "proposed_direction": "lower_is_better",
+   "sentences": [
+    {
+     "extraction_id": 4997,
+     "ref_id": "REF-01072",
+     "filed_under": 34,
+     "quote": "For stort tværfald er til stor gene for bla. kørestolsbrugere og personer med barnevogne.",
+     "place": "3.1.2, PDF p. 22",
+     "setting": "footways; no figure is tied to the trouble",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-07-visual-aids-wayfinding-3/e27faca0837052a9-full-text.txt"
+    },
+    {
+     "extraction_id": 5361,
+     "ref_id": "REF-01223",
+     "filed_under": 34,
+     "quote": "The crossfall should not exceed 1:50 because an excessive crossfall or camber may cause a blind person to deviate from the correct route.",
+     "place": "Access routes, PDF p. 27",
+     "setting": "pedestrian routes approaching or surrounding a building",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "<=",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6-full-text.txt"
+    },
+    {
+     "extraction_id": 5362,
+     "ref_id": "REF-01223",
+     "filed_under": 34,
+     "quote": "an excessive crossfall or camber may cause a blind person to deviate from the correct route.",
+     "place": "Access routes, PDF p. 27",
+     "setting": "pedestrian routes approaching or surrounding a building; excessive is more than 1:50 in the sentence before it",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6-full-text.txt"
+    },
+    {
+     "extraction_id": 1063,
+     "ref_id": "REF-01133",
+     "filed_under": 34,
+     "quote": "Neigungen quer zur Fahrtrichtung erfordern konstant Kompensation / Korrekturen via Antriebsräder, Handgriffe oder Rahmenteile",
+     "place": "10.4, S. 20 f.",
+     "setting": "steering a wheelchair across the slope of a platform",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-EFFORT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-3-parameter/21b00e9c47232047-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 30,
+   "parameter": "handle-side door clearance",
+   "definition": "Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 1873,
+     "ref_id": "REF-01161",
+     "filed_under": 30,
+     "quote": "Jo lenger unna veggen dørhåndtaket er, jo lettere er det å nå det.",
+     "place": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.3 Drøfting av testresultat for forsering av dør, printed p. 48 (PDF p. 49)",
+     "setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 tests",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d445",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-7-topics-no/a3da4a3d308e380c-full-text.txt"
+    },
+    {
+     "extraction_id": 2599,
+     "ref_id": "REF-01176",
+     "filed_under": 30,
+     "quote": "Bild 4. För att också personer med nedsatt räckvidd ska kunna nå dörrhandtaget måste dörren sitta minst 70 centimeter, men helst 1 meter från innerhörn eller annat hinder.",
+     "place": "Title: Tillgängliga dörrar; Ytan som behövs för att ÖPPNA dörren, p. 3",
+     "setting": "from the edge of the door on its handle side to an inside corner or obstacle",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d445",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 89,
+   "parameter": "distance of a control from an inside corner",
+   "definition": "The horizontal distance from a corner of a room to a control such as a door opener.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 2616,
+     "ref_id": "REF-01176",
+     "filed_under": 89,
+     "quote": "placeras minst 70 centimeter men helst 1 meter från hörn eller annat hinder och minst 1 meter från en slagdörrs framkant när dörren öppnas för att minska risken för att någon ska träffas av dörrbladet när dörren öppnas.",
+     "place": "Title: Tillgängliga dörrar; Ytan som behövs vid ett MANÖVERDON, p. 5",
+     "setting": "control of a door opener, card reader, code lock or entry telephone, from a corner or obstacle; preferred",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d445",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb-full-text.txt"
+    },
+    {
+     "extraction_id": 2729,
+     "ref_id": "REF-01176",
+     "filed_under": 89,
+     "quote": "Andra manöverdon vid dörrar placeras också minst 70 centimeter och helst 1 meter från hörn eller annat hinder.",
+     "place": "Title: Tillgängliga dörrar; Ytan som behövs vid ett MANÖVERDON, p. 5",
+     "setting": "any other control at a door, from a corner or obstacle; an existing call button of a lift 50 cm from a corner is accepted",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d445",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb-full-text.txt"
+    },
+    {
+     "extraction_id": 5631,
+     "ref_id": "REF-01223",
+     "filed_under": 89,
+     "quote": "Control panels set close to the corner of a lift can be inaccessible.",
+     "place": "Lifts, PDF p. 83",
+     "setting": "control panel close to the corner of a lift car; at least 400 mm from the front wall is asked for",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 78,
+   "parameter": "height of the lowest edge of a protruding object",
+   "definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+   "already_recorded": null,
+   "proposed_direction": "lower_is_better",
+   "sentences": [
+    {
+     "extraction_id": 1144,
+     "ref_id": "REF-01139",
+     "filed_under": 78,
+     "quote": "de préférence, se prolonger jusqu’à 300 mm du sol ou idéalement, se prolonger jusqu’au sol",
+     "place": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 3, 3.4 Objets en saillie, obstacles, page 3 (PDF p. 21)",
+     "setting": "object that stands out more than 100 mm into a route; at best it reaches the floor; recommended criterion, new buildings and renovation",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "<=",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt"
+    },
+    {
+     "extraction_id": 5355,
+     "ref_id": "REF-01223",
+     "filed_under": 78,
+     "quote": "This technique only locates low level items in the immediate vicinity. Overhanging objects above approximately 300mm will be missed by the cane.",
+     "place": "Mobility aids, PDF p. 21",
+     "setting": "approximate height above the ground up to which a long cane swept from side to side finds an object; what hangs above it is missed",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": "approx",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": "The source asks at most 680 mm, preferably 300 mm, ideally down to the floor."
+  },
+  {
+   "id": 26,
+   "parameter": "reach depth",
+   "definition": "Horizontal distance over a surface or into a fitting across which a person must reach.",
+   "already_recorded": null,
+   "proposed_direction": "lower_is_better",
+   "sentences": [
+    {
+     "extraction_id": 4171,
+     "ref_id": "REF-00468",
+     "filed_under": 26,
+     "quote": "Devices like sliding shelves that reduce the length of reach tasks are another beneficial strategy.",
+     "place": "4.3.6, PDF p. 105 (report p. 101)",
+     "setting": "shelves and cupboards",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d445",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt"
+    },
+    {
+     "extraction_id": 1796,
+     "ref_id": "REF-01156",
+     "filed_under": 26,
+     "quote": "Vask trukket inn på benkeplaten gjør det vanskelig å rekke vannet fra sittende. Dette gjelder også vask med sensor der det kan bli lang avstand fra vaskens forkant til vannet.",
+     "place": "5 Vanlige feil, p. 7 (PDF p. 7)",
+     "setting": "washbasin set back on a worktop, or with a sensor tap",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d445",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt"
+    },
+    {
+     "extraction_id": 4136,
+     "ref_id": "REF-00468",
+     "filed_under": 26,
+     "quote": "The results suggest that the recommended maximum depth of 610 mm (24 in.) obstruction would need to be reduced significantly in order to accommodate a majority of our study’s WhMD users.",
+     "place": "3.3.15.3, PDF p. 74 (report p. 70)",
+     "setting": "reach to the side across an obstacle",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d445",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-REACH"
+      }
+     ],
+     "file": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 33,
+   "parameter": "stair nosing undercut",
+   "definition": "Horizontal depth by which a stair tread overhangs, or a sloping riser runs back beneath, the edge of the step above.",
+   "already_recorded": null,
+   "proposed_direction": "lower_is_better",
+   "sentences": [
+    {
+     "extraction_id": 2010,
+     "ref_id": "REF-00992",
+     "filed_under": 33,
+     "quote": "People who wear callipers or who have stiffness in hip or knee joints are particularly at risk of tripping or catching their feet beneath nosings.",
+     "place": "Approved Document M Volume 2, para 1.31, printed p. 20 (PDF p. 22)",
+     "setting": "steps outside a building",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d450",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-STABLE"
+      }
+     ],
+     "file": "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt"
+    },
+    {
+     "extraction_id": 2023,
+     "ref_id": "REF-00992",
+     "filed_under": 33,
+     "quote": "the projection of a step nosing over the tread below is avoided but, if necessary, not more than 25mm",
+     "place": "Approved Document M Volume 2, para 1.33(j), printed p. 21 (PDF p. 23)",
+     "setting": "steps outside a building",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "<=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d450",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-STABLE"
+      }
+     ],
+     "file": "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 1164,
+     "ref_id": "REF-01139",
+     "filed_under": 33,
+     "quote": "La saillie du nez de marche doit être d’au moins 8 mm et d’au plus 13 mm.",
+     "place": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 4, 4.2 Volées et marches, page 1 (PDF p. 24)",
+     "setting": "stair inside a building; the nosing is rounded; minimum criterion in new buildings, recommended in renovation",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "between",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": 15,
+   "parameter": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 5228,
+     "ref_id": "REF-01215",
+     "filed_under": 15,
+     "quote": "“I liked seeing the plaques hanging in the front lobby. The plaques did have small writing and some wear and tear. Make sure that all signage is in a larger font to make it easier to read.”—Participant 2",
+     "place": "Table 2, PDF p. 9",
+     "setting": "all signs of one public building, asked for after plaques in small writing were seen in its front lobby; no size is given",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "ID",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b164",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-PLAIN"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-25-research-run-16-can-en/12052d156f917bb9-full-text.txt"
+    },
+    {
+     "extraction_id": 5230,
+     "ref_id": "REF-01215",
+     "filed_under": 15,
+     "quote": "“There is a board near the entrance to help people find the space they are looking for. There were several concerns with this: The font was far too small to read, the board was behind a glass display case, and there was a strong glare, which made it even harder to read, and there were no braille options.”—Participant 3",
+     "place": "Table 2, PDF p. 9",
+     "setting": "list of rooms near the entrance of one public building",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "ID",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b164",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-PLAIN"
+      },
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-25-research-run-16-can-en/12052d156f917bb9-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": "Asked for by a participant in an audit of public buildings."
+  },
+  {
+   "id": 99,
+   "parameter": "pile height",
+   "definition": "Thickness of the pile of a carpet, measured to its backing.",
+   "already_recorded": null,
+   "proposed_direction": "lower_is_better",
+   "sentences": [
+    {
+     "extraction_id": 2313,
+     "ref_id": "REF-00987",
+     "filed_under": 99,
+     "quote": "Carpets and permanently affixed mats can significantly increase the amount of force (roll resistance) needed to propel a wheelchair over a surface.",
+     "place": "2010 ADA Standards for Accessible Design, Advisory 302.2, printed p. 104 (PDF p. 108)",
+     "setting": "carpet or fixed mat",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-EFFORT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt"
+    },
+    {
+     "extraction_id": 2312,
+     "ref_id": "REF-00987",
+     "filed_under": 99,
+     "quote": "Pile height shall be ½ inch (13 mm) maximum.",
+     "place": "2010 ADA Standards for Accessible Design, 302.2, printed p. 104 (PDF p. 108)",
+     "setting": "carpet",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "<=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d465",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-EFFORT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": "The sentence relied on stands in Advisory 302.2 of the same page: \"a lower pile provides easier wheelchair maneuvering\"; it is in no row's quote."
+  },
+  {
+   "id": 10,
+   "parameter": "colour temperature",
+   "definition": "Warmth/coolness of light measured in Kelvin",
+   "already_recorded": null,
+   "proposed_direction": "contested",
+   "sentences": [
+    {
+     "extraction_id": 1002,
+     "ref_id": "REF-01121",
+     "filed_under": 10,
+     "quote": "Es sind also Lichtquellen zu bevorzugen die eine gleichmäßige Beleuchtung im warmweißen Spektrum (< 3300 Kelvin) erzeugen (Bartenbach, Danler & Groß, 2022).",
+     "place": "Barriere 21, S. 111 (PDF page 56): Theoretische Grundlage",
+     "setting": "school lighting; from the handbook's literature part, taken from a work on lighting office workplaces; not proposed by autistic respondents",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "<",
+     "groups": [
+      {
+       "identity_code": "AUT",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b156",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-STIMULUS"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-23-research-run-1-deu/4fe69f2d19d4a600-full-text.txt"
+    },
+    {
+     "extraction_id": 1451,
+     "ref_id": "REF-01104",
+     "filed_under": 10,
+     "quote": "There is a preference for natural and warmer color temperatures.",
+     "place": "Title: Systematic Literature Review: Indoor Lighting and Color Effects on Persons With ASD; Results, Lighting Preferences",
+     "setting": "across the studies reviewed; no colour temperature is given in kelvin",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "AUT",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b156",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-STIMULUS"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-16-research-run-3-lrv-contrast/31f9211e4d57cc24-full-text.txt"
+    },
+    {
+     "extraction_id": 1452,
+     "ref_id": "REF-01104",
+     "filed_under": 10,
+     "quote": "Natural daylight color temperatures were described as comforting and calming",
+     "place": "Title: Systematic Literature Review: Indoor Lighting and Color Effects on Persons With ASD; Results, Lighting Preferences",
+     "setting": "any place; reported by autistic adults (Parmar and others 2021); no colour temperature is given in kelvin",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "AUT",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b156",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-CALM"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-16-research-run-3-lrv-contrast/31f9211e4d57cc24-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 1403,
+     "ref_id": "REF-01139",
+     "filed_under": 10,
+     "quote": "les types « daylight » et « cool white » sont suggérés",
+     "place": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 7, 7.2 Types d’éclairage, page 2 (PDF p. 41)",
+     "setting": "fluorescent lamps for the general lighting of a building; trade names of lamp colours, no colour temperature is given; recommended criterion, new buildings and renovation",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt"
+    }
+   ],
+   "note": "Warm light for autistic people; \"daylight\" and \"cool white\" lamps for people with a visual impairment."
+  },
+  {
+   "id": 45,
+   "parameter": "airborne sound insulation",
+   "definition": "How far a wall, door or window reduces airborne sound passing between two spaces, as a weighted sound reduction index.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 1067,
+     "ref_id": "REF-01140",
+     "filed_under": 45,
+     "quote": "L’insonorisation des lieux est un enjeu de première importance qui devrait être pris en considération dès la conception d’espaces de vie, notamment en raison des risques de surcharge sensorielle",
+     "place": "3.3.1 a, p. 34 (PDF p. 35)",
+     "setting": "homes; the authors' conclusion from interviews with 42 autistic adults in Quebec",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "AUT",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b156",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-STIMULUS"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/28320bc5294a8658-full-text.txt"
+    },
+    {
+     "extraction_id": 1416,
+     "ref_id": "REF-01140",
+     "filed_under": 45,
+     "quote": "C’est vraiment important que les maisons soient isolées du bruit, parce que si je suis en train de lire, regarder la télé ou même travailler, un simple petit tic tic tic va me rendre complètement fou.",
+     "place": "3.3.1 a, p. 34 (PDF p. 35)",
+     "setting": "homes; words of one autistic man, quoted in the report",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "AUT",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b156",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-STIMULUS"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/28320bc5294a8658-full-text.txt"
+    },
+    {
+     "extraction_id": 1250,
+     "ref_id": "REF-01140",
+     "filed_under": 45,
+     "quote": "Le logement est bien souvent mal insonorisé, mal isolé et souvent peu climatisé.",
+     "place": "3.3.2 c, p. 40 (PDF p. 41)",
+     "setting": "homes of the participants, above all rented ones; interviews with 42 autistic adults in Quebec",
+     "figure_role": "finding",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "AUT",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b156",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-STIMULUS"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/28320bc5294a8658-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [],
+   "note": null
+  },
+  {
+   "id": 70,
+   "parameter": "stair tread depth",
+   "definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+   "already_recorded": null,
+   "proposed_direction": "higher_is_better",
+   "sentences": [
+    {
+     "extraction_id": 1327,
+     "ref_id": "REF-01139",
+     "filed_under": 70,
+     "quote": "Des marches profondes offrent un meilleur confort dans des conditions hivernales.",
+     "place": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 1, 1.3 Escalier extérieur, page 3 (PDF p. 11)",
+     "setting": "outdoor stair in winter; the source adds that the ratio of riser to tread is still to be kept, and gives no depth here; minimum criterion in new buildings, recommended in renovation",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": null,
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt"
+    },
+    {
+     "extraction_id": 2030,
+     "ref_id": "REF-00992",
+     "filed_under": 70,
+     "quote": "For mobility-impaired people, a going of at least 300mm is preferred.",
+     "place": "Approved Document M Volume 2, para 3.50, printed p. 37 (PDF p. 39)",
+     "setting": "stairs inside a building; preferred",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": ">=",
+     "groups": [
+      {
+       "identity_code": "MOB",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d450",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-STABLE"
+      }
+     ],
+     "file": "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt"
+    }
+   ],
+   "sentences_that_may_say_the_opposite": [
+    {
+     "extraction_id": 1161,
+     "ref_id": "REF-01139",
+     "filed_under": 70,
+     "quote": "La profondeur des marches doit être d’au moins 280 mm et d’au plus 355 mm",
+     "place": "En-tête: Critères d’accessibilité répondant aux besoins des personnes ayant une déficience visuelle; Fiche 4, 4.2 Volées et marches, page 1 (PDF p. 24)",
+     "setting": "stair inside a building; the source asks the same of outdoor stairs; minimum criterion in new buildings",
+     "figure_role": "claim",
+     "value_as_written": null,
+     "comparator": "between",
+     "groups": [
+      {
+       "identity_code": "BLIND",
+       "icf_code": null,
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "b210",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": "d460",
+       "needs_code": null
+      },
+      {
+       "identity_code": null,
+       "icf_code": null,
+       "needs_code": "A-NOSIGHT"
+      }
+     ],
+     "file": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt"
+    }
+   ],
+   "note": "1327 is limited to winter and to the riser-to-tread ratio."
+  }
+ ]
+}

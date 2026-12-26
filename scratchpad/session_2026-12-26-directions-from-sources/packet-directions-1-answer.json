@@ -1,0 +1,512 @@
+{
+ "packet": "scratchpad/session_2026-12-26-directions-from-sources/packet-directions-1.json",
+ "rows": [
+  {
+   "id": 94,
+   "verdict": "states",
+   "direction": "higher_is_better",
+   "decisive": [
+    {
+     "extraction_id": 5518,
+     "ref_id": "REF-01223",
+     "page": "PDF p. 82",
+     "sentence": "This size does not allow for larger wheelchairs and there is insufficient space for wheelchair users to turn conveniently so a larger lift size is better.",
+     "english": "(English original)",
+     "group": "wheelchair users"
+    }
+   ],
+   "faults": [],
+   "why": "The recorded direction is borne by the sentence: it names wheelchair users, gives the reason and says a larger lift is better. 'This size' is the 1.4 m deep by 1.1 m wide car of the sentences before it, so it covers both width and depth. Nothing around it says the opposite."
+  },
+  {
+   "id": 9,
+   "verdict": "states",
+   "direction": "higher_is_better",
+   "decisive": [
+    {
+     "extraction_id": 4154,
+     "ref_id": "REF-00468",
+     "page": "PDF p. 114 (report p. 110)",
+     "sentence": "The findings demonstrate that wider doors are better for accessibility and there is no need to put an upper limit on the size of doors in regulations at this time, although doors wider than this could pose some problems.",
+     "english": "(English original)",
+     "group": "wheeled mobility users"
+    },
+    {
+     "extraction_id": 4152,
+     "ref_id": "REF-00468",
+     "page": "PDF p. 114 (report p. 110)",
+     "sentence": "A wider clear opening than current ADA-ABA standards 815 mm (32 in.) would improve usability.",
+     "english": "(English original)",
+     "group": "wheeled mobility users"
+    }
+   ],
+   "faults": [
+    "Qualification to keep beside the direction: the same sentence 4154 warns that doors wider than the 1041 mm tested could pose some problems.",
+    "The packet left out REF-01105, 3.1.4 Challenges in the home, PDF p. 10: 'some participants voiced concerns with regard to the demands of extra wide doorways', and Participant L5 (older, visually impaired) could not manage 'the larger manual doors' because 'the doors are very heavy'. It is stronger than row 1656 as a possible opposite."
+   ],
+   "why": "The direction is stated in so many words for wheeled mobility users, on clear opening width itself. The opposing passages of REF-01105 are about the weight of the leaf of wide fire doors that close by themselves, which is opening force and not clear opening width, so I do not count them as the opposite. This is the closest of the 'states' verdicts to being contested."
+  },
+  {
+   "id": 4,
+   "verdict": "contested",
+   "direction": "contested",
+   "decisive": [
+    {
+     "extraction_id": 1599,
+     "ref_id": "REF-01147",
+     "page": "PDF p. 9",
+     "sentence": "Les couloirs doivent être larges. Même si on dit que 90 cm sont suffisants, il vaut mieux prévoir un passage utile plus large par exemple pour pouvoir opérer un demi-tour facilement ou croiser quelqu’un.",
+     "english": "Corridors must be wide. Even if 90 cm is said to be enough, it is better to plan a wider clear passage, for example to be able to turn round easily or pass someone.",
+     "group": "people with reduced mobility, wheelchair users"
+    },
+    {
+     "extraction_id": 1265,
+     "ref_id": "REF-01139",
+     "page": "PDF p. 19 (Fiche 3, 3.1, page 1)",
+     "sentence": "Une zone de déplacement très large peut nuire à l’orientation.",
+     "english": "A very wide circulation zone can harm orientation.",
+     "group": "people with a visual impairment"
+    }
+   ],
+   "faults": [],
+   "why": "One source says wider is better for people with reduced mobility; the other says, about the width of the same kind of indoor route (it has just asked a free width of 1200 mm), that very wide harms finding the way, in a document written for people with a visual impairment. The second bears only on 'very wide' and gives no figure, but it is the opposite, for another group, on the same quantity."
+  },
+  {
+   "id": 8,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": null,
+     "ref_id": "REF-00530",
+     "page": "PDF p. 3 (abstract)",
+     "sentence": "Some increase (not a decrease) on the present 30% requirement and encouragement to exceed this requirement would seem appropriate.",
+     "english": "(English original)",
+     "group": "people with a vision impairment"
+    },
+    {
+     "extraction_id": 1829,
+     "ref_id": "REF-01156",
+     "page": "PDF p. 5",
+     "sentence": "Kunne vært bedre: Kontrast mellom utstyr og vegg. Sterkere kontrast mellom gulv og vegg.",
+     "english": "Could have been better: contrast between fittings and wall. Stronger contrast between floor and wall.",
+     "group": "no group named; booklet of the Norwegian association of disabled people"
+    }
+   ],
+   "faults": [
+    "Rows 391 and 380 state no direction: one says which level is necessary, the other that one level is too low.",
+    "REF-00530 measures Michelson luminance contrast (30 %, 65 %) of simulated items on a tablet, not a difference in light reflectance values, which is how the parameter is defined.",
+    "The strongest sentence of REF-00530 ('Some increase (not a decrease)...', p. 3, and again on PDF p. 27) is in no row's quote."
+   ],
+   "why": "The closest sentence speaks of raising the 30 % requirement and exceeding it, in luminance contrast; the photograph caption is about one toilet and names neither light reflectance nor a group. If the parameter were defined as luminance contrast in general, the p. 3 and p. 27 sentence would come very near to stating 'higher'; as defined, it needs a step of the reader's own. The opposing rows would not make it contested: 627 is about strong or contrasting colours in classroom markings and materials, 4932 about too many contrasts, not about too great a difference between two surfaces."
+  },
+  {
+   "id": 7,
+   "verdict": "contested",
+   "direction": "contested",
+   "decisive": [
+    {
+     "extraction_id": 599,
+     "ref_id": "REF-01119",
+     "page": "PDF p. 11",
+     "sentence": "Deshalb sollte die Nachhallzeit im Büroraum eines hörgeschädigten Mitarbeiters so kurz wie möglich sein.",
+     "english": "The reverberation time in the office of a hard-of-hearing employee should therefore be as short as possible.",
+     "group": "hard-of-hearing people"
+    },
+    {
+     "extraction_id": 1551,
+     "ref_id": "REF-01060",
+     "page": "p. 42 (PDF p. 45)",
+     "sentence": "on suppose souvent que des temps de réverbération plus courts sont toujours préférables, mais ce n’est pas tout à fait vrai",
+     "english": "it is often assumed that shorter reverberation times are always preferable, but that is not quite true",
+     "group": "people in general, for speech; the reason concerning people with a visual impairment follows"
+    },
+    {
+     "extraction_id": 452,
+     "ref_id": "REF-01060",
+     "page": "p. 42 (PDF p. 45)",
+     "sentence": "Le temps de réverbération doit également refléter les dimensions de l’espace pour faciliter l’orientation et le déplacement des personnes malvoyantes, sachant que les surfaces trop absorbantes peuvent rendre difficile l’évaluation des distances par rapport aux murs et aux portes (Ryhl, 2013).",
+     "english": "The reverberation time must also reflect the dimensions of the space, to help people with a visual impairment find their way and move about, since surfaces that absorb too much can make it hard to judge distances to walls and doors (Ryhl, 2013).",
+     "group": "people with a visual impairment"
+    }
+   ],
+   "faults": [
+    "Row 599 has no place recorded: it stands on PDF p. 11.",
+    "The source of 452 credits the point to Ryhl 2013; it is a restatement."
+   ],
+   "why": "'As short as possible' states lower for hard-of-hearing people (353, 4252 and 1932 agree). REF-01060 denies in the same passage that shorter is always better and names people with a visual impairment as those who lose by it, about reverberation time itself. Row 2072 (neither too reverberant nor too absorbent) points the same way but only for hearing speech in corridors."
+  },
+  {
+   "id": 14,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": 2684,
+     "ref_id": "REF-01175",
+     "page": "PDF p. 12",
+     "sentence": "Bullret från ventilationen i rummen är lågt. Akustiknormen (ljudklass B) säger att bullret inte får vara högre än 30 dB(A) och 50 dB(C) i utrymmen för undervisning upp till 50 personer. Det är lägre (= bättre) i alla våra rum.",
+     "english": "The noise from the ventilation in the rooms is low. The acoustic standard (sound class B) says that the noise must not be higher than 30 dB(A) and 50 dB(C) in teaching rooms for up to 50 people. It is lower (= better) in all our rooms.",
+     "group": "children with a hearing loss, in the rooms of a hearing clinic"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01175",
+     "page": "PDF p. 13",
+     "sentence": "Talet måste vara mycket starkare än bullret, så det är viktigt att dämpa bullret så mycket som möjligt.",
+     "english": "Speech must be much louder than the noise, so it is important to damp the noise as much as possible.",
+     "group": "children with a hearing loss, named in the sentences before it"
+    },
+    {
+     "extraction_id": 5507,
+     "ref_id": "REF-01223",
+     "page": "PDF p. 78",
+     "sentence": "Sterile environments devoid of sounds, smells and other sensory input are duller for everyone, but they make life much more difficult on a practical level for blind and partially sighted people.",
+     "english": "(English original)",
+     "group": "blind and partially sighted people"
+    },
+    {
+     "extraction_id": 5500,
+     "ref_id": "REF-01223",
+     "page": "PDF p. 75",
+     "sentence": "The common sounds within buildings also provide people with clues, and great care should be taken not to suppress or eliminate them totally.",
+     "english": "(English original)",
+     "group": "blind and partially sighted people"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01223",
+     "page": "PDF p. 75",
+     "sentence": "Designers will be well advised, therefore, to ensure that ambient noise level is kept to well below the statutory limits.",
+     "english": "(English original)",
+     "group": "none named; the chapter is about people with sight loss"
+    }
+   ],
+   "faults": [
+    "The packet left out the general sentence of REF-01175, PDF p. 13 ('dämpa bullret så mycket som möjligt'); it bears the direction better than 2684, which concerns ventilation noise only.",
+    "Row 3092 states no direction: it asks for attention to low frequencies.",
+    "The packet left out rows 5507 and 5500 of REF-01223.",
+    "The parameter has no definition; its rows measure the level of all sound in a room, while REF-01175 speaks of noise ('buller')."
+   ],
+   "why": "Second look, verdict changed from 'states, lower'. REF-01175 states lower for noise, for children with a hearing loss; the parameter measures all sound, useful sound included, and REF-01223 says a place without sounds makes life much more difficult for blind and partially sighted people. It is not cleanly contested either: that passage is about losing informative sounds (with smells and other input), not about a higher level being better, and the same source wants swamping noises avoided and the ambient level kept well below the limits. The case is doubtful, so no direction. Were the parameter defined as unwanted background noise only, 'lower' would be stated."
+  },
+  {
+   "id": 107,
+   "verdict": "states",
+   "direction": "higher_is_better",
+   "decisive": [
+    {
+     "extraction_id": 2683,
+     "ref_id": "REF-01175",
+     "page": "PDF p. 13",
+     "sentence": "Ju lägre SNR ju svårare blir det att uppfatta tal.",
+     "english": "The lower the signal-to-noise ratio, the harder it becomes to make out speech.",
+     "group": "listeners in general; the passage goes on to children with a hearing loss, who need up to 20 dB better than hearing adults"
+    }
+   ],
+   "faults": [],
+   "why": "A plain 'the lower, the harder' on the quantity as defined, with no limit of room or season. The sentence itself speaks of everyone; the lines after it apply it to children with a hearing loss. Nothing around it says the opposite."
+  },
+  {
+   "id": 39,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": 1056,
+     "ref_id": "REF-01134",
+     "page": "S. 6/6 (PDF p. 11)",
+     "sentence": "Spaltbreiten sollen möglichst nahe Null sein.",
+     "english": "Gap widths should be as near to zero as possible.",
+     "group": "none named in the sentence; the next one speaks of guide dogs"
+    }
+   ],
+   "faults": [
+    "Quantity: the sentence answers a question (PDF p. 10) on whether GRP or reinforced-concrete platform elements suit; it is about gaps or joints of the platform surface, not the openings of a floor grating.",
+    "Row 952 asks for no material with holes or slots at all; it says nothing about their width."
+   ],
+   "why": "The words do give a direction, but for the gaps of a platform laid in elements, which is another quantity than the parameter's. For perforated or slotted material the same passage rejects the material outright. Both quotes were checked on the page image and stand there."
+  },
+  {
+   "id": 34,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": 4997,
+     "ref_id": "REF-01072",
+     "page": "PDF p. 22",
+     "sentence": "For stort tværfald er til stor gene for bla. kørestolsbrugere og personer med barnevogne.",
+     "english": "Too great a cross slope is a great nuisance for, among others, wheelchair users and people with prams.",
+     "group": "wheelchair users"
+    },
+    {
+     "extraction_id": 5362,
+     "ref_id": "REF-01223",
+     "page": "PDF p. 27",
+     "sentence": "an excessive crossfall or camber may cause a blind person to deviate from the correct route.",
+     "english": "(English original)",
+     "group": "blind people"
+    }
+   ],
+   "faults": [],
+   "why": "'Too great' and 'excessive' go with a maximum (1:40 and 1:50) and say what happens beyond it, not that less is better below it. Row 1063 says slopes across the direction of travel need constant correction, but not that the need grows or shrinks with the slope. All point the same way and none says the opposite, but the reader has to add the step."
+  },
+  {
+   "id": 30,
+   "verdict": "states",
+   "direction": "higher_is_better",
+   "decisive": [
+    {
+     "extraction_id": 1873,
+     "ref_id": "REF-01161",
+     "page": "p. 48 (PDF p. 49)",
+     "sentence": "Jo lenger unna veggen dørhåndtaket er, jo lettere er det å nå det.",
+     "english": "The farther from the wall the door handle is, the easier it is to reach.",
+     "group": "wheelchair users"
+    },
+    {
+     "extraction_id": 2599,
+     "ref_id": "REF-01176",
+     "page": "p. 3",
+     "sentence": "För att också personer med nedsatt räckvidd ska kunna nå dörrhandtaget måste dörren sitta minst 70 centimeter, men helst 1 meter från innerhörn eller annat hinder.",
+     "english": "So that people with reduced reach can also reach the door handle, the door must be at least 70 centimetres, but preferably 1 metre, from an inside corner or other obstacle.",
+     "group": "people with reduced reach"
+    }
+   ],
+   "faults": [
+    "Qualification left out: REF-01161 also finds 30 cm sufficient, and says the distance matters very little when passing the door in the direction it swings, except for one person with extensive impairments of upper body, arms and hands (PDF p. 69)."
+   ],
+   "why": "Two sources state it independently, on the quantity as defined and for the people the parameter serves. The Norwegian qualification says the gain is small beyond a point, not that more is worse."
+  },
+  {
+   "id": 89,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": 2729,
+     "ref_id": "REF-01176",
+     "page": "p. 5",
+     "sentence": "Andra manöverdon vid dörrar placeras också minst 70 centimeter och helst 1 meter från hörn eller annat hinder.",
+     "english": "Other controls at doors are also placed at least 70 centimetres and preferably 1 metre from a corner or other obstacle.",
+     "group": "none named in the passage"
+    },
+    {
+     "extraction_id": 5631,
+     "ref_id": "REF-01223",
+     "page": "PDF p. 83",
+     "sentence": "Control panels set close to the corner of a lift can be inaccessible.",
+     "english": "(English original)",
+     "group": "people in wheelchairs, named in the sentence before it"
+    }
+   ],
+   "faults": [
+    "The only reason given in 2616 is that nobody be struck by the door leaf, which belongs to the distance from the door edge, not from the corner."
+   ],
+   "why": "The Swedish leaflet gives a least and a preferred value for controls with no reason about the corner and no group; it does so for the door handle (row 2599), but that is parameter 30. RNIB asks a least value with a reason and says that close can be inaccessible, that is, one position is too near. Near to stating it, but not without a step of the reader's own."
+  },
+  {
+   "id": 78,
+   "verdict": "states",
+   "direction": "lower_is_better",
+   "decisive": [
+    {
+     "extraction_id": 1144,
+     "ref_id": "REF-01139",
+     "page": "PDF p. 21 (Fiche 3, 3.4)",
+     "sentence": "de préférence, se prolonger jusqu’à 300 mm du sol ou idéalement, se prolonger jusqu’au sol",
+     "english": "preferably, extend down to 300 mm from the floor or, ideally, extend down to the floor",
+     "group": "people with a visual impairment who use a white cane"
+    }
+   ],
+   "faults": [
+    "Row 5355 states no direction: it says what a cane misses above about 300 mm."
+   ],
+   "why": "The passage grades the quantity: at most 680 mm, better 300 mm, best down to the floor, so that the cane finds the object and it is no danger. That is a direction all the way to zero, for the group the document is written for, on the quantity as defined. It holds for objects standing out more than 100 mm, which is what the parameter is about."
+  },
+  {
+   "id": 26,
+   "verdict": "states",
+   "direction": "lower_is_better",
+   "decisive": [
+    {
+     "extraction_id": 4171,
+     "ref_id": "REF-00468",
+     "page": "PDF p. 105 (report p. 101)",
+     "sentence": "Devices like sliding shelves that reduce the length of reach tasks are another beneficial strategy.",
+     "english": "(English original)",
+     "group": "wheeled mobility users"
+    },
+    {
+     "extraction_id": 1796,
+     "ref_id": "REF-01156",
+     "page": "PDF p. 7",
+     "sentence": "Vask trukket inn på benkeplaten gjør det vanskelig å rekke vannet fra sittende. Dette gjelder også vask med sensor der det kan bli lang avstand fra vaskens forkant til vannet.",
+     "english": "A washbasin set back on the worktop makes it hard to reach the water when seated. The same goes for a basin with a sensor, where the distance from the front edge of the basin to the water can be long.",
+     "group": "people who sit, wheelchair users"
+    }
+   ],
+   "faults": [
+    "Row 4136 states no direction: it says one depth (610 mm) is too great for most.",
+    "4171 stands in advice on storage and tasks of lifting objects, and says 'length of reach', not 'horizontal'; sliding shelves shorten the reach into a fitting."
+   ],
+   "why": "Reducing the length of reach is called beneficial for wheeled mobility users: less is better. The Norwegian sentence says the same of another fitting, that a long distance makes it hard, so the direction is not tied to shelves. Less strongly worded than the other 'states' verdicts; nothing says the opposite."
+  },
+  {
+   "id": 33,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": 2023,
+     "ref_id": "REF-00992",
+     "page": "para 1.33(j), p. 21 (PDF p. 23)",
+     "sentence": "the projection of a step nosing over the tread below is avoided but, if necessary, not more than 25mm",
+     "english": "(English original)",
+     "group": "none in the clause; para 1.31 names people who wear callipers or have stiff hip or knee joints"
+    }
+   ],
+   "faults": [
+    "Proposal: 1.33(j) is for stepped access outside a building; para 3.50 carries paras 1.29 to 1.32 over to internal stairs, not 1.33.",
+    "The parameter also covers a sloping riser running back, about which neither sentence speaks."
+   ],
+   "why": "The clause asks for no projection and sets a most value where there is one; that less is better between nought and 25 mm is the reader's step, as is joining it to the tripping risk of para 1.31. Row 1164 (at least 8, at most 13 mm, for people with a visual impairment) gives no direction and no reason, so it is not an opposite; but it asks for some projection where the other asks for none, one more ground not to fix 'lower'."
+  },
+  {
+   "id": 15,
+   "verdict": "states",
+   "direction": "higher_is_better",
+   "decisive": [
+    {
+     "extraction_id": 5228,
+     "ref_id": "REF-01215",
+     "page": "Table 2, PDF p. 9",
+     "sentence": "Make sure that all signage is in a larger font to make it easier to read.",
+     "english": "(English original)",
+     "group": "people with intellectual or developmental disabilities; words of Participant 2"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01215",
+     "page": "PDF p. 11",
+     "sentence": "It could have a bigger font and formatting with white space to make it easier to read.",
+     "english": "(English original)",
+     "group": "people with intellectual or developmental disabilities; words of Participant 3"
+    }
+   ],
+   "faults": [
+    "Row 5230 states no direction: it says one font was far too small.",
+    "The speaker says 'font', not the height of a capital letter; the two rise together, but the participant gave no measure."
+   ],
+   "why": "A larger font is said to make all signs easier to read, by a disabled person, with no limit to one sign: larger is better. A second participant says the same of a room list. The support is one study's five participants, and no passage found says that larger is worse."
+  },
+  {
+   "id": 99,
+   "verdict": "states",
+   "direction": "lower_is_better",
+   "decisive": [
+    {
+     "extraction_id": null,
+     "ref_id": "REF-00987",
+     "page": "Advisory 302.2, printed p. 104 (PDF p. 108)",
+     "sentence": "A pile thickness up to ½ inch (13 mm) (measured to the backing, cushion, or pad) is allowed, although a lower pile provides easier wheelchair maneuvering.",
+     "english": "(English original)",
+     "group": "wheelchair users"
+    }
+   ],
+   "faults": [
+    "The deciding sentence is in no row's quote. Rows 2313 and 2312 do not bear the direction: one is about carpets in general, the other sets a most value."
+   ],
+   "why": "The advisory says in so many words that a lower pile is easier for wheelchair users, on pile thickness measured to the backing, exactly as the parameter is defined. The advisory's other remarks (firm backing, no pad) do not qualify it."
+  },
+  {
+   "id": 10,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": 1451,
+     "ref_id": "REF-01104",
+     "page": "Results, Lighting Preferences",
+     "sentence": "There is a preference for natural and warmer color temperatures.",
+     "english": "(English original)",
+     "group": "autistic people"
+    },
+    {
+     "extraction_id": 1002,
+     "ref_id": "REF-01121",
+     "page": "S. 111 (PDF p. 56)",
+     "sentence": "Es sind also Lichtquellen zu bevorzugen die eine gleichmäßige Beleuchtung im warmweißen Spektrum (< 3300 Kelvin) erzeugen (Bartenbach, Danler & Groß, 2022).",
+     "english": "Light sources that give even lighting in the warm white range (< 3300 kelvin) are therefore to be preferred.",
+     "group": "autistic pupils"
+    },
+    {
+     "extraction_id": 1403,
+     "ref_id": "REF-01139",
+     "page": "PDF p. 41 (Fiche 7, 7.2)",
+     "sentence": "les types « daylight » et « cool white » sont suggérés",
+     "english": "the 'daylight' and 'cool white' types are suggested",
+     "group": "people with a visual impairment"
+    }
+   ],
+   "faults": [
+    "Qualification left out: directly after 1451 and 1452, REF-01104 adds that 'Neutral-coloured lights are generally preferred for their less intrusive impact'.",
+    "Row 1403 names two kinds of fluorescent lamp to use for general lighting; it does not compare them with warmer light and gives no reason."
+   ],
+   "why": "'Contested' needs a direction and its opposite, and neither is clear. For autistic people one review prefers natural and warmer light in one breath, then calls daylight calming and neutral light preferred, which is no one way along the kelvin scale; the German sentence prefers a range. For people with a visual impairment two lamp types are suggested, not 'the cooler the better'. The German passage (cold light makes stronger contrasts) comes nearest, for autistic pupils alone."
+  },
+  {
+   "id": 45,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": 1067,
+     "ref_id": "REF-01140",
+     "page": "p. 34 (PDF p. 35)",
+     "sentence": "L’insonorisation des lieux est un enjeu de première importance qui devrait être pris en considération dès la conception d’espaces de vie",
+     "english": "Soundproofing of places is an issue of the first importance that should be considered from the design of living spaces onward",
+     "group": "autistic adults"
+    },
+    {
+     "extraction_id": null,
+     "ref_id": "REF-01140",
+     "page": "PDF p. 28",
+     "sentence": "un participant peut nommer l’agression subie au quotidien par un logement mal insonorisé, tandis qu’un autre peut apprécier sa maison qui est isolée et bien insonorisée.",
+     "english": "one participant may name the assault suffered daily from a badly soundproofed home, while another may appreciate his house, which is insulated and well soundproofed.",
+     "group": "autistic adults"
+    }
+   ],
+   "faults": [
+    "The packet left out two stronger passages: the one on PDF p. 28 above, and a woman's words on PDF p. 35 that she would rather have 'un appartement complètement insonorisé' than a fine entrance hall."
+   ],
+   "why": "The source says soundproofing matters, and that bad is bad and good is good; it does not grade it. It speaks of soundproofing as a whole, including household appliances, ventilation and the person's own sounds, not of the airborne reduction index of a wall, door or window. The proposal is plausible, but it is an inference."
+  },
+  {
+   "id": 70,
+   "verdict": "does not state",
+   "direction": null,
+   "decisive": [
+    {
+     "extraction_id": 1327,
+     "ref_id": "REF-01139",
+     "page": "PDF p. 11 (Fiche 1, 1.3)",
+     "sentence": "Des marches profondes offrent un meilleur confort dans des conditions hivernales. Le ratio « hauteur x profondeur » doit toutefois être respecté.",
+     "english": "Deep steps offer better comfort in winter conditions. The ratio of height by depth must however be respected.",
+     "group": "people with a visual impairment"
+    },
+    {
+     "extraction_id": 2030,
+     "ref_id": "REF-00992",
+     "page": "para 3.50, p. 37 (PDF p. 39)",
+     "sentence": "For mobility-impaired people, a going of at least 300mm is preferred.",
+     "english": "(English original)",
+     "group": "mobility-impaired people"
+    }
+   ],
+   "faults": [],
+   "why": "The one directional sentence holds only for outdoor stairs in winter and is limited at once by the riser-to-tread ratio, while the parameter covers every stair. The other is a least value. Row 1161 (280 to 355 mm) is no opposite, but the same source, which applies its stair criteria outdoors too, thereby sets an upper limit."
+  }
+ ]
+}
