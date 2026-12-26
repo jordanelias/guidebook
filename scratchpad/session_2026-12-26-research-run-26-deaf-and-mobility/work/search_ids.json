@@ -1,0 +1,82 @@
+{
+"d1": {
+"exec_id": 665,
+"slug": "deaf-acoustic-built-environment",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-26-deaf-and-mobility/cf15508722d9e8d1.json"
+},
+"d2": {
+"exec_id": 666,
+"slug": "deaf-acoustic-built-environment",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-26-deaf-and-mobility/9da5850912d568ab.json"
+},
+"d3": {
+"exec_id": 667,
+"slug": "deaf-acoustic-built-environment",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-26-deaf-and-mobility/c41acf3b8d748990.json"
+},
+"d4": {
+"exec_id": 668,
+"slug": "deaf-acoustic-built-environment",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-26-deaf-and-mobility/d2100852f1af23ab.json"
+},
+"m1": {
+"exec_id": 669,
+"slug": "mobility-built-environment",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-26-deaf-and-mobility/aa57fb730171971f.json"
+},
+"m2": {
+"exec_id": 670,
+"slug": "mobility-built-environment",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-26-deaf-and-mobility/fe4a2187ffa1ee9d.json"
+},
+"m3": {
+"exec_id": 671,
+"slug": "mobility-built-environment",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-26-deaf-and-mobility/9f917c91e0a23745.json"
+},
+"m4": {
+"exec_id": 672,
+"slug": "mobility-built-environment",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-26-deaf-and-mobility/372b09149a9d62c7.json"
+}
+}

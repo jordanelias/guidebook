@@ -1,0 +1,90 @@
+{
+"rs79": {
+"specification_id": 79,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs80": {
+"specification_id": 80,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs81": {
+"specification_id": 81,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs82": {
+"specification_id": 82,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs83": {
+"specification_id": 83,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs84": {
+"specification_id": 84,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs85": {
+"specification_id": 85,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs86": {
+"specification_id": 86,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs87": {
+"specification_id": 87,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs88": {
+"specification_id": 88,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs89": {
+"specification_id": 89,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+}
+}

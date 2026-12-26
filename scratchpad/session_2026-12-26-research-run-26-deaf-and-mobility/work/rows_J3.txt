@@ -1,0 +1,7 @@
+@l34 七 3-2
+Q 籠は、車椅子の転回に支障がない構造とすること。
+S T014 q § 車椅子の転回に支障がない構造
+C the lift that serves the storeys with toilets, parking and other places for wheelchair users, where many people use it; by paragraph 4 also every lift used by the general public, whichever storeys it serves; {gj}
+R own
+L MOB d465 A-REACH § n § 車椅子
+E The car shall be of a construction in which the turning of a wheelchair is not hindered.

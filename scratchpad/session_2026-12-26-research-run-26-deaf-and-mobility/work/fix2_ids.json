@@ -1,0 +1,20 @@
+{
+"co c1": {
+"relation_id": 1066,
+"from_extraction_id": 8414,
+"relation": "condition_on",
+"dry_run": false
+},
+"co c2": {
+"relation_id": 1067,
+"from_extraction_id": 8415,
+"relation": "condition_on",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1226",
+"appended": true,
+"status": "OPEN",
+"chars": 1410
+}
+}
