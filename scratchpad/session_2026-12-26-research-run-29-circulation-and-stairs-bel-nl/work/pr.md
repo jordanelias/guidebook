@@ -47,7 +47,7 @@ Figures and statements without a group: 76, by the command in `research-run.md` 
 
 **Next in the queue:** REF-01041 to clear, then Switzerland in Italian.
 
-**Test suites.** SUITES
+**Test suites.** The diff-scoped gate ran whole and passes: every blocking check is green. On its first run two blocking checks were red because of this run: the list of words (see *By hand*) and a commit id one character too long in the attestation; both were mended and the gate was run again. After that second run began, only one register row (GAP-1290) and the record were added; the integrity test, the check on words and a rebuild of the database from its migrations were run on the result and pass. 9 advisory or informational checks are red, the same nine as in run 28: `scan_debt`, `verified_scan_integrity`, `citation_mining_backlog_t2`, `author_fidelity`, `skill_vocabulary_audit`, `retired_vocabulary`, `code_value_identity_audit`, `translation_pointer_audit`, `test_translations`. They were not looked through line by line.
 
 The record is `sessions/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl.md`.
 
