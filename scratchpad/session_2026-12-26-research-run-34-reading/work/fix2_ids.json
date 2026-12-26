@@ -1,0 +1,50 @@
+{
+"s10890": {
+"table": "source_value_extractions",
+"extraction_id": 10890,
+"was": {
+"setting": "local plans in Denmark (2025); advice of local branches of the disabled people's organisations that binds nobody; counter where a guest or a member of staff may be disabled"
+},
+"now": {
+"setting": "buildings in Denmark (2025); advice of local branches of the disabled people's organisations that binds nobody; counter where a guest or a member of staff may be disabled"
+},
+"dry_run": false
+},
+"s10891": {
+"table": "source_value_extractions",
+"extraction_id": 10891,
+"was": {
+"setting": "local plans in Denmark (2025); advice of local branches of the disabled people's organisations that binds nobody; disabled people heard when a building is planned; focus on needs and functions and not on solutions"
+},
+"now": {
+"setting": "buildings in Denmark (2025); advice of local branches of the disabled people's organisations that binds nobody; disabled people heard when a building is planned; focus on needs and functions and not on solutions"
+},
+"dry_run": false
+},
+"s10892": {
+"table": "source_value_extractions",
+"extraction_id": 10892,
+"was": {
+"setting": "local plans in Denmark (2025); advice of local branches of the disabled people's organisations that binds nobody; disabled people heard when a building is planned; it goes together with a review of access by outside professionals"
+},
+"now": {
+"setting": "buildings in Denmark (2025); advice of local branches of the disabled people's organisations that binds nobody; disabled people heard when a building is planned; it goes together with a review of access by outside professionals"
+},
+"dry_run": false
+},
+"scan": {
+"table": "source_scans",
+"scan_id": 296,
+"was": {
+"notes": "Read whole on 2026-12-26, 118 pages; eight pages with drawings were looked at as images (37, 38, 41, 45, 75, 76, 78 and 84), pages 8 and 72 are blank. Not recorded: the outer sizes of the aids and of the people (pages 10 to 15), the holes in the wall a door takes, the ICF checklist, the list of literature. The page of contact details is left out of the clause list."
+},
+"now": {
+"notes": "Read whole on 2026-12-26, 118 pages; eight pages with drawings were looked at as images (37, 38, 41, 45, 75, 76, 78 and 84), pages 8 and 72 are blank. Not recorded: the outer sizes of the aids and of the people (pages 10 to 15), the holes in the wall a door takes, the ICF checklist, the list of literature. The page of contact details is left out of the clause list. For every area of the chapters on bedroom and bathroom, the floor for a single transfer included, the guide says that corners not used are left out and that room for other furniture and equipment comes on top (pages 40 and 74), and that the bathroom's measures assume a door that opens outwards or slides (page 38)."
+},
+"dry_run": false
+},
+"ga": {
+"gap_id": "GAP-1345",
+"dry_run": false
+}
+}

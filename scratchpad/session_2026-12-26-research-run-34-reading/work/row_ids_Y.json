@@ -1,0 +1,341 @@
+{
+"f1": {
+"extraction_id": 10903,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-204",
+"lens": [
+{
+"link_id": 37241,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37242,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37243,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal der anlægges en vandret flade",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"f1.en": {
+"translation_id": 6415,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f2": {
+"extraction_id": 10904,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 37244,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37245,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37246,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "gør det lettere for flere at opleve hav og strand",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"f2.en": {
+"translation_id": 6416,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f3": {
+"extraction_id": 10905,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 37247,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37248,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37249,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal anlægges med orientende egenskaber i form af belægninger, kanter, naturlige eller anlagte ledelinjer",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"f3.en": {
+"translation_id": 6417,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f4": {
+"extraction_id": 10906,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 37250,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 37251,
+"lens": "needs_code",
+"code": "A-LOWLOAD"
+}
+],
+"identities_proposed": [
+"ADHD",
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"MOB",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "skal være let forståelig og intuitiv",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"f4.en": {
+"translation_id": 6418,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f5.1": {
+"extraction_id": 10907,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-052",
+"lens": [
+{
+"link_id": 37252,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 37253,
+"lens": "needs_code",
+"code": "A-LOWLOAD"
+}
+],
+"identities_proposed": [
+"ADHD",
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"MOB",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "har brug for hvilepladser",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"f5.1.en": {
+"translation_id": 6419,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f5.2": {
+"extraction_id": 10908,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 37254,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 37255,
+"lens": "needs_code",
+"code": "A-LOWLOAD"
+}
+],
+"identities_proposed": [
+"ADHD",
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"MOB",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "har svært ved at orientere sig, finde vej",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"f5.2.en": {
+"translation_id": 6420,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f6": {
+"extraction_id": 10909,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 37256,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37257,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37258,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "gør det let at finde frem til den",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"f6.en": {
+"translation_id": 6421,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f7": {
+"extraction_id": 10910,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 37259,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37260,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37261,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Der skal anlægges minimum én parkeringsplads til biler med handicapparkeringstilladelse",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"f7.en": {
+"translation_id": 6422,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

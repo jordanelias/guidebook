@@ -1,0 +1,690 @@
+{
+"e1.1": {
+"extraction_id": 10897,
+"ref_id": "REF-01269",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37209,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 37210,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "numerical",
+"claimed_value": "110",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"e1.1.MOB": {
+"link_id": 37211,
+"extraction_id": 10897,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e1.1.d465": {
+"link_id": 37212,
+"extraction_id": 10897,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e1.1.A-REACH": {
+"link_id": 37213,
+"extraction_id": 10897,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e1.1.en": {
+"translation_id": 6409,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e1.2": {
+"extraction_id": 10898,
+"ref_id": "REF-01269",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37214,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 37215,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"e1.2.MOB": {
+"link_id": 37216,
+"extraction_id": 10898,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e1.2.d465": {
+"link_id": 37217,
+"extraction_id": 10898,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e1.2.A-REACH": {
+"link_id": 37218,
+"extraction_id": 10898,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e1.2.en": {
+"translation_id": 6410,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e1.3": {
+"extraction_id": 10899,
+"ref_id": "REF-01269",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37219,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 37220,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"e1.3.MOB": {
+"link_id": 37221,
+"extraction_id": 10899,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e1.3.d465": {
+"link_id": 37222,
+"extraction_id": 10899,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e1.3.A-REACH": {
+"link_id": 37223,
+"extraction_id": 10899,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e1.3.en": {
+"translation_id": 6411,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e2": {
+"extraction_id": 10900,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-137",
+"lens": [
+{
+"link_id": 37224,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 37225,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "små ujævnheder i gulvet gør kørslen med en svært overvægtig person til belastende arbejde",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1501
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e2.MOB": {
+"link_id": 37226,
+"extraction_id": 10900,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e2.d465": {
+"link_id": 37227,
+"extraction_id": 10900,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e2.A-REACH": {
+"link_id": 37228,
+"extraction_id": 10900,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e2.en": {
+"translation_id": 6412,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e3.1": {
+"extraction_id": 10901,
+"ref_id": "REF-01269",
+"parameter_id": 91,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37229,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 37230,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "numerical",
+"claimed_value": "535",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 15,
+"dry_run": false
+},
+"e3.1.MOB": {
+"link_id": 37231,
+"extraction_id": 10901,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e3.1.d420": {
+"link_id": 37232,
+"extraction_id": 10901,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e3.1.d510": {
+"link_id": 37233,
+"extraction_id": 10901,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e3.1.A-SELFCARE": {
+"link_id": 37234,
+"extraction_id": 10901,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e3.1.en": {
+"translation_id": 6413,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e3.2": {
+"extraction_id": 10902,
+"ref_id": "REF-01269",
+"parameter_id": 91,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37235,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 37236,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "numerical",
+"claimed_value": "500",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 16,
+"dry_run": false
+},
+"e3.2.MOB": {
+"link_id": 37237,
+"extraction_id": 10902,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e3.2.d420": {
+"link_id": 37238,
+"extraction_id": 10902,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e3.2.d510": {
+"link_id": 37239,
+"extraction_id": 10902,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e3.2.A-SELFCARE": {
+"link_id": 37240,
+"extraction_id": 10902,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"e3.2.en": {
+"translation_id": 6414,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

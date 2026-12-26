@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 DB = os.environ["GUIDEBOOK_DB_PATH"]; Q = os.environ["Q"]; os.chdir(R); r = Run("recompute_ids"); BF = W + "/" + sys.argv[2]
 con = lambda: sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
 COLS = "state,marker,tier_basis,value_min,value_max,value_unit,value_note,value_notations,has_unverified_sources,all_sources_disqualified,regulatory_stratum_only,code_floor_only,rests_on_proxy_inference,derivation_paths,falsification_condition,functional_basis,design_scale,confidence_dimensions_present,confidence_dimensions_absent,confidence_synthesis_basis,gap_register_id,derivation_rationale,cultural_claim_anchor".split(",")
-WHICH = os.environ.get("WHICH", "parameter_id in (8,30,78)")  # every live answer of a quantity must account for every figure held (check K02), whatever its group
+WHICH = os.environ.get("WHICH", "parameter_id in (3,5,9)")  # every live answer of a quantity must account for every figure held (check K02), whatever its group
 def snap():
     c = con(); o = {}
     for i, p, a, b, n, *v in c.execute(f"select specification_id,parameter_id,identity_code,icf_code,needs_code,{','.join(COLS)} from specifications where retired_at is null and {WHICH}"):
@@ -18,10 +18,10 @@ def snap():
     return o
 if sys.argv[1] == "open":
     json.dump(snap(), open(BF, "w"), ensure_ascii=False)
-    for k, v in json.load(open(BF)).items(): r(f"rs{v['id']}", "retire-specification", "--specification-id", v["id"], "--reason", "Figures of the guide of the Danish association of the blind (REF-01266) were added to this quantity, or a judgment on it was withdrawn; the answer is worked out again so that it accounts for every figure held")
+    for k, v in json.load(open(BF)).items(): r(f"rs{v['id']}", "retire-specification", "--specification-id", v["id"], "--reason", "Figures of two Danish guides (REF-01268, REF-01269) were added to this quantity; the answer is worked out again so that it accounts for every figure held")
     r.end(); sys.exit()
 before = json.load(open(BF)); st = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"); gaps0 = {x[0] for x in con().execute("select gap_id from gaps")}
-SLUG = {8: "visual-impairment-built-environment", 30: "threshold-door-hardware", 78: "visual-impairment-built-environment"}
+SLUG = {3: "stair-ramp-threshold-biomechanics-accessibility", 5: "accessible-circulation-geometry", 9: "threshold-door-hardware"}
 for k in before:
     p, code = k.split("|"); l = "identity" if code.isupper() and "-" not in code else "needs" if "-" in code else "icf"
     x = subprocess.run(["python3", "scripts/assess/assess_cell.py", "--db", DB, "--emit-sql", f"{Q}/r_{p}_{code}.sql", "--parameter-id", p, "--slug", SLUG[int(p)], "--" + l, code, "--session", S, "--stamp", st, "--report-json", f"{W}/engine_{p}_{code}.json"], capture_output=True, text=True)

@@ -1,0 +1,7 @@
+@z1 13 Municipal_plans
+Q vejkrydsninger for gående skal anlægges med nedsænket kantsten
+C municipal plans in Denmark (2025); advice of local branches of the disabled people's organisations that binds nobody; crossings for people on foot, each time one is made or dug up
+R {own}
+S T579 q § skal anlægges med nedsænket kantsten
+{Hw}
+E road crossings for people on foot must be made with a dropped kerb

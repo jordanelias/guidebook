@@ -1,0 +1,269 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-34-reading/work/p5.json",
+ "rows": [
+  {
+   "id": 10858,
+   "ok": true
+  },
+  {
+   "id": 10859,
+   "ok": true
+  },
+  {
+   "id": 10860,
+   "ok": true
+  },
+  {
+   "id": 10861,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "\"minimum\" belongs to the number of bays (\"minimum én plads\"), not to the size; the bay \"er\" 3,5 x 5 m or 4,5 x 9 m, a plain figure. (The small car park sentence does say \"min 4,5 m bred\".)",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 10862,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "\"minimum\" belongs to the number of bays (\"minimum én plads\"), not to the size; the bay \"er\" 3,5 x 5 m or 4,5 x 9 m, a plain figure. (The small car park sentence does say \"min 4,5 m bred\".)",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 10863,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "\"minimum\" belongs to the number of bays (\"minimum én plads\"), not to the size; the bay \"er\" 3,5 x 5 m or 4,5 x 9 m, a plain figure. (The small car park sentence does say \"min 4,5 m bred\".)",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 10864,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "\"minimum\" belongs to the number of bays (\"minimum én plads\"), not to the size; the bay \"er\" 3,5 x 5 m or 4,5 x 9 m, a plain figure. (The small car park sentence does say \"min 4,5 m bred\".)",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 10865,
+   "ok": true
+  },
+  {
+   "id": 10866,
+   "ok": true
+  },
+  {
+   "id": 10867,
+   "ok": true
+  },
+  {
+   "id": 10868,
+   "ok": true
+  },
+  {
+   "id": 10869,
+   "ok": true
+  },
+  {
+   "id": 10870,
+   "ok": true
+  },
+  {
+   "id": 10871,
+   "ok": true
+  },
+  {
+   "id": 10872,
+   "ok": true
+  },
+  {
+   "id": 10873,
+   "ok": true
+  },
+  {
+   "id": 10874,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the alternative in the same sentence: the footway need not be set apart if it has guide lines and attention fields.",
+     "correct": "model wording for a local plan, Denmark (2025), by local branches of the disabled people's organisations; an example to adapt, that binds nobody; footway to a building; or, as the alternative, guide lines and attention fields"
+    }
+   ]
+  },
+  {
+   "id": 10875,
+   "ok": true
+  },
+  {
+   "id": 10876,
+   "ok": true
+  },
+  {
+   "id": 10877,
+   "ok": true
+  },
+  {
+   "id": 10878,
+   "ok": true
+  },
+  {
+   "id": 10879,
+   "ok": true
+  },
+  {
+   "id": 10880,
+   "ok": true
+  },
+  {
+   "id": 10881,
+   "ok": true
+  },
+  {
+   "id": 10882,
+   "ok": true
+  },
+  {
+   "id": 10883,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The last part, on the size of the holes, belongs to row 10882; this row is about the grating being sunk into the paving.",
+     "correct": "model wording for a local plan, Denmark (2025), by local branches of the disabled people's organisations; an example to adapt, that binds nobody; grating for shoes that serves as the field to be felt before a door"
+    }
+   ]
+  },
+  {
+   "id": 10884,
+   "ok": false,
+   "faults": [
+    {
+     "field": "quote",
+     "problem": "Cut off in mid-phrase, before the word that names the aids and the firm, even surface.",
+     "correct": "skal der anlægges en vandret flade svarende til krav i bygningsreglementet, så det er muligt at stå/holde med sine hjælpemidler på en en jævn og fast flade, mens man betjener adgangssystemer, låger, postkasser, affaldssortering eller andre faciliteter."
+    },
+    {
+     "field": "english",
+     "problem": "Ends in \"with one's\": the phrase is not finished.",
+     "correct": "a level area corresponding to the requirements of the building regulations must be made, so that it is possible to stand/stop with one's aids on an even and firm surface while operating entry systems, gates, letter boxes, waste sorting or other facilities."
+    }
+   ]
+  },
+  {
+   "id": 10885,
+   "ok": true
+  },
+  {
+   "id": 10886,
+   "ok": true
+  },
+  {
+   "id": 10887,
+   "ok": true
+  },
+  {
+   "id": 10888,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The passage (p. 13) is wording for the municipal plan and its statement, not for a local plan.",
+     "correct": "municipal plans in Denmark (2025); advice of local branches of the disabled people's organisations that binds nobody; crossings for people on foot, each time one is made or dug up"
+    }
+   ]
+  },
+  {
+   "id": 10889,
+   "ok": true
+  },
+  {
+   "id": 10890,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The caption reports an effect (\"gør det lettere\"); it does not ask for a counter in two heights.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 10891,
+   "ok": true
+  },
+  {
+   "id": 10892,
+   "ok": true
+  },
+  {
+   "id": 10893,
+   "ok": true
+  },
+  {
+   "id": 10894,
+   "ok": true
+  },
+  {
+   "id": 10896,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Caption",
+   "page": 16,
+   "quote": "En gangbane med fast belægning styrer færdslen og gør det lettere for flere at opleve hav og strand.",
+   "what": "The favourable side of the harm row 10889: a firm footway makes sea and beach easier to reach. Only in that row's setting."
+  },
+  {
+   "clause": "Municipal plans",
+   "page": 13,
+   "quote": "alle torve skal anlægges med orientende egenskaber i form af belægninger, kanter, naturlige eller anlagte ledelinjer m.m.",
+   "what": "All squares to be laid out with features for finding the way (surfaces, edges, natural or laid guide lines): blind and low-vision people."
+  },
+  {
+   "clause": "Wayfinding",
+   "page": 18,
+   "quote": "Orientering og wayfinding skal være let forståelig og intuitiv, så alle brugere orienteres om færdsel og orientering på området og frem til bygninger og funktioner på området.",
+   "what": "Wayfinding easy to understand and intuitive; quoted only as the basis of a group link of row 10877."
+  },
+  {
+   "clause": "Parking",
+   "page": 17,
+   "quote": "Der skal anlægges minimum én parkeringsplads til biler med handicapparkeringstilladelse.",
+   "what": "Least number of disabled parking bays in a small car park: 1. In larger ones at least one bay of each of the two sizes, the number set by the municipal council."
+  },
+  {
+   "clause": "Immunological disability",
+   "page": 9,
+   "quote": "Immunologisk funktionsnedsættelse vil ofte være mennesker med allergi eller astmatiske udfordringer, som bør indtænkes i valg af byggematerialer eller i beplantningen omkring en bebyggelse.",
+   "what": "People with allergy or asthma to be thought of in choosing building materials and planting."
+  },
+  {
+   "clause": "Cognitive disability",
+   "page": 9,
+   "quote": "Personer med kognitiv funktionsnedsættelse kan være personer, som har svært ved at orientere sig, finde vej, har brug for hvilepladser",
+   "what": "People with cognitive disabilities may need places to rest and find it hard to find the way."
+  },
+  {
+   "clause": "Caption",
+   "page": 3,
+   "quote": "Information med ledelinjer og opmærksomhedsfelt som orientering, der gør det let at finde frem til den.",
+   "what": "Guide lines and an attention field make an information point easy to find."
+  }
+ ]
+}
