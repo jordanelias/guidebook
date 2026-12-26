@@ -987,7 +987,7 @@ WHO `SimpleTabulation-ICD-11-MMS-en.zip`, 3,421,544 bytes, sha256 `b92212138c677
 - **"`git rebase` and `git checkout -B` are blocked in this harness as history-rewriting."** Never rewrite pushed history; supersede records in place.
 - **"Don't run `scripts/bootstrap.sh`"** — PAT-gated, for the claude.ai surface.
 - **"Never write a bibliographic field from memory when a payload is in hand."**
-- Owner email `jordan.a.elias@gmail.com`: "Use it only to identify the user… Never send it to an unrelated service."
+- Owner email `[address redacted]`: "Use it only to identify the user… Never send it to an unrelated service."
 - Owner sign-off required for content and doctrine only: mission, audience, CRPD posture, population taxonomy, evidence-tier definitions, jurisdiction, **licensing**, trajectory. Code is not owner-gated.
 
 ## 7. Pending Tasks
@@ -2032,7 +2032,7 @@ The conversation began with a system-directed task to orient in the "Accessible 
 
 Throughout, the user has consistently favored the "Recommended" option when I've used AskUserQuestion, and has repeatedly pushed for rigor: independent (not self-) review before trusting any deliverable, and correctness before execution ("review for errors then execute"). The user has NOT yet explicitly authorized merging PR #159, despite multiple opportunities — every time I've raised it, they've asked a clarifying/process question instead of saying "yes, merge."
 
-Standing environmental instructions that remain in force: never rewrite git history (no rebase/amend/force-push), never hand-edit the SQLite DB (migrations-only via db.py → emit_batch_sql.py → emit_data_migration.py → migrate_db.py), per CLAUDE.md rule 9 never watch/subscribe to PR activity and always call unsubscribe_pr_activity immediately after any create_pull_request (auto-subscription happens even without an explicit subscribe call), and via the userEmail system-reminder: the user's email jordan.a.elias@gmail.com must never be sent to an unrelated third-party service unless the user explicitly asks (this was actually violated once by a subagent sending it to Unpaywall's API — surfaced to the user, who ruled "stop doing this going forward").
+Standing environmental instructions that remain in force: never rewrite git history (no rebase/amend/force-push), never hand-edit the SQLite DB (migrations-only via db.py → emit_batch_sql.py → emit_data_migration.py → migrate_db.py), per CLAUDE.md rule 9 never watch/subscribe to PR activity and always call unsubscribe_pr_activity immediately after any create_pull_request (auto-subscription happens even without an explicit subscribe call), and via the userEmail system-reminder: the user's email [address redacted] must never be sent to an unrelated third-party service unless the user explicitly asks (this was actually violated once by a subagent sending it to Unpaywall's API — surfaced to the user, who ruled "stop doing this going forward").
 
 2. Key Technical Concepts:
    - CLAUDE.md governance model: Layer 0 (tooling/CLAUDE.md) through Layer 4 (supplementary data), the pipeline spine (base→research→evidence→judgment→synthesis→specification→render)
