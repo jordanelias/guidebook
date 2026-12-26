@@ -1,0 +1,14 @@
+@c4 5 Results,
+Q the highest percentage of off- diagonal cells occurred|LV ¼ 13.8%).
+S V:recog q § viewed the ramp down target and confused it for ﬂat
+C {low}; share of the showings of a ramp that were taken for level ground: ramp down 17.6% and ramp up 13.8% by the people with low vision (LV), 22.6% and 22.7% by sighted people with goggles that blurred their sight (NV); seen standing still, from 5, 10 and 20 ft
+R f § measurement_primary § self § - § field_observation § nd
+H ramp down § viewed the ramp down target and confused it for ﬂat § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § low-vision (LV)
+
+@c12 4 Results,
+Q The order of target performance, from best to worst|and ramp down
+S V:recog q § step up, step down, ramp up, ﬂat, and ramp down
+C {low}; and 48 sighted people with goggles that blurred their sight; the shapes from the best to the worst recognised, seen standing still, from 5, 10 and 20 ft
+R f § measurement_primary § self § - § field_observation § nd
+L BLIND b210 A-NOSIGHT § n § low-vision group

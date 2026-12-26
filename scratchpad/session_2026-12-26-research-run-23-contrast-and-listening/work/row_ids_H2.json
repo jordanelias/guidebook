@@ -1,0 +1,116 @@
+{
+"i8": {
+"extraction_id": 7656,
+"ref_id": "REF-01243",
+"parameter_id": null,
+"provision_term_id": "TERM-396",
+"lens": [
+{
+"link_id": 26229,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26230,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26231,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "any trivial change in distance can significantly reduce the received level of speech",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+974
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i11": {
+"extraction_id": 7657,
+"ref_id": "REF-01243",
+"parameter_id": null,
+"provision_term_id": "TERM-050",
+"lens": [
+{
+"link_id": 26232,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26233,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26234,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "have a considerable difficulty in separating desired speech from other sounds when they merge together",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+975
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i12": {
+"extraction_id": 7658,
+"ref_id": "REF-01243",
+"parameter_id": null,
+"provision_term_id": "TERM-050",
+"lens": [
+{
+"link_id": 26235,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26236,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26237,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "avoid attending events",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+976
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+}
+}

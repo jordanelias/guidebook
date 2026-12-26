@@ -1,0 +1,42 @@
+{
+ "1045": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. 7643 and 7654 are figures of earlier studies on sighted people with goggles. Their origin is now untraced and not measured here, as for the run's other borrowed figures, and their links to blind people and to the need to do without sight are withdrawn; the link to seeing stays. 7643 stays under contrast, beside 7642, because it is about the same comparison."
+ },
+ "1046": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. With its origin untraced and the study of 2010 named, 7643 no longer counts as a measurement of its own beside candidate 864."
+ },
+ "1047": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Journal and volume entered for both articles, and the issue for REF-01244, from the saved Crossref records; the misspelt journal name of REF-01244 was put right from the article by hand and logged. REF-01243 has no issue number in its record."
+ },
+ "1048": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The Canadian item is now a lead to read (candidate 883), and GAP-1168 says that it was listed and not opened."
+ },
+ "1049": {
+  "disposition": "REPAIRED",
+  "reason": "In part. The finding stays under contrast, where a designer who weighs contrast must meet it, and its words claim no figure in points. GAP-1169 now says that 0.25 and 0.82 must not be set beside figures in points."
+ },
+ "1050": {
+  "disposition": "REJECTED",
+  "reason": "The two cells are right as they stand: no source that governs answers 29 to 39 is unverified (read in the provenance of each). That the engine will set the mark again when it next works the answers out is true and is GAP-1144, a fault of the software and not of the repair."
+ },
+ "1051": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "Accepted, not mended: no verb withdraws a relation, and rows are not deleted by hand. The rows 7651 and 7658 themselves are withdrawn. It waits on GAP-1076."
+ },
+ "1052": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The article is now a lead to read (candidate 884) and a dated line on search 643 says which paper is which."
+ },
+ "1053": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The scores with the hearing aid's own microphone stand in a new row, 7682, beside 7634. Confidence and effort are told in words in 7633 and are not repeated in figures."
+ },
+ "1054": {
+  "disposition": "REPAIRED",
+  "reason": "In part. The look-up was made before the row was finished: it is saved as 604c29e2fba3f62f.json, 09:32:47. Only the hour in the note was wrong; it now says 09:32."
+ }
+}

@@ -1,0 +1,124 @@
+{
+"w11": {
+"extraction_id": 7784,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26573,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26574,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26575,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "an increase in articular discomfort during propulsion on a slope",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1031
+],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"w12": {
+"extraction_id": 7785,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26576,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26577,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26578,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a medium risk of MD for the 0° condition (64.5 ± 25.8%), as well as for the 2.7° and 3.6° slopes (44.8 ± 22.1%)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 13,
+"dry_run": false
+},
+"w13": {
+"extraction_id": 7786,
+"ref_id": "REF-00985",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26579,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26580,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26581,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the inclination of which varied between (0° to 4.8°)",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 14,
+"dry_run": false
+}
+}
