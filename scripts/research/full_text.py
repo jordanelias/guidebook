@@ -55,7 +55,9 @@ _DERIVABLE = (".pdf", ".html", ".xml")
 _SCRIPT_STYLE = re.compile(r"<(script|style|noscript)\b[^>]*>.*?</\1\s*>", re.I | re.S)
 _BLOCK = re.compile(r"<\s*(br|/p|/div|/li|/tr|/h[1-6]|/td|/th|/section|/article|/title|/sec|/caption|/list-item|/ref)\b[^>]*>",
                     re.I)
-_TAGS = re.compile(r"<[^>]+>")
+# A tag opens with "<" then a letter, "/", "!" or "?" (HTML's own rule). Any other "<" is text: "a gap < 5 mm" or
+# "<=13 mm" read as a tag swallowed everything up to the next ">" (GAP-1254).
+_TAGS = re.compile(r"<(?=[A-Za-z/!?])[^>]*>")
 
 
 def _line_pictures(page):

@@ -425,6 +425,17 @@ try:
            "--dry-run, writing nothing",
            h4.returncode == 0 and "not paged" in h4.stdout and "DRY RUN" in h4.stdout,
            h4.stdout + h4.stderr)
+    # H04b (GAP-1254): a bare "less than" sign in a page is text, not the start of a tag.
+    sys.path.insert(0, str(REPO / "scripts" / "research"))
+    import full_text
+    lt = pathlib.Path(LOG) / "fixture-less-than.html"
+    lt.parent.mkdir(parents=True, exist_ok=True)
+    lt.write_bytes(b"<html><body><p>Keep the gap < 5 mm wide.</p><p>A lip <=13 mm is bevelled.</p>"
+                   b"<p>Last <em>paragraph</em>.</p></body></html>")
+    got = full_text.html_text(lt)
+    record("H04b", "full_text.py keeps a bare '<' and all that follows it",
+           got.splitlines() == ["Keep the gap < 5 mm wide.", "A lip <=13 mm is bevelled.", "Last paragraph ."], got)
+    lt.unlink()
     # H05 (T6): a JATS/Europe PMC XML file is derivable, and nested <sec><p> keep every paragraph on a line of its own.
     (REF_X,), = q("SELECT ref_id FROM evidence_sources WHERE superseded_by_ref_id IS NULL AND ref_id NOT IN (?, ?, ?) "
                   "ORDER BY ref_id LIMIT 1", REF_A, REF_B, REF_C)
