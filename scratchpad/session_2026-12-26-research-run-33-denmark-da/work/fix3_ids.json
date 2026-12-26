@@ -1,0 +1,36 @@
+{
+"l": {
+"table": "extraction_relations",
+"relation_id": 1457,
+"was": {
+"to_label": "to outward-opening doors right opposite each other"
+},
+"now": {
+"to_label": "two outward-opening doors right opposite each other"
+},
+"dry_run": false
+},
+"q": {
+"gate_id": 47,
+"parameter_id": 78,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"dry_run": false
+},
+"n": {
+"gate_id": 57,
+"parameter_id": 78,
+"identity_code": "BLIND",
+"icf_code": "b210",
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"g": {
+"gap_id": "GAP-1334",
+"dry_run": false
+}
+}

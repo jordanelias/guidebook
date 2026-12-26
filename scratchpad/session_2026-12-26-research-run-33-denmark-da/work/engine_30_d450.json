@@ -1,0 +1,141 @@
+[
+ {
+  "value_min": 500.0,
+  "value_max": null,
+  "value_unit": "mm",
+  "value_note": "the headline is in mm, the canonical unit of its kind, converted from the stated 'cm'",
+  "value_notations": [
+   {
+    "notation": "cm",
+    "min": "50",
+    "max": null,
+    "min_mark": "stated",
+    "max_mark": null,
+    "stated": true,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "higher_is_better",
+  "direction_ref_id": "REF-01161",
+  "direction_is_our_judgment": false,
+  "direction_lapsed": null,
+  "direction_lapsed_why": null,
+  "rule_graded": [],
+  "parameter_id": 30,
+  "lens": {
+   "identity_code": null,
+   "icf_code": "d450",
+   "needs_code": null
+  },
+  "lens_key": "d450",
+  "slug": "threshold-door-hardware",
+  "note": "",
+  "state": "stated",
+  "design_scale": "universal",
+  "tier_basis": "T2",
+  "governing_refs": [
+   "REF-01161",
+   "REF-01254"
+  ],
+  "supporting_refs": [],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25cf",
+  "excluded_not_publishable": [],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "thin_extractions": [],
+  "n_findings_left_out": 1,
+  "excluded_unusable": [],
+  "pending_for_direction": false,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "89741d042e93fe98fff6ae12cf98482c1e1f9aa286ed6253724fec515511c1e9",
+  "n_sources": 3,
+  "n_extractions_in_lens": 12,
+  "n_extractions_outside_lens": 54,
+  "unkeyed_models": [
+   "identity_code",
+   "needs_code"
+  ],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-01120",
+   "REF-01161",
+   "REF-01254"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
+  "gates": [
+   {
+    "gate_id": 30,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "The 500 mm is from a guide by five Belgian associations, which asks for it so that people with an assistive device can reach the handle; it is measured from the handle to an inside corner. In a Norwegian test with seven people using a rollator, one found the door hard to close with 250 mm beside it and two had trouble getting through with 50 mm. Its authors hold 300 mm to be enough, but say that even 500 mm leaves no room for the rollator beside the door, and that what counts is room to turn it at an angle, so that one can hold both the rollator and the handle. No source held gives a figure for that."
+   }
+  ],
+  "convergence": {
+   "status": "single_axis",
+   "clinical": [
+    "REF-01161",
+    "REF-01254"
+   ],
+   "co1": [],
+   "co2": [],
+   "downw": [
+    "REF-01161",
+    "REF-01254"
+   ],
+   "disc": [
+    "REF-01120"
+   ],
+   "rationale": "single evidence axis: clinical",
+   "synth": null
+  },
+  "confidence": null,
+  "gap_register_id": null,
+  "specification_id": 319,
+  "convergence_id": 319,
+  "source_records": [
+   {
+    "ref_id": "REF-01120",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01161",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01254",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,98 @@
+{
+"rs257": {
+"specification_id": 257,
+"parameter_id": 8,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs258": {
+"specification_id": 258,
+"parameter_id": 8,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs313": {
+"specification_id": 313,
+"parameter_id": 78,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs314": {
+"specification_id": 314,
+"parameter_id": 78,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs315": {
+"specification_id": 315,
+"parameter_id": 78,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs316": {
+"specification_id": 316,
+"parameter_id": 30,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs317": {
+"specification_id": 317,
+"parameter_id": 30,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs318": {
+"specification_id": 318,
+"parameter_id": 30,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs319": {
+"specification_id": 319,
+"parameter_id": 30,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs326": {
+"specification_id": 326,
+"parameter_id": 30,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs327": {
+"specification_id": 327,
+"parameter_id": 30,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs328": {
+"specification_id": 328,
+"parameter_id": 30,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+}
+}

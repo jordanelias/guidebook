@@ -1,0 +1,8 @@
+@o1 stoerre-bygninger/indendoers-orientering Indoor_signs_and_information_boards
+Q Ingen skilte er brugbare for svagsynede, hvis det ikke er muligt at komme tæt ind til dem.
+C {sb}; signs
+R {hf}
+S T524 q § Ingen skilte er brugbare for svagsynede, hvis det ikke er muligt at komme tæt ind til dem
+H signs that one cannot come close up to § Ingen skilte er brugbare for svagsynede, hvis det ikke er muligt at komme tæt ind til dem § unnamed § unnamed
+{Lv}
+E No signs are of use to partially sighted people if it is not possible to come close up to them.

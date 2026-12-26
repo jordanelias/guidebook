@@ -1,0 +1,119 @@
+[PDF page 1 of 4]
+Aalborg Universitet
+Standard lavatories for wheeled mobility device users
+Ahosseini, Alborz
+Published in:
+Universal Design 2016
+DOI (link to publication from Publisher):
+10.3233/978-1-61499-684-2-296
+Creative Commons License
+CC BY-NC 4.0
+Publication date:
+2016
+Document Version
+Publisher's PDF, also known as Version of record
+Link to publication from Aalborg University
+Citation for published version (APA):
+Ahosseini, A. (2016). Standard lavatories for wheeled mobility device users. In Universal Design 2016: Learning
+from the Past, Designing for the Future - Proceedings of the 3rd International Conference on Universal Design,
+UD 2016 (pp. 296-298). IOS Press. https://doi.org/10.3233/978-1-61499-684-2-296
+General rights
+Copyright and moral rights for the publications made accessible in the public portal are retained by the authors and/or other copyright owners
+and it is a condition of accessing publications that users recognise and abide by the legal requirements associated with these rights.
+            - Users may download and print one copy of any publication from the public portal for the purpose of private study or research.
+            - You may not further distribute the material or use it for any profit-making activity or commercial gain
+            - You may freely distribute the URL identifying the publication in the public portal -
+Take down policy
+If you believe that this document breaches copyright please contact us at vbn@aub.aau.dk providing details, and we will remove access to
+the work immediately and investigate your claim.
+Downloaded from vbn.aau.dk on: 12 26, 2026
+
+[PDF page 2 of 4]
+Standard Lavatories for Wheeled Mobility 
+Device Users 
+Alborz Ahosseini a,b,1  
+aEllwand Co., Denmark 
+b
+ Town, Housing and Property, Danish Building Research Institute, Aalborg University, 
+Copenhagen, Denmark 
+Abstract. In the contemporary world, building regulations and norms need to be 
+updated to reflect the evolution in mobility devices. This research is suggesting 
+new proposals for norms and standards for standard lavatories by taking the 
+evolution in new wheeled mobility devices into account. 
+Keywords. Built environment, building regulations, wheeled mobility device 
+1. Introduction 
+Developments in design of assistive equipment will have a huge bearing on the built 
+environment and corresponding accessibility norms. This evolution has meanings in 
+different parts of the built environment such as building facilities, entrance to the 
+building, lavatories, parking spaces and etc. Main goal of this study is to investigate the 
+new accessibility standards for lavatories based on the evolution in mobility device. 
+2. Standard Lavatories 
+Calculations for the dimensions of standard lavatories based on new mobility device 
+dimensions are presented in this chapter. The dimension of toilet room is dependent on 
+the size of equipment (washbasin, toilet seat) plus the minimum suggested 
+maneuvering space between them. 
+2.1. Dimensions of Toilets; Based on New Mobility Aid Device Dimensions 
+Two different scenarios are defined for the mobility aid devices in toilettes: 
+ 
+ 
+When the mobility device is a scooter or a manual wheelchair with user and 
+helper, the minimum required maneuvering area is 2100 x 2100 mm and in 
+that case, the minimum suggested dimension for toilet room is 2700 x 2900 
+mm (Figures 1A and 1B).  
+                                                          
+1 Corresponding Author, C.F. Moellers Alle 16, 7 mf., Copenhagen S, 2300, Denmark; E-mail: 
+alborz_ah@outlook.com. 
+Universal Design 2016: Learning from the Past, Designing for the Future
+H. Petrie et al. (Eds.)
+© 2016 The authors and IOS Press.
+This article is published online with Open Access by IOS Press and distributed under the terms
+of the Creative Commons Attribution Non-Commercial License 4.0 (CC BY-NC 4.0).
+doi:10.3233/978-1-61499-684-2-296
+296
+
+[PDF page 3 of 4]
+ 
+For calculating a typical accessible WC size, suggested minimum 
+maneuvering space for electric wheelchair with user   (this space is calculated 
+based on a sample device with maximum dimensions driven from a market-
+based survey) of 1750 x 1750 mm used as the bench-mark size and is added to 
+the current standards for WC equipment. In this case, minimum suggested 
+dimension for toilet room is 2350 x 2650 mm (Figure 1C). Suggested distance 
+between the door and side wall is 375 mm. 
+ 
+ 
+ 
+Figure 1. Configuration of wheeled mobility devices in lavatories 
+3. Conclusions and Comparisons  
+New proposals are made for dimensions of toilet rooms. Suggested length/width of the 
+current study based on the new mobility devices (2900/2700 mm in Figures 1A and 1B 
+and 2650/2350 mm in Figure 1C) is longer/wider than the length/width recommended 
+by the other benchmark literature and building regulations. For manoeuvring space, 
+approximate dimension in the toilet room in the current benchmark literatures and 
+building regulations is smaller than the suggested maneuvering space with same quality 
+level in this research (1750 x 1750 mm and 2100 x 2100 mm in Figures 1 A-C). 
+The suggested door width in the current study (1100 mm) is wider than the door 
+width recommended by the other benchmark literature and building regulations. 
+Minimum free clearance beside the toilet seat in this report (1100 mm) is larger than 
+the suggested size by SBi Guidelines 222, BR10 and SBi Guideline 230. The preferred 
+size for lateral transfer and assistance and also for powered wheelchairs in ISO 2011 is 
+1200 mm which is larger than the suggestion in this report, but minimum suggestion of 
+ISO 2011 for both type A and C is smaller than the new suggestion of this research. 
+A. Ahosseini / Standard Lavatories for Wheeled Mobility Device Users
+297
+
+[PDF page 4 of 4]
+References 
+ 
+[1]    Sigbrand, L. and Jensen, P.H. Tilgængelige boliger. (SBi-guidelines 222), Hørsholm: Statens 
+Byggeforskningsinstitut, Aalborg Universitet. 
+[2]    BR 10 - Accessibility Checklist - Danish building research institute (SBi). Hørsholm: Danish Building 
+Research Institute, Aalborg University.  
+[3]    Hansen, E.J.D.P. (Ed.) (2012). Guidelines on Building Regulations 2010. (SBi Guidelines 230). 
+Hørsholm: Danish Building Research Institute, Aalborg University.  
+[4]    International Organization for Standardization (ISO). (2011). Accessibility and usability of the built 
+environment (ISO 2011): ISO/TC 59/SC 16/WG 1.   
+ 
+ 
+A. Ahosseini / Standard Lavatories for Wheeled Mobility Device Users
+298

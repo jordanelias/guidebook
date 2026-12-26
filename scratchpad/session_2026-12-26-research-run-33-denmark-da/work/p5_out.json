@@ -1,0 +1,401 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-33-denmark-da/work/p5.json",
+ "rows": [
+  {
+   "id": 10554,
+   "ok": true
+  },
+  {
+   "id": 10555,
+   "ok": true
+  },
+  {
+   "id": 10556,
+   "ok": true
+  },
+  {
+   "id": 10557,
+   "ok": true
+  },
+  {
+   "id": 10558,
+   "ok": true
+  },
+  {
+   "id": 10559,
+   "ok": true
+  },
+  {
+   "id": 10560,
+   "ok": true
+  },
+  {
+   "id": 10561,
+   "ok": true
+  },
+  {
+   "id": 10562,
+   "ok": true
+  },
+  {
+   "id": 10563,
+   "ok": true
+  },
+  {
+   "id": 10564,
+   "ok": true
+  },
+  {
+   "id": 10565,
+   "ok": true
+  },
+  {
+   "id": 10566,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "leaves out the exception: no guide line is asked where the escalator lies in the direction of walking",
+     "correct": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; escalators; not where the escalator lies in the direction of walking"
+    }
+   ]
+  },
+  {
+   "id": 10567,
+   "ok": true
+  },
+  {
+   "id": 10568,
+   "ok": true
+  },
+  {
+   "id": 10569,
+   "ok": true
+  },
+  {
+   "id": 10570,
+   "ok": true
+  },
+  {
+   "id": 10571,
+   "ok": true
+  },
+  {
+   "id": 10572,
+   "ok": true
+  },
+  {
+   "id": 10573,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "filed under a term defined as 'A mirror inside a lift car'; the source speaks of mirrors at washbasins in toilets",
+     "correct": "a provision for a mirror at a washbasin that one can come close to; if none exists, widen the definition of 'mirror' beyond the lift car"
+    }
+   ]
+  },
+  {
+   "id": 10574,
+   "ok": true
+  },
+  {
+   "id": 10575,
+   "ok": true
+  },
+  {
+   "id": 10576,
+   "ok": true
+  },
+  {
+   "id": 10577,
+   "ok": true
+  },
+  {
+   "id": 10578,
+   "ok": true
+  },
+  {
+   "id": 10579,
+   "ok": true
+  },
+  {
+   "id": 10580,
+   "ok": true
+  },
+  {
+   "id": 10581,
+   "ok": true
+  },
+  {
+   "id": 10582,
+   "ok": true
+  },
+  {
+   "id": 10583,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "the last sentence (letter slots) is not in the stored quote; the source has it as the next sentence: 'På samme måde bør brevsprækker være mindst 3 cm i højden og 32 cm i længden.'",
+     "correct": "Letter boxes should be large enough to hold publications in braille. They should therefore be at least 36 cm wide and 36 cm deep, with an opening at least 3 cm high and 32 cm long."
+    },
+    {
+     "field": "setting",
+     "problem": "the four sizes are least sizes ('mindst'); the setting gives them as plain sizes",
+     "correct": "homes, Denmark; advice of the Danish association of the blind that binds nobody; letter box at least 36 cm wide and 36 cm deep, opening at least 3 cm high and 32 cm long, so that post in braille goes in"
+    }
+   ]
+  },
+  {
+   "id": 10584,
+   "ok": true
+  },
+  {
+   "id": 10585,
+   "ok": true
+  },
+  {
+   "id": 10586,
+   "ok": true
+  },
+  {
+   "id": 10587,
+   "ok": true
+  },
+  {
+   "id": 10588,
+   "ok": true
+  },
+  {
+   "id": 10589,
+   "ok": true
+  },
+  {
+   "id": 10590,
+   "ok": true
+  },
+  {
+   "id": 10591,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "the term is defined by a person using a wheelchair or rollator; the source speaks of pull-out shelves so that blind people find what is at the back",
+     "correct": "a provision for pull-out shelves or cupboards whose contents are easy to find, not the wheelchair term"
+    }
+   ]
+  },
+  {
+   "id": 10592,
+   "ok": true
+  },
+  {
+   "id": 10593,
+   "ok": true
+  },
+  {
+   "id": 10594,
+   "ok": true
+  },
+  {
+   "id": 10595,
+   "ok": true
+  },
+  {
+   "id": 10596,
+   "ok": true
+  },
+  {
+   "id": 10597,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "the term is a picture, notice or label showing what a space or device is for; the source speaks of a strongly coloured wall as a reference for finding one's way",
+     "correct": "a provision for orientation by colour or landmark (e.g. TERM-038 orientation wayfinding)"
+    }
+   ]
+  },
+  {
+   "id": 10598,
+   "ok": true
+  },
+  {
+   "id": 10599,
+   "ok": true
+  },
+  {
+   "id": 10600,
+   "ok": true
+  },
+  {
+   "id": 10601,
+   "ok": true
+  },
+  {
+   "id": 10602,
+   "ok": true
+  },
+  {
+   "id": 10603,
+   "ok": true
+  },
+  {
+   "id": 10604,
+   "ok": true
+  },
+  {
+   "id": 10605,
+   "ok": true
+  },
+  {
+   "id": 10606,
+   "ok": true
+  },
+  {
+   "id": 10607,
+   "ok": true
+  },
+  {
+   "id": 10608,
+   "ok": true
+  },
+  {
+   "id": 10609,
+   "ok": true
+  },
+  {
+   "id": 10610,
+   "ok": true
+  },
+  {
+   "id": 10611,
+   "ok": true
+  },
+  {
+   "id": 10612,
+   "ok": true
+  },
+  {
+   "id": 10613,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Figure 1C: only the 375 mm on one side runs to the side wall; the other 375 mm runs to the edge of the 1750 mm turning square, and the side wall is about 800 mm further. The same holds for the 550 mm of Figure 1A",
+     "correct": "door of a toilet room for a powered wheelchair, 2350 by 2650 mm; from the door to the side wall, in the drawing the other 375 mm runs to the edge of the turning space, not to a wall; which side the handle is on is not said; reckoned, tried by nobody; the drawing of the larger room has 550 mm"
+    }
+   ]
+  },
+  {
+   "id": 10614,
+   "ok": true
+  },
+  {
+   "id": 10615,
+   "ok": true
+  },
+  {
+   "id": 10616,
+   "ok": true
+  },
+  {
+   "id": 10617,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'of 2010 to 2012' is not in the source for all of them: the reference list gives SBi guideline 222 without a year",
+     "correct": "free area to turn in a toilet room, for the largest new devices; Danish rules and guides (SBi 222, no year given; BR10; SBi 230 of 2012) and the international standard of 2011"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "boliger/belysning",
+   "page": null,
+   "quote": "Når en svagsynet person går ind i et rum, er det vigtigt, at han eller hun ikke bliver blændet af dagslyset eller lysopsætningen i rummet.",
+   "what": "daylight with screening and no abrupt change from light to dark in homes"
+  },
+  {
+   "clause": "boliger/belysning",
+   "page": null,
+   "quote": "Anbefalet belysningsstyrke i opholdsrum mellem 50 i rummet og 2000 lux på arbejdsopgaven, det er 40:1",
+   "what": "living room light level, in words, as rows 10575-10577 hold the other rooms"
+  },
+  {
+   "clause": "boliger/belysning",
+   "page": null,
+   "quote": "Anbefalet belysningsstyrke i soveværelse på 50 – 200 lux, dog 500-750 gerne 1-3000 lux i forbindelse med sengebelysning.",
+   "what": "bedroom and bedside light level, in words"
+  },
+  {
+   "clause": "boliger/betjeningsknapper-elektriske-afbrydere-mm",
+   "page": null,
+   "quote": "Afbrydere til lyset skal placeres således, at de kan betjenes fra rum, der normalt er belyst, for at undgå passage af mørke rum.",
+   "what": "light switches worked from a room that is normally lit"
+  },
+  {
+   "clause": "boliger/koekken",
+   "page": null,
+   "quote": "Ovnknappen skal kunne afmærkes, og det skal være muligt at afmærke køleskab og vaskemaskine, så blinde og svagsynede selv kan betjene/indstille disse.",
+   "what": "appliances that can be given tactile marks; relief marks at 0 and max on other knobs"
+  },
+  {
+   "clause": "boliger/sovevaerelse",
+   "page": null,
+   "quote": "blænding gør det umuligt for svagsynede at udnytte sit restsyn og orientere sig.",
+   "what": "harm finding: dazzle; the favourable row 10600 stands without it"
+  },
+  {
+   "clause": "boliger/toilet-og-bad",
+   "page": null,
+   "quote": "En brusekabine med skydedør skal have en farvekant rundt om skydedørens åbning.",
+   "what": "coloured edge round the opening of a shower cabin"
+  },
+  {
+   "clause": "boliger/toilet-og-bad",
+   "page": null,
+   "quote": "Lys opsat ved spejle skal oplyse den spejlendes ansigt, uden at lyset reflekteres fra spejlet.",
+   "what": "light at a mirror; the same is asked in public toilets"
+  },
+  {
+   "clause": "stoerre-bygninger/indendoers-trapper",
+   "page": null,
+   "quote": "bør der i forbindelse med trappen placeres et tal i relief på væggen dér, hvor håndlisten/gelænderet ender",
+   "what": "raised floor number on the wall where the handrail ends"
+  },
+  {
+   "clause": "stoerre-bygninger/rulletrapper",
+   "page": null,
+   "quote": "Flytbare skilte eller udstilling af varer lige foran rulletrappen må ikke forekomme.",
+   "what": "free floor before an escalator"
+  },
+  {
+   "clause": "stoerre-bygninger/rulletrapper",
+   "page": null,
+   "quote": "Det er dog en forudsætning, at den taktile metalplade er i kontrast til den omgivende belægning.",
+   "what": "no warning field is needed at an escalator only where its tactile metal plate contrasts with the floor"
+  },
+  {
+   "clause": "stoerre-bygninger/toiletter-i-andre-bygninger-end-beboelsesbygninger",
+   "page": null,
+   "quote": "er det bedst med en opdeling mellem vaskeafdelingen og toilet(ter), da man ved lokalisering af faciliteter kan komme til at tage fejl af toiletkumme og håndvask.",
+   "what": "washing area kept apart from the toilets"
+  },
+  {
+   "clause": "stoerre-bygninger/toiletter-i-andre-bygninger-end-beboelsesbygninger",
+   "page": null,
+   "quote": "Toiletautomater ved betalingstoiletter skal kunne betjenes af personer med synshandicap, fx ved lydgivere eller personlig assistance.",
+   "what": "favourable duty beside harm row 10571"
+  },
+  {
+   "clause": "3. Conclusions and comparisons",
+   "page": 3,
+   "quote": "Suggested length/width of the current study based on the new mobility devices (2900/2700 mm in Figures 1A and 1B and 2650/2350 mm in Figure 1C) is longer/wider than the length/width recommended by the other benchmark literature and building regulations.",
+   "what": "finding that toilet rooms in current rules are smaller than new devices need; row 10617 holds only the turning space"
+  }
+ ]
+}

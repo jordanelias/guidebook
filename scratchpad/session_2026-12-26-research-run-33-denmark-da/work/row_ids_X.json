@@ -1,0 +1,2760 @@
+{
+"t3": {
+"extraction_id": 10618,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-223",
+"lens": [
+{
+"link_id": 36107,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36108,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Gul farve med høj luminans er et godt valg til markering af trin på udendørs trapper",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t3.en": {
+"translation_id": 6129,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b4": {
+"extraction_id": 10619,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 36109,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36110,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36111,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "er utilgængelige for blinde og svagsynede",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1453
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b4.en": {
+"translation_id": 6130,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r1a": {
+"extraction_id": 10620,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 36112,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36113,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36114,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal generelt placeres uden for ganglinjer",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"r1a.en": {
+"translation_id": 6131,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r1b": {
+"extraction_id": 10621,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 36115,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36116,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36117,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "de ellers udgør en fare for blinde og svagsynede",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1454
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"r1b.en": {
+"translation_id": 6132,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e12": {
+"extraction_id": 10622,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 36118,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36119,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal markeringerne være i reflekterende materiale og så store (gerne 0,1- 0,2 m), at de er synlige og sidde så tæt, at de opfattes som en ret linje",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e12.en": {
+"translation_id": 6133,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e19": {
+"extraction_id": 10623,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-605",
+"lens": [
+{
+"link_id": 36120,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36121,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36122,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "risikere at blive klemt mellem indad- og udadgående døre",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1455
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e19.en": {
+"translation_id": 6134,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l5": {
+"extraction_id": 10624,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 36123,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36124,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Dette vil nemlig genere deres øjne og skabe ubehag",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1456
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"l5.en": {
+"translation_id": 6135,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d2": {
+"extraction_id": 10625,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [
+{
+"link_id": 36125,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36126,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36127,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kan risikere at blive klemt mellem disse",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1457
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d2.en": {
+"translation_id": 6136,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d7": {
+"extraction_id": 10626,
+"ref_id": "REF-01266",
+"parameter_id": 76,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36128,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36129,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36130,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "6",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d7.MOB": {
+"link_id": 36131,
+"extraction_id": 10626,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"d7.d450": {
+"link_id": 36132,
+"extraction_id": 10626,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"d7.A-TIME": {
+"link_id": 36133,
+"extraction_id": 10626,
+"lens": "needs_code",
+"code": "A-TIME",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"d7.en": {
+"translation_id": 6137,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d19": {
+"extraction_id": 10627,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [
+{
+"link_id": 36134,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36135,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36136,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "bør være sidehængt i den samme side, i hele korridorens længde",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"d19.en": {
+"translation_id": 6138,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f5": {
+"extraction_id": 10628,
+"ref_id": "REF-01266",
+"parameter_id": 76,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36137,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 36138,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 36139,
+"lens": "needs_code",
+"code": "A-TIME"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "åbne i så lang tid, at personer med begrænset førlighed kan komme ind eller ud uden at sidde fast i dørene",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"f5.en": {
+"translation_id": 6139,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f6": {
+"extraction_id": 10629,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-139",
+"lens": [
+{
+"link_id": 36140,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36141,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Spejlvægge og meget reflekterende vægge giver ekstrem synsforvirring",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1458
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"f6.en": {
+"translation_id": 6140,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f6b": {
+"extraction_id": 10630,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-139",
+"lens": [
+{
+"link_id": 36142,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36143,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "bør være af et mat materiale, der ikke reflekterer lyset, og have en farve, der står i kontrast til gulvet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"f6b.en": {
+"translation_id": 6141,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o1": {
+"extraction_id": 10631,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-524",
+"lens": [
+{
+"link_id": 36144,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36145,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "hvis det ikke er muligt at komme tæt ind til dem",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1459
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o1.en": {
+"translation_id": 6142,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o21": {
+"extraction_id": 10632,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 36146,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36147,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "For mange mønstre og stærke eller mørke farver samt store spejle på vægge kan skabe forvirring",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1460
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o21.en": {
+"translation_id": 6143,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"z7": {
+"extraction_id": 10633,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-607",
+"lens": [
+{
+"link_id": 36148,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36149,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "så man kan komme helt tæt på",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"z7.en": {
+"translation_id": 6144,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h18": {
+"extraction_id": 10634,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-608",
+"lens": [
+{
+"link_id": 36150,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36151,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36152,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "hylder, der kan trækkes ud, så det er nemmere at finde det bagerste i skabet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h18.en": {
+"translation_id": 6145,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h24": {
+"extraction_id": 10635,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 36153,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36154,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "En væg med stærke farver kan fungere som referencevæg til orientering",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h24.en": {
+"translation_id": 6146,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m1": {
+"extraction_id": 10636,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-548",
+"lens": [
+{
+"link_id": 36155,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36156,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36157,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "De er til stor fare for blinde og svagsynede",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1461
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m1.en": {
+"translation_id": 6147,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m2": {
+"extraction_id": 10637,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 36158,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36159,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36160,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "stor fare for blinde og svagsynede at bevæge sig uforvarende ind imellem parkerede og kørende biler",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1462
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"m2.en": {
+"translation_id": 6148,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m3": {
+"extraction_id": 10638,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 36161,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36162,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36163,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "der sker ofte faldulykker ved trapper",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1463
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m3.en": {
+"translation_id": 6149,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m4": {
+"extraction_id": 10639,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-469",
+"lens": [
+{
+"link_id": 36164,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36165,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "ca. 5-25 gange så meget belysning i forhold til baggrunden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"m4.en": {
+"translation_id": 6150,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m5": {
+"extraction_id": 10640,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-195",
+"lens": [
+{
+"link_id": 36166,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36167,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal være afskærmet, så lyset ikke blænder",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"m5.en": {
+"translation_id": 6151,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m6": {
+"extraction_id": 10641,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 36168,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36169,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36170,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "naturlige eller anlagte ledelinjer frem til busstoppestedet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 20,
+"dry_run": false
+},
+"m6.en": {
+"translation_id": 6152,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m7": {
+"extraction_id": 10642,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-340",
+"lens": [
+{
+"link_id": 36171,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36172,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36173,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "fodgængerovergange med tilhørende vejskilt, på tværs af cykelstier mellem bushelle og fortov",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m7.en": {
+"translation_id": 6153,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m8": {
+"extraction_id": 10643,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-311",
+"lens": [
+{
+"link_id": 36174,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36175,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36176,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kan ikke læse og følge med på displays med tekster om skiftende bustider",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1464
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m8.en": {
+"translation_id": 6154,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m9": {
+"extraction_id": 10644,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 36177,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36178,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36179,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "holde på den samme plads ved en busterminal",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"m9.en": {
+"translation_id": 6155,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m10": {
+"extraction_id": 10645,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 36180,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36181,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36182,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "jævne, plane og skridsikre belægninger",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m10.en": {
+"translation_id": 6156,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m11": {
+"extraction_id": 10646,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 36183,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36184,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36185,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal derfor så vidt muligt undgås og kun anvendes, hvor cykel- og gangtrafikken er af begrænset omfang",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"m11.en": {
+"translation_id": 6157,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m12": {
+"extraction_id": 10647,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 36186,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36187,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36188,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "så den gående kan få grene i øjnene",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1465
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"m12.en": {
+"translation_id": 6158,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m13": {
+"extraction_id": 10648,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-533",
+"lens": [
+{
+"link_id": 36189,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36190,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36191,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "udgør en øget risiko for synshandicappede når de skal krydse vejen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1466
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m13.en": {
+"translation_id": 6159,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m14": {
+"extraction_id": 10649,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-533",
+"lens": [
+{
+"link_id": 36192,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36193,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36194,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "så det er vanskeligt at være opmærksom på, at der er fare ved at passere vejen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1467
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m14.en": {
+"translation_id": 6160,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m15": {
+"extraction_id": 10650,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 36195,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36196,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36197,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "er til stor hjælp som naturlig ledelinje for blinde og svagsynede",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m15.en": {
+"translation_id": 6161,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m16": {
+"extraction_id": 10651,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 36198,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36199,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36200,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Chaussésten alene kan ikke udgøre en naturlig ledelinje",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"m16.en": {
+"translation_id": 6162,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m17": {
+"extraction_id": 10652,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 36201,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36202,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36203,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "omløbstid på min. to omgange, så der er tid til at nå sikkert over lyskrydset",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"m17.en": {
+"translation_id": 6163,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m18": {
+"extraction_id": 10653,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-552",
+"lens": [
+{
+"link_id": 36204,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36205,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36206,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Søjlerne skal være tydeligt mærket eller være designet, så de i stedet hjælper med at identificere indgangen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m18.en": {
+"translation_id": 6164,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m19": {
+"extraction_id": 10654,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-469",
+"lens": [
+{
+"link_id": 36207,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36208,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "bør belyses med særskilt rettet lyskilde min. 5:1 i forhold til omgivelserne",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m19.en": {
+"translation_id": 6165,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m20": {
+"extraction_id": 10655,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-260",
+"lens": [
+{
+"link_id": 36209,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36210,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36211,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "må heller ikke være så følsomme, at man kan komme til at aktivere dem ved en fejltagelse",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m20.en": {
+"translation_id": 6166,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m21": {
+"extraction_id": 10656,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-139",
+"lens": [
+{
+"link_id": 36212,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36213,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "fliser, armatur og øvrigt udstyr ikke reflekterer lyset og blænder",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"m21.en": {
+"translation_id": 6167,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m22": {
+"extraction_id": 10657,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-465",
+"lens": [
+{
+"link_id": 36214,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36215,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal være i kontrastfarve til den omgivende væg",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m22.en": {
+"translation_id": 6168,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m23": {
+"extraction_id": 10658,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-284",
+"lens": [
+{
+"link_id": 36216,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36217,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36218,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal særligt markeres og logisk placeres",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"m23.en": {
+"translation_id": 6169,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m24": {
+"extraction_id": 10659,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 36219,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36220,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36221,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "benytter ofte dørtrinet som hjælp i orienteringen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m24.en": {
+"translation_id": 6170,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m25": {
+"extraction_id": 10660,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 36222,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36223,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "tydeligt kunne ses under alle lysforhold både inde fra bygningen og udefra",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m25.en": {
+"translation_id": 6171,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m26": {
+"extraction_id": 10661,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-598",
+"lens": [
+{
+"link_id": 36224,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36225,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36226,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "retningsgivende felt ud for flugtvejsdøre, som kan identificeres ved hjælp af fødder og den hvide stok",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m26.en": {
+"translation_id": 6172,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m27": {
+"extraction_id": 10662,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-598",
+"lens": [
+{
+"link_id": 36227,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36228,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "et tilstrækkeligt lysniveau opretholdes for at lette identificering af flugtvejsruten",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"m27.en": {
+"translation_id": 6173,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m28": {
+"extraction_id": 10663,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-598",
+"lens": [
+{
+"link_id": 36229,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36230,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36231,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "panikbar, dvs. en åbningsmekanisme i hele dørens bredde",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"m28.en": {
+"translation_id": 6174,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m29": {
+"extraction_id": 10664,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-004",
+"lens": [
+{
+"link_id": 36232,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36233,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36234,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Den åbne ende af et dørgreb bør altid være placeret ind mod døren",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m29.en": {
+"translation_id": 6175,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m30": {
+"extraction_id": 10665,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-471",
+"lens": [
+{
+"link_id": 36235,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36236,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36237,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "taktile pile opad og nedad være til stor hjælp",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"m30.en": {
+"translation_id": 6176,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m31": {
+"extraction_id": 10666,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 36238,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36239,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36240,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "håndlister langs elevatorvæggene, som man kan støtte sig til",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m31.en": {
+"translation_id": 6177,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m32": {
+"extraction_id": 10667,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-479",
+"lens": [
+{
+"link_id": 36241,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36242,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36243,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kan være svært at anvende for personer med synshandicap, hvis knapperne på panelet ikke er taktilt markeret",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1468
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m32.en": {
+"translation_id": 6178,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m33": {
+"extraction_id": 10668,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-479",
+"lens": [
+{
+"link_id": 36244,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36245,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36246,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "store, tydelige ophøjede reliefbogstaver, tal eller symboler samt evt. punktskrift",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"m33.en": {
+"translation_id": 6179,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m34": {
+"extraction_id": 10669,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 36247,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36248,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Stærkt mønstret gulvbelægning undgås",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m34.en": {
+"translation_id": 6180,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m35": {
+"extraction_id": 10670,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-139",
+"lens": [
+{
+"link_id": 36249,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36250,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Gulv til loft spejle bør undgås",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"m35.en": {
+"translation_id": 6181,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m36": {
+"extraction_id": 10671,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 36251,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36252,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "gør det umuligt at lokalisere hylder og lignende på væggen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1469
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"m36.en": {
+"translation_id": 6182,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m37": {
+"extraction_id": 10672,
+"ref_id": "REF-01266",
+"parameter_id": 117,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36253,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36254,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m37.en": {
+"translation_id": 6183,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m38": {
+"extraction_id": 10673,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 36255,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36256,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36257,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "dæmpe akustikken i lokalet så meget som muligt, uden at denne bliver helt død",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m38.en": {
+"translation_id": 6184,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m39": {
+"extraction_id": 10674,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-499",
+"lens": [
+{
+"link_id": 36258,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36259,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36260,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "et tal i relief på væggen dér, hvor håndlisten/gelænderet ender",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"m39.en": {
+"translation_id": 6185,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m40": {
+"extraction_id": 10675,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-418",
+"lens": [
+{
+"link_id": 36261,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36262,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36263,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Flytbare skilte eller udstilling af varer lige foran rulletrappen må ikke forekomme",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"m40.en": {
+"translation_id": 6186,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m41": {
+"extraction_id": 10676,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-418",
+"lens": [
+{
+"link_id": 36264,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36265,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36266,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Det er dog en forudsætning, at den taktile metalplade er i kontrast til den omgivende belægning",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m41.en": {
+"translation_id": 6187,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m42": {
+"extraction_id": 10677,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 36267,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36268,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36269,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "en opdeling mellem vaskeafdelingen og toilet(ter)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m42.en": {
+"translation_id": 6188,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m43": {
+"extraction_id": 10678,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-522",
+"lens": [
+{
+"link_id": 36270,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36271,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36272,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal kunne betjenes af personer med synshandicap, fx ved lydgivere eller personlig assistance",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m43.en": {
+"translation_id": 6189,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m44": {
+"extraction_id": 10679,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-161",
+"lens": [
+{
+"link_id": 36273,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36274,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "dagslyset udnyttes bedst muligt med mulighed for afskærmning, og bratte overgange fra lys til mørke undgås",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m44.en": {
+"translation_id": 6190,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m45": {
+"extraction_id": 10680,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 36275,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36276,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "mellem 50 i rummet og 2000 lux på arbejdsopgaven",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"m45.en": {
+"translation_id": 6191,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m46": {
+"extraction_id": 10681,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 36277,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36278,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "50 – 200 lux, dog 500-750 gerne 1-3000 lux i forbindelse med sengebelysning",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"m46.en": {
+"translation_id": 6192,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m47": {
+"extraction_id": 10682,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-320",
+"lens": [
+{
+"link_id": 36279,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36280,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36281,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ovnknappen skal kunne afmærkes, og det skal være muligt at afmærke køleskab og vaskemaskine",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m47.en": {
+"translation_id": 6193,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m48": {
+"extraction_id": 10683,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-195",
+"lens": [
+{
+"link_id": 36282,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36283,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "blænding gør det umuligt for svagsynede at udnytte sit restsyn og orientere sig",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1470
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m48.en": {
+"translation_id": 6194,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

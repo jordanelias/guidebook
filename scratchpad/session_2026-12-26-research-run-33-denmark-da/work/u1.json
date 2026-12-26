@@ -1,0 +1,31 @@
+{
+"rows": [
+{
+"id": 10686,
+"ref": "REF-01266",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"claimed_value": "20",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; lower of two level bars or marks on scaffolding on a pavement; the upper is at 80 to 90 cm",
+"quote": "Stilladser skal have vandrette markeringer dels i 20 cm højde, dels i 80 – 90 cm højde over gangarealet.",
+"where": "Scaffolding and warning signs, recommendation; page placering-og-markering-af-inventar",
+"english": "Scaffolding must have level markings partly at a height of 20 cm, partly at a height of 80 – 90 cm above the walking area.",
+"groups": [
+"BLIND (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"b210 (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"A-NOSIGHT (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01266",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

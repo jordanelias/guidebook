@@ -1,0 +1,52 @@
+@p1 2 2.1_Dimensions_of_toilets
+Q When the mobility device is a scooter or a manual wheelchair with user and helper, the minimum required maneuvering area is 2100 x 2100 mm and in that case, the minimum suggested dimension for toilet room is 2700 x 2900 mm (Figures 1A and 1B).
+C toilet room with washbasin; reckoned from the sizes of new devices, tried by nobody; scooter, or manual wheelchair pushed by a helper
+R c § dc § self § - § stc § mixed
+S P48 n § 2100 § mm § >= § minimum … 2100 x 2100 mm § free area to turn, length and width alike
+S P91 n § 2700 § mm § >= § minimum … 2700 x 2900 mm § shorter side
+S P91 n § 2900 § mm § >= § minimum … 2700 x 2900 mm § longer side
+{Lw}
+
+@p2 3 2.1_Dimensions_of_toilets
+Q For calculating a typical accessible WC size, suggested minimum maneuvering space for electric wheelchair with user|2350 x 2650 mm (Figure 1C).
+C toilet room with washbasin; reckoned from one powered wheelchair of the largest dimensions found on the market, tried by nobody
+R c § dc § self § - § stc § power_chair
+S P48 n § 1750 § mm § >= § minimum … 1750 x 1750 mm § free area to turn, length and width alike
+S P91 n § 2350 § mm § >= § minimum … 2350 x 2650 mm § shorter side
+S P91 n § 2650 § mm § >= § minimum … 2350 x 2650 mm § longer side
+{Lw}
+
+@p3 3 2.1_Dimensions_of_toilets
+Q Suggested distance between the door and side wall is 375 mm.
+C door of a toilet room for a powered wheelchair, 2350 by 2650 mm; from the door to the side wall, the same on both sides in the drawing; reckoned, tried by nobody; the drawing of the larger room has 550 mm
+R c § dc § self § - § su § power_chair
+S P30 n § 375 § mm § = § 375 mm
+{Lw}
+
+@p4 3 3._Conclusions_and_comparisons
+Q The suggested door width in the current study (1100 mm) is wider than the door width recommended by the other benchmark literature and building regulations.
+C door of a toilet room; reckoned, tried by nobody; whether the leaf or the free opening is meant is not said
+R c § dc § self § - § su § mixed
+S P151 n § 1100 § mm § = § 1100 mm
+{Lw}
+
+@p5 3 3._Conclusions_and_comparisons
+Q Minimum free clearance beside the toilet seat in this report (1100 mm) is larger than the suggested size by SBi Guidelines 222, BR10 and SBi Guideline 230.
+C toilet room with washbasin; free floor beside the toilet; reckoned, tried by nobody; the drawing shows it for the powered wheelchair
+R c § dc § self § - § su § power_chair
+S P48 n § 1100 § mm § >= § Minimum … 1100 mm
+L MOB d420 A-REACH § c § toilet seat § A person moves over from the wheelchair to the toilet from beside it § REF-00468
+
+@p6 3 3._Conclusions_and_comparisons
+Q The preferred size for lateral transfer and assistance and also for powered wheelchairs in ISO 2011 is 1200 mm
+C free floor beside a toilet for moving over sideways and for help, and for powered wheelchairs; preferred size, not the least, of the international standard of 2011, as the paper reports it
+R f § ca § - § ISO (2011), Accessibility and usability of the built environment § su § nd
+S P48 n § 1200 § mm § = § 1200 mm
+L MOB d420 A-REACH § c § lateral transfer § A person moves over from the wheelchair to the toilet from beside it § REF-00468
+
+@p7 3 3._Conclusions_and_comparisons
+Q For manoeuvring space, approximate dimension in the toilet room in the current benchmark literatures and building regulations is smaller than the suggested maneuvering space with same quality level in this research (1750 x 1750 mm and 2100 x 2100 mm in Figures 1 A-C).
+C free area to turn in a toilet room, for the largest new devices; Danish rules and guides of 2010 to 2012 and the international standard of 2011
+R f § dc § self § - § su § mixed
+S P48 q § approximate dimension in the toilet room in the current benchmark literatures and building regulations is smaller than the suggested maneuvering space
+{Lw}
