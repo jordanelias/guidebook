@@ -356,6 +356,8 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
         # stratum of R1's strata_order, read through research_config() so the order is never retyped,
         # that this session searched without deferring, no admission of the session may be older than
         # its first such search. A session audit only: --all spans sessions, and a waiver exempts.
+        # An admission of what an earlier search found is not late: it has a live search_admissions edge to a
+        # search of that stratum, not deferred, run no later than the admission (stamps are to the minute).
         late = []
         if not allmode and co1_waiver == 0:
             from db import research_config                            # noqa: E402 (one home of strata_order)
@@ -364,8 +366,11 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
                                   "target_evidence_type = ? AND deferred_reason IS NULL AND "
                                   "created_by_session = ?", (stratum, session))[0][0]
                 early = [] if first is None else [r[0] for r in _rows(
-                    cx, "SELECT ref_id FROM evidence_sources WHERE created_by_session = ? "
-                        "AND created_at < ? ORDER BY ref_id", (session, first))]
+                    cx, "SELECT ref_id FROM evidence_sources e WHERE created_by_session = ? "
+                        "AND created_at < ? AND NOT EXISTS (SELECT 1 FROM search_admissions a JOIN "
+                        "search_executions s ON s.exec_id = a.exec_id WHERE a.ref_id = e.ref_id AND "
+                        "a.retired_at IS NULL AND s.target_evidence_type = ? AND s.deferred_reason IS NULL "
+                        "AND s.created_at <= e.created_at) ORDER BY ref_id", (session, first, stratum))]
                 if early:
                     late.append(f"{stratum} first searched {first}, after {len(early)} admission(s) "
                                 f"({', '.join(early[:3])}{', ...' if len(early) > 3 else ''})")
@@ -1627,6 +1632,27 @@ def selftest():
                "depth_method,mining_direction,results_found,results_screened,results_admitted,"
                "deferred_reason,backfill,created_by_session,created_at) VALUES ('s','en','co1','q',"
                "'web','scoping','none',0,0,0,'not searched',0,'SELFTEST-R1-LATE','2026-12-16 06:30')")
+    # LINKED ADMISSIONS (a reading run admits what an earlier session's search found). Each session here has
+    # SELFTEST-R1-LATE's shape, co1 searched a minute after its admission, plus one admission edge to an earlier
+    # session's search. Only a live edge to a search of that stratum, not deferred, run no later than the admission,
+    # keeps the admission from being late: R1 stays silent on LINKED and fires once on each of the others.
+    linked_cases = (("LINKED", "co1", "2026-12-16 06:00", None, None),
+                    ("OTHER-STRATUM", "sr_meta", "2026-12-16 06:00", None, None),
+                    ("LINK-AFTER", "co1", "2026-12-16 06:37", None, None),
+                    ("LINK-DEFERRED", "co1", "2026-12-16 06:00", "not searched", None),
+                    ("LINK-RETIRED", "co1", "2026-12-16 06:00", None, "2026-12-16 07:00"))
+    search_sql = ("INSERT INTO search_executions (slug,language,target_evidence_type,query_text,engine,depth_method,"
+                  "mining_direction,results_found,results_screened,results_admitted,deferred_reason,backfill,"
+                  "created_by_session,created_at) VALUES ('s','en',?,'q','web','scoping','none',1,1,1,?,0,?,?)")
+    for name, stratum, searched, deferred, retired in linked_cases:
+        sess = "SELFTEST-R1-" + name
+        cx.execute("INSERT INTO evidence_sources (ref_id,tier,evidence_type,created_at,created_by_session) "
+                   "VALUES (?,6,'code','2026-12-16 06:36',?)", ("REF-" + sess, sess))
+        cx.execute(search_sql, ("co1", None, sess, "2026-12-16 06:37"))
+        found = cx.execute(search_sql, (stratum, deferred, "SELFTEST-EARLIER", searched)).lastrowid
+        cx.execute("INSERT INTO search_admissions (exec_id,ref_id,created_at,created_by_session,retired_at,"
+                   "retired_by_session,retirement_reason) VALUES (?,?,'t',?,?,?,?)",
+                   (found, "REF-" + sess, sess, retired, retired and sess, retired and "fixture"))
     cx.commit(); cx.close()
     # NOTE: inserts above are deliberately NOT wrapped in try/except. If the live schema changes
     # such that this corpus can no longer be built, the selftest must CRASH LOUDLY rather than
@@ -1654,9 +1680,12 @@ def selftest():
             audit(session="SELFTEST-NO-ADMISSIONS", capture={})
         zero_report = zero.getvalue()
         r1_late, r1_first = {}, {}
+        r1_linked = {name: {} for name, *_ in linked_cases}
         with contextlib.redirect_stdout(io.StringIO()):
             audit(session="SELFTEST-R1-LATE", capture=r1_late)
             audit(session="SELFTEST-R1-FIRST", capture=r1_first)
+            for name, got in r1_linked.items():
+                audit(session="SELFTEST-R1-" + name, capture=got)
     finally:
         DB_PATH = real
         os.unlink(fd.name)
@@ -1730,6 +1759,12 @@ def selftest():
         print(f"  **R1 ORDER WRONG** -- a co1 search after its session's admission must fail R1 once "
               f"(got {r1_late.get('R1')}) and a co1 search before it must not (got {r1_first.get('R1')}); "
               f"see the R1 ORDER fixture in selftest().")
+    for name, got in r1_linked.items():
+        want = None if name == "LINKED" else 1
+        if got.get("R1") != want:
+            count_bad = True
+            print(f"  **R1 LINKED ADMISSION WRONG** -- {name}: R1 count {got.get('R1')}, expected {want}; see the "
+                  f"LINKED ADMISSIONS fixture in selftest().")
     # R2's zero-anchor pass must say it asserts nothing (R2-13): a session with no admissions.
     if "EXAMINED: 0 tier-1..3 anchors admitted, so this asserts nothing" not in zero_report:
         count_bad = True
