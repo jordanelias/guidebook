@@ -254,5 +254,52 @@
 "BLIND"
 ],
 "dry_run": false
+},
+"m1h": {
+"candidate_id": "902",
+"dry_run": false
+},
+"m1r": {
+"candidate_id": 902,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-00522",
+"suggested_slug": "visual-impairment-built-environment",
+"edge_owed": "db.py link-admission --exec-id 662 --ref-id REF-00522 --reason ... --session ..."
+},
+"m1l": {
+"exec_id": 662,
+"ref_id": "REF-00522",
+"changed": true,
+"edge_added": true,
+"candidates": [
+902
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": [
+306,
+309,
+346,
+347,
+352,
+354,
+359,
+360
+]
+},
+"w11>w13": {
+"relation_id": 1036,
+"from_extraction_id": 7784,
+"relation": "condition_on",
+"dry_run": false
+},
+"w12>w13": {
+"relation_id": 1037,
+"from_extraction_id": 7785,
+"relation": "condition_on",
+"dry_run": false
 }
 }

@@ -1,0 +1,21 @@
+@w11 A
+Q We observed an increase in articular discomfort|due to an increase in kinetics.
+S P3 q § an increase in articular discomfort during propulsion on a slope
+C {mill}; an index of the load on shoulder, elbow and wrist, higher on a slope than on the level; between the three slopes the authors found little further rise
+R f § measurement_primary § self § - § instrumented_physical_measurement § manual_self_propelled
+H a slope § an increase in articular discomfort during propulsion on a slope § unnamed § unnamed
+L MOB d465 A-EFFORT § c § manual wheelchair users § The study is on people who push their own wheelchair
+
+@w12 R
+Q The ADI showed a medium risk of MD|(44.8 ± 22.1%).
+S P3 q § a medium risk of MD for the 0° condition (64.5 ± 25.8%), as well as for the 2.7° and 3.6° slopes (44.8 ± 22.1%)
+C {mill}; risk of injury to the arms (MD) by an index the authors made (ADI); why the level ground has the higher number is not explained, and the difference between the slopes was not significant
+R f § measurement_primary § self § - § instrumented_physical_measurement § manual_self_propelled
+L MOB d465 A-EFFORT § c § manual wheelchair users § The study is on people who push their own wheelchair
+
+@w13 A
+Q Each participant completed six passages|(0° to 4.8°).
+S P3 q § the inclination of which varied between (0° to 4.8°)
+C the slopes that were tried on a treadmill (0, 2.7, 3.6 and 4.8 degrees), not slopes that are asked for; 17 people with spinal cord injury pushing their own manual wheelchairs
+R d § measurement_primary § self § - § instrumented_physical_measurement § manual_self_propelled
+L MOB d465 A-EFFORT § c § manual wheelchair users § The study is on people who push their own wheelchair

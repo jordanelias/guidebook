@@ -1,0 +1,313 @@
+{
+"x7749": {
+"extraction_id": 7749,
+"retired": true,
+"retired_at": "2026-12-26 10:20",
+"dry_run": false
+},
+"x7757": {
+"extraction_id": 7757,
+"retired": true,
+"retired_at": "2026-12-26 10:20",
+"dry_run": false
+},
+"x7777": {
+"extraction_id": 7777,
+"retired": true,
+"retired_at": "2026-12-26 10:20",
+"dry_run": false
+},
+"x7737": {
+"extraction_id": 7737,
+"retired": true,
+"retired_at": "2026-12-26 10:20",
+"dry_run": false
+},
+"s7683": {
+"table": "source_value_extractions",
+"extraction_id": 7683,
+"was": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet as if seen from 6 m; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; door frame, to be easily visible for the people with low vision whose contrast sensitivity was poorest"
+},
+"now": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; door frame, to be easily visible for the people with low vision whose contrast sensitivity was poorest"
+},
+"dry_run": false
+},
+"s7684": {
+"table": "source_value_extractions",
+"extraction_id": 7684,
+"was": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet as if seen from 6 m; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; door frame, to be easily visible for the 15 sighted people"
+},
+"now": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; door frame, to be easily visible for the 15 sighted people"
+},
+"dry_run": false
+},
+"s7685": {
+"table": "source_value_extractions",
+"extraction_id": 7685,
+"was": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet as if seen from 6 m; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; said of those with a vision impairment; door handle, light switch and stair nosing, to be easily visible, ranked by contrast sensitivity"
+},
+"now": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; said of those with a vision impairment; door handle, light switch and stair nosing, to be easily visible, ranked by contrast sensitivity"
+},
+"dry_run": false
+},
+"s7686": {
+"table": "source_value_extractions",
+"extraction_id": 7686,
+"was": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet as if seen from 6 m; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; what the authors saw in their results"
+},
+"now": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; what the authors saw in their results"
+},
+"dry_run": false
+},
+"s7687": {
+"table": "source_value_extractions",
+"extraction_id": 7687,
+"was": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet as if seen from 6 m; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; how the authors would set a contrast from such ratings; whose rating is to decide is not said there"
+},
+"now": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; how the authors would set a contrast from such ratings; whose rating is to decide is not said there"
+},
+"dry_run": false
+},
+"s7688": {
+"table": "source_value_extractions",
+"extraction_id": 7688,
+"was": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet as if seen from 6 m; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; said of those with a vision impairment; door handle, light switch and stair nosing, to be easily visible, ranked by sharpness of sight"
+},
+"now": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; said of those with a vision impairment; door handle, light switch and stair nosing, to be easily visible, ranked by sharpness of sight"
+},
+"dry_run": false
+},
+"s7689": {
+"table": "source_value_extractions",
+"extraction_id": 7689,
+"was": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet as if seen from 6 m; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; to be easily visible for people with mild, moderate and severe vision impairment, up to a logMAR visual acuity of 1.3, so not for those whose sight is worse; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; door frame"
+},
+"now": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; to be easily visible for people with mild, moderate and severe vision impairment, up to a logMAR visual acuity of 1.3, so not for those whose sight is worse; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; door frame"
+},
+"dry_run": false
+},
+"s7690": {
+"table": "source_value_extractions",
+"extraction_id": 7690,
+"was": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet as if seen from 6 m; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; to be easily visible for people with mild, moderate and severe vision impairment, up to a logMAR visual acuity of 1.3, so not for those whose sight is worse; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; door handle, light switch and stair nosing"
+},
+"now": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; to be easily visible for people with mild, moderate and severe vision impairment, up to a logMAR visual acuity of 1.3, so not for those whose sight is worse; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; door handle, light switch and stair nosing"
+},
+"dry_run": false
+},
+"s7691": {
+"table": "source_value_extractions",
+"extraction_id": 7691,
+"was": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet as if seen from 6 m; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; the contrast that standards now ask for: easily visible up to a logMAR visual acuity of 0.35 (none or mild impairment), better than poorly visible up to 1.2"
+},
+"now": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; the contrast that standards now ask for: easily visible up to a logMAR visual acuity of 0.35 (none or mild impairment), above 30 percent, better than poorly visible up to 1.2"
+},
+"dry_run": false
+},
+"s7692": {
+"table": "source_value_extractions",
+"extraction_id": 7692,
+"was": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet as if seen from 6 m; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; at the contrast of 30% that standards now ask for"
+},
+"now": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; at the contrast of 30% that standards now ask for"
+},
+"dry_run": false
+},
+"e7694": {
+"extraction_id": 7694,
+"field": "echo_of",
+"old": "reference 25 of the article",
+"new": "Lukman and others 2020, Luminance contrast of accessible tactile indicators for people with visual impairment",
+"changed": true,
+"dry_run": false
+},
+"s7695": {
+"table": "source_value_extractions",
+"extraction_id": 7695,
+"was": {
+"setting": "standards on access to buildings and on tactile paving; what the authors found when they looked for the origin of the 30% they ask for"
+},
+"now": {
+"setting": "standards on access to buildings and on tactile paving; what the authors found when they looked for the origin of the 30% they ask for; the authors go on to name some basis for 30% Michelson contrast in Legge's work on reading at half peak speed, and doubt that it carries over to edges of larger objects, since readers differed widely"
+},
+"dry_run": false
+},
+"e7695": {
+"extraction_id": 7695,
+"field": "echo_of",
+"old": "reference 14 of the article, for the history",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"e7696": {
+"extraction_id": 7696,
+"field": "echo_of",
+"old": "references 6 and 24 of the article",
+"new": "Bochsler and others 2013, Recognition of ramps and steps by people with low vision; Legge and others 2010, Visual accessibility of ramps and steps",
+"changed": true,
+"dry_run": false
+},
+"s7697": {
+"table": "source_value_extractions",
+"extraction_id": 7697,
+"was": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet as if seen from 6 m; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; difference in lightness and not in colour alone"
+},
+"now": {
+"setting": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; difference in lightness and not in colour alone"
+},
+"dry_run": false
+},
+"s7705": {
+"table": "source_value_extractions",
+"extraction_id": 7705,
+"was": {
+"setting": "reported from two earlier studies (1989, 1997); people who push their own wheelchair"
+},
+"now": {
+"setting": "reported from two earlier studies (1989, 1997); people who push their own wheelchair; 85 to 88 percent of them can climb it, so some cannot"
+},
+"dry_run": false
+},
+"s7710": {
+"table": "source_value_extractions",
+"extraction_id": 7710,
+"was": {
+"setting": "treadmill; 17 people with spinal cord injury pushing their own manual wheelchairs at a speed they chose, on the level and at 2.7, 3.6 and 4.8 degrees; risk of injury to the arms by an index the authors made; the article gives the level ground a higher number of the same index (64.5) and calls it a medium risk, which it does not explain"
+},
+"now": {
+"setting": "treadmill; 17 people with spinal cord injury pushing their own manual wheelchairs at a speed they chose, on the level and at 2.7, 3.6 and 4.8 degrees; risk of injury to the arms by an index the authors made; the article gives the level ground a higher number of the same index (64.5) and calls it a medium risk, which it does not explain; the slopes of 2.7 and 3.6 degrees were rated a medium risk (44.8), and the difference in this index between the three slopes was not significant"
+},
+"dry_run": false
+},
+"s7719": {
+"table": "source_value_extractions",
+"extraction_id": 7719,
+"was": {
+"setting": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University; ways that leave too little clear room"
+},
+"now": {
+"setting": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University; people who sign to each other while walking"
+},
+"dry_run": false
+},
+"r7725": {
+"extraction_id": 7725,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"r7730": {
+"extraction_id": 7730,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s7735": {
+"table": "source_value_extractions",
+"extraction_id": 7735,
+"was": {
+"setting": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University"
+},
+"now": {
+"setting": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University; put as what \"may be\" the best approach, above all where a path meets a road; eased or rounded kerbs are the lesser remedy, and a textured strip can mark the road"
+},
+"dry_run": false
+},
+"r7736": {
+"extraction_id": 7736,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"r7780": {
+"extraction_id": 7780,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"l26295": {
+"link_id": 26295,
+"extraction_id": 7684,
+"retired": true,
+"dry_run": false
+},
+"l26294": {
+"link_id": 26294,
+"extraction_id": 7684,
+"retired": true,
+"dry_run": false
+},
+"d217": {
+"term_id": "TERM-217",
+"field": "definition",
+"changed": true
+},
+"seat.obs": {
+"observation_id": 1530,
+"created": true,
+"verbatim": "scoped"
+},
+"seat": {
+"term_id": "TERM-575",
+"canonical_en": "Casual Seating",
+"adjudication_id": 1553,
+"from_surface_form": "Casual Seating",
+"from_ref_id": "REF-01247",
+"form_id": 3653,
+"form": "Casual Seating",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"seat.d": {
+"term_id": "TERM-575",
+"canonical_en": "Casual Seating",
+"declined": true,
+"reason": "A piece of furniture and its make, not a quantity.",
+"created_by_session": "session_2026-12-26-research-run-24-contrast-and-usa-en",
+"dry_run": false
+},
+"x11": {
+"extraction_id": 11,
+"retired": true,
+"retired_at": "2026-12-26 10:20",
+"dry_run": false
+},
+"x15": {
+"extraction_id": 15,
+"retired": true,
+"retired_at": "2026-12-26 10:20",
+"dry_run": false
+}
+}

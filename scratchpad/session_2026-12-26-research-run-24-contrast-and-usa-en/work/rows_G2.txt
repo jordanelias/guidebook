@@ -1,0 +1,109 @@
+@h1 46 2.3.1
+Q Providing glazing at major building entrances|oncoming traﬃc.
+S V:visual q § Providing glazing at major building entrances helps ease ﬂow into and out of buildings
+C {camp}; so that people who sign as they walk see who is coming
+R f § pf § self § - § su § nd
+L DEAF d350 A-NOSOUND § n § signed conversation
+
+@h2 56 2.7
+Q All visual communication systems should|throughout the day.
+S T169 q § All visual communication systems should be placed out of the path of direct sunlight to ensure full visibility throughout the day § § § § said of lights that announce a visitor or an intruder
+S T013 q § All visual communication systems should be placed out of the path of direct sunlight to ensure full visibility throughout the day § § § § said of lights that warn of fire or another danger
+C {camp}
+R own
+L DEAF b230 A-NOSOUND § c § buildings serving the deaf community § The lights stand in for sounds that deaf people do not hear
+
+@h3 37 1.3.7
+Q The seating should not have arms|gesture.
+S V:seat q § The seating should not have arms that restrict movement of the seated signer
+C {camp}; light movable chairs at tables in cafes, break rooms and large halls
+R own
+L DEAF d350 A-NOSOUND § n § signer
+
+@h4 68 3.4.1
+Q Horizontal Datum should be designed|shape of the room.
+S T217 q § Horizontal Datum should be designed to visually contrast with wall surfaces to be easily visible and highlight the shape of the room
+C {camp}; skirting board, rail or joint that runs along a way and guides the eye of people who sign while walking
+R own
+L DEAF b210 A-NOSOUND § c § visual anchor for signers § The sentence before says for whom the line is
+
+@h5 76 4.2.7
+Q Walking out in to the uncontrolled glare|in its tracks.
+S T170 q § Walking out in to the uncontrolled glare of a bright suny day can stop a signed conversation in its tracks
+C {camp}; way from inside to outside
+R f § pf § self § - § su § nd
+H uncontrolled glare § the uncontrolled glare of a bright suny day can stop a signed conversation § unnamed § unnamed
+L DEAF d350 A-NOSOUND § n § signed conversation
+
+@h6 82 5.1.1
+Q Problematic conditions occur because they also|classroom scenarios.
+S P7 q § make speech unintelligible particularly in collective spaces and classroom scenarios
+C {camp}; hearing aids and cochlear implants amplify late echoes of the voice and other sounds too; no reverberation time is given
+R f § pf § self § - § su § nd
+H late multiple arrivals of the voice § they also amplify late multiple arrivals of the voice and other background sounds § unnamed § unnamed
+L DEAF b230 A-AT § c § Cochlear Implants and hearing aids operate § The sentence before names the devices
+
+@h7 70 4
+Q Under extreme situations poor lighting conditions|hot spots” can completely interrupt a conversation between individuals
+S T511 q § poor lighting conditions such as glare, backlighting and “hot spots” can completely interrupt a conversation between individuals
+C {camp}; until those who sign have moved to where the light lets them see hands and faces
+R f § pf § self § - § su § nd
+H poor lighting conditions § poor lighting conditions such as glare, backlighting and “hot spots” can completely interrupt a conversation § unnamed § unnamed
+L DEAF d350 A-NOSOUND § c § clear understanding of hand signs § The end of the sentence says that hands and faces are to be seen
+
+@h8 84 5.2
+Q Overhead projectors, computer monitors, printers|cochlear implants.
+S T398 q § can emit levels of EMI that are distracting for people with hearing aids and cochlear implants
+C {camp}; projectors, screens, printers and other equipment of a university; it says the same of fluorescent lights
+R f § pf § self § - § su § nd
+H levels of EMI § can emit levels of EMI that are distracting for people with hearing aids and cochlear implants § unnamed § unnamed
+L DEAF b230 A-AT § n § people with hearing aids and cochlear implants
+
+@h9 64 3.2.2
+Q Stairs should have gentle rise/ run ratios.
+S T198 q § Stairs should have gentle rise/ run ratios
+C {camp}; no figure is given
+R own
+L DEAF d350 A-NOSOUND § c § When people engaged in signed conversation § The section is on people who sign while they walk
+
+@h10 64 3.2.1
+Q Stairs that have a vertical opening between switchback flights|open space.
+S V:visual q § Stairs that have a vertical opening between switchback flights allow more graceful movement as well as views to others across the open space
+C {camp}; stair of two flights with a landing between them
+R f § pf § self § - § su § nd
+L DEAF d350 A-NOSOUND § c § When people engaged in signed conversation § The section is on people who sign while they walk
+
+@h11 47 2.3.5
+Q Wherever possible stairs should have windows|aid in wayﬁnding.
+S V:visual q § Wherever possible stairs should have windows to the exterior
+C {camp}
+R own
+L DEAF b230 A-NOSOUND § c § sense of security and well-being § Who cannot hear what goes on outside a closed stair has to see it
+
+@h12 32 1.2.5
+Q As a result, Lecture Halls and Auditoriums|open visual dialogue.
+S T048 q § must dedicate a large proportion of floor area to aisles with fewer seats to a row in order to enable quick access to and from the stage
+C {camp}; lecture hall where people of the audience come to the stage to speak, so that all can see them sign
+R own
+L DEAF d350 A-NOSOUND § n § designed for deaf gatherings
+
+@h13 79 4.3.3
+Q Provide ceiling mounted spotlight|media presentations.
+S T302 q § to illuminate presenters and interpreters while room lighting is dimmed for better viewing of media presentations
+C {camp}; ceiling spotlights in front of the screen; the size of the lit area was left open in the draft
+R own
+L DEAF d350 A-NOSOUND § c § top of the signing space § The light is to fall on people who sign
+
+@h14 73 4.1.5
+Q Color should be used consistently and repetitively|navigation issues.
+S T028 q § Color should be used consistently and repetitively for orientation at major thresholds, to mark vertical changes, street and sidewalk edges and other situations that normally cause a pause in signed conversation
+C {camp}
+R own
+L DEAF d350 A-NOSOUND § n § signed conversation
+
+@h15 61 3.1.3
+Q Elements such as drinking fountains and phone booths|visual connection.
+S T555 q § should orient the user parallel to the ﬂow of traﬃc and should utilize reflective wall surfaces (See 2.4.3) to enable continuous visual connection
+C {camp}; drinking fountain or telephone beside a corridor, out of the clear way
+R own
+L DEAF b230 A-NOSOUND § c § Signers holding conversation while walking § Who cannot hear people come from behind sees them beside the fountain
