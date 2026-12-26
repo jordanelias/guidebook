@@ -39,6 +39,7 @@ Figures and statements without a group: 76, by the command in `research-run.md` 
 - GAP-1286: sixteen files of the Flemish publication site are gone.
 - GAP-1287: the migration tool can be aimed at the working copy by a variable that is still set.
 - GAP-1288: no verb sets the PubMed Central number of a source.
+- GAP-1290: an answer that comes out as pending files its gap again each time it is worked out.
 
 **Not done:** a Brussels guide on access to shops, first to read on that subject, could not be fetched; a guideline on preventing falls and a hospital leaflet are staged, not judged.
 

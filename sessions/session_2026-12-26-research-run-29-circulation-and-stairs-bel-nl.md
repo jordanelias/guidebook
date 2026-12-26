@@ -66,6 +66,7 @@ In the register (`python3 scripts/db.py issues --open`). New:
 - **The database file nears GitHub's limit of 100 MB** (GAP-1285): 71 MB after this run, 48.5 MB on main. Each working out of an answer writes a link for every figure again, and the links of withdrawn answers stay. This run therefore worked its answers out once, not twice.
 - No kind of measurement for what people themselves rate, such as effort (GAP-1284).
 - Files of the Flemish publication site are gone (GAP-1286).
+- An answer that comes out as pending files its gap again each time it is worked out (GAP-1290); tried on a throwaway copy. No answer of this run is pending.
 - The migration tool can be aimed at the working copy by a variable that is still set (GAP-1287); it rolled back whole.
 - No verb sets the PubMed Central number of a source (GAP-1288).
 - Met again: no verb moves a word filed under the wrong term (GAP-1269).
