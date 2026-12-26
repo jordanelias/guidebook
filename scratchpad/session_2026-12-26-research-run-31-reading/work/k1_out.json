@@ -1,0 +1,375 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-31-reading/work/k1.json",
+ "rows": [
+  {
+   "id": 9606,
+   "ok": true
+  },
+  {
+   "id": 9608,
+   "ok": true
+  },
+  {
+   "id": 9623,
+   "ok": true
+  },
+  {
+   "id": 9624,
+   "ok": true
+  },
+  {
+   "id": 9627,
+   "ok": true
+  },
+  {
+   "id": 9632,
+   "ok": true
+  },
+  {
+   "id": 9643,
+   "ok": true
+  },
+  {
+   "id": 9648,
+   "ok": true
+  },
+  {
+   "id": 9650,
+   "ok": true
+  },
+  {
+   "id": 9651,
+   "ok": true
+  },
+  {
+   "id": 9652,
+   "ok": true
+  },
+  {
+   "id": 9653,
+   "ok": true
+  },
+  {
+   "id": 9658,
+   "ok": true
+  },
+  {
+   "id": 9659,
+   "ok": true
+  },
+  {
+   "id": 9660,
+   "ok": true
+  },
+  {
+   "id": 9661,
+   "ok": true
+  },
+  {
+   "id": 9662,
+   "ok": true
+  },
+  {
+   "id": 9663,
+   "ok": true
+  },
+  {
+   "id": 9664,
+   "ok": true
+  },
+  {
+   "id": 9669,
+   "ok": true
+  },
+  {
+   "id": 9670,
+   "ok": true
+  },
+  {
+   "id": 9686,
+   "ok": true
+  },
+  {
+   "id": 9698,
+   "ok": true
+  },
+  {
+   "id": 9701,
+   "ok": true
+  },
+  {
+   "id": 9711,
+   "ok": true
+  },
+  {
+   "id": 9712,
+   "ok": true
+  },
+  {
+   "id": 9713,
+   "ok": true
+  },
+  {
+   "id": 9714,
+   "ok": true
+  },
+  {
+   "id": 9717,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in clause 4.3.18 (p. 477): in a gangway between raked fixed seats, steps may follow the curve of the rake, so rises may differ if the variation is uniform within the flight.",
+     "correct": "stair in or to a non-domestic building, Scotland; in a stepped gangway between fixed seats on a curved rake the rises may vary, if the variation is uniform within the flight"
+    }
+   ]
+  },
+  {
+   "id": 9719,
+   "ok": true
+  },
+  {
+   "id": 9720,
+   "ok": true
+  },
+  {
+   "id": 9721,
+   "ok": true
+  },
+  {
+   "id": 9726,
+   "ok": true
+  },
+  {
+   "id": 9733,
+   "ok": true
+  },
+  {
+   "id": 9736,
+   "ok": true
+  },
+  {
+   "id": 9740,
+   "ok": true
+  },
+  {
+   "id": 9741,
+   "ok": true
+  },
+  {
+   "id": 9755,
+   "ok": true
+  },
+  {
+   "id": 9761,
+   "ok": true
+  },
+  {
+   "id": 9762,
+   "ok": true
+  },
+  {
+   "id": 9763,
+   "ok": true
+  },
+  {
+   "id": 9771,
+   "ok": true
+  },
+  {
+   "id": 9776,
+   "ok": true
+  },
+  {
+   "id": 9778,
+   "ok": true
+  },
+  {
+   "id": 9779,
+   "ok": true
+  },
+  {
+   "id": 9780,
+   "ok": true
+  },
+  {
+   "id": 9783,
+   "ok": true
+  },
+  {
+   "id": 9789,
+   "ok": true
+  },
+  {
+   "id": 9805,
+   "ok": true
+  },
+  {
+   "id": 9806,
+   "ok": true
+  },
+  {
+   "id": 9807,
+   "ok": true
+  },
+  {
+   "id": 9808,
+   "ok": true
+  },
+  {
+   "id": 9809,
+   "ok": true
+  },
+  {
+   "id": 9811,
+   "ok": true
+  },
+  {
+   "id": 9812,
+   "ok": true
+  },
+  {
+   "id": 9813,
+   "ok": true
+  },
+  {
+   "id": 9815,
+   "ok": true
+  },
+  {
+   "id": 9903,
+   "ok": true
+  },
+  {
+   "id": 9904,
+   "ok": true
+  },
+  {
+   "id": 9905,
+   "ok": true
+  },
+  {
+   "id": 9906,
+   "ok": true
+  },
+  {
+   "id": 9907,
+   "ok": true
+  },
+  {
+   "id": 9908,
+   "ok": true
+  },
+  {
+   "id": 9909,
+   "ok": true
+  },
+  {
+   "id": 9910,
+   "ok": true
+  },
+  {
+   "id": 9911,
+   "ok": true
+  },
+  {
+   "id": 9912,
+   "ok": true
+  },
+  {
+   "id": 9913,
+   "ok": true
+  },
+  {
+   "id": 9914,
+   "ok": true
+  },
+  {
+   "id": 9915,
+   "ok": true
+  },
+  {
+   "id": 9916,
+   "ok": true
+  },
+  {
+   "id": 9917,
+   "ok": true
+  },
+  {
+   "id": 9918,
+   "ok": true
+  },
+  {
+   "id": 9919,
+   "ok": true
+  },
+  {
+   "id": 9920,
+   "ok": true
+  },
+  {
+   "id": 9921,
+   "ok": true
+  },
+  {
+   "id": 9922,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the clause's condition (p. 490): guarding is asked for where any part of the obstruction is less than 2.0 m above the ground.",
+     "correct": "ways and spaces in and around non-domestic buildings, Scotland; any part of the obstruction less than 2.0 m above the ground; guarding is asked for"
+    }
+   ]
+  },
+  {
+   "id": 9923,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the clause's condition (p. 490): guarding is asked for where any part of the obstruction is less than 2.0 m above the ground.",
+     "correct": "ways and spaces in and around non-domestic buildings, Scotland; any part of the obstruction less than 2.0 m above the ground; fixed thing that stands out further the higher it goes; more than this is guarded"
+    }
+   ]
+  },
+  {
+   "id": 9924,
+   "ok": true
+  },
+  {
+   "id": 9925,
+   "ok": true
+  },
+  {
+   "id": 9926,
+   "ok": true
+  },
+  {
+   "id": 9927,
+   "ok": true
+  },
+  {
+   "id": 9928,
+   "ok": true
+  },
+  {
+   "id": 9929,
+   "ok": true
+  },
+  {
+   "id": 9930,
+   "ok": true
+  },
+  {
+   "id": 9931,
+   "ok": true
+  },
+  {
+   "id": 9932,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

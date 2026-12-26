@@ -1,0 +1,6 @@
+@d5 490 4.8.1_Collision_with_projections
+Q any moveable projection, such as a door leaf|into a circulation space
+C ways and spaces in and around non-domestic buildings, Scotland, where any part of the thing is less than 2.0 m above the ground; guarding is asked for
+R own
+S T237 q § any moveable projection, such as a door leaf or window frame, that opens across a circulation route or into a circulation space
+L BLIND b210 A-NOSIGHT § c § person with a visual impairment § A person who sees little or nothing walks into a door or window that opens across the way

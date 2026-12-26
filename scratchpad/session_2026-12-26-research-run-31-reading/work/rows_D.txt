@@ -1,0 +1,31 @@
+@b2 0 Results,_Architectural_Elements
+Q corridors helped a few users with VI|McIntyre & Hanson, 2014 ).
+C {rv}; public buildings; 10 people with visual impairments, of whom a few said so
+R f § un § - § McIntyre and Hanson 2014 § su § nd
+S T048 q § corridors helped a few users with VI to feel safe and concentrate on their wayfinding
+L BLIND b114 A-NOSIGHT § n § users with VI
+
+@b3 0 Results,_Architectural_Elements
+Q Within a hospital setting, Morag et al. (2016) found|colored arrows.
+C {rv}; a hospital; 56 people with visual, hearing, mobility or cognitive impairments, or another language
+R f § un § - § Morag and others 2016 § su § nd
+S T028 q § they were unable to follow the colored arrows
+H the colored arrows § they were unable to follow § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § n § users with VI and HI
+L DEAF b114 - § n § users with VI and HI
+
+@b6 0 Results,_Sensory_Elements
+Q Low color and tonal contrast reduced the visibility of surfaces for users with VI.
+C {rv}; table 2 of the review names the three studies
+R f § un § - § Afshary and others 2019; Müller and others 2022; Zhao and others 2018 § su § nd
+S P8 q § Low color and tonal contrast reduced the visibility of surfaces for users with VI
+H Low color and tonal contrast § reduced the visibility of surfaces § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § users with VI
+
+@b9 0 Discussion
+Q Reliance on color contrast alone is not sufficient|severe VI.
+C buildings; what the authors of the review conclude
+R f § ca § self § - § su § nd
+S P8 q § Reliance on color contrast alone is not sufficient, as it excludes individuals with color vision deficiency or severe VI
+H color contrast alone § excludes individuals with color vision deficiency or severe VI § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § individuals with color vision deficiency or severe VI

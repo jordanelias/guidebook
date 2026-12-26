@@ -1,0 +1,409 @@
+{
+"a1": {
+"extraction_id": 9933,
+"ref_id": "REF-01262",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 33853,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 33854,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 33855,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "l’impossibilità di passare da un vagone all’altro",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1311
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a1.en": {
+"translation_id": 5468,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a2": {
+"extraction_id": 9934,
+"ref_id": "REF-01262",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 33856,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 33857,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 33858,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "I treni affollati",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1312
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a2.en": {
+"translation_id": 5469,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a3": {
+"extraction_id": 9935,
+"ref_id": "REF-01262",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 33859,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 33860,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 33861,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "la salita in un mezzo di trasporto pubblico e il raggiungimento di un posto appropriato e utilizzabile",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"a3.en": {
+"translation_id": 5470,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a4": {
+"extraction_id": 9936,
+"ref_id": "REF-01262",
+"parameter_id": null,
+"provision_term_id": "TERM-017",
+"lens": [
+{
+"link_id": 33862,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 33863,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 33864,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "un’infrastruttura completamente autonoma e testata nella prassi che sostituisca la dipendenza da un servizio di sostegno inaffidabile",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a4.en": {
+"translation_id": 5471,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a5": {
+"extraction_id": 9937,
+"ref_id": "REF-01262",
+"parameter_id": null,
+"provision_term_id": "TERM-017",
+"lens": [
+{
+"link_id": 33865,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 33866,
+"lens": "icf_code",
+"code": "d470"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "le situazioni che presuppongono un preavviso devono essere progressivamente ridotte",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a5.en": {
+"translation_id": 5472,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a6": {
+"extraction_id": 9938,
+"ref_id": "REF-01262",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 33867,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33868,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33869,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "mediante audiodescrizione",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a6.en": {
+"translation_id": 5473,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a7": {
+"extraction_id": 9939,
+"ref_id": "REF-01262",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 33870,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 33871,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 33872,
+"lens": "needs_code",
+"code": "A-TIME"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "i tempi per prendere le coincidenze sono insostenibili",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1313
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"a7.en": {
+"translation_id": 5474,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a8": {
+"extraction_id": 9940,
+"ref_id": "REF-01262",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 33873,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33874,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33875,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "la mancanza di informazioni o le informazioni non prive di barriere possono impedire o complicare inutilmente un viaggio",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1314
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a8.DEAF": {
+"link_id": 33876,
+"extraction_id": 9940,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"a8.b230": {
+"link_id": 33877,
+"extraction_id": 9940,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"a8.A-NOSOUND": {
+"link_id": 33878,
+"extraction_id": 9940,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"a8.en": {
+"translation_id": 5475,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

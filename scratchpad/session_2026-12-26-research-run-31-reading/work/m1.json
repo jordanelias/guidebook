@@ -1,0 +1,345 @@
+{
+"rows": [
+{
+"id": 9717,
+"ref": "REF-01263",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"claimed_value": "All rises in a flight should be of uniform height",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "stair in or to a non-domestic building, Scotland; in a stepped gangway between fixed seats on a curved rake the rises may vary, if the variation is uniform within the flight",
+"quote": "All rises in a flight should be of uniform height.",
+"where": "4.3.2 Rise, going, tread and pitch of stairs, table 4.2, p. 469",
+"english": null,
+"groups": [
+"MOB (context): 'person with reduced mobility' -- A person who walks with difficulty climbs safely only by steps, rests and rails that suit them",
+"d450 (context): 'person with reduced mobility' -- A person who walks with difficulty climbs safely only by steps, rests and rails that suit them",
+"A-STABLE (context): 'person with reduced mobility' -- A person who walks with difficulty climbs safely only by steps, rests and rails that suit them",
+"BLIND (context): 'person with a visual impairment' -- A person who sees little or nothing finds the edge, the way or the thing by it",
+"b210 (context): 'person with a visual impairment' -- A person who sees little or nothing finds the edge, the way or the thing by it",
+"A-NOSIGHT (context): 'person with a visual impairment' -- A person who sees little or nothing finds the edge, the way or the thing by it"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01263",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9792,
+"ref": "REF-01263",
+"subject": "protrusion of an object into a route",
+"definition": "Distance by which an object fixed to a wall or post stands out into the space where people walk.",
+"claimed_value": "100",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "ways and spaces in and around non-domestic buildings, Scotland; what stands out further or leaves less room is guarded; fixed thing that begins more than 300 mm above the ground; only where any part of the thing is less than 2.0 m above the ground",
+"quote": "any moveable projection, such as a door leaf or window frame, that opens across a circulation route or into a circulation space, or • any permanent projection of more than 100 mm into a circulation route or space that begins at a height of more than 300 mm above the ground, or the projection of which increases with height by more than 100 mm, or • any accessible area where headroom reduces to less than 2.0 m, such as beneath a stair flight.",
+"where": "4.8.1 Collision with projections, p. 490",
+"english": null,
+"groups": [
+"BLIND (context): 'person with a visual impairment' -- A person who sees little or nothing finds the edge, the way or the thing by it",
+"b210 (context): 'person with a visual impairment' -- A person who sees little or nothing finds the edge, the way or the thing by it",
+"A-NOSIGHT (context): 'person with a visual impairment' -- A person who sees little or nothing finds the edge, the way or the thing by it"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01263",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9793,
+"ref": "REF-01263",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"claimed_value": "300",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "ways and spaces in and around non-domestic buildings, Scotland; what stands out further or leaves less room is guarded; lower start of a fixed thing that stands out more than 100 mm; only where any part of the thing is less than 2.0 m above the ground",
+"quote": "any moveable projection, such as a door leaf or window frame, that opens across a circulation route or into a circulation space, or • any permanent projection of more than 100 mm into a circulation route or space that begins at a height of more than 300 mm above the ground, or the projection of which increases with height by more than 100 mm, or • any accessible area where headroom reduces to less than 2.0 m, such as beneath a stair flight.",
+"where": "4.8.1 Collision with projections, p. 490",
+"english": null,
+"groups": [
+"BLIND (context): 'person with a visual impairment' -- A person who sees little or nothing finds the edge, the way or the thing by it",
+"b210 (context): 'person with a visual impairment' -- A person who sees little or nothing finds the edge, the way or the thing by it",
+"A-NOSIGHT (context): 'person with a visual impairment' -- A person who sees little or nothing finds the edge, the way or the thing by it"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01263",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9871,
+"ref": "REF-00522",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"claimed_value": "problems with locating key facilities (e.g., service desks, toilets, and bars) in public music venues",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; music venues, asked of blind and low-vision visitors",
+"quote": "visually impaired users reported problems with locating key facilities (e.g., service desks, toilets, and bars) in public music venues. While inconsistent or insufficient placement of landmarks constituted a barrier, the presence of predictable and strategically located landmarks enhanced the spatial legibility, especially those that engaged with multiple senses.",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'visually impaired users'",
+"b114 (named_in_text): 'visually impaired users'",
+"A-NOSIGHT (named_in_text): 'visually impaired users'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "locating key facilities (e.g., service desks, toilets, and bars)",
+"stated": "unnamed",
+"quote": "visually impaired users reported problems"
+}
+],
+"echo_of": "Castle and others 2022",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9875,
+"ref": "REF-00522",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"claimed_value": "some public buildings lacking adequate directions",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; public buildings",
+"quote": "A recurring barrier identified was the inconsistency in signage availability, with some public buildings lacking adequate directions while others present an overwhelming abundance of signs, leading to visual overload ( Afshary et al., 2019 ; Thapar et al., 2004 ).",
+"where": "Results, Information and Graphical Elements",
+"english": null,
+"groups": [
+"b114 (context): 'people with VI' -- A person who sees little finds no direction to go by",
+"A-NOSIGHT (context): 'people with VI' -- A person who sees little finds no direction to go by",
+"BLIND (context): 'people with VI' -- A person who sees little finds no direction to go by"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "inconsistency in signage availability",
+"stated": "unnamed",
+"quote": "A recurring barrier"
+}
+],
+"echo_of": "Afshary and others 2019; Thapar and others 2004",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9922,
+"ref": "REF-01263",
+"subject": "door swing clear of the room's use",
+"definition": "The arc of a door leaf, kept clear of the place where a person in the room stands or sits.",
+"claimed_value": "any moveable projection, such as a door leaf or window frame, that opens across a circulation route or into a circulation space",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "ways and spaces in and around non-domestic buildings, Scotland; any part of the obstruction less than 2.0 m above the ground; guarding is asked for",
+"quote": "any moveable projection, such as a door leaf or window frame, that opens across a circulation route or into a circulation space",
+"where": "4.8.1 Collision with projections, p. 490",
+"english": null,
+"groups": [
+"BLIND (context): 'person with a visual impairment' -- A person who sees little or nothing walks into a door or window that opens across the way",
+"b210 (context): 'person with a visual impairment' -- A person who sees little or nothing walks into a door or window that opens across the way",
+"A-NOSIGHT (context): 'person with a visual impairment' -- A person who sees little or nothing walks into a door or window that opens across the way"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01263",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9923,
+"ref": "REF-01263",
+"subject": "protrusion of an object into a route",
+"definition": "Distance by which an object fixed to a wall or post stands out into the space where people walk.",
+"claimed_value": "100",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "ways and spaces in and around non-domestic buildings, Scotland; any part of the obstruction less than 2.0 m above the ground; fixed thing that stands out further the higher it goes; more than this is guarded",
+"quote": "any permanent projection of more than 100 mm into a circulation route or space that begins at a height of more than 300 mm above the ground, or the projection of which increases with height by more than 100 mm",
+"where": "4.8.1 Collision with projections, p. 490",
+"english": null,
+"groups": [
+"BLIND (context): 'person with a visual impairment' -- A person who sees little or nothing finds the edge, the way or the thing by it",
+"b210 (context): 'person with a visual impairment' -- A person who sees little or nothing finds the edge, the way or the thing by it",
+"A-NOSIGHT (context): 'person with a visual impairment' -- A person who sees little or nothing finds the edge, the way or the thing by it"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01263",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9954,
+"ref": "REF-00522",
+"subject": "circulation route",
+"definition": "Continuous route through a building used for horizontal movement between spaces",
+"claimed_value": "corridors helped a few users with VI to feel safe and concentrate on their wayfinding",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; public buildings; 10 people with visual impairments, of whom a few said so",
+"quote": "corridors helped a few users with VI to feel safe and concentrate on their wayfinding ( McIntyre & Hanson, 2014 ).",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'users with VI'",
+"b114 (named_in_text): 'users with VI'",
+"A-NOSIGHT (named_in_text): 'users with VI'"
+],
+"relations": [],
+"echo_of": "McIntyre and Hanson 2014",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9955,
+"ref": "REF-00522",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"claimed_value": "they were unable to follow the colored arrows",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; a hospital; 56 people with visual, hearing, mobility or cognitive impairments, or another language",
+"quote": "Within a hospital setting, Morag et al. (2016) found that locating multiple destinations was complicated and time-consuming for participants (including users with VI and HI), and they were unable to follow the colored arrows.",
+"where": "Results, Architectural Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'users with VI and HI'",
+"b114 (named_in_text): 'users with VI and HI'",
+"A-NOSIGHT (named_in_text): 'users with VI and HI'",
+"DEAF (named_in_text): 'users with VI and HI'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the colored arrows",
+"stated": "unnamed",
+"quote": "they were unable to follow"
+}
+],
+"echo_of": "Morag and others 2016",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9956,
+"ref": "REF-00522",
+"subject": "LRV contrast",
+"definition": "Light Reflectance Value difference between adjacent surfaces",
+"claimed_value": "Low color and tonal contrast reduced the visibility of surfaces for users with VI",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; table 2 of the review names the three studies",
+"quote": "Low color and tonal contrast reduced the visibility of surfaces for users with VI.",
+"where": "Results, Sensory Elements",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'users with VI'",
+"b210 (named_in_text): 'users with VI'",
+"A-NOSIGHT (named_in_text): 'users with VI'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "Low color and tonal contrast",
+"stated": "unnamed",
+"quote": "reduced the visibility of surfaces"
+}
+],
+"echo_of": "Afshary and others 2019; Müller and others 2022; Zhao and others 2018",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 9957,
+"ref": "REF-00522",
+"subject": "LRV contrast",
+"definition": "Light Reflectance Value difference between adjacent surfaces",
+"claimed_value": "Reliance on color contrast alone is not sufficient, as it excludes individuals with color vision deficiency or severe VI",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "buildings; what the authors of the review conclude",
+"quote": "Reliance on color contrast alone is not sufficient, as it excludes individuals with color vision deficiency or severe VI.",
+"where": "Discussion",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'individuals with color vision deficiency or severe VI'",
+"b210 (named_in_text): 'individuals with color vision deficiency or severe VI'",
+"A-NOSIGHT (named_in_text): 'individuals with color vision deficiency or severe VI'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "color contrast alone",
+"stated": "unnamed",
+"quote": "excludes individuals with color vision deficiency or severe VI"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00522",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+}
+]
+}

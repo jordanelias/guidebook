@@ -1,0 +1,211 @@
+@a1 455 4.1.4_Surface_of_an_accessible_route
+Q Uneven surfaces, such as cobbles, or looselaid|difficulties to many people
+C {rt}; said without a study
+R {cf}
+S T194 q § will present difficulties to many people
+H Uneven surfaces, such as cobbles, or looselaid materials, such as gravel § will present difficulties to many people § unnamed § unnamed
+L MOB d465 A-REACH § c § wheelchair user § Wheels sink into gravel and jolt over cobbles
+L MOB d450 A-STABLE § c § person with reduced mobility § A person who walks with difficulty loses footing on uneven ground
+
+@a2 455 4.1.4_Surface_of_an_accessible_route
+Q Uneven surfaces, such as cobbles|should not be used.
+C {rt}
+R own
+S T194 q § should not be used
+L MOB d465 A-REACH § c § wheelchair user § Wheels sink into gravel and jolt over cobbles
+L MOB d450 A-STABLE § c § person with reduced mobility § A person who walks with difficulty loses footing on uneven ground
+
+@a3 464 4.2.6_Door_closing_devices
+Q A free swing device, which only has a closing action|circulation route
+C door across a way inside a non-domestic building, Scotland; a device that closes the door only when an alarm goes off
+R own
+S T132 q § should not be fitted to a door across a circulation route
+L BLIND b210 A-NOSIGHT § c § person with a visual impairment § A person who sees little or nothing walks into a door left open at any angle
+
+@a4 464 4.2.6_Door_closing_devices
+Q A free swing device, which only has a closing action|creating a collision hazard.
+C door across a way inside a non-domestic building, Scotland; a device that closes the door only when an alarm goes off; said as a reason, without a study
+R {cf}
+S T132 q § permits the door to be left open at any angle, creating a collision hazard
+H A free swing device § creating a collision hazard § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § person with a visual impairment § A person who sees little or nothing walks into a door left open at any angle
+
+@a5 465 4.2.7_Vertical_circulation_between_storeys
+Q be operated by a continuous pressure type control, of a form operable by a person with limited manual dexterity
+C powered lifting platform in a non-domestic building, Scotland
+R own
+S T167 q § be operated by a continuous pressure type control, of a form operable by a person with limited manual dexterity
+L LMB d440 A-PRECISION § n § limited manual dexterity
+
+@b1 453 4.1.2_Setting-down_points
+Q with a dropped kerb between the road and an accessible route to the building
+C {sc}; place where people are set down from a vehicle
+R own
+S T579 q § with a dropped kerb between the road and an accessible route to the building
+L MOB d465 A-REACH § c § wheelchair user § A person who uses a wheelchair gets from the road to the footway there
+
+@b2 454 4.1.3_Accessible_routes
+Q There should also be an accessible route between accessible entrances|same curtilage.
+C non-domestic buildings on the same grounds, Scotland
+R own
+S T048 q § an accessible route between accessible entrances of different buildings within the same curtilage
+L MOB d465 A-REACH § c § wheelchair user § A person who uses a wheelchair gets from one building to the next
+
+@b3 454 4.1.3_Accessible_routes
+Q Street furniture can present a hazard|a visual impairment
+C routes to non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S T237 q § can present a hazard, particularly to a wheelchair user or a person with a visual impairment
+H Street furniture § can present a hazard § unnamed § unnamed
+L MOB d465 A-REACH § n § wheelchair user
+L BLIND b210 A-NOSIGHT § n § a person with a visual impairment
+
+@b4 455 4.1.4_Surface_of_an_accessible_route
+Q The surface of an accessible route, whether composed|standing water.
+C {rt}
+R own
+S T194 q § should have a profile that will not offer a trip hazard or result in standing water
+L MOB d450 A-STABLE § c § person with reduced mobility § A person who walks with difficulty trips on an uneven surface
+
+@c1 471 4.3.6_Stair_landings
+Q be level except, in external locations|prevent standing water
+C stair in or to a non-domestic building, Scotland; landing of a flight; outdoors a slight fall against standing water
+R own
+S T562 q § be level
+{Ca}
+
+@c2 474 4.2.10_Pedestrian_ramps_(printed_so,_between_4.3.9_and_4.3.11),_table_4.4
+Q The maximum flight length for a particular gradient can be interpolated|and so on.
+C {rp}; flight between landings
+R own
+S P12 n § 3 § m § <= §  § at a slope of 1:13
+S P12 n § 4 § m § <= §  § at a slope of 1:14
+{Cl}
+
+@c3 474 4.2.10_Pedestrian_ramps_(printed_so,_between_4.3.9_and_4.3.11)
+Q Steep gradients require both greater effort to ascend and more care when descending.
+C ramps in and to non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S P3 q § require both greater effort to ascend and more care when descending
+H Steep gradients § require both greater effort to ascend and more care when descending § unnamed § unnamed
+{Cs}
+
+@c4 471 4.3.5_Risers_and_treads
+Q risers should be profiled to minimise tripping as shown below
+C {st}; the drawing shows a nosing that overhangs by 15 to 25 mm on a sloping or bevelled riser, or a square step with none
+R own
+S T198 q § risers should be profiled to minimise tripping
+{Ca}
+
+@c5 476 4.3.13_Handrails_to_stairs_and_ramps
+Q end in a manner, such as a scrolled or wreathed end|entrapment to users
+C stair or ramp in or to a non-domestic building, Scotland
+R own
+S T134 q § end in a manner, such as a scrolled or wreathed end, that will not present a risk of entrapment to users
+L MOB d450 A-STABLE § c § person with reduced mobility § Clothes or a bag that catch on the end of the rail pull a person off balance
+
+@d1 480 4.4.1_Location_of_pedestrian_protective_barriers
+Q If a barrier is principally glazed, the recommendations for marking given in clause 4.8.2 should be followed.
+C {sc}; barrier against falling that is mostly glass; clause 4.8.2 asks for marks that contrast at two heights
+R own
+S T253 q § the recommendations for marking given in clause 4.8.2 should be followed
+{Cv}
+
+@d2 482 4.4.3_Guarding_to_the_edge_of_ramps
+Q alone in open landscaping is not recommended as it may present a potential trip hazard.
+C open side of an outdoor ramp at a non-domestic building, Scotland; an upstand kerb with nothing else, in open landscaping (the sentence begins on p. 481); said without a study
+R {cf}
+S P36 q § may present a potential trip hazard
+H alone in open landscaping § may present a potential trip hazard § unnamed § unnamed
+
+@d3 488 4.7.1_Hearing_enhancement_systems
+Q audio frequency induction loop systems can provide assistance|without the need for additional equipment
+C non-domestic buildings, Scotland; what the guidance says of the system, without a study
+R {cf}
+S T006 q § can provide assistance to users of personal hearing aids incorporating an induction pick-up facility (T setting) without the need for additional equipment
+L DEAF b230 A-AT § n § users of personal hearing aids
+
+@d4 488 4.7.1_Hearing_enhancement_systems
+Q infra red systems are popular in auditorium applications|personal receiver units
+C non-domestic buildings, Scotland; infrared systems; what the guidance says of the system, without a study
+R {cf}
+S T399 q § though do require the use of additional personal receiver units
+{Ch}
+
+@d5 490 4.8.1_Collision_with_projections
+Q any moveable projection, such as a door leaf|into a circulation space
+C ways and spaces in and around non-domestic buildings, Scotland; guarding is asked for
+R own
+S T251 q § any moveable projection, such as a door leaf or window frame, that opens across a circulation route or into a circulation space
+L BLIND b210 A-NOSIGHT § c § person with a visual impairment § A person who sees little or nothing walks into a door or window that opens across the way
+
+@d6 490 4.8.1_Collision_with_projections
+Q any permanent projection of more than 100 mm|height by more than 100 mm
+C ways and spaces in and around non-domestic buildings, Scotland; fixed thing that stands out further the higher it goes; more than this is guarded
+R own
+S P77 n § 100 § mm § <=
+{Cb}
+
+@d7 490 4.8.1_Collision_with_projections
+Q Guarding should comprise of a continuous horizontal rail|using a cane.
+C guarding of a thing that stands out into a way in or around a non-domestic building, Scotland
+R own
+S T246 q § a continuous horizontal rail, at a height of between 900 mm and 1.1 m above ground level
+L BLIND b210 A-NOSIGHT § n § visually impaired person using a cane
+
+@d8 493 4.8.6_Access_to_manual_controls
+Q Positions that are inaccessible present a greater risk of accident when bending or reaching.
+C controls in non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S P25 q § present a greater risk of accident when bending or reaching
+H Positions that are inaccessible § present a greater risk of accident when bending or reaching § unnamed § unnamed
+{Ck}
+
+@d9 494 4.8.6_Access_to_manual_controls
+Q Where sockets are concealed, such as to the rear|to be isolated.
+C {sc}; sockets behind built-in appliances or furniture
+R own
+S T167 q § separate switching should be provided in an accessible position, to allow appliances to be isolated
+{Ck}
+
+@d10 504 4.10.1_Variety_in_provision_of_fixed_seating
+Q In a stepped auditorium, distribution of accessible spaces|part of the building.
+C {sc}; stepped hall or stand
+R own
+S T364 q § distribution of accessible spaces should be made on any level to which there is level or ramped access for the audience from another part of the building
+L MOB d465 A-REACH § c § wheelchair users § The spaces are for people who stay in their wheelchair
+
+@e1 465 4.2.7_Vertical_circulation_between_storeys
+Q be fully contained within a liftway enclosure
+C powered lifting platform between storeys of a non-domestic building, Scotland; within one storey it may stand open where it travels no more than 2.0 m (clause 4.2.8)
+R own
+S T481 q § be fully contained within a liftway enclosure
+L MOB d465 A-REACH § c § wheelchair user § The platform is ridden by people who use a wheelchair
+
+@e2 466 4.2.9_Sleeping_accommodation_within_residential_buildings
+Q be provided with accessible sanitary accommodation, as noted in clause 3.12.3
+C bedroom accessible to a wheelchair user in a hotel, hall of residence or the like, Scotland
+R own
+S T009 q § be provided with accessible sanitary accommodation, as noted in clause 3.12.3
+L MOB d530 A-SELFCARE § c § wheelchair user § A person who uses a wheelchair can wash and use the toilet by their room
+
+@e3 465 4.2.7_Vertical_circulation_between_storeys
+Q in a lift serving more than 2 storeys, visual and voice indicators of the storey reached
+C car of a passenger lift that serves more than 2 storeys in a non-domestic building, Scotland
+R own
+S T495 q § visual and voice indicators of the storey reached
+{Cd}
+
+@e4 466 4.2.10_Fixed_counter_installations_at_service_points
+Q Where depth of the surface will permit, the knee recess should be provided to both sides of the counter.
+C lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, where the counter is deep enough
+R own
+S T226 q § the knee recess should be provided to both sides of the counter
+L MOB d465 A-REACH § c § seated in a wheelchair § A person who works behind the counter may use a wheelchair too
+
+@e5 461 4.2.2_Corridors
+Q Level rest points on gently sloping routes should be provided as recommended in clause 4.1.3.
+C gently sloping way inside a non-domestic building, Scotland; clause 4.1.3 asks for at least 1.5 m
+R own
+S T092 q § Level rest points on gently sloping routes should be provided
+{Cl}

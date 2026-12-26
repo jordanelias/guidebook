@@ -1,0 +1,171 @@
+{
+"b2": {
+"extraction_id": 9954,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 33920,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33921,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33922,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "corridors helped a few users with VI to feel safe and concentrate on their wayfinding",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b3": {
+"extraction_id": 9955,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 33923,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33924,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33925,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "they were unable to follow the colored arrows",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1323
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"b3.DEAF": {
+"link_id": 33926,
+"extraction_id": 9955,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"b6": {
+"extraction_id": 9956,
+"ref_id": "REF-00522",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 33927,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33928,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33929,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Low color and tonal contrast reduced the visibility of surfaces for users with VI",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1324
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b9": {
+"extraction_id": 9957,
+"ref_id": "REF-00522",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 33930,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33931,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33932,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Reliance on color contrast alone is not sufficient, as it excludes individuals with color vision deficiency or severe VI",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1325
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+}
+}

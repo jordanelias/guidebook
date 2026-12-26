@@ -1,0 +1,1256 @@
+{
+"s9606": {
+"table": "source_value_extractions",
+"extraction_id": 9606,
+"was": {
+"setting": "accessible route from accessible parking spaces or a setting-down point to a non-domestic building, Scotland"
+},
+"now": {
+"setting": "accessible route from accessible parking spaces or a setting-down point to a non-domestic building, Scotland; an escape route may need more"
+},
+"dry_run": false
+},
+"s9608": {
+"table": "source_value_extractions",
+"extraction_id": 9608,
+"was": {
+"setting": "accessible route to a non-domestic building, Scotland, other than from accessible parking or a setting-down point; width of the passing place, where the route is narrower: at every junction and change of direction"
+},
+"now": {
+"setting": "accessible route to a non-domestic building, Scotland, other than from accessible parking or a setting-down point; width of the passing place, where the route is narrower: at every junction and change of direction and, where the whole length of the route is not visible, also at most every 10 m"
+},
+"dry_run": false
+},
+"s9623": {
+"table": "source_value_extractions",
+"extraction_id": 9623,
+"was": {
+"setting": "accessible entrance of a non-domestic building, Scotland; the lower end"
+},
+"now": {
+"setting": "accessible entrance of a non-domestic building, Scotland; intercom or entry control system, where there is one; above the floor; the lower end"
+},
+"dry_run": false
+},
+"s9624": {
+"table": "source_value_extractions",
+"extraction_id": 9624,
+"was": {
+"setting": "accessible entrance of a non-domestic building, Scotland; the upper end"
+},
+"now": {
+"setting": "accessible entrance of a non-domestic building, Scotland; intercom or entry control system, where there is one; above the floor; the upper end"
+},
+"dry_run": false
+},
+"r9627": {
+"extraction_id": 9627,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s9643": {
+"table": "source_value_extractions",
+"extraction_id": 9643,
+"was": {
+"setting": "non-domestic building, Scotland; exceptions: plant rooms and places for trained staff; hotel storeys without shared or accessible rooms; up to half the public floor of a restaurant or bar where all services lie on the accessible part; car park storeys without accessible bays; and buildings of two storeys of no more than 100 square metres each with every service on the accessible storey"
+},
+"now": {
+"setting": "non-domestic building, Scotland; exceptions: plant rooms and places for trained staff; hotel storeys without shared or accessible rooms; a raised area, not a gallery, of up to half the public floor of a restaurant or bar where all services lie on the accessible part; car park storeys without accessible bays, unless they hold facilities found on no other accessible storey; areas of fixed seating other than the wheelchair spaces; and buildings of two storeys of no more than 100 square metres each with every service, and as a rule the greater part of the service, on the accessible storey"
+},
+"dry_run": false
+},
+"s9650": {
+"table": "source_value_extractions",
+"extraction_id": 9650,
+"was": {
+"setting": "corridors and ways inside a non-domestic building, Scotland; when clean and dry"
+},
+"now": {
+"setting": "corridors and ways inside a non-domestic building, Scotland"
+},
+"dry_run": false
+},
+"s9658": {
+"table": "source_value_extractions",
+"extraction_id": 9658,
+"was": {
+"setting": "internal door of a non-domestic building, Scotland; push bars and handles across the leaf are taken off; in toilets, only the door to an enlarged or accessible cubicle; corridor at least 1500 mm wide at the door"
+},
+"now": {
+"setting": "internal door of a non-domestic building, Scotland; push bars and handles across the leaf are taken off; in toilets, only the door to an enlarged or accessible cubicle; corridor at least 1500 mm wide at the door; not a door in a part of the building to which clause 4.2.1 asks for no access by stair, ramp or lift"
+},
+"dry_run": false
+},
+"s9659": {
+"table": "source_value_extractions",
+"extraction_id": 9659,
+"was": {
+"setting": "internal door of a non-domestic building, Scotland; push bars and handles across the leaf are taken off; in toilets, only the door to an enlarged or accessible cubicle; corridor at least 1200 mm wide at the door; 800 mm where the door is approached head-on"
+},
+"now": {
+"setting": "internal door of a non-domestic building, Scotland; push bars and handles across the leaf are taken off; in toilets, only the door to an enlarged or accessible cubicle; corridor at least 1200 mm wide at the door; 800 mm where the door is approached head-on; not a door in a part of the building to which clause 4.2.1 asks for no access by stair, ramp or lift"
+},
+"dry_run": false
+},
+"s9660": {
+"table": "source_value_extractions",
+"extraction_id": 9660,
+"was": {
+"setting": "internal door of a non-domestic building, Scotland; push bars and handles across the leaf are taken off; in toilets, only the door to an enlarged or accessible cubicle; corridor at least 900 mm wide at the door, found only in existing buildings; 800 mm where the door is approached head-on"
+},
+"now": {
+"setting": "internal door of a non-domestic building, Scotland; push bars and handles across the leaf are taken off; in toilets, only the door to an enlarged or accessible cubicle; corridor at least 900 mm wide at the door, found only in existing buildings; 800 mm where the door is approached head-on; not a door in a part of the building to which clause 4.2.1 asks for no access by stair, ramp or lift"
+},
+"dry_run": false
+},
+"s9661": {
+"table": "source_value_extractions",
+"extraction_id": 9661,
+"was": {
+"setting": "internal door of a non-domestic building, Scotland; approached head-on, in a corridor less than 1500 mm wide"
+},
+"now": {
+"setting": "internal door of a non-domestic building, Scotland; approached head-on, in a corridor less than 1500 mm wide; push bars and handles across the leaf are taken off; in toilets, only the door to an enlarged or accessible cubicle; not a door in a part of the building to which clause 4.2.1 asks for no access by stair, ramp or lift"
+},
+"dry_run": false
+},
+"s9662": {
+"table": "source_value_extractions",
+"extraction_id": 9662,
+"was": {
+"setting": "internal door of a non-domestic building, Scotland, not worked by power; on its opening face; in toilets, only the door to an enlarged or accessible cubicle"
+},
+"now": {
+"setting": "internal door of a non-domestic building, Scotland, not worked by power; on its opening face; in toilets, only the door to an enlarged or accessible cubicle; not a door in a part of the building to which clause 4.2.1 asks for no access by stair, ramp or lift"
+},
+"dry_run": false
+},
+"s9664": {
+"table": "source_value_extractions",
+"extraction_id": 9664,
+"was": {
+"setting": "non-domestic building, Scotland; may be left out for security in places of detention, or where light or noise must be kept out, unless the door swings both ways"
+},
+"now": {
+"setting": "non-domestic building, Scotland; also a door between a circulation space and a room for more than 60 people, and the outer door of a lobby leading only to toilets; not needed in a powered door with automatic sensors, nor where glass beside the door gives the same view; may be left out for security in places of detention, or where light or noise must be kept out, unless the door swings both ways; not a door in a part of the building to which clause 4.2.1 asks for no access by stair, ramp or lift"
+},
+"dry_run": false
+},
+"s9669": {
+"table": "source_value_extractions",
+"extraction_id": 9669,
+"was": {
+"setting": "non-domestic building, Scotland"
+},
+"now": {
+"setting": "non-domestic building, Scotland; not a storey or part of one with only plant, or open only to trained staff"
+},
+"dry_run": false
+},
+"s9670": {
+"table": "source_value_extractions",
+"extraction_id": 9670,
+"was": {
+"setting": "non-domestic building, Scotland; besides the stair; not for the storeys and areas that clause 4.2.1 excepts"
+},
+"now": {
+"setting": "non-domestic building, Scotland; besides the stair; not for the storeys and areas that clause 4.2.1 excepts; where a passenger lift is not reasonably practicable, in altered buildings or new ones with small storeys, a powered lifting platform may be considered for travel of no more than 4.0 m"
+},
+"dry_run": false
+},
+"s9701": {
+"table": "source_value_extractions",
+"extraction_id": 9701,
+"was": {
+"setting": "hotels, halls of residence and the like, Scotland; in a place of lawful detention 1 in 100"
+},
+"now": {
+"setting": "hotels, halls of residence and the like, Scotland; in a place of lawful detention 1 in 100; no such access is required to a bedroom off the entrance storey of a building without a lift"
+},
+"dry_run": false
+},
+"s9711": {
+"table": "source_value_extractions",
+"extraction_id": 9711,
+"was": {
+"setting": "lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, for people who sit; at least 900 mm of its width"
+},
+"now": {
+"setting": "lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, for people who sit; where there is only one counter, at least 900 mm of its width (1.5 m where practical in larger installations); of several similar counters, at least one"
+},
+"dry_run": false
+},
+"s9712": {
+"table": "source_value_extractions",
+"extraction_id": 9712,
+"was": {
+"setting": "lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, for people who sit; at least 900 mm of its width; recess for the knees"
+},
+"now": {
+"setting": "lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, for people who sit; where there is only one counter, at least 900 mm of its width (1.5 m where practical in larger installations); of several similar counters, at least one; recess for the knees"
+},
+"dry_run": false
+},
+"s9713": {
+"table": "source_value_extractions",
+"extraction_id": 9713,
+"was": {
+"setting": "lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, for people who sit; at least 900 mm of its width; recess for the knees"
+},
+"now": {
+"setting": "lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, for people who sit; where there is only one counter, at least 900 mm of its width (1.5 m where practical in larger installations); of several similar counters, at least one; recess for the knees"
+},
+"dry_run": false
+},
+"s9714": {
+"table": "source_value_extractions",
+"extraction_id": 9714,
+"was": {
+"setting": "lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, for people who sit; at least 900 mm of its width; depth of the floor in front"
+},
+"now": {
+"setting": "lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, for people who sit; where there is only one counter, at least 900 mm of its width (1.5 m where practical in larger installations); of several similar counters, at least one; depth of the floor in front"
+},
+"dry_run": false
+},
+"s9717": {
+"table": "source_value_extractions",
+"extraction_id": 9717,
+"was": {
+"setting": "stair in or to a non-domestic building, Scotland; not one wholly within shared residential accommodation"
+},
+"now": {
+"setting": "stair in or to a non-domestic building, Scotland"
+},
+"dry_run": false
+},
+"s9719": {
+"table": "source_value_extractions",
+"extraction_id": 9719,
+"was": {
+"setting": "stair wholly within shared residential accommodation, Scotland; pitch up to 42 degrees"
+},
+"now": {
+"setting": "stair wholly within shared residential accommodation, Scotland; pitch up to 42 degrees; twice the rise and the going together 550 to 700 mm"
+},
+"dry_run": false
+},
+"s9720": {
+"table": "source_value_extractions",
+"extraction_id": 9720,
+"was": {
+"setting": "stair wholly within shared residential accommodation, Scotland; pitch up to 42 degrees"
+},
+"now": {
+"setting": "stair wholly within shared residential accommodation, Scotland; pitch up to 42 degrees; twice the rise and the going together 550 to 700 mm"
+},
+"dry_run": false
+},
+"s9721": {
+"table": "source_value_extractions",
+"extraction_id": 9721,
+"was": {
+"setting": "stair in or to a non-domestic building, Scotland; not one wholly within shared residential accommodation; so long as twice the rise and the going together stay near 700 mm"
+},
+"now": {
+"setting": "stair in or to a non-domestic building, Scotland; so long as twice the rise and the going together stay near 700 mm"
+},
+"dry_run": false
+},
+"r9721": {
+"extraction_id": 9721,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s9726": {
+"table": "source_value_extractions",
+"extraction_id": 9726,
+"was": {
+"setting": "stair in or to a non-domestic building, Scotland; not one wholly within shared residential accommodation"
+},
+"now": {
+"setting": "stair in or to a non-domestic building, Scotland"
+},
+"dry_run": false
+},
+"s9733": {
+"table": "source_value_extractions",
+"extraction_id": 9733,
+"was": {
+"setting": "stair in or to a non-domestic building, Scotland; not one wholly within shared residential accommodation; not at steps between ground and an outer door that is no accessible entrance and slides or opens away from them, where they rise no more than 600 mm"
+},
+"now": {
+"setting": "stair in or to a non-domestic building, Scotland; not at steps between ground and an outer door that is no accessible entrance and slides or opens away from them, where they rise no more than 600 mm; not at the foot of a stepped gangway that leads only to fixed seats and has a protective barrier"
+},
+"dry_run": false
+},
+"s9736": {
+"table": "source_value_extractions",
+"extraction_id": 9736,
+"was": {
+"setting": "landing of a stair in or to a non-domestic building, Scotland; the width of the stair is enough where that is less than 1.2 m; not measured at a landing where the stair turns by 90 degrees or more and keeps its width"
+},
+"now": {
+"setting": "landing of a stair in or to a non-domestic building, Scotland; the width of the stair is enough where that is less than 1.2 m; not measured at a landing where the stair turns by 90 degrees or more and keeps its width; outdoors with tactile paving always 1.2 m"
+},
+"dry_run": false
+},
+"s9740": {
+"table": "source_value_extractions",
+"extraction_id": 9740,
+"was": {
+"setting": "outdoor steps on a route to a non-domestic building, Scotland; corduroy paving at the head and foot of the flight; by the drawing 400 mm deep where the way turns to reach the flight, and 400 mm wider than the stair on each side where the route is wider"
+},
+"now": {
+"setting": "outdoor steps on a route to a non-domestic building, Scotland; corduroy paving at the head and foot of the flight; by the drawing 400 mm deep where the way turns to reach the flight, and running at least 400 mm past the stair on each side where the route is wider"
+},
+"dry_run": false
+},
+"s9741": {
+"table": "source_value_extractions",
+"extraction_id": 9741,
+"was": {
+"setting": "outdoor steps on a route to a non-domestic building, Scotland; corduroy paving at the head and foot of the flight; by the drawing 400 mm deep where the way turns to reach the flight, and 400 mm wider than the stair on each side where the route is wider"
+},
+"now": {
+"setting": "outdoor steps on a route to a non-domestic building, Scotland; corduroy paving at the head and foot of the flight; by the drawing 400 mm deep where the way turns to reach the flight, and running at least 400 mm past the stair on each side where the route is wider"
+},
+"dry_run": false
+},
+"r9755": {
+"extraction_id": 9755,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s9761": {
+"table": "source_value_extractions",
+"extraction_id": 9761,
+"was": {
+"setting": "stair or ramp in or to a non-domestic building, Scotland"
+},
+"now": {
+"setting": "stair or ramp in or to a non-domestic building, Scotland; not at the edge of a gangway next to fixed seats or a suitable barrier"
+},
+"dry_run": false
+},
+"s9762": {
+"table": "source_value_extractions",
+"extraction_id": 9762,
+"was": {
+"setting": "stair or ramp in or to a non-domestic building, Scotland; change of level over 600 mm, or ramp flight over 2 m"
+},
+"now": {
+"setting": "stair or ramp in or to a non-domestic building, Scotland; change of level over 600 mm, or ramp flight over 2 m; not at the edge of a gangway next to fixed seats or a suitable barrier"
+},
+"dry_run": false
+},
+"r9763": {
+"extraction_id": 9763,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s9771": {
+"table": "source_value_extractions",
+"extraction_id": 9771,
+"was": {
+"setting": "ways to and in non-domestic buildings, Scotland; said as a reason, without a study"
+},
+"now": {
+"setting": "change of direction on an access route, non-domestic buildings, Scotland; said as a reason, without a study"
+},
+"dry_run": false
+},
+"s9776": {
+"table": "source_value_extractions",
+"extraction_id": 9776,
+"was": {
+"setting": "non-domestic building, Scotland; barrier against falling; on a stair or ramp flight; may be lowered over 300 mm where it meets the barrier of a landing"
+},
+"now": {
+"setting": "non-domestic building, Scotland; barrier against falling; on a stair or ramp flight"
+},
+"dry_run": false
+},
+"s9778": {
+"table": "source_value_extractions",
+"extraction_id": 9778,
+"was": {
+"setting": "non-domestic building, Scotland; barrier against falling; before a window that opens whose sill is lower than 800 mm and beyond which the ground lies more than 600 mm lower"
+},
+"now": {
+"setting": "non-domestic building, Scotland; barrier against falling; before a window that opens so that a person could fall out, whose sill is lower than 800 mm and beyond which the ground lies more than 600 mm lower; 1.1 m at two storeys or more above ground where the outside of the glass is cleaned from inside"
+},
+"dry_run": false
+},
+"s9779": {
+"table": "source_value_extractions",
+"extraction_id": 9779,
+"was": {
+"setting": "non-domestic building, Scotland; barrier against falling; places the table does not name"
+},
+"now": {
+"setting": "non-domestic building, Scotland; barrier against falling; places the table does not name, a landing among them; a landing's barrier may be lowered over at most 300 mm where it meets the handrail on top of the barrier of a flight"
+},
+"dry_run": false
+},
+"s9780": {
+"table": "source_value_extractions",
+"extraction_id": 9780,
+"was": {
+"setting": "open side of a ramp in or to a non-domestic building, Scotland, without a continuous barrier, where there is a drop of any height; outdoors a level margin of 600 mm may stand in its place"
+},
+"now": {
+"setting": "open side of a ramp in or to a non-domestic building, Scotland, without a continuous barrier, where there is a drop of any height; outdoors a level margin of 600 mm may stand in its place; a kerb alone is not recommended in open landscaping, where people may trip on it"
+},
+"dry_run": false
+},
+"s9783": {
+"table": "source_value_extractions",
+"extraction_id": 9783,
+"was": {
+"setting": "non-domestic building, Scotland; built into the building"
+},
+"now": {
+"setting": "non-domestic building, Scotland; a hearing enhancement system or similar device built into the building"
+},
+"dry_run": false
+},
+"s9789": {
+"table": "source_value_extractions",
+"extraction_id": 9789,
+"was": {
+"setting": "non-domestic buildings, Scotland; what the guidance says of the system, without a study"
+},
+"now": {
+"setting": "non-domestic buildings, Scotland; radio systems, compared with infrared; what the guidance says of the system, without a study"
+},
+"dry_run": false
+},
+"s9805": {
+"table": "source_value_extractions",
+"extraction_id": 9805,
+"was": {
+"setting": "non-domestic building, Scotland; controls of windows and ventilators, and of electrical fixtures on walls"
+},
+"now": {
+"setting": "non-domestic building, Scotland; controls of windows and ventilators, and of electrical fixtures on walls; not where a restrictor or other protective device is built in for safety"
+},
+"dry_run": false
+},
+"s9806": {
+"table": "source_value_extractions",
+"extraction_id": 9806,
+"was": {
+"setting": "non-domestic building, Scotland; opener of a window, rooflight or ventilator that the people inside open for fresh air; from an inside corner, a projecting wall or the like"
+},
+"now": {
+"setting": "non-domestic building, Scotland; opener of a window, rooflight or ventilator that the people inside open for fresh air; from an inside corner, a projecting wall or the like; not trickle ventilators, nor windows opened only for cleaning or upkeep or by an automatic system"
+},
+"dry_run": false
+},
+"s9807": {
+"table": "source_value_extractions",
+"extraction_id": 9807,
+"was": {
+"setting": "non-domestic building, Scotland; opener of a window, rooflight or ventilator that the people inside open for fresh air; nothing in front of it"
+},
+"now": {
+"setting": "non-domestic building, Scotland; opener of a window, rooflight or ventilator that the people inside open for fresh air; nothing in front of it; not trickle ventilators, nor windows opened only for cleaning or upkeep or by an automatic system; 1.0 m in rooms meant for a wheelchair user"
+},
+"dry_run": false
+},
+"s9808": {
+"table": "source_value_extractions",
+"extraction_id": 9808,
+"was": {
+"setting": "non-domestic building, Scotland; opener of a window, rooflight or ventilator that the people inside open for fresh air; behind a fixed obstruction no more than 900 mm high that stands out no more than 600 mm; behind a greater one, a remote opener"
+},
+"now": {
+"setting": "non-domestic building, Scotland; opener of a window, rooflight or ventilator that the people inside open for fresh air; behind a fixed obstruction no more than 900 mm high that stands out no more than 600 mm; behind a greater one, a remote opener; not trickle ventilators, nor windows opened only for cleaning or upkeep or by an automatic system; 1.0 m in rooms meant for a wheelchair user"
+},
+"dry_run": false
+},
+"s9809": {
+"table": "source_value_extractions",
+"extraction_id": 9809,
+"was": {
+"setting": "opener of a window, rooflight or ventilator in a room meant for a wheelchair user in a non-domestic building, Scotland; nothing in front of it"
+},
+"now": {
+"setting": "opener of a window, rooflight or ventilator in a room meant for a wheelchair user in a non-domestic building, Scotland; nothing in front of it; not trickle ventilators, nor windows opened only for cleaning or upkeep or by an automatic system"
+},
+"dry_run": false
+},
+"s9811": {
+"table": "source_value_extractions",
+"extraction_id": 9811,
+"was": {
+"setting": "non-domestic building, Scotland; sockets, switches, fire alarm call points, timers and the like; unless the need for a higher place can be shown"
+},
+"now": {
+"setting": "non-domestic building, Scotland; sockets, switches, fire alarm call points, timers and the like; unless the need for a higher place can be shown; light switches at most 1.1 m, operable controls in rooms meant for wheelchair users at most 1.0 m"
+},
+"dry_run": false
+},
+"s9812": {
+"table": "source_value_extractions",
+"extraction_id": 9812,
+"was": {
+"setting": "non-domestic building, Scotland; the lower end"
+},
+"now": {
+"setting": "non-domestic building, Scotland; light switches; the lower end"
+},
+"dry_run": false
+},
+"s9813": {
+"table": "source_value_extractions",
+"extraction_id": 9813,
+"was": {
+"setting": "non-domestic building, Scotland; the upper end"
+},
+"now": {
+"setting": "non-domestic building, Scotland; light switches; the upper end; 1.0 m in rooms meant for wheelchair users"
+},
+"dry_run": false
+},
+"s9815": {
+"table": "source_value_extractions",
+"extraction_id": 9815,
+"was": {
+"setting": "rooms meant for wheelchair users in non-domestic buildings, Scotland, accessible bedrooms for instance"
+},
+"now": {
+"setting": "rooms meant for wheelchair users in non-domestic buildings, Scotland, accessible bedrooms for instance; operable controls of electrical fixtures and systems"
+},
+"dry_run": false
+},
+"s9872": {
+"table": "source_value_extractions",
+"extraction_id": 9872,
+"was": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; music venues, asked of blind and low-vision visitors; on landmarks no single study is named in this sentence"
+},
+"now": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; a shopping mall and a trial; in one of the two studies sighted people were blindfolded; the sentence names no study, table 2 of the review names the two"
+},
+"dry_run": false
+},
+"s9888": {
+"table": "source_value_extractions",
+"extraction_id": 9888,
+"was": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; trial of four building elements with 13 people with and 15 without a visual impairment; percent of luminance contrast, not points of light reflectance"
+},
+"now": {
+"setting": "review of 25 studies on wayfinding in buildings, 2000 to 2023; trial of four building elements with 13 people with and 15 without a visual impairment; the 30% is the current Australian requirement (AS 1428.1:2021); percent of luminance contrast, not points of light reflectance"
+},
+"dry_run": false
+},
+"c9648": {
+"extraction_id": 9648,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"e9872": {
+"extraction_id": 9872,
+"field": "echo_of",
+"old": "Castle and others 2022",
+"new": "Belir 2021; Belir and Onder 2013",
+"changed": true,
+"dry_run": false
+},
+"m9888": {
+"extraction_id": 9888,
+"field": "measurement_paradigm",
+"old": "instrumented_physical_measurement",
+"new": "field_observation",
+"changed": true,
+"dry_run": false
+},
+"d9632BLIND": {
+"link_id": 32926,
+"extraction_id": 9632,
+"retired": true,
+"dry_run": false
+},
+"d9632b210": {
+"link_id": 32927,
+"extraction_id": 9632,
+"retired": true,
+"dry_run": false
+},
+"d9632": {},
+"d9650d450": {
+"link_id": 32987,
+"extraction_id": 9650,
+"retired": true,
+"dry_run": false
+},
+"d9650A-STABLE": {
+"link_id": 32988,
+"extraction_id": 9650,
+"retired": true,
+"dry_run": false
+},
+"d9650": {},
+"a9650d450": {
+"link_id": 33738,
+"extraction_id": 9650,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a9650A-STABLE": {
+"link_id": 33739,
+"extraction_id": 9650,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d9651d450": {
+"link_id": 32992,
+"extraction_id": 9651,
+"retired": true,
+"dry_run": false
+},
+"d9651A-STABLE": {
+"link_id": 32993,
+"extraction_id": 9651,
+"retired": true,
+"dry_run": false
+},
+"d9651": {},
+"a9651d450": {
+"link_id": 33740,
+"extraction_id": 9651,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a9651A-STABLE": {
+"link_id": 33741,
+"extraction_id": 9651,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d9652BLIND": {
+"link_id": 32994,
+"extraction_id": 9652,
+"retired": true,
+"dry_run": false
+},
+"d9652b210": {
+"link_id": 32995,
+"extraction_id": 9652,
+"retired": true,
+"dry_run": false
+},
+"d9653MOB": {
+"link_id": 33001,
+"extraction_id": 9653,
+"retired": true,
+"dry_run": false
+},
+"d9653d450": {
+"link_id": 33002,
+"extraction_id": 9653,
+"retired": true,
+"dry_run": false
+},
+"d9653A-STABLE": {
+"link_id": 33003,
+"extraction_id": 9653,
+"retired": true,
+"dry_run": false
+},
+"d9653": {},
+"a9653MOB": {
+"link_id": 33742,
+"extraction_id": 9653,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"a9653d450": {
+"link_id": 33743,
+"extraction_id": 9653,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"a9653A-STABLE": {
+"link_id": 33744,
+"extraction_id": 9653,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"d9663BLIND": {
+"link_id": 33031,
+"extraction_id": 9663,
+"retired": true,
+"dry_run": false
+},
+"d9663b210": {
+"link_id": 33032,
+"extraction_id": 9663,
+"retired": true,
+"dry_run": false
+},
+"d9663A-NOSIGHT": {
+"link_id": 33033,
+"extraction_id": 9663,
+"retired": true,
+"dry_run": false
+},
+"d9663": {},
+"a9663BLIND": {
+"link_id": 33745,
+"extraction_id": 9663,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"a9663b210": {
+"link_id": 33746,
+"extraction_id": 9663,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"a9663A-NOSIGHT": {
+"link_id": 33747,
+"extraction_id": 9663,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"d9686MOB": {
+"link_id": 33093,
+"extraction_id": 9686,
+"retired": true,
+"dry_run": false
+},
+"d9686d450": {
+"link_id": 33094,
+"extraction_id": 9686,
+"retired": true,
+"dry_run": false
+},
+"d9686A-STABLE": {
+"link_id": 33095,
+"extraction_id": 9686,
+"retired": true,
+"dry_run": false
+},
+"d9686": {},
+"a9686MOB": {
+"link_id": 33748,
+"extraction_id": 9686,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a9686d450": {
+"link_id": 33749,
+"extraction_id": 9686,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a9686A-STABLE": {
+"link_id": 33750,
+"extraction_id": 9686,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d9698MOB": {
+"link_id": 33129,
+"extraction_id": 9698,
+"retired": true,
+"dry_run": false
+},
+"d9698d450": {
+"link_id": 33130,
+"extraction_id": 9698,
+"retired": true,
+"dry_run": false
+},
+"d9698A-STABLE": {
+"link_id": 33131,
+"extraction_id": 9698,
+"retired": true,
+"dry_run": false
+},
+"d9698": {},
+"a9698MOB": {
+"link_id": 33751,
+"extraction_id": 9698,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a9698d450": {
+"link_id": 33752,
+"extraction_id": 9698,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a9698A-STABLE": {
+"link_id": 33753,
+"extraction_id": 9698,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d9870A-TACTILE": {
+"link_id": 33633,
+"extraction_id": 9870,
+"retired": true,
+"dry_run": false
+},
+"d9870": {},
+"a9870A-NOSIGHT": {
+"link_id": 33754,
+"extraction_id": 9870,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"d9875b210": {
+"link_id": 33647,
+"extraction_id": 9875,
+"retired": true,
+"dry_run": false
+},
+"d9875A-LOWLOAD": {
+"link_id": 33648,
+"extraction_id": 9875,
+"retired": true,
+"dry_run": false
+},
+"d9875": {},
+"a9875b114": {
+"link_id": 33755,
+"extraction_id": 9875,
+"lens": "icf_code",
+"code": "b114",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"a9875A-NOSIGHT": {
+"link_id": 33756,
+"extraction_id": 9875,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"h9871": {
+"relation_id": 1304,
+"from_extraction_id": 9871,
+"relation": "insufficient",
+"dry_run": false
+},
+"g9871": {
+"table": "source_value_extractions",
+"extraction_id": 9871,
+"was": {
+"harm_finding": 0
+},
+"now": {
+"harm_finding": "1"
+},
+"dry_run": false
+},
+"x9599": {
+"extraction_id": 9599,
+"retired": true,
+"retired_at": "2026-12-26 19:01",
+"dry_run": false
+},
+"x9668": {
+"extraction_id": 9668,
+"retired": true,
+"retired_at": "2026-12-26 19:01",
+"dry_run": false
+},
+"x9697": {
+"extraction_id": 9697,
+"retired": true,
+"retired_at": "2026-12-26 19:01",
+"dry_run": false
+},
+"x9847": {
+"extraction_id": 9847,
+"retired": true,
+"retired_at": "2026-12-26 19:01",
+"dry_run": false
+},
+"x9856": {
+"extraction_id": 9856,
+"retired": true,
+"retired_at": "2026-12-26 19:01",
+"dry_run": false
+},
+"x9860": {
+"extraction_id": 9860,
+"retired": true,
+"retired_at": "2026-12-26 19:01",
+"dry_run": false
+},
+"x9874": {
+"extraction_id": 9874,
+"retired": true,
+"retired_at": "2026-12-26 19:01",
+"dry_run": false
+},
+"x9891": {
+"extraction_id": 9891,
+"retired": true,
+"retired_at": "2026-12-26 19:01",
+"dry_run": false
+},
+"d9652MOB": {
+"link_id": 32996,
+"extraction_id": 9652,
+"retired": true,
+"dry_run": false
+},
+"d9652d450": {
+"link_id": 32997,
+"extraction_id": 9652,
+"retired": true,
+"dry_run": false
+},
+"d9652A-STABLE": {
+"link_id": 32998,
+"extraction_id": 9652,
+"retired": true,
+"dry_run": false
+},
+"d9652": {},
+"a9652MOB": {
+"link_id": 33757,
+"extraction_id": 9652,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a9652d450": {
+"link_id": 33758,
+"extraction_id": 9652,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a9652A-STABLE": {
+"link_id": 33759,
+"extraction_id": 9652,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+}
+}
