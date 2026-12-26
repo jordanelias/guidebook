@@ -1,0 +1,61 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-21-reach-and-thresholds/work/again_2.json",
+ "rows": [
+  {
+   "id": 7376,
+   "ok": true
+  },
+  {
+   "id": 7387,
+   "ok": true
+  },
+  {
+   "id": 7394,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "A zebra sets no time limit. The passage is about 'crossing timing' and 'time limited, countdown, situations', and the next paragraph about auditory signals that stop too soon; the row's own subject is how long a signal lets people cross. Naming zebras makes the finding hold where it cannot.",
+     "correct": "signalled crossings (the report says 'controlled crossings'; the time limit is that of the signal), sometimes; no time is given"
+    }
+   ]
+  },
+  {
+   "id": 7419,
+   "ok": true
+  },
+  {
+   "id": 7421,
+   "ok": true
+  },
+  {
+   "id": 7424,
+   "ok": true
+  },
+  {
+   "id": 7446,
+   "ok": true
+  },
+  {
+   "id": 7447,
+   "ok": true
+  },
+  {
+   "id": 7448,
+   "ok": true
+  },
+  {
+   "id": 7452,
+   "ok": true
+  },
+  {
+   "id": 7473,
+   "ok": true
+  },
+  {
+   "id": 7477,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

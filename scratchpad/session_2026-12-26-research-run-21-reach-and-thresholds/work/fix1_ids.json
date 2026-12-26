@@ -1,0 +1,312 @@
+{
+"s7410": {
+"table": "source_value_extractions",
+"extraction_id": 7410,
+"was": {
+"setting": "planks of 11, 16 and 27 mm in place of a door threshold, driven over at 0.6, 1.2 and 1.8 m/s in three models of powered wheelchair with a dummy in the seat; no person took part"
+},
+"now": {
+"setting": "planks of 11, 16 and 27 mm in place of a door threshold, driven over at 0.6, 1.2 and 1.8 m/s in three models of powered wheelchair with a dummy in the seat; no person took part; the paper says that its earlier study showed the same, and gives no figure that compares the heights"
+},
+"dry_run": false
+},
+"s7401": {
+"table": "source_value_extractions",
+"extraction_id": 7401,
+"was": {
+"setting": "slopes climbed in a manual wheelchair on a real ramp at a speed the person chose; a review"
+},
+"now": {
+"setting": "slopes climbed in a manual wheelchair on a real ramp at a speed the person chose; a review; some of the studies with people who are not disabled"
+},
+"dry_run": false
+},
+"s7405": {
+"table": "source_value_extractions",
+"extraction_id": 7405,
+"was": {
+"setting": "kerbs of 4 to 12 cm climbed with momentum in a manual wheelchair; a review of two studies with 5 and 15 people with spinal cord injury; only going up was studied"
+},
+"now": {
+"setting": "the higher the kerb, among kerbs of 4 to 12 cm climbed with momentum in a manual wheelchair; a review of two studies with 5 and 15 people with spinal cord injury; results varied very much from person to person; only going up was studied"
+},
+"dry_run": false
+},
+"s7402": {
+"table": "source_value_extractions",
+"extraction_id": 7402,
+"was": {
+"setting": "cross slopes of 1.4 to 6 degrees rolled along in a manual wheelchair; a review of four studies with 7 to 25 wheelchair users"
+},
+"now": {
+"setting": "cross slopes of 0, 3 and 6 degrees on a treadmill in a manual wheelchair, 25 wheelchair users; a second study, of 7 people with spinal cord injury, found more force at 1.4 degrees than on the level"
+},
+"dry_run": false
+},
+"s7406": {
+"table": "source_value_extractions",
+"extraction_id": 7406,
+"was": {
+"setting": "floors rolled over in a manual wheelchair; a review of twelve studies with 8 to 128 wheelchair users"
+},
+"now": {
+"setting": "floors rolled over in a manual wheelchair; a review; four studies with 11 to 29 people each"
+},
+"dry_run": false
+},
+"s7407": {
+"table": "source_value_extractions",
+"extraction_id": 7407,
+"was": {
+"setting": "floors and grounds rolled over in a manual wheelchair; a review of twelve studies with 8 to 128 wheelchair users; grass was the hardest"
+},
+"now": {
+"setting": "floors and grounds rolled over in a manual wheelchair; a review; four studies with 8 to 14 people each; grass was the hardest; grass and pavers in one study of 11 people only"
+},
+"dry_run": false
+},
+"s7400": {
+"table": "source_value_extractions",
+"extraction_id": 7400,
+"was": {
+"setting": "slopes climbed in a manual wheelchair pushed by the hand rims, mostly 2 to 5 degrees and up to 15; a review; the ten studies of slopes that measured muscles, some with people who are not disabled"
+},
+"now": {
+"setting": "slopes climbed in a manual wheelchair pushed by the hand rims, mostly 2 to 5 degrees and up to 12; a review; the ten studies of slopes that measured muscles, some with people who are not disabled"
+},
+"dry_run": false
+},
+"s7372": {
+"table": "source_value_extractions",
+"extraction_id": 7372,
+"was": {
+"setting": "kerb between road and footway; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews"
+},
+"now": {
+"setting": "kerb between road and footway; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews; the report says only that it 'may be' the greatest problem"
+},
+"dry_run": false
+},
+"s7379": {
+"table": "source_value_extractions",
+"extraction_id": 7379,
+"was": {
+"setting": "kerb of Constitution Street, 110 mm upstand by table 2-1, visited with the researchers in autumn 2022, Edinburgh; one blind user of a cane who also hears badly"
+},
+"now": {
+"setting": "kerb of Constitution Street, 110 mm upstand for the place by table 2-1 (whether this kerb was measured is not said), visited with the researchers in autumn 2022, Edinburgh; one blind user of a cane who also hears badly"
+},
+"dry_run": false
+},
+"s7374": {
+"table": "source_value_extractions",
+"extraction_id": 7374,
+"was": {
+"setting": "kerb of Constitution Street, 110 mm upstand by table 2-1, visited with the researchers in autumn 2022, Edinburgh; one user with paraplegia in a manual wheelchair, who crosses it by lifting the front wheels"
+},
+"now": {
+"setting": "kerb of Constitution Street, 110 mm upstand for the place by table 2-1 (whether this kerb was measured is not said), visited with the researchers in autumn 2022, Edinburgh; one user with paraplegia in a manual wheelchair, who crosses it by lifting the front wheels"
+},
+"dry_run": false
+},
+"s7375": {
+"table": "source_value_extractions",
+"extraction_id": 7375,
+"was": {
+"setting": "kerb of Constitution Street, 110 mm upstand by table 2-1, visited with the researchers in autumn 2022, Edinburgh; one confident and highly able user with paraplegia"
+},
+"now": {
+"setting": "kerb of Constitution Street, 110 mm upstand for the place by table 2-1 (whether this kerb was measured is not said), visited with the researchers in autumn 2022, Edinburgh; one confident and highly able user with paraplegia"
+},
+"dry_run": false
+},
+"s7376": {
+"table": "source_value_extractions",
+"extraction_id": 7376,
+"was": {
+"setting": "kerb of Constitution Street, 110 mm upstand by table 2-1, visited with the researchers in autumn 2022, Edinburgh; a judgment, nobody less able crossed it"
+},
+"now": {
+"setting": "kerb of Constitution Street where there is no signalled crossing, 110 mm upstand for the place by table 2-1 (whether this kerb was measured is not said), visited with the researchers in autumn 2022, Edinburgh; a judgment noted while one highly able user crossed it; another wheelchair user called some kerbs of this street hazardous (PDF p. 49)"
+},
+"dry_run": false
+},
+"s7420": {
+"table": "source_value_extractions",
+"extraction_id": 7420,
+"was": {
+"setting": "sloping footway near a cycle track, Picardy Place, visited with the researchers in autumn 2022, Edinburgh; one user with paraplegia; drain covers and crossing paths are named with it; no slope is given"
+},
+"now": {
+"setting": "sloping footway at the signalled crossing shown in figure 4-18 (by the picture on Constitution Street; the text names no place), visited with the researchers in autumn 2022, Edinburgh; one user with paraplegia; drain covers and crossing paths are named with it; neither the slope nor its direction is given"
+},
+"dry_run": false
+},
+"s7419": {
+"table": "source_value_extractions",
+"extraction_id": 7419,
+"was": {
+"setting": "kerb at a crossing, signalled or not, rolled down or up in a wheelchair, stabilisers fitted or not"
+},
+"now": {
+"setting": "lowered kerb at the start of a crossing, signalled or not, in a wheelchair; even or especially where stabilisers are fitted"
+},
+"dry_run": false
+},
+"s7421": {
+"table": "source_value_extractions",
+"extraction_id": 7421,
+"was": {
+"setting": "crossings over road and cycle track; no slope is given"
+},
+"now": {
+"setting": "signalled crossings of recent make over both a cycle track and the road; kerbs felt to be high together with steep crossfalls; no slope or height is given"
+},
+"dry_run": false
+},
+"s7394": {
+"table": "source_value_extractions",
+"extraction_id": 7394,
+"was": {
+"setting": "signalled crossings; no time is given"
+},
+"now": {
+"setting": "signalled crossings, sometimes; no time is given"
+},
+"dry_run": false
+},
+"s7393": {
+"table": "source_value_extractions",
+"extraction_id": 7393,
+"was": {
+"setting": "signalled crossings in Scottish towns; the layout meant is not described; conclusion of the study"
+},
+"now": {
+"setting": "signalled and other controlled crossings in Scottish towns; the elements named are the height of the push button, tactile paving, the slopes at the entry and edges that stand out, without dimensions; conclusion of the study"
+},
+"dry_run": false
+},
+"s7418": {
+"table": "source_value_extractions",
+"extraction_id": 7418,
+"was": {
+"setting": "kerbs on both sides of a cycle track or road, without a lowered place near; conclusion of the study"
+},
+"now": {
+"setting": "raised edges such as kerbs, beside a cycle track or road (trapped in the channel) or before an area (kept out of it); no height is given; conclusion of the study"
+},
+"dry_run": false
+},
+"s7395": {
+"table": "source_value_extractions",
+"extraction_id": 7395,
+"was": {
+"setting": "how well kerbs are seen, by light, weather, colour and angle, visited with the researchers in autumn 2022, Edinburgh; the sentence ends on the next page: 'or dog assistance'"
+},
+"now": {
+"setting": "how well kerbs are seen, visited with the researchers in autumn 2022, Edinburgh; the sentence ends on the next page: 'or dog assistance'"
+},
+"dry_run": false
+},
+"e7402": {
+"extraction_id": 7402,
+"field": "echo_of",
+"old": null,
+"new": "Richter et al. 2007",
+"changed": true,
+"dry_run": false
+},
+"d7395": {
+"extraction_id": 7395,
+"field": "device_class",
+"old": "mixed",
+"new": "cane",
+"changed": true,
+"dry_run": false
+},
+"rl25169": {
+"link_id": 25169,
+"extraction_id": 7395,
+"retired": true,
+"dry_run": false
+},
+"rl25170": {
+"link_id": 25170,
+"extraction_id": 7395,
+"retired": true,
+"dry_run": false
+},
+"rl25171": {
+"link_id": 25171,
+"extraction_id": 7395,
+"retired": true,
+"dry_run": false
+},
+"g7430DEAF": {
+"link_id": 25333,
+"extraction_id": 7430,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"g7430b230": {
+"link_id": 25334,
+"extraction_id": 7430,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"g7430A-NOSOUND": {
+"link_id": 25335,
+"extraction_id": 7430,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"x7434": {
+"extraction_id": 7434,
+"retired": true,
+"retired_at": "2026-12-26 06:57",
+"dry_run": false
+}
+}

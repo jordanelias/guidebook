@@ -1,0 +1,28 @@
+@low 0 3.4.2.3 Joint and handrim kinetics (ground type)
+Q Propulsion on low-pile carpet also presented low values|output work and power
+S T137 q § Propulsion on low-pile carpet also presented low values in handrim forces
+C carpets rolled over in a manual wheelchair; a review; four studies, most of the people wheelchair users; the height of the pile is not given
+R f un - - instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § c § handrim forces § The review is on people who push a wheelchair by hand
+
+@levy 0 3.4.2.4 Muscle activity (ground type)
+Q while similar to decreased voltage values were found|for these muscles in
+S T137 q § similar to decreased voltage values were found from linoleum to carpet
+C linoleum and carpet rolled over in a manual wheelchair, 11 wheelchair users; two muscles of the shoulder and arm; against the study beside it, in which padded carpet asked more of the same muscles than tiles
+R f un - Levy_et_al._2004 instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § c § voltage values § The review is on people who push a wheelchair by hand
+
+@regs 0 1. Introduction
+Q However, the regulations are mainly based on|large proportion of MWC users
+S P3 q § these regulations remain unsatisfactory for a large proportion of MWC users
+C rules for public buildings and squares, based mainly on space and on the steepest slope allowed; said as background after three earlier works; no rule is named
+R f un - - su manual_self_propelled
+L MOB d465 A-REACH § n § MWC users
+H the regulations § these regulations remain unsatisfactory for a large proportion of MWC users § unnamed § unnamed
+
+@joint 0 3.2.2.3 Joint and handrim kinetics (cross-slope)
+Q The downhill glenohumeral joint contact force,|(posterior, superior, medial, and total)
+S P34 q § was increased by the cross-slope with respect to level ground in every direction
+C cross slope of 1.4 degrees against level ground in a manual wheelchair, 7 people with spinal cord injury; the force inside the shoulder on the lower side, computed with a model
+R f un - Holloway_et_al._2015 instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § c § joint contact force § The review is on people who push a wheelchair by hand

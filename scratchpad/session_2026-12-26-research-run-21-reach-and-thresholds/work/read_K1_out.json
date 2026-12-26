@@ -1,0 +1,283 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-21-reach-and-thresholds/work/read_K1.json",
+ "rows": [
+  {
+   "id": 7369,
+   "ok": true
+  },
+  {
+   "id": 7397,
+   "ok": true
+  },
+  {
+   "id": 7444,
+   "ok": true
+  },
+  {
+   "id": 7424,
+   "ok": true
+  },
+  {
+   "id": 7425,
+   "ok": true
+  },
+  {
+   "id": 7429,
+   "ok": true
+  },
+  {
+   "id": 7430,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "Only blind groups are linked. Section 3.3.2 (PDF p. 29) says that for hearing-impaired people, whose difficulty is seeing the Red-Man/Green-Man signal, this 'was further impacted by the lack of availability of haptic signals at crossings, this is discussed further in Section 3.4', which is this passage.",
+     "correct": "add DEAF, b230, A-NOSOUND (context): 'rotating haptic cones' -- Section 3.3.2 (PDF p. 29) says hearing-impaired people are affected by the lack of haptic signals and points to this section"
+    }
+   ]
+  },
+  {
+   "id": 7431,
+   "ok": true
+  },
+  {
+   "id": 7440,
+   "ok": true
+  },
+  {
+   "id": 7443,
+   "ok": true
+  },
+  {
+   "id": 7396,
+   "ok": true
+  },
+  {
+   "id": 7415,
+   "ok": true
+  },
+  {
+   "id": 7433,
+   "ok": true
+  },
+  {
+   "id": 7434,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The relation's to_label names the potholes, but in this row it is the uneven slabs that knock people down; the label was copied from row 7433.",
+     "correct": "Uneven slabs"
+    }
+   ]
+  },
+  {
+   "id": 7441,
+   "ok": true
+  },
+  {
+   "id": 7391,
+   "ok": true
+  },
+  {
+   "id": 7398,
+   "ok": true
+  },
+  {
+   "id": 7412,
+   "ok": true
+  },
+  {
+   "id": 7386,
+   "ok": true
+  },
+  {
+   "id": 7392,
+   "ok": true
+  },
+  {
+   "id": 7426,
+   "ok": true
+  },
+  {
+   "id": 7438,
+   "ok": true
+  },
+  {
+   "id": 7370,
+   "ok": true
+  },
+  {
+   "id": 7371,
+   "ok": true
+  },
+  {
+   "id": 7372,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source hedges: 'it may be that the greatest problem faced ... is the height of the kerb'. The value starts after the hedge and the setting does not restore it, so it reads as a flat ranking.",
+     "correct": "kerb between road and footway; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews; the report says only that it 'may be' the greatest problem"
+    }
+   ]
+  },
+  {
+   "id": 7373,
+   "ok": true
+  },
+  {
+   "id": 7435,
+   "ok": true
+  },
+  {
+   "id": 7379,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "110 mm is table 2-1's one figure for the whole site; the source does not say that the kerb this person found and crossed was that high. The passage goes on to the controlled crossing with tactile paving (figure 4-1), and at the signalled junction there the near kerb is called flush with the roadway (PDF p. 55). As it stands the row reads as a blind cane user finding and accepting a measured 110 mm kerb.",
+     "correct": "kerb of Constitution Street, 110 mm upstand for the place by table 2-1 (whether this kerb was measured is not said), visited with the researchers in autumn 2022, Edinburgh; one blind user of a cane who also hears badly"
+    }
+   ]
+  },
+  {
+   "id": 7423,
+   "ok": true
+  },
+  {
+   "id": 7442,
+   "ok": true
+  },
+  {
+   "id": 7377,
+   "ok": true
+  },
+  {
+   "id": 7378,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "3.3.3",
+   "page": 29,
+   "quote": "the descent down a kerb and the ascent up a kerb on the far side of the roadway, potentially exceeding the tipping angle of the chair; physical drops also generate shocks that could have adverse effects for some, including spasms, discomfort, or falls, in many cases this limits the participants to the use of controlled crossings only",
+   "what": "Harm of kerb height to wheelchair users: tipping, spasms and falls, and being limited to controlled crossings"
+  },
+  {
+   "clause": "3.4.1",
+   "page": 31,
+   "quote": "Although ramps are normal at these crossings, the kerbs may still not be flush with the roadway and variable heights of kerb are frequently left. This can lead to critical or hazardous problems, especially in adverse weather.",
+   "what": "Harm: a leftover upstand of varying height at lowered kerbs; told in the account of a blind cane user"
+  },
+  {
+   "clause": "3.4.1",
+   "page": 32,
+   "quote": "It was observed that the auditory signal device could fail to operate at the crossings, creating a hazard.",
+   "what": "Harm: sound signal out of order"
+  },
+  {
+   "clause": "3.5",
+   "page": 32,
+   "quote": "In certain cases, a cycle path begins where tactile paving is positioned along the front of the cycle path. People who are of extreme visual impairment can encounter this tactile paving and become disoriented; they will search for a push button unit to press a demand button.",
+   "what": "Harm: tactile paving before a cycle path is taken for a signalled crossing; the person can end in the middle of the cycle path (sentence goes on to PDF p. 33)"
+  },
+  {
+   "clause": "3.5",
+   "page": 33,
+   "quote": "Participants using wheelchairs expanded that they could get stuck between the kerbs of cycle paths as they can form a long channel. This can result in a long wheeling effort until the next suitable exit point.",
+   "what": "Harm told by wheelchair users, with the strain; row 7418 (K2) holds only the authors' general conclusion"
+  },
+  {
+   "clause": "3.6",
+   "page": 34,
+   "quote": "there were a number of controlled crossings without tactile paving, haptic cones or other inclusive features which they noted are a form of hazard to their mobility",
+   "what": "Harm: crossings with no tactile paving at all"
+  },
+  {
+   "clause": "3.6",
+   "page": 34,
+   "quote": "the participants reported incidences of collision hazards involving parked vehicles on the footways and with the disorderly café boundaries located on footways",
+   "what": "Harm: parked vehicles and cafe furniture on footways; the same list names unfixed rubbish bins"
+  },
+  {
+   "clause": "3.8.1, Quote 19",
+   "page": 37,
+   "quote": "George Street I think, I remember it poses great problems because it's such a high kerb drop",
+   "what": "A wheelchair user's own words on the height of the George Street kerb (85 mm for the street by table 2-1)"
+  },
+  {
+   "clause": "3.8.2, Quote 21",
+   "page": 38,
+   "quote": "So, it's sort of a ramp for the traffic, but no kerb, it ends up making the road the same height as the pavement. Therefore, you don't know when you've crossed the cycleway, and you don't know when you're on the vehicle bit.",
+   "what": "Harm: at a raised crossing a blind cane user cannot tell cycle track from road; row 7428 (K2) says only 'not preferred'"
+  },
+  {
+   "clause": "3.8.2",
+   "page": 38,
+   "quote": "The existing provision was described as highly inconvenient and hazardous for wheelchairs as well as for people with other types and levels of impairment.",
+   "what": "Harm beside row 7386: the kerb heights of the newly rebuilt streets"
+  },
+  {
+   "clause": "3.8.2",
+   "page": 38,
+   "quote": "with high visual impairment, who expect the kerb to be detectable and dropped at the point of crossing",
+   "what": "What users expect of a crossing point: a kerb both lowered and detectable"
+  },
+  {
+   "clause": "3.8.3",
+   "page": 39,
+   "quote": "The participants observed the need for appropriate combinations of kerb height for a given longitudinal gradient, noting that this is not clear.",
+   "what": "Need: kerb height set together with the gradient"
+  },
+  {
+   "clause": "3.8.3",
+   "page": 39,
+   "quote": "New and legacy parking bay markings for physically affected drivers were considered to be often dangerous or inappropriate, as the information in the road markings were missing, incomplete or inadequate for the width of modern vehicles.",
+   "what": "Harm: accessible parking bay markings"
+  },
+  {
+   "clause": "3.10",
+   "page": 41,
+   "quote": "side roads and private accesses which cross or interrupt the footway were common locations for them to negotiate changes in kerbs heights, and as such were considered by the participants as hazards",
+   "what": "Harm: changes of kerb height at side roads and driveways"
+  },
+  {
+   "clause": "4.2.1",
+   "page": 43,
+   "quote": "The participant was able to detect the crossing point and the Pedestrian Demand Unit (PDU) from the footway with the use of the tactile paving",
+   "what": "Favourable finding beside row 7423: at Constitution Street tactile paving led a blind cane user to the crossing and the push button"
+  },
+  {
+   "clause": "4.2.1",
+   "page": 44,
+   "quote": "the level of conspicuousness of tactile paving and kerbs can be considered to be a key factor in their ability to complete the safe use of these areas",
+   "what": "The authors' conclusion for blind users"
+  },
+  {
+   "clause": "4.3.1",
+   "page": 45,
+   "quote": "it was noted the kerbs present at the bus stop at this site were good for pedestrians and wheelchairs",
+   "what": "Favourable finding beside row 7442: bus stop kerbs of George Street; no height is given"
+  },
+  {
+   "clause": "4.3.3",
+   "page": 46,
+   "quote": "the kerb stones developed increased contrast in colour when wet but the contrast was also reduced where the wet surface darkened",
+   "what": "Contrast of kerb changes with wet; the same passage calls the contrast of footway, carriageway and tram surfaces good"
+  },
+  {
+   "clause": "4.4.1",
+   "page": 47,
+   "quote": "noted that the kerb height and the sloping towards the carriageway between the road and the footway at the traffic junction",
+   "what": "Harm: kerb height together with the slope could tip the wheelchair over, 'if there was a stabiliser on the wheelchair' (same sentence)"
+  },
+  {
+   "clause": "4.4.3",
+   "page": 49,
+   "quote": "The participant noted that the cobbles separating the roads are difficult to traverse as they caused the wheelchairs to wobble (pitch and lateral acceleration). Similarly, the participant noted that uneven cracked footways were hazardous to wheelchair users",
+   "what": "Harm: cobbled parking area of George Street and cracked footways; row 7436 (K2) holds only the cobbled entrance on Constitution Street"
+  }
+ ]
+}

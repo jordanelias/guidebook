@@ -1,0 +1,102 @@
+@feel 50 4.5.1 Longitudinal Kerbing
+Q During the site visit at Picardy Place the participant noted that they could recognise|between the provisions.
+S P49 q § the kerb was useful and beneficial for the crossing of the cycleway as it provided a physical boundary that could be felt between the provisions
+C kerbs beside the cycle track on Picardy Place (55 mm upstand for the place by table 2-1; whether these kerbs were measured is not said), {sv}; one user of a guide dog
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-NOSIGHT § c § a physical boundary that could be felt § Participant 7 sees badly and walks with a guide dog (table 3-1)
+
+@dog 52 4.5.2 Road Crossings with Guide Dog
+Q This was potentially due to the presence of temporary signage|detect the tactile paving.
+S T010 q § the dog also did not appear to detect the tactile paving
+C signalled crossing with temporary signs beside it, {sv}; one user of a guide dog that was still learning; as it appeared to the authors
+R f participatory_finding REF-01237 - field_observation not_device_scoped
+L BLIND b210 A-TACTILE § c § detect the tactile paving § The dog leads a person who sees badly to the push button (sentence before)
+H the tactile paving § did not appear to detect the tactile paving § unnamed § unnamed
+
+@close 62 4.8.1 Multi-capability Issues with Crossings
+Q These issues were associated with relatively recently constructed|people with reduced capabilities.
+S T010 q § the tactile paving was positioned too close to the crossing point, with no ramp or tail to the kerb edge
+C signalled crossings of recent make that cross both a cycle track and the road; no distance is given
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L BLIND b210 A-TACTILE § n § visually impaired
+L MOB d465 A-REACH § n § physically
+H the tactile paving § was positioned too close to the crossing point § unnamed § unnamed
+
+@back 62 4.8.1 Multi-capability Issues with Crossings
+Q In this case, the centre of gravity could lead to tipping backwards|require assistance.
+S P49 q § tipping backwards inevitably led to injury or unseating and presented a difficult recovery position in a live roadway
+C going up the kerb at the far side of a crossing in a wheelchair, by lifting the small front wheels onto it; no height is given
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § c § smaller front wheels § The wheels are those of a wheelchair, on which the passage is
+H the kerb top § could lead to tipping backwards during attempts to lift the smaller front wheels onto the kerb top § unnamed § unnamed
+
+@con3 62 4.8.1 Multi-capability Issues with Crossings
+Q This was reported to be aggravated by poor visual contrast|in various conditions.
+S T450 q § aggravated by poor visual contrast between kerbs and roadway and between kerb and pavement
+C kerb on the far side of a crossing, whose height must be judged before starting to cross; worse with standing water, snow or ice
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § c § between kerbs and roadway § The passage names wheelchair users who see well and must judge the far kerb
+L BLIND b210 A-NOSIGHT § c § poor visual contrast § The passage names visually affected people who must judge the far kerb
+H poor visual contrast between kerbs and roadway § This was reported to be aggravated by poor visual contrast § unnamed § unnamed
+
+@con4 60 4.7.2 Key Sound and Vision Measurement Themes
+Q This principally affected wheelchair participants|relied on cane
+S T450 q § This principally affected wheelchair participants
+C how well kerbs are seen, which depends on distance, light, weather, colour, wetness and angle, {sv}; not reported as a major problem but as one among several (PDF p. 61)
+R f participatory_finding REF-01237 - field_observation mixed
+L MOB d465 A-REACH § n § wheelchair participants
+
+@pot 63 4.8.1 Multi-capability Issues with Crossings
+Q Participants reported incidents of the wheelchairs becoming jammed|stick in the holes.
+S T194 q § the wheelchairs becoming jammed in potholes and being unable to extricate themselves without assistance
+C roads and footways at signalled crossings, worst where the holes lie close to kerbs
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § n § the wheelchairs
+H potholes § the wheelchairs becoming jammed in potholes § unnamed § unnamed
+
+@press 63 4.8.1 Multi-capability Issues with Crossings
+Q Manoeuvring to locate and press the demand button|on the descent to the carriageway.
+S T336 q § Manoeuvring to locate and press the demand button was reported to lead to instability and disorientation
+C push button of a signalled crossing, above all where the way slopes down to the road
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § c § instability § The next sentence is on wheelchair users who must brake while they press the button
+L BLIND b114 A-NOSIGHT § c § disorientation § The sentence before is on people who see badly and cannot orientate themselves
+H the demand button § was reported to lead to instability and disorientation § unnamed § unnamed
+
+@over 63 4.8.1 Multi-capability Issues with Crossings
+Q They reported that at locations with multiple adjacent crossings|at the wrong time.
+S T336 q § the overlapping and changing of location of non-directional auditory signals can be disorientating and confusing
+C several signalled crossings beside one another, for people who see badly
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b114 A-NOSIGHT § c § auditory signals § The sentence before names visually impaired users
+H non-directional auditory signals § This could cause users to become lost or enter the carriageway at the wrong time § unnamed § unnamed
+
+@key3 68 4.8.4 Key findings, 3
+Q The kerb height was a concern for visual impairment|wheelchair designs and capabilities.
+S P49 q § a concern for visual impairment but only for detection when using sticks and guide dogs
+C kerbs at crossings; key finding of the study; no height is given
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L BLIND b210 A-NOSIGHT § n § visual impairment
+
+@key3m 68 4.8.4 Key findings, 3
+Q The kerb height was a concern for visual impairment|wheelchair designs and capabilities.
+S P49 q § also an issue for wheelchair users negotiating kerbs within the parameters of safety of their wheelchair designs and capabilities
+C kerbs at crossings; key finding of the study; no height is given
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § n § wheelchair users
+
+@limit 70 5.1 Conclusion
+Q This often limited their ability to cross|dependant on kerb heights.
+S P49 q § often limited their ability to cross conveniently and safely dependant on kerb heights
+C crossings of roads; participants who move with difficulty and must avoid tipping over; conclusion of the study; no height is given
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § c § their ability to cross § The sentence before names participants with mobility issues and the risk of tipping
+H kerb heights § often limited their ability to cross conveniently and safely dependant on kerb heights § unnamed § unnamed
+
+@tipf 84 Appendix C, Quote 14
+Q my front caster caught the pavement, and it tipped me|forward
+S T194 q § my front caster caught the pavement, and it tipped me forward
+C bad footway beside a road, in the words of a wheelchair user with a spinal injury, who was tipped towards a passing bus; {iv}
+R f participatory_finding REF-01237 - participatory_spatial manual_self_propelled
+L MOB d465 A-REACH § c § my front caster § Participant 8 uses a wheelchair (table 3-1)
+H the pavement § my front caster caught the pavement, and it tipped me forward § unnamed § unnamed

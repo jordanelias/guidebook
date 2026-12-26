@@ -1,0 +1,292 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-21-reach-and-thresholds/work/read_K2.json",
+ "rows": [
+  {
+   "id": 7413,
+   "ok": true
+  },
+  {
+   "id": 7414,
+   "ok": true
+  },
+  {
+   "id": 7436,
+   "ok": true
+  },
+  {
+   "id": 7411,
+   "ok": true
+  },
+  {
+   "id": 7427,
+   "ok": true
+  },
+  {
+   "id": 7428,
+   "ok": true
+  },
+  {
+   "id": 7380,
+   "ok": true
+  },
+  {
+   "id": 7381,
+   "ok": true
+  },
+  {
+   "id": 7390,
+   "ok": true
+  },
+  {
+   "id": 7388,
+   "ok": true
+  },
+  {
+   "id": 7374,
+   "ok": true
+  },
+  {
+   "id": 7375,
+   "ok": true
+  },
+  {
+   "id": 7376,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'nobody less able crossed it' is not in the source, and the report points the other way: Participant 5, a wheelchair user, was at Constitution Street too and 'at all locations' had difficulty going up and down various kerbs, and called some kerbs on the non-managed part of Constitution Street hazardous (4.4.3, PDF p. 49).",
+     "correct": "kerb of Constitution Street where there is no controlled crossing, 110 mm upstand by table 2-1, visited with the researchers in autumn 2022, Edinburgh; a judgment noted while one highly able user crossed it; another wheelchair user called some kerbs of this street hazardous (PDF p. 49)"
+    }
+   ]
+  },
+  {
+   "id": 7420,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The place is wrong. Figure 4-18 (page image p057), which the quote points to, shows the signalled crossing of Constitution Street: tram rails across the road, the push button units, one covered in orange, and the wheeled signal box, as in figures 4-14 and 4-15 (p055). No cycle track is in it. The text itself names no place for this sentence; only the paragraph before it is on Picardy Place. The direction of the slope is not said either; the picture shows the paving running down to the kerb edge.",
+     "correct": "sloping footway at the signalled crossing with tram rails shown in figure 4-18 (by the picture Constitution Street; the text names no place), visited with the researchers in autumn 2022, Edinburgh; one user with paraplegia; drain covers and crossing paths are named with it; neither the slope nor its direction is given"
+    }
+   ]
+  },
+  {
+   "id": 7439,
+   "ok": true
+  },
+  {
+   "id": 7395,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The value speaks only of people with very low vision who rely on a cane or dog. For wheelchair users the source says the contrary in the same sentence: 'This principally affected wheelchair participants'. Linked to MOB, d465 and A-REACH the row reads as if kerb visibility did not matter to them.",
+     "correct": "BLIND, b210, A-NOSIGHT only; the wheelchair half ('This principally affected wheelchair participants') as a row of its own with MOB, d465, A-REACH"
+    },
+    {
+     "field": "measured",
+     "problem": "device_class 'mixed' fits the wheelchair half only; the value is about cane and guide dog users.",
+     "correct": "cane"
+    }
+   ]
+  },
+  {
+   "id": 7387,
+   "ok": true
+  },
+  {
+   "id": 7419,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sentence goes on ('In particular') from 'the dropped kerbs at the start of crossing': it is about going down a dropped kerb. The setting leaves out that the kerb is dropped and adds 'or up'; going up at the far side is a separate paragraph with another harm (tipping backwards).",
+     "correct": "dropped kerb at the start of a crossing, controlled or not, in a wheelchair; even or especially where stabilisers are fitted"
+    }
+   ]
+  },
+  {
+   "id": 7421,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The paragraph is on controlled crossings, relatively recently built, that cross both a cycle track and the road; the setting leaves out 'controlled' and 'recently constructed'.",
+     "correct": "controlled crossings, relatively recently built, over both cycle track and road; kerbs perceived as high together with steep crossfalls; no slope or height is given"
+    }
+   ]
+  },
+  {
+   "id": 7394,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says 'sometimes there was insufficient time'; neither value nor setting keeps the 'sometimes'.",
+     "correct": "signalled crossings, sometimes; no time is given"
+    }
+   ]
+  },
+  {
+   "id": 7422,
+   "ok": true
+  },
+  {
+   "id": 7432,
+   "ok": true
+  },
+  {
+   "id": 7437,
+   "ok": true
+  },
+  {
+   "id": 7383,
+   "ok": true
+  },
+  {
+   "id": 7389,
+   "ok": true
+  },
+  {
+   "id": 7384,
+   "ok": true
+  },
+  {
+   "id": 7385,
+   "ok": true
+  },
+  {
+   "id": 7393,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'the layout meant is not described' is not so: the next sentence (PDF p. 69 to 70) names its elements: 'This ties back to elements such as, height of the push button unit, tactile pacing, entry gradients, and conspicuous edges'. Only dimensions are lacking.",
+     "correct": "signalled and other controlled crossings; the elements named are the height of the push button unit, tactile paving, entry gradients and conspicuous edges, without dimensions; conclusion of the study"
+    }
+   ]
+  },
+  {
+   "id": 7418,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'kerbs on both sides' fits only the first half of the value (trapped in a channel). The second half, 'or prevent them from entering an area', holds for any raised edge; the source sets no such condition.",
+     "correct": "raised edges such as kerbs, beside a cycle track or road (trapped in the channel) or before an area (kept out of it); no height is given; conclusion of the study"
+    }
+   ]
+  },
+  {
+   "id": 7416,
+   "ok": true
+  },
+  {
+   "id": 7417,
+   "ok": true
+  },
+  {
+   "id": 7382,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "4.5.1",
+   "page": 50,
+   "quote": "they could recognise the kerbs adjacent to the cycleway and felt that the kerb was useful and beneficial for the crossing of the cycleway as it provided a physical boundary that could be felt between the provisions",
+   "what": "kerb beside a cycle track: the favourable finding beside row 7411; guide dog user"
+  },
+  {
+   "clause": "4.5.2",
+   "page": 52,
+   "quote": "the dog also did not appear to detect the tactile paving",
+   "what": "guide dog did not lead its user to the push button unit; tactile paving not detected"
+  },
+  {
+   "clause": "4.6.2",
+   "page": 56,
+   "quote": "the kerb heights were higher where there was on-street parking",
+   "what": "kerb height beside parking places; wheelchair user"
+  },
+  {
+   "clause": "4.8.1",
+   "page": 62,
+   "quote": "the tactile paving was positioned too close to the crossing point, with no ramp or tail to the kerb edge",
+   "what": "safety concern of physically and visually impaired users at recent controlled crossings"
+  },
+  {
+   "clause": "4.8.1",
+   "page": 62,
+   "quote": "This was seen as particularly dangerous, as tipping backwards inevitably led to injury or unseating and presented a difficult recovery position in a live roadway",
+   "what": "harm on going up the kerb at the far side of a crossing in a wheelchair"
+  },
+  {
+   "clause": "4.8.1",
+   "page": 62,
+   "quote": "poor visual contrast between kerbs and roadway and between kerb and pavement in various conditions",
+   "what": "reported to aggravate the perceived risk; far-side kerb hard to judge for visually impaired and wheelchair users alike"
+  },
+  {
+   "clause": "4.7.2",
+   "page": 60,
+   "quote": "This principally affected wheelchair participants",
+   "what": "how well kerbs are seen: the half of the sentence of row 7395 that no row states"
+  },
+  {
+   "clause": "4.8.1",
+   "page": 63,
+   "quote": "Participants reported incidents of the wheelchairs becoming jammed in potholes and being unable to extricate themselves without assistance.",
+   "what": "firm and even surface; harm, worst close to kerbs"
+  },
+  {
+   "clause": "4.8.1",
+   "page": 63,
+   "quote": "Manoeuvring to locate and press the demand button was reported to lead to instability and disorientation.",
+   "what": "push button unit at a crossing; harm"
+  },
+  {
+   "clause": "4.8.1",
+   "page": 63,
+   "quote": "at locations with multiple adjacent crossings the overlapping and changing of location of non-directional auditory signals can be disorientating and confusing",
+   "what": "audible signals; may enter the road at the wrong time (row 7431 holds a like finding from the interviews)"
+  },
+  {
+   "clause": "4.8.4",
+   "page": 68,
+   "quote": "The kerb height was a concern for visual impairment but only for detection when using sticks and guide dogs. It was also an issue for wheelchair users",
+   "what": "key finding 3: kerb height between the two groups"
+  },
+  {
+   "clause": "5.1",
+   "page": 70,
+   "quote": "This often limited their ability to cross conveniently and safely dependant on kerb heights.",
+   "what": "kerb height; participants with mobility issues, risk of tipping; conclusion"
+  },
+  {
+   "clause": "5.2",
+   "page": 71,
+   "quote": "A focus should be placed on determining a range of kerb heights that are of use to both the visually impaired users with regard to providing a conspicuous edge while not disadvantaging movement impaired users",
+   "what": "recommendation; the study itself gives no kerb height (5.2, PDF p. 70)"
+  },
+  {
+   "clause": "Appendix C, Quote 14",
+   "page": 84,
+   "quote": "my front caster caught the pavement, and it tipped me forward",
+   "what": "harm: bad pavement tipped a wheelchair user towards a moving bus"
+  },
+  {
+   "clause": "Appendix C, Quote 20",
+   "page": 86,
+   "quote": "remember it poses great problems because it's such a high kerb drop",
+   "what": "George Street kerb (85 mm upstand by table 2-1); wheelchair user, Participant 5 (PDF p. 37)"
+  },
+  {
+   "clause": "Appendix C, Quote 22",
+   "page": 86,
+   "quote": "it ends up making the road the same height as the pavement. Therefore, you don't know when you've crossed the cycleway, and you don't know when you're on the vehicle bit.",
+   "what": "raised crossing without a kerb; blind cane user, Participant 2 (PDF p. 38)"
+  }
+ ]
+}
