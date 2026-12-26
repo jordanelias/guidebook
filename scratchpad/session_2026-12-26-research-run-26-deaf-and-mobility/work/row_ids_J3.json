@@ -1,0 +1,45 @@
+{
+"l34": {
+"extraction_id": 8418,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 28601,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 28602,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 28603,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "車椅子の転回に支障がない構造",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"l34.en": {
+"translation_id": 4296,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

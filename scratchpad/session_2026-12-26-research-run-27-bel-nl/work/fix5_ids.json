@@ -1,0 +1,134 @@
+{
+"rl28725": {
+"link_id": 28725,
+"extraction_id": 8455,
+"retired": true,
+"dry_run": false
+},
+"nl28725": {
+"link_id": 29700,
+"extraction_id": 8455,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl28726": {
+"link_id": 28726,
+"extraction_id": 8455,
+"retired": true,
+"dry_run": false
+},
+"nl28726": {
+"link_id": 29701,
+"extraction_id": 8455,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d450": {
+"link_id": 29702,
+"extraction_id": 8535,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"s8604": {
+"table": "source_value_extractions",
+"extraction_id": 8604,
+"was": {
+"setting": "studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)"
+},
+"now": {
+"setting": "in place of switches, thermostats and the like at 80 to 90 cm above the floor and 50 cm from an inside corner; studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)"
+},
+"dry_run": false
+},
+"t4597": {
+"translation_id": 4597,
+"status": "reviewed",
+"dry_run": false
+},
+"g21": {
+"gate_id": 21,
+"parameter_id": 24,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"dry_run": false
+},
+"q24": {
+"gate_id": 22,
+"parameter_id": 24,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"g19": {
+"gate_id": 19,
+"parameter_id": 24,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"dry_run": false
+},
+"q24w": {
+"gate_id": 23,
+"parameter_id": 24,
+"identity_code": null,
+"icf_code": "d450",
+"needs_code": "A-STABLE",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+}
+}

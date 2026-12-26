@@ -1,0 +1,56 @@
+{
+"c7683": {
+"extraction_id": 7683,
+"field": "comparator",
+"old": "=",
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"c7685": {
+"extraction_id": 7685,
+"field": "comparator",
+"old": "=",
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"c7688": {
+"extraction_id": 7688,
+"field": "comparator",
+"old": "=",
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"c7689": {
+"extraction_id": 7689,
+"field": "comparator",
+"old": "=",
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"s7795": {
+"table": "source_value_extractions",
+"extraction_id": 7795,
+"was": {
+"setting": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University; projectors, screens, printers and other equipment of a university; it says the same of fluorescent lights"
+},
+"now": {
+"setting": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University; projectors, screens, printers and other equipment of a university; their placement, and that of fluorescent lights, is to be watched closely; the guide says newer hearing devices are increasingly immune to such interference"
+},
+"dry_run": false
+},
+"s7802": {
+"table": "source_value_extractions",
+"extraction_id": 7802,
+"was": {
+"setting": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University; drinking fountain or telephone beside a corridor, out of the clear way"
+},
+"now": {
+"setting": "guide of 2010 for buildings and campuses for deaf people, a working draft made with deaf students and staff of Gallaudet University; drinking fountain or telephone booth beside a major route (corridor, campus walk or public sidewalk), out of the clear way"
+},
+"dry_run": false
+}
+}

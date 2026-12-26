@@ -1,0 +1,59 @@
+@m1 19 §2
+Q Een combinatie van hellingen|ter hoogte van de overgang.
+S P35 n § 150 § cm § = § § the longer side, taken as the length; the article does not say which side lies along the ramp, and its report gives 150 cm as the length for the like landing of paragraph 4
+C landing of 120 by 150 cm where two slopes meet, on a ramp steeper than four percent; {fl}
+R own
+{Lr}
+E A combination of ramps is permitted on condition that an intermediate landing of 120 cm by 150 cm is provided at the transition.
+
+@m2 19 §4
+Q Bij een overbrugging van een niveauverschil van meer dan 50 cm|op 150 cm gezorgd worden.
+S P35 n § 150 § cm § = § § the length, as the report to the rule says; 120 cm wide
+C landing of a ramp steeper than four percent that bridges more than 50 cm or is longer than 10 m; {fl}
+R own
+{Lr}
+E Where a level difference of more than 50 cm is bridged, or for a ramp of more than 10 m with a slope of more than four per cent, an intermediate landing of 120 cm by 150 cm shall be provided.
+
+@m3 T19b
+Q Indien de leuning pas aan het begin|te laat opgemerkt wordt.
+S T134 q § bestaat het gevaar dat de helling te laat opgemerkt wordt
+C handrail that begins only where the ramp begins; from the report that explains the Flemish rule; no study is named
+R f § un § - § - § su § nd
+L BLIND b210 A-TACTILE § c § personen met een visuele handicap § The report says so to explain a measure for people who do not see
+H leuning pas aan het begin van de helling § Indien de leuning pas aan het begin van de helling zou starten, bestaat het gevaar dat de helling te laat opgemerkt wordt § unnamed § unnamed
+E If the handrail were to start only at the beginning of the ramp, there is a danger that the ramp is noticed too late.
+
+@m4 T26
+Q Indien de persoon in nood zich|verhinderd worden.
+S T192 q § zou de toegang tot het vertrek bij een naar binnen opendraaiende deur verhinderd worden
+C door that opens inwards, of a toilet, shower or changing room for disabled people; from the report that explains the Flemish rule; no study is named
+R f § un § - § - § su § nd
+L MOB d420 A-SELFCARE § c § persoon in nood § It concerns a person who falls while moving over to the toilet or shower seat
+H naar binnen opendraaiende deur § zou de toegang tot het vertrek bij een naar binnen opendraaiende deur verhinderd worden § unnamed § unnamed
+E If the person in distress were lying in front of the door, access to the room would be prevented by a door opening inwards.
+
+@m5 T31
+Q zodat een rolstoelgebruiker voldoende plaats heeft|een hoek geplaatst wordt.
+S P141 q § wat niet mogelijk is indien de wastafel te dicht tegen een hoek geplaatst wordt
+C washbasin in a toilet room for disabled people, less than 50 cm from an inside corner to its middle line; from the report that explains the Flemish rule; no study is named
+R f § un § - § - § su § nd
+L MOB d465 A-REACH § n § rolstoelgebruiker
+H wastafel te dicht tegen een hoek § wat niet mogelijk is indien de wastafel te dicht tegen een hoek geplaatst wordt § unnamed § unnamed
+E so that a wheelchair user has enough room to position himself centrally in front of the washbasin, which is not possible if the washbasin is placed too close to a corner.
+
+@m6 T19b
+Q In de verordening van het Brussels Hoofdstedelijk Gewest en de provinciale|om te keren.
+S P48 q § maar wordt niets bepaald over de breedte ervan
+C width of the landing at the foot and head of a ramp, which the rules of Brussels and of the province of West Flanders leave open, so that a person may have to roll down backwards; as the Flemish government judged it in 2009; no study is named
+R f § un § - § - § su § nd
+L MOB d465 A-REACH § n § mensen in een rolstoel
+H verordening van het Brussels Hoofdstedelijk Gewest § In de verordening van het Brussels Hoofdstedelijk Gewest en de provinciale verordening van West-Vlaanderen wordt enkel de lengte van het bordes bepaald § standard § named
+E In the regulation of the Brussels-Capital Region and the provincial regulation of West Flanders only the length of the landing is laid down, namely at least 150 cm, but nothing is laid down about its width. This too is needed, however, to ensure that the ramp is usable in every situation and to avoid people in a wheelchair having to ride down the ramp backwards if they are not offered the possibility of turning round at the end of the ramp.
+
+@m7 T25
+Q zodat de rolstoelgebruiker zijn rolstoel|niet nodig heeft.
+S P30 q § zodat de rolstoelgebruiker zijn rolstoel naast de deur kan opstellen
+C free wall on the handle side of a door opened by hand; a door that opens by itself does not need it; from the report that explains the Flemish rule; no study is named
+R own
+L MOB d465 A-REACH § n § rolstoelgebruiker
+E so that the wheelchair user can place his wheelchair beside the door. For doors that open automatically this is not necessary, because one then does not need this space to be able to open the door.

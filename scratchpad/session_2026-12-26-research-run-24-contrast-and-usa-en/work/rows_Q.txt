@@ -1,0 +1,6 @@
+@q1 64 3.2
+Q Ramps can help ease the|minimizing hazards and inconvenience.
+S T089 q § Ramps can help ease the ﬂow of conversation, minimizing hazards and inconvenience § § § § as against stairs
+C {camp}; change of level on a way
+R f § pf § self § - § su § nd
+L DEAF d350 A-NOSOUND § c § When people engaged in signed conversation § The passage is on people who sign while they walk

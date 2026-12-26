@@ -1,0 +1,60 @@
+{
+"rows": [
+{
+"id": 8070,
+"ref": "REF-00990",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"claimed_value": "高齢者、障害者等が円滑に利用できる経路",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "building: at least one way each from the street to the rooms people use (from the building's vehicle porch instead, where the lie of the land makes the rules for the path on the site hard to meet), from those rooms to the toilet for wheelchair users, and from the parking for wheelchair users to the rooms; where the building has no such rooms, the street takes their place in the last two; in a public covered walkway, every way through it; for the way from the street to the rooms only, where the rooms lie only on the ground floor and the storey directly above or below, the way up or down between them is left out; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use",
+"quote": "次の各号に掲げる場合には、当該各号に定める経路のうち一以上（第四号に掲げる場合にあっては、その全て）を、高齢者、障害者等が円滑に利用できる経路（以下この条及び第二十六条第一項において「移動等円滑化経路」という。）にしなければならない。",
+"where": "第十九条 1",
+"english": "In the cases listed in the following items, one or more (in the case listed in item 4, all) of the routes provided for in each item shall be made routes that elderly persons, disabled persons etc. can use smoothly (called \"smooth-movement routes\" below in this article and in Article 26 paragraph 1).",
+"groups": [
+"MOB (context): '移動等円滑化経路' -- A wheelchair user needs a way without steps to the rooms, toilet and parking",
+"d465 (context): '移動等円滑化経路' -- A wheelchair user needs a way without steps to the rooms, toilet and parking",
+"A-REACH (context): '移動等円滑化経路' -- A wheelchair user needs a way without steps to the rooms, toilet and parking"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00990",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 8107,
+"ref": "REF-01249",
+"subject": "time given to cross a street",
+"definition": "How long a signal lets people on foot cross a street.",
+"claimed_value": "additional time to cross the street",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "signalled street crossing whose push button gives more when it is held down for over a second; one of three things it may then give; before 2012",
+"quote": "Some additional features may be provided, activated by an “extended button press”. This means that if you hold the pushbutton in for over a second, the APS may then provide a pushbutton information message, audible beaconing, or additional time to cross the street.",
+"where": "Other features",
+"english": null,
+"groups": [
+"BLIND (context): 'pedestrians who are blind' -- The chapter speaks to blind people, who need the signal by sound and touch",
+"b210 (context): 'pedestrians who are blind' -- The chapter speaks to blind people, who need the signal by sound and touch",
+"A-NOSIGHT (context): 'pedestrians who are blind' -- The chapter speaks to blind people, who need the signal by sound and touch",
+"d460 (context): 'additional time to cross the street' -- People who do not see start later and cannot judge how far it still is",
+"A-TIME (context): 'additional time to cross the street' -- People who do not see start later and cannot judge how far it still is"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": "REF-01249",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

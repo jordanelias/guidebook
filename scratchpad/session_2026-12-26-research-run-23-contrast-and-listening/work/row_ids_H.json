@@ -1,0 +1,366 @@
+{
+"h1": {
+"extraction_id": 7633,
+"ref_id": "REF-01243",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 26158,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26159,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26160,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "all participants produced significantly higher speech perception scores ( p < .001), higher confidence ( p < .001), and less effort ( p < .001) with t-coil input",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h2": {
+"extraction_id": 7634,
+"ref_id": "REF-01243",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 26161,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26162,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26163,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Speech test scores with t-coil M ± SD 84.44 ± 19.79 78.70 ± 20.61 97.73 ± 4.22 98.63 ± 3.05",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h3": {
+"extraction_id": 7635,
+"ref_id": "REF-01243",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 26164,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26165,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26166,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "The use of t-coils should be recommended for most HAs users",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h4": {
+"extraction_id": 7636,
+"ref_id": "REF-01243",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 26167,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26168,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26169,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "increase the number of hearing loop systems installed in public areas",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"h5": {
+"extraction_id": 7637,
+"ref_id": "REF-01243",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 26170,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26171,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26172,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "within ±3 dB in all tested-seating locations",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"h6": {
+"extraction_id": 7638,
+"ref_id": "REF-01243",
+"parameter_id": 107,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26173,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26174,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26175,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "A one-decibel improvement in SNR corresponds to improvement by 6 to 12 percentage points in speech intelligibility in background noise",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h7": {
+"extraction_id": 7639,
+"ref_id": "REF-01243",
+"parameter_id": 107,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26176,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26177,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26178,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "the average SNR required to achieve a 50% word recognition score increases with increasing HL",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h8": {
+"extraction_id": 7640,
+"ref_id": "REF-01243",
+"parameter_id": null,
+"provision_term_id": "TERM-396",
+"lens": [
+{
+"link_id": 26179,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26180,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26181,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "any trivial change in distance can significantly reduce the received level of speech",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h9": {
+"extraction_id": 7641,
+"ref_id": "REF-01243",
+"parameter_id": null,
+"provision_term_id": "TERM-050",
+"lens": [
+{
+"link_id": 26182,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26183,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26184,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "These barriers pose serious problems even for listeners with mild HL",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+966
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h10": {
+"extraction_id": 7650,
+"ref_id": "REF-01243",
+"parameter_id": null,
+"provision_term_id": "TERM-398",
+"lens": [
+{
+"link_id": 26209,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26210,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26211,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "electromagnetic interference",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+968
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+}
+}

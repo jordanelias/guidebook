@@ -1,0 +1,1026 @@
+@c1 52 Parkeren
+Q Rolstoelgebruikers hebben een bredere of langere|toegangshellingen.
+S T027 q § Rolstoelgebruikers hebben een bredere of langere parkeerplaats dan normaal nodig
+C because they put the wheelchair beside the driver's seat or ride into the car from behind over a lift or ramp; the guide names no study
+R {rf}
+L MOB d470 A-REACH § n § Rolstoelgebruikers
+H normale parkeerplaats § Rolstoelgebruikers hebben een bredere of langere parkeerplaats dan normaal nodig § unnamed § unnamed
+E Wheelchair users need a wider or longer parking place than normal, because depending on their disability they get into their vehicle and place their wheelchair beside the driver's seat, or get straight into the vehicle from the back, with the help of a lifting platform or ramps.
+
+@c2 53 Voorbehouden parkeerplaats
+Q Elke parkeerruimte moet over minstens 2|worden voorbehouden.
+S T027 q § Elke parkeerruimte moet over minstens 2 voorbehouden parkeerplaatsen beschikken
+C car park of a building; 3 percent of all places, rounded up, or 6 percent where the building mainly receives disabled or old people; {bo}
+R own
+{Lo}
+{Lw}
+E Every car park must have at least 2 reserved parking places. • For buildings whose main function is not the reception of persons with a disability, 3% of the total number of parking places (rounded up to the next unit) must be reserved.
+
+@c3 53 Voorbehouden parkeerplaats
+Q de breedte moet minimum 330 cm bedragen;|voertuig kan stappen.
+S P96 n § 330 § cm § >= § § width, for parking side by side or at a slant, which is to be preferred
+S P96 n § 500 § cm § = § 500 cm § length, for parking side by side or at a slant, with a safe zone behind it for getting in from the back
+C parking place for disabled people; {bo}
+R own
+L MOB d470 A-REACH § c § rolstoelgebruiker § It decides whether a wheelchair can come beside or behind the car
+E the width must be at least 330 cm; • the length must be 500 cm (classic length). Behind the parking place, however, a safe zone must be provided, so that a wheelchair user can get into or out of their vehicle from the back.
+
+@c4 53 Voorbehouden parkeerplaats
+Q de breedte moet 250 cm bedragen|voertuig mogelijk te maken.
+S P96 n § 250 § cm § >= § 250 cm § width, for parking one behind the other; the summary list says at least
+S P96 n § 600 § cm § = § 600 cm § length, for parking one behind the other
+C parking place for disabled people, only where places side by side cannot be had; {bo}
+R own
+L MOB d470 A-REACH § c § rolstoelgebruiker § It decides whether a wheelchair can come beside or behind the car
+E the width must be 250 cm (classic width); • the length must be 600 cm to make it possible to get in from the back of the vehicle.
+
+@c5 54 Voorbehouden parkeerplaats
+Q De voorbehouden parkeerplaats moet zich op maximum|te beperken.
+S P148 n § 50 § m § <= § § from the entrance of the building
+C parking place for disabled people; {bo}
+R own
+{Lo}
+{Lw}
+E The reserved parking place must be at most 50 metres from the entrance of the building, to limit the distances that the people it is meant for have to cover.
+
+@c6 54 Voorbehouden parkeerplaats
+Q Het grondoppervlak moet horizontaal zijn.|2% bedragen.
+S P111 n § 2 § % § <= § § tolerated; the ground is to be level
+C parking place for disabled people; {bo}
+R own
+{Lo}
+E The ground surface must be horizontal. A slope is tolerated, but may not be more than 2%.
+
+@c7 54 Voorbehouden parkeerplaats
+Q Bij ondergrondse parkeerruimten|rolstoelgebruikers vaak wordt gebruikt).
+S P11 n § 240 § cm § >= § § for the van that many wheelchair users drive
+C underground car park with reserved places; {bo}
+R own
+L MOB d470 A-REACH § n § rolstoelgebruikers
+E In underground car parks the clear height must be at least 240 cm. to make the passage of a van possible (a vehicle that is often used by wheelchair users).
+
+@c8 54 Voorbehouden parkeerplaats
+Q De parkeerplaatsen en de toegang van het gebouw|gemakkelijke looproute.
+S T048 q § verbonden zijn door een beveiligde en gemakkelijke looproute
+C between the reserved parking places and the entrance; level as a rule, with a straight level way through where a kerb lies between; {bo}
+R own
+{Lo}
+{Lw}
+E The parking places and the entrance of the building must be connected with each other by a safe and easy walking route.
+
+@c9 54 Voorbehouden parkeerplaats
+Q Dit moet samen met het onderbord|slechtzienden”;
+S P64 n § 220 § cm § = § 220 cm § traffic sign of a reserved parking place, with the plate below it
+C so that people in a car see it and blind people do not walk into it; page 128 gives the height as that of the lower edge; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § blinden
+L MOB d470 § c § rolstoelgebruiker § A driver must be able to find the reserved place
+E This must be fitted together with the plate below it at 220 cm above the ground so that it is visible to the occupants of a vehicle and does not form an obstacle to the pedestrian traffic of 'blind people or people with low vision';
+
+@d1 55 Toegang
+Q De toegang waarlangs personen met beperkte mobiliteit|sprake kan zijn van discriminatie.
+S T384 q § moet dezelfde zijn als die welke valide personen nemen
+C way in to a building; {bo}
+R own
+{Lo}
+{Lw}
+E The entrance that persons with reduced mobility must pass through must be the same as that which non-disabled persons take, so that there can be no question of discrimination.
+
+@d2 55 Toegang
+Q Er wordt immers van uitgegaan dat|assistentiehond.
+S P9 q § een vrije doorgang van 95 cm noodzakelijk is om een rolstoel hetzij met de handen aan de zijkant op de wielen, hetzij met de hand op de bedieningshendel van een elektrische rolstoel voort te bewegen
+C entrance door; the drawings on the same page show 88 cm for a person in a wheelchair, 74 cm for the wheelchair, 88 cm for a person with a walking frame and 110 cm for a person with a cane and a dog; the guide names no study
+R f § un § - § - § su § mixed
+L MOB d465 A-REACH § n § rolstoel
+H vrije doorgang van minder dan 95 cm § een vrije doorgang van 95 cm noodzakelijk is om een rolstoel § unnamed § unnamed
+E It is assumed that a clear passage of 95 cm is necessary to move a wheelchair forward either with the hands at the side on the wheels or with the hand on the control lever of an electric wheelchair. That width is also important for persons who use a walking frame or for people who are accompanied by an assistance dog.
+
+@d3 55 Toegang
+Q Geen enkele trede noch drempel is toegestaan|val komen.
+S T022 q § Geen enkele trede noch drempel is toegestaan
+C way to the entrance, entrance door and lobby; a wheelchair user cannot get over it alone, a person with a frame or crutches may fall; {bo}
+R own
+L MOB d465 A-REACH § n § rolstoelgebruiker
+L - d450 A-STABLE § n § looprek, krukken
+E No step or threshold at all is allowed on the way to the entrance, at the entrance door or in the lobby. A wheelchair user cannot get over this obstacle alone, and access to the building thus becomes impossible for them. For persons with a walking frame, crutches etc., every obstacle can cause them to fall.
+
+@d4 56 Toegangsweg
+Q De vrije doorgangsbreedte moet minimum 150 cm|draaizone voorzien zijn.
+S P4 n § 150 § cm § >= § § way to the entrance, the pavement before the building included, so that a wheelchair user can turn back at any point
+S P4 n § 120 § cm § >= § 120 cm § narrow point in the way to the entrance, at most 50 cm long, with a turning space before and after it; the list of the ten criteria (p. 39) gives 120 cm for such a way without saying so
+C {bo}
+R own
+{Lr}
+E The clear passage width must be at least 150 cm, so that a wheelchair user can turn round at any moment. If the width is reduced to 120 cm over a length of at most 50 cm, a horizontal and obstacle-free turning area must be provided before and behind that narrowing.
+
+@d5 56 Toegangsweg
+Q Indien de toegang tot het gebouw minimum 200 meter|langs de looproute.
+S P119 n § 100 § m § <= § § path to an entrance that lies 200 m or more from the pavement; at least 2 chairs or a bench for two each time
+S T052 q § moeten om de 100 meter minstens 2 stoelen of een zitbank met 2 plaatsen voorzien zijn
+C outside the 150 cm of the way itself, on level ground; {bo}
+R own
+{Lw}
+E If the entrance to the building lies at least 200 metres from the pavement, at least 2 chairs or a bench with 2 places must be provided every 100 metres, to offer persons who walk with difficulty a point of rest along the walking route.
+
+@d6 56 Toegangsweg
+Q Aan één zijde van de stoel of de zitbank|zou kunnen uitvoeren.
+S P48 n § 90 § cm § >= § 90 cm § width
+S P48 n § 130 § cm § >= § 130 cm § depth
+S T385 q § opdat een rolstoelgebruiker plaats zou kunnen nemen naast een persoon die daar neerzit
+C place for a wheelchair beside a bench or chair on the way to an entrance, with a turning space of 150 cm; {bo}
+R own
+{Lr}
+{Lt}
+E On one side of the chair or the bench there must be at least a reserved space 90 cm wide and 130 cm deep, so that a wheelchair user could take a place beside a person who is sitting there or could transfer from their wheelchair to the seat.
+
+@d7 56 Toegangsweg
+Q De rioolkolken met schuine gleuven|vast komen te zitten.
+S P39 n § 2 § cm § <= § § street drains on the way to an entrance, slots at a slant; floors themselves may have holes of at most 1 cm
+C {bo}
+R own
+{Lr}
+E The drain covers with slanting slots of at most 2 cm must prevent the small wheels of the wheelchairs from getting stuck in them.
+
+@d8 56 Toegangsweg
+Q De verlichting moet ervoor zorgen|geleidelijn vormt.
+S T214 q § doordat ze een natuurlijke geleidelijn vormt
+C lights on the way to the main entrance; {bo}
+R own
+{Lv}
+E The lighting must ensure that persons with a visual impairment are guided to the main entrance because it forms a natural guide line.
+
+@d9 57 Toegangsdeur
+Q De deur moet na afwerking een vrije doorgang|van een andere persoon vereist is.
+S P9 n § 95 § cm § >= § § entrance door, after finishing; also each leaf of a double door; inner doors have 85 cm
+S P151 n § 103 § cm § >= § 103 cm § leaf of an entrance door; the summary list and page 101 say at least
+S T387 q § Bij dubbele deuren moet een vrije doorgang van 95 cm per vleugel gegarandeerd zijn
+C emergency exits too (p. 39 and 101); {bo}
+R own
+{Lr}
+E The door must offer a clear passage of at least 95 cm after finishing. For that, a door leaf of 103 cm must be provided. With double doors, a clear passage of 95 cm per leaf must be guaranteed. It is not possible to know beforehand whether the two leaves will be open permanently and whether the two leaves can be held open at the same time without the help of another person being required.
+
+@d10 57 Toegangsdeur
+Q De deur moet een vrije doorgangshoogte|200 cm hebben.
+S P11 n § 200 § cm § >= § § in a doorway; everywhere else the guide asks for 220 cm
+C entrance door; page 101 gives the same for all doors; {bo}
+R own
+{Lb}
+E The door must have a clear passage height of at least 200 cm.
+
+@d11 57 Toegangsdeur
+Q moet een vrije ruimte van minimum 50 cm|dit hulpmiddel inneemt.
+S P30 n § 50 § cm § >= § § beside the handle of an entrance door
+C door opened by hand; on both sides of doors to rooms (p. 71); {bo}
+R own
+{Lr}
+E a free space of at least 50 cm must be provided on the side of the door handle, so that persons who use an assistive device can reach the door handle despite the space that this device takes up.
+
+@d12 57 Toegangsdeur
+Q De uitsteekdiepte van de muur ten opzichte|deurklink te kunnen reiken.
+S P44 n § 25 § cm § <= § § otherwise the footrests of a wheelchair keep the hand from the handle
+C entrance and inner doors; {bo}
+R own
+L MOB d465 A-REACH § n § rolstoelgebruiker
+E The depth by which the wall projects in relation to the door leaf may not be more than 25 cm. With a greater depth, a wheelchair user would be prevented by the footrests of the wheelchair from reaching the door handle.
+
+@d13 57 Toegangsdeur
+Q Draaideur toegestaan indien als|is voorzien.
+S T129 q § Draaideur toegestaan indien als alternatief een conforme toegangsdeur is voorzien
+C {bo}
+R own
+{Lo}
+{Lv}
+E Revolving door allowed if a conforming entrance door is provided as an alternative.
+
+@d14 58 Horizontale circulatie
+Q Algemeen wordt aangenomen dat een vrije doorgang|assistentiehond.
+S P9 q § Algemeen wordt aangenomen dat een vrije doorgang van 85 cm een absoluut minimum is voor binnendeuren
+C inner doors; who assumes it is not said
+R {rf}
+L MOB d465 A-REACH § c § Rolstoelgebruikers § The passage gives the reason for doors that wheelchair users pass
+H vrije doorgang van minder dan 85 cm § een vrije doorgang van 85 cm een absoluut minimum is voor binnendeuren § unnamed § unnamed
+E It is generally assumed that a clear passage of 85 cm is an absolute minimum for inner doors. That width is also important for persons who use a walking frame or move about with an assistance dog.
+
+@d15 59 Gang
+Q De vrije doorgangsbreedte van alle circulatieroutes|beweeglijke obstakels.
+S P4 n § 150 § cm § >= § § corridor or any way through the building, measured clear of fixed and movable obstacles, so that a wheelchair user can turn and people can pass each other
+C to be looked at again where many visitors are expected; kitchens and shops too; {bo}
+R own
+{Lr}
+E The clear passage width of all circulation routes is at least 150 cm. That distance must be measured without fixed or movable obstacles.
+
+@d16 59 Gang
+Q 120 cm voor een versmalling over een maximale|150 cm onmogelijk maken;
+S P4 n § 120 § cm § >= § 120 cm § exception: narrowed for at most 15 m where technical or architectural limits leave no 150 cm
+C corridor; {bo}
+R own
+{Lr}
+E 120 cm for a narrowing over a maximum distance of 15 m, where technical or architectural limitations make a clear passage of 150 cm impossible;
+
+@d17 59 Gang
+Q 90 cm over een maximale afstand van 50 cm|minimumbreedte van 150 cm hebben.
+S P4 n § 90 § cm § >= § 90 cm § exception: narrowed for at most 50 cm beside a fire hose, technical cupboard or the like, with a turning space before and after it (the text prints 50 cm for that space; the sheets on stepped halls and shops say 150 cm)
+C corridor; {bo}
+R own
+{Lr}
+E 90 cm over a maximum distance of 50 cm, where fittings such as a fire extinguishing system, a technical cupboard etc. have been placed in a corridor. To conform, there must be a turning space of 50 cm before and behind this narrowing. After that the corridor must again have a minimum width of 150 cm.
+
+@d18 60 Gang
+Q Aan weerszijden van elke gang van meer|blinden of slechtzienden
+S T134 q § Aan weerszijden van elke gang van meer dan 5 m lang moet een leuning worden aangebracht
+S T217 q § tegelijk als geleidelijn dienen voor blinden of slechtzienden
+C corridor longer than 5 m; {bo}
+R own
+L MOB d450 A-STABLE § n § personen die moeilijk stappen
+L BLIND b210 A-NOSIGHT § n § blinden of slechtzienden
+E On both sides of every corridor more than 5 m long a handrail must be fitted that meets the characteristics described in the sheet 'Handrail'. This will offer support to persons who walk with difficulty when they have to cover longer distances, and at the same time serve as a guide line for blind people or people with low vision
+
+@d19 61 Binnendeur
+Q De deur moet na afwerking een vrije doorgang|minimum 93 cm worden voorzien.
+S P9 n § 85 § cm § >= § § inner door, after finishing; also each leaf of a double door and the doors of toilet, shower and bath rooms; entrance doors and emergency exits have 95 cm
+S P151 n § 93 § cm § >= § § leaf of an inner door
+C {bo}
+R own
+{Lr}
+E The door must offer a clear passage of at least 85 cm after finishing. For that, a door leaf of at least 93 cm must be provided.
+
+@d20 61 Binnendeur
+Q Het gebruik van schuifdeuren is een interessant|draairuimte.
+S T250 q § Het gebruik van schuifdeuren is een interessant alternatief
+C inner doors, where the turning space beside a swinging door is short; they are harder to work and leave a narrower opening because of the handle (p. 102); {bo}
+R own
+{Lo}
+E The use of sliding doors is an interesting alternative, with which a few centimetres can be gained with a view to keeping a sufficiently large turning space.
+
+@d21 61 Binnendeur
+Q Wanneer de deur wordt geopend, mag ze niet|draaien.
+S T251 q § mag ze niet over de looproute van de bezoekers, de wachtzone of de draairuimte heen draaien
+C {bo}
+R own
+{Lo}
+{Lb}
+E When the door is opened, it may not swing over the visitors' walking route, the waiting area or the turning space.
+
+@d22 61 Binnendeur
+Q De meeste rolstoelgebruikers kunnen zich immers niet recht|voorover zouden vallen.
+S T377 q § De meeste rolstoelgebruikers kunnen zich immers niet recht voor de deurklink opstellen en vooroverbuigen om deze vast te grijpen
+C the guide's reason for free room beside the handle; it names no study
+R {rf}
+L MOB d465 A-REACH § n § rolstoelgebruikers
+H deur zonder vrije ruimte naast de klink § De meeste rolstoelgebruikers kunnen zich immers niet recht voor de deurklink opstellen § unnamed § unnamed
+E Most wheelchair users cannot position themselves straight in front of the door handle and bend forward to grasp it : - either because they do not have enough mobility, - or because this manoeuvre could bring them out of balance, so that they would fall forward.
+
+@e1 62 Verticale circulatie
+Q Een toegangshelling met een te groot|uitsluiting.
+S P3 q § Een toegangshelling met een te groot hellingspercentage blijft immers een obstakel voor de circulatie en leidt nog altijd tot valpartijen of uitsluiting
+C ramps that are too steep; no figure is given here; the guide names no study
+R {rf}
+{Ls}
+{Lw}
+H te groot hellingspercentage § blijft immers een obstakel voor de circulatie en leidt nog altijd tot valpartijen of uitsluiting § unnamed § unnamed
+E An access ramp with too great a gradient remains an obstacle to circulation and still leads to falls or exclusion.
+
+@e2 62 Verticale circulatie
+Q De trappen of roltrappen moeten aan bepaalde normen|boven een lift.
+S T198 q § een deel van de personen met beperkte mobiliteit verkiest deze boven een lift
+C why stairs matter beside a lift: people understand the building better from them, above all those who see little or do not know the language; the guide names no study
+R f § un § - § - § su § nd
+L MOB d450 § n § personen met beperkte mobiliteit
+L BLIND b210 § c § personen met visuele of taalproblemen § The next sentence says that they value it for keeping control of their way
+E The stairs or escalators must meet certain standards, because some persons with reduced mobility prefer them to a lift.
+
+@e3 63 Trap
+Q De trappen moeten rechte steektrappen zijn.|niet worden gebruikt.
+S T198 q § De trappen moeten rechte steektrappen zijn
+C {bo}
+R own
+{Lw}
+E The stairs must be straight flights. Winding or spiral stairs cannot be used by persons with reduced mobility.
+
+@e4 63 Trap
+Q Dankzij een minimale vrije doorgangsbreedte|leuning worden aan toegevoegd.
+S P72 n § 120 § cm § >= § 120 cm § clear between the handrails, so that two people can pass
+S T134 q § Indien de trap breder is dan 240 cm, moet er een centrale leuning worden aan toegevoegd
+C stair; {bo}
+R own
+{Lw}
+E Thanks to a minimum clear passage width of 120 cm between the handrails, two persons can pass each other. If the stair is wider than 240 cm, a central handrail must be added to it.
+
+@e5 63 Trap
+Q Om de 15 treden moet er een rustbordes|worden voorzien.
+S T562 q § Om de 15 treden moet er een rustbordes worden voorzien
+C {bo}
+R own
+{Lw}
+E Every 15 steps a resting landing must be provided.
+
+@e6 63 Trap
+Q Alle treden van eenzelfde trapdeel|worden verrast.
+S T198 q § Alle treden van eenzelfde trapdeel moeten eenvormig zijn
+C in height and in depth; {bo}
+R own
+{Lw}
+{Lb}
+E All steps of one and the same flight must be uniform, both in height and in depth, so that the users are not surprised.
+
+@e7 63 Trap
+Q Voor elke trap met minimum 2 treden|gevaar te vestigen.
+S T010 q § Voor elke trap met minimum 2 treden moeten waarschuwingsstroken of –tegels worden aangebracht bovenaan elk trapdeel
+C page 124 adds a single step of more than 25 cm, escalators, moving walks and platform edges; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § blinden
+E For every stair with at least 2 steps, warning strips or tiles must be fitted at the top of each flight to draw the attention of blind people to the presence of a danger.
+
+@e8 63 Trap
+Q Hoogte van een trede (optrede): 16 tot 18 cm
+S P71 r § 16 to 18 § cm § between § 16 tot 18 cm
+C {bo}
+R own
+{Lw}
+E Height of a step (riser): 16 to 18 cm
+
+@e9 63 Trap
+Q Diepte van een trede (aantrede): 28 tot 32 cm
+S P70 r § 28 to 32 § cm § between § 28 tot 32 cm
+C {bo}
+R own
+{Lw}
+E Depth of a step (tread): 28 to 32 cm
+
+@e10 63 Trap
+Q op 60 cm met een diepte van 60 cm.
+S P73 n § 60 § cm § = § 60 cm § from the step nosing (page 124), at the top of each flight
+S P53 n § 60 § cm § = § 60 cm § warning strip or tile at the top of each flight; also round the metal plate of an escalator
+C {bo}
+R own
+{Lb}
+E at 60 cm with a depth of 60 cm.
+
+@e11 64 Trap
+Q dubbel, zodat elke persoon zich eraan|kind, volwassene…);
+S T134 q § dubbel, zodat elke persoon zich eraan kan vasthouden
+C handrail of a stair; ramps too; {bo}
+R own
+L LPA - A-SIZE § n § persoon van kleine gestalte
+{Lw}
+E double, so that every person can hold on to it (person of small stature, child, adult…);
+
+@e12 64 Trap
+Q aan beide kanten aangebracht, want de persoon|hem kruist;
+S T134 q § aan beide kanten aangebracht
+C handrail of a stair; {bo}
+R own
+{Lw}
+E fitted on both sides, because the person uses the handrail in their direction of walking and cannot let go of it when another person passes them;
+
+@e13 64 Trap
+Q ononderbroken op de bordessen|de trap;
+S T134 q § ononderbroken op de bordessen
+C handrail of a stair; ramps too; {bo}
+R own
+{Lw}
+{Lb}
+E uninterrupted on the landings, because the person must be able to hold on to the handrail over the whole length of the stair;
+
+@e14 64 Trap
+Q minimum 40 cm verder doorlopend|tot op de vloer.
+S P50 n § 40 § cm § >= § § past the first and the last step; at an open side the rail runs down to the floor
+C stair; page 112 asks the same at the ends of a ramp and page 64 on an escalator; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § blinden, slechtzienden
+L MOB d450 A-STABLE § n § personen die moeilijk stappen
+E running on for at least 40 cm, so that blind people, people with low vision, persons who walk with difficulty etc. can take hold of the handrail before they begin to climb or descend the stair. On the open side the handrail must run on down to the floor.
+
+@e15 64 Trap
+Q een stootbord, want net als blinden|kunnen inschatten;
+S T135 q § een stootbord
+C stair; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § blinden
+L MOB d450 A-STABLE § n § personen die hun voeten slechts moeilijk kunnen optillen
+E a riser, because just like blind people, persons who can lift their feet only with difficulty also need this riser to be better able to judge the depth of the step;
+
+@e16 64 Trap
+Q een tredeprofiel in Z-vorm om te verhinderen|struikelen.
+S P33 q § een tredeprofiel in Z-vorm
+C stair without a nosing that sticks out; {bo}
+R own
+{Lw}
+E a Z-shaped step profile to prevent persons from tripping over the projecting nosing.
+
+@e17 65 Roltrap / rolpad
+Q De roltrappen met dubbele richting|niet worden herkend.
+S T418 q § De roltrappen met dubbele richting maken het verkeer ingewikkelder
+C escalators that change direction; the guide names no study
+R {rf}
+L BLIND b210 A-NOSIGHT § n § slechtzienden en blinden
+L ID b117 A-PLAIN § n § personen met een verstandelijke beperking
+H roltrappen met dubbele richting § kunnen door slechtzienden en blinden en door personen met een verstandelijke beperking niet worden herkend § unnamed § unnamed
+E Two-way escalators make the traffic more complicated and cannot be recognised by people with low vision and blind people and by persons with an intellectual disability.
+
+@e18 65 Roltrap / rolpad
+Q Het bord “C1” “verboden richting” moet|zou kunnen leiden.
+S T418 q § moet worden aangevuld met een geluidssignaal
+C escalator or moving walk entered from the wrong end; a light also marks its start, and the step edges contrast; {bo}
+R own
+{Lb}
+E The sign 'C1' 'no entry' must be supplemented with a sound signal, which warns persons who try to use the escalator or the moving walk in the wrong direction, which could lead to a fall.
+
+@e19 65 Roltrap / rolpad
+Q Niveauverschillen bij roltrappen en rolpaden|van het gebouw
+S T140 q § Niveauverschillen bij roltrappen en rolpaden moeten verplicht worden gecompenseerd
+C a lift, ramp or stair beside every escalator and moving walk; {bo}
+R own
+{Lo}
+{Lw}
+E Differences in level at escalators and moving walks must obligatorily be compensated to ensure optimum accessibility for everyone and on all levels of the building
+
+@e20 66 Toegangshelling
+Q Het hellingspercentage van de toegangshelling|verder op te rijden.
+S P3 n § 5 § % § <= § § over a length of at most 10 m, then a landing; steeper only as an exception where 5 % cannot be had
+S P10 n § 10 § m § <= § § ramp of 5 %; longer, a wheelchair user in a manual wheelchair would have too much trouble riding on
+C {bo}
+R own
+L MOB d465 A-EFFORT § n § manuele rolstoel
+L - - A-REACH § c § rolstoelgebruiker § It decides whether a wheelchair can pass, stand, turn or come close
+E The gradient of the access ramp (also called sloping plane) may be at most 5% over a maximum length of 10 m. If the distance is longer, then a wheelchair user with a manual wheelchair would have too many problems riding further up the slope.
+
+@e21 66 Toegangshelling
+Q Toegestane afwijking : indien 5%|personen met een handicap doen toenemen.
+S P3 q § dit zal de problemen en de vermoeidheid van personen met een handicap doen toenemen
+C ramps steeper than 5 %; the guide names no study
+R {rf}
+L MOB d465 A-EFFORT § c § personen met een handicap § A steeper slope costs more strength and tires
+H groter hellingspercentage § dit zal de problemen en de vermoeidheid van personen met een handicap doen toenemen § unnamed § unnamed
+E Permitted deviation : if 5% cannot be applied, then an access ramp with a greater gradient may be chosen, but then the length must be limited, because this will increase the problems and the fatigue of persons with a disability.
+
+@e22 66 Toegangshelling
+Q 7% over een maximale lengte van 5 m
+S P3 n § 7 § % § <= § 7% § exception, only where 5 % cannot be had, over at most 5 m
+S P10 n § 5 § m § <= § § ramp of 7 %, only where 5 % cannot be had
+C {bo}
+R own
+{Ls}
+E 7% over a maximum length of 5 m
+
+@e23 66 Toegangshelling
+Q 8% over een maximale lengte van 2 m
+S P3 n § 8 § % § <= § 8% § exception, only where 5 % cannot be had, over at most 2 m
+S P10 n § 2 § m § <= § § ramp of 8 %, only where 5 % cannot be had
+C {bo}
+R own
+{Ls}
+E 8% over a maximum length of 2 m
+
+@e24 66 Toegangshelling
+Q 12% over een maximale lengte van 0,50 m|toegangshelling te gebruiken
+S P3 n § 12 § % § <= § 12% § exception, only where 5 % cannot be had, over at most 0.50 m; steeper is dangerous, the guide says
+S P10 n § 0.50 § m § <= § 0,50 m § ramp of 12 %, only where 5 % cannot be had
+C {bo}
+R own
+{Ls}
+E 12% over a maximum length of 0.50 m - at more than 12% it is dangerous to use the access ramp
+
+@e25 67 Toegangshelling
+Q Een vrije breedte van minimum 120 cm|leuningen.
+S P4 n § 120 § cm § >= § § ramp, clear between the handrails
+C {bo}
+R own
+{Lr}
+E A clear width of at least 120 cm is necessary between the handrails.
+
+@e26 67 Toegangshelling
+Q Een rand van 5 cm aan weerszijden|blindenstok).
+S P36 n § 5 § cm § = § 5 cm § at each side of a ramp that no wall closes
+C it keeps the wheels on the ramp and guides a cane; {bo}
+R own
+{Lo}
+L BLIND b210 A-NOSIGHT § n § blinden
+E An edge of 5 cm on both sides of the access ramp, if this is not closed off by a wall or a low safety wall. This edge serves as protection against riding off and prevents one of the wheels from ending up beside the access ramp. It also serves as a guide line for blind people (stop for the white cane).
+
+@e27 67 Toegangshelling
+Q Er moet een horizontale draairuimte|rechtsomkeer te maken.
+S P35 n § 150 § cm § >= § 150 cm § diameter, level, at each end of a ramp and of each of its runs
+C page 39 says at least; {bo}
+R own
+{Lr}
+E A horizontal turning space with a diameter of 150 cm must be provided at each end of an access ramp. If the access ramp consists of several successive sloping planes, a turning space must also be provided at each end, to give wheelchair users the chance to turn back on the way.
+
+@e28 67 Toegangshelling
+Q Indien er zich voor de deur geen vlakke|hellend vlak.
+S P35 q § zal de rolstoelgebruiker achteruitrollen van het hellend vlak
+C door at the top of a ramp without a level space before it: the user must let go of a wheel to open it; the guide names no study
+R {rf}
+L MOB d465 A-REACH § n § rolstoelgebruiker
+H deur zonder vlakke draairuimte § zal de rolstoelgebruiker achteruitrollen van het hellend vlak § unnamed § unnamed
+E If there is no level turning space in front of the door, the wheelchair user will roll backwards off the sloping plane.
+
+@e29 67 Toegangshelling
+Q Er mogen geen dwarshellingen aanwezig zijn|kracht.
+S P34 q § Er mogen geen dwarshellingen aanwezig zijn
+C ramp; a way that is no ramp may slope 2 cm a metre across; {bo}
+R own
+L MOB d465 A-EFFORT § n § rolstoelgebruiker
+L - d450 § n § persoon die moeilijk stapt
+E There may be no cross slopes, because for a wheelchair user or a person who walks with difficulty it is impossible to go or ride up a slope in the direction of travel and at the same time a slope at right angles to it. This demands too much effort and strength.
+
+@e30 67 Toegangshelling
+Q Bovendien kunnen sommige personen die verlamd|dezelfde kant).
+S T134 q § kunnen sommige personen die verlamd zijn slechts aan één kant steun zoeken
+C why a ramp needs a handrail on both sides; the guide names no study
+R {rf}
+L MOB d450 A-STABLE § n § personen die verlamd zijn
+H leuning aan één kant § kunnen sommige personen die verlamd zijn slechts aan één kant steun zoeken § unnamed § unnamed
+E Moreover, some persons who are paralysed can look for support on one side only (always the same side).
+
+@e31 68 Lift
+Q Een binnenkooi van minimum 110 cm breed|niet te manoeuvreren.
+S P94 n § 110 § cm § >= § § width
+S P94 n § 140 § cm § >= § 140 cm § depth
+C lift car, so that a wheelchair rides straight in; the guide does not say whether it can turn there; {bo}
+R own
+{Lr}
+E An inner car of at least 110 cm wide and 140 cm deep. Thanks to those minimum dimensions, wheelchair users can ride into the lift car in a straight line and do not need to manoeuvre.
+
+@e32 68 Lift
+Q De deur moet een vrije doorgang van minimum 90|op de grond valt.
+S P9 n § 90 § cm § >= § § door of a lift
+S T382 q § met contactgevoelige randen (2D-gordijn), zodat ze niet wordt gesloten terwijl een persoon door de deur stapt of rijdt of op de grond valt
+C automatic sliding door; {bo}
+R own
+{Lr}
+E The door must have a clear passage of at least 90 cm and : - be of the automatic sliding door type ; - with contact-sensitive edges (2D curtain), so that it is not closed while a person is walking or riding through the door or falls on the floor.
+
+@e33 68 Lift
+Q Er moet een draairuimte met een diameter van 150 cm worden voorzien voor de liftdeur|wordt bediend.
+S P5 n § 150 § cm § >= § 150 cm § before a lift door on every floor, clear of any opening door
+C the list of the ten criteria says at least; {bo}
+R own
+{Lr}
+E A turning space with a diameter of 150 cm must be provided in front of the lift door, outside the reach of the opening door, and this on every floor that is served by the lift.
+
+@e34 69 Lift
+Q De nivellering moet gebeuren zonder opstap.|te overschrijden.
+S P112 q § De nivellering moet gebeuren zonder opstap
+C lift or lifting platform and its landing; {bo}
+R own
+{Lr}
+{Lw}
+E The levelling must take place without a step. If there is a difference in level here, people could trip or have problems getting over this obstacle.
+
+@e35 69 Lift
+Q De leuning moet aangebracht zijn op alle wanden|vloer bevinden.
+S P32 n § 90 § cm § = § 90 cm § upper edge, in a lift car
+S T134 q § De leuning moet aangebracht zijn op alle wanden die niet met een deur zij uitgerust
+C lift car; {bo}
+R own
+{Lw}
+E The handrail must be fitted on all walls that are not equipped with a door : - The upper edge must be at 90 cm above the floor.
+
+@e36 69 Lift
+Q Er moet een klapstoeltje aangebracht zijn in liften|40 cm breed hebben.
+S P115 n § 50 § cm § = § 50 cm § height above the floor
+S P115 n § 40 § cm § >= § 40 cm § depth and width
+S T052 q § Er moet een klapstoeltje aangebracht zijn in liften die meer dan 10 verdiepingen bedienen
+C folding seat in a lift that serves more than 10 floors; {bo}
+R own
+{Lw}
+E A folding seat must be fitted in lifts that serve more than 10 floors. The folding seat must be fitted at 50 cm above the floor and have a seat of at least 40 cm deep and 40 cm wide.
+
+@e37 69 Lift
+Q Op de parlofoon moeten visuele mededelingen|werd doorgestuurd.
+S T419 q § Op de parlofoon moeten visuele mededelingen verschijnen
+C emergency call in a lift; {bo}
+R own
+L DEAF b230 A-NOSOUND § n § Doven
+E Visual messages must appear on the intercom. Deaf people have no possibility at all of communicating with the outside world and need that written information to be able to check whether their request has been sent on.
+
+@e38 69 Lift
+Q De volledige spraaksynthese kondigt|deuren, …
+S T219 q § De volledige spraaksynthese kondigt de verdiepingen aan, evenals het openen en sluiten van de deuren
+C {bo}
+R own
+{Lb}
+E The full speech synthesis announces the floors, as well as the opening and closing of the doors, …
+
+@e39 69 Lift
+Q Een vertaling in brailleschrift van de knoppen|geplaatst.
+S T221 q § Een vertaling in brailleschrift van de knoppen moet voorzien zijn op de reeks die op de klassieke hoogte is geplaatst
+C lift with a second row of buttons; {bo}
+R own
+{Lb}
+E A translation in braille of the buttons must be provided on the set that is placed at the usual height.
+
+@e40 69 Lift
+Q De spiegel moet recht tegenover de deur|eventuele obstakels.
+S P102 n § 60 § cm § = § 60 cm § mirror facing the door of a lift; the upper edge at least 120 cm above the floor
+S T361 q § De spiegel moet recht tegenover de deur zijn aangebracht
+C lift car; {bo}
+R own
+{Lo}
+E The mirror must be fitted straight opposite the door, with the lower edge at 60 cm and the upper edge at at least 120 cm above the floor, so that wheelchair users can see the configuration of the space that they are entering, as well as any obstacles.
+
+@e41 69 Lift
+Q Geen sensorknoppen, met een diameter van 3 cm|uitgesprokener reliëf.
+S T479 q § Geen sensorknoppen, met een diameter van 3 cm
+S T471 q § Opschrift in grote letters en in reliëf
+C buttons of a lift, 80 to 90 cm high and at least 50 cm from an inside corner; {bo}
+R own
+{Lb}
+{Lv}
+E No touch-sensitive buttons, with a diameter of 3 cm - Illuminated outline and indications - Lettering in large letters and in relief - Lighting of the buttons that comes from the ceiling and not at the level of the buttons - A button 'Exit' with a more pronounced relief.
+
+@e42 70 Verticale plateaulift (hefplatform)
+Q De kooi moet een breedte hebben|niet te manoeuvreren.
+S P95 n § 110 § cm § >= § § width
+S P95 n § 140 § cm § >= § § depth
+C lifting platform that goes straight up; {bo}
+R own
+{Lr}
+E The car must have a width of at least 110 cm and a depth of at least 140 cm. In this way wheelchair users can ride into the car in a straight line and do not need to manoeuvre.
+
+@e43 70 Verticale plateaulift (hefplatform)
+Q Enkel toegestaan bij een renovatie.
+S T481 q § Enkel toegestaan bij een renovatie
+C lifting platform for a difference of level of at most 180 cm; {bo}
+R own
+{Lo}
+E Allowed only in a renovation.
+
+@h1 71 Sanitaire ruimte
+Q Die configuratie is immers niet wenselijk|minder mobiel is.
+S T009 q § het gebruik ervan is ingewikkeld en bijlange niet voor iedereen toegankelijk
+C the smallest toilet room for disabled people under the Brussels and Walloon planning rules, as the five associations judge it in 2017; the guide names no study
+R {rf}
+L MOB d465 A-REACH § c § verplicht om achterwaarts in de ruimte binnen te rijden § A wheelchair user finds no room to turn inside
+L - d420 A-SELFCARE § c § één kant van het lichaam verlamd of minder mobiel § A person paralysed on one side can move over from one side only
+H minimumuitrusting van de toiletten in de GSV en het CWATUPE § Die configuratie is immers niet wenselijk § standard § inferred
+E That configuration is not desirable, because its use is complicated and by no means accessible to everyone. Since no turning space is provided in the room, the user is forced to ride into the space backwards, which is certainly no easy manoeuvre. On the other hand, this configuration takes no account of the needs of the users of whom one side of the body is paralysed or less mobile.
+
+@h2 71 Sanitaire ruimte
+Q Er moet minstens 1 aangepaste sanitaire ruimte|hogere eenheid.
+S T072 q § Er moet minstens 1 aangepaste sanitaire ruimte zijn en 5% van het totale aantal
+C toilets, showers and bathrooms, counted for each group of them; 10 percent where the building mainly receives disabled or old people; the only one there must be adapted; {bo}
+R own
+{Lo}
+E There must be at least 1 adapted sanitary room and 5% of the total number, rounded up to the next unit.
+
+@h3 71 Sanitaire ruimte
+Q Bovendien moet er voor sommige zeer afhankelijke|met zich meebrengt.
+S T142 q § wat eveneens een bijkomende plaatsbehoefte met zich meebrengt
+C toilet, shower and bath rooms; {bo}
+R own
+{Lt}
+L COM § c § zeer afhankelijke personen § People who depend on another person and on a hoist need room for both
+E Moreover, for some very dependent persons another person must be present and/or they need additional assistive devices (e.g. a patient hoist), which also brings an additional need for space.
+
+@h4 72 Aangepaste toiletten
+Q Sommige personen geven de voorkeur|gewenste kant bevindt.
+S T444 q § Ze zullen een toilet enkel maar kunnen gebruiken als de transferruimte zich aan de door hen gewenste kant bevindt
+C toilet with room for a wheelchair on one side only; the guide names no study
+R {rf}
+{Lt}
+H toilet met transferruimte aan één kant § Ze zullen een toilet enkel maar kunnen gebruiken als de transferruimte zich aan de door hen gewenste kant bevindt § unnamed § unnamed
+E Some persons prefer one particular side for the transfer, which is a consequence of their physical limitations. They will be able to use a toilet only if the transfer space is on the side they want.
+
+@h5 72 Aangepaste toiletten
+Q ofwel een toilet dat aan weerszijden|andere rechts).
+S T433 q § de plaats van de transferruimte in de aangepaste toiletten afwisselen
+S T009 q § een toilet dat aan weerszijden van de toiletpot over een transferruimte beschikt
+C {bo}
+R own
+{Lt}
+E either a toilet that has a transfer space on both sides of the toilet bowl • or, if several adapted toilets are available, alternate the place of the transfer space in the adapted toilets (on the left in one toilet and on the right in the other).
+
+@h6 72 Aangepaste toiletten
+Q De volledige afgewerkte binnenafmetingen|220 x 220 cm bedragen.
+S P91 n § 220 § cm § >= § § each side, after finishing
+C toilet room for disabled people; {bo}
+R own
+{Lr}
+E The complete finished inner dimensions of the room must be at least 220 x 220 cm.
+
+@h7 72 Aangepaste toiletten
+Q De deur moet naar buiten opengaan.
+S T192 q § De deur moet naar buiten opengaan
+C toilet room for disabled people; shower rooms too, and ideally bathrooms, so that help can reach a person who has fallen without the door hurting them; {bo}
+R own
+{Lo}
+{Lw}
+E The door must open outwards.
+
+@h8 72 Aangepaste toiletten
+Q Minimum 110 cm, aan weerszijden van de as|minimum 130 cm.
+S P48 n § 110 § cm § >= § § width beside a toilet, from its middle line, on both sides or on one
+S P48 n § 130 § cm § >= § § depth beside a toilet
+C room for moving over from a wheelchair, free of every obstacle; the width of one of them lies in line with the door; {bo}
+R own
+{Lt}
+{Lr}
+E At least 110 cm, on both sides of the axis of the toilet bowl (if there are two transfer spaces) or on a single side (if there is only one transfer space), must remain free of every obstacle and/or fitting over a depth of at least 130 cm.
+
+@h9 72 Aangepaste toiletten
+Q Zijn as moet zich op minimum 50 cm|inrichtingselement bevinden.
+S P141 n § 50 § cm § >= § § or from any other fitting
+C washbasin in a toilet, shower or bath room; {bo}
+R own
+{Lr}
+E Its axis must be at least 50 cm from every wall or from every other fitting.
+
+@h10 72 Aangepaste toiletten
+Q De wanden moeten eventueel versterkt|door de transfers..
+S T270 q § De wanden moeten eventueel versterkt zijn ter hoogte van de bevestigingen
+C toilet, shower and bath rooms; {bo}
+R own
+{Lt}
+E The walls must if necessary be reinforced at the height of the fixings of the various fittings. To be able to withstand the loads exerted by the transfers..
+
+@h11 74 Doucheruimte
+Q Daardoor kan er in geval van nood hulp|kan worden bereikt.
+S T192 q § zonder dat men bij het openen van de deur het risico loopt de persoon te verwonden aan wie hulp wordt geboden
+S T417 q § een alarmsysteem voorzien is dat vanaf de vloer kan worden bereikt
+C shower room whose door opens outwards and can be unlocked from outside; toilets and bathrooms for the same reason; {bo}
+R own
+{Lw}
+{Lo}
+E This makes it possible to give help in an emergency (fall, feeling unwell,…) without running the risk, when opening the door, of injuring the person who is being helped. This is also the reason why it is necessary to be able to unlock the door from the outside and why an alarm system is provided that can be reached from the floor.
+
+@h12 75 Doucheruimte
+Q op minimum 135 cm van de as van het douchezitje
+S P48 n § 135 § cm § >= § § width beside a shower seat, from its middle line, for moving over from a wheelchair; depth at least 130 cm
+C the text of page 73 prints 35 cm, pages 75 and 137 say 135 cm, the sheet on seats 125 cm and one list 145 cm; {bo}
+R own
+{Lt}
+{Lr}
+E at least 135 cm from the axis of the shower seat
+
+@h13 74 Doucheruimte
+Q De douche moet gelijkvloers zijn|2% bedragen.
+S T189 q § De douche moet gelijkvloers zijn (geen trede noch opstap)
+S P111 n § 2 § % § <= § § shower floor, for the water to run off, in one direction only
+C {bo}
+R own
+{Lr}
+{Lw}
+E The shower must be level with the floor (no step or raised edge) and the slope necessary for draining the water may not be more than 2%.
+
+@h14 76 Badkamer
+Q In de instellingen (ongeacht hun functie)|kenmerken beantwoordt.
+S T072 q § In de instellingen (ongeacht hun functie) die over meer dan 50 kamers beschikken, moet minstens één aparte en gemeenschappelijke badkamer worden ingericht
+C {bo}
+R own
+{Lt}
+E In the institutions (whatever their function) that have more than 50 rooms, at least one separate and shared bathroom must be fitted out that meets the characteristics below.
+
+@h15 76 Badkamer
+Q De badkuip moet minimum 70 cm breed|minimum 90 cm breed bevinden.
+S P48 n § 90 § cm § >= § § width along the whole length of a bath
+S T557 q § De badkuip moet minimum 70 cm breed zijn
+C bathroom for disabled people; {bo}
+R own
+{Lt}
+{Lr}
+E The bath must be at least 70 cm wide, and over its whole length there must be an access space at least 90 cm wide.
+
+@h16 76 Badkamer
+Q In het verlengde van een van de uiteinden|draairuimte aansluit.
+S T445 q § een transfervlak van minimum 60 cm lang en 70 cm breed
+C end of a bath, on which a person moves over from a wheelchair, level with the rim at 50 cm (page 139); {bo}
+R own
+{Lt}
+E In line with one of the ends of the bath there must be a transfer surface at least 60 cm long and 70 cm wide, to which a turning space connects.
+
+@h17 78 Hygiëneruimte
+Q Om dit publiek de kans te bieden|worden gesteld.
+S T058 q § is het dus absoluut noodzakelijk dat hygiëneruimten ter beschikking worden gesteld
+C room where adults can be changed lying down, wherever people may stay for four hours or more: schools, shopping centres, trade fairs, parks, large stations, motorway stops, hospitals; {bo}
+R own
+L - b620 A-SELFCARE § c § incontinentieproblemen § The room is for adults who are incontinent
+L MOB d420 § c § motorische handicap § Some of them must lie down to be changed, often with one or two helpers
+L COM § c § één of twee helpers § Some people depend on helpers to be changed
+E To give this public the chance to take part in activities that last longer than a few hours and to participate in the life of society, it is thus absolutely necessary that hygiene rooms are made available.
+
+@h18 78 Hygiëneruimte
+Q Verschonen kan dus niet gewoon|rolstoelgebruikers.
+S T009 q § niet gewoon in een toilethokje gebeuren, zelfs niet wanneer dit aangepast is voor rolstoelgebruikers
+C adults who must lie down to be changed, often by one or two helpers; the guide names no study
+R {rf}
+L MOB d530 A-SELFCARE § c § motorische handicap § They must lie down to be changed
+L COM § c § één of twee helpers § Some people depend on helpers to be changed
+H toilethokje aangepast voor rolstoelgebruikers § Verschonen kan dus niet gewoon in een toilethokje gebeuren, zelfs niet wanneer dit aangepast is voor rolstoelgebruikers § unnamed § unnamed
+E Changing therefore cannot simply be done in a toilet cubicle, not even when this is adapted for wheelchair users.
+
+@h19 79 Hygiëneruimte
+Q Minstens 1 ruimte waar de rolstoel|minstens 130 cm.
+S P48 n § 90 § cm § >= § § width
+S P48 n § 130 § cm § >= § 130 cm § length
+C place for the empty wheelchair by the changing bench, at its head or within arm's reach, so that helpers have room; {bo}
+R own
+{Lt}
+E At least 1 space where the wheelchair can be placed, ideally at the head end of the changing table or at least within arm's reach of that table. That space must have a width of at least 90 cm and a length of at least 130 cm.
+
+@h20 79 Hygiëneruimte
+Q Een omkleedtafel van minstens 60 cm op 180 cm|90/200 cm).
+S P133 n § 60 § cm § >= § 60 cm § width; ideally 90 cm
+S P133 n § 180 § cm § >= § 180 cm § length; ideally 200 cm
+C changing bench for adults; {bo}
+R own
+{Lt}
+E A changing table of at least 60 cm by 180 cm (ideally 90/200 cm).
+
+@h21 79 Hygiëneruimte
+Q Een verwarmd lokaal (ideaal is|verstoord is.
+S T063 q § Een verwarmd lokaal (ideaal is tussen 20 en 24°)
+C room where adults are changed; {bo}
+R own
+L MOB - A-SELFCARE § c § temperatuurregeling van het lichaam verstoord § Many who use the room cannot keep their body warm
+E A heated room (ideal is between 20 and 24°). To avoid persons catching cold, since the time for changing can be fairly long and many users have a disturbed regulation of body temperature.
+
+@h22 80 Hygiëneruimte
+Q Daarnaast is het op sommige plaatsen|aan te brengen.
+S T474 q § ten zeerste aanbevolen om een transferrail aan te brengen
+C room where adults are changed, in places where disabled people live and in health care; {bo}
+R own
+{Lt}
+E In addition, in some places where persons with a disability stay and in health care institutions it is most strongly recommended to fit a transfer rail.
+
+@i1 83 Onthaalzone
+Q Elke zone waarin zich loketten bevinden|openingsuren geopend zijn.
+S T226 q § moet uitgerust zijn met minstens één aangepast loket
+C 10 percent of the counters where there are several, open the whole day, near the entrance door; {bo}
+R own
+{Lo}
+E Every area in which there are counters must be equipped with at least one adapted counter. If several counters are available, 10% of them must be adapted. To give persons with a disability access to those counters at every moment of the day, they must preferably be open during the full opening hours.
+
+@i2 83 Onthaalzone
+Q minimum 60 cm diep en minimum 85 cm breed.|kan invullen …
+S P47 n § 60 § cm § >= § § under a counter
+S P60 n § 85 § cm § >= § § under a counter
+C free of obstacles, so that a person in a wheelchair faces the person they speak to and can write; {bo}
+R own
+{Lr}
+E at least 60 cm deep and at least 85 cm wide. Thanks to those dimensions, an obstacle-free accessible space can be provided under the counter, so that the disabled person can take a place straight opposite the person they are talking to and if necessary can also fill in documents …
+
+@i3 84 Wachtzaal
+Q Waar er vaste zitplaatsen zijn voorzien|door meubilair.
+S T364 q § minstens één ruimte worden voorzien voor rolstoelgebruikers en moeten 5% van het totale aantal vaste zitplaatsen (afgerond naar de hogere eenheid) aangepast zijn
+C waiting room; the space is 90 by 130 cm, stands among the other seats and is always kept free; {bo}
+R own
+L MOB d465 A-REACH § n § rolstoelgebruikers
+E Where fixed seats are provided, at least one space must be provided for wheelchair users and 5% of the total number of fixed seats (rounded up to the next unit) must be adapted. These must be in the same place as the other available seats. Moreover, that place must be kept free at all times and may not be obstructed by furniture.
+
+@i4 85 Kantoor / vergaderzaal
+Q Een vrije ruimte rond het meubilair|beschikbare functies.
+S P4 n § 120 § cm § >= § § way round the furniture in an office, meeting room or restaurant; the list of the ten criteria gives 90 cm round furniture (p. 39)
+C {bo}
+R own
+{Lr}
+{Lw}
+E A free space around the furniture, with a width of at least 120 cm, is necessary and must always be completely free of obstacles, so that wheelchair users and persons with a walking aid can move about in the room and have access to the various functions available.
+
+@i5 85 Kantoor / vergaderzaal
+Q In een vergaderzaal die bedoeld is|auditieve beperking.
+S T306 q § de voorkeur worden gegeven aan een ronde of ovale tafel
+C meeting room for more than four people; {bo}
+R own
+L DEAF d350 A-NOSOUND § n § personen met een auditieve beperking
+E In a meeting room intended for more than 4 persons, preference must be given to a round or oval table. Such a table makes communication easier for persons with a hearing impairment.
+
+@i6 86 Opvangruimte voor assistentiehonden
+Q bepaalt dat assistentiehonden toegang kunnen|voor het publiek.
+S T075 q § bepaalt dat assistentiehonden toegang kunnen krijgen tot alle plaatsen die openstaan voor het publiek
+C Belgian law on assistance dogs, as the guide reports it in 2017 without naming the law
+R f § ca § - § Wetgevend kader over assistentiehonden (not named) § su § nd
+L BLIND b210 § c § personen met een visuele handicap § Guide dogs are the best known of these dogs
+L MOB d465 § c § personen met een motorische handicap § Dogs help them to move about and to work things
+E lays down that assistance dogs can be given access to all places that are open to the public.
+
+@i7 86 Opvangruimte voor assistentiehonden
+Q Hij moet dan ook tegen alle risico’s|worden beschermd.
+S N:dog q § Hij moet dan ook tegen alle risico’s van letsels en/of ongehoorzaamheid worden beschermd
+C assistance dog that may not go everywhere with its person, as in a swimming pool or X-ray room, or that must stay long where it cannot go out, as in an airport; {bo}
+R own
+L BLIND b210 § c § personen met een visuele handicap § Guide dogs are the best known of these dogs
+L MOB d465 § c § personen met een motorische handicap § Dogs help them to move about and to work things
+E It must therefore be protected against all risks of injury and/or disobedience.
+
+@i8 86 Opvangruimte voor assistentiehonden
+Q Er worden opvangboxen ter beschikking|voorzien zijn van een slot.
+S N:dog q § Die moeten minstens 125 cm diep, 75 cm breed en 80 cm hoog zijn
+C box for an assistance dog that waits a short time without its person; {bo}
+R own
+L BLIND b210 § c § personen met een visuele handicap § Guide dogs are the best known of these dogs
+L MOB d465 § c § personen met een motorische handicap § Dogs help them to move about and to work things
+E Boxes are made available. They must be at least 125 cm deep, 75 cm wide and 80 cm high. If the box is in a space that is accessible to the public, it must be fitted with a lock.
+
+@i9 87 Opvangruimte voor assistentiehonden
+Q Er moet een beveiligde ruimte van ongeveer|buiten.
+S T517 q § een beveiligde ruimte van ongeveer 3 meter op 4
+C place where an assistance dog that stays long can relieve itself: fenced to at least 120 cm, floor that can be washed, tap and closed bin, on an accessible way; {bo}
+R own
+L BLIND b210 § c § personen met een visuele handicap § Guide dogs are the best known of these dogs
+L MOB d465 § c § personen met een motorische handicap § Dogs help them to move about and to work things
+E A secured space of about 3 metres by 4 must be provided. Ideally that space is outdoors.
+
+@i10 89 Restauratiezaal
+Q Waar zitplaatsen zijn voorzien, moet minstens 1|toegankelijk zijn.
+S T444 q § moet minstens 1 tafel toegankelijk zijn voor rolstoelgebruikers
+C dining room; 5 percent of the places, 10 percent where the building mainly receives disabled or old people; {bo}
+R own
+L MOB d465 A-REACH § n § rolstoelgebruikers
+E Where seats are provided, at least 1 table must be accessible for wheelchair users : - For buildings whose main function is not the reception of persons with a disability, 5% of the total number of available places (rounded up to the next unit) must be accessible.
+
+@i11 90 Zaal met trappen
+Q Waar zitplaatsen zijn voorzien|te vergemakkelijken.
+S T364 q § minstens 1 plaats worden voorbehouden voor een rolstoelgebruiker en 5% van het totale aantal zitplaatsen
+S T556 q § uitgerust zijn met een opklapbare armsteun
+C hall with stepped rows, such as a cinema or lecture hall; in every zone; {bo}
+R own
+{Lt}
+{Lo}
+E Where seats are provided, at least 1 place must be reserved for a wheelchair user, and 5% of the total number of seats must be accessible. To make the transfer possible, the seat beside the reserved place must be fitted with a folding armrest to make that person's transfer easier.
+
+@i12 90 Zaal met trappen
+Q moet nabij een toegang en de nooduitgang|ooghoogte bevindt.
+S T482 q § moet zo geplaatst zijn dat de persoon met een handicap niet constant omhoog moet kijken en dat het scherm zich op ooghoogte bevindt
+C place for a wheelchair, 90 by 130 cm, in a hall with stepped rows, near an entrance and the emergency exit; {bo}
+R own
+{Lo}
+E must be near an entrance and the emergency exit. - must be placed in such a way that the person with a disability does not constantly have to look up and that the screen is at eye level.
+
+@i13 91 Kleedruimte / paskamer
+Q Waar kleedruimten zijn voorzien, moet er|aangepast zijn;
+S T565 q § moet er minstens 1 aangepaste kleedruimte beschikbaar zijn
+C changing rooms and fitting rooms; 5 percent of them, 10 percent where the building mainly receives disabled or old people; {bo}
+R own
+{Lt}
+E Where changing rooms are provided, at least 1 adapted changing room must be available : - For buildings whose main function is not the reception of persons with a disability, 5% of the total number of available changing rooms (rounded up to the next unit) must be adapted;
+
+@i14 91 Kleedruimte / paskamer
+Q Het zitje moet opklapbaar zijn|50 cm diep.
+S P115 n § 40 § cm § >= § § width of a folding seat
+S P115 n § 50 § cm § = § 50 cm § depth of a folding seat, as deep as that of a wheelchair
+C changing or fitting room, and shower (page 145); deeper seats need a backrest; {bo}
+R own
+{Lt}
+E The seat must be foldable and at least 40 cm wide and 50 cm deep.
+
+@i15 92 Kamer
+Q Waar kamers zijn voorzien, moet er|aangepast zijn ;
+S T455 q § moet er minstens 1 kamer zijn aangepast
+C hotel or other building with bedrooms; 5 percent of them, 10 percent where the building mainly receives disabled or old people; an adapted toilet and bathroom right beside the room; {bo}
+R own
+{Lo}
+E Where rooms are provided, at least 1 room must be adapted : - For buildings whose main function is not the reception of persons with a disability, 5% of the total number of available rooms (rounded up to the next unit) must be adapted ;
+
+@i16 93 Keuken
+Q Alle bedieningselementen van de keuken|zijn geplaatst.
+S P26 n § 50 § cm § <= § § controls at a worktop, from its front edge
+C kitchen; {bo}
+R own
+{Lh}
+E All controls of the kitchen that are on the worktop (knobs, handles, switches…) must be placed at a depth of at most 50 cm.
+
+@i17 94 Handelszaak / winkel
+Q Waar kassa’s voorzien zijn|aangepast zijn.
+S T226 q § moet er minstens 1 kassa met een brede doorgang beschikbaar zijn
+C shop; 5 percent of the tills; {bo}
+R own
+{Lo}
+E Where tills are provided, at least 1 till with a wide passage must be available, and 5 % (rounded up to the next unit) of the total number of tills must be adapted.
+
+@i18 94 Handelszaak / winkel
+Q Een vrije doorgangsbreedte van minimum 120 cm|kassa bevindt.
+S P4 n § 120 § cm § >= § § at the till of a shop, only where the payment terminal is at its far end
+C the other ways in the shop, between the shelves too, have 150 cm; {bo}
+R own
+{Lr}
+E A clear passage width of at least 120 cm must be provided at the till. That minimum width is enough, however, only for an arrangement in which the payment terminal is at the end of the till.
+
+@j1 95 Evacuatie
+Q Aangezien de liften in vele gebouwen|worden voorzien.
+S T554 q § met branddeuren beveiligde wachtzones worden voorzien
+S T549 q § Daarom moeten er “brandweerliften”
+C for people who cannot use the stairs when lifts are out of use in a fire; {bo}
+R own
+{Lo}
+{Lw}
+E Since in many buildings the lifts may not be used in an evacuation because of fire, it is important to provide alternatives to evacuate or bring to safety persons who cannot use the stairs. Therefore 'firefighters' lifts' and waiting areas secured with fire doors must be provided.
+
+@j2 96 Vluchtzone
+Q Er moet minstens één vluchtzone|elke verdieping.
+S T554 q § Er moet minstens één vluchtzone of beveiligd lokaal worden voorzien op elke verdieping
+C not needed in a building on ground level with enough accessible emergency exits, or where every level has its own way out; near an emergency stair or firefighters' lift, safe from smoke, flames and heat; {bo}
+R own
+{Lo}
+{Lw}
+E At least one refuge area or secured room must be provided on every floor.
+
+@j3 96 Vluchtzone
+Q Er moet een ruimte van 90 cm x 130 cm|niveau aanwezig zijn.
+S P48 n § 90 § cm § >= § 90 cm § width
+S P48 n § 130 § cm § >= § 130 cm § length
+C place for a wheelchair in a refuge area, one more for every 50 people on the floor, off the walking route and clear of doors; {bo}
+R own
+{Lo}
+E There must be a space of 90 cm x 130 cm that lies outside the walking route and outside the reach of opening doors. Depending on the size of the building and the number of wheelchair users received here, the refuge area must be looked at again and an additional space of 90 cm x 130 cm must be provided for every 50 persons who are present on the level concerned.

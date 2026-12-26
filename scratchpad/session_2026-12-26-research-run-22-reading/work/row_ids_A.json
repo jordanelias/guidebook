@@ -1,0 +1,1166 @@
+{
+"a1": {
+"extraction_id": 7599,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 25995,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 25996,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 25997,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "do not consistently require accessible emergency alerting for people who cannot rely on audible alarms",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+947
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a2": {
+"extraction_id": 7600,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 25998,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 25999,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26000,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "do not mandate universal inclusion of visual or vibrating alerts across residential and public environments",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+948
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a3": {
+"extraction_id": 7601,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 26001,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26002,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26003,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "people who cannot hear alarms remain at substantially greater risk during fires and life-threatening emergencies",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+949
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a4": {
+"extraction_id": 7602,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 26004,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26005,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26006,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "all emergency alerting systems include audio, visual, and vibrating notification options, appropriate to the occupancy and risk level of the space",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a4.DEAFBLIND": {
+"link_id": 26007,
+"extraction_id": 7602,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a4.A-TACTILE": {
+"link_id": 26008,
+"extraction_id": 7602,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a5": {
+"extraction_id": 7603,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 26009,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26010,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26011,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "do not consistently require visual or vibrating alerts in most residential settings",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+950
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a6": {
+"extraction_id": 7604,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 26012,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26013,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26014,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "these provisions are limited and not universally applied",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+951
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a7": {
+"extraction_id": 7605,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 26015,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26016,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26017,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "does not require integrated visual or vibrating features",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+952
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a8": {
+"extraction_id": 7606,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 26018,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26019,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26020,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Emergency alert systems that rely solely on sound disproportionately endanger those who cannot hear",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+953
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a9.1": {
+"extraction_id": 7607,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-026",
+"lens": [
+{
+"link_id": 26021,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26022,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26023,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Vibrating or tactile alerts (where appropriate, especially in sleeping areas)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a9.1.DEAFBLIND": {
+"link_id": 26024,
+"extraction_id": 7607,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a9.1.A-TACTILE": {
+"link_id": 26025,
+"extraction_id": 7607,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a9.2": {
+"extraction_id": 7608,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 26026,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26027,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26028,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Visual alarm signals (e.g., strobes)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a9.2.DEAFBLIND": {
+"link_id": 26029,
+"extraction_id": 7608,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a9.2.A-TACTILE": {
+"link_id": 26030,
+"extraction_id": 7608,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a10.1": {
+"extraction_id": 7609,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 26031,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26032,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26033,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "All new multi-unit residential buildings",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a10.1.DEAFBLIND": {
+"link_id": 26034,
+"extraction_id": 7609,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a10.1.A-TACTILE": {
+"link_id": 26035,
+"extraction_id": 7609,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a10.2": {
+"extraction_id": 7610,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 26036,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26037,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26038,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "All new public buildings and facilities",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"a10.2.DEAFBLIND": {
+"link_id": 26039,
+"extraction_id": 7610,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a10.2.A-TACTILE": {
+"link_id": 26040,
+"extraction_id": 7610,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a10.3": {
+"extraction_id": 7611,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-026",
+"lens": [
+{
+"link_id": 26041,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26042,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26043,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Sleeping areas where occupants may disconnect hearing devices overnight",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a10.3.DEAFBLIND": {
+"link_id": 26044,
+"extraction_id": 7611,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a10.3.A-TACTILE": {
+"link_id": 26045,
+"extraction_id": 7611,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a11.1": {
+"extraction_id": 7612,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 26046,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26047,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26048,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Residential smoke alarms incorporate visual and/or vibrating capability",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"a11.1.DEAFBLIND": {
+"link_id": 26049,
+"extraction_id": 7612,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a11.1.A-TACTILE": {
+"link_id": 26050,
+"extraction_id": 7612,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a11.2": {
+"extraction_id": 7613,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-026",
+"lens": [
+{
+"link_id": 26051,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26052,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26053,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Integrated systems require interconnected strobe/vibration devices meeting CAN/ULC-S526",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a11.2.DEAFBLIND": {
+"link_id": 26054,
+"extraction_id": 7613,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a11.2.A-TACTILE": {
+"link_id": 26055,
+"extraction_id": 7613,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a12": {
+"extraction_id": 7614,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 26056,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26057,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26058,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "requirements for visual/vibrating alarms during major renovations or alterations",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"a13": {
+"extraction_id": 7615,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 26059,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26060,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26061,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "financial support is needed to modify homes not equipped with life-saving equipment at the present time",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"a14": {
+"extraction_id": 7616,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 26062,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26063,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26064,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Providing only audible signals places DDDBHHD+ individuals at disproportionate risk",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+954
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a14.DEAFBLIND": {
+"link_id": 26065,
+"extraction_id": 7616,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a14.A-TACTILE": {
+"link_id": 26066,
+"extraction_id": 7616,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a15": {
+"extraction_id": 7622,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 26101,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26102,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26103,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Any building intended to serve or accommodate people who may not receive audible alerts",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"a15.DEAFBLIND": {
+"link_id": 26104,
+"extraction_id": 7622,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a15.A-TACTILE": {
+"link_id": 26105,
+"extraction_id": 7622,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"a16": {
+"extraction_id": 7623,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 26106,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26107,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26108,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "introduced requirements for visual fire alarms in certain multi-unit residential buildings in 2015",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"a17": {
+"extraction_id": 7624,
+"ref_id": "REF-01241",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 26109,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26110,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26111,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "this standard is not uniformly referenced in federal or provincial codes for residential environments",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+956
+],
+"siblings_for_this_subject": 12,
+"dry_run": false
+}
+}

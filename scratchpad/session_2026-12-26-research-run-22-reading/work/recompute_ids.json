@@ -1,0 +1,122 @@
+{
+"rs18": {
+"specification_id": 18,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs19": {
+"specification_id": 19,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs20": {
+"specification_id": 20,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs21": {
+"specification_id": 21,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs22": {
+"specification_id": 22,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs23": {
+"specification_id": 23,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs24": {
+"specification_id": 24,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs25": {
+"specification_id": 25,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs26": {
+"specification_id": 26,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs27": {
+"specification_id": 27,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs28": {
+"specification_id": 28,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"t87": {
+"extraction_id": 87,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"r87": {
+"extraction_id": 87,
+"field": "root_ref_id",
+"old": "REF-01021",
+"new": "REF-01043",
+"changed": true,
+"dry_run": false
+},
+"t88": {
+"extraction_id": 88,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"r88": {
+"extraction_id": 88,
+"field": "root_ref_id",
+"old": "REF-01021",
+"new": "REF-01043",
+"changed": true,
+"dry_run": false
+}
+}

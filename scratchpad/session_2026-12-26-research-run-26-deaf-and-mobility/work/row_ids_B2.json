@@ -1,0 +1,94 @@
+{
+"c1": {
+"extraction_id": 8414,
+"ref_id": "REF-01250",
+"parameter_id": 107,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 28589,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 28590,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 28591,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "numerical",
+"claimed_value": "4.17",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+1064
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"c2": {
+"extraction_id": 8415,
+"ref_id": "REF-01250",
+"parameter_id": 107,
+"provision_term_id": null,
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "1.48",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"c3": {
+"extraction_id": 8416,
+"ref_id": "REF-01250",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 28592,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 28593,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 28594,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "the presence of reverberation may exacerbate the effect of hearing loss on speech perception in noise",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1065
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+}
+}

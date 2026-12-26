@@ -1,0 +1,922 @@
+@k1 102 Deur
+Q Deur waarvan de kleur contrasteert met die|gemakkelijk kunnen lokaliseren.
+S T465 q § deurblad contrasteert met het deurkozijn, de wand en het beslag
+C {bo}
+R own
+L BLIND b210 § n § personen met een visuele beperking
+E Door whose colour contrasts with that of the direct surroundings (door leaf contrasts with the door frame, the wall and the fittings) according to the standards of the sheet 'Signs»; so that persons with a visual impairment can easily locate it.
+
+@k2 102 Deur
+Q Weerstand tussen 3 kg en 5 kg maximum|aanwezig is)..
+S P6 q § Weerstand tussen 3 kg en 5 kg maximum
+C door opened by hand, for people with weak arms; the weight of the leaf and a door closer count too; given in kilograms, not newtons; {bo}
+R own
+L MOB d445 A-PRECISION § n § personen die minder kracht in de armen hebben
+E Resistance between 3 kg and 5 kg at most, so that persons who have less strength in their arms have no problems pushing or pulling the door open (beware of the effect of the weight of the door and for the door closer, if there is one)..
+
+@k3 102 Deur
+Q Indien er een terugtrekveer aangebracht is|rijden.
+S P100 n § 6 § s § >= § 6 sec § door with a spring that closes it; the text asks for a delay of 6 seconds
+C {bo}
+R own
+L MOB d460 A-TIME § c § personen met beperkte mobiliteit § They need time to walk or ride through
+E If a return spring has been fitted, the return of the door must have a delay of 6 sec. This gives persons with reduced mobility the time to walk or ride through the door.
+
+@k4 102 Deur
+Q Moet in open stand kunnen blijven staan|looprek gebruiken)
+S T560 q § Moet in open stand kunnen blijven staan
+C door opened by hand; {bo}
+R own
+L MOB d465 A-REACH § n § rolstoelgebruikers
+L - d450 § n § krukken, een wandelstok of een looprek
+E Must be able to stay in the open position, so that persons with reduced mobility are not obliged to hold the door open while they walk or ride through it (more in particular for wheelchair users, persons who use crutches, a walking stick or a walking frame)
+
+@k5 102 Deur
+Q De scharnieren moeten een opening|kunnen rijden).
+S T406 q § een opening van minimum 90°, en idealiter 180°
+C {bo}
+R own
+{Lo}
+E The hinges must allow an opening of at least 90°, and ideally 180° (to ensure the largest possible clear passage and to make sure that persons can ride through the door in a straight line).
+
+@k6 102 Deur
+Q Een volledig automatische deur|die moeilijk stappen.
+S T130 q § Een volledig automatische deur (met een aanwezigheidsdetector) is te verkiezen boven een halfautomatische deur (met een drukknop)
+C {bo}
+R own
+L MOB d450 § n § mensen die moeilijk stappen
+L ID b117 A-PLAIN § n § mensen met een verstandelijke beperking
+E A fully automatic door (with a presence detector) is to be preferred to a semi-automatic door (with a push button); A partly automatic door will be more difficult for people with an intellectual disability and for people who walk with difficulty.
+
+@k7 102 Deur
+Q Het automatiseringssysteem moet een vertraging|rijden.
+S P76 n § 6 § s § >= § 6 sec § automatic door; the summary list says at least
+C {bo}
+R own
+L MOB d460 A-TIME § c § personen met beperkte mobiliteit § They need time to walk or ride through
+E The automation system must have a delay of 6 sec. This gives persons with reduced mobility the time to walk or ride through the door.
+
+@k8 102 Deur
+Q De aanwezigheidsdetector moet zo zijn geplaatst|bereik is)
+S T133 q § het detectieveld voldoende groot is om een zittende of rechtstaande persoon te detecteren
+C automatic door; it must be fully open before the person is within its reach; {bo}
+R own
+{Lo}
+L LPA - A-SIZE § c § zittende § A sensor set for tall standing people misses a short person
+E The presence detector must be placed in such a way that the detection field is large enough to detect a seated or standing person (the door must be fully open before the person is within its reach)
+
+@k10 103 Deur
+Q In kantoren en vergaderzalen moeten de deuren|binnenkomen.
+S T149 q § moeten de deuren helemaal of gedeeltelijk van glas zijn
+C {bo}
+R own
+L DEAF b230 A-NOSOUND § n § persoon met een gehoorbeperking
+E In offices and meeting rooms the doors must be wholly or partly of glass. A person with a hearing impairment who is in their office can thus be made aware that someone has arrived and make a sign to them that they may come in.
+
+@k11 103 Deur
+Q De deur moet visueel beveiligd zijn|rechtstaande personen)
+S P37 n § 7 § cm § = § 7 cm § each of at least three bands
+S P38 n § 10 § cm § = § 10 cm § first band, at the eye level of an assistance dog and of people who look at the ground
+S P38 r § 85 to 100 § cm § between § tussen 85 cm en 100 cm § second band, at the eye level of a wheelchair user or a child
+S P38 r § 140 to 160 § cm § between § tussen 140 cm en 160 cm § third band, at the eye level of people who stand
+S T253 q § minimum 3 contrasterende gekleurde stroken van 7 cm breed
+C glass door; another large pane has at least one band, at 140 to 160 cm (page 104); {bo}
+R own
+{Lv}
+E The door must be visually safeguarded by at least 3 contrasting coloured strips 7 cm wide according to the standards of the sheet 'Signs' (so that everyone notices the door) : - the first strip is fitted at a height of 10 cm (the eye level of assistance dogs and of persons who look at the ground) - the second between 85 cm and 100 cm (the eye level of a wheelchair user or a child) - and the third between 140 cm and 160 cm (the eye level of standing persons)
+
+@k12 103 Deur
+Q Door 2 deurraampjes|achter de deur bevindt.
+S T149 q § 2 deurraampjes op 2 verschillende hoogten
+C windows in a door, at 85 to 100 cm and at 140 to 160 cm; {bo}
+R own
+{Ld}
+L MOB d465 § n § rolstoelgebruikers
+L LPA - A-SIZE § n § personen met een kleine gestalte
+E By providing 2 door windows at 2 different heights (h 85-100 cm / h 140-160 cm), wheelchair users, children, persons of small stature and standing persons can see who is behind the door.
+
+@k13 103 Deur
+Q Ze zijn daarentegen wel moeilijker te bedienen|beperkter.
+S T250 q § vereisen een grotere motoriek van de bovenste ledematen
+C sliding doors; the handle also narrows the opening; the guide names no study
+R {rf}
+L LMB d445 A-PRECISION § n § motoriek van de bovenste ledematen
+H schuifdeuren § Ze zijn daarentegen wel moeilijker te bedienen, want ze vereisen een grotere motoriek van de bovenste ledematen § unnamed § unnamed
+E On the other hand they are harder to operate, because they demand greater motor ability of the upper limbs. Because of the space taken up by the handle, the clear passage is also more limited.
+
+@k14 103 Deur
+Q Hierdoor kan een deur open blijven staan|bediend.
+S T310 q § Hierdoor kan een deur open blijven staan en wordt ze alleen bij brand losgelaten en gesloten
+C magnetic holder on fire doors in busy corridors; {bo}
+R own
+{Lo}
+L - - A-EFFORT § c § aangezien die deuren niet hoeven te worden bediend § A door that stands open costs no strength
+E This allows a door to stay open, and it is released and closed only in case of fire. This is often the case with doors in corridors (fire doors) that stay open to make the circulation of persons easier in areas where there is a large flow of people. This system is of benefit to all persons with reduced mobility, since those doors do not have to be operated.
+
+@k15 103 Deur
+Q Met deze deuren kunnen PBM’s niet in een rechte lijn|waarneming van de ruimte.
+S T129 q § Met deze deuren kunnen PBM’s niet in een rechte lijn door de deur passeren, de ruimte is er beperkt
+C revolving doors; the guide names no study
+R {rf}
+L MOB d465 A-REACH § c § PBM’s § The guide uses the letters for people with reduced mobility, wheelchair users first
+L BLIND b210 A-NOSIGHT § n § slechtzienden
+L - - A-TIME § n § welbepaalde opgelegde snelheid
+H draaideur § Bovendien verliezen slechtzienden er hun herkenningspunten en hun waarneming van de ruimte § unnamed § unnamed
+E With these doors persons with reduced mobility cannot pass through the door in a straight line, the space in them is limited and one must go through the door at a certain imposed speed. Moreover, people with low vision lose their landmarks and their perception of the space in them.
+
+@k16 103 Deur
+Q Draaikruisdeuren of tourniquets zijn verboden|krukken,…)
+S T136 q § Draaikruisdeuren of tourniquets zijn verboden
+C {bo}
+R own
+L MOB d465 A-REACH § n § rolstoel
+L - d450 A-EFFORT § n § looprek, een wandelstok, krukken
+E Turnstile doors or turnstiles are prohibited : They require force to be exerted with the arms while at the same time moving forward (which is impossible with a wheelchair, a walking frame, a walking stick, crutches,…)
+
+@l1 104 Raam en venster
+Q maximum 80 cm, zodat rolstoelgebruikers|(gebarentaal).
+S P63 n § 80 § cm § <= § § wall below a window
+S T316 q § maximum 80 cm, zodat rolstoelgebruikers en personen met een kleine gestalte nog door het venster kunnen kijken
+C {bo}
+R own
+L MOB d465 § n § rolstoelgebruikers
+L LPA - A-SIZE § n § personen met een kleine gestalte
+L DEAF b230 § n § dove personen
+E at most 80 cm, so that wheelchair users and persons of small stature can still look through the window. That height also ensures that deaf persons can communicate more easily (sign language).
+
+@l2 104 Raam en venster
+Q De openingsinrichtingen van de vensters moeten|bedieningsschakelaars,…)
+S P25 r § 90 to 130 § cm § between § tussen 90 cm en 130 cm § window handle, shutter crank or strap, switch of a blind
+C at least 50 cm from an inside corner; not for high windows whose handle is above 180 cm; {bo}
+R own
+{Lh}
+E The opening devices of the windows must be between 90 cm and 130 cm above the floor level (handle, control of a shutter, electric control switches,…)
+
+@l3 104 Raam en venster
+Q De sponning mag niet hoger zijn dan 25 cm|deze radiator inneemt.
+S P26 n § 25 § cm § <= § § recess of a window before the handle; a radiator below it counts too
+C at least one window in each room, with a turning space before it; {bo}
+R own
+{Lh}
+E The recess may not be higher than 25 cm, so that the handle remains reachable from a wheelchair. Note: if there is a radiator in front of the window, the space that this radiator takes up must also be taken into account.
+
+@l4 104 Raam en venster
+Q De vensters moeten gemakkelijk kunnen|geopend)
+S T167 q § met één enkele hand, zonder dat er een draaibeweging moet worden gemaakt met de pols
+C window, shutter and blind; {bo}
+R own
+{Lg}
+L LMB d445 § n § één enkele hand
+E The windows must be easy to open, with a single hand, without having to make a turning movement with the wrist (opening with a key must be avoided; preference should be given to bolts or latches that can be opened with the fist)
+
+@m1 106 Beslag
+Q Tetraplegiepatiënten, van wie de vier|best geschikt.
+S T004 q § Deurkrukken die kunnen worden bediend door “de hand erop te laten vallen” , zijn het best geschikt
+C {bo}
+R own
+L SCI d440 A-PRECISION § n § Tetraplegiepatiënten
+E People with tetraplegia, whose four limbs are paralysed, can no longer carry out fine actions with their fingers. Door handles that can be operated by 'letting the hand fall on them' are the most suitable.
+
+@m2 106 Beslag
+Q Hoogte : de deurkruk moet zich op 90 cm|vloerniveau bevinden
+S P25 n § 90 § cm § = § 90 cm § door handle
+C also the height at which a hand must be able to grip an upright bar on a door; {bo}
+R own
+{Lh}
+E Height : the door handle must be at 90 cm above the floor level
+
+@m3 106 Beslag
+Q Horizontale stang aan te brengen op de deur|dichttrekken
+S T131 q § Horizontale stang aan te brengen op de deur aan de kant waartegen wordt geduwd
+S T252 q § zodat de persoon de deur achter zich kan dichttrekken
+C at 90 cm; the guide makes it a duty on the inside of the doors of adapted toilets; {bo}
+R own
+{Lo}
+E Horizontal bar to be fitted on the door on the side that is pushed, so that the person can pull the door shut behind them
+
+@m4 106 Beslag
+Q Lengte van de stang : minimum 60 cm|deurklink zijn aangebracht
+S P131 n § 60 § cm § >= § § horizontal bar on a door
+C {bo}
+R own
+{Lo}
+E Length of the bar : at least 60 cm and it must be fitted on the side of the door handle
+
+@m5 107 Beslag
+Q Het is moeilijk om aan de klink te draaien|draaiknoppen te bedienen .
+S T004 q § Voor personen met een motorische beperking is het moeilijk om draaiknoppen te bedienen
+C round, knob-shaped, butterfly and T-shaped handles; the guide names no study
+R {rf}
+L MOB d440 A-PRECISION § n § personen met een motorische beperking
+H draaiknoppen § Voor personen met een motorische beperking is het moeilijk om draaiknoppen te bedienen § unnamed § unnamed
+E It is difficult to turn the handle and pull it at the same time. - For persons with a motor impairment it is difficult to operate knobs that must be turned.
+
+@m6 107 Beslag
+Q Houd er rekening mee dat de vergrendelknoppen|verstandelijke beperking.
+S T294 q § een zeker “complicatie” inhouden voor bejaarden, kinderen en personen met een verstandelijke beperking
+C locks on doors; where one is needed, a bolt that the fist can work is better than a key; the guide names no study
+R {rf}
+L ID b117 A-PLAIN § n § personen met een verstandelijke beperking
+H vergrendelknoppen § een zeker “complicatie” inhouden voor bejaarden, kinderen en personen met een verstandelijke beperking § unnamed § unnamed
+E Bear in mind that the locking knobs involve a certain 'complication' for older people, children and persons with an intellectual disability.
+
+@m7 107 Beslag
+Q Om veiligheidsreden moet de inrichting|toiletdeuren.
+S T294 q § moet de inrichting van de buitenkant kunnen worden ontgrendeld
+C lock; the guide adds that the law asks this of toilet doors, without naming it; whether it is locked must be seen from outside; {bo}
+R own
+{Lo}
+{Lw}
+E For safety reasons it must be possible to unlock the device from the outside (in case of feeling unwell, for example). This is a legal obligation for toilet doors.
+
+@n1 108 Automaat / terminal / dispenser
+Q Kinderen, bejaarden en mensen met een handicap ondervinden|ze worden verblind…
+S T520 q § ondervinden immers regelmatig problemen om deze dagelijkse taken uit te voeren
+C cash, drinks and fuel machines and telephones; the guide names no study
+R {rf}
+L MOB d465 A-REACH § c § mensen met een handicap § A machine that hangs too high or has no room below shuts them out
+H een toestel staat te hoog, er is te weinig plaats om te manoeuvreren § ondervinden immers regelmatig problemen om deze dagelijkse taken uit te voeren § unnamed § unnamed
+E Children, older people and people with a disability regularly have problems carrying out these daily tasks: a device is too high, there is too little room to manoeuvre, there is no free space under the devices, they are dazzled…
+
+@n2 108 Automaat / terminal / dispenser
+Q Bovenste rand van het blad van de|op 75 cm
+S P29 n § 80 § cm § = § 80 cm § upper edge of the shelf of a machine
+S P28 n § 75 § cm § = § 75 cm § lower edge of the shelf of a machine
+C cash machine, ticket machine, terminal or the like; free room below it 60 cm deep and at least 85 cm wide; {bo}
+R own
+{Lh}
+E Upper edge of the shelf of the fittings at 80 cm - Lower edge of the shelf of the fittings at 75 cm
+
+@n3 108 Automaat / terminal / dispenser
+Q Reliëfstreepje vereist op toets 5|terugvinden)
+S T471 q § Reliëfstreepje vereist op toets 5 van het numeriek toetsenbord
+S T260 q § Reliëfstreepje vereist op toets 5 van het numeriek toetsenbord
+C digits 1 to 9 in a square with 0 below the 8; keys raised, contrasting and apart from each other; {bo}
+R own
+L BLIND b210 A-TACTILE § n § personen met een visuele beperking
+E Raised bar required on key 5 of the numeric keypad (so that persons with a visual impairment can find the other keys around key 5)
+
+@n4 108 Automaat / terminal / dispenser
+Q Uitgerust met spraaksynthese (met hoofdtelefoon|kunnen gebruiken)
+S T380 q § Uitgerust met spraaksynthese (met hoofdtelefoon
+C cash machine, ticket machine, terminal or the like; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § personen met een visuele beperking
+E Equipped with speech synthesis (with headphones, so that persons with a visual impairment can also use this)
+
+@n5 108 Automaat / terminal / dispenser
+Q Beschikbaarheid van een vereenvoudigde|verstandelijke beperking)
+S T086 q § een vereenvoudigde gebruiksaanwijzing
+C machine or terminal; {bo}
+R own
+L ID b117 A-PLAIN § n § personen met een verstandelijke beperking
+E Availability of simplified instructions for use (for persons with an intellectual disability)
+
+@n6 109 Automaat / terminal / dispenser
+Q Opgelet : aanraakschermen zijn verboden|beschikbaar is
+S T311 q § aanraakschermen zijn verboden als er daarnaast geen ander scherm beschikbaar is
+C cash machines and interactive terminals; {bo}
+R own
+{Lb}
+E Note : touch screens are prohibited if no other screen is available beside them
+
+@n7 109 Automaat / terminal / dispenser
+Q Mogelijkheid om de verrichtingen|biljetten te nemen
+S T522 q § Mogelijkheid om de verrichtingen te vertragen
+C cash machine, with 10 seconds to take the banknotes; {bo}
+R own
+L MOB d440 A-TIME § c § voor personen met een motorische beperking § Slow hands need more time
+L ID b117 A-TIME § c § personen met een verstandelijke beperking § They need time to understand each step
+E Possibility of slowing down the operations • Decision time of 10 seconds to take the banknotes
+
+@n8 110 Automaat / terminal / dispenser
+Q Uitgerust met een ringleiding (inductielus), stemversterking
+S T458 q § Uitgerust met een ringleiding (inductielus), stemversterking
+S T006 q § Uitgerust met een ringleiding (inductielus)
+C public telephone; 5 percent of them and at least one must be adapted; {bo}
+R own
+{Ld}
+E Equipped with an induction loop, voice amplification
+
+@o1 111 Zitgelegenheid
+Q Hoogte van de zitting tussen 45 cm en 55 cm|recht te staan.
+S P115 r § 45 to 55 § cm § between § tussen 45 cm en 55 cm § height
+C bench or chair, also one in a cinema; the guide says it suits both moving over from a wheelchair and old people who rise with difficulty; {bo}
+R own
+{Lt}
+{Lw}
+E Height of the seat between 45 cm and 55 cm, Thanks to this height an easy transfer from the wheelchair is possible. It is also the most suitable height for older people who have trouble bending down and standing up.
+
+@o2 111 Zitgelegenheid
+Q Diepte van de zitting : tussen 40 en 45 cm|te ver zou staan
+S P115 r § 40 to 45 § cm § between § tussen 40 en 45 cm § depth
+C bench or chair; {bo}
+R own
+{Lw}
+E Depth of the seat : between 40 and 45 cm, so that the surface of the seat would be large enough and the backrest not too far away
+
+@o4 111 Zitgelegenheid
+Q Hoogte van de rugleuning : tussen 75 cm|kunnen ondersteunen
+S T383 q § tussen 75 cm en 79 cm boven het vloerniveau om de rug voldoende te kunnen ondersteunen
+C bench or chair; {bo}
+R own
+{Lw}
+E Height of the backrest : between 75 cm and 79 cm above the floor level to be able to support the back sufficiently
+
+@o5 111 Zitgelegenheid
+Q Er moeten armsteunen worden voorzien|rechtstaan.
+S T052 q § Er moeten armsteunen worden voorzien, zodat de personen zich gemakkelijker kunnen neerzetten en rechtstaan
+C bench or chair; the armrests fold up, so that a person can move over from a wheelchair; {bo}
+R own
+{Lw}
+{Lt}
+E Armrests must be provided, so that persons can sit down and stand up more easily.
+
+@o6 112 Zitgelegenheid
+Q De ruimte onder het bed blijft toegankelijk|draairuimte van 150 cm.
+S P:under n § 14 § cm § >= § 14 cm § under a bed, over 115 cm of its length and 80 cm of its depth
+C bed in an adapted hotel room, on the side with the turning space; {bo}
+R own
+L MOB d420 A-SELFCARE § c § poten van een tillift § A person who is lifted out of bed needs room for the legs of the hoist
+E The space under the bed remains accessible by providing a free space of at least 115 cm long, with a height of 14 cm and a depth of 80 cm, on the side of the turning space of 150 cm.
+
+@o7 112 Zitgelegenheid
+Q De hoogte van het bed bedraagt 50 cm boven het|vloerniveau.
+S P104 n § 50 § cm § = § 50 cm § bed
+C adapted hotel room; {bo}
+R own
+{Lt}
+E The height of the bed is 50 cm above the floor level.
+
+@o8 112 Zitgelegenheid
+Q Vouwstoelen zijn verboden, omdat ze geen|ten val komen
+S T052 q § Vouwstoelen zijn verboden, omdat ze geen armsteunen hebben
+C folding chairs; the guide does advise loose folding stools in museums, and forbids chairs on wheels that do not lock; {bo}
+R own
+{Lw}
+E Folding chairs are prohibited, because they have no armrests and there is thus a risk that persons fall
+
+@o9 112 Zitgelegenheid
+Q Vouwbare stoeltjes met veren|uitgeklapte stand te houden.)
+S T493 q § kunnen gevaarlijk zijn
+C seats that a spring folds up again; the guide names no study
+R {rf}
+L MOB d410 A-STABLE § c § sommige personen § People who sit down slowly or weakly find the seat gone or cannot hold it down
+H strapontijnen § Men zou zich immers opnieuw kunnen neerzetten, nadat ze het weer ingeklapt zijn § unnamed § unnamed
+E Folding seats with springs (tip-up seats) can be dangerous (one could sit down again after they have folded up again. Moreover, for some persons it can take a considerable effort, given the resistance of the springs, to hold the seat in the unfolded position.)
+
+@p1 113 Leuning
+Q Diameter van minimum 4 cm en maximum 5 cm|vastgegrepen
+S P51 r § 4 to 5 § cm § between § minimum 4 cm en maximum 5 cm
+C handrail on stairs, ramps, in corridors and lifts; {bo}
+R own
+{Lw}
+L LMB d440 A-PRECISION § c § vastgegrepen § A hand that grips weakly holds a rail only if it fits
+E Diameter of at least 4 cm and at most 5 cm, so that it can easily be grasped
+
+@p2 113 Leuning
+Q Voor personen met een visuele beperking kan|informatie.
+S T221 q § kan een signalisatie in reliëf de verdieping aanduiden waar ze zich bevinden
+C handrail of a stair; page 129 asks for the number of the floor on it in braille and relief; {bo}
+R own
+L BLIND b210 A-TACTILE § n § personen met een visuele beperking
+E For persons with a visual impairment, a sign in relief can indicate the floor where they are; they then have immediate access to the information.
+
+@p3 113 Leuning
+Q Afstand ten opzichte van de wand tussen|aan de vingers
+S P69 r § 3.5 to 5 § cm § between § tussen 3,5 en 5 cm
+C handrail on stairs, ramps, in corridors and lifts; {bo}
+R own
+{Lw}
+E Distance from the wall between 3.5 and 5 cm, so that people do not hurt their fingers
+
+@p5 113 Leuning
+Q op 2 verschillende hoogten, zodat personen|gebruiken
+S T134 q § op 2 verschillende hoogten
+C handrail on both sides of stairs and ramps; for the heights the guide names the rules of the regions: 75 and 90 cm in Wallonia, 65 and 90 cm in Brussels, on landings there 75 and 100 cm; {bo}
+R own
+L LPA - A-SIZE § n § personen met een kleine gestalte
+{Lw}
+E at 2 different heights, so that persons of small stature and persons of ordinary stature can use the handrail
+
+@p6 113 Leuning
+Q In een kleur die contrasteert met de steun
+S T378 q § In een kleur die contrasteert met de steun
+C handrail; {bo}
+R own
+{Lv}
+E In a colour that contrasts with the support
+
+@p7 113 Leuning
+Q moeten het zicht naar buiten mogelijk maken|rolstoelgebruikers
+S T411 q § moeten het zicht naar buiten mogelijk maken
+C parapet of a balcony or terrace, by glass or openings; it also contrasts with the floor; {bo}
+R own
+L MOB d465 § n § rolstoelgebruikers
+L LPA - A-SIZE § n § personen met een kleine gestalte
+E must make it possible for persons of small stature and wheelchair users to see out
+
+@p8 114 Stadsmeubilair
+Q Detecteerbaar met een blindenstok : element|tot op de grond
+S P78 n § 30 § cm § <= § § lowest part of street furniture, running down to the ground at least every 50 cm
+C {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § blindenstok
+E Detectable with a white cane : element at 30 cm from the ground, extended down to the ground at least every 50 cm
+
+@p9 114 Stadsmeubilair
+Q Niet met elkaar verbonden (door middel|visuele beperking
+S T338 q § Niet met elkaar verbonden (door middel van kettingen bijvoorbeeld)
+C posts on a walking route; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § mensen met een visuele beperking
+E Not connected with each other (by means of chains, for example), because this would be dangerous for people with a visual impairment
+
+@p10 114 Stadsmeubilair
+Q Minimum 85 cm uit elkaar, indien ze|wordt gerespecteerd
+S P4 n § 85 § cm § >= § § between two posts on a walking route
+C {bo}
+R own
+L MOB d465 A-REACH § n § rolstoelgebruikers
+E At least 85 cm apart, if they are on the walking route, so that the clear passage of wheelchair users is respected
+
+@p11 114 Stadsmeubilair
+Q Hoogte : minimum 100 cm hoog|slechtzienden bevinden
+S P25 r § 100 to 130 § cm § between § minimum 100 cm hoog – (maximum 130 cm hoog) § street furniture; the summary list gives it as the height of the opening of a litter bin
+C {bo}
+R own
+{Lh}
+{Lv}
+E Height : at least 100 cm high – (at most 130 cm high). So that they are still within the reach of wheelchair users and in the field of vision of people with low vision
+
+@q1 115 Loket / balie
+Q bovenste rand van het blad op maximum 80 cm|houding
+S P29 n § 80 § cm § <= § § lowered part of a counter; tables too (page 115)
+C {bo}
+R own
+{Lh}
+L LPA - A-SIZE § c § personen met een kleine gestalte § They too use the lowered part, the guide says
+E upper edge of the shelf at at most 80 cm , which is necessary to be able to write or put something down on the shelf from a seated position
+
+@q2 115 Loket / balie
+Q onderste rand van het blad op minimum 75 cm|schuiven
+S P28 n § 75 § cm § >= § § lowered part of a counter; tables too (page 115)
+C free room below it 60 cm deep and 85 cm wide; {bo}
+R own
+{Lh}
+E lower edge of the shelf at at least 75 cm, which is necessary to be able to slide under the shelf with a wheelchair or a chair
+
+@q3 115 Loket / balie
+Q Veiligheidsruiten zijn te vermijden|liplezen,…)
+S T497 q § De communicatie zal achter een ruit immers moeilijker verlopen
+C counter behind glass; where the glass must stay: an induction loop, amplification set by the customer and no reflections; the guide names no study
+R {rf}
+L DEAF b230 A-NOSOUND § n § auditieve beperking
+L BLIND b210 § n § personen met een visuele
+H Veiligheidsruiten § De communicatie zal achter een ruit immers moeilijker verlopen voor personen met een visuele en met een auditieve beperking § unnamed § unnamed
+E Safety glass is to be avoided (except for obvious safety reasons) : Behind a glass pane communication will be harder for persons with a visual and with a hearing impairment (reflection of light, makes lipreading harder,…)
+
+@q4 115 Loket / balie
+Q Geen loket voorzien voor een venster|liplezen)
+S T302 q § Geen loket voorzien voor een venster om tegenlicht te vermijden
+C {bo}
+R own
+{Ld}
+E Do not provide a counter in front of a window, to avoid backlight (makes lipreading harder)
+
+@q5 115 Loket / balie
+Q Geen verhoging (estrade) achter|voor een PBM.
+S T226 q § Geen verhoging (estrade) achter het loket
+C so that a disabled person can work there; {bo}
+R own
+{Lo}
+E No raised platform (dais) behind the counter, because this makes the workplace inaccessible for a person with reduced mobility.
+
+@q6 116 Tafel
+Q Tafel met meer dan 4 plaatsen : rond|slechthorenden)
+S T306 q § Tafel met meer dan 4 plaatsen : rond of ovaal
+C {bo}
+R own
+L DEAF d350 A-NOSOUND § n § doven en slechthorenden
+E Table with more than 4 places : round or oval (for conviviality and to make lipreading and sign language easier for deaf and hard-of-hearing people)
+
+@q7 116 Tafel
+Q Een vrije doorgang van minimum 90 cm|tafels
+S P4 n § 90 § cm § >= § § between tables; the sheet on restaurants asks for 120 cm round the furniture
+C {bo}
+R own
+{Lr}
+E A clear passage of at least 90 cm must be provided between the tables
+
+@q8 116 Tafel
+Q Picknicktafel : Moet een vrije ruimte|plaats kan aan nemen
+S T385 q § geen bank zodat een rolstoelgebruiker er plaats kan aan nemen
+C picnic table outdoors, with free room below it; {bo}
+R own
+L MOB d465 A-REACH § n § rolstoelgebruiker
+E Picnic table : Must have a free space under the table (see characteristics above) and no bench, so that a wheelchair user can take a place at it
+
+@q9 117 Kastje / locker
+Q Hoogte van het bergvak tussen 40 cm|bij iets te kunnen)
+S P25 r § 40 to 130 § cm § between § tussen 40 cm en 130 cm § locker, the reach of wheelchair users, people of small stature and children
+C {bo}
+R own
+{Lh}
+L LPA - A-SIZE § n § personen met een kleine gestalte
+E Height of the locker between 40 cm and 130 cm, which corresponds to the average reach zone of wheelchair users and persons of small stature and of children (to be able to get at something)
+
+@q10 117 Kastje / locker
+Q Diepte maximum 60 cm, wat overeenkomt|rolstoelgebruiker
+S P26 n § 60 § cm § <= § § inside of a locker
+C {bo}
+R own
+{Lh}
+E Depth at most 60 cm, which corresponds to the depth that is reachable for a wheelchair user
+
+@q11 117 Kastje / locker
+Q Met sleutel/met of zonder muntstukken|iets vast te grijpen
+S T349 q § dit systeem is moeilijker te gebruiken door personen die problemen hebben om iets vast te grijpen
+C lockers with a key; keypads and number wheels are also harder for people who see little or grip weakly; the guide names no study
+R {rf}
+L LMB d440 A-PRECISION § n § personen die problemen hebben om iets vast te grijpen
+L BLIND b210 § n § personen met een visuele beperking
+H Met sleutel § dit systeem is moeilijker te gebruiken door personen die problemen hebben om iets vast te grijpen § unnamed § unnamed
+E With a key/with or without coins: this system is harder to use for persons who have trouble grasping something - Numeric keypad: this system is harder to use for persons with a visual impairment and for persons who have difficulty grasping something
+
+@r1 118 Keukenuitrusting
+Q Alle werkoppervlakken, kookplaten, gootstenen|zelfstandig koken.
+S P29 n § 85 § cm § = § 85 cm § worktop, hob and sink of a kitchen; the guide says that wheelchair users can cook by themselves at it
+C with free room below them, at least 60 cm deep and 85 cm wide; {bo}
+R own
+{Lk}
+E All work surfaces, hobs, sinks, worktops must be at a height of 85 cm. Thanks to that height wheelchair users can cook completely independently.
+
+@r2 118 Keukenuitrusting
+Q minimum 70 cm hoog
+S P28 n § 70 § cm § >= § § under the worktop, hob and sink of a kitchen
+C {bo}
+R own
+{Lk}
+E at least 70 cm high
+
+@r3 118 Keukenuitrusting
+Q Sifon van de gootsteen (en watertoevoer)|zich niet verbrandt.
+S T376 q § met een bescherming of ingebouwd
+S T190 q § tegen de wand geplaatst
+C trap and pipes of a kitchen sink; the bowl itself is also to be insulated and only 15 cm deep; {bo}
+R own
+L MOB d630 A-SELFCARE § n § rolstoelgebruiker
+E Trap of the sink (and water supply) placed against the wall with a protection or built in, so that a seated person or a wheelchair user is not hindered by the trap (or the water supply) and does not burn themselves.
+
+@r4 118 Keukenuitrusting
+Q Geen tiptoetsen en multifunctionele knoppen|spraaksynthese)
+S T167 q § Geen tiptoetsen en multifunctionele knoppen
+C knobs and switches of a kitchen; raised, apart and contrasting ones instead; {bo}
+R own
+{Lb}
+{Li}
+E No touch keys and multifunctional knobs (except if with speech synthesis)
+
+@r6 119 Keukenuitrusting
+Q Oven net boven het aanrecht geplaatst|aanrecht te zetten.
+S T347 q § Oven net boven het aanrecht geplaatst
+C door that opens sideways or slides out; {bo}
+R own
+{Lk}
+E Oven placed just above the worktop This is the ideal height for putting the dishes from the oven on the worktop.
+
+@r7 119 Keukenuitrusting
+Q Het type met “laden” of “apothekerskasten”|gemakkelijk bereikbaar is
+S T349 q § Het type met “laden” of “apothekerskasten” is beter geschikt dan het type “hoekcarrousel”
+C kitchen cupboards, with U-shaped handles or fronts that open when pushed, and glass shelves in high ones; {bo}
+R own
+{Lk}
+E The type with 'drawers' or 'pharmacy cabinets' is more suitable than the 'corner carousel' type. It is important to make sure that the back of the cupboards can be reached easily
+
+@r8 120 Standaard / folderhouder
+Q Maximale reikhoogte van 130 cm|van een rolstoelgebruiker.
+S P25 n § 130 § cm § <= § § shelf or rack, the highest that a wheelchair user reaches with a stretched arm; not where staff are always there
+C shop or library; {bo}
+R own
+L MOB d445 A-REACH § n § rolstoelgebruiker
+E Maximum reach height of 130 cm (except if staff are permanently present), This height corresponds to the maximum reach height, with a stretched arm, of a wheelchair user.
+
+@r9 120 Standaard / folderhouder
+Q Minimale reikhoogte van 40 cm|van een rolstoelgebruiker.
+S P25 n § 40 § cm § >= § § shelf or rack, the lowest that a wheelchair user reaches with a stretched arm
+C shop or library; the same article is to be spread over several heights; {bo}
+R own
+L MOB d445 A-REACH § n § rolstoelgebruiker
+E Minimum reach height of 40 cm, This height corresponds to the minimum reach height, with a stretched arm, of a wheelchair user.
+
+@r10 121 Brievenbus
+Q Hoogte van de inwerpgleuf : tussen 80 cm en 130 cm
+S P25 r § 80 to 130 § cm § between § tussen 80 cm en 130 cm § slot of a letter box; its lock is at 80 to 90 cm
+C at least 50 cm from any wall beside it; {bo}
+R own
+{Lh}
+E Height of the slot : between 80 cm and 130 cm
+
+@s1 122 Vloer- en wegbedekking
+Q De straatstenen moeten aaneengesloten|omgeving te halen)
+S T194 q § De straatstenen moeten aaneengesloten en plat zijn
+C paving outdoors with joints of at most 1 cm; {bo}
+R own
+{Lo}
+L BLIND b210 A-TACTILE § n § personen met een visuele beperking
+E The paving stones must be close-fitting and flat (no open joints of more than 1 cm, so that the small wheels of wheelchairs do not get jammed, no rounded paving stones, because these cause instability and disturb the tactile information for persons with a visual impairment. Paving stones increase the noise and thus make it difficult to draw information from the surroundings)
+
+@s2 122 Vloer- en wegbedekking
+Q Te vermijden : gestabiliseerde aarde|die zijn glad)
+S T194 q § Te vermijden : gestabiliseerde aarde, zand, dolomiet, grind, gazontegels
+C ground outdoors; {bo}
+R own
+{Lo}
+{Lw}
+E To be avoided : stabilised earth, sand, dolomite, gravel, grass pavers (dangerous grooves for high heels, walking sticks and crutches), natural stone (because it is slippery)
+
+@s3 122 Vloer- en wegbedekking
+Q Vast tapijt: te vermijden|blijven haperen
+S T137 q § Vast tapijt: te vermijden
+C {bo}
+R own
+{Ls}
+E Fitted carpet: to be avoided: watch out for wheelchair users being slowed down because they catch in the carpet
+
+@s4 122 Vloer- en wegbedekking
+Q een voldoende geluidsabsorptie bieden|omgevingsgeluiden)
+S T137 q § een voldoende geluidsabsorptie bieden
+C corridor floors, which are also firm, matt, not slippery and in a colour that contrasts with the walls; {bo}
+R own
+L DEAF b230 § c § personen met een sensorische beperking § Echoes and noise drown speech for people who hear little
+L BLIND b210 § c § personen met een sensorische beperking § Echoes and noise drown the sounds that blind people go by
+E offer sufficient sound absorption (so that persons with a sensory impairment would not be disturbed by echoes or by too loud ambient noise)
+
+@s5 123 Vloer- en wegbedekking
+Q De neuzen van de eerste en de laatste treden|bij het dalen
+S T381 q § moeten een kleur hebben die contrasteert met die van de trede
+C first and last step of each flight; {bo}
+R own
+{Lv}
+E The nosings of the first and the last steps of each flight must have a colour that contrasts with that of the step, so that the beginning and the end of the stair are clearly indicated, both when going up and when going down
+
+@s6 123 Vloer- en wegbedekking
+Q De contrasterende lijn moet minimum 7 cm|laatste trede.
+S P52 n § 7 § cm § >= § § on the tread and on the riser of the first and the last step of each flight
+C {bo}
+R own
+{Lv}
+E The contrasting line must be at least 7 cm wide on the tread and on the riser of the first and the last step.
+
+@s7 123 Vloer- en wegbedekking
+Q Tussenbordes in een contrasterende kleur
+S T450 q § Tussenbordes in een contrasterende kleur
+C landing of a stair; {bo}
+R own
+{Lv}
+E Intermediate landing in a contrasting colour
+
+@s8 123 Vloer- en wegbedekking
+Q De gleuven van de roosters moeten loodrecht|schuin zijn.
+S T138 q § moeten loodrecht op de looproute worden aangebracht ofwel schuin zijn
+C street drains and tree gratings, with slots of at most 2 cm; {bo}
+R own
+{Lo}
+{Lw}
+E The slots of the gratings must be placed at right angles to the walking route or else at a slant.
+
+@t1 124 Podotactiele geleiding
+Q Idealiter moeten natuurlijke geleidelijnen|worden aangebracht.
+S T217 q § Idealiter moeten natuurlijke geleidelijnen worden voorzien (een verhoogde rand bijvoorbeeld)
+S T010 q § Zo niet moeten kunstmatige geleidelijnen worden aangebracht
+C walking routes indoors and out; {bo}
+R own
+{Lb}
+E Ideally natural guide lines must be provided (a raised edge, for example). If not, artificial guide lines must be fitted.
+
+@t2 124 Podotactiele geleiding
+Q In gangen of ruimten van minder dan 500 cm breed
+S T010 q § In gangen of ruimten van minder dan 500 cm breed
+C where the guide says that tactile guide strips are not needed; it also names small rooms, of up to 250 "cm²", surely square metres; {bo}
+R own
+{Lb}
+E In corridors or spaces less than 500 cm wide
+
+@t3 124 Podotactiele geleiding
+Q De hoogte van de reliëfs moet tussen 0,45 en 0,55 cm bedragen
+S P19 r § 0.45 to 0.55 § cm § between § tussen 0,45 en 0,55 cm § ribs of a guide strip
+C {bo}
+R own
+{Lb}
+E The height of the reliefs must be between 0.45 and 0.55 cm
+
+@t4 124 Podotactiele geleiding
+Q Strook van 60 cm breed
+S P120 n § 60 § cm § = § 60 cm
+C guide strip for blind people; {bo}
+R own
+{Lb}
+E Strip 60 cm wide
+
+@t5 125 Podotactiele geleiding
+Q De noppen zijn tussen 0,45 en 0,55 cm hoog
+S P20 r § 0.45 to 0.55 § cm § between § tussen 0,45 en 0,55 cm § studs of warning paving
+C {bo}
+R own
+{Lb}
+E The studs are between 0.45 and 0.55 cm high
+
+@t6 125 Podotactiele geleiding
+Q De afstand tussen de assen van de noppen|zigzagsgewijs aangebracht
+S P18 r § 5 to 6 § cm § between § tussen 5 en 6 cm § studs of warning paving, set in a zigzag
+C {bo}
+R own
+{Lb}
+E The distance between the axes of the studs is between 5 and 6 cm, these are arranged in a zigzag
+
+@t7 125 Podotactiele geleiding
+Q Vierkant van 60 cm x 60 cm
+S P121 n § 60 § cm § = § 60 cm § soft tile that marks a counter, a lift or a change of direction
+C {bo}
+R own
+{Lb}
+E Square of 60 cm x 60 cm
+
+@t8 125 Podotactiele geleiding
+Q Er mag geen enkel element van het stadsmeubilair|worden verlegd.
+S T237 q § Er mag geen enkel element van het stadsmeubilair (rioolplaat, paaltje, …) op de tactiele tegels worden aangebracht
+C {bo}
+R own
+{Lb}
+E No element of street furniture (drain cover, post, …) may be placed on the tactile tiles. If the furniture cannot be moved, then the whole route must be shifted.
+
+@u1 126 Wand- en plafondbekleding
+Q zullen personen met een visuele beperking zich niet|correct kunnen herkennen
+S T049 q § zullen slechthorenden de geluiden niet correct kunnen herkennen
+S P7 q § zullen personen met een visuele beperking zich niet voldoende op de stemmen kunnen concentreren
+C rooms that echo; no measure is given; the guide names no study
+R {rf}
+L DEAF b230 § n § slechthorenden
+L BLIND b210 A-NOSIGHT § n § personen met een visuele beperking
+H ruimte die weergalmt § zullen slechthorenden de geluiden niet correct kunnen herkennen § unnamed § unnamed
+E persons with a visual impairment will not be able to concentrate sufficiently on the voices and on the sounds that serve as landmarks for them. • hard-of-hearing people will not be able to recognise the sounds correctly
+
+@u2 126 Wand- en plafondbekleding
+Q indien de zuilen in het midden|niet lokaliseren
+S T466 q § kunnen personen met een visuele beperking deze niet lokaliseren
+C columns in the middle of a room; the guide names no study
+R {rf}
+L BLIND b210 § n § personen met een visuele beperking
+H zuilen in dezelfde kleur als de wanden § kunnen personen met een visuele beperking deze niet lokaliseren § unnamed § unnamed
+E if the columns in the middle of a space have the same colour as the walls, persons with a visual impairment cannot locate them
+
+@u3 126 Wand- en plafondbekleding
+Q trompe-l’oeils|glanzende bekledingen
+S T153 q § motieven die het begrip van de tekens verstoren
+S T139 q § glanzende bekledingen
+S T224 q § plafondhoge spiegels
+C to be avoided on walls and ceilings; {bo}
+R own
+{Lv}
+E trompe-l'oeils • patterns that disturb the understanding of the signs • rough wall coverings (to avoid the risk of injuries) • ceiling-high mirrors • shiny coverings
+
+@v1 127 Signalisatie
+Q Alle tekstuele informatie moet worden aangevuld|deze informatie
+S T019 q § Alle tekstuele informatie moet worden aangevuld met pictogrammes
+C {bo}
+R own
+L ID b117 A-PLAIN § n § personen met een verstandelijke beperking
+E All textual information must be supplemented with pictograms (conventional and universal) which offers persons with an intellectual disability and children, as well as foreigners who do not speak the language, access to this information
+
+@v2 127 Signalisatie
+Q Hoogte van het pictogram = leesafstand|20 cm)
+S P22 n § 20 § cm § >= § § pictogram; it grows with the distance, a hundredth of it
+C {bo}
+R own
+{Lv}
+E Height of the pictogram = reading distance in cm/100 (with a minimum of 20 cm)
+
+@v3 127 Signalisatie
+Q 300 cm 4 cm
+S P15 n § 4 § cm § = § 4 cm § read from 300 cm; 2 cm for 100 cm; from far away a hundredth of the distance
+C letters on signs; for 50 cm the table prints "10 cm of 8 cm", surely millimetres; {bo}
+R own
+{Lv}
+E 300 cm 4 cm
+
+@v4 127 Signalisatie
+Q die sterk contrasteert met de achtergrond (>70%)
+S P8 n § 70 § % § > § >70% § letters on signs against their background, by the guide's own table of colours, whose formula it does not give
+C {bo}
+R own
+{Lv}
+E that contrasts strongly with the background (>70%)
+
+@v5 127 Signalisatie
+Q eenvoudig - zonder versieringen|hoofdletters vermijden
+S T225 q § schreefloos (de letters “kleven» niet aan elkaar)
+S T500 q § volledige woorden in hoofdletters vermijden
+C letters on signs; {bo}
+R own
+{Lv}
+E simple - without ornaments - smooth (without outlines) - sans serif (the letters do not 'stick» together) - clear spaces between the words - avoid whole words in capital letters
+
+@v6 128 Signalisatie
+Q Voor schriftelijke informatie die wijzigt|visuele informatie
+S T128 q § aanvulling met steminformatie
+C timetables, platforms, alarms and the like that change; {bo}
+R own
+{Lb}
+{Ld}
+E For written information that changes (e.g. timetables, boarding platform, …) : supplement with voice information • For voice information that changes (e.g. timetables, boarding platform, alarm…) : supplement with visual information
+
+@v7 128 Signalisatie
+Q ondersteuning met gebareninformatie|gegeven)
+S T128 q § ondersteuning met gebareninformatie
+C longer written texts such as information panels and safety instructions; also voice and easy text; {bo}
+R own
+L DEAF d315 § n § gebarentaal
+E support with information in sign language, (if a person who has learnt sign language is permanently present, the additional sign language information may possibly not be given)
+
+@v8 128 Signalisatie
+Q In reliëf en niet verzonken|tussen 3 en 5 cm hoog
+S P17 r § 3 to 5 § cm § between § tussen 3 en 5 cm hoog § signs to be read by touch
+S T499 q § In reliëf en niet verzonken
+C raised, contrasting and not sharp; {bo}
+R own
+{Lb}
+E In relief and not sunk • Not hurtful • Dimension: between 3 and 5 cm high
+
+@v9 129 Signalisatie
+Q Aangebracht op de wand aan de kant|openstaat)
+S P16 r § 120 to 150 § cm § between § tussen 120 en 150 cm § number of a room, raised and in colour, on the wall beside the handle and not on the door
+C {bo}
+R own
+{Lb}
+E Fitted on the wall on the side of the door handle at a height between 120 and 150 cm (not on the door, because then they would no longer be legible when the door is open)
+
+@v10 129 Signalisatie
+Q De signalisatieborden langs de looproute|gedetecteerd
+S T246 q § moeten met elkaar verbonden zijn door een lage horizontale buis op een maximale hoogte van 30 cm van de grond
+C signs on legs more than 50 cm apart beside a walking route; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § blindenstok
+E The signs along the walking route whose legs are more than 50 cm apart must be connected with each other by a low horizontal tube at a maximum height of 30 cm from the ground, so that they can be detected with a white cane
+
+@v11 129 Signalisatie
+Q Het onthaal of de specifieke inrichting|verstandelijke beperking)
+S T226 q § moeten worden aangeduid door middel van een pictogram of een de badge
+C reception with staff who sign, an induction loop or staff trained to receive people with an intellectual disability; {bo}
+R own
+L DEAF d350 § n § gebarentaal
+L ID b117 § n § personen met een verstandelijke beperking
+E The reception or the specific facility that is provided must be indicated by means of a pictogram or a badge (e.g. the person who masters sign language must wear an identification badge ; presence of an induction loop ; specially trained staff for the reception of persons with an intellectual disability)
+
+@v12 130 Signalisatie
+Q Er moeten alternatieve looproutes worden|vanaf de trappen
+S T140 q § Er moeten alternatieve looproutes worden aangeduid (liften, toegangshellingen,…) vanaf de trappen
+C {bo}
+R own
+{Lo}
+E Alternative walking routes (lifts, access ramps,…) must be indicated from the stairs
+
+@v13 130 Signalisatie
+Q een pictogram in reliëf en een identificatie|nummer van de verdieping
+S P16 n § 140 § cm § = § 140 cm § raised pictogram and braille above the handle of every door to a stair, with the number of the floor
+S T221 q § een pictogram in reliëf en een identificatie in brailleschrift
+C {bo}
+R own
+{Lb}
+E a pictogram in relief and an identification in braille must be fitted (above the door handle at a height of 140 cm) + indication of the number of the floor
+
+@v14 131 Signalisatie
+Q Om een contrast van minimum 70% te verkrijgen|donkerste kleur.
+S P8 n § 70 § % § >= § § between two colours seen together; recommended
+C the guide explains it as a light reflectance of the lighter colour of at least 70 % of that of the darker, which cannot be meant; its table of colours gives the values it goes by, such as white on red 84 and white on black 91; {bo}
+R own
+{Lv}
+E To obtain a contrast of at least 70% (recommended value), the lightest colour must have a light reflectance index that is equal to or higher than 70% of that of the darkest colour.
+
+@w2 132 Informatiesysteem
+Q Het installeren van een ringleiding in specifieke|dit probleem verhelpen.
+S T006 q § Het installeren van een ringleiding in specifieke omgevingen kan dit probleem verhelpen
+C noisy or very large rooms such as meeting rooms, conference halls and cinemas, waiting rooms and receptions; headphones on the loop for people whose hearing aid has no such switch; {bo}
+R own
+{Ld}
+E Installing an induction loop in specific surroundings can solve this problem.
+
+@w3 132 Informatiesysteem
+Q Het is absoluut noodzakelijk om de beschikbaarheid|kunnen afstellen.
+S T006 q § om de beschikbaarheid van een ringleiding aan te geven door middel van het bijzondere logo
+C {bo}
+R own
+L DEAF b230 A-AT § n § slechthorenden
+E It is absolutely necessary to indicate the availability of an induction loop by means of the special logo (an ear with a stripe through it + T) to inform hard-of-hearing people that they can set their hearing aid to position T.
+
+@w4 133 Informatiesysteem
+Q In complexe omgevingen biedt de inplanting|te lokaliseren.
+S T272 q § biedt de inplanting van bakens aan personen met een visuele beperking de mogelijkheid om zich de ruimte beter eigen te maken
+C sound beacons that speak when called by a remote control or telephone; beside tactile guide strips, not in their place; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § personen met een visuele beperking
+E In complex surroundings the placing of beacons offers persons with a visual impairment the possibility of making the space more their own and of locating its various functions.

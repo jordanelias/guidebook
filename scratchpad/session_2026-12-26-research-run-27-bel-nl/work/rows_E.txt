@@ -1,0 +1,237 @@
+@e1 T19b
+Q Per overbrugging van 50 cm niveauverschil|zonder de volledige helling af te leggen.
+S P35 n § 150 § cm § >= § § length
+S T092 q § Dit om de nodige rustpunten te voorzien door te vermijden dat een helling te lang aanhoudt
+C landing of a ramp, for every 50 cm of level difference or after 10 m; the article itself asks for 120 by 150 cm; from the report that explains the Flemish rule; no study is named
+R own
+L MOB d465 A-EFFORT § n § rolstoelgebruiker
+E For each bridging of 50 cm of level difference, or after a length of 10 m of ramp, an intermediate landing with a minimum length of 150 cm shall be provided. This is to provide the necessary resting points by avoiding a ramp that goes on too long. In this way it moreover becomes possible for a wheelchair user to turn back, if she or he should think this necessary, without covering the whole ramp.
+
+@e2 T19b
+Q In vergelijking met het Koninklijk Besluit van 1977|mogelijkheid te geven terug te keren.
+S P5 n § 120 § cm § = § § length of the level space at the top and foot of a ramp under the Belgian decree of 1977
+C too short for a person in a wheelchair to turn back, as the Flemish government judged it in 2009; no study is named
+R f § un § - § - § su § nd
+L MOB d465 A-REACH § n § rolstoelgebruiker
+H Koninklijk Besluit van 1977 § omdat de vroeger bepaalde 120 cm lengte onvoldoende was om een rolstoelgebruiker de mogelijkheid te geven terug te keren § standard § inferred
+E In comparison with the Royal Decree of 1977 the minimum dimensions of this turning space are increased, because the 120 cm length laid down earlier was insufficient to give a wheelchair user the possibility of turning back.
+
+@e3 T19b
+Q Vandaar het belang van een horizontaal bordes|achterwaarts de helling af te rijden.
+S P35 n § 150 § cm § = § § 150 by 150 cm, level, in front of the door
+C landing at the top of a ramp that leads to a door which may be shut, so that a person need not roll down backwards; from the report that explains the Flemish rule; no study is named
+R own
+{Lr}
+E Hence the importance of a horizontal landing of 150 cm by 150 cm, so that, if the door is closed, one can turn back without being obliged to ride down the ramp backwards.
+
+@e4 T19b
+Q In tegenstelling tot de verordening van het Brussels|dan een hulpmiddel vormt.
+S T134 q § wordt voor kleinere niveauverschillen geen leuning vereist, aangezien een leuning in dergelijke omstandigheden volgens experts eerder een obstakel dan een hulpmiddel vormt
+C ramp that bridges 25 cm or less; the report names no expert and no study
+R f § un § - § - § su § nd
+{Lr}
+H leuning § een leuning in dergelijke omstandigheden volgens experts eerder een obstakel dan een hulpmiddel vormt § unnamed § unnamed
+E Unlike the regulation of the Brussels-Capital Region and the rules of Wallonia, no handrail is required for smaller level differences, since according to experts a handrail in such circumstances is an obstacle rather than an aid.
+
+@e5 T19b
+Q Voor personen met een visuele handicap is het belangrijk|te laat opgemerkt wordt.
+S P50 n § 40 § cm § = § § at the start and the end of the ramp, for people who do not see it
+S T134 q § Voor personen met een visuele handicap is het belangrijk dat de leuningen als geleiding doorlopen over de tussenbordessen
+C handrail of a ramp; if it begins only where the ramp begins, the ramp may be noticed too late; from the report that explains the Flemish rule; no study is named
+R own
+L BLIND b210 A-TACTILE § n § personen met een visuele handicap
+E For people with a visual disability it is important that the handrails run on over the intermediate landings as guidance. Letting the handrail run on over a length of 40 cm at the start and the end of the ramp is also a measure for the benefit of people with a visual disability. If the handrail were to start only at the beginning of the ramp, there is a danger that the ramp is noticed too late.
+
+@e6 T20
+Q De vereiste breedte van 100 cm na afwerking|kleine kinderen te helpen, ...
+S P72 n § 100 § cm § >= § § between the handrails
+C stair; wide enough to support an older person who goes up or down; the Belgian decree of 1977 asked for 120 cm; from the report that explains the Flemish rule; no study is named
+R own
+L MOB d450 A-STABLE § n § een ouder iemand te ondersteunen
+E The required width of 100 cm after finishing in any case allows an older person to be supported when going up and down a stair, or small children to be helped, ...
+
+@e7 T20
+Q Een leuning aan één zijde volstaat niet|rechterkant en omgekeerd.
+S T134 q § Een leuning aan één zijde volstaat niet
+C stair; from the report that explains the Flemish rule; no study is named
+R f § un § - § - § su § nd
+L BRAIN d450 A-STABLE § c § verlamd is aan de linkerkant van het lichaam § Paralysis of one side of the body mostly follows a stroke or another injury of the brain
+L MOB § n § verlamd is aan de linkerkant van het lichaam
+H leuning aan één zijde § Een leuning aan één zijde volstaat niet § unnamed § unnamed
+E A handrail on one side does not suffice, because someone who is paralysed on the left side of the body may need support on the right side, and vice versa.
+
+@e8 T21
+Q Liften van het type 2 meten|achteruit de lift te verlaten.
+S P94 n § 1.40 § m § = § 1,40 m § depth
+S P94 n § 1.10 § m § = § 1,10 m § width
+C lift car of type 2 of EN 81-70, large enough in principle for a wheelchair and a helper, but too small to turn, so that a person must leave it backwards; from the report that explains the Flemish rule
+R f § ca § - § EN 81-70 § su § nd
+{Lr}
+H Liften van het type 2 § Men kan wel niet draaien met de rolstoel in de lift, maar men is verplicht in achteruit de lift te verlaten § standard § inferred
+E Lifts of type 2 measure 1.40 m x 1.10 m, which is in principle large enough for a wheelchair and a companion. One cannot, however, turn with the wheelchair in the lift, but is obliged to leave the lift backwards.
+
+@e9 T21
+Q Trapplateauliften worden niet aanzien|van een dergelijke plateaulift.
+S T481 q § Trapplateauliften worden niet aanzien als een volwaardig alternatief voor een verticale lift omdat ze niet voor iedereen bruikbaar zijn
+C platform that runs along a stair, in place of a lift; from the report that explains the Flemish rule; no study is named
+R f § un § - § - § su § nd
+L MOB d450 A-STABLE § n § een ouder persoon die minder goed te been is
+L VES b235 § n § iemand met evenwichtsstoornissen
+H Trapplateauliften § omdat ze niet voor iedereen bruikbaar zijn § unnamed § unnamed
+E Stair platform lifts are not regarded as a full alternative to a vertical lift because they are not usable by everyone. For an older person who is less steady on their feet, or someone with balance disorders, it is by no means easy to make use of such a platform lift.
+
+@e10 T21
+Q Een rolstoelgebruiker beschikt in de lift|als de deuren automatisch openen.
+S T130 q § dit is enkel mogelijk als de deuren automatisch openen
+C door of a lift; a person who cannot turn in the car rides in or out backwards; from the report that explains the Flemish rule; no study is named
+R own
+L MOB d465 A-REACH § n § rolstoelgebruiker
+E A wheelchair user does not always have enough room in the lift to turn 180° and open the door. One must then ride into or out of the lift backwards, and this is possible only if the doors open automatically.
+
+@e11 T22
+Q In de oude wetgeving bedroeg dit slechts|deur beschadigd wordt.
+S P9 n § 90 § cm § >= § § for everyone to pass in comfort without damage to the door
+C entrance or doorway; the report sets it against 0.80 m under the Belgian law of 1975 and 0.85 m in Brussels and Wallonia; from the report that explains the Flemish rule; no study is named
+R own
+L MOB d465 A-REACH § c § gaan of rijden § It decides whether a wheelchair can pass § REF-00468
+E In the old legislation this was only 0.80 m, and in the regulation of the Brussels-Capital Region and in the Walloon legislation it is 0.85 m. A free width of 90 cm is however needed to offer everyone the possibility of walking or riding through the doorway in a comfortable way, without running the risk of the door being damaged.
+
+@e12 T22
+Q Bij een dubbele manueel te openen deur|om er doorheen te rijden.
+S T387 q § Een persoon in een rolstoel kan immers slechts 1 deurblad zelfstandig openen en open houden om er doorheen te rijden
+C door with two leaves opened by hand: the free width is counted with one leaf open at a right angle; from the report that explains the Flemish rule; no study is named
+R own
+L MOB d465 A-REACH § n § persoon in een rolstoel
+E For a double door or entrance to be opened by hand this is the effective free passage that remains after only a single leaf has been opened 90°. A person in a wheelchair can, after all, open and hold open only 1 door leaf independently in order to ride through it.
+
+@e13 T26
+Q Dit om in noodgevallen|verhinderd worden.
+S T192 q § Dit om in noodgevallen de toegang te kunnen verzekeren tot het lokaal
+C door of a toilet, shower or changing room for disabled people: a person who has fallen may lie behind it; from the report that explains the Flemish rule; no study is named
+R own
+L MOB d420 A-SELFCARE § c § persoon in nood § It concerns a person who falls while moving over to the toilet or shower seat
+E This is to be able to guarantee access to the room in emergencies. If the person in distress were lying in front of the door, access to the room would be prevented by a door opening inwards.
+
+@e14 T28
+Q De oude wetgeving bepaalde dat loketten|mensen in een rolstoel.
+S P29 n § 110 § cm § <= § § most height of a counter under the old Belgian law; too high, as the Flemish government judged it in 2009
+C counter at which the public is received; no study is named
+R f § un § - § - § su § nd
+L LPA § n § kleine mensen
+L MOB d445 A-REACH § n § mensen in een rolstoel
+H oude wetgeving § Dit is echter te hoog voor kleine mensen en mensen in een rolstoel § standard § inferred
+E The old legislation provided that counters could be at most 110 cm high. This is however too high for small people and people in a wheelchair.
+
+@e15 T31
+Q minstens 70 cm afstand gegarandeerd wordt|toiletpot kan schuiven en terug.
+S P55 q § zodat deze op een vlotte manier van zijn rolstoel naar de toiletpot kan schuiven en terug
+C toilet for disabled people, whose front stands at least 70 cm from the wall behind it, so that the seat of a wheelchair beside it comes level with it; from the report that explains the Flemish rule; no study is named
+R own
+L MOB d420 A-SELFCARE § n § persoon in een rolstoel
+E at least 70 cm distance is guaranteed between the front of the toilet and the wall behind it, so that a person in a wheelchair who makes use of the zone beside the toilet to get onto the toilet comes with the seat of his wheelchair roughly level with the seat of the toilet, so that he can slide smoothly from his wheelchair to the toilet and back.
+
+@e16 T31
+Q Deze wastafel moet dus|te kunnen verschonen.
+S T009 q § Deze wastafel moet dus in de ruimte van het aangepast toilet zelf voorzien worden
+C washbasin inside the toilet room for disabled people, for privacy; from the report that explains the Flemish rule; no study is named
+R own
+L - d530 A-SELFCARE § n § stomapatiënten, personen met incontinentieproblemen
+E This washbasin must therefore be provided in the space of the adapted toilet itself, because certain groups of people (e.g. people with a stoma, people with incontinence problems, ... ) often need to be able to clean themselves in the toilet itself with the necessary privacy.
+
+@e17 T18
+Q De overbrugging van een dergelijk klein|als voor een voetganger, ... ).
+S T093 q § De overbrugging van een dergelijk klein niveauverschil door enkel een helling is immers in principe voor iedereen haalbaar
+C ramp as the only way over a level difference of up to 18 cm; from the report that explains the Flemish rule; no study is named
+R f § un § - § - § su § nd
+L MOB d465 A-EFFORT § n § rolstoelgebruiker
+E Bridging such a small level difference by a ramp alone is in principle feasible for everyone (for a wheelchair user as well as for the parent with a pram and for a pedestrian, ... ).
+
+@e18 T13
+Q Geleidelijnen zijn gewenst|gidslijn ontbreekt.
+S T010 q § Geleidelijnen zijn gewenst daar waar een gidslijn ontbreekt
+C studded or ribbed tiles, where there is no wall or other edge that a person with a white cane can follow; from the report that explains the Flemish rule
+R own
+L BLIND b210 A-TACTILE § c § gebruiker van een witte stok § The report speaks of a wall that a person with a white cane follows
+E Guide lines are desirable where a guiding element is lacking.
+
+@e19 T14
+Q De geluidsignalen worden aangevuld met lichtsignalen.|op plan afleesbaar zijn.
+S T128 q § Deze bepalingen werden niet overgenomen omdat zij niet op plan afleesbaar zijn
+C light signals beside sound signals, signs, pictograms and coloured guide lines: asked for in Brussels, left out of the Flemish rule because a building plan does not show them
+R f § un § - § - § su § nd
+L DEAF b230 A-NOSOUND § c § geluidsignalen worden aangevuld met lichtsignalen § A person who does not hear a sound signal needs the light
+E The sound signals are supplemented with light signals. These provisions were not taken over because they cannot be read off a plan.
+
+@e20 T14
+Q Op die manier kan echter geen vrije draairuimte|gegarandeerd worden.
+S P4 q § Op die manier kan echter geen vrije draairuimte voor elke deur, zelfs als ze niet de gang indraaien, gegarandeerd worden
+C corridor of 120 cm over its whole length with a turning place only at its end, as the province of West Flanders allowed; as the Flemish government judged it in 2009; no study is named
+R f § un § - § - § su § nd
+{Lr}
+H provinciale verordening van West-Vlaanderen § In de provinciale verordening van West-Vlaanderen wordt toegelaten de breedte te beperken tot 120 cm over de hele lengte van de gang § standard § inferred
+E In this way, however, no free turning space can be guaranteed for every door, even if they do not swing into the corridor.
+
+@e21 T13
+Q aangezien artikel 1 van het besluit van 9 mei 1977|toepassing van de wet.
+S T075 q § enkel de handicaps, die de bewegingsvrijheid van de personen die erdoor getroffen zijn, ernstig belemmeren' in aanmerking kwamen voor de toepassing van de wet
+C the Belgian decree of 1977 on access to buildings, which held nothing on guiding blind people
+R f § un § - § - § su § nd
+L BLIND b210 A-NOSIGHT § c § blinde en slechtziende personen § The report says so to explain why the old rules held nothing for blind people
+H besluit van 9 mei 1977 § enkel de handicaps, die de bewegingsvrijheid van de personen die erdoor getroffen zijn, ernstig belemmeren' in aanmerking kwamen § standard § inferred
+E since article 1 of the decree of 9 May 1977 expressly stated that only 'the disabilities that seriously hamper the freedom of movement of the people affected by them' came into consideration for the application of the law.
+
+@e22 20 §3
+Q Alle treden moeten over|aantrede beschikken.
+S T198 q § Alle treden moeten over een zo gelijkvormig mogelijke op- en aantrede beschikken
+C steps of a stair; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; {fl}
+R own
+{Lw}
+E All steps shall have a riser and going as uniform as possible.
+
+@e23 20 §3
+Q De som van tweemaal de optrede|of een veelvoud daarvan.
+S T198 q § De som van tweemaal de optrede en eenmaal de aantrede van elke trede moet tussen 57 cm en 63 cm bedragen of een veelvoud daarvan
+C steps of a stair; the report says that the sum follows the average length of a person's step; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; {fl}
+R own
+{Lw}
+E The sum of twice the riser and once the going of each step shall be between 57 cm and 63 cm or a multiple thereof.
+
+@e24 24
+Q Het draaivlak van een deur|vlak zijn.
+S P111 q § Het draaivlak van een deur moet vlak zijn
+C floor over which a door swings, doors to closed stairwells excepted; {fl}
+R own
+{Lr}
+E The surface over which a door swings shall be level.
+
+@e25 24
+Q Bij manueel te bedienen deuren moet|het gesloten deurvlak raken.
+S P5 q § moet de buitenste rand van de vrije en vlakke draairuimte aan de trekzijde van de deur, het draaivlak van de deur raken
+C where the turning space of 150 cm lies at a door opened by hand: against the swing on the side one pulls, against the closed leaf on the side one pushes; {fl}
+R own
+{Lr}
+E For doors to be operated by hand, the outer edge of the free and level turning space on the pull side of the door shall touch the surface over which the door swings, and the outer edge of the free and level turning space on the push side of the door shall touch the plane of the closed door.
+
+@e26 32
+Q Als de aangepaste accommodatie een vakantiewoning betreft|overeenkomstig artikel 27.
+S T027 q § moet vlak bij de ingang van de vakantiewoning in een aangepaste parkeerplaats worden voorzien
+C holiday home for disabled people; {fl}
+R own
+{Lr}
+E If the adapted accommodation is a holiday home, an adapted parking place shall be provided close to the entrance of the holiday home, in accordance with article 27.
+
+@e27 34 §2
+Q Bij het bouwen van gebouwen of gebouwencomplexen|toegankelijkheid van de handelingen.
+S T355 q § dient de vergunningsaanvrager het advies in te winnen van een door de Vlaamse Regering erkende instantie over de toegankelijkheid van de handelingen
+C building or group of buildings with at least 7500 square metres open to the public; under paragraph 1 also a public authority's building that departs from the rule; the permit may be given without the advice if it does not come within thirty days
+R own
+L MOB d465 A-REACH § c § rolstoelgebruiker § Such advice checks the plans against measures made mostly for wheelchair users
+E When constructing buildings or building complexes with a total floor area open to the public after the works of at least 7500m2, or extending such buildings or building complexes, if the area through that extension exceeds the threshold of 7500m2 or a multiple of it, the permit applicant shall seek the advice of a body recognised by the Flemish Government on the accessibility of the works.
+
+@e28 29/1
+Q Bij handelingen aan publiek toegankelijke kleedruimtes|minstens één kleedruimte of pashokje aan de bepalingen van artikel 12 en van artikelen 22 tot en met 26 voldoen.
+S T565 q § moet minstens vier procent van het totale aantal kleedruimtes of pashokjes na de handelingen aan de bepalingen van artikel 12 en van artikelen 22 tot en met 26 voldoen
+C changing rooms and fitting cubicles, at least one, and one each where men and women have their own, unless the adapted one lies where both may go; where fewer are built or altered than four percent of all, the duty is limited to those; turning space, doors and free wall beside them; {fl}
+R own
+{Lr}
+E In works on changing rooms or fitting cubicles open to the public, at least four per cent of the total number of changing rooms or fitting cubicles after the works shall comply with the provisions of article 12 and of articles 22 up to and including 26. Whatever the total number of changing rooms or fitting cubicles after the works, at least one changing room or fitting cubicle shall comply with the provisions of article 12 and of articles 22 up to and including 26.

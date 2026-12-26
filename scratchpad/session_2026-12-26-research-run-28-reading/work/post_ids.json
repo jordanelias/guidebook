@@ -1,0 +1,26 @@
+{
+"bG": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"fG": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1258",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1259",
+"dry_run": false
+},
+"a1248": {
+"gap_id": "GAP-1248",
+"appended": true,
+"status": "OPEN",
+"chars": 790
+}
+}

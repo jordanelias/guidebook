@@ -1,0 +1,247 @@
+{
+"7972+b210": {
+"link_id": 27484,
+"extraction_id": 7972,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAFBLIND",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"7972+A-NOSIGHT": {
+"link_id": 27485,
+"extraction_id": 7972,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAFBLIND",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"7972-d460": {
+"link_id": 27177,
+"extraction_id": 7972,
+"retired": true,
+"dry_run": false
+},
+"7972-A-TACTILE": {
+"link_id": 27178,
+"extraction_id": 7972,
+"retired": true,
+"dry_run": false
+},
+"7980+d450": {
+"link_id": 27486,
+"extraction_id": 7980,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"7980-d465": {
+"link_id": 27201,
+"extraction_id": 7980,
+"retired": true,
+"dry_run": false
+},
+"7992-BLIND": {
+"link_id": 27239,
+"extraction_id": 7992,
+"retired": true,
+"dry_run": false
+},
+"7992-b210": {
+"link_id": 27240,
+"extraction_id": 7992,
+"retired": true,
+"dry_run": false
+},
+"7992-A-NOSIGHT": {
+"link_id": 27241,
+"extraction_id": 7992,
+"retired": true,
+"dry_run": false
+},
+"7994-BLIND": {
+"link_id": 27251,
+"extraction_id": 7994,
+"retired": true,
+"dry_run": false
+},
+"7994-b210": {
+"link_id": 27252,
+"extraction_id": 7994,
+"retired": true,
+"dry_run": false
+},
+"7994-A-NOSIGHT": {
+"link_id": 27253,
+"extraction_id": 7994,
+"retired": true,
+"dry_run": false
+},
+"7995-BLIND": {
+"link_id": 27257,
+"extraction_id": 7995,
+"retired": true,
+"dry_run": false
+},
+"7995-b210": {
+"link_id": 27258,
+"extraction_id": 7995,
+"retired": true,
+"dry_run": false
+},
+"7995-A-NOSIGHT": {
+"link_id": 27259,
+"extraction_id": 7995,
+"retired": true,
+"dry_run": false
+},
+"7993-MOB": {
+"link_id": 27242,
+"extraction_id": 7993,
+"retired": true,
+"dry_run": false
+},
+"7993-d450": {
+"link_id": 27243,
+"extraction_id": 7993,
+"retired": true,
+"dry_run": false
+},
+"7993-A-STABLE": {
+"link_id": 27244,
+"extraction_id": 7993,
+"retired": true,
+"dry_run": false
+},
+"7996-MOB": {
+"link_id": 27260,
+"extraction_id": 7996,
+"retired": true,
+"dry_run": false
+},
+"7996-d450": {
+"link_id": 27261,
+"extraction_id": 7996,
+"retired": true,
+"dry_run": false
+},
+"7996-A-STABLE": {
+"link_id": 27262,
+"extraction_id": 7996,
+"retired": true,
+"dry_run": false
+},
+"8034+A-NOSIGHT": {
+"link_id": 27487,
+"extraction_id": 8034,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAFBLIND",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"8034-A-TACTILE": {
+"link_id": 27379,
+"extraction_id": 8034,
+"retired": true,
+"dry_run": false
+},
+"7970.en": {
+"translation_id": 4192,
+"status": "translated",
+"supersedes": 4125,
+"dry_run": false
+},
+"7974.en": {
+"translation_id": 4193,
+"status": "translated",
+"supersedes": 4129,
+"dry_run": false
+},
+"7980.en": {
+"translation_id": 4194,
+"status": "translated",
+"supersedes": 4135,
+"dry_run": false
+},
+"7991.en": {
+"translation_id": 4195,
+"status": "translated",
+"supersedes": 4144,
+"dry_run": false
+},
+"7878t": {
+"link_id": 27488,
+"extraction_id": 7878,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+}
+}

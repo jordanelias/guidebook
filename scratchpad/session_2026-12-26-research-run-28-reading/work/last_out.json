@@ -1,0 +1,80 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-28-reading/work/last.json",
+ "rows": [
+  {
+   "id": 8817,
+   "ok": true
+  },
+  {
+   "id": 8849,
+   "ok": true
+  },
+  {
+   "id": 9093,
+   "ok": true
+  },
+  {
+   "id": 9115,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The 45 cm is measured from the centre line (as) of the basin or shower seat, not from the basin's side; 'ideally' in the source governs only the fixing, not the distances; at a shower seat the depth is at most 20 cm from its front.",
+     "correct": "at a washbasin or shower seat; 70 cm at a bath; the summary list says at most 90 cm; ideally fixed to a wall or shelf; at most 45 cm sideways from the centre line of the basin or shower seat, and at most 60 cm from the front of the basin or 20 cm from the front of the shower seat; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9166,
+   "ok": true
+  },
+  {
+   "id": 9167,
+   "ok": true
+  },
+  {
+   "id": 9225,
+   "ok": true
+  },
+  {
+   "id": 9232,
+   "ok": true
+  },
+  {
+   "id": 9233,
+   "ok": true
+  },
+  {
+   "id": 9234,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-AT and the basis 'the sound reaches the person through the hearing aid' fit the induction loop, not voice amplification, which makes the sound louder with or without a hearing aid.",
+     "correct": "DEAF and b230 (context), basis: louder speech is easier to hear for a person who is hard of hearing; no A-AT"
+    },
+    {
+     "field": "setting",
+     "problem": "The sheet's quota, which the row on the induction loop from the same line carries (8982), is missing: not every telephone need be adapted.",
+     "correct": "public telephone; 5 percent of them and at least one must be adapted; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9235,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says only 'tactiele bedieningselementen'; that the touch is light is not said.",
+     "correct": "touch controls; the guide names no study"
+    }
+   ]
+  },
+  {
+   "id": 9236,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

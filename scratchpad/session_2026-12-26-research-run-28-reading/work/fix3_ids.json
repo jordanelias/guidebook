@@ -1,0 +1,48 @@
+{
+"g9231": {
+"extraction_id": 9231,
+"retired": true,
+"retired_at": "2026-12-26 16:16",
+"dry_run": false
+},
+"g9199": {
+"extraction_id": 9199,
+"retired": true,
+"retired_at": "2026-12-26 16:16",
+"dry_run": false
+},
+"rl31490": {
+"link_id": 31490,
+"extraction_id": 9225,
+"retired": true,
+"dry_run": false
+},
+"rl31489": {
+"link_id": 31489,
+"extraction_id": 9225,
+"retired": true,
+"dry_run": false
+},
+"rl31488": {
+"link_id": 31488,
+"extraction_id": 9225,
+"retired": true,
+"dry_run": false
+},
+"nl": {
+"link_id": 31548,
+"extraction_id": 9225,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+}
+}

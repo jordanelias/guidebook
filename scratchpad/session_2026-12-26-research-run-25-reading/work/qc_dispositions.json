@@ -1,0 +1,38 @@
+{
+ "1077": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The board's own pages, saved with this run, say that the General Services Administration adopted the guidelines on 3 July 2024 as part of its enforceable standards and the Department of Transportation on 18 December 2024 for new and altered transit stops. REF-01248 is now a code, tier 6. A note on the source says for whom it binds; GAP-1216, the note on the reading, candidate 886 and the setting of 7808 are put right. Tier 5 and tier 6 carry the same mark, and six of the eleven answers worked out on a trial copy show the same value, mark and state."
+ },
+ "1078": {
+  "disposition": "REJECTED",
+  "reason": "As findings 1050 and 1063. The mark is about the sources that govern the value shown, and none of those is unverified. The two figures of unverified sources beside answer 64 (44 and 83) are conditions, not the value. That the software sets the mark again is GAP-1144. The critic is right that the words of the log, 'no source the answer rests on', are loose; 'no source that governs the value' is what is meant."
+ },
+ "1079": {
+  "disposition": "REJECTED",
+  "reason": "The hand changes are filed in the database when the run closes (load-issues), after the critic and the adjudicator, as in runs 22 and 24. Until then the log is spot-repairs.jsonl, which holds every one of them with the value before and after."
+ },
+ "1080": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The note on the year now says that it is inferred: the chapter bears no date, speaks of early 2012 as still to come and cites nothing later than 2008."
+ },
+ "1081": {
+  "disposition": "REJECTED",
+  "reason": "The grade stands. The owner put four documents of disability organisations at tier 2 (OD-176), and the ledger records beside that answer the reading that a like document met later is graded the same way; other sources held stand on it. The chapter also names the studies it rests on, which is what OD-181 asks of a professional body's statement for tier 2. The type standard_eb is that of every such guide held. The ground, and that the owner has not confirmed the reading, now stand in a note on the source."
+ },
+ "1082": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The definitions of TERM-578 and TERM-579 are written again in whole sentences. The names of TERM-580, 581 and 583 stay: the tool takes only words of a source, and no saved text holds a better phrase. Filed as an issue of the tool."
+ },
+ "1083": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Relations 951 and 956 now read inferred, like 947. Rows 7604 and 7624 are to be read again."
+ },
+ "1084": {
+  "disposition": "REJECTED",
+  "reason": "Each row fits what the database holds. There is no quantity for a difference in level (TERM-090 is a term without one), so the 1000 mm of 7625 stands in words; the width of a way is a quantity, so the 1500 mm of 7626 stands as a figure. Both are marked as conditions, which are never taken as a value, and the setting of 7626 says that it is not a width the decree asks for."
+ },
+ "1085": {
+  "disposition": "REJECTED",
+  "reason": "Nothing is lost. The question of findings 1005 and 1006 does not live on the answers they name but in GAP-1137, which is open and names both the door width and the ramp slope. Every working-out makes new rows, so a finding always points at the row it attacked."
+ }
+}

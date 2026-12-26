@@ -1,0 +1,159 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-2/work/read_B.json",
+ "rows": [
+  {
+   "id": 8420,
+   "ok": true
+  },
+  {
+   "id": 8421,
+   "ok": true
+  },
+  {
+   "id": 8422,
+   "ok": true
+  },
+  {
+   "id": 8423,
+   "ok": true
+  },
+  {
+   "id": 8425,
+   "ok": true
+  },
+  {
+   "id": 8427,
+   "ok": true
+  },
+  {
+   "id": 8429,
+   "ok": true
+  },
+  {
+   "id": 8430,
+   "ok": true
+  },
+  {
+   "id": 342,
+   "ok": true
+  },
+  {
+   "id": 343,
+   "ok": true
+  },
+  {
+   "id": 306,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "By the test given (floor, ceiling, both ends or point) a landing that must be provided with a manoeuvring area of 1.5 m sets a floor, exactly as rows 1584, 1593 and 1595 are now read; a larger area meets the clause. The packet has '='.",
+     "correct": ">="
+    },
+    {
+     "field": "setting",
+     "problem": "'in a building' misplaces the slope: art. 415/1 opens with at least one way of access, as direct as possible, from the street and from the car park; the landing is at the ends of the slopes of that way.",
+     "correct": "level resting place at each end of a slope on the way of access from the street and the car park (at least one) of a building in Wallonia that must be accessible; the text does not say that the figure is a diameter"
+    }
+   ]
+  },
+  {
+   "id": 2758,
+   "ok": true
+  },
+  {
+   "id": 2379,
+   "ok": true
+  },
+  {
+   "id": 1808,
+   "ok": true
+  },
+  {
+   "id": 2366,
+   "ok": true
+  },
+  {
+   "id": 2415,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of 407.3.6 on the page before (PDF p. 141): in existing elevators a power-operated car door complying with 404.2.3 (815 mm) is permitted, so 1065 mm does not hold there.",
+     "correct": "passenger lift with a door in the middle, in a car 2030 mm wide and 1295 mm deep; in the deeper cars of the same table a door anywhere has 915 mm; in an existing lift a power-operated car door with a clear width of 815 mm is permitted (407.3.6, exception)"
+    }
+   ]
+  },
+  {
+   "id": 6780,
+   "ok": true
+  },
+  {
+   "id": 1584,
+   "ok": true,
+   "note": "Agree with >=: a space of that diameter to be had in the room is a floor."
+  },
+  {
+   "id": 1593,
+   "ok": true,
+   "note": "Agree with >=."
+  },
+  {
+   "id": 1595,
+   "ok": true,
+   "note": "Agree with >=."
+  },
+  {
+   "id": 4572,
+   "ok": true,
+   "note": "Footnote 9 ('In line with TR 17621 - 2021') stands after '0,5 cm', at the bevel; the text does not plainly credit the 1.5 cm to it, so an empty echo_of is not faulted."
+  },
+  {
+   "id": 3189,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The clause itself asks for this figure ('2센티미터 이하가 되도록 해야 한다', shall be at most 2 cm); no figure points at the row as its condition, it points at 3188. The case in which it holds is already in the setting.",
+     "correct": "claim"
+    }
+   ]
+  },
+  {
+   "id": 7410,
+   "ok": true
+  },
+  {
+   "id": 7671,
+   "ok": true,
+   "note": "The clause also names people with weak foot lifting (Fußhebeschwäche; d450, A-STABLE), who are not linked; not faulted, because the caller says a condition row need not name a group."
+  },
+  {
+   "id": 7012,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "Clause 1.4.10 (a) makes the dimensions of Diagram 26 minimums ('The minimum overall dimensions ... in accordance with Diagrams 26'), and the diagram has '2000 mm x 1800 mm (min) wheel chair turning space'. The row's own setting says that the drawing makes it the least, so '=' contradicts it; by the test used for 1584, 1593 and 1595 it is a floor.",
+     "correct": ">="
+    }
+   ]
+  },
+  {
+   "id": 7013,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "Clause 1.4.10 (a) makes the dimensions of Diagram 26 minimums ('The minimum overall dimensions ... in accordance with Diagrams 26'), and the diagram has '2000 mm x 1800 mm (min) wheel chair turning space'. The row's own setting says that the drawing makes it the least, so '=' contradicts it; by the test used for 1584, 1593 and 1595 it is a floor.",
+     "correct": ">="
+    }
+   ]
+  },
+  {
+   "id": 5421,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

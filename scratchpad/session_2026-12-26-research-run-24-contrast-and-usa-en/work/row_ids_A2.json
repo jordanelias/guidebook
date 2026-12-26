@@ -1,0 +1,64 @@
+{
+"a15": {
+"extraction_id": 7782,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26569,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26570,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "30",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 16,
+"dry_run": false
+},
+"a16": {
+"extraction_id": 7783,
+"ref_id": "REF-00530",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26571,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 26572,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "color contrast does help in the recognition of the elements in the visual space",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 17,
+"dry_run": false
+}
+}

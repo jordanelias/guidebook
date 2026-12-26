@@ -1,0 +1,176 @@
+{
+"w1": {
+"candidate_id": "860",
+"dry_run": false
+},
+"w2": {
+"candidate_id": "861",
+"dry_run": false
+},
+"w3": {
+"candidate_id": "862",
+"dry_run": false
+},
+"w4": {
+"candidate_id": "863",
+"dry_run": false
+},
+"w5": {
+"candidate_id": "864",
+"dry_run": false
+},
+"w6": {
+"candidate_id": "865",
+"dry_run": false
+},
+"w7": {
+"candidate_id": "866",
+"dry_run": false
+},
+"w8": {
+"candidate_id": "867",
+"dry_run": false
+},
+"w9": {
+"candidate_id": "868",
+"dry_run": false
+},
+"w10": {
+"candidate_id": "869",
+"dry_run": false
+},
+"w11": {
+"candidate_id": "870",
+"dry_run": false
+},
+"w12": {
+"candidate_id": "871",
+"dry_run": false
+},
+"w13": {
+"candidate_id": "872",
+"dry_run": false
+},
+"w14": {
+"candidate_id": "873",
+"dry_run": false
+},
+"w15": {
+"candidate_id": "874",
+"dry_run": false
+},
+"w16": {
+"candidate_id": "875",
+"dry_run": false
+},
+"w17": {
+"candidate_id": "876",
+"dry_run": false
+},
+"ls REF-01242 deaf-acoustic-built-environment": {
+"ref_id": "REF-01242",
+"slug": "deaf-acoustic-built-environment",
+"local_ref_id": "EU-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Hearing loops in public places to be kept, by an organisation of hard of hearing people.",
+"dry_run": false
+},
+"ls REF-01244 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01244",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "LC-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "How well people with low vision tell a step or a ramp from level ground.",
+"dry_run": false
+},
+"bE": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"bH": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"bB": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"fE": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"fHm": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"fBm": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01245",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1168",
+"dry_run": false
+},
+"fH": {
+"exec_id": 652,
+"slug": null,
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"fB": {
+"exec_id": 653,
+"slug": null,
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"m1": {
+"candidate_id": "877",
+"dry_run": false
+},
+"m2": {
+"candidate_id": "878",
+"dry_run": false
+},
+"m3": {
+"candidate_id": "879",
+"dry_run": false
+},
+"m4": {
+"candidate_id": "880",
+"dry_run": false
+},
+"m5": {
+"candidate_id": "881",
+"dry_run": false
+},
+"m6": {
+"candidate_id": "882",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01246",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1169",
+"dry_run": false
+}
+}

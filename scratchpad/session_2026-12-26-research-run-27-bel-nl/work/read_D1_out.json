@@ -1,0 +1,392 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-27-bel-nl/work/read_D1.json",
+ "rows": [
+  {
+   "id": 8431,
+   "ok": true
+  },
+  {
+   "id": 8432,
+   "ok": true
+  },
+  {
+   "id": 8433,
+   "ok": true
+  },
+  {
+   "id": 8434,
+   "ok": true
+  },
+  {
+   "id": 8435,
+   "ok": true
+  },
+  {
+   "id": 8436,
+   "ok": true
+  },
+  {
+   "id": 8437,
+   "ok": true
+  },
+  {
+   "id": 8438,
+   "ok": true
+  },
+  {
+   "id": 8439,
+   "ok": true
+  },
+  {
+   "id": 8440,
+   "ok": true
+  },
+  {
+   "id": 8441,
+   "ok": true
+  },
+  {
+   "id": 8442,
+   "ok": true
+  },
+  {
+   "id": 8443,
+   "ok": true
+  },
+  {
+   "id": 8444,
+   "ok": true
+  },
+  {
+   "id": 8445,
+   "ok": true
+  },
+  {
+   "id": 8446,
+   "ok": true
+  },
+  {
+   "id": 8447,
+   "ok": true
+  },
+  {
+   "id": 8448,
+   "ok": true
+  },
+  {
+   "id": 8449,
+   "ok": true
+  },
+  {
+   "id": 8450,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting ends \"binding rule\", but the 2 % stands only in the explanatory report; article 16 gives no figure, so the figure itself is not binding.",
+     "correct": "path that does not lie between inner walls, for drainage; from the report that explains the rule, not from its article 16, which gives no figure; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; explanation of a binding rule, the figure itself not in the rule"
+    }
+   ]
+  },
+  {
+   "id": 8451,
+   "ok": true
+  },
+  {
+   "id": 8452,
+   "ok": true
+  },
+  {
+   "id": 8453,
+   "ok": true
+  },
+  {
+   "id": 8454,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in the same sentence: differences of up to 2 cm out of doors, or between indoors and outdoors, need no ramp.",
+     "correct": "level difference of up to 18 cm; indoors every one, however small, needs a ramp; a difference of up to 2 cm out of doors, or between indoors and outdoors, needs none; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+    }
+   ]
+  },
+  {
+   "id": 8455,
+   "ok": true
+  },
+  {
+   "id": 8456,
+   "ok": true
+  },
+  {
+   "id": 8457,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"by most wheelchair users\" counts users; the source says a wheelchair user can usually (\"meestal nog\") cross it smoothly unaided.",
+     "correct": "level difference out of doors; why the Flemish rule sets this limit; no study is named; usually still crossed smoothly and without help by a wheelchair user"
+    }
+   ]
+  },
+  {
+   "id": 8458,
+   "ok": true
+  },
+  {
+   "id": 8459,
+   "ok": true
+  },
+  {
+   "id": 8460,
+   "ok": true
+  },
+  {
+   "id": 8461,
+   "ok": true
+  },
+  {
+   "id": 8462,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The article names the landing as plain dimensions (\"een tussenbordes van 120 cm op 150 cm\", \"van 150 cm op 150 cm\"), without \"minstens\", which it does write for its other minimums (widths, 5 cm edge, 40 cm rail).",
+     "correct": "="
+    },
+    {
+     "field": "setting",
+     "problem": "Leaves out a condition: the report on article 19 says the provision holds only for access paths steeper than 4 % in the direction of travel, because it would be needless to require handrails and landings on gentle slopes.",
+     "correct": "landing between two ramps joined to one; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; where two slopes meet; landing of 120 by 150 cm, without saying which side lies along the ramp; by the report to the rule, only where the slope is steeper than four percent"
+    }
+   ]
+  },
+  {
+   "id": 8463,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The article names the landing as plain dimensions (\"een tussenbordes van 120 cm op 150 cm\", \"van 150 cm op 150 cm\"), without \"minstens\", which it does write for its other minimums (widths, 5 cm edge, 40 cm rail).",
+     "correct": "="
+    },
+    {
+     "field": "setting",
+     "problem": "Leaves out a condition: the report on article 19 says the provision holds only for access paths steeper than 4 % in the direction of travel, because it would be needless to require handrails and landings on gentle slopes.",
+     "correct": "landing between two ramps joined to one; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; where the ramp changes direction; landing of 150 by 150 cm; by the report to the rule, only where the slope is steeper than four percent"
+    }
+   ]
+  },
+  {
+   "id": 8464,
+   "ok": true
+  },
+  {
+   "id": 8465,
+   "ok": true
+  },
+  {
+   "id": 8466,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The article names the landing as plain dimensions (\"een tussenbordes van 120 cm op 150 cm\", \"van 150 cm op 150 cm\"), without \"minstens\", which it does write for its other minimums (widths, 5 cm edge, 40 cm rail).",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 8467,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The article names the landing as plain dimensions (\"een tussenbordes van 120 cm op 150 cm\", \"van 150 cm op 150 cm\"), without \"minstens\", which it does write for its other minimums (widths, 5 cm edge, 40 cm rail).",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 8468,
+   "ok": true
+  },
+  {
+   "id": 8469,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out a condition: the report on article 19 says the provision holds only for access paths steeper than 4 % in the direction of travel, because it would be needless to require handrails and landings on gentle slopes.",
+     "correct": "open sides of a ramp that bridges more than 10 cm, and of its landings, over the whole length; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; by the report to the rule, only where the slope is steeper than four percent"
+    }
+   ]
+  },
+  {
+   "id": 8470,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out a condition: the report on article 19 says the provision holds only for access paths steeper than 4 % in the direction of travel, because it would be needless to require handrails and landings on gentle slopes.",
+     "correct": "ramp that bridges more than 25 cm; a rail that ends in the air is turned to the floor or the wall; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; by the report to the rule, only where the slope is steeper than four percent"
+    }
+   ]
+  },
+  {
+   "id": 8471,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out a condition: the report on article 19 says the provision holds only for access paths steeper than 4 % in the direction of travel, because it would be needless to require handrails and landings on gentle slopes.",
+     "correct": "ramp that bridges more than 25 cm; a rail that ends in the air is turned to the floor or the wall; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; horizontal, before the start and beyond the end of the ramp; by the report to the rule, only where the slope is steeper than four percent"
+    }
+   ]
+  },
+  {
+   "id": 8472,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception of article 20 §5 covers the buildings of article 5, first and second paragraph: flats, rooming houses (kamerwoningen) and student houses; rooming houses are left out.",
+     "correct": "stair and its landings, over the whole length; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; between the handrails, after finishing; 125 cm between unfinished walls"
+    }
+   ]
+  },
+  {
+   "id": 8473,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception of article 20 §5 covers the buildings of article 5, first and second paragraph: flats, rooming houses (kamerwoningen) and student houses; rooming houses are left out.",
+     "correct": "stair, after 17 steps at most; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; depth of the landing"
+    }
+   ]
+  },
+  {
+   "id": 8474,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception of article 20 §5 covers the buildings of article 5, first and second paragraph: flats, rooming houses (kamerwoningen) and student houses; rooming houses are left out.",
+     "correct": "stair, after 17 steps at most; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+    }
+   ]
+  },
+  {
+   "id": 8475,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Two omissions: the step formula reads \"tussen 57 cm en 63 cm ... of een veelvoud daarvan\"; and the exception of article 20 §5 also covers rooming houses (kamerwoningen, article 5 second paragraph).",
+     "correct": "steps of a stair, all as equal as possible; twice the riser and once the tread together 57 to 63 cm or a multiple of that; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+    }
+   ]
+  },
+  {
+   "id": 8476,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Two omissions: the step formula reads \"tussen 57 cm en 63 cm ... of een veelvoud daarvan\"; and the exception of article 20 §5 also covers rooming houses (kamerwoningen, article 5 second paragraph).",
+     "correct": "steps of a stair, all as equal as possible; twice the riser and once the tread together 57 to 63 cm or a multiple of that; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; from nosing to nosing on the walking line"
+    }
+   ]
+  },
+  {
+   "id": 8477,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception of article 20 §5 covers the buildings of article 5, first and second paragraph: flats, rooming houses (kamerwoningen) and student houses; rooming houses are left out.",
+     "correct": "stair; a rail that ends in the air is turned to the floor or the wall; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+    }
+   ]
+  },
+  {
+   "id": 8478,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception of article 20 §5 covers the buildings of article 5, first and second paragraph: flats, rooming houses (kamerwoningen) and student houses; rooming houses are left out.",
+     "correct": "stair; a rail that ends in the air is turned to the floor or the wall; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; horizontal, before the start and beyond the end of the stair"
+    }
+   ]
+  },
+  {
+   "id": 8479,
+   "ok": true
+  },
+  {
+   "id": 8480,
+   "ok": true
+  },
+  {
+   "id": 8481,
+   "ok": true
+  },
+  {
+   "id": 8482,
+   "ok": true
+  },
+  {
+   "id": 8483,
+   "ok": true
+  },
+  {
+   "id": 8484,
+   "ok": true
+  },
+  {
+   "id": 8485,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Verslag, artikel 18",
+   "page": null,
+   "quote": "De overbrugging van een dergelijk klein niveauverschil door enkel een helling is immers in principe voor iedereen haalbaar (zowel voor een rolstoelgebruiker als voor de ouder met een kinderwagen als voor een voetganger, ... ).",
+   "what": "The favourable counterpart of row 8458: a ramp alone is in principle feasible for everyone up to 18 cm, the limit taken from the highest riser allowed for stairs."
+  },
+  {
+   "clause": "Verslag, artikel 13",
+   "page": null,
+   "quote": "Geleidelijnen zijn gewenst daar waar een gidslijn ontbreekt.",
+   "what": "When tactile lines (studded or ribbed tiles) are wanted: where there is no natural element to follow, such as a wall followed with a white cane. The article itself does not say this."
+  },
+  {
+   "clause": "Verslag, artikel 14",
+   "page": null,
+   "quote": "Op die manier kan echter geen vrije draairuimte voor elke deur, zelfs als ze niet de gang indraaien, gegarandeerd worden.",
+   "what": "Finding: a corridor 120 cm wide over its whole length with a turning place only at the end (West Flanders provincial rule) cannot guarantee a turning space at every door."
+  },
+  {
+   "clause": "Verslag, artikel 13",
+   "page": null,
+   "quote": "enkel de handicaps, die de bewegingsvrijheid van de personen die erdoor getroffen zijn, ernstig belemmeren' in aanmerking kwamen voor de toepassing van de wet",
+   "what": "Finding: the old law counted only disabilities that seriously hamper movement, so it held nothing on guidance for blind people."
+  },
+  {
+   "clause": "Verslag, artikel 14 (and artikel 9)",
+   "page": null,
+   "quote": "De geluidsignalen worden aangevuld met lichtsignalen. Deze bepalingen werden niet overgenomen omdat zij niet op plan afleesbaar zijn.",
+   "what": "The Brussels duties on signs, pictograms, coloured guide lines and light signals beside sound signals were left out of the Flemish rule because they cannot be read off a plan."
+  },
+  {
+   "clause": "Verslag, artikel 5",
+   "page": null,
+   "quote": "Gemeenschappelijke delen van dergelijke gebouwen kunnen niet toegankelijk of aangepast gemaakt worden op individueel initiatief van een bewoner.",
+   "what": "Why shared parts of flats are to be built accessible: a resident cannot have them adapted alone; the other residents must agree."
+  }
+ ]
+}

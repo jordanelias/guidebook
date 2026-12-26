@@ -1,0 +1,498 @@
+@q1 R309.1.1.1
+Q Boarding and alighting areas shall have a clear length|parallel to the street .
+S P48 n § 2440 § mm § >= § § length, measured from the kerb or road edge
+S P48 n § 1525 § mm § >= § § width, measured along the street
+C place at street level where people board a bus or tram; {al}
+R own
+{Lw}
+
+@q2 R309.1.1.2
+Q The slope of boarding and alighting areas measured perpendicular|1:48 (2.1%) maximum.
+S P111 n § 1:48 § rise:run ratio § <= § § measured across the street; along it, the area slopes as the street does
+C place at street level where people board a bus or tram; {al}
+R own
+{Lt}
+
+@q3 R309.1.2.2
+Q The slope of the boarding platform measured perpendicular|1:48 (2.1%) maximum.
+S P111 n § 1:48 § rise:run ratio § <= § § measured across the track or street; along it, the platform slopes as they do
+C raised platform of a bus or tram stop in a street; {al}
+R own
+{Lt}
+
+@q4 R309.2.2
+Q Transit shelters shall provide a minimum clear space|front edge of the seat.
+S T444 q § shall provide a minimum clear space complying with R404 entirely within the shelter
+C shelter at a bus or tram stop; with seats, the space lies at the end of a seat or clear of the 455 mm in front of it; {al}
+R own
+{Lw}
+
+@q5 R209.6.1
+Q Benches provided at transit stops shall have clear space|front of the bench.
+S T444 q § shall have clear space complying with R404 next to either end of the bench
+C bench at a bus or tram stop; at a bench without ends, such as a round one, the space is part of the bench or at most 455 mm from its front; {al}
+R own
+{Lw}
+
+@q6 R209.6.2
+Q At least 50 percent, but no less than one, of benches|front of the bench.
+S T444 q § shall provide clear space complying with R404
+C at least half of the benches of each group in a street, and never fewer than one, not at bus or tram stops; at a bench without ends the space is part of the bench or at most 455 mm from its front; {al}
+R own
+{Lw}
+
+@q7 R209.3.1
+Q Permanent public street toilets shall comply with|(ADA & ABA Accessibility Guidelines).
+S T009 q § shall comply with sections 603 through 610 of Appendix D to 36 CFR part 1191
+C lasting public toilet in a street; the sections named are those of the federal guidelines for buildings; {al}
+R own
+{Lw}
+
+@q8 R209.3.2
+Q Where multiple single user portable toilet units are clustered|(ADA & ABA Accessibility Guidelines).
+S T009 q § at least 5 percent, but no fewer than one of each type of the toilet units at each cluster shall be required to comply with 603 Appendix D to 36 CFR part 1191
+C movable toilets standing together in a street; the section named is that of the federal guidelines for buildings; {al}
+R own
+{Lw}
+
+@q9 R211.1
+Q Where on-street parking is provided and is metered|Table R211.
+S T027 q § accessible parking spaces complying with R310 shall be provided in accordance with R211 and Table R211
+C parking in a street that is paid for or marked out; the table asks for one accessible bay in up to 25, two in 26 to 50, and 4 percent above 200; not bays for residents, goods vehicles or police only; {al}
+R own
+{Lp}
+
+@q10 R212.1
+Q Where permanently designated passenger loading zones other than transit stops|or fraction thereof.
+S V:zone q § at least one accessible passenger loading zone complying with R311 shall be provided in every continuous 100 feet (30 m) of loading zone space, or fraction thereof
+C lasting place in a street for letting people in and out of cars, not a bus or tram stop; {al}
+R own
+{Lp}
+
+@q11 R310.2.1
+Q Parallel on-street parking spaces shall be 24 feet|(4.0 m) wide minimum.
+S P96 n § 7.3 § m § >= § § length
+S P96 n § 4.0 § m § >= § § width
+C accessible parking bay along the kerb; it may be the size of the bays beside it where only the bays are altered, or where at most 2.7 m would be left beside it, if it is the one nearest the crossing; {al}
+R own
+{Lp}
+
+@q12 R310.2.4
+Q The center 50 percent of the length of the sidewalk|shall comply with R302.6.
+S T237 q § shall be free of obstructions, including parking identification signs, parking pay meters, and parking pay stations
+C pavement beside an accessible parking bay along the kerb, the middle half of its length; {al}
+R own
+{Lp}
+
+@q13 R310.2.5
+Q Signs shall be 60 inches (1525 mm) minimum|bottom of the sign.
+S P64 n § 1525 § mm § >= § § lower edge of the sign
+C sign with the wheelchair symbol at an accessible parking bay along the kerb; {al}
+R own
+{Lp}
+
+@q14 R310.3.1
+Q Perpendicular on-street parking spaces shall have adjacent|passenger side of the vehicle.
+S P97 n § 2440 § mm § >= § § width; as long as the bay
+C strip beside an accessible parking bay at right angles to the kerb; two bays may share it where cars may park either way round; {al}
+R own
+{Lp}
+
+@q15 R310.4.1
+Q The width of an angled parking space shall be|(3350 mm).
+S P96 n § 3350 § mm § = § § width
+C accessible parking bay at a slant to the kerb; {al}
+R own
+{Lp}
+
+@q16 R310.4.2
+Q Each angled on-street parking space shall have|passenger side.
+S P97 n § 1525 § mm § >= § § width; as long as the bay, on the passenger side
+C strip beside an accessible parking bay at a slant to the kerb; {al}
+R own
+{Lp}
+
+@q17 R310.5.5
+Q Signs shall be 60 inches (1525 mm) minimum|bottom of the sign.
+S P64 n § 1525 § mm § >= § § lower edge of the sign
+C sign with the wheelchair symbol at the head of an accessible parking bay at right angles or at a slant to the kerb; {al}
+R own
+{Lp}
+
+@q18 R310.6
+Q The clear space required by R403.2 shall be located|parking meter or parking pay station.
+S T141 q § so that displays and information on parking meters and pay stations are visible from a point located 40 inches (1015 mm) maximum above the center of the clear space
+C machine at which parking is paid, serving accessible bays; {al}
+R own
+L MOB b210 A-REACH § c § visible from a point located 40 inches (1015 mm) maximum above § A person who sits in a wheelchair sees the display from this height
+
+@q19 R311.2
+Q Accessible passenger loading zones shall provide a vehicular|long minimum.
+S P113 n § 2440 § mm § >= § § width
+S P113 n § 6.1 § m § >= § § length
+C accessible place in a street for letting people in and out of cars; {al}
+R own
+{Lp}
+
+@q20 R311.3
+Q Vehicle pull-up spaces shall have adjacent access aisles|not encroach on the traveled way .
+S P97 n § 1525 § mm § >= § § width; as long as the place where the vehicle stops, level with it and out of the traffic
+C strip beside a place in a street for letting people in and out of cars; {al}
+R own
+{Lp}
+
+@q21 R402.2
+Q Objects with leading edges more than 27 inches|4 ½ inches (115 mm) maximum.
+S P77 n § 100 § mm § <= § § objects whose front edge lies more than 685 and less than 2030 mm above the ground, other than handrails
+S P77 n § 115 § mm § <= § § handrails
+C way for people on foot in a street; {al}
+R own
+{Lc}
+
+@q22 R402.3.1
+Q Where objects are mounted on a single post or pylon|2 ½ inches (64 mm) minimum.
+S P77 n § 100 § mm § <= § § measured from the post, or from its base where the base is at least 64 mm high; not the sloping parts of handrails
+C object on a single post in a way for people on foot, more than 685 and less than 2030 mm above the ground; {al}
+R own
+{Lc}
+
+@q23 R402.3.2
+Q Where objects are mounted between posts or pylons|provided between the posts or pylons.
+S P78 n § 685 § mm § <= § § lowest edge of the object, unless it lies 2030 mm or higher; if between the two, a barrier whose lowest edge is at most this high
+C object hung between two posts more than 305 mm apart in a way for people on foot; not the sloping parts of handrails; {al}
+R own
+{Lc}
+
+@q24 R402.4
+Q Vertical clearance shall be 80 inches|maximum above the walking surface.
+S P11 n § 2030 § mm § >= § § free height
+S P78 n § 685 § mm § <= § § lowest edge of the guard asked for where the free height is less than 2030 mm
+C way for people on foot in a street; {al}
+R own
+{Lc}
+
+@q25 R403.4
+Q Operable parts shall be operable with one hand|22.2 N) maximum.
+S T167 q § shall be operable with one hand and shall not require tight grasping, pinching, or twisting of the wrist
+S P6 n § 22.2 § N § <= § § force to work it
+C button, handle or other part that a person on foot works in a street, push buttons at crossings and parking machines among them; {al}
+R own
+L LMB d440 A-PRECISION § c § shall not require tight grasping, pinching, or twisting of the wrist § {hnd}
+L MOB d445 A-REACH § c § operable with one hand § {hnd}
+
+@q26 R404.2
+Q The slope of the clear space shall be 1:48|slope of the pedestrian access route .
+S P111 n § 1:48 § rise:run ratio § <= § § in both directions; as steep as the way beside it where that way slopes more
+C {cs}
+R own
+{Lt}
+
+@q27 R404.3
+Q Clear spaces shall be 30 inches|(1220 mm) minimum.
+S P48 n § 760 § mm § >= § § width
+S P48 n § 1220 § mm § >= § § length
+C {cs}
+R own
+{Lw}
+
+@q28 R404.7.1
+Q The clear space and additional maneuvering clearance shall be 36 inches|perpendicular to the element .
+S P48 n § 915 § mm § >= § § width, where it is shut in on three sides, deeper than 610 mm and entered facing forward
+C {cs}
+R own
+{Lw}
+
+@q29 R404.7.2
+Q The clear space and additional maneuvering clearance shall be 60 inches|perpendicular to the element .
+S P48 n § 1525 § mm § >= § § width, where it is shut in on three sides, deeper than 380 mm and entered sideways
+C {cs}
+R own
+{Lw}
+
+@q30 R405.2.1
+Q Space under an element between the ground surface|shall comply with R405.2.
+S P28 n § 230 § mm § = § § upper limit of the space counted as room for the feet
+C space under a fitting in a street, counted as part of the free space before it; {al}
+R own
+{Lw}
+
+@q31 R405.2.2
+Q Toe clearance shall extend 25 inches|under an element .
+S P47 n § 635 § mm § <= § § room for the feet; the most that may be counted
+C space under a fitting in a street, counted as part of the free space before it; {al}
+R own
+{Lw}
+
+@q32 R405.2.3
+Q Where toe clearance is required at an element|minimum under the element .
+S P47 n § 430 § mm § >= § § room for the feet, where it is needed to make up the free space
+C space under a fitting in a street, counted as part of the free space before it; {al}
+R own
+{Lw}
+
+@q33 R405.2.5
+Q Toe clearance shall be 30 inches|wide minimum.
+S P60 n § 760 § mm § >= § § room for the feet
+C space under a fitting in a street, counted as part of the free space before it; {al}
+R own
+{Lw}
+
+@q34 R405.3.1
+Q Space under an element between 9 inches|shall comply with R405.3.
+S P28 n § 685 § mm § = § § upper limit of the space counted as room for the knees
+C space under a fitting in a street, counted as part of the free space before it; {al}
+R own
+{Lw}
+
+@q35 R405.3.2
+Q Knee clearance shall extend 25 inches|(230 mm) above the ground surface.
+S P47 n § 635 § mm § <= § § room for the knees, measured 230 mm above the ground; the most that may be counted
+C space under a fitting in a street, counted as part of the free space before it; {al}
+R own
+{Lw}
+
+@q36 R405.3.3
+Q Where knee clearance is required under an element|27 inches (685 mm) above the ground surface.
+S P47 n § 280 § mm § >= § § room for the knees, measured 230 mm above the ground
+S P47 n § 205 § mm § >= § § room for the knees, measured 685 mm above the ground
+C space under a fitting in a street, where it is needed to make up the free space before it; between the two heights the depth may lessen by 25 mm for each 150 mm of height; {al}
+R own
+{Lw}
+
+@q37 R405.3.5
+Q Knee clearance shall be 30 inches|wide minimum.
+S P60 n § 760 § mm § >= § § room for the knees
+C space under a fitting in a street, counted as part of the free space before it; {al}
+R own
+{Lw}
+
+@q38 R406.2
+Q For forward and parallel approaches, the high reach|above the ground surface.
+S P25 n § 1220 § mm § <= § § the highest
+S P25 n § 380 § mm § >= § § the lowest
+C button, handle or other part that a person on foot works in a street, reached forward or sideways; {al}
+R own
+{Lr}
+
+@q39 R406.3.2
+Q Where a clear space is configured for a parallel approach|34 inches (865 mm) maximum.
+S P26 n § 255 § mm § <= § § depth of the obstacle, which may be at most 865 mm high
+C reach sideways over an obstacle in a street; forward over an obstacle is not allowed; {al}
+R own
+{Lr}
+
+@q40 R407.2
+Q The running slope of each ramp run|1:12 (8.3%) maximum.
+S P3 n § 1:12 § rise:run ratio § <= § §
+C {rp}
+R own
+{Ls}
+
+@q41 R407.3
+Q The cross slope of ramp runs shall be|1:48 (2.1%) maximum.
+S P34 n § 1:48 § rise:run ratio § <= § §
+C {rp}
+R own
+{Lt}
+
+@q42 R407.4
+Q The clear width of a ramp run shall be 48 inches|permitted to be 36 inches (915 mm) minimum.
+S P4 n § 1220 § mm § >= § § also between handrails
+S P4 n § 915 § mm § >= § § only where the ramp serves nothing but the entrance of a building; also between handrails
+C {rp}
+R own
+{Lw}
+
+@q43 R407.5
+Q The rise for any ramp run shall be|(760 mm) maximum.
+S P13 n § 760 § mm § <= § § one run, between landings
+C {rp}
+R own
+{Ls}
+
+@q44 R407.6.1
+Q Landing slopes shall be 1:48|ramp running slope .
+S P111 n § 1:48 § rise:run ratio § <= § § landing, along and across the ramp
+C {rp}
+R own
+{Lt}
+
+@q45 R407.6.2
+Q The landing clear width shall be|leading to the landing.
+S T092 q § shall be at least as wide as the widest ramp run leading to the landing
+C {rp}, landings at top and foot of each run
+R own
+{Lw}
+
+@q46 R407.6.3
+Q The landing clear length shall be 60 inches|long minimum.
+S P35 n § 1525 § mm § >= § § landing at the top or foot of a run
+C {rp}
+R own
+{Lw}
+
+@q47 R407.6.4
+Q Ramps that change direction between runs|60 inches (1525 mm) minimum.
+S P35 n § 1525 § mm § >= § § landing where the ramp changes direction; length and width
+C {rp}
+R own
+{Lw}
+
+@q48 R407.8
+Q Ramp runs with a rise greater than|complying with R409.
+S T134 q § shall have handrails complying with R409
+C {rp}, runs that rise more than 150 mm
+R own
+{Lh}
+
+@q49 R407.9.2
+Q A curb that is 4 inches (100 mm) high minimum|shall be provided.
+S P36 n § 100 § mm § >= § § kerb; in its place a barrier that lets no ball of 100 mm through near the floor, or a floor that runs at least 305 mm on beyond the handrail
+C {rp}, open sides of runs and landings, not where another way, ramp run or stair joins
+R own
+{Lw}
+
+@q50 R408.2
+Q All steps on a flight of stairs shall have uniform|(280 mm) deep minimum.
+S P71 r § 100 to 180 § mm § between § §
+S P70 n § 280 § mm § >= § §
+S T198 q § shall have uniform riser heights and uniform tread depths
+C {sr}
+R own
+{Lh}
+
+@q51 R408.3
+Q Open risers are not permitted.
+S T135 q § Open risers are not permitted
+C {sr}
+R own
+{Lh}
+
+@q52 R408.5
+Q Nosings that project beyond risers shall have|over the tread below.
+S P33 n § 38 § mm § <= § § underside curved or bevelled
+C {sr}
+R own
+L MOB d450 A-STABLE § c § projection of the nosing § {wal}
+
+@q53 R408.6
+Q The leading edge of each step tread and top landing|dark-on-light.
+S P52 n § 25 § mm § >= § § stripe at the front edge of each step and of the landing at the top
+S T381 q § shall contrast visually with the rest of the step tread or circulation path surface either light-on-dark or dark-on-light
+C {sr}
+R own
+L BLIND b210 A-NOSIGHT § c § shall contrast visually § {see}
+
+@q54 R409.2
+Q Handrails shall be provided on both sides of ramps and stairs .
+S T134 q § shall be provided on both sides of ramps and stairs
+C {rs}; ramp runs that rise 150 mm or less are not required to have any
+R own
+{Lh}
+
+@q55 R409.3
+Q Handrails shall be continuous within the full length|ramp runs or stair flights.
+S T134 q § shall be continuous within the full length of each ramp run or stair flight
+C {rs}; at a turn the inner rail runs on from flight to flight
+R own
+{Lh}
+
+@q56 R409.4
+Q The top of gripping surfaces of handrails|ramp surfaces, and stair nosings.
+S P32 r § 865 to 965 § mm § between § §
+C {rs}, and other handrails along ways for people on foot; the same height all along
+R own
+{Lh}
+
+@q57 R409.5
+Q Clearance between handrail gripping surfaces|1½ inches (38 mm) minimum.
+S P69 n § 38 § mm § >= § §
+C {rs}, and other handrails along ways for people on foot
+R own
+{Lh}
+
+@q58 R409.7.1
+Q Handrail gripping surfaces with a circular cross section|2 inches (51 mm) maximum.
+S P51 r § 32 to 51 § mm § between § § round handrail
+C {rs}, and other handrails along ways for people on foot
+R own
+{Lh}
+
+@q59 R409.10.1
+Q Ramp handrails shall extend horizontally above the landing|bottom of ramp runs.
+S P50 n § 305 § mm § >= § § at the top and the foot of a ramp run
+C {rs}; {hx}
+R own
+{Lh}
+
+@q60 R409.10.2
+Q At the top of a stair flight, handrails shall extend|first riser nosing.
+S P50 n § 305 § mm § >= § § at the top of a flight of stairs
+C {rs}; {hx}
+R own
+{Lh}
+
+@q61 R409.10.3
+Q At the bottom of a stair flight, handrails shall extend|last riser nosing.
+S P50 q § for a horizontal distance at least equal to one tread depth beyond the last riser nosing
+C handrail at the foot of a flight of stairs in a street, on the slope of the stair; {hx}; {al}
+R own
+{Lh}
+
+@q62 R410.2
+Q Characters and their background shall have a non-glare|dark characters on a light background.
+S T378 q § shall contrast with their background with either light characters on a dark background or dark characters on a light background
+S T139 q § shall have a non-glare finish
+C {sg}
+R own
+{Lv}
+
+@q63 R410.4
+Q Characters shall be conventional in form.|other unusual forms.
+S T225 q § shall not be italic, oblique, script, highly decorative, or of other unusual forms
+C {sg}
+R own
+{Lv}
+
+@q64 R410.6
+Q Height to Finish Surface from Baseline of Character|2 inches (51 mm)
+S P15 n § 16 § mm § >= § § letters 1015 to 1780 mm above the ground, read from less than 1830 mm; from further away 3.2 mm more for each 305 mm
+S P15 n § 51 § mm § >= § § letters above 1780 and up to 3050 mm from the ground, read from less than 4570 mm; from further away 3.2 mm more for each 305 mm
+C {sg}, by the height of a capital I
+R own
+{Lv}
+
+@q65 R410.6
+Q Greater than 120 inches (3050 mm)|3 inches (75 mm)
+S P15 n § 75 § mm § >= § § letters more than 3050 mm above the ground, read from less than 6400 mm; from further away 3.2 mm more for each 305 mm
+C {sg}, by the height of a capital I
+R own
+{Lv}
+
+@q66 R410.10
+Q Visual characters shall be 40 inches|above the ground surface.
+S P64 n § 1015 § mm § >= § § letters
+C {sg}
+R own
+{Lv}
+
+@q67 R104.3
+Q A defined area 72 inches (1828 mm) long minimum|channelizing island.
+S P122 n § 1828 § mm § >= § § length in the direction in which people cross; shorter is not called a refuge
+C refuge island in a street, by the definition of the guidelines; {al}
+R own
+{Lw}
+
+@q68 R203.7
+Q Where an overpass, underpass, bridge, or similar structure|shall be provided.
+S T140 q § a ramp complying with R407, or an elevator or limited use/limited application elevator complying with sections 407 or 408 of Appendix D to 36 CFR part 1191 (ADA & ABA Accessibility Guidelines), shall be provided
+C bridge or underpass for people on foot, or on foot and by cycle, reached by a way steeper than 1:20; {al}, where a platform lift may stand in if neither can be built
+R own
+{Ls}
+
+@q69 R203.6.1.1
+Q At an intersection corner, one curb ramp|intersection corner may be provided.
+S V:ramp q § one curb ramp or blended transition shall be provided for each crosswalk , or a single blended transition that spans all crosswalks at the intersection corner may be provided
+C street corner with crossings; {al}, where a single dropped kerb at the tip of the corner is allowed if nothing else can be built
+R own
+{Lw}

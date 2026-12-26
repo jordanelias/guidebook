@@ -1,0 +1,106 @@
+@f1 2 Inleiding
+Q veiligheid, dagelijkse autonomie|is ontworpen.
+S T068 q § veiligheid, dagelijkse autonomie en dus levenskwaliteit rechtstreeks afhangen van de manier waarop hun woning is ontworpen
+C homes of disabled people, as the Brussels secretary of state for equal opportunities says; no study is named
+R f § un § - § - § su § nd
+L MOB d465 A-SELFCARE § c § personen met een handicap § The sentence is about people with a disability or reduced mobility
+E safety, daily autonomy and therefore quality of life depend directly on the way in which their home is designed.
+
+@f2 2 Inleiding
+Q Deze situatie creëert onzekerheid|voor bewoners
+S T068 q § Deze situatie creëert onzekerheid voor bewoners
+C homes called adapted without a common standard, in the Brussels region before 2025; no study is named
+R f § un § - § - § su § nd
+{Lr}
+H gemeenschappelijke standaard § heeft het ontbreken van een gemeenschappelijke standaard geleid tot een grote verscheidenheid aan praktijken § unnamed § unnamed
+E This situation creates uncertainty for residents
+
+@f3 4 Definities
+Q Een woning conform aan de GSV|binnen de woning.
+S T068 q § De toegankelijkheid is niet voorzien binnen de woning
+C home that meets only the Brussels planning rules, which stop at its front door
+R f § un § - § - § su § nd
+{Lr}
+H GSV § De toegankelijkheid is niet voorzien binnen de woning § standard § inferred
+E A home conforming to the GSV is a home that meets the standards for people with reduced mobility of the GSV (Regional Town-Planning Regulation) for the shared parts, up to the entrance door of the home on the ground floor or served by a lift. Accessibility is not provided for inside the home.
+
+@f4 11 2
+Q In de aanpasbare versie mogen|voorbehouden worden.
+S P5 q § In de aanpasbare versie mogen de draairuimtes voorbehouden worden
+C turning spaces inside the home: furniture may stand on them until the change; {ab}
+R own
+{Lr}
+E In the adaptable version the turning spaces may be reserved.
+
+@f5 26 0
+Q is er een draairuimte met een diameter|van de deurvleugel
+S P5 n § 150 § cm § = § § both sides of every door along the way to the home, clear of the swing of the leaf
+C also 50 cm of wall on the handle side; {sh}
+R own
+{Lr}
+E there is a turning space with a diameter of 150 cm clear of the radius of the door leaf
+
+@f6 26 0
+Q De verplaatsingen moeten zonder niveauverschillen|kunnen gebeuren.
+S P112 q § De verplaatsingen moeten zonder niveauverschillen kunnen gebeuren
+C corridors on the way to the home; {sh}
+R own
+{Lr}
+E It shall be possible to move about without differences in level.
+
+@f7 26 0
+Q Indien de afvalruimte uitgerust is|glascontainers.
+S T559 q § moeten deze toegankelijk zijn
+C large refuse containers sunk into the ground; {sh}
+R own
+{Lr}
+E If the refuse area is equipped with containers (Molok), these shall be accessible: such as sunken glass containers.
+
+@f8 27 1
+Q Het werkgewicht van de deur|ingepland worden.
+S P6 q § Het werkgewicht van de deur is < of = 5kgF
+S T130 q § moet de automatisering van de deur ingepland worden
+C front door of the home; where more force is needed the door is to open by itself; {ad}
+R own
+L MOB d445 A-PRECISION § c § rolstoelgebruiker § A person who pushes a wheelchair or has weak arms cannot open a heavy door
+E The working weight of the door is < or = 5kgF. If this is not met, automation of the door shall be planned.
+
+@f9 32 7
+Q Een draairuimte is aanwezig in de kamer|eventuele centrale eiland.
+S P5 q § Een draairuimte is aanwezig in de kamer om het meubilair en de uitrusting te kunnen gebruiken
+C kitchen, a central island included; the drawings show 150 cm; {ad}
+R own
+{Lr}
+E A turning space is present in the room so that the furniture and equipment can be used, as well as any central island.
+
+@f10 28 2
+Q De verplaatsingen moeten zonder niveauverschillen|vloerbekledingen.
+S P112 q § De verplaatsingen moeten zonder niveauverschillen kunnen gebeuren
+C inside the home, no ridges between two floor coverings either; {ad}
+R own
+{Lr}
+E It shall be possible to move about without differences in level. Moreover there may be no projections in the floor owing to the different floor coverings.
+
+@f11 34 8
+Q Er wordt een stopcontact dicht bij|te kunnen installeren.
+S V:wash q § Er wordt een stopcontact dicht bij de toiletpot geplaatst om een Japans WC te kunnen installeren
+C socket beside the toilet, so that it can be fitted later; {ad}
+R own
+{Lt}
+E A socket is placed close to the toilet so that a Japanese toilet can be installed.
+
+@f12 37 9
+Q Minstens 50 cm|voor de tweede persoon
+S P48 n § 50 § cm § >= § § beside the bed, on the side of the second person
+C drawing of a bedroom for two; {ad}
+R own
+L MOB d465 A-REACH § c § tweepersoonskamer § The drawing shows how two people, one of them in a wheelchair, share a room
+E At least 50 cm for the second person
+
+@f13 83 Checklist_deur_naar_buiten
+Q Indien de doorgang over een uitsteek|van 150 cm.
+S P24 n § 5 § cm § <= § § only where a threshold ramp is planned, with a turning space of 150 cm outside
+C door to a terrace, balcony or garden of the home; the list for checking allows this, while the sheet on page 38 asks for no difference in level; {ad}
+R own
+{Lr}
+E If the passage runs over a projection of 5 cm, was the placing of a threshold bridge planned? - To validate the threshold bridge, it must have on the outside (in line with it) a turning space with a diameter of 150 cm.

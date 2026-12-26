@@ -1,0 +1,26 @@
+{
+"c1584": {
+"extraction_id": 1584,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"c1593": {
+"extraction_id": 1593,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"c1595": {
+"extraction_id": 1595,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+}
+}

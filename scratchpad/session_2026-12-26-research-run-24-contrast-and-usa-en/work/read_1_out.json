@@ -1,0 +1,303 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-24-contrast-and-usa-en/work/read_1.json",
+ "rows": [
+  {
+   "id": 7683,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only the door frame, handle and switch were sized as if seen from 6 m; the stairs and nosings 'were designed to replicate eye height above a staircase looking down' (3.6, PDF p. 9). The shared setting gives 6 m for all four elements. Minor here: this row's own figure is for the door frame.",
+     "correct": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; door frame, to be easily visible for the people with low vision whose contrast sensitivity was poorest"
+    }
+   ]
+  },
+  {
+   "id": 7684,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only the door frame, handle and switch were sized as if seen from 6 m; the stairs and nosings 'were designed to replicate eye height above a staircase looking down' (3.6, PDF p. 9). The shared setting gives 6 m for all four elements. Minor here: this row's own figure is for the door frame.",
+     "correct": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; door frame, to be easily visible for the 15 sighted people"
+    },
+    {
+     "field": "groups",
+     "problem": "The 20% is what the 15 sighted control subjects preferred. The words cited for the links ('low vision group') belong to the other figure in the sentence, 60%. As linked, 20% reads as a value for blind and low-vision people.",
+     "correct": "no group (remove BLIND and b210)"
+    }
+   ]
+  },
+  {
+   "id": 7685,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only the door frame, handle and switch were sized as if seen from 6 m; the stairs and nosings 'were designed to replicate eye height above a staircase looking down' (3.6, PDF p. 9). The shared setting gives 6 m for all four elements.",
+     "correct": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; said of those with a vision impairment; door handle, light switch and stair nosing, to be easily visible, ranked by contrast sensitivity"
+    }
+   ]
+  },
+  {
+   "id": 7686,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only the door frame, handle and switch were sized as if seen from 6 m; the stairs and nosings 'were designed to replicate eye height above a staircase looking down' (3.6, PDF p. 9). The shared setting gives 6 m for all four elements.",
+     "correct": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; what the authors saw in their results"
+    }
+   ]
+  },
+  {
+   "id": 7687,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only the door frame, handle and switch were sized as if seen from 6 m; the stairs and nosings 'were designed to replicate eye height above a staircase looking down' (3.6, PDF p. 9). The shared setting gives 6 m for all four elements.",
+     "correct": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; how the authors would set a contrast from such ratings; whose rating is to decide is not said there"
+    }
+   ]
+  },
+  {
+   "id": 7688,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only the door frame, handle and switch were sized as if seen from 6 m; the stairs and nosings 'were designed to replicate eye height above a staircase looking down' (3.6, PDF p. 9). The shared setting gives 6 m for all four elements.",
+     "correct": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; said of those with a vision impairment; door handle, light switch and stair nosing, to be easily visible, ranked by sharpness of sight"
+    }
+   ]
+  },
+  {
+   "id": 7689,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only the door frame, handle and switch were sized as if seen from 6 m; the stairs and nosings 'were designed to replicate eye height above a staircase looking down' (3.6, PDF p. 9). The shared setting gives 6 m for all four elements. Minor here: this row's own figure is for the door frame.",
+     "correct": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; to be easily visible for people with mild, moderate and severe vision impairment, up to a logMAR visual acuity of 1.3, so not for those whose sight is worse; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; door frame"
+    }
+   ]
+  },
+  {
+   "id": 7690,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only the door frame, handle and switch were sized as if seen from 6 m; the stairs and nosings 'were designed to replicate eye height above a staircase looking down' (3.6, PDF p. 9). The shared setting gives 6 m for all four elements.",
+     "correct": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; to be easily visible for people with mild, moderate and severe vision impairment, up to a logMAR visual acuity of 1.3, so not for those whose sight is worse; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; door handle, light switch and stair nosing"
+    }
+   ]
+  },
+  {
+   "id": 7691,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only the door frame, handle and switch were sized as if seen from 6 m; the stairs and nosings 'were designed to replicate eye height above a staircase looking down' (3.6, PDF p. 9). The shared setting gives 6 m for all four elements. Also, the source says 'over 30%' is better than poorly visible up to logMAR 1.2, not 30% itself.",
+     "correct": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; the scale of the percentage is not named there; where the paper names one for a percentage it is Michelson contrast, so it is not points of light reflectance; the contrast that standards now ask for: easily visible up to a logMAR visual acuity of 0.35 (none or mild impairment), above 30 percent, better than poorly visible up to 1.2"
+    }
+   ]
+  },
+  {
+   "id": 7692,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only the door frame, handle and switch were sized as if seen from 6 m; the stairs and nosings 'were designed to replicate eye height above a staircase looking down' (3.6, PDF p. 9). The shared setting gives 6 m for all four elements.",
+     "correct": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; at the contrast of 30% that standards now ask for"
+    }
+   ]
+  },
+  {
+   "id": 7693,
+   "ok": true
+  },
+  {
+   "id": 7694,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "Names only a reference number, not the work; the article's own list names it.",
+     "correct": "Lukman and others 2020, Luminance contrast of accessible tactile indicators for people with visual impairment"
+    }
+   ]
+  },
+  {
+   "id": 7695,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the qualification in the next sentences: 'There is some basis for a minimum Michelson contrast of 30% found in the work of Legge for reading at half peak speed', which the authors then doubt.",
+     "correct": "standards on access to buildings and on tactile paving; what the authors found when they looked for the origin of the 30% they ask for; the authors go on to name some basis for 30% Michelson contrast in Legge's work on reading at half peak speed, and doubt that it carries over to edges of larger objects, since readers differed widely"
+    },
+    {
+     "field": "echo_of",
+     "problem": "That no basis can be found is the authors' own statement (the abstract repeats it without a citation); reference 14 is only the history they looked in, and is not named, only numbered.",
+     "correct": "empty; if the history is kept, name it: Galbraith and Bowman 2021, Luminance contrast, the boy who could, and visionary pathfinders"
+    }
+   ]
+  },
+  {
+   "id": 7696,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "Names only reference numbers, not the works; the article's own list names them.",
+     "correct": "Bochsler and others 2013, Recognition of ramps and steps by people with low vision; Legge and others 2010, Visual accessibility of ramps and steps"
+    }
+   ]
+  },
+  {
+   "id": 7697,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only the door frame, handle and switch were sized as if seen from 6 m; the stairs and nosings 'were designed to replicate eye height above a staircase looking down' (3.6, PDF p. 9). The shared setting gives 6 m for all four elements.",
+     "correct": "drawn door frames, door handles, light switches and stair nosings in grey, rated on a tablet, the door elements as if seen from 6 m and the stairs as seen from eye height at the top, looking down; 13 people with vision impairment aged 22 to 87 and 15 sighted people of 20 to 39; difference in lightness and not in colour alone"
+    }
+   ]
+  },
+  {
+   "id": 7698,
+   "ok": true
+  },
+  {
+   "id": 7699,
+   "ok": true
+  },
+  {
+   "id": 7700,
+   "ok": true
+  },
+  {
+   "id": 7701,
+   "ok": true
+  },
+  {
+   "id": 7702,
+   "ok": true
+  },
+  {
+   "id": 7703,
+   "ok": true
+  },
+  {
+   "id": 7704,
+   "ok": true
+  },
+  {
+   "id": 7705,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The cell never says what was found at 8%, so the value stands without its meaning (rows 7706 and 7707 do say it).",
+     "correct": "reported from two earlier studies (1989, 1997); people who push their own wheelchair; 85 to 88 percent of them can climb it, so some cannot"
+    }
+   ]
+  },
+  {
+   "id": 7706,
+   "ok": true
+  },
+  {
+   "id": 7707,
+   "ok": true
+  },
+  {
+   "id": 7708,
+   "ok": true
+  },
+  {
+   "id": 7709,
+   "ok": true
+  },
+  {
+   "id": 7710,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the difference between the slopes was not significant: 'No significant change appeared between the slope levels in the global ADI (p = 0.3 to 0.8)' (3.2.1). The 2.7 and 3.6 degree slopes were rated medium.",
+     "correct": "treadmill; 17 people with spinal cord injury pushing their own manual wheelchairs at a speed they chose, on the level and at 2.7, 3.6 and 4.8 degrees; risk of injury to the arms by an index the authors made; the article gives the level ground a higher number of the same index (64.5) and calls it a medium risk, which it does not explain; the slopes of 2.7 and 3.6 degrees were rated a medium risk (44.8), and the difference in this index between the three slopes was not significant"
+    }
+   ]
+  },
+  {
+   "id": 7711,
+   "ok": true
+  },
+  {
+   "id": 7712,
+   "ok": true
+  },
+  {
+   "id": 7713,
+   "ok": true
+  },
+  {
+   "id": 7714,
+   "ok": true
+  },
+  {
+   "id": 11,
+   "ok": true
+  },
+  {
+   "id": 15,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The quote compares a slope with level ground; it does not say discomfort rises with the steepness. The article found no significant change between slopes in the global index, and the row's own setting says so.",
+     "correct": "an increase in articular discomfort during propulsion on a slope"
+    },
+    {
+     "field": "harm",
+     "problem": "Says that pushing on a slope raises discomfort of the joints, the article's index of risk of musculoskeletal disorder; rows 7710 and 7712 carry the mark for the same index.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 380,
+   "ok": true
+  },
+  {
+   "id": 391,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "3.2.1 (REF-00985)",
+   "page": null,
+   "quote": "The ADI showed a medium risk of MD for the 0° condition (64.5 ± 25.8%), as well as for the 2.7° and 3.6° slopes (44.8 ± 22.1%).",
+   "what": "the favourable finding beside row 7710: slopes of 2.7 and 3.6 degrees rated medium, not high, risk"
+  },
+  {
+   "clause": "1 (REF-00530)",
+   "page": 4,
+   "quote": "There is some basis for a minimum Michelson contrast of 30% found in the work of Legge [23; 28] for reading at",
+   "what": "the one possible basis for 30%, which qualifies row 7695"
+  },
+  {
+   "clause": "5.3 (REF-00530)",
+   "page": 26,
+   "quote": "Studies have suggested that color contrast does help in the recognition of the elements in the visual space[18]",
+   "what": "the finding in favour of colour contrast, beside row 7697"
+  }
+ ]
+}

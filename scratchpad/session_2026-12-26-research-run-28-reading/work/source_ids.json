@@ -1,0 +1,54 @@
+{
+"b4": {
+"ref_id": "REF-01004",
+"field": "processing_blocked_reason",
+"changed": true,
+"was_chars": 0,
+"now_chars": 9
+},
+"G": {
+"ref_id": "REF-01254",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "BE-304",
+"dry_run": false
+},
+"cG": {
+"candidate_id": 928,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01254",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 673 --ref-id REF-01254 --reason ... --session ..."
+},
+"lG": {
+"exec_id": 673,
+"ref_id": "REF-01254",
+"changed": true,
+"edge_added": true,
+"candidates": [
+928
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"tG": {
+"translation_id": 4598,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"dG": {
+"table": "evidence_sources",
+"ref_id": "REF-01254",
+"was": {
+"edition": null
+},
+"now": {
+"edition": "2017 editie"
+},
+"dry_run": false
+}
+}

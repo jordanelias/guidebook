@@ -1,0 +1,336 @@
+@a6 14 Rolstoelgebruikers
+Q omdat de aangepaste trajecten nog altijd veel te vaak|andere gebruikers volgen.
+S T048 q § omdat de aangepaste trajecten nog altijd veel te vaak verschillen van de trajecten die de meeste andere gebruikers volgen
+C ways for wheelchair users in buildings, as the associations see them; the reason why signs are needed all along the way
+R {rf}
+L MOB d460 A-EFFORT § c § rolstoelgebruikers § A separate way is longer and harder to find
+H aangepaste trajecten § de aangepaste trajecten nog altijd veel te vaak verschillen van de trajecten die de meeste andere gebruikers volgen § unnamed § unnamed
+E because the adapted routes still differ far too often from the routes that most other users follow.
+
+@b1 34 Criterium 1 - Herkenbaarheid
+Q toegangsdeur gelegen aan de straatkant|ten sterkste afgeraden ;
+S T462 q § identiek voor alle gebruikers
+C the entrance, on the street side or to be seen from the public space; {bo}
+R own
+{Lo}
+E entrance door on the street side or visible from the public space ; • identical for all users; several entrances are most strongly advised against ;
+
+@d1 55 Toegang
+Q De toegang waarlangs personen met beperkte mobiliteit|sprake kan zijn van discriminatie.
+S T462 q § moet dezelfde zijn als die welke valide personen nemen
+C way in to a building; {bo}
+R own
+{Lo}
+{Lw}
+E The entrance that persons with reduced mobility must pass through must be the same as that which non-disabled persons take, so that there can be no question of discrimination.
+
+@d22 61 Binnendeur
+Q De meeste rolstoelgebruikers kunnen zich immers niet recht|voorover zouden vallen.
+S P30 q § De meeste rolstoelgebruikers kunnen zich immers niet recht voor de deurklink opstellen en vooroverbuigen om deze vast te grijpen
+C the guide's reason for free room beside the handle; it names no study
+R {rf}
+L MOB d465 A-REACH § n § rolstoelgebruikers
+H deur zonder vrije ruimte naast de klink § De meeste rolstoelgebruikers kunnen zich immers niet recht voor de deurklink opstellen § unnamed § unnamed
+E Most wheelchair users cannot position themselves straight in front of the door handle and bend forward to grasp it : - either because they do not have enough mobility, - or because this manoeuvre could bring them out of balance, so that they would fall forward.
+
+@a4 134 Toiletten
+Q De toegangshoogte tot het mechanisme|mechanisme bedienen.
+S T167 q § Daardoor kunnen ook personen met een zeer beperkte reikwijdte van de bewegingen het mechanisme bedienen
+C flush of a toilet, at 80 to 110 cm and worked with the fist; {bo}
+R own
+{Lh}
+{Lg}
+E The access height to the mechanism is between 80 and 110 cm above the floor. This means that persons with a very limited range of movement can also operate the mechanism.
+
+@b3 136 Wastafel
+Q Hoekwastafels zijn verboden.|wastafel gebruikt.
+S T009 q § Hoekwastafels zijn verboden
+C washbasin in a room for disabled people; {bo}
+R own
+{Lo}
+{Lw}
+E Corner washbasins are prohibited. They do not allow good positioning and good balance of the person who uses the washbasin.
+
+@e4 143 Kraanwerk
+Q De as van de kraan en van de doucherail|douchezitje.
+S P89 n § 60 § cm § = § 60 cm § tap and shower rail, from the wall behind the seat, on the wall beside it; 45 cm to the side of the middle line of the seat
+C so that a person who sits on the shower seat reaches it; {bo}
+R own
+{Lh}
+E The axis of the tap and of the shower rail is at 60 cm from the wall at the back of the shower seat.
+
+@g3 146 Zitje voor douche en paskamer
+Q Het geheel bestaande uit het zitje|sensorische stoornissen.
+S T467 q § De voorste hoeken moeten afgerond zijn en een straal tussen 10 en 15 mm hebben
+C folding seat in a shower or fitting room; {bo}
+R own
+L MOB - A-SELFCARE § c § verlies van gevoel § A person who does not feel the skin does not notice a cut
+E The whole consisting of the seat, the fixings and the base may not have any sharp edges or projecting corners. The front corners must be rounded and have a radius between 10 and 15 mm. The upper edges must be rounded and have a radius between 2 and 3 mm. To avoid all possible injuries. This criterion is all the more important because many users may have sensory disorders.
+
+@k2 154 Oproepinrichting op afstand
+Q Gerinkel en gekleurd lichtsignaal|wordt bediend.
+S T169 q § gekleurd lichtsignaal wanneer de inrichting wordt bediend
+C bell or intercom at an entrance; green may tell a person to come in, orange to wait and red not to come in; {bo}
+R own
+{Ld}
+E Ringing and a coloured light signal when the device is operated.
+
+@k3 154 Oproepinrichting op afstand
+Q Groot bereik van de microfoon|hoogte 120 cm.
+S T360 q § Groot bereik van de microfoon waardoor de stem van zowel zittende als rechtstaande personen kan worden opgevangen: hoogte 120 cm
+C microphone of an intercom; the bell itself at 80 to 110 cm; {bo}
+R own
+L MOB d350 § c § zittende § The microphone must pick up the voice of a person in a wheelchair
+E Large range of the microphone, so that the voice of both seated and standing persons can be picked up: height 120 cm.
+
+@m1 153 Verwarming en sanitair warm water
+Q moet er een omgevingstemperatuur worden voorzien|ongeveer 24°.
+S T063 q § moet er een omgevingstemperatuur worden voorzien die hoger ligt dan het gemiddelde, namelijk ongeveer 24°
+C buildings where many occupants cannot keep their body temperature steady; {bo}
+R own
+L MOB - A-SELFCARE § c § verstoorde regeling van de lichaamstemperatuur § They cannot keep their body warm or cool
+E an ambient temperature must be provided that is higher than the average, namely about 24°.
+
+@m2 155 Elektrische inrichting
+Q Ze zijn onbereikbaar voor personen|valpartijen).
+S T268 q § Ze zijn onbereikbaar voor personen met een motorische beperking en vormen een obstakel voor iedereen (risico op valpartijen)
+C sockets in the floor; the guide names no study
+R {rf}
+L MOB d445 A-REACH § n § personen met een motorische beperking
+{Lw}
+H stopcontacten in de vloer § Ze zijn onbereikbaar voor personen met een motorische beperking en vormen een obstakel voor iedereen (risico op valpartijen) § unnamed § unnamed
+E They are unreachable for persons with a motor impairment and form an obstacle for everyone (risk of falls).
+
+@m3 157 Verlichting
+Q Het is ongemakkelijk voor iedereen|slechtzienden.
+S T195 q § Het is ongemakkelijk voor iedereen en zeer verblindend voor slechtzienden
+C lights in the floor or at a low height beside a walking route; the guide names no study
+R {rf}
+L BLIND b210 § n § slechtzienden
+H verlichting in de vloer of op geringe hoogte § Het is ongemakkelijk voor iedereen en zeer verblindend voor slechtzienden § unnamed § unnamed
+E It is uncomfortable for everyone and very dazzling for people with low vision.
+
+@m4 157 Verlichting
+Q Een bruuske verandering van lichtintensiteit|begrip van de ruimte.
+S T170 q § Een bruuske verandering van lichtintensiteit verstoort immers de oriëntatie en belemmert het begrip van de ruimte
+C the guide names no study
+R {rf}
+{Lv}
+H bruuske verandering van lichtintensiteit § verstoort immers de oriëntatie en belemmert het begrip van de ruimte § unnamed § unnamed
+E A sudden change of light intensity disturbs orientation and hinders the understanding of the space.
+
+@m5 138 Douche
+Q Geen dwarshellingen, de afvoerhelling loopt|evenwichtsstoornissen.
+S P111 q § de afvoerhelling loopt in één enkele richting
+C floor of a shower, which falls 1.5 to 2 percent to the drain; {bo}
+R own
+L MOB d465 § n § rolstoelgebruiker
+L - d450 A-STABLE § n § evenwichtsstoornissen
+E No cross slopes, the drainage slope runs in one direction only. It is absolutely necessary to comply with those two criteria to give the necessary stability both to a wheelchair user and to a person with balance disorders.
+
+@m6 137 Wastafel
+Q Hun grondplaat zorgt voor een afstand|inrichtingselementen.
+S P105 n § 4 § cm § >= § § from the rail to the basin and the wall
+C support rail at a washbasin; other rails have 3.5 cm; {bo}
+R own
+{Lw}
+{Lg}
+E Their base plate ensures a distance of at least 4 cm from the fittings.
+
+@m7 155 Elektrische inrichting
+Q Reikhoogte voor de bedieningen : maximum 150 cm|vloerniveau.
+S P25 n § 150 § cm § <= § § controls of the electricity meter of one home or room; the top of its fuse box too; a lower height needs leave of the inspection body
+C {bo}
+R own
+{Lh}
+E Reach height for the controls : at most 150 cm above the floor level.
+
+@m8 161 Waarschuwings- en alarminrichting
+Q Reikhoogte van de inrichting : tussen 80 en 90 cm|vloerniveau
+S P25 r § 80 to 90 § cm § between § tussen 80 en 90 cm § button of a fire alarm
+C {bo}
+R own
+{Lh}
+E Reach height of the device : between 80 and 90 cm above the floor level
+
+@m9 151 Omkleedtafel voor hygiëneruimte
+Q idealiter ook een vrije ruimte van minstens|omkleedtafel leggen.
+S P48 n § 80 § cm § >= § § width, at the other end of a changing bench whose long side stands against a wall, so that a helper can lay the person well; ideal
+C room where adults are changed; {bo}
+R own
+{Lt}
+E ideally there must also be left a free space at least 80 cm wide at the other end of the table. Thanks to that space the helper can lay the person in a good position on the changing table.
+
+@n1 35 Criterium 2 - Vloer zonder belemmeringen
+Q bestaat het risico dat de wieltjes|vast komen te zitten.
+S P39 q § bestaat het risico dat de wieltjes van een kinderwagen of van een rolstoel, hoge hakken of het uiteinde van wandelstokken of krukken vast komen te zitten
+C tree gratings, drains and honeycomb mats whose slots are too wide or lie the wrong way; the guide names no study
+R {rf}
+L MOB d465 § n § rolstoel
+L - d450 A-STABLE § n § wandelstokken of krukken
+H gleuven die te breed zijn of slecht gericht § bestaat het risico dat de wieltjes van een kinderwagen of van een rolstoel § unnamed § unnamed
+E there is a risk that the small wheels of a pram or of a wheelchair, high heels or the end of walking sticks or crutches get stuck.
+
+@n2 35 Criterium 2 - Vloer zonder belemmeringen
+Q Bij regenweer is dit risico|ten val komen.
+S T263 q § Daardoor bestaat het gevaar dat mensen ten val komen
+C smooth floors, natural stone above all; the guide names no study
+R {rf}
+{Lw}
+H gladde vloer § Daardoor bestaat het gevaar dat mensen ten val komen § unnamed § unnamed
+E In rainy weather this risk is even greater. As a result there is a danger that people fall.
+
+@n3 36 Criterium 3 - Zonder treden noch drempels
+Q Uiteraard kunnen rolstoelgebruikers treden|niet overwinnen.
+S T022 q § kunnen rolstoelgebruikers treden of drempels die voor hen opduiken simpelweg niet overwinnen
+C no height is given; the guide names no study
+R {rf}
+L MOB d465 A-REACH § n § rolstoelgebruikers
+H treden of drempels § kunnen rolstoelgebruikers treden of drempels die voor hen opduiken simpelweg niet overwinnen § unnamed § unnamed
+E Wheelchair users of course simply cannot get over steps or thresholds that appear before them.
+
+@n4 36 Criterium 3 - Zonder treden noch drempels
+Q Personen met een visuele beperking lopen het risico|is aangegeven.
+S T022 q § lopen het risico om hun voet te verzwikken of te vallen, indien de trede of de drempel niet of niet duidelijk is aangegeven
+C no height is given; the guide names no study
+R {rf}
+L BLIND b210 A-NOSIGHT § n § Personen met een visuele beperking
+H trede of drempel die niet is aangegeven § lopen het risico om hun voet te verzwikken of te vallen § unnamed § unnamed
+E Persons with a visual impairment run the risk of spraining their foot or falling if the step or the threshold is not, or not clearly, indicated.
+
+@n5 41 Criterium 7 - Gebruik van de bedienings- en inrichtingselementen
+Q is het voor personen met een kleine gestalte|die ze bevatten
+S P25 q § niet mogelijk om elementen die zich te hoog bevinden te gebruiken of soms zelfs niet om de eventuele informatie te lezen
+C no height is given here; the guide names no study
+R {rf}
+L MOB d445 A-REACH § n § rolstoelgebruikers
+L LPA - A-SIZE § n § personen met een kleine gestalte
+H elementen die zich te hoog bevinden § niet mogelijk om elementen die zich te hoog bevinden te gebruiken § unnamed § unnamed
+E it is not possible for persons of small stature or for wheelchair users to use elements that are too high, or sometimes even to read the information that they may contain
+
+@n6 41 Criterium 7 - Gebruik van de bedienings- en inrichtingselementen
+Q De tactiele bedieningselementen kunnen niet|lokaliseren.
+S T311 q § De tactiele bedieningselementen kunnen niet worden gebruikt door personen met een visuele beperking
+C controls worked by a light touch; the guide names no study
+R {rf}
+L BLIND b210 A-TACTILE § n § personen met een visuele beperking
+H tactiele bedieningselementen § De tactiele bedieningselementen kunnen niet worden gebruikt door personen met een visuele beperking § unnamed § unnamed
+E The touch controls cannot be used by persons with a visual impairment (and even less by blind people), because they can locate them only with difficulty.
+
+@n7 45 Criterium 9 - Gebruikscomfort
+Q De richting van de vensters moet|worden voorzien.
+S T163 q § Anders moeten verduisteringsmiddelen worden voorzien
+C windows set so that daylight does not dazzle, or else blinds; {bo}
+R own
+{Lv}
+E The direction of the windows must be studied so that the occupants of the building are not dazzled. Otherwise means of darkening must be provided.
+
+@o1 66 Toegangshelling
+Q bij meer dan 12% is het gevaarlijk|toegangshelling te gebruiken
+S P3 q § bij meer dan 12% is het gevaarlijk om de toegangshelling te gebruiken
+C ramp steeper than 12 percent; the guide names no study
+R {rf}
+{Ls}
+H helling van meer dan 12% § bij meer dan 12% is het gevaarlijk om de toegangshelling te gebruiken § unnamed § unnamed
+E at more than 12% it is dangerous to use the access ramp
+
+@o2 67 Toegangshelling
+Q voor een rolstoelgebruiker of een persoon die moeilijk stapt|kracht.
+S P34 q § is het onmogelijk om een helling in de looprichting en tegelijk een helling die daar loodrecht op staat op te gaan of op te rijden
+C slope across a ramp; the guide names no study
+R {rf}
+L MOB d465 A-EFFORT § n § rolstoelgebruiker
+L - d450 § n § persoon die moeilijk stapt
+H dwarshelling op een toegangshelling § is het onmogelijk om een helling in de looprichting en tegelijk een helling die daar loodrecht op staat op te gaan of op te rijden § unnamed § unnamed
+E for a wheelchair user or a person who walks with difficulty it is impossible to go or ride up a slope in the direction of travel and at the same time a slope at right angles to it. This demands too much effort and strength.
+
+@o3 67 Toegangshelling
+Q Dubbel aan beide zijden en ononderbroken|vasthouden.
+S T134 q § Dubbel aan beide zijden en ononderbroken op de tussenbordessen
+C handrail of a ramp; {bo}
+R own
+L MOB d450 A-STABLE § n § persoon die moeilijk stapt of aan evenwichtsstoornissen lijdt
+E Double on both sides and uninterrupted on the intermediate landings. It is important that a person who walks with difficulty or suffers from balance disorders can keep holding on permanently.
+
+@o4 65 Roltrap / rolpad
+Q Hellend rolpad verboden
+S T418 q § Hellend rolpad verboden
+C moving walk; {bo}
+R own
+{Lo}
+{Lw}
+E Sloping moving walk prohibited
+
+@o5 68 Lift
+Q Bovendien moeten ze op een hoogte tussen 80|bevestigd.
+S P25 r § 80 to 90 § cm § between § tussen 80 en 90 cm § buttons of a lift; of a lifting platform too (page 69)
+C at least 50 cm from an inside corner; {bo}
+R own
+{Lh}
+E Moreover, they must be fixed at a height between 80 and 90 cm.
+
+@o6 69 Lift
+Q Doven hebben immers geen enkele mogelijkheid|te communiceren
+S T419 q § Doven hebben immers geen enkele mogelijkheid om met de buitenwereld te communiceren
+C emergency call in a lift that only speaks; the guide names no study
+R {rf}
+L DEAF b230 A-NOSOUND § n § Doven
+H parlofoon zonder visuele mededelingen § Doven hebben immers geen enkele mogelijkheid om met de buitenwereld te communiceren § unnamed § unnamed
+E Deaf people have no possibility at all of communicating with the outside world
+
+@o7 92 Kamer
+Q Circulatiebreedte : minimum 90 cm
+S P4 n § 90 § cm § >= § § ways in an adapted bedroom
+C hotel or other building with bedrooms; {bo}
+R own
+{Lr}
+E Circulation width : minimum 90 cm
+
+@o8 95 Evacuatie
+Q Ook slechtzienden, blinden, slechthorenden en doven|geïnterpreteerd.
+S T013 q § de klassieke signalen door die personen niet kunnen worden waargenomen of verkeerd worden geïnterpreteerd
+C evacuation; the guide says this could be so and names no study
+R {rf}
+L DEAF b230 § n § slechthorenden en doven
+L BLIND b210 § n § slechtzienden, blinden
+H klassieke signalen § de klassieke signalen door die personen niet kunnen worden waargenomen of verkeerd worden geïnterpreteerd § unnamed § unnamed
+E People with low vision, blind people, hard-of-hearing people and deaf people are also a public for whom evacuation procedures must be thought out from the design phase. It could be that the usual signals cannot be perceived by those persons or are misinterpreted.
+
+@o9 102 Deur
+Q Een gedeeltelijk automatische deur|moeilijk stappen.
+S T130 q § Een gedeeltelijk automatische deur zal moeilijker zijn
+C door that opens at the push of a button; the guide names no study
+R {rf}
+L ID b117 A-PLAIN § n § mensen met een verstandelijke beperking
+L MOB d450 § n § mensen die moeilijk stappen
+H gedeeltelijk automatische deur § zal moeilijker zijn voor mensen met een verstandelijke beperking en voor mensen die moeilijk stappen § unnamed § unnamed
+E A partly automatic door will be more difficult for people with an intellectual disability and for people who walk with difficulty.
+
+@o10 102 Deur
+Q Het helpt niet echt dat de scheidingswanden|auditieve beperking.
+S P45 q § akoestische lekken die bijzonder hinderlijk kunnen zijn voor personen met een visuele of een auditieve beperking
+C doors that let sound through walls that keep it out; the guide names no study
+R {rf}
+L DEAF b230 § n § auditieve beperking
+L BLIND b210 § n § personen met een visuele
+H deuren zonder akoestische isolatie § akoestische lekken die bijzonder hinderlijk kunnen zijn voor personen met een visuele of een auditieve beperking § unnamed § unnamed
+E It does not really help that the partition walls are acoustically insulated when the doors may be the origin of acoustic leaks that can be particularly troublesome for persons with a visual or a hearing impairment.
+
+@o11 103 Deur
+Q Er mag geen enkele draaideur worden geplaatst|is aangebracht.
+S T129 q § Er mag geen enkele draaideur worden geplaatst, indien er vlak daarnaast geen alternatieve klapdeur is aangebracht
+C {bo}
+R own
+{Lo}
+{Lv}
+E No revolving door may be installed if no alternative swing door is fitted right beside it.
+
+@o12 103 Deur
+Q Hierbij moet kracht worden uitgeoefend|krukken,…)
+S T136 q § Hierbij moet kracht worden uitgeoefend met de armen, terwijl men zich tegelijk vooruit moet bewegen
+C turnstiles; the guide names no study
+R {rf}
+L MOB d465 A-REACH § n § rolstoel
+L - d450 A-EFFORT § n § looprek, een wandelstok, krukken
+H Draaikruisdeuren of tourniquets § terwijl men zich tegelijk vooruit moet bewegen (wat onmogelijk is met een rolstoel § unnamed § unnamed
+E They require force to be exerted with the arms while at the same time moving forward (which is impossible with a wheelchair, a walking frame, a walking stick, crutches,…)

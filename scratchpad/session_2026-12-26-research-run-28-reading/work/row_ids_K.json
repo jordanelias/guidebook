@@ -1,0 +1,134 @@
+{
+"n1": {
+"extraction_id": 9163,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-462",
+"lens": [
+{
+"link_id": 31288,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31289,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31290,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "toegangsdeur en deur van een nooduitgang",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"n1.en": {
+"translation_id": 5040,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n2": {
+"extraction_id": 9164,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 31291,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31292,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31293,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "liftdeur",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"n2.en": {
+"translation_id": 5041,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n3": {
+"extraction_id": 9165,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 31294,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31295,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31296,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "indien 5% niet kan worden toegepast",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"n3.en": {
+"translation_id": 5042,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

@@ -1,0 +1,381 @@
+{
+"gonev4": {
+"extraction_id": 9048,
+"retired": true,
+"retired_at": "2026-12-26 16:16",
+"dry_run": false
+},
+"gonev14": {
+"extraction_id": 9061,
+"retired": true,
+"retired_at": "2026-12-26 16:16",
+"dry_run": false
+},
+"rl30206": {
+"link_id": 30206,
+"extraction_id": 8849,
+"retired": true,
+"dry_run": false
+},
+"nl30206": {
+"link_id": 31530,
+"extraction_id": 8849,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30076": {
+"link_id": 30076,
+"extraction_id": 8817,
+"retired": true,
+"dry_run": false
+},
+"nl30076": {
+"link_id": 31531,
+"extraction_id": 8817,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30077": {
+"link_id": 30077,
+"extraction_id": 8817,
+"retired": true,
+"dry_run": false
+},
+"nl30077": {
+"link_id": 31532,
+"extraction_id": 8817,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30078": {
+"link_id": 30078,
+"extraction_id": 8817,
+"retired": true,
+"dry_run": false
+},
+"nl30078": {
+"link_id": 31533,
+"extraction_id": 8817,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30211": {
+"link_id": 30211,
+"extraction_id": 8851,
+"retired": true,
+"dry_run": false
+},
+"nl30211": {
+"link_id": 31534,
+"extraction_id": 8851,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30212": {
+"link_id": 30212,
+"extraction_id": 8851,
+"retired": true,
+"dry_run": false
+},
+"nl30212": {
+"link_id": 31535,
+"extraction_id": 8851,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl30213": {
+"link_id": 30213,
+"extraction_id": 8851,
+"retired": true,
+"dry_run": false
+},
+"nl30213": {
+"link_id": 31536,
+"extraction_id": 8851,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl31534": {
+"link_id": 31534,
+"extraction_id": 8851,
+"retired": true,
+"dry_run": false
+},
+"nl31534": {
+"link_id": 31541,
+"extraction_id": 8851,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl31535": {
+"link_id": 31535,
+"extraction_id": 8851,
+"retired": true,
+"dry_run": false
+},
+"nl31535": {
+"link_id": 31542,
+"extraction_id": 8851,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl31536": {
+"link_id": 31536,
+"extraction_id": 8851,
+"retired": true,
+"dry_run": false
+},
+"nl31536": {
+"link_id": 31543,
+"extraction_id": 8851,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": "REF-01161",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl31537": {
+"link_id": 31537,
+"extraction_id": 9232,
+"retired": true,
+"dry_run": false
+},
+"nl31537": {
+"link_id": 31544,
+"extraction_id": 9232,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-00530",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"rl31538": {
+"link_id": 31538,
+"extraction_id": 9232,
+"retired": true,
+"dry_run": false
+},
+"nl31538": {
+"link_id": 31545,
+"extraction_id": 9232,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-00530",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"rl31539": {
+"link_id": 31539,
+"extraction_id": 9233,
+"retired": true,
+"dry_run": false
+},
+"nl31539": {
+"link_id": 31546,
+"extraction_id": 9233,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": "REF-00530",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"rl31540": {
+"link_id": 31540,
+"extraction_id": 9233,
+"retired": true,
+"dry_run": false
+},
+"nl31540": {
+"link_id": 31547,
+"extraction_id": 9233,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": "REF-00530",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+}
+}
