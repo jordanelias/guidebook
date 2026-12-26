@@ -1,0 +1,25 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-1/work/read_E1.json",
+ "rows": [
+  {
+   "id": 7509,
+   "ok": true
+  },
+  {
+   "id": 94,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'and their families' is not in the source: it names the organisation only as 'Riksförbundet FUB (För Utvecklingsstörda Barn, Ungdomar och Vuxna)' (PDF p. 1), for children, young people and adults with intellectual disability; families are nowhere named as members or as those it speaks for",
+     "correct": "ramp in or at a building under the Swedish building rules, as FUB, the Swedish national association for children, young people and adults with intellectual disability, asked in 2007 in its answer to a proposal to revise them; where 1:20 cannot be had it asks for a lifting device"
+    }
+   ]
+  },
+  {
+   "id": 1464,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

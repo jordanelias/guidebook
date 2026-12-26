@@ -494,5 +494,34 @@
 "new": "verified",
 "changed": true,
 "dry_run": false
+},
+"v94.read_E2": {
+"extraction_id": 94,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v1464.read_E1": {
+"extraction_id": 1464,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7509.read_E1": {
+"extraction_id": 7509,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4028": {
+"translation_id": 4028,
+"status": "reviewed",
+"dry_run": false
 }
 }

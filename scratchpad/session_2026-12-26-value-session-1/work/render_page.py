@@ -89,7 +89,8 @@ for j in sorted(J):
         for x in J[j][r]: tb += f'<tr data-g="{e(ident(x))}"><td class="v">{val(x)}</td><td>{e(cap(x["setting"]))}{read(x)}</td><td><details><summary>Words of the source</summary>{quote(x)}<br><span class="s">{e(x["source_section"])}</span></details></td></tr>'
         tb += "</tbody>"
 gaps = q("SELECT * FROM gaps WHERE parameter_id=? AND status NOT LIKE 'CLOSED%' AND category<>'SW' ORDER BY priority, gap_id", A.parameter)
-gg = "".join(f"<li>{e(g['description'])} <span class='s'>({e(g['gap_id'])})</span></li>" for g in gaps)
+gg = "".join(f"<li>{e(g['description'].split(' || ')[0])} <span class='s'>({e(g['gap_id'])})</span></li>" for g in gaps)
+co = q("SELECT DISTINCT c.con_id, c.description FROM connections c JOIN connection_targets t USING(con_id) WHERE t.parameter_id=? AND c.retired_at IS NULL ORDER BY c.con_id", A.parameter); cn = "".join(f"<li>{e(t)}</li>" for t in dict.fromkeys(x["description"].split(" || ")[0] for x in co))
 groups = sorted({k for x in rows for k in ident(x).split()}); opts = "".join(f'<option value="{k}">{e(nm[k])}</option>' for k in groups)
 ev = "".join(f'<li id="{r}">{apa(r)}<br><span class="s">{KIND.get(src[r]["evidence_type"], "")}, tier {e(src[r]["tier"])}{"" if src[r]["verification_status"] == "VERIFIED" else "; the text could not be obtained"}</span></li>' for r in sorted(used, key=lambda r: surname(r).lower()))
 ver = c.execute("PRAGMA user_version").fetchone()[0]; sh = hashlib.sha256(open(A.db, "rb").read()).hexdigest()
@@ -106,6 +107,7 @@ h1{{font-size:2rem;margin:1.5rem 0 .25rem}}h2{{font-size:1.5rem;border-top:3px s
 <h2 id="answer">The figure for each group</h2><p>Each figure is the most accommodating one found in the strongest kind of source held for that group. It describes what sources say; it does not say what is enough.</p>{cards or '<p>No answer has been worked out yet.</p>'}{f'<details><summary>The same by access need and by what a person does (ICF)</summary>{more}</details>' if more else ''}
 <h2 id="people">What people and studies report</h2>{f'<h3>Where it fails or shuts people out</h3><ul>{harm}</ul>' if harm else ''}{f'<h3>Other findings</h3><ul>{other}</ul>' if other else ''}
 <h2 id="rules">Figures by country</h2><p>Every figure held, with the place it is meant for. In brackets: the same figure in one unit.</p><table><thead><tr><th scope="col">Figure</th><th scope="col">Where it holds</th><th scope="col">Source's words</th></tr></thead>{tb}</table>
+{f'<h2 id="near">Measures that bear on this one</h2><ul>{cn}</ul>' if cn else ""}
 <h2 id="gaps">Not known</h2><ul>{gg or '<li>No gap is recorded.</li>'}</ul>
 <h2 id="sources">Sources</h2><ul>{ev}</ul></main>
 <footer><p class="s">Read from the database on opening: schema {ver}, file {sh[:16]}. Rule {e(specs[0]['rule_version']) if specs else '-'}. Accessibility of this page has not been tested with people.</p></footer>
