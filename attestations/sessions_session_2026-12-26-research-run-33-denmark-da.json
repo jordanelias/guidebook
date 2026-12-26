@@ -1,0 +1,33 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-33-denmark-da",
+ "artifact": "sessions/session_2026-12-26-research-run-33-denmark-da.md",
+ "doctrine_sha": "b396f44",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-33-denmark-da.md",
+   "reason": "The record covers one research run: eight searches before any admission, the guide of the Danish association of the blind (48 web pages) and a Danish paper on toilet rooms read whole and judged, the answers on contrast, room beside a door and low edges worked out again, every row read by another instance, one independent critic (adversarial pass 62), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The queue's first source, REF-00589, was not read: its publisher refused the request and no open copy was found. It is marked as without obtainable full text and its statement stays as read from the abstract."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The answers on contrast, room beside a door and low edges were withdrawn and worked out more than once: after the rows, after the second readers, and on low edges after the third reader."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first working-out left contrast without a value, because one figure was stored as an exact point; it was found by comparing the answers before and after, and mended before anything was saved."
+  }
+ ],
+ "bias_direction": "The guide speaks for blind and partially sighted people; what it says of wheelchair users and deafblind people is said about them. The paper reckons sizes from devices and asked nobody. Nothing was found from Danish organisations of people with other impairments.",
+ "independent_reviewer_counterclaim": "The strongest objection was that the new answer on slope to the side shut out a level pavement, rested on a source that does not speak of it, and stood beside questions that explained the former value; all three were mended.",
+ "verdict": "DEVIATION-LOGGED"
+}
