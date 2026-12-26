@@ -1,0 +1,69 @@
+{
+"old": {
+"gate_id": 1,
+"parameter_id": 3,
+"verdict": "UNLINKED",
+"resolved_by_session": "session_2026-12-26-value-session-1",
+"dry_run": false
+},
+"new": {
+"gate_id": 2,
+"parameter_id": 3,
+"identity_code": "MOB",
+"icf_code": null,
+"needs_code": null,
+"verdict": "UNLINKED",
+"trigger_tier": 1,
+"trigger_evidence_type": "clinical",
+"trigger_strength_source": "read from REF-01002",
+"dry_run": false
+},
+"door_mob": {
+"gate_id": 3,
+"parameter_id": 9,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"door_blind": {
+"gate_id": 4,
+"parameter_id": 9,
+"identity_code": "BLIND",
+"icf_code": "b210",
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"contrast": {
+"gate_id": 5,
+"parameter_id": 8,
+"identity_code": null,
+"icf_code": null,
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"ramp": {
+"gate_id": 6,
+"parameter_id": 3,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": null,
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+}
+}

@@ -1,0 +1,101 @@
+[
+ {
+  "value_min": 1200.0,
+  "value_max": null,
+  "value_unit": "mm",
+  "value_note": "the headline is in mm, the canonical unit of its kind, converted from the stated 'm'",
+  "value_notations": [
+   {
+    "notation": "m",
+    "min": "1.2",
+    "max": null,
+    "min_mark": "stated",
+    "max_mark": null,
+    "stated": true,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "higher_is_better",
+  "direction_ref_id": "REF-00468",
+  "direction_is_our_judgment": false,
+  "direction_lapsed": null,
+  "direction_lapsed_why": null,
+  "rule_graded": [],
+  "parameter_id": 9,
+  "lens": {
+   "identity_code": null,
+   "icf_code": null,
+   "needs_code": "A-NOSIGHT"
+  },
+  "lens_key": "A-NOSIGHT",
+  "slug": "threshold-door-hardware",
+  "note": "",
+  "state": "stated",
+  "design_scale": "universal",
+  "tier_basis": "T2",
+  "governing_refs": [
+   "REF-01223"
+  ],
+  "supporting_refs": [],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25cf",
+  "excluded_not_publishable": [],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "thin_extractions": [],
+  "n_findings_left_out": 0,
+  "excluded_unusable": [],
+  "pending_for_direction": false,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "367ae61f4b2386920f7ae2e8f8fc7f176807c98487a8bca9a85760f386730cf6",
+  "n_sources": 1,
+  "n_extractions_in_lens": 3,
+  "n_extractions_outside_lens": 130,
+  "unkeyed_models": [
+   "identity_code",
+   "icf_code"
+  ],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-01223"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
+  "gates": [],
+  "convergence": {
+   "status": "single_axis",
+   "clinical": [
+    "REF-01223"
+   ],
+   "co1": [],
+   "co2": [],
+   "downw": [
+    "REF-01223"
+   ],
+   "disc": [],
+   "rationale": "single evidence axis: clinical",
+   "synth": null
+  },
+  "confidence": null,
+  "gap_register_id": null,
+  "specification_id": 12,
+  "convergence_id": 12,
+  "source_records": [
+   {
+    "ref_id": "REF-01223",
+    "tier": 2,
+    "evidence_type": "standard_eb",
+    "grain": "aggregate",
+    "grain_why": "G6:standard_eb@T2=synthesis-tier",
+    "scale_directness": "DIRECT",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "DOWN-WEIGHTED",
+    "conditioning_before_tier_gate": "DOWN-WEIGHTED",
+    "tier_consistent": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,86 @@
+{
+"rows": [
+{
+"id": 94,
+"ref": "REF-01025",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"claimed_value": "1:20",
+"claimed_unit": "rise:run ratio",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "ramp in or at a building under the Swedish building rules, as a disabled people's federation asked in 2007 in its answer to a proposal to revise them; where 1:20 cannot be had it asks for a lifting device",
+"quote": "Eftersom utgångspunkten för föreskrifterna är att en person självständigt ska kunna förflytta sig anser vi det absolut nödvändigt att lutningen 1:20 införs som standard. Vi yrkar att högsta tillåtna ramplutning anges till 1:20. Går inte detta att åstadkomma krävs lyftanordning.",
+"where": "Yttrande, punkt 3:1222 (PDF p. 2)",
+"english": "Since the premise of the regulations is that a person should be able to move about independently, we consider it absolutely necessary that the slope 1:20 be introduced as the standard. We demand that the maximum permitted ramp slope be stated as 1:20. If this cannot be achieved, a lifting device is required.",
+"groups": [
+"MOB (named_in_text): 'rullstolen'",
+"d465 (named_in_text): 'rullstolen'",
+"A-EFFORT (named_in_text): 'rullstolen'",
+"A-REACH (named_in_text): 'rullstolen'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01025",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "manual_self_propelled",
+"harm_finding": 0
+},
+{
+"id": 297,
+"ref": "REF-01047",
+"subject": "door width",
+"definition": "Clear opening width of accessible door",
+"claimed_value": "800",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "doors and door openings to rooms in buildings other than residential buildings, to the habitable rooms of homes, to the necessary spaces that serve living there and to rooms that serve the use of the building; not the accessible toilets of 9 § 2 mom. and 10 §, nor doors on connecting routes inside buildings, nor from the stairwell to homes, which need 850 mm (4 § 1 mom.); in detached houses the entrance storey only; the opening is measured at the leaf of the opened door",
+"quote": "ska vara minst 800 millimeter",
+"where": "Tillgänglighetsförordningen 4 §, 2 mom.",
+"english": "must be at least 800 millimetres",
+"groups": [
+"MOB (context): 'fria bredden' -- the clause states a clear door width, so moving around using equipment",
+"d465 (context): 'fria bredden' -- the clause states a clear door width, so moving around using equipment",
+"A-REACH (context): 'fria bredden' -- the clause states a clear door width, so moving around using equipment"
+],
+"relations": [],
+"echo_of": "Tillgänglighetsförordningen, 4 § 2 mom.",
+"root_type": "committee_assertion",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 7508,
+"ref": "REF-01048",
+"subject": "door width",
+"definition": "Clear opening width of accessible door",
+"claimed_value": "800",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "doors inside dwellings where the code's rules for the inside of dwellings do not apply: existing dwellings that are altered, and a change of use; good practice recommended by the guide",
+"quote": "Prévoir une largeur libre des portes d’au moins 800 mm.",
+"where": "Guide RBQ 2022, Transformation des bâtiments, Bonnes pratiques (PDF p. 108)",
+"english": "Provide for a clear width of doors of at least 800 mm.",
+"groups": [
+"MOB (context): 'largeur libre des portes' -- typically concerns wheelchair users: a door must let the chair through",
+"d465 (context): 'largeur libre des portes' -- typically concerns wheelchair users: a door must let the chair through",
+"A-REACH (context): 'largeur libre des portes' -- typically concerns wheelchair users: a door must let the chair through"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01048",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

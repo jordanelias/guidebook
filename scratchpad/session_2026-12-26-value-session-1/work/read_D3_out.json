@@ -1,0 +1,67 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-1/work/read_D3.json",
+ "rows": [
+  {
+   "id": 5431,
+   "ok": true
+  },
+  {
+   "id": 5433,
+   "ok": true
+  },
+  {
+   "id": 401,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The words stand on PDF page 3 of 8, not page 2; the sheet prints no page numbers.",
+     "correct": "PDF p. 3, II.1 Critères généraux définis par la norme NFP 98-351"
+    },
+    {
+     "field": "setting",
+     "problem": "'so the percentage is not a difference in LRV points' says more than the sheet does. The sheet defines the contrast as the difference in reflected light between band and surface and names no metric; it neither equates it with LRV points nor denies it.",
+     "correct": "Visual contrast of a tactile warning band (bande d'éveil de vigilance) against the surface it is laid on, defined as the difference in reflected light, in new condition per the fiche's II; summarising NF P 98-351; the metric is not named, so the percentage cannot be read as a difference in LRV points"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The whole passage of 3:1222 stands on PDF page 2; page 3 begins inside 3:141.",
+     "correct": "Yttrande, punkt 3:1222 (PDF p. 2)"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "ok": true
+  },
+  {
+   "id": 7502,
+   "ok": true
+  },
+  {
+   "id": 447,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The whole passage of 3:1222 stands on PDF page 2; page 3 begins inside 3:141.",
+     "correct": "Yttrande, punkt 3:1222 (PDF p. 2)"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "4.3.3 Rampas (REF-01029)",
+   "page": 23,
+   "quote": "Cuando una pendiente supera el 6% es necesario construir una rampa.",
+   "what": "The slope above which a ramp must be built: over 6 %. Repeated on p. 24 as the first general characteristic, 'Pendiente superior al 6%'. Row 448 holds another passage (p. 10, streets), and no row holds this one."
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-1/work/read_D4.json",
+ "rows": [
+  {
+   "id": 7503,
+   "ok": true
+  },
+  {
+   "id": 7504,
+   "ok": true
+  },
+  {
+   "id": 7505,
+   "ok": true
+  },
+  {
+   "id": 7506,
+   "ok": true
+  },
+  {
+   "id": 7507,
+   "ok": true
+  },
+  {
+   "id": 7508,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The good practices stand under two cases in which the code's rules for the inside of dwellings do not apply: alteration work in existing dwellings, and a change of use (\"lors d'un changement d'usage\"). The setting names the first only.",
+     "correct": "doors inside dwellings where the code's rules for the inside of dwellings do not apply: existing dwellings that are altered, and a change of use; good practice recommended by the guide"
+    }
+   ]
+  },
+  {
+   "id": 297,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Two points. (1) \"Doors to rooms in buildings other than residential buildings\" takes in the accessible toilets, but 4 § 1 mom. sets 850 mm for the doors to the spaces of 9 § 2 mom. (toilet and wash room in service housing and supported housing) and 10 § (accessible toilets in other buildings); the guide repeats it in 2.10.3. The 800 mm does not hold there. (2) \"bostadsrum\" are the habitable rooms of a home, bedrooms included, not its living rooms.",
+     "correct": "doors and door openings to rooms in buildings other than residential buildings, to the habitable rooms of homes, to the necessary spaces that serve living there and to rooms that serve the use of the building; not the accessible toilets of 9 § 2 mom. and 10 §, nor doors on connecting routes inside buildings, nor from the stairwell to homes, which need 850 mm (4 § 1 mom.); in detached houses the entrance storey only; the opening is measured at the leaf of the opened door"
+    }
+   ]
+  },
+  {
+   "id": 7486,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

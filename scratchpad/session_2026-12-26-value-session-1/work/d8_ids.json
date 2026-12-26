@@ -1,0 +1,29 @@
+{
+"c3102": {
+"table": "source_value_extractions",
+"extraction_id": 3102,
+"was": {
+"setting": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch"
+},
+"now": {
+"setting": "door of a kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch: as observed, four had no problem, four a minor one and two a severe one; by their own account six had none, one a minor one and three a severe one"
+},
+"dry_run": false
+},
+"c3103": {
+"table": "source_value_extractions",
+"extraction_id": 3103,
+"was": {
+"setting": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch"
+},
+"now": {
+"setting": "door of a kitchen built to the standard, ten rollator users aged 69 to 88 making lunch: as observed, eight had no problem and two a minor one; by their own account nine had none and one a minor one"
+},
+"dry_run": false
+},
+"def": {
+"term_id": "TERM-021",
+"field": "definition",
+"changed": true
+}
+}

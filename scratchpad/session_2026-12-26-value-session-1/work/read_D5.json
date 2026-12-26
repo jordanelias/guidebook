@@ -1,0 +1,93 @@
+{
+"rows": [
+{
+"id": 401,
+"ref": "REF-01068",
+"subject": "LRV contrast",
+"definition": "Light Reflectance Value difference between adjacent surfaces",
+"claimed_value": "70",
+"claimed_unit": "%",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "Visual contrast of a tactile warning band (bande d'éveil de vigilance) against the surface it is laid on, defined as the difference in reflected light, in new condition per the fiche's II; summarising NF P 98-351; the metric is not named, so the percentage cannot be read as a difference in LRV points",
+"quote": "Ce contraste doit être de 70%.",
+"where": "II.1 Critères généraux définis par la norme NFP 98-351, PDF p. 3",
+"english": "This contrast must be 70%.",
+"groups": [
+"BLIND (named_in_text): 'alerter les personnes aveugles et malvoyantes'",
+"b210 (named_in_text): 'alerter les personnes aveugles et malvoyantes'",
+"A-TACTILE (named_in_text): 'alerter les personnes aveugles et malvoyantes'"
+],
+"relations": [],
+"echo_of": "NF P 98-351",
+"root_type": "committee_assertion",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 94,
+"ref": "REF-01025",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"claimed_value": "1:20",
+"claimed_unit": "rise:run ratio",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "ramp in or at a building under the Swedish building rules, as a disabled people's federation asked in its answer to a proposal of 2007; where 1:20 cannot be had it asks for a lifting device",
+"quote": "Eftersom utgångspunkten för föreskrifterna är att en person självständigt ska kunna förflytta sig anser vi det absolut nödvändigt att lutningen 1:20 införs som standard. Vi yrkar att högsta tillåtna ramplutning anges till 1:20. Går inte detta att åstadkomma krävs lyftanordning.",
+"where": "Yttrande, punkt 3:1222 (PDF p. 2)",
+"english": "Since the premise of the regulations is that a person should be able to move about independently, we consider it absolutely necessary that the slope 1:20 be introduced as the standard. We demand that the maximum permitted ramp slope be stated as 1:20. If this cannot be achieved, a lifting device is required.",
+"groups": [
+"MOB (named_in_text): 'rullstolen'",
+"d465 (named_in_text): 'rullstolen'",
+"A-EFFORT (named_in_text): 'rullstolen'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01025",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "manual_self_propelled",
+"harm_finding": 0
+},
+{
+"id": 447,
+"ref": "REF-01025",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"claimed_value": "En ramplutning på 1:12 är en säkerhetsrisk",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "ramp of 1:12 in or at a building under the Swedish building rules of the time, in a manual wheelchair, as a disabled people's federation wrote in 2007",
+"quote": "En ramplutning på 1:12 är en säkerhetsrisk. Det kräver kraft i armarna och stor manöverskicklighet för att inte rullstolen ska rulla bakåt och välta.",
+"where": "Yttrande, punkt 3:1222 (PDF p. 2)",
+"english": "A ramp gradient of 1:12 is a safety risk. It requires strength in the arms and great manoeuvring skill to keep the wheelchair from rolling backwards and tipping over.",
+"groups": [
+"MOB (named_in_text): 'rullstolen'",
+"d465 (named_in_text): 'rullstolen'",
+"A-EFFORT (named_in_text): 'rullstolen'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "En ramplutning på 1:12",
+"stated": "unnamed",
+"quote": "En ramplutning på 1:12 är en säkerhetsrisk."
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01025",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "manual_self_propelled",
+"harm_finding": 1
+}
+]
+}

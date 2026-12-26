@@ -1,0 +1,401 @@
+{
+"c7508": {
+"table": "source_value_extractions",
+"extraction_id": 7508,
+"was": {
+"setting": "doors of an existing dwelling that is altered, where the code's rules for the inside of dwellings do not apply; good practice recommended by the guide"
+},
+"now": {
+"setting": "doors inside dwellings where the code's rules for the inside of dwellings do not apply: existing dwellings that are altered, and a change of use; good practice recommended by the guide"
+},
+"dry_run": false
+},
+"c297": {
+"table": "source_value_extractions",
+"extraction_id": 297,
+"was": {
+"setting": "doors to rooms in buildings other than residential buildings, to the living rooms of homes, to what residents need and to rooms that serve the use of the building; in detached houses the entrance storey only; the opening is measured at the leaf of the opened door"
+},
+"now": {
+"setting": "doors and door openings to rooms in buildings other than residential buildings, to the habitable rooms of homes, to the necessary spaces that serve living there and to rooms that serve the use of the building; not the accessible toilets of 9 § 2 mom. and 10 §, nor doors on connecting routes inside buildings, nor from the stairwell to homes, which need 850 mm (4 § 1 mom.); in detached houses the entrance storey only; the opening is measured at the leaf of the opened door"
+},
+"dry_run": false
+},
+"c94": {
+"table": "source_value_extractions",
+"extraction_id": 94,
+"was": {
+"setting": "ramp in or at a building under the Swedish building rules, as a disabled people's federation asked in its answer to a proposal of 2007; where 1:20 cannot be had it asks for a lifting device"
+},
+"now": {
+"setting": "ramp in or at a building under the Swedish building rules, as a disabled people's federation asked in 2007 in its answer to a proposal to revise them; where 1:20 cannot be had it asks for a lifting device"
+},
+"dry_run": false
+},
+"k5465BLIND": {
+"link_id": 25563,
+"extraction_id": 5465,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18924,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5465b210": {
+"link_id": 25564,
+"extraction_id": 5465,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18925,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5465A-NOSIGHT": {
+"link_id": 25565,
+"extraction_id": 5465,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18926,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5466BLIND": {
+"link_id": 25566,
+"extraction_id": 5466,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18927,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5466b210": {
+"link_id": 25567,
+"extraction_id": 5466,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18928,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5466A-NOSIGHT": {
+"link_id": 25568,
+"extraction_id": 5466,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18929,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5467BLIND": {
+"link_id": 25569,
+"extraction_id": 5467,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18930,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5467b210": {
+"link_id": 25570,
+"extraction_id": 5467,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18931,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5467A-NOSIGHT": {
+"link_id": 25571,
+"extraction_id": 5467,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18932,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5468BLIND": {
+"link_id": 25572,
+"extraction_id": 5468,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18933,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5468b210": {
+"link_id": 25573,
+"extraction_id": 5468,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18934,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5468A-NOSIGHT": {
+"link_id": 25574,
+"extraction_id": 5468,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18935,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5469BLIND": {
+"link_id": 25575,
+"extraction_id": 5469,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18936,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5469b210": {
+"link_id": 25576,
+"extraction_id": 5469,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18937,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k5469A-NOSIGHT": {
+"link_id": 25577,
+"extraction_id": 5469,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 18938,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"k94": {
+"link_id": 25578,
+"extraction_id": 94,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1122",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1123",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1124",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-1125",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-1126",
+"dry_run": false
+},
+"g7": {
+"gap_id": "GAP-1127",
+"dry_run": false
+},
+"cl821": {
+"closed": "GAP-821",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-26 07:50",
+"resolved_by_session": "session_2026-12-26-value-session-1",
+"resolution_kind": "reason",
+"resolution_ref": "The unit and value cells of extractions 94 and 101 were reformatted by value session 1 and the 10 percent case written as a row of its own; the engine now reads all of them.",
+"dry_run": false
+},
+"g6": {
+"gap_id": "GAP-1128",
+"dry_run": false
+},
+"g8": {
+"gap_id": "GAP-1129",
+"dry_run": false
+},
+"fx4": {
+"table": "gaps",
+"gap_id": "GAP-1125",
+"was": {
+"description": "For people who walk with difficulty only rules give a door width (800 to 900 mm, for toilet stalls and an escape route in the main), and no answer was worked out for them: the figure would rest on an escape route in German workplaces. Owed: a study or disabled people's own words on doors met with crutches or a walking frame; the two held (extractions 1877 and 3103) tell of trouble and give no width to aim for."
+},
+"now": {
+"description": "For people who walk with difficulty only rules give a door width (800 to 900 mm, for toilet stalls and an escape route in the main), and no answer was worked out for them: the figure would rest on an escape route in German workplaces. Owed: a study or disabled people's own words on doors met with crutches or a walking frame; the one held (extraction 3103: two of ten people with a rollator had slight trouble at a door of 85 cm) gives no width to aim for."
+},
+"dry_run": false
+},
+"fx5": {
+"table": "gaps",
+"gap_id": "GAP-1126",
+"was": {
+"description": "No work by disabled people themselves (Co-1) and no controlled study gives a door width. The figure rests on one report of an American institute of 2010, whose sample had 189 powered chairs and 30 scooters among 495, and on a French association's memento that repeats the French rule. Powered chairs have grown since is an open question, not a finding. Owed: newer measurements."
+},
+"now": {
+"description": "No work by disabled people themselves (Co-1) and no controlled study gives a door width. The figure rests on one report of an American institute of 2010, whose sample had 189 powered chairs and 30 scooters among 495, and on a French association's memento that repeats the French rule. Whether chairs have grown since then is not known here. Owed: newer measurements."
+},
+"dry_run": false
+},
+"fx8": {
+"table": "gaps",
+"gap_id": "GAP-1129",
+"was": {
+"description": "One rule held asks for a gentler ramp than the figure shown: the Danish handbook on public ways recommends 1:25 (4 percent; extraction 4800) and allows 1:20. The figure shown, 5 percent (1:20), comes from disabled people's organisations. No source held says that a gentler slope serves wheelchair users worse, though a longer way may. By the owner's answer of 2026-11-14 the gentler figure would be the one shown, with a rule's mark; the engine takes the figure from the strongest kind of source alone."
+},
+"now": {
+"description": "One rule held asks for a gentler ramp than the figure shown: the Danish handbook on public ways recommends 1:25 (4 percent; extraction 4800) and allows 1:20. Singapore asks for 1:24 where a ramp runs more than 15 and up to 18 m (extraction 124). The figure shown, 5 percent (1:20), comes from disabled people's organisations. No source held says that a gentler slope serves wheelchair users worse, though a longer way may. By the owner's answer of 2026-11-14 the gentler figure would be the one shown, with a rule's mark; the engine takes the figure from the strongest kind of source alone."
+},
+"dry_run": false
+}
+}

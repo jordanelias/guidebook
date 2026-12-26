@@ -1,0 +1,20 @@
+{
+"obs": {
+"observation_id": 1446,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-563",
+"canonical_en": "width of the door itself",
+"adjudication_id": 1469,
+"from_surface_form": "largeur de la porte",
+"from_ref_id": "REF-01048",
+"form_id": 3581,
+"form": "largeur de la porte",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+}
+}
