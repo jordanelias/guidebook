@@ -1,0 +1,359 @@
+{
+"s5904": {
+"table": "source_value_extractions",
+"extraction_id": 5904,
+"was": {
+"setting": "toilet, changing or shower cubicle in which people move over from either side or with help; the space beside and before the bowl is then mirrored about the middle of the bowl, by the drawing"
+},
+"now": {
+"setting": "toilet in which people move over from either side or with help; the space beside and before the bowl is then mirrored about the middle of the bowl, by the drawing"
+},
+"dry_run": false
+},
+"s5812": {
+"table": "source_value_extractions",
+"extraction_id": 5812,
+"was": {
+"setting": "lettering and symbols that people need to find their way in a building open to the public and use it; they must also be freely accessible; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+},
+"now": {
+"setting": "lettering and symbols that people need to find their way in a building open to the public and use it; they must also be freely accessible; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5; for black-and-white presentations K ≥ 0.8 is to be aimed at"
+},
+"dry_run": false
+},
+"s5927": {
+"table": "source_value_extractions",
+"extraction_id": 5927,
+"was": {
+"setting": "signs, pictograms, direction signs and signs of escape routes; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+},
+"now": {
+"setting": "signs, pictograms, direction signs and signs of escape routes; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5; for black-and-white presentations K ≥ 0.8 is to be aimed at"
+},
+"dry_run": false
+},
+"a5888figure_role": {
+"extraction_id": 5888,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5888root_type": {
+"extraction_id": 5888,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rr5888": {
+"extraction_id": 5888,
+"field": "root_ref_id",
+"old": "REF-01229",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"a5908figure_role": {
+"extraction_id": 5908,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5908root_type": {
+"extraction_id": 5908,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rr5908": {
+"extraction_id": 5908,
+"field": "root_ref_id",
+"old": "REF-01229",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"a5911figure_role": {
+"extraction_id": 5911,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5911root_type": {
+"extraction_id": 5911,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rr5911": {
+"extraction_id": 5911,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"a5919figure_role": {
+"extraction_id": 5919,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5919root_type": {
+"extraction_id": 5919,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rr5919": {
+"extraction_id": 5919,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"a5923figure_role": {
+"extraction_id": 5923,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5923root_type": {
+"extraction_id": 5923,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rr5923": {
+"extraction_id": 5923,
+"field": "root_ref_id",
+"old": "REF-01069",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"a5846figure_role": {
+"extraction_id": 5846,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5924echo_of": {
+"extraction_id": 5924,
+"field": "echo_of",
+"old": null,
+"new": "DIN 32975",
+"changed": true,
+"dry_run": false
+},
+"a5925echo_of": {
+"extraction_id": 5925,
+"field": "echo_of",
+"old": null,
+"new": "DIN 32975",
+"changed": true,
+"dry_run": false
+},
+"l5905BLIND": {
+"link_id": 20400,
+"extraction_id": 5905,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"l5905b210": {
+"link_id": 20401,
+"extraction_id": 5905,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"l5905A-NOSIGHT": {
+"link_id": 20402,
+"extraction_id": 5905,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"rl693": {
+"link_id": 693,
+"extraction_id": 405,
+"retired": true,
+"dry_run": false
+},
+"rl694": {
+"link_id": 694,
+"extraction_id": 405,
+"retired": true,
+"dry_run": false
+},
+"l405BLIND": {
+"link_id": 20403,
+"extraction_id": 405,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"l405b210": {
+"link_id": 20404,
+"extraction_id": 405,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"l405A-NOSIGHT": {
+"link_id": 20405,
+"extraction_id": 405,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"rl695": {
+"link_id": 695,
+"extraction_id": 406,
+"retired": true,
+"dry_run": false
+},
+"rl696": {
+"link_id": 696,
+"extraction_id": 406,
+"retired": true,
+"dry_run": false
+},
+"l406BLIND": {
+"link_id": 20406,
+"extraction_id": 406,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"l406b210": {
+"link_id": 20407,
+"extraction_id": 406,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"l406A-NOSIGHT": {
+"link_id": 20408,
+"extraction_id": 406,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+}
+}

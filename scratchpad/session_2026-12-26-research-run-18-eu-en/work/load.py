@@ -26,7 +26,7 @@ for blk in re.split(r"\n\s*\n", open(f"{W}/rows_{name}.txt", encoding="utf8").re
     ls = blk.split("\n"); tag, rest = ls[0][1:].split(" ", 1); pg = 0
     pg, rest = rest.split(" ", 1); src, _, at = pg.partition("/"); pg, at = int(src), int(at or src)
     c = {}; [c.setdefault(l[0], []).append([x.strip() for x in l[2:].split("§")] if l[0] in "SRLH" else l[2:].strip()) for l in ls[1:]]
-    if "D" in c: q = c["D"][0]; c["X"] = [f"Read in the drawing of page {at}, whose numbers the text layer does not hold: {IMG}.p{at - 1:04d}.png"]
+    if "D" in c: q = c["D"][0]; c["X"] = [f"Read in the drawing of page {at}, whose numbers the text layer does not hold: {IMG if ref == "REF-01229" else IMG.replace("daf97867f02c67a7", "64a581c9dca20132")}.p{at - 1:04d}.png"]
     else:
      try: q = quote(c["Q"][0], pg)
      except LookupError as e: miss.append(f"{tag}: {e}"); continue

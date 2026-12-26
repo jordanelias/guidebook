@@ -1,0 +1,252 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-18-eu-en/work/read_D.json",
+ "rows": [
+  {
+   "id": 5846,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "This is the last item of the list opened by 'Forschungsergebnisse haben gezeigt, dass für sehbehinderte Menschen Sicherheitsmarkierungen an Stufen mit folgenden Merkmalen am besten erkennbar sind'. The setting drops that basis, which the other rows of the list (5841 to 5844) keep.",
+     "correct": "covering of steps, for safety marks that people who see badly recognise best; the brochure speaks of research results and names no study"
+    }
+   ]
+  },
+  {
+   "id": 5847,
+   "ok": true
+  },
+  {
+   "id": 5848,
+   "ok": true
+  },
+  {
+   "id": 5849,
+   "ok": true
+  },
+  {
+   "id": 5850,
+   "ok": true
+  },
+  {
+   "id": 5851,
+   "ok": true
+  },
+  {
+   "id": 5852,
+   "ok": true
+  },
+  {
+   "id": 5853,
+   "ok": true
+  },
+  {
+   "id": 5854,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting leaves out the second condition: the table on PDF p. 16 ties this K to a lighter surface that reflects at least 0.5. The row on the same K for glass walls (5837) states it.",
+     "correct": "safety marks across the whole width of all-glass doors and doors with large glazed areas; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+    },
+    {
+     "field": "echo_of",
+     "problem": "The figure is the standard's: section 2.1 'Anforderungen nach deutschen Normen' and its table (PDF p. 15-16) give it as a requirement of the standard, and PDF p. 7 and 14 name DIN 32975; sibling rows for the same K carry that echo.",
+     "correct": "DIN 32975"
+    }
+   ]
+  },
+  {
+   "id": 5855,
+   "ok": true
+  },
+  {
+   "id": 5856,
+   "ok": true
+  },
+  {
+   "id": 5857,
+   "ok": true
+  },
+  {
+   "id": 5858,
+   "ok": true
+  },
+  {
+   "id": 5859,
+   "ok": true
+  },
+  {
+   "id": 5860,
+   "ok": true
+  },
+  {
+   "id": 5861,
+   "ok": true
+  },
+  {
+   "id": 5862,
+   "ok": true
+  },
+  {
+   "id": 5863,
+   "ok": true
+  },
+  {
+   "id": 5864,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The value writes 'taktil-visuelles', which does not stand in its quote. The saved text breaks the word as 'taktil / visuelles' with the hyphen lost, as it does only for words broken at a line end (a true hyphen, as in 'rot-/weiße', is kept), so the word is 'taktilvisuelles'. The words quoted in the group links carry the same slip.",
+     "correct": "kann ein durchgängiges taktilvisuelles Leitsystem (geschlossene Wegekette) erforderlich sein"
+    }
+   ]
+  },
+  {
+   "id": 5865,
+   "ok": true
+  },
+  {
+   "id": 5866,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting leaves out the second condition: the table on PDF p. 16 ties this K to a lighter surface that reflects at least 0.5. The table names 'Wand / Boden' and 'Sockelleisten' under it.",
+     "correct": "walls against the floor covering in corridors and other ways on one level, by skirting boards or dark strips at the edge where the surfaces are light; contrast by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+    },
+    {
+     "field": "echo_of",
+     "problem": "The figure is the standard's: section 2.1 'Anforderungen nach deutschen Normen' and its table (PDF p. 15-16) give it as a requirement of the standard, and PDF p. 7 and 14 name DIN 32975; sibling rows for the same K carry that echo.",
+     "correct": "DIN 32975"
+    }
+   ]
+  },
+  {
+   "id": 5867,
+   "ok": true
+  },
+  {
+   "id": 5868,
+   "ok": true
+  },
+  {
+   "id": 5869,
+   "ok": true
+  },
+  {
+   "id": 5870,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting leaves out the second condition: the table on PDF p. 16 ties this K to a lighter surface that reflects at least 0.5. The table names 'dunkle Türzargen / helle Wand', 'Griffe' and 'Bedienelemente' under it.",
+     "correct": "door and its controls: frame against wall, leaf against frame, handle against leaf, button of an automatic door against wall; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+    },
+    {
+     "field": "echo_of",
+     "problem": "The figure is the standard's: section 2.1 'Anforderungen nach deutschen Normen' and its table (PDF p. 15-16) give it as a requirement of the standard, and PDF p. 7 and 14 name DIN 32975; sibling rows for the same K carry that echo.",
+     "correct": "DIN 32975"
+    }
+   ]
+  },
+  {
+   "id": 5871,
+   "ok": true
+  },
+  {
+   "id": 5872,
+   "ok": true
+  },
+  {
+   "id": 5873,
+   "ok": true
+  },
+  {
+   "id": 5874,
+   "ok": true
+  },
+  {
+   "id": 5875,
+   "ok": true
+  },
+  {
+   "id": 5876,
+   "ok": true
+  },
+  {
+   "id": 5877,
+   "ok": true
+  },
+  {
+   "id": 5878,
+   "ok": true
+  },
+  {
+   "id": 5879,
+   "ok": true
+  },
+  {
+   "id": 5880,
+   "ok": true
+  },
+  {
+   "id": 5881,
+   "ok": true
+  },
+  {
+   "id": 5882,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The least reflectance of 0.5 is the standard's second condition: PDF p. 21 'gilt nach DIN 32975: Die hellere der kontrastgebenden Flächen muss einen Reflexionsgrad von mind. 0,5 aufweisen'. Row 5809 carries the echo for the same figure.",
+     "correct": "DIN 32975"
+    }
+   ]
+  },
+  {
+   "id": 5883,
+   "ok": true
+  },
+  {
+   "id": 5884,
+   "ok": true
+  },
+  {
+   "id": 5885,
+   "ok": true
+  },
+  {
+   "id": 5886,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "3.2 Markierung von Glasflächen",
+   "page": 24,
+   "quote": "Zusätzlich wird die Erkennbarkeit aufgrund von Spiegelungen und Reflexionen oft stark eingeschränkt.",
+   "what": "Finding with the harm mark: mirroring and reflections often greatly reduce how well glass doors can be recognised."
+  },
+  {
+   "clause": "3.2 Markierung von Glasflächen",
+   "page": 24,
+   "quote": "Glastüren, Glaswände oder großflächig verglaste Wände an Verkehrsflächen der inneren Gebäudeerschließung müssen auch bei wechselnden Lichtverhältnissen und Hintergründen „deutlich erkennbar sein“ (DIN 18040-1).",
+   "what": "Duty: glass beside the ways inside a building must be clearly recognisable in changing light and against changing backgrounds; echo of DIN 18040-1."
+  },
+  {
+   "clause": "3.1 Kennzeichnung von Treppen",
+   "page": 24,
+   "quote": "visuell kontrastierende Betonung der Treppenwangen, ggf. auch als ausreichend breite, kontrastierende Schattenfuge",
+   "what": "Further measure for safe recognition of stairs: contrast on the strings of the stair."
+  },
+  {
+   "clause": "3.3 Bauliche Wegeführung und Orientierung",
+   "page": 25,
+   "quote": "visuell kontrastierende Raumgrenzen Boden–Wand–Decke",
+   "what": "Contrast between floor, wall and ceiling; row 5866 holds only wall against floor. The next item of the list, 'visuell kontrastierende Handläufe', is held in effect by row 5840."
+  }
+ ]
+}

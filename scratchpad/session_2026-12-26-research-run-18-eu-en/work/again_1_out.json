@@ -1,0 +1,174 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-18-eu-en/work/again_1.json",
+ "rows": [
+  {
+   "id": 5663,
+   "ok": true
+  },
+  {
+   "id": 5664,
+   "ok": true
+  },
+  {
+   "id": 5690,
+   "ok": true
+  },
+  {
+   "id": 5696,
+   "ok": true
+  },
+  {
+   "id": 5742,
+   "ok": true
+  },
+  {
+   "id": 5748,
+   "ok": true
+  },
+  {
+   "id": 5749,
+   "ok": true
+  },
+  {
+   "id": 5750,
+   "ok": true
+  },
+  {
+   "id": 5787,
+   "ok": true
+  },
+  {
+   "id": 5788,
+   "ok": true
+  },
+  {
+   "id": 5789,
+   "ok": true
+  },
+  {
+   "id": 5806,
+   "ok": true
+  },
+  {
+   "id": 5887,
+   "ok": true
+  },
+  {
+   "id": 5888,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence asks for nothing; it reports what a lift does. By the packet rule a claim is what the source asks for itself. Row 5894, the same kind of favourable statement about ramps, is a finding.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5889,
+   "ok": true
+  },
+  {
+   "id": 5890,
+   "ok": true
+  },
+  {
+   "id": 5891,
+   "ok": true
+  },
+  {
+   "id": 5892,
+   "ok": true
+  },
+  {
+   "id": 5893,
+   "ok": true
+  },
+  {
+   "id": 5894,
+   "ok": true
+  },
+  {
+   "id": 5895,
+   "ok": true
+  },
+  {
+   "id": 5896,
+   "ok": true
+  },
+  {
+   "id": 5897,
+   "ok": true
+  },
+  {
+   "id": 5898,
+   "ok": true
+  },
+  {
+   "id": 5899,
+   "ok": true
+  },
+  {
+   "id": 5900,
+   "ok": true
+  },
+  {
+   "id": 5901,
+   "ok": true
+  },
+  {
+   "id": 5902,
+   "ok": true
+  },
+  {
+   "id": 5903,
+   "ok": true
+  },
+  {
+   "id": 5904,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Line X is drawn only on drawing E, the space for the three techniques in a toilet. Drawing F (toilet, changing, shower cubicle) carries no line X, so the source does not say it for changing or shower cubicles.",
+     "correct": "toilet in which people move over from either side or with help; the space beside and before the bowl is then mirrored about the middle of the bowl, by the drawing"
+    }
+   ]
+  },
+  {
+   "id": 5905,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "No group is linked, but the passage goes on to say that visual information is difficult for partially sighted people and unusable for blind people; rows 5748 to 5750 of the same passage are linked on that basis, and 'clearly visible' plainly concerns them.",
+     "correct": "BLIND, b210, A-NOSIGHT (context): 'clearly visible' -- The passage goes on to partially sighted people, for whom visual information is difficult"
+    }
+   ]
+  },
+  {
+   "id": 5906,
+   "ok": true
+  },
+  {
+   "id": 5907,
+   "ok": true
+  },
+  {
+   "id": 5908,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence, introduced by 'For example', reports that access is easier for everybody under these conditions; it does not ask for them. The demand itself is row 5900.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5909,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

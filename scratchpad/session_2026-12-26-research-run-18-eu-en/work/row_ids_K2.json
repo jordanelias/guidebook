@@ -1,0 +1,1019 @@
+{
+"gui2": {
+"extraction_id": 5910,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 20328,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20329,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20330,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kann ein durchgängiges taktilvisuelles Leitsystem (geschlossene Wegekette) erforderlich sein",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"gui2.en": {
+"translation_id": 3719,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tak": {
+"extraction_id": 5911,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-553",
+"lens": [
+{
+"link_id": 20331,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20332,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20333,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Blinde Menschen sind auf den taktilen Kontrast zwischen Wand und Tür angewiesen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"tak.en": {
+"translation_id": 3720,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"who": {
+"extraction_id": 5912,
+"ref_id": "REF-01069",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 20334,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20335,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20336,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Trübungen im Medium Auge (z. B. grauer Star, Alterungsprozess) neurologische Probleme",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 17,
+"dry_run": false
+},
+"who.en": {
+"translation_id": 3721,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"goodl": {
+"extraction_id": 5913,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 20337,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20338,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20339,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Bei guter Beleuchtung sind Kontraste erkennbar, auch wenn die Kontrastwerte im unteren Grenzbereich liegen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"goodl.en": {
+"translation_id": 3722,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"redb": {
+"extraction_id": 5914,
+"ref_id": "REF-01069",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 20340,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20341,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20342,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Bei geringer Helligkeit ist das Schwarz-Rot kaum mehr zu erkennen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+785
+],
+"siblings_for_this_subject": 18,
+"dry_run": false
+},
+"redb.en": {
+"translation_id": 3723,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"reflh": {
+"extraction_id": 5915,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-139",
+"lens": [
+{
+"link_id": 20343,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20344,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20345,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "„mit erheblichen Kontrastminderungen oder Blendungswirkungen zu rechnen ist“",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+786
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"reflh.en": {
+"translation_id": 3724,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"dirt": {
+"extraction_id": 5916,
+"ref_id": "REF-01069",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 20346,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20347,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20348,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Verschmutzung verursacht eine oft sehr starke Minderung eines Kontrastes",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+787
+],
+"siblings_for_this_subject": 19,
+"dry_run": false
+},
+"dirt.en": {
+"translation_id": 3725,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"clean": {
+"extraction_id": 5917,
+"ref_id": "REF-01069",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 20349,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20350,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20351,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Verschmutzung und Reinigungszyklen sind darum bei der Planung zu berücksichtigen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 20,
+"dry_run": false
+},
+"clean.en": {
+"translation_id": 3726,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"alone": {
+"extraction_id": 5918,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-378",
+"lens": [
+{
+"link_id": 20352,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20353,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20354,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "dass einer Farbe allein kein Informationswert zugeschrieben werden sollte",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"alone.en": {
+"translation_id": 3727,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"conv": {
+"extraction_id": 5919,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 20355,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20356,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20357,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "sind besser erkennbar, wenn bei der Gestaltung kulturelle Konventionen genutzt werden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"conv.en": {
+"translation_id": 3728,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"geo": {
+"extraction_id": 5920,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 20358,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20359,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20360,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "unterstützen die Wiedererkennung und können die Kontrastwirkung erhöhen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"geo.en": {
+"translation_id": 3729,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tape": {
+"extraction_id": 5921,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-216",
+"lens": [
+{
+"link_id": 20361,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20362,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20363,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "wirkt als Leitlinie, obwohl der Kontrast zum Natursteinbelag gering ist",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"tape.en": {
+"translation_id": 3730,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"begl": {
+"extraction_id": 5922,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 20364,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20365,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20366,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kann ein Begleitstreifen eine Erschließungssituation akzentuieren und die notwendige Orientierung für sehbehinderte Personen sicherstellen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"begl.en": {
+"translation_id": 3731,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"san": {
+"extraction_id": 5923,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-466",
+"lens": [
+{
+"link_id": 20367,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20368,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20369,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Damit wird ein Sanitärraum auch für sehbehinderte Menschen ohne fremde Hilfe zugänglich und nutzbar",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"san.en": {
+"translation_id": 3732,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"stri": {
+"extraction_id": 5924,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-465",
+"lens": [
+{
+"link_id": 20370,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20371,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20372,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "sind kontrastierende Begleitstreifen vorzusehen. Das können z. B. ein zu Wand und Türblatt kontrastreicher Türrahmen oder ein kontrastreicher Streifen zwischen Wand und Boden sein",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"stri.en": {
+"translation_id": 3733,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"add": {
+"extraction_id": 5925,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 20373,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20374,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20375,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kann zusätzlich durch gute Beleuchtung und Strukturunterschiede verbessert werden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"add.en": {
+"translation_id": 3734,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tabl": {
+"extraction_id": 5926,
+"ref_id": "REF-01069",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 20376,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20377,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20378,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "K ≥ 0,4",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 21,
+"dry_run": false
+},
+"tabl.en": {
+"translation_id": 3735,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tabu": {
+"extraction_id": 5927,
+"ref_id": "REF-01069",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 20379,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20380,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20381,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "K ≥ 0,7",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 22,
+"dry_run": false
+},
+"tabu.en": {
+"translation_id": 3736,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"resv": {
+"extraction_id": 5928,
+"ref_id": "REF-01069",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 20382,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20383,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20384,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "muss die Kontrastreserve in aller Regel relativ hoch sein",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 23,
+"dry_run": false
+},
+"resv.en": {
+"translation_id": 3737,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"inter": {
+"extraction_id": 5929,
+"ref_id": "REF-01069",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 20385,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20386,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20387,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Wartungsintervalle vorzugeben, damit sie in die Reinigungspläne einbezogen werden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 24,
+"dry_run": false
+},
+"inter.en": {
+"translation_id": 3738,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"spieg": {
+"extraction_id": 5930,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 20388,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20389,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20390,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "wird die Erkennbarkeit aufgrund von Spiegelungen und Reflexionen oft stark eingeschränkt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+788
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"spieg.en": {
+"translation_id": 3739,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"glerk": {
+"extraction_id": 5931,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 20391,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20392,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20393,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "müssen auch bei wechselnden Lichtverhältnissen und Hintergründen „deutlich erkennbar sein“",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"glerk.en": {
+"translation_id": 3740,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"wang": {
+"extraction_id": 5932,
+"ref_id": "REF-01069",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 20394,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20395,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20396,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "visuell kontrastierende Betonung der Treppenwangen, ggf. auch als ausreichend breite, kontrastierende Schattenfuge",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"wang.en": {
+"translation_id": 3741,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"raum": {
+"extraction_id": 5933,
+"ref_id": "REF-01069",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 20397,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20398,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20399,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "visuell kontrastierende Raumgrenzen Boden–Wand–Decke",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 25,
+"dry_run": false
+},
+"raum.en": {
+"translation_id": 3742,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}
