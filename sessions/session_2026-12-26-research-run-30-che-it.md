@@ -32,7 +32,7 @@ Every row was read by an instance that had not written it. The first reading fau
 
 **The critic, another model (adversarial pass 58),** read what runs 28 and 29 had left and this run. It sustained fourteen points, none of them grave. The adjudicator
 
-- **accepted nine whole and three in part, disputed one and left one unmended.** The gravest: rows on parking and outdoor ways named the norm SIA 500 and kinds of building that the slides do not give for them. Two norms are named on the slides, and those rows now say so. The Swiss settings had also dated the rules to 2020, where only the summary is of that year.
+- **accepted nine whole and three in part, rejected one and left one unmended because no verb can mend it.** The gravest: rows on parking and outdoor ways named the norm SIA 500 and kinds of building that the slides do not give for them. Two norms are named on the slides, and those rows now say so. The Swiss settings had also dated the rules to 2020, where only the summary is of that year.
 - corrected the notes on who wrote the petition: the organiser's list files the second author under visual disabilities, while she calls herself a deaf woman. Both are recorded; which is right is not decided.
 - **found no figure, quotation or answer wrong** in all 137 rows it read.
 - held that the rulings settle whether the two authors may be named with their disabilities: they are published as authors, speak for themselves, and the record of disabled people's own work must show why it counts as such (D-0178).
