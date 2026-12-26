@@ -492,7 +492,8 @@ with its own warrant on another basis retires the context link in the same call;
   lens the cell states must be among them and a lens it leaves NULL imposes nothing; a lens no figure of the parameter
   carries has no cell (the engine refuses and writes nothing; if the lens is relevant, raise the gap at judgment with
   `add-gap`). Do not hand-assign. Review its output against these tests; a failure is a gate or a
-  GAP, never a hand edit. A re-run for the same cell is refused: `retire-specification` first.
+  GAP, never a hand edit. A re-run for the same cell is refused: `retire-specification` first. When the
+  session that retired it runs the cell again before the retirement is saved to the database and nothing stored differs, the retired row stands again and no copy is written; a saved retirement stays.
   1. Name the **most accommodating** value found in practice, read by the parameter's direction. `contested` means no
      single value: show the spread with each population's direction. Frequency is never evidence; the steepest value a
      code allows is never highlighted. The engine takes the headline from the governing claims with no outgoing
@@ -521,7 +522,9 @@ with its own warrant on another basis retires the context link in the same call;
      research, clinical guidelines, advocacy and lived-experience work) replaces it and earns the stronger band. If
      the engine labels a code-only cell otherwise, that is an engine defect: tooling PR.
   3. **What the engine leaves out, and why** (each is a `specification_extraction_links` row with role `excluded` and
-     its `exclusion_reason`, read through `v_determination_provenance`): a figure whose `extraction_status` is
+     its `exclusion_reason`, read through `v_determination_provenance`): a figure "not stated in this cell's lens"
+     (no live lens link of it carries every code the cell states; an identity code counts through its parent chain, so a
+     figure linked to a descendant reaches the parent's cell); a figure whose `extraction_status` is
      `contradicted`; a figure of a source not recorded English whose `claim_text` has no current `translated` or
      `reviewed` English translation of its present text (owner 2026-12-14: "everything needs to be translated in order
      to be usable"; machine translation counts); and a figure of a source with no recorded language. Translate, or
