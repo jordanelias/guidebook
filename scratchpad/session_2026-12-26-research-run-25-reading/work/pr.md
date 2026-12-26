@@ -1,39 +1,42 @@
-Research run 24. Rows and records only: no code, schema or check changes. It stands on run 23 (#346), and through it on run 22 (#344), which are to be merged first.
+Research run 25, a reading run. Rows and records only: no code, schema or check changes. It stands on runs 22 to 24 (#344, #346, #347), which are to be merged first. Main is taken in, schema 182 included.
 
 **Read whole**
-- REF-00530: how much contrast 13 people with vision impairment want of door frames, handles, switches and stair edges (2022). Held before; its figures now stand in rows (GAP-418).
-- REF-00985: the load that slopes put on the arms of 17 wheelchair users (2023). First in the queue; it rested on the abstract.
-- REF-01247, newly admitted: DeafSpace Design Guidelines, volume 1 (2010), a working draft made with deaf people of Gallaudet University, who are credited. Disabled people's own work, tier 1.
+- REF-00990: the Japanese order that carries the Barrier-Free Act. First in the queue; two of its figures had been skimmed only.
+- REF-01248, newly admitted: the American guidelines for streets and pavements (2023), law at tier 6.
+- REF-01249, newly admitted: the chapter on signals at crossings in the American Council of the Blind's Pedestrian Safety Handbook, tier 2.
 
 **What it adds**
-- 30 percent contrast, which most standards ask for, leaves things only poorly visible to people with severe vision impairment. They needed about 60 to 80 percent for handles, switches and stair edges.
-- Deaf people ask for corridors of 8 feet (main) and 6 feet, and outdoor paths of 10 feet, so that they can sign while they walk.
+- Blind people disagree on a voice that counts down the seconds left to cross. No test is held (GAP-1215).
+- Two tones that tell two streets apart led blind people to wrong decisions; a rapid tick was found better in traffic noise than a spoken message. The chapter reports this from tests it does not describe.
+- American pavements: 48 inches (1220 mm) clear, slope across at most 1:48, every signal to be heard and felt. Japan: corridors 120 cm, doors 80 cm, warning paving above every stair and ramp.
 
-**Answers.** The six on ramp slope and visual contrast were worked out again. No shown value, mark or state differs: at most 5 percent, provisional; at least 70 points, stated; solid circle for both. **One thing differs: the basis of the two contrast answers now reads tier 1 and tier 2, where it read tier 2.** The contrast study moved from tier 3 to tier 1, as studies of the same kind are graded, and it counts through three sentences without a figure. It does not test the 70 points, and its percentages are on another scale.
+**Answers.** All eleven on ramp slope and door width were worked out again. **No shown value, mark or state differs:** at most 5 percent, provisional; at least 900 mm, and 1200 mm for blind people. The note beside six of them now says how many recorded figures ask for more (one for ramps, eleven for doors); that comes from the new engine of #348. No `same_case_as` judgment was recorded: no figure of this run asks for more than an answer.
 
-**Checks on the work.** Every row of this run was read by an instance that had not written it; none is left preliminary. One critic of another model (pass 51) left ten findings. The adjudicator mended five, rejected four and accepted one without mending it: figures 44 and 83, older conditions on the ramp answers, were never read by a second reader, and their sources are unverified. Run 23's condition rows, which no critic had read, hold; two ties said more than their quote does and are mended, with two from run 22. Run 22's repairs were not reached by the critic; the adjudicator read one migration whole and sampled the other.
+**Checks on the work.** Every row of this run was read by an instance that had not written it; none is left preliminary. One critic of another model (pass 52) left nine findings. The adjudicator mended four, one of them in part, and rejected five. The gravest: the American guidelines were filed as binding nobody, though two federal bodies adopted them in 2024. **Run 22's repairs:** the critic read one migration whole and tested the other's rows; the adjudicator read most of the rest. They hold but for two ties, mended. The lists of figures behind run 22's answers are still read by nobody. Of run 24's repairs the critic read nothing; the adjudicator did.
 
-**By hand:** one kind of cell, four times, logged: the mark that an answer rests on an unverified source, emptied as on the answers before (GAP-1144). The advisory check `derivation_handshake_integrity` reports it, as it does on run 23.
+**Please look at this: rule R1.** This run made no search, and the batch check counts only a session's own. The rule was kept over sessions: each topic had, before the admission, all four kinds of search that R1 puts first (600, 604, 605, 610; 306, 309, 589, 590). The check's own written exemption (`CO1-NOT-APPLICABLE`, on search 663) says so, and without it this blocking check is red. In run 22 no exemption was written; there the order had really been broken. The fault is registered (GAP-1225).
 
-**Coverage** (`scratchpad/<session>/work/coverage.txt` holds the three reads whole)
+**By hand:** one kind of cell, eight times, logged: the mark that an answer rests on an unverified source (GAP-1144). Two of the eight stand on live answers.
+
+**Coverage** (`work/coverage.txt` holds the three reads whole)
 1. Groups with no figure against any quantity: SCI, MH, MS, EPI, ALL, DEAFBLIND, BRAIN, COM, MOVE, VES; needs A-CALM, A-LOWLOAD, A-NOSPEECH, A-TRIGGER.
-2. Figures with a live link: 5593; with identity links only: 81; filed only to a parent code: 0.
-3. Phrases of these sources with no quantity: "Michelson contrast", "CIE Metric Lightness" and "slope propulsions" (deferred earlier), "size of the door frame", "hold opens", "Airlocks and vestibules", "Glare on surfaces".
+2. Figures with a live link: 5852; with identity links only: 78; filed only to a parent code: 0.
+3. Phrases of these sources with no quantity: "移動等円滑化経路" and "敷地内の通路" (deferred earlier), "flangeway gaps", "side of the curb ramp shall be flared", "leading edge of each step tread", "rapid tick".
 
-Figures and statements without a group: 57, by the command in `research-run.md` step 5.
+Figures and statements without a group: 60, by the command in `research-run.md` step 5.
 
-**Not done.** No American occupational therapists' document and no American code was read: the run reads three sources, and two were held. Both were searched for and the leads are staged.
+**Not done.** The Autistic Self Advocacy Network's paper could not be read: its site refused, and the environment did not allow an archived copy. The RNIB's four pages and the study on toilets for people who are helped were fetched and not judged; they are next. The two rules of adoption and the reasons for the American guidelines were not read (GAP-1216). The Japanese minister's notices are not held (GAP-1217).
 
-**Software faults registered, not patched:** GAP-1210 (two answers worked out at once collide), GAP-1211 (a setting can be changed on a locked figure), GAP-1212 (sentences without a number lift the basis shown for a number).
+**Registered, not patched:** GAP-1213 (nothing can record that more is worse, so the harm test of 2026-11-14 cannot be applied; the gap the brief asked for), GAP-1223 (a declined term cannot be reopened), GAP-1224 (names cut from a source's words), GAP-1225 (R1 check).
 
 **Questions for the owner:** none.
 
-**Next in the queue:** REF-00990 to clear, then sound for deaf people and buildings for people with reduced mobility, in English. Run 25 is a reading run.
+**Next in the queue:** REF-00991 to clear, then sound for deaf people and buildings for people with reduced mobility, in English.
 
-**Test suites.** All blocking checks of the diff-scoped gate pass; one, the attestation schema, failed in the full run, was corrected and passes when run again by itself. Eleven advisory or informational checks are red. Three of them (`test_assess_cell_pilot`, `test_scan_contract`, `derivation_handshake_integrity`) were run on run 23's branch and are red there too; the other eight were not compared. The batch gates of `/batch-done` pass.
+**Test suites.** The diff-scoped gate passes: no blocking check is red. 9 advisory or informational checks are red: `scan_debt`, `verified_scan_integrity`, `citation_mining_backlog_t2`, `author_fidelity`, `skill_vocabulary_audit`, `retired_vocabulary`, `test_run_pipeline_refusals`, `derivation_handshake_integrity`, `code_value_identity_audit`. They were not compared with earlier branches. The batch gates of `/batch-done` pass, R1 by its exemption.
 
-The record is `sessions/session_2026-12-26-research-run-24-contrast-and-usa-en.md`.
+The record is `sessions/session_2026-12-26-research-run-25-reading.md`.
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
 
-https://claude.ai/code/session_01Ub36iNzfd7p2w4QFwRLga2
+https://claude.ai/code/session_01Ub36iLstXTrb9fzYT2u1LX
