@@ -10872,3 +10872,15 @@ Readings, each the recorder's and unratified:
 CONDITION: any session started under this instruction, and the orchestrating session.
 ACTION: keep runs going one at a time for the 24 hours; each logs its problems in the issue register and each hand edit cell by cell; software faults found are fixed by separate tooling pull requests between runs.
 DATE: 2026-12-26 — owner instruction, in session.
+
+## Owner ruling 2026-12-26 — settle confusion and apparent conflicts by what accessible design is for
+
+Said to the orchestrating session (https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN), recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "when confused or dealing with presumed conflicts, interrogate the issue upon the lens of \"what does accessible design aim to accomplish, and based on that, how does this question/conflict fit into the paradigm of how best to design accessibility for people with disabilities?\"
+>
+> that should be enough to orient and clarify"
+
+CONDITION: any confusion, or any presumed conflict between sources, figures, rulings, records or rules.
+ACTION: put the owner's question to it first and answer from that; say how the answer follows. It comes before putting a question to the owner.
+DATE: 2026-12-26 — owner ruling, in session.
