@@ -6,6 +6,7 @@ rs = [json.loads(l) for l in open(f"scratchpad/{S}/refusals.jsonl")]; done = {r[
 def how(x):
     s = x["sentence"]
     if "GAP-1041, GAP-418, GAP-780 already names" in s: return ["waived", "--reason", "GAP-418 already says that the figures of REF-00530 stand in no row; no second gap is needed. The other gap refused with the same words was filed with --distinct-from."]
+    if "journal_name" in s: return ["waived", "--reason", "The refusal was right for this verb; the misspelt name was put right by hand and logged (journal-name-misspelt-in-crossref)."]
     if s in PROBE: return ["waived", "--reason", "A verb or tool tried out on a throwaway copy."]
     return ["retried"]
 PROBE = ()

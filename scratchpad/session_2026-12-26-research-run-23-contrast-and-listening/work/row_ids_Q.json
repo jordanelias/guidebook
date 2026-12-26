@@ -1,0 +1,38 @@
+{
+"q1": {
+"extraction_id": 7682,
+"ref_id": "REF-01243",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 26289,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26290,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26291,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Speech test scores with microphone M ± SD 64.36 ± 26.34 24.84 ± 20.38 94.68 ± 12.27 82.63 ± 26.39",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+}
+}

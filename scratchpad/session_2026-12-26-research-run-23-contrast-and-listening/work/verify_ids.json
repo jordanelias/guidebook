@@ -238,5 +238,311 @@
 "new": "verified",
 "changed": true,
 "dry_run": false
+},
+"v3039.final": {
+"extraction_id": 3039,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3040.final": {
+"extraction_id": 3040,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7643.final": {
+"extraction_id": 7643,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7654.final": {
+"extraction_id": 7654,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7657.final": {
+"extraction_id": 7657,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7661.final": {
+"extraction_id": 7661,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7662.final": {
+"extraction_id": 7662,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4106": {
+"translation_id": 4106,
+"status": "reviewed",
+"dry_run": false
+},
+"v7663.final": {
+"extraction_id": 7663,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4107": {
+"translation_id": 4107,
+"status": "reviewed",
+"dry_run": false
+},
+"v7664.final": {
+"extraction_id": 7664,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4108": {
+"translation_id": 4108,
+"status": "reviewed",
+"dry_run": false
+},
+"v7665.final": {
+"extraction_id": 7665,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4109": {
+"translation_id": 4109,
+"status": "reviewed",
+"dry_run": false
+},
+"v7666.last": {
+"extraction_id": 7666,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4110": {
+"translation_id": 4110,
+"status": "reviewed",
+"dry_run": false
+},
+"v7667.final": {
+"extraction_id": 7667,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7668.final": {
+"extraction_id": 7668,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7669.final": {
+"extraction_id": 7669,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4111": {
+"translation_id": 4111,
+"status": "reviewed",
+"dry_run": false
+},
+"v7670.final": {
+"extraction_id": 7670,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4112": {
+"translation_id": 4112,
+"status": "reviewed",
+"dry_run": false
+},
+"v7671.last": {
+"extraction_id": 7671,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4113": {
+"translation_id": 4113,
+"status": "reviewed",
+"dry_run": false
+},
+"v7672.final": {
+"extraction_id": 7672,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4114": {
+"translation_id": 4114,
+"status": "reviewed",
+"dry_run": false
+},
+"v7673.last": {
+"extraction_id": 7673,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4115": {
+"translation_id": 4115,
+"status": "reviewed",
+"dry_run": false
+},
+"v7674.final": {
+"extraction_id": 7674,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4116": {
+"translation_id": 4116,
+"status": "reviewed",
+"dry_run": false
+},
+"v7675.last": {
+"extraction_id": 7675,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4117": {
+"translation_id": 4117,
+"status": "reviewed",
+"dry_run": false
+},
+"v7676.last": {
+"extraction_id": 7676,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4118": {
+"translation_id": 4118,
+"status": "reviewed",
+"dry_run": false
+},
+"v7677.last": {
+"extraction_id": 7677,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4119": {
+"translation_id": 4119,
+"status": "reviewed",
+"dry_run": false
+},
+"v7678.last": {
+"extraction_id": 7678,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4120": {
+"translation_id": 4120,
+"status": "reviewed",
+"dry_run": false
+},
+"v7679.last": {
+"extraction_id": 7679,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4121": {
+"translation_id": 4121,
+"status": "reviewed",
+"dry_run": false
+},
+"v7680.last": {
+"extraction_id": 7680,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4122": {
+"translation_id": 4122,
+"status": "reviewed",
+"dry_run": false
+},
+"v7681.last": {
+"extraction_id": 7681,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv4123": {
+"translation_id": 4123,
+"status": "reviewed",
+"dry_run": false
+},
+"v7682.final": {
+"extraction_id": 7682,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
 }
 }
