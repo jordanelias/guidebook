@@ -1,0 +1,79 @@
+{
+"d920": {
+"finding_id": 920,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226035127_2026-12-26-research-run-18-eu-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-18-eu-en",
+"disposed_at": "2026-12-26 03:51"
+},
+"d921": {
+"finding_id": 921,
+"disposition": "REJECTED",
+"disposition_ref": "The fault was real and is met: the three page images were committed after the pass. No cell was wrong, so none was changed.",
+"disposed_by_session": "session_2026-12-26-research-run-18-eu-en",
+"disposed_at": "2026-12-26 03:51"
+},
+"d922": {
+"finding_id": 922,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226035127_2026-12-26-research-run-18-eu-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-18-eu-en",
+"disposed_at": "2026-12-26 03:51"
+},
+"d923": {
+"finding_id": 923,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226035127_2026-12-26-research-run-18-eu-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-18-eu-en",
+"disposed_at": "2026-12-26 03:51"
+},
+"d924": {
+"finding_id": 924,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226035127_2026-12-26-research-run-18-eu-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-18-eu-en",
+"disposed_at": "2026-12-26 03:51"
+},
+"d925": {
+"finding_id": 925,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226035127_2026-12-26-research-run-18-eu-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-18-eu-en",
+"disposed_at": "2026-12-26 03:51"
+},
+"d926": {
+"finding_id": 926,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226035127_2026-12-26-research-run-18-eu-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-18-eu-en",
+"disposed_at": "2026-12-26 03:51"
+},
+"d927": {
+"finding_id": 927,
+"disposition": "REJECTED",
+"disposition_ref": "The tool refuses the mark for a statement on a provision, because a reading cannot yet be recorded as covering a provision. The owner has allowed the mark (OD-191), so the tool is to follow; it is in issues.jsonl. The rows were read, and the reports are kept.",
+"disposed_by_session": "session_2026-12-26-research-run-18-eu-en",
+"disposed_at": "2026-12-26 03:51"
+},
+"d928": {
+"finding_id": 928,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226035127_2026-12-26-research-run-18-eu-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-18-eu-en",
+"disposed_at": "2026-12-26 03:51"
+},
+"d929": {
+"finding_id": 929,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226035127_2026-12-26-research-run-18-eu-en.sql",
+"disposed_by_session": "session_2026-12-26-research-run-18-eu-en",
+"disposed_at": "2026-12-26 03:51"
+},
+"close": {
+"pass_id": 44,
+"closed_at": "2026-12-26 03:51",
+"findings": 23,
+"unresolved": {},
+"database_only": {}
+}
+}

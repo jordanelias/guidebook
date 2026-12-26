@@ -1,0 +1,232 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-18-eu-en/work/again_2.json",
+ "rows": [
+  {
+   "id": 405,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis says named_in_text 'sehbehinderte', but section 1.1.4 names no group; the word stands in the foreword and section 1. The need A-NOSIGHT, linked to every other contrast row of the brochure, is missing.",
+     "correct": "BLIND, b210 and A-NOSIGHT, each (context): 'sehbehinderter Menschen' -- The brochure is on contrast for people who see badly"
+    }
+   ]
+  },
+  {
+   "id": 406,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis says named_in_text 'sehbehinderte', but section 1.1.4 names no group; the word stands in the foreword and section 1. The need A-NOSIGHT, linked to every other contrast row of the brochure, is missing.",
+     "correct": "BLIND, b210 and A-NOSIGHT, each (context): 'sehbehinderter Menschen' -- The brochure is on contrast for people who see badly"
+    }
+   ]
+  },
+  {
+   "id": 5811,
+   "ok": true
+  },
+  {
+   "id": 5812,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception for black and white: 1.1.4 gives 0,7 '(bei Schwarz-Weiß-Darstellungen 0,8)' and 3.4 repeats it in the sentence after the K ≥ 0,7.",
+     "correct": "lettering and symbols that people need to find their way in a building open to the public and use it; they must also be freely accessible; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5; for black-and-white presentations K ≥ 0.8 is to be aimed at"
+    }
+   ]
+  },
+  {
+   "id": 5839,
+   "ok": true
+  },
+  {
+   "id": 5840,
+   "ok": true
+  },
+  {
+   "id": 5841,
+   "ok": true
+  },
+  {
+   "id": 5842,
+   "ok": true
+  },
+  {
+   "id": 5843,
+   "ok": true
+  },
+  {
+   "id": 5844,
+   "ok": true
+  },
+  {
+   "id": 5846,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The bullet stands in the list opened by 'Forschungsergebnisse haben gezeigt', as the setting itself says; rows 5841 to 5844 of the same list are findings, 5843 also with 'vorzugsweise'.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5854,
+   "ok": true
+  },
+  {
+   "id": 5866,
+   "ok": true
+  },
+  {
+   "id": 5870,
+   "ok": true
+  },
+  {
+   "id": 5882,
+   "ok": true
+  },
+  {
+   "id": 5910,
+   "ok": true
+  },
+  {
+   "id": 5911,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence reports what blind people depend on; it asks for nothing.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5912,
+   "ok": true
+  },
+  {
+   "id": 5913,
+   "ok": true
+  },
+  {
+   "id": 5914,
+   "ok": true
+  },
+  {
+   "id": 5915,
+   "ok": true
+  },
+  {
+   "id": 5916,
+   "ok": true
+  },
+  {
+   "id": 5917,
+   "ok": true
+  },
+  {
+   "id": 5918,
+   "ok": true
+  },
+  {
+   "id": 5919,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence reports that systems are easier to recognise when conventions are used; it asks for nothing. Its neighbour 5920, of the same kind, is a finding.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5920,
+   "ok": true
+  },
+  {
+   "id": 5921,
+   "ok": true
+  },
+  {
+   "id": 5922,
+   "ok": true
+  },
+  {
+   "id": 5923,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence reports what the pictured room achieves; it asks for nothing.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5924,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The sentence stands under the heading '2.1.3 Weitere Anforderungen nach Norm', in the chapter 'Anforderungen nach deutschen Normen': the brochure gives it as the standards' requirement. 2.1.1 names DIN 32975 and DIN 18040-1.",
+     "correct": "DIN 32975"
+    }
+   ]
+  },
+  {
+   "id": 5925,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The sentence stands under the heading '2.1.3 Weitere Anforderungen nach Norm', in the chapter 'Anforderungen nach deutschen Normen': the brochure gives it as the standards' requirement. 2.1.1 names DIN 32975 and DIN 18040-1.",
+     "correct": "DIN 32975"
+    }
+   ]
+  },
+  {
+   "id": 5926,
+   "ok": true
+  },
+  {
+   "id": 5927,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception for black and white: 1.1.4 gives 0,7 '(bei Schwarz-Weiß-Darstellungen 0,8)' and 3.4 repeats it in the sentence after the K ≥ 0,7.",
+     "correct": "signs, pictograms, direction signs and signs of escape routes; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5; for black-and-white presentations K ≥ 0.8 is to be aimed at"
+    }
+   ]
+  },
+  {
+   "id": 5928,
+   "ok": true
+  },
+  {
+   "id": 5929,
+   "ok": true
+  },
+  {
+   "id": 5930,
+   "ok": true
+  },
+  {
+   "id": 5931,
+   "ok": true
+  },
+  {
+   "id": 5932,
+   "ok": true
+  },
+  {
+   "id": 5933,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

@@ -1,0 +1,432 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-18-eu-en/work/read_C.json",
+ "rows": [
+  {
+   "id": 403,
+   "ok": true
+  },
+  {
+   "id": 404,
+   "ok": true
+  },
+  {
+   "id": 405,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence only reports the standard (\"Die DIN 32975 ... fordert\"); echo_of already names it. Rows that report DIN 18040-1 (5817) are held as finding.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 406,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence only reports the standard (\"Die DIN 32975 ... fordert\"); echo_of already names it. Rows that report DIN 18040-1 (5817) are held as finding.",
+     "correct": "finding"
+    },
+    {
+     "field": "setting",
+     "problem": "Leaves out the second condition, that the lighter surface has a reflectance of at least 0.5: PDF p. 7 states it in the next sentence and row 405 holds it.",
+     "correct": "Elements that mark obstacles and written and graphical information; luminance contrast K by the Michelson formula as the brochure states DIN 32975 requires (0.8 for black and white presentations). A scale of K, not LRV points and not percent. The source writes 0,7 with a decimal comma; the lighter surface reflects at least 0.5"
+    }
+   ]
+  },
+  {
+   "id": 5795,
+   "ok": true
+  },
+  {
+   "id": 5796,
+   "ok": true
+  },
+  {
+   "id": 5797,
+   "ok": true
+  },
+  {
+   "id": 5798,
+   "ok": true
+  },
+  {
+   "id": 5799,
+   "ok": true
+  },
+  {
+   "id": 5800,
+   "ok": true
+  },
+  {
+   "id": 5801,
+   "ok": true
+  },
+  {
+   "id": 5802,
+   "ok": true
+  },
+  {
+   "id": 5803,
+   "ok": true
+  },
+  {
+   "id": 5804,
+   "ok": true
+  },
+  {
+   "id": 5805,
+   "ok": true
+  },
+  {
+   "id": 5806,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis given (\"Hard of Hearing\", a page on hearing access) warrants A-NOSOUND, not A-NOSPEECH; the passage names no one who does not speak.",
+     "correct": "A-NOSOUND in place of A-NOSPEECH"
+    }
+   ]
+  },
+  {
+   "id": 5807,
+   "ok": true
+  },
+  {
+   "id": 5808,
+   "ok": true
+  },
+  {
+   "id": 5809,
+   "ok": true
+  },
+  {
+   "id": 5810,
+   "ok": true
+  },
+  {
+   "id": 5811,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the second condition, that the lighter surface has a reflectance of at least 0.5: section 3.4 adds that the least luminance of the lighter surface is to be kept, and 2.1.2 couples 0.4, 0.7 and 0.8 alike to it.",
+     "correct": "black on white or white on black, for lettering and symbols needed to use a building open to the public; to be aimed at; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+    }
+   ]
+  },
+  {
+   "id": 5812,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the second condition, that the lighter surface has a reflectance of at least 0.5: section 3.4 adds that the least luminance of the lighter surface is to be kept, and the table on PDF p. 16 sets it for signs and pictograms.",
+     "correct": "lettering and symbols that people need to find their way in a building open to the public and use it; they must also be freely accessible; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+    },
+    {
+     "field": "echo_of",
+     "problem": "The brochure takes the 0.7 for written and graphic information from DIN 32975 (1.1.4, PDF p. 7, and the starred K = 0,7 \"Geforderter Mindestkontrast K nach DIN 32975\"); rows 406 and 5837 say so, this one is empty.",
+     "correct": "DIN 32975"
+    }
+   ]
+  },
+  {
+   "id": 5813,
+   "ok": true
+  },
+  {
+   "id": 5814,
+   "ok": true
+  },
+  {
+   "id": 5815,
+   "ok": true
+  },
+  {
+   "id": 5816,
+   "ok": true
+  },
+  {
+   "id": 5817,
+   "ok": true
+  },
+  {
+   "id": 5818,
+   "ok": true
+  },
+  {
+   "id": 5819,
+   "ok": true
+  },
+  {
+   "id": 5820,
+   "ok": true
+  },
+  {
+   "id": 5821,
+   "ok": true
+  },
+  {
+   "id": 5822,
+   "ok": true
+  },
+  {
+   "id": 5823,
+   "ok": true
+  },
+  {
+   "id": 5824,
+   "ok": true
+  },
+  {
+   "id": 5825,
+   "ok": true
+  },
+  {
+   "id": 5826,
+   "ok": true
+  },
+  {
+   "id": 5827,
+   "ok": true
+  },
+  {
+   "id": 5828,
+   "ok": true
+  },
+  {
+   "id": 5829,
+   "ok": true
+  },
+  {
+   "id": 5830,
+   "ok": true
+  },
+  {
+   "id": 5831,
+   "ok": true
+  },
+  {
+   "id": 5832,
+   "ok": true
+  },
+  {
+   "id": 5833,
+   "ok": true
+  },
+  {
+   "id": 5834,
+   "ok": true
+  },
+  {
+   "id": 5835,
+   "ok": true
+  },
+  {
+   "id": 5836,
+   "ok": true
+  },
+  {
+   "id": 5837,
+   "ok": true
+  },
+  {
+   "id": 5838,
+   "ok": true
+  },
+  {
+   "id": 5839,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-STABLE (a steady visual reference, for vestibular disorders and the like) is not warranted by the basis given, which is about people who see badly depending on stairs they can see.",
+     "correct": "A-NOSIGHT in place of A-STABLE"
+    }
+   ]
+  },
+  {
+   "id": 5840,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the second condition, that the lighter surface has a reflectance of at least 0.5: the table on PDF p. 16 sets it for step markings and handrails as the 2nd condition; rows 5810 and 5837 hold it.",
+     "correct": "handrails and the edge marks of steps against what is around them, in buildings open to the public; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+    },
+    {
+     "field": "echo_of",
+     "problem": "The passage says only \"nach Norm\". The brochure attributes the value 0.4 to DIN 32975 (1.1.4, PDF p. 7), never to DIN 18040-1, from which it quotes only which steps are to be marked.",
+     "correct": "DIN 32975"
+    },
+    {
+     "field": "role",
+     "problem": "The sentence reports when the standard holds recognisability to be given (\"ist nach Norm gegeben, wenn\").",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5841,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The list is introduced by \"Forschungsergebnisse haben gezeigt, dass ... am besten erkennbar sind\": the brochure reports a research result, it does not here ask for it itself.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5842,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The list is introduced by \"Forschungsergebnisse haben gezeigt, dass ... am besten erkennbar sind\": the brochure reports a research result, it does not here ask for it itself.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5843,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The list is introduced by \"Forschungsergebnisse haben gezeigt, dass ... am besten erkennbar sind\": the brochure reports a research result, it does not here ask for it itself.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5844,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The list is introduced by \"Forschungsergebnisse haben gezeigt, dass ... am besten erkennbar sind\": the brochure reports a research result, it does not here ask for it itself.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5845,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "REF-01230, intro",
+   "page": null,
+   "quote": "The European Union has directed that all developments receiving public funds must provide accessibility. EN 17210 will be the Standard against which conformance with accessibility requirements must be assessed.",
+   "what": "Where accessibility is owed and which standard it is judged by, as the federation reports it"
+  },
+  {
+   "clause": "REF-01069, 1.2.1",
+   "page": 8,
+   "quote": "Das Kontrastsehen kann reduziert sein durch: Trübungen im Medium Auge (z. B. grauer Star, Alterungsprozess) neurologische Probleme",
+   "what": "Who sees contrast less well: people with cataract, older people, people with neurological conditions"
+  },
+  {
+   "clause": "REF-01069, 1.2.3",
+   "page": 8,
+   "quote": "Bei guter Beleuchtung sind Kontraste erkennbar, auch wenn die Kontrastwerte im unteren Grenzbereich liegen.",
+   "what": "The favourable counterpart of row 5816: under good light contrasts near the lower limit can still be seen"
+  },
+  {
+   "clause": "REF-01069, 1.2.3, caption",
+   "page": 8,
+   "quote": "Diese Farbmuster haben alle einen berechneten Kontrast (K) von 0,7. Bei geringer Helligkeit ist das Schwarz-Rot kaum mehr zu erkennen.",
+   "what": "Finding with harm: K 0.7 alone fails for black and red in low light; the reason for the least reflectance of 0.5"
+  },
+  {
+   "clause": "REF-01069, 1.3.1",
+   "page": 9,
+   "quote": "weil „mit erheblichen Kontrastminderungen oder Blendungswirkungen zu rechnen ist“",
+   "what": "The harm half of row 5817 (loss of contrast or glare from shiny surfaces), which no row with the harm mark holds"
+  },
+  {
+   "clause": "REF-01069, 1.3.3",
+   "page": 9,
+   "quote": "Verschmutzung verursacht eine oft sehr starke Minderung eines Kontrastes. Dies ist besonders bei Bodenmarkierungen der Fall. Verschmutzung und Reinigungszyklen sind darum bei der Planung zu berücksichtigen.",
+   "what": "Finding with harm that dirt lowers contrast, floor markings above all, and the duty to plan for dirt and cleaning"
+  },
+  {
+   "clause": "REF-01069, 1.4.2",
+   "page": 10,
+   "quote": "dass einer Farbe allein kein Informationswert zugeschrieben werden sollte",
+   "what": "Colour alone should not carry information; also colours to be used sparingly and clearly set apart"
+  },
+  {
+   "clause": "REF-01069, 1.5.1",
+   "page": 12,
+   "quote": "Leit- und Orientierungssysteme sind besser erkennbar, wenn bei der Gestaltung kulturelle Konventionen genutzt werden.",
+   "what": "Guidance is easier to recognise where familiar conventions are used"
+  },
+  {
+   "clause": "REF-01069, 1.5.1",
+   "page": 13,
+   "quote": "Geometrische Muster wie das Muster eines Zebrastreifens unterstützen die Wiedererkennung und können die Kontrastwirkung erhöhen.",
+   "what": "Favourable finding on patterns, beside rows 5823, 5824 and 5836; also that white or yellow lines act as a signal"
+  },
+  {
+   "clause": "REF-01069, 1.5.1, caption",
+   "page": 13,
+   "quote": "Das schmale, gelbe Klebeband wirkt als Leitlinie, obwohl der Kontrast zum Natursteinbelag gering ist",
+   "what": "Favourable finding: a yellow strip of low contrast works as a guide line in the institute of rows 5833 and 5834"
+  },
+  {
+   "clause": "REF-01069, 1.5.2",
+   "page": 14,
+   "quote": "Wenn die geplanten Farbtöne unzureichende Kontrastwerte ergeben, kann ein Begleitstreifen eine Erschließungssituation akzentuieren und die notwendige Orientierung für sehbehinderte Personen sicherstellen.",
+   "what": "Dark edge strip and skirting where wall and floor lack contrast"
+  },
+  {
+   "clause": "REF-01069, 1.5.2",
+   "page": 14,
+   "quote": "Er kontrastiert stark mit der Wand und macht die Raumkante gut erkennbar. Damit wird ein Sanitärraum auch für sehbehinderte Menschen ohne fremde Hilfe zugänglich und nutzbar.",
+   "what": "Example of a toilet room (white ceramics before a matt black wall, light floor, indirect light) that people with low vision can use unaided"
+  },
+  {
+   "clause": "REF-01069, 2.1.3",
+   "page": 15,
+   "quote": "Ist der erforderliche Kontrastwert mit den gewählten Materialien oder Farben nicht zu realisieren, sind kontrastierende Begleitstreifen vorzusehen. Das können z. B. ein zu Wand und Türblatt kontrastreicher Türrahmen oder ein kontrastreicher Streifen zwischen Wand und Boden sein.",
+   "what": "A duty to provide contrasting strips, with the door frame as an example; row 5832 holds only that they can help on floors"
+  },
+  {
+   "clause": "REF-01069, 2.1.3",
+   "page": 15,
+   "quote": "Die Erkennbarkeit kann zusätzlich durch gute Beleuchtung und Strukturunterschiede verbessert werden.",
+   "what": "Good light and differences of texture add to recognisability"
+  },
+  {
+   "clause": "REF-01069, 2.1.3, table",
+   "page": 16,
+   "quote": "Informieren Beschilderungen, Piktogramme Orientieren Wegweiser Leiten Fluchtwegkennzeichnungen",
+   "what": "K >= 0.7 for signs, pictograms, direction signs and escape-route signs; row 5837 holds only the first line of this block"
+  },
+  {
+   "clause": "REF-01069, 2.1.3, table",
+   "page": 16,
+   "quote": "Bedienelemente, Kommunikationsanlagen, Ausstattungselemente, Griffe ... Eingangsbereiche, Service-Schalter, Farbgestaltung in Innenräumen, z. B. dunkle Türzargen / helle Wand oder Wand / Boden ... Leitlinien/-streifen, Handläufe, Bodenmarkierungen, Sockelleisten",
+   "what": "K >= 0.4, lighter surface at least 0.5, for these elements by name; no row holds the lower half of the table (entrances, service counters, communication systems, handles, skirting)"
+  },
+  {
+   "clause": "REF-01069, 2.2.1",
+   "page": 16,
+   "quote": "Bei horizontalen Flächen wie Bodenmarkierungen muss die Kontrastreserve in aller Regel relativ hoch sein.",
+   "what": "Reserve of contrast by place: high for floor markings, low for upright ones such as indoor lettering; porous materials soil more"
+  },
+  {
+   "clause": "REF-01069, 2.2.1",
+   "page": 16,
+   "quote": "In jedem Fall ist es sinnvoll, Wartungsintervalle vorzugeben, damit sie in die Reinigungspläne einbezogen werden.",
+   "what": "Set maintenance intervals so that contrast is kept up by cleaning"
+  }
+ ]
+}

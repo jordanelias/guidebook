@@ -1,0 +1,462 @@
+{
+"iec": {
+"extraction_id": 5795,
+"ref_id": "REF-01230",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 19988,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 19989,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 19990,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "often recommended as the best solution",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"tech": {
+"extraction_id": 5796,
+"ref_id": "REF-01230",
+"parameter_id": null,
+"provision_term_id": "TERM-399",
+"lens": [
+{
+"link_id": 19991,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 19992,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 19993,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "which technology to use depends on the type of application and the conditions",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"als": {
+"extraction_id": 5797,
+"ref_id": "REF-01230",
+"parameter_id": null,
+"provision_term_id": "TERM-399",
+"lens": [
+{
+"link_id": 19994,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 19995,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 19996,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "meeting rooms, lecture halls, classrooms, performances halls, spectator venues for sport or films, reception counters, service desks, courts, museums, religious buildings, lifts, PA systems, payphones, HAC phones and door entry systems",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"sign": {
+"extraction_id": 5798,
+"ref_id": "REF-01230",
+"parameter_id": null,
+"provision_term_id": "TERM-516",
+"lens": [
+{
+"link_id": 19997,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 19998,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 19999,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Signage showing the presence of ALS is important",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"sti": {
+"extraction_id": 5799,
+"ref_id": "REF-01230",
+"parameter_id": null,
+"provision_term_id": "TERM-050",
+"lens": [
+{
+"link_id": 20000,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 20001,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 20002,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "environments should allow information with a high speech transmission index (STI)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"abs": {
+"extraction_id": 5800,
+"ref_id": "REF-01230",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 20003,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 20004,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 20005,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "sound absorption, suitable lighting, color and visual contrast should be provided in order to benefit all building users",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"emi": {
+"extraction_id": 5801,
+"ref_id": "REF-01230",
+"parameter_id": null,
+"provision_term_id": "TERM-398",
+"lens": [
+{
+"link_id": 20006,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 20007,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 20008,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "The functionality of the acoustic and electromagnetic environment shall also support the use of assistive devices",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"alarm": {
+"extraction_id": 5802,
+"ref_id": "REF-01230",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 20009,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 20010,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 20011,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Visual alarms shall be provided in all public premises that are equipped with sound alarms",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"two": {
+"extraction_id": 5803,
+"ref_id": "REF-01230",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 20012,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 20013,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 20014,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "according to the principle of multiple sense",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"hotel": {
+"extraction_id": 5804,
+"ref_id": "REF-01230",
+"parameter_id": null,
+"provision_term_id": "TERM-026",
+"lens": [
+{
+"link_id": 20015,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 20016,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 20017,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "vibrating/flashing alarm clock, vibration pads, etc. that shall be compatible with the telephone and fire alarm system",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"lip": {
+"extraction_id": 5805,
+"ref_id": "REF-01230",
+"parameter_id": null,
+"provision_term_id": "TERM-302",
+"lens": [
+{
+"link_id": 20018,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 20019,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 20020,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "good artificial lighting is important for lip reading and also for sign language users",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"intercom": {
+"extraction_id": 5806,
+"ref_id": "REF-01230",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 20021,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 20022,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 20023,
+"lens": "needs_code",
+"code": "A-NOSPEECH"
+}
+],
+"identities_proposed": [
+"BRAIN"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "alternative access modes shall be provided following the multiple-sense principle",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"staff": {
+"extraction_id": 5807,
+"ref_id": "REF-01230",
+"parameter_id": null,
+"provision_term_id": "TERM-399",
+"lens": [
+{
+"link_id": 20024,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 20025,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 20026,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "giving staff relevant education on the handling of assistive listening systems",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+}
+}

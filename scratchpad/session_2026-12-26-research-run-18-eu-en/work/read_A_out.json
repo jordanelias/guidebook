@@ -1,0 +1,336 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-18-eu-en/work/read_A.json",
+ "rows": [
+  {
+   "id": 5659,
+   "ok": true
+  },
+  {
+   "id": 5660,
+   "ok": true
+  },
+  {
+   "id": 5661,
+   "ok": true
+  },
+  {
+   "id": 5662,
+   "ok": true
+  },
+  {
+   "id": 5663,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis says the drawing for C shows wheelchair users passing people on foot, with a pram and on crutches. No one in drawing C has crutches (they are in drawings A, B and E); the figures with a box at each side carry luggage.",
+     "correct": "Typically concerns wheelchair users: the drawing shows them passing people on foot, with a pram and with luggage"
+    }
+   ]
+  },
+  {
+   "id": 5664,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis says the drawing for C shows wheelchair users passing people on foot, with a pram and on crutches. No one in drawing C has crutches (they are in drawings A, B and E); the figures with a box at each side carry luggage.",
+     "correct": "Typically concerns wheelchair users: the drawing shows them passing people on foot, with a pram and with luggage"
+    }
+   ]
+  },
+  {
+   "id": 5665,
+   "ok": true
+  },
+  {
+   "id": 5666,
+   "ok": true
+  },
+  {
+   "id": 5667,
+   "ok": true
+  },
+  {
+   "id": 5668,
+   "ok": true
+  },
+  {
+   "id": 5669,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "G is a speed in m/s, the speed at which people are able to move; the subject is a duration (how long a signal lets people cross). The source also gives it for automatic doors, not only for crossings.",
+     "correct": "walking speed (the speed at which people are able to move, reckoned with when signal and door times are set)"
+    }
+   ]
+  },
+  {
+   "id": 5670,
+   "ok": true
+  },
+  {
+   "id": 5671,
+   "ok": true
+  },
+  {
+   "id": 5672,
+   "ok": true
+  },
+  {
+   "id": 5673,
+   "ok": true
+  },
+  {
+   "id": 5674,
+   "ok": true
+  },
+  {
+   "id": 5675,
+   "ok": true
+  },
+  {
+   "id": 5676,
+   "ok": true
+  },
+  {
+   "id": 5677,
+   "ok": true
+  },
+  {
+   "id": 5678,
+   "ok": true
+  },
+  {
+   "id": 5679,
+   "ok": true
+  },
+  {
+   "id": 5680,
+   "ok": true
+  },
+  {
+   "id": 5681,
+   "ok": true
+  },
+  {
+   "id": 5682,
+   "ok": true
+  },
+  {
+   "id": 5683,
+   "ok": true
+  },
+  {
+   "id": 5684,
+   "ok": true
+  },
+  {
+   "id": 5685,
+   "ok": true
+  },
+  {
+   "id": 5686,
+   "ok": true
+  },
+  {
+   "id": 5687,
+   "ok": true
+  },
+  {
+   "id": 5688,
+   "ok": true
+  },
+  {
+   "id": 5689,
+   "ok": true
+  },
+  {
+   "id": 5690,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in the next bullet: a ramp of less than 1:20 can be used by everyone and needs no staircase beside it. The Nordic countries hold the staircase always necessary.",
+     "correct": "difference of more than 20 mm in floor level; a ramp with a gradient of less than 1:20 needs no stairs beside it (Nordic countries: stairs always necessary); the source calls it generally considered so"
+    }
+   ]
+  },
+  {
+   "id": 5691,
+   "ok": true
+  },
+  {
+   "id": 5692,
+   "ok": true
+  },
+  {
+   "id": 5693,
+   "ok": true
+  },
+  {
+   "id": 5694,
+   "ok": true
+  },
+  {
+   "id": 5695,
+   "ok": true
+  },
+  {
+   "id": 5696,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The value is held as text with no unit, and the setting names none, though the legend says mm; nor does it say that the source leaves open which of the two figures holds when.",
+     "correct": "height bridged by a ramp of 1:12.5 (8 %), in millimetres; the source gives two figures and does not say which holds when"
+    }
+   ]
+  },
+  {
+   "id": 5697,
+   "ok": true
+  },
+  {
+   "id": 5698,
+   "ok": true
+  },
+  {
+   "id": 5699,
+   "ok": true
+  },
+  {
+   "id": 5700,
+   "ok": true
+  },
+  {
+   "id": 5701,
+   "ok": true
+  },
+  {
+   "id": 5702,
+   "ok": true
+  },
+  {
+   "id": 5703,
+   "ok": true
+  },
+  {
+   "id": 5704,
+   "ok": true
+  },
+  {
+   "id": 5705,
+   "ok": true
+  },
+  {
+   "id": 5706,
+   "ok": true
+  },
+  {
+   "id": 5707,
+   "ok": true
+  },
+  {
+   "id": 5708,
+   "ok": true
+  },
+  {
+   "id": 5709,
+   "ok": true
+  },
+  {
+   "id": 5710,
+   "ok": true
+  },
+  {
+   "id": 5711,
+   "ok": true
+  },
+  {
+   "id": 5712,
+   "ok": true
+  },
+  {
+   "id": 5713,
+   "ok": true
+  },
+  {
+   "id": 5714,
+   "ok": true
+  },
+  {
+   "id": 5715,
+   "ok": true
+  },
+  {
+   "id": 5716,
+   "ok": true
+  },
+  {
+   "id": 5717,
+   "ok": true
+  },
+  {
+   "id": 5718,
+   "ok": true
+  },
+  {
+   "id": 5719,
+   "ok": true
+  },
+  {
+   "id": 5720,
+   "ok": true
+  },
+  {
+   "id": 5721,
+   "ok": true
+  },
+  {
+   "id": 5722,
+   "ok": true
+  },
+  {
+   "id": 5723,
+   "ok": true
+  },
+  {
+   "id": 5724,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "2.3 Vertical movement, lifts",
+   "page": 18,
+   "quote": "E = required hoisting power of a lift; E ≥ 3500 N",
+   "what": "Hoisting power of a lift, at least 3500 N, for a person in a wheelchair and a companion; the figure stands at the top of the drawing on PDF p. 18, its legend on p. 17"
+  },
+  {
+   "clause": "2.3 Vertical movement, lifts",
+   "page": 18,
+   "quote": "F = required hoisting power of a staircase lift; F ≥ 2500 N",
+   "what": "Hoisting power of a staircase lift, at least 2500 N; the figure stands on PDF p. 18, its legend on p. 17"
+  },
+  {
+   "clause": "2.3 Vertical movement",
+   "page": 16,
+   "quote": "A lift makes it possible for everyone to bridge the difference with a minimum of effort.",
+   "what": "The favourable statement beside row 5689 (stairs alone or a ramp alone do not serve everyone)"
+  },
+  {
+   "clause": "2.3 Vertical movement",
+   "page": 16,
+   "quote": "But everyone using a walkway should be able to overcome the differences with as little effort as possible.",
+   "what": "Duty on effort where heights differ"
+  },
+  {
+   "clause": "2.2 Horizontal movement, means of orientation and warning",
+   "page": 15,
+   "quote": "When moving around people must be able to find their bearings and be made aware of any obstacles.",
+   "what": "The duty itself; row 5687 holds only the sentence on who depends on markings"
+  }
+ ]
+}

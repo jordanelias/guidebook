@@ -1,0 +1,68 @@
+{
+"s5837": {
+"table": "source_value_extractions",
+"extraction_id": 5837,
+"was": {
+"setting": "warning of all places of danger and obstacles, and what must be found in an emergency: glass walls beside ways, bollards, fire-fighting equipment, controls for emergencies, emergency calls; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+},
+"now": {
+"setting": "warning of all places of danger and obstacles, and what must be found in an emergency: glass walls beside ways, bollards, fire-fighting equipment, controls for emergencies, emergency calls; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5; for black-and-white presentations K ≥ 0.8 is to be aimed at"
+},
+"dry_run": false
+},
+"s5854": {
+"table": "source_value_extractions",
+"extraction_id": 5854,
+"was": {
+"setting": "safety marks across the whole width of all-glass doors and doors with large glazed areas; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+},
+"now": {
+"setting": "safety marks across the whole width of all-glass doors and doors with large glazed areas; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5; for black-and-white presentations K ≥ 0.8 is to be aimed at"
+},
+"dry_run": false
+},
+"s5937": {
+"table": "source_value_extractions",
+"extraction_id": 5937,
+"was": {
+"setting": "orientation and floor markings: the light reflectance value of the lighter surface must be at least 2.5 times that of the darker; rounded up from 2.33, which the formula gives for the contrast K of 0.4 that the standard asks; the lighter surface reflects at least 0.5"
+},
+"now": {
+"setting": "orientation and floor markings: the light reflectance value of the lighter surface must be at least 2.5 times that of the darker; rounded up from 2.33, which the formula gives for the contrast K of 0.4 that the standard asks; the lighter surface reflects at least 0.5; the factor is higher where the contrast is found by an approximate method (a tolerance of 0.1 when makers' light reflectance values are used) or an allowance for wear and dirt is needed"
+},
+"dry_run": false
+},
+"s5938": {
+"table": "source_value_extractions",
+"extraction_id": 5938,
+"was": {
+"setting": "lettering and safety markings: the light reflectance value of the lighter surface must be at least 6 times that of the darker; rounded up from 5.67, which the formula gives for the contrast K of 0.7 that the standard asks; the lighter surface reflects at least 0.5"
+},
+"now": {
+"setting": "lettering and safety markings: the light reflectance value of the lighter surface must be at least 6 times that of the darker; rounded up from 5.67, which the formula gives for the contrast K of 0.7 that the standard asks; the lighter surface reflects at least 0.5; the factor is higher where the contrast is found by an approximate method (a tolerance of 0.1 when makers' light reflectance values are used) or an allowance for wear and dirt is needed"
+},
+"dry_run": false
+},
+"s5837.last": {
+"table": "source_value_extractions",
+"extraction_id": 5837,
+"was": {
+"setting": "warning of all places of danger and obstacles, and what must be found in an emergency: glass walls beside ways, bollards, fire-fighting equipment, controls for emergencies, emergency calls; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5; for black-and-white presentations K ≥ 0.8 is to be aimed at"
+},
+"now": {
+"setting": "warning of all places of danger and obstacles, and what must be found in an emergency: glass walls beside ways, bollards, fire-fighting equipment, controls for emergencies, emergency calls; not markings on the floor or on step edges, which need K ≥ 0.4 even when they are safety markings; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5; for black-and-white presentations K ≥ 0.8 is to be aimed at"
+},
+"dry_run": false
+},
+"s5938.last": {
+"table": "source_value_extractions",
+"extraction_id": 5938,
+"was": {
+"setting": "lettering and safety markings: the light reflectance value of the lighter surface must be at least 6 times that of the darker; rounded up from 5.67, which the formula gives for the contrast K of 0.7 that the standard asks; the lighter surface reflects at least 0.5; the factor is higher where the contrast is found by an approximate method (a tolerance of 0.1 when makers' light reflectance values are used) or an allowance for wear and dirt is needed"
+},
+"now": {
+"setting": "lettering and safety markings, except markings on the floor and on step edges, for which the factor is 2.5 even when they are safety markings: the light reflectance value of the lighter surface must be at least 6 times that of the darker; rounded up from 5.67, which the formula gives for the contrast K of 0.7 that the standard asks; the lighter surface reflects at least 0.5; the factor is higher where the contrast is found by an approximate method (a tolerance of 0.1 when makers' light reflectance values are used) or an allowance for wear and dirt is needed"
+},
+"dry_run": false
+}
+}

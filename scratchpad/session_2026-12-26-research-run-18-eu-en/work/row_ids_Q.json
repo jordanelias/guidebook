@@ -1,0 +1,34 @@
+{
+"refV": {
+"extraction_id": 5935,
+"ref_id": "REF-01229",
+"parameter_id": null,
+"provision_term_id": "TERM-554",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "refuges included in a design will enhance the safety features of a building",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"refO": {
+"extraction_id": 5936,
+"ref_id": "REF-01229",
+"parameter_id": null,
+"provision_term_id": "TERM-554",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Equitable lifesaving options should be provided for people in emergency situations and may include: total or partial evacuation, phased evacuation; the use of safety zones or refuges",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+}
+}

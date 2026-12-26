@@ -1,0 +1,62 @@
+{
+"C": {
+"ref_id": "REF-01229",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "EU-301",
+"dry_run": false
+},
+"F": {
+"ref_id": "REF-01230",
+"linked_slug": "acoustics-speech-intelligibility-disability",
+"local_ref_id": "EU-302",
+"dry_run": false
+},
+"cC": {
+"candidate_id": "794",
+"dry_run": false
+},
+"cCr": {
+"candidate_id": 794,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01229",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards",
+"edge_owed": "db.py link-admission --exec-id 605 --ref-id REF-01229 --reason ... --session ..."
+},
+"cCl": {
+"exec_id": 605,
+"ref_id": "REF-01229",
+"changed": true,
+"edge_added": true,
+"candidates": [
+794
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"cF": {
+"candidate_id": 725,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01230",
+"suggested_slug": "acoustics-speech-intelligibility-disability",
+"edge_owed": "db.py link-admission --exec-id 552 --ref-id REF-01230 --reason ... --session ..."
+},
+"cFl": {
+"exec_id": 552,
+"ref_id": "REF-01230",
+"changed": true,
+"edge_added": true,
+"candidates": [
+725
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+}
+}

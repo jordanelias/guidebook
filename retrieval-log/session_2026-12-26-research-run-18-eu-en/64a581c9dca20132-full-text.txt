@@ -1,0 +1,1959 @@
+[PDF page 1 of 31]
+ 
+Barrierefreies Bauen
+Kontrastreiche Gestaltung 
+öffentlich zugänglicher Gebäude
+ 
+ 
+Kontrastreiche Gestaltung 
+öffentlich zugänglicher Gebäude
+
+[PDF page 2 of 31]
+Barrierefreies Bauen 
+Kontrastreiche Gestaltung 
+öffentlich zugänglicher Gebäude
+ 
+ 
+Mit freundlicher Unterstützung 
+
+[PDF page 3 of 31]
+2
+Impressum 
+Die vorliegende Broschüre basiert maßgeblich auf der Veröffentlichung „Planung und Bestim
+mung visueller Kontraste“ der Schweizerischen Fachstelle für behindertengerechtes Bauen, 
+erschienen im Juni 2014 (Vorabzug), Autoren: Eva Schmidt, dipl. Architektin ETH und Fritz Buser, 
+dipl. Augenoptiker SBAO, Lichtdesigner SLG. Die normativen Anforderungen stammen aus der 
+Normenreihe DIN 18040 und der DIN 32975. Für die großzügige Genehmigung bedankt sich der 
+Deutsche Blinden- und Sehbehindertenverband (DBSV) an dieser Stelle ausdrücklich. 
+-
+Herausgeber: 
+Deutscher Blinden- und Sehbehindertenverband e. V. (DBSV) 
+Rungestraße 19, 10179 Berlin 
+Telefon: (0 30) 28 53 87-0, Telefax: (0 30) 28 53 87-2 00 
+E-Mail: info@dbsv.org, Internet: www.dbsv.org 
+Redaktion: Erika Mühlthaler, Dipl.-Ing. Architektin, Sachverständige für Barrierefreiheit 
+Knut Junge, Dipl.-Ing. (FH), PRO RETINA Deutschland e. V. 
+Hilke Groenewold, Dipl.-Ing. Architektin, Referentin für Barrierefreiheit, DBSV 
+Bildrecherche, Bildredaktion, Tabellen und grafisches Konzept: Erika Mühlthaler 
+Bildnachweise siehe Seite 28 
+Die Abbildungen in dieser Broschüre sind in Bezug auf Kontrast- und Farbdarstellung nicht 
+verbindlich. Alle Angaben ohne Gewähr! 
+Gestaltung: hahn images, Berlin 
+Druck: Kehrberg Druck Produktion 
+Mit freundlicher Genehmigung der Firma Monotype wurde für diese Broschüre die Schrift 
+„Frutiger 1450“ verwendet. 
+ 
+Der DBSV dankt der Firma GOSSEN Foto- und Lichtmesstechnik GmbH für die Bereitstellung 
+eines Leuchtdichte-Messgerätes. 
+1. Auflage 2016 
+Impressum
+
+[PDF page 4 of 31]
+3
+Vorworte 
+Klaus Meffert 
+Präsident des Verbandes der Deutschen 
+Lack- und Druckfarbenindustrie e. V. 
+Menschen nehmen 
+etwa 80 % aller Infor
+mationen mit den 
+Augen wahr. Das Sehen 
+ist wesentlich für 
+unsere Orientierung im 
+Raum. Neben Form und 
+Größe ist die Farbe eine 
+elementare Eigenschaft 
+jedes Objektes, auch von Gebäuden. 
+­
+Die farbliche Gestaltung der gebauten Um
+welt ist für die meisten Menschen in erster 
+Linie eine Frage der Ästhetik. Oft tritt in den 
+Hintergrund, dass Farben auch Signalfunk
+tionen besitzen und zur räumlichen Gliederung 
+unserer gebauten Umgebung beitragen. 
+Farbgebung kann also niemals reines Spiel 
+mit Schönheit sein. Vielmehr muss gerade bei 
+der Gestaltung des öffentlichen Raumes ein 
+Ausgleich zwischen Ästhetik, Information und 
+Orientierung gewährleistet werden. Für Archi
+tekten und Designer stellt sich heutzutage 
+zudem die Aufgabe, insbesondere öffentliche 
+Gebäude in einem Gesamtkontext von gebau
+tem Raum barrierefrei zu machen. 
+-
+­
+­
+-
+Unsere Industrie leistet durch ihr Angebot an 
+farbigen Produkten einen Beitrag zu einer 
+kontrastreichen und ansprechenden Gestal
+tung öffentlicher Räume. Die Planung und 
+Umsetzung bleibt aber die zentrale, verant
+wortungsvolle Aufgabe für Architekten, Planer 
+und Bauherren. Dazu möchte diese Broschüre 
+Anregungen bieten. 
+-
+-
+ 
+Renate Reymann 
+Präsidentin des Deutschen Blinden- und 
+Sehbehindertenverbandes e. V. 
+Kontraste sind für die 
+Orientierung sehbehin
+derter Menschen von 
+zentraler Bedeutung. 
+Viele Sehbehinderun
+gen sind altersbedingt 
+und im Zuge des demo
+grafischen Wandels 
+werden immer mehr 
+Personen auf eine kontrastreiche Gestaltung 
+ihrer Umgebung angewiesen sein. Dabei 
+können Verbesserungen für sehbehinderte 
+Menschen auch den Komfort und die Sicher
+heit aller Menschen erhöhen. 
+-
+-
+­
+-
+Wir möchten mit dieser Broschüre Planer, 
+Entscheider, Berater und ausführende Betriebe 
+ansprechen und ihnen praxisnah erläutern, wie 
+Kontraste geplant, bestimmt und umgesetzt 
+werden können. 
+Ästhetik und orientierende Gestaltung sind 
+dabei kein Widerspruch – form follows func
+tion! Es braucht lediglich ein Mitdenken von 
+Anfang an, eine Gestaltung, in der sich eine 
+Farbskala und eine dafür bewusst vorgenom
+mene Materialauswahl vom Entwurf bis zur 
+Realisierung wie ein roter Faden durchziehen. 
+-
+-
+Neue Materialien und Anforderungen, neue 
+Gesetze und vieles mehr haben in der Vergan
+genheit Auswirkungen auf die Architektur 
+gehabt. Heute ist die Inklusion, die Vision 
+eines neuen gesellschaftlichen Miteinanders, 
+der Motor für eine neue Architekturauf
+fassung. Den Weg dahin möchten wir mit 
+dieser Broschüre unterstützen. 
+-
+­
+ 
+Vorworte
+
+[PDF page 5 of 31]
+4
+Inhaltsverzeichnis 
+Impressum . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 
+Vorworte  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 
+1 Grundlagen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 
+1.1 Leuchtdichte/Helligkeitskontrast . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  5 
+1.1.1 Leuchtdichte (L) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 
+1.1.2 Reflexionsgrad (ρ) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 
+1.1.3 Hellbezugswerte (Y-Werte)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 
+1.1.4 Leuchtdichtekontrast (K) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6 
+1.2 Einflüsse auf das Kontrastsehen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7 
+1.2.1 Physiologische Gegebenheiten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7 
+1.2.2 Größe und Struktureigenschaften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7 
+1.2.3 Beleuchtung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7 
+1.3 Kontrastminderung durch Umfeldeinflüsse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 
+1.3.1 Reflexionen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 
+1.3.2 Störende Kontraste im Umfeld  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 
+1.3.3 Verschmutzung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 
+1.3.4 Witterungseinflüsse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 
+1.4 Kontrast und Farbe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9 
+1.4.1 Farbe und Signalwirkung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9 
+1.4.2 Farbe und Helligkeitskontrast . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9 
+1.4.3 Bedeutung von Farben  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10 
+1.4.4 Farbempfindlichkeit der Netzhaut   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10 
+1.4.5 Farbwahl  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10 
+1.5 Material, Farbe und Lichtwirkungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 
+1.5.1 Wiedererkennungswert  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 
+1.5.2 Hell-Dunkel-Kontrast . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13 
+2 Kontrastbestimmung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14 
+2.1 Anforderungen nach deutschen Normen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14 
+2.1.1 Anwendungsbereich der Normen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14 
+2.1.2 Zwei Bedingungen der Normen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14 
+2.1.3 Weitere Anforderungen nach Norm . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14 
+2.2 Planung von Kontrasten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15 
+2.2.1 Wartungswerte  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15 
+2.2.2 Planung mit Farbsystemen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16 
+2.2.3 Vorgehen bei der Planung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16 
+2.3 Bestimmung von Kontrasten am Objekt  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18 
+2.3.1 Messung mit Leuchtdichte-Messgerät  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18 
+2.3.2 Messungen mit fotografischen Methoden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18 
+2.3.3 Annähernde Messungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19 
+2.4 Näherungsmethoden durch Farb- und Helligkeitsbestimmung . . . . . . . . . . . . . . . . . . . . . . . . . 19 
+3 Handlungsfelder  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22 
+3.1 Kennzeichnung von Treppen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22 
+3.2 Markierung von Glasflächen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23 
+3.3 Bauliche Wegeführung und Orientierung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24 
+3.4 Informationen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25 
+Bildnachweise . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28 
+
+[PDF page 6 of 31]
+5
+1 Grundlagen 
+Deutschland hat sich mit dem Gesetz zur Gleichstellung behinderter Menschen (BGG von 2002), 
+den Landesgleichstellungsgesetzen und mit der Unterzeichnung der UN-Konvention über die 
+Rechte der Menschen mit Behinderung (UN-BRK) auf den Weg begeben, Teilhabe am gesell
+schaftlichen Leben für alle Menschen zu ermöglichen. Die gebaute Umwelt als Hülle, in der 
+Teilhabe gelebt werden kann, hat hier eine herausragende Aufgabe. Legislativ wurde diese 
+wichtige Bedeutung von Architektur durch die Einführung der DIN 18040-1 und 18040-2 in die 
+Liste der Technischen Baubestimmungen (LTB) gestützt. Bei der Einführung der Normen zum 
+Barrierefreien Bauen wurde die kontrastreiche Gestaltung wegen ihrer elementaren Bedeutung 
+für die Orientierung sehbehinderter Menschen im Raum eingeführt. 
+-
+Wichtig für die „neue Architektur“ ist, dass bei der Planung und Bestimmung visueller Kontraste 
+Farbe und Funktion in Einklang gebracht werden. Farbkontraste ersetzen dabei keine Leucht
+dichtekontraste (Helligkeitskontraste). Denn bei gleicher Leuchtdichte zweier Farben, wie zum 
+Beispiel den Komplementärfarben Grün und Rot, sind diese in der Helligkeit nicht unterscheid
+bar. Entscheidend für die Planung und Bestimmung von Kontrasten ist daher die gleichzeitige 
+Beachtung von gestalterischen Farbkontrasten und den notwendigen Leuchtdichtekontrasten.
+-
+-
+1.1 Leuchtdichte/Helligkeitskontrast 
+1.1.1 Leuchtdichte (L) 
+Das Licht, das auf eine Fläche fällt, wird in 
+Teilen absorbiert, transmittiert oder reflek
+tiert. Die Leuchtdichte beschreibt den Hellig
+keitseindruck einer Fläche, der durch das 
+reflektierte Licht entsteht, und wird in Can
+dela pro Quadratmeter (cd/m2) ausgedrückt. 
+Die Leuchtdichte ist die einzige für das Auge 
+sichtbare fotometrische Größe.
+-
+­
+-
+ 
+-
+ 
+-
+-
+1 Grundlagen
+Die Leuchtdichte beschreibt den Helligkeitseindruck 
+einer Fläche in cd/m2
+1.1.2 Reflexionsgrad (ρ)
+Der Reflexionsgrad beschreibt, welcher 
+Anteil des einfallenden Lichts (le) von einer 
+bestimmten Oberfläche reflektiert wird. Er 
+wird als Quotient zwischen reflektiertem 
+Licht (lr) und einfallendem Licht dargestellt. 
+Wie er zu messen ist, ist in der DIN 5036-3 
+(Strahlungsphysikalische und lichttechnische 
+Eigenschaften von Materialien; Messverfahren 
+für lichttechnische und spektrale strahlungs
+physikalische Kennzahlen) festgelegt.
+1.1.3 Hellbezugswerte (Y-Werte)
+Der Hellbezugswert (Y-Wert) auch CIE-Y-Wert 
+bzw. light reflectance value (LRV oder Yl) 
+genannt, bezeichnet den prozentualen Wert 
+der Lichtreflexion nach dem CIE-1931-Norm
+system, das von der Internationalen Beleuch
+tungskommission CIE definiert wird. Leider 
+sind die Bezeichnungen nicht vereinheitlicht. 
+Immer steht ein Y-Wert = 0 für ein absolutes 
+Schwarz (keine Lichtreflexion), Y-Wert = 100 
+für ein absolutes  Weiß (volle Lichtreflexion). 
+
+[PDF page 7 of 31]
+Dabei unterscheiden diese Y-Werte sich bezüg
+lich ihrer Ermittlung in der Anwendung der 
+Lichtfarbe und des jeweiligen Messwinkels 
+(siehe auch 1.4.2). 
+1.1.4 Leuchtdichtekontrast (K)
+Der Leuchtdichtekontrast oder Helligkeits
+kontrast bezeichnet das Verhältnis der Leucht
+dichten (L) von zwei benachbarten Flächen. 
+Der Kontrast oder Leuchtdichteunterschied 
+kann mit folgender Grafik verdeutlicht werden: 
+Jede Fläche hat eine Leuchtdichte L, einen Hellbezugs
+wert bzw. einen messtechnisch bestimmbaren Reflexi
+onsgrad (hier in % dargestellt). Zwei benachbarte Flä
+chen haben einen rechnerisch feststellbaren Kontrast. 
+Die DIN 32975 (Gestaltung visueller Informationen im 
+öffentlichen Raum zur barrierefreien Nutzung) fordert 
+u. a. für Elemente, die der Markierung von Hindernissen 
+und schriftlichen und grafischen Informationen dienen, 
+einen Mindestkontrastwert von 0,7 (bei Schwarz-Weiß-
+Darstellungen 0,8) und für Flächen, die als Orientie
+rungs- und Leitsysteme dienen, wie z. B. Bodenmarkie
+rungen, bauliche Elemente und Bedienelemente, einen 
+Mindestkontrastwert von 0,4. Die hellere der beiden 
+kontrastgebenden Flächen muss einen Reflexionsgrad 
+von mindestens 0,5 haben. 
+-
+-
+Hinweis: Sämtliche Markierungen am Boden, auch 
+Sicherheitsmarkierungen wie z. B. an Stufenvorder
+kanten, benötigen einen Mindestkontrast von 0,4. 
+­
+Es gibt verschiedene Formeln für die Ermittlung des 
+Leuchtdichtekontrasts. Bei der Gestaltung der gebauten 
+Umwelt wird in der Regel für matte, diffus reflektierende 
+Oberflächen die Michelson-Formel angewendet, so auch 
+in den deutschen Normen. 
+K 
+= (LhF – LdF) / (LhF + LdF) 
+K 
+= Leuchtdichtekontrast 
+LhF = Leuchtdichte der helleren Fläche 
+LdF = Leuchtdichte der dunkleren Fläche 
+Die Michelson-Formel kann jeweils für die vor Ort 
+gemessenen Leuchtdichten (L) oder vom Hersteller 
+angegebenen Reflexionsgrade (ρ) angewandt werden. 
+Alternativ können auch die von den Farb- oder Belags
+herstellern angegebenen Y-Werte und die LRV-Werte 
+angewandt werden. Bei der Anwendung des letztge
+nannten Alternativverfahrens ist eine Fehlertoleranz 
+-
+-
+(Sicherheitsaufschlag oder -abschlag) von 0,1 zu berück
+sichtigen (siehe 2.2.3). Wichtig ist, dass stets Werte 
+zu verwenden sind, die mit identischer Messmethode 
+ermittelt wurden. 
+­
+Für die Anwendbarkeit der Michelson-Formel gilt also: 
+L ≈ ρ ≈ Y-Werte ≈ LRV (wobei die letzten beiden Werte 
+näherungsweise anwendbar sind). 
+L = Leuchtdichte 
+ρ = Reflexionsgrad 
+Y-Werte = Hellbezugswerte oder CIE-Y-Wert nach CIE-
+1931-Normsystem ermittelt. 
+LRV = light reflectance value 
+Die folgenden Faktoren, die durch Umwandlung 
+der Michelson-Formel ermittelt wurden 
+(LhF = ((1 + K)/(1 – K)) x LdF), können in der Planung 
+sehr hilfreich sein: 
+ 
+ 
+ 
+K = 0,3: LhF ≥ 1,86 LdF ≈ LhF ≥ 2 LdF 
+K = 0,4*: LhF ≥ 2,33 LdF ≈ LhF ≥ 2,5 LdF 
+K = 0,5: LhF ≥ 3 LdF 
+K = 0,6: LhF ≥ 4 LdF 
+K = 0,7*: LhF ≥ 5,67 LdF ≈ LhF ≥ 6,0 LdF 
+K = 0,8: LhF ≥ 9 LdF 
+K = 0,9: LhF ≥ 19 LdF 
+* Geforderter Mindestkontrast K nach DIN 32975 
+Für die Anwendung in der Praxis wurden die Multipli
+kationsfaktoren gerundet. Sie enthalten somit geringe 
+Kontrastreserven und sind im Planungsprozess besser 
+handhabbar. Der anzuwendende Faktor erhöht sich, 
+wenn zur Ermittlung von K eine Näherungsmethode ver
+wendet wird und/oder ein Wartungsfaktor zu beachten 
+ist (siehe 2.2). 
+-
+-
+-
+ 
+-
+-
+-
+-
+-
+6
+
+[PDF page 8 of 31]
+7
+1.2 Einflüsse auf das Kontrastsehen 
+1.2.1 Physiologische Gegebenheiten 
+Die Fähigkeit, Kontraste wahrzunehmen, 
+hängt von den physiologischen Gegebenhei
+ten im Sehapparat des Betrachters ab. Das 
+Kontrastsehen kann reduziert sein durch: 
+-
+ Trübungen im Medium Auge (z. B. grauer 
+Star, Alterungsprozess) 
+ neurologische Probleme 
+Eine Reihe von Augenerkrankungen geht mit 
+einem reduzierten Kontrastsehen einher. Bei 
+trüben Medien (z. B. Trübung der Linsen) ist 
+das Netzhautbild kontrastarm, bei neurologi
+schen Problemen werden schwache Kontraste 
+nur ungenügend ans Gehirn weitergeleitet 
+oder vom Gehirn verarbeitet. 
+-
+1.2.2 Größe und Struktureigenschaften 
+Größe und Struktur sind wichtige Faktoren 
+für das Kontrastsehen und daher auch bei 
+der Festlegung von Mindestkontrastwerten 
+ausschlaggebend. Der Kontrast muss auf die 
+Größe des Objekts abgestimmt werden. Feine 
+Objekte, wie z. B. Schriften, müssen höhere 
+Kontraste aufweisen als großflächige Informa
+tionen und Markierungen. Die Vorgaben für 
+Mindestkontraste in Kapitel 2.1.1 berücksich
+tigen diesen Aspekt. 
+-
+­
+█
+█
+Diese Figur illustriert die Bedeutung der Strukturgröße 
+für das Kontrastsehen anhand von unterschiedlich 
+breiten Schachbrettmustern. Je gröber die Struktur, 
+umso geringer kann der Kontrast sein. 
+1.2.3 Beleuchtung 
+Bei sehr geringen Leuchtdichten kann das 
+Auge Unterschiede zwischen zwei kontras
+tierenden Flächen nur schwer erkennen. Je 
+mehr Licht auf ein Objekt fällt, umso größer 
+ist seine Leuchtdichte (siehe 1.1.1). Eine ausrei
+chende, blendfreie (natürliche oder künstliche) 
+Beleuchtung ist darum entscheidend für die 
+Wahrnehmung von Kontrasten. Indirektes Licht 
+oder großflächige Leuchten sind vorteilhaft. 
+-
+­
+ Bei einem sehr tiefen Beleuchtungsniveau 
+weisen auch helle Oberflächen geringe 
+Leuchtdichten auf. Die Wahrnehmung von 
+Kontrasten wird dadurch reduziert. 
+ Der Reflexionsgrad der helleren Fläche 
+muss mindestens 0,5 sein, damit auch bei 
+geringer Beleuchtung (z. B. Dämmerung, 
+Beschattung) ausreichende Leuchtdichten 
+und somit die notwendigen Kontrastwerte 
+erreicht werden. 
+ Bei guter Beleuchtung sind Kontraste 
+erkennbar, auch wenn die Kontrastwerte 
+im unteren Grenzbereich liegen. 
+ Das Beleuchtungsniveau ist mit der Hellig
+keit der Oberflächen abzustimmen. 
+-
+ Siehe dazu auch DIN EN 12464-1 (Licht und 
+Beleuchtung - Beleuchtung von Arbeitsstät
+ten - Teil 1: Arbeitsstätten in Innenräumen). 
+-
+Diese Farbmuster haben alle einen berechneten 
+Kontrast (K) von 0,7. Bei geringer Helligkeit ist das 
+Schwarz-Rot kaum mehr zu erkennen. Die Abbildung 
+verdeutlicht, weshalb die Forderung nach einem 
+minimalen Reflexionsgrad von 0,5 der helleren 
+kontrastgebenden Fläche besteht. 
+
+[PDF page 9 of 31]
+8
+1.3 Kontrastminderung durch Umfeldeinflüsse 
+1.3.1 Reflexionen 
+Laut DIN 18040-1 (Barrierefreies Bauen – 
+Planungsgrundlagen – Teil 1: Öffentlich zu
+gängliche Gebäude), 5.3, sind reflektierende 
+(glänzende) Oberflächen zu vermeiden, weil 
+„mit erheblichen Kontrastminderungen oder 
+Blendungswirkungen zu rechnen ist“. 
+-
+Spiegelungen und Reflexe können ebenso 
+wie irritierende Schattenbildungen wichtige 
+Informationen überlagern oder Täuschungen 
+verursachen. Bei reflektierenden Oberflächen 
+kann im Gegenlicht eine so starke Aufhellung 
+durch Reflexion auftreten, dass eine Kontrast
+umkehr eintritt. 
+­
+Bei der Anwendung von reflektierenden Edel
+stahlelementen ist Folgendes zu beachten: 
+-
+ Flache Edelstahlelemente sind für Markie
+rungen mit Sicherheitsfunktion (z. B. an 
+Stufenvorderkanten) nicht geeignet. 
+-
+ Edelstahlrohre, poliert oder gebürstet, sind 
+für Elemente mit Orientierungsfunktion 
+eingeschränkt möglich (z. B. Handläufe, Hal
+testangen), da diese Elemente wie konvexe 
+Spiegel wirken und eine kontrastierende 
+helle und eine dunkle Seite aufweisen. 
+-
+Es ist zu beachten, dass Markierungen mit 
+Warnfunktion mit möglichst matten, diffus 
+reflektierenden Oberflächen ausgeführt 
+werden. Das gilt für die Kennzeichnung von 
+Absperrungen, Hindernissen und Gefahren
+stellen einschließlich Niveauwechseln. 
+-
+1.3.2 Störende Kontraste im Umfeld 
+Wichtige Informationen wie Stufenmarkie
+rungen müssen eindeutig erkennbar sein 
+und sicher zugeordnet werden können. Die 
+Wahrnehmung darf nicht durch kontrastrei
+che Muster oder Werbung gestört werden, 
+diese führen zu Fehlinterpretationen. Auch 
+starke Schlagschatten können die Wahrneh
+mung stören. 
+-
+-
+-
+1.3.3 Verschmutzung 
+Verschmutzung verursacht eine oft sehr 
+starke Minderung eines Kontrastes. Dies ist 
+besonders bei Bodenmarkierungen der Fall. 
+Verschmutzung und Reinigungszyklen sind 
+darum bei der Planung zu berücksichtigen. 
+Die Mindestkontraste sollten als Wartungs
+werte verstanden werden, d. h., sie dürfen 
+auch im Lauf der Zeit (nach dem Einbau von 
+Materialien) nicht unterschritten werden. 
+-
+1.3.4 Witterungseinflüsse 
+Bei Nässe verändern sich je nach Material
+eigenschaften die Reflexionswerte von Ma
+terialien. Die Kontrastwerte sind aus diesen 
+Gründen für Anwendungen im Freien oder 
+in Nassbereichen sowohl im trockenen als 
+auch im nassen Zustand zu bestimmen. Für 
+die Kontrastwertberechnung sollte dabei von 
+der ungünstigsten Kombination ausgegangen 
+werden. 
+-
+-
+
+[PDF page 10 of 31]
+9
+1.4 Kontrast und Farbe 
+1.4.1 Farbe und Signalwirkung 
+Rettungszeichen müssen im Ernstfall für alle 
+Betrachter eine entscheidende Signalwirkung 
+haben. Die allgemein üblichen Signalfarben 
+müssen eindeutig und unmittelbar erkannt 
+werden. 
+Rettungskennzeichnung nach DIN EN 1838, DIN EN ISO 
+7010:2012 und ASR A1.3:2013-02 
+1.4.2 Farbe und Helligkeitskontrast 
+Jede Farbe vermittelt auch einen bestimmten 
+Helligkeitseindruck und hat somit einen be
+stimmten Helligkeits- bzw. Leuchtdichtekon
+trast zum Umfeld. 
+-
+­
+Erkennbare Informationen müssen mit geeig
+neten Leuchtdichtekontrasten geplant wer
+den, damit sie auch für Personen mit Farben
+fehlsichtigkeit erkennbar sind. Auch wenn die 
+Farbwahl ein Mittel der Kontrastgestaltung 
+ist, kommt dem Farbton selbst keine entschei
+dende Bedeutung zu. 
+-
+-
+-
+-
+Gemäß DIN 32975 wird unter Leuchtdichte
+kontrast ein relativer Leuchtdichteunterschied 
+benachbarter Flächen verstanden. Die Wir
+kung eines Leuchtdichtekontrastes kann durch 
+geeignete Farbgebung unterstützt, aber nicht 
+ersetzt werden. 
+-
+-
+Mit anderen Worten: Sollen Informationen 
+mit Farbe hervorgehoben werden, müssen sie 
+immer auch einen Helligkeitsunterschied zu 
+ihrem Umfeld aufweisen. Dieser Leuchtdichte
+kontrast muss unabhängig von der Farbe 
+erfüllt werden. 
+­
+Bei der Farbwahl ist zu beachten, 
+ dass Seheinschränkungen häufig dazu 
+führen, dass bestimmte Farben bzw. Farb
+kombinationen nicht erkannt werden 
+können. Beispielsweise wird bei einer 
+Rot-Grün-Fehlsichtigkeit die Farbe Rot 
+als dunkles Grau gesehen. Rot darf daher 
+nicht mit dunklen Farben kombiniert 
+werden. 
+-
+ dass einer Farbe allein kein Informations
+wert zugeschrieben werden sollte und 
+-
+ Farben sparsam einzusetzen und grundsätz
+lich klar voneinander abzugrenzen sind. 
+-
+Bezüglich der Angaben auf Farbfächern ist 
+unbedingt zu beachten, dass die Luminanz/
+Helligkeit (L*) von der Leuchtdichte (L), dem 
+Reflexionsgrad (ρ) und den Hellbezugswerten 
+(Y, Y*) bzw. den CIE-Y-Werten mit ihrer Unter
+form des LRV-Wertes klar zu unterscheiden 
+(vgl. 1.1.3) ist. 
+-
+Die Luminanz, die Helligkeit oder der Hell
+wert (L*), bildet die Helligkeit in einer Skala 
+ab, deren Abstufungen vom menschlichen 
+Auge als gleichabständig wahrgenommen 
+werden. Dabei ist 100 absolutes Weiß und 0 
+absolutes Schwarz. 
+-
+Zur Verdeutlichung der Unterschiede zwischen 
+Helligkeit und Hellbezugswert: 
+Einer Helligkeit L* = 50 entspricht ein Hellbe
+zugswert Y* = 18,42. 
+-
+Hingegen entspricht einem Hellbezugswert 
+Y* = 50 etwa eine Helligkeit von L*= 76. 
+
+[PDF page 11 of 31]
+10
+1.4.3 Bedeutung von Farben 
+Farben spielen bei der Gestaltung der Um
+welt und der Vermittlung von Informationen 
+eine große Rolle, ebenso bei der Corporate 
+Identity. Denken wir nur an das Post-Gelb, das 
+Nivea-Blau oder das Signal-Grün der Flucht
+wegkennzeichen. 
+-
+-
+Zudem sind ausgewählte Farben kulturell be
+stimmten Funktionen zugeordnet. Gelb wird 
+in der Regel als Warnfarbe wahrgenommen. 
+Rot-weiß gestreifte Latten von Baustellenab
+schrankungen sind sehr auffällig und werden 
+sofort als solche erkannt. 
+-
+-
+ 
+LRV
+Kontrast
+Signalgelb
+48
+0,27
+Signalgrau
+33
+0,44
+Signalorange
+21
+0,59
+Signalgrün
+16
+0,68
+Signalviolett
+12
+0,75
+Signalbraun
+10
+0,79
+Signalrot
+8
+0,82
+Signalblau
+7
+0,84
+Signalschwarz
+5
+0,89
+Michelson-Kontrast der Signalfarben jeweils zu 
+Signalweiß (LRV: 83) 
+LRV-Werte nach Angabe RAL digital 5.0  
+Farbnamen nach RAL CLASSIC 
+1.4.4 Farbempfindlichkeit der Netzhaut 
+Wellen im grünen und im gelben Bereich 
+nimmt das menschliche Auge in Relation zu 
+den Farben an den Enden des Farbspektrums 
+optimal wahr. Diese Erkenntnis wird z. B. bei der 
+Kennzeichnung von Fluchtwegen eingesetzt. 
+Die schwarze Linie stellt die Empfindlichkeit der 
+Netzhaut für die verschiedenen Wellenlängen des 
+Farbspektrums dar 
+1.4.5 Farbwahl 
+Leuchtdichte-Messgeräte sind ebenso wie 
+bildgebende Leuchtdichtekameras auf das 
+Farbsehen normal sehender Menschen kali
+briert. Bei sehbehinderten Personen kann das 
+Farbsehen jedoch sehr stark abweichen (ano
+males Farbensehen).
+­
+-
+Ideal wahrnehmbare Farbkontraste 
+Signalgelb
+48
+Signalgrau
+33
+Signalorange
+21
+Signalgrün
+16
+Signalviolett
+12
+Signalbraun
+10
+Signalrot
+8
+Signalblau
+7
+Signalschwarz
+5
+
+[PDF page 12 of 31]
+11
+Werden farbige Markierungen angebracht, 
+sollen helle Farben aus der Mitte des Spek
+trums (Gelb, Grün) mit dunklen Farben aus 
+den beiden Randbereichen (Blau, Violett oder 
+Rot) kombiniert werden (siehe links). 
+­
+ 
+ 
+-
+-
+­
+-
+Das Umweltbundesamt in Dessau 
+hat auch für die Gestaltung der 
+Innenräume ein durchgängiges 
+Farbkonzept. Beispielsweise sind 
+die Wandabschnitte in den Büro
+fluren bestimmten Nutzungen 
+zugeordnet. Signalrot steht dabei 
+für „Evakuierung“, d. h., der Zugang 
+zu den Fluchttreppenhäusern ist 
+vollflächig farbig. Die Sanitär
+räume sind entsprechend lichtgrün 
+gekennzeichnet; Nebennutzungen, 
+wie Putzräume, rapsgelb. 
+­
+­
+1.5 Material, Farbe und Lichtwirkungen
+1.5.1 Wiedererkennungswert
+Neben dem messbaren Leuchtdichtekontrast, 
+der Strukturgröße und dem Beleuchtungs
+niveau beeinflusst auch der Wiedererken
+nungswert die Erkennbarkeit von visuell und 
+farblich kontrastierenden Flächen. Leit- und 
+Orientierungssysteme sind besser erkennbar, 
+wenn bei der Gestaltung kulturelle Konven
+tionen genutzt werden. 
+Die Bedeutung der weißen Sicherheitslinie als 
+Fahrbahnmarkierung an Gleisen ist allgemein 
+bekannt; ebenso gelb-schwarze oder rot-
+weiße Sicherheitsmarkierungen (vgl. ASR A1.3, 
+Technische Regeln für Arbeitsstätten, Sicher
+heits- und Gesundheitskennzeichnungen). 
+
+[PDF page 13 of 31]
+Die Farbe Gelb ist zur barrierefreien Gestaltung 
+besonders gut geeignet, wegen der Helligkeit 
+und der besonderen Farbempfindlichkeit der 
+Netzhaut in diesem Bereich (siehe 1.4.4). Auch 
+wenn die geforderten Leuchtdichtekontraste 
+nicht mit allen Materialkombinationen reali
+sierbar sind, kann die Wirksamkeit – auch bei 
+hellen Natursteinbelägen – nachgewiesen 
+werden. Wenn eine helle kontrastgebende 
+Fläche (ρ > 0,5) zu einem hellen Bodenbelag 
+nicht den nötigen Kontrastwert erreicht, kön
+nen dunkle Begleitstreifen den geforderten 
+Kontrast herstellen. 
+-
+-
+Zu beachten sind folgende Erkenntnisse: 
+ Weiße oder gelbe Linien haben Signal
+wirkung. 
+­
+ Geometrische Muster wie das Muster eines 
+Zebrastreifens unterstützen die Wiederer
+kennung und können die Kontrastwirkung 
+erhöhen. 
+-
+ Strukturhöhen taktil und visuell erkenn
+barer Sicherheits- oder Leitlinien unter
+stützen durch Schattenbildung die Erkenn
+barkeit. 
+-
+-
+­
+ Damit Markierungen eine Warnfunktion 
+erfüllen, müssen sie von dekorativen Form- 
+und Farbwechseln eindeutig unterscheid
+bar sein. 
+-
+Das schmale, gelbe Klebeband wirkt als Leitlinie, 
+obwohl der Kontrast zum Natursteinbelag gering ist 
+12
+Beispiel: 
+Das oben abgebildete Blindeninstitut Regensburg ist 
+als Kammstruktur angelegt. Die Korridore sind taghell, 
+einseitig voll verglast. Zur besseren Orientierung in den 
+Flurbereichen wurde von den Nutzern das nachträgliche 
+Auftragen eines visuell kontrastreichen Leitstreifens 
+gewünscht. Die Nutzer haben sich nach Auswertung 
+verschiedener Alternativen für einen gelben Leitstreifen 
+entschieden, obwohl weißes oder schwarzes Klebeband 
+höhere Leuchtdichtekontraste erzielt hätte. 
+
+[PDF page 14 of 31]
+13
+1.5.2 Hell-Dunkel-Kontrast 
+Eine Kombination von weißen und schwarzen 
+Flächen ergibt den größtmöglichen Kontrast. 
+Dadurch können gestalterische Akzente 
+gesetzt werden. 
+Informationen aus Schrift- und Bildzeichen, 
+die für die Erschließung und Nutzung von 
+öffentlichen Gebäuden unerlässlich sind, 
+müssen sich von ihrer Umgebung stark visuell 
+kontrastierend abheben, frei zugänglich und 
+auch für sehbehinderte Menschen gut lesbar 
+sein. Dies wird erreicht durch eine kontrast
+reiche Gestaltung mit K ≥ 0,7. Für Schwarz-
+Weiß-Darstellungen ist nach DIN 32975 K ≥ 0,8 
+anzustreben. 
+­
+-
+-
+-
+-
+Eingefügter dunkler Randstreifen und dunkle 
+Sockelleiste in einem Flurbereich 
+Wenn die geplanten Farbtöne unzureichende 
+Kontrastwerte ergeben, kann ein Begleit
+streifen eine Erschließungssituation akzentu
+ieren und die notwendige Orientierung für 
+sehbehinderte Personen sicherstellen. In dem 
+oben gezeigten Beispiel wurden zur kontrast
+reichen Abgrenzung zwischen Wandfarbe und 
+Bodenbelag ein aschgrauer Begleitstreifen im 
+Bodenbelag und im gleichen Farbton lackierte 
+Sockelleisten eingefügt. Bei der Berechnung 
+der Kontrastwerte kamen die von den Farb- 
+und Linoleumherstellern angegebenen Hell
+bezugswerte (Y-Werte) zur Anwendung. 
+Strahlend weiße Sanitärkeramik hebt sich 
+optimal vor der mattschwarzen Rückwand ab, 
+blendfrei in Szene gesetzt durch indirektes 
+Streiflicht aus der Decke. Die Orientierung 
+wird durch den hellen Boden erleichtert. Er 
+kontrastiert stark mit der Wand und macht 
+die Raumkante gut erkennbar. Damit wird ein 
+Sanitärraum auch für sehbehinderte Menschen 
+ohne fremde Hilfe zugänglich und nutzbar. 
+
+[PDF page 15 of 31]
+14
+2 Kontrastbestimmung 
+2.1 Anforderungen nach deutschen Normen 
+2.1.1 Anwendungsbereich der Normen 
+Die DIN 32975 trifft Aussagen über Grenz
+werte für Leuchtdichtekontraste, Beleuch
+tung und Größe von Informationselementen 
+und Schriftzeichen sowie das Verhältnis, in 
+dem diese Werte stehen müssen, um eine 
+möglichst gute Wahrnehmbarkeit zu errei
+chen. DIN 18040-1 weist u. a. im Abschnitt 
+4.4.2 zum Thema visuelle Informationen auf 
+DIN 32975 hin. 
+-
+-
+-
+Die Normen definieren Schutzziele. Beide 
+verwenden die Michelson-Formel und diffe
+renzieren die Anforderungen an den Mindest
+kontrast in Abhängigkeit von der visuellen 
+Funktion der Objekte oder Markierungen. 
+-
+-
+2.1.2 Zwei Bedingungen der Normen 
+Die Kontrastforderungen sind im Wesent
+lichen an zwei Bedingungen gekoppelt: 
+­
+ Mindestkontrastwert von 0,4 und 0,7 
+(bzw. 0,8)
+ 
+ Mindestreflexionsgrad der helleren Fläche 
+von 0,5 
+2.1.3 Weitere Anforderungen nach Norm 
+Warnfunktionen im Bodenbereich sollten mit 
+matten, diffus reflektierenden Oberflächen 
+ausgebildet werden. Es hat sich als Vorteil 
+erwiesen, wenn sie hell auf dunklem Grund 
+ausgebildet werden. 
+Ist der erforderliche Kontrastwert mit den 
+gewählten Materialien oder Farben nicht zu 
+realisieren, sind kontrastierende Begleitstrei
+fen vorzusehen. Das können z. B. ein zu Wand 
+und Türblatt kontrastreicher Türrahmen oder 
+ein kontrastreicher Streifen zwischen Wand 
+und Boden sein. Die Erkennbarkeit kann zu
+sätzlich durch gute Beleuchtung und Struktur
+unterschiede verbessert werden. 
+-
+-
+­
+Die Wahrnehmung visueller Informationen 
+und Markierungen darf nicht durch Werbung 
+oder kontrastreiche, markierungsähnliche 
+Gestaltungselemente gestört werden (z. B. 
+Werbung an Treppenstufen oder Werbeträger, 
+die ein Leit- und Orientierungssystem über
+lagern). Diese können zu Fehlinterpretationen 
+führen. 
+­
+In der Tabelle rechts sind die Kontrastanfor
+derungen systematisiert und den in der Norm 
+aufgeführten wesentlichen Funktionen zu
+geordnet: Warnen/Informieren/Orientieren/
+Leiten. 
+-
+-
+Dabei wird unterschieden zwischen Elemen
+ten, die die Funktion haben, grafische, schrift
+liche oder für Notfälle wesentliche Informa
+tionen zu übermitteln, und solchen, die der 
+Orientierung und Leitung im Gebäude und 
+der Erkennbarkeit von Gebäudeteilen dienen. 
+-
+-
+-
+2 Kontrastbestimmung
+
+[PDF page 16 of 31]
+15
+ 
+Funktion
+Anwendungsbeispiele 
+Bedingungen 
+Faktor 
+grafisch, schriftlich 
+Warnen vor allen 
+Gefahrenstellen, 
+Hindernissen, 
+Auffindbarkeit 
+im Notfall 
+ 
+ 
+ 
+ 
+u. a. Glaswände oder groß
+flächig verglaste Wände 
+an Verkehrsflächen, Poller, 
+Brandschutzeinrichtungen, 
+Bedienelemente für den 
+Notfall, Notrufanlagen 
+-
+ 
+1. Bedingung: 
+K ≥ 0,7 
+Schutzziel: 
+visuell stark 
+kontrastierend 
+ 
+2. Bedingung: 
+ρhF ≥ 0,5 
+YhF ≥ 0,5 
+ρhF ≥ 6 x ρdF 
+YhF ≥ 6 xYdF 
+Informieren 
+Beschilderungen, 
+Piktogramme 
+ 
+Orientieren 
+Wegweiser 
+Leiten 
+Fluchtwegkennzeichnungen 
+baulich 
+Warnen an Treppen 
+Markierung von 
+Treppenstufen 
+ 
+1. Bedingung: 
+K ≥ 0,4 
+Schutzziel: 
+visuell 
+ kontrastierend 
+ 
+2. Bedingung: 
+ρhF ≥ 0,5 
+YhF ≥ 0,5 
+ρhF ≥ 2,5 x ρdF 
+YhF ≥ 2,5 xYdF 
+Informieren 
+Bedienelemente, Kommuni
+kationsanlagen, Ausstattungs
+elemente, Griffe 
+-
+-
+Orientieren 
+Eingangsbereiche, Service-
+Schalter, Farbgestaltung in 
+Innenräumen, z. B. dunkle 
+Türzargen / helle Wand 
+oder Wand / Boden 
+ 
+Leiten 
+Leitlinien/-streifen, Hand
+läufe, Bodenmarkierungen, 
+Sockelleisten 
+-
+2.2 Planung von Kontrasten 
+2.2.1 Wartungswerte 
+Die in den Normen aufgeführten Mindestkon
+trastwerte sind Wartungswerte, die dauerhaft 
+erfüllt sein sollten. Der Neuwert des Kontrastes 
+sollte daher in jedem Fall höher sein. Es ist eine 
+ausreichende Kontrastreserve einzuplanen, 
+welche die realen Bedingungen berücksichtigt, 
+vor allem Abnutzung und Verschmutzung. 
+Für die Bestimmung der Kontrastreserve sind 
+folgende Kriterien zu beachten: 
+-
+ Die Kontrastreserve kann gering sein, 
+wenn es sich um vertikale Markierungen 
+wie z. B. schriftliche Information im Innen
+bereich handelt. 
+-
+ Bei horizontalen Flächen wie Bodenmar
+kierungen muss die Kontrastreserve in aller 
+Regel relativ hoch sein. 
+-
+ Poröse Materialien verschmutzen stärker als 
+geschlossene oder gebundene Oberflächen. 
+Die Verschmutzung hängt von der Nutzungs
+intensität und der Reinigung ab, im Freien 
+auch davon, ob die Oberfläche dem Regen 
+ausgesetzt ist. In jedem Fall ist es sinnvoll, 
+Wartungsintervalle vorzugeben, damit sie in 
+die Reinigungspläne einbezogen werden. 
+-
+
+[PDF page 17 of 31]
+2.2.2 Planung mit Farbsystemen 
+Die DIN 32975 gibt in Abschnitt 4.2.2 an, dass 
+der Nachweis der Kontraste durch Messung zu 
+erfolgen hat. In der Praxis ist es unrealistisch, 
+Messungen bei sämtlichen Farb- und Material
+bestimmungen von Anstrichen, Lackierungen, 
+Beschichtungen und Belägen im Planungs
+prozess am Schreibtisch zur Anwendung zu 
+bringen. Bei der überwiegenden Anzahl von 
+Kontrasten, die durch nebeneinander liegende 
+lichtreflektierende matte Flächen entstehen, 
+ist das im Folgenden beschriebene Alternativ
+verfahren, das sich der von der Industrie 
+angegebenen Hellbezugswerte (Y-Werte) 
+und LRV-Werte (LRV) zur Kontrastermittlung 
+bedient, brauchbar und ausreichend. Dieses 
+Verfahren ist jedoch nicht bei selbstleuchten
+den Flächen anzuwenden. 
+-
+-
+­
+-
+Nach anerkanntem Stand der Technik können 
+zur Ermittlung des Kontrastes durch Anwen
+dung der Michelson-Formel neben der Leucht
+dichte (L) auch der Reflexionsgrad (ρ) nach 
+DIN 5036-3 verwendet werden. Lichtmes
+sungen der TU Dresden bezüglich der Ver
+gleichbarkeit der ermittelten Reflexionsgrade 
+und des von RAL angegebenen Y*-Wertes 
+konnten darlegen, dass die Abweichungen in 
+den Kontrastwerten der Verkehrsfarben nach 
+RAL maximal 0,1 ergeben. Die größte Abwei
+chung in den Kontrastwerten ergab sich bei 
+der Farbe Rot. Deshalb sollte das o. g. Alter
+nativverfahren immer mit einer einkalkulierten 
+Fehlertoleranz von 0,1 angewendet werden 
+(siehe Dietmar Böhringer: Barrierefreie Gestal
+tung von Kontrasten und Beschriftungen). 
+­
+-
+-
+-
+-
+­
+-
+Bei Anwendung dieser Alternativmethode zur 
+Kontrastermittlung sollte man sich bewusst 
+sein, dass unterschiedliche Materialeigen
+schaften, wie z. B. ein Wandanstrich neben 
+der Lackierung eines Türrahmens, nicht be
+rücksichtigt werden können. In Grenzfällen 
+reicht diese Methode nicht aus. Dann sollten 
+-
+-
+doch Messungen vorgenommen werden, um 
+Planungssicherheit zu erlangen. 
+Wichtig für die korrekte Kontrastwertermitt
+lung ist, dass stets mit gleichen CIE-Y-Werten 
+gerechnet wird. Neben qualifizierten Farb
+sammlungen mit tabellarischen Angaben sind 
+mittlerweile zu den am häufigsten verwen
+deten Farbsystemen (u. a. RAL und NCS) auch 
+digitale Programme erhältlich. Daraus kann 
+der Hellbezugswert oder LRV-Wert für jeden 
+Farbton direkt abgelesen werden (u. a. RAL 
+digital 5.0 und NCS Navigator). Neben diesen 
+kostenpflichtigen Angeboten bieten Farb
+hersteller vergleichbare Programme. Art und 
+Genauigkeit der Messwerte sind jedoch im 
+Einzelfall zu prüfen. 
+-
+-
+-
+-
+Bei gerichtlichen Auseinandersetzungen sind 
+verbindliche Aussagen nur mit Messungen 
+nach DIN 5036-3 möglich. 
+Bei Natursteinflächen mit groben Maserungen, 
+Oberflächen mit Hell-Dunkel-Anteilen oder 
+Glanzanteilen ist unbedingt angeraten, eine 
+Leuchtdichtemessung der kontrastgebenden 
+Flächen vornehmen zu lassen, um die Einhal
+tung der geforderten Kontrastwerte nachzu
+weisen. Alternativ kann man beim Hersteller 
+den labortechnisch ermittelten Reflexionsgrad 
+(ρ) nach o. g. Norm abfragen. 
+-
+-
+2.2.3 Vorgehen bei der Planung 
+Eine der beiden Farben wird festgelegt, ent
+weder die hellere oder die dunklere. Anhand 
+der Kontrasttabelle (siehe 2.1) wird bestimmt, 
+ob für den erforderlichen Kontrast ein Faktor 
+von 2,5 (Orientierung, Bodenmarkierung) 
+oder 6 (Beschriftung, Sicherheitsmarkierung) 
+zwischen den Hellbezugswerten der beiden 
+Flächen erforderlich ist. Mit diesem Faktor 
+wird der Grenzwert für den Hellbezugswert 
+der zweiten Farbe bestimmt. 
+­
+16
+
+[PDF page 18 of 31]
+17
+-
+-
+-
+­
+­
+-
+Nun kann in der Farbtabelle eine zweite Farbe 
+ausgewählt werden. Dabei ist sicherzustellen, 
+dass die hellere der beiden Farben den Min
+desthellbezugswert von 0,5 (siehe 2.1) erfüllt. 
+L* (RAL)
+Y* (RAL)
+LRV (NCS)
+15
+1,91
+6,34
+20
+2,99
+8,41
+25
+4,42
+11,23
+30
+6,24
+13,53
+35
+8,50
+16,03
+40
+11,25
+19,10
+45
+14,54
+22,20
+50
+18,42
+25,91
+-
+L* (RAL)
+Y* (RAL)
+LRV (NCS)
+55
+22,93
+29,52
+60
+28,12
+33,89
+65
+34,05
+39,03
+70
+40,75
+45,26
+75
+48,28
+50,17
+80
+65,68
+57,14
+85
+66,01
+65,17
+90
+76,30
+74,33
+Diese Tabellen veranschaulichen, wie unterschiedlich die jeweiligen Werte je nach angewandter Mess- oder Berech
+nungsmethode sein können. Die beiden Tabellen haben jeweils die vergleichbaren Werte nach RAL und NCS: jeweils 
+in der ersten Spalte die Helligkeit L* nach RAL, in der zweiten der Y*-Wert nach RAL und in der dritten der LRV-Wert 
+= light reflectance value nach NCS-Lightnessmeter. Lediglich im Bereich der Helligkeit L* um 75 liegen die beiden 
+anschließenden Werte der beiden Farbsysteme (Y*- und LRV-Wert) bei ca. 50. Durch die Unterschiedlichkeit der Werte 
+wird ersichtlich, dass der Kontrastwert nur mit gleichen Y-Werten zu berechnen ist. 
+Beispiel:
+Auf einer Wand in einem Treppenhaus soll 
+geschossweise zur besseren Orientierung 
+jeweils das Stockwerk mit einer großen wei
+ßen Zahl angezeigt werden. Als helle Farbe 
+wird dafür RAL 9010 „Reinweiß“ mit Y = 84 % 
+festgelegt. Damit ist eine der beiden Kontrast
+bedingungen erfüllt: Hellbezugswert ≥ 0,5. 
+Für die Farbgestaltung in Innenräumen 
+lautet die Kontrastforderung K ≥ 0,4: Für 
+„Orientierung“ im baulichen Umfeld gilt hier 
+YhF ≥ 2,5 YdF. Als kontrastierende Farben zu 
+Reinweiß kommen demnach sämtliche Farben 
+infrage, die einen Hellbezugswert Y von 34 % 
+oder kleiner aufweisen. 
+Im ersten Stock soll die Wand orange ge
+strichen werden. Die Wahl fällt auf „Hellrot
+orange“ mit Y = 29 %. Der über den Hellbe
+zugswert errechnete Kontrastwert beträgt 
+0,49, womit nach Abzug der Fehlertoleranz 
+(Sicherheitsaufschlag) von 0,1 die Forderung 
+als knapp erfüllt betrachtet werden kann 
+(0,39 = ~ 0,4). Die o. g. Farbkombination ist 
+jedoch ungeeignet für Beschilderung oder 
+notwendige Wegweiser mit K ≥ 0,7. Dazu 
+wäre ein Y-Wert kleiner 17 % erforderlich. 
+Berechnung von Leuchtdichtekontrasten (Michelson)  
+Reinweiß/Hellrotorange: K = (84 – 29) /(84 + 29) = 0,49  
+Reinweiß/Blaulila: K = (84 – 16) /(84 + 16) = 0,68  
+Reinweiß/Telegrau: K = (84 – 23) /(84 + 23) = 0,57  
+Die LRV-Werte sind aus RAL digital 5.0 
+
+[PDF page 19 of 31]
+18
+2.3 Bestimmung von Kontrasten am Objekt 
+2.3.1 Messung mit Leuchtdichte-Messgerät 
+Die Leuchtdichten von zwei kontrastierenden 
+Flächen können mit dem Leuchtdichte-Mess
+gerät bestimmt werden. Unter Laborbedin
+gungen sind die Messresultate zuverlässig. 
+Dennoch kann der Kontrast in der Einbausitu
+ation später beispielsweise durch Witterungs
+einflüsse abweichen. Bei der Messung vor Ort 
+sind folgende Punkte zu beachten: 
+-
+-
+-
+-
+ Die Beleuchtungsstärke muss während der 
+Messung der zu vergleichenden Flächen 
+konstant bleiben. Die beiden Flächen sind 
+daher möglichst zeitgleich und gegebe
+nenfalls zusätzlich unter praxisrelevanten 
+Beobachtungswinkeln zu messen. 
+-
+ Im Freien darf nur bei wolkenlosem Him
+mel oder gleichmäßiger Wolkendecke ge
+messen werden, Schattenwurf (z. B. durch 
+Wolken, Passanten, Fahrzeuge) verfälscht 
+die Messresultate. 
+-
+-
+ In Innenräumen ist eine gleichmäßige, 
+vorzugsweise indirekte Beleuchtung erfor
+derlich, um Reflexionen zu vermeiden. Die 
+Messung erfolgt mit der Lichtart, die in der 
+Anwendung vorgesehen ist. 
+-
+ Leuchtdichte-Messgeräte messen den 
+Mittelwert unter einem kleinen Winkel 
+(0,3°–1°). Es sind daher mehrere Messun
+gen durchzuführen und die Resultate sind 
+zu mitteln. 
+-
+ Die Messresultate müssen sauber doku
+mentiert werden. Das Ausmessen größerer 
+Anlagen erfordert ein systematisches Vor
+gehen und eine saubere Protokollführung 
+und Dokumentation. 
+-
+-
+Materialoberflächen sind in der Regel nicht 
+homogen (Körnung, Farbpunkte, Musterung), 
+teilweise porös (Schattenbildung, Verschmut
+zung). Für ein zuverlässiges Resultat sind da
+her mehrere Punktmessungen durchzuführen 
+und die Resultate zu mitteln. Leuchtdichte-
+Kameras vereinfachen das Vorgehen durch 
+definierbare (flächige) Messfelder. 
+-
+-
+2.3.2 Messungen mit fotografischen 
+Methoden 
+Leuchtdichtekamera 
+Bei dieser Methode wird von einer zu be
+stimmenden Situation ein Bild gemacht und 
+anschließend mit einem Computerprogramm 
+bewertet. Die Vorteile dieser Messmethode 
+sind, dass alle kontrastgebenden Flächen 
+zeitgleich fotografiert, die Messfelder unter
+schiedlich groß definiert werden können und 
+eine Dokumentation der Messergebnisse im 
+Programm implementiert ist. 
+-
+-
+Kontrastbestimmungsmethode nach Joos 
+Das System basiert auf einer handelsüblichen 
+Spiegelreflexkamera und einem Auswertungs
+programm, das als Dokumentation dient. Die 
+Kamera muss kalibriert sein, RAW-Dateien 
+speichern und Histogramme ausgeben kön
+nen. (Im Gegensatz zu JPEG macht die Kamera 
+bei RAW-Bildern keine automatischen Anpas
+sungen.) Zurzeit wird an der Markteinführung 
+gearbeitet. 
+-
+-
+-
+
+[PDF page 20 of 31]
+19
+2.3.3 Annähernde Messungen 
+Luxmeter mit Leuchtdichtenvorsatz 
+Mit dem Luxmeter können Leuchtdichten be
+stimmt werden, sofern ein Tubus mit einer Linse 
+angebracht werden kann. Das Vorgehen ist 
+identisch mit dem in 2.3.1 beschriebenen. Der 
+Messwinkel ist mit rund 15°–20° wesentlich 
+größer als beim Leuchtdichte-Messgerät, was 
+zu Ungenauigkeiten führen kann, denn die 
+gemessene Fläche ist nicht scharf begrenzt. 
+-
+ 
+­
+ 
+-
+-
+-
+-
+ 
+-
+-
+-
+Dieses Gerät eignet sich, um den Kontrast 
+größerer Flächen und Objekte näherungsweise 
+zu bestimmen. Für kleine Flächen muss der 
+Abstand zum Objekt verringert werden. Für 
+strukturierte Materialoberflächen ist der o. g. 
+Messwinkel von Vorteil, da nicht punktuell, 
+sondern ein Bereich im Mittel gemessen wird. 
+Kontrastbestimmung mit App
+Die zurzeit auf dem Markt angebotenen 
+Apps erlauben eine grobe Bestimmung des 
+Kontrastes. Zwei Faktoren beeinträchtigen die 
+Qualität der Resultate: die Qualität der JPEG-
+Bilder und die Messtoleranzen. Auch können 
+die Messfelder nicht genau genug bestimmt 
+werden. 
+Es ist darauf zu achten, dass die App den 
+Michelson-Kontrast anwendet. Verwendet sie 
+andere Kontrastformeln, z. B. Weber-Kontrast 
+K = (LhF - LdF) / LhF, müssen die Kontrast
+anforderungen aus Kapitel 2.1.1 umgerechnet 
+werden. 
+Aus oben genannten Gründen können Apps 
+für eine zuverlässige Kontrastwertermittlung 
+nicht verwendet werden. 
+2.4 Näherungsmethoden durch Farb- und 
+Helligkeitsbestimmung
+Für eine grobe Beurteilung von Kontrasten 
+können Farbfächer, Farbkarten und Loch
+karten verwendet werden. Damit lassen sich 
+Hellbezugswerte (Y-Werte) am Objekt unter 
+realistischen Bedingungen (u. a. Material- und 
+Farbtoleranz, Beleuchtung und Farbwieder
+gabe, Größe und Distanz, Alterung und Ver
+schmutzung) bestmöglich visuell einschätzen. 
+Diese Methode erfordert Abstraktionsver
+mögen und Erfahrung in der Bewertung von 
+Farbtönen. 
+Farbvergleich mit RAL- und NCS-Farbfächer
+Der Beobachter sucht nach Augenschein aus 
+dem Farbfächer jene Farbe, die der zu beurtei
+lenden Fläche in der Helligkeit und im Farb
+ton am nächsten kommt. Der Hellbezugswert 
+dieser Farbe (siehe dazugehörige Tabellen) 
+entspricht somit näherungsweise dem Hell
+bezugswert der zu beurteilenden Fläche. Bei 
+dieser Methode muss sehr darauf geachtet 
+werden, dass nicht der Farbton, sondern die 
+Helligkeit möglichst genau übereinstimmt. 
+
+[PDF page 21 of 31]
+Reflexionswertetafel 
+Die Reflexionswertetafel im DIN-A4-Format 
+zeigt 80 quadratische Farbfelder (8 Farbtöne 
+in jeweils 10 Helligkeitsstufen), jedes davon 
+mit einem Loch in der Mitte und einer Kanten
+länge von 15 mm. Auf jedem Feld sind zwei 
+Leuchtdichtefaktoren angegeben, die je nach 
+Lichtart anzuwenden sind. Die Werte reichen 
+von 16 bis 82. 
+-
+-
+ 
+-
+ 
+ 
+20
+Die Karte wird auf die zu beurteilende Fläche 
+gelegt und dasjenige Farbmuster bestimmt, 
+bei dem das Loch am wenigsten erkennbar ist, 
+d. h., dass hier die größte Übereinstimmung 
+mit dem Farbmuster besteht. Auf der Lochkarte 
+kann so abgelesen werden, welcher Leucht
+dichtefaktor der zu beurteilenden Fläche am 
+nächsten kommt. 
+Für die zweite Bedingung der Norm gilt nach DIN 32975: „Die hellere der kontrastgebenden Flächen muss einen 
+Reflexionsgrad von mind. 0,5 aufweisen.“ 
+Links dargestellt ist ein neutraler Grauton mit 
+Yl (LRV) = 50 % zum direkten Abgleich. Für die Praxis 
+können Planer farbechte Einzelbögen bis DIN A4 
+erwerben. 
+Unten dargestellt sind Farbtöne – neben Grau: 
+Rot, Gelb, Grün und Blau – mit einem LRV = 50 %. 
+NCS-Lightnessmeter
+Klappbare Lochkarte im C5/6 Format mit 
+18 Grautönen inklusive Angabe der LRV-Werte 
+(Yl-Werte) von minimal 10 bis maximal 95. Die 
+Sichtfenster sind die obere Hälfte eines Kreises 
+von der Größe einer Centmünze, der in der 
+unteren Hälfte mit dem jeweiligen Grauton 
+versehen ist. 
+Wird die Lochkarte auf die zu beurteilende 
+Fläche gelegt, kann der nächstgelegene 
+Hellbezugswert abgelesen und für die Berech
+nung des Kontrastes herangezogen werden. 
+Es ist das Grau des Kreises zu wählen, bei dem 
+
+[PDF page 22 of 31]
+21
+die Grenze zwischen den beiden Flächen am 
+wenigsten sichtbar ist. Um farbige Flächen zu 
+beurteilen, erfordert diese Methode ein gutes 
+Abstraktionsvermögen. Eine Schwarz-Weiß-
+Fotografie der Lochkarte auf der zu bestim
+menden Fläche kann dabei hilfreich sein. 
+-
+Im Folgenden sind die fotografische und 
+rechnerische Auswertung der Leuchtdichte
+kontraste an einer orangefarbenen Treppen
+hauswand mit einer großen weißen Zahl als 
+Stockwerksanzeige zur Orientierung abge
+bildet. Zur Bestimmung der Kontrastwerte 
+dienen die LRV- bzw. Y-Werte je nach Angabe 
+bzw. Messung der Hersteller. Die Angaben 
+sind ohne Gewähr. 
+-
+-
+-
+Der Farbvergleich mit drei verschiedenen 
+Farbfächern/-karten zur Kontrastbestimmung 
+erfolgt näherungsweise nach Augenschein 
+mit folgenden Hilfsmitteln: 
+-
+-
+ 
+-
+-
+-
+RAL-K7: RAL-CLASSIC-Farbfächer mit 210 RAL-Farben 
+inkl. Farbnamen ohne direkte Angabe der LRV-Werte 
+RWT: Reflexionswertetafel zur Bestimmung der mittle
+ren Leuchtdichtefaktoren 
+NCS-LM: NCS-Lightnessmeter 
+Wand
+RAL-K7
+RWT 
+NCS-LM 
+orange
+29
+32
+34
+weiß
+84
+84
+86
+Kontrast (K)
+0,49
+0,45
+0,43
+Um bei der Feststellung eines Kontrastes mit 
+diesen Näherungsmethoden Fehlbestimmun
+gen einzelner Farbflächen zu kompensieren, ist 
+ein Sicherheitsaufschlag von 0,1 anzuwenden. 
+Zur besseren Hellwertbestimmung eignen 
+sich auch Farbkarten, wie z. B. der NCS-BW:-
+NCS-BLACK-&-WHITE-Farbblock mit 79 DIN A6 
+großen Grautönen ohne direkte Angabe der 
+Y-Werte. 
+Bestimmung des Grauwertes einer Treppenstufe mit 
+einer Farbkarte 
+Empfehlung für diese Näherungsmethoden
+Für sehr helle oder sehr dunkle Farbtöne bzw. 
+Schwarz-Weiß-Kontraste ist die Lochkarte von 
+NCS gut geeignet. Hilfreich kann bei farbigen 
+Flächen eine Schwarz-Weiß-Fotografie sein. 
+Für die Beurteilung von Kontrasten bei Farben 
+bietet die Reflexionswertetafel eindeutig Vor
+teile. Die repräsentativen Farbtöne der Refle
+xionswertetafel erleichtern den Vergleich der 
+Helligkeiten, denn die visuelle Wahrnehmung 
+ist per se mehr auf das Farbsehen konditioniert 
+als auf das Kontrastsehen. 
+Für die Fähigkeit, Helligkeitsunterschiede 
+wahrzunehmen, ist das menschliche Auge 
+physiologisch zwar besser ausgestattet, mit 
+mehr als 120 Millionen Stäbchen. Aber der 
+Vergleich von Graustufen unterschiedlicher 
+Helligkeit mit ähnlich hellen Farben ist 
+schwierig. Fehleinschätzungen sind vermeid
+bar, wenn man ähnliche Farben ähnlicher 
+Helligkeiten vergleicht. Das Auge fokussiert 
+dann auf den Helligkeitsunterschied. 
+
+[PDF page 23 of 31]
+22
+3 Handlungsfelder 
+3.1 Kennzeichnung von Treppen 
+Treppen bergen ein hohes Gefahrenpotenzial, 
+was die hohe Zahl von Unfalltoten – höher als 
+die vergleichbare Zahl der Opfer im Straßenver
+kehr – eindrucksvoll belegt (siehe Böhringer). 
+Deshalb sind visuell kontrastreich gestaltete 
+Treppen für die Sicherheit aller Nutzer hilf
+reich. Menschen mit Sehbehinderung sind 
+besonders darauf angewiesen. Daher sind die 
+Elemente der Treppen gut erkennbar aus
+zuführen. 
+-
+-
+­
+Die Erkennbarkeit ist nach Norm gegeben, 
+wenn sich die Handläufe und Stufen durch 
+Stufenkantenmarkierung visuell kontras
+tierend (K ≥ 0,4) vom Umfeld abheben. For
+schungsergebnisse haben gezeigt, dass für 
+sehbehinderte Menschen Sicherheitsmarkie
+rungen an Stufen mit folgenden Merkmalen 
+am besten erkennbar sind: 
+-
+-
+-
+ reichen über die ganze Stufenbreite 
+ beginnen jeweils an der Stufenvorderkante 
+ Breite des Streifens an der Trittstufe 4 bis 
+5 cm 
+ Breite des Streifens beträgt an der Setz
+stufe 1 bis vorzugsweise 2 cm 
+­
+ visueller Kontrast (0,4) zu den anschließen
+den Podesten 
+-
+ Bei gewendelten Treppen bzw. Stufen mit 
+unterschiedlich tiefen Trittstufen ist eine 
+Markierung jeder Stufe nötig. 
+ Stufenbelag vorzugsweise einfarbig, ohne 
+irritierende Musterung 
+Gemäß DIN 18040-1 ist die Forderung nach 
+Stufenkantenmarkierung (siehe 4.3.6.4) wie 
+folgt formuliert: „Bei bis zu drei Einzelstufen 
+und Treppen, die frei im Raum beginnen oder 
+enden, muss jede Stufe mit einer Markierung 
+versehen werden. In Treppenhäusern müssen 
+die erste und letzte Stufe, vorzugsweise alle 
+Stufen, mit einer Markierung versehen werden.“ 
+Scheinstufen, die sich durch Schattenbildung 
+oder Belagsgestaltung ergeben können, sind 
+zu vermeiden. 
+-
+Frei im Raum stehende und unterlaufbare 
+Treppen stellen eine besondere Gefährdung 
+dar. Da jedoch eine ausschließlich visuelle 
+Kennzeichnung der Laufunterseite von blin
+den Personen nicht wahrgenommen werden 
+kann, ist durch geeignete Maßnahmen wie 
+z. B. durch Abschrankungen, Bepflanzungen 
+oder Möblierung ein Unterlaufen komplett zu 
+verhindern. 
+3 Handlungsfelder
+
+[PDF page 24 of 31]
+23
+ 
+-
+-
+-
+­
+­
+-
+­
+ 
+Folgende zusätzliche Maßnahmen verbessern die sichere Erkennbarkeit und somit die Verkehrssicherheit: 
+– visuell kontrastierende Betonung der Treppenwangen, ggf. auch als ausreichend breite, kontrastierende Schattenfuge 
+– konturierende Beleuchtung der Treppen mit heller Betonung der An- und Austritte  
+– Handläufe mit integrierter, nach unten gerichteter Beleuchtung 
+Bei der nachträglichen Stufenvorderkanten-Markierung von Treppen: 
+– Besteht Denkmalschutz, sind die Lösungen gleichberechtigt unter Beteiligung aller Träger von Belang abzuwägen. 
+Das bedeutet, dass auch die in den örtlichen/regionalen Blinden- und Sehbehindertenorganisationen fachlich mit 
+dem Thema Barrierefreiheit betrauten Personen einbezogen werden müssen. Die normativen Vorgaben sollten hier 
+mit kreativer Material- und Farbwahl gelöst werden. Gerade im Denkmalschutz sind beispielhafte Lösungen zur 
+Erkennbarkeit von Stufen noch rar. 
+– Bei Anbringung eines Anstrichs hat sich wegen der Dauerhaftigkeit Straßenmarkierungsfarbe bewährt. 
+3.2 Markierung von Glasflächen
+Glastüren, Glaswände oder großflächig ver
+glaste Wände an Verkehrsflächen der inneren 
+Gebäudeerschließung müssen auch bei wech
+selnden Lichtverhältnissen und Hintergründen 
+„deutlich erkennbar sein“ (DIN 18040-1). 
+Insbesondere Glastüren in Fluren stellen eine 
+Gefahrenquelle dar, weil der Verkehrsweg, 
+auf dem man sich bewegt, erkennbar hinter 
+der Tür weitergeht. Zusätzlich wird die Er
+kennbarkeit aufgrund von Spiegelungen und 
+Reflexionen oft stark eingeschränkt. 
+Markierungen müssen deshalb jeweils helle 
+und dunkle Anteile enthalten (Wechselkon
+trast), da die Wirkung wechselnder Lichtver
+hältnisse i. d. R. kaum beeinflusst werden kann. 
+Ganzglastüren und großflächig verglaste 
+Türen müssen über die gesamte Glasbreite 
+„sicher erkennbar sein durch Sicherheitsmar
+kierungen“. Diese müssen visuell stark kon
+trastierend sein mit K ≥ 0,7. Die Norm fordert 
+diese nicht transparenten Markierungen 
+sowohl in einer Höhe von 40 cm bis 70 cm 
+(„Kniehöhe“) als auch von 120 cm bis 160 cm 
+(„Augenhöhe“); sie sollten mindestens 8 cm 
+hoch in Streifenform ausgeführt werden. Der 
+Flächenanteil der Elemente in diesem Streifen 
+sollte mindestens 50 % betragen. 
+Der Zugangs- und Eingangsbereich von öffentlich 
+zugänglichen Gebäuden muss leicht auffindbar sein. 
+Dies wird erreicht durch eine visuell kontrastreiche 
+Gestaltung und eine entsprechende Beleuchtung. 
+Die Erkennbarkeit von Glasflächen und -türen muss 
+wirksam sichergestellt werden. Das kann auch auf 
+andere Weise als in der Norm festgelegt erfolgen, z. B. 
+durch dauerhaft vorhandene Bepflanzung, deutlich 
+erkennbare Absperrungen oder Ausstattungen. 
+
+[PDF page 25 of 31]
+24
+Folgende Punkte sind zu beachten: 
+ Halbtransparente Markierungen (geätzt, 
+Siebdruck, Punktfolien) sind ungeeignet. 
+ Bei Schiebetüren sind vertikale Markie
+rungselemente besonders geeignet, da sie 
+die Bewegung der Tür erkennbar machen. 
+-
+Das Schutzziel (Warnfunktion) ist erfüllt, 
+wenn in Augen- und Kniehöhe starke visuelle 
+Wechselkontraste deutlich erkennbar sind, 
+auch für das eingeengte Gesichtsfeld. Für die 
+Markierung können auch Piktogramme, Logos 
+u. ä. genutzt werden, wenn sie die notwendi
+gen Anforderungen erfüllen. 
+-
+  
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+­
+Wechselkontraste in Schwarz und Weiß warnen auch 
+bei unterschiedlichen Lichtverhältnissen. Auf Seite 23 
+eine  Aufnahme bei Nacht, hier bei Tag mit jeweils 
+wechselnden Helligkeitsverhältnissen des Hintergrunds.
+3.3 Bauliche Wegeführung und Orientierung
+Entscheidend für die visuelle Orientierung ist 
+eine gut erkennbare Wegeführung. Vor allem 
+bei großen Gebäuden ist dies oft sehr schwie
+rig. In komplexen Anlagen und in weiträu
+migen Hallen kann ein durchgängiges taktil
+visuelles Leitsystem (geschlossene Wegekette) 
+erforderlich sein, um bestimmte Wege nutz
+bar zu gestalten. Diese Leitlinien sind frei 
+von Einbauten zu halten. Nicht vermeidbare 
+Hindernisse, wie z. B. Stützen und Glastüren, 
+sind deutlich zu kennzeichnen (siehe 3.2). 
+Die Längsleitung in Fluren und horizontalen 
+Erschließungsflächen wird durch eine klare 
+Abgrenzung der Wände von den Bodenbelä
+gen gefördert. Dies kann bei hellen Flächen 
+auch durch visuell kontrastierende Sockelleis
+ten oder dunkle Randstreifen erfolgen. Der 
+einzuhaltende Kontrastwert beträgt hier 0,4. 
+Folgende Gestaltungsmöglichkeiten sind zu 
+beachten: 
+ visuell kontrastierende Raumgrenzen 
+Boden–Wand–Decke 
+ visuell kontrastierende Handläufe 
+ deutlich erkennbare Bauelemente und 
+Ausstattungen wie Türen, Geländer, 
+Schränke oder Sitzmöbel 
+Klar strukturierte, rechtwinklige Grundrisse 
+erleichtern die Orientierung im Raum. Infor
+mationen und Beschilderungen zur Wege
+führung, z. B. Stockwerks-, Raum- und Liftbe
+schriftungen, sind ebenso wie Aufzugtaster 
+und Lichtschalter so anzubringen, dass sie 
+ohne langes Suchen gefunden werden kön
+nen. Wichtig ist eine durchgängige, einheit
+liche Anordnung im Gebäude. 
+
+[PDF page 26 of 31]
+25
+Das Auffinden und Erkennen von Türen und 
+ihrer Funktion für sehbehinderte Menschen 
+wird erreicht durch eine kontrastreiche Gestal
+tung der Tür und ihrer Bedienelemente mit 
+K ≥ 0,4, wie z. B.: 
+-
+ helle Wand / dunkle Zarge, 
+ heller Flügel / dunkle Zarge 
+ heller Flügel / dunkler Beschlag (Griff, 
+Drücker, Klinke) 
+ helle Wand / dunkler Taster bei Automatik
+türen 
+-
+Eventuell vorhandene Schwellen sind zum 
+Bodenbelag kontrastreich zu markieren.
+Blinde Menschen sind auf den taktilen Kon
+trast zwischen Wand und Tür angewiesen. 
+­
+Bei verbauten Türen im Bestand lässt sich die 
+Erkennbarkeit der Türzargen durch farbige 
+Umrahmungen auf der Wand erzielen. Die 
+in der Praxis üblichen Drückergarnituren aus 
+Edelstahl auf weißem Türblatt können mit 
+dunklen Aufklebern bzw. Anstrichen hinter
+legt werden. 
+-
+ 
+-
+-
+-
+-
+-
+-
+-
+-
+­
+3.4 Informationen
+Informationen aus Schrift- und Bildzeichen, 
+die für die Erschließung und Nutzung von 
+öffentlichen Gebäuden unerlässlich sind, 
+müssen sich für die barrierefreie Nutzbarkeit 
+von ihrer Umgebung kontrastreich abheben, 
+frei zugänglich und auch für sehbehinderte 
+Menschen gut lesbar sein. Dies erfolgt durch 
+eine kontrastreiche Gestaltung mit K ≥ 0,7. 
+Für Schwarz-Weiß-Darstellungen ist nach 
+DIN 32975 K ≥ 0,8 anzustreben. 
+Beeinträchtigungen durch Blendung, Spiege
+lung und Schattenbildung sind zu vermeiden, 
+z. B. durch die Wahl geeigneter Materialeigen
+schaften und matte Oberflächen (beispiels
+weise entspiegeltes Glas). 
+Anhang A der DIN 32975 zeigt modellhaft 
+die Mindest-Zeichenhöhen für die Beobach
+tungsentfernungen D von 10 cm und 50 cm 
+sowie von 1 m, 5 m und 10 m für ausgewählte 
+Sehschärfen (Visus – V), vorrangig V = 0,1 als 
+Referenzwert der Norm, vgl. DIN 32975 und 
+DIN 1450 (Schriften - Leserlichkeit). Es ist zu 
+empfehlen, eine Zeichenhöhe von 5 mm auch 
+bei sehr kurzer Lesedistanz auf keinen Fall zu 
+unterschreiten. Die Mindestleuchtdichte der 
+helleren Fläche ist einzuhalten, damit Beschrif
+tungen unter den gegebenen Lichtverhält
+nissen gut lesbar sind. Das gilt besonders für 
+Tür- und Aufzugsbeschriftungen. 
+Beschriftungen, die als Orientierungshilfe 
+dienen, müssen aus einer angemessenen 
+Entfernung gut lesbar sein. 
+Man muss unterscheiden zwischen Zeichen
+höhe und Schriftgröße. Als Bezugsgröße für 
+die Zeichenhöhe gilt die Größe des Großbuch
+stabens „H“. Die Zeichenhöhe beträgt je nach 
+Schriftart aber nur ca. 70 % der Schriftgröße, 
+denn einige Buchstaben haben zusätzlich 
+Ober- und Unterlängen (Beispiele: „g“ und 
+„Ü“). Die DIN 32975 liefert zur Berechnung der 
+Schriftgrößen für ein mittleres Adaptations
+niveau von rund 30 cd/m2 (ca. 100 Lux) Werte, 
+die der Faustformel von 20 mm pro Meter 
+Leseentfernung entsprechen. Bei niedrigeren 
+Beleuchtungsstärken z. B. im Außenraum muss 
+die Schrift größer sein (Berechnungstabellen 
+siehe Anhang der DIN 32975). Hier kann die 
+
+[PDF page 27 of 31]
+26
+jetzige Regelung aus der Schweiz (SIA 500) 
+mit 30 mm Zeichenhöhe pro Meter Leseent
+fernung zur Anwendung kommen. 
+-
+Neben Größe und Entfernung sind als weitere 
+Faktoren für die Erkennbarkeit von schrift
+lichen Informationen die Oberflächenbe
+schaffenheit, die Beleuchtungsintensität und 
+die Lichtreflexion zu beachten. 
+­
+­
+Folgendes ist bei der Schriftauswahl zu be
+achten: 
+­
+ Verwendung gut lesbarer Schriftarten 
+nach DIN 1450 (serifenlose Linear-Antiqua 
+mit Renaissance-Charakter, DIN 16518, 
+Gruppe 6). Diese sind z. B. Verdana, Calibri 
+und Neue Frutiger 1450. 
+ Für Texte, die der Orientierung dienen, 
+sind keine Serifenschriften zulässig. 
+ Bei Lesetexten können bei einigen Buch
+staben (in der Regel i, j, I, m, n, r) Betonun
+gen bzw. Serifenabstriche zur Verbesse
+rung der Leserlichkeit und Vermeidung 
+von Verwechslungen eingesetzt werden. 
+-
+-
+-
+ Verwendung von Groß-klein-Schreibweise 
+(mit Ausnahme von erhabener Profilschrift 
+nach DIN 32986) 
+ keine Kursivdarstellung 
+Als Bildzeichen sind grafische Symbole mit 
+hohem Wiedererkennungswert zu verwenden, 
+die sich deutlich voneinander unterscheiden 
+müssen. 
+Beschilderung und visuell kontrastreiche Leitung in 
+einem Ausstellungshaus 
+Große und kontrastreiche Beschilderung in einem 
+Messegebäude 
+Orientierende Raumüberschrift in einem Museum 
+Raumtext in angemessener Größe und kontrastreich für 
+das Lesen aus der Nähe 
+
+[PDF page 28 of 31]
+27
+Laut DIN 18040-1 gehören zu Informationen 
+im öffentlichen Raum auch Bedienelemente 
+technischer Anlagen (Automaten, Türöffner, 
+WC-Anlagen, Aufzüge usw.). 
+Je höher der Leuchtdichtekontrast, desto 
+besser ist die Erkennbarkeit. Der Mindestrefle
+xionsgrad der helleren Fläche von 0,5 ist bei 
+Aufzügen sowohl für die Erkennbarkeit des 
+aktiven Teils des Tasters als auch für die der 
+Deckplatte des Bedientableaus einzuhalten. 
+-
+Schwarz-Weiß- bzw. Hell-Dunkel-Kombina
+tionen ergeben hohe Kontrastwerte. Diese 
+sollen insbesondere bei kleinen Beschriftungen 
+genutzt werden. Weiße Schrift auf schwarzem 
+Grund ergibt auch bei ungünstigen Belich
+tungs- und Beleuchtungsverhältnissen einen 
+optimalen Helligkeitskontrast. 
+-
+-
+-
+Negativbeispiel: 
+Da die Beleuchtungsstärke auf vertikalen 
+Flächen oft unzureichend ist, sind hohe 
+Kontrastwerte erforderlich. Die dargestellte 
+Tastatur hat eine gemessene sehr geringe 
+Leuchtdichte von 2 cd/m2. Das Licht wird 
+nicht zum Betrachter, sondern nach unten 
+reflektiert. Das Auge kann die Kontraste 
+schwer erkennen, auch weil der Mindestre
+flexionsgrad von 0,5 der helleren Fläche nicht 
+erfüllt ist. Die Chromstahlplatte erscheint 
+zu dunkel als Hintergrund für die schwarze 
+Beschriftung. Zusätzlich wird die Ansicht auf 
+die Ziffern durch den steilen Blickwinkel stark 
+verkürzt. 
+
+[PDF page 29 of 31]
+28
+Bildnachweise 
+Titelbilder: Landesschule für Blinde und Sehbehinderte Förderzentrum Chemnitz; 
+Planung: bhss-architekten gmbh / Leipzig; Foto: Steffen Junghans 
+ 
+Bilder Seite 27: Schweizerische Fachstelle für behindertengerechtes Bauen 
+Bilder Seite 11, 12, 13, 17, 19 links, 20 links und rechts oben, 21, 22, 23, 24, 25, 26 links: Erika 
+Mühlthaler 
+Bilder Seite 19 rechts, 20 rechts unten (beide), 26 rechts: DBSV/Hilke Groenewold 
+Bild Seite 3 links: Verband der deutschen Lack- und Druckindustrie e. V. 
+Bild Seite 3 rechts: DBSV/Ziebe 
+Bilder Seite 24 rechts, Seite 25: Landesschule für Blinde und Sehbehinderte Förderzentrum 
+Chemnitz, Haus 35; Planung: bhss-architekten gmbh / Leipzig; Säulengestaltung (Seite 25): 
+Marcel Kabisch, freischaffender Designer, Frankenberg/Sa.; Foto: Erika Mühlthaler 
+Bilder Seite 13 links, 17, 22, 23, 24 links: Alexianer St. Hedwig Krankenhaus, Berlin; Planung: 
+GBK Architekten, Berlin; Foto: Erika Mühlthaler 
+Bild Seite 11: Umweltbundesamt, Dessau; Planung: sauerbruch & hutton architekten, Berlin; 
+Foto: Erika Mühlthaler 
+Bild Seite 13 rechts: Pinakothek der Moderne, München; Planung: braunfels-architekten; Foto: 
+Erika Mühlthaler 
+Bild Seite 26 links: Denkmal für die ermordeten Juden Europas, Berlin; Planung: Peter Eisenman, 
+New York; Foto: Erika Mühlthaler 
+Bild Seite 26 rechts oben: CityCube Berlin, Messe Berlin GmbH; Planung: Code Unique Dresden; 
+Foto: DBSV/Hilke Groenewold 
+Bilder Seite 26 rechts Mitte und rechts unten: Deutsches Hygienemuseum Dresden DHMD; 
+Ausstellungsgestaltung: Gerhards & Glücker; Foto: DBSV/Hilke Groenewold 
+Bilder Seite 12: Blindeninstitut Regensburg; Architekt: Georg Scheel Wetzel Architekten, Berlin; 
+Foto: Erika Mühlthaler 
+Vorlagen für Grafiken Seite 5, 6, 7, 10: Schweizerische Fachstelle für behindertengerechtes Bauen 
+Die Abbildungen in dieser Broschüre sind in Bezug auf Kontrast- und Farbdarstellung nicht 
+verbindlich. Alle Angaben ohne Gewähr! 
+Bildnachweise
+
+[PDF page 30 of 31]
+Anzeige
+ 
+ 
+ 
+Farbe verändert –  
+Kontraste bleiben
+Caparol
+Die Wahl der richtigen Farben und 
+Kontraste erleichtert auch Menschen 
+mit Seheinschränkung die Orientierung 
+und verbessert ihre Lebensqualität.
+Farbe verändert – 
+
+[PDF page 31 of 31]
+Rat und Hilfe erhalten blinde und sehbehinderte Menschen 
+unter der bundesweiten Rufnummer 01805 – 666 456 
+(0,14 €/Min. aus dem Festnetz, Mobilfunk max. 0,42 €/Min., 
+Stand 04/2016). 
+ 
+ 
+Unser Engagement – Ihr Engagement 
+Der Deutsche Blinden- und Sehbehindertenverband (DBSV) und 
+seine Mitgliedsvereine unterstützen Menschen, die von einem 
+Sehverlust bedroht oder betroffen sind. Mit zahlreichen Aktivitäten 
+setzen wir uns dafür ein, dass Augenpatienten, sehbehinderte und 
+blinde Menschen ihr Leben selbstbestimmt gestalten können. Unsere 
+Arbeit ist nur durch das Engagement zahlreicher Unterstützer möglich. 
+ 
+ 
+ 
+ 
+Auch Sie können helfen: durch Ihre Mitgliedschaft, Ihre Spende oder 
+ehrenamtliche Mitarbeit. Informationen finden Sie unter 
+www.engagement.dbsv.org 
+Wir freuen uns auf Sie! 
+www.engagement.dbsv.org

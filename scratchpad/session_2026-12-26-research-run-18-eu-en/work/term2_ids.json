@@ -1,0 +1,498 @@
+{
+"evL Evacuation lifts.obs": {
+"observation_id": 1353,
+"created": true,
+"verbatim": "scoped"
+},
+"evac": {
+"term_id": "TERM-549",
+"canonical_en": "evacuation lift",
+"adjudication_id": 1373,
+"from_surface_form": "Evacuation lifts",
+"from_ref_id": "REF-01229",
+"form_id": 3498,
+"form": "Evacuation lifts",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"evac.d": {
+"term_id": "TERM-549",
+"canonical_en": "evacuation lift",
+"declined": true,
+"reason": "A provision, present or absent; it is not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-18-eu-en",
+"dry_run": false
+},
+"hoist.obs": {
+"observation_id": 1354,
+"created": true,
+"verbatim": "scoped"
+},
+"hoist": {
+"term_id": "TERM-550",
+"canonical_en": "hoisting power",
+"adjudication_id": 1374,
+"from_surface_form": "hoisting power",
+"from_ref_id": "REF-01229",
+"form_id": 3499,
+"form": "hoisting power",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"pRamp ramps.obs": {
+"observation_id": 1355,
+"created": true,
+"verbatim": "scoped"
+},
+"pRamp ramps.adj": {
+"adjudication_id": 1375,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"pRamp ramps.al": {
+"term_id": "TERM-089",
+"alias": "ramps",
+"language": "en",
+"route": "observation",
+"form_id": 3500,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"uRear revolving door.obs": {
+"observation_id": 1356,
+"created": true,
+"verbatim": "scoped"
+},
+"uRear revolving door.adj": {
+"adjudication_id": 1376,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"uRear revolving door.al": {
+"term_id": "TERM-129",
+"alias": "revolving door",
+"language": "en",
+"route": "observation",
+"form_id": 3501,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"oT detectable markings.obs": {
+"observation_id": 1357,
+"created": true,
+"verbatim": "scoped"
+},
+"oT detectable markings.adj": {
+"adjudication_id": 1377,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"oT detectable markings.al": {
+"term_id": "TERM-010",
+"alias": "detectable markings",
+"language": "en",
+"route": "observation",
+"form_id": 3502,
+"alias_type": "BROADER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"pAmp amplified auditory information.obs": {
+"observation_id": 1358,
+"created": true,
+"verbatim": "scoped"
+},
+"pAmp amplified auditory information.adj": {
+"adjudication_id": 1378,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"pAmp amplified auditory information.al": {
+"term_id": "TERM-273",
+"alias": "amplified auditory information",
+"language": "en",
+"route": "observation",
+"form_id": 3503,
+"alias_type": "BROADER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"alarm Visual alarms.obs": {
+"observation_id": 1359,
+"created": true,
+"verbatim": "scoped"
+},
+"alarm Visual alarms.adj": {
+"adjudication_id": 1379,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alarm Visual alarms.al": {
+"term_id": "TERM-013",
+"alias": "Visual alarms",
+"language": "en",
+"route": "observation",
+"form_id": 3504,
+"alias_type": "BROADER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"iec Induction loops.obs": {
+"observation_id": 1360,
+"created": true,
+"verbatim": "scoped"
+},
+"iec Induction loops.adj": {
+"adjudication_id": 1380,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"iec Induction loops.al": {
+"term_id": "TERM-006",
+"alias": "Induction loops",
+"language": "en",
+"route": "observation",
+"form_id": 3505,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"als assistive listening systems.obs": {
+"observation_id": 1361,
+"created": true,
+"verbatim": "scoped"
+},
+"als assistive listening systems.adj": {
+"adjudication_id": 1381,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"als assistive listening systems.al": {
+"term_id": "TERM-399",
+"alias": "assistive listening systems",
+"language": "en",
+"route": "observation",
+"form_id": 3506,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hotel vibration pads.obs": {
+"observation_id": 1362,
+"created": true,
+"verbatim": "scoped"
+},
+"hotel vibration pads.adj": {
+"adjudication_id": 1382,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hotel vibration pads.al": {
+"term_id": "TERM-026",
+"alias": "vibration pads",
+"language": "en",
+"route": "observation",
+"form_id": 3507,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sti speech transmission index.obs": {
+"observation_id": 1363,
+"created": true,
+"verbatim": "scoped"
+},
+"sti speech transmission index.adj": {
+"adjudication_id": 1383,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sti speech transmission index.al": {
+"term_id": "TERM-050",
+"alias": "speech transmission index",
+"language": "en",
+"route": "observation",
+"form_id": 1085,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ref5 Reflexionsgrad.obs": {
+"observation_id": 1364,
+"created": true,
+"verbatim": "scoped"
+},
+"ref5 Reflexionsgrad.adj": {
+"adjudication_id": 1384,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ref5 Reflexionsgrad.al": {
+"term_id": "TERM-244",
+"alias": "Reflexionsgrad",
+"language": "de",
+"route": "observation",
+"form_id": 3508,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"st4 Stufenkantenmarkierung.obs": {
+"observation_id": 1365,
+"created": true,
+"verbatim": "scoped"
+},
+"st4 Stufenkantenmarkierung.adj": {
+"adjudication_id": 1385,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"st4 Stufenkantenmarkierung.al": {
+"term_id": "TERM-381",
+"alias": "Stufenkantenmarkierung",
+"language": "de",
+"route": "observation",
+"form_id": 3509,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tube Handläufe.obs": {
+"observation_id": 1366,
+"created": true,
+"verbatim": "scoped"
+},
+"tube Handläufe.adj": {
+"adjudication_id": 1386,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"tube Handläufe.al": {
+"term_id": "TERM-134",
+"alias": "Handläufe",
+"language": "de",
+"route": "observation",
+"form_id": 3510,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"indir Indirektes Licht.obs": {
+"observation_id": 1367,
+"created": true,
+"verbatim": "scoped"
+},
+"indir Indirektes Licht.adj": {
+"adjudication_id": 1387,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"indir Indirektes Licht.al": {
+"term_id": "TERM-280",
+"alias": "Indirektes Licht",
+"language": "de",
+"route": "observation",
+"form_id": 3511,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"gui Leitsystem.obs": {
+"observation_id": 1368,
+"created": true,
+"verbatim": "scoped"
+},
+"gui Leitsystem.adj": {
+"adjudication_id": 1388,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"gls Schiebetüren.obs": {
+"observation_id": 1369,
+"created": true,
+"verbatim": "scoped"
+},
+"gls Schiebetüren.adj": {
+"adjudication_id": 1389,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"gls Schiebetüren.al": {
+"term_id": "TERM-250",
+"alias": "Schiebetüren",
+"language": "de",
+"route": "observation",
+"form_id": 3512,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sans Serifenschriften.obs": {
+"observation_id": 1370,
+"created": true,
+"verbatim": "scoped"
+},
+"sans Serifenschriften.adj": {
+"adjudication_id": 1390,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"und Unterlaufen.obs": {
+"observation_id": 1371,
+"created": true,
+"verbatim": "scoped"
+},
+"und Unterlaufen.adj": {
+"adjudication_id": 1391,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hoist.d": {
+"term_id": "TERM-550",
+"canonical_en": "hoisting power",
+"declined": true,
+"reason": "The kind of quantity 'force' is what a person must apply to work a thing; the load a lift raises is another kind, which the registry does not hold. The figures are kept in words.",
+"created_by_session": "session_2026-12-26-research-run-18-eu-en",
+"dry_run": false
+},
+"sK1 handrail.obs": {
+"observation_id": 1372,
+"created": true,
+"verbatim": "scoped"
+},
+"sK1 handrail.adj": {
+"adjudication_id": 1392,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sK1 handrail.al": {
+"term_id": "TERM-134",
+"alias": "handrail",
+"language": "en",
+"route": "observation",
+"form_id": 3513,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"opA door handles.obs": {
+"observation_id": 1373,
+"created": true,
+"verbatim": "scoped"
+},
+"opA door handles.adj": {
+"adjudication_id": 1393,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"opA door handles.al": {
+"term_id": "TERM-004",
+"alias": "door handles",
+"language": "en",
+"route": "observation",
+"form_id": 3514,
+"alias_type": "BROADER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"lN gratings.obs": {
+"observation_id": 1374,
+"created": true,
+"verbatim": "scoped"
+},
+"lN gratings.adj": {
+"adjudication_id": 1394,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lN gratings.al": {
+"term_id": "TERM-138",
+"alias": "gratings",
+"language": "en",
+"route": "observation",
+"form_id": 3515,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"liD1 staircase lift.obs": {
+"observation_id": 1375,
+"created": true,
+"verbatim": "scoped"
+},
+"liD1 staircase lift.adj": {
+"adjudication_id": 1395,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"liD1 staircase lift.al": {
+"term_id": "TERM-481",
+"alias": "staircase lift",
+"language": "en",
+"route": "observation",
+"form_id": 3516,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

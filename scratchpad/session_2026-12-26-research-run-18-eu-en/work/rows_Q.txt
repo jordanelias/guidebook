@@ -1,0 +1,11 @@
+@refV 7 1.1 Obstacles in our present-day environment, buildings
+Q Evacuation lifts and refuges|of a building.
+S T554 qualitative § refuges included in a design will enhance the safety features of a building
+R c § ca § self § - § su § nd
+C buildings, in an emergency; the source names refuges together with evacuation lifts
+
+@refO 13 1.5 Health and safety, safety
+Q Equitable lifesaving options should|non-evacuation strategies.
+S T554 qualitative § Equitable lifesaving options should be provided for people in emergency situations and may include: total or partial evacuation, phased evacuation; the use of safety zones or refuges
+R c § ca § self § - § su § nd
+C buildings, in a fire or another disaster; safety zones or refuges are one of several options the source names, beside evacuation in whole, in part or in phases and strategies without evacuation
