@@ -1,0 +1,1778 @@
+{
+"h1": {
+"extraction_id": 10858,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 37069,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37070,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37071,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal have fast, jævn belægning i form af fliser, asfalt eller beton",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h1.en": {
+"translation_id": 6370,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"hc1": {
+"extraction_id": 10859,
+"ref_id": "REF-01268",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37072,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37073,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37074,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "kantsten med tilknytning til fortove, stier og gangbaner",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"hc1.en": {
+"translation_id": 6371,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h2": {
+"extraction_id": 10860,
+"ref_id": "REF-01268",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37075,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37076,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37077,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "5 to 10",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h2.en": {
+"translation_id": 6372,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h3.1": {
+"extraction_id": 10861,
+"ref_id": "REF-01268",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37078,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37079,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37080,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "3.5",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h3.1.en": {
+"translation_id": 6373,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h3.2": {
+"extraction_id": 10862,
+"ref_id": "REF-01268",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37081,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37082,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37083,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h3.2.en": {
+"translation_id": 6374,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h3.3": {
+"extraction_id": 10863,
+"ref_id": "REF-01268",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37084,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37085,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37086,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "4.5",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h3.3.en": {
+"translation_id": 6375,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h3.4": {
+"extraction_id": 10864,
+"ref_id": "REF-01268",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37087,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37088,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37089,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "9",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"h3.4.en": {
+"translation_id": 6376,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h4.1": {
+"extraction_id": 10865,
+"ref_id": "REF-01268",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37090,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37091,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37092,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "4.5",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"h4.1.en": {
+"translation_id": 6377,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h4.2": {
+"extraction_id": 10866,
+"ref_id": "REF-01268",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37093,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37094,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37095,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"h4.2.en": {
+"translation_id": 6378,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h4.3": {
+"extraction_id": 10867,
+"ref_id": "REF-01268",
+"parameter_id": 97,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37096,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37097,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37098,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "3",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h4.3.en": {
+"translation_id": 6379,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h5": {
+"extraction_id": 10868,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 37099,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37100,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37101,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Pladserne skal skiltes og brugsarealet skal være tydeligt markeret i/på belægningen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h5.en": {
+"translation_id": 6380,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h6": {
+"extraction_id": 10869,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 37102,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37103,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37104,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal det sikres, at der er parkeringspladser med jævn, fast og intakt belægning",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h6.en": {
+"translation_id": 6381,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h8.1": {
+"extraction_id": 10870,
+"ref_id": "REF-01268",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37105,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37106,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37107,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "130",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h8.1.en": {
+"translation_id": 6382,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h8.2": {
+"extraction_id": 10871,
+"ref_id": "REF-01268",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37108,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37109,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37110,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h8.2.en": {
+"translation_id": 6383,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h8.3": {
+"extraction_id": 10872,
+"ref_id": "REF-01268",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37111,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37112,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37113,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "180",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h8.3.en": {
+"translation_id": 6384,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h9": {
+"extraction_id": 10873,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 37114,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37115,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37116,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal være sammenhængende med ens belægning i hele bredden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h9.d450": {
+"link_id": 37117,
+"extraction_id": 10873,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"h9.en": {
+"translation_id": 6385,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h10.1": {
+"extraction_id": 10874,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 37118,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37119,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37120,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "både visuelt og taktilt adskilt fra den øvrige belægning",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h10.1.en": {
+"translation_id": 6386,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h10.2": {
+"extraction_id": 10875,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 37121,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37122,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37123,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "eller alternativt være forsynet med ledelinjer og opmærksomhedsfelter",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h10.2.en": {
+"translation_id": 6387,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h11": {
+"extraction_id": 10876,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 37124,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37125,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37126,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Der må ikke anvendes chaussesten, brosten eller anden belægning med ujævn overflade",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"h11.en": {
+"translation_id": 6388,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h12": {
+"extraction_id": 10877,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 37127,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37128,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37129,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal have et logisk, intuitivt forløb",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h12.d460": {
+"link_id": 37130,
+"extraction_id": 10877,
+"lens": "icf_code",
+"code": "d460",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"h12.A-LOWLOAD": {
+"link_id": 37131,
+"extraction_id": 10877,
+"lens": "needs_code",
+"code": "A-LOWLOAD",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"ADHD",
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"MOB",
+"NDV"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"h12.en": {
+"translation_id": 6389,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"hc2": {
+"extraction_id": 10878,
+"ref_id": "REF-01268",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37132,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37133,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37134,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "ved begyndelsen af en sti eller en adgangsvej",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"hc2.en": {
+"translation_id": 6390,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h13": {
+"extraction_id": 10879,
+"ref_id": "REF-01268",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37135,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37136,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37137,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"h13.en": {
+"translation_id": 6391,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h14": {
+"extraction_id": 10880,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 37138,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37139,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37140,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Der skal anlægges opmærksomhedsfelter før udligningerne",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h14.en": {
+"translation_id": 6392,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h15": {
+"extraction_id": 10881,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 37141,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37142,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37143,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "et opmærksomhedsfelt i hele døren/lågens bredde",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h15.en": {
+"translation_id": 6393,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h16.1": {
+"extraction_id": 10882,
+"ref_id": "REF-01268",
+"parameter_id": 39,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37144,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37145,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37146,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.9",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h16.1.en": {
+"translation_id": 6394,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h16.2": {
+"extraction_id": 10883,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-138",
+"lens": [
+{
+"link_id": 37147,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37148,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37149,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal risten være nedsænket i belægningen, så der ikke opstår kanter eller niveauspring",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h16.2.en": {
+"translation_id": 6395,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h17": {
+"extraction_id": 10884,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-204",
+"lens": [
+{
+"link_id": 37150,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37151,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37152,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal der anlægges en vandret flade",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h17.en": {
+"translation_id": 6396,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h18": {
+"extraction_id": 10885,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-469",
+"lens": [
+{
+"link_id": 37153,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37154,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal være tydeligere belyst end det øvrige område",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h18.en": {
+"translation_id": 6397,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h19": {
+"extraction_id": 10886,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-195",
+"lens": [
+{
+"link_id": 37155,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37156,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "må ikke virke blændende",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h19.en": {
+"translation_id": 6398,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h20": {
+"extraction_id": 10887,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 37157,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37158,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37159,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "skal indeholde flere virkemidler, som kan opfattes med forskellige sanser og evner",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h20.DEAF": {
+"link_id": 37160,
+"extraction_id": 10887,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"h20.b230": {
+"link_id": 37161,
+"extraction_id": 10887,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"h20.A-NOSOUND": {
+"link_id": 37162,
+"extraction_id": 10887,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"h20.en": {
+"translation_id": 6399,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h21": {
+"extraction_id": 10888,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 37163,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 37164,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 37165,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "suppleres med opmærksomheds- og retningsfelter",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"h21.MOB": {
+"link_id": 37166,
+"extraction_id": 10888,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"h21.d465": {
+"link_id": 37167,
+"extraction_id": 10888,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"h21.A-REACH": {
+"link_id": 37168,
+"extraction_id": 10888,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"h21.en": {
+"translation_id": 6400,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h22": {
+"extraction_id": 10889,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 37169,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37170,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37171,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "At færdes over sand og blød belægning er vanskeligt for mange",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1496
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"h22.en": {
+"translation_id": 6401,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h23": {
+"extraction_id": 10890,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-226",
+"lens": [
+{
+"link_id": 37172,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37173,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37174,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "En skranke i to højder gør det lettere at kommunikere i øjenhøjde",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h23.en": {
+"translation_id": 6402,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h24": {
+"extraction_id": 10891,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-322",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "bør være dækkende for de fleste brugere",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h24.en": {
+"translation_id": 6403,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h25": {
+"extraction_id": 10892,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-322",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "brugere bør ikke inddrages som ”gidsler”, der ”godkender” et projekt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h25.en": {
+"translation_id": 6404,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h26": {
+"extraction_id": 10893,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 37175,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37176,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37177,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "kan man ikke senere kræve, at der anlægges handicapparkeringspladser",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1497
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h26.en": {
+"translation_id": 6405,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h27": {
+"extraction_id": 10894,
+"ref_id": "REF-01268",
+"parameter_id": null,
+"provision_term_id": "TERM-612",
+"lens": [
+{
+"link_id": 37178,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37179,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37180,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "god plads til at færdes forbi parkerede biler til og fra ladestanderen samt niveaufri adgang",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h27.en": {
+"translation_id": 6406,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h2.on.hc1": {
+"relation_id": 1498,
+"from_extraction_id": 10860,
+"relation": "condition_on",
+"dry_run": false
+},
+"h13.on.hc2": {
+"relation_id": 1499,
+"from_extraction_id": 10879,
+"relation": "condition_on",
+"dry_run": false
+},
+"h7": {
+"extraction_id": 10896,
+"ref_id": "REF-01268",
+"parameter_id": 111,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37185,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 37186,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 37187,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "dog tillades en hældning på op til 25 ‰",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h7.en": {
+"translation_id": 6408,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

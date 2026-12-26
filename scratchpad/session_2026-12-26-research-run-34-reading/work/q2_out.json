@@ -1,0 +1,261 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-34-reading/work/q2.json",
+ "rows": [
+  {
+   "id": 10767,
+   "ok": true
+  },
+  {
+   "id": 10768,
+   "ok": true
+  },
+  {
+   "id": 10769,
+   "ok": true
+  },
+  {
+   "id": 10770,
+   "ok": true
+  },
+  {
+   "id": 10771,
+   "ok": true
+  },
+  {
+   "id": 10773,
+   "ok": true
+  },
+  {
+   "id": 10774,
+   "ok": true
+  },
+  {
+   "id": 10776,
+   "ok": true
+  },
+  {
+   "id": 10777,
+   "ok": true
+  },
+  {
+   "id": 10778,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d420 rests on 'helped from one seat or bed to another'; page 57 is about a person who does not leave the bed ('forflytning i sengen (og som ikke kommer ud af sengen')",
+     "correct": "remove d420; add d410 (context): 'pleje og forflytning i sengen' -- The person is cared for, turned and moved within the bed; MOB stays, on the same words"
+    }
+   ]
+  },
+  {
+   "id": 10779,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d420 rests on 'helped from one seat or bed to another'; page 57 is about a person who does not leave the bed ('forflytning i sengen (og som ikke kommer ud af sengen')",
+     "correct": "remove d420; add d410 (context): 'pleje og forflytning i sengen' -- The person is cared for, turned and moved within the bed; MOB stays, on the same words"
+    }
+   ]
+  },
+  {
+   "id": 10785,
+   "ok": true
+  },
+  {
+   "id": 10786,
+   "ok": true
+  },
+  {
+   "id": 10787,
+   "ok": true
+  },
+  {
+   "id": 10788,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'the tables on page 26 have 425 cm for the longer side' speaks of the whole area (435 cm, row 10789); this row is the 150 cm beside the bed, which has no longer side and no such conflict",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who gets up from the bed with a rollator, a helper giving directions; free floor beside the bed"
+    }
+   ]
+  },
+  {
+   "id": 10789,
+   "ok": true
+  },
+  {
+   "id": 10790,
+   "ok": true
+  },
+  {
+   "id": 10794,
+   "ok": true
+  },
+  {
+   "id": 10796,
+   "ok": true
+  },
+  {
+   "id": 10797,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d420 rests on 'helped from one seat or bed to another'; the transfers page 60 names are all within the bed ('pålægning af sejl, højere op i seng, manuel vending i seng')",
+     "correct": "remove d420; add d410 (context): 'højere op i seng, manuel vending i seng' -- The person is turned and moved within the bed; MOB stays, on the same words"
+    }
+   ]
+  },
+  {
+   "id": 10798,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d420 rests on 'helped from one seat or bed to another'; the transfers page 60 names are all within the bed ('pålægning af sejl, højere op i seng, manuel vending i seng')",
+     "correct": "remove d420; add d410 (context): 'højere op i seng, manuel vending i seng' -- The person is turned and moved within the bed; MOB stays, on the same words"
+    }
+   ]
+  },
+  {
+   "id": 10821,
+   "ok": true
+  },
+  {
+   "id": 10822,
+   "ok": true
+  },
+  {
+   "id": 10823,
+   "ok": true
+  },
+  {
+   "id": 10824,
+   "ok": true
+  },
+  {
+   "id": 10825,
+   "ok": true
+  },
+  {
+   "id": 10826,
+   "ok": true
+  },
+  {
+   "id": 10827,
+   "ok": true
+  },
+  {
+   "id": 10828,
+   "ok": true
+  },
+  {
+   "id": 10829,
+   "ok": true
+  },
+  {
+   "id": 10830,
+   "ok": true
+  },
+  {
+   "id": 10831,
+   "ok": true
+  },
+  {
+   "id": 10832,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d420 rests on 'the room in which a person is helped from one seat or bed to another'; page 86 says that move takes place elsewhere ('Forflytningen til bruseleje foregår i stuen/i soveværelset'), as the setting says; the like room 10830 has no d420",
+     "correct": "remove d420; add d465 (context): 'Transport med bruseleje' -- The person is driven in on a shower trolley; MOB stays, on the same words"
+    }
+   ]
+  },
+  {
+   "id": 10833,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d420 rests on 'the room in which a person is helped from one seat or bed to another'; page 86 says that move takes place elsewhere ('Forflytningen til bruseleje foregår i stuen/i soveværelset'), as the setting says; the like room 10830 has no d420",
+     "correct": "remove d420; add d465 (context): 'Transport med bruseleje' -- The person is driven in on a shower trolley; MOB stays, on the same words"
+    }
+   ]
+  },
+  {
+   "id": 10834,
+   "ok": true
+  },
+  {
+   "id": 10835,
+   "ok": true
+  },
+  {
+   "id": 10836,
+   "ok": true
+  },
+  {
+   "id": 10844,
+   "ok": true
+  },
+  {
+   "id": 10852,
+   "ok": true
+  },
+  {
+   "id": 10897,
+   "ok": false,
+   "faults": [
+    {
+     "field": "measured",
+     "problem": "The width is that of a manual wheelchair and a shower trolley being pushed; the figure is tied to the aid, and the matching rows of pages 16-17 (10751) have mixed",
+     "correct": "device_class = mixed"
+    }
+   ]
+  },
+  {
+   "id": 10898,
+   "ok": false,
+   "faults": [
+    {
+     "field": "measured",
+     "problem": "The width is that of commode chair, hoists on wheels and rollator; the figure is tied to the aid, and the matching rows of pages 16-17 (10751) have mixed",
+     "correct": "device_class = mixed"
+    },
+    {
+     "field": "groups",
+     "problem": "The row covers the rollator, named in the quote; d450 is missing, though the other rollator rows (10747) have it",
+     "correct": "add d450 (named_in_text): 'Rollator'"
+    }
+   ]
+  },
+  {
+   "id": 10899,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The row is the bed alone; MOB, d465 and A-REACH rest on 'kørestol', and a bed is no wheelchair or like chair",
+     "correct": "remove A-REACH; MOB (context) and d465 (context): 'Seng (hospitals- og hjemmepleje)' -- The person is moved in the bed on its wheels"
+    }
+   ]
+  },
+  {
+   "id": 10900,
+   "ok": true
+  },
+  {
+   "id": 10901,
+   "ok": true
+  },
+  {
+   "id": 10902,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

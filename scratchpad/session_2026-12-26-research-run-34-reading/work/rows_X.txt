@@ -1,0 +1,31 @@
+@e1 18 Table_of_free_width_straight_ahead,_empty_aids
+Q Badebækkenstol – ret op 1 90 cm|150 cm 4.22
+C {vk}; free width straight ahead with an empty aid, nobody in it
+R {f0}
+S P4 n § 110 § cm § = § § manual wheelchair, one helper; a shower trolley takes the same with two
+S P4 n § 90 § cm § = § § commode chair, hoist on wheels or rollator, one helper
+S P4 n § 150 § cm § = § § bed, two helpers
+{B}
+{W}
+E Commode chair – upright 1 90 cm 4.13 Shower trolley 2 110 cm 4.14 Commode chair that can be raised – upright 2 100 cm 4.15 Manual wheelchair – upright 1 110 cm 4.16 Ceiling hoist with two motors and wide 4-point bar 1 75 cm 4.17 Mobile hoist – manual 1 90 cm 4.18 Mobile hoist – self-propelled 1 90 cm 4.19 Mobile standing hoist 1 75 cm 4.20 Rollator 1 90 cm 4.21 Bed (hospital and home care) – applies also with an electric turning sheet fitted 2 150 cm 4.22
+
+@e2 6 Introduction
+Q små ujævnheder i gulvet gør kørslen med en svært overvægtig person til belastende arbejde
+C {vk}; floors on which a very heavy person is moved on wheels
+R {hf}
+S T137 q § små ujævnheder i gulvet gør kørslen med en svært overvægtig person til belastende arbejde
+H small unevennesses in the floor § små ujævnheder i gulvet gør kørslen med en svært overvægtig person til belastende arbejde § unnamed § unnamed
+L BAR - A-SIZE § n § svært overvægtig person
+{W}
+E small unevennesses in the floor make driving with a severely overweight person strenuous work
+
+@e3 86 Bathroom,_person_washed_on_a_shower_trolley
+Q ved anvendelse af mobil personløfter: 500 x 535 m2, svarende til 26,5 m2
+C {vb}; room for a person washed on a shower trolley, with room to be lifted from floor to trolley by a hoist on wheels; door opens outwards or slides; the source prints m2 for cm; room for cupboards, other furniture and equipment comes on top (page 74)
+R {tm}
+S P91 n § 535 § cm § >= § § by 500 cm
+S P91 n § 500 § cm § >= § § by 535 cm
+{B}
+{T}
+{U}
+E when a mobile hoist is used: 500 x 535 m2, corresponding to 26.5 m2

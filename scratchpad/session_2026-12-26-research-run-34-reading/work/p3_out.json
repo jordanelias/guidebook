@@ -1,0 +1,264 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-34-reading/work/p3.json",
+ "rows": [
+  {
+   "id": 10774,
+   "ok": true
+  },
+  {
+   "id": 10775,
+   "ok": true
+  },
+  {
+   "id": 10776,
+   "ok": true
+  },
+  {
+   "id": 10777,
+   "ok": true
+  },
+  {
+   "id": 10778,
+   "ok": true
+  },
+  {
+   "id": 10779,
+   "ok": true
+  },
+  {
+   "id": 10780,
+   "ok": true
+  },
+  {
+   "id": 10781,
+   "ok": true
+  },
+  {
+   "id": 10782,
+   "ok": true
+  },
+  {
+   "id": 10783,
+   "ok": true
+  },
+  {
+   "id": 10784,
+   "ok": true
+  },
+  {
+   "id": 10785,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "p. 46 lists 'Hjælpere: 0 eller 1 anvisende hjælper': the figure also holds with one helper giving directions, which 'alone' shuts out",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who moves from bed to chair without physical help, alone or with one helper giving directions; free floor beside the bed, along 250 cm of it"
+    }
+   ]
+  },
+  {
+   "id": 10786,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "p. 46 lists 'Hjælpere: 0 eller 1 anvisende hjælper': the figure also holds with one helper giving directions, which 'alone' shuts out",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who moves from bed to chair without physical help, alone or with one helper giving directions; free floor in front of the chair, length and width alike"
+    }
+   ]
+  },
+  {
+   "id": 10787,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "p. 46 lists 'Hjælpere: 0 eller 1 anvisende hjælper': the figure also holds with one helper giving directions, which 'alone' shuts out",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who moves from bed to chair without physical help, alone or with one helper giving directions; the whole area with the chair right beside the bed, by 250 cm"
+    }
+   ]
+  },
+  {
+   "id": 10788,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage is headed 'Forflytning fra seng til stol med rollator', a transfer from bed to chair; d420 is missing, though the same transfer without a rollator (10785 to 10787) has it",
+     "correct": "add d420 (context): 'Forflytning fra seng til stol med rollator'"
+    }
+   ]
+  },
+  {
+   "id": 10789,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage is headed 'Forflytning fra seng til stol med rollator', a transfer from bed to chair; d420 is missing, though the same transfer without a rollator (10785 to 10787) has it",
+     "correct": "add d420 (context): 'Forflytning fra seng til stol med rollator'"
+    }
+   ]
+  },
+  {
+   "id": 10790,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Stray 'length;' contradicts 'length and width alike' in the same cell",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who manages alone; free floor in front of the chair, length and width alike"
+    }
+   ]
+  },
+  {
+   "id": 10791,
+   "ok": true
+  },
+  {
+   "id": 10792,
+   "ok": true
+  },
+  {
+   "id": 10793,
+   "ok": true
+  },
+  {
+   "id": 10794,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The passage says nothing of a fall (only the lifting cushion passage does), and leaves out the aid it lists, a chair ('Hjælpemidler: stol')",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who gets up from the floor alone, a chair as aid; by 150 cm"
+    }
+   ]
+  },
+  {
+   "id": 10795,
+   "ok": true
+  },
+  {
+   "id": 10796,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "MOB and d420 rest on 'behov for fysisk hjælp til forflytning', the heading of the next section (p. 49). Page 48 stands in the section on the person who does NOT need physical help to transfer (p. 41). The links hold, on the passage's own words",
+     "correct": "MOB (context) and d420 (context): 'kan ikke selv rejse sig igen og skal hjælpes op'"
+    }
+   ]
+  },
+  {
+   "id": 10797,
+   "ok": false,
+   "faults": [
+    {
+     "field": "measured",
+     "problem": "p. 60 lists the bed as the only aid and says no larger aids are used; no mobility device, so 'mixed' is not supported (the bed-only row 10780 has not_device_scoped)",
+     "correct": "device_class: not_device_scoped"
+    }
+   ]
+  },
+  {
+   "id": 10798,
+   "ok": false,
+   "faults": [
+    {
+     "field": "measured",
+     "problem": "p. 60 lists the bed as the only aid and says no larger aids are used; no mobility device, so 'mixed' is not supported (the bed-only row 10780 has not_device_scoped)",
+     "correct": "device_class: not_device_scoped"
+    }
+   ]
+  },
+  {
+   "id": 10799,
+   "ok": true
+  },
+  {
+   "id": 10800,
+   "ok": true
+  },
+  {
+   "id": 10801,
+   "ok": true
+  },
+  {
+   "id": 10802,
+   "ok": true
+  },
+  {
+   "id": 10803,
+   "ok": true
+  },
+  {
+   "id": 10804,
+   "ok": true
+  },
+  {
+   "id": 10805,
+   "ok": true
+  },
+  {
+   "id": 10806,
+   "ok": true
+  },
+  {
+   "id": 10807,
+   "ok": true
+  },
+  {
+   "id": 10808,
+   "ok": true
+  },
+  {
+   "id": 10809,
+   "ok": true
+  },
+  {
+   "id": 10810,
+   "ok": true
+  },
+  {
+   "id": 10811,
+   "ok": true
+  },
+  {
+   "id": 10812,
+   "ok": true
+  },
+  {
+   "id": 10813,
+   "ok": true
+  },
+  {
+   "id": 10814,
+   "ok": true
+  },
+  {
+   "id": 10815,
+   "ok": true
+  },
+  {
+   "id": 10816,
+   "ok": true
+  },
+  {
+   "id": 10817,
+   "ok": true
+  },
+  {
+   "id": 10818,
+   "ok": true
+  },
+  {
+   "id": 10819,
+   "ok": true
+  },
+  {
+   "id": 10820,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

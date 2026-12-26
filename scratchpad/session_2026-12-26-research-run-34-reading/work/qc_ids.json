@@ -1,0 +1,293 @@
+{
+"g1272": {
+"gap_id": "GAP-1346",
+"dry_run": false
+},
+"pMOB": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01268-MOB",
+"was": {
+"study_population": "Local branches of the Danish disabled people's organisations west of Copenhagen. An access adviser wrote the text and two members of the branches edited it. No test and no survey is reported."
+},
+"now": {
+"study_population": "Local branches of the Danish disabled people's organisations west of Copenhagen, on whose behalf the guide was made. Ulla Kramer wrote the text and signs the foreword for God Adgang, a body that gives information and advice on access and whose use the guide recommends to municipalities (page 12). Claus Sørensen and Erna Christensen, each named with a local branch, edited it. No test and no survey is reported."
+},
+"dry_run": false
+},
+"pBLIND": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01268-BLIND",
+"was": {
+"study_population": "Local branches of the Danish disabled people's organisations west of Copenhagen. An access adviser wrote the text and two members of the branches edited it. No test and no survey is reported."
+},
+"now": {
+"study_population": "Local branches of the Danish disabled people's organisations west of Copenhagen, on whose behalf the guide was made. Ulla Kramer wrote the text and signs the foreword for God Adgang, a body that gives information and advice on access and whose use the guide recommends to municipalities (page 12). Claus Sørensen and Erna Christensen, each named with a local branch, edited it. No test and no survey is reported."
+},
+"dry_run": false
+},
+"pDEAF": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01268-DEAF",
+"was": {
+"study_population": "Local branches of the Danish disabled people's organisations west of Copenhagen. An access adviser wrote the text and two members of the branches edited it. No test and no survey is reported."
+},
+"now": {
+"study_population": "Local branches of the Danish disabled people's organisations west of Copenhagen, on whose behalf the guide was made. Ulla Kramer wrote the text and signs the foreword for God Adgang, a body that gives information and advice on access and whose use the guide recommends to municipalities (page 12). Claus Sørensen and Erna Christensen, each named with a local branch, edited it. No test and no survey is reported."
+},
+"dry_run": false
+},
+"a1268": {
+"ref_id": "REF-01268",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "God Adgang"
+}
+],
+"dry_run": false
+},
+"a1269": {
+"ref_id": "REF-01269",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Schmidt, Signe Skovgaard"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Lund, Michael"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Lasvill-Mortensen, Klaus"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Mustall, Matilde Sofie"
+}
+],
+"dry_run": false
+},
+"c9433": {
+"extraction_id": 9433,
+"field": "comparator",
+"old": "=",
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"c9466": {
+"extraction_id": 9466,
+"field": "comparator",
+"old": "=",
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"a1266": {
+"ref_id": "REF-01266",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Rie Ollendorff Architects"
+}
+],
+"dry_run": false
+},
+"q11": {
+"gate_id": 11,
+"parameter_id": 5,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-research-run-34-reading",
+"dry_run": false
+},
+"n11": {
+"gate_id": 66,
+"parameter_id": 5,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"t4011": {
+"table": "term_aliases",
+"form_id": 4011,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+},
+"t4013": {
+"table": "term_aliases",
+"form_id": 4013,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+},
+"t4038": {
+"table": "term_aliases",
+"form_id": 4038,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"r1478": {
+"table": "extraction_relations",
+"relation_id": 1478,
+"was": {
+"stated": "named"
+},
+"now": {
+"stated": "inferred"
+},
+"dry_run": false
+},
+"d36293": {
+"link_id": 36293,
+"extraction_id": 10687,
+"retired": true,
+"dry_run": false
+},
+"l36293": {
+"link_id": 37294,
+"extraction_id": 10687,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"d36294": {
+"link_id": 36294,
+"extraction_id": 10687,
+"retired": true,
+"dry_run": false
+},
+"l36294": {
+"link_id": 37295,
+"extraction_id": 10687,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"d36295": {
+"link_id": 36295,
+"extraction_id": 10687,
+"retired": true,
+"dry_run": false
+},
+"l36295": {
+"link_id": 37296,
+"extraction_id": 10687,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"l35261": {
+"table": "extraction_lens_links",
+"link_id": 35261,
+"was": {
+"basis_reason": "Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own; just before, the page names people with a movement disability. The review found that a wheelchair on ground that slopes to the side takes more force || CORRECTED 2026-12-26 by session_2026-12-26-research-run-33-denmark-da: rewritten: The reason said that the handbook names people with a movement disability in the demand itself; it names nobody there"
+},
+"now": {
+"basis_reason": "Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own. The page names people with a movement disability only just before, in a complaint that works on level ways have nearly always served them alone and not blind people; that is no support for this link. What supports it is the review of studies, which found that a wheelchair on ground that slopes to the side takes more force || CORRECTED 2026-12-26 by session_2026-12-26-research-run-33-denmark-da: rewritten: The reason said that the handbook names people with a movement disability in the demand itself; it names nobody there"
+},
+"dry_run": false
+},
+"l35262": {
+"table": "extraction_lens_links",
+"link_id": 35262,
+"was": {
+"basis_reason": "Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own; just before, the page names people with a movement disability. The review found that a wheelchair on ground that slopes to the side takes more force || CORRECTED 2026-12-26 by session_2026-12-26-research-run-33-denmark-da: rewritten: The reason said that the handbook names people with a movement disability in the demand itself; it names nobody there"
+},
+"now": {
+"basis_reason": "Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own. The page names people with a movement disability only just before, in a complaint that works on level ways have nearly always served them alone and not blind people; that is no support for this link. What supports it is the review of studies, which found that a wheelchair on ground that slopes to the side takes more force || CORRECTED 2026-12-26 by session_2026-12-26-research-run-33-denmark-da: rewritten: The reason said that the handbook names people with a movement disability in the demand itself; it names nobody there"
+},
+"dry_run": false
+},
+"l35263": {
+"table": "extraction_lens_links",
+"link_id": 35263,
+"was": {
+"basis_reason": "Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own; just before, the page names people with a movement disability. The review found that a wheelchair on ground that slopes to the side takes more force || CORRECTED 2026-12-26 by session_2026-12-26-research-run-33-denmark-da: rewritten: The reason said that the handbook names people with a movement disability in the demand itself; it names nobody there"
+},
+"now": {
+"basis_reason": "Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own. The page names people with a movement disability only just before, in a complaint that works on level ways have nearly always served them alone and not blind people; that is no support for this link. What supports it is the review of studies, which found that a wheelchair on ground that slopes to the side takes more force || CORRECTED 2026-12-26 by session_2026-12-26-research-run-33-denmark-da: rewritten: The reason said that the handbook names people with a movement disability in the demand itself; it names nobody there"
+},
+"dry_run": false
+},
+"l35264": {
+"table": "extraction_lens_links",
+"link_id": 35264,
+"was": {
+"basis_reason": "Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own; just before, the page names people with a movement disability. The review found that a wheelchair on ground that slopes to the side takes more force || CORRECTED 2026-12-26 by session_2026-12-26-research-run-33-denmark-da: rewritten: The reason said that the handbook names people with a movement disability in the demand itself; it names nobody there"
+},
+"now": {
+"basis_reason": "Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own. The page names people with a movement disability only just before, in a complaint that works on level ways have nearly always served them alone and not blind people; that is no support for this link. What supports it is the review of studies, which found that a wheelchair on ground that slopes to the side takes more force || CORRECTED 2026-12-26 by session_2026-12-26-research-run-33-denmark-da: rewritten: The reason said that the handbook names people with a movement disability in the demand itself; it names nobody there"
+},
+"dry_run": false
+},
+"g1316": {
+"table": "gaps",
+"gap_id": "GAP-1316",
+"was": {
+"description": "Whether more than 500 mm beside a door serves people in wheelchairs better is not tested. The figure shown, 1000 mm, is a Swedish agency's preference. The Norwegian test went up to 500 mm; two of its people in powered wheelchairs had somewhat more trouble at 450 or 500 mm than at some smaller distances, and one of them could not open the door with 300 mm or less. Owed: a test above 500 mm. || CORRECTED 2026-12-26: Table C-4 of the test shows this for four people, not two: three in wheelchairs, two of them powered and one a wheelchair with an added motor, and one with a rollator had more trouble at 450 or 500 mm than at some smaller distances. || CORRECTED 2026-12-26: The figure shown is no longer 1000 mm. Since run 33 it is at least 500 mm, from the guide of five Belgian associations; the 1000 mm of the Swedish agency is held beside it. The test that is owed is the same"
+},
+"now": {
+"description": "Whether more than 500 mm beside a door serves people in wheelchairs better is not tested. The figure shown is at least 500 mm, from the guide of five Belgian associations; the 1000 mm a Swedish agency prefers is held beside it. The Norwegian test went up to 500 mm. Table C-4 of it shows that four people had more trouble at 450 or 500 mm than at some smaller distances: three in wheelchairs, two of them powered and one with an added motor, and one with a rollator. One of those in powered wheelchairs could not open the door with 300 mm or less. Owed: a test above 500 mm. || CORRECTED 2026-12-26: Table C-4 of the test shows this for four people, not two: three in wheelchairs, two of them powered and one a wheelchair with an added motor, and one with a rollator had more trouble at 450 or 500 mm than at some smaller distances. || CORRECTED 2026-12-26: The figure shown is no longer 1000 mm. Since run 33 it is at least 500 mm, from the guide of five Belgian associations; the 1000 mm of the Swedish agency is held beside it. The test that is owed is the same"
+},
+"dry_run": false
+}
+}

@@ -1,0 +1,1183 @@
+{
+"m10696": {
+"extraction_id": 10696,
+"field": "device_class",
+"old": "bariatric_manual",
+"new": "mixed",
+"changed": true,
+"dry_run": false
+},
+"m10703": {
+"extraction_id": 10703,
+"field": "device_class",
+"old": "bariatric_manual",
+"new": "mixed",
+"changed": true,
+"dry_run": false
+},
+"m10797": {
+"extraction_id": 10797,
+"field": "device_class",
+"old": "mixed",
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"m10798": {
+"extraction_id": 10798,
+"field": "device_class",
+"old": "mixed",
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"m10861": {
+"extraction_id": 10861,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"m10862": {
+"extraction_id": 10862,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"m10863": {
+"extraction_id": 10863,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"m10864": {
+"extraction_id": 10864,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"s10698": {
+"table": "source_value_extractions",
+"extraction_id": 10698,
+"was": {
+"setting": "hospital wards and homes; advice for very heavy people, Denmark (2012), that binds nobody; double door of 150 cm for a person moved with aids and helpers; clear width with one leaf open"
+},
+"now": {
+"setting": "hospital wards and homes; advice for very heavy people, Denmark (2012), that binds nobody; double door of 150 cm for a person moved with aids and helpers; one leaf open should leave at least 110 cm"
+},
+"dry_run": false
+},
+"s10711": {
+"table": "source_value_extractions",
+"extraction_id": 10711,
+"was": {
+"setting": "hospital wards and homes; advice for very heavy people, Denmark (2012), that binds nobody; toilet for a very heavy person, with a hidden cistern; from the wall behind to the front edge of the bowl"
+},
+"now": {
+"setting": "hospital wards and homes; advice for very heavy people, Denmark (2012), that binds nobody; toilet for a very heavy person"
+},
+"dry_run": false
+},
+"s10751": {
+"table": "source_value_extractions",
+"extraction_id": 10751,
+"was": {
+"setting": "hospital wards and homes; advice for very heavy people, Denmark (2012), that binds nobody; room to move an empty aid about, nobody in it, one or two helpers; length and width alike; manual wheelchair, commode chair or shower stool"
+},
+"now": {
+"setting": "hospital wards and homes; advice for very heavy people, Denmark (2012), that binds nobody; room to move an empty aid about, nobody in it, one or two helpers; length and width alike; manual wheelchair, commode chair or shower bench"
+},
+"dry_run": false
+},
+"s10755": {
+"table": "source_value_extractions",
+"extraction_id": 10755,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages alone; passage from door to bed and chair, room at bed and chair; more is needed to get up from the floor after a fall; by 325 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages alone; passage from door to bed and chair, room at bed and chair; more is needed to get up from the floor after a fall; by 325 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10756": {
+"table": "source_value_extractions",
+"extraction_id": 10756,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages alone; passage from door to bed and chair, room at bed and chair; more is needed to get up from the floor after a fall; by 350 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages alone; passage from door to bed and chair, room at bed and chair; more is needed to get up from the floor after a fall; by 350 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10757": {
+"table": "source_value_extractions",
+"extraction_id": 10757,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages with a rollator or like small aid and a helper who only gives directions; more is needed to get up from the floor with a lifting cushion; by 350 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages with a rollator or like small aid and a helper who only gives directions; more is needed to get up from the floor with a lifting cushion; by 350 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10758": {
+"table": "source_value_extractions",
+"extraction_id": 10758,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages with a rollator or like small aid and a helper who only gives directions; more is needed to get up from the floor with a lifting cushion; by 425 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages with a rollator or like small aid and a helper who only gives directions; more is needed to get up from the floor with a lifting cushion; by 425 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10759": {
+"table": "source_value_extractions",
+"extraction_id": 10759,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages alone, with room to get up from the floor after a fall; by 350 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages alone, with room to get up from the floor after a fall; by 350 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10760": {
+"table": "source_value_extractions",
+"extraction_id": 10760,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages alone, with room to get up from the floor after a fall; by 375 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages alone, with room to get up from the floor after a fall; by 375 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10761": {
+"table": "source_value_extractions",
+"extraction_id": 10761,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages with a small aid such as a rollator, with room to be raised from the floor by an inflatable cushion; 425 by 350 cm do where a chair is enough to get up by; by 400 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages with a small aid such as a rollator, with room to be raised from the floor by an inflatable cushion; 425 by 350 cm do where a chair is enough to get up by; by 400 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10762": {
+"table": "source_value_extractions",
+"extraction_id": 10762,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages with a small aid such as a rollator, with room to be raised from the floor by an inflatable cushion; 425 by 350 cm do where a chair is enough to get up by; by 475 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages with a small aid such as a rollator, with room to be raised from the floor by an inflatable cushion; 425 by 350 cm do where a chair is enough to get up by; by 475 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10763": {
+"table": "source_value_extractions",
+"extraction_id": 10763,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a standing hoist or a hoist on wheels moved by hand; care in bed, transfer to a chair and from bed to bed over the side; no room to get up from the floor; by 425 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a standing hoist or a hoist on wheels moved by hand; care in bed, transfer to a chair and from bed to bed over the side; no room to get up from the floor; by 425 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10764": {
+"table": "source_value_extractions",
+"extraction_id": 10764,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a standing hoist or a hoist on wheels moved by hand; care in bed, transfer to a chair and from bed to bed over the side; no room to get up from the floor; by 675 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a standing hoist or a hoist on wheels moved by hand; care in bed, transfer to a chair and from bed to bed over the side; no room to get up from the floor; by 675 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10765": {
+"table": "source_value_extractions",
+"extraction_id": 10765,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels driven by a motor; care in bed and transfer to a chair; no room to move from bed to bed (650 by 500 cm) or to get up from the floor; by 500 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels driven by a motor; care in bed and transfer to a chair; no room to move from bed to bed (650 by 500 cm) or to get up from the floor; by 500 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10766": {
+"table": "source_value_extractions",
+"extraction_id": 10766,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels driven by a motor; care in bed and transfer to a chair; no room to move from bed to bed (650 by 500 cm) or to get up from the floor; by 525 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels driven by a motor; care in bed and transfer to a chair; no room to move from bed to bed (650 by 500 cm) or to get up from the floor; by 525 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10767": {
+"table": "source_value_extractions",
+"extraction_id": 10767,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a ceiling hoist; care in bed and transfer to a chair; no room to move from bed to bed or to get up from the floor; by 425 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a ceiling hoist; care in bed and transfer to a chair; no room to move from bed to bed or to get up from the floor; by 425 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10768": {
+"table": "source_value_extractions",
+"extraction_id": 10768,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a ceiling hoist; care in bed and transfer to a chair; no room to move from bed to bed or to get up from the floor; by 425 cm, with a commode chair that can be raised"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a ceiling hoist; care in bed and transfer to a chair; no room to move from bed to bed or to get up from the floor; by 425 cm, with a commode chair that can be raised; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10769": {
+"table": "source_value_extractions",
+"extraction_id": 10769,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a ceiling hoist; care in bed and transfer to a chair; no room to move from bed to bed or to get up from the floor; by 530 or 560 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a ceiling hoist; care in bed and transfer to a chair; no room to move from bed to bed or to get up from the floor; by 530 or 560 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10770": {
+"table": "source_value_extractions",
+"extraction_id": 10770,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels moved by hand, with room to move from bed to bed and to be lifted from the floor; by 425 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels moved by hand, with room to move from bed to bed and to be lifted from the floor; by 425 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10771": {
+"table": "source_value_extractions",
+"extraction_id": 10771,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels moved by hand, with room to move from bed to bed and to be lifted from the floor; by 700 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels moved by hand, with room to move from bed to bed and to be lifted from the floor; by 700 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10773": {
+"table": "source_value_extractions",
+"extraction_id": 10773,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels driven by a motor, with room to move from bed to bed and to be lifted from the floor; page 52 asks the same without the lift from the floor; by 500 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels driven by a motor, with room to move from bed to bed and to be lifted from the floor; page 52 asks the same without the lift from the floor; by 500 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10785": {
+"table": "source_value_extractions",
+"extraction_id": 10785,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who moves alone from bed to chair; free floor beside the bed, along 250 cm of it"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who moves from bed to chair without physical help, alone or with one helper giving directions; free floor beside the bed, along 250 cm of it"
+},
+"dry_run": false
+},
+"s10786": {
+"table": "source_value_extractions",
+"extraction_id": 10786,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who moves alone from bed to chair; free floor in front of the chair, length and width alike"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who moves from bed to chair without physical help, alone or with one helper giving directions; free floor in front of the chair, length and width alike"
+},
+"dry_run": false
+},
+"s10787": {
+"table": "source_value_extractions",
+"extraction_id": 10787,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who moves alone from bed to chair; the whole area with the chair right beside the bed, by 250 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who moves from bed to chair without physical help, alone or with one helper giving directions; the whole area with the chair right beside the bed, by 250 cm"
+},
+"dry_run": false
+},
+"s10790": {
+"table": "source_value_extractions",
+"extraction_id": 10790,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who manages alone; length; free floor in front of the chair, length and width alike"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who manages alone; free floor in front of the chair, length and width alike"
+},
+"dry_run": false
+},
+"s10794": {
+"table": "source_value_extractions",
+"extraction_id": 10794,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who gets up from the floor alone after a fall; by 150 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who gets up from the floor alone, a chair as aid; by 150 cm"
+},
+"dry_run": false
+},
+"s10823": {
+"table": "source_value_extractions",
+"extraction_id": 10823,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; the same room with space to get up from the floor by a chair; length and width alike"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who uses a small aid such as a rollator, a helper giving directions, with space to get up from the floor by a chair; door opens outwards or slides; length and width alike; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10824": {
+"table": "source_value_extractions",
+"extraction_id": 10824,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; the same room with space to be raised from the floor by an inflatable cushion; the floor beneath a wall-hung washbasin and toilet counts; by 350 cm"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who uses a small aid such as a rollator, a helper giving directions, with space to be raised from the floor by an inflatable cushion; the floor beneath a wall-hung washbasin and toilet counts; door opens outwards or slides; by 350 cm; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10825": {
+"table": "source_value_extractions",
+"extraction_id": 10825,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; the same room with space to be raised from the floor by an inflatable cushion; the floor beneath a wall-hung washbasin and toilet counts; by 400 cm"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who uses a small aid such as a rollator, a helper giving directions, with space to be raised from the floor by an inflatable cushion; the floor beneath a wall-hung washbasin and toilet counts; door opens outwards or slides; by 400 cm; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10826": {
+"table": "source_value_extractions",
+"extraction_id": 10826,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person moved from wheelchair to toilet or commode chair with a standing hoist; no room to be lifted from the floor; by 325 cm"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person moved from wheelchair to toilet or commode chair with a standing hoist; no room to be lifted from the floor; door opens outwards or slides; by 325 cm; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10827": {
+"table": "source_value_extractions",
+"extraction_id": 10827,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person moved from wheelchair to toilet or commode chair with a standing hoist; no room to be lifted from the floor; by 450 cm"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person moved from wheelchair to toilet or commode chair with a standing hoist; no room to be lifted from the floor; door opens outwards or slides; by 450 cm; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10828": {
+"table": "source_value_extractions",
+"extraction_id": 10828,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who needs physical help, with room to be lifted from the floor; only where toilet and washbasin hang on the wall, so that the floor beneath counts; page 85 says the same; by 350 cm, hoist on wheels"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who needs physical help, with room to be lifted from the floor; only where toilet and washbasin hang on the wall, so that the floor beneath counts; page 85 says the same; door opens outwards or slides; by 350 cm, hoist on wheels; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10829": {
+"table": "source_value_extractions",
+"extraction_id": 10829,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who needs physical help, with room to be lifted from the floor; only where toilet and washbasin hang on the wall, so that the floor beneath counts; page 85 says the same; by 350 cm, ceiling hoist that reaches the whole room"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who needs physical help, with room to be lifted from the floor; only where toilet and washbasin hang on the wall, so that the floor beneath counts; page 85 says the same; door opens outwards or slides; by 350 cm, ceiling hoist that reaches the whole room; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10830": {
+"table": "source_value_extractions",
+"extraction_id": 10830,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person in a commode chair with two helpers, moved into the chair outside the bathroom; no room to be lifted from the floor; length and width alike"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person in a commode chair with two helpers, moved into the chair outside the bathroom; no room to be lifted from the floor; door opens outwards or slides; length and width alike; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10831": {
+"table": "source_value_extractions",
+"extraction_id": 10831,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person in a commode chair that can be raised, moved into it outside the bathroom; no room to be lifted from the floor; length and width alike"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person in a commode chair that can be raised, moved into it outside the bathroom; no room to be lifted from the floor; door opens outwards or slides; length and width alike; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10832": {
+"table": "source_value_extractions",
+"extraction_id": 10832,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room with shower and washbasin, no toilet, for a person washed on a shower trolley and moved onto it elsewhere; no room to be lifted from the floor; by 325 cm"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room with shower and washbasin, no toilet, for a person washed on a shower trolley and moved onto it elsewhere; no room to be lifted from the floor; door opens outwards or slides; by 325 cm; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10833": {
+"table": "source_value_extractions",
+"extraction_id": 10833,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room with shower and washbasin, no toilet, for a person washed on a shower trolley and moved onto it elsewhere; no room to be lifted from the floor; by 400 cm"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room with shower and washbasin, no toilet, for a person washed on a shower trolley and moved onto it elsewhere; no room to be lifted from the floor; door opens outwards or slides; by 400 cm; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10834": {
+"table": "source_value_extractions",
+"extraction_id": 10834,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room for a person washed on a shower trolley, with room to be lifted from floor to trolley by a ceiling hoist; a hoist on wheels takes 500 by 535 cm; by 400 cm"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room for a person washed on a shower trolley, with room to be lifted from floor to trolley by a ceiling hoist; a hoist on wheels takes 500 by 535 cm; door opens outwards or slides; by 400 cm; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10835": {
+"table": "source_value_extractions",
+"extraction_id": 10835,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room for a person washed on a shower trolley, with room to be lifted from floor to trolley by a ceiling hoist; a hoist on wheels takes 500 by 535 cm; by 525 cm"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room for a person washed on a shower trolley, with room to be lifted from floor to trolley by a ceiling hoist; a hoist on wheels takes 500 by 535 cm; door opens outwards or slides; by 525 cm; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10836": {
+"table": "source_value_extractions",
+"extraction_id": 10836,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; where the bathroom has no room to lift a person from the floor"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; plain advice, not said to have been tried; where the bathroom has no room to lift a person from the floor"
+},
+"dry_run": false
+},
+"s10844": {
+"table": "source_value_extractions",
+"extraction_id": 10844,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; person who manages alone"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; plain advice, not said to have been tried; person who manages alone"
+},
+"dry_run": false
+},
+"s10874": {
+"table": "source_value_extractions",
+"extraction_id": 10874,
+"was": {
+"setting": "model wording for a local plan, Denmark (2025), by local branches of the disabled people's organisations; an example to adapt, that binds nobody; footway to a building"
+},
+"now": {
+"setting": "model wording for a local plan, Denmark (2025), by local branches of the disabled people's organisations; an example to adapt, that binds nobody; footway to a building; or, as the alternative, guide lines and attention fields"
+},
+"dry_run": false
+},
+"s10883": {
+"table": "source_value_extractions",
+"extraction_id": 10883,
+"was": {
+"setting": "model wording for a local plan, Denmark (2025), by local branches of the disabled people's organisations; an example to adapt, that binds nobody; grating for shoes that serves as the field to be felt before a door; clear size of its holes in one direction"
+},
+"now": {
+"setting": "model wording for a local plan, Denmark (2025), by local branches of the disabled people's organisations; an example to adapt, that binds nobody; grating for shoes that serves as the field to be felt before a door"
+},
+"dry_run": false
+},
+"s10888": {
+"table": "source_value_extractions",
+"extraction_id": 10888,
+"was": {
+"setting": "local plans in Denmark (2025); advice of local branches of the disabled people's organisations that binds nobody; crossings for people on foot, each time one is made or dug up"
+},
+"now": {
+"setting": "municipal plans in Denmark (2025); advice of local branches of the disabled people's organisations that binds nobody; crossings for people on foot, each time one is made or dug up"
+},
+"dry_run": false
+},
+"s10776": {
+"table": "source_value_extractions",
+"extraction_id": 10776,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a ceiling hoist, with room to move from bed to bed and to be lifted from the floor; page 53 asks the same without the lift from the floor; by 425 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a ceiling hoist, with room to move from bed to bed and to be lifted from the floor; page 53 asks the same without the lift from the floor; by 425 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10778": {
+"table": "source_value_extractions",
+"extraction_id": 10778,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room of a person who is cared for in bed and does not leave it; the bed can be driven in and out; by 325 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room of a person who is cared for in bed and does not leave it; the bed can be driven in and out; by 325 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10774": {
+"table": "source_value_extractions",
+"extraction_id": 10774,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels driven by a motor, with room to move from bed to bed and to be lifted from the floor; page 52 asks the same without the lift from the floor; by 650 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels driven by a motor, with room to move from bed to bed and to be lifted from the floor; page 52 asks the same without the lift from the floor; by 650 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10777": {
+"table": "source_value_extractions",
+"extraction_id": 10777,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a ceiling hoist, with room to move from bed to bed and to be lifted from the floor; page 53 asks the same without the lift from the floor; by 550 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a ceiling hoist, with room to move from bed to bed and to be lifted from the floor; page 53 asks the same without the lift from the floor; by 550 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10779": {
+"table": "source_value_extractions",
+"extraction_id": 10779,
+"was": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room of a person who is cared for in bed and does not leave it; the bed can be driven in and out; by 425 cm"
+},
+"now": {
+"setting": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; room of a person who is cared for in bed and does not leave it; the bed can be driven in and out; by 425 cm; room for other furniture and treatment equipment comes on top (page 40)"
+},
+"dry_run": false
+},
+"s10821": {
+"table": "source_value_extractions",
+"extraction_id": 10821,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who manages alone, with room to get up from the floor; door opens outwards or slides; corners not used are left out of the reckoning; length and width alike"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who manages alone, with room to get up from the floor; door opens outwards or slides; corners not used are left out of the reckoning; length and width alike; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"s10822": {
+"table": "source_value_extractions",
+"extraction_id": 10822,
+"was": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who uses a small aid such as a rollator, a helper giving directions; no room to get up from the floor; door opens outwards or slides; length and width alike"
+},
+"now": {
+"setting": "bathroom; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; whole room with toilet, washbasin and shower for a person who uses a small aid such as a rollator, a helper giving directions; no room to get up from the floor; door opens outwards or slides; length and width alike; room for cupboards, other furniture and equipment comes on top (page 74)"
+},
+"dry_run": false
+},
+"role10890": {
+"extraction_id": 10890,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"x10884": {
+"extraction_id": 10884,
+"retired": true,
+"retired_at": "2026-12-26 22:27",
+"dry_run": false
+},
+"l10690MOB": {
+"link_id": 37188,
+"extraction_id": 10690,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10692MOB": {
+"link_id": 37189,
+"extraction_id": 10692,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10693MOB": {
+"link_id": 37190,
+"extraction_id": 10693,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10694MOB": {
+"link_id": 37191,
+"extraction_id": 10694,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10695MOB": {
+"link_id": 37192,
+"extraction_id": 10695,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d10699d420": {
+"link_id": 36336,
+"extraction_id": 10699,
+"retired": true,
+"dry_run": false
+},
+"l10699d465": {
+"link_id": 37193,
+"extraction_id": 10699,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10718A-REACH": {
+"link_id": 37194,
+"extraction_id": 10718,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"d10720d420": {
+"link_id": 36427,
+"extraction_id": 10720,
+"retired": true,
+"dry_run": false
+},
+"d10721d420": {
+"link_id": 36431,
+"extraction_id": 10721,
+"retired": true,
+"dry_run": false
+},
+"l10721d460": {
+"link_id": 37195,
+"extraction_id": 10721,
+"lens": "icf_code",
+"code": "d460",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BLIND",
+"BRAIN",
+"DEM",
+"LPA",
+"MOB",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10788d420": {
+"link_id": 37196,
+"extraction_id": 10788,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10789d420": {
+"link_id": 37197,
+"extraction_id": 10789,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d10796MOB": {
+"link_id": 36719,
+"extraction_id": 10796,
+"retired": true,
+"dry_run": false
+},
+"d10796d420": {
+"link_id": 36720,
+"extraction_id": 10796,
+"retired": true,
+"dry_run": false
+},
+"l10796MOB": {
+"link_id": 37198,
+"extraction_id": 10796,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10796d420": {
+"link_id": 37199,
+"extraction_id": 10796,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10823d510": {
+"link_id": 37200,
+"extraction_id": 10823,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LMB",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10824d510": {
+"link_id": 37201,
+"extraction_id": 10824,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LMB",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10825d510": {
+"link_id": 37202,
+"extraction_id": 10825,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LMB",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10826d510": {
+"link_id": 37203,
+"extraction_id": 10826,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10827d510": {
+"link_id": 37204,
+"extraction_id": 10827,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10828d510": {
+"link_id": 37205,
+"extraction_id": 10828,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10829d510": {
+"link_id": 37206,
+"extraction_id": 10829,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10852d465": {
+"link_id": 37207,
+"extraction_id": 10852,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10852A-REACH": {
+"link_id": 37208,
+"extraction_id": 10852,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+}
+}

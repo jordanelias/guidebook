@@ -1,0 +1,3419 @@
+{
+"c1": {
+"extraction_id": 10688,
+"ref_id": "REF-01269",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36296,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36297,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "uden hjælpemidler",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c1.en": {
+"translation_id": 6200,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1": {
+"extraction_id": 10689,
+"ref_id": "REF-01269",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36298,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36299,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "numerical",
+"claimed_value": "100",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d1.d450": {
+"link_id": 36300,
+"extraction_id": 10689,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"d1.en": {
+"translation_id": 6201,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c2": {
+"extraction_id": 10690,
+"ref_id": "REF-01269",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36301,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36302,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "der anvender mindre hjælpemidler som rollator",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c2.en": {
+"translation_id": 6202,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d2": {
+"extraction_id": 10691,
+"ref_id": "REF-01269",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36303,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36304,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "numerical",
+"claimed_value": "110",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"d2.MOB": {
+"link_id": 36305,
+"extraction_id": 10691,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d2.d450": {
+"link_id": 36306,
+"extraction_id": 10691,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d2.en": {
+"translation_id": 6203,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d3": {
+"extraction_id": 10692,
+"ref_id": "REF-01269",
+"parameter_id": 6,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36307,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36308,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "være tung at manøvrere",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1479
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d3.d450": {
+"link_id": 36309,
+"extraction_id": 10692,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"d3.en": {
+"translation_id": 6204,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d4": {
+"extraction_id": 10693,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-250",
+"lens": [
+{
+"link_id": 36310,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36311,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "Montering af automatik på en evt. skydedør bør derfor overvejes",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d4.d450": {
+"link_id": 36312,
+"extraction_id": 10693,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"d4.en": {
+"translation_id": 6205,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d4h": {
+"extraction_id": 10694,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-250",
+"lens": [
+{
+"link_id": 36313,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36314,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "den kan være svær at skyde til side",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1480
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d4h.d450": {
+"link_id": 36315,
+"extraction_id": 10694,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"d4h.en": {
+"translation_id": 6206,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c3": {
+"extraction_id": 10695,
+"ref_id": "REF-01269",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36316,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36317,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "assisteret af to eller flere hjælpere",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"c3.en": {
+"translation_id": 6207,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d5": {
+"extraction_id": 10696,
+"ref_id": "REF-01269",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36318,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36319,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"d5.MOB": {
+"link_id": 36320,
+"extraction_id": 10696,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d5.d465": {
+"link_id": 36321,
+"extraction_id": 10696,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d5.A-REACH": {
+"link_id": 36322,
+"extraction_id": 10696,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d5.en": {
+"translation_id": 6208,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d6.1": {
+"extraction_id": 10697,
+"ref_id": "REF-01269",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36323,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36324,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "numerical",
+"claimed_value": "110",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"d6.1.MOB": {
+"link_id": 36325,
+"extraction_id": 10697,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d6.1.d465": {
+"link_id": 36326,
+"extraction_id": 10697,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d6.1.A-REACH": {
+"link_id": 36327,
+"extraction_id": 10697,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d6.1.en": {
+"translation_id": 6209,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d6.2": {
+"extraction_id": 10698,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-387",
+"lens": [
+{
+"link_id": 36328,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36329,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "En asymmetrisk dobbeltdør kan anbefales",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d6.2.MOB": {
+"link_id": 36330,
+"extraction_id": 10698,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d6.2.d465": {
+"link_id": 36331,
+"extraction_id": 10698,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d6.2.A-REACH": {
+"link_id": 36332,
+"extraction_id": 10698,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d6.2.en": {
+"translation_id": 6210,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d7": {
+"extraction_id": 10699,
+"ref_id": "REF-01269",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36333,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36334,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "range",
+"claimed_value": "275 to 300",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d7.MOB": {
+"link_id": 36335,
+"extraction_id": 10699,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d7.d420": {
+"link_id": 36336,
+"extraction_id": 10699,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d7.en": {
+"translation_id": 6211,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d8": {
+"extraction_id": 10700,
+"ref_id": "REF-01269",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36337,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36338,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "numerical",
+"claimed_value": "325",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d8.MOB": {
+"link_id": 36339,
+"extraction_id": 10700,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d8.d465": {
+"link_id": 36340,
+"extraction_id": 10700,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d8.A-REACH": {
+"link_id": 36341,
+"extraction_id": 10700,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d8.en": {
+"translation_id": 6212,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d9": {
+"extraction_id": 10701,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-192",
+"lens": [
+{
+"link_id": 36342,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36343,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "bør være udadgående, så den ikke bliver blokeret i tilfælde af et fald i rummet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d9.d530": {
+"link_id": 36344,
+"extraction_id": 10701,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"d9.A-SELFCARE": {
+"link_id": 36345,
+"extraction_id": 10701,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"d9.en": {
+"translation_id": 6213,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4": {
+"extraction_id": 10702,
+"ref_id": "REF-01269",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36346,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36347,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "Afhængig af de anvendte hjælpemidler",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"c4.en": {
+"translation_id": 6214,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d10": {
+"extraction_id": 10703,
+"ref_id": "REF-01269",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36348,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36349,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "range",
+"claimed_value": "110 to 150",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"d10.MOB": {
+"link_id": 36350,
+"extraction_id": 10703,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d10.d465": {
+"link_id": 36351,
+"extraction_id": 10703,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d10.A-REACH": {
+"link_id": 36352,
+"extraction_id": 10703,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d10.en": {
+"translation_id": 6215,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d11": {
+"extraction_id": 10704,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-406",
+"lens": [
+{
+"link_id": 36353,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36354,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "bør kunne slås mere end 90 grader op",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d11.MOB": {
+"link_id": 36355,
+"extraction_id": 10704,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d11.d465": {
+"link_id": 36356,
+"extraction_id": 10704,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d11.A-REACH": {
+"link_id": 36357,
+"extraction_id": 10704,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"d11.en": {
+"translation_id": 6216,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g1": {
+"extraction_id": 10705,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 36358,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36359,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "gulve mellem rum er gennemgående uden dørtrin",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g1.MOB": {
+"link_id": 36360,
+"extraction_id": 10705,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"g1.d465": {
+"link_id": 36361,
+"extraction_id": 10705,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"g1.A-REACH": {
+"link_id": 36362,
+"extraction_id": 10705,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"g1.d450": {
+"link_id": 36363,
+"extraction_id": 10705,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BRAIN",
+"COM",
+"LPA",
+"MOB",
+"PAIN",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"g1.en": {
+"translation_id": 6217,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g2": {
+"extraction_id": 10706,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 36364,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36365,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "selv den mindste niveauforskel kan være vanskelig at køre henover med lastede hjælpemidler",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1481
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g2.MOB": {
+"link_id": 36366,
+"extraction_id": 10706,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"g2.d465": {
+"link_id": 36367,
+"extraction_id": 10706,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"g2.A-REACH": {
+"link_id": 36368,
+"extraction_id": 10706,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"g2.en": {
+"translation_id": 6218,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g3": {
+"extraction_id": 10707,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-137",
+"lens": [
+{
+"link_id": 36369,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36370,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "Fuger mellem fliser bør være smalle og i niveau med flisernes overside",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g3.MOB": {
+"link_id": 36371,
+"extraction_id": 10707,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"g3.d465": {
+"link_id": 36372,
+"extraction_id": 10707,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"g3.A-REACH": {
+"link_id": 36373,
+"extraction_id": 10707,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"g3.en": {
+"translation_id": 6219,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w1": {
+"extraction_id": 10708,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-270",
+"lens": [
+{
+"link_id": 36374,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36375,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "så de kan bære et belastet toilet og håndvask samt have eventuelle støttegreb monteret",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w1.d530": {
+"link_id": 36376,
+"extraction_id": 10708,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"w1.A-SELFCARE": {
+"link_id": 36377,
+"extraction_id": 10708,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"w1.d510": {
+"link_id": 36378,
+"extraction_id": 10708,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"w1.en": {
+"translation_id": 6220,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w2": {
+"extraction_id": 10709,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-474",
+"lens": [
+{
+"link_id": 36379,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36380,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "der er tilstrækkelig fri højde i rummet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w2.MOB": {
+"link_id": 36381,
+"extraction_id": 10709,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"w2.d420": {
+"link_id": 36382,
+"extraction_id": 10709,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"w2.en": {
+"translation_id": 6221,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l1.1": {
+"extraction_id": 10710,
+"ref_id": "REF-01269",
+"parameter_id": 55,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36383,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36384,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "numerical",
+"claimed_value": "70",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l1.1.d530": {
+"link_id": 36385,
+"extraction_id": 10710,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l1.1.A-SELFCARE": {
+"link_id": 36386,
+"extraction_id": 10710,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l1.1.en": {
+"translation_id": 6222,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l1.2": {
+"extraction_id": 10711,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-405",
+"lens": [
+{
+"link_id": 36387,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36388,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "toilettet bør være med skjult cisterne, så tilstrækkelig siddedybde kan opnås",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l1.2.d530": {
+"link_id": 36389,
+"extraction_id": 10711,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l1.2.A-SELFCARE": {
+"link_id": 36390,
+"extraction_id": 10711,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l1.2.en": {
+"translation_id": 6223,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l2": {
+"extraction_id": 10712,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-432",
+"lens": [
+{
+"link_id": 36391,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36392,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "bør være af kraftigt materiale og måle ca. 45 cm i bredden og ca. 50 cm i dybden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l2.d530": {
+"link_id": 36393,
+"extraction_id": 10712,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l2.A-SELFCARE": {
+"link_id": 36394,
+"extraction_id": 10712,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l2.en": {
+"translation_id": 6224,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l3": {
+"extraction_id": 10713,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-609",
+"lens": [
+{
+"link_id": 36395,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36396,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "skønnes det at skulle kunne klare en belastning på mindst 375 kg (faldvægt)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l3.d530": {
+"link_id": 36397,
+"extraction_id": 10713,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l3.A-SELFCARE": {
+"link_id": 36398,
+"extraction_id": 10713,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l3.en": {
+"translation_id": 6225,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l4": {
+"extraction_id": 10714,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-292",
+"lens": [
+{
+"link_id": 36399,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36400,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "Et gulvstående toilet er derfor at foretrække",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l4.d530": {
+"link_id": 36401,
+"extraction_id": 10714,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l4.A-SELFCARE": {
+"link_id": 36402,
+"extraction_id": 10714,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l4.en": {
+"translation_id": 6226,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l5": {
+"extraction_id": 10715,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-307",
+"lens": [
+{
+"link_id": 36403,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36404,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "kan et flytbart støtteben evt. monteres under kummens forreste del",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l5.d530": {
+"link_id": 36405,
+"extraction_id": 10715,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l5.A-SELFCARE": {
+"link_id": 36406,
+"extraction_id": 10715,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l5.en": {
+"translation_id": 6227,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l6": {
+"extraction_id": 10716,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-609",
+"lens": [
+{
+"link_id": 36407,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36408,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "kan et ståltoilet overvejes, da det er mere robust",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"l6.d530": {
+"link_id": 36409,
+"extraction_id": 10716,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l6.A-SELFCARE": {
+"link_id": 36410,
+"extraction_id": 10716,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l6.en": {
+"translation_id": 6228,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l7": {
+"extraction_id": 10717,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-610",
+"lens": [
+{
+"link_id": 36411,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36412,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "forkanten skønnes, ifølge amerikanske vejledninger, at skulle kunne klare en belastning på ca. 135 kg",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l7.d510": {
+"link_id": 36413,
+"extraction_id": 10717,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l7.A-SELFCARE": {
+"link_id": 36414,
+"extraction_id": 10717,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l7.en": {
+"translation_id": 6229,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l8": {
+"extraction_id": 10718,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-610",
+"lens": [
+{
+"link_id": 36415,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36416,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "kan hensigtsmæssigt være med konkav udformning fortil, så det er lettere at nå vandhanen m.m.",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"l8.d510": {
+"link_id": 36417,
+"extraction_id": 10718,
+"lens": "icf_code",
+"code": "d510",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l8.A-SELFCARE": {
+"link_id": 36418,
+"extraction_id": 10718,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LMB",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"dry_run": false
+},
+"l8.en": {
+"translation_id": 6230,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l9": {
+"extraction_id": 10719,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-611",
+"lens": [
+{
+"link_id": 36419,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36420,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "bør der vælges gulvbrædder af en vis tykkelse",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l9.MOB": {
+"link_id": 36421,
+"extraction_id": 10719,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l9.d465": {
+"link_id": 36422,
+"extraction_id": 10719,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l9.A-REACH": {
+"link_id": 36423,
+"extraction_id": 10719,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l9.en": {
+"translation_id": 6231,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l10.1": {
+"extraction_id": 10720,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-611",
+"lens": [
+{
+"link_id": 36424,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36425,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "gulvet kan ikke bære vægten af både den svært overvægtige person og hjælpemidlet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1482
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"l10.1.MOB": {
+"link_id": 36426,
+"extraction_id": 10720,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10.1.d420": {
+"link_id": 36427,
+"extraction_id": 10720,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10.1.en": {
+"translation_id": 6232,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l10.2": {
+"extraction_id": 10721,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 36428,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36429,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "elevatoren kan ikke laste vægten",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1483
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l10.2.MOB": {
+"link_id": 36430,
+"extraction_id": 10721,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10.2.d420": {
+"link_id": 36431,
+"extraction_id": 10721,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10.2.en": {
+"translation_id": 6233,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l10.3": {
+"extraction_id": 10722,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-474",
+"lens": [
+{
+"link_id": 36432,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36433,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "kan ikke altid klare opsætningen af en loftlift",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1484
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"l10.3.MOB": {
+"link_id": 36434,
+"extraction_id": 10722,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10.3.d420": {
+"link_id": 36435,
+"extraction_id": 10722,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l10.3.en": {
+"translation_id": 6234,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l11": {
+"extraction_id": 10723,
+"ref_id": "REF-01269",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36436,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36437,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "Er pladsen trang, skal møbler og hjælpemidler ofte flyttes på",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1485
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"l11.MOB": {
+"link_id": 36438,
+"extraction_id": 10723,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l11.d420": {
+"link_id": 36439,
+"extraction_id": 10723,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l11.en": {
+"translation_id": 6235,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l12": {
+"extraction_id": 10724,
+"ref_id": "REF-01269",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36440,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36441,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "borgeren bliver begrænset i sine aktiviteter",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1486
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"l12.MOB": {
+"link_id": 36442,
+"extraction_id": 10724,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l12.d420": {
+"link_id": 36443,
+"extraction_id": 10724,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l12.en": {
+"translation_id": 6236,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l14": {
+"extraction_id": 10725,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-613",
+"lens": [
+{
+"link_id": 36444,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36445,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "er det nødvendigt at indregne opbevaring til hjælpemidler, som anvendes dagligt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l14.MOB": {
+"link_id": 36446,
+"extraction_id": 10725,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l14.d420": {
+"link_id": 36447,
+"extraction_id": 10725,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l14.en": {
+"translation_id": 6237,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l15": {
+"extraction_id": 10726,
+"ref_id": "REF-01269",
+"parameter_id": null,
+"provision_term_id": "TERM-474",
+"lens": [
+{
+"link_id": 36448,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 36449,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "qualitative",
+"claimed_value": "er det mindst pladskrævende og mindst belastende for både brugeren og personalet at anvende loftlift",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"l15.MOB": {
+"link_id": 36450,
+"extraction_id": 10726,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l15.d420": {
+"link_id": 36451,
+"extraction_id": 10726,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l15.en": {
+"translation_id": 6238,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1.on.c1": {
+"relation_id": 1487,
+"from_extraction_id": 10689,
+"relation": "condition_on",
+"dry_run": false
+},
+"d2.on.c2": {
+"relation_id": 1488,
+"from_extraction_id": 10691,
+"relation": "condition_on",
+"dry_run": false
+},
+"d5.on.c3": {
+"relation_id": 1489,
+"from_extraction_id": 10696,
+"relation": "condition_on",
+"dry_run": false
+},
+"d6.1.on.c3": {
+"relation_id": 1490,
+"from_extraction_id": 10697,
+"relation": "condition_on",
+"dry_run": false
+},
+"d6.2.on.c3": {
+"relation_id": 1491,
+"from_extraction_id": 10698,
+"relation": "condition_on",
+"dry_run": false
+},
+"d10.on.c4": {
+"relation_id": 1492,
+"from_extraction_id": 10703,
+"relation": "condition_on",
+"dry_run": false
+},
+"l13": {
+"extraction_id": 10895,
+"ref_id": "REF-01269",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 37181,
+"lens": "identity_code",
+"code": "BAR"
+},
+{
+"link_id": 37182,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR"
+],
+"claim_type": "numerical",
+"claimed_value": "100",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+1500
+],
+"siblings_for_this_subject": 74,
+"dry_run": false
+},
+"l13.MOB": {
+"link_id": 37183,
+"extraction_id": 10895,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l13.d420": {
+"link_id": 37184,
+"extraction_id": 10895,
+"lens": "icf_code",
+"code": "d420",
+"basis": "context",
+"connection_ref_id": "REF-01269",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BAR",
+"MOB"
+],
+"dry_run": false
+},
+"l13.en": {
+"translation_id": 6407,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

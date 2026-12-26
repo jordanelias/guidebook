@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-34-reading",
+ "artifact": "sessions/session_2026-12-26-research-run-34-reading.md",
+ "doctrine_sha": "e592597",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-34-reading.md",
+   "reason": "The record covers one reading run: a Danish guide with tests of the room very heavy people need (118 pages) and a guide by local branches of the Danish disabled people's organisations (21 pages) read whole and judged, the answers on ramp slope, turning space and door width worked out again once, every row read by another instance, one independent critic (adversarial pass 63), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The queue's first source, REF-00980, was not read: its publisher refused the request and two indexes list no open copy. The Internet Archive was not searched, because the session's permission check denied the request."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "No search was made, though the queue names searches in Danish on ways and stairs; earlier reading runs were understood the same way."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Row 10317, of run 32, stays preliminary: the decree it quotes has not been read whole for that slope."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The bulk rows of run 32's repair migration that tie figures to answers were read by neither the critic nor the adjudicator."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Two cells were changed by hand on the scratch copy, because no verb writes them; both are logged."
+  }
+ ],
+ "bias_direction": "The tests were made for the working conditions of staff in hospitals and home care: three tall men and no woman, and people who really cannot stand did not take part. What fat people themselves say of buildings was not found or looked for.",
+ "independent_reviewer_counterclaim": "The strongest objection was that the turning space shown for body size comes from a study that did not measure it, while the only test with very heavy people needed far more and is kept out as unreviewed. The rules keep it out; the question beside the answer now says what that test found.",
+ "verdict": "DEVIATION-LOGGED"
+}

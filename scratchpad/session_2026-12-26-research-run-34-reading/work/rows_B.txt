@@ -1,0 +1,616 @@
+@v1 58 Driving_a_wheelchair_or_commode_chair
+Q Pladskravet for fri passagebredde med kørestol/badebækkenstol er mindst 110 cm med en hjælper og 150 cm ved kørsel med to hjælpere.
+C {vk}; straight ahead in a room or corridor, wheelchair or commode chair pushed by helpers; page 87 says the same for bathrooms
+R {sb}
+S P4 n § 110 § cm § >= § § one helper
+S P4 n § 150 § cm § >= § § two helpers
+{B}
+{W}
+E The space requirement for free passage width with a wheelchair/commode chair is at least 110 cm with one helper and 150 cm when driven with two helpers.
+
+@cv2 58 Turning_a_wheelchair_or_commode_chair
+Q med kørestol/badebækkenstol og to hjælpere
+C {vk}; wheelchair or commode chair of a very heavy person turned by two helpers
+R {cd}
+S P5 q § og to hjælpere
+{B}
+E with a wheelchair/commode chair and two helpers
+
+@v2 58 Turning_a_wheelchair_or_commode_chair
+Q Pladskrav for vending med kørestol/badebækkenstol og to hjælpere kræver 250 cm x 250 cm, svarende til 6,3 m2.
+C {vk}; wheelchair or commode chair turned by two helpers; a square, side length; page 87 says the same for bathrooms
+R {sb}
+S P5 n § 250 § cm § >=
+{B}
+{W}
+K cv2 § named
+E The space requirement for turning with a wheelchair/commode chair and two helpers is 250 cm x 250 cm, corresponding to 6.3 m2.
+
+@v3 58 Commode_chair_that_can_be_raised
+Q Pladskrav for fri passagebredde med elevérbar badebækkenstol og to hjælpere er 150 cm.
+C {vk}; straight ahead with a commode chair that can be raised, tilted, and two helpers; page 87 says the same for bathrooms, a transfer chair included
+R {sb}
+S P4 n § 150 § cm § >=
+{B}
+{W}
+E The space requirement for free passage width with a commode chair that can be raised and two helpers is 150 cm.
+
+@cv4 59 Commode_chair_that_can_be_raised
+Q med elevérbar badebækkenstol og to hjælpere
+C {vk}; commode chair that can be raised, turned by two helpers
+R {cd}
+S P5 q § med elevérbar badebækkenstol og to hjælpere
+{B}
+E with a commode chair that can be raised and two helpers
+
+@v4 59 Commode_chair_that_can_be_raised
+Q Pladskrav for vending med elevérbar badebækkenstol og to hjælpere er 250 x 250 cm.
+C {vk}; commode chair that can be raised, turned by two helpers; a square, side length; page 88 says the same for bathrooms
+R {sb}
+S P5 n § 250 § cm § >=
+{B}
+{W}
+K cv4 § named
+E The space requirement for turning with a commode chair that can be raised and two helpers is 250 x 250 cm.
+
+@v5 59 Shower_trolley
+Q Pladskrav for fri passage med bruseleje, når der går to hjælpere i hver ende af bruselejet, er 150 cm.
+C {vk}; straight ahead with a shower trolley and two helpers at each end; page 88 says the same for bathrooms
+R {sm}
+S P4 n § 150 § cm § >=
+{B}
+{T}
+E The space requirement for free passage with a shower trolley, when two helpers walk at each end of the trolley, is 150 cm.
+
+@v6 59 Shower_trolley
+Q Pladskrav for vending med bruseleje og fire hjælpere er 325 x 325 cm.
+C {vk}; turning a shower trolley with four helpers, one at each end and one on each side; a square, side length; page 88 says the same for bathrooms
+R {sm}
+S P48 n § 325 § cm § >=
+{B}
+{T}
+E The space requirement for turning with a shower trolley and four helpers is 325 x 325 cm.
+
+@v7 60 Bed
+Q Pladskrav for passagebredde for kørsel lige ud med seng med to hjælpere er 150 cm.
+C {vk}; straight ahead with a bed and two helpers
+R {sm}
+S P4 n § 150 § cm § >=
+{B}
+{T}
+E The space requirement for passage width for driving straight ahead with a bed with two helpers is 150 cm.
+
+@v8 60 Bed
+Q Vending med seng og to hjælpere er 325 x 325 cm.
+C {vk}; turning a bed with two helpers; a square, side length
+R {sm}
+S P48 n § 325 § cm § >=
+{B}
+{T}
+E Turning with a bed and two helpers is 325 x 325 cm.
+
+@v9 23 Table_of_least_free_width_straight_ahead,_loaded_aids
+Q Den svært overvægtige person (ingen hjælpemidler) 0 100 cm
+C {vk}; least free width straight ahead in rooms and corridors, person who walks without an aid; the table on page 21 gives the same for passing
+R {f0}
+S P4 n § 100 § cm § >=
+{B}
+{K}
+E The severely overweight person (no aids) 0 100 cm
+
+@v9b 23 Table_of_least_free_width_straight_ahead,_loaded_aids
+Q Rollator 0 110 cm
+C {vk}; least free width straight ahead in rooms and corridors, person who walks with a rollator; the table on page 21 gives the same for passing
+R f § mp § self § - § sw § wr
+S P4 n § 110 § cm § >=
+{B}
+{R}
+E Rollator 0 110 cm
+
+@v10 23 Table_of_least_free_width_straight_ahead,_loaded_aids
+Q Mobil personløfter – selvkørende 2 150 cm|110 cm 110 cm 5.26
+C {vk}; least free width straight ahead in rooms and corridors with a person hanging in the hoist and two helpers
+R {fm}
+S P4 n § 150 § cm § >= § § hoist on wheels driven by a motor
+S P4 n § 110 § cm § >= § § ceiling hoist with two motors and a wide bar with four points
+{B}
+{T}
+E Mobile hoist – self-propelled 2 150 cm 150 cm 5.25 Ceiling hoist with two motors and wide 4-point bar 2 110 cm 110 cm 5.26
+
+@cv11 19 Table_of_room_to_turn,_loaded_aids
+Q Manuel kørestol – tiltet Ved egen kraft
+C {vk}; manual wheelchair, tilted, driven by the person in it
+R {cd}
+S P5 q § Ved egen kraft
+{B}
+E Manual wheelchair – tilted, under the person's own power
+
+@v11 19 Table_of_room_to_turn,_loaded_aids
+Q Manuel kørestol – tiltet Ved egen kraft 175 x 175 cm
+C {vk}; tilted manual wheelchair turned by the person in it; a square, side length
+R {fb}
+S P5 n § 175 § cm § =
+{B}
+{W}
+K cv11 § named
+E Manual wheelchair – tilted, under the person's own power 175 x 175 cm
+
+@v12 19 Table_of_room_to_turn,_loaded_aids
+Q Badebækkenstol – lodret eller tiltet 2 225 x 225 cm
+C {vk}; commode chair, upright or tilted, turned by two helpers; a square, side length; the chapters on the bedroom and the bathroom ask for 250 by 250 cm for a wheelchair or commode chair
+R {fb}
+S P5 n § 225 § cm § =
+{B}
+{W}
+E Commode chair – upright or tilted 2 225 x 225 cm
+
+@v13 20 Table_of_room_to_turn,_loaded_aids
+Q Loftlift med to motorer og bredt 4-punkts åg 2 200 x 200 cm 5.06 Mobil personløfter – selvkørende 2 275 x 275 cm
+C {vk}; turning a person in a hoist, with two helpers; a square, side length
+R {fm}
+S P48 n § 200 § cm § = § § ceiling hoist with two motors and a wide bar with four points
+S P48 n § 275 § cm § = § § hoist on wheels driven by a motor
+{B}
+{T}
+E Ceiling hoist with two motors and wide 4-point bar 2 200 x 200 cm 5.06 Mobile hoist – self-propelled 2 275 x 275 cm
+
+@v14 20 Table_of_room_to_turn,_loaded_aids
+Q Rollator Ved egen kraft 150 x 150 cm 5.08 Rollator 1 175 x 175 cm
+C {vk}; turning with a rollator; a square, side length
+R f § mp § self § - § sw § wr
+S P48 n § 150 § cm § = § § person who manages alone
+S P48 n § 175 § cm § = § § with one helper
+{B}
+{R}
+E Rollator under the person's own power 150 x 150 cm 5.08 Rollator 1 175 x 175 cm
+
+@v15 20 Table_of_room_to_turn,_loaded_aids
+Q Transferstol – ret op 2 250 x 250 cm
+C {vk}; transfer chair, upright, turned by two helpers; a square, side length
+R {fb}
+S P5 n § 250 § cm § =
+{B}
+{W}
+E Transfer chair – upright 2 250 x 250 cm
+
+@v16 16 Table_of_room_to_turn,_empty_aids
+Q Pladsbehov ved manøvrering med tomme hjælpemidler|125 x 125 cm 4.06
+C {vk}; room to move an empty aid about, nobody in it, one or two helpers; length and width alike
+R {fm}
+S P48 n § 275 § cm § = § § shower trolley
+S P48 n § 200 § cm § = § § manual wheelchair, commode chair or shower stool
+S P48 n § 125 § cm § = § § ceiling hoist
+{B}
+{T}
+E Space needed for manoeuvring with empty aids. Aid, number of helpers, dimensions of area (w x d), illustration. Commode chair – upright 1 200 x 200 cm 4.01 Shower bench 2 200 x 200 cm 4.02 Shower trolley 2 275 x 275 cm 4.03 Commode chair that can be raised – upright 2 200 x 200 cm 4.04 Manual wheelchair – upright 1 200 x 200 cm 4.05 Ceiling hoist with two motors and wide 4-point bar 1 125 x 125 cm 4.06
+
+@v17 17 Table_of_room_to_turn,_empty_aids
+Q Mobil personløfter – manuel 1 225 x 225 cm|325 x 325 cm 4.11
+C {vk}; room to move an empty aid about, nobody in it, one or two helpers; length and width alike
+R {fm}
+S P48 n § 225 § cm § = § § hoist on wheels, moved by hand or by a motor
+S P48 n § 325 § cm § = § § bed
+{B}
+{T}
+E Mobile hoist – manual 1 225 x 225 cm 4.07 Mobile hoist – self-propelled 1 225 x 225 cm 4.08 Mobile standing hoist 1 200 x 200 cm 4.09 Rollator 1 150 x 150 cm 4.10 Bed (hospital and home care) – applies also with an electric turning sheet fitted 2 325 x 325 cm 4.11
+
+@b1 41 Bedroom,_no_room_to_get_up_from_the_floor
+Q Mindstekrav til areal: 350 x 325 cm, svarende til 11,5 m2.
+C {vo}; bedroom of a person who manages alone; passage from door to bed and chair, room at bed and chair; more is needed to get up from the floor after a fall
+R {t}
+S P84 n § 350 § cm § >= § § by 325 cm
+S P86 n § 325 § cm § >= § § by 350 cm
+{B}
+{K}
+E Minimum requirement for area: 350 x 325 cm, corresponding to 11.5 m2.
+
+@b2 42 Bedroom,_no_room_to_get_up_from_the_floor
+Q Mindstekrav til areal: 350 x 425 cm, svarende til 15 m2.
+C {vo}; bedroom of a person who manages with a rollator or like small aid and a helper who only gives directions; more is needed to get up from the floor with a lifting cushion
+R {tr}
+S P84 n § 425 § cm § >= § § by 350 cm
+S P86 n § 350 § cm § >= § § by 425 cm
+{B}
+{R}
+E Minimum requirement for area: 350 x 425 cm, corresponding to 15 m2.
+
+@b3 43 Bedroom,_with_room_to_get_up_from_the_floor
+Q Mindstekrav til areal: 375 x 350 cm, svarende til ca. 13 m2.
+C {vo}; bedroom of a person who manages alone, with room to get up from the floor after a fall
+R {t}
+S P84 n § 375 § cm § >= § § by 350 cm
+S P86 n § 350 § cm § >= § § by 375 cm
+{B}
+{K}
+E Minimum requirement for area: 375 x 350 cm, corresponding to about 13 m2.
+
+@b4 44 Bedroom,_with_room_to_get_up_from_the_floor
+Q Mindstekrav til areal: 400 x 475 cm, svarende til ca. 19 m2.
+C {vo}; bedroom of a person who manages with a small aid such as a rollator, with room to be raised from the floor by an inflatable cushion; 425 by 350 cm do where a chair is enough to get up by
+R {tr}
+S P84 n § 475 § cm § >= § § by 400 cm
+S P86 n § 400 § cm § >= § § by 475 cm
+{B}
+{R}
+E Minimum requirement for area: 400 x 475 cm, corresponding to about 19 m2.
+
+@b5 49 Bedroom,_person_who_needs_physical_help
+Q Mindstekrav til areal: 675 x 425 cm, svarende til 28,5 m2.
+C {vo}; bedroom of a person helped with a standing hoist or a hoist on wheels moved by hand; care in bed, transfer to a chair and from bed to bed over the side; no room to get up from the floor
+R {tm}
+S P84 n § 675 § cm § >= § § by 425 cm
+S P86 n § 425 § cm § >= § § by 675 cm
+{B}
+{T}
+E Minimum requirement for area: 675 x 425 cm, corresponding to 28.5 m2.
+
+@b6 50 Bedroom,_person_who_needs_physical_help
+Q Mindstekrav til areal: 525 x 500 cm, svarende til ca. 26 m2.
+C {vo}; bedroom of a person helped with a hoist on wheels driven by a motor; care in bed and transfer to a chair; no room to move from bed to bed (650 by 500 cm) or to get up from the floor
+R {tm}
+S P84 n § 525 § cm § >= § § by 500 cm
+S P86 n § 500 § cm § >= § § by 525 cm
+{B}
+{T}
+E Minimum requirement for area: 525 x 500 cm, corresponding to about 26 m2.
+
+@b7 51 Bedroom,_person_who_needs_physical_help
+Q Mindstekrav til areal: 530 x 425 cm, svarende til ca. 22,5 m2. Hvis der bruges en elevérbar badebækkenstol, er mindstekravet til areal 560 x 425 cm, svarende til ca. 24 m2.
+C {vo}; bedroom of a person helped with a ceiling hoist; care in bed and transfer to a chair; no room to move from bed to bed or to get up from the floor
+R {tm}
+S P84 n § 530 § cm § >= § § by 425 cm
+S P84 n § 560 § cm § >= § § by 425 cm, with a commode chair that can be raised
+S P86 n § 425 § cm § >= § § by 530 or 560 cm
+{B}
+{T}
+E Minimum requirement for area: 530 x 425 cm, corresponding to about 22.5 m2. If a commode chair that can be raised is used, the minimum requirement for area is 560 x 425 cm, corresponding to about 24 m2.
+
+@b8 54 Bedroom,_with_room_to_get_up_from_the_floor
+Q Mindstekrav til areal: 700 x 425 cm, svarende til 30 m2.
+C {vo}; bedroom of a person helped with a hoist on wheels moved by hand, with room to move from bed to bed and to be lifted from the floor
+R {tm}
+S P84 n § 700 § cm § >= § § by 425 cm
+S P86 n § 425 § cm § >= § § by 700 cm
+{B}
+{T}
+E Minimum requirement for area: 700 x 425 cm, corresponding to 30 m2.
+
+@b9 54 Bedroom,_with_room_to_get_up_from_the_floor
+Q Hvis der skal kunne anvendes en mobil personløfter, manuel, til at hjælpe personen op fra gulvet|samt svært flytbart inventar.
+C {vo}; free floor between walls, cupboards and heavy furniture to lift a person from the floor with a hoist on wheels moved by hand
+R {tm}
+S P48 n § 500 § cm § >=
+{B}
+{T}
+E If a mobile hoist, manual, is to be usable to help the person up from the floor, it must be possible to provide at least 500 cm of free space between fixed boundaries such as walls and cupboards and furniture that is hard to move.
+
+@b10 55 Bedroom,_with_room_to_get_up_from_the_floor
+Q Mindstekrav til areal: 650 x 500 cm, svarende til 32,5 m2.
+C {vo}; bedroom of a person helped with a hoist on wheels driven by a motor, with room to move from bed to bed and to be lifted from the floor; page 52 asks the same without the lift from the floor
+R {tm}
+S P84 n § 650 § cm § >= § § by 500 cm
+S P86 n § 500 § cm § >= § § by 650 cm
+{B}
+{T}
+E Minimum requirement for area: 650 x 500 cm, corresponding to 32.5 m2.
+
+@b11 55 Bedroom,_with_room_to_get_up_from_the_floor
+Q Skal det være muligt at hjælpe personen op fra gulvet med en selvkørende personløfter og fire hjælpere, skal der være mindst 300 cm fri plads mellem seng og væg eller andet fast inventar.
+C {vo}; free floor between bed and wall or other fixed thing, to lift a person from the floor with a hoist on wheels driven by a motor and four helpers; page 56 asks the same with a ceiling hoist
+R {tm}
+S P48 n § 300 § cm § >=
+{B}
+{T}
+E If it is to be possible to help the person up from the floor with a self-propelled hoist and four helpers, there must be at least 300 cm of free space between bed and wall or other fixed furniture.
+
+@b12 56 Bedroom,_with_room_to_get_up_from_the_floor
+Q Mindstekrav til areal: 550 x 425 cm, svarende til 23,5 m2.
+C {vo}; bedroom of a person helped with a ceiling hoist, with room to move from bed to bed and to be lifted from the floor; page 53 asks the same without the lift from the floor
+R {tm}
+S P84 n § 550 § cm § >= § § by 425 cm
+S P86 n § 425 § cm § >= § § by 550 cm
+{B}
+{T}
+E Minimum requirement for area: 550 x 425 cm, corresponding to 23.5 m2.
+
+@b13 57 Bedroom,_person_who_stays_in_bed
+Q Mindstekrav til areal: 425 x 325 cm, svarende til 14 m2.
+C {vo}; room of a person who is cared for in bed and does not leave it; the bed can be driven in and out
+R {tm}
+S P84 n § 425 § cm § >= § § by 325 cm
+S P86 n § 325 § cm § >= § § by 425 cm
+{B}
+{T}
+E Minimum requirement for area: 425 x 325 cm, corresponding to 14 m2.
+
+@x1 45 Room_at_the_bed
+Q For den fuldstændig selvhjulpne bariatriske person er det nødvendigt, at der er 100 cm|et areal på 350 x 225 cm.
+C {vo}; person who manages alone
+R {t}
+S P48 n § 100 § cm § >= § § free floor on the open sides of the bed
+S P48 n § 350 § cm § >= § § the whole area, bed included, by 225 cm
+{Bn}
+{K}
+E For the entirely self-reliant bariatric person it is necessary that there is 100 cm of free area on the free sides of the bed, to secure room to manoeuvre and pass at the bed. This requires an area of 350 x 225 cm.
+
+@x2 45 Room_at_the_bed
+Q For den selvhjulpne bariatriske person, der anvender rollator|et areal på 350 x 275 cm.
+C {vo}; person who walks with a rollator and may need directions from a helper
+R {tr}
+S P48 n § 150 § cm § >= § § free floor on the open side of the bed
+S P48 n § 100 § cm § >= § § passage at the end of the bed
+S P48 n § 350 § cm § >= § § the whole area, bed included, by 275 cm
+{Bn}
+{R}
+E For the self-reliant bariatric person who uses a rollator, and who may need verbal directions from a helper, it is necessary that there is 150 cm of manoeuvring area on the free side of the bed and 100 cm of passage area at the end of the bed. This requires an area of 350 x 275 cm.
+
+@x3 46 From_bed_to_chair
+Q Der skal være mulighed for 100 x 250 cm friareal på siden af sengen|et areal på 250 x 325 cm.
+C {vo}; person who moves alone from bed to chair
+R {t}
+S P48 n § 100 § cm § >= § § free floor beside the bed, along 250 cm of it
+S P48 n § 100 § cm § >= § § free floor in front of the chair, length and width alike
+S P48 n § 325 § cm § >= § § the whole area with the chair right beside the bed, by 250 cm
+{B}
+L - d420 - § c § forflytte sig § The person moves from bed to chair without help § REF-01269
+E There must be the possibility of 100 x 250 cm of free area at the side of the bed, and there must be 100 x 100 cm of free area in front of the chair, so that it is possible to turn round and sit down in the chair. If the chair is placed immediately beside the bed, this requires an area of 250 x 325 cm.
+
+@x4 46 From_bed_to_chair_with_a_rollator
+Q Manøvrearealet til denne funktion ved siden af sengen er 150 cm.|250 x 435 cm.
+C {vo}; person who gets up from the bed with a rollator, a helper giving directions; the tables on page 26 have 425 cm for the longer side
+R {tr}
+S P48 n § 150 § cm § >= § § free floor beside the bed
+S P48 n § 435 § cm § >= § § the whole area with the chair right beside the bed, by 250 cm
+{B}
+{R}
+E The manoeuvring area for this function beside the bed is 150 cm. If the chair is placed immediately beside the bed, the minimum requirement for the area is 250 x 435 cm.
+
+@x5 47 Room_at_a_chair
+Q Skal den fuldstændig selvhjulpne bariatriske person kunne komme hen til stolen|Mindstekrav til areal: 200 x 100 cm.
+C {vo}; person who manages alone; length
+R {t}
+S P48 n § 100 § cm § >= § § free floor in front of the chair, length and width alike
+S P48 n § 200 § cm § >= § § chair and floor in front of it, by 100 cm
+{Bn}
+{K}
+E If the entirely self-reliant bariatric person is to be able to come up to the chair, turn round and sit down in it, the minimum requirement for the area is 100 x 100 cm in front of the chair. A bariatric person who sits leaning back in a chair takes up an area of 100 x 150 cm. Minimum requirement for area: 200 x 100 cm.
+
+@x6 47 Room_at_a_chair_with_a_rollator
+Q En bariatrisk person, som skal rejse sig fra en stol|Mindstekrav til areal: 245 x 150 cm.
+C {vo}; person who gets up from a chair and takes hold of a rollator
+R {tr}
+S P48 n § 150 § cm § >= § § free floor in front of the chair, length and width alike
+S P48 n § 245 § cm § >= § § from the wall, chair and free floor together, by 150 cm; by 235 cm where a helper stands beside the chair
+L BAR - A-SIZE § n § bariatrisk person
+{R}
+E A bariatric person who is to get up from a chair requires a manoeuvring area in front of the chair of 150 x 150 cm when the person gets up and takes hold of the rollator. In all, including chair and manoeuvring area for the rollator, 245 cm from the wall is required. Minimum requirement for area: 245 x 150 cm.
+
+@x7 48 Up_from_the_floor
+Q Personen ligger på ryggen og vender sig om på siden|Mindstekrav til areal: 200 x 150 cm.
+C {vo}; person who gets up from the floor alone after a fall; by 150 cm
+R {t}
+S P48 n § 200 § cm § >=
+{B}
+L - d410 - § c § Op fra gulv § It is the room to get up from the floor after a fall § REF-01269
+E The person lies on the back and turns onto the side and then onto the stomach. From there up onto hands and knees. Minimum requirement for area: 200 x 150 cm.
+
+@x8 48 Up_from_the_floor
+Q To hjælpere henter en stol|Mindstekrav til areal: 275 x 250 cm.
+C {vo}; person who gets up from the floor by a chair, two helpers giving directions, and is handed a rollator; by 250 cm; page 80 says the same for a bathroom
+R {tr}
+S P48 n § 275 § cm § >=
+{B}
+L MOB d410 - § c § Op fra gulv § It is the room to get up from the floor after a fall § REF-01269
+E Two helpers fetch a chair and then guide the person up from the floor. The person turns onto the side and then onto the stomach. From there up onto hands and knees. Gets up by pushing off from the chair, comes to stand and is handed the rollator. Minimum requirement for area: 275 x 250 cm.
+
+@x9 48 Up_from_the_floor
+Q Personen er faldet på gulvet, kan ikke selv rejse sig igen|Mindstekrav til areal: 400 x 350 cm.
+C {vo}; person raised from the floor by an inflatable cushion, three helpers; by 350 cm; page 81 says the same for a bathroom
+R {tm}
+S P48 n § 400 § cm § >=
+{B}
+{T}
+E The person has fallen on the floor, cannot get up again unaided and must be helped up with an inflatable lifting cushion. Minimum requirement for area: 400 x 350 cm.
+
+@x10 60 Care_at_the_bed
+Q Det skal være muligt at komme til fra begge sider af sengen|Mindstekrav til areal: 425 x 325 cm.
+C {vo}; personal care and transfers without large aids at a bed, two to four helpers
+R {tm}
+S P48 n § 100 § cm § >= § § free floor to work on at three sides of the bed, with a passage at its foot
+S P48 n § 425 § cm § >= § § the whole area, bed included, by 325 cm; page 62 asks the same to turn a person with a ceiling hoist
+{B}
+{T}
+E It must be possible to get to both sides of the bed and to the head end, and to pass the bed at its foot. There must therefore be the possibility of 100 cm of working area on three sides of the bed and passage area at the foot of the bed. Minimum requirement for area: 425 x 325 cm.
+
+@x11 61 Turning_a_person_in_bed
+Q Der skal være passageareal for fodenden af sengen samt arbejdsareal på hver side af sengen til hjælperne. Mindstekrav til areal: 325 x 340 cm.
+C {vo}; turning a person in bed with a powered turning sheet, one or two helpers; by 325 cm
+R {tm}
+S P48 n § 340 § cm § >=
+{B}
+{T}
+E There must be passage area at the foot of the bed and working area on each side of the bed for the helpers. Minimum requirement for area: 325 x 340 cm.
+
+@x12 61 Turning_a_person_in_bed
+Q Der skal være arbejdsplads ved begge sider af sengen og ved hovedgærdet samt mulighed for passage ved fodenden af sengen. Mindstekrav til areal: 425 x 460 cm.
+C {vo}; turning a person in bed with a hoist on wheels, three helpers; by 425 cm
+R {tm}
+S P48 n § 460 § cm § >=
+{B}
+{T}
+E There must be room to work at both sides of the bed and at the head end, and the possibility of passage at the foot of the bed. Minimum requirement for area: 425 x 460 cm.
+
+@x13 62 From_bed_to_wheelchair_with_a_sliding_board
+Q Ved den side af sengen, hvor forflytningen foregår, er der 250 cm|Mindstekrav til areal: 325 x 375 cm.
+C {vo}; from bed to wheelchair with a sliding board, two helpers
+R {tb}
+S P48 n § 250 § cm § >= § § free floor at the side of the bed where the person moves over
+S P48 n § 375 § cm § >= § § the whole area, bed included, by 325 cm
+{B}
+{T}
+{W}
+E On the side of the bed where the transfer takes place there is 250 cm, so that there is room for the transfer, wheelchair and two helpers. The person is helped up to sit on the edge of the bed and is transferred to the wheelchair with the sliding board and possibly help from the helpers. Minimum requirement for area: 325 x 375 cm.
+
+@x14 63 From_bed_to_wheelchair_with_a_standing_hoist
+Q Mindstekrav til areal: 500 x 425 cm.
+C {vo}; from bed to wheelchair or commode chair with a standing hoist, three helpers; by 425 cm
+R {tm}
+S P48 n § 500 § cm § >=
+{B}
+{T}
+{W}
+E Minimum requirement for area: 500 x 425 cm.
+
+@x15 63 From_bed_to_wheelchair_with_a_hoist_on_wheels
+Q Dette kræver større manøvreareal. Mindstekrav til areal: 675 x 425 cm.
+C {vo}; from bed to wheelchair or commode chair with a hoist on wheels moved by hand, three or four helpers; by 425 cm; more where the chair is too wide for the legs of the hoist and is worked from the side
+R {tm}
+S P48 n § 675 § cm § >=
+{B}
+{T}
+{W}
+E This requires a larger manoeuvring area. Minimum requirement for area: 675 x 425 cm.
+
+@x16 64 From_bed_to_wheelchair_with_a_hoist
+Q Mindstekrav til areal: 525 x 500 cm.
+C {vo}; from bed to wheelchair or commode chair with a hoist on wheels driven by a motor, three helpers; by 500 cm
+R {tm}
+S P48 n § 525 § cm § >=
+{B}
+{T}
+{W}
+E Minimum requirement for area: 525 x 500 cm.
+
+@x17 64 From_bed_to_wheelchair_with_a_hoist
+Q Mindstekrav til areal: 530 x 425 cm med kørestol/badebækkenstol, og 560 x 425 cm med elevérbar badebækkenstol.
+C {vo}; from bed to a chair with a ceiling hoist, three helpers; by 425 cm
+R {tm}
+S P48 n § 530 § cm § >= § § wheelchair or commode chair
+S P48 n § 560 § cm § >= § § commode chair that can be raised
+{B}
+{T}
+{W}
+E Minimum requirement for area: 530 x 425 cm with wheelchair/commode chair, and 560 x 425 cm with a commode chair that can be raised.
+
+@x18 65 From_bed_to_bed
+Q Mindstekrav til areal: 450 x 450 cm.
+C {vo}; from bed to bed over the side, with a sheet that slides, four helpers; length and width alike
+R {tm}
+S P48 n § 450 § cm § >=
+{B}
+{T}
+E Minimum requirement for area: 450 x 450 cm.
+
+@x19 65 From_bed_to_bed
+Q Mindstekrav til areal: 700 x 325 cm.
+C {vo}; from bed to bed over the head or foot end, with a sheet that slides, four helpers; by 325 cm
+R {tm}
+S P48 n § 700 § cm § >=
+{B}
+{T}
+E Minimum requirement for area: 700 x 325 cm.
+
+@x20 66 From_bed_to_bed_with_a_hoist
+Q Mindstekrav til areal: 700 x 425 cm. 700 cm 425 cm 6.23 Arealbehovet forudsætter, at den anden seng står uden for det beskrevne arealbehov, indtil den skal bruges.
+C {vo}; from bed to bed with a hoist on wheels moved by hand, three or four helpers; by 425 cm; the second bed stands outside this area until it is used
+R {tm}
+S P48 n § 700 § cm § >=
+{B}
+{T}
+E Minimum requirement for area: 700 x 425 cm. 700 cm 425 cm 6.23 The area needed assumes that the other bed stands outside the area described until it is to be used.
+
+@x21 66 From_bed_to_bed_with_a_hoist
+Q Mindstekrav til areal: 650 x 500 cm.
+C {vo}; from bed to bed with a hoist on wheels driven by a motor, four helpers; by 500 cm
+R {tm}
+S P48 n § 650 § cm § >=
+{B}
+{T}
+E Minimum requirement for area: 650 x 500 cm.
+
+@x22 67 From_bed_to_bed_with_a_hoist
+Q Mindstekrav til areal: 550 x 425 cm.
+C {vo}; from bed to bed with a ceiling hoist, three helpers; by 425 cm
+R {tm}
+S P48 n § 550 § cm § >=
+{B}
+{T}
+E Minimum requirement for area: 550 x 425 cm.
+
+@x23 67 Sitting_a_person_up_in_a_wheelchair
+Q Denne forflytning kan foregå ved hjælp af en stålift. Mindstekrav til areal: 400 x 300 cm.
+C {vo}; helping a person who has slid forward to sit well in a wheelchair, with a standing hoist, three helpers; by 300 cm
+R {tb}
+S P48 n § 400 § cm § >=
+{B}
+{T}
+{W}
+E This transfer can be done with a standing hoist. Minimum requirement for area: 400 x 300 cm.
+
+@x24 68 Sitting_a_person_up_in_a_wheelchair
+Q Mindstekrav til areal: 350 x 430 cm.
+C {vo}; helping a person who has slid forward to sit well in a wheelchair, with a hoist on wheels moved by hand, three or four helpers; by 350 cm
+R {tb}
+S P48 n § 430 § cm § >=
+{B}
+{T}
+{W}
+E Minimum requirement for area: 350 x 430 cm.
+
+@x25 68 Sitting_a_person_up_in_a_wheelchair
+Q Mindstekrav til areal: 485 x 305 cm.
+C {vo}; helping a person who has slid forward to sit well in a wheelchair, with a hoist on wheels driven by a motor, three or four helpers; by 305 cm
+R {tb}
+S P48 n § 485 § cm § >=
+{B}
+{T}
+{W}
+E Minimum requirement for area: 485 x 305 cm.
+
+@x26 69 Sitting_a_person_up_in_a_wheelchair
+Q Denne forflytning kan foregå ved hjælp af en loftlift. Mindstekrav til areal: 325 x 300cm.
+C {vo}; helping a person who has slid forward to sit well in a wheelchair, with a ceiling hoist, two or three helpers; by 300 cm
+R {tb}
+S P48 n § 325 § cm § >=
+{B}
+{T}
+{W}
+E This transfer can be done with a ceiling hoist. Minimum requirement for area: 325 x 300 cm.
+
+@x27 69 From_floor_to_wheelchair_with_a_hoist
+Q Sejlet placeres under personen, og personen løftes op i liften. Mindstekrav til areal: 535 x 350 cm.
+C {vo}; from the floor to a wheelchair or commode chair with a hoist on wheels, moved by hand or by a motor (page 70), four helpers; by 350 cm; page 92 says the same for a bathroom
+R {tm}
+S P48 n § 535 § cm § >=
+{B}
+{T}
+{W}
+E The sling is placed under the person, and the person is lifted up in the hoist. Minimum requirement for area: 535 x 350 cm.
+
+@x28 70 From_floor_to_wheelchair_with_a_hoist
+Q Op fra gulv til kørestol med loftlift • Hjælpemidler: loftlift, kørestol • Hjælpere: 4 Mindstekrav til areal: 400 x 350 cm.
+C {vo}; from the floor to a wheelchair with a ceiling hoist, four helpers; by 350 cm; page 92 says the same for a bathroom
+R {tm}
+S P48 n § 400 § cm § >=
+{B}
+{T}
+{W}
+E Up from the floor to a wheelchair with a ceiling hoist • Aids: ceiling hoist, wheelchair • Helpers: 4 Minimum requirement for area: 400 x 350 cm.
+
+@x29 71 From_floor_to_bed_with_a_hoist
+Q Mindstekrav til areal: 535 x 500 cm.
+C {vo}; from the floor to a bed with a hoist on wheels, moved by hand or by a motor, four helpers; by 500 cm
+R {tm}
+S P48 n § 535 § cm § >=
+{B}
+{T}
+E Minimum requirement for area: 535 x 500 cm.
+
+@x30 71 From_floor_to_bed_with_a_hoist
+Q Mindstekrav til areal: 525 x 400 cm.
+C {vo}; from the floor to a bed with a ceiling hoist, four helpers; by 400 cm
+R {tm}
+S P48 n § 525 § cm § >=
+{B}
+{T}
+E Minimum requirement for area: 525 x 400 cm.

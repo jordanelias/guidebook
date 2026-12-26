@@ -1,0 +1,264 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-34-reading/work/p1.json",
+ "rows": [
+  {
+   "id": 10688,
+   "ok": true
+  },
+  {
+   "id": 10689,
+   "ok": true
+  },
+  {
+   "id": 10690,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The quote names a rollator user; MOB is missing (10691, same person, has it).",
+     "correct": "add MOB (named_in_text): 'rollator'"
+    }
+   ]
+  },
+  {
+   "id": 10691,
+   "ok": true
+  },
+  {
+   "id": 10692,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The door \"of this size\" follows the 110 cm door for a rollator user, and the setting says 100 or 110 cm; MOB is missing.",
+     "correct": "add MOB (context): 'rollator'"
+    }
+   ]
+  },
+  {
+   "id": 10693,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The setting extends the row to people moved with aids and helpers (150 cm), and the section covers rollator users; MOB is missing.",
+     "correct": "add MOB (context): 'rollator'; 'behov for hjælpemidler og hjælpere til forflytning'"
+    }
+   ]
+  },
+  {
+   "id": 10694,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "Same section, rollator users included, and p. 37 repeats the words for people moved with aids and helpers; MOB is missing.",
+     "correct": "add MOB (context): 'rollator'; 'behov for hjælpemidler og hjælpere til forflytning'"
+    }
+   ]
+  },
+  {
+   "id": 10695,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The quote names people in a wheelchair; MOB is missing (10696 has it).",
+     "correct": "add MOB (named_in_text): 'kørestol'"
+    }
+   ]
+  },
+  {
+   "id": 10696,
+   "ok": false,
+   "faults": [
+    {
+     "field": "measured",
+     "problem": "The width covers bed and shower trolley as well as wheelchair and commode chair (drawings 5.15, 5.18, 5.19); 10700 uses mixed for the same aids.",
+     "correct": "device_class = mixed"
+    }
+   ]
+  },
+  {
+   "id": 10697,
+   "ok": true
+  },
+  {
+   "id": 10698,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"clear width with one leaf open\" belongs to the 110 cm row (10697); this row is the advice to choose a double door.",
+     "correct": "hospital wards and homes; advice for very heavy people, Denmark (2012), that binds nobody; double door of 150 cm for a person moved with aids and helpers; one leaf open should leave at least 110 cm"
+    }
+   ]
+  },
+  {
+   "id": 10699,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The width is for turning a bed in through the door, not for a transfer; d420 and its basis do not fit a corridor.",
+     "correct": "remove d420; add d465 (context): 'dreje sengen ind igennem døråbningen'"
+    }
+   ]
+  },
+  {
+   "id": 10700,
+   "ok": true
+  },
+  {
+   "id": 10701,
+   "ok": true
+  },
+  {
+   "id": 10702,
+   "ok": true
+  },
+  {
+   "id": 10703,
+   "ok": false,
+   "faults": [
+    {
+     "field": "measured",
+     "problem": "The range covers wheelchair, commode chair and shower trolley (drawings 5.14, 5.18), not a wheelchair only.",
+     "correct": "device_class = mixed"
+    }
+   ]
+  },
+  {
+   "id": 10704,
+   "ok": true
+  },
+  {
+   "id": 10705,
+   "ok": true
+  },
+  {
+   "id": 10706,
+   "ok": true
+  },
+  {
+   "id": 10707,
+   "ok": true
+  },
+  {
+   "id": 10708,
+   "ok": true
+  },
+  {
+   "id": 10709,
+   "ok": true
+  },
+  {
+   "id": 10710,
+   "ok": true
+  },
+  {
+   "id": 10711,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"from the wall behind to the front edge of the bowl\" is what the 70 cm of 10710 measures, not the hidden cistern.",
+     "correct": "hospital wards and homes; advice for very heavy people, Denmark (2012), that binds nobody; toilet for a very heavy person"
+    }
+   ]
+  },
+  {
+   "id": 10712,
+   "ok": true
+  },
+  {
+   "id": 10713,
+   "ok": true
+  },
+  {
+   "id": 10714,
+   "ok": true
+  },
+  {
+   "id": 10715,
+   "ok": true
+  },
+  {
+   "id": 10716,
+   "ok": true
+  },
+  {
+   "id": 10717,
+   "ok": true
+  },
+  {
+   "id": 10718,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The reason given is reach (\"lettere at nå vandhanen\"); A-REACH is missing.",
+     "correct": "add A-REACH (named_in_text): 'lettere at nå vandhanen'"
+    }
+   ]
+  },
+  {
+   "id": 10719,
+   "ok": true
+  },
+  {
+   "id": 10720,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d420 rests on \"the room in which a person is helped from one seat or bed to another\"; the passage is about what a floor can carry.",
+     "correct": "remove d420"
+    }
+   ]
+  },
+  {
+   "id": 10721,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d420 rests on \"the room in which a person is helped from one seat or bed to another\"; the passage is about a lift that cannot carry the weight.",
+     "correct": "remove d420; add d460"
+    }
+   ]
+  },
+  {
+   "id": 10722,
+   "ok": true
+  },
+  {
+   "id": 10723,
+   "ok": true
+  },
+  {
+   "id": 10724,
+   "ok": true
+  },
+  {
+   "id": 10725,
+   "ok": true
+  },
+  {
+   "id": 10726,
+   "ok": true
+  },
+  {
+   "id": 10895,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Introduction",
+   "page": 6,
+   "quote": "små ujævnheder i gulvet gør kørslen med en svært overvægtig person til belastende arbejde",
+   "what": "Finding with harm mark on uneven floors: the words stand in the quote of 10720 to 10722 but no row holds them as its value."
+  }
+ ]
+}

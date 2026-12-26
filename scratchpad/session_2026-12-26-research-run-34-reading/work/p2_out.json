@@ -1,0 +1,334 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-34-reading/work/p2.json",
+ "rows": [
+  {
+   "id": 10727,
+   "ok": true
+  },
+  {
+   "id": 10728,
+   "ok": true
+  },
+  {
+   "id": 10729,
+   "ok": true
+  },
+  {
+   "id": 10730,
+   "ok": true
+  },
+  {
+   "id": 10731,
+   "ok": true
+  },
+  {
+   "id": 10732,
+   "ok": true
+  },
+  {
+   "id": 10733,
+   "ok": true
+  },
+  {
+   "id": 10734,
+   "ok": true
+  },
+  {
+   "id": 10735,
+   "ok": true
+  },
+  {
+   "id": 10736,
+   "ok": true
+  },
+  {
+   "id": 10737,
+   "ok": true
+  },
+  {
+   "id": 10738,
+   "ok": true
+  },
+  {
+   "id": 10739,
+   "ok": true
+  },
+  {
+   "id": 10740,
+   "ok": true
+  },
+  {
+   "id": 10741,
+   "ok": true
+  },
+  {
+   "id": 10742,
+   "ok": true
+  },
+  {
+   "id": 10743,
+   "ok": true
+  },
+  {
+   "id": 10744,
+   "ok": true
+  },
+  {
+   "id": 10745,
+   "ok": true
+  },
+  {
+   "id": 10746,
+   "ok": true
+  },
+  {
+   "id": 10747,
+   "ok": true
+  },
+  {
+   "id": 10748,
+   "ok": true
+  },
+  {
+   "id": 10749,
+   "ok": true
+  },
+  {
+   "id": 10750,
+   "ok": true
+  },
+  {
+   "id": 10751,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'Badebænk' is a shower bench (drawing 4.02, two helpers; the row's own English says bench), not a stool.",
+     "correct": "hospital wards and homes; advice for very heavy people, Denmark (2012), that binds nobody; room to move an empty aid about, nobody in it, one or two helpers; length and width alike; manual wheelchair, commode chair or shower bench"
+    }
+   ]
+  },
+  {
+   "id": 10752,
+   "ok": true
+  },
+  {
+   "id": 10753,
+   "ok": true
+  },
+  {
+   "id": 10754,
+   "ok": true
+  },
+  {
+   "id": 10755,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages alone; passage from door to bed and chair, room at bed and chair; more is needed to get up from the floor after a fall; by 325 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10756,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages alone; passage from door to bed and chair, room at bed and chair; more is needed to get up from the floor after a fall; by 350 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10757,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages with a rollator or like small aid and a helper who only gives directions; more is needed to get up from the floor with a lifting cushion; by 350 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10758,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages with a rollator or like small aid and a helper who only gives directions; more is needed to get up from the floor with a lifting cushion; by 425 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10759,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages alone, with room to get up from the floor after a fall; by 350 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10760,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages alone, with room to get up from the floor after a fall; by 375 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10761,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages with a small aid such as a rollator, with room to be raised from the floor by an inflatable cushion; 425 by 350 cm do where a chair is enough to get up by; by 400 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10762,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person who manages with a small aid such as a rollator, with room to be raised from the floor by an inflatable cushion; 425 by 350 cm do where a chair is enough to get up by; by 475 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10763,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a standing hoist or a hoist on wheels moved by hand; care in bed, transfer to a chair and from bed to bed over the side; no room to get up from the floor; by 425 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10764,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a standing hoist or a hoist on wheels moved by hand; care in bed, transfer to a chair and from bed to bed over the side; no room to get up from the floor; by 675 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10765,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels driven by a motor; care in bed and transfer to a chair; no room to move from bed to bed (650 by 500 cm) or to get up from the floor; by 500 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10766,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels driven by a motor; care in bed and transfer to a chair; no room to move from bed to bed (650 by 500 cm) or to get up from the floor; by 525 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10767,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a ceiling hoist; care in bed and transfer to a chair; no room to move from bed to bed or to get up from the floor; by 425 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10768,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a ceiling hoist; care in bed and transfer to a chair; no room to move from bed to bed or to get up from the floor; by 425 cm, with a commode chair that can be raised; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10769,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a ceiling hoist; care in bed and transfer to a chair; no room to move from bed to bed or to get up from the floor; by 530 or 560 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10770,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels moved by hand, with room to move from bed to bed and to be lifted from the floor; by 425 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10771,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels moved by hand, with room to move from bed to bed and to be lifted from the floor; by 700 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  },
+  {
+   "id": 10772,
+   "ok": true
+  },
+  {
+   "id": 10773,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Page 40 opens the chapter with a condition on every room size: the areas cover only the transfers and the aids used; room for other furniture and treatment equipment must be added ('Derudover skal der beregnes plads til evt. øvrigt inventar og behandlingsudstyr'). Neither the row nor the source note says so.",
+     "correct": "bedroom or hospital ward; advice for very heavy people, Denmark (2012), that binds nobody; tried in a full-size model with men of 205 to 300 kg; bedroom of a person helped with a hoist on wheels driven by a motor, with room to move from bed to bed and to be lifted from the floor; page 52 asks the same without the lift from the floor; by 500 cm; room for other furniture and treatment equipment comes on top (page 40)"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Fri passage ved kørsel lige ud med tomme hjælpemidler",
+   "page": 18,
+   "quote": "Manuel kørestol – ret op 1 110 cm 4.16",
+   "what": "Table of free width straight ahead with empty aids (75 to 150 cm; manual wheelchair 110, commode chair 90, bed 150); no row of packets p1 to p4 is placed at page 18, while the matching table for turning empty aids (pages 16-17) is recorded."
+  }
+ ]
+}

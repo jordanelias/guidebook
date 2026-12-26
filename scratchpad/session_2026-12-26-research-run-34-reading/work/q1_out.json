@@ -1,0 +1,196 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-34-reading/work/q1.json",
+ "rows": [
+  {
+   "id": 10861,
+   "ok": true
+  },
+  {
+   "id": 10862,
+   "ok": true
+  },
+  {
+   "id": 10863,
+   "ok": true
+  },
+  {
+   "id": 10864,
+   "ok": true
+  },
+  {
+   "id": 10874,
+   "ok": true
+  },
+  {
+   "id": 10883,
+   "ok": true
+  },
+  {
+   "id": 10888,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The words held are only the attention and direction fields (tactile indicators); MOB, d465 and A-REACH rest on 'whether people who use aids with wheels can get there', which is the dropped kerb of the same quote, not this row's subject.",
+     "correct": "remove MOB, d465, A-REACH; keep BLIND, b210, A-NOSIGHT (the dropped kerb of p. 13 would need its own row to carry them)"
+    }
+   ]
+  },
+  {
+   "id": 10890,
+   "ok": true
+  },
+  {
+   "id": 10891,
+   "ok": true
+  },
+  {
+   "id": 10892,
+   "ok": true
+  },
+  {
+   "id": 10903,
+   "ok": true
+  },
+  {
+   "id": 10904,
+   "ok": true
+  },
+  {
+   "id": 10905,
+   "ok": true
+  },
+  {
+   "id": 10906,
+   "ok": true
+  },
+  {
+   "id": 10907,
+   "ok": true
+  },
+  {
+   "id": 10908,
+   "ok": true
+  },
+  {
+   "id": 10909,
+   "ok": true
+  },
+  {
+   "id": 10910,
+   "ok": true
+  },
+  {
+   "id": 10690,
+   "ok": true
+  },
+  {
+   "id": 10692,
+   "ok": true
+  },
+  {
+   "id": 10693,
+   "ok": true
+  },
+  {
+   "id": 10694,
+   "ok": true
+  },
+  {
+   "id": 10695,
+   "ok": true
+  },
+  {
+   "id": 10696,
+   "ok": true
+  },
+  {
+   "id": 10698,
+   "ok": true
+  },
+  {
+   "id": 10699,
+   "ok": true
+  },
+  {
+   "id": 10703,
+   "ok": true
+  },
+  {
+   "id": 10711,
+   "ok": true
+  },
+  {
+   "id": 10718,
+   "ok": true
+  },
+  {
+   "id": 10720,
+   "ok": true
+  },
+  {
+   "id": 10721,
+   "ok": true
+  },
+  {
+   "id": 10751,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d420 rests on 'the room in which a person is helped from one seat or bed to another'; the table is of EMPTY aids being turned, with nobody in them and no transfer (same in 10752 to 10754).",
+     "correct": "remove d420; keep BAR, A-SIZE, MOB"
+    }
+   ]
+  },
+  {
+   "id": 10755,
+   "ok": true
+  },
+  {
+   "id": 10756,
+   "ok": true
+  },
+  {
+   "id": 10757,
+   "ok": true
+  },
+  {
+   "id": 10758,
+   "ok": true
+  },
+  {
+   "id": 10759,
+   "ok": true
+  },
+  {
+   "id": 10760,
+   "ok": true
+  },
+  {
+   "id": 10761,
+   "ok": true
+  },
+  {
+   "id": 10762,
+   "ok": true
+  },
+  {
+   "id": 10763,
+   "ok": true
+  },
+  {
+   "id": 10764,
+   "ok": true
+  },
+  {
+   "id": 10765,
+   "ok": true
+  },
+  {
+   "id": 10766,
+   "ok": true
+  }
+ ],
+ "missing": []
+}
