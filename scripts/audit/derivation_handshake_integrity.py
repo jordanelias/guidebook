@@ -40,8 +40,8 @@ which is about the book and not the apparatus):
      migration, the verification cron or a route nobody has thought of does not pass through it,
      and K01 and K02 verify the stored junction, not these. The book would show a ● over a source
      since demoted, or an interval composed from a comparator since corrected. This re-runs the
-     engine on each live determination it wrote and compares the answer
-     (`assess_cell.stale_determinations`).
+     engine on each live determination it wrote, under any of its rule versions, and compares the
+     answer, and the note of one written by the current version (`assess_cell.stale_determinations`).
 
 ADVISORY, WITH THE RATCHET NAMED. House norm: a newly-wired check starts advisory. It is
 also vacuous while no determination is LIVE (the `determinations read:` line it prints says how

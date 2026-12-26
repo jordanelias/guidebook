@@ -10907,3 +10907,12 @@ DATE: 2026-12-26 — recorder's readings, in session.
 Research run 19 asked whether a statement by one disabled person who gives no name (REF-01235) counts as disabled people's own work, Co-1. The orchestrating session answered it from rulings already made, as the owner's lens of 2026-12-26 and the rulings guide direct. The reading is the recorder's and the owner may overrule it.
 
 OD-192 STATUS: ANSWERED from the record: no. A Co-1 grade needs the co-production or authorship named on retrieved proof (D-0178; OD-51), so the statement stays grey, tier 3. What it says is recorded and shown, and it points to what should be studied.
+
+## Recording 2026-12-26: OD-193 asked and not yet answered
+
+No owner words here. Research run 22 admitted REF-01240 and REF-01241 (two statements of the Canadian Association of
+the Deaf, Co-1) before any search of the Co-2 stratum had been made for `deaf-acoustic-built-environment`, against R1.
+The order cannot be repaired after the fact.
+
+OD-193 STATUS: ASKED, unanswered. Whether pull requests #344, #346 and #347 merge with the breach recorded
+(recommended), or the two statements are retired until the Co-2 search is made. They stay unmerged until then.

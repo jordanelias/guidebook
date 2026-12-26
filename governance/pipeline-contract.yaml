@@ -222,7 +222,9 @@ stages:
       take toward a determination. Migration 075 shipped without a writer for the grading or the
       relations; db.py now has them (`add-extraction`, `amend-extraction`, `relate-extraction`,
       `derive-extraction`), and assess_cell.compose_value reads `condition_on` edges from governing rows
-      (an outgoing edge makes the claim a branch beside the headline, OR-2).
+      (an outgoing edge makes the claim a branch beside the headline, OR-2), and
+      assess_cell.judged_same_case reads `same_case_as` edges, the project's own recorded judgment that two
+      figures are about one thing (migration 182; a withdrawn one is read by nothing).
     references: scripts/migrations/075_extraction_relations.sql; CLAUDE.md section 5 (point, do not copy)
     check: null
   - id: figure-role-stated

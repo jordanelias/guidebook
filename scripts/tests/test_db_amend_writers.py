@@ -88,6 +88,14 @@ REPO = pathlib.Path(__file__).resolve().parents[2]
 TMP = tempfile.mkdtemp(prefix="db-amend-writers-")
 DB = os.path.join(TMP, "guidebook.db")
 shutil.copy(REPO / "data" / "guidebook.db", DB)
+# HAND, on this temporary copy only: retire every live answer. The cases below make the live determinations they need
+# (`unretire`), and a cell carries one live answer, so a real one already standing stops them (register entry
+# tests-assume-no-live-answer). No writer retires in bulk.
+_c = sqlite3.connect(DB)
+_c.execute("UPDATE specifications SET retired_at='2026-01-01 00:00', retirement_reason='HAND: fixture' "
+           "WHERE retired_at IS NULL")
+_c.commit()
+_c.close()
 os.environ["GUIDEBOOK_DB_PATH"] = DB          # before db/dbcore resolve a path
 sys.path.insert(0, str(REPO / "scripts"))
 sys.path.insert(0, str(REPO / "scripts" / "tests"))
@@ -4530,8 +4538,10 @@ try:
             return x
 
         def edge(frm, rel, to, role=None):
+            judged = rel == "same_case_as"          # migration 182: the project's own judgment, with its reason
             w("INSERT INTO extraction_relations (from_extraction_id, relation, to_extraction_id, stated, input_role, quote, "
-              "created_at, created_by_session) VALUES (?, ?, ?, 'named', ?, ?, 't', ?)", frm, rel, to, role, WHY, S)
+              "judged_reason, created_at, created_by_session) VALUES (?, ?, ?, ?, ?, ?, ?, 't', ?)", frm, rel, to,
+              "inferred" if judged else "named", role, WHY, WHY if judged else None, S)
 
         def retire(x):
             return db.retire_extraction(x, WHY, S)
@@ -5358,6 +5368,235 @@ try:
         import traceback
         traceback.print_exc()
         record("PCAR", "the PC-A section ran to its end", False, f"{exc.__class__.__name__}: {exc}")
+    # ── SC: same_case_as, the session's judgment that two figures are about one thing (migration 182) ───────────────
+    # Without these a judgment could be recorded with no reason, between unlike figures, the wrong way round, or under a
+    # live answer, or not be withdrawable once found wrong: a special case would take the answer it was never judged to
+    # share (VALUE-CHOICE-PLAN Part 7).
+    try:
+        def linked_live(x):
+            c = sqlite3.connect(DB)
+            try:
+                return dbcore.live_determinations_linked(c, x, governing_only=True)
+            finally:
+                c.close()
+
+        # FQ: the quote of an edge a real claim figure already carries, so it is known to pass the verbatim floor for
+        # FREF. Every figure below is seeded with that source or another, so its value, unit and side are the test's own.
+        FQ, FP, FREF = next((qt, p, ref) for f, qt, p, ref in q(
+            "SELECT r.from_extraction_id, r.quote, x.parameter_id, x.ref_id FROM extraction_relations r JOIN "
+            "source_value_extractions x ON x.extraction_id = r.from_extraction_id WHERE x.figure_role='claim' AND "
+            "x.retired_at IS NULL AND x.parameter_id IS NOT NULL ORDER BY r.relation_id")
+            if refusal(db.relate_extraction, f, "exceeds", S, to_label="TASK-FIXTURE label", to_kind="standard",
+                       stated="inferred", quote=qt, dry_run=True) is None)
+        (OREF,) = q("SELECT ref_id FROM evidence_sources WHERE ref_id<>? AND superseded_by_ref_id IS NULL "
+                    "ORDER BY 1 LIMIT 1", FREF)[0]
+
+        def figure(value, comparator=">=", ref=OREF, unit="mm", pid=FP, **kw):
+            row = dict(ref_id=ref, parameter_id=pid, claim_type="numerical", claimed_value=value, claimed_unit=unit,
+                       claim_text=FQ, figure_role="claim", comparator=comparator, extraction_method="full-read",
+                       created_at="t", created_by_session=S, updated_at="t", updated_by_session=S)
+            row.update(kw)
+            w(f"INSERT INTO source_value_extractions ({','.join(row)}) VALUES ({','.join('?' * len(row))})",
+              *row.values())
+            return q("SELECT max(extraction_id) FROM source_value_extractions")[0][0]
+
+        def side(value, pid=FP):
+            w("UPDATE base_parameters SET accessibility_direction=?, direction_rationale=?, direction_ref_id=? "
+              "WHERE parameter_id=?", value, "TASK-FIXTURE" if value else None, FREF if value else None, pid)
+
+        side("higher_is_better")
+        F, G, G2 = figure("1000", ref=FREF), figure("900", "="), figure("800", "=")
+        (OTHER_P,) = q("SELECT extraction_id FROM source_value_extractions WHERE figure_role='claim' AND retired_at IS "
+                       "NULL AND parameter_id<>? ORDER BY 1 LIMIT 1", FP)[0]
+        NOT_CLAIM = figure("900", "=", figure_role="finding")
+        WHY = "TASK-FIXTURE: the same element, setting and measurement"
+
+        def rel(f=F, to=G, quote=FQ, **k):
+            kw = dict(to_extraction=to, quote=quote, judged_reason=WHY)
+            kw.update(k)
+            return refusal(db.relate_extraction, f, kw.pop("relation", "same_case_as"), S, **kw)
+
+        def judgments():
+            return q("SELECT from_extraction_id, to_extraction_id, withdrawn_reason FROM extraction_relations WHERE "
+                     "relation='same_case_as' AND from_extraction_id IN (SELECT extraction_id FROM "
+                     "source_value_extractions WHERE claim_text=?) ORDER BY relation_id", FQ)
+
+        def edge_id(f, to):
+            return q("SELECT max(relation_id) FROM extraction_relations WHERE from_extraction_id=? AND "
+                     "to_extraction_id=?", f, to)[0][0]
+
+        def by_hand(f, to):
+            w("INSERT INTO extraction_relations (from_extraction_id, relation, to_extraction_id, stated, quote, "
+              "judged_reason, created_at, created_by_session) VALUES (?, 'same_case_as', ?, 'inferred', ?, ?, 't', ?)",
+              f, to, FQ, WHY, S)
+
+        def unhand():
+            w("DELETE FROM extraction_relations WHERE judged_reason=?", WHY)
+
+        n = counts("extraction_relations")
+        got = rel(judged_reason="  ")
+        record("SC01", "a same_case_as edge with no reason is refused", got and "--judged-reason is required" in got, got)
+        got = rel(relation="exceeds", stated="named")
+        record("SC02", "a reason on any other relation is refused, never dropped",
+               got and "accepted with no other relation" in got, got)
+        got = rel(stated="named")
+        record("SC03", "a same_case_as edge is never the source's own claim", got and "--stated inferred" in got, got)
+        got = rel(to=None, to_label="TASK-FIXTURE label", to_kind="standard")
+        record("SC04", "a label in place of a row is refused", got and "requires --to-extraction" in got, got)
+        got = rel(to=OTHER_P)
+        record("SC05", "figures of two parameters are refused", got and "for ONE parameter" in got, got)
+        got = rel(to=NOT_CLAIM)
+        record("SC06", "a figure that states no value is refused", got and "figure_role 'claim'" in got, got)
+        got = rel(judged_reason="same case")
+        record("SC16", "a reason of fewer than three words is refused", got and "three words" in got, got)
+        got = rel(to=figure("900", "=", unit="%"))
+        record("SC18", "a figure in another kind of unit is refused", got and "not on one scale" in got, got)
+        got = rel(f=figure("850", ref=FREF))
+        record("SC19", "an edge from a figure that asks less than the answer is refused", got and "does not ask" in got,
+               got)
+        got = rel(f=figure("1000", "<=", ref=FREF))
+        record("SC19b", "an edge from a figure with no bound on the side that serves is refused",
+               got and "does not ask" in got, got)
+        record("SC19c", "equal values are allowed", rel(f=figure("900", ref=FREF), dry_run=True) is None)
+        side("lower_is_better")
+        got, low = rel(f=figure("950", "<=", ref=FREF)), rel(f=figure("850", "<=", ref=FREF), dry_run=True)
+        record("SC19d", "where lower is better, a higher ceiling is refused and a lower one taken",
+               got and "does not ask" in got and low is None, f"{got} | {low}")
+        for direction in (None, "contested"):
+            side(direction)
+            got = rel()
+            record("SC17", f"a parameter whose direction is {direction} takes no judgment",
+                   got and "no side that serves" in got, got)
+        side("higher_is_better")
+
+        # The live answer. LIVE states a floor and supplies a live determination; the figures judged to it are seeded.
+        LIVE, LIVE_P, LIVE_SPEC, LIVE_V, LIVE_U = q(
+            "SELECT l.extraction_id, x.parameter_id, s.specification_id, x.claimed_value, x.claimed_unit FROM "
+            "specification_extraction_links l JOIN specifications s USING (specification_id) JOIN "
+            "source_value_extractions x USING (extraction_id) WHERE l.role='governing' AND x.figure_role='claim' AND "
+            "x.retired_at IS NULL AND x.comparator IN ('=', '>=') AND NOT EXISTS (SELECT 1 FROM specifications o WHERE "
+            "o.retired_at IS NULL AND o.parameter_id=s.parameter_id AND o.identity_code IS s.identity_code AND "
+            "o.icf_code IS s.icf_code AND o.needs_code IS s.needs_code) ORDER BY 1, 3 LIMIT 1")[0]
+        side("higher_is_better", LIVE_P)
+        LFROM, THIRD = (figure("999999", ref=FREF, unit=LIVE_U, pid=LIVE_P),
+                        figure("999999", ref=FREF, unit=LIVE_U, pid=LIVE_P))
+        con = sqlite3.connect(DB)
+        unretire(con, LIVE_SPEC)
+        con.commit()
+        con.close()
+        got = rel(f=LFROM, to=LIVE)
+        record("SC07", "an edge to a figure that supplies a live answer is refused, naming retire-specification",
+               got and "retire-specification" in got and "live determination" in got, got)
+        by_hand(LFROM, LIVE)        # the state of an edge written while LIVE's cell was retired
+        got = rel(f=THIRD, to=LFROM)
+        record("SC08", "an edge to a figure already judged the same as a live one is refused too",
+               got and "live determination" in got, got)
+        w("UPDATE extraction_relations SET withdrawn_reason='TASK-FIXTURE' WHERE from_extraction_id=? AND "
+          "to_extraction_id=?", LFROM, LIVE)
+        got = rel(f=THIRD, to=LFROM, dry_run=True)
+        record("SC34", "a withdrawn judgment carries no edge on to the live answer", got is None, got)
+        unhand()
+        for label, edges, gone in (("the governing figure's own judgment", [(LIVE, LFROM)], (LIVE, LFROM)),
+                                   ("a judgment a governing figure is judged through", [(LIVE, LFROM), (LFROM, THIRD)],
+                                    (LFROM, THIRD))):
+            for f, t in edges:
+                by_hand(f, t)
+            got = refusal(db.withdraw_judgment, edge_id(*gone), "TASK-FIXTURE: wrong", S)
+            record("SC20", f"{label} is not withdrawn under a live answer", got and "live determination" in got, got)
+            unhand()
+        record("SC09", "nothing was written by any refusal", counts("extraction_relations") == n)
+        reretire(LIVE_SPEC, "2026-01-01 00:00", S, "HAND: fixture")     # the cases below need no live answer
+
+        ok = run_cli("relate-extraction", "--from", str(F), "--relation", "same_case_as", "--to-extraction", str(G),
+                     "--quote", FQ, "--judged-reason", WHY, "--session", S)
+        row = q("SELECT stated, judged_reason, to_extraction_id FROM extraction_relations WHERE from_extraction_id=? "
+                "AND relation='same_case_as'", F)
+        record("SC10", "the command line writes one edge, stated 'inferred', with its reason, across sources with no "
+               "--cross-source", ok.returncode == 0 and row == [("inferred", WHY, G)], f"{ok.stderr[-300:]} {row}")
+        got = rel()
+        record("SC11", "the same judgment twice is refused", got and "already exists" in got, got)
+        bad = run_cli("relate-extraction", "--from", str(F), "--relation", "same_case_as", "--to-extraction", str(G),
+                      "--repoint", "--judged-reason", WHY, "--session", S)
+        record("SC12", "--repoint refuses --judged-reason rather than dropping it",
+               bad.returncode != 0 and "--judged-reason" in bad.stderr and "does not accept" in bad.stderr,
+               bad.stderr[-300:])
+        got = refusal(db.retire_extraction, G, "TASK-FIXTURE", S, dry_run=True)
+        record("SC13", "a figure a judgment points at is not retired from under it",
+               got and "hold edges" in got, got)
+        cond = dict(relation="condition_on", judged_reason=None, stated="inferred", cross_source_reason=WHY)
+        got, back = rel(**cond), rel(f=G, to=F, **cond)
+        record("SC21", "a condition_on between two figures judged the same case is refused, either way round",
+               all(x and "the same case" in x for x in (got, back)), f"{got} | {back}")
+        C = figure("1100", ref=FREF)
+        rel(f=C, to=G2, **cond)
+        got, back = rel(f=C, to=G2), rel(f=figure("1200", ref=FREF), to=C)
+        rel(f=G2, to=C, **cond)
+        record("SC22", "a judgment between a figure and its condition is refused, either way round",
+               got and "holds only under" in got and back is None, f"{got} | {back}")
+
+        cli = ("relate-extraction", "--session", S)
+        rid = edge_id(F, G)
+        (PLAIN,) = q("SELECT min(relation_id) FROM extraction_relations WHERE relation <> 'same_case_as'")[0]
+        for tid, label, args, needle in (
+                ("SC23", "a blank reason", ("--withdraw", str(rid), "--withdrawn-reason", "  "), "is required"),
+                ("SC24", "no reason", ("--withdraw", str(rid)), "is required"),
+                ("SC25", "an edge that is no judgment", ("--withdraw", str(PLAIN), "--withdrawn-reason", WHY),
+                 "not a standing"),
+                ("SC26", "a create flag beside --withdraw",
+                 ("--withdraw", str(rid), "--withdrawn-reason", WHY, "--from", str(F)), "does not accept --from"),
+                ("SC27", "--withdrawn-reason on a new edge",
+                 ("--from", str(F), "--relation", "exceeds", "--withdrawn-reason", WHY), "only with --withdraw")):
+            r = run_cli(*cli, *args)
+            record(tid, f"--withdraw refuses {label}", r.returncode != 0 and needle in r.stderr, r.stderr[-300:])
+        snapshot = os.path.join(TMP, "before-withdrawal.db")
+        shutil.copy(DB, snapshot)
+        r = run_cli(*cli, "--withdraw", str(rid), "--withdrawn-reason", "TASK-FIXTURE: another setting")
+        record("SC28", "a withdrawal keeps the row and says why",
+               r.returncode == 0 and (F, G, "TASK-FIXTURE: another setting") in judgments(), f"{r.stderr[-300:]}")
+        sys.path.insert(0, str(REPO / "scripts" / "research"))
+        import emit_batch_sql as _emit_sc       # noqa: E402
+        out_sql = os.path.join(TMP, "withdrawal.sql")
+        _emit_sc.emit(DB, snapshot, out_sql)
+        sql = pathlib.Path(out_sql).read_text()
+        record("SC29", "emit_batch_sql captures the withdrawal",
+               'UPDATE "extraction_relations" SET "withdrawn_reason" = ' in sql, sql[-600:])
+        got = refusal(db.withdraw_judgment, rid, WHY, S)
+        record("SC30", "a withdrawn judgment is not withdrawn twice", got and "not a standing" in got, got)
+        got = refusal(db.retire_extraction, G, "TASK-FIXTURE", S, dry_run=True)
+        record("SC31", "a withdrawn judgment holds no figure against retirement", got is None, got)
+        got = rel()
+        record("SC32", "the pair is judged again after a withdrawal, in a new row",
+               got is None and [x[2] for x in judgments() if x[:2] == (F, G)] ==
+               ["TASK-FIXTURE: another setting", None], f"{got} {judgments()}")
+        record("SC33", "a judgment already withdrawn does not stop a condition on the pair",
+               refusal(db.withdraw_judgment, edge_id(F, G), WHY, S) is None and rel(**cond) is None, str(judgments()))
+
+        # The table's own CHECKs, past the writer.
+        def raw(**cells):
+            row_ = dict(from_extraction_id=F, relation="same_case_as", to_extraction_id=G2, to_label=None,
+                        stated="inferred", quote="q", judged_reason=WHY, created_at="t", created_by_session=S)
+            row_.update(cells)
+            try:
+                w(f"INSERT INTO extraction_relations ({','.join(row_)}) VALUES ({','.join('?' * len(row_))})",
+                  *row_.values())
+            except sqlite3.IntegrityError as exc:
+                return "CHECK constraint failed" in str(exc)
+            return False
+
+        shapes = {"no reason": dict(judged_reason=None), "blank reason": dict(judged_reason="   "),
+                  "stated other than inferred": dict(stated="named"),
+                  "a reason on another relation": dict(relation="exceeds"),
+                  "a label in place of a row": dict(to_extraction_id=None, to_label="x"),
+                  "a blank withdrawal": dict(withdrawn_reason="  "),
+                  "a withdrawal of another relation": dict(relation="exceeds", judged_reason=None,
+                                                           withdrawn_reason=WHY)}
+        missed = [k for k, v in shapes.items() if not raw(**v)]
+        record("SC14", "migration 182's CHECKs refuse the seven wrong shapes", not missed, str(missed))
+        record("SC15", "...and take the right one, so the seven were refused for their shape", not raw())
+    except Exception as exc:  # noqa: BLE001 -- a crash is red, never a pass
+        import traceback
+        traceback.print_exc()
+        record("SCR", "the same_case_as section ran to its end", False, f"{exc.__class__.__name__}: {exc}")
 finally:
     shutil.rmtree(TMP, ignore_errors=True)
 

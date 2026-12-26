@@ -519,6 +519,10 @@ def t117_c10_cases():
         shutil.copy(src, path)
         c = sqlite3.connect(path)
         c.execute("PRAGMA ignore_check_constraints = ON")
+        # HAND, on this temporary copy only: the cell the fixture seeds may hold a real live answer (one per cell).
+        c.execute("UPDATE specifications SET retired_at = '2026-01-01 00:00', retirement_reason = 'HAND: T117-11 fixture' "
+                  "WHERE retired_at IS NULL AND parameter_id = ? AND identity_code = 'MOB' AND icf_code IS NULL "
+                  "AND needs_code IS NULL", (pid,))
         sid = c.execute("INSERT INTO specifications (parameter_id, identity_code, state, design_scale, marker, "
                         "regulatory_stratum_only, rule_version) VALUES (?, 'MOB', 'provisional', 'population', ?, 0, "
                         "'t117-11')", (pid, marker)).lastrowid
@@ -742,6 +746,201 @@ def limit_side_cases():
     expect("LS-04: a strict least value sets the same side", side({"comparator": ">"}) == "higher_is_better")
     c_side = side({"comparator": "<"})
     expect("LS-05: a strict most value leaves no side", c_side is None, str(c_side))
+
+
+def _store(c, d, version=RULE_VERSION):
+    """Write the engine's answer into a bare `specifications` table, as main() would."""
+    c.executescript("CREATE TABLE specifications (specification_id INTEGER PRIMARY KEY, "
+                    "parameter_id INT, identity_code TEXT, icf_code TEXT, needs_code TEXT, "
+                    "retired_at TEXT, rule_version TEXT, value_note TEXT, "
+                    + ", ".join(STORED_ANSWER) + ")")
+    c.execute("INSERT INTO specifications (parameter_id, identity_code, rule_version, value_note, "
+              + ", ".join(STORED_ANSWER) + ") VALUES (1, 'MOB', ?, ?, " + ",".join("?" * len(STORED_ANSWER))
+              + ")", (version, d["value_note"], *[d[f] for f in STORED_ANSWER]))
+
+
+def value_choice_cases():
+    """Which value is shown (workplan/2026-12-26-answers-into-tools/VALUE-CHOICE-PLAN.md Part 7). A figure that asks
+    more than the answer, from a source that does not fix the state, is held and named; it takes the answer only through
+    a `same_case_as` judgment, and a limit the answer states on its other side stays. What reaches the guidebook without
+    these: a special case shown as the general answer, or a limit silently gone."""
+    MOB = {"identity_code": "MOB"}
+
+    def fig(value, cmp_=">=", tier=5, kind="national_fw", ref=None, unit="mm", **extra):
+        return dict({"tier": tier, "evidence_type": kind, "ref_id": ref, "claimed_value": value, "comparator": cmp_,
+                     "claimed_unit": unit, "jurisdiction": ref}, **extra)
+
+    def anchor(value="900", cmp_="=", ref="REF-A", **extra):
+        return fig(value, cmp_, tier=1, kind="clinical", ref=ref, **extra)
+
+    def span(value, ref="REF-A", **extra):
+        return anchor(value, "between", ref, claim_type="range", **extra)
+
+    def build(sources, edges=(), cond=(), direction="higher_is_better", withdrawn=None):
+        """Fixture figures are numbered from 1 in the order of `sources`. `edges` are (held, answer) judgments, `cond`
+        (claim, condition) edges."""
+        c = synth_db(sources, direction=direction)
+        c.execute("CREATE TABLE extraction_relations (relation_id INTEGER PRIMARY KEY AUTOINCREMENT, "
+                  "from_extraction_id INT, relation TEXT, to_extraction_id INT, to_label TEXT, stated TEXT, "
+                  "judged_reason TEXT, withdrawn_reason TEXT)")
+        for rel, pairs, why in (("same_case_as", edges, "TASK-FIXTURE: judged"), ("condition_on", cond, None)):
+            for f, t in pairs:
+                c.execute("INSERT INTO extraction_relations (from_extraction_id, relation, to_extraction_id, "
+                          "judged_reason, withdrawn_reason) VALUES (?,?,?,?,?)",
+                          (f, rel, t, why, withdrawn if why else None))
+        return c
+
+    def det(sources, **k):
+        return determine(build(sources, **k), 1, MOB, "syn-slug", "value-choice")
+
+    def got(d):
+        return d["state"], d["marker"], d["value_min"], d["value_max"]
+
+    def note(d):
+        return d["value_note"] or ""
+
+    def role(d, eid):
+        return next(l["role"] for l in d["links"] if l["extraction_id"] == eid)
+
+    A, R = anchor(), fig("1160", ref="REF-R")
+    today = det([A, R])
+    expect("J1: with no judgment the answer is today's and the figure asking more is held and named",
+           got(today)[2:] == (900.0, 900.0)
+           and "are held beside it, not judged to be the same case as this answer (REF-R)" in note(today)
+           and "1160 mm (extraction 2)" in note(today) and role(today, 2) == "excluded", f"{got(today)} {note(today)}")
+    d2 = det([A, R], edges=[(2, 1)])
+    mark_of_r = det([R])["marker"]
+    expect("J2: a judged figure is the answer in place of one exact value, at its own mark and the same state, and the "
+           "note says what it replaces", got(d2) == ("stated", mark_of_r, 1160.0, None) and mark_of_r != today["marker"]
+           and "(extraction 2), in place of 900 mm, was judged" in note(d2) and "replaces (extraction 1)" in note(d2)
+           and "held beside" not in note(d2) and role(d2, 2) == "governing" and "REF-R" in d2["governing_refs"],
+           f"{got(d2)} today={today['marker']} {note(d2)}")
+    d = det([A, R, fig("1200", ref="REF-S")], edges=[(2, 1)])
+    expect("J3: a larger figure added later is held, never taken up by default",
+           d["value_min"] == 1160.0 and "the furthest is 1200 mm (extraction 3)" in note(d), f"{got(d)} {note(d)}")
+    for label, sources, edges in (
+            ("states neither bound", [A, R, anchor("800", ref="REF-B")], [(2, 3)]),
+            ("states only the other bound", [anchor("900", ">="), R, anchor("2000", "<=", ref="REF-B")], [(2, 3)])):
+        d = det(sources, edges=edges)
+        expect(f"J4: a judgment against a figure that {label} of the shown floor does nothing",
+               d["value_min"] == 900.0 and "was judged" not in note(d) and "held beside" in note(d), f"{got(d)} {note(d)}")
+    d = det([A, span("800 to 950", ref="REF-B"), fig("940", ref="REF-R")], edges=[(3, 2)])
+    expect("J4: a judgment against a figure that states the answer's ceiling but another floor does nothing",
+           got(d)[2:] == (900.0, 950.0) and "was judged" not in note(d), f"{got(d)} {note(d)}")
+    C = fig("1", "=", ref="REF-C", figure_role="condition")
+    d = det([A, R, C], edges=[(2, 1)], cond=[(2, 3)])
+    expect("J5: a conditioned figure is a branch: not judged in and not named as held",
+           d["value_min"] == 900.0 and "judged to be" not in note(d) and "held beside" not in note(d),
+           f"{got(d)} {note(d)}")
+    for label, extra in (("unverified", {"verification_status": "UNVERIFIED"}),
+                         ("grey", {"tier": 3, "evidence_type": "grey"})):
+        d = det([A, dict(R, **extra)], edges=[(2, 1)])
+        expect(f"J6: a judged figure from a source that is {label} is neither shown nor named",
+               d["value_min"] == 900.0 and "judged to be" not in note(d) and "held beside" not in note(d),
+               f"{got(d)} {note(d)}")
+    d = det([A, R, anchor("1000", "<=", ref="REF-B")], edges=[(2, 1)])
+    expect("J9: a judged figure past a limit another figure states changes nothing, and the note names the limit",
+           got(d)[2:] == (900.0, 1000.0)
+           and "is not shown (extraction 2): the limit of 1000 mm on this answer stops it" in note(d)
+           and "held beside" not in note(d), f"{got(d)} {note(d)}")
+    d = det([span("300 to 450"), fig("350", ref="REF-R")], edges=[(2, 1)])
+    mm = next(n for n in d["value_notations"] if n["notation"] == "mm")
+    expect("J10: the limit of the replaced range stays beside the judged floor, shown as a source stated it",
+           got(d)[2:] == (350.0, 450.0) and "in place of 300 mm" in note(d) and mm["max"] == "450"
+           and mm["max_mark"] == "stated", f"{got(d)} {mm} {note(d)}")
+    d = det([A, R, anchor("2000", "<=", ref="REF-B")], edges=[(2, 1)])
+    expect("J10b: a limit another figure states, which the judged figure can be met with, stays",
+           got(d)[2:] == (1160.0, 2000.0), f"{got(d)} {note(d)}")
+    for value, ceiling in (("350 to 500", 450.0), ("350 to 400", 400.0)):
+        d = det([span("300 to 450"), fig(value, "between", ref="REF-R", claim_type="range")], edges=[(2, 1)])
+        expect(f"J21: the other side is the tighter of the answer's limit and the judged figure's own ({value})",
+               got(d)[2:] == (350.0, ceiling), f"{got(d)} {note(d)}")
+    grey = fig("900", "=", tier=3, kind="grey", ref="REF-G")
+    d = det([grey, dict(grey, ref_id="REF-GG", claimed_value="1160", comparator=">=")], edges=[(2, 1)])
+    expect("J11: a pending cell stays pending with no value",
+           got(d) == ("pending", None, None, None), f"{got(d)}")
+    expect("J12: the sha moves when a judgment starts to apply, and the same rows give the same sha",
+           today["derivation_sha"] != d2["derivation_sha"]
+           and det([A, R], edges=[(2, 1)])["derivation_sha"] == d2["derivation_sha"])
+    low = det([A, fig("870", "=", ref="REF-R"), anchor("800", ref="REF-B")], edges=[(2, 1)])
+    expect("J14: a judged figure that asks for less than today's never takes the answer",
+           got(low)[2:] == (900.0, 900.0) and "was judged" not in note(low) and "not shown" not in note(low),
+           f"{got(low)} {note(low)}")
+    d = det([A, R, fig("1200", ref="REF-S")], edges=[(2, 1), (3, 2)])
+    expect("J15: a figure judged the same as a judged figure counts, and the note names the answer replaced",
+           d["value_min"] == 1200.0 and "(extraction 3), in place of 900 mm" in note(d)
+           and "replaces (extraction 1)" in note(d), f"{got(d)} {note(d)}")
+    d = det([A, anchor(ref="REF-B"), fig("1000", ref="REF-R")], edges=[(3, 1), (3, 2)])
+    expect("J16: a figure judged the same as two figures of the answer is said to replace both",
+           got(d)[2:] == (1000.0, None) and "replaces (extraction 1, extraction 2)" in note(d), f"{got(d)} {note(d)}")
+    c = build([A, fig("1160", tier=3, kind="clinical", ref="REF-R")], edges=[(2, 1)])
+    c.execute("INSERT INTO source_value_extractions (ref_id, parameter_id, claim_type, claimed_value, claimed_unit, "
+              "figure_role, comparator) VALUES ('REF-R', 1, 'numerical', '1500', 'mm', 'claim', '>=')")
+    link_lens(c, 3, MOB)
+    d = determine(c, 1, MOB, "syn-slug", "value-choice")
+    other = next(l["exclusion_reason"] for l in d["links"] if l["extraction_id"] == 3)
+    expect("J17: a judged supporting study supplies the value, the record says so, and its other figure stays held",
+           d["value_min"] == 1160.0 and "REF-R" in d["governing_refs"] and "REF-R" not in d["supporting_refs"]
+           and "supplies the value shown" in d["convergence"]["rationale"]
+           and "only the figure shown is taken up" in other and "the furthest is 1500 mm (extraction 3)" in note(d),
+           f"{got(d)} {d['supporting_refs']} {other} {note(d)}")
+    low5 = [anchor("5", "<=", unit="%"), fig("4", "<=", ref="REF-R", unit="%")]
+    d, d0 = det(low5, direction="lower_is_better", edges=[(2, 1)]), det(low5, direction="lower_is_better")
+    expect("J18: where lower is better, the held lower ceiling is named, then judged in",
+           d0["value_max"] == 5.0 and "the furthest is 4 % (extraction 2)" in note(d0) and d["value_max"] == 4.0,
+           f"{got(d0)} {note(d0)} | {got(d)} {note(d)}")
+    for value, want, said in (("4", (2.0, 4.0), "in place of 5 %"),
+                              ("1", (2.0, 5.0), "the limit of 2 % on this answer stops it")):
+        d = det([span("2 to 5", unit="%"), fig(value, "<=", ref="REF-R", unit="%")], direction="lower_is_better",
+                edges=[(2, 1)])
+        expect(f"J22: where lower is better, the floor the answer states stays under a judged ceiling of {value}",
+               got(d)[2:] == want and said in note(d), f"{got(d)} {note(d)}")
+    d = det([A, anchor("1000", "<=", ref="REF-B"), fig("950", ref="REF-R"), fig("1160", ref="REF-S"),
+             fig("50", ref="REF-U", unit="%")], edges=[(3, 1), (4, 1), (5, 1)])
+    expect("J23: a judged figure past the limit or in another unit blocks no other, and each is named for what stops it",
+           got(d)[2:] == (950.0, 1000.0) and "(extraction 3), in place of 900 mm" in note(d)
+           and "(extraction 4): the limit of 1000 mm" in note(d) and "(extraction 5): it is in another unit" in note(d),
+           f"{got(d)} {note(d)}")
+    d = det([A, fig("1000", "=", ref="REF-R"), fig("1160", ref="REF-S")], edges=[(2, 1), (3, 1)])
+    expect("J24: judged figures that cannot both hold: the one asking most is shown and the other is named",
+           got(d)[2:] == (1160.0, None) and "(extraction 2): another judged figure asks more" in note(d),
+           f"{got(d)} {note(d)}")
+    d = det([A, fig("1.5", "<=", ref="REF-P", unit="%")], edges=[(2, 1)])
+    expect("J19: a figure with no bound on the side that serves is neither held nor judged in",
+           d["value_min"] == 900.0 and "held beside" not in note(d) and "not shown" not in note(d), note(d))
+    others = [A, fig("1100", ref="REF-U", verification_status="UNVERIFIED"),
+              fig("1200", tier=3, kind="grey", ref="REF-G"), fig("5000", ref="REF-P", unit="%")]
+    d, named = det(others), det(others + [fig("1050", ref="REF-R")])
+    expect("J25: the held sentence names no figure of an unverified or grey source and none in another unit",
+           "held beside" not in note(d) and "1 figure(s) from 1 source(s)" in note(named)
+           and "1050 mm (extraction 5)" in note(named), f"{note(d)} | {note(named)}")
+    c = build([A, fig("1160", ref="REF-R"), fig("1160", ref="REF-S")], edges=[(2, 1), (3, 1)])
+    c.execute("UPDATE extraction_lens_links SET basis='context' WHERE extraction_id=2")
+    d, alone = determine(c, 1, MOB, "syn-slug", "value-choice"), det([A, fig("1160", ref="REF-S")], edges=[(2, 1)])
+    expect("J13: two judged sources state the value, one thin: not refused, and the mark is the other's circle",
+           got(d) == got(alone) and d["marker"] != EvidenceMarker.WARNING.value, f"{got(d)} {got(alone)}")
+    d = det([A, fig("50", ref="REF-R", unit="%")], edges=[(2, 1)])
+    expect("J20: a judged figure in another kind of unit is not shown, and the note says so",
+           got(d)[2:] == (900.0, 900.0) and "not shown (extraction 2): it is in another unit" in note(d),
+           f"{got(d)} {note(d)}")
+    d = det([A, R], edges=[(2, 1)], withdrawn="TASK-FIXTURE: withdrawn")
+    expect("J26: a withdrawn judgment is no judgment",
+           got(d) == got(today) and note(d) == note(today), f"{got(d)} {note(d)}")
+
+    # The stored answer is a cache (stale_determinations): the note of a current row, and every row of any version.
+    c = build([A, R, C])
+    _store(c, determine(c, 1, MOB, "syn-slug", "value-choice"))
+    before = stale_determinations(c)
+    c.execute("INSERT INTO extraction_relations (from_extraction_id, relation, to_extraction_id) VALUES (2,'condition_on',3)")
+    expect("E1: a held sentence that went stale is reported, by the note alone",
+           before == [] and stale_determinations(c) == [(1, ["value_note"])], f"{before} {stale_determinations(c)}")
+    c = build([A, R])
+    _store(c, determine(c, 1, MOB, "syn-slug", "value-choice"), version="pilot-11")
+    c.execute("UPDATE specifications SET derivation_sha='as pilot-11 hashed it', value_note='as pilot-11 wrote it'")
+    before = stale_determinations(c)
+    c.execute("UPDATE specifications SET value_max=1")
+    expect("E2: a row of an earlier rule version is compared on its answer, not on its sha or note",
+           before == [] and stale_determinations(c) == [(1, ["value_max"])], f"{before} {stale_determinations(c)}")
 
 
 def main():
@@ -1499,16 +1698,6 @@ def main():
            and "superseding source" in _remedy, f"{_cause} | {_remedy}")
 
     # The stored answer is a cache; the engine is asked again (stale_determinations).
-    def _store(c, d):
-        """Write the engine's answer into a bare `specifications` table, as main() would."""
-        c.executescript("CREATE TABLE specifications (specification_id INTEGER PRIMARY KEY, "
-                        "parameter_id INT, identity_code TEXT, icf_code TEXT, needs_code TEXT, "
-                        "retired_at TEXT, rule_version TEXT, "
-                        + ", ".join(STORED_ANSWER) + ")")
-        c.execute("INSERT INTO specifications (parameter_id, identity_code, rule_version, "
-                  + ", ".join(STORED_ANSWER) + ") VALUES (1, 'MOB', ?, " + ",".join("?" * len(STORED_ANSWER))
-                  + ")", (RULE_VERSION, *[d[f] for f in STORED_ANSWER]))
-
     _c, _d = _proxy_cell(finding=_find + [_absent_src], confirmers_from=("REF-FIND-2",))
     _store(_c, _d)
     expect("STALE: a determination the engine would write again is not stale",
@@ -2558,7 +2747,7 @@ def main():
         _r1, _ = _engine(_q1, "q1", "2026-01-01 00:00")
         _pl = lambda r: next((l.split() for l in r.stdout.splitlines() if l.startswith("param ")), [])  # noqa: E731
         expect("T021-06: the engine prints the question beside the cell (QUESTIONED, the gate id and the words) and a run without it prints none",
-               _r0.returncode == 0 and _r1.returncode == 0 and "QUESTIONED" not in _r0.stdout
+               _r0.returncode == 0 and _r1.returncode == 0 and _Qtext[:60] not in _r0.stdout
                and "QUESTIONED: gate" in _r1.stdout and _Qtext[:60] in _r1.stdout, f"{_r1.stdout[-300:]} {_r1.stderr[-200:]}")
         expect("T021-07: the question does not change the determination: the printed state of the cell is the same with and without it",
                len(_pl(_r0)) > 2 and _pl(_r0)[2] == _pl(_r1)[2], f"{_pl(_r0)[:3]} {_pl(_r1)[:3]}")
@@ -2568,6 +2757,7 @@ def main():
     batch_e_cases()
     od180_od187_cases()
     limit_side_cases()
+    value_choice_cases()
 
     if FAILED:
         print(f"\nFAIL: {len(FAILED)} test(s): {FAILED}")

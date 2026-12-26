@@ -130,7 +130,13 @@ from schemas.evidence_state import (  # noqa: E402
     ConvergenceAssessment, EvidenceStateRecord, ProvisionalConfidenceFlag,
 )
 
-RULE_VERSION = "pilot-11"  # pilot-11 (owner 2026-12-26): a figure taken from a rule carries the rule's mark where that is
+RULE_VERSION = "pilot-12"  # pilot-12 (owner 2026-11-14, "within whatever context"; 2026-12-14, "a contextual
+#   adjudication"): a more accommodating figure from a source that does not fix the state is HELD and named beside the
+#   answer; it takes the answer only through a recorded, unwithdrawn `same_case_as` judgment (migration 182,
+#   `judged_same_case`), and a limit the answer states on its other side stays. The harm test is the judging session's,
+#   before it records. A judged answer whose sources differ in mark takes the strongest (OD-92). With no judgment
+#   recorded, no state, value or mark differs from pilot-11.
+#   pilot-11 (owner 2026-12-26): a figure taken from a rule carries the rule's mark where that is
 #   weaker than its source's, unless a study confirms it (OD-180, `rule_bands`); a direction that names no source is the
 #   project's own judgment and holds only while every figure sets the limit on its side (OD-187, `dbcore.limit_side`).
 #   A recorded conflict on the parameter bars the project's judgment (`dbcore.judgment_bar`), only a study's own row
@@ -672,7 +678,7 @@ def gather_extraction_links(conn, parameter_id, governing_refs, lens):
     unusable = unusable_figures(conn, parameter_id)
     out = []
     for eid, ref, frole, ctype, method, repeats, superseded in rows:
-        left_out = None
+        left_out, held = None, False
         if eid not in in_lens:
             # BEFORE every other branch: a figure the cell's lens does not reach played no part in it.
             role, why = "excluded", (
@@ -701,6 +707,7 @@ def gather_extraction_links(conn, parameter_id, governing_refs, lens):
                 f"figure_role={frole!r} supplies a value, but {ref} is not in the "
                 f"governing set: it was disqualified on tier, verification or "
                 f"supersession before the value was reached")
+            held = True     # a value this answer did not take up: held, and named beside it when it asks for more
         elif frole is None:
             role, why = "excluded", (
                 "figure_role IS NULL -- ungraded, so nothing states whether this row "
@@ -723,7 +730,7 @@ def gather_extraction_links(conn, parameter_id, governing_refs, lens):
                     why += f"; it only repeats a rule ({repeats}), so it supplies no direction"
         out.append({"extraction_id": eid, "ref_id": ref, "figure_role": frole,
                     "role": role, "exclusion_reason": why, "superseded": bool(superseded),
-                    "left_out": left_out, "in_lens": eid in in_lens})
+                    "left_out": left_out, "in_lens": eid in in_lens, "held": held})
     return out
 
 
@@ -910,7 +917,7 @@ def conditioned_governing(conn, links):
         "SELECT from_extraction_id FROM extraction_relations WHERE relation = 'condition_on'")} & gov)
 
 
-def compose_value(conn, links, direction):
+def compose_value(conn, links, direction, limit=None):
     """The determination's value from its HEADLINE claims; conditioned claims are branches (OR-2).
 
     A governing claim with an outgoing `condition_on` edge holds only under that condition
@@ -925,6 +932,8 @@ def compose_value(conn, links, direction):
     claims: a note computed over the headline alone is otherwise read as a statement about every
     governing claim. Returns what `_compose_headline` returns.
 
+    `limit` (pilot-12): the limit a replaced answer stated on its other side, kept (`other_side_limit`).
+
     OPEN OWNER QUESTION (OI-55 (9)): OR-2 (2026-10-29) puts a conditioned claim beside the headline
     even when it is the gentlest value; the rulings of 2026-10-30 say the gentlest value is the
     gentlest value and that the steepest code value is never highlighted. This function encodes
@@ -936,14 +945,73 @@ def compose_value(conn, links, direction):
         return None, None, None, (f"piecewise only: all {len(conditioned)} governing claim(s) are "
                                   f"conditioned (condition_on); the branches are the answer"), None, []
     vmin, vmax, unit, note, notations, stating = _compose_headline(
-        conn, headline, direction, "unconditioned " if conditioned else "")
+        conn, headline, direction, "unconditioned " if conditioned else "", limit)
     if conditioned:
         note = ((note + "; ") if note else "") + (
             f"{len(conditioned)} conditioned claim(s) are branches, not the headline")
     return vmin, vmax, unit, note, notations, stating
 
 
-def _compose_headline(conn, links, direction, scope=""):
+def judgeable_refs(recs):
+    """The sources whose held figure may be named beside an answer and, once judged, take it: VERIFIED, and of a
+    stratum that can give a value here (T1, Co-1, T2, Co-2 and T3 clinical where they may anchor; T4 to T6 as the
+    regulatory branch takes them). Grey never: it leaves a cell `pending` everywhere else in this engine."""
+    b = classify(recs)
+    return {r["ref_id"] for r in _anchors_of(b) + anchoring(b["t3c"]) + b["t45"] + b["t6"]
+            if _verified(r) and r["evidence_type"] != EvidenceType.GREY.value}
+
+
+def other_side_limit(bounds, side, shown_other):
+    """The limit today's answer states on the side a judged figure does not move, as (exact bound, the units its
+    sources stated it in), or None. `bounds` are those of the figures stating the answer. One exact value ("= 900", both
+    its bounds equal) is a value, not a limit on itself: it is replaced with the answer."""
+    other = 1 - side
+    hits = [(b[other], stated) for b, _unit, stated in bounds.values()
+            if b[other] is not None and b[0] != b[1] and float(b[other]) == shown_other]
+    return (hits[0][0], frozenset(u for _v, u in hits)) if hits else None
+
+
+def asks_more(bound, shown, direction):
+    """Is `bound` more accommodating than `shown`?"""
+    return bound > shown if direction == "higher_is_better" else bound < shown
+
+
+def judged_same_case(conn, links, answers, eligible_refs):
+    """The figures a session has judged to be the same case as a figure that states this cell's answer, as
+    {judged figure: every figure it was judged the same as}. The judgment is a `same_case_as` row of
+    `extraction_relations`, written by `db.py relate-extraction` with its reason; a withdrawn row is not one. A figure
+    with no such row is never returned, so one added later waits for its own judgment; and a row pointing at a figure
+    that no longer states the answer (`answers`: the figures stating its preferred bound) returns nothing, so a
+    judgment does not outlive the answer it was made against. A figure judged the same as a judged figure counts too. A
+    conditioned figure is a branch and is never judged into the headline."""
+    if not answers or not _has_column(conn, "extraction_relations", "withdrawn_reason"):
+        return {}
+    edges = conn.execute("SELECT from_extraction_id, to_extraction_id FROM extraction_relations "
+                         "WHERE relation = 'same_case_as' AND withdrawn_reason IS NULL ORDER BY relation_id").fetchall()
+    conditioned = {r[0] for r in conn.execute(
+        "SELECT from_extraction_id FROM extraction_relations WHERE relation = 'condition_on'")}
+    waiting = {l["extraction_id"] for l in links if l["held"] and l["ref_id"] in eligible_refs} - conditioned
+    reached = set()
+    while True:
+        more = {f for f, t in edges if f in waiting and f not in reached and (t in answers or t in reached)}
+        if not more:
+            break
+        reached |= more
+    return {f: tuple(t for g, t in edges if g == f) for f in sorted(reached)}
+
+
+def replaced_by(judged, figures):
+    """The figures `figures` stand in for: what each was judged the same as, and what those were judged the same as."""
+    out, todo = set(), list(figures)
+    while todo:
+        for target in judged.get(todo.pop(), ()):
+            if target not in out:
+                out.add(target)
+                todo.append(target)
+    return out - set(figures)
+
+
+def _compose_headline(conn, links, direction, scope="", limit=None):
     """The determination's value, selected MOST-ACCOMMODATINGLY (owner, 2026-07-21).
 
     Ratified rule, `governance/evidence-architecture.md`: a determination anchors on "the
@@ -1067,6 +1135,16 @@ def _compose_headline(conn, links, direction, scope=""):
         # The gentlest maximum, the lowest ceiling.
         vmin = min(los) if los else None
         vmax = min(his) if his else None
+
+    if limit:       # pilot-12: the limit a replaced answer stated on its other side stays, tighter where these state one
+        value, units = limit
+        if direction == "higher_is_better":
+            vmax = value if vmax is None else min(vmax, value)
+            bounds += [((None, value), u) for u in units]      # who stated it, for the notations below
+        else:
+            vmin = value if vmin is None else max(vmin, value)
+            bounds += [((value, None), u) for u in units]
+        stated_notations |= set(units) if family else set()
 
     # ── AN INCOHERENT INTERVAL IS A DEFECT, NOT A VALUE ───────────────────────────
     # vmin > vmax cannot describe anything. It arises when a claim carries NO
@@ -1464,6 +1542,37 @@ def _confirmed_bands(conn, parameter_id, links, confirmer_anchors, lens, bands, 
             set(confirmers))
 
 
+def _beside_note(conn, links, eligible_refs, direction, shown, unit, today, promoted, judged, answers, left_out):
+    """What stands beside the answer `shown`: that the figure shown was judged, and what it is in place of; each judged
+    figure that is not shown, and why; and the figures held that ask for more and that no session has judged to be the
+    same case as this answer. Sentences only; the value is never changed here."""
+    named = lambda ids: ", ".join(f"extraction {e}" for e in sorted(ids))                   # noqa: E731
+    in_unit = f" {unit}" if unit else ""
+    said = []
+    if promoted:
+        said.append(f"the figure shown ({named(promoted)}), in place of {today:g}{in_unit}, was judged by a session to "
+                    f"be the same case as the answer it replaces ({named(replaced_by(judged, promoted) & answers)});"
+                    " the judgment and its reason are recorded")
+    for why in sorted(set(left_out.values())):
+        said.append(f"a figure judged to be the same case is not shown "
+                    f"({named(e for e, w in left_out.items() if w == why)}): {why}")
+    conditioned = {r[0] for r in conn.execute(
+        "SELECT from_extraction_id FROM extraction_relations WHERE relation = 'condition_on'")} \
+        if _table_exists(conn, "extraction_relations") else set()
+    wait = {l["extraction_id"]: l["ref_id"] for l in links if l["held"] and l["ref_id"] in eligible_refs
+            and l["extraction_id"] not in conditioned and l["extraction_id"] not in judged}
+    side = 0 if direction == "higher_is_better" else 1
+    more = {e: float(b[side]) for e, (b, u, _stated) in dbcore.scaled_bounds(conn, wait).items()
+            if u == unit and b[side] is not None and asks_more(float(b[side]), shown, direction)}
+    if more:
+        top = (max if direction == "higher_is_better" else min)(more.values())
+        refs = sorted({wait[e] for e in more})
+        said.append(f"{len(more)} figure(s) from {len(refs)} source(s) are more accommodating than this answer and are "
+                    f"held beside it, not judged to be the same case as this answer ({', '.join(refs)}); the furthest is "
+                    f"{top:g}{in_unit} ({named(e for e, v in more.items() if v == top)})")
+    return said
+
+
 def determine(conn, parameter_id, lens, slug, note):
     """The pure determination function. Returns (record dicts for insert, log).
 
@@ -1813,6 +1922,55 @@ def determine(conn, parameter_id, lens, slug, note):
         _direction_lapsed, _direction, _ours = _direction, None, False
     value_min, value_max, value_unit, value_note, value_notations, stating_ids = \
         compose_value(conn, links, _direction)
+    # A MORE ACCOMMODATING FIGURE TAKES THE ANSWER ONLY ONCE JUDGED (owner 2026-11-14 "within whatever context";
+    # 2026-12-14 "a contextual adjudication", OD-136: by pointing at recorded figures, with the reason recorded). The
+    # value above is today's. A judged figure that asks for more moves the side a person is served by; a limit today's
+    # answer states on the other side stays. A judged figure that limit cannot hold, or in another unit, is left out
+    # and named, and blocks no other.
+    _directed = _direction in ("higher_is_better", "lower_is_better")
+    _side = 0 if _direction == "higher_is_better" else 1
+    _today = (value_min, value_max)[_side] if _directed else None        # a pending cell has none
+    _eligible = judgeable_refs(recs)
+    judged, answers, promoted, left_out, fit = {}, set(), set(), {}, {}
+    if _today is not None:
+        _stating = dbcore.scaled_bounds(conn, stating_ids)
+        answers = {e for e, (b, _u, _s) in _stating.items() if b[_side] is not None and float(b[_side]) == _today}
+        judged = judged_same_case(conn, links, answers, _eligible)
+        limit = other_side_limit(_stating, _side, (value_min, value_max)[1 - _side])
+        for eid, (bound, unit, _s) in dbcore.scaled_bounds(conn, judged).items():
+            asks = bound[_side]
+            if asks is None:
+                continue
+            if unit != value_unit:
+                left_out[eid] = "it is in another unit than the answer"
+            elif not asks_more(float(asks), _today, _direction):
+                continue
+            elif limit and asks_more(asks, limit[0], _direction):
+                left_out[eid] = (f"the limit of {float(limit[0]):g}{f' {value_unit}' if value_unit else ''} on this "
+                                 "answer stops it")
+            else:
+                fit[eid] = asks
+    if fit:
+        best = (max if _direction == "higher_is_better" else min)(fit.values())
+        promoted = {e for e, v in fit.items() if v == best}
+        left_out.update({e: "another judged figure asks more" for e in fit.keys() - promoted})
+        links = [dict(l, role="governing", exclusion_reason=None, held=False)
+                 if l["extraction_id"] in promoted else l for l in links]
+        # The answer is the judged figure's OWN statement, under the limit kept: composed from the judged figures and
+        # from nothing else (the conditioned claims ride along only to be counted as branches).
+        keep = promoted | set(conditioned_governing(conn, links))
+        value_min, value_max, value_unit, value_note, value_notations, stating_ids = compose_value(
+            conn, [l for l in links if l["extraction_id"] in keep], _direction, limit)
+        taken = {l["ref_id"] for l in links if l["extraction_id"] in promoted}
+        for l in links:      # another figure of the same source stays held, and says so truly
+            if l["held"] and l["ref_id"] in taken:
+                l["exclusion_reason"] = (f"figure_role={l['figure_role']!r} supplies a value, but of {l['ref_id']} only "
+                                         "the figure shown is taken up")
+        governing = sorted(set(governing) | taken)
+        if conv and taken & set(supporting):
+            conv["rationale"] += (f" A figure of {', '.join(sorted(taken & set(supporting)))} is judged the same case "
+                                  "as the answer and supplies the value shown; it does not fix the state.")
+        supporting = [r for r in supporting if r not in taken]
     # NO DIRECTION, NO ANSWER (owner 2026-12-14, OD-144; run-pipeline section 6). When the only thing that stops a value
     # being shown is that nobody has recorded which way is better for a disabled person, the cell is `pending`, with
     # no marker, and its gap names `db.py set-parameter-direction`: a ● (or any circle) beside no number is a claim
@@ -1909,7 +2067,7 @@ def determine(conn, parameter_id, lens, slug, note):
     # a stating source that is not VERIFIED (OD-99 Question 1, and OD-100 if it could not be
     # retrieved: this engine reads no retrieval log, so it cannot tell the two apart), and, where a
     # stating source is unverified, grey or thin, stating sources whose marks differ, or could differ
-    # under either answer to OD-99 Question 1 (OD-92). A
+    # under either answer to OD-99 Question 1 (OD-92; never for a judged answer, pilot-12). A
     # cell that shows no value keeps RULINGS R7: the floor of the mean of its VERIFIED governing
     # sources' circles, weak when none is verified. A floor claim is no longer pinned weak: a T4 basis
     # shows the half circle ("T4 only half circle"). A row confirmed by a study takes the study's band
@@ -1960,9 +2118,12 @@ def determine(conn, parameter_id, lens, slug, note):
                     f"this engine does not apply those answers yet.")
             # OD-92 (owner 2026-12-06: "Strongest verified, non-grey"), applied where it can be without OD-99: when every
             # source stating the value is verified and none is grey or thin, the marks are all circles and the value
-            # takes the strongest. With an unverified, grey or thin source among them the cell is still refused below.
-            circles = all(m is not None and m is not EvidenceMarker.WARNING for m in marks.values())
-            if len(basis) > 1 and not circles and any(
+            # takes the strongest. With an unverified, grey or thin source among them the cell is still refused below,
+            # except where the answer is one a session judged in (pilot-12): those sources are all verified, a judgment
+            # must not turn an answered cell into a refused one, and the strongest circle is taken. The same for an
+            # answer composed without a judgment would answer cells that are refused today, so it is not done here.
+            circles = [m for m in marks.values() if m is not None and m is not EvidenceMarker.WARNING]
+            if not promoted and len(basis) > 1 and len(circles) < len(marks) and any(
                     len({m or alt(g) for g, m in marks.items()}) > 1
                     for alt in (lambda g: EvidenceMarker.WARNING, lambda g: confirmed[g])):
                 blocked.append(
@@ -1975,7 +2136,8 @@ def determine(conn, parameter_id, lens, slug, note):
                 raise OpenQuestion(
                     f"parameter {parameter_id} ({lens_key(lens)}): the cell is refused, naming every "
                     f"question that blocks it. " + " ".join(blocked) + " Nothing written.", links)
-            mark = max(marks.values(), key=lambda m: m.ordinal) if circles else next(iter(marks.values()))
+            mark = max(circles, key=lambda m: m.ordinal) if circles and (promoted or len(circles) == len(marks)) \
+                else next(iter(marks.values()))
         else:
             basis = [g for g in governing if _verified(by_ref[g])]
             mark = floor_mean([confirmed[g] for g in basis] or [EvidenceMarker.WEAK])
@@ -2001,6 +2163,9 @@ def determine(conn, parameter_id, lens, slug, note):
                     of(l["extraction_id"]) == "rule" for l in links if l["role"] == "governing"):
                 regulatory_stratum_only = 1
                 tier_basis += "(regulatory_stratum_only)"
+        if _directed and (value_min, value_max)[_side] is not None:
+            said += _beside_note(conn, links, _eligible, _direction, (value_min, value_max)[_side], value_unit,
+                                 _today, promoted, judged, answers, left_out)
         if any(of(e) == "unsettled" for e in stating_ids):
             said.append("a figure stating this value names another work whose kind is not yet settled")
         if _ours:
@@ -2092,8 +2257,13 @@ STORED_ANSWER = ("state", "marker", "tier_basis", "derivation_sha", "rests_on_pr
 
 
 def stale_determinations(conn):
-    """The live determinations this engine wrote (`RULE_VERSION`) whose stored answer is no longer
+    """The live determinations this engine wrote, under ANY of its rule versions, whose stored answer is no longer
     the one `determine` gives, as (specification_id, [the fields that differ]).
+
+    A row of the current `RULE_VERSION` is compared on `STORED_ANSWER` and on `value_note`, so a sentence that names a
+    held or judged figure and went stale (a `condition_on` edge or a withdrawal filed later) is reported. A row of an
+    earlier version is compared on `STORED_ANSWER` without `derivation_sha`, which hashes the version: a bump of the
+    version does not silence a difference in the answer, and reports none by itself.
 
     THE STORED MARKER IS A CACHE. It is read off the sources' verification and tier, the rows'
     grading and comparators, and the `confirms` edges, and `derivation_sha` hashes none of them
@@ -2107,12 +2277,17 @@ def stale_determinations(conn):
     verification cron or a route not yet thought of does not pass through it. This is what
     notices, whichever route moved the input. The remedy is the one the refusals name: retire the
     specification, re-determine."""
-    cols = ("specification_id", "parameter_id", *LENS_ORDER, *STORED_ANSWER)
+    cols = ("specification_id", "parameter_id", *LENS_ORDER, "rule_version", "value_note", *STORED_ANSWER)
     out = []
     for sid, pid, *rest in conn.execute(
             f"SELECT {', '.join(cols)} FROM specifications WHERE retired_at IS NULL "
-            f"AND rule_version = ? ORDER BY specification_id", (RULE_VERSION,)).fetchall():
+            f"AND rule_version LIKE ? ORDER BY specification_id",
+            (RULE_VERSION.rsplit("-", 1)[0] + "-%",)).fetchall():
         lens = dict(zip(LENS_ORDER, rest))
+        version, value_note, *stored = rest[len(LENS_ORDER):]
+        was = dict(zip(STORED_ANSWER, stored), value_note=value_note)
+        if version != RULE_VERSION:
+            del was["derivation_sha"], was["value_note"]
         try:
             det = determine(conn, pid, lens, "", "recomputed")
         except OpenQuestion as exc:
@@ -2122,7 +2297,7 @@ def stale_determinations(conn):
             # The figures behind a stored cell can leave its lens when a link is retired.
             out.append((sid, ["lens (no figure is stated in it now)"]))
             continue
-        diff = [f for f, was in zip(STORED_ANSWER, rest[len(LENS_ORDER):]) if det[f] != was]
+        diff = [f for f, value in was.items() if det[f] != value]
         if diff:
             out.append((sid, diff))
     return out
