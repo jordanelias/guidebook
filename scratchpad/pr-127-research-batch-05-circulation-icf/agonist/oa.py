@@ -5,7 +5,7 @@ sys.path.insert(0, "scripts/research")
 from retrieval_log import fetch
 S = "session_2026-09-02-research-batch-05-circulation-icf"
 for doi in sys.argv[1:]:
-    p = fetch(f"https://api.unpaywall.org/v2/{doi}?email=jordan.a.elias@gmail.com",
+    p = fetch(f"https://api.unpaywall.org/v2/{doi}?email=[address redacted]",
               session=S, purpose=f"unpaywall OA locations for {doi}")
     print(f"\n=== {doi}")
     if not p:
