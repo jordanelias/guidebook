@@ -1,0 +1,76 @@
+{
+"c1": {
+"candidate_id": "950",
+"dry_run": false
+},
+"c2": {
+"candidate_id": "951",
+"dry_run": false
+},
+"c3": {
+"candidate_id": "952",
+"dry_run": false
+},
+"c4": {
+"candidate_id": "953",
+"dry_run": false
+},
+"c5": {
+"candidate_id": "954",
+"dry_run": false
+},
+"c6": {
+"candidate_id": "955",
+"dry_run": false
+},
+"c7": {
+"candidate_id": "956",
+"dry_run": false
+},
+"c8": {
+"candidate_id": "957",
+"dry_run": false
+},
+"c9": {
+"candidate_id": "958",
+"dry_run": false
+},
+"k1": {
+"lead_id": 125,
+"dry_run": false
+},
+"mP": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mN": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1291",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1292",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1293",
+"dry_run": false
+},
+"GAP-392": {
+"gap_id": "GAP-392",
+"appended": true,
+"status": "OPEN",
+"chars": 1008
+},
+"GAP-394": {
+"gap_id": "GAP-394",
+"appended": true,
+"status": "OPEN",
+"chars": 5088
+}
+}

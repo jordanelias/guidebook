@@ -1,0 +1,20 @@
+# What the critic of research run 30 is to attack
+
+Attack the committed state at HEAD of the current branch. Read `.claude/commands/research-run.md` (sections 3 to 7b) and `.claude/skills/run-pipeline/SKILL.md` sections 3 to 5 for what the rows are held to. The database is `data/guidebook.db`, opened read-only. D = `scratchpad/session_2026-12-26-research-run-30-che-it/`, R = `retrieval-log/session_2026-12-26-research-run-30-che-it/`. P28 and P29 = `scratchpad/session_2026-12-26-research-run-28-reading/` and `scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/`.
+
+**A. READ THIS FIRST: what runs 28 and 29 say no critic has read.**
+1. Run 28: `P28/work/fix6.py`; the end of `P28/work/qc_apply.py`; the repair of finding 1161 of pass 56 (about REF-01004) in the database.
+2. Run 29's second to fifth migrations: `scripts/migrations/data_20261226173425_*`, `data_20261226173426_*`, `data_20261226174113_*`, `data_20261226174359_*`, with `P29/critic-report.md`, `P29/qc-report.md`, `P29/spot-repairs.jsonl` (21 cells by hand, forms 3859 and 3862), `P29/work/qc_apply.py` and `P29/work/cushion.py`. Do they mend what the findings named, and do they write anything untrue?
+
+**B. This run's rows** (`created_by_session` = 'session_2026-12-26-research-run-30-che-it').
+- REF-01260, a petition of the session of persons with disabilities, Switzerland 2026, Italian: R/ce3cb098983da4fb-full-text.txt. Admitted as Co-1: two named authors, both elected members with a disability, by the organiser's pages (R/f8536cc2bf5f7761.html; the list of the 44 members is logged by address only, sha256 beginning 302342a62a08b2b2, because it pairs names with impairments). Is Co-1 warranted on that proof (D-0178, `governance/owner-rulings-guide.md`, `governance/glossary.md`)? Are EXACT for DEAF and MOB and PARTIAL for the others fair?
+- REF-01261, slides of the association inclusione andicap ticino, 2020, Italian: R/eb125976130e84c4-full-text.txt (the PDF is on disk beside it, not committed). Tier 2, `standard_eb`, as a disability organisation's restatement of a norm; every measure a claim with the norm SIA 500 in `echo_of`. Is that split right, given that the slides name a second norm too?
+- REF-01041, the Danish rules on access: retrieval-log/session_2026-12-02-ccr-ca753641-j4c63c/3e2df7474d16d47d-full-text.txt. 47 new rows, four older ones put right (243, 244, 335, 336).
+- **Start with the cells no second reader was asked about:** alias types and adjudications (`term_aliases`, `term_adjudications`), relations (`stated`, `to_kind`), the new provision TERM-598 and quantity 161, the new gaps, the notes added to GAP-392 and GAP-394, the reasons and connection sources of context links (REF-00468 for room to pass and turn, REF-01186 for edges, REF-01161 for slopes), the population grades, the notes on the readings (`source_scans`), candidates and the code lead on Ticino's building act.
+- **No direction** was set for any quantity. Does a sentence recorded by this run state one?
+- **R1:** eleven searches (exec 693 to 703) under one topic, before the first admission. Were they well formed? Do the notes say only what the saved lists show? The kinds for deaf and blind people's organisations and for occupational therapists found nothing of theirs: does the record say so?
+- Second readers: `*_out.json` in D/work and `D/reader-faults.md`.
+- The 19 live answers on ramp slope, door width and threshold height were worked out again: `D/work/answers_compared.txt`. Is what is said of them right? No `same_case_as` was recorded: is that right?
+- Problems written to `D/issues.jsonl`. Hand changes: `D/spot-repairs.jsonl`, if it exists.
+
+Out of scope: economics; code. No web search is needed. Put any temporary script in your own new directory under /tmp. Never type an e-mail address, nor any part of one, nor search for one. Do not run full test suites. Rank findings worst first, give each the row or line and the words of the source that show it, and end with the `json adversarial-findings` block with every lens covered and at least one SURVIVED row naming a committed file. You have about fifteen minutes; A before B.

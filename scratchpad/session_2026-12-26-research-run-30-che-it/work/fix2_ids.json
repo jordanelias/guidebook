@@ -1,0 +1,273 @@
+{
+"s9459": {
+"table": "source_value_extractions",
+"extraction_id": 9459,
+"was": {
+"setting": "guards of corridors, balconies, roof terraces and other raised places; not stairs and ramps (0.80 m; stair landings 0.90 m), nor stairs with an open well wider than 0.30 m, access galleries and open-air lobbies (1.20 m); the rule counts as met when this holds; measured from the top of the floor; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"now": {
+"setting": "guards of corridors in shared ways, balconies, roof terraces and other raised places; not stairs and ramps (0.80 m; stair landings 0.90 m), nor stairs with an open well wider than 0.30 m, access galleries and open-air lobbies (1.20 m); the rule counts as met when this holds; measured from the top of the floor; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"dry_run": false
+},
+"s9460": {
+"table": "source_value_extractions",
+"extraction_id": 9460,
+"was": {
+"setting": "the rule counts as met when this holds; measured above the front edges of the steps, the ramp or the floor; Denmark; buildings other than summer houses and detached one-family homes; guards of stairs and ramps; not stairs with an open well wider than 0.30 m, where 1.20 m is asked"
+},
+"now": {
+"setting": "the rule counts as met when this holds; measured above the front edges of the steps, the ramp or the floor; Denmark; buildings other than summer houses and detached one-family homes; guards of stairs and ramps in shared ways and of outdoor stairs; not stairs with an open well wider than 0.30 m, where 1.20 m is asked"
+},
+"dry_run": false
+},
+"s9461": {
+"table": "source_value_extractions",
+"extraction_id": 9461,
+"was": {
+"setting": "the rule counts as met when this holds; measured above the front edges of the steps, the ramp or the floor; Denmark; buildings other than summer houses and detached one-family homes; guards of stair landings; not stairs with an open well wider than 0.30 m, where 1.20 m is asked"
+},
+"now": {
+"setting": "the rule counts as met when this holds; measured above the front edges of the steps, the ramp or the floor; Denmark; buildings other than summer houses and detached one-family homes; guards of the landings of stairs in shared ways and of outdoor stairs; not stairs with an open well wider than 0.30 m, where 1.20 m is asked"
+},
+"dry_run": false
+},
+"s9561": {
+"table": "source_value_extractions",
+"extraction_id": 9561,
+"was": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; asked for by the session of disabled people of 2026; in an emergency"
+},
+"now": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; asked for by the session of disabled people of 2026; in lifts and in an emergency"
+},
+"dry_run": false
+},
+"b9562": {
+"link_id": 32702,
+"extraction_id": 9562,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"s9438": {
+"table": "source_value_extractions",
+"extraction_id": 9438,
+"was": {
+"setting": "every outer door, escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; differences of level are taken up outside the building; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"now": {
+"setting": "every outer door, escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift or the like included; differences of level are taken up outside the building; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"dry_run": false
+},
+"s9439": {
+"table": "source_value_extractions",
+"extraction_id": 9439,
+"was": {
+"setting": "level, firm and even area outside outer doors, length and width, measured from the hinge side of the door; where the door opens outwards, 20 cm more along the front of the building; escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"now": {
+"setting": "level, firm and even area outside outer doors, length and width, measured from the hinge side of the door; where the door opens outwards, 20 cm more along the front of the building; escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift or the like included; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"dry_run": false
+},
+"s9440": {
+"table": "source_value_extractions",
+"extraction_id": 9440,
+"was": {
+"setting": "outer doors, escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"now": {
+"setting": "outer doors, escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift or the like included; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"dry_run": false
+},
+"s9441": {
+"table": "source_value_extractions",
+"extraction_id": 9441,
+"was": {
+"setting": "area outside outer doors; escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"now": {
+"setting": "area outside outer doors; escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift or the like included; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"dry_run": false
+},
+"s9443": {
+"table": "source_value_extractions",
+"extraction_id": 9443,
+"was": {
+"setting": "outer doors; Denmark; buildings other than summer houses; in detached one-family homes the outer doors only; elsewhere also escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift"
+},
+"now": {
+"setting": "outer doors; Denmark; buildings other than summer houses; in detached one-family homes the outer doors only; elsewhere also escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift or the like"
+},
+"dry_run": false
+},
+"s9444": {
+"table": "source_value_extractions",
+"extraction_id": 9444,
+"was": {
+"setting": "outer doors, on the side where the door opens towards the person; Denmark; buildings other than summer houses; in detached one-family homes the outer doors only; elsewhere also escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift"
+},
+"now": {
+"setting": "outer doors, on the side where the door opens towards the person; Denmark; buildings other than summer houses; in detached one-family homes the outer doors only; elsewhere also escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift or the like"
+},
+"dry_run": false
+},
+"s9552": {
+"table": "source_value_extractions",
+"extraction_id": 9552,
+"was": {
+"setting": "area outside outer doors; escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"now": {
+"setting": "area outside outer doors; escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift or the like included; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"dry_run": false
+},
+"s9544": {
+"table": "source_value_extractions",
+"extraction_id": 9544,
+"was": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; asked for by the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"now": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; petition of the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"dry_run": false
+},
+"s9545": {
+"table": "source_value_extractions",
+"extraction_id": 9545,
+"was": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; asked for by the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"now": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; petition of the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"dry_run": false
+},
+"s9546": {
+"table": "source_value_extractions",
+"extraction_id": 9546,
+"was": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; asked for by the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"now": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; petition of the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"dry_run": false
+},
+"s9547": {
+"table": "source_value_extractions",
+"extraction_id": 9547,
+"was": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; asked for by the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"now": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; petition of the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"dry_run": false
+},
+"s9548": {
+"table": "source_value_extractions",
+"extraction_id": 9548,
+"was": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; asked for by the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"now": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; petition of the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"dry_run": false
+},
+"s9549": {
+"table": "source_value_extractions",
+"extraction_id": 9549,
+"was": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; asked for by the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"now": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; petition of the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"dry_run": false
+},
+"s9550": {
+"table": "source_value_extractions",
+"extraction_id": 9550,
+"was": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; asked for by the session of disabled people of 2026; what the members of the session say of the buildings as they are; in lifts above all"
+},
+"now": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; petition of the session of disabled people of 2026; what the members of the session say of the buildings as they are; in lifts above all"
+},
+"dry_run": false
+},
+"s9559": {
+"table": "source_value_extractions",
+"extraction_id": 9559,
+"was": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; asked for by the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"now": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; petition of the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"dry_run": false
+},
+"s9560": {
+"table": "source_value_extractions",
+"extraction_id": 9560,
+"was": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; asked for by the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"now": {
+"setting": "buildings, facilities and outdoor spaces open to the public, Switzerland; petition of the session of disabled people of 2026; what the members of the session say of the buildings as they are"
+},
+"dry_run": false
+},
+"v.o": {
+"observation_id": 1804,
+"created": true,
+"verbatim": "scoped"
+},
+"v.t": {
+"term_id": "TERM-600",
+"canonical_en": "check of accessibility in building applications",
+"adjudication_id": 1833,
+"from_surface_form": "Verifica dell’accessibilità nelle domande di costruzione",
+"from_ref_id": "REF-01261",
+"form_id": 3904,
+"form": "Verifica dell’accessibilità nelle domande di costruzione",
+"form_language": "it",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"v.d": {
+"term_id": "TERM-600",
+"canonical_en": "check of accessibility in building applications",
+"declined": true,
+"reason": "Whether plans are examined, not a quantity.",
+"created_by_session": "session_2026-12-26-research-run-30-che-it",
+"dry_run": false
+},
+"v.x": {
+"extraction_id": 9557,
+"retired": true,
+"retired_at": "2026-12-26 18:14",
+"dry_run": false
+}
+}
