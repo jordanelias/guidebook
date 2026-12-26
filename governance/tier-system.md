@@ -108,6 +108,8 @@ Convergence-not-evidence (§3) is retained as the honesty rule for a code-only b
 
 **A more accommodating figure that does not fix the state (coordinating session's reading, 2026-12-26, of the owner's 2026-11-14 "within whatever context" and 2026-12-14 "a contextual adjudication"; unratified).** It is held beside the answer and named in the value's note, not taken up. It takes the answer only once a session has recorded it, with a quote and a reason, as the same case as the figure that states the answer (`extraction_relations.relation = 'same_case_as'`): the two figures are about the same element, setting and measurement, for every group they are recorded for. Before recording it, the session looks for a recorded finding of worse results at the more accommodating value (owner 2026-11-14; OD-58); where there is one, no judgment is recorded. A limit the answer states on its other side stays. A judgment found wrong is withdrawn with a reason, never deleted.
 
+**Which findings of worse results count (decided under delegation, 2026-12-26, OD-94).** Research publications, clinical guidelines (Co-2 included), Co-1 of any form with co-production proven (OD-192), and T2. A grey T3 report, or a standard or code at T4 to T6, does not set a more accommodating figure aside: its statement is to be shown beside the figure, named in the reason of any same-case judgment, and filed as a gap. No script enforces this.
+
 ## 9. Review-species tiering (closes GAP-298)
 
 - **Systematic reviews / meta-analyses → T2** (`sr_meta`) — unchanged (§2).
