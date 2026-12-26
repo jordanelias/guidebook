@@ -50,7 +50,7 @@ Figures and statements without a group: 76, by the command in `research-run.md` 
 
 **Next in the queue:** REF-01035 to clear, then circulation, and stairs, ramps and thresholds, in Dutch.
 
-**Test suites.** The diff-scoped gate ran to its end and passes: every blocking check is green. 9 advisory or informational checks are red: `scan_debt`, `verified_scan_integrity`, `citation_mining_backlog_t2`, `author_fidelity`, `skill_vocabulary_audit`, `retired_vocabulary`, `code_value_identity_audit`, `translation_pointer_audit`, `test_translations`. `test_db_amend_writers` and `test_translations` were run on run 27's branch as well and fail there in the same way. The others are in run 27's list of red checks, except where that list does not name them; they were not looked through line by line. `author_fidelity` names an older source (REF-01224).
+**Test suites.** The diff-scoped gate ran to its end and passes: every blocking check is green. 9 advisory or informational checks are red: `scan_debt`, `verified_scan_integrity`, `citation_mining_backlog_t2`, `author_fidelity`, `skill_vocabulary_audit`, `retired_vocabulary`, `code_value_identity_audit`, `translation_pointer_audit`, `test_translations`. `test_translations`, not named in run 27's list, fails in the same way on run 27's branch; the other eight are in that list. They were not looked through line by line. Outside the gate, `test_db_amend_writers` is red too, on run 27's branch with the same cases. `author_fidelity` names an older source (REF-01224).
 
 The record is `sessions/session_2026-12-26-research-run-28-reading.md`.
 
