@@ -1,0 +1,152 @@
+{
+"rows": [
+{
+"id": 9433,
+"ref": "REF-01041",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"claimed_value": "0.8",
+"claimed_unit": "m",
+"value_as_written": null,
+"comparator": "approx",
+"figure_role": "claim",
+"setting": "way on the site from the road to entrances, places to stay and parking; Denmark; buildings other than summer houses and detached one-family homes; about this height, on ramps and stairs",
+"quote": "Gribeegnede håndlister skal opsættes i en højde på ca. 0,8 m i begge sider af ramper og trapper.",
+"where": "§ 49 stk. 2 nr. 5, p. 1",
+"english": "Handrails that can be gripped must be put up at a height of about 0.8 m on both sides of ramps and stairs.",
+"groups": [
+"MOB (context): 'brugerne ved egen hjælp' -- It decides whether a person who walks with difficulty climbs without falling",
+"d450 (context): 'brugerne ved egen hjælp' -- It decides whether a person who walks with difficulty climbs without falling",
+"A-STABLE (context): 'brugerne ved egen hjælp' -- It decides whether a person who walks with difficulty climbs without falling"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01041",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 9466,
+"ref": "REF-01041",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"claimed_value": "0.80",
+"claimed_unit": "m",
+"value_as_written": null,
+"comparator": "approx",
+"figure_role": "claim",
+"setting": "corridors, stairs and ramps in shared ways of a building where no guard is put up; about this height; Denmark; buildings other than summer houses and detached one-family homes",
+"quote": "Håndlister skal opsættes i en højde på ca. 0,80 m.",
+"where": "§ 61 stk. 2, p. 4",
+"english": "Handrails must be put up at a height of about 0.80 m.",
+"groups": [
+"MOB (context): 'brugerne ved egen hjælp' -- It decides whether a person who walks with difficulty climbs without falling",
+"d450 (context): 'brugerne ved egen hjælp' -- It decides whether a person who walks with difficulty climbs without falling",
+"A-STABLE (context): 'brugerne ved egen hjælp' -- It decides whether a person who walks with difficulty climbs without falling"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01041",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10007,
+"ref": "REF-01264",
+"subject": "cross slope",
+"definition": "Slope of a walking or wheeling surface at right angles to the direction of travel.",
+"claimed_value": "1",
+"claimed_unit": "%",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "pavements and pedestrian areas in streets and squares, Italy; slope across the way, over a width of at least 140 cm; the handbook calls it a basic principle recalled by the law and names no law here",
+"quote": "il mantenimento della pendenza trasversale all’1% per almeno 140 cm. Questo “spazio vitale” indispensabile alla sicurezza e alla mobilità in autonomia, è la naturale continuazione del “corridoio di casa” dove tutti si sentono sicuri e tutelati.",
+"where": "Part 2, G Piano orizzontale, p. 54",
+"english": "keeping the cross slope at 1% for at least 140 cm. This “vital space”, indispensable for safety and for getting about on one's own, is the natural continuation of the “corridor at home” where everybody feels safe and protected.",
+"groups": [
+"BLIND (context): 'senza tenere in considerazione anche i disabili visivi' -- The handbook asks that this level strip serve blind people as well as wheelchair users",
+"b210 (context): 'senza tenere in considerazione anche i disabili visivi' -- The handbook asks that this level strip serve blind people as well as wheelchair users",
+"A-NOSIGHT (context): 'senza tenere in considerazione anche i disabili visivi' -- The handbook asks that this level strip serve blind people as well as wheelchair users",
+"MOB (context): 'indispensabile alla sicurezza e alla mobilità in autonomia' -- Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own. The page names people with a movement disability only just before, in a complaint that works on level ways have nearly always served them alone and not blind people; that is no support for this link. What supports it is the review of studies, which found that a wheelchair on ground that slopes to the side takes more force || CORRECTED 2026-12-26 by session_2026-12-26-research-run-33-denmark-da: rewritten: The reason said that the handbook names people with a movement disability in the demand itself; it names nobody there || CORRECTED 2026-12-26 by session_2026-12-26-research-run-34-reading: rewritten: The page names people with a movement disability in a complaint, which was not said",
+"d465 (context): 'indispensabile alla sicurezza e alla mobilità in autonomia' -- Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own. The page names people with a movement disability only just before, in a complaint that works on level ways have nearly always served them alone and not blind people; that is no support for this link. What supports it is the review of studies, which found that a wheelchair on ground that slopes to the side takes more force || CORRECTED 2026-12-26 by session_2026-12-26-research-run-33-denmark-da: rewritten: The reason said that the handbook names people with a movement disability in the demand itself; it names nobody there || CORRECTED 2026-12-26 by session_2026-12-26-research-run-34-reading: rewritten: The page names people with a movement disability in a complaint, which was not said",
+"A-REACH (context): 'indispensabile alla sicurezza e alla mobilità in autonomia' -- Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own. The page names people with a movement disability only just before, in a complaint that works on level ways have nearly always served them alone and not blind people; that is no support for this link. What supports it is the review of studies, which found that a wheelchair on ground that slopes to the side takes more force || CORRECTED 2026-12-26 by session_2026-12-26-research-run-33-denmark-da: rewritten: The reason said that the handbook names people with a movement disability in the demand itself; it names nobody there || CORRECTED 2026-12-26 by session_2026-12-26-research-run-34-reading: rewritten: The page names people with a movement disability in a complaint, which was not said",
+"A-EFFORT (context): 'indispensabile alla sicurezza e alla mobilità in autonomia' -- Our judgment: the sentence names no group. It stands under a heading on the safety of everybody who goes on foot and calls the strip indispensable to getting about on one's own. The page names people with a movement disability only just before, in a complaint that works on level ways have nearly always served them alone and not blind people; that is no support for this link. What supports it is the review of studies, which found that a wheelchair on ground that slopes to the side takes more force || CORRECTED 2026-12-26 by session_2026-12-26-research-run-33-denmark-da: rewritten: The reason said that the handbook names people with a movement disability in the demand itself; it names nobody there || CORRECTED 2026-12-26 by session_2026-12-26-research-run-34-reading: rewritten: The page names people with a movement disability in a complaint, which was not said",
+"d450 (context): 'sicurezza pedonale per tutti' -- The handbook asks for this strip for everybody who goes on foot; the Belgian guide says that a slope to the side on a ramp, together with the climb, asks too much effort and strength of a person who walks with difficulty"
+],
+"relations": [],
+"echo_of": "the law, which the handbook does not name here; DM 236/89, point 8.2.1, has the same 1 % as the most allowed, without the 140 cm",
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01039",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10369,
+"ref": "REF-01266",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"claimed_value": "20",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; display stands in the street made as open frames, which are to stand outside the natural walking areas",
+"quote": "Udstillingsmontrer skal anbringes uden for de naturlige gangarealer, og er de designet som åbne stativer, skal de forsynes med en fast markering i 20 cm’s højde, som kan mærkes med en stok.",
+"where": "Footpaths and pedestrian areas, recommendation; page gangbaner-og-fodgaengeromraader",
+"english": "Display cases must be placed outside the natural walking areas, and if they are made as open frames they must be given a fixed marking at a height of 20 cm that can be felt with a cane.",
+"groups": [
+"BLIND (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"b210 (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"A-NOSIGHT (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 10687,
+"to_label": null,
+"stated": "inferred",
+"quote": "Udstillingsmontrer skal anbringes uden for de naturlige gangarealer"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01266",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10687,
+"ref": "REF-01266",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"claimed_value": "skal anbringes uden for de naturlige gangarealer",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; display stands in the street",
+"quote": "Udstillingsmontrer skal anbringes uden for de naturlige gangarealer",
+"where": "Footpaths and pedestrian areas, recommendation; page gangbaner-og-fodgaengeromraader",
+"english": "Display cases must be placed outside the natural walking areas",
+"groups": [
+"BLIND (context): 'som kan mærkes med en stok' -- Our judgment: this half of the sentence names no group. The guide is the association of the blind's, and the other half asks for a mark that can be felt with a cane; a person who sees little or nothing walks into a stand that is in the way",
+"b210 (context): 'som kan mærkes med en stok' -- Our judgment: this half of the sentence names no group. The guide is the association of the blind's, and the other half asks for a mark that can be felt with a cane; a person who sees little or nothing walks into a stand that is in the way",
+"A-NOSIGHT (context): 'som kan mærkes med en stok' -- Our judgment: this half of the sentence names no group. The guide is the association of the blind's, and the other half asks for a mark that can be felt with a cane; a person who sees little or nothing walks into a stand that is in the way"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01266",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

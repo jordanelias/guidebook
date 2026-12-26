@@ -2897,5 +2897,21 @@
 "translation_id": 6423,
 "status": "reviewed",
 "dry_run": false
+},
+"v9433.r1": {
+"extraction_id": 9433,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9466.r1": {
+"extraction_id": 9466,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
 }
 }
