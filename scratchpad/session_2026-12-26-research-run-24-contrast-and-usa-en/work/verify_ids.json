@@ -974,5 +974,13 @@
 "new": "verified",
 "changed": true,
 "dry_run": false
+},
+"v7807.last_2": {
+"extraction_id": 7807,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
 }
 }

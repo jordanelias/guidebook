@@ -3,7 +3,7 @@
   "value_min": 70.0,
   "value_max": null,
   "value_unit": "points",
-  "value_note": "composed from 7 of 44 governing claims: 37 state no parsable numeric bound ('6 (Beschriftung, Sicherheitsmarkierung)', 'Der einzuhaltende Kontrastwert betr\u00e4gt hier 0,4', 'Farbkontraste ersetzen dabei keine Leuchtdichtekontraste (Helligkeitskontraste)', 'Feine Objekte, wie z. B. Schriften, m\u00fcssen h\u00f6here Kontraste aufweisen als gro\u00dffl\u00e4chige Informationen und Markierungen', 'Gulv i kontrast til vegger. Utstyr i kontrast til vegg', 'Je h\u00f6her der Leuchtdichtekontrast, desto besser ist die Erkennbarkeit', 'K \u2265 0,4', 'K \u2265 0,7', 'Un contraste entre la couleur des murs et celle du plafond', 'Verschmutzung und Reinigungszyklen sind darum bei der Planung zu ber\u00fccksichtigen', 'Wartungsintervalle vorzugeben, damit sie in die Reinigungspl\u00e4ne einbezogen werden', 'au moins 70%', 'ben\u00f6tigen einen Mindestkontrast von 0,4', 'contrastant d\u2019au moins 70%', 'contraste d\u2019au moins 70%', 'doit contraster avec la couleur de l\u2019environnement', 'd\u2019une couleur contrastant avec celle des murs adjacents', 'd\u2019une couleur contrastant d\u2019au moins 70%', 'ein Faktor von 2,5 (Orientierung, Bodenmarkierung)', 'immer mit einer einkalkulierten Fehlertoleranz von 0,1', 'la diff\u00e9rence entre l\u2019indice de r\u00e9flexion de la lumi\u00e8re de l\u2019\u00e9l\u00e9ment \u00e0 rep\u00e9rer et l\u2019indice de r\u00e9flexion de la lumi\u00e8re de son environnement doit \u00eatre d\u2019au moins 70%', 'muss die Kontrastreserve in aller Regel relativ hoch sein', 'sind Wartungswerte, die dauerhaft erf\u00fcllt sein sollten', 'sowohl im trockenen als auch im nassen Zustand zu bestimmen', 'une couleur contrastante', 'visuell kontrastierende Raumgrenzen Boden\u2013Wand\u2013Decke') and contribute to the cell's STATE but not to this interval",
+  "value_note": "composed from 7 of 47 governing claims: 40 state no parsable numeric bound ('6 (Beschriftung, Sicherheitsmarkierung)', 'Der einzuhaltende Kontrastwert betr\u00e4gt hier 0,4', 'Farbkontraste ersetzen dabei keine Leuchtdichtekontraste (Helligkeitskontraste)', 'Feine Objekte, wie z. B. Schriften, m\u00fcssen h\u00f6here Kontraste aufweisen als gro\u00dffl\u00e4chige Informationen und Markierungen', 'Gulv i kontrast til vegger. Utstyr i kontrast til vegg', 'Je h\u00f6her der Leuchtdichtekontrast, desto besser ist die Erkennbarkeit', 'K \u2265 0,4', 'K \u2265 0,7', 'The results support that the requirements for contrast are written as luminance contrast', 'Un contraste entre la couleur des murs et celle du plafond', 'Verschmutzung und Reinigungszyklen sind darum bei der Planung zu ber\u00fccksichtigen', 'Wartungsintervalle vorzugeben, damit sie in die Reinigungspl\u00e4ne einbezogen werden', 'au moins 70%', 'ben\u00f6tigen einen Mindestkontrast von 0,4', 'contrastant d\u2019au moins 70%', 'contraste d\u2019au moins 70%', 'doit contraster avec la couleur de l\u2019environnement', 'd\u2019une couleur contrastant avec celle des murs adjacents', 'd\u2019une couleur contrastant d\u2019au moins 70%', 'ein Faktor von 2,5 (Orientierung, Bodenmarkierung)', 'immer mit einer einkalkulierten Fehlertoleranz von 0,1', 'la diff\u00e9rence entre l\u2019indice de r\u00e9flexion de la lumi\u00e8re de l\u2019\u00e9l\u00e9ment \u00e0 rep\u00e9rer et l\u2019indice de r\u00e9flexion de la lumi\u00e8re de son environnement doit \u00eatre d\u2019au moins 70%', 'muss die Kontrastreserve in aller Regel relativ hoch sein', 'should be greater than that for \u201cpoorly visible\u201d and need not exceed that necessary for the feature to be rated \u201ceasily visible\u201d', 'sind Wartungswerte, die dauerhaft erf\u00fcllt sein sollten', 'some increase (not a decrease) on the present, 30%, requirement and official encouragement to provide installations that exceed this requirement would seem appropriate', 'sowohl im trockenen als auch im nassen Zustand zu bestimmen', 'une couleur contrastante', 'visuell kontrastierende Raumgrenzen Boden\u2013Wand\u2013Decke') and contribute to the cell's STATE but not to this interval",
   "value_notations": [
    {
     "notation": "points",
@@ -38,15 +38,15 @@
   "note": "",
   "state": "stated",
   "design_scale": "population",
-  "tier_basis": "T2",
+  "tier_basis": "T1+T2",
   "governing_refs": [
+   "REF-00530",
    "REF-01069",
    "REF-01139",
    "REF-01156",
    "REF-01223"
   ],
   "supporting_refs": [
-   "REF-00530",
    "REF-01126"
   ],
   "code_floor_only": 0,
@@ -106,7 +106,7 @@
   "pending_for_direction": false,
   "has_unverified_sources": 0,
   "all_sources_disqualified": 0,
-  "derivation_sha": "3d6cc6908228871eb5032cabf7d23538f202644a274895c5711af0853858d972",
+  "derivation_sha": "b54528acf73e08990f970bafa1b65c6c0919dc33474414d6f45d40b7a9b556a4",
   "n_sources": 13,
   "n_extractions_in_lens": 138,
   "n_extractions_outside_lens": 3,
@@ -135,11 +135,11 @@
   "convergence": {
    "status": "single_axis",
    "clinical": [
+    "REF-00530",
     "REF-01069",
     "REF-01139",
     "REF-01156",
     "REF-01223",
-    "REF-00530",
     "REF-01126"
    ],
    "co1": [],
@@ -161,17 +161,17 @@
     "REF-01120",
     "REF-01233"
    ],
-   "rationale": "single evidence axis: clinical; supporting (non-governing) T3: REF-00530, REF-01126",
+   "rationale": "single evidence axis: clinical; supporting (non-governing) T3: REF-01126",
    "synth": null
   },
   "confidence": null,
   "gap_register_id": null,
-  "specification_id": 47,
-  "convergence_id": 47,
+  "specification_id": 53,
+  "convergence_id": 53,
   "source_records": [
    {
     "ref_id": "REF-00530",
-    "tier": 3,
+    "tier": 1,
     "evidence_type": "clinical",
     "grain": "specific",
     "grain_why": "default map",
