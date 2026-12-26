@@ -10916,3 +10916,63 @@ The order cannot be repaired after the fact.
 
 OD-193 STATUS: ASKED, unanswered. Whether pull requests #344, #346 and #347 merge with the breach recorded
 (recommended), or the two statements are retired until the Co-2 search is made. They stay unmerged until then.
+
+## Owner instruction 2026-12-26: Opus decides the open questions
+
+Given in session https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN, after the coordinating session had put OD-193
+and the question of the guide's text (below, OD-194) to him. Quoted whole:
+
+> "Have Opus decide best choices for open questions using long-term integrity, provenance and quality of data for answering"
+
+What follows was decided by an Opus instance under that instruction, then checked against the record by a second
+instance, whose corrections are applied. **None of it is an answer of the owner's** (OD-79), and he may overrule any of
+it. No owner words but those above.
+
+OD-193 STATUS: RESOLVED UNDER DELEGATION. REF-01240 and REF-01241 are kept and the breach of R1 is recorded: admitted
+before any Co-2 search on their topic; run 26 made the missing searches (search executions 665 to 667) and admitted
+nothing. No waiver and no invented search link. Their rows reached `main` by 47f4808b. CORRECTION to the recording above:
+the two statements are filed `standard_eb`, tier 2, not Co-1.
+OD-193 CHECK: confirmed with corrections applied
+
+OD-194 STATUS: RESOLVED UNDER DELEGATION in part. The saved file of the CAWaB design guide (REF-01254) and its full
+extracted text leave the current files (CLAUDE.md section 5; owner 2026-11-06, fifth statement); the same holds for new
+documents unless an admission or search check must find the file; files already held on `main` are left until private
+copies exist. Quotations are not marked exempt and the baseline of `observation_verbatim_audit` is not raised. The full
+text is still committed on the branches of pull request #356 and those stacked on it, and the PDF is on branch
+`claude/research-run-20261226-1554`, still to be deleted. The database holds the guide's wording clause by clause
+(`source_clauses`) on those branches, practically the whole text, as do run 28's migration, work file and transcripts, so
+removing the file does not remove the text. Whether it may be published turns on licensing, and the fragment of the
+owner's address in the unmerged history is his personal data: REFERRED TO THE OWNER as OD-197. #356, and #358 and those
+stacked on it, stay unmerged until he answers.
+OD-194 CHECK: confirmed with corrections applied
+
+OD-196 STATUS: WITHDRAWN. The first wording of OD-197, which wrongly took the database to hold only short quotations.
+OD-197 STATUS: ASKED, unanswered. Whether the unmerged history, with the guide's wording and the fragment of his address,
+goes into `main`.
+
+OD-94 STATUS: RESOLVED UNDER DELEGATION. A statement that disabled people do worse at a more accommodating figure sets
+that figure aside when it is a research publication, a clinical guideline (Co-2 included), Co-1 of any form with
+co-production proven (OD-192), or T2. A grey T3 report, or a standard or code at T4 to T6, does not: its statement is to
+be shown beside the figure, named in the reason of any same-case judgment, and filed as a gap. No script enforces or
+builds any of this. Carried into `governance/tier-system.md` section 8.
+OD-94 CHECK: confirmed with corrections applied
+
+OD-195 STATUS: RESOLVED UNDER DELEGATION. Handle-side clearance beside a door, wheelchair users: the 1000 mm stays,
+since no held finding tries 1000 mm. It rests on REF-01176, tier 5 (○), and replaces 500 mm (●). Condition before pull
+request #361 merges: relation 1332 must hold for every group either figure is recorded for (`governance/tier-system.md`
+section 8). The two missing group links are read by a second reader and added where they hold, and the answer worked out
+again; where one fails the relation is withdrawn and the answer returns to 500 mm.
+OD-195 CHECK: confirmed with corrections applied
+
+OD-76 STATUS: CLOSED UNDER DELEGATION, overtaken by later rulings.
+OD-76 CHECK: confirmed
+OD-104 STATUS: RESOLVED UNDER DELEGATION: (a), except that its second part touches audience, which is the owner's and
+stays with him.
+OD-104 CHECK: confirmed with corrections applied
+OD-106 STATUS: RESOLVED UNDER DELEGATION. The request for an editing interface stands and nothing is built now.
+OD-106 CHECK: confirmed with corrections applied
+OD-176, later documents: tier 2 STANDS UNDER DELEGATION; the owner has not confirmed it (tier definitions are his).
+
+Not decided. OD-105: option (a) needs the owner's typed line naming TRIPLE-53, -57 and -61. OD-109: withdrawing the
+walkability gate would reverse his "Yes, register it", so it stays as it was. OD-140(c) needed no decision: the owner
+answered it on 2026-12-14 (third).
