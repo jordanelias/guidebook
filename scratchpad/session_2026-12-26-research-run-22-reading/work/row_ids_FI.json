@@ -1,0 +1,3930 @@
+{
+"s1": {
+"extraction_id": 7510,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-075",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "framework",
+"claimed_value": "ainoastaan 2–4 §:ää",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"s1.en": {
+"translation_id": 4029,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s2": {
+"extraction_id": 7511,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-075",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "framework",
+"claimed_value": "siltä osin kuin esteettömyyden parantaminen on rakennuksen ominaisuudet sekä toimenpiteen laatu ja laajuus huomioon ottaen tarkoituksenmukaista",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"s2.en": {
+"translation_id": 4030,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w1.1": {
+"extraction_id": 7512,
+"ref_id": "REF-01017",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25699,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25700,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25701,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1200",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w1.1.d450": {
+"link_id": 25702,
+"extraction_id": 7512,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"w1.1.A-STABLE": {
+"link_id": 25703,
+"extraction_id": 7512,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"w1.1.BLIND": {
+"link_id": 25704,
+"extraction_id": 7512,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"w1.1.d460": {
+"link_id": 25705,
+"extraction_id": 7512,
+"lens": "icf_code",
+"code": "d460",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"w1.1.A-NOSIGHT": {
+"link_id": 25706,
+"extraction_id": 7512,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"w1.1.en": {
+"translation_id": 4031,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w1.2": {
+"extraction_id": 7513,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 25707,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25708,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25709,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "helposti havaittava, pinnaltaan tasainen, kova ja luistamaton kulkuväylä",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w1.2.d450": {
+"link_id": 25710,
+"extraction_id": 7513,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"w1.2.A-STABLE": {
+"link_id": 25711,
+"extraction_id": 7513,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"w1.2.BLIND": {
+"link_id": 25712,
+"extraction_id": 7513,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"w1.2.d460": {
+"link_id": 25713,
+"extraction_id": 7513,
+"lens": "icf_code",
+"code": "d460",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"w1.2.A-NOSIGHT": {
+"link_id": 25714,
+"extraction_id": 7513,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"w1.2.en": {
+"translation_id": 4032,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w2": {
+"extraction_id": 7514,
+"ref_id": "REF-01017",
+"parameter_id": 66,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25715,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25716,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25717,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w2.en": {
+"translation_id": 4033,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"w3": {
+"extraction_id": 7515,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 25718,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25719,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25720,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "on oltava luiska tai kiinteästi asennettu pyörätuolin ja pyörillä varustetun kävelytelineen käyttäjälle soveltuva henkilöiden nostoon tarkoitettu laite",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"w3.en": {
+"translation_id": 4034,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r1.1": {
+"extraction_id": 7516,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 25721,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25722,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25723,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "helposti havaittava, suora, pinnaltaan tasainen, kova ja luistamaton",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"r1.1.en": {
+"translation_id": 4035,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r1.2": {
+"extraction_id": 7517,
+"ref_id": "REF-01017",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25724,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25725,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25726,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "900",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"r1.2.en": {
+"translation_id": 4036,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r1.3": {
+"extraction_id": 7518,
+"ref_id": "REF-01017",
+"parameter_id": 36,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25727,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25728,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25729,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"r1.3.en": {
+"translation_id": 4037,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r2": {
+"extraction_id": 7519,
+"ref_id": "REF-01017",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25730,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25731,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25732,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"r2.en": {
+"translation_id": 4038,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r3": {
+"extraction_id": 7520,
+"ref_id": "REF-01017",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25733,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25734,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25735,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "8",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"r3.en": {
+"translation_id": 4039,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r4": {
+"extraction_id": 7521,
+"ref_id": "REF-01017",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25736,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25737,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25738,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2000",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"r4.en": {
+"translation_id": 4040,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r5": {
+"extraction_id": 7522,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 25739,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25740,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25741,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "kaltevuudeltaan yli viisi prosenttia vain, jos se voidaan pitää sisätilassa olevaan luiskaan verrattavassa kunnossa",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"r5.d450": {
+"link_id": 25742,
+"extraction_id": 7522,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"r5.A-STABLE": {
+"link_id": 25743,
+"extraction_id": 7522,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"r5.en": {
+"translation_id": 4041,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"pa1": {
+"extraction_id": 7523,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 25744,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25745,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25746,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "riittävän määrän, kuitenkin vähintään yhden, on oltava tarkoitettu liikkumis- ja toimimisesteisen henkilön käyttöön",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pa1.en": {
+"translation_id": 4042,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"pa2.1": {
+"extraction_id": 7524,
+"ref_id": "REF-01017",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25747,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25748,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25749,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "3600",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pa2.1.en": {
+"translation_id": 4043,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"pa2.2": {
+"extraction_id": 7525,
+"ref_id": "REF-01017",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25750,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25751,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25752,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5000",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"pa2.2.en": {
+"translation_id": 4044,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"pa2.3": {
+"extraction_id": 7526,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 25753,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25754,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25755,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "se on merkittävä liikkumisesteisen henkilön tunnuksella",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"pa2.3.en": {
+"translation_id": 4045,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"en1": {
+"extraction_id": 7527,
+"ref_id": "REF-01017",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25756,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25757,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25758,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "400",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"en1.en": {
+"translation_id": 4046,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"en2.1": {
+"extraction_id": 7528,
+"ref_id": "REF-01017",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25759,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25760,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25761,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"en2.1.en": {
+"translation_id": 4047,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"en2.2": {
+"extraction_id": 7529,
+"ref_id": "REF-01017",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25762,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25763,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25764,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"en2.2.en": {
+"translation_id": 4048,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1": {
+"extraction_id": 7530,
+"ref_id": "REF-01017",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25765,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25766,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25767,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "850",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d1.en": {
+"translation_id": 4049,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d2": {
+"extraction_id": 7531,
+"ref_id": "REF-01017",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25768,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25769,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25770,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "800",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d2.en": {
+"translation_id": 4050,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t1": {
+"extraction_id": 7532,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 25771,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25772,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25773,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "ei saa olla tasoeroa tai kynnystä, ellei se ole ääni-, kosteus- tai muiden vastaavien olosuhteiden vuoksi välttämätöntä",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t1.en": {
+"translation_id": 4051,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t2.1": {
+"extraction_id": 7533,
+"ref_id": "REF-01017",
+"parameter_id": 24,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25774,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25775,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25776,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "20",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t2.1.en": {
+"translation_id": 4052,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t2.2": {
+"extraction_id": 7534,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 25777,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25778,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25779,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "kynnys on muotoiltava siten, että sen voi helposti ylittää pyörätuolilla ja pyörillä varustetulla kävelytelineellä",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"t2.2.en": {
+"translation_id": 4053,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t3": {
+"extraction_id": 7535,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 25780,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25781,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25782,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "saa olla yli 20 millimetriä, jos tasoero on kohtuudella poistettavissa ulkotilan varustelulla",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"t3.en": {
+"translation_id": 4054,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d3": {
+"extraction_id": 7536,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [
+{
+"link_id": 25783,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25784,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 25785,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "on toimittava siten, että liikkumis- tai toimimisesteinen henkilö voi sen helposti avata",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d3.en": {
+"translation_id": 4055,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i1": {
+"extraction_id": 7537,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 25786,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25787,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25788,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "oltava helposti havaittava, pinnaltaan tasainen ja luistamaton",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i1.BLIND": {
+"link_id": 25789,
+"extraction_id": 7537,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"i1.d460": {
+"link_id": 25790,
+"extraction_id": 7537,
+"lens": "icf_code",
+"code": "d460",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"i1.A-NOSIGHT": {
+"link_id": 25791,
+"extraction_id": 7537,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"i1.en": {
+"translation_id": 4056,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i2.1": {
+"extraction_id": 7538,
+"ref_id": "REF-01017",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25792,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25793,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25794,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i2.1.en": {
+"translation_id": 4057,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i2.2": {
+"extraction_id": 7539,
+"ref_id": "REF-01017",
+"parameter_id": 153,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25795,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25796,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25797,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "15",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i2.2.en": {
+"translation_id": 4058,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o1": {
+"extraction_id": 7540,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-017",
+"lens": [
+{
+"link_id": 25798,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25799,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25800,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "sovelluttava liikkumis- ja toimimisesteiselle henkilölle",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o1.en": {
+"translation_id": 4059,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o2": {
+"extraction_id": 7541,
+"ref_id": "REF-01017",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25801,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25802,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25803,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1300",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o2.en": {
+"translation_id": 4060,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o3": {
+"extraction_id": 7542,
+"ref_id": "REF-01017",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25804,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25805,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25806,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"o3.en": {
+"translation_id": 4061,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o4": {
+"extraction_id": 7543,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-068",
+"lens": [
+{
+"link_id": 25807,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25808,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25809,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "sellainen, että apuvälineiden käyttö ja avustaminen on mahdollista",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o4.en": {
+"translation_id": 4062,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l1": {
+"extraction_id": 7544,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 25810,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25811,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25812,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "on oltava portaiden lisäksi hissi, jos käynti rakennuksessa sijaitsevaan asuntoon on sisääntulon kerrostaso mukaan lukien kolmannessa tai sitä ylemmässä kerroksessa",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l1.en": {
+"translation_id": 4063,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l2": {
+"extraction_id": 7545,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 25813,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25814,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25815,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "on ulotuttava sisäänkäyntitasoon ja jokaiseen tasoon, josta on käynti asuntoon tai rakennuksen käyttöä palvelevaan tilaan",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"l2.en": {
+"translation_id": 4064,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l3.1": {
+"extraction_id": 7546,
+"ref_id": "REF-01017",
+"parameter_id": 94,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25816,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25817,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25818,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1100",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l3.1.en": {
+"translation_id": 4065,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l3.2": {
+"extraction_id": 7547,
+"ref_id": "REF-01017",
+"parameter_id": 94,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25819,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25820,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25821,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1400",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"l3.2.en": {
+"translation_id": 4066,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l4": {
+"extraction_id": 7548,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 25822,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25823,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25824,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "voi poiketa tässä momentissa säädetystä, jos se on välttämätöntä rakennuksen merkittävien ominaisuuksien säilyttämiseksi",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"l4.en": {
+"translation_id": 4067,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"v1": {
+"extraction_id": 7549,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 25825,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25826,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25827,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "tasojen välillä on oltava portaiden lisäksi yhteys joko 2 §:n 2 momentissa säädetyn mukaisella luiskalla taikka 7 §:n 3 momentissa säädetyn mukaisella hissillä tai muulla kiinteästi asennetulla pyörätuolin ja pyörillä varustetun kävelytelineen käyttäjälle soveltuvalla henkilöiden nostoon tarkoitetulla laitteella",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"v1.en": {
+"translation_id": 4068,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"v2": {
+"extraction_id": 7550,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 25828,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25829,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25830,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "yhteys tasojen välillä on järjestettävä 7 §:n 3 momentissa säädetyn mukaisella hissillä",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"v2.en": {
+"translation_id": 4069,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b1.1": {
+"extraction_id": 7551,
+"ref_id": "REF-01017",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25831,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25832,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25833,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1300",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"b1.1.d465": {
+"link_id": 25834,
+"extraction_id": 7551,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b1.1.A-REACH": {
+"link_id": 25835,
+"extraction_id": 7551,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b1.1.en": {
+"translation_id": 4070,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b1.2": {
+"extraction_id": 7552,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 25836,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25837,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25838,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Kiinteät kalusteet on sijoitettava vapaaseen tilaan nähden siten, että liikkumisesteinen henkilö voi käyttää niitä",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b1.2.d465": {
+"link_id": 25839,
+"extraction_id": 7552,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b1.2.A-REACH": {
+"link_id": 25840,
+"extraction_id": 7552,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b1.2.en": {
+"translation_id": 4071,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b1.3": {
+"extraction_id": 7553,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-476",
+"lens": [
+{
+"link_id": 25841,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25842,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25843,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "on oltava varustettavissa liikkumisesteiselle henkilölle sopivaksi",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b1.3.d465": {
+"link_id": 25844,
+"extraction_id": 7553,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b1.3.A-REACH": {
+"link_id": 25845,
+"extraction_id": 7553,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b1.3.en": {
+"translation_id": 4072,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b2.1": {
+"extraction_id": 7554,
+"ref_id": "REF-01017",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25846,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25847,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25848,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"b2.1.d465": {
+"link_id": 25849,
+"extraction_id": 7554,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b2.1.A-REACH": {
+"link_id": 25850,
+"extraction_id": 7554,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b2.1.en": {
+"translation_id": 4073,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b2.2": {
+"extraction_id": 7555,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 25851,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25852,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25853,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Kiinteät kalusteet on sijoitettava vapaaseen tilaan nähden siten, että liikkumisesteinen henkilö voi käyttää niitä",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b2.2.d465": {
+"link_id": 25854,
+"extraction_id": 7555,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b2.2.A-REACH": {
+"link_id": 25855,
+"extraction_id": 7555,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b2.2.en": {
+"translation_id": 4074,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b2.3": {
+"extraction_id": 7556,
+"ref_id": "REF-01017",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25856,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25857,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25858,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "800",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b2.3.d465": {
+"link_id": 25859,
+"extraction_id": 7556,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b2.3.A-REACH": {
+"link_id": 25860,
+"extraction_id": 7556,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b2.3.en": {
+"translation_id": 4075,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b2.4": {
+"extraction_id": 7557,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-476",
+"lens": [
+{
+"link_id": 25861,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25862,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25863,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "on oltava varustettavissa liikkumisesteiselle henkilölle sopivaksi",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b2.4.d465": {
+"link_id": 25864,
+"extraction_id": 7557,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b2.4.A-REACH": {
+"link_id": 25865,
+"extraction_id": 7557,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b2.4.en": {
+"translation_id": 4076,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b3.1": {
+"extraction_id": 7558,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-068",
+"lens": [
+{
+"link_id": 25866,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25867,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25868,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "vähintään viidessä prosentissa asunnoista, kuitenkin vähintään yhdessä asunnossa, on oltava yksi 2 momentissa säädetyn mukainen wc- ja pesutila",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b3.1.en": {
+"translation_id": 4077,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b3.2": {
+"extraction_id": 7559,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-072",
+"lens": [
+{
+"link_id": 25869,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25870,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25871,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "yleisissä tiloissa on oltava 10 §:n mukainen wc-tila",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b3.2.en": {
+"translation_id": 4078,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b4": {
+"extraction_id": 7560,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-565",
+"lens": [
+{
+"link_id": 25872,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25873,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 25874,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "sauna-, pesu- ja pukuhuonetilan on sovelluttava liikkumis- ja toimimisesteisille henkilöille",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b4.en": {
+"translation_id": 4079,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c1": {
+"extraction_id": 7561,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-072",
+"lens": [
+{
+"link_id": 25875,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25876,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25877,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "tarpeellinen määrä tarkoituksenmukaisesti sijoitettuja wc-tiloja, jotka soveltuvat pyörätuolin ja pyörillä varustetun kävelytelineen käyttäjille",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c1.en": {
+"translation_id": 4080,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c2.1": {
+"extraction_id": 7562,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-564",
+"lens": [
+{
+"link_id": 25878,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25879,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25880,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "sijaittava siten, ettei käyttäjän ja avustajan sukupuoli vaikuta mahdollisuuteen käyttää niitä",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c2.1.en": {
+"translation_id": 4081,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c2.2": {
+"extraction_id": 7563,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 25881,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25882,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25883,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "ne on merkittävä liikkumisesteisen tunnuksella",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c2.2.en": {
+"translation_id": 4082,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c3.1": {
+"extraction_id": 7564,
+"ref_id": "REF-01017",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25884,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25885,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25886,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1500",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"c3.1.d465": {
+"link_id": 25887,
+"extraction_id": 7564,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c3.1.A-REACH": {
+"link_id": 25888,
+"extraction_id": 7564,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c3.1.en": {
+"translation_id": 4083,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c3.2": {
+"extraction_id": 7565,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 25889,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25890,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25891,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Kiinteät kalusteet on sijoitettava vapaaseen tilaan nähden siten, että liikkumisesteinen henkilö voi käyttää niitä",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c3.2.d465": {
+"link_id": 25892,
+"extraction_id": 7565,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c3.2.A-REACH": {
+"link_id": 25893,
+"extraction_id": 7565,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c3.2.en": {
+"translation_id": 4084,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c3.3": {
+"extraction_id": 7566,
+"ref_id": "REF-01017",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25894,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25895,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25896,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "800",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c3.3.d465": {
+"link_id": 25897,
+"extraction_id": 7566,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c3.3.A-REACH": {
+"link_id": 25898,
+"extraction_id": 7566,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c3.3.en": {
+"translation_id": 4085,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4": {
+"extraction_id": 7567,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 25899,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25900,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25901,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "kaksi wc-tilaa, joissa toisessa on wc-istuimen vasemmalla ja toisessa oikealla puolella vapaata tilaa",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"c4.en": {
+"translation_id": 4086,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c5": {
+"extraction_id": 7568,
+"ref_id": "REF-01017",
+"parameter_id": 152,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25902,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25903,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25904,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "200 to 300",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c5.en": {
+"translation_id": 4087,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c6.1": {
+"extraction_id": 7569,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 25905,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25906,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25907,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "on varustettava liikkumisesteiselle henkilölle sopivaksi",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"c6.1.en": {
+"translation_id": 4088,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c6.2": {
+"extraction_id": 7570,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-417",
+"lens": [
+{
+"link_id": 25908,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25909,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25910,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "wc-tilasta on oltava turvahälytysyhteys valvontaan",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c6.2.en": {
+"translation_id": 4089,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h1.1": {
+"extraction_id": 7571,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-565",
+"lens": [
+{
+"link_id": 25911,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25912,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 25913,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "osan on sovelluttava liikkumis- ja toimimisesteiselle henkilölle",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h1.1.en": {
+"translation_id": 4090,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h1.2": {
+"extraction_id": 7572,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-565",
+"lens": [
+{
+"link_id": 25914,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25915,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 25916,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "on varustettava liikkumisesteisen tunnuksella",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h1.2.en": {
+"translation_id": 4091,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h2": {
+"extraction_id": 7573,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-417",
+"lens": [
+{
+"link_id": 25917,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25918,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 25919,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "on oltava turvahälytysyhteys valvontaan",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h2.en": {
+"translation_id": 4092,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h3": {
+"extraction_id": 7574,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-564",
+"lens": [
+{
+"link_id": 25920,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25921,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 25922,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "on voitava käyttää liikkumis- tai toimimisesteisen henkilön ja hänen avustajansa sukupuolesta riippumatta",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h3.en": {
+"translation_id": 4093,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h4": {
+"extraction_id": 7575,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-384",
+"lens": [
+{
+"link_id": 25923,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25924,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25925,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "on järjestettävä henkilöiden nostoon tarkoitetulla, itsenäisesti käytettävissä olevalla laitteella",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h4.en": {
+"translation_id": 4094,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a1": {
+"extraction_id": 7576,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 25926,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 25927,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 25928,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "on oltava induktiosilmukka tai muu vastaava äänensiirtojärjestelmä",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a1.en": {
+"translation_id": 4095,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a2.1": {
+"extraction_id": 7577,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-364",
+"lens": [
+{
+"link_id": 25929,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25930,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25931,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "esteettömien sisääntuloväylien on johdettava useammalle kuin yhdelle istuinriville",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a2.1.en": {
+"translation_id": 4096,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a2.2": {
+"extraction_id": 7578,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-364",
+"lens": [
+{
+"link_id": 25932,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25933,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25934,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "sijoitettava riittävä määrä pyörätuolipaikkoja",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a2.2.en": {
+"translation_id": 4097,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g1": {
+"extraction_id": 7579,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-455",
+"lens": [
+{
+"link_id": 25935,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25936,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25937,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "vähintään viisi prosenttia majoitustiloista, kuitenkin vähintään yhden majoitustilan, sovelluttava liikkumis- ja toimimisesteiselle henkilölle sekä hänen avustajalleen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g1.en": {
+"translation_id": 4098,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g2.1": {
+"extraction_id": 7580,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-455",
+"lens": [
+{
+"link_id": 25938,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25939,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25940,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "on oltava 9 §:n 2 momentissa säädetyn mukainen wc- ja pesutila",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g2.1.en": {
+"translation_id": 4099,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g2.2": {
+"extraction_id": 7581,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-455",
+"lens": [
+{
+"link_id": 25941,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25942,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 25943,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Vähintään puolet näistä wc- ja pesutiloista, kuitenkin vähintään yksi, on varustettava liikkumisesteisille henkilöille sopiviksi",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g2.2.en": {
+"translation_id": 4100,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r6": {
+"extraction_id": 7617,
+"ref_id": "REF-01017",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26072,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 26073,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 26074,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"r6.en": {
+"translation_id": 4101,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s3": {
+"extraction_id": 7618,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-075",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "framework",
+"claimed_value": "ainoastaan 2–5, 8, 10 ja 11 §:ää",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"s3.en": {
+"translation_id": 4102,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"s4": {
+"extraction_id": 7619,
+"ref_id": "REF-01017",
+"parameter_id": null,
+"provision_term_id": "TERM-075",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "framework",
+"claimed_value": "koskee myös vastaavaan käyttöön tarkoitettua muussa rakennuksessa olevaa tilaa",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"s4.en": {
+"translation_id": 4103,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

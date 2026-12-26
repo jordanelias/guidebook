@@ -1,0 +1,31 @@
+{
+"e671": {
+"extraction_id": 671,
+"field": "echo_of",
+"old": "DIN 18041",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"c671": {
+"extraction_id": 671,
+"field": "comparator",
+"old": null,
+"new": "<=",
+"changed": true,
+"dry_run": false
+},
+"r7600": {
+"table": "extraction_relations",
+"relation_id": 948,
+"was": {
+"quote": "do not mandate universal inclusion of visual or vibrating alerts across residential and public environments",
+"stated": "inferred"
+},
+"now": {
+"quote": "National Building Code of Canada (NBC) and National Fire Code (NFC) do not mandate universal inclusion of visual or vibrating alerts",
+"stated": "named"
+},
+"dry_run": false
+}
+}

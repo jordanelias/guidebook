@@ -1,0 +1,32 @@
+{
+"i1": {
+"exec_id": 636,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-22-reading/adec9d1028917210.json"
+},
+"i2": {
+"exec_id": 637,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-22-reading/19db5b6fac0256f6.json"
+},
+"i3": {
+"exec_id": 638,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-22-reading/e9ade4b26e8a84a0.json"
+}
+}
