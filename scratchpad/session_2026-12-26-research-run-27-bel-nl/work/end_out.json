@@ -1,0 +1,4 @@
+{"packet": "scratchpad/session_2026-12-26-research-run-27-bel-nl/work/end.json",
+ "rows": [{"id": 8711, "ok": true},
+          {"id": 8712, "ok": false, "faults": [{"field": "comparator", "problem": "Article 19 §4 gives a bare '120 cm op 150 cm', but the report to the rule, on which the row's own setting relies for calling 150 cm the length, states it as a minimum: 'moet een tussenbordes voorzien worden met een minimale lengte van 150 cm' (report_rest.txt line 13). '=' reads as an exact length.", "correct": ">="}]}],
+ "missing": []}

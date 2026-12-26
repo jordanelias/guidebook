@@ -1,0 +1,34 @@
+{
+"set8711": {
+"table": "source_value_extractions",
+"extraction_id": 8711,
+"was": {
+"setting": "landing of 120 by 150 cm where two slopes meet, on a ramp steeper than four percent; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; the longer side, taken as the length; the article does not say which side lies along the ramp, and its report gives 150 cm as the length for the like landing of paragraph 4"
+},
+"now": {
+"setting": "landing of 120 by 150 cm where two slopes meet, on a ramp steeper than four percent; where the ramp also changes direction there, 150 by 150 cm; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; the longer side, taken as the length; the article does not say which side lies along the ramp, and its report gives 150 cm as the length for the like landing of paragraph 4"
+},
+"dry_run": false
+},
+"set8712": {
+"table": "source_value_extractions",
+"extraction_id": 8712,
+"was": {
+"setting": "landing of a ramp steeper than four percent that bridges more than 50 cm or is longer than 10 m; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; the length, as the report to the rule says; 120 cm wide"
+},
+"now": {
+"setting": "landing of a ramp steeper than four percent that bridges more than 50 cm or is longer than 10 m; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; the length, as the report to the rule says; 120 cm wide; 150 by 150 cm where the ramp changes direction"
+},
+"dry_run": false
+},
+"t4582": {
+"translation_id": 4582,
+"status": "reviewed",
+"dry_run": false
+},
+"t4583": {
+"translation_id": 4583,
+"status": "reviewed",
+"dry_run": false
+}
+}

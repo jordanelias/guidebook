@@ -55,4 +55,7 @@ for f, tag, ph, term, ty, why in L:
     o = r(f"{f} {tag} {ph}.obs", "observe-term", "--ref-id", RF[f], "--surface-form", ph, "--language", "NL", "--locator", loc, "--context-quote", q)
     if o and r(f"{f} {tag} {ph}.adj", "adjudicate-term", "--observation-id", o["observation_id"], "--outcome", "NAMES-EXISTING" if ty != "-" else "NOT-OURS", *(["--term-id", term] if ty != "-" else []), "--rationale", why) and ty != "-":
         r(f"{f} {tag} {ph}.al", "add-alias", "--term-id", term, "--observation-id", o["observation_id"], "--alias-type", ty, "--attestation", "instrument" if f == "D" else "other_source")
+o = r("wash.obs", "observe-term", "--ref-id", "REF-01252", "--surface-form", "stopcontact dicht bij de toiletpot", "--language", "NL", "--locator", "Criteriafiche 8, p. 34", "--context-quote", "Er wordt een stopcontact dicht bij de toiletpot geplaatst om een Japans WC te kunnen installeren")
+n = o and r("wash", "add-term", "--from-observation", o["observation_id"], "--canonical-en", "socket beside the toilet", "--rationale", "Held are sockets set higher on the wall; none is the socket beside a toilet that a washing toilet needs.", "--definition", "A socket outlet beside a toilet, so that a toilet seat that washes and dries the person can be fitted.", "--domain", "bathroom", "--attestation", "other_source", "--distinct-from", "TERM-268")
+if n: json.dump({"V:wash": n["term_id"]}, open(W + "/term_ids.json", "w")); r("wash.d", "decline-parameter", "--term-id", n["term_id"], "--reason", "Whether there is such a socket, not a quantity.")
 r.end()

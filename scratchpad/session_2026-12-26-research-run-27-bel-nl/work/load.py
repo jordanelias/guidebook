@@ -30,6 +30,9 @@ for x, y in zip(m, m[1:] + [None]):
     if ref == "REF-00995" and not x[2]: k = "T" + k
     if k in PG: continue
     PG[k] = sp(raw[x.start():y.start() if y else len(raw)])
+if ref == "REF-00995":  # the derived text loses the report from its article 19 on (issue full-text-loses-text-after-less-than); that part was taken from the saved page
+    rest = open(W + "/report_rest.txt", encoding="utf8").read(); raw += rest; z = list(re.finditer(r"(?m)^\s*Artikel (\d+)\s*$", rest)); PG["T19b"] = sp(rest[:z[0].start()])
+    for x, y in zip(z, z[1:] + [None]): PG["T" + x[1]] = sp(rest[x.start():y.start() if y else len(rest)])
 def quote(q, pg):
     a, _, b = q.partition("|"); t = PG[pg]; i = t.find(a); b = b or a; j = t.find(b, i) if i >= 0 else -1
     if j < 0: raise LookupError(f"not in {pg}: {q}")
@@ -39,7 +42,7 @@ JU = "BEL"; B = {"n": "named_in_text", "c": "context", "s": "study_participants"
 def place(pg, at):
     t = " ".join(at)
     if ref == "REF-00995":
-        z = f"Artikel {pg}" if pg[0] != "T" else "Verslag aan de Vlaamse Regering, " + ("1. Situering" if pg == "T0" else f"artikel {pg[1:]}")
+        z = f"Artikel {pg}" if pg[0] != "T" else "Verslag aan de Vlaamse Regering, " + ("1. Situering" if pg == "T0" else f"artikel {pg[1:].rstrip('b')}")
         return ["--source-section", f"{z} {t}".strip(), "--locator-scheme", "section", "--loc-section", z, *(["--loc-clause", t] if t else [])]
     z = f"Criteriafiche {t}" if t.isdigit() else t
     return ["--source-section", f"{z}, p. {pg}", "--locator-scheme", "section", "--loc-section", z, "--loc-paragraph", f"p. {pg}"]

@@ -1014,5 +1014,31 @@
 "also_an_alias_of": [],
 "seed_matches": [],
 "dry_run": false
+},
+"wash.obs": {
+"observation_id": 1659,
+"created": true,
+"verbatim": "scoped"
+},
+"wash": {
+"term_id": "TERM-589",
+"canonical_en": "socket beside the toilet",
+"adjudication_id": 1682,
+"from_surface_form": "stopcontact dicht bij de toiletpot",
+"from_ref_id": "REF-01252",
+"form_id": 3769,
+"form": "stopcontact dicht bij de toiletpot",
+"form_language": "nl",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"wash.d": {
+"term_id": "TERM-589",
+"canonical_en": "socket beside the toilet",
+"declined": true,
+"reason": "Whether there is such a socket, not a quantity.",
+"created_by_session": "session_2026-12-26-research-run-27-bel-nl",
+"dry_run": false
 }
 }

@@ -1,0 +1,34 @@
+{
+"n1": {
+"relation_id": 1112,
+"from_extraction_id": 8561,
+"relation": "condition_on",
+"dry_run": false
+},
+"n2": {
+"relation_id": 1113,
+"from_extraction_id": 8589,
+"relation": "condition_on",
+"dry_run": false
+},
+"n3": {
+"relation_id": 1114,
+"from_extraction_id": 8646,
+"relation": "condition_on",
+"dry_run": false
+},
+"n4": {
+"relation_id": 1115,
+"from_extraction_id": 8623,
+"relation": "condition_on",
+"dry_run": false
+},
+"cmp8712": {
+"extraction_id": 8712,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+}
+}

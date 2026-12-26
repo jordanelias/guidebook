@@ -1,0 +1,30 @@
+{
+"c1": {
+"candidate_id": 928,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "jurisdiction-matrix-accessibility-standards"
+},
+"c4": {
+"candidate_id": 931,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "jurisdiction-matrix-accessibility-standards"
+},
+"c5": {
+"candidate_id": 932,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "jurisdiction-matrix-accessibility-standards"
+},
+"c6": {
+"candidate_id": 933,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "jurisdiction-matrix-accessibility-standards"
+}
+}
