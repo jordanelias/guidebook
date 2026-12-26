@@ -10,7 +10,7 @@ Attack the committed state at HEAD of the current branch. Read `.claude/commands
 - What the source says that no row and no gap holds, sampled.
 - Hand fixes: `spot-repairs.jsonl` of the session folder, if it exists.
 
-**What was written to main or to this branch since the last research run's first migration, which no critic has read:** run 19's repairs, MIGRATIONS, with `scratchpad/session_2026-12-26-research-run-19-reading/spot-repairs.jsonl` and `qc-report.md`. Say plainly whether each holds.
+**What was written to main or to this branch since the last research run's first migration, which no critic has read:** run 19's repairs, `data_20261226045931` and `data_20261226045933`, both of 2026-12-26-research-run-19-reading, with `scratchpad/session_2026-12-26-research-run-19-reading/spot-repairs.jsonl` and `qc-report.md`. Say plainly whether each holds.
 
 Out of scope: economics; the grades of REF-01140, 01147, 01155, 01156, 01162, 01172, 01173, 01185, 01194; that statements on provisions stay preliminary (GAP-1054).
 

@@ -1,0 +1,510 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-20-gbr-en/work/read_1.json",
+ "rows": [
+  {
+   "id": 81,
+   "ok": true
+  },
+  {
+   "id": 126,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause 1.1.3.4 prefers 1:20 as the maximum and allows a steeper ramp only \"where site specific constraints require it\"; the setting leaves this condition out.",
+     "correct": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; at up to 1:15, where the going of the flight is up to 5 m; between 2 and 10 m the gradient may be interpolated; only where site constraints rule out 1:20, the preferred maximum"
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause 1.1.3.4 prefers 1:20 as the maximum and allows a steeper ramp only \"where site specific constraints require it\"; the setting leaves this condition out.",
+     "correct": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; at up to 1:12, where the going of the flight is up to 2 m; between 2 and 10 m the gradient may be interpolated; only where site constraints rule out 1:20, the preferred maximum"
+    }
+   ]
+  },
+  {
+   "id": 132,
+   "ok": true
+  },
+  {
+   "id": 133,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause 1.1.3.4 prefers 1:20 as the maximum and allows a steeper ramp only \"where site specific constraints require it\"; the setting leaves this condition out.",
+     "correct": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight at up to 1:15; between 2 and 10 m the gradient may be interpolated; only where site constraints rule out 1:20, the preferred maximum"
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause 1.1.3.4 prefers 1:20 as the maximum and allows a steeper ramp only \"where site specific constraints require it\"; the setting leaves this condition out.",
+     "correct": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight at up to 1:12; between 2 and 10 m the gradient may be interpolated; only where site constraints rule out 1:20, the preferred maximum"
+    }
+   ]
+  },
+  {
+   "id": 229,
+   "ok": true
+  },
+  {
+   "id": 230,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause 1.1.3.4 prefers 1:20 as the maximum and allows a steeper ramp only \"where site specific constraints require it\"; the setting leaves this condition out.",
+     "correct": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight with a going of up to 5 m, at up to 1:15; only where site constraints rule out 1:20, the preferred maximum"
+    }
+   ]
+  },
+  {
+   "id": 231,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause 1.1.3.4 prefers 1:20 as the maximum and allows a steeper ramp only \"where site specific constraints require it\"; the setting leaves this condition out.",
+     "correct": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, inside or outside; flight with a going of up to 2 m, at up to 1:12; only where site constraints rule out 1:20, the preferred maximum"
+    }
+   ]
+  },
+  {
+   "id": 6637,
+   "ok": true
+  },
+  {
+   "id": 6638,
+   "ok": true
+  },
+  {
+   "id": 6639,
+   "ok": true
+  },
+  {
+   "id": 6640,
+   "ok": true
+  },
+  {
+   "id": 6641,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "p. 33 gives an exception right after the quote: \"Alternatively, a platform lift may be provided where site specific constraints require it (in addition to a ramped or stepped access route)\".",
+     "correct": "ramp at a building other than a home, or the common parts of a block of flats, Ireland, rising more than 300 mm; a platform lift beside one of the two may stand in for the other where the site demands it"
+    }
+   ]
+  },
+  {
+   "id": 6642,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence reports how some people fare on ramps and steps; it asks for nothing (compare row 6700, same kind, stored as finding).",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 6643,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The limit holds only where the lower front edge of the object is more than 300 mm above the ground; the setting leaves this second condition out.",
+     "correct": "route to and around a building other than a home, or the common parts of a block of flats, Ireland; object that stands out into the route without protection, its lower front edge more than 300 mm above the ground"
+    }
+   ]
+  },
+  {
+   "id": 6644,
+   "ok": true
+  },
+  {
+   "id": 6645,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The conditions on which protection is asked for are left out.",
+     "correct": "route to and around a building other than a home, or the common parts of a block of flats, Ireland; where a projecting object cannot be avoided, stands out more than 100 mm and has its lower front edge more than 300 mm above the ground"
+    }
+   ]
+  },
+  {
+   "id": 6646,
+   "ok": true
+  },
+  {
+   "id": 6647,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The case the duty is tied to is left out, so \"the area\" points at nothing.",
+     "correct": "route to and around a building other than a home, or the common parts of a block of flats, Ireland; where a window or door in general use that opens over the route below 2100 mm cannot be avoided"
+    }
+   ]
+  },
+  {
+   "id": 6648,
+   "ok": true
+  },
+  {
+   "id": 6649,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The words say \"below this level\" and nothing in the row says which level: 2100 mm.",
+     "correct": "route to and around a building other than a home, or the common parts of a block of flats, Ireland; where the headroom is less than 2100 mm"
+    }
+   ]
+  },
+  {
+   "id": 6650,
+   "ok": true
+  },
+  {
+   "id": 6651,
+   "ok": true
+  },
+  {
+   "id": 6652,
+   "ok": true
+  },
+  {
+   "id": 6653,
+   "ok": true
+  },
+  {
+   "id": 6654,
+   "ok": true
+  },
+  {
+   "id": 6655,
+   "ok": true
+  },
+  {
+   "id": 6656,
+   "ok": true
+  },
+  {
+   "id": 6657,
+   "ok": true
+  },
+  {
+   "id": 6658,
+   "ok": true
+  },
+  {
+   "id": 6659,
+   "ok": true
+  },
+  {
+   "id": 6660,
+   "ok": true
+  },
+  {
+   "id": 6661,
+   "ok": true
+  },
+  {
+   "id": 6662,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis given for d465 (moving around using equipment) is that people who walk with difficulty use it, and 'risk of tripping'; that supports walking, which is not linked.",
+     "correct": "add d450 and A-STABLE on this basis; keep d465 and A-REACH only on the wheelchair basis"
+    }
+   ]
+  },
+  {
+   "id": 6663,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis given for d465 (moving around using equipment) is that people who walk with difficulty use it, and 'risk of tripping'; that supports walking, which is not linked.",
+     "correct": "add d450 and A-STABLE on this basis; keep d465 and A-REACH only on the wheelchair basis"
+    }
+   ]
+  },
+  {
+   "id": 6664,
+   "ok": true
+  },
+  {
+   "id": 6665,
+   "ok": true
+  },
+  {
+   "id": 6666,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The source says \"should be 2000 mm long\", a plain measure with no \"minimum\" or \"at least\".",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 6667,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The source says \"1800 mm wide\", a plain measure with no \"minimum\" or \"at least\" (the minimum of 1800 mm is said of the route, row 6669).",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 6668,
+   "ok": true
+  },
+  {
+   "id": 6669,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Contradicts itself: a route 1800 mm wide or more is placed on a route \"narrower than 1800 mm\".",
+     "correct": "level route to a building other than a home, or the common parts of a block of flats, Ireland; width from which no passing places are needed: two wheelchair users pass each other"
+    }
+   ]
+  },
+  {
+   "id": 6670,
+   "ok": true
+  },
+  {
+   "id": 6671,
+   "ok": true
+  },
+  {
+   "id": 6672,
+   "ok": true
+  },
+  {
+   "id": 6673,
+   "ok": true
+  },
+  {
+   "id": 6674,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "1500 mm does not hold where the landing must serve as a passing place; the next sentence of the clause then asks 1800 x 1800 mm.",
+     "correct": "gently sloped route to a building other than a home, or the common parts of a block of flats, Ireland; landing on the way, clear of door swings; not where one end of the slope cannot be seen from the other or there are three flights or more: then 1800 mm"
+    }
+   ]
+  },
+  {
+   "id": 6675,
+   "ok": true
+  },
+  {
+   "id": 6676,
+   "ok": true
+  },
+  {
+   "id": 6677,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-EFFORT (cost little energy) does not fit falling forwards or backwards; loss of balance is A-STABLE. A-EFFORT belongs to row 6676.",
+     "correct": "A-STABLE in place of A-EFFORT"
+    },
+    {
+     "field": "harm",
+     "problem": "The relation names \"a ramp too steep or a flight too long\", but the source ties falling to steepness only.",
+     "correct": "to_label \"a ramp too steep\"; quote \"if the gradient is too steep\""
+    }
+   ]
+  },
+  {
+   "id": 6678,
+   "ok": true
+  },
+  {
+   "id": 6679,
+   "ok": true
+  },
+  {
+   "id": 6680,
+   "ok": true
+  },
+  {
+   "id": 6681,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "1500 mm does not hold where the landing must serve as a passing place; the next sentence of the clause then asks 1800 x 1800 mm.",
+     "correct": "ramp at a building other than a home, or the common parts of a block of flats, Ireland; landing between flights, clear of door swings; not where one end of the ramp cannot be seen from the other or there are three flights or more: then 1800 mm"
+    }
+   ]
+  },
+  {
+   "id": 6682,
+   "ok": true
+  },
+  {
+   "id": 6683,
+   "ok": true
+  },
+  {
+   "id": 6684,
+   "ok": true
+  },
+  {
+   "id": 6685,
+   "ok": true
+  },
+  {
+   "id": 6686,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"It\" in the words points at nothing: the row does not say that the upstand is what must contrast.",
+     "correct": "ramp at a building other than a home, or the common parts of a block of flats, Ireland; upstand of at least 100 mm on the open side of the ramp or landing"
+    }
+   ]
+  },
+  {
+   "id": 6687,
+   "ok": true
+  },
+  {
+   "id": 6688,
+   "ok": true
+  },
+  {
+   "id": 6689,
+   "ok": true
+  },
+  {
+   "id": 6690,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence reports how some people fare on ramps and steps; it asks for nothing (compare row 6700, same kind, stored as finding).",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 6691,
+   "ok": true
+  },
+  {
+   "id": 6692,
+   "ok": true
+  },
+  {
+   "id": 6693,
+   "ok": true
+  },
+  {
+   "id": 6694,
+   "ok": true
+  },
+  {
+   "id": 6695,
+   "ok": true
+  },
+  {
+   "id": 6696,
+   "ok": true
+  },
+  {
+   "id": 6697,
+   "ok": true
+  },
+  {
+   "id": 6698,
+   "ok": true
+  },
+  {
+   "id": 6699,
+   "ok": true
+  },
+  {
+   "id": 6700,
+   "ok": true
+  },
+  {
+   "id": 6701,
+   "ok": true
+  },
+  {
+   "id": 6702,
+   "ok": true
+  },
+  {
+   "id": 6703,
+   "ok": true
+  },
+  {
+   "id": 6704,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "1.1.3.1 (i)",
+   "page": 36,
+   "quote": "Dished channels should not be incorporated within an access route Rationale: They increase the risk of tripping;",
+   "what": "duty not to have dished channels, and a harm finding; now only touched in the setting of 6662 and 6663"
+  },
+  {
+   "clause": "1.1.3.1 (h)",
+   "page": 35,
+   "quote": "It is important to minimise the risk of trapping canes or wheelchair wheels;",
+   "what": "harm finding for drainage gratings beside row 6659"
+  },
+  {
+   "clause": "1.1.3.1 (f)",
+   "page": 35,
+   "quote": "The danger of inadvertently walking into a vehicular route",
+   "what": "harm finding beside rows 6656 and 6657"
+  },
+  {
+   "clause": "1.1.3.3 (b)",
+   "page": 37,
+   "quote": "They should be 2000 mm long and 1800 mm wide (inclusive of the width of access route) and located within direct sight of another passing place, or at a maximum spacing of 25 m from another, whichever is closer.",
+   "what": "passing places on gently sloped routes: length, width, spacing; the rows 6666 to 6668 cover level routes only"
+  },
+  {
+   "clause": "1.1.3.3 (f)",
+   "page": 38,
+   "quote": "The landings should be level. A level landing is considered to include gradients of 1:50 or less steep.",
+   "what": "slope of landings on a gently sloped route; row 6680 covers ramps only"
+  },
+  {
+   "clause": "1.1.2",
+   "page": 33,
+   "quote": "Alternatively, a platform lift may be provided where site specific constraints require it (in addition to a ramped or stepped access route)",
+   "what": "platform lift as the alternative to having both ramp and steps"
+  }
+ ]
+}

@@ -1,0 +1,634 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-20-gbr-en/work/read_2.json",
+ "rows": [
+  {
+   "id": 6705,
+   "ok": true
+  },
+  {
+   "id": 6706,
+   "ok": true
+  },
+  {
+   "id": 6707,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence reports what a larger going does; it asks for nothing. The sister row 6700 ('A greater going allows people ...') is rightly a finding.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 6708,
+   "ok": true
+  },
+  {
+   "id": 6709,
+   "ok": true
+  },
+  {
+   "id": 6710,
+   "ok": true
+  },
+  {
+   "id": 6711,
+   "ok": true
+  },
+  {
+   "id": 6712,
+   "ok": true
+  },
+  {
+   "id": 6713,
+   "ok": true
+  },
+  {
+   "id": 6714,
+   "ok": true
+  },
+  {
+   "id": 6715,
+   "ok": true
+  },
+  {
+   "id": 6716,
+   "ok": true
+  },
+  {
+   "id": 6717,
+   "ok": true
+  },
+  {
+   "id": 6718,
+   "ok": true
+  },
+  {
+   "id": 6719,
+   "ok": true
+  },
+  {
+   "id": 6720,
+   "ok": true
+  },
+  {
+   "id": 6721,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The heading is wrong: 1.1.3.6 is headed 'Handrails' on PDF p. 47. The words given come from 2.1.3.6 (a), on existing buildings.",
+     "correct": "1.1.3.6 (a), Handrails, PDF p. 47"
+    }
+   ]
+  },
+  {
+   "id": 6722,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The heading is wrong: 1.1.3.6 is headed 'Handrails' on PDF p. 47. The words given come from 2.1.3.6 (a), on existing buildings.",
+     "correct": "1.1.3.6 (a), Handrails, PDF p. 47"
+    }
+   ]
+  },
+  {
+   "id": 6723,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The heading is wrong: 1.1.3.6 is headed 'Handrails' on PDF p. 47. The words given come from 2.1.3.6 (a), on existing buildings.",
+     "correct": "1.1.3.6 (a), Handrails, PDF p. 47"
+    },
+    {
+     "field": "groups",
+     "problem": "The clause gives this rail for 'children or those of short stature'; no group for short stature is linked. The present links rest only on 'handrail'.",
+     "correct": "add LPA (named_in_text) and A-SIZE (named_in_text): 'those of short stature'"
+    }
+   ]
+  },
+  {
+   "id": 6724,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The heading is wrong: 1.1.3.6 is headed 'Handrails' on PDF p. 47. The words given come from 2.1.3.6 (a), on existing buildings.",
+     "correct": "1.1.3.6 (b), Handrails, PDF p. 47"
+    }
+   ]
+  },
+  {
+   "id": 6725,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The heading is wrong: 1.1.3.6 is headed 'Handrails' on PDF p. 47. The words given come from 2.1.3.6 (a), on existing buildings.",
+     "correct": "1.1.3.6 (c), Handrails, PDF p. 48"
+    }
+   ]
+  },
+  {
+   "id": 6726,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The heading is wrong: 1.1.3.6 is headed 'Handrails' on PDF p. 47. The words given come from 2.1.3.6 (a), on existing buildings.",
+     "correct": "1.1.3.6 (c), Handrails, PDF p. 48"
+    },
+    {
+     "field": "setting",
+     "problem": "The condition is left out: the clause opens 'Where the handrail is not continuous'.",
+     "correct": "handrail of ramps and steps at a building other than a home, or the common parts of a block of flats, Ireland, inside and outside; where the rail is not continuous"
+    }
+   ]
+  },
+  {
+   "id": 6727,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The heading is wrong: 1.1.3.6 is headed 'Handrails' on PDF p. 47. The words given come from 2.1.3.6 (a), on existing buildings.",
+     "correct": "1.1.3.6 (d), Handrails, PDF p. 48"
+    }
+   ]
+  },
+  {
+   "id": 6728,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The heading is wrong: 1.1.3.6 is headed 'Handrails' on PDF p. 47. The words given come from 2.1.3.6 (a), on existing buildings.",
+     "correct": "1.1.3.6 (e), Handrails, PDF p. 48"
+    }
+   ]
+  },
+  {
+   "id": 6729,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The heading is wrong: 1.1.3.6 is headed 'Handrails' on PDF p. 47. The words given come from 2.1.3.6 (a), on existing buildings.",
+     "correct": "1.1.3.6 (e), Handrails, PDF p. 48"
+    }
+   ]
+  },
+  {
+   "id": 6730,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The heading is wrong: 1.1.3.6 is headed 'Handrails' on PDF p. 47. The words given come from 2.1.3.6 (a), on existing buildings.",
+     "correct": "1.1.3.6 (g), Handrails, PDF p. 48"
+    }
+   ]
+  },
+  {
+   "id": 6731,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The heading is wrong: 1.1.3.6 is headed 'Handrails' on PDF p. 47. The words given come from 2.1.3.6 (a), on existing buildings.",
+     "correct": "1.1.3.6 (h), Handrails, PDF p. 48"
+    },
+    {
+     "field": "subject",
+     "problem": "The 50 mm is the vertical gap between the cranked support and the underside of the rail (Diagram 7), not the gap between rail and wall, which row 6730 holds.",
+     "correct": "clear height under a handrail, between its underside and the cranked support"
+    }
+   ]
+  },
+  {
+   "id": 6732,
+   "ok": true
+  },
+  {
+   "id": 6733,
+   "ok": true
+  },
+  {
+   "id": 6734,
+   "ok": true
+  },
+  {
+   "id": 6735,
+   "ok": true
+  },
+  {
+   "id": 6736,
+   "ok": true
+  },
+  {
+   "id": 6737,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause gives the height '(on level ground)', and names a setting-down area as another way out; both are left out.",
+     "correct": "way to and from the designated parking bays at a building other than a home, or the common parts of a block of flats, Ireland, from the edge of the site; measured on level ground; for high vehicles; otherwise drivers are warned and sent to other spaces or to a setting-down area that takes such vehicles"
+    }
+   ]
+  },
+  {
+   "id": 6738,
+   "ok": true
+  },
+  {
+   "id": 6739,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The row speaks of the ground of a parking bay, not of a floor area before a machine or control.",
+     "correct": "firm and level ground of a parking bay for disabled people"
+    },
+    {
+     "field": "value",
+     "problem": "The '13' is the mark of footnote 13, printed raised, not part of the word.",
+     "correct": "should be on firm, level ground"
+    },
+    {
+     "field": "setting",
+     "problem": "Footnote 13 fixes what 'level' means here and is left out.",
+     "correct": "designated parking bay at a building other than a home, or the common parts of a block of flats, Ireland; level means a slope of 1:50 or less, with a cross-fall of no more than 1:40 for drainage"
+    },
+    {
+     "field": "groups",
+     "problem": "The basis 'closest to the accessible entrance -- a short way matters' belongs to the distance (row 6738), not to firm, level ground; A-EFFORT is not warranted on it.",
+     "correct": "MOB, d470, A-REACH (context): 'firm, level ground' -- typically concerns wheelchair users"
+    }
+   ]
+  },
+  {
+   "id": 6740,
+   "ok": true
+  },
+  {
+   "id": 6741,
+   "ok": true
+  },
+  {
+   "id": 6742,
+   "ok": true
+  },
+  {
+   "id": 6743,
+   "ok": true
+  },
+  {
+   "id": 6744,
+   "ok": true
+  },
+  {
+   "id": 6745,
+   "ok": true
+  },
+  {
+   "id": 6746,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'at least one machine is so made' belongs to the height of the controls only. The clause asks that ticket machines, where used, all stand beside the designated bays.",
+     "correct": "ticket machines of a car park, where used, at a building other than a home, or the common parts of a block of flats, Ireland"
+    }
+   ]
+  },
+  {
+   "id": 6747,
+   "ok": true
+  },
+  {
+   "id": 6748,
+   "ok": true
+  },
+  {
+   "id": 6749,
+   "ok": true
+  },
+  {
+   "id": 6750,
+   "ok": true
+  },
+  {
+   "id": 6751,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The drawing says '7000 mm (min) (See Note)'; the note lets the bay be 5800 mm long in a row or among other bays. The exception is left out.",
+     "correct": "designated parking bay along the kerb at a building other than a home, or the common parts of a block of flats, Ireland, an example; read from the drawing; length; may be 5800 mm where bays stand in a row or among other bays and a zone of 2000 mm lies behind it"
+    }
+   ]
+  },
+  {
+   "id": 6752,
+   "ok": true
+  },
+  {
+   "id": 6753,
+   "ok": true
+  },
+  {
+   "id": 6754,
+   "ok": true
+  },
+  {
+   "id": 6755,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The stated basis (a short way for people who tire or walk with difficulty) warrants A-EFFORT, as in row 6738, not A-REACH.",
+     "correct": "A-EFFORT in place of A-REACH"
+    }
+   ]
+  },
+  {
+   "id": 6756,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The '14' is the mark of footnote 14, printed raised, not part of the word.",
+     "correct": "should be level with the carriageway at that point to facilitate wheelchair users. Otherwise dropped kerbs should be provided"
+    }
+   ]
+  },
+  {
+   "id": 6757,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause has an exception that is left out: on steeply sloped or restricted sites or for planning requirements, and only then, another accessible entrance may be provided instead.",
+     "correct": "entrances of a building other than a home, or the common parts of a block of flats, Ireland; also the entrances nearest to the parking and to the setting-down area; only where a steep or restricted site or planning requirements make this impracticable may another accessible entrance serve instead"
+    }
+   ]
+  },
+  {
+   "id": 6758,
+   "ok": true
+  },
+  {
+   "id": 6759,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The duty is that any accessible entrance be easy to pick out from the rest of the building; it does not say that the main entrance is the accessible one, which is what this subject is defined as.",
+     "correct": "entrance easy to recognise from outside"
+    }
+   ]
+  },
+  {
+   "id": 6760,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The words recorded say that glare and reflection confuse people with vision impairment; that is a harm, and no row marks it.",
+     "correct": "1, on a finding of its own: 'it is confusing for those with vision impairment' (the duty to avoid glare stays a claim)"
+    }
+   ]
+  },
+  {
+   "id": 6761,
+   "ok": true
+  },
+  {
+   "id": 6762,
+   "ok": true
+  },
+  {
+   "id": 6763,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence reports what a level threshold does; it asks for nothing (compare 6700).",
+     "correct": "finding"
+    },
+    {
+     "field": "setting",
+     "problem": "'Level' in this clause means up to 15 mm high with exposed edges chamfered or rounded. Left out, the row (subject: zero-step entry) says that a flush threshold is meant.",
+     "correct": "accessible entrance of a building other than a home, or the common parts of a block of flats, Ireland; level here means a threshold of at most 15 mm with exposed edges chamfered or pencil rounded"
+    }
+   ]
+  },
+  {
+   "id": 6764,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The text names speech impairment; no group for it is linked.",
+     "correct": "add A-NOSPEECH (named_in_text): 'hearing, vision, speech or mobility impairment'"
+    }
+   ]
+  },
+  {
+   "id": 6765,
+   "ok": true
+  },
+  {
+   "id": 6766,
+   "ok": true
+  },
+  {
+   "id": 6767,
+   "ok": true
+  },
+  {
+   "id": 6768,
+   "ok": true
+  },
+  {
+   "id": 6769,
+   "ok": true
+  },
+  {
+   "id": 6770,
+   "ok": true
+  },
+  {
+   "id": 6771,
+   "ok": true
+  },
+  {
+   "id": 6772,
+   "ok": true
+  },
+  {
+   "id": 6773,
+   "ok": true
+  },
+  {
+   "id": 6774,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The reason given for the zone of visibility names 'people of all heights'; rows 6775 and 6776 link it, this one does not.",
+     "correct": "add LPA and A-SIZE (context): 'zone of visibility' -- The reason given names people of all heights"
+    }
+   ]
+  },
+  {
+   "id": 6775,
+   "ok": true
+  },
+  {
+   "id": 6776,
+   "ok": true
+  },
+  {
+   "id": 6777,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Another line of Table 3 overrides this width: outside doors and lobby doors at the entrance of buildings used by the general public need 1000 mm, as does the door of a changing places toilet. The row reads as if it held for every door.",
+     "correct": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; straight on, without a turn; not for outside and entrance-lobby doors of buildings used by the general public, nor the door of a changing places toilet (1000 mm)"
+    }
+   ]
+  },
+  {
+   "id": 6778,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Another line of Table 3 overrides this width: outside doors and lobby doors at the entrance of buildings used by the general public need 1000 mm, as does the door of a changing places toilet. The row reads as if it held for every door.",
+     "correct": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; at a right angle from a route at least 1500 mm wide; not for outside and entrance-lobby doors of buildings used by the general public, nor the door of a changing places toilet (1000 mm)"
+    }
+   ]
+  },
+  {
+   "id": 6779,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Another line of Table 3 overrides this width: outside doors and lobby doors at the entrance of buildings used by the general public need 1000 mm, as does the door of a changing places toilet. The row reads as if it held for every door.",
+     "correct": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; at a right angle from a route at least 1200 mm wide; not for outside and entrance-lobby doors of buildings used by the general public, nor the door of a changing places toilet (1000 mm)"
+    }
+   ]
+  },
+  {
+   "id": 6780,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Note (b) of Table 3 says which buildings these are, with a floor-area limit; it is left out.",
+     "correct": "door of a building other than a home, or the common parts of a block of flats, Ireland, clear width with the door open; outside doors, and lobby doors at the entrance, of buildings used by the general public (among them day centres, hotels, institutional buildings, places of assembly, shops, shopping centres, and office buildings with a net floor area per floor above 200 m2)"
+    }
+   ]
+  },
+  {
+   "id": 6781,
+   "ok": true
+  },
+  {
+   "id": 6782,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "1.1.3.5 (j)",
+   "page": 43,
+   "quote": "The rise and going of each step should be consistent throughout a flight;",
+   "what": "Duty; stands only in the setting of the going rows, not for the rise."
+  },
+  {
+   "clause": "1.1.3.5 (m)",
+   "page": 43,
+   "quote": "They create a sense of insecurity for people with vision impairment;",
+   "what": "Finding with harm, on tapered treads and open risers; only the duty is a row (6708)."
+  },
+  {
+   "clause": "1.1.3.6 (f)",
+   "page": 48,
+   "quote": "Handrails should not protrude more than 100 mm into the surface width of the access route",
+   "what": "Limit of 100 mm on how far a handrail stands into the route, where it would impinge on the stair width of TGD B."
+  },
+  {
+   "clause": "1.1.3.6 (i)",
+   "page": 48,
+   "quote": "The handrails inner face should be located no more than 50 mm beyond the surface width of the access route",
+   "what": "Limit of 50 mm on how far a rail may stand outside the route, so it stays in reach."
+  },
+  {
+   "clause": "1.1.5 (c)",
+   "page": 50,
+   "quote": "It should be possible for all motorists to activate car park control barriers.",
+   "what": "The duty beside the finding in row 6734."
+  },
+  {
+   "clause": "1.1.5 (g)",
+   "page": 51,
+   "quote": "All designated parking bays should be clearly marked on the ground with the symbol of access",
+   "what": "Marking of the bays."
+  },
+  {
+   "clause": "1.1.5 (i)",
+   "page": 51,
+   "quote": "The surface of the access zone should be firm, level13, durable, reasonably smooth and slip resistant. Materials such as loose pebbles should not be used;",
+   "what": "Surface of the zone beside the bay."
+  },
+  {
+   "clause": "1.1.6 (b)",
+   "page": 53,
+   "quote": "It should be located on firm and level14 ground as close as practicable to the accessible entrance(s)",
+   "what": "Ground and place of the setting-down area."
+  },
+  {
+   "clause": "1.2.3 (c)",
+   "page": 56,
+   "quote": "The surface of the landing should not impede the movement of wheelchairs or other mobility aids;",
+   "what": "Surface of the entrance landing; (g) asks the same of the floor inside."
+  },
+  {
+   "clause": "1.2.3 (f)",
+   "page": 56,
+   "quote": "Any structural supports at the entrance should not present a hazard for people with vision impairment;",
+   "what": "Duty that names blind and low-vision people."
+  },
+  {
+   "clause": "1.2.3 (i), Rationale",
+   "page": 57,
+   "quote": "This will prevent wheels from sinking into the surface which causes difficulty for a person using a wheelchair or mobility aid to manoeuvre.",
+   "what": "Finding with harm, on soft mats."
+  },
+  {
+   "clause": "1.2.4",
+   "page": 57,
+   "quote": "Any self-closing hinged (single swing) or pivoted (single or double swing) entrance doors should have controlled closing devices and allow independent use by people with disabilities.",
+   "what": "Duty beside the findings 6766 to 6768."
+  },
+  {
+   "clause": "1.2.4",
+   "page": 57,
+   "quote": "Where a revolving door is used, a complementary accessible door should be provided immediately adjacent to the revolving door",
+   "what": "Duty beside the finding 6770; it stands only in that setting."
+  },
+  {
+   "clause": "1.2.4 (c)",
+   "page": 58,
+   "quote": "Where the minimum zone of visibility is interrupted, there should be a vision panel at both the top and bottom of the zone.",
+   "what": "Duty; Diagram 10 gives the two parts as 500 to 800 mm and 1150 to 1500 mm."
+  }
+ ]
+}

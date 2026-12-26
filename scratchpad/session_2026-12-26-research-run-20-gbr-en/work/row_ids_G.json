@@ -1,0 +1,38 @@
+{
+"au4c": {
+"extraction_id": 7368,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-364",
+"lens": [
+{
+"link_id": 25056,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25057,
+"lens": "icf_code",
+"code": "d920"
+},
+{
+"link_id": 25058,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "More than 600 1% of total seating Additional provision,",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+}
+}

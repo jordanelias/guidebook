@@ -1,0 +1,497 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-20-gbr-en/work/read_7.json",
+ "rows": [
+  {
+   "id": 7091,
+   "ok": true
+  },
+  {
+   "id": 7092,
+   "ok": true
+  },
+  {
+   "id": 7093,
+   "ok": true
+  },
+  {
+   "id": 7094,
+   "ok": true
+  },
+  {
+   "id": 7095,
+   "ok": true
+  },
+  {
+   "id": 7096,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out one of the clause's exceptions (where skirting or dado trunking is required, e.g. for safety reasons) and that Diagram 32, to which the clause points, gives heights to the centre of the outlet.",
+     "correct": "socket, telephone and television outlets for general use, a building other than a home, or the common parts of a block of flats, Ireland, measured to the centre (Diagram 32); not floor sockets in open-plan rooms, nor where skirting or dado trunking is needed, for example for safety, nor outlets of appliances that stay connected; the lower end is preferred"
+    }
+   ]
+  },
+  {
+   "id": 7097,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Diagram 32, to which the clause points, gives heights to the centre of the switch; the row does not say to what point the height is measured.",
+     "correct": "switches of lights and fixed appliances, a building other than a home, or the common parts of a block of flats, Ireland, measured to the centre (Diagram 32), unless the appliance or its maker needs another height; light switches for the public 900 to 1200 mm (h)"
+    }
+   ]
+  },
+  {
+   "id": 7098,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "1.5.7 (b) says the height requirements apply to all control devices except where the manufacturer's instructions specify otherwise; exception left out. Height is to the centre (Diagram 32).",
+     "correct": "switches and controls that need precise movements of the hand, for example of the heating, a building other than a home, or the common parts of a block of flats, Ireland, measured to the centre (Diagram 32), unless the maker's instructions say otherwise (b)"
+    }
+   ]
+  },
+  {
+   "id": 7099,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception for manufacturer's instructions, which 1.5.7 (b) gives for the heights of all control devices, is left out.",
+     "correct": "push buttons, a building other than a home, or the common parts of a block of flats, Ireland, unless the maker's instructions say otherwise (b)"
+    }
+   ]
+  },
+  {
+   "id": 7100,
+   "ok": true
+  },
+  {
+   "id": 7101,
+   "ok": true
+  },
+  {
+   "id": 7102,
+   "ok": true
+  },
+  {
+   "id": 7103,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The clause covers pull cords of every emergency alarm system, also the one in a bedroom (1.5.6 (n) points to it); the subject confines it to toilet and changing rooms.",
+     "correct": "pull cord care-line systems"
+    }
+   ]
+  },
+  {
+   "id": 7104,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception for manufacturer's instructions (1.5.7 (b), all control devices) is left out. Height is to the centre (Diagram 32).",
+     "correct": "meters, heating controls and others that are read from near, a building other than a home, or the common parts of a block of flats, Ireland, measured to the centre (Diagram 32), unless the maker's instructions say otherwise (b); not electricity meters and fuse boards; thermostats at the top of the range"
+    },
+    {
+     "field": "groups",
+     "problem": "The basis of the three links ('sees and is seen through the lower part') is that of a glazed door panel; here the passage is about reading a meter.",
+     "correct": "A person who sits in a wheelchair must be able to read it"
+    }
+   ]
+  },
+  {
+   "id": 7105,
+   "ok": true
+  },
+  {
+   "id": 7106,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Diagram 32 gives the range for light switches to the centre of the switch; not said.",
+     "correct": "light switch for the public, a building other than a home, or the common parts of a block of flats, Ireland, measured to the centre (Diagram 32); level with the door handle"
+    }
+   ]
+  },
+  {
+   "id": 7107,
+   "ok": true
+  },
+  {
+   "id": 7108,
+   "ok": true
+  },
+  {
+   "id": 7109,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The bangle's visual contrast and its being told apart by eye (the clause points to 1.6.4) concern people who see badly; no such group is linked. The reach basis of the present links belongs to the height, row 7108.",
+     "correct": "BLIND, b210, A-NOSIGHT (context): 'visually contrasting with its background'"
+    }
+   ]
+  },
+  {
+   "id": 7110,
+   "ok": true
+  },
+  {
+   "id": 7111,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "'control switches' is defined as a person switching and setting the lights of a room; this is a socket outlet that shows whether it is on.",
+     "correct": "operable control"
+    }
+   ]
+  },
+  {
+   "id": 7112,
+   "ok": true
+  },
+  {
+   "id": 7113,
+   "ok": true
+  },
+  {
+   "id": 7114,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source only says this 'may require' several media and 'may result in' the three kinds of sign; it is an introduction, not a demand. The row drops the 'may'.",
+     "correct": "finding the way in a building other than a home, or the common parts of a block of flats, Ireland; said as what may be needed, not asked for outright"
+    }
+   ]
+  },
+  {
+   "id": 7115,
+   "ok": true
+  },
+  {
+   "id": 7116,
+   "ok": true
+  },
+  {
+   "id": 7117,
+   "ok": true
+  },
+  {
+   "id": 7118,
+   "ok": true
+  },
+  {
+   "id": 7119,
+   "ok": true
+  },
+  {
+   "id": 7120,
+   "ok": true
+  },
+  {
+   "id": 7121,
+   "ok": true
+  },
+  {
+   "id": 7122,
+   "ok": true
+  },
+  {
+   "id": 7123,
+   "ok": true
+  },
+  {
+   "id": 7124,
+   "ok": true
+  },
+  {
+   "id": 7125,
+   "ok": true
+  },
+  {
+   "id": 7126,
+   "ok": true
+  },
+  {
+   "id": 7127,
+   "ok": true
+  },
+  {
+   "id": 7128,
+   "ok": true
+  },
+  {
+   "id": 7129,
+   "ok": true
+  },
+  {
+   "id": 7130,
+   "ok": true
+  },
+  {
+   "id": 7131,
+   "ok": true
+  },
+  {
+   "id": 7132,
+   "ok": true
+  },
+  {
+   "id": 7133,
+   "ok": true
+  },
+  {
+   "id": 7134,
+   "ok": true
+  },
+  {
+   "id": 7135,
+   "ok": true
+  },
+  {
+   "id": 7136,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.1.3.3 (f) as printed refers to '(c) above', which gives no dimensions, not to (e). That the 1000 mm also holds for passing places is the reader's correction of a likely misprint and must be shown as such.",
+     "correct": "gently sloped route to an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; landing on the way; probably also where the landing cannot serve as a passing place ((f), which as printed points to (c), a clause without dimensions)"
+    }
+   ]
+  },
+  {
+   "id": 7137,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the 1300 mm is clear of the door swing (row 7135 says it) and that it is the landing on the way. The reference in (f) is printed as (c), not (e), as in row 7136.",
+     "correct": "gently sloped route to an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; landing on the way onto which a door opens, clear of its swing; probably also where the landing cannot serve as a passing place ((f), which as printed points to (c), a clause without dimensions)"
+    }
+   ]
+  },
+  {
+   "id": 7138,
+   "ok": true
+  },
+  {
+   "id": 7139,
+   "ok": true
+  },
+  {
+   "id": 7140,
+   "ok": true
+  },
+  {
+   "id": 7141,
+   "ok": true
+  },
+  {
+   "id": 7142,
+   "ok": true
+  },
+  {
+   "id": 7143,
+   "ok": true
+  },
+  {
+   "id": 7144,
+   "ok": true
+  },
+  {
+   "id": 7145,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the 1300 mm is clear of the door swing, and that it is the landing between flights.",
+     "correct": "ramp outside an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable; also where the landing cannot serve as a passing place (e); landing between flights onto which a door opens, clear of its swing"
+    }
+   ]
+  },
+  {
+   "id": 7146,
+   "ok": true
+  },
+  {
+   "id": 7147,
+   "ok": true
+  },
+  {
+   "id": 7148,
+   "ok": true
+  },
+  {
+   "id": 7149,
+   "ok": true
+  },
+  {
+   "id": 7150,
+   "ok": true
+  },
+  {
+   "id": 7151,
+   "ok": true
+  },
+  {
+   "id": 7152,
+   "ok": true
+  },
+  {
+   "id": 7153,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The 30 mm lies between a cranked support and the underside of the rail; the subject is defined as the distance between the rail and the wall. Kept here it makes 30 mm look like a wall clearance beside the true 45 mm. (Row 6731 of 1.1.3.6 (h) has the same fault.) No fitting term was found in the vocabulary.",
+     "correct": "clearance between the handrail and its support"
+    }
+   ]
+  },
+  {
+   "id": 7154,
+   "ok": true
+  },
+  {
+   "id": 7155,
+   "ok": true
+  },
+  {
+   "id": 7156,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "'main entrance' is defined as the entrance most people use being the accessible one; the clause lets an alternative entrance serve and asks that at least one entrance be accessible.",
+     "correct": "entrance area"
+    }
+   ]
+  },
+  {
+   "id": 7157,
+   "ok": true
+  },
+  {
+   "id": 7158,
+   "ok": true
+  },
+  {
+   "id": 7159,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "2.2.4 is about entrance doors, and 1.2.4 (c), which it eases, about entrance and lobby doors with leaves or side panels wider than 450 mm; the easing is not given for doors inside (2.3.3.2 eases only the width). 'door of an existing building' is too wide.",
+     "correct": "entrance and lobby doors of an existing building other than a home, or common parts of existing flats, Ireland, where the full measure is not practicable, leaf or side panel wider than 450 mm, unless security forbids; lower edge of the zone one can see through; it reaches to at least 1500 mm"
+    }
+   ]
+  },
+  {
+   "id": 7160,
+   "ok": true
+  },
+  {
+   "id": 7161,
+   "ok": true
+  },
+  {
+   "id": 7162,
+   "ok": true
+  },
+  {
+   "id": 7163,
+   "ok": true
+  },
+  {
+   "id": 7164,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'without room for a passenger lift' is not in the source, which says 'not practicable to provide a passenger lift', whatever the reason; the sentence is also garbled.",
+     "correct": "an existing building other than a home, or common parts of existing flats, Ireland, where a passenger lift is not practicable; otherwise the same services stand on the entry or accessible level"
+    }
+   ]
+  },
+  {
+   "id": 7165,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause holds wherever a vertical lifting platform is provided in an existing building, and 1.3.4.1.1 (PDF p. 76) says lifting platforms in buildings under Section 1, new ones too, should comply with 2.3.4.1.1. The row confines it to existing buildings where the full measure is not practicable.",
+     "correct": "lifting platform in a building other than a home, or the common parts of a block of flats, Ireland, existing or (by 1.3.4.1.1) new; width"
+    }
+   ]
+  },
+  {
+   "id": 7166,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause holds wherever a vertical lifting platform is provided in an existing building, and 1.3.4.1.1 (PDF p. 76) says lifting platforms in buildings under Section 1, new ones too, should comply with 2.3.4.1.1. The row confines it to existing buildings where the full measure is not practicable.",
+     "correct": "lifting platform in a building other than a home, or the common parts of a block of flats, Ireland, existing or (by 1.3.4.1.1) new; depth"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "1.6.3 (e)",
+   "page": 135,
+   "quote": "The International Symbol for Access should be provided, where necessary, on signs to features and facilities that are accessible such as entrances, routes, sanitary and other facilities;",
+   "what": "access symbol on signs"
+  },
+  {
+   "clause": "1.6.3 (f)",
+   "page": 135,
+   "quote": "Standard symbols in accordance with BS 8501:2002 should be used to indicate the presence of an induction loop or an infra-red hearing enhancement system;",
+   "what": "symbol for hearing systems"
+  },
+  {
+   "clause": "2.1.2 (a)",
+   "page": 140,
+   "quote": "at least one approach route to an accessible entrance of an existing building should be in accordance with the relevant guidance given in 1.1.2 and 1.1.3 (2.1.2 and 2.1.3, where necessary);",
+   "what": "least number of accessible approach routes to an existing building"
+  },
+  {
+   "clause": "2.1.2 (b)",
+   "page": 140,
+   "quote": "then similar facilities should be provided within the building or its environs which are accessible to people with disabilities;",
+   "what": "similar accessible facilities where the ways round the building cannot be made to comply"
+  },
+  {
+   "clause": "2.1.3.2 (b), 2.1.3.3 (b)-(c)",
+   "page": 141,
+   "quote": "It may not be practicable to provide passing places as required in 1.1.3.2 on an existing level access route.",
+   "what": "passing places, and on gently sloped routes landings at each 500 mm of rise, may be left out at existing buildings"
+  },
+  {
+   "clause": "2.1.3.4 (g)",
+   "page": 142,
+   "quote": "It may not be practicable to provide a stepped access route in addition to a ramp where the rise of the ramp is greater than 300 mm (refer to1.1.3.4 (h)).",
+   "what": "steps beside a ramp may be left out at existing buildings; 1.1.3.4 (h) says some disabled people need them"
+  },
+  {
+   "clause": "2.3.3.3 (b)",
+   "page": 147,
+   "quote": "Where it is not practicable to provide a passing place at all locations in 1.3.3.3, they should be provided where practicable;",
+   "what": "passing places in corridors of existing buildings"
+  },
+  {
+   "clause": "2.3.3.3 (d)",
+   "page": 147,
+   "quote": "An alternative to providing a slope or ramp between a change in height is to provide a platform lift in accordance with BS 6440:1999.",
+   "what": "platform lift in place of a slope or ramp inside an existing building"
+  }
+ ]
+}

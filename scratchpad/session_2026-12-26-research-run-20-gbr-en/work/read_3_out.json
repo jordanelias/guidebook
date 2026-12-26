@@ -1,0 +1,554 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-20-gbr-en/work/read_3.json",
+ "rows": [
+  {
+   "id": 6783,
+   "ok": true
+  },
+  {
+   "id": 6784,
+   "ok": true
+  },
+  {
+   "id": 6785,
+   "ok": true
+  },
+  {
+   "id": 6786,
+   "ok": true
+  },
+  {
+   "id": 6787,
+   "ok": true
+  },
+  {
+   "id": 6788,
+   "ok": true
+  },
+  {
+   "id": 6789,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause opens \"When measured from the leading edge of the door\"; the point of measuring decides the force and the setting leaves it out.",
+     "correct": "entrance door worked by hand, a building other than a home, or the common parts of a block of flats, Ireland; the same for doors inside (1.3.3.2 (a)); from closed to 30 degrees open; measured at the leading edge of the door"
+    }
+   ]
+  },
+  {
+   "id": 6790,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause opens \"When measured from the leading edge of the door\"; the point of measuring decides the force and the setting leaves it out.",
+     "correct": "entrance door worked by hand, a building other than a home, or the common parts of a block of flats, Ireland; the same for doors inside (1.3.3.2 (a)); from 30 to 60 degrees open; measured at the leading edge of the door"
+    }
+   ]
+  },
+  {
+   "id": 6791,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "1.3.3.2 (c) excepts only a STANDARD hotel bedroom or ensuite, and also a Changing Places toilet (where 600 mm holds) and maintenance areas; \"hotel bedrooms\" wrongly frees accessible bedrooms too.",
+     "correct": "entrance door worked by hand, a building other than a home, or the common parts of a block of flats, Ireland; the same for doors inside (1.3.3.2 (c)) but for standard hotel bedrooms and their ensuites, toilet cubicles, Changing Places toilets (600 mm), stores and maintenance areas; door that opens towards the user, unless opened by remote control"
+    }
+   ]
+  },
+  {
+   "id": 6792,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause holds only \"Where fitted with a latch\"; the setting names every door.",
+     "correct": "door fitted with a latch, of a building other than a home, or the common parts of a block of flats, Ireland, at the entrance and inside (1.3.3.2 (d))"
+    }
+   ]
+  },
+  {
+   "id": 6793,
+   "ok": true
+  },
+  {
+   "id": 6794,
+   "ok": true
+  },
+  {
+   "id": 6795,
+   "ok": true
+  },
+  {
+   "id": 6796,
+   "ok": true
+  },
+  {
+   "id": 6797,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "Working a control with a closed fist concerns people with little use of their hands; the row links only MOB, d465 and A-REACH, on the ground of reach, which is the ground of the height row 6796, not of this one.",
+     "correct": "LMB, d440, A-PRECISION (context: 'operable with a closed fist')"
+    }
+   ]
+  },
+  {
+   "id": 6798,
+   "ok": true
+  },
+  {
+   "id": 6799,
+   "ok": true
+  },
+  {
+   "id": 6800,
+   "ok": true
+  },
+  {
+   "id": 6801,
+   "ok": true
+  },
+  {
+   "id": 6802,
+   "ok": true
+  },
+  {
+   "id": 6803,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"Greater of DL1 or DL2\" cannot be read without its key, and the clause excludes projections into the space from the width.",
+     "correct": "lobby at the entrance of a building other than a home, or the common parts of a block of flats, Ireland, and inside (1.3.3.4): width; DL1 and DL2 are the leaf sizes of the two doors (Diagram 11); projections into the space not counted"
+    }
+   ]
+  },
+  {
+   "id": 6804,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause gives the width \"excluding any projections into the space\".",
+     "correct": "lobby at the entrance of a building other than a home, or the common parts of a block of flats, Ireland, and inside (1.3.3.4): width; with double-leaf doors; projections into the space not counted"
+    }
+   ]
+  },
+  {
+   "id": 6805,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause speaks only of \"columns, ducts or similar full height elements\"; the setting makes it any object.",
+     "correct": "lobby at the entrance of a building other than a home, or the common parts of a block of flats, Ireland, and inside (1.3.3.4); columns, ducts and like full-height elements; what stands out further has a guard rail in contrast"
+    }
+   ]
+  },
+  {
+   "id": 6806,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is defined as \"A door inside a dwelling that holds back fire\"; this clause is for buildings other than homes.",
+     "correct": "a fire door inside a building of any kind (widen the definition of TERM-310, or use another subject)"
+    }
+   ]
+  },
+  {
+   "id": 6807,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Exception (a) is only for non-residential or mixed-use buildings, and (b) and (c) count homes on storeys other than the entrance storey; without that the 200 m2 exception seems to free blocks of flats.",
+     "correct": "a building other than a home, or the common parts of a block of flats, Ireland; not required (1.3.4.1.1) in non-residential or mixed-use buildings under 200 m2 net a floor with no entrance level more than 4500 mm from the main one, in flats with four homes or fewer on any storey but the entrance storey within the same height, and in duplex buildings with two or fewer on any such storey within 6500 mm"
+    }
+   ]
+  },
+  {
+   "id": 6808,
+   "ok": true
+  },
+  {
+   "id": 6809,
+   "ok": true
+  },
+  {
+   "id": 6810,
+   "ok": true
+  },
+  {
+   "id": 6811,
+   "ok": true
+  },
+  {
+   "id": 6812,
+   "ok": true
+  },
+  {
+   "id": 6813,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "This height is \"to facilitate people who are standing\"; wheelchair users and people of short stature are named for the other level (760 mm, row 6814), so the links to MOB, d465, A-REACH, LPA and A-SIZE put the wrong figure to them.",
+     "correct": "no group"
+    }
+   ]
+  },
+  {
+   "id": 6814,
+   "ok": true
+  },
+  {
+   "id": 6815,
+   "ok": true
+  },
+  {
+   "id": 6816,
+   "ok": true
+  },
+  {
+   "id": 6817,
+   "ok": true
+  },
+  {
+   "id": 6818,
+   "ok": true
+  },
+  {
+   "id": 6819,
+   "ok": true
+  },
+  {
+   "id": 6820,
+   "ok": true
+  },
+  {
+   "id": 6821,
+   "ok": true
+  },
+  {
+   "id": 6822,
+   "ok": true
+  },
+  {
+   "id": 6823,
+   "ok": true
+  },
+  {
+   "id": 6824,
+   "ok": true
+  },
+  {
+   "id": 6825,
+   "ok": true
+  },
+  {
+   "id": 6826,
+   "ok": true
+  },
+  {
+   "id": 6827,
+   "ok": true
+  },
+  {
+   "id": 6828,
+   "ok": true
+  },
+  {
+   "id": 6829,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause adds \"Where this is not possible refer to 1.3.4.4 internal ramps\"; the exception is left out.",
+     "correct": "corridor in a building other than a home, or the common parts of a block of flats, Ireland with a slope between 1:50 and 1:20; level place to rest; where this is not possible, the rules for ramps inside apply (1.3.4.4)"
+    }
+   ]
+  },
+  {
+   "id": 6830,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause adds \"Where this is not possible refer to 1.3.4.4 internal ramps\"; the exception is left out.",
+     "correct": "corridor in a building other than a home, or the common parts of a block of flats, Ireland with a slope between 1:50 and 1:20; rise after which the level place comes; where this is not possible, the rules for ramps inside apply (1.3.4.4)"
+    }
+   ]
+  },
+  {
+   "id": 6831,
+   "ok": true
+  },
+  {
+   "id": 6832,
+   "ok": true
+  },
+  {
+   "id": 6833,
+   "ok": true
+  },
+  {
+   "id": 6834,
+   "ok": true
+  },
+  {
+   "id": 6835,
+   "ok": true
+  },
+  {
+   "id": 6836,
+   "ok": true
+  },
+  {
+   "id": 6837,
+   "ok": true
+  },
+  {
+   "id": 6838,
+   "ok": true
+  },
+  {
+   "id": 6839,
+   "ok": true
+  },
+  {
+   "id": 6840,
+   "ok": true
+  },
+  {
+   "id": 6841,
+   "ok": true
+  },
+  {
+   "id": 6842,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is a device that stops and re-opens a CLOSING door when somebody stands in it; the quoted device keeps the door open for longer when a person asks for it.",
+     "correct": "a device in the lift car and on the landing by which a person keeps the lift door open for longer (a subject of its own)"
+    }
+   ]
+  },
+  {
+   "id": 6843,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause (j) asks for a larger car (2000 x 1400 mm) in public areas of public facilities over 200 m2 net a floor; the setting does not say so.",
+     "correct": "passenger lift, a building other than a home, or the common parts of a block of flats, Ireland; holds a manual or electric wheelchair and one other person; width; in public areas of public facilities with more than 200 m2 net a floor a larger car is asked for (j)"
+    }
+   ]
+  },
+  {
+   "id": 6844,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause (j) asks for a larger car (2000 x 1400 mm) in public areas of public facilities over 200 m2 net a floor; the setting does not say so.",
+     "correct": "passenger lift, a building other than a home, or the common parts of a block of flats, Ireland; holds a manual or electric wheelchair and one other person; depth; in public areas of public facilities with more than 200 m2 net a floor a larger car is asked for (j)"
+    }
+   ]
+  },
+  {
+   "id": 6845,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The buildings are examples (\"public facilities such as\"); the setting makes them a closed list. The 200 m2 is the net floor area of the public area.",
+     "correct": "passenger lift, public areas of public facilities such as hotels, cinemas, theatres, shopping centres and public libraries, Ireland, where the public area has more than 200 m2 net a floor; holds most wheelchairs and scooters; width"
+    }
+   ]
+  },
+  {
+   "id": 6846,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The buildings are examples (\"public facilities such as\"); the setting makes them a closed list. The 200 m2 is the net floor area of the public area.",
+     "correct": "passenger lift, public areas of public facilities such as hotels, cinemas, theatres, shopping centres and public libraries, Ireland, where the public area has more than 200 m2 net a floor; holds most wheelchairs and scooters; depth"
+    }
+   ]
+  },
+  {
+   "id": 6847,
+   "ok": true
+  },
+  {
+   "id": 6848,
+   "ok": true
+  },
+  {
+   "id": 6849,
+   "ok": true
+  },
+  {
+   "id": 6850,
+   "ok": true
+  },
+  {
+   "id": 6851,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is braille; the source never says braille, only tactile indicators and raised symbols.",
+     "correct": "Lift car control buttons (TERM-479: how the buttons are ordered and marked, so that a person who does not see finds the floor)"
+    }
+   ]
+  },
+  {
+   "id": 6852,
+   "ok": true
+  },
+  {
+   "id": 6853,
+   "ok": true
+  },
+  {
+   "id": 6854,
+   "ok": true
+  },
+  {
+   "id": 6855,
+   "ok": true
+  },
+  {
+   "id": 6856,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is defined as the vertical SIZE of a mirror; 900 to 950 mm is the height of its bottom edge above the floor.",
+     "correct": "bottom edge of the reflecting surface (TERM-369)"
+    },
+    {
+     "field": "groups",
+     "problem": "The rationale also names people with vision impairment: \"This avoids confusion for people with vision impairment\".",
+     "correct": "add BLIND, b210 (named_in_text: 'people with vision impairment')"
+    }
+   ]
+  },
+  {
+   "id": 6857,
+   "ok": true
+  },
+  {
+   "id": 6858,
+   "ok": true
+  },
+  {
+   "id": 6859,
+   "ok": true
+  },
+  {
+   "id": 6860,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "1.2.4.1 (a)",
+   "page": 61,
+   "quote": "The edges of a glass door should also be apparent when the door is open (refer to 1.6.4);",
+   "what": "visible edges of an open glass door"
+  },
+  {
+   "clause": "1.2.4.1 (d)",
+   "page": 61,
+   "quote": "The door, where it is capable of being held open, should be protected by guarding to prevent the leading edge constituting a hazard.",
+   "what": "guarding of a held-open glass door"
+  },
+  {
+   "clause": "1.2.4.3 (f)",
+   "page": 63,
+   "quote": "Control systems should revert to manual control or fail safe in the open position in the event of a power failure;",
+   "what": "powered door on loss of power"
+  },
+  {
+   "clause": "1.2.4.3 (g)",
+   "page": 64,
+   "quote": "Doors should not project into any adjacent access route when open.",
+   "what": "powered door clear of the route, else hazard protection"
+  },
+  {
+   "clause": "1.2.4.4",
+   "page": 64,
+   "quote": "The push-and-go power assist should activate when the door is pushed beyond 25 mm.",
+   "what": "low-energy swing door: push at which the drive starts; holds for inside doors too (1.3.3.2 (j))"
+  },
+  {
+   "clause": "1.2.5 (a), Diagram 11",
+   "page": 66,
+   "quote": "For every 100 mm increase above 300 mm in the dimension \"a\" (which gives a greater overlap of the wheelchair footprint over the door swing), there can be a corresponding reduction of 100 mm in the dimension L, up to a maximum of 600 mm reduction.",
+   "what": "length L of a lobby with single-leaf doors (1570 mm plus the reach of each door that opens inwards) and its allowed reduction; row 6802 holds only double swing doors"
+  },
+  {
+   "clause": "1.2.5, Diagram 11 b)",
+   "page": 66,
+   "quote": "No return wall within 600 mm of the doorway to enable a wheelchair user to manoeuvre into a position straight onto the door.",
+   "what": "600 mm free of a return wall at a side-entry lobby"
+  },
+  {
+   "clause": "1.3.2",
+   "page": 67,
+   "quote": "Doors along internal circulation routes can create barriers for people, particularly for those with limited upper body strength, and should only be provided where necessary.",
+   "what": "harm finding on doors inside in general (repeated in 1.3.3.2, p. 69); no row carries the mark: 6806 is a claim, 6820 is on closers only"
+  },
+  {
+   "clause": "1.3.3.2",
+   "page": 70,
+   "quote": "Fire doors should be held open in accordance with this guidance, where possible, in areas of the building frequently used by the public.",
+   "what": "fire doors held open"
+  },
+  {
+   "clause": "1.3.3.3 (c), (e)",
+   "page": 72,
+   "quote": "The floor should be level. For the purpose of this guidance document a gradient of 1:50 or less steep is considered to be level;",
+   "what": "slope of a corridor: level up to 1:50, a ramp from 1:20"
+  },
+  {
+   "clause": "1.3.3.3 (f)",
+   "page": 73,
+   "quote": "Any gently sloping section should extend the full width of the corridor, otherwise the exposed edge should be clearly identified and contrast visually",
+   "what": "exposed edge of a sloping part of a corridor"
+  },
+  {
+   "clause": "1.3.3.3 (i)",
+   "page": 73,
+   "quote": "the wider leaf of any series of double doors placed across the route, having leaves of unequal width, should be on the same side of the corridor throughout the length of the corridor;",
+   "what": "wider leaves in one line"
+  },
+  {
+   "clause": "1.3.4.1.1",
+   "page": 77,
+   "quote": "Where no lift or lifting device is provided, the same range of services/facilities that are available on the other levels should be made available on the entry or accessible level.",
+   "what": "what is owed where there is no lift"
+  },
+  {
+   "clause": "1.3.4.2 (d)",
+   "page": 77,
+   "quote": "Lift landing and lift car doors should contrast visually with the adjoining walls (refer to 1.6.4);",
+   "what": "contrast of lift doors"
+  },
+  {
+   "clause": "1.3.4.2 (q)",
+   "page": 79,
+   "quote": "The lifting device floor should be slip resistant and have frictional qualities similar to or higher than the floor finish of the landing;",
+   "what": "slip resistance of the lift floor"
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-20-gbr-en/work/again_3.json",
+ "rows": [
+  {
+   "id": 7044,
+   "ok": true
+  },
+  {
+   "id": 7046,
+   "ok": true
+  },
+  {
+   "id": 7047,
+   "ok": true
+  },
+  {
+   "id": 7053,
+   "ok": true
+  },
+  {
+   "id": 7063,
+   "ok": true
+  },
+  {
+   "id": 7064,
+   "ok": true
+  },
+  {
+   "id": 7071,
+   "ok": true
+  },
+  {
+   "id": 7079,
+   "ok": true
+  },
+  {
+   "id": 7081,
+   "ok": true
+  },
+  {
+   "id": 7083,
+   "ok": true
+  },
+  {
+   "id": 7096,
+   "ok": true
+  },
+  {
+   "id": 7097,
+   "ok": true
+  },
+  {
+   "id": 7098,
+   "ok": true
+  },
+  {
+   "id": 7099,
+   "ok": true
+  },
+  {
+   "id": 7104,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis sentence of all three links (MOB, d465, A-REACH) is that of a vision panel: 'A person who sits in a wheelchair sees and is seen through the lower part'. The clause is about meters and heating controls set so that readings may be taken by a person sitting or standing; nobody is seen through anything. The links themselves are warranted.",
+     "correct": "A person who sits in a wheelchair must be able to read it"
+    }
+   ]
+  },
+  {
+   "id": 7106,
+   "ok": true
+  },
+  {
+   "id": 7109,
+   "ok": true
+  },
+  {
+   "id": 7114,
+   "ok": true
+  },
+  {
+   "id": 7136,
+   "ok": true
+  },
+  {
+   "id": 7137,
+   "ok": true
+  },
+  {
+   "id": 7145,
+   "ok": true
+  },
+  {
+   "id": 7159,
+   "ok": true
+  },
+  {
+   "id": 7164,
+   "ok": true
+  },
+  {
+   "id": 7165,
+   "ok": true
+  },
+  {
+   "id": 7166,
+   "ok": true
+  },
+  {
+   "id": 7167,
+   "ok": true
+  },
+  {
+   "id": 7168,
+   "ok": true
+  },
+  {
+   "id": 7169,
+   "ok": true
+  },
+  {
+   "id": 7170,
+   "ok": true
+  },
+  {
+   "id": 7171,
+   "ok": true
+  },
+  {
+   "id": 7173,
+   "ok": true
+  },
+  {
+   "id": 7174,
+   "ok": true
+  },
+  {
+   "id": 7179,
+   "ok": true
+  },
+  {
+   "id": 7182,
+   "ok": true
+  },
+  {
+   "id": 7190,
+   "ok": true
+  },
+  {
+   "id": 7193,
+   "ok": true
+  },
+  {
+   "id": 7197,
+   "ok": true
+  },
+  {
+   "id": 7199,
+   "ok": true
+  },
+  {
+   "id": 7203,
+   "ok": true
+  },
+  {
+   "id": 7204,
+   "ok": true
+  },
+  {
+   "id": 7205,
+   "ok": true
+  },
+  {
+   "id": 7212,
+   "ok": true
+  },
+  {
+   "id": 7215,
+   "ok": true
+  },
+  {
+   "id": 7216,
+   "ok": true
+  },
+  {
+   "id": 7217,
+   "ok": true
+  },
+  {
+   "id": 7218,
+   "ok": true
+  },
+  {
+   "id": 7220,
+   "ok": true
+  },
+  {
+   "id": 7222,
+   "ok": true
+  },
+  {
+   "id": 7223,
+   "ok": true
+  },
+  {
+   "id": 7224,
+   "ok": true
+  },
+  {
+   "id": 7225,
+   "ok": true
+  },
+  {
+   "id": 7226,
+   "ok": true
+  },
+  {
+   "id": 7227,
+   "ok": true
+  },
+  {
+   "id": 7228,
+   "ok": true
+  },
+  {
+   "id": 7229,
+   "ok": true
+  },
+  {
+   "id": 7230,
+   "ok": true
+  },
+  {
+   "id": 7233,
+   "ok": true
+  },
+  {
+   "id": 7235,
+   "ok": true
+  },
+  {
+   "id": 7236,
+   "ok": true
+  },
+  {
+   "id": 7240,
+   "ok": true
+  },
+  {
+   "id": 7241,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

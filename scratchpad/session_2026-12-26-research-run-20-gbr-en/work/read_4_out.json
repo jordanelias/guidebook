@@ -1,0 +1,726 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-20-gbr-en/work/read_4.json",
+ "rows": [
+  {
+   "id": 6861,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland, between walls, strings or upstands"
+    }
+   ]
+  },
+  {
+   "id": 6862,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland, landing at the top and bottom of each flight; or the width of the flight if that is more; clear of door swings"
+    }
+   ]
+  },
+  {
+   "id": 6863,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland"
+    },
+    {
+     "field": "groups",
+     "problem": "A-EFFORT is not warranted: 'no single steps' is about not noticing or tripping on a step, not about effort. The same duty outside (id 6697) carries A-STABLE and BLIND.",
+     "correct": "A-STABLE in place of A-EFFORT"
+    }
+   ]
+  },
+  {
+   "id": 6864,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland"
+    }
+   ]
+  },
+  {
+   "id": 6865,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; on the tread"
+    }
+   ]
+  },
+  {
+   "id": 6866,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland"
+    }
+   ]
+  },
+  {
+   "id": 6867,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland"
+    }
+   ]
+  },
+  {
+   "id": 6868,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; rise and going the same throughout a flight"
+    }
+   ]
+  },
+  {
+   "id": 6869,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; rise and going the same throughout a flight"
+    }
+   ]
+  },
+  {
+   "id": 6870,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; rise and going the same throughout a flight"
+    },
+    {
+     "field": "role",
+     "problem": "The rationale reports a benefit of a larger going and asks for nothing; the like sentence in id 6700 is a finding.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 6871,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland"
+    },
+    {
+     "field": "harm",
+     "problem": "The words say that tapered treads and open risers 'create a sense of insecurity for people with vision impairment': a harm. The row is one claim without the harm mark, and no other row holds the harm.",
+     "correct": "keep the claim 'Tapered treads and open risers should not be used'; add a finding with harm_finding 1: 'they create a sense of insecurity for people with vision impairment'"
+    }
+   ]
+  },
+  {
+   "id": 6872,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building. It also leaves out the exception of 1.1.3.6 (b), to which the clause points.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; unbroken across flights and landings, except where a side access route on a landing breaks it (1.1.3.6 (b))"
+    }
+   ]
+  },
+  {
+   "id": 6873,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; between the handrails"
+    }
+   ]
+  },
+  {
+   "id": 6874,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland wider than 2000 mm between handrails, divided by further handrails; between handrails"
+    }
+   ]
+  },
+  {
+   "id": 6875,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland, at the level of the treads"
+    }
+   ]
+  },
+  {
+   "id": 6876,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building. It also leaves out the condition 'when used alongside flooring with different frictional resistances'.",
+     "correct": "at the head of stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; where the surface is used alongside flooring with a different frictional resistance"
+    }
+   ]
+  },
+  {
+   "id": 6877,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland, where possible"
+    }
+   ]
+  },
+  {
+   "id": 6878,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland; lower places under the stairs are closed off"
+    }
+   ]
+  },
+  {
+   "id": 6879,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The list opens 'Where internal stairs suitable for ambulant disabled people are provided', and at least one set of such stairs is asked for (p. 80; 1.3.4.1.2). The setting reads as if the figure held for every stair in the building.",
+     "correct": "stairs suitable for ambulant disabled people, of which there is to be at least one set, inside a building other than a home, or the common parts of a block of flats, Ireland"
+    }
+   ]
+  },
+  {
+   "id": 6880,
+   "ok": true
+  },
+  {
+   "id": 6881,
+   "ok": true
+  },
+  {
+   "id": 6882,
+   "ok": true
+  },
+  {
+   "id": 6883,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of 1.4.3.1 (a): in buildings of 200 m2 net floor area per floor or less the turning space may be 1500 x 1500 mm.",
+     "correct": "accessible toilets, bathrooms and changing rooms of a building other than a home, or the common parts of a block of flats, Ireland; drawn as a square; each side; in buildings of 200 m2 net a floor or less a wheelchair-accessible toilet may have 1500 by 1500 mm"
+    }
+   ]
+  },
+  {
+   "id": 6884,
+   "ok": true
+  },
+  {
+   "id": 6885,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is floor space beyond the usual allowance; the sentence is about a toilet for all sexes, so that a helper of either sex may enter. It says nothing of space.",
+     "correct": "accessible bathroom"
+    },
+    {
+     "field": "role",
+     "problem": "The sentence reports what a unisex toilet makes possible; it asks for nothing.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 6886,
+   "ok": true
+  },
+  {
+   "id": 6887,
+   "ok": true
+  },
+  {
+   "id": 6888,
+   "ok": true
+  },
+  {
+   "id": 6889,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in (d): 'except where the entrance storey contains only the entrance and vertical circulation areas'.",
+     "correct": "a building other than a home, or the common parts of a block of flats, Ireland with toilets in several places; where a storey is reached by stairs only, the accessible toilet stands on the entrance storey, unless that storey holds only the entrance, stairs and lifts"
+    }
+   ]
+  },
+  {
+   "id": 6890,
+   "ok": true
+  },
+  {
+   "id": 6891,
+   "ok": true
+  },
+  {
+   "id": 6892,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject means that a toilet room is not used for storage; the clause says how many enlarged cubicles a washroom needs.",
+     "correct": "toileting provision planning"
+    },
+    {
+     "field": "groups",
+     "problem": "The basis 'ambulant disabled people' comes from sentence (a). The enlarged cubicle is for 'people who need extra space', in addition to the cubicle for ambulant disabled people.",
+     "correct": "MOB, d530, A-SELFCARE (context): 'people who need extra space'"
+    }
+   ]
+  },
+  {
+   "id": 6893,
+   "ok": true
+  },
+  {
+   "id": 6894,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis 'ambulant disabled people' belongs to sentence (a); this figure is for wheelchair users.",
+     "correct": "MOB, d530, A-SELFCARE (named_in_text): 'wheelchair users'"
+    }
+   ]
+  },
+  {
+   "id": 6895,
+   "ok": true
+  },
+  {
+   "id": 6896,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The rationale reports that many disabled people may find a shower easier; it asks for nothing.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 6897,
+   "ok": true
+  },
+  {
+   "id": 6898,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in the next sentence: where both cannot practicably be provided, an individual unisex accessible facility is provided instead of the shared rooms, not besides them.",
+     "correct": "sports buildings in Ireland, besides the shared rooms; where both are not practicable, the individual room alone"
+    }
+   ]
+  },
+  {
+   "id": 6899,
+   "ok": true
+  },
+  {
+   "id": 6900,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage names people with difficulty communicating, not people with intellectual disability; d350 and A-NOSPEECH already say what the words say.",
+     "correct": "remove ID; keep d350 and A-NOSPEECH"
+    }
+   ]
+  },
+  {
+   "id": 6901,
+   "ok": true
+  },
+  {
+   "id": 6902,
+   "ok": true
+  },
+  {
+   "id": 6903,
+   "ok": true
+  },
+  {
+   "id": 6904,
+   "ok": true
+  },
+  {
+   "id": 6905,
+   "ok": true
+  },
+  {
+   "id": 6906,
+   "ok": true
+  },
+  {
+   "id": 6907,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "DEAF, b230 and A-NOSOUND rest on (ii), the indicators, which id 6909 holds; the reachable pull cord does not concern hearing.",
+     "correct": "MOB, d530, A-SELFCARE only"
+    }
+   ]
+  },
+  {
+   "id": 6908,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "DEAF, b230 and A-NOSOUND rest on (ii), the indicators, which id 6909 holds; the reachable reset control does not concern hearing.",
+     "correct": "MOB, d530, A-SELFCARE only"
+    }
+   ]
+  },
+  {
+   "id": 6909,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The indicators are to be 'visual and audible': the audible one serves people who do not see, and BLIND is not linked. The basis 'reachable from a wheelchair' belongs to the cord and the reset control, not to the indicators.",
+     "correct": "DEAF, b230, A-NOSOUND and BLIND, b210, A-NOSIGHT (context): 'Visual and audible indicators'"
+    }
+   ]
+  },
+  {
+   "id": 6910,
+   "ok": true
+  },
+  {
+   "id": 6911,
+   "ok": true
+  },
+  {
+   "id": 6912,
+   "ok": true
+  },
+  {
+   "id": 6913,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is defined as letters or symbols of a sign, key or screen against their background; the clause is about sanitary fittings, grab rails and doors.",
+     "correct": "contrast of furniture and fittings with what is behind them"
+    }
+   ]
+  },
+  {
+   "id": 6914,
+   "ok": true
+  },
+  {
+   "id": 6915,
+   "ok": true
+  },
+  {
+   "id": 6916,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis 'clothes hooks -- The lower one is in reach of a person who sits' is about the hooks; the row is the shelf.",
+     "correct": "MOB (context): 'avoids a person having to place belongings on the floor'"
+    }
+   ]
+  },
+  {
+   "id": 6917,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The words say 'lobby doors may create barriers to easy movement': a harm. The row is one claim without the harm mark, and no other row holds the harm.",
+     "correct": "keep the claim that lobbies should be avoided where possible; add a finding with harm_finding 1: 'lobby doors may create barriers to easy movement'"
+    }
+   ]
+  },
+  {
+   "id": 6918,
+   "ok": true
+  },
+  {
+   "id": 6919,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The words report that some people find the standard seat height difficult; they ask for nothing. The claim is held by id 6918.",
+     "correct": "finding"
+    },
+    {
+     "field": "harm",
+     "problem": "It says that the standard seat height falls short for some people, and has no harm mark.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 6920,
+   "ok": true
+  },
+  {
+   "id": 6921,
+   "ok": true
+  },
+  {
+   "id": 6922,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is defined as valves and pipes behind a toilet against which a person's back can rest; the clause is about the flush control that a person works.",
+     "correct": "operable control"
+    },
+    {
+     "field": "setting",
+     "problem": "The source says spatula-shaped handles suit 'people with a wide range of abilities', not 'most people'.",
+     "correct": "toilets of a building other than a home, or the common parts of a block of flats, Ireland that are to be accessible; a flat, broad handle suits people with a wide range of abilities and can be worked with an elbow or fist"
+    }
+   ]
+  },
+  {
+   "id": 6923,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is defined as valves and pipes behind a toilet against which a person's back can rest; the clause is about the flush control that a person works.",
+     "correct": "operable control"
+    }
+   ]
+  },
+  {
+   "id": 6924,
+   "ok": true
+  },
+  {
+   "id": 6925,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the width grows to 2300 mm where this is the only WC of the building (1.4.5 (b)), and that this size is for buildings above 200 m2 net floor area per floor (1.4.3.1 (a)).",
+     "correct": "wheelchair-accessible toilet of a building other than a home, or the common parts of a block of flats, Ireland; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 15a); width; with a turning space of 1800 mm, asked for in buildings of more than 200 m2 net a floor; 2300 mm where it is the only toilet of the building"
+    }
+   ]
+  },
+  {
+   "id": 6926,
+   "ok": true
+  },
+  {
+   "id": 6927,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the width grows to 2000 mm where this is the only WC of the building (1.4.5 (b)).",
+     "correct": "wheelchair-accessible toilet of a building other than a home, or the common parts of a block of flats, Ireland; heaters, skirting boards, tiles and boxed-in pipes come on top (Diagram 15a); width; in a building of 200 m2 net a floor or less, with a turning space of 1500 mm; 2000 mm where it is the only toilet of the building"
+    }
+   ]
+  },
+  {
+   "id": 6928,
+   "ok": true
+  },
+  {
+   "id": 6929,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "Diagram 15a, with which the clause asks the room to comply, labels it '2300 mm (min) for larger washbasin'; the clause speaks of minimum overall dimensions.",
+     "correct": ">="
+    }
+   ]
+  },
+  {
+   "id": 6930,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "Diagram 15b, with which the clause asks the room to comply, labels it '2000 mm (min) for larger washbasin'; the clause speaks of minimum overall dimensions.",
+     "correct": ">="
+    }
+   ]
+  },
+  {
+   "id": 6931,
+   "ok": true
+  },
+  {
+   "id": 6932,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is the arc of a door leaf kept clear; the clause says in which wall, and at which side, the door stands.",
+     "correct": "accessible bathroom"
+    }
+   ]
+  },
+  {
+   "id": 6933,
+   "ok": true
+  },
+  {
+   "id": 6934,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is measured from the centre line of the toilet; this figure runs from the front of the pan to the nearest edge of the finger rinse basin, as the setting itself admits.",
+     "correct": "a subject of its own: distance from the front of the toilet to the washbasin"
+    }
+   ]
+  },
+  {
+   "id": 6935,
+   "ok": true
+  },
+  {
+   "id": 6936,
+   "ok": true
+  },
+  {
+   "id": 6937,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is defined as letters or symbols of a sign, key or screen against their background; the clause is about a grab rail against the wall behind it.",
+     "correct": "contrast of furniture and fittings with what is behind them"
+    },
+    {
+     "field": "groups",
+     "problem": "Visual contrast plainly concerns people who see badly, as in ids 6913 and 6914; BLIND is not linked.",
+     "correct": "add BLIND, b210, A-NOSIGHT (context): 'contrast visually'"
+    }
+   ]
+  },
+  {
+   "id": 6938,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "1.3.4.4 (d)",
+   "page": 83,
+   "quote": "Where the area beneath a ramp has a soffit height less than 2100 mm above floor level, it should be protected by either enclosure, guarding and",
+   "what": "2100 mm headroom under an internal ramp; below it enclosure, guarding with low level cane detection, or a permanent barrier (continues on p. 84)"
+  },
+  {
+   "clause": "1.3.4.5",
+   "page": 84,
+   "quote": "A suitable continuous handrail should be provided on each side of flights and landings of internal stairs suitable for ambulant disabled people and ramps.",
+   "what": "handrail on both sides of an internal ramp (the stair is held by 6872)"
+  },
+  {
+   "clause": "1.4.3.1 (a)",
+   "page": 86,
+   "quote": "Buildings with a nett floor area per floor greater than 200 m2 should provide a wheelchair accessible unisex WC with minimum turning space of 1800 mm x 1800 mm",
+   "what": "the 1800 mm turning space with its building size; 6883 rests on the general sentence of 1.4.3 only"
+  },
+  {
+   "clause": "1.4.3.4 (a)",
+   "page": 88,
+   "quote": "Where an ensuite sanitary facility is provided in an accessible bedroom for independent use by a wheelchair user e.g. in hotels, guest accommodation, residential accommodation, medical facilities etc., the sanitary facility should be in accordance with 1.4.8",
+   "what": "accessible ensuite bathroom duty"
+  },
+  {
+   "clause": "1.4.3.4 (c)",
+   "page": 88,
+   "quote": "A choice of layouts suitable for left-hand and right-hand transfer should be provided when more than one ensuite bathroom or shower room is provided;",
+   "what": "left and right transfer layouts in ensuite rooms"
+  },
+  {
+   "clause": "1.4.3.5 (a)",
+   "page": 89,
+   "quote": "Where communal separate-sex changing and/or showering facilities are provided, accessible changing and/or showering facilities should be provided in communal areas",
+   "what": "accessible places in shared changing and shower rooms"
+  },
+  {
+   "clause": "1.4.4 (d)",
+   "page": 90,
+   "quote": "Where fitted with a latch, the door opening furniture should be capable of being operated with one hand using a closed fist e.g. a lever handle.",
+   "what": "door handle of an accessible toilet worked with one closed fist"
+  },
+  {
+   "clause": "1.4.4 (g)",
+   "page": 91,
+   "quote": "should not project into a major access route or an escape route (refer to 1.3.3.3(g)).",
+   "what": "limit on the outward opening door; row 6904 ends its quote just before it"
+  },
+  {
+   "clause": "1.4.4 (k)(iv)",
+   "page": 91,
+   "quote": "A warning signal that is distinguishable visually and audibly from the fire alarm;",
+   "what": "help call told apart from the fire alarm by sight and by ear; quoted in 6907-6909 but held as no figure"
+  },
+  {
+   "clause": "1.4.4 (k)(v)",
+   "page": 92,
+   "quote": "A visual and audible indicator should be provided outside the room where it can be easily seen and heard by people able to give assistance and also at a central control point;",
+   "what": "indicator of the help call outside the room and at a control point"
+  },
+  {
+   "clause": "1.4.5 (b)",
+   "page": 93,
+   "quote": "The washbasin should not impinge on the wheelchair turning space",
+   "what": "second washbasin kept clear of the turning space; quoted in 6931 but held as no figure"
+  }
+ ]
+}

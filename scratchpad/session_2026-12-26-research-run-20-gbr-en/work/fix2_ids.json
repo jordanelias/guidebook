@@ -1,0 +1,183 @@
+{
+"x7274": {
+"extraction_id": 7274,
+"retired": true,
+"retired_at": "2026-12-26 05:40",
+"dry_run": false
+},
+"x7328": {
+"extraction_id": 7328,
+"retired": true,
+"retired_at": "2026-12-26 05:40",
+"dry_run": false
+},
+"s6791": {
+"table": "source_value_extractions",
+"extraction_id": 6791,
+"was": {
+"setting": "entrance door worked by hand, a building other than a home, or the common parts of a block of flats, Ireland; the same for doors inside (1.3.3.2 (c)) but for standard hotel bedrooms and their ensuites, toilet cubicles, Changing Places toilets (600 mm), stores and maintenance areas; door that opens towards the user, unless opened by remote control"
+},
+"now": {
+"setting": "entrance door worked by hand, with a single leaf, a building other than a home, or the common parts of a block of flats, Ireland; the same for doors inside (1.3.3.2 (c)), there not limited to a single leaf, but for standard hotel bedrooms and their ensuites, toilet cubicles, Changing Places toilets (600 mm), stores and maintenance areas; door that opens towards the user, unless opened by remote control"
+},
+"dry_run": false
+},
+"s6992": {
+"table": "source_value_extractions",
+"extraction_id": 6992,
+"was": {
+"setting": "shower of a room with a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, and of a shower room for one person (Diagram 25), examples; read from the drawing; fall of the floor of the room, outside the shower curtain"
+},
+"now": {
+"setting": "room with a shower and a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland, and shower room for one person (Diagram 25), examples; read from the drawing; fall of the floor of the room, outside the shower curtain"
+},
+"dry_run": false
+},
+"s7250": {
+"table": "source_value_extractions",
+"extraction_id": 7250,
+"was": {
+"setting": "doors on the routes inside a building other than a home, or the common parts of a block of flats, Ireland"
+},
+"now": {
+"setting": "doors on the routes inside a building other than a home, or the common parts of a block of flats, Ireland, where they are necessary for fire safety (Part B)"
+},
+"dry_run": false
+},
+"w7290": {
+"extraction_id": 7290,
+"field": "source_section",
+"old": "1.1.3.6 (f), The vertical height to the top of an existing handrail should be, PDF p. 48",
+"new": "1.1.3.6 (f), Handrails, PDF p. 48",
+"changed": true,
+"dry_run": false
+},
+"w7291": {
+"extraction_id": 7291,
+"field": "source_section",
+"old": "1.1.3.6 (i), The vertical height to the top of an existing handrail should be, PDF p. 48",
+"new": "1.1.3.6 (i), Handrails, PDF p. 48",
+"changed": true,
+"dry_run": false
+},
+"s7301": {
+"table": "source_value_extractions",
+"extraction_id": 7301,
+"was": {
+"setting": "door of a building other than a home, or the common parts of a block of flats, Ireland; the drawing has the parts from 500 to 800 mm and from 1150 to 1500 mm (Diagram 10)"
+},
+"now": {
+"setting": "entrance or lobby door leaf or side panel wider than 450 mm, a building other than a home, or the common parts of a block of flats, Ireland, where possible and unless security forbids; where the zone of visibility from 500 to 1500 mm is interrupted by an opaque part; the drawing has the parts from 500 to 800 mm and from 1150 to 1500 mm (Diagram 10)"
+},
+"dry_run": false
+},
+"s7333": {
+"table": "source_value_extractions",
+"extraction_id": 7333,
+"was": {
+"setting": "shower room with a toilet for wheelchair users, and shower room for one person (Diagram 25), a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing"
+},
+"now": {
+"setting": "shower room with a toilet for wheelchair users, a building other than a home, or the common parts of a block of flats, Ireland; read from the drawing; for the shower room for one person Diagram 25 says only that the enclosure should not impinge on the turning space when fully open"
+},
+"dry_run": false
+},
+"s7339": {
+"table": "source_value_extractions",
+"extraction_id": 7339,
+"was": {
+"setting": "changing bench of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; its middle stands 1100 mm above the floor (Diagram 27(c))"
+},
+"now": {
+"setting": "changing bench of a Changing Places toilet, a building other than a home, or the common parts of a block of flats, Ireland; the middle of the rail stands 1100 mm above the floor (Diagram 27(c))"
+},
+"dry_run": false
+},
+"g7104-MOB": {
+"link_id": 24187,
+"extraction_id": 7104,
+"retired": true,
+"dry_run": false
+},
+"g7104+MOB": {
+"link_id": 25053,
+"extraction_id": 7104,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7104-d465": {
+"link_id": 24188,
+"extraction_id": 7104,
+"retired": true,
+"dry_run": false
+},
+"g7104+d465": {
+"link_id": 25054,
+"extraction_id": 7104,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7104-A-REACH": {
+"link_id": 24189,
+"extraction_id": 7104,
+"retired": true,
+"dry_run": false
+},
+"g7104+A-REACH": {
+"link_id": 25055,
+"extraction_id": 7104,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"g7104": {},
+"scan": {
+"table": "source_scans",
+"scan_id": 242,
+"was": {
+"notes": "Read whole on 2026-12-26, 180 pages. In the held PDF the lettered lists, the headings and most of the reasons are pictures, so the text saved before lacked them; this text was put together from the text layer, from OCR of the pictures checked against the pages, and from the labels of the drawings read by eye. The document is guidance on the least provision that meets the requirements of Part M; it may be met in other ways. It applies to works from 1 January 2024. Section 1 is for buildings other than homes and the common parts of blocks of flats, new and existing; section 2 gives smaller measures for existing ones where the full measure is not practicable; section 3 is for homes, so that visitors can use them, and for the common parts of duplex buildings. Extensions and alterations of existing homes are not bound. Parts used only to inspect, repair or maintain a building are not bound. What it leaves to other documents (BS 8300:2009, TGD B and K, the guide on streetscapes) was not read. Lists of standards and publications (pages 171 to 180) are not in the inventory."
+},
+"now": {
+"notes": "Read whole on 2026-12-26, 180 pages. In the held PDF the lettered lists, the headings and most of the reasons are pictures, so the text saved before lacked them; this text was put together from the text layer, from OCR of the pictures checked against the pages, and from the labels of the drawings read by eye. The document is guidance on the least provision that meets the requirements of Part M; it may be met in other ways. It applies to works from 1 January 2024. Section 1 is for buildings other than homes and the common parts of blocks of flats, new and existing; section 2 gives smaller measures for existing ones where the full measure is not practicable; section 3 is for homes, so that visitors can use them, and for the common parts of duplex buildings. Extensions and alterations of existing homes are not bound. Parts used only to inspect, repair or maintain a building are not bound. What it leaves to other documents (BS 8300:2009, TGD B and K, the guide on streetscapes) was not read. Lists of standards and publications (pages 171 to 180) are not in the inventory. Two labels typed by eye in the saved text are wrong: in Diagram 16 the 800 to 1000 mm belong to the hand dryer and the dispensers, not to the shelf; in Diagram 19 the 1400 mm belong to the clothes hook, and the upright rail is marked at its lower end only."
+},
+"dry_run": false
+}
+}

@@ -1,0 +1,835 @@
+@ram0b 38 1.1.3.4
+Q There is also the danger of falling forwards going downhill|too steep.
+S P3 q § danger of falling forwards going downhill or backwards when going uphill if the gradient is too steep
+C ramp at {nd}
+R f ca self - su nd
+L MOB d465 A-STABLE § c § falling forwards going downhill or backwards when going uphill § A person in a wheelchair tips or rolls away
+H a ramp too steep § if the gradient is too steep § unnamed § unnamed
+
+@pk5b 51 1.1.5 (h)
+Q For the purpose of this guidance, a gradient of 1:50|surface drainage.
+S P111 n § 1:50 § rise:run ratio § <= § 1:50 or less steep § along the bay
+S P111 n § 1:40 § rise:run ratio § <= § not steeper than 1:40 § across it, for drainage
+C designated parking bay at {nd}, which is to be on firm and level ground
+R own
+L MOB d470 A-REACH § c § considered to be level § {ty}
+
+@sd2b 54 1.1.6 (d)
+Q The surface of the access route alongside the setting down|should be provided.
+S P49 q § to facilitate wheelchair users. Otherwise dropped kerbs should be provided
+C beside a setting-down area at {nd}, where the route does not lie level with the roadway
+R own
+L MOB d465 A-REACH § n § wheelchair users
+
+@en3b 56 1.2.3 (a)
+Q It should be easily identified among the other elements|strong sunlight
+S T552 q § easily identified among the other elements of the building under all lighting conditions
+C accessible entrance of {nd}, by light or by visual contrast
+R own
+L BLIND b210 - § c § under all lighting conditions § {lv}
+
+@en3h 56 1.2.3 (a)
+Q Glare and reflection from lighting or materials should|(refer to 1.6.5);
+S T195 q § it is confusing for those with vision impairment
+C glare and reflection at an accessible entrance of {nd}
+R f ca self - su nd
+L BLIND b210 - § n § those with vision impairment
+H glare and reflection § Glare and reflection from lighting or materials should be avoided as it is confusing § unnamed § unnamed
+
+@ci1b 67 1.3.2
+Q Doors along internal circulation routes can create|electronic hold-open devices.
+S T560 q § should only be provided where necessary
+S T560 q § they should be easy to use and/or held open on electronic hold-open devices
+C doors on the routes inside {nd}
+R own
+L LMB b730 A-EFFORT § n § limited upper body strength
+
+@ci1h 67 1.3.2
+Q Doors along internal circulation routes can create|only be provided where necessary.
+S T560 q § can create barriers for people, particularly for those with limited upper body strength
+C doors on the routes inside {nd}
+R f ca self - su nd
+L LMB b730 A-EFFORT § n § limited upper body strength
+H doors on the routes inside a building § Doors along internal circulation routes can create barriers for people § unnamed § unnamed
+
+@re2b 68 1.3.3.1 (e)
+Q If a desk or counter is used it should have|who are standing.
+S P29 r § 950 to 1100 § mm § between § between 950 mm and 1100 mm high § for people who stand
+C reception desk or counter of {nd}, the higher of its two levels
+R own
+
+@li4b 78 1.3.4.2 (h)
+Q In addition a device should be provided both within|if necessary.
+S P76 q § enable the door to be kept open for longer if necessary
+C passenger lift, {nd}: a device in the car and on the landing with which a person keeps the door open
+R own
+L MOB d465 A-TIME § c § kept open for longer § {walk}
+
+@li9b 78 1.3.4.2 (m)-(n)
+Q Suitable tactile indicators for floor numbers|tactile reading;
+S T479 q § Suitable tactile indicators for floor numbers should be provided on or adjacent to lift buttons within the lift car and on the landing
+S T479 q § raised to facilitate tactile reading
+C buttons of a passenger lift, in the car and on the landing, {nd}; braille is not named
+R own
+L BLIND b210 A-TACTILE § c § tactile reading § {touch}
+
+@li13b 79 1.3.4.2 (s)
+Q A half-length mirror should be installed|reverse out from the lift car;
+S P102 r § 900 to 950 § mm § between § between 900 mm to 950 mm § lower edge, above the floor of the car
+C mirror in a passenger lift, {nd}, on the wall opposite the door, unless the lift opens on two sides
+R own
+L MOB d465 A-REACH § n § a wheelchair user
+L BLIND b210 - § n § people with vision impairment
+
+@is7b 81 1.3.4.3 (j)
+Q Tapered treads and open risers should not be used|vision impairment;
+S T135 q § Tapered treads and open risers should not be used
+C {sd}
+R own
+L BLIND b210 A-NOSIGHT § n § people with vision impairment
+
+@is7h 81 1.3.4.3 (j)
+Q Tapered treads and open risers should not be used|vision impairment;
+S T135 q § they create a sense of insecurity for people with vision impairment
+C {sd}, and steps outside such a building (1.1.3.5 (m))
+R f ca self - su nd
+L BLIND b210 A-NOSIGHT § n § people with vision impairment
+H tapered treads and open risers § they create a sense of insecurity for people with vision impairment § unnamed § unnamed
+
+@wt1b 86 1.4.3
+Q A unisex facility enables assistants of either sex|with a disability.
+S T009 q § enables assistants of either sex to assist a person with a disability
+C wheelchair-accessible toilet for all sexes, {nd}
+R f ca self - su nd
+L MOB d530 A-SELFCARE § c § assist a person with a disability § The toilet is made for wheelchair users, some of whom are helped
+
+@wt7b 87 1.4.3.2 (b)
+Q (b) Where four or more WC cubicles are provided|requirement in (a) above.
+S T072 q § Where four or more WC cubicles are provided in a washroom, one WC cubicle should be an enlarged cubicle
+C washroom of {nd}, besides the cubicle for disabled people who walk
+R own
+L MOB d530 A-SELFCARE § c § people who need extra space § Some disabled people need more room and no wheelchair-accessible toilet
+
+@sg12b 92 1.4.4 (p)
+Q (p) The surface finish of sanitary fittings, grab rails|(refer to 1.6.4);
+S T466 q § The surface finish of sanitary fittings, grab rails and doors, should contrast visually with their background
+C accessible toilets and bathrooms of {nd}
+R own
+L BLIND b210 A-NOSIGHT § c § contrast visually § {lv}
+
+@sg14h 92 1.4.4 (r)
+Q (r) Accessible sanitary facilities should not be located|barriers to easy movement;
+S T009 q § lobby doors may create barriers to easy movement
+C lobby before an accessible toilet of {nd}
+R f ca self - su nd
+L MOB d465 A-REACH § c § barriers to easy movement § {ty}
+H the doors of a lobby before an accessible toilet § lobby doors may create barriers to easy movement § unnamed § unnamed
+
+@sg15h 92 1.4.4 (s)
+Q (s) The WC pan should conform to I.S. EN 997:2003|the standard seat height;
+S P54 q § people who find it difficult to use the standard seat height
+C accessible toilets of {nd}; the pan is to take a seat riser
+R f ca self - su nd
+L MOB d530 A-SELFCARE § c § difficult to use the standard seat height § {tr}
+H the standard seat height § people who find it difficult to use the standard seat height § own_sample § named
+
+@sg17b 93 1.4.4 (u)
+Q (u) The activation of a manual flush mechanism|an elbow or fist;
+S T167 q § clearly visible, easy to use and require little strength and no fine hand movements
+C flush of the toilets of {nd} that are to be accessible; a flat, broad handle suits people with a wide range of abilities and can be worked with an elbow or fist
+R own
+L LMB d440 A-PRECISION § c § no fine hand movements § {gr}
+
+@sg18b 93 1.4.4 (w)
+Q (w) Where the activator for the flush mechanism|into a wheelchair;
+S T167 q § positioned on the open or transfer side of the WC, ensuring it can be reached by a person who has transferred back into a wheelchair
+C flush of an accessible toilet of {nd}, where it sits to one side
+R own
+L MOB d420 A-REACH § n § a person who has transferred back into a wheelchair
+
+@un4b 94 1.4.5 (c)
+Q (c) The door should be on the wall opposite the WC,|in Diagram 15a;
+S T009 q § The door should be on the wall opposite the WC, on the same side of the room as the transfer space
+C wheelchair-accessible toilet of {nd}
+R own
+L MOB d420 A-SELFCARE § c § transfer space § {tr}
+
+@un7b 94 1.4.5 (f)
+Q (f) Grab rails should be a minimum of 600 mm|(refer to 1.6.4);
+S T466 q § should contrast visually with the supporting background surface
+C grab rail in a wheelchair-accessible toilet of {nd}
+R own
+L BLIND b210 A-NOSIGHT § c § contrast visually § {lv}
+L MOB d530 A-STABLE § c § Grab rails § {hr}
+
+@un12b 98 1.4.5 (a) Diagram-17
+Q b) In a unisex accessible WC. Long mirror 600 mm, 1800 mm (min).|ambulant disabled people
+S P102 n § 600 § mm § = § Long mirror 600 mm § lower edge
+C long mirror away from the basin in an accessible toilet of {nd}; read from the drawing; its upper edge at 1800 mm or more
+R own
+L MOB d465 A-REACH § n § wheelchair users and ambulant disabled people
+
+@cu6b 102 1.4.6.2 (f) Diagram-19
+Q a) Elevation. 600 mm long vertical grab rail|Vertical grab rail 800 mm
+S P87 n § 800 § mm § = § Vertical grab rail 800 mm § lower end of the upright rail, which is 600 mm long
+C toilet cubicle for disabled people who walk, {nd}, and in an existing building (Diagram 33); read from the drawing
+R own
+L MOB d530 A-STABLE § c § grab rail § {hr}
+
+@cp7b 113 1.4.10 (g)
+Q (ii) It should have a changing surface that is at least|900 mm above floor level.
+S T289 q § a minimum range of height adjustment from 450 mm to 900 mm above floor level
+C changing bench of a Changing Places toilet, {nd}
+R own
+L MOB d540 A-SELFCARE § c § changing surface § A person is moved onto it from a wheelchair
+
+@cp14b 115 1.4.10 (o)
+Q (o) Timed lighting should not be used.|
+S P132 q § Timed lighting should not be used
+C Changing Places toilet, {nd}
+R own
+L MOB d530 A-SELFCARE § c § Timed lighting § The reason given: the assistant would have to leave the disabled person to put the light on again
+
+@cp14h 115 1.4.10 (o)
+Q (o) Timed lighting should not be used.|re-activate the lighting;
+S P132 q § the assistant would have to leave the disabled person unattended to re-activate the lighting
+C Changing Places toilet, {nd}, with a light on a timer
+R f ca self - su nd
+L MOB d530 A-SELFCARE § n § disabled person
+H timed lighting § If the lighting switches off, the assistant would have to leave the disabled person unattended § unnamed § unnamed
+
+@au4b 123 1.5.2 Table-4
+Q Up to 600 1% of total seating Remainder to make a total|if desired
+S T364 q § Up to 600 1% of total seating Remainder to make a total capacity(i) of 6(i)
+S T364 q § More than 600 1% of total seating Additional provision
+C wheelchair spaces by the number of seats, for each hall of {nd}, rounded up: up to 600 seats, permanent spaces for 1 percent and removable seats to make at least 6 in all; more than 600 but less than 10,000 seats, permanent spaces for 1 percent, removable ones if desired
+R own
+L MOB d920 A-REACH § c § total seating § The table is of spaces for wheelchair users
+
+@sl2b 128 1.5.6 (b)
+Q (b) Swing doors where provided for built in wardrobes|180°
+S T406 q § should open through 180°
+C cupboards of an accessible bedroom, {nd}
+R own
+L MOB d465 A-REACH § c § built in wardrobes § A person in a wheelchair comes close when the door lies flat
+
+@so5b 131 1.5.7 (e)
+Q (e) Pull cords for emergency alarm systems should be coloured red,|above the floor;
+S T318 q § coloured red, located as close to a wall as possible and have two red 50 mm diameter bangles
+C pull cord of any emergency alarm, {nd}
+R own
+L MOB d530 A-REACH § c § emergency alarm § {help}
+
+@so11b 131 1.5.7 (k)
+Q (k) Switched socket-outlets should indicate visually|on or off;
+S T167 q § Switched socket-outlets should indicate visually whether they are on or off
+C socket outlets with a switch, {nd}, and main switches (l)
+R own
+L DEAF b230 A-NOSOUND § c § indicate visually § A person who does not hear cannot tell by the sound of a machine that it is on
+
+@x16b 145 2.2.2
+Q Where it is not practicable for each of the applicable|made accessible.
+S T552 q § At least one entrance should be made accessible
+C entrances of {ex}, the main one or another
+R own
+L MOB d465 A-REACH § c § accessible § {ty}
+
+@h29b 169 3.4.3
+Q However, the use of a door opening wider|dangerous in use.
+S T009 q § the use of a door opening wider than the minimum, an outward opening door, a folding door or a sliding door will generally assist in facilitating wheelchair access
+C door of the toilet of a small new home, Ireland, whose storey with the toilet is under 45 m2; it must not be a hazard on a way through
+R f ca self - su nd
+L MOB d465 A-REACH § n § wheelchair access
+
+@m1 36 1.1.3.1 (i)
+Q Dished channels should not be incorporated|risk of tripping;
+S T194 q § Dished channels should not be incorporated within an access route
+C route to and around {nd}
+R own
+L MOB d450 A-STABLE § c § risk of tripping § {walk}
+
+@m1h 36 1.1.3.1 (i)
+Q Dished channels should not be incorporated|risk of tripping;
+S T194 q § They increase the risk of tripping
+C dished drainage channels in a route to {nd}
+R f ca self - su nd
+L MOB d450 A-STABLE § c § risk of tripping § {walk}
+H dished channels § They increase the risk of tripping § unnamed § unnamed
+
+@m2 35 1.1.3.1 (h)
+Q Rationale: It is important to minimise the risk|wheelchair wheels;
+S T138 q § the risk of trapping canes or wheelchair wheels
+C drainage gratings in a route to {nd}
+R f ca self - su nd
+L MOB d465 A-REACH § n § wheelchair wheels
+L BLIND b210 A-NOSIGHT § c § trapping canes § A blind person's cane may be caught in it
+H drainage gratings § the risk of trapping canes or wheelchair wheels § unnamed § unnamed
+
+@m3 35 1.1.3.1 (f)
+Q The danger of inadvertently walking into a vehicular route|vision impairment (refer to 1.1.4);
+S T332 q § The danger of inadvertently walking into a vehicular route
+C route to {nd} that no kerb, paving or separate way parts from the roadway
+R f ca self - su nd
+L BLIND b210 A-NOSIGHT § n § people with vision impairment
+H a route not parted from the roadway § The danger of inadvertently walking into a vehicular route should be minimised § unnamed § unnamed
+
+@m4 37 1.1.3.3 (b)
+Q (b) Passing places for wheelchair users should be provided. They should be 2000 mm long and 1800 mm wide (inclusive of the width of access route) and located within direct sight of another passing place, or at a maximum spacing of 25 m from another,|closer.
+S P48 n § 2000 § mm § = § 2000 mm long § length of a passing place
+S P48 n § 1800 § mm § = § 1800 mm wide § width of a passing place, the route included
+S P65 n § 25 § m § <= § maximum spacing of 25 m § unless the next one is in direct sight nearer than this
+C gently sloped route to {nd}; none needed where the route is 1800 mm wide or less than 25 m long
+R own
+L MOB d465 A-REACH § n § wheelchair users
+
+@m5 38 1.1.3.3 (f)
+Q (f) The landings should be level.|less steep.
+S P66 n § 1:50 § rise:run ratio § <= § gradients of 1:50 or less steep § slope of a landing, still called level
+C gently sloped route to {nd}
+R own
+L MOB d465 A-EFFORT § c § The landings should be level § {rest}
+
+@m6 33 1.1.2
+Q Alternatively, a platform lift may be provided|stepped access route)
+S T481 q § a platform lift may be provided where site specific constraints require it (in addition to a ramped or stepped access route)
+C change of level on the way to {nd}, in place of having both a ramp and steps
+R own
+L MOB d465 A-REACH § c § platform lift § {ty}
+
+@m7 43 1.1.3.5 (j)
+Q (j) The rise and going of each step should be consistent|flight;
+S P71 q § The rise and going of each step should be consistent throughout a flight
+C steps outside {nd}, and {sd} (1.3.4.3 (h))
+R own
+L MOB d450 A-STABLE § c § consistent throughout a flight § {walk}
+L BLIND b210 - § c § consistent throughout a flight § {fall}
+
+@m8 48 1.1.3.6 (f)
+Q (f) Handrails should not protrude more than 100 mm|Methods of Measurement;
+S P77 n § 100 § mm § <= § not protrude more than 100 mm § handrail into the width of the route, where the stair width of TGD B would suffer
+C handrail of ramps and steps at {nd}, inside and outside
+R own
+L MOB d450 - § c § surface width of the access route § {walk}
+
+@m9 48 1.1.3.6 (i)
+Q (i) The handrails inner face should be located|(refer to Diagram 7);
+S T134 q § no more than 50 mm beyond the surface width of the access route
+C handrail of ramps and steps at {nd}, inside and outside
+R own
+L MOB d450 A-STABLE § c § handrails inner face § A rail too far out is out of reach
+
+@m10 50 1.1.5 (c)
+Q (c) It should be possible for all motorists to activate|control barriers.
+S T167 q § It should be possible for all motorists to activate car park control barriers
+C car park at {nd}
+R own
+L MOB d470 A-REACH § c § all motorists § {re}
+L LMB d440 A-PRECISION § c § all motorists § The next sentence says that tickets, cards and keys are hard for some drivers
+
+@m11 51 1.1.5 (g)
+Q (g) All designated parking bays should be clearly marked|(refer to 1.6.3);
+S T027 q § clearly marked on the ground with the symbol of access
+C designated parking bay at {nd}
+R own
+L MOB d470 A-REACH § c § symbol of access § The bays are for holders of a disabled person's parking permit
+
+@m12 51 1.1.5 (i)
+Q (i) The surface of the access zone should be firm,|should not be used;
+S T194 q § reasonably smooth and slip resistant. Materials such as loose pebbles should not be used
+C zone beside and behind a designated parking bay at {nd}
+R own
+L MOB d465 A-REACH § c § The surface of the access zone § {ty}
+
+@m13 53 1.1.6 (b)
+Q (b) It should be located on firm and level|through traffic;
+S P113 q § as close as practicable to the accessible entrance(s) and should not form an obstruction to through traffic
+C setting-down area at {nd}, on firm and level ground
+R own
+L MOB d470 A-EFFORT § c § as close as practicable § {short}
+
+@m14 56 1.2.3 (c)
+Q (c) The surface of the landing should not impede|mobility aids;
+S T137 q § should not impede the movement of wheelchairs or other mobility aids
+C landing before an accessible entrance of {nd}; the floor inside beside the threshold (g) and in the lobby (1.2.5 (d)) alike
+R own
+L MOB d465 A-REACH § n § wheelchairs or other mobility aids
+
+@m15 56 1.2.3 (f)
+Q (f) Any structural supports at the entrance|vision impairment;
+S T237 q § Any structural supports at the entrance should not present a hazard for people with vision impairment
+C accessible entrance of {nd}
+R own
+L BLIND b210 A-NOSIGHT § n § people with vision impairment
+
+@m16 57 1.2.3 (i)
+Q Rationale: This will prevent wheels from sinking|manoeuvre.
+S T137 q § wheels from sinking into the surface which causes difficulty for a person using a wheelchair or mobility aid to manoeuvre
+C soft mat at the entrance of {nd}, or in its lobby
+R f ca self - su nd
+L MOB d465 A-REACH § n § a person using a wheelchair or mobility aid
+H a mat that is not firm § wheels from sinking into the surface which causes difficulty § unnamed § unnamed
+
+@m17 57 1.2.4
+Q Any self-closing hinged (single swing) or pivoted|people with disabilities.
+S T132 q § controlled closing devices and allow independent use by people with disabilities
+C self-closing entrance door of {nd}
+R own
+L MOB d465 A-EFFORT § c § independent use by people with disabilities § {ty}
+
+@m18 57 1.2.4
+Q Where a revolving door is used, a complementary|for use at
+S T129 q § a complementary accessible door should be provided immediately adjacent to the revolving door
+C entrance of {nd} with a revolving door; the other door can be used at all times
+R own
+L MOB d465 A-REACH § c § complementary accessible door § {ty}
+
+@m19 58 1.2.4 (c)
+Q Where the minimum zone of visibility is interrupted,|bottom of the zone.
+S T149 q § there should be a vision panel at both the top and bottom of the zone
+C door of {nd}; the drawing has the parts from 500 to 800 mm and from 1150 to 1500 mm (Diagram 10)
+R own
+L MOB d465 A-REACH § c § zone of visibility § {seat}
+
+@m20 61 1.2.4.1 (a)
+Q The edges of a glass door should also be apparent|(refer to 1.6.4);
+S T253 q § The edges of a glass door should also be apparent when the door is open
+C glass door of {nd}
+R own
+L BLIND b210 A-NOSIGHT § c § apparent when the door is open § {lv}
+
+@m21 61 1.2.4.1 (d)
+Q (d) The door, where it is capable of being held open,|constituting a hazard.
+S T237 q § protected by guarding to prevent the leading edge constituting a hazard
+C glass door of {nd} that can be held open
+R own
+L BLIND b210 A-NOSIGHT § c § leading edge constituting a hazard § {fall}
+
+@m22 63 1.2.4.3 (f)
+Q (f) Control systems should revert to manual control|power failure;
+S T130 q § revert to manual control or fail safe in the open position in the event of a power failure
+C powered entrance door of {nd}
+R own
+L MOB d465 A-REACH § c § fail safe in the open position § {ty}
+
+@m23 64 1.2.4.3 (g)
+Q (g) Doors should not project into any adjacent|Diagram 1.
+S T251 q § Doors should not project into any adjacent access route when open
+C powered entrance door of {nd}; where it cannot be helped, the door is guarded
+R own
+L BLIND b210 A-NOSIGHT § c § hazard protection § {fall}
+
+@m24 64 1.2.4.4
+Q The push-and-go power assist should activate|25 mm.
+S T130 q § when the door is pushed beyond 25 mm
+C swing door of {nd} with a light drive, for places few people pass, at the entrance and inside (1.3.3.2 (j))
+R own
+L MOB d465 A-EFFORT § c § power assist § {ty}
+
+@m25 66 1.2.5 (a) Diagram-11
+Q L = minimum length of lobby, or length up to door leaf|manoeuvre into a position straight onto the door.
+S P48 n § 1570 § mm § = § 1570 mm = length of occupied wheelchair with a companion pushing § free length of the lobby besides the reach of every door that opens into it; for each 100 mm by which the space beside the door exceeds 300 mm it may be 100 mm less, up to 600 mm less
+S P48 n § 600 § mm § >= § No return wall within 600 mm of the doorway § free of a wall beside a door in the side of the lobby
+C lobby with single-leaf doors at the entrance of {nd}, and inside (1.3.3.4); read from the drawing
+R own
+L MOB d465 A-REACH § n § occupied wheelchair
+
+@m26 70 1.3.3.2
+Q Fire doors should be held open in accordance|used by the public.
+S T560 q § Fire doors should be held open in accordance with this guidance, where possible, in areas of the building frequently used by the public
+C inside {nd}
+R own
+L LMB b730 A-EFFORT § c § held open § Self-closing doors are hard for people with limited upper body strength, as the page before says
+
+@m27 72 1.3.3.3 (c)
+Q (c) The floor should be level. For the purpose|considered to be level;
+S P66 n § 1:50 § rise:run ratio § <= § 1:50 or less steep § steepest slope still called level
+C corridor in {nd}; from 1:20 on it is a ramp (e)
+R own
+L MOB d465 A-REACH § c § The floor should be level § {ty}
+
+@m28 73 1.3.3.3 (f)
+Q (f) Any gently sloping section should extend|protected by guarding;
+S T450 q § the exposed edge should be clearly identified and contrast visually
+C sloping part of a corridor in {nd} that does not take its full width
+R own
+L BLIND b210 A-NOSIGHT § c § exposed edge § {fall}
+
+@m29 73 1.3.3.3 (i)
+Q (i) On a major access route or an escape route, the wider leaf|length of the corridor;
+S T387 q § should be on the same side of the corridor throughout the length of the corridor
+C double doors with leaves of unequal width in a corridor of {nd} that is a major or an escape route: the wider leaf
+R own
+L MOB d465 A-REACH § c § the wider leaf § {ty}
+
+@m30 77 1.3.4.1.1
+Q Where no lift or lifting device is provided,|accessible level.
+S T140 q § the same range of services/facilities that are available on the other levels should be made available on the entry or accessible level
+C {nd} without a lift
+R own
+L MOB d465 A-REACH § c § accessible level § {ty}
+
+@m31 77 1.3.4.2 (d)
+Q (d) Lift landing and lift car doors should contrast|(refer to 1.6.4);
+S P8 q § Lift landing and lift car doors should contrast visually with the adjoining walls
+C passenger lift, {nd}
+R own
+L BLIND b210 A-NOSIGHT § c § contrast visually § {lv}
+
+@m32 79 1.3.4.2 (q)
+Q (q) The lifting device floor should be slip resistant|of the landing;
+S T263 q § slip resistant and have frictional qualities similar to or higher than the floor finish of the landing
+C floor of a passenger lift, {nd}
+R own
+L MOB d450 A-STABLE § c § slip resistant § {walk}
+
+@m33 83 1.3.4.4 (d)
+Q (d) Where the area beneath a ramp has a soffit height|enclosure, guarding and
+S P11 n § 2100 § mm § >= § less than 2100 mm above floor level § lower places under the ramp are closed off or guarded so that a cane finds them
+C ramp inside {nd}
+R own
+L BLIND b210 A-NOSIGHT § c § soffit height § {fall}
+
+@m34 84 1.3.4.5
+Q A suitable continuous handrail should be provided|disabled people and ramps.
+S T134 q § A suitable continuous handrail should be provided on each side of flights and landings
+C ramp inside {nd}, and {sd}
+R own
+L MOB d450 A-STABLE § n § ambulant disabled people
+
+@m35 86 1.4.3.1 (a)
+Q (a) Buildings with a nett floor area per floor greater than|(Refer to Diagram 15a).
+S P5 n § 1800 § mm § >= § minimum turning space of 1800 mm x 1800 mm § drawn as a square; each side
+C wheelchair-accessible toilet of {nd}, in buildings of more than 200 m2 net a floor
+R own
+L MOB d465 A-REACH § n § wheelchair accessible
+
+@m36 88 1.4.3.4 (a)
+Q (a) Where an ensuite sanitary facility is provided|in accordance with 1.4.8
+S T314 q § in an accessible bedroom for independent use by a wheelchair user
+C bathroom of an accessible bedroom in {nd}, for example in hotels and hospitals: made as an accessible bathroom or shower room (1.4.8)
+R own
+L MOB d510 A-SELFCARE § n § a wheelchair user
+
+@m37 88 1.4.3.4 (c)
+Q (c) A choice of layouts suitable for left-hand|room is provided;
+S T433 q § A choice of layouts suitable for left-hand and right-hand transfer should be provided
+C {nd} with several bathrooms or shower rooms beside bedrooms, or several rooms to change or shower (1.4.9.1 (c))
+R own
+L MOB d420 A-SELFCARE § c § right-hand transfer § {tr}
+
+@m38 89 1.4.3.5 (a)
+Q (a) Where communal separate-sex changing|as per 1.4.9;
+S T496 q § provided in communal areas by subdividing the area and providing accessible space and fittings as for self-contained facilities
+C shared changing and shower rooms of {nd}
+R own
+L MOB d510 A-SELFCARE § c § accessible space and fittings § {ty}
+
+@m39 90 1.4.4 (d)
+Q (d) Any door handles and other ironmongery|e.g. a lever handle.
+S T004 q § capable of being operated with one hand using a closed fist e.g. a lever handle
+C door of an accessible toilet of {nd}
+R own
+L LMB d440 A-PRECISION § c § closed fist § {gr}
+
+@m40 91 1.4.4 (g)
+Q (g) Outward opening doors should be fitted|(refer to 1.3.3.3(g)).
+S T251 q § should not project into a major access route or an escape route
+C door of an accessible toilet of {nd} that opens outward
+R own
+L BLIND b210 A-NOSIGHT § c § project into a major access route § {fall}
+
+@m41 91 1.4.4 (k)
+Q (iv) A warning signal that is distinguishable|fire alarm;
+S T417 q § A warning signal that is distinguishable visually and audibly from the fire alarm
+C help call in the accessible toilets, bathrooms and changing rooms of {nd}
+R own
+L DEAF b230 A-NOSOUND § c § visually and audibly § A sign to be seen serves people who do not hear it
+L BLIND b210 A-NOSIGHT § c § visually and audibly § A sign to be heard serves people who do not see it
+
+@m42 92 1.4.4 (k)
+Q (v) A visual and audible indicator should be provided|central control point;
+S T417 q § provided outside the room where it can be easily seen and heard by people able to give assistance and also at a central control point
+C help call in the accessible toilets, bathrooms and changing rooms of {nd}
+R own
+L MOB d530 A-SELFCARE § c § people able to give assistance § {help}
+
+@m43 93 1.4.5 (b)
+Q The washbasin should not impinge on the wheelchair turning space|
+S P5 q § The washbasin should not impinge on the wheelchair turning space
+C second washbasin, at standing height, of a wheelchair-accessible toilet that is the only toilet of the building, {nd}
+R own
+L MOB d465 A-REACH § n § wheelchair turning space
+
+@m44 96 1.4.5 (a) Diagram-15b
+Q Centre of WC to the wall on the open side 1000 mm (min).|
+S P81 n § 1000 § mm § >= § 1000 mm (min) § to the wall on the open side
+C wheelchair-accessible toilet with a turning space of 1500 by 1500 mm, {nd}; read from the drawing
+R own
+L MOB d420 A-SELFCARE § c § on the open side § {tr}
+
+@m45 97 1.4.5 (a) Diagram-16
+Q Shelf 800 -1000 mm.|
+S P25 r § 800 to 1000 § mm § between § 800 -1000 mm § shelf
+C wheelchair-accessible toilet of {nd}; read from the drawing
+R own
+L MOB d465 A-REACH § c § Shelf § {re}
+
+@m46 108 1.4.8 (c) Diagram-23
+Q Purpose made transfer seat at head of bath 400 mm (min) depth.|
+S P115 n § 400 § mm § >= § 400 mm (min) depth § depth of the seat
+C seat at the head of a bath in an accessible bathroom, {nd}; read from the drawing
+R own
+L MOB d420 A-SELFCARE § c § transfer seat § {tr}
+
+@m47 105 1.4.8 (g)
+Q (g) The washbasin should have a waste plug.|from the WC;
+S T435 q § the taps may be out of reach for some from the WC
+C washbasin in an accessible bathroom or shower room of {nd}; with a plug it can be filled before the toilet is used
+R f ca self - su nd
+L MOB d530 A-REACH § c § out of reach for some from the WC § {re}
+H taps of a basin beside the toilet § the taps may be out of reach for some from the WC § unnamed § unnamed
+
+@m48 100 1.4.6.3 (d)-(e)
+Q (e) A vertical grab rail should be provided on the rear wall|horizontal grab rail;
+S T008 q § A vertical grab rail should be provided on the rear wall adjacent to the side of the cistern furthest away from the wall with the horizontal grab rail
+C enlarged toilet cubicle, {nd}; a level and an upright rail beside the toilet as well (d)
+R own
+L MOB d530 A-STABLE § c § grab rail § {hr}
+
+@m49 110 1.4.9.1 (a) Diagram-24
+Q 2100 mm (min) unobstructed height.|
+S P11 n § 2100 § mm § >=
+C changing room and shower room for one person (Diagram 25), {nd}, examples; read from the drawing
+R own
+
+@m50 106 1.4.8 (a) Diagram-21
+Q *A shower enclosure should be easy to use|when fully open.
+S T475 q § easy to use and not impinge on the transfer or turning space when fully open
+C shower room with a toilet for wheelchair users, and shower room for one person (Diagram 25), {nd}; read from the drawing
+R own
+L MOB d510 A-REACH § c § transfer or turning space § {tr}
+
+@m51 113 1.4.10 (f)
+Q (f) A power-operated, height adjustable wash hand basin|standing users.
+S T265 q § A power-operated, height adjustable wash hand basin
+C Changing Places toilet, {nd}
+R own
+L MOB d510 A-SELFCARE § c § seated and standing users § {ty}
+
+@m52 113 1.4.10 (f)
+Q (i) The height-adjustment mechanism should include|obstruction underneath.
+S T265 q § a pressure sensitive safety override that will prevent the washbasin from lowering if there is any obstruction underneath
+C washbasin of a Changing Places toilet, {nd}
+R own
+L MOB d510 A-SELFCARE § c § any obstruction underneath § The legs of a person in a wheelchair are under the basin
+
+@m53 113 1.4.10 (f)
+Q (iii) The knee space under the basin should be free|close to the basin.
+S P28 q § The knee space under the basin should be free of obstructions
+C washbasin of a Changing Places toilet, {nd}
+R own
+L MOB d465 A-REACH § n § a wheelchair user
+
+@m54 113 1.4.10 (f)
+Q (iv) Vertical grab rails should be provided on both sides|Diagram 27(b).
+S P87 n § 1400 § mm § = § 1400 mm above floor level § upper fixing of the upright rails
+S T008 q § Vertical grab rails should be provided on both sides of the wash-hand basin
+C washbasin of a Changing Places toilet, {nd}; the rails are 600 mm long and stand 100 mm from the basin (Diagram 27(b))
+R own
+L MOB d510 A-STABLE § c § grab rails § {hr}
+
+@m55 114 1.4.10 (g)
+Q (vi) A vertical grab rail should be provided 150 mm|27(c).
+S T008 q § A vertical grab rail should be provided 150 mm from the front edge of the changing bench
+C changing bench of a Changing Places toilet, {nd}; its middle stands 1100 mm above the floor (Diagram 27(c))
+R own
+L MOB d420 A-STABLE § c § grab rail § {hr}
+
+@m56 114 1.4.10 (h)
+Q Hand dryers that require the user to insert|should not be provided.
+S T429 q § Hand dryers that require the user to insert their hands into the top of the dryer should not be provided
+C Changing Places toilet, {nd}
+R own
+L MOB d510 A-REACH § c § insert their hands into the top of the dryer § {re}
+L LMB d445 A-PRECISION § c § insert their hands into the top of the dryer § {gr}
+
+@m57 115 1.4.10 (q)
+Q (q) An emergency assistance alarm system with two pull cords|overhead hoist;
+S T417 q § An emergency assistance alarm system with two pull cords should be provided
+C Changing Places toilet, {nd}; the cords are out of the way of the hoist
+R own
+L MOB d530 A-SELFCARE § c § pull cords § {help}
+
+@m58 118 1.4.10 (e) Diagram-27(a)
+Q Outline of circulation space around WC 2350 mm.|
+S P48 n § 2350 § mm § = § 2350 mm § free floor at the toilet, depth from the wall behind it
+C Changing Places toilet, {nd}; read from the drawing
+R own
+L MOB d465 A-SELFCARE § c § circulation space § A wheelchair and an assistant move there
+
+@m59 119 1.4.10 Diagram-27(b)
+Q Mirror above basin 900 mm (max), 1800 mm (min). Long mirror 600 mm, 1800 mm (min).|
+S P102 n § 900 § mm § <= § Mirror above basin 900 mm (max) § lower edge of the mirror over the basin
+S P102 n § 600 § mm § = § Long mirror 600 mm § lower edge of the long mirror
+C Changing Places toilet, {nd}; read from the drawing; both reach up to 1800 mm or more
+R own
+L MOB d465 A-REACH § c § Long mirror § {seat}
+
+@m60 123 1.5.3 (a)-(b)
+Q (a) The route to the wheelchair spaces should be clearly signed;|with Section 1.1;
+S T048 q § The route to the wheelchair spaces should be accessible by wheelchair users
+C places with fixed seats, {nd}; the route is clearly signed
+R own
+L MOB d465 A-REACH § n § wheelchair users
+
+@m61 124 1.5.3 (j)
+Q (j) Stepped access routes to raked seating areas|access to the seating;
+S T134 q § should have handrails where there is an adjacent wall
+C steps to seats on a raked floor, {nd}; only on the wall side, so that the way to the seats stays free
+R own
+L MOB d450 A-STABLE § c § handrail § {hr}
+
+@m62 127 1.5.5 (a)
+Q (a) All users should have access to all parts|(refer to 1.3);
+S T048 q § All users should have access to all parts of the facility. If there is a change in level, the different levels should be accessible
+C bars, restaurants and canteens, {nd}
+R own
+L MOB d465 A-REACH § c § change in level § {ty}
+
+@m63 128 1.5.6 (c)
+Q (c) Handles on hinged and sliding doors|(refer to 1.6.4);
+S P8 q § contrast visually with the surface of the door
+C door handles in an accessible bedroom, {nd}
+R own
+L BLIND b210 A-NOSIGHT § c § contrast visually § {lv}
+
+@m64 129 1.5.6 (h)
+Q (h) Accessible bedrooms should be located on accessible routes|within the building;
+S T455 q § located on accessible routes that lead to all other relevant facilities within the building
+C accessible bedroom, {nd}
+R own
+L MOB d465 A-REACH § c § accessible routes § {ty}
+
+@m65 135 1.6.3 (e)
+Q (e) The International Symbol for Access should be provided,|other facilities;
+S T019 q § The International Symbol for Access should be provided, where necessary, on signs to features and facilities that are accessible
+C signs in {nd}
+R own
+L MOB d465 A-REACH § c § International Symbol for Access § The sign shows a person in a wheelchair and points to what they can use
+
+@m66 135 1.6.3 (f)
+Q (f) Standard symbols in accordance with BS 8501:2002|enhancement system;
+S T019 q § should be used to indicate the presence of an induction loop or an infra-red hearing enhancement system
+C signs in {nd}
+R c § ca § self § BS 8501:2002 § su § nd
+L DEAF b230 A-AT § c § induction loop § {loop}
+
+@m67 140 2.1.2 (a)
+Q (a) Where it is not practicable to provide both approach routes,|where necessary);
+S T048 q § at least one approach route to an accessible entrance of an existing building
+C {ex}: the way from the street or from the parking
+R own
+L MOB d465 A-REACH § c § accessible entrance § {ty}
+
+@m68 140 2.1.2 (b)
+Q (b) Where it is not practicable to provide circulation routes,|people with disabilities;
+S T048 q § similar facilities should be provided within the building or its environs which are accessible to people with disabilities
+C {ex}: ways between entrances and buildings on the site
+R own
+L MOB d465 A-REACH § c § accessible to people with disabilities § {ty}
+
+@m69 141 2.1.3.3 (b)-(c)
+Q (b) It may not be practicable to provide passing places in 1.1.3.3|gently sloped access route;
+S P65 q § It may not be practicable to provide passing places
+C gently sloped route already there at {ex}; on a level route passing places may be left out alike (2.1.3.2 (b))
+R own
+L MOB d465 A-REACH § c § passing places § {ty}
+
+@m70 142 2.1.3.4 (g)
+Q (g) It may not be practicable to provide a stepped access route|(h)).
+S T198 q § It may not be practicable to provide a stepped access route in addition to a ramp
+C ramp rising more than 300 mm at {ex}, outside; inside a ramp alone is then enough (2.3.4.4 (g)). The full rule says that some disabled people find steps easier
+R own
+L MOB d450 A-STABLE § c § stepped access route § {walk}
+
+@m71 147 2.3.3.3 (b)
+Q (b) Where it is not practicable to provide a passing place|where practicable;
+S P65 q § they should be provided where practicable
+C passing places in the corridors of {ex}
+R own
+L MOB d465 A-REACH § c § passing place § {ty}
+
+@m72 147 2.3.3.3 (d)
+Q (d) An alternative to providing a slope or ramp|BS 6440:1999.
+S T481 q § An alternative to providing a slope or ramp between a change in height is to provide a platform lift
+C corridor in an existing building other than a home, Ireland
+R own
+L MOB d465 A-REACH § c § platform lift § {ty}
+
+@m73 152 2.4.3 (d) Diagram-33
+Q 2100 mm (min) unobstructed height.|
+S P11 n § 2100 § mm § >=
+C toilet cubicle for disabled people who walk, {ex}; read from the drawing
+R own
+
+@m74 153 2.5.5 (a)
+Q (a) Where it is not practicable to provide access to users|accessible area;
+S T048 q § a refreshment facility should be available in the accessible area
+C bars, restaurants and canteens of {ex}
+R own
+L MOB d465 A-REACH § c § accessible area § {ty}
+
+@m75 158 3.1.2.1 (d)
+Q (d) The minimum headroom provided on an approach route|enclosed.
+S T547 q § The underside of stairs, ramps or similar features that restrict headroom below this level should be enclosed
+C route to {hm}; the level is 2100 mm
+R own
+L BLIND b210 A-NOSIGHT § c § headroom § {fall}
+
+@m76 159 3.1.2.5
+Q Note: The ground floor level of a duplex|stepped approach.
+S T048 q § The ground floor level of a duplex building should not use a stepped approach
+C duplex buildings, Ireland
+R own
+L MOB d465 A-REACH § c § stepped approach § {ty}
+
+@m77 162 3.2.2 (d)
+Q (d) In exceptional circumstances, where it is not practicable|one habitable room.
+S T022 q § where it is not practicable to provide a level entry to a dwelling, one or more steps may be used
+C entrance of {hm}, for want of room before the door or where the entrance storey has no habitable room
+R own
+L MOB d465 A-REACH § c § level entry § {ty}
+
+@m78 163 3.3.2.1 Table-5
+Q 775 mm 1,050 mm (900 mm if approached head on)|
+S P4 n § 1050 § mm § >= § 1,050 mm § with a door of 775 mm that is not met head on
+C corridor to the habitable rooms on the entrance storey of {hm}, or, where that has no habitable room, on the storey of the main living room
+R own
+L MOB d465 A-REACH § c § approached head on § {ty}
+
+@m79 166 3.3.2.2 (g)
+Q (g) There should be a suitable continuous handrail,|three or more risers.
+S T134 q § on each side of the flights and intermediate landings, if the flight comprises of three or more risers
+C stairs of {hm} that lead to the main living room, where the entrance storey has no habitable room
+R own
+L MOB d450 A-STABLE § c § handrail § {hr}
+
+@m80 168 3.4.2 Diagram-36
+Q OPTION (B) 1400 mm (min) by 1550 mm (min).|wall 400 mm (min).
+S P81 n § 400 § mm § >= § Centre of WC to the wall 400 mm (min) § to the side wall
+C toilet for visitors in {hm}, option B of two examples; read from the drawing
+R own
+L MOB d465 A-SELFCARE § c § Clear area totally within cubicle § A wheelchair stands there with the door closed
+
+@m81 169 3.4.3 Diagram-37
+Q 200 mm (min).|
+S P81 n § 200 § mm § >= § 200 mm (min) § to the washbasin in front of the pan
+C toilet of a small new home, Ireland, whose storey with the toilet is under 45 m2, an example; read from the drawing
+R own
+
+@m69c 141 2.1.3.3 (c)
+Q (c) It may not be practicable to provide landings|gently sloped access route;
+S P67 q § It may not be practicable to provide landings at each rise of 500 mm
+C gently sloped route already there at {ex}
+R own
+L MOB d465 A-EFFORT § c § landings § {rest}
