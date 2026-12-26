@@ -10976,3 +10976,24 @@ OD-176, later documents: tier 2 STANDS UNDER DELEGATION; the owner has not confi
 Not decided. OD-105: option (a) needs the owner's typed line naming TRIPLE-53, -57 and -61. OD-109: withdrawing the
 walkability gate would reverse his "Yes, register it", so it stays as it was. OD-140(c) needed no decision: the owner
 answered it on 2026-12-14 (third).
+
+## Owner answer 2026-12-26: OD-197 — merge; stored wording is for provenance and retrievability
+
+Given in session https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN, after OD-197 was put to him. Quoted whole:
+
+> "Yes, just merge. Remember we aren't \"copying without permission\" so much as storing for provenance and retrievability, and its public face will simply be serving as a cited reference"
+
+OD-197 STATUS: ANSWERED BY THE OWNER: yes. Pull requests #356, #358, #359 and #360 were merged on it as 40db0737.
+
+What it settles. The project stores the wording of the sources it reads so that each reading can be traced and checked;
+what the public sees of a source is a cited reference. A publisher's copying notice is no reason to withhold that
+wording or to hold a merge. This agrees with his statement of 2026-11-06 (fourth). His 2026-11-06 (fifth) statement,
+that large files are logged by address and not committed, is untouched.
+[ASSUMPTION: the extracted text of REF-01254 therefore stays in the repository, so the part of OD-194 that removed it is
+overtaken; the recorder's reading of "just merge", unratified.]
+
+CONDITION: any session asking whether a source's stored wording, or an extracted text a check reads, may be committed
+or merged.
+ACTION: (1) Store and merge it. (2) Show the source to the public as a cited reference. (3) Do not commit large files
+(2026-11-06, fifth). (4) Treat the [ASSUMPTION] above as unratified.
+DATE: 2026-12-26 — owner statement, quoted above.
