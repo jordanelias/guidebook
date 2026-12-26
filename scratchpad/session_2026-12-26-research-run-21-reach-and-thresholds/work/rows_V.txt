@@ -1,0 +1,76 @@
+@force 0 3.1.2.3 Handrim and joint kinetics (slope)
+Q However, evolution with grade was consistent|also increased with the grade.
+S P3 q § an increase of both mean and peak total force, as well as of its tangential and radial components
+C slopes climbed in a manual wheelchair pushed by the hand rims, mostly 2 to 5 degrees and up to 15, on ramps, treadmills and ergometers; a review of 25 studies of slopes, some with people who are not disabled
+R f un - - instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § c § total force § The review is on people who push a wheelchair by hand
+
+@emg 0 3.1.2.4 Muscle activity (slope)
+Q However, it was observed that muscle activity of all|increase with the grade.
+S P3 q § muscle activity of all of the studied muscles was found to consistently increase with the grade
+C slopes climbed in a manual wheelchair pushed by the hand rims, mostly 2 to 5 degrees and up to 15; a review; the ten studies of slopes that measured muscles, some with people who are not disabled
+R f un - - instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § c § muscle activity § The review is on people who push a wheelchair by hand
+
+@speed 0 3.1.2.1 Spatio-temporal parameters (slope)
+Q MWC speed was found to decrease|increasing slope.
+S P3 q § MWC speed was found to decrease with increasing slope
+C slopes climbed in a manual wheelchair on a real ramp at a speed the person chose; a review
+R f un - - instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § n § MWC
+
+@xf 0 3.2.2.3 Joint and handrim kinetics (cross-slope)
+Q Peak and mean total forces were shown to increase|the grade of the cross-slope
+S P34 q § Peak and mean total forces were shown to increase with increasing grade of the cross-slope
+C cross slopes of 1.4 to 6 degrees rolled along in a manual wheelchair; a review of four studies with 7 to 25 wheelchair users
+R f un - - instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § c § total forces § The review is on people who push a wheelchair by hand
+
+@xs 0 3.2.2.1 Spatio-temporal parameters (cross-slope)
+Q The only study reporting data across different grades|with increasing slope
+S P34 q § a decrease of the speed, an increase of the cycle frequency
+C cross slopes of 0, 3 and 6 degrees on a treadmill, 25 wheelchair users
+R f un - Richter_et_al._2007 instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § c § decrease of the speed § The review is on people who push a wheelchair by hand
+
+@curb 0 3.3.2.3 Muscle activity (curb)
+Q Finally, regarding muscle activity, all four muscles|with curb height.
+S P49 q § all four muscles were found to increase their activity with curb height
+C kerbs of 4, 8 and 12 cm climbed with momentum in a manual wheelchair, 15 people with spinal cord injury; only going up was studied
+R f un - Lalumiere_et_al._2013 instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § c § curb height § The review is on people who push a wheelchair by hand
+
+@curb2 0 3.3.2.2 Joint and handrim kinetics (curb)
+Q Furthermore, peak and mean net shoulder moments|internal rotation moments.
+S P49 q § peak and mean net shoulder moments were increased for all three moment components
+C kerbs of 4 to 12 cm climbed with momentum in a manual wheelchair; a review of two studies with 5 and 15 people with spinal cord injury; only going up was studied
+R f un - - instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § c § shoulder moments § The review is on people who push a wheelchair by hand
+
+@best 0 3.4.2.3 Joint and handrim kinetics (ground type)
+Q The reported results on handrim kinetics showed that propulsion|as well as output work and power
+S T137 q § propulsion on smooth concrete, tile, and linoleum resulted in the lowest values in peak and mean handrim forces
+C floors rolled over in a manual wheelchair; a review of twelve studies with 8 to 128 wheelchair users
+R f un - - instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § c § handrim forces § The review is on people who push a wheelchair by hand
+
+@worst 0 3.4.2.3 Joint and handrim kinetics (ground type)
+Q High-pile carpet, aggregate concrete, polyfoam mat,|the highest of these values
+S T137 q § High-pile carpet, aggregate concrete, polyfoam mat, pavers, and grass were the most constraining ground types
+C floors and grounds rolled over in a manual wheelchair; a review of twelve studies with 8 to 128 wheelchair users; grass was the hardest
+R f un - - instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § c § handrim forces § The review is on people who push a wheelchair by hand
+
+@pile 0 3.4.2.1 Spatio-temporal parameters (ground type)
+Q High-pile carpets seemed to induce a decrease in speed|low-pile carpets
+S P99 q § High-pile carpets seemed to induce a decrease in speed compared to low-pile carpets
+C carpets rolled over in a manual wheelchair at a speed the person chose; a review; the height of the pile is not given
+R f un - - instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § c § decrease in speed § The review is on people who push a wheelchair by hand
+
+@pad 0 3.4.2.4 Muscle activity (ground type)
+Q Muscle work was also found to double|to padded carpet
+S T137 q § Muscle work was also found to double for the anterior deltoid from tile to padded carpet
+C tiles and padded carpet rolled over in a manual wheelchair, 13 people with spinal cord injury; the front muscle of the shoulder only
+R f un - Martin-Lemoyne_et_al._2020 instrumented_physical_measurement manual_self_propelled
+L MOB d465 A-EFFORT § c § Muscle work § The review is on people who push a wheelchair by hand

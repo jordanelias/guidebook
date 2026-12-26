@@ -1,0 +1,2826 @@
+{
+"std": {
+"extraction_id": 7369,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25085,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25086,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25087,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "100",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"std2": {
+"extraction_id": 7370,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25088,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25089,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25090,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "some athletic participants comfortable with traversing the kerbs of standard height",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"std3": {
+"extraction_id": 7371,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25091,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25092,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25093,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "they were not able to ascend standard kerbs with their wheelchairs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+866
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"tip": {
+"extraction_id": 7372,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25094,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25095,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25096,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the greatest problem faced while using a wheelchair is the height of the kerb due to the potential tipping hazard or inability to crest the kerb",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+867
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"elec": {
+"extraction_id": 7373,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25097,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25098,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25099,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "identified a greater hazard in ascending the kerbs to the footway",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+868
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"cast": {
+"extraction_id": 7374,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25100,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25101,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25102,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "couldn’t roll over the kerb",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+869
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"able": {
+"extraction_id": 7375,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25103,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25104,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25105,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "happy with this manoeuvre and height of the kerb",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"able2": {
+"extraction_id": 7376,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25106,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25107,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25108,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "likely to be hazardous for many wheelchair users that were perhaps less experienced, less confident, or less physically able in their manoeuvring",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+870
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"drop": {
+"extraction_id": 7377,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25109,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25110,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25111,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a key problem for wheelchair users as it relates to the kerbing arrangements is the drop height more than the shape",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+871
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"geo": {
+"extraction_id": 7378,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25112,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25113,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25114,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "on-street parking that they considered to be untraversable",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+872
+],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"cane": {
+"extraction_id": 7379,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25115,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25116,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25117,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "able to identify the kerb with the use of their cane and noted they would be comfortable to traverse this kerb",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"pic": {
+"extraction_id": 7380,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25118,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25119,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25120,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the kerb height separating the road and the cycleway was acceptable, in general",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"cham": {
+"extraction_id": 7381,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25121,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25122,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25123,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the guide dog and participant did not find these kerbs sufficient to assist in the differentiation between the routes",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+873
+],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"cm1": {
+"extraction_id": 7382,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25124,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25125,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25126,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "1",
+"figure_role": "finding",
+"comparator": "approx",
+"relation_ids": [
+874
+],
+"siblings_for_this_subject": 13,
+"dry_run": false
+},
+"low": {
+"extraction_id": 7383,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25127,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25128,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25129,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the height of the kerb was deemed to be of low importance, the requirement was only that the kerb was detectable",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 14,
+"dry_run": false
+},
+"cruc": {
+"extraction_id": 7384,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25130,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25131,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25132,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Creating conspicuous edges is deemed essential",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 15,
+"dry_run": false
+},
+"cruc2": {
+"extraction_id": 7385,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25133,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25134,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25135,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the height of the kerb plays a crucial role in helping them navigate and differentiate spaces",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 16,
+"dry_run": false
+},
+"cons": {
+"extraction_id": 7386,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25136,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25137,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25138,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a consistent and distinctive layout without excessive height kerbs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 17,
+"dry_run": false
+},
+"cons.BLIND": {
+"link_id": 25139,
+"extraction_id": 7386,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"cons.b210": {
+"link_id": 25140,
+"extraction_id": 7386,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"cons.A-NOSIGHT": {
+"link_id": 25141,
+"extraction_id": 7386,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"steep": {
+"extraction_id": 7387,
+"ref_id": "REF-01237",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25142,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25143,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25144,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the potential for tipping or falling over if the drop is too steep",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+875
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"roll": {
+"extraction_id": 7388,
+"ref_id": "REF-01237",
+"parameter_id": 66,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25145,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25146,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25147,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a possibility of the wheelchair rolling forward into the road traffic as there was a gradient leading to the kerb edge",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+876
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"xfall": {
+"extraction_id": 7389,
+"ref_id": "REF-01237",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25148,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25149,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 25150,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "sometimes possible to orientate themselves directionally by using a crossfall towards the carriageway",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"btn": {
+"extraction_id": 7390,
+"ref_id": "REF-01237",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25151,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25152,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 25153,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "too high for them to use comfortably at wheelchair height",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+877
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"btn2": {
+"extraction_id": 7391,
+"ref_id": "REF-01237",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25154,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25155,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 25156,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the buttons tend to be at a sensible height",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"tac4": {
+"extraction_id": 7392,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 25157,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25158,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25159,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "encouraged confident progress through areas with tactile indicators",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"std4": {
+"extraction_id": 7393,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 25160,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25161,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 25162,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "strategically located and adhere to standardised layouts",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"std4.MOB": {
+"link_id": 25163,
+"extraction_id": 7393,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"std4.d465": {
+"link_id": 25164,
+"extraction_id": 7393,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"std4.A-REACH": {
+"link_id": 25165,
+"extraction_id": 7393,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"time": {
+"extraction_id": 7394,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-342",
+"lens": [
+{
+"link_id": 25166,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25167,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25168,
+"lens": "needs_code",
+"code": "A-TIME"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "insufficient time allowed for them to traverse controlled crossings comfortably",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+878
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"con2": {
+"extraction_id": 7395,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 25169,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25170,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25171,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "not significant in the case of very low vision individuals who relied on cane",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"con2.BLIND": {
+"link_id": 25172,
+"extraction_id": 7395,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"con2.b210": {
+"link_id": 25173,
+"extraction_id": 7395,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"con2.A-NOSIGHT": {
+"link_id": 25174,
+"extraction_id": 7395,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"sep3": {
+"extraction_id": 7396,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 25175,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25176,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25177,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "using kerbs to define the boundaries between footways, cycleways and the carriageway",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"hand": {
+"extraction_id": 7397,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 25178,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25179,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 25180,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "while negotiating steps or going down a staircase a handrail is required",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"simp": {
+"extraction_id": 7398,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25181,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25182,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25183,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "The clear use of consistent kerb types and heights to highlight boundaries",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 18,
+"dry_run": false
+},
+"flat": {
+"extraction_id": 7411,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25220,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25221,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25222,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "they could not detect the boundary between the footway and the cycleway, which resulted in them moving into the cycleway by accident",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+879
+],
+"siblings_for_this_subject": 19,
+"dry_run": false
+},
+"shal": {
+"extraction_id": 7412,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25223,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25224,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25225,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "a very shallow kerb that then sloped down to a shallow angle might not be as easily identifiable as some as a steeper or higher one",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+880
+],
+"siblings_for_this_subject": 20,
+"dry_run": false
+},
+"chmf": {
+"extraction_id": 7413,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25226,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25227,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25228,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the chamfered arrangement can allow mobility impaired users to enter down onto the cycleway",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 21,
+"dry_run": false
+},
+"chmf2": {
+"extraction_id": 7414,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25229,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25230,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25231,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "it can result in difficulties getting up and out",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+881
+],
+"siblings_for_this_subject": 22,
+"dry_run": false
+},
+"none": {
+"extraction_id": 7415,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25232,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25233,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25234,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "individuals had inadvertently walked directly into roads and the cycle paths",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+882
+],
+"siblings_for_this_subject": 23,
+"dry_run": false
+},
+"flat2": {
+"extraction_id": 7416,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25235,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25236,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25237,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "these can pose a challenge for individuals with low visual capabilities, where individuals might inadvertently enter spaces with conflicting traffic",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+883
+],
+"siblings_for_this_subject": 24,
+"dry_run": false
+},
+"inco": {
+"extraction_id": 7417,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25238,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25239,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25240,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "increasing the risk of tripping or falling due to inconsistent kerb heights",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+884
+],
+"siblings_for_this_subject": 25,
+"dry_run": false
+},
+"chan": {
+"extraction_id": 7418,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25241,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25242,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25243,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "can form barriers to mobility which can trap users within a channel, such as a cycleway or carriageway, or prevent them from entering an area",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+885
+],
+"siblings_for_this_subject": 26,
+"dry_run": false
+},
+"jam": {
+"extraction_id": 7419,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25244,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25245,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25246,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the front caster wheels of wheelchairs are small in diameter and may jam into the kerb corner",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+886
+],
+"siblings_for_this_subject": 27,
+"dry_run": false
+},
+"xfall2": {
+"extraction_id": 7420,
+"ref_id": "REF-01237",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25247,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25248,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25249,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "hazards that could cause the wheelchair to turn over or tumble",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+887
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"xfall3": {
+"extraction_id": 7421,
+"ref_id": "REF-01237",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25250,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25251,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25252,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "kerbs they perceived as high with steep crossfalls to the carriageway crossing were the key challenges",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+888
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"slp": {
+"extraction_id": 7422,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-204",
+"lens": [
+{
+"link_id": 25253,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25254,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25255,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "stop on the slope close to the carriageway leading them to attempt braking with one hand and pressing the button with the other",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+889
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"tac1": {
+"extraction_id": 7423,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 25256,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25257,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25258,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the tactile paving was not providing any detectable difference to the participant using the cane at that location",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+890
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"tac2": {
+"extraction_id": 7424,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 25259,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25260,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25261,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "it may terminate at some distance before the location of the beacon post",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+891
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"tac3": {
+"extraction_id": 7425,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 25262,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25263,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25264,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "tactile paving could occur in locations on the road or on footways without crossings, a potential source of confusion and apprehension",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+892
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"tac5": {
+"extraction_id": 7426,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-540",
+"lens": [
+{
+"link_id": 25265,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25266,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25267,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the tactile indicators were removed due to utility work and omitted or incorrectly fixed back",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+893
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"rais": {
+"extraction_id": 7427,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-532",
+"lens": [
+{
+"link_id": 25268,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25269,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25270,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "entirely at the same grade and level as the cycleway and does not provide them any directional information or feedback",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+894
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"rais2": {
+"extraction_id": 7428,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-532",
+"lens": [
+{
+"link_id": 25271,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25272,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25273,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the raised table format of crossing was not the preferred type of arrangement for many types of impaired user",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+895
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"aud1": {
+"extraction_id": 7429,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 25274,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25275,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25276,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Not all have the audible signal to alert people to cross",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+896
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"aud1.DEAF": {
+"link_id": 25277,
+"extraction_id": 7429,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"aud1.b230": {
+"link_id": 25278,
+"extraction_id": 7429,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"aud1.A-NOSOUND": {
+"link_id": 25279,
+"extraction_id": 7429,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"aud2": {
+"extraction_id": 7430,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 25280,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25281,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25282,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "do not have rotating haptic cones and tactile cones on the push button unit",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+897
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"aud3": {
+"extraction_id": 7431,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 25283,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25284,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25285,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "potential to be misidentified and may be of uncertain location",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+898
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"time2": {
+"extraction_id": 7432,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-342",
+"lens": [
+{
+"link_id": 25286,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25287,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25288,
+"lens": "needs_code",
+"code": "A-TIME"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the auditory signals stops before they have reached the far side and they are unable to orientate themselves",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+899
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"surf.1": {
+"extraction_id": 7433,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 25289,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25290,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25291,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "potholes on the roads and footways which can trap the wheelchairs, sticks, canes, and feet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+900
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"surf.1.BLIND": {
+"link_id": 25292,
+"extraction_id": 7433,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"surf.1.b210": {
+"link_id": 25293,
+"extraction_id": 7433,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"surf.1.A-NOSIGHT": {
+"link_id": 25294,
+"extraction_id": 7433,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"surf.2": {
+"extraction_id": 7434,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 25295,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25296,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25297,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Uneven slabs were noted to be enough to knock down users",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+901
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"surf.2.BLIND": {
+"link_id": 25298,
+"extraction_id": 7434,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"surf.2.b210": {
+"link_id": 25299,
+"extraction_id": 7434,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"surf.2.A-NOSIGHT": {
+"link_id": 25300,
+"extraction_id": 7434,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"vib": {
+"extraction_id": 7435,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 25301,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25302,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25303,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "generated vibrations and oscillation that caused severe back pain",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+902
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"vib.b280": {
+"link_id": 25304,
+"extraction_id": 7435,
+"lens": "icf_code",
+"code": "b280",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"cob": {
+"extraction_id": 7436,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 25305,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25306,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25307,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "caused painful vibration of the wheelchair and was difficult to traverse",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+903
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"cob.b280": {
+"link_id": 25308,
+"extraction_id": 7436,
+"lens": "icf_code",
+"code": "b280",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"drain": {
+"extraction_id": 7437,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-138",
+"lens": [
+{
+"link_id": 25309,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25310,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25311,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "metal, slotted drains were perceived as a hazard and were occasionally sited at crossings",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+904
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"clut": {
+"extraction_id": 7438,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 25312,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25313,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 25314,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "obstructions which include planters, bollards, bike racks and shops",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+905
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"con1": {
+"extraction_id": 7439,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 25315,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25316,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25317,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "cannot be easily seen due to poor contrast between the kerb and cycleway surfacing",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+906
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"sep": {
+"extraction_id": 7440,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 25318,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25319,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25320,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "minimal or undetectable kerbs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+907
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"sep2": {
+"extraction_id": 7441,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "using surface colours to differentiate the cycle paths and the roads were perceived as helpful, nevertheless, risk levels remained too high",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+908
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"park": {
+"extraction_id": 7442,
+"ref_id": "REF-01237",
+"parameter_id": 96,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25321,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25322,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25323,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "too narrow for safe use as a wheelchair was forced to approach from the roadside",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+909
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"park2": {
+"extraction_id": 7443,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 25324,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25325,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25326,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "new cycle paths obstructing people on wheelchairs from safely accessing their parked cars",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+910
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"step": {
+"extraction_id": 7444,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 25327,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25328,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 25329,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "steps were generally difficult to negotiate, particularly downwards and on curves",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+911
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+}
+}

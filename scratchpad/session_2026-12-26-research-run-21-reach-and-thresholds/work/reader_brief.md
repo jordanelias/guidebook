@@ -1,0 +1,12 @@
+# Files for the second readers of run 21
+
+Work in /home/user/guidebook. All sources are in English: `english` is null and no fault. Folder of this run's saved files: F = retrieval-log/session_2026-12-26-research-run-21-reach-and-thresholds/ . Folder of packets: D = scratchpad/session_2026-12-26-research-run-21-reach-and-thresholds/work/ .
+
+- Packets D/read_K1.json and D/read_K2.json: REF-01237, "Inclusive Kerbs Study Phase 3" (Scotland, 89 pages). Text: F/924c178b7449b10f-full-text.txt , each page headed "[PDF page N of 89]". Pictures of pages 19 to 72: /tmp/claude-0/s/333476946040/scratchpad/pages/pNNN.png , NNN counted from ONE as in the text. READ PAGES 18 TO 71 whole, and 83 to 87 (full quotes), so that you can say what is missing.
+- Packet D/read_V.json: REF-01239 (a systematic review on pushing a manual wheelchair; F/53c34bd4144e29ed-full-text.txt) and REF-01238 (a paper on powered wheelchairs at door thresholds; F/40542c38b95ae13e-full-text.txt). Read both whole.
+
+Answer: the packet's name with `_out` before `.json`, in the same folder.
+
+Conventions of the project, no faults: the report's participants are numbered; table 3-1 (PDF p. 25) says who they are, and a setting may name what that table says. A finding told by disabled people has `root_type` participatory_finding and the report's own number as `root_ref_id`; a statement the authors make as their own demand or conclusion is a claim with committee_assertion. The review's findings are other people's measurements summed up: `root_type` untraced, `measurement_paradigm` as the studies measured, `echo_of` only where one study alone is meant. A relation "insufficient" beside a harm row names what fails (`to_label`), with `to_kind` and `stated` "unnamed" where that is not a named standard. The group links MOB, d465, A-REACH are the usual ones for wheelchair users; A-EFFORT where the point is strain. A setting is a list of conditions; it says "no slope/height is given" where that is so.
+Put on file as gaps, not missing: loudness of streets for hearing aids, temporary crossings at road works, silent cyclists and electric vehicles, low sun on signals, the shape of a kerb, floating bus stops, that no height is recommended. Left out on purpose: training of people, apps and maps, behaviour of cyclists and passers-by, guide dogs' behaviour, wheelchair design, method and limits of the study.
+Report only faults that would mislead a reader of the guidebook. Do not search the web and type no e-mail address.

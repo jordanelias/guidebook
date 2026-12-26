@@ -1,0 +1,442 @@
+{
+"force": {
+"extraction_id": 7399,
+"ref_id": "REF-01239",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25184,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25185,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25186,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "an increase of both mean and peak total force, as well as of its tangential and radial components",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"emg": {
+"extraction_id": 7400,
+"ref_id": "REF-01239",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25187,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25188,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25189,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "muscle activity of all of the studied muscles was found to consistently increase with the grade",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"speed": {
+"extraction_id": 7401,
+"ref_id": "REF-01239",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25190,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25191,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25192,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "MWC speed was found to decrease with increasing slope",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"xf": {
+"extraction_id": 7402,
+"ref_id": "REF-01239",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25193,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25194,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25195,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Peak and mean total forces were shown to increase with increasing grade of the cross-slope",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"xs": {
+"extraction_id": 7403,
+"ref_id": "REF-01239",
+"parameter_id": 34,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25196,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25197,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25198,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "a decrease of the speed, an increase of the cycle frequency",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"curb": {
+"extraction_id": 7404,
+"ref_id": "REF-01239",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25199,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25200,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25201,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "all four muscles were found to increase their activity with curb height",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"curb2": {
+"extraction_id": 7405,
+"ref_id": "REF-01239",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25202,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25203,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25204,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "peak and mean net shoulder moments were increased for all three moment components",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"best": {
+"extraction_id": 7406,
+"ref_id": "REF-01239",
+"parameter_id": null,
+"provision_term_id": "TERM-137",
+"lens": [
+{
+"link_id": 25205,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25206,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25207,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "propulsion on smooth concrete, tile, and linoleum resulted in the lowest values in peak and mean handrim forces",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"worst": {
+"extraction_id": 7407,
+"ref_id": "REF-01239",
+"parameter_id": null,
+"provision_term_id": "TERM-137",
+"lens": [
+{
+"link_id": 25208,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25209,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25210,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "High-pile carpet, aggregate concrete, polyfoam mat, pavers, and grass were the most constraining ground types",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"pile": {
+"extraction_id": 7408,
+"ref_id": "REF-01239",
+"parameter_id": 99,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25211,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25212,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25213,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "High-pile carpets seemed to induce a decrease in speed compared to low-pile carpets",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"pad": {
+"extraction_id": 7409,
+"ref_id": "REF-01239",
+"parameter_id": null,
+"provision_term_id": "TERM-137",
+"lens": [
+{
+"link_id": 25214,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25215,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25216,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Muscle work was also found to double for the anterior deltoid from tile to padded carpet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+}
+}
