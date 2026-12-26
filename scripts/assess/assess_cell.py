@@ -682,10 +682,7 @@ def gather_extraction_links(conn, parameter_id, governing_refs, lens):
         if eid not in in_lens:
             # BEFORE every other branch: a figure the cell's lens does not reach played no part in it.
             role, why = "excluded", (
-                f"not stated in this cell's lens ({cell}): no live lens link of this figure carries "
-                f"every code the cell states (an identity code counts through its parent chain: a figure "
-                f"linked to a descendant reaches the parent's cell); a figure reaches a cell only through "
-                f"the lens codes written on it")
+                f"not stated in this cell's lens ({cell})")     # what that means: run-pipeline section 6, item 3
         elif frole in VALUE_SUPPLYING_ROLES and method in NOT_PUBLISHABLE_METHODS:
             # Checked BEFORE the governing branch: a skimmed row is left out even when its
             # source governs through another, fully read row (owner 2026-10-09).
@@ -704,9 +701,7 @@ def gather_extraction_links(conn, parameter_id, governing_refs, lens):
         elif frole in VALUE_SUPPLYING_ROLES:
             # Value-supplying, but its source did not survive the anchoring gates.
             role, why = "excluded", (
-                f"figure_role={frole!r} supplies a value, but {ref} is not in the "
-                f"governing set: it was disqualified on tier, verification or "
-                f"supersession before the value was reached")
+                f"figure_role={frole!r}, but {ref} is not in the governing set (tier, verification or supersession)")
             held = True     # a value this answer did not take up: held, and named beside it when it asks for more
         elif frole is None:
             role, why = "excluded", (
@@ -714,8 +709,7 @@ def gather_extraction_links(conn, parameter_id, governing_refs, lens):
                 "asserts a value, reports a finding, or states a condition")
         else:
             role, why = "excluded", (
-                f"figure_role={frole!r} reports something ABOUT the parameter without "
-                f"asserting a value for it")
+                f"figure_role={frole!r} asserts no value")
             if frole in DIRECTION_SUPPLYING_ROLES and not superseded:
                 if method in NOT_PUBLISHABLE_METHODS:
                     left_out = "skimmed"
@@ -2632,6 +2626,41 @@ def validate_lens(conn, lens):
                               f"Nothing was written.")
 
 
+#: The columns that say when, by whom and under which id a row was written, not what the answer is.
+_BOOKKEEPING = {"specification_id", "convergence_id", "created_at", "created_by_session", "updated_at",
+                "updated_by_session", "retired_at", "retired_by_session", "retirement_reason",
+                "superseded_by_specification_id"}
+
+#: Ends a retirement that came to nothing: the session retired the row and the same answer came back.
+REINSTATE_SQL = ("UPDATE specifications SET retired_at=NULL, retired_by_session=NULL, retirement_reason=NULL, "
+                 "updated_at=?, updated_by_session=? WHERE specification_id=?")
+
+
+def stored_answer(conn, specification_id):
+    """Everything stored of a determination except `_BOOKKEEPING`: its row, its weighing and its links, reasons
+    included. A column added later is compared without being named here."""
+    def rows(table, key, value):
+        cols = [r[1] for r in conn.execute(f"PRAGMA table_info({table})") if r[1] not in _BOOKKEEPING]
+        return sorted(conn.execute(f"SELECT {', '.join(cols)} FROM {table} WHERE {key} IS ?", (value,)).fetchall(), key=repr)
+    conv = conn.execute("SELECT convergence_id FROM specifications WHERE specification_id=?",
+                        (specification_id,)).fetchone()[0]
+    return ([rows(t, "specification_id", specification_id)
+             for t in ("specifications", "specification_source_links", "specification_extraction_links")]
+            + [rows(t, "convergence_id", conv) for t in ("convergence_assessment", "convergence_sources")])
+
+
+def retirement_saved(specification_id):
+    """Whether the committed database already records this row as retired. A saved retirement happened and stays,
+    with its reason; only one still in the batch's scratch copy can come to nothing."""
+    saved = sqlite3.connect(f"file:{os.environ.get('GUIDEBOOK_SAVED_DB_PATH') or dbcore.CANONICAL_DB}?mode=ro", uri=True)
+    try:
+        row = saved.execute("SELECT retired_at FROM specifications WHERE specification_id=?",
+                            (specification_id,)).fetchone()
+    finally:
+        saved.close()
+    return bool(row and row[0])
+
+
 def validate_cell_undetermined(conn, parameter_id, lens):
     """This cell must not already carry a determination.
 
@@ -2692,7 +2721,8 @@ def validate_cell_undetermined(conn, parameter_id, lens):
         f"      python3 scripts/db.py retire-specification --specification-id {spec_id} "
         f"--reason '<why this determination no longer stands>' --session <session>\n"
         f"  Then run this engine again. Retirement refuses without a reason, and the "
-        f"new determination links back to the retired one. Owner ruling 2026-09-16, "
+        f"new determination links back to the retired one (or, when this same session retired it, the "
+        f"retirement is not yet saved and nothing stored differs, the retired one stands again). Owner ruling 2026-09-16, "
         f"'retire in place, never hard-delete'.\n"
         f"  If you meant a DIFFERENT cell, the difference has to be in --parameter-id "
         f"or in --identity/--icf/--needs. --slug is not part of the cell's "
@@ -2868,6 +2898,9 @@ def main():
 
         validate_with_models(det, gap_id)  # pydantic gate BEFORE any insert
 
+        # Undone below when the cell's answer comes back as the row this session retired.
+        conn.execute("SAVEPOINT determination")
+        _mark = len(sql_lines)
         this_conv = None
         if det["convergence"]:
             conv_id += 1
@@ -2994,7 +3027,7 @@ def main():
         # emitted SQL. Older retired rows with no pointer stay as they are (history is not back-filled), and so
         # does a newest retired row that already has one; the unpointed ones are named on stderr, not silent.
         _retired = conn.execute(
-            f"SELECT specification_id, superseded_by_specification_id FROM specifications WHERE {CELL_WHERE} "
+            f"SELECT specification_id, superseded_by_specification_id, retired_by_session FROM specifications WHERE {CELL_WHERE} "
             "AND retired_at IS NOT NULL AND specification_id<>? ORDER BY retired_at DESC, specification_id DESC",
             _cell_vals(det["parameter_id"], det["lens"]) + (specification_id,)).fetchall()
         _bare = [r[0] for r in _retired if r[1] is None]
@@ -3030,6 +3063,26 @@ def main():
                          f"VALUES (?,?,?,?,?,?)", _xlink)
             sql_lines.append(f"INSERT INTO specification_extraction_links ({_xcols}) "
                              f"VALUES (" + ", ".join(q(v) for v in _xlink) + ");")
+
+        # THE SAME ANSWER IS NOT WRITTEN TWICE. A session retires a cell's answer to correct a figure the answer locks,
+        # and often the answer comes back the same. When this session retired the row, nothing has replaced it and
+        # nothing stored differs, the copy (one link row per figure of the parameter) is undone and the row stands
+        # again. A row retired by another session, or whose retirement is already saved, is history and stays retired.
+        kept = bool(_retired and _retired[0][1] is None and _retired[0][2] == SESSION
+                    and not retirement_saved(_retired[0][0])
+                    and stored_answer(conn, _retired[0][0]) == stored_answer(conn, specification_id))
+        if kept:
+            conn.execute("ROLLBACK TO determination")
+            del sql_lines[_mark:]
+            specification_id = _retired[0][0]
+            this_conv = conn.execute("SELECT convergence_id FROM specifications WHERE specification_id=?",
+                                     (specification_id,)).fetchone()[0]
+            _vals = (STAMP, SESSION, specification_id)
+            conn.execute(REINSTATE_SQL, _vals)
+            _it = iter(q(v) for v in _vals)
+            sql_lines.append(re.sub(r"\?", lambda _m: next(_it), REINSTATE_SQL) + ";")
+            print(f"KEPT: nothing stored differs from specification {specification_id}, which this session retired; it "
+                  f"stands again and no new row is written.")
 
         report.append({k: det[k] for k in
                        ("value_min", "value_max", "value_unit", "value_note",

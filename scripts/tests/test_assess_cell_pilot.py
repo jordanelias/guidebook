@@ -2323,6 +2323,8 @@ def main():
            and _by["REF-DEAF"]["exclusion_reason"].startswith(LENS_REASON)
            and "identity_code=MOB" in _by["REF-DEAF"]["exclusion_reason"],
            str(_by["REF-DEAF"]))
+    expect("REASON-01: a link's reason names the cell and no more: the rule behind it has one home, not a copy per link",
+           _by["REF-DEAF"]["exclusion_reason"] == LENS_REASON + "identity_code=MOB)", _by["REF-DEAF"]["exclusion_reason"])
     d = _cell19(_two, _mob("DEAF"))
     expect("T019-04: the DEAF cell gathers the DEAF figure only, and its value is that figure's",
            d["governing_refs"] == ["REF-DEAF"] and d["value_max"] is not None
@@ -2663,6 +2665,7 @@ def main():
         _tmp = tempfile.mkdtemp(prefix="t011-")
         _CELLQ = ("FROM specifications WHERE parameter_id=? AND identity_code=? AND icf_code IS NULL AND needs_code IS NULL")
         _SESS = "session_t011-fixture"
+        _EARLIER = "session_t011-earlier"      # retires what the engine, run by _SESS, must replace and not bring back
 
         def _sql_on(db_file, sql, *args):
             c = sqlite3.connect(db_file)
@@ -2695,7 +2698,7 @@ def main():
             live = _sql_on(f, f"SELECT specification_id {_CELLQ} AND retired_at IS NULL", *_cell)
             if live:
                 subprocess.run([sys.executable, os.path.join(REPO_ROOT, "scripts", "db.py"), "retire-specification",
-                                "--specification-id", str(live[0][0]), "--reason", "TASK-FIXTURE T011", "--session", _SESS],
+                                "--specification-id", str(live[0][0]), "--reason", "TASK-FIXTURE T011", "--session", _EARLIER],
                                capture_output=True, text=True, env=dict(os.environ, GUIDEBOOK_DB_PATH=f), check=True)
             order = [r[0] for r in _sql_on(f, f"SELECT specification_id {_CELLQ} AND retired_at IS NOT NULL "
                                               "ORDER BY retired_at DESC, specification_id DESC", *_cell)]
@@ -2761,7 +2764,7 @@ def main():
                _rb.returncode == 0 and open(_sa).read() == open(_sb).read())
         # --- the chain: retire the new row, determine again; the first link is untouched
         _rt = subprocess.run([sys.executable, os.path.join(REPO_ROOT, "scripts", "db.py"), "retire-specification",
-                              "--specification-id", str(_new), "--reason", "TASK-FIXTURE T011", "--session", _SESS],
+                              "--specification-id", str(_new), "--reason", "TASK-FIXTURE T011", "--session", _EARLIER],
                              capture_output=True, text=True, env=dict(os.environ, GUIDEBOOK_DB_PATH=_a))
         _r2, _s2 = _engine(_a, "a2", "2026-01-01 00:01")
         _last = _full(_a)
@@ -2769,6 +2772,68 @@ def main():
         expect("T011-06: determining again after a second retirement links the second row and leaves the first link alone",
                _rt.returncode == 0 and _r2.returncode == 0 and _ptr(_last, _new) == _new2 and _ptr(_last, _newest) == _new,
                f"{_rt.stderr[-150:]} {_r2.stderr[-150:]}")
+        # --- the answer the running session retired comes back the same: the row stands again, no copy is written
+        def _again(db_file, tag, stamp, between=None):
+            """The live row retired by _SESS, `between` run on the copy, the cell determined again by _SESS."""
+            live = _sql_on(db_file, f"SELECT specification_id {_CELLQ} AND retired_at IS NULL", *_cell)[0][0]
+            subprocess.run([sys.executable, os.path.join(REPO_ROOT, "scripts", "db.py"), "retire-specification",
+                            "--specification-id", str(live), "--reason", "TASK-FIXTURE", "--session", _SESS],
+                           capture_output=True, text=True, env=dict(os.environ, GUIDEBOOK_DB_PATH=db_file), check=True)
+            if between:
+                _sql_on(db_file, *between)
+            retired = os.path.join(_tmp, tag + "-retired.db")
+            shutil.copy(db_file, retired)
+            return (live, retired) + _engine(db_file, tag, stamp)
+
+        _TABLES = ("specifications", "specification_extraction_links", "specification_source_links",
+                   "convergence_assessment", "convergence_sources")
+        _dump = lambda f: {t: sorted(_sql_on(f, f"SELECT * FROM {t}"), key=repr) for t in _TABLES}  # noqa: E731
+        _was = _dump(_a)
+        _live, _retd, _rk, _sk = _again(_a, "keep", "2026-01-01 00:02")
+        _now = _dump(_a)
+        _stamps = lambda f: {k: {c: v for c, v in r.items() if not c.startswith("updated_")}  # noqa: E731
+                             for k, r in _full(f).items()}
+        expect("KEEP-01: an answer this session retired and got back the same stands again: no row is added to any table, "
+               "and the row differs only in its update stamp",
+               _rk.returncode == 0 and "KEPT:" in _rk.stdout and _stamps(_a) == {
+                   k: {c: v for c, v in r.items() if not c.startswith("updated_")} for k, r in _last.items()}
+               and all(_was[t] == _now[t] for t in _TABLES[1:]), f"{_rk.stdout[-300:]} {_rk.stderr[-200:]}")
+        _cc = sqlite3.connect(_retd)
+        _cc.executescript(open(_sk).read())
+        _cc.commit()
+        _cc.close()
+        expect("KEEP-02: replaying its SQL on the copy as it stood before the engine ran gives the same rows",
+               _dump(_retd) == _now)
+        _live, _, _rk, _ = _again(_a, "tier", "2026-01-01 00:03", (
+            "UPDATE specification_extraction_links SET exclusion_reason = 'another reason' WHERE rowid = (SELECT rowid FROM "
+            "specification_extraction_links WHERE role = 'excluded' AND specification_id = ? LIMIT 1)", _live))
+        _rows = _full(_a)
+        expect("KEEP-03: a difference in one stored link reason alone is a difference: a new row replaces the retired one",
+               _rk.returncode == 0 and "KEPT:" not in _rk.stdout and max(_rows) > _live and _ptr(_rows, _live) == max(_rows)
+               and _rows[_live]["retired_at"] is not None, f"{_rk.stdout[-300:]} {_rk.stderr[-200:]}")
+        _live, _, _rk, _ = _again(_a, "val", "2026-01-01 00:04", (
+            "INSERT INTO source_value_extractions (ref_id, parameter_id, claim_type, claimed_value, figure_role, claim_text, slug, extraction_method, "
+            "created_at, created_by_session, updated_at, updated_by_session) SELECT ref_id, parameter_id, 'qualitative', 'worse', 'finding', "
+            "'TASK-FIXTURE', slug, extraction_method, '2026-01-01 00:00', 'syn', '2026-01-01 00:00', 'syn' FROM source_value_extractions WHERE parameter_id = ? AND retired_at IS NULL LIMIT 1",
+            _cell[0]))
+        _rows = _full(_a)
+        expect("KEEP-04: a figure added to the parameter since is a difference (K02): a new row is written and links it",
+               _rk.returncode == 0 and "KEPT:" not in _rk.stdout and max(_rows) > _live and _rows[_live]["retired_at"] is not None
+               and _sql_on(_a, "SELECT COUNT(*) FROM specification_extraction_links WHERE specification_id=?", max(_rows))[0][0]
+               == _sql_on(_a, "SELECT COUNT(*) FROM specification_extraction_links WHERE specification_id=?", _live)[0][0] + 1,
+               f"{_rk.stdout[-300:]} {_rk.stderr[-200:]}")
+        # a retirement already saved: the saved database here is the copy that records it
+        _was_live = _sql_on(_a, f"SELECT specification_id {_CELLQ} AND retired_at IS NULL", *_cell)[0][0]
+        os.environ["GUIDEBOOK_SAVED_DB_PATH"] = os.path.join(_tmp, "saved-retired.db")
+        try:
+            _live, _, _rk, _ = _again(_a, "saved", "2026-01-01 00:05")
+        finally:
+            del os.environ["GUIDEBOOK_SAVED_DB_PATH"]
+        _rows = _full(_a)
+        expect("KEEP-05: a retirement already saved stays, with its reason; a new row replaces it",
+               _rk.returncode == 0 and "KEPT:" not in _rk.stdout and _live == _was_live and max(_rows) > _live
+               and _rows[_live]["retired_at"] is not None and _rows[_live]["retirement_reason"] == "TASK-FIXTURE",
+               f"{_rk.stdout[-300:]} {_rk.stderr[-200:]}")
         # --- two retired rows with no pointer: only the newest is linked, the older is named
         _d, _od = _prep("d", clear=(0, 1))
         _rd, _sd = _engine(_d, "d", "2026-01-01 00:00")
