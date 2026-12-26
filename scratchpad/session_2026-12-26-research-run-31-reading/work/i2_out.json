@@ -1,0 +1,396 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-31-reading/work/i2.json",
+ "rows": [
+  {
+   "id": 9772,
+   "ok": true
+  },
+  {
+   "id": 9773,
+   "ok": true
+  },
+  {
+   "id": 9774,
+   "ok": true
+  },
+  {
+   "id": 9775,
+   "ok": true
+  },
+  {
+   "id": 9776,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Note 3 lowers the barrier of the LANDING ('the height of the latter may be reduced') where it meets the flight's; the 900 mm on the flight is not lowered.",
+     "correct": "non-domestic building, Scotland; barrier against falling; on a stair or ramp flight"
+    }
+   ]
+  },
+  {
+   "id": 9777,
+   "ok": true
+  },
+  {
+   "id": 9778,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Note 2 sets three joined conditions; b ('an operation that will allow the possibility of falling out') is left out. Note 2 also points to 4.8.4: 1.1 m at 2 storeys or more where the glass is cleaned from inside.",
+     "correct": "non-domestic building, Scotland; barrier against falling; before a window that opens so that a person could fall out, whose sill is lower than 800 mm and beyond which the ground lies more than 600 mm lower; 1.1 m at two storeys or more above ground where the outside of the glass is cleaned from inside"
+    }
+   ]
+  },
+  {
+   "id": 9779,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Note 3's exception belongs here: a landing falls under 'all other locations', and its barrier may be lowered for up to 300 mm to join the handrail topping the flight's barrier.",
+     "correct": "non-domestic building, Scotland; barrier against falling; places the table does not name, a landing among them; a landing's barrier may be lowered over at most 300 mm where it meets the handrail on top of the barrier of a flight"
+    }
+   ]
+  },
+  {
+   "id": 9780,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The next sentence limits it: an upstand kerb alone in open landscaping is not recommended, as a potential trip hazard.",
+     "correct": "open side of a ramp in or to a non-domestic building, Scotland, without a continuous barrier, where there is a drop of any height; outdoors a level margin of 600 mm may stand in its place; a kerb alone is not recommended in open landscaping, where people may trip on it"
+    }
+   ]
+  },
+  {
+   "id": 9781,
+   "ok": true
+  },
+  {
+   "id": 9782,
+   "ok": true
+  },
+  {
+   "id": 9783,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Neither value, subject, quote nor setting says what is to be provided there: a hearing enhancement system.",
+     "correct": "non-domestic building, Scotland; a hearing enhancement system or similar device built into the building"
+    }
+   ]
+  },
+  {
+   "id": 9784,
+   "ok": true
+  },
+  {
+   "id": 9785,
+   "ok": true
+  },
+  {
+   "id": 9786,
+   "ok": true
+  },
+  {
+   "id": 9787,
+   "ok": true
+  },
+  {
+   "id": 9788,
+   "ok": true
+  },
+  {
+   "id": 9789,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Nothing outside the quote says 'they' are radio systems, compared with infrared.",
+     "correct": "non-domestic buildings, Scotland; radio systems, compared with infrared; what the guidance says of the system, without a study"
+    }
+   ]
+  },
+  {
+   "id": 9790,
+   "ok": true
+  },
+  {
+   "id": 9791,
+   "ok": true
+  },
+  {
+   "id": 9792,
+   "ok": true
+  },
+  {
+   "id": 9793,
+   "ok": true
+  },
+  {
+   "id": 9794,
+   "ok": true
+  },
+  {
+   "id": 9795,
+   "ok": true
+  },
+  {
+   "id": 9796,
+   "ok": true
+  },
+  {
+   "id": 9797,
+   "ok": true
+  },
+  {
+   "id": 9798,
+   "ok": true
+  },
+  {
+   "id": 9799,
+   "ok": true
+  },
+  {
+   "id": 9800,
+   "ok": true
+  },
+  {
+   "id": 9801,
+   "ok": true
+  },
+  {
+   "id": 9802,
+   "ok": true
+  },
+  {
+   "id": 9803,
+   "ok": true
+  },
+  {
+   "id": 9804,
+   "ok": true
+  },
+  {
+   "id": 9805,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception is left out.",
+     "correct": "non-domestic building, Scotland; controls of windows and ventilators, and of electrical fixtures on walls; not where a restrictor or other protective device is built in for safety"
+    }
+   ]
+  },
+  {
+   "id": 9806,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause excepts trickle ventilators (and windows opened only for cleaning or maintenance, or run automatically).",
+     "correct": "non-domestic building, Scotland; opener of a window, rooflight or ventilator that the people inside open for fresh air; from an inside corner, a projecting wall or the like; not trickle ventilators, nor windows opened only for cleaning or upkeep or by an automatic system"
+    }
+   ]
+  },
+  {
+   "id": 9807,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause excepts trickle ventilators (and windows opened only for cleaning or maintenance, or run automatically). In rooms meant for a wheelchair user the limit is 1.0 m.",
+     "correct": "non-domestic building, Scotland; opener of a window, rooflight or ventilator that the people inside open for fresh air; nothing in front of it; not trickle ventilators, nor windows opened only for cleaning or upkeep or by an automatic system; 1.0 m in rooms meant for a wheelchair user"
+    }
+   ]
+  },
+  {
+   "id": 9808,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause excepts trickle ventilators (and windows opened only for cleaning or maintenance, or run automatically). In rooms meant for a wheelchair user the limit is 1.0 m.",
+     "correct": "non-domestic building, Scotland; opener of a window, rooflight or ventilator that the people inside open for fresh air; behind a fixed obstruction no more than 900 mm high that stands out no more than 600 mm; behind a greater one, a remote opener; not trickle ventilators, nor windows opened only for cleaning or upkeep or by an automatic system; 1.0 m in rooms meant for a wheelchair user"
+    }
+   ]
+  },
+  {
+   "id": 9809,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause excepts trickle ventilators (and windows opened only for cleaning or maintenance, or run automatically).",
+     "correct": "opener of a window, rooflight or ventilator in a room meant for a wheelchair user in a non-domestic building, Scotland; nothing in front of it; not trickle ventilators, nor windows opened only for cleaning or upkeep or by an automatic system"
+    }
+   ]
+  },
+  {
+   "id": 9810,
+   "ok": true
+  },
+  {
+   "id": 9811,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The same list sets lower ceilings within this range: 1.1 m for light switches, 1.0 m for operable controls in rooms meant for wheelchair users.",
+     "correct": "non-domestic building, Scotland; sockets, switches, fire alarm call points, timers and the like; unless the need for a higher place can be shown; light switches at most 1.1 m, operable controls in rooms meant for wheelchair users at most 1.0 m"
+    }
+   ]
+  },
+  {
+   "id": 9812,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting does not say the figure is for light switches.",
+     "correct": "non-domestic building, Scotland; light switches; the lower end"
+    }
+   ]
+  },
+  {
+   "id": 9813,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The setting does not say the figure is for light switches; in rooms meant for wheelchair users operable controls stand at most 1.0 m high.",
+     "correct": "non-domestic building, Scotland; light switches; the upper end; 1.0 m in rooms meant for wheelchair users"
+    }
+   ]
+  },
+  {
+   "id": 9814,
+   "ok": true
+  },
+  {
+   "id": 9815,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The bullet stands under outlets and controls of electrical fixtures; the setting does not say so, so the figure reads as one for any control.",
+     "correct": "rooms meant for wheelchair users in non-domestic buildings, Scotland, accessible bedrooms for instance; operable controls of electrical fixtures and systems"
+    }
+   ]
+  },
+  {
+   "id": 9816,
+   "ok": true
+  },
+  {
+   "id": 9817,
+   "ok": true
+  },
+  {
+   "id": 9818,
+   "ok": true
+  },
+  {
+   "id": 9819,
+   "ok": true
+  },
+  {
+   "id": 9820,
+   "ok": true
+  },
+  {
+   "id": 9821,
+   "ok": true
+  },
+  {
+   "id": 9822,
+   "ok": true
+  },
+  {
+   "id": 9823,
+   "ok": true
+  },
+  {
+   "id": 9824,
+   "ok": true
+  },
+  {
+   "id": 9825,
+   "ok": true
+  },
+  {
+   "id": 9826,
+   "ok": true
+  },
+  {
+   "id": 9827,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "4.4.1",
+   "page": 480,
+   "quote": "If a barrier is principally glazed, the recommendations for marking given in clause 4.8.2 should be followed.",
+   "what": "Marking of a mostly glazed barrier (contrasting mark on glass; claim)."
+  },
+  {
+   "clause": "4.4.3",
+   "page": 482,
+   "quote": "the use of an upstand kerb alone in open landscaping is not recommended as it may present a potential trip hazard",
+   "what": "Harm finding on a kerb alone beside a ramp; the quote begins on p. 481."
+  },
+  {
+   "clause": "4.7.1",
+   "page": 488,
+   "quote": "audio frequency induction loop systems can provide assistance to users of personal hearing aids incorporating an induction pick-up facility (T setting) without the need for additional equipment",
+   "what": "Favourable side of the loop, beside harm row 9787."
+  },
+  {
+   "clause": "4.7.1",
+   "page": 488,
+   "quote": "do require the use of additional personal receiver units",
+   "what": "Infrared needs a receiver handed to each listener; only the sunlight weakness is a row."
+  },
+  {
+   "clause": "4.8.1",
+   "page": 490,
+   "quote": "any moveable projection, such as a door leaf or window frame, that opens across a circulation route or into a circulation space",
+   "what": "Duty to guard a door or window that opens across a route."
+  },
+  {
+   "clause": "4.8.1",
+   "page": 490,
+   "quote": "or the projection of which increases with height by more than 100 mm",
+   "what": "Second test for a fixed projection; stands in no value or setting (row 9792 holds the first)."
+  },
+  {
+   "clause": "4.8.1",
+   "page": 490,
+   "quote": "Guarding should comprise of a continuous horizontal rail, at a height of between 900 mm and 1.1 m above ground level",
+   "what": "Height of the upper rail of cane-detectable guarding: only in the settings of 9795 and 9796."
+  },
+  {
+   "clause": "4.8.6",
+   "page": 493,
+   "quote": "Positions that are inaccessible present a greater risk of accident when bending or reaching.",
+   "what": "Harm finding on controls out of reach."
+  },
+  {
+   "clause": "4.8.6",
+   "page": 494,
+   "quote": "Where sockets are concealed, such as to the rear of built-in appliances, or obstructed by built-in furniture, separate switching should be provided in an accessible position, to allow appliances to be isolated.",
+   "what": "Accessible switch for a hidden socket."
+  },
+  {
+   "clause": "4.10.1",
+   "page": 504,
+   "quote": "In a stepped auditorium, distribution of accessible spaces should be made on any level to which there is level or ramped access for the audience from another part of the building.",
+   "what": "Where wheelchair spaces go in a stepped auditorium."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+"p12": {
+"extraction_id": 10686,
+"ref_id": "REF-01266",
+"parameter_id": 78,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 36290,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36291,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 36292,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "20",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"p12.en": {
+"translation_id": 6196,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

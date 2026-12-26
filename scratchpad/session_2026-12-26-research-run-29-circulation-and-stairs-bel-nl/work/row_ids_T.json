@@ -1,0 +1,1525 @@
+{
+"d7": {
+"extraction_id": 9352,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 31970,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31971,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31972,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Het is aanbevolen geen hindernissen te plaatsen op de geleidelijn of op de noppentegels",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"d7.en": {
+"translation_id": 5227,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d7b": {
+"extraction_id": 9353,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-338",
+"lens": [
+{
+"link_id": 31973,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31974,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "aan weerskanten van de waarschuwingsmarkering geplaatst en indien mogelijk worden ze voorzien van banden in een contrasterende kleur",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d7b.en": {
+"translation_id": 5228,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d8.1": {
+"extraction_id": 9354,
+"ref_id": "REF-01255",
+"parameter_id": 125,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31975,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31976,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31977,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "15",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"d8.1.en": {
+"translation_id": 5229,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d8.2": {
+"extraction_id": 9355,
+"ref_id": "REF-01255",
+"parameter_id": 125,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31978,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31979,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31980,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "45",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"d8.2.en": {
+"translation_id": 5230,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d9": {
+"extraction_id": 9356,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 31981,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31982,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31983,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "belangrijk aspect voor hun autonomie en hun veiligheid",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d9.en": {
+"translation_id": 5231,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d9b": {
+"extraction_id": 9357,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 31984,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31985,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31986,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "langzaam tikkend signaal = rood licht, snel tikkend signaal = groen licht",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"d9b.en": {
+"translation_id": 5232,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d9c": {
+"extraction_id": 9358,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 31987,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31988,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31989,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kan het automatisch aangepast worden naargelang de sterkte van het achtergrondgeluid",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"d9c.en": {
+"translation_id": 5233,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d9d": {
+"extraction_id": 9359,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-026",
+"lens": [
+{
+"link_id": 31990,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31991,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31992,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "de trillingen worden doorgegeven via een plaatje (drukknop) en geven net zoals het geluidssysteem aan wanneer het veilig is om over te steken",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d9d.DEAFBLIND": {
+"link_id": 31993,
+"extraction_id": 9359,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"d9d.en": {
+"translation_id": 5234,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d10": {
+"extraction_id": 9360,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-337",
+"lens": [
+{
+"link_id": 31994,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31995,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31996,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "geeft met een pijl in reliëf de richting van de oversteekplaats aan",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d10.en": {
+"translation_id": 5235,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d10b": {
+"extraction_id": 9361,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-341",
+"lens": [
+{
+"link_id": 31997,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31998,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31999,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "geeft in reliëf de configuratie van de oversteekplaats aan",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d10b.en": {
+"translation_id": 5236,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d10c": {
+"extraction_id": 9362,
+"ref_id": "REF-01255",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32000,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 32001,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 32002,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "80 to 90",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d10c.en": {
+"translation_id": 5237,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d11": {
+"extraction_id": 9363,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-553",
+"lens": [
+{
+"link_id": 32003,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32004,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 32005,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "een strook van minimum 40cm breed (maximum 60cm) in een duidelijk voelbare contrasterende verharding (glad maar slipvrij)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d11.en": {
+"translation_id": 5238,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d11b": {
+"extraction_id": 9364,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 32006,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32007,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 32008,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "zijn moeilijk te interpreteren met de blindenstok",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1225
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"d11b.en": {
+"translation_id": 5239,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d12": {
+"extraction_id": 9365,
+"ref_id": "REF-01255",
+"parameter_id": 19,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32009,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32010,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 32011,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "4.5 to 5.5",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d12.en": {
+"translation_id": 5240,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d12b": {
+"extraction_id": 9366,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 32012,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32013,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "De kleur van de tegels contrasteert met de omliggende verharding",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"d12b.en": {
+"translation_id": 5241,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d13": {
+"extraction_id": 9367,
+"ref_id": "REF-01255",
+"parameter_id": 20,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32014,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32015,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 32016,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "4.5 to 5.5",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d13.en": {
+"translation_id": 5242,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d13b": {
+"extraction_id": 9368,
+"ref_id": "REF-01255",
+"parameter_id": 18,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32017,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32018,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 32019,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "50 to 60",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d13b.en": {
+"translation_id": 5243,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e1": {
+"extraction_id": 9369,
+"ref_id": "REF-01255",
+"parameter_id": 125,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32020,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32021,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 32022,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "de PBM kunnen met hun stok de rand van het trottoir niet voelen waardoor ze moeilijk het gevaar kunnen inschatten",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1226
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"e1.en": {
+"translation_id": 5244,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e1b": {
+"extraction_id": 9370,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 32023,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32024,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 32025,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kunnen verward raken doordat de noppentegels de doorgang op het trottoir doorbreken",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1227
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"e1b.en": {
+"translation_id": 5245,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e2": {
+"extraction_id": 9371,
+"ref_id": "REF-01255",
+"parameter_id": 68,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32026,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 32027,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 32028,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "finding",
+"comparator": "<",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e2.en": {
+"translation_id": 5246,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e2b": {
+"extraction_id": 9372,
+"ref_id": "REF-01255",
+"parameter_id": 68,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32029,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 32030,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 32031,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "6.5",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [
+1228
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e2b.en": {
+"translation_id": 5247,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e2c": {
+"extraction_id": 9373,
+"ref_id": "REF-01255",
+"parameter_id": 68,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32032,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 32033,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 32034,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "absoluut vermijden de halte in een bocht aan te leggen aangezien de toegankelijkheid beperkt wordt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"e2c.en": {
+"translation_id": 5248,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e3": {
+"extraction_id": 9374,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 32035,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32036,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 32037,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "naar de eerste deur van de bus geleid door middel van een duidelijk zichtbaar dispositief met een geleidelijn als overgang tussen de natuurlijke gidslijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"e3.en": {
+"translation_id": 5249,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e3b": {
+"extraction_id": 9375,
+"ref_id": "REF-01255",
+"parameter_id": 130,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32038,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32039,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e3b.en": {
+"translation_id": 5250,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e3c": {
+"extraction_id": 9376,
+"ref_id": "REF-01255",
+"parameter_id": 149,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32040,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32041,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "30",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e3c.en": {
+"translation_id": 5251,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e3d": {
+"extraction_id": 9377,
+"ref_id": "REF-01255",
+"parameter_id": 68,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32042,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 32043,
+"lens": "icf_code",
+"code": "d470"
+},
+{
+"link_id": 32044,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "is de afstand tussen de neus van de boordsteen (van het perron) en het voertuig van cruciaal belang voor rolstoelgebruikers",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"e3d.en": {
+"translation_id": 5252,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e4": {
+"extraction_id": 9378,
+"ref_id": "REF-01255",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32045,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 32046,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 32047,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.5",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"e4.en": {
+"translation_id": 5253,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e4b": {
+"extraction_id": 9379,
+"ref_id": "REF-01255",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32048,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 32049,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 32050,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.2",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"e4b.en": {
+"translation_id": 5254,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e4c": {
+"extraction_id": 9380,
+"ref_id": "REF-01255",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32051,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 32052,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 32053,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.9",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"e4c.en": {
+"translation_id": 5255,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e4d": {
+"extraction_id": 9381,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-246",
+"lens": [
+{
+"link_id": 32054,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32055,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 32056,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "moeten de PBM correct geleid worden (vooral de blinden en slechtzienden) door middel van een andreaskruis",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"e4d.en": {
+"translation_id": 5256,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e5": {
+"extraction_id": 9382,
+"ref_id": "REF-01255",
+"parameter_id": 39,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32057,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 32058,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 32059,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2",
+"figure_role": "claim",
+"comparator": "<",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"e5.BLIND": {
+"link_id": 32060,
+"extraction_id": 9382,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"e5.b210": {
+"link_id": 32061,
+"extraction_id": 9382,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"e5.A-NOSIGHT": {
+"link_id": 32062,
+"extraction_id": 9382,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"e5.en": {
+"translation_id": 5257,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e5b": {
+"extraction_id": 9383,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 32063,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 32064,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 32065,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "doordat de toegankelijkheid tot de halte voor PBM quasi onmogelijk gemaakt wordt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1229
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"e5b.en": {
+"translation_id": 5258,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e6": {
+"extraction_id": 9384,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-246",
+"lens": [
+{
+"link_id": 32066,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32067,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 32068,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "vormt een efficiënte geleiding voor blinden en slechtzienden doordat het onderaan een horizontale reling heeft",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"e6.en": {
+"translation_id": 5259,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e7": {
+"extraction_id": 9385,
+"ref_id": "REF-01255",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 32069,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32070,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 32071,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "In dat geval is het beter niets te doen dan te kiezen voor een slechte oplossing",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"e7.en": {
+"translation_id": 5260,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

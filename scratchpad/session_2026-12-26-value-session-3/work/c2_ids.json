@@ -1,0 +1,162 @@
+{
+"bx": {
+"link_id": 34005,
+"extraction_id": 8849,
+"retired": true,
+"dry_run": false
+},
+"bn": {
+"link_id": 34035,
+"extraction_id": 8849,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01035",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"speed": {
+"extraction_id": 9960,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 34036,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 34037,
+"lens": "icf_code",
+"code": "d450"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "endringen i stigningsforholdet ingen stor betydning for kjørehastigheten",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 13,
+"dry_run": false
+},
+"speed.en": {
+"translation_id": 5476,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"slide": {
+"extraction_id": 9961,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 34038,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 34039,
+"lens": "icf_code",
+"code": "d450"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "skjøvet forover, selv med bremsene på",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1326
+],
+"siblings_for_this_subject": 14,
+"dry_run": false
+},
+"slide.en": {
+"translation_id": 5477,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"room": {
+"extraction_id": 9962,
+"ref_id": "REF-01161",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 34040,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 34041,
+"lens": "icf_code",
+"code": "d450"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"room.en": {
+"translation_id": 5478,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"same": {
+"relation_id": 1327,
+"from_extraction_id": 2600,
+"relation": "same_case_as",
+"dry_run": false
+}
+}

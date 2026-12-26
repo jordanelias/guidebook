@@ -1,0 +1,355 @@
+{
+"c3": {
+"extraction_id": 9558,
+"ref_id": "REF-01260",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 32679,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 32680,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 32681,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "sistemi di allarme e d’emergenza visivi in modo capillare",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c3.en": {
+"translation_id": 5438,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m2": {
+"extraction_id": 9559,
+"ref_id": "REF-01260",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 32682,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 32683,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 32684,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "spesso esclusivamente acustiche",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1243
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"m2.DEAFBLIND": {
+"link_id": 32685,
+"extraction_id": 9559,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"m2.d310": {
+"link_id": 32686,
+"extraction_id": 9559,
+"lens": "icf_code",
+"code": "d310",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"m2.A-TACTILE": {
+"link_id": 32687,
+"extraction_id": 9559,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"m2.en": {
+"translation_id": 5439,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m3": {
+"extraction_id": 9560,
+"ref_id": "REF-01260",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 32688,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 32689,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 32690,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "non sono predisposti per diffondere segnali visivi o tattili",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1244
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m3.DEAFBLIND": {
+"link_id": 32691,
+"extraction_id": 9560,
+"lens": "identity_code",
+"code": "DEAFBLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"m3.A-TACTILE": {
+"link_id": 32692,
+"extraction_id": 9560,
+"lens": "needs_code",
+"code": "A-TACTILE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF",
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"m3.en": {
+"translation_id": 5440,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h4": {
+"extraction_id": 9561,
+"ref_id": "REF-01260",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 32693,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32694,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 32695,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "informazioni acustiche negli ascensori e in caso d’emergenza",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"h4.en": {
+"translation_id": 5441,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e4": {
+"extraction_id": 9562,
+"ref_id": "REF-01260",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 32696,
+"lens": "identity_code",
+"code": "DEAFBLIND"
+},
+{
+"link_id": 32697,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 32698,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAFBLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "orientamento autonomo e una fruizione sicura",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e4.en": {
+"translation_id": 5442,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h5": {
+"extraction_id": 9563,
+"ref_id": "REF-01260",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 32699,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 32700,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 32701,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "orientamento autonomo e una fruizione sicura",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h5.en": {
+"translation_id": 5443,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

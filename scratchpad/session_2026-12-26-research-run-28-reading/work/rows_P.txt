@@ -1,0 +1,15 @@
+@v4 127 Signalisatie
+Q die sterk contrasteert met de achtergrond (>70%)
+S P8 q § die sterk contrasteert met de achtergrond (>70%)
+C letters on signs against their background, by the guide's own table of colours, which it explains on page 130; not points of light reflectance; {bo}
+R own
+{Lv}
+E that contrasts strongly with the background (>70%)
+
+@v14 131 Signalisatie
+Q Om een contrast van minimum 70% te verkrijgen|donkerste kleur.
+S P8 q § een contrast van minimum 70%
+C any two colours seen together; recommended; the guide explains it as a light reflectance of the lighter colour of at least 70 % of that of the darker, which cannot be meant; its table of colours gives the values it goes by, such as white on red 84 and white on black 91; not points of light reflectance; {bo}
+R own
+{Lv}
+E To obtain a contrast of at least 70% (recommended value), the lightest colour must have a light reflectance index that is equal to or higher than 70% of that of the darkest colour.

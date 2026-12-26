@@ -1,0 +1,50 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-3/work/read_F.json",
+ "rows": [
+  {
+   "id": 1871,
+   "ok": true
+  },
+  {
+   "id": 1876,
+   "ok": true
+  },
+  {
+   "id": 1963,
+   "ok": true
+  },
+  {
+   "id": 4598,
+   "ok": true
+  },
+  {
+   "id": 1063,
+   "ok": true
+  },
+  {
+   "id": 7402,
+   "ok": true
+  },
+  {
+   "id": 7403,
+   "ok": true
+  },
+  {
+   "id": 7470,
+   "ok": true
+  },
+  {
+   "id": 9329,
+   "ok": true
+  }
+ ],
+ "missing": [],
+ "texts": {
+  "q3": {
+   "ok": true
+  },
+  "q78": {
+   "ok": true
+  }
+ }
+}

@@ -1,0 +1,684 @@
+@a1 134 Toiletten
+Q Idealiter zou moeten worden gekozen voor een hangtoilet.|obstakels bevinden.
+S T307 q § Idealiter zou moeten worden gekozen voor een hangtoilet
+C toilet for disabled people; a duty where the room has no free turning space of 150 cm; {bo}
+R own
+{Lr}
+E Ideally a wall-hung toilet should be chosen. Note that compliance with this criterion is absolutely obligatory if the room does not have a turning space of at least 150 cm in which there are no fittings or any other obstacles.
+
+@a2 134 Toiletten
+Q Bij een grotere diepte moet een rugleuning|romp beschikken.
+S T293 q § Bij een grotere diepte moet een rugleuning ter beschikking worden gesteld
+C toilet whose seat is more than 55 cm deep; the seat is to be 50 to 55 cm deep; {bo}
+R own
+L MOB d415 A-STABLE § n § goed evenwicht van de romp
+E With a greater depth a backrest must be made available. Compliance with this criterion is absolutely necessary to offer support to persons who do not have good balance of the trunk.
+
+@a3 134 Toiletten
+Q De zithoogte van de voorkant van de bril|rolstoel liggen.
+S P54 n § 50 § cm § = § 50 cm § front of the seat, so that it is about as high as that of a wheelchair
+C toilet for disabled people; {bo}
+R own
+{Lt}
+E The seat height of the front of the toilet seat is 50 cm above the floor level. Compliance with this criterion is absolutely necessary to make an easy transfer possible, because the seat height of the toilet will then be as close as possible to that of the wheelchair.
+
+@a4 134 Toiletten
+Q De toegangshoogte tot het mechanisme|mechanisme bedienen.
+S P25 r § 80 to 110 § cm § between § tussen 80 en 110 cm § flush of a toilet
+S T405 q § Daardoor kunnen ook personen met een zeer beperkte reikwijdte van de bewegingen het mechanisme bedienen
+C it can be worked with the fist; {bo}
+R own
+{Lh}
+{Lg}
+E The access height to the mechanism is between 80 and 110 cm above the floor. This means that persons with a very limited range of movement can also operate the mechanism.
+
+@a5 134 Toiletten
+Q zodat de voorkant van de toiletpot|spoelbak.
+S P55 r § 65 to 70 § cm § between § tussen 65 en 70 cm § so that a wheelchair with its big rear wheels can stand beside it, back against the wall
+C toilet for disabled people; {bo}
+R own
+{Lt}
+{Lr}
+E so that the front of the toilet bowl is at a distance between 65 and 70 cm from the wall. This allows the protruding rear wheels and handles of the wheelchair to be placed against the wall, so that the backrest of the wheelchair is aligned with the backrest formed by the cistern.
+
+@a6 134 Toiletten
+Q Het profiel van de toiletbril is vlak.|ingewikkelder maken.
+S T432 q § Het profiel van de toiletbril is vlak
+C toilet for disabled people; {bo}
+R own
+{Lt}
+E The profile of the toilet seat is flat. Curved or anatomical profiles would make the transfer manoeuvres more complicated.
+
+@a7 135 Toiletten
+Q bevindt de as van de toiletpot zich op 41 cm|transferruimte.
+S P81 n § 41 § cm § = § 41 cm § middle line of a toilet from the wall on the side without a space for a wheelchair
+C {bo}
+R own
+{Lt}
+E the axis of the toilet bowl is at 41 cm from the wall straight opposite the transfer space.
+
+@b1 136 Wastafel
+Q Geen enkel meubel noch onderstel|steunwand).
+S P28 n § 70 § cm § >= § 70 cm § under a washbasin
+S P60 n § 85 § cm § >= § 85 cm § under a washbasin
+S P47 n § 60 § cm § >= § 60 cm § under a washbasin, from the wall
+C free of every obstacle; the summary list says at least; {bo}
+R own
+{Lr}
+E No furniture or base may be placed under the washbasin at right angles to the free space that must be provided here (height of 70 cm above the floor level, width of 85 cm and length of 60 cm from the supporting wall).
+
+@b3 136 Wastafel
+Q Hoekwastafels zijn verboden.|wastafel gebruikt.
+S T190 q § Hoekwastafels zijn verboden
+C washbasin in a room for disabled people; {bo}
+R own
+{Lo}
+{Lw}
+E Corner washbasins are prohibited. They do not allow good positioning and good balance of the person who uses the washbasin.
+
+@b4 136 Wastafel
+Q Indien de wastafel niet ingebouwd is|zonder zich te verplaatsen.
+S T425 q § een legger van minimum 15 cm breed zijn aangebracht aan minimum één van de zijden van de wastafel en idealiter aan beide zijden
+C washbasin that is not built in; {bo}
+R own
+L LMB d445 A-REACH § n § personen die een van hun armen niet meer kunnen gebruiken
+E If the washbasin is not built in, a shelf at least 15 cm wide must be fitted on at least one of the sides of the washbasin and ideally on both sides. The presence of a shelf on both sides ensures that the washbasin can also be used by persons who can no longer use one of their arms. The toiletries can be put on the shelves, so that one can reach them without moving.
+
+@b5 136 Wastafel
+Q Indien de leidingen niet kunnen worden|sensorische beperking hebben.
+S T376 q § mogen de bekleding of de beschermende hoes van de leidingen niet geleidend zijn
+C pipes under a washbasin; {bo}
+R own
+L MOB - A-SELFCARE § c § verlies van gevoel § A person who does not feel the skin does not notice a burn
+E If the pipes cannot be built in, the covering or the protective sleeve of the pipes may not conduct heat. Every risk of burns is thus avoided, in particular for persons who have a sensory impairment.
+
+@b6 137 Wastafel
+Q De bovenzijde van de wastafel bevindt zich|eventuele steunblad.
+S P98 n § 80 § cm § = § 80 cm § rim, its shelf included
+C washbasin for disabled people; {bo}
+R own
+{Lr}
+E The upper side of the washbasin is at a height of 80 cm above the floor, including the supporting shelf if there is one.
+
+@b7 137 Wastafel
+Q zullen personen die gebruik maken|altijd verzekerd.
+S T008 q § personen die gebruik maken van technische loophulpmiddelen zoals een wandelstok of krukken er kunnen op steunen terwijl ze hun toilet maken
+S T449 q § een bevestigingspunt beschikken waardoor ze hun technische hulpmiddelen heel dicht in de buurt kunnen houden
+C support rails at a washbasin, level with its rim at 80 cm, in ordinary rooms too; {bo}
+R own
+L MOB d450 A-STABLE § n § wandelstok of krukken
+E persons who use walking aids such as a walking stick or crutches will be able to lean on them while they wash and at the same time have a fixing point by which they can keep their aids very close by. The continuity of the points of support is thus always ensured.
+
+@c1 138 Douche
+Q Extra platte douchebak zonder opstap|minder zelfstandig zijn.
+S T189 q § Extra platte douchebak zonder opstap of inloopdouche
+C {bo}
+R own
+L MOB d465 A-SELFCARE § c § technische hulpmiddelen met wielen § A wheelchair rides in without a rim to cross
+{Lw}
+E Extra flat shower tray without a step, or walk-in shower ; This gives persons who use assistive devices with wheels or castors, as well as all persons who can walk only with difficulty, access to the shower area. Moreover, it is also easier for another person, if there is one, to help with the personal care of persons who are less independent.
+
+@c2 138 Douche
+Q Minimumoppervlak van de douchebak van 90/130 cm|lichaamsverzorging.
+S P103 n § 90 § cm § >= § § one side, inside
+S P103 n § 130 § cm § >= § 130 cm § other side, inside
+C shower for disabled people, with room for a person who helps; {bo}
+R own
+{Lt}
+{Lr}
+E Minimum surface of the shower tray of 90/130 cm (inner dimensions with a closed shower). This surface is absolutely necessary for every person who uses walking aids as well as for persons who need the help of another person for their personal care.
+
+@c3 138 Douche
+Q Idealiter wordt een douchegordijn gebruikt|andere persoon).
+S T291 q § Idealiter wordt een douchegordijn gebruikt om de doucheruimte af te sluiten
+C {bo}
+R own
+{Lt}
+E Ideally a shower curtain is used to close off the shower area. A curtain is considerably easier to use than a door and requires fewer actions. Moreover, there is no fixed obstacle (for the transfer and for any help by another person).
+
+@c4 138 Douche
+Q De bedekking van de douchebak en de vloerbedekking|antislip zijn.
+S T263 q § De bedekking van de douchebak en de vloerbedekking van de volledige ruimte moeten antislip zijn
+C {bo}
+R own
+{Lw}
+E The covering of the shower tray and the floor covering of the whole room must be non-slip.
+
+@c5 138 Douche
+Q De kleur van de douchebak moet contrasteren|van de ruimte.
+S T450 q § De kleur van de douchebak moet contrasteren met die van de vloerbedekking
+C {bo}
+R own
+{Lv}
+E The colour of the shower tray must contrast with that of the floor covering of the rest of the room.
+
+@c6 138 Douche
+Q mogen de gleuven van de afvoergeul|meer dan 1 cm.
+S P39 n § 1 § cm § <= § § drain of a walk-in shower; a rail for its door may not leave a groove of more than 1 cm either
+C {bo}
+R own
+{Lo}
+{Lw}
+E the slots of the drainage channel or floor drain may not have a cross-section of more than 1 cm.
+
+@d1 139 Badkuip
+Q Zelfs al stelt een badkuip meer problemen|badkamer.
+S T557 q § stelt een badkuip meer problemen aan de toegankelijk- heid dan een douche voor personen met een motorische beperking
+C a bath against a shower; the guide keeps it for its use in therapy; it names no study
+R {rf}
+L MOB d420 A-SELFCARE § n § personen met een motorische beperking
+H badkuip § stelt een badkuip meer problemen aan de toegankelijk- heid dan een douche voor personen met een motorische beperking § unnamed § unnamed
+E Even though a bath poses more accessibility problems than a shower for persons with a motor impairment, because of its therapeutic use it certainly has its place in the fitting out of a bathroom.
+
+@d2 139 Badkuip
+Q De minimale breedte van de badkuip bedraagt|lichaam te bewaren.
+S T557 q § De minimale breedte van de badkuip bedraagt op alle punten 70 cm
+C at most 90 cm, since a wider one makes it hard to keep the upper body steady; also 170 to 180 cm long and 36 cm deep; {bo}
+R own
+{Lt}
+L BAR § c § corpulentere personen § The guide gives larger bodies as a reason for the width
+E The minimum width of the bath is 70 cm at all points. It may not, however, exceed a width of 90 cm. Compliance with this criterion makes it possible to install a bath lift in the bath for persons who have problems making the transfer themselves. This also makes the use of the bath by larger persons possible, or even the fitting of a bath with bath grips, which reduce the useful width of the bath. The bath may not, however, be wider than 90 cm, because if it is wider, it can be difficult to keep the balance of the upper part of the body.
+
+@d3 140 Badkuip
+Q De bovenkant van de badkuip moet zich|vloerniveau bevinden ;
+S P104 n § 50 § cm § = § 50 cm § rim of a bath and the surface at its end on which a person moves over
+C about as high as the seat of a wheelchair, and exactly level with each other; {bo}
+R own
+{Lt}
+E The upper edge of the bath must be at a height of 50 cm above the floor level ;
+
+@d4 140 Badkuip
+Q De ruimte onder de badkuip blijft toegankelijk|kant van het transfervlak.
+S P:under n § 14 § cm § >= § 14 cm § under a bath, over at least 115 cm of its length and its whole depth
+C or a front panel that comes off; {bo}
+R own
+L MOB d420 A-SELFCARE § c § poten van een tillift § A person who is lifted into the bath needs room for the legs of the hoist
+E The space under the bath remains accessible thanks to the removable bath panel or by creating a free space of at least 115 cm long and 14 cm high over the whole depth of the bath on the side of the transfer surface.
+
+@e1 141 Kraanwerk
+Q Alle functies van de kraan moeten|worden gesteld.
+S T191 q § Alle functies van de kraan moeten met de vuist in werking kunnen worden gesteld
+C lever or sensor at a washbasin, with the free end at most 30 cm from its front edge; {bo}
+R own
+{Lg}
+E It must be possible to operate all functions of the tap with the fist.
+
+@e2 142 Kraanwerk
+Q Thermostaatmengkraan met beveiligingssysteem|en te bedienen.
+S T023 q § Thermostaatmengkraan met beveiligingssysteem in reliëf voor temperaturen van meer dan 40°
+C bath and shower; {bo}
+R own
+L BLIND b210 A-TACTILE § n § personen met een visuele beperking
+L MOB - A-SELFCARE § n § personen met sensorische stoornissen
+E Thermostatic mixer tap with a safety system in relief for temperatures of more than 40°. The safety system has a colour that contrasts with that of the tap and the lettering. Moreover, it is in relief compared with the rest of the control. Compliance with this criterion is absolutely necessary for all persons with a visual impairment, to avoid every risk of burns through a wrong setting. It is also important for the safety of young children and for all persons with sensory disorders, who for that reason cannot judge the water temperature. The relief of the safety button is absolutely necessary both as a mark for persons with a visual impairment and to make it easier to operate for persons who have problems grasping and operating things.
+
+@e3 142 Kraanwerk
+Q Op een hoogte van 90 cm boven het vloerniveau.
+S P25 n § 90 § cm § = § 90 cm § tap of a bath; of a shower too (page 142)
+C {bo}
+R own
+{Lh}
+E At a height of 90 cm above the floor level.
+
+@e4 143 Kraanwerk
+Q op 45 cm van de langsas|douchezitje.
+S P89 n § 45 § cm § = § 45 cm § tap of a shower, from the middle line of the seat, on the wall beside it; 60 cm from the wall behind the seat
+C so that a person who sits on the shower seat reaches it; {bo}
+R own
+{Lh}
+E at 45 cm from the longitudinal axis of the seat of the shower seat.
+
+@e5 143 Kraanwerk
+Q Het onderste uiteinde van de steunrail|vloerniveau bevindt.
+S T290 q § Het onderste uiteinde van de steunrail van de sproeikop bevindt zich op een hoogte van 110 cm boven het vloerniveau, terwijl het bovenste uiteinde zich op een hoogte van 180 cm boven het vloerniveau bevindt
+C shower head that comes off its rail; {bo}
+R own
+{Lh}
+E The lower end of the support rail of the shower head is at a height of 110 cm above the floor level, while the upper end is at a height of 180 cm above the floor level.
+
+@f1 144 Wandbeugels voor toilet, douche en paskamer
+Q De aanwezigheid van wandbeugels|paskamer.
+S T008 q § De aanwezigheid van wandbeugels is absoluut noodzakelijk om een transfer te kunnen uitvoeren
+C on both sides of a toilet, shower seat or the seat in a fitting room; they fold up; {bo}
+R own
+{Lt}
+E The presence of support rails is absolutely necessary to be able to make a transfer between a wheelchair and a toilet bowl, a shower seat or the seat in a fitting room.
+
+@f2 144 Wandbeugels voor toilet, douche en paskamer
+Q De diameter van de wandbeugels moet tussen 3,5 cm en|5 cm bedragen.
+S T008 q § De diameter van de wandbeugels moet tussen 3,5 cm en 5 cm bedragen
+C round, not slippery; at a bath too; {bo}
+R own
+{Lt}
+{Lg}
+E The diameter of the support rails must be between 3.5 cm and 5 cm.
+
+@f3 144 Wandbeugels voor toilet, douche en paskamer
+Q De lengte van de wandbeugels mag niet minder|zitting uitsteken.
+S P127 n § 90 § cm § >= § 90 cm § folding rail beside a toilet, shower seat or fitting-room seat
+S P57 n § 15 § cm § >= § § rail beside a toilet, shower seat or fitting-room seat, past the front of the seat
+C {bo}
+R own
+{Lt}
+E The length of the support rails may not be less than 90 cm. They must project at least 15 cm past the front of the seat.
+
+@f4 144 Wandbeugels voor toilet, douche en paskamer
+Q De as van de wandbeugels bevindt zich op 35 cm|zitting.
+S P56 q § De as van de wandbeugels bevindt zich op 35 cm van de as van de zitting
+C rail on each side of a toilet or seat, so 70 cm from middle to middle; {bo}
+R own
+{Lt}
+E The axis of the support rails is at 35 cm from the axis of the seat.
+
+@f5 144 Wandbeugels voor toilet, douche en paskamer
+Q De buitenkant van de wandbeugels|inrichtingselement.
+S P105 n § 3.5 § cm § >= § § or any other fitting
+C rail beside a toilet, shower seat or fitting-room seat; at a bath too (page 144); {bo}
+R own
+{Lt}
+E The outside of the support rails is at least 3.5 cm from every wall or every fitting.
+
+@f6 144 Wandbeugels voor toilet, douche en paskamer
+Q bovenkanten van de wandbeugels|vloerniveau.
+S P87 n § 80 § cm § = § 80 cm § upper edge of the folding rail beside a toilet, shower seat or fitting-room seat
+C {bo}
+R own
+{Lt}
+E upper edges of the support rails are fitted at a height of 80 cm above the floor level.
+
+@f7 144 Wandbeugels voor toilet, douche en paskamer
+Q Schuine of haaks gebogen wandbeugels|frontale transfer.
+S T008 q § Ze zijn dan ook niet geschikt voor aangepaste toiletten
+C slanting or angled rails help a person to stand up, not to move over; the guide recommends them for ordinary toilets; {bo}
+R own
+{Lt}
+E Slanting support rails or ones bent at a right angle are support rails that are meant as a help in standing up and not in the transfer. They are therefore not suitable for adapted toilets, all the more because they could form an obstruction to a frontal transfer.
+
+@f8 145 Wandbeugels voor badkuip
+Q De lengte van de horizontale wandbeugel|bedragen dan 120 cm.
+S P127 n § 120 § cm § >= § 120 cm § level rail along a bath; the upright one at least 60 cm
+C {bo}
+R own
+{Lt}
+E The length of the horizontal support rail may not be less than 120 cm.
+
+@f9 145 Wandbeugels voor badkuip
+Q De voorkant van de horizontale wandbeugel|vloerniveau.
+S P87 n § 70 § cm § = § 70 cm § level rail along a bath
+C an upright rail at a third of the length of the bath besides; {bo}
+R own
+{Lt}
+E The front of the horizontal support rail is fitted at a height of 70 cm above the floor level.
+
+@g1 146 Zitje voor douche en paskamer
+Q Het zitje moet verplicht opklapbaar zijn.|andere persoon uitvoeren.
+S T254 q § Het zitje moet verplicht opklapbaar zijn
+C shower or fitting room; {bo}
+R own
+{Lt}
+L COM § c § zeer afhankelijke personen § They may need a shower chair on wheels instead of the fixed seat
+E The seat must obligatorily be foldable. In this way it forms no obstruction in the turning space or for the possible use of a shower chair on castors, which may prove necessary for very dependent persons who move about with the help of another person.
+
+@g2 146 Zitje voor douche en paskamer
+Q De aanwezigheid van een rugleuning|romp.
+S T383 q § De aanwezigheid van een rugleuning is onontbeerlijk wanneer de diepte van de zitting meer dan 50 cm bedraagt
+C folding seat in a shower or fitting room; {bo}
+R own
+L MOB d415 A-STABLE § n § weinig of geen evenwichtgevoel heeft in de romp
+E The presence of a backrest is indispensable when the depth of the seat is more than 50 cm. This offers indispensable support in the back when a person has little or no sense of balance in the trunk.
+
+@g3 146 Zitje voor douche en paskamer
+Q Het geheel bestaande uit het zitje|sensorische stoornissen.
+S T568 q § De voorste hoeken moeten afgerond zijn en een straal tussen 10 en 15 mm hebben
+C folding seat in a shower or fitting room; {bo}
+R own
+L MOB - A-SELFCARE § c § verlies van gevoel § A person who does not feel the skin does not notice a cut
+E The whole consisting of the seat, the fixings and the base may not have any sharp edges or projecting corners. The front corners must be rounded and have a radius between 10 and 15 mm. The upper edges must be rounded and have a radius between 2 and 3 mm. To avoid all possible injuries. This criterion is all the more important because many users may have sensory disorders.
+
+@g4 147 Zitje voor douche en paskamer
+Q De bovenkant van de zitting bevindt zich|vloerniveau.
+S P88 n § 50 § cm § = § 50 cm § seat in a shower; the seat in a fitting room has the same height
+C the summary list says at least 50 cm; {bo}
+R own
+{Lt}
+E The upper side of the seat is at a height of 50 cm above the floor level.
+
+@g5 147 Zitje voor douche en paskamer
+Q Indien de transferzone zich slechts aan één enkele kant|tegenover de transferzone.
+S P48 n § 125 § cm § >= § 125 cm § width beside a folding seat in a shower or fitting room, from its middle line; the sheets on shower and bath rooms ask for 135 cm beside a shower seat
+C {bo}
+R own
+{Lt}
+E If the transfer area is on one side only, the longitudinal axis of the seat must be at least 125 cm from every vertical wall or every other fitting on the side of the transfer area and at least 41 cm on the side opposite the transfer area.
+
+@h1 148 Sanitaire accessoires
+Q De onderste rand van de spiegel moet|zou doorlopen ..
+S P102 r § 20 to 90 § cm § between § tussen 20 cm en 90 cm § mirror in a washroom; so low that wheelchair users see themselves, but not down to the floor, where a person who sees little could take it for a way through
+C {bo}
+R own
+{Lo}
+L LPA - A-SIZE § n § personen met een kleine gestalte
+L BLIND b210 § n § slechtzienden
+E The lower edge of the mirror must be at a height between 20 cm and 90 cm above the floor level. This allows wheelchair users or persons of small stature to look in the mirror without this forming a danger for people with low vision, who might not recognise the mirror if it ran down to the floor ..
+
+@h2 148 Sanitaire accessoires
+Q De bediening en de spuitmond bevinden zich|badkuip.
+S P25 n § 90 § cm § = § 90 cm § button and nozzle of a soap dispenser at a washbasin or shower seat; 70 cm at a bath; the summary list says at most 90 cm
+S T428 q § De bediening en de spuitmond bevinden zich op een hoogte van 90 cm
+C fixed to a wall or shelf, at most 45 cm to the side of the basin and 60 cm from its front; {bo}
+R own
+{Lh}
+E The control and the nozzle are at a height of 90 cm above the floor level and at a height of 70 cm in the case of a bath.
+
+@h3 148 Sanitaire accessoires
+Q De blaasmond of de verdeelopening|vloerniveau.
+S P25 n § 90 § cm § = § 90 cm § outlet of a hand dryer or towel dispenser; its button at 90 to 110 cm
+S T429 q § De blaasmond of de verdeelopening van het papier bevinden zich op een hoogte van 90 cm
+C {bo}
+R own
+{Lh}
+E The air outlet or the opening from which the paper comes is at a height of 90 cm above the floor level.
+
+@h4 149 Sanitaire accessoires
+Q op een zijdelingse afstand van maximum 45 cm van de langsas van de toiletpot|vloerniveau bevinden.
+S P25 r § 60 to 80 § cm § between § tussen 60 en 80 cm § toilet paper holder that is not on the support rail
+S T424 q § op een zijdelingse afstand van maximum 45 cm van de langsas van de toiletpot
+C ideally the paper is on one of the support rails; {bo}
+R own
+{Lh}
+E at a lateral distance of at most 45 cm from the longitudinal axis of the toilet bowl , at most 20 cm from the front of the latter and at a height between 60 and 80 cm above the floor level.
+
+@h5 149 Sanitaire accessoires
+Q Bijgevolg zijn pedaalemmers in aangepaste|verboden.
+S T426 q § zijn pedaalemmers in aangepaste toiletten verboden
+C bin with a lid that the fist can open, its opening at 60 to 80 cm, within reach from the toilet; {bo}
+R own
+{Lo}
+{Lg}
+E Pedal bins are therefore prohibited in adapted toilets.
+
+@h6 149 Sanitaire accessoires
+Q Ze bevinden zich op een hoogte tussen 90 en 110 cm|vloerniveau.
+S P25 r § 90 to 110 § cm § between § tussen 90 en 110 cm § coat hook in a washroom
+S T514 q § Ze bevinden zich op een hoogte tussen 90 en 110 cm boven het vloerniveau
+C {bo}
+R own
+{Lh}
+E They are at a height between 90 and 110 cm above the floor level.
+
+@i1 150 Omkleedtafel voor hygiëneruimte
+Q De omkleedtafel is in de hoogte verstelbaar.|rechtstaande persoon.
+S T289 q § De omkleedtafel is in de hoogte verstelbaar
+C changing bench for adults; where its height is fixed, 50 cm; {bo}
+R own
+{Lt}
+L COM § c § één of twee helpers § Some people depend on helpers to be changed
+E The changing table is adjustable in height. This makes a horizontal transfer possible from any type of wheelchair. Since the changing or dressing can be done alone or (in many cases) with the help of a third person, it must moreover be possible to adapt the height of the changing table to use by a seated as well as a standing person.
+
+@i2 150 Omkleedtafel voor hygiëneruimte
+Q 50 cm indien de tafel een vaste hoogte heeft
+S P104 n § 50 § cm § = § 50 cm § changing bench for adults whose height is fixed; ideally it can be raised and lowered
+C {bo}
+R own
+{Lt}
+E 50 cm if the table has a fixed height
+
+@i3 150 Omkleedtafel voor hygiëneruimte
+Q De omkleedtafel, het beslag en de bevestigingen|150 kg.
+S T289 q § moeten bestand zijn tegen een minimale last van 150 kg
+C changing bench for adults; {bo}
+R own
+{Lt}
+L BAR § c § zware mensen § The load decides whether a heavy person can lie on it
+E The changing table, the fittings and the fixings must be able to withstand a minimum load of 150 kg.
+
+@i4 150 Omkleedtafel voor hygiëneruimte
+Q De zijdelingse bescherming van de vrije randen|belemmeren.
+S T289 q § opklapbare beugels of wanden met een hoogte tussen 15 en 25 cm
+C free sides of a changing bench for adults; {bo}
+R own
+{Lt}
+E The lateral protection of the free edges of the changing table is ensured by folding rails or walls with a height between 15 and 25 cm. In this way every risk of falls can be avoided without hindering the transfer or the help by another person with changing and/or dressing.
+
+@j1 153 Verwarming en sanitair warm water
+Q Onder andere personen met een motorische|stoornissen.
+S T063 q § kunnen te maken krijgen met een verstoorde regeling van de lichaamstemperatuur
+C why rooms where many such people live are to be warmer, at about 24 degrees; the guide names no study
+R {rf}
+L MOB - A-SELFCARE § n § personen met een motorische beperking
+H gewone omgevingstemperatuur § kunnen te maken krijgen met een verstoorde regeling van de lichaamstemperatuur § unnamed § unnamed
+E Among others, persons with a motor impairment may face a disturbed regulation of body temperature, which can be aggravated further if this impairment is accompanied by disorders of feeling.
+
+@j2 153 Verwarming en sanitair warm water
+Q Alle verwarmingslichamen die temperaturen|verwarmingslichaam.
+S T362 q § Alle verwarmingslichamen die temperaturen van meer dan 40° C kunnen halen of waarmee een langdurig contact mogelijk is, moeten worden beschermd
+S T376 q § moeten worden beschermd (toevoer- en afvoerleidingen van warm water, …)
+C {bo}
+R own
+L MOB - A-SELFCARE § n § personen die aan sensibele stoornissen lijden
+L BLIND b210 § n § personen met een visuele beperking
+E All heat emitters that can reach temperatures of more than 40° C or with which prolonged contact is possible must be protected (supply and discharge pipes of hot water, …). Compliance with this criterion is absolutely necessary for the safety of the various users. This applies in particular to persons who suffer from disorders of feeling, but also to persons with a visual impairment, who may not be able to be warned of the presence of a heat emitter.
+
+@k1 154 Oproepinrichting op afstand
+Q Modellen met sensortoetsen.|lokaliseren.
+S T360 q § Modellen met sensortoetsen
+C forbidden on bells, intercoms and video intercoms; raised buttons of at least 2 mm that contrast instead; {bo}
+R own
+L BLIND b210 A-TACTILE § n § Personen met een visuele beperking
+E Models with touch-sensitive keys. Persons with a visual impairment would not be able to locate the various keys.
+
+@k2 154 Oproepinrichting op afstand
+Q Gerinkel en gekleurd lichtsignaal|wordt bediend.
+S T360 q § Gerinkel en gekleurd lichtsignaal
+S T495 q § gekleurd lichtsignaal wanneer de inrichting wordt bediend
+C bell or intercom at an entrance; green may tell a person to come in, orange to wait and red not to come in; {bo}
+R own
+{Ld}
+{Lb}
+E Ringing and a coloured light signal when the device is operated.
+
+@k3 154 Oproepinrichting op afstand
+Q Groot bereik van de microfoon|hoogte 120 cm.
+S P25 n § 120 § cm § = § 120 cm § microphone of an intercom, for people who sit and who stand; the bell itself at 80 to 110 cm
+C {bo}
+R own
+{Lh}
+E Large range of the microphone, so that the voice of both seated and standing persons can be picked up: height 120 cm.
+
+@l1 155 Elektrische inrichting
+Q Sommige stopcontacten voorzien|bevinden.
+S P25 r § 80 to 110 § cm § between § tussen 80 en 110 cm § some of the sockets, above all in bedrooms and special rooms; the others at about 40 cm
+S T268 q § Sommige stopcontacten voorzien op een hoogte tussen 80 en 110 cm boven het vloerniveau
+C {bo}
+R own
+{Lh}
+E Provide some sockets at a height between 80 and 110 cm above the floor level (in particular in the special or individual rooms: bedroom etc.); the others must be at about 40 cm above the floor level.
+
+@l2 155 Elektrische inrichting
+Q In de kamer moet een wisselschakelaar|kamer moet begeven.
+S T284 q § binnen handbereik van een persoon die neerligt
+C bedroom; {bo}
+R own
+L MOB d460 A-EFFORT § n § persoon met beperkte mobiliteit
+E In the bedroom a two-way switch for the control of the central lighting must be provided beside the bed, within arm's reach of a person who is lying down. This avoids a person with reduced mobility having to go to the switch at the entrance door of the room.
+
+@l3 155 Elektrische inrichting
+Q stopcontacten die zijn ingewerkt in de vloer.|valpartijen).
+S T268 q § stopcontacten die zijn ingewerkt in de vloer
+C forbidden; {bo}
+R own
+L MOB d445 A-REACH § n § personen met een motorische beperking
+{Lw}
+E sockets that are built into the floor. They are unreachable for persons with a motor impairment and form an obstacle for everyone (risk of falls).
+
+@m1 156 Verlichting
+Q Want ze straalt vaak een magnetische veld uit|migraine.
+S T228 q § zeer onaangenaam is voor slechthorenden die een hoorapparaat dragen (risico van interferenties) en voor personen die last hebben van migraine
+S T398 q § straalt vaak een magnetische veld uit
+C fluorescent lamps in rooms where people talk or work; the guide names no study
+R {rf}
+L DEAF b230 A-AT § n § slechthorenden die een hoorapparaat dragen
+L PAIN - A-TRIGGER § n § migraine
+H Fluorescerende verlichting (neon) § zeer onaangenaam is voor slechthorenden die een hoorapparaat dragen (risico van interferenties) en voor personen die last hebben van migraine § unnamed § unnamed
+E Because it often gives off a magnetic field that is very unpleasant for hard-of-hearing people who wear a hearing aid (risk of interference) and for persons who suffer from migraine.
+
+@m2 156 Verlichting
+Q In individuele ruimten moet de voorkeur|visuele beperking.
+S T159 q § schakelaars met een dimmer die met de vuist kan worden geactiveerd
+C rooms for one person; {bo}
+R own
+L BLIND b210 § n § personen met een visuele beperking
+E In individual rooms preference must be given to switches with a dimmer that can be operated with the fist (model with a rocker plate), so that the light level can be adapted as desired. More specifically for persons with a visual impairment.
+
+@m3 156 Verlichting
+Q In auditoria, in evenementenzalen|mogelijk maakt.
+S T302 q § dat de verlichting gebarentaal en liplezen mogelijk maakt
+C lecture halls, event halls and counters; {bo}
+R own
+L DEAF d350 A-NOSOUND § n § gebarentaal en liplezen
+E In lecture halls, in event halls and at counters, special attention must be paid to the lighting making sign language and lipreading possible.
+
+@m4 156 Verlichting
+Q toegangsweg : minimum 20 lux|minimum 1000 lux.
+S T213 q § looproute binnen : minimum 100 lux
+S T511 q § loket : minimum 350 tot 450 lux
+C measured on the floor; also way to the entrance 20 lux, emergency lighting 100, stairs, ramps and moving walks 150 to 200, rooms 300 to 500 by what is done there, work place 500, fine work 1000; {bo}
+R own
+{Lv}
+{Lw}
+E way to the entrance : minimum 20 lux - indoor walking route : minimum 100 lux - safety lighting (refuge area and walkways) : minimum 100 lux - stair, access ramp, moving walk: minimum 150 to 200 lux - counter : minimum 350 to 450 lux - habitable area: minimum 300 to 500 lux, depending on the activity - work station : 500 lux - activity for which precision is required : minimum 1000 lux.
+
+@m5 156 Verlichting
+Q de ontstekingstijd moet lang genoeg zijn|terechtkomt.
+S P132 q § de ontstekingstijd moet lang genoeg zijn om de betrokken zone met een voldoende verplaatsingstijd te kunnen doorkruisen
+S T269 q § zonder dat men in het donker terechtkomt
+C light that a sensor switches on in a corridor, stair or washroom; the sensor sees people who sit and who stand, its zones overlap, and the light goes out slowly; {bo}
+R own
+{Lw}
+L - - A-TIME § c § voldoende verplaatsingstijd § A slow person must not be left in the dark on the way
+E the time the light stays on must be long enough to be able to cross the zone concerned with sufficient time to move, without ending up in the dark.
+
+@m6 156 Verlichting
+Q verlichting die in de vloer is ingewerkt.|visuele beperking.
+S T195 q § verlichting die in de vloer is ingewerkt
+C forbidden; lights at a low height beside a walking route too (page 156); {bo}
+R own
+L BLIND b210 § n § personen met een visuele beperking
+E lighting that is built into the floor. Because this is dazzling, in particular for persons with a visual impairment.
+
+@m7 157 Verlichting
+Q De verlichtingsschommelingen moeten geleidelijk|begrip van de ruimte.
+S T170 q § mogen niet meer dan 300 lux bedragen
+C between one space and the next; at an entrance by a canopy or a light that changes between day and evening; {bo}
+R own
+{Lv}
+E The variations in lighting must be gradual and may not be more than 300 lux. A sudden change of light intensity disturbs orientation and hinders the understanding of the space.
+
+@m8 157 Verlichting
+Q In circulatiezones moeten lichtelementen|visuele beperking.
+S T214 q § in een rechte lijn worden aangebracht
+C {bo}
+R own
+L BLIND b210 § n § personen met een visuele beperking
+E In circulation areas lights must be placed in a straight line, rather than in groups of five as on a die. So that they can offer help with orientation, among others to persons with a visual impairment.
+
+@m9 157 Verlichting
+Q Het aanbrengen aan wanden van verlichtingselemen|visuele beperking.
+S P77 n § 20 § cm § <= § meer dan 20 cm § lamp on the wall of a corridor or other way
+C {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § personen met een visuele beperking
+E Fitting lights that project more than 20 cm on walls is prohibited in circulation areas, to avoid every risk of people walking into them, in particular persons with a visual impairment.
+
+@n1 158 Noodoproepinrichting
+Q een treksysteem (van boven naar beneden)|gebruikt
+S T417 q § een alarmkoord met aan de uiteinden twee rode armbanden met een diameter van minimum 5 cm
+C emergency call in washrooms, bedrooms and other places where a person may be alone; waterproof, raised, with a light that shows it works; {bo}
+R own
+{Lg}
+E a pull system (from top to bottom), such as an alarm cord with two red bracelets at the ends with a diameter of at least 5 cm, so that it can be grasped and used more easily
+
+@n2 159 Noodoproepinrichting
+Q zodanig dat het kan worden geactiveerd|moet zijn aangebracht.
+S T417 q § Een van de ringen moet zich op 10 cm boven het vloerniveau bevinden
+S P25 r § 80 to 110 § cm § between § tussen 80 en 110 cm § second ring of an emergency cord; the first hangs 10 cm above the floor
+C changing rooms, washrooms and wet rooms, close to the space for moving over; in bedrooms 50 to 80 cm, within reach from the bed; {bo}
+R own
+{Lo}
+L - d445 § c § persoon die op de grond ligt § A person who has fallen must reach it from the floor
+E such that it can be activated by a person who is lying on the ground. One of the rings must be 10 cm above the floor level, while the other must be fitted at a height between 80 and 110 cm above the floor level.
+
+@o1 160 Waarschuwings- en alarminrichting
+Q Daarbij moet een bijzondere aandacht|werkplaatsen etc.).
+S T013 q § door middel van een lichtflits in lokalen waar ze zich alleen zouden kunnen bevinden of op luidruchtige plaatsen
+C fire alarm; {bo}
+R own
+L DEAF b230 A-NOSOUND § n § personen met een auditieve beperking
+E Special attention must be paid to the fact that persons with a hearing impairment can also be informed. This can be done, for example, by means of a light flash in rooms where they could be alone or in noisy places (industrial workshops etc.).
+
+@o3 160 Waarschuwings- en alarminrichting
+Q in rustruimten bedraagt ze minimum 75 cd|worden.
+S T013 q § in rustruimten bedraagt ze minimum 75 cd
+C light flash of an alarm where people sleep; elsewhere at most 500 cd where it is fixed lower than 250 cm; {bo}
+R own
+{Ld}
+E in rest rooms it is at least 75 cd to ensure that the persons are woken up.
+
+@o4 160 Waarschuwings- en alarminrichting
+Q draagbare individuele inrichting (geluid|trillingen)
+S T026 q § draagbare individuele inrichting (geluid, visueel, trillingen)
+C alarm; {bo}
+R own
+{Ld}
+E portable individual device (sound, visual, vibrations)
+
+@o5 161 Waarschuwings- en alarminrichting
+Q om epilepsieaanvallen of eender welke|0,2 seconde
+S T013 q § moet een lage frequentie (van 0,5 tot 3 Hz) van de flikkeringen of lichtflitsen worden voorzien
+C light flash of an alarm; several that are seen at once flash together; {bo}
+R own
+L EPI - A-TRIGGER § n § epilepsieaanvallen
+E to avoid epileptic seizures or any frightening situation, a low frequency (from 0.5 to 3 Hz) of the flickering or light flashes must be provided, so that there is a sufficient interval between two light pulses. In addition, one flicker may not last longer than 0.2 seconds
+
+@p1 162 Brandbeveiligingsinrichting
+Q Een akoestische en visuele geleiding|ruimte tot nul herleidt.
+S T272 q § Zo moet elke seinhoorn zodanig zijn aangebracht dat hij de personen naar de nooduitgangen leidt
+S T074 q § Een akoestische en visuele geleiding naar de nooduitgangen moet voorzien zijn
+C way out in a fire, also marked by a line of lights and by contrast; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § personen met een visuele beperking
+{Ld}
+E Acoustic and visual guidance to the emergency exits must be provided.Thus every alarm horn must be fitted in such a way that it leads the persons to the emergency exits. This is particularly useful for all persons with a visual impairment or in the case of heavy smoke, which reduces the visibility in the space to zero.
+
+@p2 162 Brandbeveiligingsinrichting
+Q Per gebouw moet er minstens één prioritaire lift|geval van brand.
+S T549 q § Per gebouw moet er minstens één prioritaire lift worden voorzien
+C {bo}
+R own
+{Lo}
+E In every building at least one priority lift must be provided. That lift may then be used only by the fire service in case of fire.
+
+@p3 162 Brandbeveiligingsinrichting
+Q Voor personen met een motorische beperking kan|vergemakkelijken.
+S N:chair q § een evacuatiestoel of –mat worden voorzien
+C chair or mat for bringing a person down a stair, on every escape plan of the building, bearing 150 kg; {bo}
+R own
+L MOB d460 A-REACH § n § personen met een motorische beperking
+E For persons with a motor impairment, an evacuation chair or mat can be provided in strategic places to make their evacuation easier if it is needed.
+
+@p4 163 Brandbeveiligingsinrichting
+Q Indien men er de controle over verliest|uitgesloten.
+S N:chair q § kunnen ze gevaarlijk zijn, zowel voor de PBM als voor de helper
+C evacuation chairs and mats, which only trained staff may use; the guide names no study
+R {rf}
+L MOB d460 § c § personen met een motorische beperking § The chair or mat is meant for people who cannot walk down
+H evacuatiestoel en de evacuatiemat § kunnen ze gevaarlijk zijn, zowel voor de PBM als voor de helper § unnamed § unnamed
+E If control over them is lost, they can be dangerous, both for the person with reduced mobility and for the helper. Falls cannot be ruled out.
+
+@p5 162 Brandbeveiligingsinrichting
+Q Die ruimte mag niet vergrendeld zijn|de buitenkant.
+S T554 q § Die ruimte mag niet vergrendeld zijn
+C refuge area, with a call point like an intercom and instructions at 120 cm; {bo}
+R own
+{Lo}
+E That space may not be locked, either from the inside or from the outside.

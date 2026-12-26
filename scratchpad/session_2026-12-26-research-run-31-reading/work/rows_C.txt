@@ -1,0 +1,99 @@
+@a1 0 Results,_Architectural_Elements
+Q the use of glazed facades or doors without adequate markings|improve their visibility.
+C {rv}; access audit of transport buildings in Slovakia; no person is said to have tried it
+R f § un § - § Korček and Rollova 2014 § fo § nd
+S T253 q § suggested using a colored line to frame the glazed door or eye-level graphical markings to improve their visibility
+L BLIND b210 A-NOSIGHT § n § people with VI
+
+@a2 0 Results,_Architectural_Elements
+Q This can be compounded by insufficient lighting|Zhao et al., 2018 ).
+C {rv}; stairs; interviews and trials with people who see badly, and a survey
+R f § un § - § Müller and others 2022; Zhao and others 2018 § su § nd
+S T511 q § insufficient lighting and misleading shadows that may be perceived as steps
+H insufficient lighting and misleading shadows § This can be compounded by insufficient lighting and misleading shadows that may be perceived as steps § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § individuals with VI § A person who sees badly takes a shadow for a step
+
+@a3 0 Results,_Architectural_Elements
+Q The presence of obstacles within the pathway further compounded|Rousek & Hallbeck, 2011b ).
+C {rv}; in one of the three studies sighted people wore goggles that blur the sight, in another experts were asked
+R f § un § - § Jeamwatthanachai and others 2019a; Müller and others 2022; Rousek and Hallbeck 2011b § su § nd
+S T237 q § static obstacles (such as pillars or information boards)
+H static obstacles (such as pillars or information boards) § The presence of obstacles within the pathway further compounded the challenges of navigation for this population § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § white cane
+
+@a4 0 Results,_Sensory_Elements
+Q While overly quiet environments may fail|Jeamwatthanachai et al., 2019b ).
+C {rv}; public buildings; no sound level is given
+R f § un § - § Jeamwatthanachai and others 2019b § su § nd
+S T272 q § overly quiet environments may fail to provide necessary auditory feedback
+H overly quiet environments § may fail to provide necessary auditory feedback § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § c § people with SI § A person who does not see goes by sound
+
+@b1 0 Results,_Architectural_Elements
+Q Locating destinations in a building without a clear circulation|Thapar et al., 2004 ).
+C {rv}; public buildings and buildings in general
+R f § un § - § Afshary and others 2019; Thapar and others 2004 § su § nd
+S T232 q § Locating destinations in a building without a clear circulation was confusing for several participants
+H a building without a clear circulation § was confusing for several participants § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § c § people with VI § Both studies asked people with a visual impairment
+
+@b2 0 Results,_Architectural_Elements
+Q corridors helped a few users with VI|McIntyre & Hanson, 2014 ).
+C {rv}; public buildings; 10 people with visual impairments, of whom a few said so
+R f § un § - § McIntyre and Hanson 2014 § su § nd
+S T217 q § corridors helped a few users with VI to feel safe and concentrate on their wayfinding
+L BLIND b114 A-NOSIGHT § n § users with VI
+
+@b3 0 Results,_Architectural_Elements
+Q Within a hospital setting, Morag et al. (2016) found|colored arrows.
+C {rv}; a hospital; 56 people with visual, hearing, mobility or cognitive impairments, or another language
+R f § un § - § Morag and others 2016 § su § nd
+S T216 q § they were unable to follow the colored arrows
+H the colored arrows § they were unable to follow § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § n § users with VI and HI
+L DEAF b114 - § n § users with VI and HI
+
+@b4 0 Results,_Architectural_Elements
+Q While inconsistent or insufficient placement of landmarks constituted a barrier|Belir & Onder, 2013 ).
+C {rv}; a shopping mall and a trial; in one of the two studies sighted people were blindfolded; table 2 of the review names the two for the barrier
+R f § un § - § Belir 2021; Belir and Onder 2013 § su § nd
+S T028 q § inconsistent or insufficient placement of landmarks constituted a barrier
+H inconsistent or insufficient placement of landmarks § constituted a barrier § unnamed § unnamed
+L BLIND b114 A-NOSIGHT § n § visually impaired users
+
+@b5 0 Results,_Architectural_Elements
+Q the placement of structural and sensory landmarks along main pathways|Belir & Onder, 2013 ).
+C {rv}; a shopping mall and a trial; in one of the two studies sighted people were blindfolded
+R f § un § - § Belir 2021; Belir and Onder 2013 § su § nd
+S T028 q § the placement of structural and sensory landmarks along main pathways helped improve cognitive mapping for visually impaired users
+L BLIND b114 A-NOSIGHT § n § visually impaired users
+
+@b6 0 Results,_Sensory_Elements
+Q Low color and tonal contrast reduced the visibility of surfaces for users with VI.
+C {rv}; table 2 of the review names the three studies
+R f § un § - § Afshary and others 2019; Müller and others 2022; Zhao and others 2018 § su § nd
+S T466 q § Low color and tonal contrast reduced the visibility of surfaces for users with VI
+H Low color and tonal contrast § reduced the visibility of surfaces § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § users with VI
+
+@b7 0 Results,_Sensory_Elements
+Q evenly distributed lighting is a key factor in wayfinding, especially for users with impaired vision
+C buildings; what the authors of the review conclude from the studies on light they read
+R f § ca § self § - § su § nd
+S T170 q § evenly distributed lighting is a key factor in wayfinding, especially for users with impaired vision
+L BLIND b210 A-NOSIGHT § n § users with impaired vision
+
+@b8 0 Results,_Sensory_Elements
+Q Changes in materials, textures, and terrain slopes provide|Huang & Yu, 2013 )
+C {rv}; 7 white cane users aged 20 to 22
+R f § un § - § Huang and Yu 2013 § su § nd
+S T553 q § Changes in materials, textures, and terrain slopes provide tactile cues for wayfinding
+L BLIND b114 A-TACTILE § c § users with severe sight loss § A person who does not see feels where the place changes
+
+@b9 0 Discussion
+Q Reliance on color contrast alone is not sufficient|severe VI.
+C buildings; what the authors of the review conclude
+R f § ca § self § - § su § nd
+S T466 q § Reliance on color contrast alone is not sufficient, as it excludes individuals with color vision deficiency or severe VI
+H color contrast alone § excludes individuals with color vision deficiency or severe VI § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § individuals with color vision deficiency or severe VI

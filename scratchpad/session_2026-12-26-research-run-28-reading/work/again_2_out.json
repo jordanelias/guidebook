@@ -1,0 +1,255 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-28-reading/work/again_2.json",
+ "rows": [
+  {
+   "id": 9175,
+   "ok": true
+  },
+  {
+   "id": 9176,
+   "ok": true
+  },
+  {
+   "id": 9177,
+   "ok": true
+  },
+  {
+   "id": 9178,
+   "ok": true
+  },
+  {
+   "id": 9179,
+   "ok": true
+  },
+  {
+   "id": 9180,
+   "ok": true
+  },
+  {
+   "id": 9181,
+   "ok": true
+  },
+  {
+   "id": 9182,
+   "ok": true
+  },
+  {
+   "id": 9183,
+   "ok": true
+  },
+  {
+   "id": 9184,
+   "ok": true
+  },
+  {
+   "id": 9185,
+   "ok": true
+  },
+  {
+   "id": 9186,
+   "ok": true
+  },
+  {
+   "id": 9187,
+   "ok": true
+  },
+  {
+   "id": 9188,
+   "ok": true
+  },
+  {
+   "id": 9189,
+   "ok": true
+  },
+  {
+   "id": 9190,
+   "ok": true
+  },
+  {
+   "id": 9191,
+   "ok": true
+  },
+  {
+   "id": 9192,
+   "ok": true
+  },
+  {
+   "id": 9193,
+   "ok": true
+  },
+  {
+   "id": 9194,
+   "ok": true
+  },
+  {
+   "id": 9195,
+   "ok": true
+  },
+  {
+   "id": 9196,
+   "ok": true
+  },
+  {
+   "id": 9197,
+   "ok": true
+  },
+  {
+   "id": 9198,
+   "ok": true
+  },
+  {
+   "id": 9199,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "'digital display' is a control that shows its state only on a screen; the sentence is about touch controls that a person with a visual impairment cannot locate, screen or not. The same matter on lifts (8881, no sensor buttons) stands under 'controls that can be felt'.",
+     "correct": "controls that can be felt"
+    }
+   ]
+  },
+  {
+   "id": 9200,
+   "ok": true
+  },
+  {
+   "id": 9201,
+   "ok": true
+  },
+  {
+   "id": 9202,
+   "ok": true
+  },
+  {
+   "id": 9203,
+   "ok": true
+  },
+  {
+   "id": 9204,
+   "ok": true
+  },
+  {
+   "id": 9205,
+   "ok": true
+  },
+  {
+   "id": 9206,
+   "ok": true
+  },
+  {
+   "id": 9207,
+   "ok": true
+  },
+  {
+   "id": 9208,
+   "ok": true
+  },
+  {
+   "id": 9209,
+   "ok": true
+  },
+  {
+   "id": 9210,
+   "ok": true
+  },
+  {
+   "id": 9211,
+   "ok": true
+  },
+  {
+   "id": 9212,
+   "ok": true
+  },
+  {
+   "id": 9213,
+   "ok": true
+  },
+  {
+   "id": 9214,
+   "ok": true
+  },
+  {
+   "id": 9215,
+   "ok": true
+  },
+  {
+   "id": 9216,
+   "ok": true
+  },
+  {
+   "id": 9217,
+   "ok": true
+  },
+  {
+   "id": 9218,
+   "ok": true
+  },
+  {
+   "id": 9219,
+   "ok": true
+  },
+  {
+   "id": 9220,
+   "ok": true
+  },
+  {
+   "id": 9221,
+   "ok": true
+  },
+  {
+   "id": 9222,
+   "ok": true
+  },
+  {
+   "id": 9223,
+   "ok": true
+  },
+  {
+   "id": 9224,
+   "ok": true
+  },
+  {
+   "id": 9225,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage is about reading a display while seated, not reaching it. d445 (hand and arm use) and A-REACH, and the basis 'reaches it' with the word 'reikzone', are not warranted by it.",
+     "correct": "MOB (named_in_text): 'iemand die neerzit' -- a seated person reads from a lower eye height; drop d445 and A-REACH"
+    }
+   ]
+  },
+  {
+   "id": 9226,
+   "ok": true
+  },
+  {
+   "id": 9227,
+   "ok": true
+  },
+  {
+   "id": 9228,
+   "ok": true
+  },
+  {
+   "id": 9229,
+   "ok": true
+  },
+  {
+   "id": 9230,
+   "ok": true
+  },
+  {
+   "id": 9231,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "'sound amplification system' is microphone and loudspeakers that carry a speaker's voice to a whole room; the words are about louder sound in a public telephone.",
+     "correct": "volume controls"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

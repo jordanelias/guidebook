@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-value-session-3",
+ "artifact": "sessions/session_2026-12-26-value-session-3.md",
+ "doctrine_sha": "d4687e0",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-value-session-3.md",
+   "reason": "The record covers one value session: five measures given an answer and ramp slope answered for people who walk, every changed row and question read by another instance, one independent critic (adversarial pass 60) and the repairs it led to."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The author wrote in a judgment's reason, and beside the answer, that no finding held shows more room beside a door worse for anyone; the critic found one in a source the author had read in part."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "A judgment that two figures are the same case stands although two people in a test had somewhat more trouble at 500 mm than at smaller distances, because no one was tested above 500 mm; a stricter reading of the rule would withdraw it."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The author adjudicated the critic's findings; no further instance did, though another instance read the repaired rows and questions."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The critic was an instance of the same model as the author, and no critic has read this session's repairs."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The long tables of the rendered pages were not read through."
+  }
+ ],
+ "bias_direction": "Four of the new answers lean on one Belgian guide that names no tests; the tests held are of wheelchairs and of nine and seven people with rollators in Norway. People who walk with difficulty and blind people are little heard.",
+ "independent_reviewer_counterclaim": "The strongest objection is that the 1000 mm shown beside a door is an agency's preference that no test has tried, in place of what associations of disabled people ask for.",
+ "verdict": "DEVIATION-LOGGED"
+}

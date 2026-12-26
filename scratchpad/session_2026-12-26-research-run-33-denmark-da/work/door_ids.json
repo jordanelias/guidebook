@@ -1,0 +1,55 @@
+{
+"w": {
+"relation_id": 1332,
+"withdrawn": true,
+"dry_run": false
+},
+"l": {
+"link_id": 36287,
+"extraction_id": 8814,
+"lens": "icf_code",
+"code": "d445",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"LMB",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"q": {
+"gate_id": 42,
+"parameter_id": 30,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-research-run-33-denmark-da",
+"dry_run": false
+},
+"n": {
+"gate_id": 56,
+"parameter_id": 30,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"g": {
+"gap_id": "GAP-1150",
+"appended": true,
+"status": "OPEN",
+"chars": 1039
+}
+}

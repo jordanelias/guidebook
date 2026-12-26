@@ -1,0 +1,143 @@
+@a1 1 Demand_1
+Q l’assenza di barriere nei trasporti pubblici deve essere rilevata e attuata|spostarsi dal posteggio per persone con disabilità/dei taxi alla fermata.
+C {pt}; streets, stops, stations, platforms and vehicles, and every link to the destination
+R {own1}
+S T048 q § l’accessibilità di strade, fermate, stazioni, marciapiedi e veicoli
+S T048 q § percorsi e tempistiche realistiche per prendere le coincidenze
+S T027 q § dal posteggio per persone con disabilità/dei taxi alla fermata §  §  §  § help with luggage on the way from the parking place to the stop
+L MOB d470 A-REACH § c § l’accessibilità di strade, fermate, stazioni, marciapiedi § One barrier on the way stops the whole journey for a person who cannot climb steps
+E the absence of barriers in public transport must be recorded and put into effect along the whole mobility chain. This includes in particular: • the accessibility of streets, stops, stations, platforms and vehicles; • access to vehicles and stations, and inside them; • getting into a means of public transport and reaching a suitable and usable place; • realistic routes and times for making connections; • buying tickets and using digital and analogue services; • all the links to the destination; • reliable alternatives in case of breakdowns, cancellations and building sites; • reliable support when it is needed or asked for by the person concerned; • help with luggage when making connections or when moving from the parking place for persons with disabilities/the taxi rank to the stop.
+
+@a2 1 Demand_1
+Q alternative affidabili in caso di guasti, soppressioni e cantieri
+C {pt}; breakdowns, cancellations and building sites
+R {own1}
+S T492 q § alternative affidabili in caso di guasti, soppressioni e cantieri
+L MOB d470 A-REACH § c § l’accessibilità di strade, fermate, stazioni, marciapiedi § A closed way without another one ends the journey of a person who cannot climb steps
+E reliable alternatives in case of breakdowns, cancellations and building sites
+
+@a3 2 Demand_1
+Q Per valutare se gli obblighi ai sensi della LDis sono soddisfatti|sicuro, flessibile e spontaneo.
+C {pt}; how to judge whether the duties of the law on equality of disabled people are met
+R {own1}
+S T075 q § non importa se singoli elementi del trasporto pubblico rispettano le norme vigenti
+L MOB d470 A-REACH § c § persone con disabilità § The journey as a whole must be possible, not one part of it
+E To judge whether the obligations under the LDis are met, it does not matter whether single elements of public transport comply with the standards in force. The aim is that persons with disabilities can make a journey from beginning to end in a way that is truly equal and, above all, independent, safe, flexible and spontaneous.
+
+@a4 2 Demand_1
+Q Tutti i convogli devono disporre di sistemi di accesso sicuri per sedie a rotelle pesanti (rampe estraibili).
+C {pt}; trains, regional and long-distance; support by staff can never make up for a dangerous technical gap, the petition says
+R {own1}
+S T089 q § sistemi di accesso sicuri per sedie a rotelle pesanti (rampe estraibili)
+L MOB d465 A-REACH § n § sedie a rotelle pesanti
+E All trains must have safe access systems for heavy wheelchairs (ramps that can be drawn out).
+
+@b1 2 Demand_2
+Q La Confederazione deve accertarsi che importanti informazioni|visivamente, acusticamente e digitalmente.
+C {pt}; timetables, departures, changes of track, delays, diversions, breakdowns and emergencies, accessibility and support
+R {own1}
+S T128 q § accessibili visivamente, acusticamente e digitalmente
+L BLIND b210 A-NOSIGHT § c § acusticamente § A person who does not see hears the information
+L DEAF b230 A-NOSOUND § c § visivamente § A person who does not hear sees the information
+E The Confederation must make sure that important information in public transport is accessible visually, acoustically and digitally.
+
+@b2 2 Demand_2
+Q nella lingua dei segni svizzera; • mediante sottotitoli; • in Braille;
+C {pt}; important public information
+R {own1}
+S T025 q § nella lingua dei segni svizzera; • mediante sottotitoli
+S T221 q § in Braille
+E in Swiss sign language; • by means of subtitles; • in braille;
+
+@b3 3 Demand_2
+Q in lingua facile; • in altre forme adeguate della comunicazione assistita.
+C {pt}; important public information
+R {own1}
+S T086 q § in lingua facile; • in altre forme adeguate della comunicazione assistita
+L ID b117 A-PLAIN § c § in lingua facile § A person who understands slowly needs plain language
+E in easy language; • in other suitable forms of assisted communication.
+
+@b4 3 Demand_2
+Q Le informazioni devono comprendere anche lo stato di funzionamento|visibile direttamente alle fermate.
+C {pt}; toilets and lifts; breakdowns to be announced at once and before departure
+R {own1}
+S T:notice q § Lo stato dei gabinetti e degli ascensori deve essere consultabile in tempo reale tramite un’applicazione e visibile direttamente alle fermate
+L MOB d470 A-REACH § c § gabinetti e degli ascensori § A person who cannot climb steps plans the journey by the lifts that work
+E The information must also cover the working state of important infrastructure, in particular the toilets. Any breakdowns must be reported immediately and before departure. The state of the toilets and lifts must be available in real time through an application and visible directly at the stops.
+
+@b5 3 Demand_2
+Q Un viaggio non è senza barriere se un elemento fondamentale come gli impianti sanitari si rivela inutilizzabile senza preavviso.
+C public transport in Switzerland, as the session of disabled people of 2026 sees it
+R {hf}
+S T:notice q § Un viaggio non è senza barriere se un elemento fondamentale come gli impianti sanitari si rivela inutilizzabile senza preavviso
+H impianti sanitari § si rivela inutilizzabile senza preavviso § unnamed § unnamed
+L MOB d530 A-SELFCARE § c § gabinetti accessibili in sedia a rotelle § A person who uses a wheelchair has no other toilet to go to
+E A journey is not without barriers if a basic element such as the sanitary facilities turns out to be unusable without notice.
+
+@c1 3 Demand_3
+Q Le persone con disabilità e le loro organizzazioni devono quindi essere coinvolte|offerte digitali.
+C {pt}; vehicles, infrastructure, information systems and digital services
+R {own1}
+S T322 q § essere coinvolte nella pianificazione, nella realizzazione, nella verifica e nella valutazione di veicoli, infrastrutture, sistemi informatici e offerte digitali
+E Persons with disabilities and their organisations must therefore be involved in the planning, making, checking and evaluation of vehicles, infrastructure, computer systems and digital services.
+
+@c2 3 Demand_3
+Q L’effettiva fruibilità va testata sistematicamente in condizioni reali|e documentata.
+C {pt}; for instance on crowded trains, with little time to change, with breakdowns or cancellations
+R {own1}
+S T521 q § L’effettiva fruibilità va testata sistematicamente in condizioni reali
+E Actual usability must be tested systematically in real conditions (e.g. on very crowded trains, when there is little time to make a connection, in case of breakdowns or cancellations) and documented.
+
+@c3 3 Demand_3
+Q Una soluzione tecnicamente o formalmente conforme non è automaticamente una soluzione fruibile nella vita quotidiana.
+C public transport in Switzerland, as the session of disabled people of 2026 sees it
+R {hf}
+S T075 q § Una soluzione tecnicamente o formalmente conforme non è automaticamente una soluzione fruibile nella vita quotidiana
+H Una soluzione tecnicamente o formalmente conforme § non è automaticamente una soluzione fruibile nella vita quotidiana § unnamed § unnamed
+E A solution that complies technically or formally is not automatically a solution that can be used in everyday life.
+
+@c4 3 Demand_3
+Q L’effettiva fruibilità deve essere garantita durante tutta la trasferta.|persone con disabilità.
+C {pt}; long stops, evacuations, extreme temperatures
+R {own1}
+S T598 q § in caso di fermate prolungate, di evacuazioni o di condizioni come temperature estreme che possono mettere a repentaglio la salute o la sicurezza delle persone con disabilità
+L MOB d470 A-REACH § c § evacuazioni § A person who cannot climb steps must be able to leave too
+E Actual usability must be guaranteed during the whole journey. This applies in particular in case of prolonged stops, evacuations or conditions such as extreme temperatures that can put the health or safety of persons with disabilities at risk.
+
+@d1 4 Reasons
+Q Nonostante i progressi compiuti, le dirette e i diretti interessati|in caso di guasto.
+C public transport in Switzerland, as the session of disabled people of 2026 sees it
+R {hf}
+S T048 q § concerne sovente l’intera catena della mobilità, dalle informazioni all’acquisto dei biglietti, dall’accesso al binario e al veicolo al raggiungimento di un posto adeguato, dalle coincidenze alla mancanza di alternative in caso di guasto
+H intera catena della mobilità § sono costantemente confrontati con ostacoli nell’utilizzo dei mezzi pubblici § unnamed § unnamed
+L MOB d470 A-REACH § c § dall’accesso al binario e al veicolo § A person who cannot climb steps is stopped before the track or the vehicle
+E Despite the progress made, the people concerned are constantly faced with obstacles in using public transport. The presence of barriers is not determined only by the lack of architectural adaptations; it often concerns the whole mobility chain, from information to buying tickets, from access to the track and the vehicle to reaching a suitable place, from connections to the lack of alternatives in case of breakdown.
+
+@d2 4 Reasons
+Q gli spostamenti all’interno delle stazioni sono lunghi e
+C stations in Switzerland, as the session of disabled people of 2026 sees them; the sentence goes on over the page with 'demanding' and says that the times to make connections cannot be kept
+R {hf}
+S T048 q § gli spostamenti all’interno delle stazioni sono lunghi
+H gli spostamenti all’interno delle stazioni § sono lunghi § unnamed § unnamed
+L MOB d460 A-EFFORT § c § spostamenti all’interno delle stazioni § A long way costs effort that people who move with difficulty do not have
+E movements inside the stations are long and
+
+@d3 5 Reasons
+Q I treni affollati, i gabinetti accessibili in sedia a rotelle difettosi|dei mezzi pubblici.
+C trains in Switzerland, as the session of disabled people of 2026 sees them
+R {hf}
+S T431 q § i gabinetti accessibili in sedia a rotelle difettosi
+S T048 q § l’impossibilità di passare da un vagone all’altro §  §  §  § in the train
+H gabinetti accessibili in sedia a rotelle difettosi § complicano la fruizione dei mezzi pubblici § unnamed § unnamed
+L MOB d530 A-SELFCARE § n § sedia a rotelle
+E Crowded trains, defective wheelchair-accessible toilets and the impossibility of passing from one carriage to another are further aspects that complicate the use of public transport.
+
+@d4 5 Reasons
+Q Se i ragguagli sulle partenze, i cambiamenti di binario|possono esserne escluse.
+C public transport in Switzerland, as the session of disabled people of 2026 sees it
+R {hf}
+S T128 q § vengono comunicati in un unico modo, le persone con disabilità diverse possono esserne escluse
+H vengono comunicati in un unico modo § le persone con disabilità diverse possono esserne escluse § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § c § comunicati in un unico modo § A person who does not see misses what is only shown
+L DEAF b230 A-NOSOUND § c § comunicati in un unico modo § A person who does not hear misses what is only said
+E If information on departures, changes of track, delays, cancellations or replacement services is given in one way only, people with different disabilities may be excluded from it.

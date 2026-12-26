@@ -1,0 +1,8 @@
+@zi4 8 3.2 Hygiëne
+Q Gewone verzorgingskussens zijn meestal|genoeg zorgruimte.
+S N:cushion q § Gewone verzorgingskussens zijn meestal niet groot genoeg om grotere kinderen, jongeren of volwassenen te verzorgen
+C cushion to be cared for lying down, at home; one the size of a single bed gives enough room; {ih}
+R {rf}
+L ID d510 A-SELFCARE § c § verstandelijke of cognitieve beperking § For people who are washed and changed by someone else
+H Gewone verzorgingskussens § zijn meestal niet groot genoeg om grotere kinderen, jongeren of volwassenen te verzorgen § unnamed § unnamed
+E Ordinary changing cushions are mostly not big enough to care for bigger children, young people or adults. With a changing cushion the size of a single bed you have enough room for care.

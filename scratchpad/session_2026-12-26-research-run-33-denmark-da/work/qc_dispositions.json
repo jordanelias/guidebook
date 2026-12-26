@@ -1,0 +1,50 @@
+{
+ "1252": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Question 58 is replaced by 59, which rests the 200 mm on scaffolding alone and says that the guide wants display stands outside the walking areas. Row 10369 has that in its setting and a condition_on relation to new row 10687; the answers were worked out again."
+ },
+ "1253": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "Accepted for the display stand, which is now set apart as well. The five bars stay set apart: each is part of a guard, fence or barrier. Scaffolding, like RNIB's rail between two posts, is an open thing that stands in the way, so both stay in the answer. The parting is a judgment, recorded as inferred."
+ },
+ "1254": {
+  "disposition": "REPAIRED",
+  "reason": "Read by another instance after the adjudicator (work/r1_out.json), found right and marked"
+ },
+ "1255": {
+  "disposition": "REPAIRED",
+  "reason": "No verb withdraws such a relation. The note of 1476 now says that it was found wrong and is not to be used (hand change, logged in spot-repairs.jsonl)."
+ },
+ "1256": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted: the words of section 8 do not settle that both figures must serve the same groups. The withdrawal stands on a ground they do name, a different measurement (handle to corner, door to corner), and the stored reason now says so (hand change, logged)."
+ },
+ "1257": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "Not put to the owner: the withdrawal now rests on the different measurement, so no answer depends on which reading of the groups holds. The reading stays unsettled."
+ },
+ "1258": {
+  "disposition": "REPAIRED",
+  "reason": "GAP-1316 says that the figure shown is now at least 500 mm; GAP-1150 no longer says that the judgment was withdrawn for another reason."
+ },
+ "1259": {
+  "disposition": "REPAIRED",
+  "reason": "The four reasons now say that the sentence names no group and that the link is our judgment, and on what it rests. The links stay: the passage is on the safety of everybody who goes on foot."
+ },
+ "1260": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "Decided once by the adjudicator of run 32 and not reopened: the handbook recalls a principle of the law, the held decree has the same 1 % as the most allowed, and the row's origin cell and setting say that the handbook names no law there."
+ },
+ "1261": {
+  "disposition": "REPAIRED",
+  "reason": "The four reasons now say that the words are from the sentence on wider places for turning and that the link is our judgment."
+ },
+ "1262": {
+  "disposition": "REPAIRED",
+  "reason": "CSU Slagelse and Signe Find Larsen are added as contributors, as the page names them."
+ },
+ "1263": {
+  "disposition": "REPAIRED",
+  "reason": "The three notes on who was studied now say an architect, an eye doctor, light experts and others."
+ }
+}

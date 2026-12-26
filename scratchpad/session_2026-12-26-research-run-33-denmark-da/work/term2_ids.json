@@ -1,0 +1,884 @@
+{
+"A t7 opmærksomhedsfelt.obs": {
+"observation_id": 1887,
+"created": true,
+"verbatim": "scoped"
+},
+"A t7 opmærksomhedsfelt.adj": {
+"adjudication_id": 1917,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A t7 opmærksomhedsfelt.al": {
+"term_id": "TERM-010",
+"alias": "opmærksomhedsfelt",
+"language": "da",
+"route": "observation",
+"form_id": 3975,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A w8 anlagte ledelinje.obs": {
+"observation_id": 1888,
+"created": true,
+"verbatim": "scoped"
+},
+"A w8 anlagte ledelinje.adj": {
+"adjudication_id": 1918,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A w8 anlagte ledelinje.al": {
+"term_id": "TERM-010",
+"alias": "anlagte ledelinje",
+"language": "da",
+"route": "observation",
+"form_id": 3976,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A w3 naturlig ledelinje.obs": {
+"observation_id": 1889,
+"created": true,
+"verbatim": "scoped"
+},
+"A w3 naturlig ledelinje.adj": {
+"adjudication_id": 1919,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A w3 naturlig ledelinje.al": {
+"term_id": "TERM-217",
+"alias": "naturlig ledelinje",
+"language": "da",
+"route": "observation",
+"form_id": 3977,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A u2 kantstenslysning.obs": {
+"observation_id": 1890,
+"created": true,
+"verbatim": "scoped"
+},
+"A u2 kantstenslysning.adj": {
+"adjudication_id": 1920,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A u2 kantstenslysning.al": {
+"term_id": "TERM-172",
+"alias": "kantstenslysning",
+"language": "da",
+"route": "observation",
+"form_id": 3978,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A t12 håndlister.obs": {
+"observation_id": 1891,
+"created": true,
+"verbatim": "scoped"
+},
+"A t12 håndlister.adj": {
+"adjudication_id": 1921,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A t12 håndlister.al": {
+"term_id": "TERM-134",
+"alias": "håndlister",
+"language": "da",
+"route": "observation",
+"form_id": 3979,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A t16 stokkeværn.obs": {
+"observation_id": 1892,
+"created": true,
+"verbatim": "scoped"
+},
+"A t16 stokkeværn.adj": {
+"adjudication_id": 1922,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A t16 stokkeværn.al": {
+"term_id": "TERM-243",
+"alias": "stokkeværn",
+"language": "da",
+"route": "observation",
+"form_id": 3980,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A t9 Trinforkanter.obs": {
+"observation_id": 1893,
+"created": true,
+"verbatim": "scoped"
+},
+"A t9 Trinforkanter.adj": {
+"adjudication_id": 1923,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A t9 Trinforkanter.al": {
+"term_id": "TERM-381",
+"alias": "Trinforkanter",
+"language": "da",
+"route": "observation",
+"form_id": 3981,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A t9 lysrefleksionsværdi (LRV).obs": {
+"observation_id": 1894,
+"created": true,
+"verbatim": "scoped"
+},
+"A t9 lysrefleksionsværdi (LRV).adj": {
+"adjudication_id": 1924,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A t9 lysrefleksionsværdi (LRV).al": {
+"term_id": "TERM-011",
+"alias": "lysrefleksionsværdi (LRV)",
+"language": "da",
+"route": "observation",
+"form_id": 3982,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A t5 gitterriste.obs": {
+"observation_id": 1895,
+"created": true,
+"verbatim": "scoped"
+},
+"A t5 gitterriste.adj": {
+"adjudication_id": 1925,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A t5 gitterriste.al": {
+"term_id": "TERM-138",
+"alias": "gitterriste",
+"language": "da",
+"route": "observation",
+"form_id": 3983,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A g5 Frihøjden.obs": {
+"observation_id": 1896,
+"created": true,
+"verbatim": "scoped"
+},
+"A g5 Frihøjden.adj": {
+"adjudication_id": 1926,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A g5 Frihøjden.al": {
+"term_id": "TERM-061",
+"alias": "Frihøjden",
+"language": "da",
+"route": "observation",
+"form_id": 3984,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A t17 fri højde.obs": {
+"observation_id": 1897,
+"created": true,
+"verbatim": "scoped"
+},
+"A t17 fri højde.adj": {
+"adjudication_id": 1927,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A t17 fri højde.al": {
+"term_id": "TERM-061",
+"alias": "fri højde",
+"language": "da",
+"route": "observation",
+"form_id": 3985,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A p5 Stibomme.obs": {
+"observation_id": 1898,
+"created": true,
+"verbatim": "scoped"
+},
+"A p5 Stibomme.adj": {
+"adjudication_id": 1928,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A p5 Stibomme.al": {
+"term_id": "TERM-534",
+"alias": "Stibomme",
+"language": "da",
+"route": "observation",
+"form_id": 3986,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A v8 Lydgiver.obs": {
+"observation_id": 1899,
+"created": true,
+"verbatim": "scoped"
+},
+"A v8 Lydgiver.adj": {
+"adjudication_id": 1929,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"A v1 rundkørsel.obs": {
+"observation_id": 1900,
+"created": true,
+"verbatim": "scoped"
+},
+"A v1 rundkørsel.adj": {
+"adjudication_id": 1930,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A v1 rundkørsel.al": {
+"term_id": "TERM-602",
+"alias": "rundkørsel",
+"language": "da",
+"route": "observation",
+"form_id": 3987,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A v4 Fodgængerovergange.obs": {
+"observation_id": 1901,
+"created": true,
+"verbatim": "scoped"
+},
+"A v4 Fodgængerovergange.adj": {
+"adjudication_id": 1931,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A v4 Fodgængerovergange.al": {
+"term_id": "TERM-436",
+"alias": "Fodgængerovergange",
+"language": "da",
+"route": "observation",
+"form_id": 3988,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A p11 stilladser.obs": {
+"observation_id": 1902,
+"created": true,
+"verbatim": "scoped"
+},
+"A p11 stilladser.adj": {
+"adjudication_id": 1932,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"A g1 Brosten.obs": {
+"observation_id": 1903,
+"created": true,
+"verbatim": "scoped"
+},
+"A g1 Brosten.adj": {
+"adjudication_id": 1933,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"A l4 Luminansspring.obs": {
+"observation_id": 1904,
+"created": true,
+"verbatim": "scoped"
+},
+"A l4 Luminansspring.adj": {
+"adjudication_id": 1934,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A l4 Luminansspring.al": {
+"term_id": "TERM-170",
+"alias": "Luminansspring",
+"language": "da",
+"route": "observation",
+"form_id": 3989,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A k3 kombinerede cykel- og gangstier.obs": {
+"observation_id": 1905,
+"created": true,
+"verbatim": "scoped"
+},
+"A k3 kombinerede cykel- og gangstier.adj": {
+"adjudication_id": 1935,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"A s4 stødtrin.obs": {
+"observation_id": 1906,
+"created": true,
+"verbatim": "scoped"
+},
+"A s4 stødtrin.adj": {
+"adjudication_id": 1936,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A s4 stødtrin.al": {
+"term_id": "TERM-135",
+"alias": "stødtrin",
+"language": "da",
+"route": "observation",
+"form_id": 3990,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A t15 Undersiden af fritstående og ikke afskærmede trapper.obs": {
+"observation_id": 1907,
+"created": true,
+"verbatim": "scoped"
+},
+"A t15 Undersiden af fritstående og ikke afskærmede trapper.adj": {
+"adjudication_id": 1937,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A t15 Undersiden af fritstående og ikke afskærmede trapper.al": {
+"term_id": "TERM-547",
+"alias": "Undersiden af fritstående og ikke afskærmede trapper",
+"language": "da",
+"route": "observation",
+"form_id": 3991,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B e2 skraberist.obs": {
+"observation_id": 1908,
+"created": true,
+"verbatim": "scoped"
+},
+"B e2 skraberist.adj": {
+"adjudication_id": 1938,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B e2 skraberist.al": {
+"term_id": "TERM-138",
+"alias": "skraberist",
+"language": "da",
+"route": "observation",
+"form_id": 3992,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B e10 Glas.obs": {
+"observation_id": 1909,
+"created": true,
+"verbatim": "scoped"
+},
+"B e10 Glas.adj": {
+"adjudication_id": 1939,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"B e17 Porttelefoner.obs": {
+"observation_id": 1910,
+"created": true,
+"verbatim": "scoped"
+},
+"B e17 Porttelefoner.adj": {
+"adjudication_id": 1940,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B e17 Porttelefoner.al": {
+"term_id": "TERM-360",
+"alias": "Porttelefoner",
+"language": "da",
+"route": "observation",
+"form_id": 3993,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B d5 åbningskraft.obs": {
+"observation_id": 1911,
+"created": true,
+"verbatim": "scoped"
+},
+"B d5 åbningskraft.adj": {
+"adjudication_id": 1941,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B d5 åbningskraft.al": {
+"term_id": "TERM-005",
+"alias": "åbningskraft",
+"language": "da",
+"route": "observation",
+"form_id": 529,
+"promoted": true,
+"alias_type_kept": "NARROWER",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B d6 automatiske skydedøre.obs": {
+"observation_id": 1912,
+"created": true,
+"verbatim": "scoped"
+},
+"B d6 automatiske skydedøre.adj": {
+"adjudication_id": 1942,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B d6 automatiske skydedøre.al": {
+"term_id": "TERM-130",
+"alias": "automatiske skydedøre",
+"language": "da",
+"route": "observation",
+"form_id": 3994,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B d10 karrusellen.obs": {
+"observation_id": 1913,
+"created": true,
+"verbatim": "scoped"
+},
+"B d10 karrusellen.adj": {
+"adjudication_id": 1943,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B d10 karrusellen.al": {
+"term_id": "TERM-129",
+"alias": "karrusellen",
+"language": "da",
+"route": "observation",
+"form_id": 3995,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B d13 vægtstangshåndtag.obs": {
+"observation_id": 1914,
+"created": true,
+"verbatim": "scoped"
+},
+"B d13 vægtstangshåndtag.adj": {
+"adjudication_id": 1944,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B d13 vægtstangshåndtag.al": {
+"term_id": "TERM-004",
+"alias": "vægtstangshåndtag",
+"language": "da",
+"route": "observation",
+"form_id": 3996,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B f7 syntetisk tale.obs": {
+"observation_id": 1915,
+"created": true,
+"verbatim": "scoped"
+},
+"B f7 syntetisk tale.adj": {
+"adjudication_id": 1945,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B f7 syntetisk tale.al": {
+"term_id": "TERM-219",
+"alias": "syntetisk tale",
+"language": "da",
+"route": "observation",
+"form_id": 3997,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B f9 Easy-touch knapper.obs": {
+"observation_id": 1916,
+"created": true,
+"verbatim": "scoped"
+},
+"B f9 Easy-touch knapper.adj": {
+"adjudication_id": 1946,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B f9 Easy-touch knapper.al": {
+"term_id": "TERM-479",
+"alias": "Easy-touch knapper",
+"language": "da",
+"route": "observation",
+"form_id": 3998,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B o7 baggrundsstøj.obs": {
+"observation_id": 1917,
+"created": true,
+"verbatim": "scoped"
+},
+"B o7 baggrundsstøj.adj": {
+"adjudication_id": 1947,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B o7 baggrundsstøj.al": {
+"term_id": "TERM-096",
+"alias": "baggrundsstøj",
+"language": "da",
+"route": "observation",
+"form_id": 3999,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-029"
+],
+"seed_matches": [
+{
+"term_id": "TERM-029",
+"form_id": 589
+}
+],
+"dry_run": false
+},
+"B o29 Efterklangstiden.obs": {
+"observation_id": 1918,
+"created": true,
+"verbatim": "scoped"
+},
+"B o29 Efterklangstiden.adj": {
+"adjudication_id": 1948,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B o29 Efterklangstiden.al": {
+"term_id": "TERM-007",
+"alias": "Efterklangstiden",
+"language": "da",
+"route": "observation",
+"form_id": 4000,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B o14 stærkt mønstret gulvbelægning.obs": {
+"observation_id": 1919,
+"created": true,
+"verbatim": "scoped"
+},
+"B o14 stærkt mønstret gulvbelægning.adj": {
+"adjudication_id": 1949,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B o14 stærkt mønstret gulvbelægning.al": {
+"term_id": "TERM-153",
+"alias": "stærkt mønstret gulvbelægning",
+"language": "da",
+"route": "observation",
+"form_id": 4001,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B r3 hjulværn.obs": {
+"observation_id": 1920,
+"created": true,
+"verbatim": "scoped"
+},
+"B r3 hjulværn.adj": {
+"adjudication_id": 1950,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B r3 hjulværn.al": {
+"term_id": "TERM-119",
+"alias": "hjulværn",
+"language": "da",
+"route": "observation",
+"form_id": 4002,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B m1 rulletrapper.obs": {
+"observation_id": 1921,
+"created": true,
+"verbatim": "scoped"
+},
+"B m1 rulletrapper.adj": {
+"adjudication_id": 1951,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B m1 rulletrapper.al": {
+"term_id": "TERM-418",
+"alias": "rulletrapper",
+"language": "da",
+"route": "observation",
+"form_id": 4003,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B t1 vindel- og spindeltrapper.obs": {
+"observation_id": 1922,
+"created": true,
+"verbatim": "scoped"
+},
+"B t1 vindel- og spindeltrapper.adj": {
+"adjudication_id": 1952,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B t1 vindel- og spindeltrapper.al": {
+"term_id": "TERM-198",
+"alias": "vindel- og spindeltrapper",
+"language": "da",
+"route": "observation",
+"form_id": 4004,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B h23 lufteplads til hunde.obs": {
+"observation_id": 1923,
+"created": true,
+"verbatim": "scoped"
+},
+"B h23 lufteplads til hunde.adj": {
+"adjudication_id": 1953,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B h23 lufteplads til hunde.al": {
+"term_id": "TERM-517",
+"alias": "lufteplads til hunde",
+"language": "da",
+"route": "observation",
+"form_id": 4005,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B h7 Stikdåser.obs": {
+"observation_id": 1924,
+"created": true,
+"verbatim": "scoped"
+},
+"B h7 Stikdåser.adj": {
+"adjudication_id": 1954,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"B l3 lux.obs": {
+"observation_id": 1925,
+"created": true,
+"verbatim": "scoped"
+},
+"B l3 lux.adj": {
+"adjudication_id": 1955,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"B z1 følbar piktogram.obs": {
+"observation_id": 1926,
+"created": true,
+"verbatim": "scoped"
+},
+"B z1 følbar piktogram.adj": {
+"adjudication_id": 1956,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B z1 følbar piktogram.al": {
+"term_id": "TERM-499",
+"alias": "følbar piktogram",
+"language": "da",
+"route": "observation",
+"form_id": 4006,
+"alias_type": "NARROWER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"C p1 maneuvering area.obs": {
+"observation_id": 1927,
+"created": true,
+"verbatim": "scoped"
+},
+"C p1 maneuvering area.adj": {
+"adjudication_id": 1957,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"C p1 maneuvering area.al": {
+"term_id": "TERM-168",
+"alias": "maneuvering area",
+"language": "en",
+"route": "observation",
+"form_id": 4007,
+"alias_type": "SYNONYM",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"C p4 door width.obs": {
+"observation_id": 1928,
+"created": true,
+"verbatim": "scoped"
+},
+"C p4 door width.adj": {
+"adjudication_id": 1958,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"C p4 door width.al": {
+"term_id": "TERM-563",
+"alias": "door width",
+"language": "en",
+"route": "observation",
+"form_id": 4008,
+"alias_type": "BROADER",
+"jurisdiction": "DNK",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

@@ -1,0 +1,5463 @@
+{
+"a1": {
+"extraction_id": 9065,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-307",
+"lens": [
+{
+"link_id": 30946,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30947,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 30948,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Idealiter zou moeten worden gekozen voor een hangtoilet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a1.en": {
+"translation_id": 4942,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a2": {
+"extraction_id": 9066,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-293",
+"lens": [
+{
+"link_id": 30949,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30950,
+"lens": "icf_code",
+"code": "d415"
+},
+{
+"link_id": 30951,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Bij een grotere diepte moet een rugleuning ter beschikking worden gesteld",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a2.en": {
+"translation_id": 4943,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a3": {
+"extraction_id": 9067,
+"ref_id": "REF-01254",
+"parameter_id": 54,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 30952,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30953,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 30954,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a3.en": {
+"translation_id": 4944,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a4.1": {
+"extraction_id": 9068,
+"ref_id": "REF-01254",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 30955,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30956,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 30957,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "80 to 110",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"a4.1.d440": {
+"link_id": 30958,
+"extraction_id": 9068,
+"lens": "icf_code",
+"code": "d440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a4.1.A-PRECISION": {
+"link_id": 30959,
+"extraction_id": 9068,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a4.1.en": {
+"translation_id": 4945,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a4.2": {
+"extraction_id": 9069,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-405",
+"lens": [
+{
+"link_id": 30960,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30961,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 30962,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Daardoor kunnen ook personen met een zeer beperkte reikwijdte van de bewegingen het mechanisme bedienen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a4.2.d440": {
+"link_id": 30963,
+"extraction_id": 9069,
+"lens": "icf_code",
+"code": "d440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a4.2.A-PRECISION": {
+"link_id": 30964,
+"extraction_id": 9069,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a4.2.en": {
+"translation_id": 4946,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a5": {
+"extraction_id": 9070,
+"ref_id": "REF-01254",
+"parameter_id": 55,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 30965,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30966,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 30967,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "65 to 70",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a5.d465": {
+"link_id": 30968,
+"extraction_id": 9070,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-00468",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a5.A-REACH": {
+"link_id": 30969,
+"extraction_id": 9070,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-00468",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"a5.en": {
+"translation_id": 4947,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a6": {
+"extraction_id": 9071,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-432",
+"lens": [
+{
+"link_id": 30970,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30971,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 30972,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Het profiel van de toiletbril is vlak",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a6.en": {
+"translation_id": 4948,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a7": {
+"extraction_id": 9072,
+"ref_id": "REF-01254",
+"parameter_id": 81,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 30973,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30974,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 30975,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "41",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a7.en": {
+"translation_id": 4949,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b1.1": {
+"extraction_id": 9073,
+"ref_id": "REF-01254",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 30976,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30977,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 30978,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "70",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"b1.1.en": {
+"translation_id": 4950,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b1.2": {
+"extraction_id": 9074,
+"ref_id": "REF-01254",
+"parameter_id": 60,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 30979,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30980,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 30981,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "85",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b1.2.en": {
+"translation_id": 4951,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b1.3": {
+"extraction_id": 9075,
+"ref_id": "REF-01254",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 30982,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30983,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 30984,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "60",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b1.3.en": {
+"translation_id": 4952,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b3": {
+"extraction_id": 9076,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-190",
+"lens": [
+{
+"link_id": 30985,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30986,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 30987,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Hoekwastafels zijn verboden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b3.d450": {
+"link_id": 30988,
+"extraction_id": 9076,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b3.A-STABLE": {
+"link_id": 30989,
+"extraction_id": 9076,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"b3.en": {
+"translation_id": 4953,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b4": {
+"extraction_id": 9077,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-425",
+"lens": [
+{
+"link_id": 30990,
+"lens": "identity_code",
+"code": "LMB"
+},
+{
+"link_id": 30991,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 30992,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"LMB"
+],
+"claim_type": "qualitative",
+"claimed_value": "een legger van minimum 15 cm breed zijn aangebracht aan minimum één van de zijden van de wastafel en idealiter aan beide zijden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b4.en": {
+"translation_id": 4954,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b5": {
+"extraction_id": 9078,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-376",
+"lens": [
+{
+"link_id": 30993,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30994,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "mogen de bekleding of de beschermende hoes van de leidingen niet geleidend zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b5.en": {
+"translation_id": 4955,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b6": {
+"extraction_id": 9079,
+"ref_id": "REF-01254",
+"parameter_id": 98,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 30995,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30996,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 30997,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b6.en": {
+"translation_id": 4956,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b7.1": {
+"extraction_id": 9080,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 30998,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 30999,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31000,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "personen die gebruik maken van technische loophulpmiddelen zoals een wandelstok of krukken er kunnen op steunen terwijl ze hun toilet maken",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b7.1.en": {
+"translation_id": 4957,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b7.2": {
+"extraction_id": 9081,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-449",
+"lens": [
+{
+"link_id": 31001,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31002,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31003,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "een bevestigingspunt beschikken waardoor ze hun technische hulpmiddelen heel dicht in de buurt kunnen houden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b7.2.en": {
+"translation_id": 4958,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c1": {
+"extraction_id": 9082,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-189",
+"lens": [
+{
+"link_id": 31004,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31005,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31006,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Extra platte douchebak zonder opstap of inloopdouche",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c1.d450": {
+"link_id": 31007,
+"extraction_id": 9082,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"LMB",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c1.A-STABLE": {
+"link_id": 31008,
+"extraction_id": 9082,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"LMB",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c1.en": {
+"translation_id": 4959,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c2.1": {
+"extraction_id": 9083,
+"ref_id": "REF-01254",
+"parameter_id": 103,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31009,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31010,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31011,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c2.1.d465": {
+"link_id": 31012,
+"extraction_id": 9083,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-00468",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c2.1.A-REACH": {
+"link_id": 31013,
+"extraction_id": 9083,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-00468",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c2.1.en": {
+"translation_id": 4960,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c2.2": {
+"extraction_id": 9084,
+"ref_id": "REF-01254",
+"parameter_id": 103,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31014,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31015,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31016,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "130",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c2.2.d465": {
+"link_id": 31017,
+"extraction_id": 9084,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": "REF-00468",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c2.2.A-REACH": {
+"link_id": 31018,
+"extraction_id": 9084,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": "REF-00468",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c2.2.en": {
+"translation_id": 4961,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c3": {
+"extraction_id": 9085,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-291",
+"lens": [
+{
+"link_id": 31019,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31020,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31021,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Idealiter wordt een douchegordijn gebruikt om de doucheruimte af te sluiten",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c3.en": {
+"translation_id": 4962,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4": {
+"extraction_id": 9086,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 31022,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31023,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31024,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De bedekking van de douchebak en de vloerbedekking van de volledige ruimte moeten antislip zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c4.en": {
+"translation_id": 4963,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c5": {
+"extraction_id": 9087,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 31025,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31026,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "De kleur van de douchebak moet contrasteren met die van de vloerbedekking",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c5.en": {
+"translation_id": 4964,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c6": {
+"extraction_id": 9088,
+"ref_id": "REF-01254",
+"parameter_id": 39,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31027,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31028,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31029,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c6.d450": {
+"link_id": 31030,
+"extraction_id": 9088,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c6.A-STABLE": {
+"link_id": 31031,
+"extraction_id": 9088,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"c6.en": {
+"translation_id": 4965,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d1": {
+"extraction_id": 9089,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-557",
+"lens": [
+{
+"link_id": 31032,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31033,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31034,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "stelt een badkuip meer problemen aan de toegankelijk- heid dan een douche voor personen met een motorische beperking",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1158
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d1.en": {
+"translation_id": 4966,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d2": {
+"extraction_id": 9090,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-557",
+"lens": [
+{
+"link_id": 31035,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31036,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31037,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De minimale breedte van de badkuip bedraagt op alle punten 70 cm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"d2.BAR": {
+"link_id": 31038,
+"extraction_id": 9090,
+"lens": "identity_code",
+"code": "BAR",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BAR"
+],
+"dry_run": false
+},
+"d2.en": {
+"translation_id": 4967,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d3": {
+"extraction_id": 9091,
+"ref_id": "REF-01254",
+"parameter_id": 104,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31039,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31040,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31041,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d3.en": {
+"translation_id": 4968,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"d4": {
+"extraction_id": 9092,
+"ref_id": "REF-01254",
+"parameter_id": 160,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31042,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31043,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31044,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "14",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d4.en": {
+"translation_id": 4969,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e1": {
+"extraction_id": 9093,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-191",
+"lens": [
+{
+"link_id": 31045,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31046,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 31047,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Alle functies van de kraan moeten met de vuist in werking kunnen worden gesteld",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e1.en": {
+"translation_id": 4970,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e2": {
+"extraction_id": 9094,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-023",
+"lens": [
+{
+"link_id": 31048,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31049,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31050,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Thermostaatmengkraan met beveiligingssysteem in reliëf voor temperaturen van meer dan 40°",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e2.MOB": {
+"link_id": 31051,
+"extraction_id": 9094,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"e2.A-SELFCARE": {
+"link_id": 31052,
+"extraction_id": 9094,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"e2.en": {
+"translation_id": 4971,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e3": {
+"extraction_id": 9095,
+"ref_id": "REF-01254",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31053,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31054,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31055,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"e3.en": {
+"translation_id": 4972,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e4": {
+"extraction_id": 9096,
+"ref_id": "REF-01254",
+"parameter_id": 89,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31056,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31057,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31058,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "45",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"e4.en": {
+"translation_id": 4973,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"e5": {
+"extraction_id": 9097,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-290",
+"lens": [
+{
+"link_id": 31059,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31060,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31061,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Het onderste uiteinde van de steunrail van de sproeikop bevindt zich op een hoogte van 110 cm boven het vloerniveau, terwijl het bovenste uiteinde zich op een hoogte van 180 cm boven het vloerniveau bevindt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"e5.en": {
+"translation_id": 4974,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f1": {
+"extraction_id": 9098,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 31062,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31063,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31064,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De aanwezigheid van wandbeugels is absoluut noodzakelijk om een transfer te kunnen uitvoeren",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"f1.en": {
+"translation_id": 4975,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f2": {
+"extraction_id": 9099,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 31065,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31066,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31067,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De diameter van de wandbeugels moet tussen 3,5 cm en 5 cm bedragen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"f2.d440": {
+"link_id": 31068,
+"extraction_id": 9099,
+"lens": "icf_code",
+"code": "d440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"f2.A-PRECISION": {
+"link_id": 31069,
+"extraction_id": 9099,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"f2.en": {
+"translation_id": 4976,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f3.1": {
+"extraction_id": 9100,
+"ref_id": "REF-01254",
+"parameter_id": 127,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31070,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31071,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31072,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"f3.1.en": {
+"translation_id": 4977,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f3.2": {
+"extraction_id": 9101,
+"ref_id": "REF-01254",
+"parameter_id": 57,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31073,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31074,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31075,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "15",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"f3.2.en": {
+"translation_id": 4978,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f4": {
+"extraction_id": 9102,
+"ref_id": "REF-01254",
+"parameter_id": 56,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31076,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31077,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31078,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De as van de wandbeugels bevindt zich op 35 cm van de as van de zitting",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"f4.en": {
+"translation_id": 4979,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f5": {
+"extraction_id": 9103,
+"ref_id": "REF-01254",
+"parameter_id": 105,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31079,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31080,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31081,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "3.5",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"f5.en": {
+"translation_id": 4980,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f6": {
+"extraction_id": 9104,
+"ref_id": "REF-01254",
+"parameter_id": 87,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31082,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31083,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31084,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"f6.en": {
+"translation_id": 4981,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f7": {
+"extraction_id": 9105,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 31085,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31086,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31087,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ze zijn dan ook niet geschikt voor aangepaste toiletten",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"f7.en": {
+"translation_id": 4982,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f8": {
+"extraction_id": 9106,
+"ref_id": "REF-01254",
+"parameter_id": 127,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31088,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31089,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31090,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"f8.en": {
+"translation_id": 4983,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"f9": {
+"extraction_id": 9107,
+"ref_id": "REF-01254",
+"parameter_id": 87,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31091,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31092,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31093,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "70",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"f9.en": {
+"translation_id": 4984,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g1": {
+"extraction_id": 9108,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-254",
+"lens": [
+{
+"link_id": 31094,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31095,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31096,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Het zitje moet verplicht opklapbaar zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g1.COM": {
+"link_id": 31097,
+"extraction_id": 9108,
+"lens": "identity_code",
+"code": "COM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"COM"
+],
+"dry_run": false
+},
+"g1.en": {
+"translation_id": 4985,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g2": {
+"extraction_id": 9109,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-383",
+"lens": [
+{
+"link_id": 31098,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31099,
+"lens": "icf_code",
+"code": "d415"
+},
+{
+"link_id": 31100,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De aanwezigheid van een rugleuning is onontbeerlijk wanneer de diepte van de zitting meer dan 50 cm bedraagt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g2.en": {
+"translation_id": 4986,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g3": {
+"extraction_id": 9110,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-568",
+"lens": [
+{
+"link_id": 31101,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31102,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De voorste hoeken moeten afgerond zijn en een straal tussen 10 en 15 mm hebben",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g3.en": {
+"translation_id": 4987,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g4": {
+"extraction_id": 9111,
+"ref_id": "REF-01254",
+"parameter_id": 88,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31103,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31104,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31105,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g4.en": {
+"translation_id": 4988,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g5": {
+"extraction_id": 9112,
+"ref_id": "REF-01254",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31106,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31107,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31108,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "125",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"g5.en": {
+"translation_id": 4989,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h1": {
+"extraction_id": 9113,
+"ref_id": "REF-01254",
+"parameter_id": 102,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31109,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31110,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31111,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "20 to 90",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h1.LPA": {
+"link_id": 31112,
+"extraction_id": 9113,
+"lens": "identity_code",
+"code": "LPA",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"LPA"
+],
+"dry_run": false
+},
+"h1.A-SIZE": {
+"link_id": 31113,
+"extraction_id": 9113,
+"lens": "needs_code",
+"code": "A-SIZE",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB",
+"LPA"
+],
+"dry_run": false
+},
+"h1.BLIND": {
+"link_id": 31114,
+"extraction_id": 9113,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB",
+"LPA",
+"BLIND"
+],
+"dry_run": false
+},
+"h1.b210": {
+"link_id": 31115,
+"extraction_id": 9113,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"BLIND",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB",
+"LPA",
+"BLIND"
+],
+"dry_run": false
+},
+"h1.en": {
+"translation_id": 4990,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h2.1": {
+"extraction_id": 9114,
+"ref_id": "REF-01254",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31116,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31117,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31118,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"h2.1.en": {
+"translation_id": 4991,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h2.2": {
+"extraction_id": 9115,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-428",
+"lens": [
+{
+"link_id": 31119,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31120,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31121,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De bediening en de spuitmond bevinden zich op een hoogte van 90 cm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h2.2.en": {
+"translation_id": 4992,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h3.1": {
+"extraction_id": 9116,
+"ref_id": "REF-01254",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31122,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31123,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31124,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"h3.1.en": {
+"translation_id": 4993,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h3.2": {
+"extraction_id": 9117,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-429",
+"lens": [
+{
+"link_id": 31125,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31126,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31127,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De blaasmond of de verdeelopening van het papier bevinden zich op een hoogte van 90 cm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h3.2.en": {
+"translation_id": 4994,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h4.1": {
+"extraction_id": 9118,
+"ref_id": "REF-01254",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31128,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31129,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31130,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "60 to 80",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 13,
+"dry_run": false
+},
+"h4.1.en": {
+"translation_id": 4995,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h4.2": {
+"extraction_id": 9119,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-424",
+"lens": [
+{
+"link_id": 31131,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31132,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31133,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "op een zijdelingse afstand van maximum 45 cm van de langsas van de toiletpot",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h4.2.en": {
+"translation_id": 4996,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h5": {
+"extraction_id": 9120,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-426",
+"lens": [
+{
+"link_id": 31134,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31135,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31136,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "zijn pedaalemmers in aangepaste toiletten verboden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h5.d440": {
+"link_id": 31137,
+"extraction_id": 9120,
+"lens": "icf_code",
+"code": "d440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"h5.A-PRECISION": {
+"link_id": 31138,
+"extraction_id": 9120,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"h5.en": {
+"translation_id": 4997,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h6.1": {
+"extraction_id": 9121,
+"ref_id": "REF-01254",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31139,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31140,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31141,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "90 to 110",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 14,
+"dry_run": false
+},
+"h6.1.en": {
+"translation_id": 4998,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"h6.2": {
+"extraction_id": 9122,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-514",
+"lens": [
+{
+"link_id": 31142,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31143,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31144,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ze bevinden zich op een hoogte tussen 90 en 110 cm boven het vloerniveau",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h6.2.en": {
+"translation_id": 4999,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i1": {
+"extraction_id": 9123,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-289",
+"lens": [
+{
+"link_id": 31145,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31146,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31147,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "De omkleedtafel is in de hoogte verstelbaar",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"i1.COM": {
+"link_id": 31148,
+"extraction_id": 9123,
+"lens": "identity_code",
+"code": "COM",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"COM"
+],
+"dry_run": false
+},
+"i1.en": {
+"translation_id": 5000,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i2": {
+"extraction_id": 9124,
+"ref_id": "REF-01254",
+"parameter_id": 104,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31149,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31150,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31151,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"i2.en": {
+"translation_id": 5001,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i3": {
+"extraction_id": 9125,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-289",
+"lens": [
+{
+"link_id": 31152,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31153,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31154,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moeten bestand zijn tegen een minimale last van 150 kg",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"i3.BAR": {
+"link_id": 31155,
+"extraction_id": 9125,
+"lens": "identity_code",
+"code": "BAR",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BAR"
+],
+"dry_run": false
+},
+"i3.en": {
+"translation_id": 5002,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"i4": {
+"extraction_id": 9126,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-289",
+"lens": [
+{
+"link_id": 31156,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31157,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 31158,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "opklapbare beugels of wanden met een hoogte tussen 15 en 25 cm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"i4.en": {
+"translation_id": 5003,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j1": {
+"extraction_id": 9127,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-063",
+"lens": [
+{
+"link_id": 31159,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31160,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "kunnen te maken krijgen met een verstoorde regeling van de lichaamstemperatuur",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1159
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"j1.en": {
+"translation_id": 5004,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j2.1": {
+"extraction_id": 9128,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-362",
+"lens": [
+{
+"link_id": 31161,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31162,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Alle verwarmingslichamen die temperaturen van meer dan 40° C kunnen halen of waarmee een langdurig contact mogelijk is, moeten worden beschermd",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"j2.1.BLIND": {
+"link_id": 31163,
+"extraction_id": 9128,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"j2.1.b210": {
+"link_id": 31164,
+"extraction_id": 9128,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"j2.1.en": {
+"translation_id": 5005,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"j2.2": {
+"extraction_id": 9129,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-376",
+"lens": [
+{
+"link_id": 31165,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31166,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moeten worden beschermd (toevoer- en afvoerleidingen van warm water, …)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"j2.2.BLIND": {
+"link_id": 31167,
+"extraction_id": 9129,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"j2.2.b210": {
+"link_id": 31168,
+"extraction_id": 9129,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"j2.2.en": {
+"translation_id": 5006,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k1": {
+"extraction_id": 9130,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-360",
+"lens": [
+{
+"link_id": 31169,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31170,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31171,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Modellen met sensortoetsen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"k1.en": {
+"translation_id": 5007,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k2.1": {
+"extraction_id": 9131,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-360",
+"lens": [
+{
+"link_id": 31172,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31173,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 31174,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Gerinkel en gekleurd lichtsignaal",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"k2.1.BLIND": {
+"link_id": 31175,
+"extraction_id": 9131,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"k2.1.b210": {
+"link_id": 31176,
+"extraction_id": 9131,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"k2.1.A-NOSIGHT": {
+"link_id": 31177,
+"extraction_id": 9131,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"k2.1.en": {
+"translation_id": 5008,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k2.2": {
+"extraction_id": 9132,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-495",
+"lens": [
+{
+"link_id": 31178,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31179,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 31180,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "gekleurd lichtsignaal wanneer de inrichting wordt bediend",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"k2.2.BLIND": {
+"link_id": 31181,
+"extraction_id": 9132,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"k2.2.b210": {
+"link_id": 31182,
+"extraction_id": 9132,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"k2.2.A-NOSIGHT": {
+"link_id": 31183,
+"extraction_id": 9132,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"k2.2.en": {
+"translation_id": 5009,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"k3": {
+"extraction_id": 9133,
+"ref_id": "REF-01254",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31184,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31185,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31186,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 15,
+"dry_run": false
+},
+"k3.en": {
+"translation_id": 5010,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l1.1": {
+"extraction_id": 9134,
+"ref_id": "REF-01254",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31187,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31188,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31189,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "80 to 110",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 16,
+"dry_run": false
+},
+"l1.1.en": {
+"translation_id": 5011,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l1.2": {
+"extraction_id": 9135,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-268",
+"lens": [
+{
+"link_id": 31190,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31191,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31192,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Sommige stopcontacten voorzien op een hoogte tussen 80 en 110 cm boven het vloerniveau",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l1.2.en": {
+"translation_id": 5012,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l2": {
+"extraction_id": 9136,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-284",
+"lens": [
+{
+"link_id": 31193,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31194,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 31195,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"MOB",
+"MS",
+"PAIN"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "binnen handbereik van een persoon die neerligt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"l2.en": {
+"translation_id": 5013,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l3": {
+"extraction_id": 9137,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-268",
+"lens": [
+{
+"link_id": 31196,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31197,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31198,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "stopcontacten die zijn ingewerkt in de vloer",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"l3.d450": {
+"link_id": 31199,
+"extraction_id": 9137,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"LMB",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"l3.A-STABLE": {
+"link_id": 31200,
+"extraction_id": 9137,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"LMB",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"l3.en": {
+"translation_id": 5014,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m1.1": {
+"extraction_id": 9138,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-228",
+"lens": [
+{
+"link_id": 31201,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31202,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 31203,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "zeer onaangenaam is voor slechthorenden die een hoorapparaat dragen (risico van interferenties) en voor personen die last hebben van migraine",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1160
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m1.1.PAIN": {
+"link_id": 31204,
+"extraction_id": 9138,
+"lens": "identity_code",
+"code": "PAIN",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF",
+"PAIN"
+],
+"dry_run": false
+},
+"m1.1.A-TRIGGER": {
+"link_id": 31205,
+"extraction_id": 9138,
+"lens": "needs_code",
+"code": "A-TRIGGER",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [
+"DEAF",
+"PAIN"
+],
+"dry_run": false
+},
+"m1.1.en": {
+"translation_id": 5015,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m1.2": {
+"extraction_id": 9139,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-398",
+"lens": [
+{
+"link_id": 31206,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31207,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 31208,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "straalt vaak een magnetische veld uit",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1161
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m1.2.PAIN": {
+"link_id": 31209,
+"extraction_id": 9139,
+"lens": "identity_code",
+"code": "PAIN",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"DEAF",
+"PAIN"
+],
+"dry_run": false
+},
+"m1.2.A-TRIGGER": {
+"link_id": 31210,
+"extraction_id": 9139,
+"lens": "needs_code",
+"code": "A-TRIGGER",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [
+"DEAF",
+"PAIN"
+],
+"dry_run": false
+},
+"m1.2.en": {
+"translation_id": 5016,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m2": {
+"extraction_id": 9140,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-159",
+"lens": [
+{
+"link_id": 31211,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31212,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "schakelaars met een dimmer die met de vuist kan worden geactiveerd",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m2.en": {
+"translation_id": 5017,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m3": {
+"extraction_id": 9141,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-302",
+"lens": [
+{
+"link_id": 31213,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31214,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 31215,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "dat de verlichting gebarentaal en liplezen mogelijk maakt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m3.en": {
+"translation_id": 5018,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m4.1": {
+"extraction_id": 9142,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 31216,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31217,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "looproute binnen : minimum 100 lux",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m4.1.MOB": {
+"link_id": 31218,
+"extraction_id": 9142,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"m4.1.d450": {
+"link_id": 31219,
+"extraction_id": 9142,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"m4.1.A-STABLE": {
+"link_id": 31220,
+"extraction_id": 9142,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"m4.1.en": {
+"translation_id": 5019,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m4.2": {
+"extraction_id": 9143,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 31221,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31222,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "loket : minimum 350 tot 450 lux",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m4.2.MOB": {
+"link_id": 31223,
+"extraction_id": 9143,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"m4.2.d450": {
+"link_id": 31224,
+"extraction_id": 9143,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"m4.2.A-STABLE": {
+"link_id": 31225,
+"extraction_id": 9143,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"m4.2.en": {
+"translation_id": 5020,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m5.1": {
+"extraction_id": 9144,
+"ref_id": "REF-01254",
+"parameter_id": 132,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31226,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31227,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31228,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "de ontstekingstijd moet lang genoeg zijn om de betrokken zone met een voldoende verplaatsingstijd te kunnen doorkruisen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m5.1.A-TIME": {
+"link_id": 31229,
+"extraction_id": 9144,
+"lens": "needs_code",
+"code": "A-TIME",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"m5.1.en": {
+"translation_id": 5021,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m5.2": {
+"extraction_id": 9145,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-269",
+"lens": [
+{
+"link_id": 31230,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31231,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31232,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "zonder dat men in het donker terechtkomt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m5.2.A-TIME": {
+"link_id": 31233,
+"extraction_id": 9145,
+"lens": "needs_code",
+"code": "A-TIME",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"m5.2.en": {
+"translation_id": 5022,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m6": {
+"extraction_id": 9146,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-195",
+"lens": [
+{
+"link_id": 31234,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31235,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "verlichting die in de vloer is ingewerkt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m6.en": {
+"translation_id": 5023,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m7": {
+"extraction_id": 9147,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-170",
+"lens": [
+{
+"link_id": 31236,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31237,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "mogen niet meer dan 300 lux bedragen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"m7.en": {
+"translation_id": 5024,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m8": {
+"extraction_id": 9148,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-214",
+"lens": [
+{
+"link_id": 31238,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31239,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "in een rechte lijn worden aangebracht",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m8.en": {
+"translation_id": 5025,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m9": {
+"extraction_id": 9149,
+"ref_id": "REF-01254",
+"parameter_id": 77,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31240,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31241,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31242,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "20",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"m9.en": {
+"translation_id": 5026,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n1": {
+"extraction_id": 9150,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-417",
+"lens": [
+{
+"link_id": 31243,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31244,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 31245,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "een alarmkoord met aan de uiteinden twee rode armbanden met een diameter van minimum 5 cm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"n1.en": {
+"translation_id": 5027,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n2.1": {
+"extraction_id": 9151,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-417",
+"lens": [
+{
+"link_id": 31246,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31247,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31248,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een van de ringen moet zich op 10 cm boven het vloerniveau bevinden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"n2.1.d445": {
+"link_id": 31249,
+"extraction_id": 9151,
+"lens": "icf_code",
+"code": "d445",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"n2.1.en": {
+"translation_id": 5028,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n2.2": {
+"extraction_id": 9152,
+"ref_id": "REF-01254",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31250,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31251,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31252,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "80 to 110",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 17,
+"dry_run": false
+},
+"n2.2.d445": {
+"link_id": 31253,
+"extraction_id": 9152,
+"lens": "icf_code",
+"code": "d445",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"n2.2.en": {
+"translation_id": 5029,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o1": {
+"extraction_id": 9153,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 31254,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31255,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 31256,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "door middel van een lichtflits in lokalen waar ze zich alleen zouden kunnen bevinden of op luidruchtige plaatsen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"o1.en": {
+"translation_id": 5030,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o3": {
+"extraction_id": 9154,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 31257,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31258,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 31259,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "in rustruimten bedraagt ze minimum 75 cd",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"o3.en": {
+"translation_id": 5031,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o4": {
+"extraction_id": 9155,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-026",
+"lens": [
+{
+"link_id": 31260,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31261,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 31262,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "draagbare individuele inrichting (geluid, visueel, trillingen)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o4.en": {
+"translation_id": 5032,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o5": {
+"extraction_id": 9156,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 31263,
+"lens": "identity_code",
+"code": "EPI"
+},
+{
+"link_id": 31264,
+"lens": "needs_code",
+"code": "A-TRIGGER"
+}
+],
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [
+"EPI"
+],
+"claim_type": "qualitative",
+"claimed_value": "moet een lage frequentie (van 0,5 tot 3 Hz) van de flikkeringen of lichtflitsen worden voorzien",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"o5.en": {
+"translation_id": 5033,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"p1.1": {
+"extraction_id": 9157,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-272",
+"lens": [
+{
+"link_id": 31265,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31266,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31267,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Zo moet elke seinhoorn zodanig zijn aangebracht dat hij de personen naar de nooduitgangen leidt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"p1.1.DEAF": {
+"link_id": 31268,
+"extraction_id": 9157,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"p1.1.b230": {
+"link_id": 31269,
+"extraction_id": 9157,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"p1.1.A-NOSOUND": {
+"link_id": 31270,
+"extraction_id": 9157,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"p1.1.en": {
+"translation_id": 5034,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"p1.2": {
+"extraction_id": 9158,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-074",
+"lens": [
+{
+"link_id": 31271,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31272,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31273,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Een akoestische en visuele geleiding naar de nooduitgangen moet voorzien zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"p1.2.DEAF": {
+"link_id": 31274,
+"extraction_id": 9158,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"p1.2.b230": {
+"link_id": 31275,
+"extraction_id": 9158,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"p1.2.A-NOSOUND": {
+"link_id": 31276,
+"extraction_id": 9158,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"p1.2.en": {
+"translation_id": 5035,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"p2": {
+"extraction_id": 9159,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-549",
+"lens": [
+{
+"link_id": 31277,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31278,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31279,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Per gebouw moet er minstens één prioritaire lift worden voorzien",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"p2.en": {
+"translation_id": 5036,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"p3": {
+"extraction_id": 9160,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-591",
+"lens": [
+{
+"link_id": 31280,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31281,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 31282,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "een evacuatiestoel of –mat worden voorzien",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"p3.en": {
+"translation_id": 5037,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"p4": {
+"extraction_id": 9161,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-591",
+"lens": [
+{
+"link_id": 31283,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31284,
+"lens": "icf_code",
+"code": "d460"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "kunnen ze gevaarlijk zijn, zowel voor de PBM als voor de helper",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1162
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"p4.en": {
+"translation_id": 5038,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"p5": {
+"extraction_id": 9162,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-554",
+"lens": [
+{
+"link_id": 31285,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31286,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31287,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Die ruimte mag niet vergrendeld zijn",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"p5.en": {
+"translation_id": 5039,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

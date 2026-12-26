@@ -1,0 +1,30 @@
+{
+ "1207": {
+  "disposition": "REPAIRED",
+  "reason": "The subcommittee on people with reduced mobility, which the handbook thanks above all others, is now credited as a contributor of REF-01255. The rest stands: no verb moves a contributor's position or takes a word like 'Studiebureau', and the note on the source gives the order's names and that word. The harm mark on 9391, 9393, 9398 and 9423 stays off, as run 29's adjudicator ruled, because the source reports no harm; GAP-1272 holds what is owed. That those findings were marked repaired in part only is right and is said in qc-report.md; a closed disposition is not rewritten."
+ },
+ "1208": {
+  "disposition": "REPAIRED",
+  "reason": "The note on search 619 now says that its saved list ends with the edition of 2022 and that the edition of April 2026 was reached from the publisher's own list of editions. No second search is logged: an older candidate keeps its own search. The other half is disputed: the order of searches is counted by topic, and all four kinds had been searched for this topic before the admission."
+ },
+ "1209": {
+  "disposition": "REJECTED",
+  "reason": "The rows are as described, but the latest decision on a word is the one that counts, and the coverage query reads it so (.claude/commands/batch-done.md, MAX(adjudication_id)). Read that way each of the three words has one decision and none is wrong. The earlier rows are the history. 'The two earlier decisions' in row 1834 should be three; no verb corrects that and no reader sees it."
+ },
+ "1210": {
+  "disposition": "REPAIRED",
+  "reason": "Row 9615 now says that a slope across the way tires a person who uses a wheelchair and can tip it, with the Brussels handbook (REF-01255) as source; row 9591, on the same subject, named a study that tried slopes along the way only and was mended with it. Row 9683 now says that a person who moves slowly must not be struck by the closing door. Sixteen more rows had a reason belonging to another subject and were given their own; they are listed in qc-report.md."
+ },
+ "1211": {
+  "disposition": "REJECTED",
+  "reason": "The type says how wide the word is beside the term, and it is right for all three: strobe lighting and the mobility chain are wider words than the fire alarm and the way through a building, and a ramp that slides out of a train is one kind of ramp. Statements on movable ramps from a platform into a train already stand under this term (rows 3977, 3997, 4067, 8419), so row 9833 is where a reader would look. The same reading of all 40 words found one wrong type, form 3911 (dropped kerb), now NARROWER."
+ },
+ "1212": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "The fact is right: on the two answers on contrast the review is named in support though its one figure comes from a study that already governs. The sentence is the engine's and no run may write it by hand; GAP-1302 says what to change. The value shown, the mark and the state did not move. 23 of the 25 answers are the same in every cell and 2 differ in this sentence only."
+ },
+ "1213": {
+  "disposition": "REPAIRED",
+  "reason": "The setting of row 9884 now says that in one of the four studies sighted people wore goggles that blur the sight. The rows that rest on table 2 without naming a study in their sentence (9885, 9956) were compared with that table: none of their studies is a simulated one."
+ }
+}

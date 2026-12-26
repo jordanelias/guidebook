@@ -1,0 +1,41 @@
+{
+"o1": {
+"extraction_id": 10685,
+"ref_id": "REF-01266",
+"parameter_id": null,
+"provision_term_id": "TERM-524",
+"lens": [
+{
+"link_id": 36288,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 36289,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ingen skilte er brugbare for svagsynede, hvis det ikke er muligt at komme tæt ind til dem",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1477
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"o1.en": {
+"translation_id": 6195,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

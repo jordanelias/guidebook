@@ -1,0 +1,660 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-28-reading/work/read_3.json",
+ "rows": [
+  {
+   "id": 8966,
+   "ok": true
+  },
+  {
+   "id": 8967,
+   "ok": true
+  },
+  {
+   "id": 8968,
+   "ok": true
+  },
+  {
+   "id": 8969,
+   "ok": true
+  },
+  {
+   "id": 8970,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The sentence says that locking knobs are a complication to work; it says nothing of whether the lock shows that it is shut.",
+     "correct": "operable control"
+    }
+   ]
+  },
+  {
+   "id": 8971,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words ask that the lock can be opened from outside, not that it shows whether it is shut. The sheet does ask the latter two lines on, in other words.",
+     "correct": "for \"clear sign that a door is locked\" take the statement: De kleurcode ”open/gesloten” moet zichtbaar zijn van de buitenkant"
+    },
+    {
+     "field": "groups",
+     "problem": "Nothing warrants MOB, d465, A-REACH, d450 or A-STABLE: the reason given is a person who feels unwell (\"onpasselijkheid\"), and not getting past or walking unsteadily.",
+     "correct": "no group"
+    }
+   ]
+  },
+  {
+   "id": 8972,
+   "ok": true
+  },
+  {
+   "id": 8973,
+   "ok": true
+  },
+  {
+   "id": 8974,
+   "ok": true
+  },
+  {
+   "id": 8975,
+   "ok": true
+  },
+  {
+   "id": 8976,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is a keypad that opens a gate or door in place of a key; this is the keypad of a cash machine or terminal. Row 8975 already holds the words rightly.",
+     "correct": "controls that can be felt (held by 8975; drop this row)"
+    }
+   ]
+  },
+  {
+   "id": 8977,
+   "ok": true
+  },
+  {
+   "id": 8978,
+   "ok": true
+  },
+  {
+   "id": 8979,
+   "ok": true
+  },
+  {
+   "id": 8980,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words stand under GELDAUTOMATEN (cash machines); the guide names no ticket machine here, and the provision is a ticket machine.",
+     "correct": "a provision for cash machines / terminals; not ticket vending machines"
+    }
+   ]
+  },
+  {
+   "id": 8981,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is that a telephone stands where a disabled person can come to it; the words are about a loop and amplification in the telephone.",
+     "correct": "hearing loop (held by 8982; drop this row, or file voice amplification under a provision of its own)"
+    },
+    {
+     "field": "groups",
+     "problem": "A-NOSOUND (no reliance on sound), with the basis \"must get it by sight\", is not warranted: a loop or amplification gives the message by sound, through the hearing aid.",
+     "correct": "A-AT in place of A-NOSOUND; DEAF and b230 stay, with a basis that says the loop carries the sound to the hearing aid"
+    }
+   ]
+  },
+  {
+   "id": 8982,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-NOSOUND (no reliance on sound), with the basis \"must get it by sight\", is not warranted: a loop or amplification gives the message by sound, through the hearing aid.",
+     "correct": "A-AT in place of A-NOSOUND; DEAF and b230 stay, with a basis that says the loop carries the sound to the hearing aid"
+    }
+   ]
+  },
+  {
+   "id": 8983,
+   "ok": true
+  },
+  {
+   "id": 8984,
+   "ok": true
+  },
+  {
+   "id": 8985,
+   "ok": true
+  },
+  {
+   "id": 8986,
+   "ok": true
+  },
+  {
+   "id": 8987,
+   "ok": true
+  },
+  {
+   "id": 8988,
+   "ok": true
+  },
+  {
+   "id": 8989,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"loose folding stools\": the guide says only \"klapstoelen\", which elsewhere (lift, p. 68) are folding seats fixed to the wall; \"loose\" is not in the source.",
+     "correct": "folding chairs; the guide does advise folding seats (klapstoelen) in museums, and forbids chairs on wheels that do not lock; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 8990,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is a toilet seat raised by a spring; the source speaks of strapontijnen, tip-up seats to sit on.",
+     "correct": "rest point seating"
+    }
+   ]
+  },
+  {
+   "id": 8991,
+   "ok": true
+  },
+  {
+   "id": 8992,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words speak of relief, not of braille. The braille duty is a different sentence, on p. 129.",
+     "correct": "tactile sign (or, for braille, the statement of p. 129: Op de leuning moet in brailleschrift en in reliëf het nummer van de verdieping worden vermeld)"
+    }
+   ]
+  },
+  {
+   "id": 8993,
+   "ok": true
+  },
+  {
+   "id": 8994,
+   "ok": true
+  },
+  {
+   "id": 8995,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is letters or symbols on a sign, key or screen; the words are about the handrail against what holds it.",
+     "correct": "contrast of furniture and fittings with what is behind them"
+    }
+   ]
+  },
+  {
+   "id": 8996,
+   "ok": true
+  },
+  {
+   "id": 8997,
+   "ok": true
+  },
+  {
+   "id": 8998,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is a post at a street crossing that shows where it is; the source speaks of posts (paaltjes) in public space in general, and of chains between them.",
+     "correct": "footway free of obstacles"
+    },
+    {
+     "field": "setting",
+     "problem": "The condition \"on a walking route\" belongs to the spacing of 85 cm only; the ban on joining posts has no such condition.",
+     "correct": "posts in public space; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 8999,
+   "ok": true
+  },
+  {
+   "id": 9000,
+   "ok": true
+  },
+  {
+   "id": 9001,
+   "ok": true
+  },
+  {
+   "id": 9002,
+   "ok": true
+  },
+  {
+   "id": 9003,
+   "ok": true
+  },
+  {
+   "id": 9004,
+   "ok": true
+  },
+  {
+   "id": 9005,
+   "ok": true
+  },
+  {
+   "id": 9006,
+   "ok": true
+  },
+  {
+   "id": 9007,
+   "ok": true
+  },
+  {
+   "id": 9008,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is a seat for a companion beside a wheelchair space in an audience; the source asks for a picnic table without a bench so that a wheelchair user fits.",
+     "correct": "room to come close in a wheelchair"
+    }
+   ]
+  },
+  {
+   "id": 9009,
+   "ok": true
+  },
+  {
+   "id": 9010,
+   "ok": true
+  },
+  {
+   "id": 9011,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is storage in a home that a wheelchair user reaches into; the finding is that locks of lockers in public places are hard to work.",
+     "correct": "operable control"
+    },
+    {
+     "field": "quote",
+     "problem": "The English and the BLIND link rest on the sentence about the keypad, which the stored quote does not hold.",
+     "correct": "Met sleutel/met of zonder muntstukken: dit systeem is moeilijker te gebruiken door personen die problemen hebben om iets vast te grijpen - Numeriek toetsenbord: dit systeem is moeilijker te gebruiken door personen met een visuele beperking en door personen die moeilijkheden hebben om iets vast te grijpen"
+    }
+   ]
+  },
+  {
+   "id": 9012,
+   "ok": true
+  },
+  {
+   "id": 9013,
+   "ok": true
+  },
+  {
+   "id": 9014,
+   "ok": true
+  },
+  {
+   "id": 9015,
+   "ok": true
+  },
+  {
+   "id": 9016,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception is left out: touch keys and multifunctional knobs are allowed with speech synthesis.",
+     "correct": "knobs and switches of a kitchen; raised, apart and contrasting ones instead; not where the device has speech synthesis; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9017,
+   "ok": true
+  },
+  {
+   "id": 9018,
+   "ok": true
+  },
+  {
+   "id": 9019,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sheet (p. 119) names no shop or library, and the guide nowhere speaks of a library; its general demand is for any shelf or rack.",
+     "correct": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; shelf or rack, the highest that a wheelchair user reaches with a stretched arm; not where staff are always there"
+    }
+   ]
+  },
+  {
+   "id": 9020,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sheet (p. 119) names no shop or library, and the guide nowhere speaks of a library; its general demand is for any shelf or rack.",
+     "correct": "the same article is to be spread over several heights; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; shelf or rack, the lowest that a wheelchair user reaches with a stretched arm"
+    }
+   ]
+  },
+  {
+   "id": 9021,
+   "ok": true
+  },
+  {
+   "id": 9022,
+   "ok": true
+  },
+  {
+   "id": 9023,
+   "ok": true
+  },
+  {
+   "id": 9024,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis of MOB, d465 and A-EFFORT speaks of a slope; the passage is about carpet in which wheelchairs catch and are slowed.",
+     "correct": "same links, basis: Carpet slows a person who pushes a wheelchair and the wheels catch in it"
+    }
+   ]
+  },
+  {
+   "id": 9025,
+   "ok": true
+  },
+  {
+   "id": 9026,
+   "ok": true
+  },
+  {
+   "id": 9027,
+   "ok": true
+  },
+  {
+   "id": 9028,
+   "ok": true
+  },
+  {
+   "id": 9029,
+   "ok": true
+  },
+  {
+   "id": 9030,
+   "ok": true
+  },
+  {
+   "id": 9031,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out where the sheet says tactile paving is not needed: corridors or spaces under 500 cm wide, and spaces of up to 250 \"cm²\" (surely m²); and that it holds only where there is no natural guide line.",
+     "correct": "walking routes indoors and out; only where there is no natural guide line; not needed in corridors or spaces under 500 cm wide, nor in spaces of up to 250 \"cm²\", surely square metres; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9032,
+   "ok": true
+  },
+  {
+   "id": 9033,
+   "ok": true
+  },
+  {
+   "id": 9034,
+   "ok": true
+  },
+  {
+   "id": 9035,
+   "ok": true
+  },
+  {
+   "id": 9036,
+   "ok": true
+  },
+  {
+   "id": 9037,
+   "ok": true
+  },
+  {
+   "id": 9038,
+   "ok": true
+  },
+  {
+   "id": 9039,
+   "ok": true
+  },
+  {
+   "id": 9040,
+   "ok": true
+  },
+  {
+   "id": 9041,
+   "ok": true
+  },
+  {
+   "id": 9042,
+   "ok": true
+  },
+  {
+   "id": 9043,
+   "ok": true
+  },
+  {
+   "id": 9044,
+   "ok": true
+  },
+  {
+   "id": 9045,
+   "ok": true
+  },
+  {
+   "id": 9046,
+   "ok": true
+  },
+  {
+   "id": 9047,
+   "ok": true
+  },
+  {
+   "id": 9048,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"whose formula it does not give\" is not so: p. 130, below the table, explains how 70 % is reached (row 9061 says so itself).",
+     "correct": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; letters on signs against their background, by the guide's own table of colours, which it explains on page 130"
+    }
+   ]
+  },
+  {
+   "id": 9049,
+   "ok": true
+  },
+  {
+   "id": 9050,
+   "ok": true
+  },
+  {
+   "id": 9051,
+   "ok": true
+  },
+  {
+   "id": 9052,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception is left out: sign language may be omitted where a person who has learnt it is permanently present (and voice where a helper is always there).",
+     "correct": "longer written texts such as information panels and safety instructions; also voice and easy text; may be left out where a person who has learnt sign language is always present; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9053,
+   "ok": true
+  },
+  {
+   "id": 9054,
+   "ok": true
+  },
+  {
+   "id": 9055,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception is left out: in hotel rooms the raised number may be on the door.",
+     "correct": "building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; number of a room, raised and in colour, on the wall beside the handle and not on the door, except for hotel rooms"
+    }
+   ]
+  },
+  {
+   "id": 9056,
+   "ok": true
+  },
+  {
+   "id": 9057,
+   "ok": true
+  },
+  {
+   "id": 9058,
+   "ok": true
+  },
+  {
+   "id": 9059,
+   "ok": true
+  },
+  {
+   "id": 9060,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Does not say where it holds: on all doors that lead to the stair, above the handle at 140 cm.",
+     "correct": "on every door that leads to a stair, above the handle at 140 cm, with the number of the floor; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 9061,
+   "ok": true
+  },
+  {
+   "id": 9062,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-NOSOUND (no reliance on sound), with the basis \"must get it by sight\", is not warranted: a loop or amplification gives the message by sound, through the hearing aid.",
+     "correct": "A-AT in place of A-NOSOUND; DEAF and b230 stay, with a basis that says the loop carries the sound to the hearing aid"
+    }
+   ]
+  },
+  {
+   "id": 9063,
+   "ok": true
+  },
+  {
+   "id": 9064,
+   "ok": true
+  },
+  {
+   "id": 9065,
+   "ok": true
+  },
+  {
+   "id": 9066,
+   "ok": true
+  },
+  {
+   "id": 9067,
+   "ok": true
+  },
+  {
+   "id": 9068,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Beslag, p. 106",
+   "page": 107,
+   "quote": "De kleurcode ”open/gesloten” moet zichtbaar zijn van de buitenkant",
+   "what": "claim: whether a door is locked must be seen from outside; only in the setting of 8971, though the provision exists"
+  },
+  {
+   "clause": "Zitgelegenheid, p. 110",
+   "page": 111,
+   "quote": "De zitting mag niet meer dan 30 cm boven het vloerniveau komen, zodat blinden ze met hun stok kunnen detecteren",
+   "what": "claim: lowest part of a bench at most 30 cm above the floor, for the cane (at odds with the seat height of 45 to 55 cm, so surely its lower edge)"
+  },
+  {
+   "clause": "Zitgelegenheid, p. 110",
+   "page": 111,
+   "quote": "Een gebogen zitting moet worden vermeden, want daardoor glijdt de persoon naar voor of naar achter en wordt dus in een onstabiele houding gebracht",
+   "what": "harm finding: a curved seat makes a person slide and lose stability"
+  },
+  {
+   "clause": "Automaat / terminal / dispenser, p. 107",
+   "page": 108,
+   "quote": "moet kunnen worden gelezen door iemand die neerzit; h= 120cm",
+   "what": "claim: display of a machine readable while seated, at 120 cm; the locker sheet (p. 116) gives 100 cm"
+  },
+  {
+   "clause": "Keukenuitrusting, p. 118",
+   "page": 119,
+   "quote": "uitschakelinrichting wanneer er niets op het fornuis staat",
+   "what": "claim: hob that switches itself off; with gas shut-off when the flame is out and a gas detector"
+  },
+  {
+   "clause": "Standaard / folderhouder, p. 119",
+   "page": 120,
+   "quote": "Opdat de standaard detecteerbaar zou zijn met een blindenstok, mag deze vrije ruimte niet meer dan 30 cm bedragen",
+   "what": "claim: free space under racks, for footrests, at most 30 cm high so that a cane finds the rack"
+  },
+  {
+   "clause": "Standaard / folderhouder, p. 119",
+   "page": 120,
+   "quote": "De kleerkasten in hotelkamers beschikken over een roede die zich tussen 110 cm en 1130 cm boven de vloer bevindt",
+   "what": "claim: wardrobe rail in hotel rooms at 110 to 130 cm (the text misprints 1130; the summary list says 110 – 130 cm)"
+  },
+  {
+   "clause": "Podotactiele geleiding, p. 124",
+   "page": 125,
+   "quote": "De aandacht vestigen op de rand van een perron",
+   "what": "claim: warning paving at the edge of a platform, and at stairs from 2 steps or 1 step of more than 25 cm, escalators and moving walks"
+  },
+  {
+   "clause": "Signalisatie, p. 129",
+   "page": 130,
+   "quote": "Op de leuning moet in brailleschrift en in reliëf het nummer van de verdieping worden vermeld",
+   "what": "claim: floor number in braille and relief on the handrail; only in the setting of 8992"
+  },
+  {
+   "clause": "Informatiesysteem, p. 131",
+   "page": 132,
+   "quote": "ondervinden slechthoren- den soms moeilijkheden om de geluiden correct te horen, zelfs wanneer ze een hoorapparaat dragen",
+   "what": "harm finding: in noisy or very large rooms hard-of-hearing people hear poorly even with a hearing aid; stands beside 9062"
+  }
+ ]
+}

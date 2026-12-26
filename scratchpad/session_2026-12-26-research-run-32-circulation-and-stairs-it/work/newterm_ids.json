@@ -1,0 +1,28 @@
+{
+"o": {
+"observation_id": 1850,
+"created": true,
+"verbatim": "scoped"
+},
+"t": {
+"term_id": "TERM-602",
+"canonical_en": "roundabout",
+"adjudication_id": 1880,
+"from_surface_form": "rotatorie",
+"from_ref_id": "REF-01264",
+"form_id": 3945,
+"form": "rotatorie",
+"form_language": "it",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"d": {
+"term_id": "TERM-602",
+"canonical_en": "roundabout",
+"declined": true,
+"reason": "Whether people on foot can cross there and what helps them, not a quantity.",
+"created_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"dry_run": false
+}
+}

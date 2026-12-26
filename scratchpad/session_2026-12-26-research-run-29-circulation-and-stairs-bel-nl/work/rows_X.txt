@@ -1,0 +1,122 @@
+@x1 6 2.4 Stoepranden
+Q het oppervlak van het hellend vlak sluit aan|meer dan 8% overschrijdt;
+S T579 q § waarvan de helling de algemene helling van het trottoir met niet meer dan 8% overschrijdt
+C where the slope down to the road joins the pavement; {gz}
+R {gs}
+{Ls}
+E the surface of the sloped surface joins the level of the pavement by a slanting or sloping surface whose slope exceeds the general slope of the pavement by no more than 8%;
+
+@x2 6 2.4 Stoepranden
+Q Aan de oversteekplaatsen voor voetgangers|rioolkolk bevinden.
+S T194 q § mag zich geen rioolkolk bevinden
+C crossing for people on foot and cyclists; {bo}
+R own
+{Lo}
+E There may be no street drain at the crossings for pedestrians and cyclists.
+
+@x3 12 2.11 Werven
+Q Alle werven moeten permanent afgebakend|voorzien zijn.
+S T420 q § Alle werven moeten permanent afgebakend worden en er moet een vrije voetgangersdoorgang voorzien zijn
+C building works in the street; {bo}
+R own
+{Ln}
+L MOB d465 A-REACH § c § PBM § Without a free way past the works a person with a wheelchair cannot go on
+E All works must be permanently fenced off and a free passage for pedestrians must be provided.
+
+@x4 17 3.4.1 Gidslijnen en geleidelijnen
+Q Geleidelijnen worden gebruikt om personen|(als dat nodig is).
+S T010 q § naar een oversteekplaats voor voetgangers te leiden
+C where a laid guide line leads: to a crossing, and where needed to a public building or the waiting place of public transport; {bo}
+R own
+L BLIND b210 A-TACTILE § n § personen met een visuele handicap
+E Laid guide lines are used to lead persons with a visual impairment to a pedestrian crossing, to a public building (if that is necessary) or to a waiting zone for public transport (if that is necessary).
+
+@x5 19 3.5 Hoe steekt een blinde of slechtziende de straat over?
+Q Blinden en slechtzienden hebben geleerd|ongeveer 20m.
+S T028 q § Ze zijn in staat om zonder grote omweg hun traject te volgen over een lengte van ongeveer 20m
+C how blind people keep their direction in the street, by a line that runs the way they walk; the handbook names no study
+R {rf}
+L BLIND b210 A-NOSIGHT § n § Blinden en slechtzienden
+E Blind and partially sighted people have learned to orient themselves by an axis that runs parallel to the direction in which they walk. They are able to follow their route without a great detour over a length of about 20 m.
+
+@x6 19 3.5 Hoe steekt een blinde of slechtziende de straat over?
+Q De geleidelijn moet zo recht mogelijk|van de voetganger.
+S T010 q § De geleidelijn moet zo recht mogelijk zijn
+C line of ribbed tiles; where it must go round something, tiles that tell of it are laid at the bend; {bo}
+R own
+{Lb}
+E The laid guide line must be as straight as possible so that account is taken of the logical direction in which the pedestrian walks.
+
+@x7 30 6.2 Methode voor de inplanting van gidslijnen
+Q wordt de waarschuwings- markering onmiddellijk|aangebracht.
+S P125 q § onmiddellijk tegen de boordsteen aangebracht
+C studded tiles at a crossing with a ready-made sloping kerb; {bo}
+R own
+{Lb}
+E the warning marking is laid directly against the kerb.
+
+@x8 31 6.2 Methode voor de inplanting van gidslijnen
+Q Als de waarschuwingsmarkering niet aan weerskanten|60cm te bekomen.
+S T010 q § Als de waarschuwingsmarkering niet aan weerskanten van de geleidelijn minimum 60cm breder is
+C studded tiles across the end of a line of ribbed tiles at a crossing; {bo}
+R own
+{Lb}
+E If the warning marking is not at least 60 cm wider on both sides of the laid guide line (see detail of the laying plan), the relief tiles must be moved to the right or left of the axis of the crossing to obtain 60 cm on both sides of the relief tiles.
+
+@x9 27 6 Een openbare ruimte toegankelijk voor slechtzienden
+Q Een goede verlichting en een goed onderhoud|en de veiligheid.
+S T194 q § Een goede verlichting en een goed onderhoud van de voetpaden verhoogt de bruikbaarheid en de veiligheid
+C pavements; {bo}
+R own
+L BLIND b210 - § c § personen met een visuele handicap § The chapter is about them; good light helps those who see a little
+{Lw}
+E Good lighting and good upkeep of the pavements increase their usability and safety.
+
+@x10 54 7.13 Haltes van openbaar vervoer
+Q De Europese aanbeveling m.b.t. de ruimte|d’ en d < 5cm.
+S P49 n § 5 § cm § < § < 5cm
+C difference in height (d' in the photograph) between the edge of the kerb or platform and the floor of a bus or tram; a European recommendation that the handbook does not name further
+R f § un § - § Europese aanbeveling § su § nd
+L MOB d470 A-REACH § c § rolstoelgebruikers § The step decides whether a wheelchair gets into the vehicle
+E The European recommendation on the space between the edge of the kerb (or the nose of the platform) and the vehicle is d' and d < 5 cm.
+
+@x11 55 7.13 Haltes van openbaar vervoer
+Q Het hoogteverschil is ook essentieel|mogelijk te maken.
+S P49 q § Het hoogteverschil is ook essentieel om het in- en uitstappen mogelijk te maken
+C difference in height between the kerb or platform and a bus or tram; {bo}
+R own
+L MOB d470 A-REACH § c § rolstoelgebruikers § The step decides whether a wheelchair gets into the vehicle
+E The difference in height is also essential to make getting in and out possible.
+
+@x12 57 7.13 Haltes van openbaar vervoer, tekening
+Q Helling max 6%
+S P3 n § 6 § % § <= § max 6%
+C drawing of a stop laid out as a platform: slope from the crossing up to the platform; more than the 5 percent of chapter 4.2; {bo}
+R own
+{Ls}
+E Slope max 6%
+
+@x13 57 7.13 Haltes van openbaar vervoer, tekening
+V Read from the image of the page, retrieval-log/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/c2d5988837e413df.p0056.png: the measure stands only in the drawing
+Q Zone toegankelijk voor PBM vrij van hindernissen: 150
+S P48 n § 150 § cm § =
+C drawing of a stop for a long bus: strip kept free from the pavement to two of the doors, each this wide; unit not printed, read as centimetres; {bo}
+R own
+L MOB d470 A-REACH § n § PBM
+E Zone accessible to persons with reduced mobility, free of obstacles: 150
+
+@x14 56 7.13 Haltes van openbaar vervoer
+Q De paaltjes langs de veiligheidsmarkering|vermeden worden.
+S T237 q § moeten zo geplaatst worden dat ze zich niet voor een deur bevinden of moeten vermeden worden
+C bollards along the white line at the edge of a stop for public transport; {bo}
+R own
+L MOB d470 A-REACH § c § gebruikers met specifieke behoeften § A bollard before the door keeps a wheelchair out of the vehicle
+E The bollards along the safety marking must be placed in such a way that they do not stand in front of a door, or must be avoided.
+
+@x15 38 6.4 De verkeerslichten
+Q trilsysteem wordt conventioneel|zich kunnen oriënteren.
+S T336 q § georiënteerd naar de as van de oversteekplaats zodat blinden of slechtzienden zich kunnen oriënteren
+C sound and vibration on the post of a traffic light, which stands in line with the studded tiles; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § blinden of slechtzienden
+E vibration system is by convention oriented towards the axis of the crossing so that blind or partially sighted people can orient themselves.

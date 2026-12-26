@@ -1,0 +1,102 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-3/work/read_E.json",
+ "rows": [
+  {
+   "id": 1869,
+   "ok": true
+  },
+  {
+   "id": 1871,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the direction, which the other rows now carry: the passage is under 'Forsering av dør mot slagåpningen' and figure 3.2.2-5 is for that direction. Going with the swing the same person had trouble at another width (160 cm, p. 45).",
+     "correct": "add: going through against the way it swings (the door opens towards the person)"
+    }
+   ]
+  },
+  {
+   "id": 1872,
+   "ok": true
+  },
+  {
+   "id": 1873,
+   "ok": true
+  },
+  {
+   "id": 1874,
+   "ok": true
+  },
+  {
+   "id": 1875,
+   "ok": true
+  },
+  {
+   "id": 1876,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the direction: the passage is under 'Forsering av dør mot slagåpningen' (pp. 35 to 37).",
+     "correct": "add: going through against the way it swings (the door opens towards the person)"
+    }
+   ]
+  },
+  {
+   "id": 1877,
+   "ok": true
+  },
+  {
+   "id": 1878,
+   "ok": true
+  },
+  {
+   "id": 1961,
+   "ok": true
+  },
+  {
+   "id": 1962,
+   "ok": true
+  },
+  {
+   "id": 1963,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d465 is missing: the passage is about a person walking with a rollator, and the other rollator rows of this source on this measure carry it (1872, 1964, 9962). Missed in my answer on read_A.",
+     "correct": "add d465"
+    }
+   ]
+  },
+  {
+   "id": 1964,
+   "ok": true
+  },
+  {
+   "id": 1965,
+   "ok": true
+  },
+  {
+   "id": 9962,
+   "ok": true
+  },
+  {
+   "id": 9965,
+   "ok": true
+  }
+ ],
+ "missing": [],
+ "texts": {
+  "q3": {
+   "ok": false,
+   "why": "'the three who still failed at 1:16' is not what REF-01005 says. Table 11 (PDF page 55, seen on the page) has 17 wheelchair users at 1:16, of whom 6 did not get as far as 30 ft of the 40 ft ramp; only three came back to try 1:20 ('three wheelchair users came back once again to test the 1:20 ramp'). Nor did all who failed at 1:12 come back: 25 of 57 did not reach 30 ft, 17 were tried at 1:16. The rest of the sentence is right.",
+   "correct": "In an American test almost half the wheelchair users could not get to the top of a ramp of 1:12; of those who came back to try 1:16, about a third still fell well short of the top, and the three who came back once more, to 1:20, all got to the top."
+  },
+  "q9": {
+   "ok": true,
+   "why": "REF-00468: passage with greatest effort or impossible 11 percent at the 1040 mm door against 14 at the 825 mm door, pulling side, and 6 against 11 pushing (PDF p. 78); pulling open 27 against 13 percent; room beside the handle 406 against 800 mm. Only the new sentence was checked."
+  }
+ }
+}

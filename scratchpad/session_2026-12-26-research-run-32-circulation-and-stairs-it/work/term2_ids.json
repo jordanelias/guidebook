@@ -1,0 +1,647 @@
+{
+"A b10 guida naturale.obs": {
+"observation_id": 1851,
+"created": true,
+"verbatim": "scoped"
+},
+"A b10 guida naturale.adj": {
+"adjudication_id": 1881,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A b10 guida naturale.al": {
+"term_id": "TERM-217",
+"alias": "guida naturale",
+"language": "it",
+"route": "observation",
+"form_id": 3946,
+"alias_type": "SYNONYM",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A a24 percorsi L.V.E.obs": {
+"observation_id": 1852,
+"created": true,
+"verbatim": "scoped"
+},
+"A a24 percorsi L.V.E.adj": {
+"adjudication_id": 1882,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A a24 percorsi L.V.E.al": {
+"term_id": "TERM-010",
+"alias": "percorsi L.V.E",
+"language": "it",
+"route": "observation",
+"form_id": 3947,
+"alias_type": "NARROWER",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A a21 strisce bianche di attraversamento.obs": {
+"observation_id": 1853,
+"created": true,
+"verbatim": "scoped"
+},
+"A a21 strisce bianche di attraversamento.adj": {
+"adjudication_id": 1883,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"A b18 codice di pericolo valicabile.obs": {
+"observation_id": 1854,
+"created": true,
+"verbatim": "scoped"
+},
+"A b18 codice di pericolo valicabile.adj": {
+"adjudication_id": 1884,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A b18 codice di pericolo valicabile.al": {
+"term_id": "TERM-010",
+"alias": "codice di pericolo valicabile",
+"language": "it",
+"route": "observation",
+"form_id": 3948,
+"alias_type": "NARROWER",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A b20 semaforo acustico a chiamata.obs": {
+"observation_id": 1855,
+"created": true,
+"verbatim": "scoped"
+},
+"A b20 semaforo acustico a chiamata.adj": {
+"adjudication_id": 1885,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A b20 semaforo acustico a chiamata.al": {
+"term_id": "TERM-336",
+"alias": "semaforo acustico a chiamata",
+"language": "it",
+"route": "observation",
+"form_id": 3949,
+"alias_type": "NARROWER",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A b4 scivoli.obs": {
+"observation_id": 1856,
+"created": true,
+"verbatim": "scoped"
+},
+"A b4 scivoli.adj": {
+"adjudication_id": 1886,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A b4 scivoli.al": {
+"term_id": "TERM-579",
+"alias": "scivoli",
+"language": "it",
+"route": "observation",
+"form_id": 3950,
+"alias_type": "BROADER",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A b1 pendenza trasversale.obs": {
+"observation_id": 1857,
+"created": true,
+"verbatim": "scoped"
+},
+"A b1 pendenza trasversale.adj": {
+"adjudication_id": 1887,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A b1 pendenza trasversale.al": {
+"term_id": "TERM-117",
+"alias": "pendenza trasversale",
+"language": "it",
+"route": "observation",
+"form_id": 3951,
+"alias_type": "SYNONYM",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A b6 isola spartitraffico.obs": {
+"observation_id": 1858,
+"created": true,
+"verbatim": "scoped"
+},
+"A b6 isola spartitraffico.adj": {
+"adjudication_id": 1888,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A b6 isola spartitraffico.al": {
+"term_id": "TERM-197",
+"alias": "isola spartitraffico",
+"language": "it",
+"route": "observation",
+"form_id": 3952,
+"alias_type": "BROADER",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A b26 Panchine.obs": {
+"observation_id": 1859,
+"created": true,
+"verbatim": "scoped"
+},
+"A b26 Panchine.adj": {
+"adjudication_id": 1889,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A b26 Panchine.al": {
+"term_id": "TERM-052",
+"alias": "Panchine",
+"language": "it",
+"route": "observation",
+"form_id": 3953,
+"alias_type": "BROADER",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A b32 Toret.obs": {
+"observation_id": 1860,
+"created": true,
+"verbatim": "scoped"
+},
+"A b32 Toret.adj": {
+"adjudication_id": 1890,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"A a3 tende parasole.obs": {
+"observation_id": 1861,
+"created": true,
+"verbatim": "scoped"
+},
+"A a3 tende parasole.adj": {
+"adjudication_id": 1891,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"A a32 manutenzione delle piastrelle L.V.E..obs": {
+"observation_id": 1862,
+"created": true,
+"verbatim": "scoped"
+},
+"A a32 manutenzione delle piastrelle L.V.E..adj": {
+"adjudication_id": 1892,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A a32 manutenzione delle piastrelle L.V.E..al": {
+"term_id": "TERM-540",
+"alias": "manutenzione delle piastrelle L.V.E.",
+"language": "it",
+"route": "observation",
+"form_id": 3954,
+"alias_type": "NARROWER",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A e10 MAPPA TATTILE VISIVA.obs": {
+"observation_id": 1863,
+"created": true,
+"verbatim": "scoped"
+},
+"A e10 MAPPA TATTILE VISIVA.adj": {
+"adjudication_id": 1893,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A e10 MAPPA TATTILE VISIVA.al": {
+"term_id": "TERM-222",
+"alias": "MAPPA TATTILE VISIVA",
+"language": "it",
+"route": "observation",
+"form_id": 3955,
+"alias_type": "SYNONYM",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A d5 annuncio vocale.obs": {
+"observation_id": 1864,
+"created": true,
+"verbatim": "scoped"
+},
+"A d5 annuncio vocale.adj": {
+"adjudication_id": 1894,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A d5 annuncio vocale.al": {
+"term_id": "TERM-219",
+"alias": "annuncio vocale",
+"language": "it",
+"route": "observation",
+"form_id": 3956,
+"alias_type": "BROADER",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A e6 segnale di allarme.obs": {
+"observation_id": 1865,
+"created": true,
+"verbatim": "scoped"
+},
+"A e6 segnale di allarme.adj": {
+"adjudication_id": 1895,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A e6 segnale di allarme.al": {
+"term_id": "TERM-417",
+"alias": "segnale di allarme",
+"language": "it",
+"route": "observation",
+"form_id": 3957,
+"alias_type": "BROADER",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A f12 spazio doccia.obs": {
+"observation_id": 1866,
+"created": true,
+"verbatim": "scoped"
+},
+"A f12 spazio doccia.adj": {
+"adjudication_id": 1896,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A f12 spazio doccia.al": {
+"term_id": "TERM-370",
+"alias": "spazio doccia",
+"language": "it",
+"route": "observation",
+"form_id": 3958,
+"alias_type": "SYNONYM",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A f15 wc ergonomico.obs": {
+"observation_id": 1867,
+"created": true,
+"verbatim": "scoped"
+},
+"A f15 wc ergonomico.adj": {
+"adjudication_id": 1897,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"A f26 porta-rotoli.obs": {
+"observation_id": 1868,
+"created": true,
+"verbatim": "scoped"
+},
+"A f26 porta-rotoli.adj": {
+"adjudication_id": 1898,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A f26 porta-rotoli.al": {
+"term_id": "TERM-424",
+"alias": "porta-rotoli",
+"language": "it",
+"route": "observation",
+"form_id": 3959,
+"alias_type": "SYNONYM",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A f8 sostegni verticali e orizzontali.obs": {
+"observation_id": 1869,
+"created": true,
+"verbatim": "scoped"
+},
+"A f8 sostegni verticali e orizzontali.adj": {
+"adjudication_id": 1899,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A f8 sostegni verticali e orizzontali.al": {
+"term_id": "TERM-008",
+"alias": "sostegni verticali e orizzontali",
+"language": "it",
+"route": "observation",
+"form_id": 3960,
+"alias_type": "SYNONYM",
+"jurisdiction": "ITA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A f28 pomello.obs": {
+"observation_id": 1870,
+"created": true,
+"verbatim": "scoped"
+},
+"A f28 pomello.adj": {
+"adjudication_id": 1900,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"A d2 touch screen.obs": {
+"observation_id": 1871,
+"created": true,
+"verbatim": "scoped"
+},
+"A d2 touch screen.adj": {
+"adjudication_id": 1901,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"B s23 Alzate chiuse.obs": {
+"observation_id": 1872,
+"created": true,
+"verbatim": "scoped"
+},
+"B s23 Alzate chiuse.adj": {
+"adjudication_id": 1902,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B s23 Alzate chiuse.al": {
+"term_id": "TERM-135",
+"alias": "Alzate chiuse",
+"language": "it",
+"route": "observation",
+"form_id": 3961,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B s23 sporgenza.obs": {
+"observation_id": 1873,
+"created": true,
+"verbatim": "scoped"
+},
+"B s23 sporgenza.adj": {
+"adjudication_id": 1903,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B s23 sporgenza.al": {
+"term_id": "TERM-116",
+"alias": "sporgenza",
+"language": "it",
+"route": "observation",
+"form_id": 3962,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B s26 Pedata.obs": {
+"observation_id": 1874,
+"created": true,
+"verbatim": "scoped"
+},
+"B s26 Pedata.adj": {
+"adjudication_id": 1904,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B s26 Pedata.al": {
+"term_id": "TERM-206",
+"alias": "Pedata",
+"language": "it",
+"route": "observation",
+"form_id": 3963,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B s57 corrimano.obs": {
+"observation_id": 1875,
+"created": true,
+"verbatim": "scoped"
+},
+"B s57 corrimano.adj": {
+"adjudication_id": 1905,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B s57 corrimano.al": {
+"term_id": "TERM-134",
+"alias": "corrimano",
+"language": "it",
+"route": "observation",
+"form_id": 3964,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B s64 pianerottoli.obs": {
+"observation_id": 1876,
+"created": true,
+"verbatim": "scoped"
+},
+"B s64 pianerottoli.adj": {
+"adjudication_id": 1906,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B s64 pianerottoli.al": {
+"term_id": "TERM-562",
+"alias": "pianerottoli",
+"language": "it",
+"route": "observation",
+"form_id": 3965,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B s44 ringhiere con aste verticali.obs": {
+"observation_id": 1877,
+"created": true,
+"verbatim": "scoped"
+},
+"B s44 ringhiere con aste verticali.adj": {
+"adjudication_id": 1907,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B s44 ringhiere con aste verticali.al": {
+"term_id": "TERM-411",
+"alias": "ringhiere con aste verticali",
+"language": "it",
+"route": "observation",
+"form_id": 3966,
+"alias_type": "NARROWER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B s12 Altezza luce.obs": {
+"observation_id": 1878,
+"created": true,
+"verbatim": "scoped"
+},
+"B s12 Altezza luce.adj": {
+"adjudication_id": 1908,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B s12 Altezza luce.al": {
+"term_id": "TERM-061",
+"alias": "Altezza luce",
+"language": "it",
+"route": "observation",
+"form_id": 3967,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B s6 dislivelli.obs": {
+"observation_id": 1879,
+"created": true,
+"verbatim": "scoped"
+},
+"B s6 dislivelli.adj": {
+"adjudication_id": 1909,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B s6 dislivelli.al": {
+"term_id": "TERM-090",
+"alias": "dislivelli",
+"language": "it",
+"route": "observation",
+"form_id": 3968,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B s63 alzate.obs": {
+"observation_id": 1880,
+"created": true,
+"verbatim": "scoped"
+},
+"B s63 alzate.adj": {
+"adjudication_id": 1910,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B s63 alzate.al": {
+"term_id": "TERM-207",
+"alias": "alzate",
+"language": "it",
+"route": "observation",
+"form_id": 3969,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B s65 inclinazione.obs": {
+"observation_id": 1881,
+"created": true,
+"verbatim": "scoped"
+},
+"B s65 inclinazione.adj": {
+"adjudication_id": 1911,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B s65 inclinazione.al": {
+"term_id": "TERM-001",
+"alias": "inclinazione",
+"language": "it",
+"route": "observation",
+"form_id": 3970,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B s39 scale a sbalzo.obs": {
+"observation_id": 1882,
+"created": true,
+"verbatim": "scoped"
+},
+"B s39 scale a sbalzo.adj": {
+"adjudication_id": 1912,
+"outcome": "NOT-OURS",
+"contested": false
+}
+}

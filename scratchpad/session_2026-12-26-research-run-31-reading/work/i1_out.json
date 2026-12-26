@@ -1,0 +1,368 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-31-reading/work/i1.json",
+ "rows": [
+  {
+   "id": 9715,
+   "ok": true
+  },
+  {
+   "id": 9716,
+   "ok": true
+  },
+  {
+   "id": 9717,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause makes no exception for shared residential accommodation: note 6 to the table relaxes only rise, going and pitch there, so note 1 holds for those stairs too.",
+     "correct": "stair in or to a non-domestic building, Scotland"
+    }
+   ]
+  },
+  {
+   "id": 9718,
+   "ok": true
+  },
+  {
+   "id": 9719,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out note 5, which note 6 does not lift: twice the rise plus the going stays 550 to 700 mm, so a 220 mm rise allows a going of 260 mm at most. Row 9715 carries it.",
+     "correct": "stair wholly within shared residential accommodation, Scotland; pitch up to 42 degrees; twice the rise and the going together 550 to 700 mm"
+    }
+   ]
+  },
+  {
+   "id": 9720,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out note 5, which note 6 does not lift: twice the rise plus the going stays 550 to 700 mm. Row 9716 carries it.",
+     "correct": "stair wholly within shared residential accommodation, Scotland; pitch up to 42 degrees; twice the rise and the going together 550 to 700 mm"
+    }
+   ]
+  },
+  {
+   "id": 9721,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sentence is general; the exclusion of shared residential accommodation is not in the source.",
+     "correct": "stair in or to a non-domestic building, Scotland; so long as twice the rise and the going together stay near 700 mm"
+    },
+    {
+     "field": "role",
+     "problem": "The source reports an effect ('will increase both safety and amenity'); it asks for nothing here.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 9722,
+   "ok": true
+  },
+  {
+   "id": 9723,
+   "ok": true
+  },
+  {
+   "id": 9724,
+   "ok": true
+  },
+  {
+   "id": 9725,
+   "ok": true
+  },
+  {
+   "id": 9726,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause makes no exception for shared residential accommodation (4.3.4).",
+     "correct": "stair in or to a non-domestic building, Scotland"
+    }
+   ]
+  },
+  {
+   "id": 9727,
+   "ok": true
+  },
+  {
+   "id": 9728,
+   "ok": true
+  },
+  {
+   "id": 9729,
+   "ok": true
+  },
+  {
+   "id": 9730,
+   "ok": true
+  },
+  {
+   "id": 9731,
+   "ok": true
+  },
+  {
+   "id": 9732,
+   "ok": true
+  },
+  {
+   "id": 9733,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause makes no exception for shared residential accommodation (4.3.6), and clause 4.3.18 b lifts the duty at the foot of some stepped gangways, which the setting leaves out.",
+     "correct": "stair in or to a non-domestic building, Scotland; not at steps between ground and an outer door that is no accessible entrance and slides or opens away from them, where they rise no more than 600 mm; not at the foot of a stepped gangway that leads only to fixed seats and has a protective barrier"
+    }
+   ]
+  },
+  {
+   "id": 9734,
+   "ok": true
+  },
+  {
+   "id": 9735,
+   "ok": true
+  },
+  {
+   "id": 9736,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception of the next paragraph: at outdoor flights with tactile paving the landing is at least 1.2 m, even where the stair is narrower.",
+     "correct": "landing of a stair in or to a non-domestic building, Scotland; the width of the stair is enough where that is less than 1.2 m; not measured at a landing where the stair turns by 90 degrees or more and keeps its width; outdoors with tactile paving always 1.2 m"
+    }
+   ]
+  },
+  {
+   "id": 9737,
+   "ok": true
+  },
+  {
+   "id": 9738,
+   "ok": true
+  },
+  {
+   "id": 9739,
+   "ok": true
+  },
+  {
+   "id": 9740,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The drawing says the paving extends 'at least 400mm' (400 min) at each side; the setting gives a plain 400 mm.",
+     "correct": "outdoor steps on a route to a non-domestic building, Scotland; corduroy paving at the head and foot of the flight; by the drawing 400 mm deep where the way turns to reach the flight, and running at least 400 mm past the stair on each side where the route is wider"
+    }
+   ]
+  },
+  {
+   "id": 9741,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The drawing says the paving extends 'at least 400mm' (400 min) at each side; the setting gives a plain 400 mm.",
+     "correct": "outdoor steps on a route to a non-domestic building, Scotland; corduroy paving at the head and foot of the flight; by the drawing 400 mm deep where the way turns to reach the flight, and running at least 400 mm past the stair on each side where the route is wider"
+    }
+   ]
+  },
+  {
+   "id": 9742,
+   "ok": true
+  },
+  {
+   "id": 9743,
+   "ok": true
+  },
+  {
+   "id": 9744,
+   "ok": true
+  },
+  {
+   "id": 9745,
+   "ok": true
+  },
+  {
+   "id": 9746,
+   "ok": true
+  },
+  {
+   "id": 9747,
+   "ok": true
+  },
+  {
+   "id": 9748,
+   "ok": true
+  },
+  {
+   "id": 9749,
+   "ok": true
+  },
+  {
+   "id": 9750,
+   "ok": true
+  },
+  {
+   "id": 9751,
+   "ok": true
+  },
+  {
+   "id": 9752,
+   "ok": true
+  },
+  {
+   "id": 9753,
+   "ok": true
+  },
+  {
+   "id": 9754,
+   "ok": true
+  },
+  {
+   "id": 9755,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The source reports, as an example, what width lets two wheelchair users pass; what it asks for is 1.0 m (row 9756).",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 9756,
+   "ok": true
+  },
+  {
+   "id": 9757,
+   "ok": true
+  },
+  {
+   "id": 9758,
+   "ok": true
+  },
+  {
+   "id": 9759,
+   "ok": true
+  },
+  {
+   "id": 9760,
+   "ok": true
+  },
+  {
+   "id": 9761,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out clause 4.3.18 a: no handrail is needed where the edge of a stepped or ramped gangway is next to fixed seats or a suitable barrier.",
+     "correct": "stair or ramp in or to a non-domestic building, Scotland; not at the edge of a gangway next to fixed seats or a suitable barrier"
+    }
+   ]
+  },
+  {
+   "id": 9762,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out clause 4.3.18 a: no handrail is needed where the edge of a stepped or ramped gangway is next to fixed seats or a suitable barrier.",
+     "correct": "stair or ramp in or to a non-domestic building, Scotland; change of level over 600 mm, or ramp flight over 2 m; not at the edge of a gangway next to fixed seats or a suitable barrier"
+    }
+   ]
+  },
+  {
+   "id": 9763,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The source reports what the rail's change of slope and return tell a person with impaired vision; the duty is the 300 mm extension (row 9764).",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 9764,
+   "ok": true
+  },
+  {
+   "id": 9765,
+   "ok": true
+  },
+  {
+   "id": 9766,
+   "ok": true
+  },
+  {
+   "id": 9767,
+   "ok": true
+  },
+  {
+   "id": 9768,
+   "ok": true
+  },
+  {
+   "id": 9769,
+   "ok": true
+  },
+  {
+   "id": 9770,
+   "ok": true
+  },
+  {
+   "id": 9771,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition the sentence opens with: 'At a change of direction on an access route'.",
+     "correct": "change of direction on an access route, non-domestic buildings, Scotland; said as a reason, without a study"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "4.3.6",
+   "page": 471,
+   "quote": "be level except, in external locations, for any minimal crossfall necessary to prevent standing water",
+   "what": "A stair landing is level; rows 9733 to 9735 hold the other three duties of the list but not this one."
+  },
+  {
+   "clause": "4.2.10 (between 4.3.9 and 4.3.11), note 1 to table 4.4",
+   "page": 474,
+   "quote": "3 m long for a gradient of 1 in 13, 4 m long for a gradient of 1 in 14, and so on",
+   "what": "Greatest ramp flight lengths at 1:13 (3 m) and 1:14 (4 m); only a remark in row 9747 points to them."
+  },
+  {
+   "clause": "4.2.10 (between 4.3.9 and 4.3.11)",
+   "page": 474,
+   "quote": "Steep gradients require both greater effort to ascend and more care when descending.",
+   "what": "Finding on ramp gradient; the words stand only inside the quote of row 9745."
+  },
+  {
+   "clause": "4.3.5",
+   "page": 471,
+   "quote": "risers should be profiled to minimise tripping as shown below",
+   "what": "Shape of the riser and nosing against tripping; the words stand only inside the quotes of rows 9731 and 9732."
+  },
+  {
+   "clause": "4.3.13 c",
+   "page": 476,
+   "quote": "end in a manner, such as a scrolled or wreathed end, that will not present a risk of entrapment to users",
+   "what": "How a handrail ends; the words stand only inside the quotes of rows 9765 and 9766."
+  }
+ ]
+}

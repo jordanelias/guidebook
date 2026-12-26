@@ -1,0 +1,363 @@
+{
+"d9430MOB": {
+"link_id": 32256,
+"extraction_id": 9430,
+"retired": true,
+"dry_run": false
+},
+"m9430": {
+"link_id": 32653,
+"extraction_id": 9430,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d9430d465": {
+"link_id": 32257,
+"extraction_id": 9430,
+"retired": true,
+"dry_run": false
+},
+"d9430A-REACH": {
+"link_id": 32258,
+"extraction_id": 9430,
+"retired": true,
+"dry_run": false
+},
+"d9431MOB": {
+"link_id": 32261,
+"extraction_id": 9431,
+"retired": true,
+"dry_run": false
+},
+"m9431": {
+"link_id": 32654,
+"extraction_id": 9431,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d9431d465": {
+"link_id": 32262,
+"extraction_id": 9431,
+"retired": true,
+"dry_run": false
+},
+"d9431A-REACH": {
+"link_id": 32263,
+"extraction_id": 9431,
+"retired": true,
+"dry_run": false
+},
+"d9437A-TACTILE": {
+"link_id": 32283,
+"extraction_id": 9437,
+"retired": true,
+"dry_run": false
+},
+"d9437BLIND": {
+"link_id": 32281,
+"extraction_id": 9437,
+"retired": true,
+"dry_run": false
+},
+"m9437BLIND": {
+"link_id": 32655,
+"extraction_id": 9437,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"d9437b210": {
+"link_id": 32282,
+"extraction_id": 9437,
+"retired": true,
+"dry_run": false
+},
+"m9437b210": {
+"link_id": 32656,
+"extraction_id": 9437,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"d9454d450": {
+"link_id": 32331,
+"extraction_id": 9454,
+"retired": true,
+"dry_run": false
+},
+"d9454A-STABLE": {
+"link_id": 32332,
+"extraction_id": 9454,
+"retired": true,
+"dry_run": false
+},
+"d9454MOB": {
+"link_id": 32330,
+"extraction_id": 9454,
+"retired": true,
+"dry_run": false
+},
+"b9525": {
+"link_id": 32657,
+"extraction_id": 9525,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"b9526": {
+"link_id": 32658,
+"extraction_id": 9526,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"b9527": {
+"link_id": 32659,
+"extraction_id": 9527,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"b9528": {
+"link_id": 32660,
+"extraction_id": 9528,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAFBLIND"
+],
+"dry_run": false
+},
+"x9510": {
+"extraction_id": 9510,
+"retired": true,
+"retired_at": "2026-12-26 18:12",
+"dry_run": false
+},
+"x9551": {
+"extraction_id": 9551,
+"retired": true,
+"retired_at": "2026-12-26 18:12",
+"dry_run": false
+},
+"s9438": {
+"table": "source_value_extractions",
+"extraction_id": 9438,
+"was": {
+"setting": "every outer door, escape, garden, balcony and terrace doors on the ground floor and doors to shared roof terraces reached by a lift included; differences of level are taken up outside the building; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"now": {
+"setting": "every outer door, escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; differences of level are taken up outside the building; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"dry_run": false
+},
+"s9439": {
+"table": "source_value_extractions",
+"extraction_id": 9439,
+"was": {
+"setting": "level, firm and even area outside outer doors, length and width, measured from the hinge side of the door; where the door opens outwards, 20 cm more along the front of the building; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"now": {
+"setting": "level, firm and even area outside outer doors, length and width, measured from the hinge side of the door; where the door opens outwards, 20 cm more along the front of the building; escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"dry_run": false
+},
+"s9440": {
+"table": "source_value_extractions",
+"extraction_id": 9440,
+"was": {
+"setting": "outer doors, escape, garden, balcony and terrace doors on the ground floor and doors to shared roof terraces reached by a lift included; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"now": {
+"setting": "outer doors, escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"dry_run": false
+},
+"s9441": {
+"table": "source_value_extractions",
+"extraction_id": 9441,
+"was": {
+"setting": "area outside outer doors; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"now": {
+"setting": "area outside outer doors; escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift included; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"dry_run": false
+},
+"s9443": {
+"table": "source_value_extractions",
+"extraction_id": 9443,
+"was": {
+"setting": "outer doors, escape, garden, balcony and terrace doors on the ground floor included; Denmark; buildings other than summer houses, detached one-family homes included"
+},
+"now": {
+"setting": "outer doors; Denmark; buildings other than summer houses; in detached one-family homes the outer doors only; elsewhere also escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift"
+},
+"dry_run": false
+},
+"s9444": {
+"table": "source_value_extractions",
+"extraction_id": 9444,
+"was": {
+"setting": "outer doors, on the side where the door opens towards the person; Denmark; buildings other than summer houses, detached one-family homes included"
+},
+"now": {
+"setting": "outer doors, on the side where the door opens towards the person; Denmark; buildings other than summer houses; in detached one-family homes the outer doors only; elsewhere also escape doors on the ground floor, garden, balcony and terrace doors and doors to shared roof terraces reached by a lift"
+},
+"dry_run": false
+},
+"s9459": {
+"table": "source_value_extractions",
+"extraction_id": 9459,
+"was": {
+"setting": "guards of corridors, balconies, galleries, roof terraces and other raised places; the rule counts as met when this holds; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"now": {
+"setting": "guards of corridors, balconies, roof terraces and other raised places; not stairs and ramps (0.80 m; stair landings 0.90 m), nor stairs with an open well wider than 0.30 m, access galleries and open-air lobbies (1.20 m); the rule counts as met when this holds; measured from the top of the floor; Denmark; buildings other than summer houses and detached one-family homes"
+},
+"dry_run": false
+},
+"s9460": {
+"table": "source_value_extractions",
+"extraction_id": 9460,
+"was": {
+"setting": "the rule counts as met when this holds; measured above the front edges of the steps, the ramp or the floor; Denmark; buildings other than summer houses and detached one-family homes; guards of stairs and ramps"
+},
+"now": {
+"setting": "the rule counts as met when this holds; measured above the front edges of the steps, the ramp or the floor; Denmark; buildings other than summer houses and detached one-family homes; guards of stairs and ramps; not stairs with an open well wider than 0.30 m, where 1.20 m is asked"
+},
+"dry_run": false
+},
+"s9461": {
+"table": "source_value_extractions",
+"extraction_id": 9461,
+"was": {
+"setting": "the rule counts as met when this holds; measured above the front edges of the steps, the ramp or the floor; Denmark; buildings other than summer houses and detached one-family homes; guards of stair landings"
+},
+"now": {
+"setting": "the rule counts as met when this holds; measured above the front edges of the steps, the ramp or the floor; Denmark; buildings other than summer houses and detached one-family homes; guards of stair landings; not stairs with an open well wider than 0.30 m, where 1.20 m is asked"
+},
+"dry_run": false
+},
+"s9471": {
+"table": "source_value_extractions",
+"extraction_id": 9471,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the rules of 2020 gives it; parking bay for disabled people"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the rules of 2020 gives it; parking bay for disabled people, slanting or at right angles to the way; the summary gives no slope for a bay along the way"
+},
+"dry_run": false
+},
+"s9496": {
+"table": "source_value_extractions",
+"extraction_id": 9496,
+"was": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the rules of 2020 gives it; toilet for disabled people; in the drawing it stands apart from the rooms with the other toilets and has its own door"
+},
+"now": {
+"setting": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the rules of 2020 gives it; toilet for disabled people; in the drawing it lies between the two rooms with the other toilets, shares walls with them, and is entered by its own door from outside, not through either room"
+},
+"dry_run": false
+}
+}

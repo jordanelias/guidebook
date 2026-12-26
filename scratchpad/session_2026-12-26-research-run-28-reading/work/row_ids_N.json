@@ -1,0 +1,732 @@
+{
+"m6": {
+"extraction_id": 9213,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 31457,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 31458,
+"lens": "icf_code",
+"code": "b117"
+},
+{
+"link_id": 31459,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "een zeker “complicatie” inhouden voor bejaarden, kinderen en personen met een verstandelijke beperking",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1195
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"m6.en": {
+"translation_id": 5090,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m7": {
+"extraction_id": 9214,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-294",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "De kleurcode ”open/gesloten” moet zichtbaar zijn van de buitenkant",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m7.en": {
+"translation_id": 5091,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"m7b": {
+"extraction_id": 9215,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-192",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "moet de inrichting van de buitenkant kunnen worden ontgrendeld",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"m7b.en": {
+"translation_id": 5092,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o9": {
+"extraction_id": 9216,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-052",
+"lens": [
+{
+"link_id": 31460,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31461,
+"lens": "icf_code",
+"code": "d410"
+},
+{
+"link_id": 31462,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "kunnen gevaarlijk zijn",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1196
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"o9.en": {
+"translation_id": 5093,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"p2": {
+"extraction_id": 9217,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-499",
+"lens": [
+{
+"link_id": 31463,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31464,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31465,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kan een signalisatie in reliëf de verdieping aanduiden waar ze zich bevinden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"p2.en": {
+"translation_id": 5094,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"p2b": {
+"extraction_id": 9218,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-221",
+"lens": [
+{
+"link_id": 31466,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31467,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31468,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Op de leuning moet in brailleschrift en in reliëf het nummer van de verdieping worden vermeld",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"p2b.en": {
+"translation_id": 5095,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"p6": {
+"extraction_id": 9219,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-466",
+"lens": [
+{
+"link_id": 31469,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31470,
+"lens": "icf_code",
+"code": "b210"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "In een kleur die contrasteert met de steun",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"p6.en": {
+"translation_id": 5096,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"p9": {
+"extraction_id": 9220,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 31471,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31472,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31473,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Niet met elkaar verbonden (door middel van kettingen bijvoorbeeld)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"p9.en": {
+"translation_id": 5097,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"q8": {
+"extraction_id": 9221,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-444",
+"lens": [
+{
+"link_id": 31474,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31475,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 31476,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "geen bank zodat een rolstoelgebruiker er plaats kan aan nemen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"q8.en": {
+"translation_id": 5098,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"q11": {
+"extraction_id": 9222,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 31477,
+"lens": "identity_code",
+"code": "LMB"
+},
+{
+"link_id": 31478,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 31479,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"LMB"
+],
+"claim_type": "qualitative",
+"claimed_value": "dit systeem is moeilijker te gebruiken door personen die problemen hebben om iets vast te grijpen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1197
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"q11.BLIND": {
+"link_id": 31480,
+"extraction_id": 9222,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"LMB",
+"BLIND"
+],
+"dry_run": false
+},
+"q11.b210": {
+"link_id": 31481,
+"extraction_id": 9222,
+"lens": "icf_code",
+"code": "b210",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"LMB",
+"BLIND"
+],
+"dry_run": false
+},
+"q11.en": {
+"translation_id": 5099,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r1": {
+"extraction_id": 9223,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-246",
+"lens": [
+{
+"link_id": 31482,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31483,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31484,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "De zitting mag niet meer dan 30 cm boven het vloerniveau komen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"r1.en": {
+"translation_id": 5100,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r2": {
+"extraction_id": 9224,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-052",
+"lens": [
+{
+"link_id": 31485,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31486,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 31487,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "daardoor glijdt de persoon naar voor of naar achter en wordt dus in een onstabiele houding gebracht",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1198
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"r2.en": {
+"translation_id": 5101,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r3": {
+"extraction_id": 9225,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-141",
+"lens": [
+{
+"link_id": 31488,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31489,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31490,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "moet kunnen worden gelezen door iemand die neerzit; h= 120cm",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"r3.en": {
+"translation_id": 5102,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r4": {
+"extraction_id": 9226,
+"ref_id": "REF-01254",
+"parameter_id": 78,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31491,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31492,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31493,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "30",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"r4.en": {
+"translation_id": 5103,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r5": {
+"extraction_id": 9227,
+"ref_id": "REF-01254",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31494,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 31495,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 31496,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "110 to 130",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 22,
+"dry_run": false
+},
+"r5.en": {
+"translation_id": 5104,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r6": {
+"extraction_id": 9228,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 31497,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31498,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31499,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "De aandacht vestigen op de rand van een perron",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"r6.en": {
+"translation_id": 5105,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"r7": {
+"extraction_id": 9229,
+"ref_id": "REF-01254",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 31500,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31501,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 31502,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "soms moeilijkheden om de geluiden correct te horen, zelfs wanneer ze een hoorapparaat dragen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1199
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"r7.en": {
+"translation_id": 5106,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

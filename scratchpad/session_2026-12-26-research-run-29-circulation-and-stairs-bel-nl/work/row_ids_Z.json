@@ -1,0 +1,48 @@
+{
+"zi4": {
+"extraction_id": 9425,
+"ref_id": "REF-01256",
+"parameter_id": null,
+"provision_term_id": "TERM-597",
+"lens": [
+{
+"link_id": 32237,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 32238,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 32239,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Gewone verzorgingskussens zijn meestal niet groot genoeg om grotere kinderen, jongeren of volwassenen te verzorgen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1234
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"zi4.en": {
+"translation_id": 5303,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

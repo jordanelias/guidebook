@@ -1,0 +1,570 @@
+@s1 5 I.1_Cause_frequenti_d’incidente
+Q Alla base di tali incidenti vi sono spesso|stato della tecnica.
+C stairs of every kind, Switzerland; falls when one steps onto or off a flight; no study is named here
+R {cf}
+S T198 q § rapporti non idonei al- zata/pedata, pavimenti scivolosi, corrimani man- canti, contrasti insufficienti
+H rapporti non idonei al- zata/pedata, pavimenti scivolosi, corrimani man- canti, contrasti insufficienti § Alla base di tali incidenti vi sono spesso rapporti non idonei § unnamed § unnamed
+{Ca}
+{Cv}
+E Such accidents are often caused by unsuitable ratios of riser to tread, slippery floors, missing handrails, insufficient contrast, unsuitable lighting, or railings that do not match the state of the art.
+
+@s2 8 I.8.1_Costruzioni_senza_ostacoli
+Q Le scale dotate di elementi a contrasto|persone con disabilità
+C stairs open to the public, Switzerland
+R own
+S T198 q § dotate di elementi a contrasto, ben illuminate e provviste di corrimani su entrambi i lati che sporgono oltre l’intera lunghezza delle rampe
+L MOB d450 A-STABLE § c § persone con disabilità § A rail on both sides gives a hold to a person who walks with difficulty
+L BLIND b210 - § c § persone con disabilità § Contrast and light show the steps to a person who sees little
+E Stairs fitted with contrasting elements, well lit and provided with handrails on both sides that extend beyond the whole length of the flights, are easier to use for persons with disabilities
+
+@s3 8 I.8.1_Costruzioni_senza_ostacoli
+Q per questi utenti biso- gna realizzare soluzioni alternative|dei dislivelli.
+C beside stairs open to the public, Switzerland
+R own
+S T140 q § rampe o ascensori, che consentono un superamento auto- nomo dei dislivelli
+L MOB d465 A-REACH § c § persone con disabilità § A person who uses a wheelchair does not get past a stair without one
+E for these users alternative solutions that are easy to reach and that work must be made, such as ramps or lifts, which allow level differences to be overcome on one's own.
+
+@s4 9 II.6_Scala_a_chiocciola
+Q In quest’ultimo caso, la pedata non deve essere inferiore|i requisiti richiesti.
+C spiral stair that also serves as an escape route, Switzerland; the fire authorities' requirements; the open core has a diameter of at least 90 cm
+R f § ca § - § AICAA (Swiss association of cantonal fire insurers), fire protection rules § su § nd
+S P70 n § 15 § cm § >= § non deve essere inferiore a 15 cm § at the narrowest point
+S P72 n § 1.50 § m § >= § almeno 1,50 m
+{Ca}
+E In this last case the tread must not be less than 15 cm at the narrowest point, the least width of the stair must be at least 1.50 m and the core must have a diameter of at least 90 cm to meet the requirements.
+
+@s5 9 II.8_Scala_a_grande_pendenza
+Q Le scale particolarmente ripide dovrebbero presen- tare|re- lativamente difficile.
+C very steep stairs in homes, Switzerland; only as a second way to rooms
+R own
+S P72 r § 50 to 70 § cm § between § 50-70 cm
+S T134 q § corrimani su entrambi i lati
+{Ca}
+E Particularly steep stairs should have a usable width of 50-70 cm and handrails on both sides, since going down can prove relatively difficult.
+
+@s6 10 III,_Tabella_1
+Q I dislivelli per rag- giungere i singoli piani|devono essere piani.
+C {si}; reaching each floor
+R {SI}
+S T140 q § Devono poter es- sere superati con rampe o ascensori
+L MOB d465 A-REACH § c § persone con disabilità § A person who uses a wheelchair does not get past a stair without one
+E It must be possible to overcome the level differences to reach the individual floors with ramps or lifts. The floors must be level.
+
+@s7 10 III,_Tabella_1
+Q Le scale diritte sono le più sicure da percorrere; se possibile, non oltre tre rampe
+C {sn}
+R {SN}
+S T198 q § Le scale diritte sono le più sicure da percorrere
+{Ca}
+E Straight stairs are the safest to walk; if possible, not more than three flights
+
+@s8 10 III,_Tabella_1
+Q Case plurifamiliari min. 1,20 m; case|1,25 m
+C homes, Switzerland; where no standard says anything
+R own
+S P72 n § 1.20 § m § >= § min. 1,20 m § blocks of flats
+S P72 n § 0.90 § m § >= § min. 0,90 m § single-family houses
+S P72 n § 1.25 § m § = § 1,25 m § where a stairlift is to be fitted later
+{Ca}
+E Blocks of flats min. 1.20 m; single-family houses min. 0.90 m; for the later fitting of a stairlift 1.25 m
+
+@s9 10 III,_Tabella_1
+Q Distanza porte (di pozzi) e scale|bordo di porta late- rale min. 0,60 m
+C {uz}; between a door and a stair that leads down
+R own
+S P108 n § 0.60 § m § = § 0,60 m § stair to the side of the door
+S P108 n § 1.40 § m § = § 1,40 m § stair in line with the door
+{Cb}
+{Ca}
+E Distance of doors (of shafts) and stairs that lead to a lower floor: To the side 0.60 m; in line 1.40 m. To the side 0.60 m; in line 1.40 m. Distance from a stair that leads to a lower floor or from the edge of a door at the side min. 0.60 m
+
+@s10 10 III,_Tabella_1
+Q Distanza porte (di pozzi) e scale|bordo di porta late- rale min. 0,60 m
+C {si}; between a door and a stair that leads down
+R {SI}
+S P108 n § 0.60 § m § = § 0,60 m § stair to the side of the door
+S P108 n § 1.40 § m § = § 1,40 m § stair in line with the door
+L BLIND b210 A-NOSIGHT § c § persone con disabilità § A person who sees little or nothing comes through the door onto the step
+L MOB d465 A-REACH § c § persone con disabilità § A person who uses a wheelchair needs floor to stop before the step
+E Distance of doors (of shafts) and stairs that lead to a lower floor: To the side 0.60 m; in line 1.40 m. To the side 0.60 m; in line 1.40 m. Distance from a stair that leads to a lower floor or from the edge of a door at the side min. 0.60 m
+
+@s11 10 III,_Tabella_1
+Q Distanza rispetto a scala che porta a|bordo di porta late- rale min. 0,60 m
+C {aw}; between a stair that leads down and the side edge of a door
+R {AW}
+S P108 n § 0.60 § m § >= § min. 0,60 m
+{Ca}
+E Distance from a stair that leads to a lower floor or from the edge of a door at the side min. 0.60 m
+
+@s12 10 III,_Tabella_1
+Q Altezza luce 2,10 m 2,10 m Nessuna indica- zione 2,30 m
+C {uz}; clear height over stairs
+R own
+S P11 n § 2.10 § m § = § 2,10 m
+{Cb}
+E Clear height 2.10 m 2.10 m No indication 2.30 m
+
+@s13 10 III,_Tabella_1
+Q Altezza luce 2,10 m 2,10 m Nessuna indica- zione 2,30 m
+C {si}; clear height over stairs
+R {SI}
+S P11 n § 2.10 § m § = § 2,10 m
+{Cb}
+E Clear height 2.10 m 2.10 m No indication 2.30 m
+
+@s14 10 III,_Tabella_1
+Q Altezza luce 2,10 m 2,10 m Nessuna indica- zione 2,30 m
+C {sn}; clear height over stairs
+R {SN}
+S P11 n § 2.30 § m § = § 2,30 m
+{Cb}
+E Clear height 2.10 m 2.10 m No indication 2.30 m
+
+@s15 10 III,_Tabella_1
+Q Bordo scale Nessuna indica- zione Nessuna indica- zione Nessuna indica- zione ≥ 20 mm
+C {sn}; edge at the side of a stair
+R {SN}
+S P129 n § 20 § mm § >= § ≥ 20 mm
+{Cb}
+E Edge of stairs No indication No indication No indication ≥ 20 mm
+
+@s16 11 III,_Tabella_2
+Q p: 26-29 cm a: 17-19 cm
+C {uz}
+R own
+S P70 r § 26 to 29 § cm § between § 26-29 cm
+S P71 r § 17 to 19 § cm § between § 17-19 cm
+{Ca}
+E p (tread): 26-29 cm a (riser): 17-19 cm
+
+@s17 11 III,_Tabella_2
+Q p: ≥ 28 cm a: ≤ 17,5 cm p: ≥ 28 cm a: ≤ 17,5 cm
+C {si}
+R {SI}
+S P70 n § 28 § cm § >= § ≥ 28 cm
+S P71 n § 17.5 § cm § <= § ≤ 17,5 cm
+{Ca}
+E p (tread): ≥ 28 cm a (riser): ≤ 17.5 cm p: ≥ 28 cm a: ≤ 17.5 cm
+
+@s18 11 III,_Tabella_2
+Q p: ≥ 28 cm a: ≤ 17,5 cm p: ≥ 28 cm a: ≤ 17,5 cm
+C {aw}
+R {AW}
+S P70 n § 28 § cm § >= § ≥ 28 cm
+S P71 n § 17.5 § cm § <= § ≤ 17,5 cm
+{Ca}
+E p (tread): ≥ 28 cm a (riser): ≤ 17.5 cm p: ≥ 28 cm a: ≤ 17.5 cm
+
+@s19 11 III,_Tabella_2
+Q p: 28-35 cm a: 13-18 cm
+C {sn}
+R {SN}
+S P70 r § 28 to 35 § cm § between § 28-35 cm
+S P71 r § 13 to 18 § cm § between § 13-18 cm
+{Ca}
+E p (tread): 28-35 cm a (riser): 13-18 cm
+
+@s20 11 III,_Tabella_2
+Q Preferibilmente alzate chiuse
+C {si}; preferred
+R {SI}
+S T135 q § Preferibilmente alzate chiuse
+{Ca}
+E Preferably closed risers
+
+@s21 11 III,_Tabella_2
+Q Alzate chiuse Superficie anteriore chiusa
+C {aw}
+R {AW}
+S T135 q § Alzate chiuse
+{Ca}
+E Closed risers Closed front surface
+
+@s22 11 III,_Tabella_2
+Q Alzate chiuse Superficie anteriore chiusa
+C {sn}
+R {SN}
+S T135 q § Superficie anteriore chiusa
+{Ca}
+E Closed risers Closed front surface
+
+@s23 11 III,_Forma_dei_gradini
+Q Alzate chiuse con una sporgenza ≤ 3 cm rientrano tra le forme di gradini più si- cure.
+C stairs of every kind, Switzerland; closed risers
+R own
+S P33 n § 3 § cm § <= § ≤ 3 cm
+S T135 q § rientrano tra le forme di gradini più si- cure
+{Ca}
+E Closed risers with a projection of ≤ 3 cm are among the safest forms of step.
+
+@s24 11 III,_Tabella_2
+Q Non sporgente oltre l’alzata Nessun bordo spor- gente
+C {si}
+R {SI}
+S P33 q § Non sporgente oltre l’alzata
+{Ca}
+E Not projecting beyond the riser No projecting edge
+
+@s25 11 III,_Tabella_2
+Q Non sporgente oltre l’alzata Nessun bordo spor- gente
+C {aw}
+R {AW}
+S P33 q § Nessun bordo spor- gente
+{Ca}
+E Not projecting beyond the riser No projecting edge
+
+@s26 11 III,_Forma_dei_gradini
+Q In caso di superficie di ap- poggio troppo piccola|Pedata p ≥ 26 cm
+C stairs with closed risers, Switzerland; treads shorter than 26 cm
+R {cf}
+S P70 q § i gra- dini verticali chiusi con pe- date corte possono essere pericolosi quando si scende
+H superficie di ap- poggio troppo piccola § possono essere pericolosi quando si scende § unnamed § unnamed
+{Ca}
+E Where the surface to stand on is too small, vertical closed steps with short treads can be dangerous when going down. When going up there is a risk of stumbling. Tread p ≥ 26 cm
+
+@s27 11 III,_Tabella_2
+Q Opaco, monocroma- tico o motivo a debole contrasto; contrasto sufficiente|gradini e pareti Monocromatico
+C {uz}; colour of the steps
+R own
+S T153 q § Opaco, monocroma- tico o motivo a debole contrasto
+S T450 q § contrasto sufficiente tra pavi- mento risp. gradini e pareti
+{Cv}
+E Matt, of one colour or with a pattern of weak contrast; sufficient contrast between floor or steps and walls Of one colour
+
+@s28 11 III,_Tabella_2
+Q Monocromatico, senza motivo a con- trasto
+C {si}; colour of the steps
+R {SI}
+S T153 q § Monocromatico, senza motivo a con- trasto
+{Cv}
+E Of one colour, without a contrasting pattern
+
+@s29 13 III,_Tabella_4
+Q Lunghezza p + n (0,62-0,65 m)|(0,59-0,65 m); n ≥ 2
+C {aw}; depth of a landing
+R {AW}
+S P35 n § 1.20 § m § >= § 1,20 m
+{Ca}
+E Length p + n (0.62-0.65 m); n ≥ 2; however, min. the width of the flight No indication Min. 1.20 m depth p + n (0.59-0.65 m); n ≥ 2
+
+@s30 13 III,_Tabella_4
+Q A partire da 16-18 al- zate (si applica solo all’interno dell’edifi- cio)
+C {uz}; inside a building; from how many steps on a stair needs a landing; elsewhere the document prefers longer treads to landings in homes
+R own
+S T562 q § A partire da 16-18 al- zate
+{Ca}
+E From 16-18 risers on (applies only inside the building)
+
+@s31 13 III,_Tabella_4
+Q Ogni 9-12 alzate; se possibile, preve- dere soluzioni per sedersi sul piane- rottolo
+C {sn}
+R {SN}
+S T562 q § Ogni 9-12 alzate
+S T052 q § se possibile, preve- dere soluzioni per sedersi sul piane- rottolo
+L MOB d450 A-EFFORT § c § problemi di orientamento o mobilità § A person who walks with difficulty rests on the way up
+E Every 9-12 risers; if possible, provide ways of sitting down on the landing
+
+@s32 13 III,_Pianerottoli
+Q I pia- nerottoli, obbligatori a seconda del campo di applicazione|cadute gravi.
+C stairs of every kind, Switzerland; in homes the document prefers longer treads
+R own
+S T562 q § ser- vono come zona di ri- poso e di attesa
+{Ca}
+E The landings, obligatory depending on the field of application, serve as a zone for rest and waiting. Because of their dimensions, stairs with landings present less risk of serious falls.
+
+@s33 14 III,_Tabella_5
+Q Deve essere a forte contrasto rispetto al restante pavimento
+C {uz}; the first step of a stair and the landing
+R own
+S T450 q § a forte contrasto rispetto al restante pavimento
+{Cv}
+E Must contrast strongly with the rest of the floor
+
+@s34 14 III,_Tabella_5
+Q Demarcazione vicino al bordo anteriore|illumina- zione
+C {uz}; mark near the front edge of the step
+R own
+S P52 n § 30 § mm § >= § min. 30 mm
+S T381 q § Demarcazione vicino al bordo
+{Cv}
+E Mark near the front edge of the step, at least 30 mm wide; bring it out by lighting
+
+@s35 14 III,_Tabella_5
+Q su una lar- ghezza di 40-50 mm a partire dal bordo anteriore del gradino
+C {si}; mark measured from the front edge of the step
+R {SI}
+S P52 r § 40 to 50 § mm § between § 40-50 mm
+{Cv}
+E over a width of 40-50 mm from the front edge of the step
+
+@s36 14 III,_Tabella_5
+Q Demarcare tutti i bordi anteriori dei gradini con una stri- scia a forte contrasto larga 40-50 mm
+C {aw}
+R {AW}
+S P52 r § 40 to 50 § mm § between § 40-50 mm
+S T381 q § Demarcare tutti i bordi anteriori dei gradini
+{Cv}
+E Mark all the front edges of the steps with a strongly contrasting strip 40-50 mm wide
+
+@s37 14 III,_Tabella_5
+Q Secondo SN 640 852; vedi va- riante A|teriori dei gradini
+C {sn}; strips on the front edges of the steps
+R {SN}
+S P52 r § 40 to 60 § mm § between § 40- 60 mm
+{Cv}
+E According to SN 640 852; see variant A, SN 640 238, width of the strips 40-60 mm on the front edges of the steps
+
+@s38 14 III,_Tabella_5
+Q Queste sono consi- derate ostacoli e de- vono essere demar- cate
+C {si}; flights of stairs under which one can walk
+R {SI}
+S T547 q § consi- derate ostacoli e de- vono essere demar- cate
+{Cb}
+E These are considered obstacles and must be marked
+
+@s39 15 III,_Scale_a_sbalzo
+Q Le scale a sbalzo permettono di passare sotto|un forte contrasto.
+C stairs open below, Switzerland; the contrast at the height of people who stand and of people who sit in a wheelchair
+R own
+S T547 q § devono essere dotate di una barriera tattile o delimitate da opportune soluzioni architettoniche
+{Cb}
+L MOB d465 - § n § su sedia a rotelle
+E Cantilevered stairs allow one to pass under the flights from the sides or from behind and must therefore be given a tactile barrier or be bounded by suitable architectural solutions. The edge, at the height of people both standing and in a wheelchair, must be brought out by a strong contrast.
+
+@s40 14 III,_Tabella_5
+Q 200 lx Min. 300 lx (consi- gliati: 500 lx)
+C {aw}; light on a stair; natural light, daylight sensors and a presence detector are named with it
+R {AW}
+S T213 q § Min. 300 lx (consi- gliati: 500 lx)
+{Cv}
+E 200 lx Min. 300 lx (recommended: 500 lx)
+
+@s41 14 III,_Tabella_5
+Q 200 lx Min. 300 lx (consi- gliati: 500 lx)
+C {si}; light on a stair
+R {SI}
+S T213 q § 200 lx
+{Cv}
+E 200 lx Min. 300 lx (recommended: 500 lx)
+
+@s42 14 III,_Illuminazione
+Q L’illuminazione della scala non deve abbagliare.
+C stairs of every kind, Switzerland
+R own
+S T195 q § non deve abbagliare
+{Cv}
+E The lighting of the stair must not dazzle.
+
+@s43 15 III,_Tabella_6
+Q Nella zona della rampa ≥ 0,90 m; sui pianerottoli ≥ 1,00 m
+C {uz}; railing inside buildings; from a height of fall of more than 1.00 m
+R own
+S P117 n § 0.90 § m § >= § ≥ 0,90 m § along the flight
+S P117 n § 1.00 § m § >= § ≥ 1,00 m § on landings
+E In the zone of the flight ≥ 0.90 m; on landings ≥ 1.00 m
+
+@s44 15 III,_Dispositivi_anticaduta_sulla_rampa
+Q Le ringhiere con aste verticali permet- tono|orien- tamento.
+C railings of stairs, Switzerland
+R own
+S T411 q § tenersi stretti sia di vedere sui lati, aumen- tando così non soltanto la sicurezza ma anche l’orien- tamento
+{Cv}
+E Railings with vertical bars allow one both to hold on tight and to see to the sides, thus increasing not only safety but also orientation.
+
+@s45 16 III,_Tabella_7
+Q Mai, sempre su en- trambi i lati Mai, sempre su en- trambi i lati Mai, sempre su en- trambi i lati
+C {uz}; one-sided handrail, on every stair
+R own
+S T134 q § sempre su en- trambi i lati
+{Ca}
+E Never, always on both sides Never, always on both sides Never, always on both sides
+
+@s46 16 III,_Tabella_7
+Q Mai, sempre su en- trambi i lati Mai, sempre su en- trambi i lati Mai, sempre su en- trambi i lati
+C {si}; one-sided handrail; from two risers on
+R {SI}
+S T134 q § sempre su en- trambi i lati
+{Ca}
+E Never, always on both sides Never, always on both sides Never, always on both sides
+
+@s47 16 III,_Tabella_7
+Q 85-90 cm 85-90 cm 85-90 cm 90-100 cm
+C {uz}
+R own
+S P32 r § 85 to 90 § cm § between § 85-90 cm
+{Ca}
+E 85-90 cm 85-90 cm 85-90 cm 90-100 cm
+
+@s48 16 III,_Tabella_7
+Q 85-90 cm 85-90 cm 85-90 cm 90-100 cm
+C {si}
+R {SI}
+S P32 r § 85 to 90 § cm § between § 85-90 cm
+{Ca}
+E 85-90 cm 85-90 cm 85-90 cm 90-100 cm
+
+@s49 16 III,_Tabella_7
+Q 85-90 cm 85-90 cm 85-90 cm 90-100 cm
+C {aw}
+R {AW}
+S P32 r § 85 to 90 § cm § between § 85-90 cm
+{Ca}
+E 85-90 cm 85-90 cm 85-90 cm 90-100 cm
+
+@s50 16 III,_Tabella_7
+Q 85-90 cm 85-90 cm 85-90 cm 90-100 cm
+C {sn}
+R {SN}
+S P32 r § 90 to 100 § cm § between § 90-100 cm
+{Ca}
+E 85-90 cm 85-90 cm 85-90 cm 90-100 cm
+
+@s51 16 III,_Tabella_7
+Q 3,5-4,5 cm 4 cm 4 cm ± 0,5 cm 3-5 cm
+C {uz}
+R own
+S P51 r § 3.5 to 4.5 § cm § between § 3,5-4,5 cm
+{Ca}
+E 3.5-4.5 cm 4 cm 4 cm ± 0.5 cm 3-5 cm
+
+@s52 16 III,_Tabella_7
+Q 3,5-4,5 cm 4 cm 4 cm ± 0,5 cm 3-5 cm
+C {si}
+R {SI}
+S P51 n § 4 § cm § = § 4 cm
+{Ca}
+E 3.5-4.5 cm 4 cm 4 cm ± 0.5 cm 3-5 cm
+
+@s53 16 III,_Tabella_7
+Q 3,5-4,5 cm 4 cm 4 cm ± 0,5 cm 3-5 cm
+C {aw}; give or take 0.5 cm
+R {AW}
+S P51 n § 4 § cm § = § 4 cm
+{Ca}
+E 3.5-4.5 cm 4 cm 4 cm ± 0.5 cm 3-5 cm
+
+@s54 16 III,_Tabella_7
+Q 3,5-4,5 cm 4 cm 4 cm ± 0,5 cm 3-5 cm
+C {sn}
+R {SN}
+S P51 r § 3 to 5 § cm § between § 3-5 cm
+{Ca}
+E 3.5-4.5 cm 4 cm 4 cm ± 0.5 cm 3-5 cm
+
+@s55 16 III,_Tabella_7
+Q Sporgenti più di 10 cm liberamente nello spazio, devono puntare in basso o essere curvate di lato
+C {si}; ends of the handrail, turned down or to the side
+R {SI}
+S P50 n § 10 § cm § > § più di 10 cm
+{Ca}
+{Cb}
+E Projecting more than 10 cm freely into the space, they must point down or be curved to the side
+
+@s56 16 III,_Tabella_7
+Q Senza interruzioni sull’intera lunghezza della rampa
+C {uz}; course of the handrail
+R own
+S T134 q § Senza interruzioni sull’intera lunghezza della rampa
+{Ca}
+E Without interruptions along the whole length of the flight
+
+@s57 16 III,_Forma
+Q ideal- mente il corrimano deve es- sere impugnato saldamente con la mano. Gli spigoli de- vono essere smussati.
+C handrails of stairs, Switzerland; round or oval
+R own
+S T134 q § deve es- sere impugnato saldamente con la mano
+L MOB d440 A-STABLE § c § problemi di orientamento o mobilità § A person who walks with difficulty holds on only to a rail the hand can close round
+E ideally the hand must be able to grasp the handrail firmly. The edges must be rounded off.
+
+@s58 17 III,_Corrimano
+Q Il colore del corrimano va scelto|alla parete.
+C handrails of stairs, Switzerland
+R own
+S T466 q § un netto contrasto rispetto alla parete
+L BLIND b210 - § c § capa- cità visiva limitata § A person who sees little finds the rail by the contrast
+E The colour of the handrail is to be chosen so as to create a clear contrast with the wall.
+
+@s59 17 III,_Corrimano
+Q Per facilitare l’orientamento delle persone|e/o Braille).
+C handrails of stairs, Switzerland
+R own
+S T499 q § informa- zioni sul corrimano (scrittura in rilievo e/o Braille)
+L BLIND b210 A-TACTILE § n § persone con capa- cità visiva limitata
+E To make it easier for people with limited sight to find their way, information can be added on the handrail (raised writing and/or Braille).
+
+@s60 18 III,_Figura_18
+Q L’utilizzo costante dei corrimani da parte di tutti riduce notevolmente il numero delle cadute.
+C stairs of every kind, Switzerland; no study is named
+R f § ca § self § - § su § nd
+S T134 q § riduce notevolmente il numero delle cadute
+{Ca}
+E Constant use of the handrails by everybody considerably reduces the number of falls.
+
+@s61 19 IV.1_Scala_esterna
+Q Quando si progettano rampe, scale e percorsi con scale|abba- gliarli.
+C ramps and stairs outdoors, Switzerland
+R own
+S T511 q § un’illuminazione suffi- ciente, che offra sicurezza agli utenti senza abba- gliarli
+{Cv}
+E When ramps, stairs and stepped paths are planned, sufficient lighting must be provided that offers safety to users without dazzling them.
+
+@s62 19 IV.1_Scala_esterna
+Q La superficie deve essere piana, anti- sdrucciolo|facilmente dalla neve.
+C stairs outdoors, Switzerland; even and hard-wearing, water runs off well and snow is easily cleared
+R own
+S T263 q § piana, anti- sdrucciolo e resistente all’usura
+{Ca}
+E The surface must be even, slip-resistant and resistant to wear. Water must run off well and it must be easy to clear the surface of snow.
+
+@s63 19 IV.2_Percorso_con_scale
+Q I migliori rap- porti di salita si ottengono|35-52 cm.
+C stepped path outdoors with a slope below 20 degrees (36%), Switzerland; best
+R own
+S P71 r § 6 to 13 § cm § between § 6-13 cm
+S P70 r § 35 to 52 § cm § between § 35-52 cm
+{Ca}
+E The best ratios are obtained with risers of 6-13 cm and a depth of tread of 35-52 cm.
+
+@s64 19 IV.2_Percorso_con_scale
+Q I pianerottoli devono essere realizzati se bisogna superare|a un immobile.
+C stepped path outdoors, Switzerland; also where the ratio of the steps or the direction changes and at the entrance of a building
+R own
+S P126 n § 300 § cm § <= § superiore a 300 cm
+{Ca}
+E Landings must be made if a level difference of more than 300 cm has to be overcome, if the ratio of the steps has to be changed and where there are changes of direction or entrances to a building.
+
+@s65 19 IV.3_Rampa
+Q Con un’inclinazione massima del 4% può essere usata da chiunque
+C ramp outdoors, Switzerland; can be used by anyone
+R own
+S P3 n § 4 § % § <= § massima del 4%
+{Cr}
+E With a slope of at most 4% it can be used by anyone
+
+@s66 19 IV.3_Rampa
+Q Con un’inclinazione massima del 4% può essere usata|a determinate condizioni.
+C ramp outdoors, Switzerland; counted as free of obstacles; who counts it so is not said
+R f § ca § self § - § su § nd
+S P3 n § 6 § % § < § inferiore al 6%
+{Cr}
+E With a slope of at most 4% it can be used by anyone and, if this percentage is below 6%, it is considered free of obstacles. If the slope is 10% (covered 12%), it is accessible only under certain conditions.
+
+@s67 19 IV.3_Rampa
+Q Se l’inclinazione è pari al 10% (coperta 12%), è accessibile solo a determinate condizioni.
+C ramp outdoors, Switzerland; accessible only under certain conditions, which are not named
+R f § ca § self § - § su § nd
+S P3 n § 10 § % § = § 10%
+S P3 n § 12 § % § = § 12% § where it is covered
+{Cr}
+E If the slope is 10% (covered 12%), it is accessible only under certain conditions.
+
+@s68 19 IV.3_Rampa
+Q Naturalmente la presenza di corrimani ne aumenta la sicurezza. Le rampe lunghe o ripide dovrebbero es- sere intervallate da un pianerottolo.
+C ramp outdoors, Switzerland; how long or how steep is not said
+R own
+S T134 q § la presenza di corrimani ne aumenta la sicurezza
+S T092 q § Le rampe lunghe o ripide dovrebbero es- sere intervallate da un pianerottolo
+{Ca}
+L MOB d465 A-EFFORT § c § problemi di orientamento o mobilità § A long slope tires a person who uses a wheelchair
+E Of course handrails make it safer. Long or steep ramps should be interrupted by a landing.

@@ -1,0 +1,21 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-32-circulation-and-stairs-it/work/e1.json",
+ "rows": [
+  {
+   "id": 10007,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The d450 link is warranted by 'sicurezza pedonale per tutti', but its basis widens the Belgian guide: REF-01254 p. 66 speaks only of a ramp, of climbing it while a second slope runs across it, not of any slope to the side. On other ways the guide allows 2 cm a metre (p. 35).",
+     "correct": "The handbook asks for this strip for everybody who goes on foot; the Belgian guide says that a slope to the side on a ramp, together with the climb, asks too much effort and strength of a person who walks with difficulty"
+    }
+   ]
+  },
+  {
+   "id": 10317,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

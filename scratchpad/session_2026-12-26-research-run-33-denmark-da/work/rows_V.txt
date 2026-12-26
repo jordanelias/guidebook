@@ -1,0 +1,7 @@
+@p12 udearealer/placering-og-markering-af-inventar Scaffolding_and_warning_signs,_recommendation
+Q Stilladser skal have vandrette markeringer dels i 20 cm højde, dels i 80 – 90 cm højde over gangarealet.
+C {ud}; lower of two level bars or marks on scaffolding on a pavement; the upper is at 80 to 90 cm
+R {own}
+S P78 n § 20 § cm § = § 20 cm
+{Lb}
+E Scaffolding must have level markings partly at a height of 20 cm, partly at a height of 80 – 90 cm above the walking area.

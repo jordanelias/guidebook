@@ -1,0 +1,54 @@
+{
+"access.o": {
+"observation_id": 1763,
+"created": true,
+"verbatim": "scoped"
+},
+"access.t": {
+"term_id": "TERM-595",
+"canonical_en": "control of who goes in or out of a home",
+"adjudication_id": 1786,
+"from_surface_form": "systeem voor toegangscontrole",
+"from_ref_id": "REF-01256",
+"form_id": 3864,
+"form": "systeem voor toegangscontrole",
+"form_language": "nl",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"access.d": {
+"term_id": "TERM-595",
+"canonical_en": "control of who goes in or out of a home",
+"declined": true,
+"reason": "Whether there is one and who runs it, not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"dry_run": false
+},
+"alarm.o": {
+"observation_id": 1764,
+"created": true,
+"verbatim": "scoped"
+},
+"alarm.t": {
+"term_id": "TERM-596",
+"canonical_en": "alarm that tells a helper that a person gets up",
+"adjudication_id": 1787,
+"from_surface_form": "alarmsysteem met bewegingsdetectie",
+"from_ref_id": "REF-01256",
+"form_id": 3865,
+"form": "alarmsysteem met bewegingsdetectie",
+"form_language": "nl",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"alarm.d": {
+"term_id": "TERM-596",
+"canonical_en": "alarm that tells a helper that a person gets up",
+"declined": true,
+"reason": "Whether there is one and who runs it, not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl",
+"dry_run": false
+}
+}

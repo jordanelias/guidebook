@@ -1,0 +1,21 @@
+"""Two admissions, each through the search that listed it. Resumable: source_ids.json."""
+from lib import *
+r = Run("source_ids"); ex = json.load(open(W + "/search_ids.json")); e = ex["s1"]
+J = "jurisdiction-matrix-accessibility-standards"
+C = ["--url-accessed", "2026-12-26", "--verification-status", "VERIFIED", "--verification-method", "direct-render", "--lang-detected", "IT", "--lang-detection-method", "native_title_verified", "--jurisdiction", "CHE", "--metadata-quality", "COMPLETE", "--doi-resolution-outcome", "NO-MATCH", "--slug", J]
+UP = "https://www.proinfirmis.ch/fileadmin/bilder/4_Ueber_uns/kampagnen/2026/Petitionen_Behindertensession_2026/sessione-2026-petizione-1.2-luoghi-pubblici-it.pdf"
+UN = "https://www.inclusione-andicap-ticino.ch/wp-content/uploads/2020/01/norma-sia-500-in-sintesi.pdf"
+TP = "Per un accesso senza barriere a tutti gli edifici, gli impianti, gli spazi e i parchi aperti al pubblico"; TN = "La costruzione senza ostacoli"
+PROV = "Petition of the commission on accessibility, information and mobility of the session of persons with disabilities 2026. Its authors, Sina Eggimann and Tatjana Binggeli, are two of the 44 disabled people elected to the session: the organiser's list of members gives Eggimann under physical disabilities and Binggeli in her own words as a deaf woman. The organiser, Pro Infirmis, says that the members decided on the content and wrote the petitions (its pages on the session and on the 44 members, fetched 2026-12-26). The heads of the four commissions were members of parliaments."
+p = r("P", "add-source", *C, "--evidence-type", "co1", "--source-type", "other", "--co1-provenance", PROV, "--year", 2026, "--title", TP, "--author", "Eggimann|Sina", "--author", "Binggeli|Tatjana", "--publisher", "Pro Infirmis", "--pages", 5, "--url", UP, "--local-ref-id", "CH-301")
+n = r("N", "add-source", *C, "--evidence-type", "standard_eb", "--scope", "national", "--source-type", "guideline", "--year", 2020, "--title", TN, "--author", "corp|inclusione andicap ticino", "--publisher", "inclusione andicap ticino", "--pages", 28, "--url", UN, "--local-ref-id", "CH-302")
+NP = "Read whole on 2026-12-26, 5 pages: what the session of persons with disabilities of 2026 asks for in buildings open to the public: one main entrance for all, information for eye, ear and touch, alarms that are seen and felt, emergency calls that deaf and deafblind people can use, quiet places, floor guides. No measures. The Italian text is one of the language versions the organiser publishes."
+NN = "Read whole on 2026-12-26, 28 slides: the association's summary of the Swiss rules for building without obstacles, with measures for parking, ramps, doors, corridors, lifts, toilets, bathrooms and kitchens. It names the norm SIA 500 and the norm SN 640 075 and does not say slide by slide which one a measure comes from."
+for z, k, t, u, note, tier in ((p, "P", TP, UP, NP, 1), (n, "N", TN, UN, NN, 2)):
+    if not z: continue
+    d = r("k" + k, "add-candidate", "--exec-id", e["exec_id"], "--found-under-slug", J, "--suggested-slug", J, "--disposition", "ADMITTED", "--title", t, "--locator", u, "--locator-status", "RESOLVED", "--tier-guess", tier, "--notes", note, "--surfaced-in", e["art"], "--surfaced-quote", u)
+    if d: r("c" + k, "resolve-candidate", "--candidate-id", d["candidate_id"], "--disposition", "ADMITTED", "--redescription", note, "--admitted-ref-id", z["ref_id"]); r("l" + k, "link-admission", "--exec-id", e["exec_id"], "--ref-id", z["ref_id"], "--reason", "This search listed it; it was fetched, read and admitted in the same run.")
+if n: r("uN", "correct-source", "--ref-id", n["ref_id"], "--contributor", "Cavo|Caterina")
+for ref, k, t in ((p, "P", "For barrier-free access to all buildings, facilities, spaces and parks open to the public"), (n, "N", "Building without obstacles")):
+    if ref: r("t" + k, "record-translation", "--source-table", "evidence_sources", "--source-column", "pub_title", "--source-row-id", ref["ref_id"], "--target-language", "EN", "--stage", "judgment", "--text", t, "--translator-kind", "model", "--translator-name", "Claude, author instance of run 30")
+r.end(); print(p and p.get("ref_id"), n and n.get("ref_id"))

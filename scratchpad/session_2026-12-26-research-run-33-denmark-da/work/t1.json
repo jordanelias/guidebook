@@ -1,0 +1,450 @@
+{
+"rows": [
+{
+"id": 10321,
+"ref": "REF-01266",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"claimed_value": "20",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; bar for the cane under a guard or handrail that separates a footway from other traffic",
+"quote": "en bred græsrabat, værn eller håndlister med stokkeværn på 20 cm.",
+"where": "Separation of footways from other traffic, recommendation; page adskillelse-af-gangbaner-og-fortove-til-andre-trafikantformer",
+"english": "a wide grass verge, a guard or handrails with a cane guard at 20 cm.",
+"groups": [
+"BLIND (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"b210 (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"A-NOSIGHT (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 10322,
+"to_label": null,
+"stated": "inferred",
+"quote": "en bred græsrabat, værn eller håndlister med stokkeværn på 20 cm."
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01266",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10328,
+"ref": "REF-01266",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"claimed_value": "20",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; existing stairwells that go down beside a footpath, which should be avoided altogether; bar for the cane under the guard",
+"quote": "Trappeskakter ved gangbaner bør helt undgås. De er til stor fare for blinde og svagsynede. Ved eksisterende byggeri skal de afskærmes med værn i en højde på 80-90 cm over terræn og med stokkeværn i 20 cm højde.",
+"where": "Visibility and lighting; page afmaerkning-af-udendoers-trapper",
+"english": "Stairwells beside footpaths should be avoided altogether. They are a great danger to blind and partially sighted people. In existing buildings they must be screened with a guard at a height of 80-90 cm above the ground and with a cane guard at a height of 20 cm.",
+"groups": [
+"BLIND (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"b210 (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"A-NOSIGHT (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 10636,
+"to_label": null,
+"stated": "inferred",
+"quote": "med stokkeværn i 20 cm højde"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01266",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10344,
+"ref": "REF-01266",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"claimed_value": "0.2",
+"claimed_unit": "m",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; guard that keeps people from walking under a free-standing stair; the guide asks the same indoors; bar for the cane under the guard",
+"quote": "Afskærmningen af fritstående trapper etableres med værn i højden 1,2 m samt stokkeværn på 0,2 m.",
+"where": "Screening of free-standing outdoor stairs, recommendation; page afmaerkning-af-udendoers-trapper",
+"english": "The screening of free-standing stairs is made with a guard at a height of 1.2 m and a cane guard at 0.2 m.",
+"groups": [
+"BLIND (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"b210 (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"A-NOSIGHT (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 10342,
+"to_label": null,
+"stated": "inferred",
+"quote": "Afskærmningen af fritstående trapper etableres med værn i højden 1,2 m samt stokkeværn på 0,2 m."
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01266",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10377,
+"ref": "REF-01266",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"claimed_value": "0.20",
+"claimed_unit": "m",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; fence along a path in a park or in nature; bar for the cane where the fence is not closed at the bottom",
+"quote": "Etableres stihegn, bør det etableres med lukket bund eller med en liste eller et stokkeværn i højden 0,20 m, så det kan registreres og følges med den hvide stok.",
+"where": "Planning and making, recommendation; page natur-og-parkstier",
+"english": "If a fence is put up along the path, it should be made with a closed bottom or with a strip or a cane guard at a height of 0.20 m, so that it can be noticed and followed with the white cane.",
+"groups": [
+"BLIND (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"b210 (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"A-NOSIGHT (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 10376,
+"to_label": null,
+"stated": "inferred",
+"quote": "Etableres stihegn"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01266",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10390,
+"ref": "REF-01266",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"claimed_value": "15 to 30",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "between",
+"figure_role": "claim",
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; low cross bar of a barrier across a path, marked with contrasting colour and reflectors",
+"quote": "Stibomme bør udføres med en lav tværbom/stokkeværn i 15-30 centimeters højde, afmærket med kontrastfarve og refleks.",
+"where": "Barrier across a path, recommendation; page placering-og-markering-af-inventar",
+"english": "Barriers across paths should be made with a low cross bar or cane guard at a height of 15-30 centimetres, marked with a contrasting colour and reflectors.",
+"groups": [
+"BLIND (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"b210 (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"A-NOSIGHT (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 10389,
+"to_label": null,
+"stated": "inferred",
+"quote": "Stibomme bør udføres med en lav tværbom/stokkeværn i 15-30 centimeters højde"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01266",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10396,
+"ref": "REF-01266",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"claimed_value": "20",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; lower of two level bars or marks on scaffolding on a pavement; the upper is at 80 to 90 cm",
+"quote": "Stilladser skal have vandrette markeringer dels i 20 cm højde, dels i 80 – 90 cm højde over gangarealet.",
+"where": "Scaffolding and warning signs, recommendation; page placering-og-markering-af-inventar",
+"english": "Scaffolding must have level markings partly at a height of 20 cm, partly at a height of 80 – 90 cm above the walking area.",
+"groups": [
+"BLIND (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"b210 (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"A-NOSIGHT (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 10395,
+"to_label": null,
+"stated": "inferred",
+"quote": "Stilladser skal have vandrette markeringer dels i 20 cm højde"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01266",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10570,
+"ref": "REF-01266",
+"subject": "LRV contrast",
+"definition": "Light Reflectance Value difference between adjacent surfaces",
+"claimed_value": "30",
+"claimed_unit": "points",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; toilet, washbasin, towel holder and soap dispenser against what is behind them; the sentence says a difference of 30, elsewhere the guide says at least 30 for the same measure",
+"quote": "WC, håndvask, håndklædeholder, sæbedispenser m.v. bør stå i farvekontrast til deres baggrund en forskel i lysrefleksionsværdi LRV på 30",
+"where": "Toilets, recommendation; page toiletter-i-andre-bygninger-end-beboelsesbygninger",
+"english": "Toilet, washbasin, towel holder, soap dispenser and so on should contrast in colour with their background, a difference in light reflectance value LRV of 30",
+"groups": [
+"BLIND (context): 'svagsynede' -- A person who sees little sees it, or not, by its light, colour and contrast",
+"b210 (context): 'svagsynede' -- A person who sees little sees it, or not, by its light, colour and contrast"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01266",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10625,
+"ref": "REF-01266",
+"subject": "doors and gates",
+"definition": "Any door or gate, by whether people see it, understand it and can use it.",
+"claimed_value": "kan risikere at blive klemt mellem disse",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; side-hung doors that open outward opposite each other",
+"quote": "Hvis døre åbner udad, er det vigtigt, at to sådanne døre ikke er placeret lige over for hinanden, da blinde og svagsynede kan risikere at blive klemt mellem disse.",
+"where": "Side-hung doors; page doere",
+"english": "If doors open outward, it is important that two such doors are not placed right opposite each other, since blind and partially sighted people can risk being caught between them.",
+"groups": [
+"BLIND (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"b210 (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"A-NOSIGHT (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "two outward-opening doors right opposite each other",
+"stated": "unnamed",
+"quote": "da blinde og svagsynede kan risikere at blive klemt mellem disse"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 10632,
+"ref": "REF-01266",
+"subject": "surface pattern",
+"definition": "A repeated visible figure on a floor, wall, grille, board or fabric.",
+"claimed_value": "For mange mønstre og stærke eller mørke farver samt store spejle på vægge kan skabe forvirring",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; walls and ceilings; large mirrors on walls too; used on purpose and in limited areas, strong colours and patterns can help people find their way",
+"quote": "For mange mønstre og stærke eller mørke farver samt store spejle på vægge kan skabe forvirring i forhold til orienteringen.",
+"where": "Ceilings and walls; page indendoers-orientering",
+"english": "Too many patterns and strong or dark colours, and large mirrors on walls, can cause confusion in finding one's way.",
+"groups": [
+"BLIND (context): 'svagsynede' -- A person who sees little sees it, or not, by its light, colour and contrast",
+"b210 (context): 'svagsynede' -- A person who sees little sees it, or not, by its light, colour and contrast"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "For mange mønstre og stærke eller mørke farver samt store spejle på vægge",
+"stated": "unnamed",
+"quote": "kan skabe forvirring i forhold til orienteringen"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 10639,
+"ref": "REF-01266",
+"subject": "lighting that brings out steps, doors and entrances",
+"definition": "Light outdoors by which a change of level, a door or an entrance stands out.",
+"claimed_value": "ca. 5-25 gange så meget belysning i forhold til baggrunden",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; way to a building; signs and fittings, stairs, and obstacles that one must be specially aware of; the recommendation below it gives at least 5 times",
+"quote": "Der skal endvidere være ca. 5-25 gange så meget belysning i forhold til baggrunden af skilte og inventar samt trapper og forhindringer",
+"where": "Lighting on the way to a building; page belysning-paa-adgangsvejen",
+"english": "There must also be about 5-25 times as much lighting, compared with the background, of signs and fittings as well as stairs and obstacles",
+"groups": [
+"BLIND (context): 'svagsynede' -- A person who sees little sees it, or not, by its light, colour and contrast",
+"b210 (context): 'svagsynede' -- A person who sees little sees it, or not, by its light, colour and contrast"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01266",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10644,
+"ref": "REF-01266",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"claimed_value": "holde på den samme plads ved en busterminal",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; bus terminal; as far as possible",
+"quote": "Busser til de enkelte ruter bør så vidt muligt holde på den samme plads ved en busterminal",
+"where": "Bus terminals, recommendation; page busterminaler",
+"english": "Buses on the individual routes should as far as possible stop at the same place at a bus terminal",
+"groups": [
+"BLIND (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"b210 (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"A-NOSIGHT (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01266",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10650,
+"ref": "REF-01266",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"claimed_value": "er til stor hjælp som naturlig ledelinje for blinde og svagsynede",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "outdoor areas, Denmark; advice of the Danish association of the blind that binds nobody; ramps with a slope of 1:20 (handrails) or between 1:25 and 1:20 (guard), where Danish law asks for them",
+"quote": "Lovpligtige håndlister ved ramper med en hældning på 1:20, eller værn ved ramper med en hældning mellem 1:25 og 1:20 er til stor hjælp som naturlig ledelinje for blinde og svagsynede.",
+"where": "Ramps and levelling of the ground; page ramper-og-udligning-i-terraen",
+"english": "Handrails required by law at ramps with a slope of 1:20, or guards at ramps with a slope between 1:25 and 1:20, are a great help as a natural guide line for blind and partially sighted people.",
+"groups": [
+"BLIND (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"b210 (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"A-NOSIGHT (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10659,
+"ref": "REF-01266",
+"subject": "level threshold",
+"definition": "Zero-step entry at doorway",
+"claimed_value": "benytter ofte dørtrinet som hjælp i orienteringen",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; doorstep, noticed with the white cane",
+"quote": "Personer med synshandicap benytter ofte dørtrinet som hjælp i orienteringen, ved hjælp af den hvide stok registreres det, hvornår en dør er passeret.",
+"where": "Finding the door; page doere",
+"english": "People with a visual impairment often use the doorstep as a help in finding their way; with the white cane they notice when a door has been passed.",
+"groups": [
+"BLIND (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"b210 (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it",
+"A-NOSIGHT (context): 'blinde og svagsynede' -- A person who sees little or nothing finds the way, the thing or the danger by it"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10685,
+"ref": "REF-01266",
+"subject": "proximity to display systems",
+"definition": "That a person can come close to a display with nothing in the way, so as to read it from near by.",
+"claimed_value": "Ingen skilte er brugbare for svagsynede, hvis det ikke er muligt at komme tæt ind til dem",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; signs",
+"quote": "Ingen skilte er brugbare for svagsynede, hvis det ikke er muligt at komme tæt ind til dem.",
+"where": "Indoor signs and information boards; page indendoers-orientering",
+"english": "No signs are of use to partially sighted people if it is not possible to come close up to them.",
+"groups": [
+"BLIND (context): 'svagsynede' -- A person who sees little sees it, or not, by its light, colour and contrast",
+"b210 (context): 'svagsynede' -- A person who sees little sees it, or not, by its light, colour and contrast"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "signs that one cannot come close up to",
+"stated": "unnamed",
+"quote": "Ingen skilte er brugbare for svagsynede, hvis det ikke er muligt at komme tæt ind til dem"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+}
+]
+}

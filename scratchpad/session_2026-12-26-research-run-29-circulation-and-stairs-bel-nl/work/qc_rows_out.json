@@ -1,0 +1,34 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/work/qc_rows.json",
+ "rows": [
+  {
+   "id": 8558,
+   "ok": true
+  },
+  {
+   "id": 8707,
+   "ok": true
+  },
+  {
+   "id": 9391,
+   "ok": true
+  },
+  {
+   "id": 9393,
+   "ok": true
+  },
+  {
+   "id": 9398,
+   "ok": true
+  },
+  {
+   "id": 9423,
+   "ok": true
+  },
+  {
+   "id": 9424,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

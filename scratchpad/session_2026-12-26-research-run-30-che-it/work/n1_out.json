@@ -1,0 +1,221 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-30-che-it/work/n1.json",
+ "rows": [
+  {
+   "id": 9470,
+   "ok": true
+  },
+  {
+   "id": 9471,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Slide 13 states the cross slope for slanting and right-angled bays only; slide 14, on bays along the way, repeats the slip-resistant surface but not the slope. The setting reads as every bay.",
+     "correct": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the rules of 2020 gives it; parking bay for disabled people, slanting or at right angles to the way; the summary gives no slope for a bay along the way"
+    }
+   ]
+  },
+  {
+   "id": 9472,
+   "ok": true
+  },
+  {
+   "id": 9473,
+   "ok": true
+  },
+  {
+   "id": 9474,
+   "ok": true
+  },
+  {
+   "id": 9475,
+   "ok": true
+  },
+  {
+   "id": 9476,
+   "ok": true
+  },
+  {
+   "id": 9477,
+   "ok": true
+  },
+  {
+   "id": 9478,
+   "ok": true
+  },
+  {
+   "id": 9479,
+   "ok": true
+  },
+  {
+   "id": 9480,
+   "ok": true
+  },
+  {
+   "id": 9481,
+   "ok": true
+  },
+  {
+   "id": 9482,
+   "ok": true
+  },
+  {
+   "id": 9483,
+   "ok": true
+  },
+  {
+   "id": 9484,
+   "ok": true
+  },
+  {
+   "id": 9485,
+   "ok": true
+  },
+  {
+   "id": 9486,
+   "ok": true
+  },
+  {
+   "id": 9487,
+   "ok": true
+  },
+  {
+   "id": 9488,
+   "ok": true
+  },
+  {
+   "id": 9489,
+   "ok": true
+  },
+  {
+   "id": 9490,
+   "ok": true
+  },
+  {
+   "id": 9491,
+   "ok": true
+  },
+  {
+   "id": 9492,
+   "ok": true
+  },
+  {
+   "id": 9493,
+   "ok": true
+  },
+  {
+   "id": 9494,
+   "ok": true
+  },
+  {
+   "id": 9495,
+   "ok": true
+  },
+  {
+   "id": 9496,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The drawing does not show the room standing apart: it lies between the two rooms with the other toilets, shares walls with both, and is entered by its own door from outside them.",
+     "correct": "Switzerland; buildings open to the public, blocks of flats and workplaces, as this summary of the rules of 2020 gives it; toilet for disabled people; in the drawing it lies between the two rooms with the other toilets, shares walls with them, and is entered by its own door from outside, not through either room"
+    }
+   ]
+  },
+  {
+   "id": 9497,
+   "ok": true
+  },
+  {
+   "id": 9498,
+   "ok": true
+  },
+  {
+   "id": 9499,
+   "ok": true
+  },
+  {
+   "id": 9500,
+   "ok": true
+  },
+  {
+   "id": 9501,
+   "ok": true
+  },
+  {
+   "id": 9502,
+   "ok": true
+  },
+  {
+   "id": 9503,
+   "ok": true
+  },
+  {
+   "id": 9504,
+   "ok": true
+  },
+  {
+   "id": 9505,
+   "ok": true
+  },
+  {
+   "id": 9506,
+   "ok": true
+  },
+  {
+   "id": 9507,
+   "ok": true
+  },
+  {
+   "id": 9508,
+   "ok": true
+  },
+  {
+   "id": 9509,
+   "ok": true
+  },
+  {
+   "id": 9510,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The provision is defined as an on-site assessment of a building; slide 27 speaks of checking accessibility in applications for building permits, before the building stands.",
+     "correct": "a provision for checking accessibility in building applications; if none exists, a new one"
+    },
+    {
+     "field": "setting",
+     "problem": "The slide does not say who makes the check; 'the association finds when it checks' is inferred.",
+     "correct": "Ticino, Switzerland; the most common mistakes in the check of accessibility in applications for building permits, as the association lists them; it does not say who checked or how many applications"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Pianerottoli, slide 17",
+   "page": 17,
+   "quote": "Larghezza minima 1.20 m",
+   "what": "Minimum width of a landing at the start and end of a ramp, 1.20 m; stated in the text, held by no row (9480 has only the length)"
+  },
+  {
+   "clause": "Ascensori, slide 21",
+   "page": 21,
+   "quote": "Le porte della cabina devono di preferenza essere sul lato inferiore",
+   "what": "Car doors preferably on the shorter side of the car; a duty with no number, held by no row"
+  },
+  {
+   "clause": "Cucina parallela, slide 26",
+   "page": 26,
+   "quote": "170",
+   "what": "Drawing: free floor between two facing rows is 170 cm long along the fronts; the text of slide 26 gives only the 1.2 m, so the drawing does not repeat it"
+  },
+  {
+   "clause": "Percorsi esterni, slide 15",
+   "page": 15,
+   "quote": "140",
+   "what": "Drawing: where a way turns back on itself, 140 cm between its two arms (each min 120); not in the text"
+  }
+ ]
+}

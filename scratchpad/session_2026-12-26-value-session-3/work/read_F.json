@@ -1,0 +1,292 @@
+{
+"rows": [
+{
+"id": 1871,
+"ref": "REF-01161",
+"subject": "handle-side door clearance",
+"definition": "Clear width beside a door on its handle side, up to the nearest wall or obstacle; measured from the edge of the leaf or of the opening, or in some rules from the handle, as the setting of each figure says.",
+"claimed_value": "Fra 140 cm snubredde og smalere kunne ikke testpersonen åpne døren",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; one user of a powered chair with little strength and reach in arms and hands; a corridor of 140 cm leaves 30 cm beside the door; going through against the way it swings (the door opens towards the person)",
+"quote": "Fra 140 cm snubredde og smalere kunne ikke testpersonen åpne døren, fordi testpersonen ikke klarer å nå dørhåndtaket.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.2 Testresultat, printed p. 40 (PDF p. 41)",
+"english": "From a turning width of 140 cm and narrower the test person could not open the door, because the test person cannot reach the door handle.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d445 (heading): 'rullestol'",
+"d465 (heading): 'rullestol'",
+"A-REACH (heading): 'rullestol'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "30 cm between door leaf and wall",
+"stated": "unnamed",
+"quote": "Fra 140 cm snubredde og smalere kunne ikke testpersonen åpne døren, fordi testpersonen ikke klarer å nå dørhåndtaket."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "power_chair",
+"harm_finding": 1
+},
+{
+"id": 1876,
+"ref": "REF-01161",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"claimed_value": "90",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; width of the corridor, wheelchair with an attendant; going through against the way it swings (the door opens towards the person)",
+"quote": "Særlig ved tilgjengelig snubredde 90 cm er det vanskelig for en ledsager å komme seg forbi rullestolen for å åpne døren.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.2 Testresultat, printed p. 37 (PDF p. 38)",
+"english": "Especially at an available turning width of 90 cm it is hard for an attendant to get past the wheelchair to open the door.",
+"groups": [
+"MOB (named_in_text): 'rullestolen'",
+"d445 (named_in_text): 'rullestolen'",
+"d465 (named_in_text): 'rullestolen'",
+"A-REACH (named_in_text): 'rullestolen'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "a corridor of 90 cm at a door",
+"stated": "unnamed",
+"quote": "Særlig ved tilgjengelig snubredde 90 cm er det vanskelig for en ledsager å komme seg forbi rullestolen for å åpne døren."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "manual_attendant",
+"harm_finding": 1
+},
+{
+"id": 1963,
+"ref": "REF-01161",
+"subject": "handle-side door clearance",
+"definition": "Clear width beside a door on its handle side, up to the nearest wall or obstacle; measured from the edge of the leaf or of the opening, or in some rules from the handle, as the setting of each figure says.",
+"claimed_value": "Med dårlig balanse kan dette være problematisk, og også risikabelt",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "a door without a closer in the middle of a straight corridor, 78 cm clear; 45 test persons, seven of them with a rollator; two rollator users with 5 cm of wall beside the door, who must let go of one handle of the rollator to hold the door while walking backwards; the door is opened towards the person; one rollator user met the trouble already with 25 cm between door and wall, in a corridor of 130 cm",
+"quote": "Med dårlig balanse kan dette være problematisk, og også risikabelt.",
+"where": "Title: Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig; 3.2.2 Testresultat, printed p. 41 (PDF p. 42)",
+"english": "With poor balance this can be a problem, and also risky.",
+"groups": [
+"MOB (heading): 'rullestol'",
+"d445 (heading): 'rullestol'",
+"A-REACH (heading): 'rullestol'",
+"A-STABLE (named_in_text): 'dårlig balanse'",
+"d450 (heading): 'rullator'",
+"d465 (heading): 'rullator'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "5 cm between door leaf and wall",
+"stated": "unnamed",
+"quote": "Med dårlig balanse kan dette være problematisk, og også risikabelt."
+}
+],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-01161",
+"measurement_paradigm": "field_observation",
+"device_class": "walker_rollator",
+"harm_finding": 1
+},
+{
+"id": 4598,
+"ref": "REF-01203",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"claimed_value": "150",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "claim",
+"setting": "end of a platform of a railway station; bar, 100 mm wide, for the cane",
+"quote": "the end of the platform should always be a secured by a fixed barrier and a tactile walking surface indicator indicating attention patter. The barrier should be installed outside the clearance diagram in the form of a railing which shall have a height of no less than 1000 mm. The railing shall have a 100 mm wide tactile bar, the lower edge of which starts at 150 mm above the floor surface.",
+"where": "Part 2, End of platform, PDF p. 20",
+"english": null,
+"groups": [
+"BLIND (context): 'tactile bar' -- The handbook says that a long cane swept from side to side misses what hangs above about 300 mm; a bar lower than that is found [source that joins group and measure: REF-01223]",
+"b210 (context): 'tactile bar' -- The handbook says that a long cane swept from side to side misses what hangs above about 300 mm; a bar lower than that is found [source that joins group and measure: REF-01223]",
+"A-NOSIGHT (context): 'tactile bar' -- The handbook says that a long cane swept from side to side misses what hangs above about 300 mm; a bar lower than that is found [source that joins group and measure: REF-01223]"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 4681,
+"to_label": null,
+"stated": "inferred",
+"quote": "The railing shall have a 100 mm wide \ntactile bar, the lower edge of which starts at 150 mm above the \nfloor surface"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01203",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 1063,
+"ref": "REF-01133",
+"subject": "cross slope",
+"definition": "Slope of a walking or wheeling surface at right angles to the direction of travel.",
+"claimed_value": "konstant Kompensation / Korrekturen",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "steering a wheelchair across the slope of a platform",
+"quote": "Neigungen quer zur Fahrtrichtung erfordern konstant Kompensation / Korrekturen via Antriebsräder, Handgriffe oder Rahmenteile",
+"where": "10.4, S. 20 f.",
+"english": "Slopes across the direction of travel constantly require compensation / corrections by way of the drive wheels, push handles or frame parts",
+"groups": [
+"MOB (context): 'Rollstuhlzugang bei Bahnperrons' -- The report is about access by wheelchair to platforms; the passage states a condition of that access [source that joins group and measure: REF-01239]",
+"d465 (context): 'Rollstuhlzugang bei Bahnperrons' -- The report is about access by wheelchair to platforms; the passage states a condition of that access [source that joins group and measure: REF-01239]",
+"A-EFFORT (context): 'Rollstuhlzugang bei Bahnperrons' -- The report is about access by wheelchair to platforms; the passage states a condition of that access [source that joins group and measure: REF-01239]"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "derived_calculation",
+"root_ref_id": "REF-01133",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 7402,
+"ref": "REF-01239",
+"subject": "cross slope",
+"definition": "Slope of a walking or wheeling surface at right angles to the direction of travel.",
+"claimed_value": "Peak and mean total forces were shown to increase with increasing grade of the cross-slope",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "cross slopes of 0, 3 and 6 degrees on a treadmill in a manual wheelchair, 25 wheelchair users; a second study, of 7 people with spinal cord injury, found more force at 1.4 degrees than on the level",
+"quote": "Peak and mean total forces were shown to increase with increasing grade of the cross-slope [ 14 ] or compared to level-ground [ 14 , 30 ]. The propelling torque on the downhill wheel as well as the mechanical power of this torque were also increased with the grade of the cross-slope",
+"where": "3.2.2.3 Joint and handrim kinetics (cross-slope)",
+"english": null,
+"groups": [
+"MOB (context): 'total forces' -- The review is on people who push a wheelchair by hand [source that joins group and measure: REF-01239]",
+"d465 (context): 'total forces' -- The review is on people who push a wheelchair by hand [source that joins group and measure: REF-01239]",
+"A-EFFORT (context): 'total forces' -- The review is on people who push a wheelchair by hand [source that joins group and measure: REF-01239]"
+],
+"relations": [],
+"echo_of": "Richter et al. 2007",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "manual_self_propelled",
+"harm_finding": 0
+},
+{
+"id": 7403,
+"ref": "REF-01239",
+"subject": "cross slope",
+"definition": "Slope of a walking or wheeling surface at right angles to the direction of travel.",
+"claimed_value": "a decrease of the speed, an increase of the cycle frequency",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "cross slopes of 0, 3 and 6 degrees on a treadmill, 25 wheelchair users",
+"quote": "The only study reporting data across different grades of cross-slopes showed a decrease of the speed, an increase of the cycle frequency (i.e. decrease of the cycle duration), an increase of the push phase duration, and a decrease of the recovery phase duration with increasing slope",
+"where": "3.2.2.1 Spatio-temporal parameters (cross-slope)",
+"english": null,
+"groups": [
+"MOB (context): 'decrease of the speed' -- The review is on people who push a wheelchair by hand [source that joins group and measure: REF-01239]",
+"d465 (context): 'decrease of the speed' -- The review is on people who push a wheelchair by hand [source that joins group and measure: REF-01239]",
+"A-EFFORT (context): 'decrease of the speed' -- The review is on people who push a wheelchair by hand [source that joins group and measure: REF-01239]"
+],
+"relations": [],
+"echo_of": "Richter et al. 2007",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "manual_self_propelled",
+"harm_finding": 0
+},
+{
+"id": 7470,
+"ref": "REF-01239",
+"subject": "cross slope",
+"definition": "Slope of a walking or wheeling surface at right angles to the direction of travel.",
+"claimed_value": "was increased by the cross-slope with respect to level ground in every direction",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "cross slope of 1.4 degrees against level ground in a manual wheelchair, 7 people with spinal cord injury; the force inside the shoulder on the lower side, computed with a model",
+"quote": "The downhill glenohumeral joint contact force, assessed through a musculoskeletal model, was increased by the cross-slope with respect to level ground in every direction (posterior, superior, medial, and total)",
+"where": "3.2.2.3 Joint and handrim kinetics (cross-slope)",
+"english": null,
+"groups": [
+"MOB (context): 'joint contact force' -- The review is on people who push a wheelchair by hand [source that joins group and measure: REF-01239]",
+"d465 (context): 'joint contact force' -- The review is on people who push a wheelchair by hand [source that joins group and measure: REF-01239]",
+"A-EFFORT (context): 'joint contact force' -- The review is on people who push a wheelchair by hand [source that joins group and measure: REF-01239]"
+],
+"relations": [],
+"echo_of": "Holloway et al. 2015",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "manual_self_propelled",
+"harm_finding": 0
+},
+{
+"id": 9329,
+"ref": "REF-01255",
+"subject": "cross slope",
+"definition": "Slope of a walking or wheeling surface at right angles to the direction of travel.",
+"claimed_value": "5",
+"claimed_unit": "%",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "finding",
+"setting": "slope across a way for people on foot that the table calls inaccessible; usable between 2 and 5 percent, perfectly accessible up to 2 percent; streets and public space in the Brussels region, Belgium; handbook of the regional ministry (2008), which binds nobody",
+"quote": "dwarse helling (%) 2 < P < 5 P ≥ 5",
+"where": "4.4 De hindernissen, tabel, p. 4.4 (PDF page 24)",
+"english": "cross slope (%) 2 < P < 5 P ≥ 5",
+"groups": [
+"MOB (context): 'rolstoelgebruikers' -- A slope costs a person who uses a wheelchair effort and is hard to control [source that joins group and measure: REF-01239]",
+"d465 (context): 'rolstoelgebruikers' -- A slope costs a person who uses a wheelchair effort and is hard to control [source that joins group and measure: REF-01239]",
+"A-EFFORT (context): 'rolstoelgebruikers' -- A slope costs a person who uses a wheelchair effort and is hard to control [source that joins group and measure: REF-01239]"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "P ≥ 5",
+"stated": "unnamed",
+"quote": "2 < P < 5 P ≥ 5"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+}
+]
+}

@@ -1,0 +1,2033 @@
+{
+"a1": {
+"extraction_id": 9849,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 33571,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33572,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33573,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Symmetrical layouts were found to be confusing because their uniformity made it difficult to distinguish one area from another",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1273
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a2": {
+"extraction_id": 9850,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 33574,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33575,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33576,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "circular layouts and those with curved hallways posed challenges for users to maintain their orientation and navigate effectively",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1274
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a3": {
+"extraction_id": 9851,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 33577,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33578,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33579,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "preferred grid layouts over curved ones as grid layouts were easier to understand and more intuitive to navigate for them",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a4": {
+"extraction_id": 9852,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 33580,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33581,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33582,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Wide-open spaces such as lobbies and open plazas were problematic, as they lacked sufficient landmarks or sensory cues",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1275
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a5": {
+"extraction_id": 9853,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 33583,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33584,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33585,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "intermediate or half-floors were perceived as highly challenging for users with VI, often leading to confusion and increased disorientation",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1276
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a6": {
+"extraction_id": 9854,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 33586,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33587,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33588,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the lack of a disabled parking area and a clearly defined route from the parking area or drop-off point to the entrance",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1277
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a7.1": {
+"extraction_id": 9855,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 33589,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33590,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33591,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the use of glazed facades or doors without adequate markings poses barriers for people with VI",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1278
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a7.2": {
+"extraction_id": 9856,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 33592,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33593,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33594,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "suggested using a colored line to frame the glazed door or eye-level graphical markings to improve their visibility",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1279
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a8": {
+"extraction_id": 9857,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-129",
+"lens": [
+{
+"link_id": 33595,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33596,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33597,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "revolving doors and malfunctioning automatic doors were perceived as unsafe or difficult to use",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1280
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a9": {
+"extraction_id": 9858,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 33598,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33599,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33600,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Automatic doors were preferred and generally seen as more accessible for users with VI",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a10.1": {
+"extraction_id": 9859,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-571",
+"lens": [
+{
+"link_id": 33601,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33602,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33603,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the low visibility of the stairs, particularly glass staircases, where the stair edges can be difficult to detect",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1281
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a10.2": {
+"extraction_id": 9860,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 33604,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33605,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33606,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "insufficient lighting and misleading shadows that may be perceived as steps",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1282
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a11.1": {
+"extraction_id": 9861,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 33607,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33608,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33609,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "The inconsistent dimensions of stairs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1283
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a11.2": {
+"extraction_id": 9862,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-536",
+"lens": [
+{
+"link_id": 33610,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33611,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33612,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "lack of color contrast between risers and treads",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1284
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a11.3": {
+"extraction_id": 9863,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-381",
+"lens": [
+{
+"link_id": 33613,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33614,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33615,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "absence of markings on the first and last steps",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1285
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a12": {
+"extraction_id": 9864,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "a limited number of operational lifts and anxiety related to stair use, also hindered accessibility and resulted in a preference for ramps",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1286
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a13.1": {
+"extraction_id": 9865,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-381",
+"lens": [
+{
+"link_id": 33616,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33617,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33618,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "high-contrast stripes on step nosing",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a13.2": {
+"extraction_id": 9866,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 33619,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33620,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33621,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "consistent lighting to improve the visibility of stairs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a13.3": {
+"extraction_id": 9867,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 33622,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33623,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33624,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "avoiding curved stairs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a14.1": {
+"extraction_id": 9868,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-221",
+"lens": [
+{
+"link_id": 33625,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33626,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33627,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Braille signs on handrails could communicate the floor numbers",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a14.2": {
+"extraction_id": 9869,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-134",
+"lens": [
+{
+"link_id": 33628,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33629,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33630,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the bend at the end of the handrail signified the end of the staircase",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a14.3": {
+"extraction_id": 9870,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-219",
+"lens": [
+{
+"link_id": 33631,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33632,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33633,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "voice output systems in lifts increased the accessibility and safety for VI users",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a15.1": {
+"extraction_id": 9871,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 33634,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33635,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33636,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "problems with locating key facilities (e.g., service desks, toilets, and bars) in public music venues",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a15.2": {
+"extraction_id": 9872,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 33637,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33638,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33639,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the presence of predictable and strategically located landmarks enhanced the spatial legibility, especially those that engaged with multiple senses",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a16.1": {
+"extraction_id": 9873,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-246",
+"lens": [
+{
+"link_id": 33640,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33641,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33642,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "objects at body or head level (such as overhanging signs or furniture), which are often undetectable by a white cane",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1287
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a16.2": {
+"extraction_id": 9874,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 33643,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33644,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33645,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "static obstacles (such as pillars or information boards)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1288
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b1.1": {
+"extraction_id": 9875,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 33646,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33647,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33648,
+"lens": "needs_code",
+"code": "A-LOWLOAD"
+}
+],
+"identities_proposed": [
+"ADHD",
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"NDV"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "some public buildings lacking adequate directions",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1289
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b1.2": {
+"extraction_id": 9876,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-020",
+"lens": [
+{
+"link_id": 33649,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33650,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33651,
+"lens": "needs_code",
+"code": "A-LOWLOAD"
+}
+],
+"identities_proposed": [
+"ADHD",
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"NDV"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "an overwhelming abundance of signs, leading to visual overload",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1290
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b2.1": {
+"extraction_id": 9877,
+"ref_id": "REF-00522",
+"parameter_id": 64,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 33652,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33653,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33654,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "high placement",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1291
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b2.2": {
+"extraction_id": 9878,
+"ref_id": "REF-00522",
+"parameter_id": 15,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 33655,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33656,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33657,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "small lettering",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1292
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b2.3": {
+"extraction_id": 9879,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-378",
+"lens": [
+{
+"link_id": 33658,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33659,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33660,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "limited tonal contrast",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1293
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b2.4": {
+"extraction_id": 9880,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-511",
+"lens": [
+{
+"link_id": 33661,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33662,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33663,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "improper illumination",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1294
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b3": {
+"extraction_id": 9881,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-019",
+"lens": [
+{
+"link_id": 33664,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 33665,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 33666,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "the use of pictograms on signs is beneficial for Deaf individuals who rely on sign language services and might have low literacy levels",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b4": {
+"extraction_id": 9882,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-019",
+"lens": [
+{
+"link_id": 33667,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33668,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33669,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the use of human-based figures to enhance comprehension, minimize complexity, and maximize color contrast",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b5": {
+"extraction_id": 9883,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-222",
+"lens": [
+{
+"link_id": 33670,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33671,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33672,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "were found to be effective for enhancing the cognitive mapping of users with VI",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c1": {
+"extraction_id": 9884,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 33673,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33674,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33675,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "low lighting levels reduced the visibility of obstacles and signage and impeded communication for individuals with HI who relied on lip-reading",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1295
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c1.DEAF": {
+"link_id": 33676,
+"extraction_id": 9884,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"c1.b230": {
+"link_id": 33677,
+"extraction_id": 9884,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"c1.A-NOSOUND": {
+"link_id": 33678,
+"extraction_id": 9884,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"c2": {
+"extraction_id": 9885,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-170",
+"lens": [
+{
+"link_id": 33679,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33680,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33681,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "sudden transitions from bright to dark areas or glare from windows, can disorient users and disrupt the continuity of their navigation",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1296
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c3": {
+"extraction_id": 9886,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 33682,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 33683,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 33684,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "strobe lighting, might help people with HI by providing nonverbal directional signals",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c4": {
+"extraction_id": 9887,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 33685,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33686,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33687,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "sudden or purely decorative changes on floors could create confusion and be misinterpreted as level changes and increase the risk of falls and trips, especially in older adults",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1297
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c5": {
+"extraction_id": 9888,
+"ref_id": "REF-00522",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 33688,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33689,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33690,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "going beyond the current 30% requirement to around 65% for better visibility for those with severe VI",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c6": {
+"extraction_id": 9889,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-272",
+"lens": [
+{
+"link_id": 33691,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33692,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33693,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "audio feedback in lifts, acoustic navigation systems, and ambient sounds that help users perceive spatial depth and movement",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c7.1": {
+"extraction_id": 9890,
+"ref_id": "REF-00522",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 33694,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33695,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33696,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "excessive ambient noise in crowded areas can be overwhelming and disorienting for people with SI",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1298
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c7.2": {
+"extraction_id": 9891,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-272",
+"lens": [
+{
+"link_id": 33697,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33698,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33699,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "overly quiet environments may fail to provide necessary auditory feedback",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1299
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c8": {
+"extraction_id": 9892,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 33700,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33701,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33702,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "tactile paving could be used to guide users towards key features like staircases",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c9": {
+"extraction_id": 9893,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-553",
+"lens": [
+{
+"link_id": 33703,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33704,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33705,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "doors blending into walls or floors that do not differ in texture from surrounding areas—impairs spatial perception",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1300
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c10.1": {
+"extraction_id": 9894,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-137",
+"lens": [
+{
+"link_id": 33706,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33707,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33708,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "carpets can dampen the auditory feedback from mobility aids",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1301
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c10.2": {
+"extraction_id": 9895,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-139",
+"lens": [
+{
+"link_id": 33709,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33710,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33711,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "shiny surfaces can cause visual disorientation or glare",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1302
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c11": {
+"extraction_id": 9896,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-231",
+"lens": [
+{
+"link_id": 33712,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33713,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33714,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "can serve as effective spatial markers for people with VI",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"d1.1": {
+"extraction_id": 9897,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 33715,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33716,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33717,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "designers should incorporate distinct identifying features, such as high-contrast colors, clear graphics, or tactile markers",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"d1.2": {
+"extraction_id": 9898,
+"ref_id": "REF-00522",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 33718,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33719,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 33720,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "wide-open spaces require the integration of sensory landmarks to provide crucial orientation cues",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"d2.1": {
+"extraction_id": 9899,
+"ref_id": "REF-00522",
+"parameter_id": 64,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 33721,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33722,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33723,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no empirical evidence was provided to determine the optimal lettering size and location of signs for people with reduced vision",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d2.2": {
+"extraction_id": 9900,
+"ref_id": "REF-00522",
+"parameter_id": 15,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 33724,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33725,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33726,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no empirical evidence was provided to determine the optimal lettering size and location of signs for people with reduced vision",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"d3": {
+"extraction_id": 9901,
+"ref_id": "REF-00522",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 33727,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 33728,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 33729,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "tonal contrast—often defined by the LRV of the surfaces—should be prioritized and complemented with tactile elements such as braille and embossed features",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+}
+}

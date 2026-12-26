@@ -1,0 +1,180 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-33-denmark-da/work/q2.json",
+ "rows": [
+  {
+   "id": 10646,
+   "ok": true
+  },
+  {
+   "id": 10647,
+   "ok": true
+  },
+  {
+   "id": 10648,
+   "ok": true
+  },
+  {
+   "id": 10649,
+   "ok": true
+  },
+  {
+   "id": 10650,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "Only the duty to have handrails or a guard comes from the rules (BR18); the words held, that they are a great help as a natural guide line, are the guide's own finding. BR18 is not reported as saying so.",
+     "correct": null
+    }
+   ]
+  },
+  {
+   "id": 10651,
+   "ok": true
+  },
+  {
+   "id": 10652,
+   "ok": true
+  },
+  {
+   "id": 10653,
+   "ok": true
+  },
+  {
+   "id": 10654,
+   "ok": true
+  },
+  {
+   "id": 10655,
+   "ok": true
+  },
+  {
+   "id": 10656,
+   "ok": true
+  },
+  {
+   "id": 10657,
+   "ok": true
+  },
+  {
+   "id": 10658,
+   "ok": true
+  },
+  {
+   "id": 10659,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'between two rooms' is not in the source, which speaks of doors in general and of walls and facades",
+     "correct": "larger buildings, not homes, Denmark; advice of the Danish association of the blind that binds nobody; doorstep, noticed with the white cane"
+    }
+   ]
+  },
+  {
+   "id": 10660,
+   "ok": true
+  },
+  {
+   "id": 10661,
+   "ok": true
+  },
+  {
+   "id": 10662,
+   "ok": true
+  },
+  {
+   "id": 10663,
+   "ok": true
+  },
+  {
+   "id": 10664,
+   "ok": true
+  },
+  {
+   "id": 10665,
+   "ok": true
+  },
+  {
+   "id": 10666,
+   "ok": true
+  },
+  {
+   "id": 10667,
+   "ok": true
+  },
+  {
+   "id": 10668,
+   "ok": true
+  },
+  {
+   "id": 10669,
+   "ok": true
+  },
+  {
+   "id": 10670,
+   "ok": true
+  },
+  {
+   "id": 10671,
+   "ok": true
+  },
+  {
+   "id": 10672,
+   "ok": true
+  },
+  {
+   "id": 10673,
+   "ok": true
+  },
+  {
+   "id": 10674,
+   "ok": true
+  },
+  {
+   "id": 10675,
+   "ok": true
+  },
+  {
+   "id": 10676,
+   "ok": true
+  },
+  {
+   "id": 10677,
+   "ok": true
+  },
+  {
+   "id": 10678,
+   "ok": true
+  },
+  {
+   "id": 10679,
+   "ok": true
+  },
+  {
+   "id": 10680,
+   "ok": true
+  },
+  {
+   "id": 10681,
+   "ok": true
+  },
+  {
+   "id": 10682,
+   "ok": true
+  },
+  {
+   "id": 10683,
+   "ok": true
+  },
+  {
+   "id": 10617,
+   "ok": true
+  },
+  {
+   "id": 10684,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

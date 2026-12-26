@@ -1,0 +1,152 @@
+{
+ "q3": {
+  "ok": false,
+  "faults": [
+   {
+    "words": "Singapore asks for 1:24 where a ramp is longer than 15 m",
+    "problem": "REF-00139 clause 4.6.5.2(b), table 5 limits the run between two level landings, not the whole ramp (extraction 124). A long ramp may be 1:12 throughout if it has a landing every 6 m; the reader is told the opposite.",
+    "correct": "Singapore asks for 1:24 where a stretch without a level landing is longer than 15 m (at most 18 m)"
+   },
+   {
+    "words": "none of them speaks from its own tests with wheelchair users",
+    "problem": "True of the three, but the text stops there, so the reader takes it that no test is held. REF-01005 (extractions 52, 53) is held: every wheelchair user in an American test got up the whole of a 1:20 ramp, and almost half could not manage the whole of a 1:12 one.",
+    "correct": "Add: In an American test every wheelchair user got to the top of a ramp of 1:20, and almost half could not get to the top of one of 1:12."
+   }
+  ]
+ },
+ "q3w": {
+  "ok": false,
+  "faults": [
+   {
+    "words": "the slope made little difference to the speed of those who finished, and one sat out the steepest",
+    "problem": "Leaves out what would change the reading. The same report (REF-01161, table B-8, PDF p. 85) asked the nine how heavy it felt: at 1:20 all nine said not heavy, at 1:15 four said somewhat heavy, at 1:10 one said considerably heavy and at 1:8.57 one said too heavy. The report warns against reading much into the mean speeds because those who stopped are left out (PDF p. 25), its table 3.1.2-2 counts only 6 of the 9 at 60 m for 1:20 to 1:15 and 5 for the steeper pairs, and it advises against 1:8.57.",
+    "correct": "Say that the slope made little difference to the speed of those who finished, that not all finished, that all nine found 1:20 not heavy while steeper slopes felt heavier to some, and that the authors advise against 1:8.57."
+   },
+   {
+    "words": "A Scottish rule says ... and asks for steps",
+    "problem": "REF-01263 is the Scottish handbook's guidance ('should be complemented'), and q66 calls the same handbook 'Scottish guidance'.",
+    "correct": "Scottish guidance says ... and asks for steps"
+   }
+  ]
+ },
+ "q9": {
+  "ok": false,
+  "faults": [
+   {
+    "words": "For entrances and outside doors of public buildings the sources held ask for more",
+    "problem": "Not true as said: many held sources ask 900 mm or less for entrances of public buildings: Flanders 900 (extraction 8487), Korea 900 (207), Portugal 870 (212), Norway 860 (6007), Sweden 840 (2577), United States 815 (185), Scotland 800 (9617), Denmark 770 (9443).",
+    "correct": "For entrances and outside doors of public buildings some sources held ask for more"
+   },
+   {
+    "words": "It tried a door of 1041 mm and found it no harder to use",
+    "problem": "The authors do say so (PDF p. 114), but their own results differ (PDF p. 78, extraction 7484): pulling this door open took maximal effort or was impossible in 27 percent of trials, against 13 percent at the 825 mm door. That door also had less room beside the latch (406 against 800 mm). The text points out the report's contradiction on widths but not this one.",
+    "correct": "It tried a door of 1041 mm and says it was no harder to use; going through it was no harder, but in its own table pulling it open was harder more often (27 against 13 percent of trials), with less room beside the handle"
+   },
+   {
+    "words": "A study of homes says that wide fire doors are sometimes too heavy to open.",
+    "problem": "Does not say who. The study (REF-01105, extraction 1656) is of people with a visual impairment in their homes, and it speaks of inner doors; the text stands beside a figure for wheelchair users, so the reader takes it to be about them.",
+    "correct": "A study of people with a visual impairment in their homes says that wide inner fire doors are sometimes too heavy to open."
+   },
+   {
+    "words": "the Norwegian association of disabled people, whose members use wheelchairs",
+    "problem": "The leaflet (REF-01156, p. 2) says it builds on the experience of those members who use manual and electric wheelchairs, not that the members use them.",
+    "correct": "the Norwegian association of disabled people, from the experience of members who use wheelchairs"
+   }
+  ]
+ },
+ "q30": {
+  "ok": false,
+  "faults": [
+   {
+    "words": "The American rule asks for more, up to 1065 mm, where a door is pulled open by someone who comes along the wall from the side of the hinges.",
+    "problem": "The rule (REF-00987, table 404.2.4.1) gives a choice: 915 mm beside the door where the free floor in front is 1525 mm deep, or 1065 mm where it is only 1370 mm deep. So it does not have to be more than the 1000 mm; 915 mm meets it.",
+    "correct": "The American rule asks for 915 mm where a door is pulled open by someone who comes along the wall from the side of the hinges, or 1065 mm if the free floor before the door is less deep."
+   },
+   {
+    "words": "The 1000 mm is what a Swedish government agency for disability policy prefers",
+    "problem": "Leaves out that the same page (REF-01176 p. 3, figure 5; extraction 2603) draws 1200 mm beside a door that opens towards the person, where the wheelchair stands along the wall and the free floor is only 1300 mm deep, so that the wheelchair is clear of the swing. The reader would think 1000 mm always enough by this source.",
+    "correct": "Add: Where the floor before the door is only 1300 mm deep, the same sheet draws 1200 mm, so that the wheelchair is out of the way of the door."
+   }
+  ]
+ },
+ "q30w": {
+  "ok": false,
+  "faults": [
+   {
+    "words": "No source held says how much room that takes.",
+    "problem": "Leaves out the conclusion of the very test it reports: the authors (REF-01161, PDF p. 49 and 71, extraction 1869) hold that 300 mm between door and wall covers the need, on tests that included the seven rollator users, and none of these reported trouble before 250 mm. Without this the reader is led to think that even 500 mm is too little; q30 does give the 300 mm.",
+    "correct": "Add: The authors hold 300 mm between the door and the wall to be enough. No source held gives a figure of its own for a rollator set at an angle."
+   }
+  ]
+ },
+ "q30b": {
+  "ok": true
+ },
+ "q66": {
+  "ok": false,
+  "faults": [
+   {
+    "words": "British guidance calls a way level up to 1:60 (1.7 percent), Irish and Scottish guidance up to 1:50",
+    "problem": "REF-00992 is Approved Document M, the guidance for England; Scotland is British too, so the sentence contradicts itself. q9 calls it 'the English guidance'.",
+    "correct": "English guidance calls a way level up to 1:60 ..."
+   },
+   {
+    "words": "said of a railway platform sloping 5 percent along its whole length that going up it is very hard in a manual wheelchair",
+    "problem": "The platform was only planned, so this was a forecast (REF-01134, PDF p. 10). The Swiss transport office answered in the same paper that it could not follow the statement (PDF p. 7), and its trial at 6 percent, about boarding and with testers not practised in a wheelchair, found no great problem. Neither is said.",
+    "correct": "said of a planned railway platform, sloping 5 percent along its whole length, that going up it would be very hard in a manual wheelchair; the Swiss transport office did not agree"
+   }
+  ]
+ },
+ "q66w": {
+  "ok": false,
+  "faults": [
+   {
+    "words": "No study held says how steep a path may be for a person who walks with difficulty.",
+    "problem": "Contradicted by a held study: REF-01161 tried a sloped way outdoors with nine elderly rollator users and does not recommend slopes above 1:10, advises against 1:8.57, and finds 1:15 about as good as 1:20 where there is a place to rest every 24 m (extractions 1847, 1851, 1858; filed under ramps, parameter 3, and told in q3w).",
+    "correct": "A Norwegian test on a ramp outdoors, with nine rollator users among others, does not recommend slopes above 1:10; no study held tries a path as gentle as 2 or 3 percent with people who walk with difficulty."
+   },
+   {
+    "words": "A German report on homes takes 3 percent from the German standard for the path to a home.",
+    "problem": "Leaves out the next line of the same criterion: stretches of up to 6 percent, with a level landing after at most 10 m (REF-01126 p. 159, extraction 867). It also names the German standard as the origin of the 3 percent, while the report says only that its criteria come from DIN 18040-2 or from other literature (PDF p. 91).",
+    "correct": "A German report on homes, in its list for people who walk with an aid, asks for at most 3 percent on the path to a home, with stretches of up to 6 percent if there is a level place after at most 10 m."
+   }
+  ]
+ },
+ "q66b": {
+  "ok": true
+ },
+ "q34": {
+  "ok": true
+ },
+ "q34w": {
+  "ok": true
+ },
+ "q34b": {
+  "ok": true
+ },
+ "q77": {
+  "ok": false,
+  "faults": [
+   {
+    "words": "corridors open to the public or used mainly by blind people",
+    "problem": "The Japanese text says people with a visual impairment (視覚障害者), which takes in people with low vision, not blind people only (REF-00991, article 3 item 6).",
+    "correct": "corridors open to the public or used mainly by people with a visual impairment"
+   }
+  ]
+ },
+ "q78": {
+  "ok": false,
+  "faults": [
+   {
+    "words": "300 mm for things that stand out from a wall (a guide by five Belgian associations, and criteria from Québec, which would best have them reach the floor)",
+    "problem": "In the criteria from Québec 300 mm is only what is preferred. What they require is that the thing come down to 680 mm, a figure from the building code (REF-01139, sheet 3, 3.4; extractions 1143 and 1144). The reader is told that 300 mm is the most they allow, and the next sentence names only other countries as still allowing 580 to 700 mm.",
+    "correct": "300 mm for things that stand out from a wall (a guide by five Belgian associations; criteria from Québec prefer this, or best of all down to the floor, but require only 680 mm)"
+   },
+   {
+    "words": "the strong sources",
+    "problem": "An ordinary reader cannot know what makes a source 'strong'; the text does not explain it.",
+    "correct": "the guidance of organisations for disabled people"
+   }
+  ]
+ }
+}

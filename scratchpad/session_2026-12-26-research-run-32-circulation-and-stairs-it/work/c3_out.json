@@ -1,0 +1,209 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-32-circulation-and-stairs-it/work/c3.json",
+ "rows": [
+  {
+   "id": 10196,
+   "ok": true
+  },
+  {
+   "id": 10200,
+   "ok": true
+  },
+  {
+   "id": 10203,
+   "ok": true
+  },
+  {
+   "id": 10205,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence asks for nothing: it reports what railings with vertical bars do. The like sentence in row 10246 is a finding.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 10210,
+   "ok": true
+  },
+  {
+   "id": 10214,
+   "ok": true
+  },
+  {
+   "id": 10216,
+   "ok": true
+  },
+  {
+   "id": 10231,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence asks for nothing: it reports that handrails make a ramp safer. The like sentence in row 10246 is a finding.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 10235,
+   "ok": true
+  },
+  {
+   "id": 10236,
+   "ok": true
+  },
+  {
+   "id": 10237,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The condition 'Se non visibili dalla scala' is in neither the value nor the setting.",
+     "correct": "stairs in streets, ways and squares, Switzerland, by the standard on pedestrian space without obstacles; a summary, for whose scope the standard itself is to be read; ways round a stair that cannot be seen from the stair"
+    }
+   ]
+  },
+  {
+   "id": 10238,
+   "ok": true
+  },
+  {
+   "id": 10239,
+   "ok": true
+  },
+  {
+   "id": 10240,
+   "ok": true
+  },
+  {
+   "id": 10241,
+   "ok": true
+  },
+  {
+   "id": 10242,
+   "ok": true
+  },
+  {
+   "id": 10243,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The figure stands under form 2, upright closed risers ('gradini verticali chiusi'); closed risers with a projection are form 1, for which this passage gives no tread.",
+     "correct": "stairs with upright closed risers, without a projection, Switzerland"
+    }
+   ]
+  },
+  {
+   "id": 10244,
+   "ok": true
+  },
+  {
+   "id": 10245,
+   "ok": true
+  },
+  {
+   "id": 10246,
+   "ok": true
+  },
+  {
+   "id": 10247,
+   "ok": true
+  },
+  {
+   "id": 10248,
+   "ok": true
+  },
+  {
+   "id": 10249,
+   "ok": true
+  },
+  {
+   "id": 10250,
+   "ok": true
+  },
+  {
+   "id": 10251,
+   "ok": true
+  },
+  {
+   "id": 10252,
+   "ok": true
+  },
+  {
+   "id": 10253,
+   "ok": true
+  },
+  {
+   "id": 10254,
+   "ok": true
+  },
+  {
+   "id": 10255,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The UPI cell stands in the row 'Corrimani intermedi' and does not say in the middle; only the SN 640 075 cell says 'al centro'.",
+     "correct": "homes and the private outdoor area of homes, Switzerland; also public buildings where no standard says anything; intermediate handrail, on a stair at least 5 m wide"
+    }
+   ]
+  },
+  {
+   "id": 10256,
+   "ok": true
+  },
+  {
+   "id": 10257,
+   "ok": true
+  },
+  {
+   "id": 10258,
+   "ok": true
+  },
+  {
+   "id": 10259,
+   "ok": true
+  },
+  {
+   "id": 10260,
+   "ok": true
+  },
+  {
+   "id": 10261,
+   "ok": true
+  },
+  {
+   "id": 10262,
+   "ok": true
+  },
+  {
+   "id": 10263,
+   "ok": true
+  },
+  {
+   "id": 10264,
+   "ok": true
+  },
+  {
+   "id": 10265,
+   "ok": true
+  },
+  {
+   "id": 10314,
+   "ok": true
+  },
+  {
+   "id": 10315,
+   "ok": true
+  },
+  {
+   "id": 10316,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

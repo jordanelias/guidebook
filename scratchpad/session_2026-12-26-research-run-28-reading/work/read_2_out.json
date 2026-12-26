@@ -1,0 +1,663 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-28-reading/work/read_2.json",
+ "rows": [
+  {
+   "id": 8851,
+   "ok": true
+  },
+  {
+   "id": 8852,
+   "ok": true
+  },
+  {
+   "id": 8853,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The figure is the greatest length of a ramp of this slope, not a colour temperature.",
+     "correct": "ramp run length"
+    }
+   ]
+  },
+  {
+   "id": 8854,
+   "ok": true
+  },
+  {
+   "id": 8855,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The figure is the greatest length of a ramp of this slope, not a colour temperature.",
+     "correct": "ramp run length"
+    }
+   ]
+  },
+  {
+   "id": 8856,
+   "ok": true
+  },
+  {
+   "id": 8857,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The figure is the greatest length of a ramp of this slope, not a colour temperature.",
+     "correct": "ramp run length"
+    }
+   ]
+  },
+  {
+   "id": 8858,
+   "ok": true
+  },
+  {
+   "id": 8859,
+   "ok": true
+  },
+  {
+   "id": 8860,
+   "ok": true
+  },
+  {
+   "id": 8861,
+   "ok": true
+  },
+  {
+   "id": 8862,
+   "ok": true
+  },
+  {
+   "id": 8863,
+   "ok": true
+  },
+  {
+   "id": 8864,
+   "ok": true
+  },
+  {
+   "id": 8865,
+   "ok": true
+  },
+  {
+   "id": 8866,
+   "ok": true
+  },
+  {
+   "id": 8867,
+   "ok": true
+  },
+  {
+   "id": 8868,
+   "ok": true
+  },
+  {
+   "id": 8869,
+   "ok": true
+  },
+  {
+   "id": 8870,
+   "ok": true
+  },
+  {
+   "id": 8871,
+   "ok": true
+  },
+  {
+   "id": 8872,
+   "ok": true
+  },
+  {
+   "id": 8873,
+   "ok": true
+  },
+  {
+   "id": 8874,
+   "ok": true
+  },
+  {
+   "id": 8875,
+   "ok": true
+  },
+  {
+   "id": 8876,
+   "ok": true
+  },
+  {
+   "id": 8877,
+   "ok": true
+  },
+  {
+   "id": 8878,
+   "ok": true
+  },
+  {
+   "id": 8879,
+   "ok": true
+  },
+  {
+   "id": 8880,
+   "ok": true
+  },
+  {
+   "id": 8881,
+   "ok": true
+  },
+  {
+   "id": 8882,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sheet's list allows this platform only in a renovation and for at most 180 cm; 'new or old' says the opposite.",
+     "correct": "lifting platform that goes straight up; allowed only in a renovation, for a difference of level of at most 180 cm; building open to the public in Belgium; advice of five associations (2017) that binds nobody; width"
+    }
+   ]
+  },
+  {
+   "id": 8883,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sheet's list allows this platform only in a renovation and for at most 180 cm; 'new or old' says the opposite.",
+     "correct": "lifting platform that goes straight up; allowed only in a renovation, for a difference of level of at most 180 cm; building open to the public in Belgium; advice of five associations (2017) that binds nobody; depth"
+    }
+   ]
+  },
+  {
+   "id": 8884,
+   "ok": true
+  },
+  {
+   "id": 8885,
+   "ok": true
+  },
+  {
+   "id": 8886,
+   "ok": true
+  },
+  {
+   "id": 8887,
+   "ok": true
+  },
+  {
+   "id": 8888,
+   "ok": true
+  },
+  {
+   "id": 8889,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition and that it is one of two choices ('ofwel ... ofwel, indien er meerdere aangepaste toiletten beschikbaar zijn').",
+     "correct": "only where there are several adapted toilets; the other choice is a toilet with a transfer space on both sides; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 8890,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that it is one of two choices ('ofwel ... ofwel').",
+     "correct": "one of two choices; where there are several adapted toilets, the side of the transfer space may be alternated instead; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 8891,
+   "ok": true
+  },
+  {
+   "id": 8892,
+   "ok": true
+  },
+  {
+   "id": 8893,
+   "ok": true
+  },
+  {
+   "id": 8894,
+   "ok": true
+  },
+  {
+   "id": 8895,
+   "ok": true
+  },
+  {
+   "id": 8896,
+   "ok": true
+  },
+  {
+   "id": 8897,
+   "ok": true
+  },
+  {
+   "id": 8898,
+   "ok": true
+  },
+  {
+   "id": 8899,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Lists the differing figures of the guide but leaves out page 38, which gives at least 110 cm from the middle line beside adapted toilets and shower seats alike.",
+     "correct": "the text of page 73 prints 35 cm, pages 75 and 137 say 135 cm, the sheet on seats 125 cm, one list 145 cm and the fifth criterion (page 38) 110 cm; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody; width beside a shower seat, from its middle line, for moving over from a wheelchair; depth at least 130 cm"
+    }
+   ]
+  },
+  {
+   "id": 8900,
+   "ok": true
+  },
+  {
+   "id": 8901,
+   "ok": true
+  },
+  {
+   "id": 8902,
+   "ok": true
+  },
+  {
+   "id": 8903,
+   "ok": true
+  },
+  {
+   "id": 8904,
+   "ok": true
+  },
+  {
+   "id": 8905,
+   "ok": true
+  },
+  {
+   "id": 8906,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception 'en die niet over een eenheid met aangepaste kamers beschikt (hotel, gîte…)'.",
+     "correct": "room where adults can be changed lying down, wherever people may stay for four hours or more: schools, shopping centres, trade fairs, parks, large stations, motorway stops, hospitals; not where the building has adapted rooms of its own, as a hotel; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 8907,
+   "ok": true
+  },
+  {
+   "id": 8908,
+   "ok": true
+  },
+  {
+   "id": 8909,
+   "ok": true
+  },
+  {
+   "id": 8910,
+   "ok": true
+  },
+  {
+   "id": 8911,
+   "ok": true
+  },
+  {
+   "id": 8912,
+   "ok": true
+  },
+  {
+   "id": 8913,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says 'op sommige plaatsen waar personen met een handicap verblijven': some places, and stay, not all places where they live.",
+     "correct": "room where adults are changed, in some places where disabled people stay and in health care; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 8914,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Opening the whole day is a preference only ('bij voorkeur').",
+     "correct": "10 percent of the counters where there are several, preferably open the whole day, near the entrance door; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 8915,
+   "ok": true
+  },
+  {
+   "id": 8916,
+   "ok": true
+  },
+  {
+   "id": 8917,
+   "ok": true
+  },
+  {
+   "id": 8918,
+   "ok": true
+  },
+  {
+   "id": 8919,
+   "ok": true
+  },
+  {
+   "id": 8920,
+   "ok": true
+  },
+  {
+   "id": 8921,
+   "ok": true
+  },
+  {
+   "id": 8922,
+   "ok": true
+  },
+  {
+   "id": 8923,
+   "ok": true
+  },
+  {
+   "id": 8924,
+   "ok": true
+  },
+  {
+   "id": 8925,
+   "ok": true
+  },
+  {
+   "id": 8926,
+   "ok": true
+  },
+  {
+   "id": 8927,
+   "ok": true
+  },
+  {
+   "id": 8928,
+   "ok": true
+  },
+  {
+   "id": 8929,
+   "ok": true
+  },
+  {
+   "id": 8930,
+   "ok": true
+  },
+  {
+   "id": 8931,
+   "ok": true
+  },
+  {
+   "id": 8932,
+   "ok": true
+  },
+  {
+   "id": 8933,
+   "ok": true
+  },
+  {
+   "id": 8934,
+   "ok": true
+  },
+  {
+   "id": 8935,
+   "ok": true
+  },
+  {
+   "id": 8936,
+   "ok": true
+  },
+  {
+   "id": 8937,
+   "ok": true
+  },
+  {
+   "id": 8938,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "Text and list both give '90 cm x 130 cm' plainly, with no minimum.",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 8939,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "Text and list both give '90 cm x 130 cm' plainly, with no minimum.",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 8940,
+   "ok": true
+  },
+  {
+   "id": 8941,
+   "ok": true
+  },
+  {
+   "id": 8942,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "Text ('een vertraging van 6 sec.') and list ('Vertraging deurterugkeer: 6 sec.') give a plain figure; only the automatic door has 'minimum'.",
+     "correct": "="
+    }
+   ]
+  },
+  {
+   "id": 8943,
+   "ok": true
+  },
+  {
+   "id": 8944,
+   "ok": true
+  },
+  {
+   "id": 8945,
+   "ok": true
+  },
+  {
+   "id": 8946,
+   "ok": true
+  },
+  {
+   "id": 8947,
+   "ok": true
+  },
+  {
+   "id": 8948,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that it holds for offices and meeting rooms only ('In kantoren en vergaderzalen').",
+     "correct": "offices and meeting rooms; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 8949,
+   "ok": true
+  },
+  {
+   "id": 8950,
+   "ok": true
+  },
+  {
+   "id": 8951,
+   "ok": true
+  },
+  {
+   "id": 8952,
+   "ok": true
+  },
+  {
+   "id": 8953,
+   "ok": true
+  },
+  {
+   "id": 8954,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The guide only says that door windows 'kunnen interessant zijn' for people with a hearing impairment; it does not demand them. The setting does not give that level.",
+     "correct": "suggested as useful, not demanded; windows in a door, at 85 to 100 cm and at 140 to 160 cm; building open to the public in Belgium, new or old; advice of five associations (2017) that binds nobody"
+    }
+   ]
+  },
+  {
+   "id": 8955,
+   "ok": true
+  },
+  {
+   "id": 8956,
+   "ok": true
+  },
+  {
+   "id": 8957,
+   "ok": true
+  },
+  {
+   "id": 8958,
+   "ok": true
+  },
+  {
+   "id": 8959,
+   "ok": true
+  },
+  {
+   "id": 8960,
+   "ok": true
+  },
+  {
+   "id": 8961,
+   "ok": true
+  },
+  {
+   "id": 8962,
+   "ok": true
+  },
+  {
+   "id": 8963,
+   "ok": true
+  },
+  {
+   "id": 8964,
+   "ok": true
+  },
+  {
+   "id": 8965,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Toegangshelling",
+   "page": 65,
+   "quote": "bij meer dan 12% is het gevaarlijk om de toegangshelling te gebruiken",
+   "what": "Finding with harm mark: a ramp steeper than 12 % is dangerous; stands only inside the quote of claims 8856 and 8857"
+  },
+  {
+   "clause": "Toegangshelling",
+   "page": 66,
+   "quote": "voor een rolstoelgebruiker of een persoon die moeilijk stapt, is het onmogelijk om een helling in de looprichting en tegelijk een helling die daar loodrecht op staat op te gaan of op te rijden",
+   "what": "Finding with harm mark on cross slopes; only the ban (8862) is a row"
+  },
+  {
+   "clause": "Toegangshelling",
+   "page": 66,
+   "quote": "Dubbel aan beide zijden en ononderbroken op de tussenbordessen.",
+   "what": "Demand for a double, continuous handrail on both sides of a ramp; only the reason (8863) is a row"
+  },
+  {
+   "clause": "Roltrap / rolpad",
+   "page": 64,
+   "quote": "Hellend rolpad verboden",
+   "what": "Ban on sloping moving walkways"
+  },
+  {
+   "clause": "Lift",
+   "page": 67,
+   "quote": "Bovendien moeten ze op een hoogte tussen 80 en 90 cm worden bevestigd.",
+   "what": "Height of lift buttons, narrower than the general 80 to 110 cm; the lifting platform has the same (page 69); now only in the setting of 8880 and 8881"
+  },
+  {
+   "clause": "Lift",
+   "page": 68,
+   "quote": "Doven hebben immers geen enkele mogelijkheid om met de buitenwereld te communiceren",
+   "what": "Finding with harm mark: deaf people shut in a lift without written messages; only the claim (8875) is a row"
+  },
+  {
+   "clause": "Verticale plateaulift (hefplatform)",
+   "page": 69,
+   "quote": "Overbrugt een niveauverschil van maximum 180 cm.",
+   "what": "Greatest height of a lifting platform; now only in the setting of 8884"
+  },
+  {
+   "clause": "Hygiëneruimte",
+   "page": 78,
+   "quote": "moet er idealiter ook een vrije ruimte van minstens 80 cm breed worden gelaten aan het andere uiteinde van de tafel",
+   "what": "Free space of 80 cm for the helper at the other end of the changing bench, where a long side is against a wall (ideal)"
+  },
+  {
+   "clause": "Kamer",
+   "page": 91,
+   "quote": "Circulatiebreedte : minimum 90 cm",
+   "what": "Width of the ways in an adapted bedroom"
+  },
+  {
+   "clause": "Evacuatie",
+   "page": 94,
+   "quote": "Het zou immers kunnen dat de klassieke signalen door die personen niet kunnen worden waargenomen of verkeerd worden geïnterpreteerd.",
+   "what": "Finding with harm mark: usual alarm signals may miss blind, low-vision, deaf and hard-of-hearing people"
+  },
+  {
+   "clause": "Deur",
+   "page": 101,
+   "quote": "Een gedeeltelijk automatische deur zal moeilijker zijn voor mensen met een verstandelijke beperking en voor mensen die moeilijk stappen.",
+   "what": "Finding with harm mark on semi-automatic doors; only the preference (8945) is a row"
+  },
+  {
+   "clause": "Deur",
+   "page": 101,
+   "quote": "wanneer de deuren aan de oorsprong kunnen liggen van akoestische lekken die bijzonder hinderlijk kunnen zijn voor personen met een visuele of een auditieve beperking",
+   "what": "Finding with harm mark: sound leaking through doors"
+  },
+  {
+   "clause": "Deur",
+   "page": 102,
+   "quote": "Er mag geen enkele draaideur worden geplaatst, indien er vlak daarnaast geen alternatieve klapdeur is aangebracht.",
+   "what": "Ban on a revolving door without a swing door beside it; only the finding (8957) is a row"
+  },
+  {
+   "clause": "Deur",
+   "page": 102,
+   "quote": "Hierbij moet kracht worden uitgeoefend met de armen, terwijl men zich tegelijk vooruit moet bewegen (wat onmogelijk is met een rolstoel, een looprek, een wandelstok, krukken,…)",
+   "what": "Finding with harm mark on turnstiles; only the ban (8958) is a row"
+  }
+ ]
+}

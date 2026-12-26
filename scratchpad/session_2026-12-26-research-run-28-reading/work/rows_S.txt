@@ -1,0 +1,8 @@
+@o8 112 Zitgelegenheid
+Q Vouwstoelen zijn verboden, omdat ze geen|ten val komen
+S T052 q § omdat ze geen armsteunen hebben en dus het risico bestaat dat personen ten val komen
+C folding chairs; the guide names no study
+R {rf}
+{Lw}
+H Vouwstoelen § omdat ze geen armsteunen hebben en dus het risico bestaat dat personen ten val komen § unnamed § unnamed
+E Folding chairs are prohibited, because they have no armrests and there is thus a risk that persons fall

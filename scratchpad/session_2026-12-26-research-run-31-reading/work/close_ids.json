@@ -1,0 +1,20 @@
+{
+"c1303": {
+"closed": "GAP-1303",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 19:21",
+"resolved_by_session": "session_2026-12-26-research-run-31-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The gap was a different matter; the call that says so with --distinct-from succeeded.",
+"dry_run": false
+},
+"c1304": {
+"closed": "GAP-1304",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 19:21",
+"resolved_by_session": "session_2026-12-26-research-run-31-reading",
+"resolution_kind": "reason",
+"resolution_ref": "The gap was a different matter; the call that says so with --distinct-from succeeded.",
+"dry_run": false
+}
+}

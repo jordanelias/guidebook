@@ -1,0 +1,2 @@
+from hand import hand
+hand("conflict-evidence-has-no-writer", "conflicts", "conflict_id", "CONF-0013", "evidence", "REF-01264, pages 151 and 152: the higher the bowl, the harder the transfer, and a wheelchair user's feet do not touch the floor. Page 148 lets the seat be raised for people who find it hard to sit down and get up; REF-00992 says that some disabled people find a seat of standard height difficult to use.", "The second reader: page 148 lets the seat be raised and does not say that a higher one helps. Solution: correct-cell to take the table conflicts.")

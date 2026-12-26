@@ -1,0 +1,594 @@
+@j1 469 4.3.2_Rise,_going,_tread_and_pitch_of_stairs,_table_4.2
+Q Table 4.2 Stair geometry|34°
+C {st}; pitch no more than 34 degrees; twice the rise and the going together 550 to 700 mm
+R own
+S P71 r § 100 to 170 § mm § between §  § all steps of a flight alike
+S P70 n § 250 § mm § >=
+{Ca}
+
+@j2 469 4.3.2_Rise,_going,_tread_and_pitch_of_stairs,_table_4.2
+Q All rises in a flight should be of uniform height.
+C {st}
+R own
+S T198 q § All rises in a flight should be of uniform height
+{Ca}
+{Cb}
+
+@j3 469 4.3.2_Rise,_going,_tread_and_pitch_of_stairs,_table_4.2
+Q The going measured at the narrow end of a tapered tread should be at least 50 mm
+C stair in or to a non-domestic building, Scotland, with tapered treads; at the narrow end
+R own
+S P70 n § 50 § mm § >=
+{Ca}
+
+@j4 469 4.3.2_Rise,_going,_tread_and_pitch_of_stairs,_table_4.2
+Q In a stair, wholly within shared residential accommodation|may be 42º.
+C stair wholly within shared residential accommodation, Scotland; pitch up to 42 degrees
+R own
+S P71 n § 220 § mm § <=
+S P70 n § 225 § mm § >=
+{Ca}
+
+@j5 469 4.3.2_Rise,_going,_tread_and_pitch_of_stairs
+Q The most comfortable combination of rise and going|both safety and amenity.
+C {st}; so long as twice the rise and the going together stay near 700 mm
+R own
+S P70 q § a going in excess of the minimum, resulting in a figure in the upper end of the range in note 5 above, will increase both safety and amenity
+{Ca}
+
+@j6 469 4.3.3_Width_of_stair_flights_and_landings
+Q The effective width of a stair should be not less than 1.0 m
+C {st}; between handrails, or between walls where there is none; an escape stair follows the fire rules
+R own
+S P72 n § 1.0 § m § >=
+{Ca}
+
+@j7 470 4.3.3_Width_of_stair_flights_and_landings,_table_4.3
+Q 900 mm [1], such as from one storey|an accessible bedroom.
+C stair wholly within shared residential accommodation, Scotland
+R own
+S P72 n § 900 § mm § >= §  § from one storey or level to another; 800 mm with a handrail on both sides
+S P72 n § 600 § mm § >= §  § where it serves only toilets or one room, not an accessible toilet, a kitchen or an accessible bedroom
+{Ca}
+
+@j8 470 4.3.3_Width_of_stair_flights_and_landings,_table_4.3
+Q The effective width of the stair within shared residential accommodation may be 800 mm where a handrail is fitted to both sides of the flight.
+C stair wholly within shared residential accommodation, Scotland, with a handrail on both sides
+R own
+S P72 n § 800 § mm § >=
+{Ca}
+
+@j9 470 4.3.4_Number_of_rises_in_a_flight
+Q Generally, a flight should have not more than 16 rises.
+C {st}
+R own
+S T198 q § a flight should have not more than 16 rises
+L MOB d450 A-EFFORT § c § climbing stairs can be tiring § A person who tires on stairs needs a level place to stop
+
+@j10 470 4.3.4_Number_of_rises_in_a_flight
+Q Below a minimum number of steps, it becomes difficult|at least 3 rises.
+C stair in or to a non-domestic building, Scotland; fewer at an outer door that is not an accessible entrance, and at a landing where the way turns by 90 degrees
+R own
+S T198 q § a flight should have at least 3 rises
+{Cb}
+
+@j11 470 4.3.4_Number_of_rises_in_a_flight
+Q Below a minimum number of steps, it becomes difficult|a trip hazard.
+C flights of one or two steps, non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S T198 q § it becomes difficult to signal a change of level, which can contribute significantly to a trip hazard
+H Below a minimum number of steps § can contribute significantly to a trip hazard § unnamed § unnamed
+{Cb}
+
+@j12 470 4.3.4_Number_of_rises_in_a_flight
+Q The act of climbing stairs can be tiring|should therefore be limited.
+C stairs in and to non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S P126 q § The act of climbing stairs can be tiring to many people
+L MOB d450 A-EFFORT § c § climbing stairs can be tiring § A person who tires on stairs needs a level place to stop
+
+@j13 471 4.3.5_Risers_and_treads
+Q Open risers on a flight can be a hazard.|present between treads.
+C stairs in and to non-domestic buildings, Scotland, going up; said as a reason, without a study
+R {cf}
+S T135 q § people may be at risk of trapping the toes of shoes beneath projecting nosings, and of tripping as a result
+H Open risers on a flight § can be a hazard § unnamed § unnamed
+{Ca}
+
+@j14 471 4.3.5_Risers_and_treads
+Q A stair should have contrasting nosings|escape route.
+C {st}
+R own
+S T381 q § should have contrasting nosings to assist in identifying the position of treads
+S T135 q § Open rises should not be used unless a stair is intended for descent only §  §  §  § for instance a dedicated escape stair
+{Cb}
+{Ca}
+
+@j15 471 4.3.6_Stair_landings
+Q be provided at the top and bottom of every flight. A single landing may be common to 2 or more flights
+C {st}; not at steps between ground and an outer door that is no accessible entrance and slides or opens away from them, where they rise no more than 600 mm
+R own
+S T562 q § be provided at the top and bottom of every flight
+{Ca}
+
+@j16 472 4.3.6_Stair_landings
+Q have an effective width of not less than the effective width of the stair flight it serves, and • be clear of any door swing or other obstruction.
+C stair in or to a non-domestic building, Scotland; landing of a flight
+R own
+S T562 q § have an effective width of not less than the effective width of the stair flight it serves
+S T562 q § be clear of any door swing or other obstruction
+{Ca}
+
+@j17 472 4.3.6_Stair_landings
+Q The minimum length of a stair landing, measured on the centreline of travel, should be either 1.2 m or the effective width of the stair, whichever is less.
+C landing of a stair in or to a non-domestic building, Scotland; the width of the stair is enough where that is less than 1.2 m; not measured at a landing where the stair turns by 90 degrees or more and keeps its width
+R own
+S P35 n § 1.2 § m § >=
+{Ca}
+
+@j18 472 4.3.6_Stair_landings
+Q On landings to external stair flights, where tactile paving is used, the minimum length of landing should be 1.2 m.
+C landing of an outdoor stair at a non-domestic building, Scotland, with tactile paving
+R own
+S P35 n § 1.2 § m § >=
+{Cb}
+
+@j19 472 4.3.7_Warning_surfaces_to_landings_of_external_steps
+Q A sudden and unguarded change of level on an access route can present a hazard to a person with a visual impairment.
+C routes to non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S T090 q § can present a hazard to a person with a visual impairment
+H A sudden and unguarded change of level § can present a hazard to a person with a visual impairment § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § a person with a visual impairment
+
+@j20 472 4.3.7_Warning_surfaces_to_landings_of_external_steps
+Q on external access routes, tactile paving should be used to alert people to the presence of a flight of steps.
+C outdoor steps on a route to a non-domestic building, Scotland
+R own
+S T010 q § tactile paving should be used to alert people to the presence of a flight of steps
+{Cb}
+
+@j21 472 4.3.7_Warning_surfaces_to_landings_of_external_steps
+Q The use of ‘corduroy’ tactile paving identifies this hazard|as noted below.
+C outdoor steps on a route to a non-domestic building, Scotland; corduroy paving at the head and foot of the flight; by the drawing 400 mm deep where the way turns to reach the flight, and 400 mm wider than the stair on each side where the route is wider
+R own
+S P53 n § 800 § mm § =
+S P73 n § 400 § mm § =
+{Cb}
+
+@j22 472 4.3.7_Warning_surfaces_to_landings_of_external_steps
+Q On any landing mutual to a flight of steps and a ramp|lead to injury.
+C outdoor landing shared by steps and a ramp at a non-domestic building, Scotland
+R own
+S T010 q § should lie outwith the landing area of any ramp flight, to prevent possible confusion which might lead to injury
+{Cb}
+
+@j23 473 4.3.9_Stair_flights_consisting_wholly_of_tapered_treads
+Q Stairs formed from tapering treads, particularly|than straight flights.
+C stairs in and to non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S T198 q § can present greater difficulties in use for many people than straight flights
+H Stairs formed from tapering treads, particularly where forming a spiral § can present greater difficulties in use for many people than straight flights § unnamed § unnamed
+{Ca}
+
+@k1 474 4.2.10_Pedestrian_ramps_(printed_so,_between_4.3.9_and_4.3.11)
+Q Gradients of more than 1 in 12 are considered too steep to negotiate safely and are not recommended.
+C ramps in and to non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S P3 q § are considered too steep to negotiate safely
+H Gradients of more than 1 in 12 § are considered too steep to negotiate safely and are not recommended § unnamed § unnamed
+{Cs}
+
+@k2 474 4.2.10_Pedestrian_ramps_(printed_so,_between_4.3.9_and_4.3.11)
+Q Steep gradients require both greater effort|the shorter the flight should be.
+C {rp}
+R own
+S P12 q § the steeper the gradient of a ramp, the shorter the flight should be
+{Cl}
+
+@k3 474 4.2.10_Pedestrian_ramps_(printed_so,_between_4.3.9_and_4.3.11),_table_4.4
+Q Table 4.4 Gradient, length and rise|Not recommended
+C {rp}
+R own
+S P3 n § 1:20 § rise:run ratio § <= § 1 in 20 § flight no longer than 10 m, rising no more than 500 mm
+S P3 n § 1:15 § rise:run ratio § <= § 1 in 15 § flight no longer than 5 m, rising no more than 333 mm; lengths for slopes between are interpolated
+S P3 n § 1:12 § rise:run ratio § <= § 1 in 12 § flight no longer than 2 m, rising no more than 166 mm; steeper is not recommended
+{Cs}
+
+@k4 474 4.2.10_Pedestrian_ramps_(printed_so,_between_4.3.9_and_4.3.11),_table_4.4
+Q Table 4.4 Gradient, length and rise|Not recommended
+C {rp}; flight between landings
+R own
+S P12 n § 10 § m § <= §  § at a slope of 1:20
+S P12 n § 5 § m § <= §  § at a slope of 1:15
+S P12 n § 2 § m § <= §  § at a slope of 1:12
+S P13 n § 500 § mm § <= §  § at a slope of 1:20
+S P13 n § 333 § mm § <= §  § at a slope of 1:15
+S P13 n § 166 § mm § <= §  § at a slope of 1:12
+{Cl}
+
+@k5 474 4.3.11_Width_of_ramps_flights
+Q For example, an unobstructed width of 1.8 m is the minimum that will allow two wheelchair users to pass safely.
+C ramp of a non-domestic building, Scotland; two wheelchair users passing each other; given as an example, without a source
+R own
+S P4 n § 1.8 § m § >=
+L MOB d465 A-REACH § n § wheelchair users
+
+@k6 474 4.3.11_Width_of_ramps_flights
+Q The effective width of a ramp flight should be at least 1.0 m.
+C {rp}; between handrails, or between barriers, walls or kerbs where there is none; 1.2 m on an escape route
+R own
+S P4 n § 1.0 § m § >=
+{Cw}
+
+@k7 475 4.3.11_Width_of_ramps_flights
+Q A ramp which forms part of an escape route should have an effective width of not less than 1.2 m
+C ramp on an escape route of a non-domestic building, Scotland
+R own
+S P4 n § 1.2 § m § >=
+{Cw}
+
+@k8 475 4.3.12_Ramp_landings
+Q be provided at the top and bottom of every flight. A single landing may be common to 2 or more flights
+C {rp}; level but for a slight fall outdoors against standing water, as wide as the flight, and clear of door swings
+R own
+S T092 q § be provided at the top and bottom of every flight
+{Cl}
+
+@k9 475 4.3.12_Ramp_landings
+Q The unobstructed length of a landing should be not less than 1.5 m|provide manoeuvring space.
+C {rp}; landing of a flight
+R own
+S P35 n § 1.5 § m § >=
+L MOB d465 A-REACH § n § wheelchairs
+
+@k10 475 4.3.12_Ramp_landings
+Q Where the entire length of a series of ramp flights is not visible|during ascent or descent.
+C {rp}; middle landing of several flights that cannot all be seen from the top or the bottom landing; its width
+R own
+S P48 n § 1.8 § m § >=
+{Cw}
+
+@k11 475 4.3.13_Handrails_to_stairs_and_ramps
+Q Handrails to stair and ramp flights will provide support|stair or ramp flight.
+C stair or ramp in or to a non-domestic building, Scotland
+R own
+S T134 q § a handrail should generally be provided to both sides of a stair or ramp flight
+L MOB d450 A-STABLE § c § a person who favours one side § A person who can hold with one hand only has a rail both going up and coming down
+
+@k12 475 4.3.13_Handrails_to_stairs_and_ramps
+Q A handrail should be provided to both sides of any flight where there is a change of level of more than 600 mm, or where the flight on a ramp is longer than 2 m.
+C stair or ramp in or to a non-domestic building, Scotland; change of level over 600 mm, or ramp flight over 2 m
+R own
+S T134 q § A handrail should be provided to both sides of any flight
+{Ca}
+
+@k13 476 4.3.13_Handrails_to_stairs_and_ramps
+Q The extension of a handrail at landings allows an individual to steady|finish of a flight.
+C stair or ramp in or to a non-domestic building, Scotland; the reason why the rail runs on
+R own
+S T134 q § the change in slope of the handrail and its return into a wall can also signal the start or finish of a flight
+L BLIND b210 A-TACTILE § n § a person with impaired vision
+
+@k14 476 4.3.13_Handrails_to_stairs_and_ramps
+Q extend at least 300 mm beyond the top and bottom|newel post
+C stair or ramp in or to a non-domestic building, Scotland; may be left out where the rail meets a newel post
+R own
+S P50 n § 300 § mm § >=
+{Ca}
+L BLIND b210 A-TACTILE § c § person with impaired vision § The rail that runs on tells a person who does not see where the flight begins and ends
+
+@k15 476 4.3.13_Handrails_to_stairs_and_ramps
+Q have a profile and projection that will allow a firm grip|adjacent wall surface.
+C stair or ramp in or to a non-domestic building, Scotland
+R own
+S T134 q § have a profile and projection that will allow a firm grip
+S T134 q § contrast visually with any adjacent wall surface
+{Ca}
+{Cv}
+
+@k16 476 4.3.13_Handrails_to_stairs_and_ramps
+Q A stair or ramp that is more than 2.3 m wide should be divided|escape route.
+C stair or ramp more than 2.3 m wide in or to a non-domestic building, Scotland, divided by handrails; each section; not a stair between an entrance door and the ground unless on an escape route
+R own
+S P72 r § 1.1 to 1.8 § m § between § at least 1.1 m and not more than 1.8 m
+{Ca}
+
+@k17 476 4.3.14_Height_of_handrails
+Q A handrail should be fixed at a height of at least 840 mm|where a handrail is provided.
+C stair or ramp in or to a non-domestic building, Scotland; above the line of the steps or the ramp, and above a landing with a rail
+R own
+S P32 n § 840 § mm § >= §  § the lower end
+S P32 n § 1.0 § m § <= §  § the upper end
+{Ca}
+
+@k18 476 4.3.15_Headroom_on_stairs_and_ramps
+Q A flight or landing on a stair or ramp should have clear headroom of at least 2.0 m extending over the whole of the effective width.
+C stair or ramp in or to a non-domestic building, Scotland; above the line of the steps or the landing, over the whole width
+R own
+S P11 n § 2.0 § m § >=
+{Cb}
+
+@l1 480 4.4.1_Location_of_pedestrian_protective_barriers
+Q At a change of direction on an access route, a drop of any height|a visual impairment.
+C ways to and in non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S T411 q § a drop of any height can be a hazard, particularly to a wheelchair user or a person with a visual impairment
+H a drop of any height § can be a hazard § unnamed § unnamed
+L MOB d465 A-REACH § n § wheelchair user
+L BLIND b210 A-NOSIGHT § n § a person with a visual impairment
+
+@l2 480 4.4.1_Location_of_pedestrian_protective_barriers
+Q a protective barrier for pedestrians should be provided at the edge of:|surrounding surfaces.
+C {sc}; not where it would block an intended way or the ordinary use, as at a loading bay or a stage
+R own
+S T411 q § every floor, stair, ramp, landing, raised floor or other raised area to which people have access, where there is a difference in level of 600 mm or more
+S T411 q § any change in direction on an access or circulation route which is raised above the level of the surrounding surfaces
+L MOB d465 A-REACH § c § wheelchair user § The barrier keeps a wheelchair from rolling over the edge
+{Cb}
+
+@l3 480 4.4.1_Location_of_pedestrian_protective_barriers
+Q To ensure a person can be aware of the presence of a protective barrier|surrounding surfaces.
+C {sc}; barrier that is no part of a wall or partition
+R own
+S T411 q § contrast visually with surrounding surfaces
+{Cv}
+
+@l4 480 4.4.2_Design_of_pedestrian_protective_barriers
+Q openings in a protective barrier should prevent the passage of a 100 mm diameter sphere.
+C {sc}; not where children are kept out for good reason, as in plant rooms or farm and industrial buildings; not the gap between a step and the lowest edge of the barrier
+R own
+S P118 n § 100 § mm § <
+
+@l5 481 4.4.2_Design_of_pedestrian_protective_barriers,_table_4.5
+Q Table 4.5 Height of pedestrian protective barriers|All other locations 1100
+C {sc}; barrier against falling
+R own
+S P117 n § 900 § mm § >= §  § on a stair or ramp flight; may be lowered over 300 mm where it meets the barrier of a landing
+S P117 n § 800 § mm § >= §  § before or behind fixed seating; 750 mm where its top is at least 250 mm wide, 1.1 m at the foot of a gangway
+S P117 n § 800 § mm § >= §  § before a window that opens whose sill is lower than 800 mm and beyond which the ground lies more than 600 mm lower
+S P117 n § 1100 § mm § >= §  § places the table does not name
+
+@l6 481 4.4.3_Guarding_to_the_edge_of_ramps
+Q Where there is not a continuous pedestrian protective barrier|drop of any height.
+C open side of a ramp in or to a non-domestic building, Scotland, without a continuous barrier, where there is a drop of any height; outdoors a level margin of 600 mm may stand in its place
+R own
+S P36 n § 100 § mm § >=
+L MOB d465 A-REACH § c § wheelchair user § The kerb keeps the wheels of a wheelchair on the ramp
+
+@m1 487 4.7.1_Hearing_enhancement_systems
+Q People with hearing loss should be able to access facilities|classes or presentations
+C {sc}; built into the building
+R own
+S T399 q § any auditorium or other space, with fixed seating, where an audience or spectators will be present
+S T399 q § any room with a floor area more than 60 m2 that is intended to include uses such as meetings, lectures, classes or presentations
+L DEAF b230 A-AT § n § People with hearing loss
+
+@m2 488 4.7.1_Hearing_enhancement_systems
+Q any location where a person is separated from a vendor|public have access.
+C {sc}; built into the building
+R own
+S T497 q § any location where a person is separated from a vendor or service provider by a physical barrier such as a glazed screen
+S T399 q § the principal reception desk, public counter or information point in any building to which the public have access
+{Ch}
+
+@m3 488 4.7.1_Hearing_enhancement_systems
+Q The installation of such a system should enhance sound|electrical installations.
+C {sc}
+R own
+S T399 q § should preserve the characteristics of the source whilst suppressing reverberation and extraneous noise and should not be affected by environmental interference
+{Ch}
+
+@m4 488 4.7.1_Hearing_enhancement_systems
+Q The presence and type of hearing enhancement system installed should be indicated|service point.
+C {sc}
+R own
+S T516 q § should be indicated with clear signage at the entrance to any such room or at a service point
+{Ch}
+
+@m5 488 4.7.1_Hearing_enhancement_systems
+Q audio frequency induction loop systems can provide assistance|magnetic fields may be present
+C non-domestic buildings, Scotland; what the guidance says of the system, without a study
+R {cf}
+S T006 q § They may not be suitable where a signal must be contained within a designated area or privacy of communication is required or in areas where interfering magnetic fields may be present
+H audio frequency induction loop systems § may not be suitable where a signal must be contained § unnamed § unnamed
+{Ch}
+
+@m6 488 4.7.1_Hearing_enhancement_systems
+Q infra red systems are popular in auditorium applications|strong sunlight
+C non-domestic buildings, Scotland; what the guidance says of the system, without a study
+R {cf}
+S T399 q § They can, however be adversely affected by strong sunlight
+H infra red systems § adversely affected by strong sunlight § unnamed § unnamed
+{Ch}
+
+@m7 488 4.7.1_Hearing_enhancement_systems
+Q radio systems offer benefits similar to infra-red|receiving equipment.
+C non-domestic buildings, Scotland; what the guidance says of the system, without a study
+R {cf}
+S T399 q § they can potentially offer less privacy as signals may pass through obstructions such as walls and be picked up on other receiving equipment
+{Ch}
+
+@n1 489 4.8.0_Introduction
+Q Collisions with glazing are very common|cognitive impairment.
+C non-domestic buildings, Scotland; transparent glass; said as a reason, without a study
+R {cf}
+S T296 q § can, if transparent, be difficult to see and may create confusing lighting effects, presenting particular difficulties for a person with a visual or cognitive impairment
+H glazing § presenting particular difficulties for a person with a visual or cognitive impairment § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § a person with a visual or cognitive impairment
+L ID b156 A-PLAIN § n § a person with a visual or cognitive impairment
+
+@n2 490 4.8.1_Collision_with_projections
+Q However where a building element does project|the building element.
+C ways and spaces in and around non-domestic buildings, Scotland; any part of the obstruction less than 2.0 m above the ground
+R own
+S T246 q § guarding should be provided to both highlight the hazard and prevent collision with the building element
+{Cb}
+
+@n3 490 4.8.1_Collision_with_projections
+Q any moveable projection, such as a door leaf|beneath a stair flight.
+C ways and spaces in and around non-domestic buildings, Scotland; what stands out further or leaves less room is guarded
+R own
+S P77 n § 100 § mm § <= §  § fixed thing that begins more than 300 mm above the ground
+S P78 n § 300 § mm § <= §  § lower start of a fixed thing that stands out more than 100 mm
+S P11 n § 2.0 § m § >= §  § beneath a stair, for instance
+{Cb}
+
+@n4 490 4.8.1_Collision_with_projections
+Q Guarding should comprise of a continuous horizontal rail|using a cane.
+C guarding of a thing that stands out into a way in or around a non-domestic building, Scotland; a rail between 900 mm and 1.1 m above the ground, and below it a kerb or rail
+R own
+S P78 n § 100 § mm § approx § approximately 100 mm § middle or edge is not said
+S T246 q § to assist in detection by a visually impaired person using a cane
+L BLIND b210 A-NOSIGHT § n § visually impaired person using a cane
+
+@n5 490 4.8.1_Collision_with_projections
+Q There should be visual contrast between guarding rails and surrounding surfaces.
+C guarding of a thing that stands out into a way in or around a non-domestic building, Scotland
+R own
+S T246 q § visual contrast between guarding rails and surrounding surfaces
+{Cv}
+
+@n6 491 4.8.2_Collision_with_glazing
+Q large areas of transparent glazing, in fixed screens|visual impairment.
+C non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S T253 q § can be difficult to identify and may be a particular hazard toa person with a visual impairment
+H large areas of transparent glazing § may be a particular hazard toa person with a visual impairment § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § person with a visual impairment
+
+@n7 491 4.8.2_Collision_with_glazing
+Q Glazing in a building, positioned where accidental collision may be likely|either side.
+C {sc}; glass with which people may collide
+R own
+S T253 q § should be made apparent by some form of manifestation (marking)
+S T253 q § as far as is reasonably practicable, contrast visually with backgrounds viewed through the glazing by a person approaching from either side
+{Cv}
+
+@n8 491 4.8.2_Collision_with_glazing
+Q Manifestation should be present within 2 height ranges|easily removed.
+C {sc}; glass with which people may collide; permanent marking at both heights
+R own
+S P38 n § 850 § mm § >= §  § lower marking; the lower end
+S P38 n § 1.0 § m § <= §  § lower marking; the upper end
+S P38 r § 1.4 to 1.6 § m § between § between 1.4 m and 1.6 m § upper marking
+{Cv}
+
+@n9 491 4.8.2_Collision_with_glazing
+Q any unframed glazed door which operates on a pivot action|on powered doors.
+C {sc}; glass door without a frame that turns on a pivot, powered doors above all
+R own
+S T253 q § should have any exposed vertical edge highlighted to contrast visually with surroundings
+{Cv}
+
+@o1 493 4.8.6_Access_to_manual_controls
+Q Unless incorporating a restrictor or other protective device for safety reasons, controls should be operable with one hand.
+C {sc}; controls of windows and ventilators, and of electrical fixtures on walls
+R own
+S T167 q § controls should be operable with one hand
+L LMB d445 A-PRECISION § c § operable with one hand § A person who has the use of one hand can work it
+
+@o2 493 4.8.6_Access_to_manual_controls
+Q An openable window, rooflight or other ventilator|should be provided
+C {sc}; opener of a window, rooflight or ventilator that the people inside open for fresh air
+R own
+S P89 n § 350 § mm § >= §  § from an inside corner, a projecting wall or the like
+S P25 n § 1.7 § m § <= §  § nothing in front of it
+S P25 n § 1.5 § m § <= §  § behind a fixed obstruction no more than 900 mm high that stands out no more than 600 mm; behind a greater one, a remote opener
+{Ck}
+
+@o3 494 4.8.6_Access_to_manual_controls
+Q not more than 1.0 m above floor level, in an unobstructed location, in any room intended specifically for use by a wheelchair user, such as an accessible bedroom.
+C opener of a window, rooflight or ventilator in a room meant for a wheelchair user in a non-domestic building, Scotland; nothing in front of it
+R own
+S P25 n § 1.0 § m § <=
+{Hw}
+
+@o4 494 4.8.6_Access_to_manual_controls
+Q Outlets and controls of electrical fixtures and systems|not more than 1.2 m above floor level.
+C {sc}; sockets, switches, fire alarm call points, timers and the like
+R own
+S P89 n § 350 § mm § >= §  § from an inside corner, a projecting wall or the like
+S P25 n § 1.2 § m § <= §  § unless the need for a higher place can be shown
+{Ck}
+
+@o5 494 4.8.6_Access_to_manual_controls
+Q light switches should be positioned at a height of between 900 mm and 1.1 m above floor level
+C {sc}
+R own
+S P25 n § 900 § mm § >= §  § the lower end
+S P25 n § 1.1 § m § <= §  § the upper end
+{Ck}
+
+@o6 494 4.8.6_Access_to_manual_controls
+Q standard switched or unswitched socket outlets|projecting surface
+C {sc}; sockets for power, telephone or television; above a worktop at least 150 mm above its surface
+R own
+S P25 n § 400 § mm § >=
+{Ck}
+
+@o7 494 4.8.6_Access_to_manual_controls
+Q in accommodation specifically intended for wheelchair users|above floor level.
+C rooms meant for wheelchair users in non-domestic buildings, Scotland, accessible bedrooms for instance
+R own
+S P25 n § 1.0 § m § <=
+L MOB d445 A-REACH § n § wheelchair users
+
+@o8 501 4.9.5_Hot_water_discharge_from_sanitary_fittings
+Q Facilities used for personal hygiene - to prevent scalding|building users.
+C {sc}; water at a bath, shower or bidet
+R own
+S T023 q § the temperature of hot water, at point of delivery to a bath, shower or bidet, should be limited
+S T023 q § up to a maximum of 48 ºC, in a form that is not easily altered by building users §  §  §  § the text tells designers to set it by how vulnerable the users are
+
+@p1 503 4.10.1_Variety_in_provision_of_fixed_seating
+Q Within any area of fixed seating, such as in a lecture room|seating of wheelchair users.
+C {sc}; halls, lecture rooms and sports grounds with fixed seats
+R own
+S T364 q § the layout should identify space for the seating of wheelchair users
+L MOB d465 A-REACH § n § wheelchair users
+
+@p2 503 4.10.1_Variety_in_provision_of_fixed_seating
+Q A choice in seating location for wheelchair users should be available.|family or friends.
+C {sc}; halls, lecture rooms and sports grounds with fixed seats
+R own
+S T364 q § Spaces should not be provided as a single area but dispersed through the seated area, as single spaces or pairs
+S T385 q § Spaces should be next to standard seating to allow a spectator who uses a wheelchair to sit with family or friends
+L MOB d920 A-REACH § n § wheelchair users
+
+@p3 503 4.10.1_Variety_in_provision_of_fixed_seating
+Q Where arm rests are provided, seats at the end of a row|proportion of seating.
+C {sc}; fixed seats with arm rests
+R own
+S T556 q § seats at the end of a row or adjacent to a wheelchair space should have a removable or lift-up arm rest
+L MOB d420 A-REACH § c § person with mobility impairment § A person who walks with difficulty or moves over from a wheelchair gets into the seat from the side
+
+@p4 504 4.10.1_Variety_in_provision_of_fixed_seating,_table_4.7
+Q Up to 600 1 per 100 or part thereof [1]|210 + 2 per 1,000 above 40,000
+C {sc}; number of wheelchair spaces by the number of fixed seats; small halls also need seats that can be taken out for as many more spaces, up to six in all
+R own
+S T364 q § Up to 600 1 per 100 or part thereof
+L MOB d465 A-REACH § c § wheelchair users § The spaces are for people who stay in their wheelchair
+
+@p5 504 4.10.1_Variety_in_provision_of_fixed_seating
+Q Spaces should be level and not less than 1.4 m long by 900 mm wide, with an adjacent access width of at least 900 mm.
+C {sc}; wheelchair space among fixed seats; level
+R own
+S P48 n § 1.4 § m § >= §  § length of the space
+S P48 n § 900 § mm § >= §  § width of the space
+S P4 n § 900 § mm § >= §  § way beside the space
+{Cw}
+
+@p6 504 4.10.1_Variety_in_provision_of_fixed_seating
+Q Spaces should be designed so that they neither obstruct|seated audience.
+C {sc}; wheelchair space among fixed seats
+R own
+S T482 q § sight lines to any performance area or stage are maintained
+L MOB d920 A-REACH § c § wheelchair users § A person seated in a wheelchair sees the stage past people who stand
+
+@p7 504 4.10.1_Variety_in_provision_of_fixed_seating
+Q Within a raked or stepped auditorium, spaces should be provided with guarding|above floor level.
+C {sc}; wheelchair space on a sloping or stepped floor, where there is a change of level; with a rail or upstand to 100 mm above the floor
+R own
+S T411 q § spaces should be provided with guarding to any edge where there is a change of level
+L MOB d465 A-REACH § c § wheelchair users § The guarding keeps a wheelchair from rolling over the edge

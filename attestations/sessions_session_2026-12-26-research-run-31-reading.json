@@ -1,0 +1,37 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-31-reading",
+ "artifact": "sessions/session_2026-12-26-research-run-31-reading.md",
+ "doctrine_sha": "a3cda5c",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-31-reading.md",
+   "reason": "The record covers one reading run: no search, section 4 of the Scottish handbook and a petition by disabled people admitted and judged, a review read whole that had been skimmed, 25 live answers worked out again once, every row read by another instance, one independent critic of another model (adversarial pass 59), and an adjudication by an instance that wrote none of the rows."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "One section of a handbook of 751 pages was admitted as the source, cut out and its text derived outside the text tool, which takes no page range; the record and the reading note say that the rest was not read."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Nineteen rows first gave a reason for their group that belonged to another subject; the adjudicator mended them."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Row 9923 stays preliminary: it was faulted at its third reading and corrected without a fourth."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Run 30's first repair migration was read in part only, by the critic and by the adjudicator; the record leaves it to the next critic."
+  }
+ ],
+ "bias_direction": "The Scottish section speaks of wheelchair users above all and names no study; the review is almost wholly about people who see badly; the petition speaks for all disabled people but gives no measures. The figures added are nearly all about moving with a wheelchair or on stairs.",
+ "independent_reviewer_counterclaim": "The strongest objection was that the handbook of April 2026 stands in no saved search list, only the page of 2022 does; the note on that search now says how the edition in force was reached.",
+ "verdict": "DEVIATION-LOGGED"
+}

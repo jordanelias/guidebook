@@ -1,0 +1,511 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-31-reading/work/h2.json",
+ "rows": [
+  {
+   "id": 9641,
+   "ok": true
+  },
+  {
+   "id": 9642,
+   "ok": true
+  },
+  {
+   "id": 9643,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Clause 4.2.1 lists more: areas of fixed seating other than the wheelchair spaces are excepted and missing; a gallery is not excepted; a car park storey loses the exception if it holds facilities found on no other accessible storey; a small building must also have the greater part of its service on the accessible storey.",
+     "correct": "non-domestic building, Scotland; exceptions: plant rooms and places for trained staff; hotel storeys without shared or accessible rooms; a raised area, not a gallery, of up to half the public floor of a restaurant or bar where all services lie on the accessible part; car park storeys without accessible bays, unless they hold facilities found on no other accessible storey; areas of fixed seating other than the wheelchair spaces; and buildings of two storeys of no more than 100 square metres each with every service, and as a rule the greater part of the service, on the accessible storey"
+    }
+   ]
+  },
+  {
+   "id": 9644,
+   "ok": true
+  },
+  {
+   "id": 9645,
+   "ok": true
+  },
+  {
+   "id": 9646,
+   "ok": true
+  },
+  {
+   "id": 9647,
+   "ok": true
+  },
+  {
+   "id": 9648,
+   "ok": false,
+   "faults": [
+    {
+     "field": "comparator",
+     "problem": "The projection is 'up to 100 mm', off a corridor of at least 1.2 m, so 1.1 m is the least width left, not a plain point.",
+     "correct": ">="
+    }
+   ]
+  },
+  {
+   "id": 9649,
+   "ok": true
+  },
+  {
+   "id": 9650,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'when clean and dry' governs only the traction (row 9651), not uniformity or ease of manoeuvring.",
+     "correct": "corridors and ways inside a non-domestic building, Scotland"
+    },
+    {
+     "field": "groups",
+     "problem": "The basis for d450 and A-STABLE speaks of climbing by steps, rests and rails; the passage is about a floor surface. The links stand, the reason does not.",
+     "correct": "d450, A-STABLE (context): A person who walks with difficulty slips or trips on an uneven, slippery or changing floor"
+    }
+   ]
+  },
+  {
+   "id": 9651,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis for d450 and A-STABLE speaks of climbing by steps, rests and rails; the passage is about a floor surface. The links stand, the reason does not.",
+     "correct": "d450, A-STABLE (context): A person who walks with difficulty slips or trips on an uneven, slippery or changing floor"
+    }
+   ]
+  },
+  {
+   "id": 9652,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "BLIND and b210 rest on contrast, which belongs to row 9653, not to a level transition; the basis for MOB, d450 and A-STABLE speaks of climbing by steps and rails.",
+     "correct": "remove BLIND and b210; MOB, d450, A-STABLE (context): A person who walks with difficulty slips or trips on an uneven, slippery or changing floor"
+    }
+   ]
+  },
+  {
+   "id": 9653,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis for MOB, d450 and A-STABLE speaks of climbing by steps, rests and rails; the passage is about trips where the floor covering changes.",
+     "correct": "MOB, d450, A-STABLE (context): A person who walks with difficulty trips where the floor covering changes unseen"
+    }
+   ]
+  },
+  {
+   "id": 9654,
+   "ok": true
+  },
+  {
+   "id": 9655,
+   "ok": true
+  },
+  {
+   "id": 9656,
+   "ok": true
+  },
+  {
+   "id": 9657,
+   "ok": true
+  },
+  {
+   "id": 9658,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the clause's exception: the provisions need not apply to a door in a part of the building that need not be reached by stair, ramp or lifting device (4.2.1).",
+     "correct": "internal door of a non-domestic building, Scotland; push bars and handles across the leaf are taken off; in toilets, only the door to an enlarged or accessible cubicle; corridor at least 1500 mm wide at the door; not a door in a part of the building to which clause 4.2.1 asks for no access by stair, ramp or lift"
+    }
+   ]
+  },
+  {
+   "id": 9659,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the clause's exception: the provisions need not apply to a door in a part of the building that need not be reached by stair, ramp or lifting device (4.2.1).",
+     "correct": "internal door of a non-domestic building, Scotland; push bars and handles across the leaf are taken off; in toilets, only the door to an enlarged or accessible cubicle; corridor at least 1200 mm wide at the door; 800 mm where the door is approached head-on; not a door in a part of the building to which clause 4.2.1 asks for no access by stair, ramp or lift"
+    }
+   ]
+  },
+  {
+   "id": 9660,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the clause's exception: the provisions need not apply to a door in a part of the building that need not be reached by stair, ramp or lifting device (4.2.1).",
+     "correct": "internal door of a non-domestic building, Scotland; push bars and handles across the leaf are taken off; in toilets, only the door to an enlarged or accessible cubicle; corridor at least 900 mm wide at the door, found only in existing buildings; 800 mm where the door is approached head-on; not a door in a part of the building to which clause 4.2.1 asks for no access by stair, ramp or lift"
+    }
+   ]
+  },
+  {
+   "id": 9661,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Same exception (4.2.1) missing, and unlike its sister rows it omits the deduction of push bars and handles and the limit in toilets.",
+     "correct": "internal door of a non-domestic building, Scotland; approached head-on, in a corridor less than 1500 mm wide; push bars and handles across the leaf are taken off; in toilets, only the door to an enlarged or accessible cubicle; not a door in a part of the building to which clause 4.2.1 asks for no access by stair, ramp or lift"
+    }
+   ]
+  },
+  {
+   "id": 9662,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the clause's exception: the provisions need not apply to a door in a part of the building that need not be reached by stair, ramp or lifting device (4.2.1).",
+     "correct": "internal door of a non-domestic building, Scotland, not worked by power; on its opening face; in toilets, only the door to an enlarged or accessible cubicle; not a door in a part of the building to which clause 4.2.1 asks for no access by stair, ramp or lift"
+    }
+   ]
+  },
+  {
+   "id": 9663,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis (finds the edge, the way or the thing by it) does not fit a door that blocks a corridor.",
+     "correct": "BLIND, b210, A-NOSIGHT (context): A person who sees little or nothing walks into a door that stands open in the corridor"
+    }
+   ]
+  },
+  {
+   "id": 9664,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the other two places where the panel is asked for, and the exception of clause 4.1.7, to which the sentence points.",
+     "correct": "non-domestic building, Scotland; also a door between a circulation space and a room for more than 60 people, and the outer door of a lobby leading only to toilets; not needed in a powered door with automatic sensors, nor where glass beside the door gives the same view; may be left out for security in places of detention, or where light or noise must be kept out, unless the door swings both ways; not a door in a part of the building to which clause 4.2.1 asks for no access by stair, ramp or lift"
+    }
+   ]
+  },
+  {
+   "id": 9665,
+   "ok": true
+  },
+  {
+   "id": 9666,
+   "ok": true
+  },
+  {
+   "id": 9667,
+   "ok": true
+  },
+  {
+   "id": 9668,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The stored words include 'creating a collision hazard', which says the thing endangers, yet no finding with the harm mark holds it.",
+     "correct": "keep the claim as 'should not be fitted to a door across a circulation route'; add a finding, harm 1: 'permits the door to be left open at any angle, creating a collision hazard', insufficient, label 'A free swing device'"
+    },
+    {
+     "field": "groups",
+     "problem": "The basis (finds the edge, the way or the thing by it) does not fit a collision with an open door.",
+     "correct": "BLIND, b210, A-NOSIGHT (context): A person who sees little or nothing walks into a door left open at any angle"
+    }
+   ]
+  },
+  {
+   "id": 9669,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the limited-access exception of 4.2.1: storeys or parts holding only plant, or restricted to trained staff, need no access even by stair.",
+     "correct": "non-domestic building, Scotland; not a storey or part of one with only plant, or open only to trained staff"
+    }
+   ]
+  },
+  {
+   "id": 9670,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'Generally': the clause goes on to allow a powered lifting platform where a passenger lift is not reasonably practicable. That condition is missing.",
+     "correct": "non-domestic building, Scotland; besides the stair; not for the storeys and areas that clause 4.2.1 excepts; where a passenger lift is not reasonably practicable, in altered buildings or new ones with small storeys, a powered lifting platform may be considered for travel of no more than 4.0 m"
+    }
+   ]
+  },
+  {
+   "id": 9671,
+   "ok": true
+  },
+  {
+   "id": 9672,
+   "ok": true
+  },
+  {
+   "id": 9673,
+   "ok": true
+  },
+  {
+   "id": 9674,
+   "ok": true
+  },
+  {
+   "id": 9675,
+   "ok": true
+  },
+  {
+   "id": 9676,
+   "ok": true
+  },
+  {
+   "id": 9677,
+   "ok": true
+  },
+  {
+   "id": 9678,
+   "ok": true
+  },
+  {
+   "id": 9679,
+   "ok": true
+  },
+  {
+   "id": 9680,
+   "ok": true
+  },
+  {
+   "id": 9681,
+   "ok": true
+  },
+  {
+   "id": 9682,
+   "ok": true
+  },
+  {
+   "id": 9683,
+   "ok": true
+  },
+  {
+   "id": 9684,
+   "ok": true
+  },
+  {
+   "id": 9685,
+   "ok": true
+  },
+  {
+   "id": 9686,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis speaks of climbing by steps, rests and rails; this rail is in a lift, not on a stair.",
+     "correct": "MOB, d450, A-STABLE (context): A person who stands or walks with difficulty holds on to the rail while the lift moves"
+    }
+   ]
+  },
+  {
+   "id": 9687,
+   "ok": true
+  },
+  {
+   "id": 9688,
+   "ok": true
+  },
+  {
+   "id": 9689,
+   "ok": true
+  },
+  {
+   "id": 9690,
+   "ok": true
+  },
+  {
+   "id": 9691,
+   "ok": true
+  },
+  {
+   "id": 9692,
+   "ok": true
+  },
+  {
+   "id": 9693,
+   "ok": true
+  },
+  {
+   "id": 9694,
+   "ok": true
+  },
+  {
+   "id": 9695,
+   "ok": true
+  },
+  {
+   "id": 9696,
+   "ok": true
+  },
+  {
+   "id": 9697,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "'Platform lifts' is defined as whether such a lift may stand in place of a ramp or passenger lift, and where; the sentence is about the form of its control.",
+     "correct": "operable control (the provision row 9631 is filed under), or one for the control of a lifting platform"
+    }
+   ]
+  },
+  {
+   "id": 9698,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The basis speaks of climbing by steps, rests and rails; this rail is in a lift, not on a stair.",
+     "correct": "MOB, d450, A-STABLE (context): A person who stands or walks with difficulty holds on to the rail while the lift moves"
+    }
+   ]
+  },
+  {
+   "id": 9699,
+   "ok": true
+  },
+  {
+   "id": 9700,
+   "ok": true
+  },
+  {
+   "id": 9701,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the limitation of Standard 4.2 (p. 459): no access for a wheelchair user is required to a bedroom off the entrance storey in a building without a lift.",
+     "correct": "hotels, halls of residence and the like, Scotland; in a place of lawful detention 1 in 100; no such access is required to a bedroom off the entrance storey of a building without a lift"
+    }
+   ]
+  },
+  {
+   "id": 9702,
+   "ok": true
+  },
+  {
+   "id": 9703,
+   "ok": true
+  },
+  {
+   "id": 9704,
+   "ok": true
+  },
+  {
+   "id": 9705,
+   "ok": true
+  },
+  {
+   "id": 9706,
+   "ok": true
+  },
+  {
+   "id": 9707,
+   "ok": true
+  },
+  {
+   "id": 9708,
+   "ok": true
+  },
+  {
+   "id": 9709,
+   "ok": true
+  },
+  {
+   "id": 9710,
+   "ok": true
+  },
+  {
+   "id": 9711,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The 900 mm portion applies only where a single counter is proposed (1.5 m where practical in larger installations); of several similar counters, at least one is to be at the lower height.",
+     "correct": "lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, for people who sit; where there is only one counter, at least 900 mm of its width (1.5 m where practical in larger installations); of several similar counters, at least one"
+    }
+   ]
+  },
+  {
+   "id": 9712,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The 900 mm portion applies only where a single counter is proposed (1.5 m where practical in larger installations); of several similar counters, at least one is to be at the lower height.",
+     "correct": "lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, for people who sit; where there is only one counter, at least 900 mm of its width (1.5 m where practical in larger installations); of several similar counters, at least one; recess for the knees"
+    }
+   ]
+  },
+  {
+   "id": 9713,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The 900 mm portion applies only where a single counter is proposed (1.5 m where practical in larger installations); of several similar counters, at least one is to be at the lower height.",
+     "correct": "lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, for people who sit; where there is only one counter, at least 900 mm of its width (1.5 m where practical in larger installations); of several similar counters, at least one; recess for the knees"
+    }
+   ]
+  },
+  {
+   "id": 9714,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The 900 mm portion applies only where a single counter is proposed (1.5 m where practical in larger installations); of several similar counters, at least one is to be at the lower height.",
+     "correct": "lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, for people who sit; where there is only one counter, at least 900 mm of its width (1.5 m where practical in larger installations); of several similar counters, at least one; depth of the floor in front"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "4.2.8",
+   "page": 466,
+   "quote": "where a powered lifting platform is used, this may be without a liftway enclosure where vertical travel is not more than 2.0 m.",
+   "what": "most vertical travel of an unenclosed lifting platform within a storey; no row holds it, nor the enclosure asked for otherwise in 4.2.7 (p. 465: be fully contained within a liftway enclosure)"
+  },
+  {
+   "clause": "4.2.9",
+   "page": 466,
+   "quote": "be provided with accessible sanitary accommodation, as noted in clause 3.12.3",
+   "what": "the accessible bedroom has its own accessible toilet and washing room"
+  },
+  {
+   "clause": "4.2.7",
+   "page": 465,
+   "quote": "in a lift serving more than 2 storeys, visual and voice indicators of the storey reached",
+   "what": "visible indication of the storey in the lift car, for deaf people; row 9689 is filed only under the spoken announcement and linked only to blind people"
+  },
+  {
+   "clause": "4.2.10",
+   "page": 466,
+   "quote": "Where depth of the surface will permit, the knee recess should be provided to both sides of the counter.",
+   "what": "knee recess on the staff side as well"
+  },
+  {
+   "clause": "4.2.2",
+   "page": 461,
+   "quote": "Level rest points on gently sloping routes should be provided as recommended in clause 4.1.3.",
+   "what": "rest points on sloping routes inside the building; the rows from 4.1.3 cover only routes to an entrance"
+  }
+ ]
+}

@@ -1,0 +1,488 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-31-reading/work/pz.json",
+ "rows": [
+  {
+   "id": 9828,
+   "ok": true
+  },
+  {
+   "id": 9829,
+   "ok": true
+  },
+  {
+   "id": 9830,
+   "ok": true
+  },
+  {
+   "id": 9831,
+   "ok": true
+  },
+  {
+   "id": 9832,
+   "ok": true
+  },
+  {
+   "id": 9833,
+   "ok": true
+  },
+  {
+   "id": 9834,
+   "ok": true
+  },
+  {
+   "id": 9835,
+   "ok": true
+  },
+  {
+   "id": 9836,
+   "ok": true
+  },
+  {
+   "id": 9837,
+   "ok": true
+  },
+  {
+   "id": 9838,
+   "ok": true
+  },
+  {
+   "id": 9839,
+   "ok": true
+  },
+  {
+   "id": 9840,
+   "ok": true
+  },
+  {
+   "id": 9841,
+   "ok": true
+  },
+  {
+   "id": 9842,
+   "ok": true
+  },
+  {
+   "id": 9843,
+   "ok": true
+  },
+  {
+   "id": 9844,
+   "ok": true
+  },
+  {
+   "id": 9845,
+   "ok": true
+  },
+  {
+   "id": 9846,
+   "ok": true
+  },
+  {
+   "id": 9847,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "d530 (toileting) and A-SELFCARE rest on 'sedia a rotelle', which belongs to the toilets of the same sentence; this row is about passing from one carriage to another.",
+     "correct": "MOB (context), d460 (context), A-REACH (context): 'l’impossibilità di passare da un vagone all’altro' -- A person who uses a wheelchair cannot get to another part of the train; drop d530 and A-SELFCARE"
+    },
+    {
+     "field": "harm",
+     "problem": "The insufficient relation names the defective toilets, the subject of row 9846.",
+     "correct": "relation insufficient, to_label: l’impossibilità di passare da un vagone all’altro"
+    }
+   ]
+  },
+  {
+   "id": 9848,
+   "ok": true
+  },
+  {
+   "id": 9849,
+   "ok": true
+  },
+  {
+   "id": 9850,
+   "ok": true
+  },
+  {
+   "id": 9851,
+   "ok": true
+  },
+  {
+   "id": 9852,
+   "ok": true
+  },
+  {
+   "id": 9853,
+   "ok": true
+  },
+  {
+   "id": 9854,
+   "ok": true
+  },
+  {
+   "id": 9855,
+   "ok": true
+  },
+  {
+   "id": 9856,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The value is the remedy the study suggests; it hurts no one. The harm and the insufficient relation belong to row 9855 alone.",
+     "correct": "harm_finding 0; no insufficient relation"
+    }
+   ]
+  },
+  {
+   "id": 9857,
+   "ok": true
+  },
+  {
+   "id": 9858,
+   "ok": true
+  },
+  {
+   "id": 9859,
+   "ok": true
+  },
+  {
+   "id": 9860,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The insufficient relation names the low visibility of the stairs (row 9859), not what this row states.",
+     "correct": "relation insufficient, to_label: insufficient lighting and misleading shadows; quote: This can be compounded by insufficient lighting and misleading shadows that may be perceived as steps"
+    }
+   ]
+  },
+  {
+   "id": 9861,
+   "ok": true
+  },
+  {
+   "id": 9862,
+   "ok": true
+  },
+  {
+   "id": 9863,
+   "ok": true
+  },
+  {
+   "id": 9864,
+   "ok": true
+  },
+  {
+   "id": 9865,
+   "ok": true
+  },
+  {
+   "id": 9866,
+   "ok": true
+  },
+  {
+   "id": 9867,
+   "ok": true
+  },
+  {
+   "id": 9868,
+   "ok": true
+  },
+  {
+   "id": 9869,
+   "ok": true
+  },
+  {
+   "id": 9870,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A voice in a lift is heard, not touched: A-TACTILE is not warranted.",
+     "correct": "A-NOSIGHT in place of A-TACTILE"
+    }
+   ]
+  },
+  {
+   "id": 9871,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "People reported problems with finding key facilities, which table 2 marks (B), barrier; the harm mark and the insufficient relation are missing.",
+     "correct": "harm_finding 1; relation insufficient, to_label: locating key facilities (e.g., service desks, toilets, and bars); quote: visually impaired users reported problems"
+    }
+   ]
+  },
+  {
+   "id": 9872,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The landmark sentence is not Castle's. Table 2, Landmarks and furniture, gives Belir 2021 and Belir & Onder 2013 for familiar, predictable, strategically located landmarks, and Belir & Onder 2013 for landmarks that engage several senses.",
+     "correct": "Belir 2021; Belir and Onder 2013"
+    },
+    {
+     "field": "setting",
+     "problem": "The music venues and their visitors belong to the sentence before (Castle), not to this one.",
+     "correct": "review of 25 studies on wayfinding in buildings, 2000 to 2023; a shopping mall and a trial; in one of the two studies sighted people were blindfolded; the sentence names no study, table 2 of the review names the two"
+    }
+   ]
+  },
+  {
+   "id": 9873,
+   "ok": true
+  },
+  {
+   "id": 9874,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The insufficient relation names objects at body or head level and the white cane (row 9873), not the static obstacles of this row.",
+     "correct": "relation insufficient, to_label: static obstacles (such as pillars or information boards); quote: The presence of obstacles within the pathway further compounded the challenges of navigation for this population"
+    }
+   ]
+  },
+  {
+   "id": 9875,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A-LOWLOAD, with the reason that too many signs hide the one needed, fits row 9876; this row is about directions that are missing.",
+     "correct": "BLIND, b114, A-NOSIGHT (context): 'people with VI' -- A person who sees little finds no direction to go by; drop A-LOWLOAD"
+    }
+   ]
+  },
+  {
+   "id": 9876,
+   "ok": true
+  },
+  {
+   "id": 9877,
+   "ok": true
+  },
+  {
+   "id": 9878,
+   "ok": true
+  },
+  {
+   "id": 9879,
+   "ok": true
+  },
+  {
+   "id": 9880,
+   "ok": true
+  },
+  {
+   "id": 9881,
+   "ok": true
+  },
+  {
+   "id": 9882,
+   "ok": true
+  },
+  {
+   "id": 9883,
+   "ok": true
+  },
+  {
+   "id": 9884,
+   "ok": true
+  },
+  {
+   "id": 9885,
+   "ok": true
+  },
+  {
+   "id": 9886,
+   "ok": true
+  },
+  {
+   "id": 9887,
+   "ok": true
+  },
+  {
+   "id": 9888,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "It does not say whose requirement 'the current 30% requirement' is; the sentence before says it is the Australian one.",
+     "correct": "review of 25 studies on wayfinding in buildings, 2000 to 2023; trial of four building elements with 13 people with and 15 without a visual impairment; the 30% is the current Australian requirement (AS 1428.1:2021); percent of luminance contrast, not points of light reflectance"
+    },
+    {
+     "field": "measured",
+     "problem": "The passage and table 1 describe an experiment on the contrast people prefer, not an instrument reading of a physical quantity; the rows of the study itself (REF-00530) carry field_observation.",
+     "correct": "field_observation"
+    }
+   ]
+  },
+  {
+   "id": 9889,
+   "ok": true
+  },
+  {
+   "id": 9890,
+   "ok": true
+  },
+  {
+   "id": 9891,
+   "ok": false,
+   "faults": [
+    {
+     "field": "harm",
+     "problem": "The words quoted in the insufficient relation are those on noise (row 9890), and its label joins two things.",
+     "correct": "relation insufficient, to_label: overly quiet environments; quote: may fail to provide necessary auditory feedback"
+    }
+   ]
+  },
+  {
+   "id": 9892,
+   "ok": true
+  },
+  {
+   "id": 9893,
+   "ok": true
+  },
+  {
+   "id": 9894,
+   "ok": true
+  },
+  {
+   "id": 9895,
+   "ok": true
+  },
+  {
+   "id": 9896,
+   "ok": true
+  },
+  {
+   "id": 9897,
+   "ok": true
+  },
+  {
+   "id": 9898,
+   "ok": true
+  },
+  {
+   "id": 9899,
+   "ok": true
+  },
+  {
+   "id": 9900,
+   "ok": true
+  },
+  {
+   "id": 9901,
+   "ok": true
+  },
+  {
+   "id": 9902,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "REF-01262, Demand 1",
+   "page": 1,
+   "quote": "la salita in un mezzo di trasporto pubblico e il raggiungimento di un posto appropriato e utilizzabile",
+   "what": "claim: getting into the vehicle and reaching a suitable, usable place; only inside the long quote of 9828, no row of its own"
+  },
+  {
+   "clause": "REF-01262, Demand 1",
+   "page": 2,
+   "quote": "L’obiettivo è un’infrastruttura completamente autonoma e testata nella prassi che sostituisca la dipendenza da un servizio di sostegno inaffidabile.",
+   "what": "claim: infrastructure that can be used wholly without help, in place of dependence on unreliable support"
+  },
+  {
+   "clause": "REF-01262, Demand 1",
+   "page": 2,
+   "quote": "le situazioni che presuppongono un preavviso devono essere progressivamente ridotte",
+   "what": "claim: fewer situations that need notice given beforehand"
+  },
+  {
+   "clause": "REF-01262, Demand 2",
+   "page": 3,
+   "quote": "mediante audiodescrizione",
+   "what": "claim: public information also by audio description (blind people)"
+  },
+  {
+   "clause": "REF-01262, Reasons",
+   "page": 5,
+   "quote": "i tempi per prendere le coincidenze sono insostenibili",
+   "what": "finding, harm: the times to make connections cannot be managed; only in the setting of 9845, the counterpart of claim 9829"
+  },
+  {
+   "clause": "REF-01262, Reasons",
+   "page": 5,
+   "quote": "I treni affollati",
+   "what": "finding, harm: crowded trains make use harder; same sentence as 9846 and 9847, which have the other two"
+  },
+  {
+   "clause": "REF-01262, Reasons",
+   "page": 5,
+   "quote": "Anche la mancanza di informazioni o le informazioni non prive di barriere possono impedire o complicare inutilmente un viaggio.",
+   "what": "finding, harm: missing or inaccessible information can prevent a journey"
+  },
+  {
+   "clause": "REF-00522, Results, Architectural Elements",
+   "page": null,
+   "quote": "Locating destinations in a building without a clear circulation was confusing for several participants ( Afshary et al., 2019 ; Thapar et al., 2004 ).",
+   "what": "finding, harm: no clear circulation"
+  },
+  {
+   "clause": "REF-00522, Results, Architectural Elements",
+   "page": null,
+   "quote": "corridors helped a few users with VI to feel safe and concentrate on their wayfinding ( McIntyre & Hanson, 2014 )",
+   "what": "finding, favourable: corridors"
+  },
+  {
+   "clause": "REF-00522, Results, Architectural Elements",
+   "page": null,
+   "quote": "locating multiple destinations was complicated and time-consuming for participants (including users with VI and HI), and they were unable to follow the colored arrows",
+   "what": "finding, harm (Morag and others 2016, a hospital): coloured arrows could not be followed"
+  },
+  {
+   "clause": "REF-00522, Results, Architectural Elements",
+   "page": null,
+   "quote": "inconsistent or insufficient placement of landmarks constituted a barrier",
+   "what": "finding, harm: landmarks; in the quote of 9871 and 9872 but no row states it (table 2: Belir 2021; Belir and Onder 2013)"
+  },
+  {
+   "clause": "REF-00522, Results, Architectural Elements",
+   "page": null,
+   "quote": "the placement of structural and sensory landmarks along main pathways helped improve cognitive mapping for visually impaired users ( Belir, 2021 ; Belir & Onder, 2013 )",
+   "what": "finding, favourable: landmarks along main ways"
+  },
+  {
+   "clause": "REF-00522, Results, Sensory Elements",
+   "page": null,
+   "quote": "Low color and tonal contrast reduced the visibility of surfaces for users with VI.",
+   "what": "finding, harm: low contrast between surfaces"
+  },
+  {
+   "clause": "REF-00522, Results, Sensory Elements",
+   "page": null,
+   "quote": "evenly distributed lighting is a key factor in wayfinding, especially for users with impaired vision",
+   "what": "favourable statement beside 9885, in its quote but with no row"
+  },
+  {
+   "clause": "REF-00522, Results, Sensory Elements",
+   "page": null,
+   "quote": "Changes in materials, textures, and terrain slopes provide tactile cues for wayfinding ( Huang & Yu, 2013 )",
+   "what": "finding, favourable, beside 9893: changes of material and texture as cues"
+  },
+  {
+   "clause": "REF-00522, Discussion",
+   "page": null,
+   "quote": "Reliance on color contrast alone is not sufficient, as it excludes individuals with color vision deficiency or severe VI.",
+   "what": "finding, harm: contrast by colour alone shuts people out; in the quote of 9901, which states only the claim"
+  }
+ ]
+}

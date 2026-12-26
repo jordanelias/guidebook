@@ -1,0 +1,408 @@
+@a1 5 2.1 Breedte van de vrije doorgang
+Q Een voetgangersweg omvat een doorgang|minimum 2,20m (GSV).
+S P4 n § 1.50 § m § >= § 1,50m
+C way for people on foot; where it is less than 2 m wide it may narrow to 1.20 m beside an obstacle at most 0.50 m long; {gz}
+R {gs}
+{Lr}
+E A pedestrian way comprises a passage free of obstacles with a continuous width of at least 1.50 m and a free height of at least 2.20 m (GSV).
+
+@a1h 5 2.1 Breedte van de vrije doorgang
+Q Een voetgangersweg omvat een doorgang|minimum 2,20m (GSV).
+S P11 n § 2.20 § m § >= § 2,20m
+C way for people on foot; {gz}
+R {gs}
+{Ln}
+E A pedestrian way comprises a passage free of obstacles with a continuous width of at least 1.50 m and a free height of at least 2.20 m (GSV).
+
+@a2 5 2.1 Breedte van de vrije doorgang
+Q Wanneer de voetgangersweg minder dan 2m breed is|maximum 0,50m lang is (GSV).
+S P4 n § 1.20 § m § >= § 1,20m
+C only beside an obstacle at most 0.50 m long, and only where the way for people on foot is less than 2 m wide; chapter 4.1 adds that no other obstacle may stand within 1.50 m; {gz}
+R {gs}
+{Lr}
+E Where the pedestrian way is less than 2 m wide, the width of the free passage may be reduced locally to 1.20 m beside an obstacle, on condition that this obstacle is at most 0.50 m long (GSV).
+
+@a3 5 2.1 Breedte van de vrije doorgang
+Q Een rolstoelgebruiker heeft een draaicirkel|rekening worden gehouden!
+S P5 n § 1.50 § m § >= § 1,50m
+C to turn or go back, wherever something is placed that narrows the free passage; {bo}
+R own
+L MOB d465 A-REACH § n § rolstoelgebruiker
+E A wheelchair user needs a turning circle of 1.50 m in diameter to turn or to go back the way they came. This must be taken into account when placing obstacles that hinder the free passage!
+
+@a5 6 2.4 Stoepranden
+Q De stoepranden tussen de rijbaan en een voetgangersweg|een trap gebruikt (GSV).
+S P49 n § 0.18 § m § <= § 0,18m
+C kerb between the road and a way for people on foot, not at a crossing; at a stop for public transport it may be higher; a greater difference of level is bridged by a stair; {gz}
+R {gs}
+{Lk}
+E The kerbs between the road and a pedestrian way are at most 0.18 m high. If there is a difference of level of more than 0.18 m between the pavement and the road because of the local situation, a stair is used for the transition (GSV).
+
+@a5b 6 2.4 Stoepranden
+Q Dit artikel van de GSV bepaalt|doorgaans aanbevolen worden.
+S P49 r § 0.06 to 0.12 § m § between § tussen 0,06 en 0,12m
+C kerb between the road and a way for people on foot, not at a crossing; usually recommended, by whom is not said; {bo}
+R f § un § - § - § su § nd
+{Lk}
+E This article of the GSV sets the maximum height of the kerbs, although lower values (between 0.06 and 0.12 m) are usually recommended.
+
+@a6 6 2.4 Stoepranden
+Q het maximale hellingspercentage van het hellend vlak|niet meer dan 0,50m lang is;
+S P3 n § 8 § % § <= § 8% § slope longer than 0.50 m
+S P3 n § 12 § % § <= § 12% § only where the slope is at most 0.50 m long
+C sloped surface from the pavement to the road; {gz}
+R {gs}
+{Ls}
+E the maximum gradient of the sloped surface is 8%; this slope may be raised to 12% if the sloped surface is not more than 0.50 m long;
+
+@a6b 6 2.4 Stoepranden
+Q een doorgang vrij van hindernissen met een breedte|en de rooilijn.
+S P4 n § 1 § m § >= § 1m
+C pavement between the top of the slope down to the road and the building line; {gz}
+R {gs}
+{Lr}
+E a passage free of obstacles, at least 1 m wide and with a cross slope of at most 3%, is ensured between the top of the sloped surface and the building line.
+
+@a6c 6 2.4 Stoepranden
+Q een doorgang vrij van hindernissen met een breedte|en de rooilijn.
+S P34 n § 3 § % § <= § 3%
+C pavement between the top of the slope down to the road and the building line; {gz}
+R {gs}
+{Ls}
+E a passage free of obstacles, at least 1 m wide and with a cross slope of at most 3%, is ensured between the top of the sloped surface and the building line.
+
+@a7 6 2.4 Stoepranden
+Q Het is aanbevolen om voor de rolstoelgebruikers|(zie hoofdstuk 4.1).
+S P3 q § strengere normen
+C slope from the pavement to the road; the region's rule allows 8 percent, and 12 percent over at most 0.50 m; the handbook asks for less for people who use a wheelchair; {bo}
+R {rf}
+L MOB d465 A-EFFORT § n § rolstoelgebruikers
+H the planning rules of the region (GSV) on slopes from pavement to road § Het is aanbevolen om voor de rolstoelgebruikers strengere normen te hanteren § standard § inferred
+E It is recommended to apply stricter norms for wheelchair users (see chapter 4.1).
+
+@a8 6 2.4 Stoepranden
+Q De rand en het uitsteeksel van de overgang|bodem van de afvoergoot.
+S P49 n § 2 § cm § <= § 2cm
+C edge from the gutter to the road at a crossing, bevelled or rounded, measured from the bottom of the gutter; {gz}
+R {gs}
+{Lk}
+E The edge and the projection of the transition from the gutter to the road at the crossings are bevelled or rounded and are at most 2 cm high measured from the bottom of the gutter.
+
+@a9 6 2.4 Stoepranden
+Q De combinatie van de helling van de stoeprand|de stoep afrijdt.
+S T579 q § dat een rolstoelgebruiker kantelt of geblokkeerd raakt als hij de stoep afrijdt
+C slope at the kerb that meets a hollow gutter; no slope or depth is given; {bo}
+R {rf}
+L MOB d465 A-REACH § n § rolstoelgebruiker
+H De combinatie van de helling van de stoeprand met de vorm van de afvoergoot § De combinatie van de helling van de stoeprand met de vorm van de afvoergoot is eveneens belangrijk § unnamed § unnamed
+E The combination of the slope of the kerb with the shape of the gutter is also important, to avoid a wheelchair user tipping over or getting stuck when riding off the pavement.
+
+@a10 6 2.4 Stoepranden
+Q Blinden of slechtzienden gebruiken meestal de gevels|te laten leiden.
+S T217 q § gebruiken meestal de gevels om zich te laten leiden
+C fronts of the buildings along a pavement; the handbook names no study
+R {rf}
+L BLIND b210 A-NOSIGHT § n § Blinden of slechtzienden
+E Blind or partially sighted people mostly use the fronts of buildings to guide themselves.
+
+@a10b 6 2.4 Stoepranden
+Q Blinden of slechtzienden gebruiken meestal de gevels|voor de vrije doorgang.
+S T237 q § Elk obstakel langs de rooilijn vormt een belemmering voor de vrije doorgang
+C along the fronts of the buildings, which guide blind people; {bo}
+R {rf}
+L BLIND b210 A-NOSIGHT § n § Blinden of slechtzienden
+H Elk obstakel langs de rooilijn § Elk obstakel langs de rooilijn vormt een belemmering voor de vrije doorgang § unnamed § unnamed
+E Blind or partially sighted people mostly use the fronts of buildings to guide themselves. Every obstacle along the building line hinders the free passage.
+
+@a11 6 2.4 Stoepranden
+Q De meeste geprefabriceerde stoepranden|ongemakkelijk voor rolstoelgebruikers.
+S T579 q § ongeschikt of ongemakkelijk voor rolstoelgebruikers
+C ready-made kerbs sold as models made for disabled people; most do not meet the region's norm for edges and slopes at a crossing; {bo}
+R {rf}
+L MOB d465 A-REACH § n § rolstoelgebruikers
+H modellen speciaal voor gehandicapten § beantwoorden niet aan deze norm en zijn dus ongeschikt of ongemakkelijk voor rolstoelgebruikers § unnamed § unnamed
+E Most ready-made kerbs that the manufacturer calls "models specially for the handicapped" do not meet this norm and are therefore unsuitable or uncomfortable for wheelchair users.
+
+@a12 6 2.4 Stoepranden
+Q Treden kunnen onbruikbaar zijn voor PBM|hellend vlak …).
+S T198 q § Treden kunnen onbruikbaar zijn voor PBM
+C steps on a way for people on foot; {bo}
+R {rf}
+L MOB d460 A-REACH § n § PBM
+H Treden § Treden kunnen onbruikbaar zijn voor PBM § unnamed § unnamed
+E Steps can be unusable for persons with reduced mobility and must therefore be avoided on pedestrian ways, or at the very least another solution must be offered (another route, a sloped surface …).
+
+@a12b 6 2.4 Stoepranden
+Q Treden kunnen onbruikbaar zijn voor PBM|hellend vlak …).
+S T140 q § moeten dus vermeden worden op voetgangerswegen of er moet op zijn minst een alternatieve oplossing geboden worden
+C steps on a way for people on foot; {bo}
+R own
+L MOB d460 A-REACH § n § PBM
+E Steps can be unusable for persons with reduced mobility and must therefore be avoided on pedestrian ways, or at the very least another solution must be offered (another route, a sloped surface …).
+
+@a14 11 2.8 Haltes voor openbaar vervoer
+Q Voor de personen met beperkte mobiliteit|via een helling (GSV).
+S T089 q § is de halte bereikbaar via een helling
+C stop for public transport; {gz}
+R {gs}
+L MOB d470 A-REACH § n § personen met beperkte mobiliteit
+E For persons with reduced mobility the stop can be reached by a slope (GSV).
+
+@a15 11 2.8 Haltes voor openbaar vervoer
+Q De vrije doorgang voor de wachthuisjes|tot 0,80m (GSV).
+S P4 n § 1.20 § m § >= § 1,20m § as a rule
+S P4 n § 0.80 § m § >= § 0,80m § only where local circumstances make it necessary
+C free passage in front of the shelter at a stop for public transport; {gz}
+R {gs}
+{Lr}
+E The free passage in front of the shelters for users of public transport is at least 1.20 m. Where local circumstances make this necessary, the passage may be reduced to 0.80 m (GSV).
+
+@a16 11 2.8 Haltes voor openbaar vervoer
+Q Voor de PBM zou de afstand|moeten bedragen.
+S P4 n § 0.90 § m § >= § 0,90m
+C between the shelter at a stop for public transport and the kerb; the region's rule allows 0.80 m where local circumstances make it necessary; {bo}
+R own
+L MOB d465 A-REACH § n § PBM
+E For persons with reduced mobility, the distance between the stop and the kerb should be at least 0.90 m.
+
+@a17 11 2.9 Helling
+Q De helling die toegang biedt|maximumlengte van 10m.
+S P3 n § 5 § % § <= § 5%
+S P12 n § 10 § m § <= § 10m
+C ramp that gives access to a public building; where this is technically impossible 7 percent over 5 m, 8 percent over 2 m or 12 percent over 0.5 m; a level place 1.50 m long at both ends; Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them
+R {g4}
+{Ls}
+E The slope that gives access to a public building has a maximum gradient of 5% over a maximum length of 10 m.
+
+@a17b 11 2.9 Helling
+Q Aan beide uiteinden van de helling|worden aangelegd. (GSV)
+S P35 n § 1.50 § m § >= § 1,50m
+C at both ends of a ramp that gives access to a public building; Brussels region, Belgium; the region's planning rules of 2006 as this handbook reports them
+R {g4}
+L MOB d465 A-REACH § c § rolstoelgebruikers § A person who uses a wheelchair stops, rests or turns there
+E At both ends of the slope a landing or resting point at least 1.50 m long must be laid. (GSV)
+
+@a18 12 2.10 Kruispunten met verkeerslichten
+Q Nieuwe verkeerslichten moeten uitgerust|(IRIS-plan).
+S T336 q § moeten uitgerust worden met voorzieningen voor blinden en slechtzienden
+C new traffic lights in the Brussels region, Belgium; the region's transport plan (IRIS plan) as this handbook reports it
+R f § ca § - § IRIS-plan (vervoersplan van het Brussels Hoofdstedelijk Gewest) § su § nd
+L BLIND b210 A-NOSIGHT § n § blinden en slechtzienden
+E New traffic lights must be fitted with provisions for blind and partially sighted people (IRIS plan).
+
+@a18b 12 2.10 Kruispunten met verkeerslichten
+Q Het groene licht brandt minimaal|1,20m/s (Reglement van de Wegbeheerder
+S T342 q § over te steken met een snelheid van 1,20m/s
+C green light and clearance time for people on foot at traffic lights; Belgium; rule for road managers (ministerial decree of 2003) as this handbook reports it
+R f § ca § - § Reglement van de Wegbeheerder § su § nd
+L MOB d450 A-TIME § c § PBM § People who walk or roll slowly need the time to cross
+E The green light burns at least for a period that enables the pedestrian to cross at a speed of 1.20 m/s. The clearance time for pedestrians is also based on a speed of 1.20 m/s (Regulation for the road manager).
+
+@a18c 12 2.10 Kruispunten met verkeerslichten
+Q De Staten-Generaal van de Verkeersveiligheid beveelt|1 m/s.
+S T342 q § een algemene snelheid van de voetgangers te hanteren van 1 m/s
+C time left to finish crossing at traffic lights; a slower speed, so a longer time, than the 1.20 m/s of the rule for road managers; Brussels region, Belgium, 2003
+R f § un § - § Staten-Generaal van de Verkeersveiligheid van het Brussels Hoofdstedelijk Gewest (2003) § su § nd
+L MOB d450 A-TIME § c § PBM § People who walk or roll slowly need the time to cross
+E The States-General for Road Safety recommends using a general pedestrian speed of 1 m/s to calculate the clearance time.
+
+@a19 12 2.11 Werven
+Q Het is wenselijk dat de omgelegde|toelaten, …) (GSV).
+S T420 q § Het is wenselijk dat de omgelegde doorgang toegankelijk is voor de personen met beperkte mobiliteit
+C way led round building works, with slopes to the pavement, a surface that does not slip and 1.5 m of free width where the layout allows it; {gz}
+R {gs}
+L MOB d465 A-REACH § n § personen met beperkte mobiliteit
+E It is desirable that the diverted passage be accessible to persons with reduced mobility (sloped surfaces to join the pavement, non-slip paving, 1.5 m free width if the layout allows this, …) (GSV).
+
+@a19b 12 2.11 Werven
+Q Afsluitingen van het type A|goed kleurcontrast bieden.
+S T420 q § het meest geschikt voor slechtzienden omdat ze een goed kleurcontrast bieden
+C yellow and blue barriers round building works; {bo}
+R own
+L BLIND b210 - § n § slechtzienden
+E Barriers of type A (yellow and blue) are the most suitable for partially sighted people because they offer a good colour contrast.
+
+@a19c 12 2.11 Werven
+Q De afsluitingen mogen maximum 10cm|opgemerkt kunnen worden.
+S P78 n § 10 § cm § <= § 10cm
+C lower edge of the barrier round building works, so that a cane meets it; {bo}
+R own
+L BLIND b210 A-NOSIGHT § c § blinden § They must meet it with the cane before they walk into the works
+E The barriers may be placed at most 10 cm above the ground so that they can be noticed with the cane.
+
+@b1a 13 3.1 Antropomorfe aspecten
+V Read from the image of the page, retrieval-log/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/c2d5988837e413df.p0012.png: the measures stand only in the drawings
+Q Persoon met wandelstok: 70 – 75
+S P48 r § 70 to 75 § cm § between § 70 – 75
+C width that a person who walks with a cane takes up, in a drawing without a source of the measurement; unit not printed, read as centimetres
+R {dr}
+L MOB d450 A-SIZE § c § Persoon met wandelstok § It is the room a person takes up who walks with this aid
+E Person with a cane: 70 – 75
+
+@b1b 13 3.1 Antropomorfe aspecten
+V Read from the image of the page, retrieval-log/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/c2d5988837e413df.p0012.png: the measures stand only in the drawings
+Q Persoon met krukken: 90
+S P48 n § 90 § cm § =
+C width that a person who walks with crutches takes up, in a drawing without a source of the measurement; unit not printed, read as centimetres
+R {dr}
+L MOB d450 A-SIZE § c § Persoon met krukken § It is the room a person takes up who walks with this aid
+E Person with crutches: 90
+
+@b1c 13 3.1 Antropomorfe aspecten
+V Read from the image of the page, retrieval-log/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/c2d5988837e413df.p0012.png: the measures stand only in the drawings
+Q Persoon met wandelrek: 80
+S P48 n § 80 § cm § =
+C width that a person who walks with a walking frame takes up, in a drawing without a source of the measurement; unit not printed, read as centimetres
+R {dr}
+L MOB d450 A-SIZE § c § Persoon met wandelrek § It is the room a person takes up who walks with this aid
+E Person with a walking frame: 80
+
+@b1d 13 3.1 Antropomorfe aspecten
+V Read from the image of the page, retrieval-log/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/c2d5988837e413df.p0012.png: the measures stand only in the drawings
+Q Begeleid persoon: 120
+S P48 n § 120 § cm § =
+C width that a person takes up who is led by the arm by another, in a drawing without a source of the measurement; unit not printed, read as centimetres
+R {dr}
+L MOB d450 A-SIZE § c § Begeleid persoon § It is the room two people take up side by side when one leads the other
+E Accompanied person: 120
+
+@b1e 13 3.1 Antropomorfe aspecten
+V Read from the image of the page, retrieval-log/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/c2d5988837e413df.p0012.png: the measures stand only in the drawings
+Q Persoon in manueel bediende rolstoel: 131
+S P48 n § 131 § cm § =
+C length of a person in a wheelchair pushed by hand, seen from the side, feet included, in a drawing without a source of the measurement; unit not printed, read as centimetres
+R {dr}
+L MOB d465 A-SIZE § c § Persoon in manueel bediende rolstoel § It is the room a person in a wheelchair takes up
+E Person in a manually operated wheelchair: 131
+
+@b1f 13 3.1 Antropomorfe aspecten
+V Read from the image of the page, retrieval-log/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/c2d5988837e413df.p0012.png: the measures stand only in the drawings
+Q Persoon in manueel bediende rolstoel: 86–88
+S P48 r § 86 to 88 § cm § between § 86–88
+C width of a person in a wheelchair pushed by hand, 74 cm for the chair and 6 to 7 cm for the hand on each side, in a drawing without a source of the measurement; unit not printed, read as centimetres
+R {dr}
+L MOB d465 A-SIZE § c § Persoon in manueel bediende rolstoel § It is the room a person in a wheelchair takes up
+E Person in a manually operated wheelchair: 86–88
+
+@b2a 14 3.1 Antropomorfe aspecten, Draaicirkel
+V Read from the image of the page, retrieval-log/session_2026-12-26-research-run-29-circulation-and-stairs-bel-nl/c2d5988837e413df.p0013.png: the measures stand only in the drawing
+Q Draaicirkel 150; 120; 120
+S P4 n § 120 § cm § = § 120
+C two passages of 120 cm that meet at a right angle, in which a person in a wheelchair turns within a circle of 150 cm that reaches into the side passage; drawing without a source of the measurement; unit not printed, read as centimetres
+R {dr}
+{Lr}
+E Turning circle 150; 120; 120
+
+@b2 14 3.1 Antropomorfe aspecten, Reikwijdte
+Q De drukknop bevindt zich|rolstoelgebruikers (GSV).
+S P25 r § 80 to 90 § cm § between § tussen 80 en 90cm
+C push button at a street crossing with traffic lights; {gz}
+R {gs}
+{Lh}
+E The push button is ideally at a height between 80 and 90 cm to be reachable for wheelchair users (GSV).
+
+@b3 14 3.2 Auditieve problemen
+Q Velen van hen hebben niet kunnen leren lezen.|pictogrammen te gebruiken.
+S T019 q § essentieel om duidelijke en voor iedereen zichtbare pictogrammen te gebruiken
+C signs for people with a hearing impairment, many of whom, the handbook says, were not able to learn to read; {bo}
+R own
+L DEAF b230 A-PLAIN § n § Personen met een gehoorstoornis
+E Many of them have not been able to learn to read. It is therefore essential to use clear pictograms that everyone can see.
+
+@b4 16 3.4 Hoe verplaatsen personen met een visuele handicap zich?
+Q Wettelijk erkende slechtzienden oriënteren|verschillen op de grond.
+S T450 q § aan de hand van contrasten in kleur of in vorm of dankzij voelbare verschillen op de grond
+C how partially sighted people find their way in the street; the handbook names no study
+R {rf}
+L BLIND b210 - § n § slechtzienden
+E Legally recognized partially sighted persons orient themselves mainly by contrasts in colour or shape or thanks to differences on the ground that can be felt.
+
+@b4b 16 3.4 Hoe verplaatsen personen met een visuele handicap zich?
+Q Wettelijk erkende blinden oriënteren|dankzij kleurcontrasten.
+S T028 q § aan de hand van auditieve en tactiele informatie en dankzij kleurcontrasten
+C how blind people find their way in the street; the handbook names no study
+R {rf}
+L BLIND b210 A-NOSIGHT § n § blinden
+E Legally recognized blind persons orient themselves by what they hear and touch and thanks to colour contrasts.
+
+@b4c 16 3.4 Hoe verplaatsen personen met een visuele handicap zich?
+Q De stok wordt van rechts naar links|boven de grond.
+S T246 q § om herkenningspunten te vinden tussen 0 en 10cm boven de grond
+C the white cane sweeps a width of about 90 cm; what it finds stands no higher than 10 cm above the ground; the handbook names no study
+R {rf}
+L BLIND b210 A-TACTILE § c § blinden § What stands or begins higher is not met by the cane
+E The cane is moved over the ground from right to left over a width of about 90 cm to find points of recognition between 0 and 10 cm above the ground.
+
+@b5 16 3.4 Hoe verplaatsen personen met een visuele handicap zich?
+Q De breedte die nodig is|is 90cm.
+S P48 n § 90 § cm § >= § 90cm
+C width for a comfortable passage of a person with a visual impairment who walks alone, with a cane; {bo}
+R own
+L BLIND b210 A-NOSIGHT § c § personen met een visuele handicap § It is the width in which they pass at ease
+E The width needed to have a comfortable passage is 90 cm.
+
+@b5b 16 3.4 Hoe verplaatsen personen met een visuele handicap zich?
+Q Als een geleidehond wordt gebruikt|110cm.
+S P48 n § 110 § cm § >= § 110cm
+C width for a comfortable passage of a person with a visual impairment who walks with a guide dog; {bo}
+R own
+L BLIND b210 A-NOSIGHT § c § geleidehond § It is the width in which a person and a guide dog pass at ease
+E If a guide dog is used, the width needed for a comfortable passage is 110 cm.
+
+@b6 17 3.4.1 Gidslijnen en geleidelijnen
+Q Gidslijnen bestaan uit natuurlijke|of een kleurcontrast.
+S T217 q § natuurlijke doorlopende elementen zoals gevels, muren, boordstenen, omheiningen
+C what guides a person with a visual impairment along a street without paving laid for them; {bo}
+R own
+{Lb}
+E Natural guide lines consist of natural continuous elements such as fronts of buildings, walls, kerbs, fences with a continuous rail at most 10 cm from the ground, a gutter of the ACO drain type or a colour contrast.
+
+@b6b 17 3.4.1 Gidslijnen en geleidelijnen
+Q Gidslijnen bestaan uit natuurlijke|of een kleurcontrast.
+S P78 n § 10 § cm § <= § 10cm
+C continuous rail along the foot of a fence that is to guide people who use a cane; {bo}
+R own
+{Lb}
+E Natural guide lines consist of natural continuous elements such as fronts of buildings, walls, kerbs, fences with a continuous rail at most 10 cm from the ground, a gutter of the ACO drain type or a colour contrast.
+
+@b7 17 3.4.1 Gidslijnen en geleidelijnen
+Q Geleidelijnen worden gecreëerd|trottoirbekleding.
+S T010 q § als er geen gidslijnen aanwezig zijn
+C ribbed tiles in another colour than the paving, in the pavement; {bo}
+R own
+{Lb}
+E Laid guide lines are made in the paving of the pavement if no natural guide lines are present. They are formed by relief tiles in a colour that differs from the colour of the surrounding paving.
+
+@b8 17 3.4.1 Gidslijnen en geleidelijnen
+Q Een geleidelijn is slechts nodig|metrostations …
+S T010 q § slechts nodig daar waar het bij gebrek aan een gidslijn gevaarlijk of onveilig is
+C when to lay a guide line: squares, ways for people on foot, stations; {bo}
+R own
+L BLIND b210 A-NOSIGHT § n § de blinde
+E A laid guide line is only needed where, for want of a natural guide line, it is dangerous or unsafe, or when the space is laid out in so complex a way that the blind person risks becoming wholly disoriented: squares, pedestrian ways, stations, metro stations …
+
+@b9 18 3.5 Hoe steekt een blinde of slechtziende de straat over?
+Q Hoe schuiner de oversteekplaats|moet beperkt worden
+S T436 q § Hoe schuiner de oversteekplaats, hoe schuiner ook de reliëftegels aangelegd worden ten opzichte van de stoeprand
+C crossing that is not at right angles to the road; the warning tiles then lie farther from the kerb; {bo}
+R {rf}
+{Lb}
+H Hoe schuiner de oversteekplaats § met als gevolg dat de zogenaamde gevarenzone verder naar achter komt te liggen § unnamed § unnamed
+E The more oblique the crossing, the more obliquely the relief tiles are laid in relation to the kerb, with the result that the so-called danger zone comes to lie farther back. This distance must be limited
+
+@b10 19 3.5 Hoe steekt een blinde of slechtziende de straat over?
+Q Een lengte van 1,20m is|te kunnen oriënteren.
+S T010 q § Een lengte van 1,20m is het absolute minimum om zich te kunnen oriënteren
+C ribbed tiles or other line that a blind person finds with the cane after crossing a street or before it; {bo}
+R own
+{Lb}
+E A length of 1.20 m is the absolute minimum for being able to orient oneself.
+
+@b11 19 3.5 Hoe steekt een blinde of slechtziende de straat over?
+Q Omdat de rubberen tegels|vermeden worden.
+S T540 q § deze tegels zo veel mogelijk vermeden worden
+C soft rubber tiles that tell of a change of direction; a layout that needs few of them is advised; {bo}
+R {rf}
+{Lb}
+H rubberen tegels § is het aanbevolen een geometrie te vinden waarbij deze tegels zo veel mogelijk vermeden worden § unnamed § unnamed
+E Because the rubber tiles at present show maintenance problems, it is recommended to find a geometry in which these tiles are avoided as much as possible.

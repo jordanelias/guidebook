@@ -1,0 +1,76 @@
+{
+ "packet": "scratchpad/session_2026-12-26-value-session-3/work/read_C.json",
+ "rows": [
+  {
+   "id": 947,
+   "ok": true
+  },
+  {
+   "id": 1872,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Direction is reversed. 'Mot slagåpningen' is going through against the swing: the person stands on the side where the door 'slår i mot deg' (PDF p. 14 to 15), pulls it towards themselves and has to back up (p. 68). Going 'towards the side to which the door opens' is moving with the swing ('med slagåpningen'), where rollator users 'hadde ingen problemer' (p. 69). ",
+     "correct": "replace the last clause by: going through against the way the door swings (the door opens towards the person)"
+    },
+    {
+     "field": "setting",
+     "problem": "'45 tests' is not what the source says: 'Totalt antall testpersoner er 45' (PDF p. 35), 45 people, each tried at ten widths; seven of them had a rollator (p. 36). The same words stand in the sister rows 1869, 1871, 1873, 1877, 1963, 1964 and 1965, which are not in this packet.",
+     "correct": "45 test persons, 7 of them with a rollator"
+    }
+   ]
+  },
+  {
+   "id": 2599,
+   "ok": true
+  },
+  {
+   "id": 2600,
+   "ok": true
+  },
+  {
+   "id": 5396,
+   "ok": true
+  },
+  {
+   "id": 7389,
+   "ok": true
+  },
+  {
+   "id": 9961,
+   "ok": true
+  },
+  {
+   "id": 9962,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Direction is reversed. 'Mot slagåpningen' is going through against the swing: the person stands on the side where the door 'slår i mot deg' (PDF p. 14 to 15), pulls it towards themselves and has to back up (p. 68). Going 'towards the side to which the door opens' is moving with the swing ('med slagåpningen'), where rollator users 'hadde ingen problemer' (p. 69). ",
+     "correct": "replace the last clause by: closing the door after going through against the way it swings (the door opens towards the person)"
+    }
+   ]
+  },
+  {
+   "id": 9963,
+   "ok": true
+  },
+  {
+   "id": 9964,
+   "ok": true
+  },
+  {
+   "id": 9965,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Direction is reversed. 'Mot slagåpningen' is going through against the swing: the person stands on the side where the door 'slår i mot deg' (PDF p. 14 to 15), pulls it towards themselves and has to back up (p. 68). Going 'towards the side to which the door opens' is moving with the swing ('med slagåpningen'), where rollator users 'hadde ingen problemer' (p. 69). ",
+     "correct": "replace the clause by: going through against the way the door swings (the door opens towards the person)"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

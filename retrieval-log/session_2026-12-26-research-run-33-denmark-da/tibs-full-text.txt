@@ -1,0 +1,1856 @@
+[PAGE boliger/adgangsforhold-til-sammenbyggede-etage-og-fritliggende-boliger]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Adgangsforhold til sammenbyggede, etage- og fritliggende boliger
+Adgangsforhold til sammenbyggede, etage- og fritliggende boliger
+Udearealer ved boliger skal opfylde de samme retningslinjer for tilgængelighed som ved øvrigt byggeri.
+Se generelt om udearealer
+
+[PAGE boliger/belysning]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Belysning
+Belysning
+Belysning er et vigtigt hjælpe- og virkemiddel for svagsynede til orientering i boligen. Det er derfor vigtigt, at vitale områder som indgangsparti og arbejdsrum som køkkener og baderum er godt belyst. Svagsynede skal kunne finde uhindret frem til de enkelte funktioner uden risiko for kollision og skader.
+Dagslyset har en psykologisk betydning. Det er en vigtig lyskilde, der giver information om tid og vejr. Dagslyset bør derfor udnyttes bedst muligt.
+Når en svagsynet person går ind i et rum, er det vigtigt, at han eller hun ikke bliver blændet af dagslyset eller lysopsætningen i rummet. Det kan f.eks. ske, når man forlader et svagt oplyst rum og går ind i et stærkt oplyst rum. Eller når man kommer fra stærkt solskin udefra og går ind i et svagt oplyst rum. Ved opførelse af boligbyggeri bør man derfor tilrettelægge forholdene sådan, at dagslyset udnyttes bedst muligt med mulighed for afskærmning, og bratte overgange fra lys til mørke undgås.
+Ved indretning af belysning skal man tage hensyn til, at svagsynede har forskellig nytte af lyset. Nogle svagsynede har brug for meget lys for at udnytte synsresten optimalt, mens andre på grund af specielle øjensygdomme fungerer bedst med reduceret lys. Belysningen bør som følge deraf være så fleksibel og regulerbar som muligt. Lyskilder må ikke blænde, så der skal vælges belysningsarmaturer, hvor man ikke kan kikke direkte ind i lyskilden fra normal synsretning.
+Det er generelt vigtigt, at man sikrer en god almenbelysning og særlig belysning af steder, hvor man skal kunne læse, notere eller lægge mærke til noget. Til brug for læse- eller skrivearbejde bør der være adgang til tilstrækkeligt med stikkontakter, så personer med synshandicap har mulighed for montering af særlig belysning, og opsætte flere lyskilder efter behov.
+Ved placering af arbejdslamper bør der sørges for, at armaturet ikke afgiver for meget varme, da disse tit placeres tæt ved ansigtet og hyppigt skal indstilles i forhold til arbejdssituationen. Flytbare arbejdslamper og spotlys bør være den primære belysning og den almene belysning kun anvendes som supplement hertil.
+Kombination af faste og flytbare belysningsarmaturer giver fleksibilitet, så den enkelte får mulighed for at vælge den rigtige løsning. Kombination af Uplight og punktbelysning giver mulighed for fleksibilitet. Standerlamper i form af Uplight, der lyser op mod loftet, har den fordel, at de kan flyttes hen, hvor aktiviteterne foregår, men man skal sørge for, at lyspletten i loftet ikke bliver så stærk, at den skaber ubehag.
+Til variation af lyset kan der anvendes lysdæmper. Der findes skydelysdæmper, touchlysdæmper, og drejelysdæmper eller komplet styring som et IHC-system (Intelligent House Control-system), med energibesparelser i form af automatisk belysnings- og varmestyring. Systemet kan også bruges til overvågning, alarmering og fjernstyring via telefon eller computer. IHC-systemet kan tænde lyset automatisk via en bevægelsessensor.
+Alle lyskilder skal være afskærmede og placeret således, at blænding undgås. Til almenbelysningen kan man med fordel anvende Uplight, loftet skal dog udføres i en lys farve, der ikke opsluger eller spejler lyset.
+Lyskilder med gode farvegengivende egenskaber skal anvendes for at sikre, at farver og kontraster udnyttes bedst muligt. Se også
+Fuldspektret lys og synsskarphed
+.
+Illustration af retningsorienteret belysning.
+Svagsynet person følger retningsorienteret belysning langs væggen i et større rum.
+Anbefaling:
+Alle lyskilder skal være afskærmede og placeret således, at blænding undgås.
+Dagslyset kan dæmpes primært med hvide karme og sprosser, men også ved hjælp af gardiner, persienner (udendørs eller indendørs) eller markiser.
+Lyskilder skal have gode farvegengivende egenskaber min Ra 96.
+Anbefalet belysningsstyrke i gang og entré på ca. 200 lux er fint, men belysningsstyrken afhænger også af luminansen. Generelt 1:3-5: 10-40 stykker.
+Anbefalet belysningsstyrke i opholdsrum mellem 50 i rummet og 2000 lux på arbejdsopgaven, det er 40:1
+Anbefalet belysningsstyrke ved arbejdsplads (nærsynsopgaver) på 1500-3000 lux.
+Anbefalet belysningsstyrke i soveværelse på 50 – 200 lux, dog 500-750 gerne 1-3000 lux i forbindelse med sengebelysning.
+Anbefalet belysningsstyrke i badeværelse på 200 lux generelt, men 1-2000 lux ved spejlet.
+Belysning i gang bør være retningsbestemt, så det understreger gangforløbet.
+Der skal sikres god belysning de steder, hvor man skal kunne læse, notere eller lægge mærke til noget.
+Der bør være adgang til tilstrækkeligt med stikkontakter med mulighed for montering af særlig belysning.
+Der bør etableres en hovedafbryder ved indgangsdøren og ved soveværelset, hvorfra det er muligt at slukke alt lyset i boligen. Hovedafbryderen bør kunne tænde lyset igen til samme niveau, som før det blev slukket.
+
+[PAGE boliger/betjeningsknapper-elektriske-afbrydere-mm]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Betjeningsknapper, elektriske afbrydere mm.
+Betjeningsknapper, elektriske afbrydere mm.
+For blinde og svagsynede er det sværeste altid at lokalisere betjeningsknapper m.m., da disse ofte er små. Det er derfor vigtigt, at de er placeret logisk, taktilt tydelige, og gerne afmærket med en kontrastfarve.
+Anbefaling:
+Betjeningsknapper m.m. placeres logisk, taktilt tydelige, og gerne afmærket med en kontrastfarve.
+Elektriske afbrydere og stikkontakter skal stå i kontrast til væggen, de er monteret på og udføres bedst hvis tænd- og slukfunktionen både kan føles, ses og høres (som klik).
+Sikkerhedsafbrydere eller lignende skal placeres særlig tydeligt.
+Lysafbrydere på vægge med døre skal være placeret i den side, hvor dørgrebet sidder.
+Stikdåser bør generelt være installeret 40 til 85 cm over gulvets niveau.
+Afbrydere til lyset skal placeres således, at de kan betjenes fra rum, der normalt er belyst, for at undgå passage af mørke rum.
+Korrespondanceafbrydere skal anvendes, såfremt de betyder noget for sikkerheden og bekvemmeligheden.
+
+[PAGE boliger/boligens-planloesning]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Boligens planløsning
+Boligens planløsning
+For blinde og svagsynede er det vigtigt, at en bolig konstrueres logisk. Den skal indrettes således, at brug af rummene kan foregå mest hensigtsmæssigt.
+Opdelingen af rum skal være funktionel, og de enkelte rum skal være enkelt og logisk indrettede. En enkel, logisk og konsekvent planløsning med rette linjer og vinkler gør det nemmere for personer med synshandicap at orientere sig. Enkle greb som farvevalg på vægge, gulv og møbler, samt belysning og placering af møbler kan gøre hverdagen enkel og overskuelig for personer med nedsat syn.
+Se mere om tilgængelige boliger generelt i
+SBi-anvisning 222 Tilgængelige boliger
+.
+
+[PAGE boliger/brevkasser-brevspraekker]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Brevkasser/brevsprækker
+Brevkasser/brevsprækker
+For blinde og svagsynede er det væsentligt, at brevkasser eller brevsprækker er udformet således, at man kan modtage forsendelser på punktskrift.
+Anbefaling:
+Brevkasser bør være tilstrækkelig store til at kunne rumme publikationer på punktskrift. De bør derfor mindst være 36 cm brede og 36 cm dybe og med et indkast på mindst 3 cm i højden og 32 cm i længden. På samme måde bør brevsprækker være mindst 3 cm i højden og 32 cm i længden.
+
+[PAGE boliger/entre]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Entré
+Entré
+Lyskontakten bør sidde lige inden for døren, så den er nem at komme til.
+Anbefaling:
+Lyskontakten bør sidde lige inden for døren, så den er nem at komme til.
+Der skal være god belysning i entreen, så det er nemt at finde knager, hylder etc., så man undgår at snuble og f.eks. gå ind i åbne garderobeskabe.
+
+[PAGE boliger/ganglinjer-og-passager]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Ganglinjer og passager
+Ganglinjer og passager
+Ganglinjerne i boligen skal være tilgængelige for personer med synshandicap.
+Anbefaling:
+Det skal sikres, at ganglinjer er parallelle med ydervæggene, så husets ydre og indre linjer følges og hjælper med orienteringen.
+Ganglinjer skal være så korte som muligt.
+
+[PAGE boliger/grovkoekken-bryggers-fyrrum]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Grovkøkken/bryggers/fyrrum
+Grovkøkken/bryggers/fyrrum
+I et grovkøkken/bryggers skal gulvene være skridsikre. Foruden en vaskemaskine bør der være plads til tørretumbler og borde til sortering af tøj. Vaskemaskine, tørretumbler og lignende skal kunne betjenes uden brug af synet.
+Anbefaling:
+I et grovkøkken/bryggers skal gulvene være skridsikre. Foruden en vaskemaskine bør der være plads til tørretumbler og borde til sortering af tøj. Vaskemaskine, tørretumbler og lignende skal kunne betjenes uden brug af synet.
+Det vil være en stor fordel, hvis forskellige informationer såsom oliebeholdningen i olietanken og regulering af varmen ved hjælp af teknik kan videregives til en hjemmecomputer. Så vil blinde og svagsynede kunne aflæse informationerne og selv aflæse/justere oliebeholdningen, rumtemperaturer og lignende. Den komplette styring kan i dag ske med et IHC-system, der kan fjernstyre tilslutning af varme og lys via telefon og computer.
+
+[PAGE boliger/indgangspartier]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Indgangspartier
+Indgangspartier
+Indgangspartiet ved boliger skal opfylde de samme retningslinjer for tilgængelighed som ved offentligt byggeri.
+
+[PAGE boliger/koekken]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Køkken
+Køkken
+For blinde og svagsynede er det vigtigt, at et køkken konstrueres logisk. Det skal indrettes således, at brugen kan foregå hensigtsmæssigt. Køkkenet skal være funktionelt, enkelt og logisk indrettet. Jf. også
+SBi-anvisning 222 Tilgængelige boliger
+.
+Links til emner under  Køkken
+Køkkenets indretning
+Skabe og skuffer
+Betjeningsgreb- og betjeningspanel
+Køkkenbelysning
+Køkkenets indretning
+Det anbefales at opstille køkkenelementerne i forlængelse af hinanden. For eksempel arbejdsplads, vask, arbejdsplads og komfur. Vasken skal være i nærheden af varmepladerne, da det skal være muligt at flytte tunge pander og gryder fyldt med varme væsker frem og tilbage over bordet hen til varmepladerne.
+Anbefaling:
+Det er vigtigt med god skabsplads samt store arbejdsflader på køkkenbordene.
+Skabslåger bør være skydeelementer eller forsynet med magnetlåse.
+Underskabe bør forsynes med hylder, der kan trækkes ud, så det er nemmere at finde det bagerste i skabet.
+Skarpe kanter på skabe og borde samt glashylder skal undgås, da blinde og svagsynede let kan komme til skade på disse.
+Skabe og skuffer
+Personer med synshandicap har behov for at have tingene placeret på en overskuelig måde. Herunder plads til nødvendige tekniske hjælpemidler ud over dem, der sædvanligvis bruges i et køkken.
+Ved valg af køkkenskabe bør man så vidt muligt vælge låger med magnetlåse eller overskabe med skydedøre. Alternativt bør man vælge skabsdøre, der er dobbelte, så dørene ikke slår for langt ud i rummet med risiko for, at man slår hovedet på den halvt åbne låge.
+Anbefaling:
+Det er vigtigt med god skabsplads samt store arbejdsflader på køkkenbordene.
+Skabslåger bør være skydeelementer eller forsynet med magnetlåse.
+Underskabe bør forsynes med hylder, der kan trækkes ud, så det er nemmere at finde det bagerste i skabet.
+Skarpe kanter på skabe og borde samt glashylder skal undgås, da blinde og svagsynede let kan komme til skade på disse.
+Betjeningsgreb- og betjeningspanel
+Trinløs regulering og touch-paneler kan ikke anvendes af blinde, da man ikke kan mærke/se, hvor meget/om der er skruet op/tændt for kogepladen.
+Anbefaling:
+Komfurer bør være udstyret med betjeningsknapper, der mærkbart standser og klikker ved hver indstillingsmulighed. Stadigt flere touch-løsninger, kræver tilgængelige apps, der kan betjene touchkomfurer etc.
+Også andre betjeningsdrejeknapper i køkkenet skal være lette at følge og klart angive, om knappen står på 0 eller max i relief.
+Ovnknappen skal kunne afmærkes, og det skal være muligt at afmærke køleskab og vaskemaskine, så blinde og svagsynede selv kan betjene/indstille disse.
+En række apparater til køkkenet kan i stigende grad tilpasses eller anskaffes med styring via en app på en smartphone.
+Køkkenbelysning
+Korrekt køkkenbelysning er vigtig for personer med synshandicap. Ved korrekt belysning er det nemmere at arbejde i køkkenet, skelne køkkenelementerne fra hinanden og finde køkkenredskaber.
+Der skal være mulighed for at få ikke blændende dagslys ind i køkkenet. Køkkenet skal primært have en god, dvs. ikke blændende arbejdsbelysning. Blændingstallet skal være under UGR 15. Almenbelysning anvendes kun, hvis der er behov herfor. (Køkkener med store arealer).
+Lyset skal have gode farvegengivende egenskaber på minimum Ra 96.
+Anbefaling:
+Der skal være ikke blændende dagslys (hvide karme og sprosser) og korrekt arbejdsbelysning også kaldet særbelysning. Luminansspring på 1: 5-30 efter opgaven, vægfarven etc.
+Belysningen over arbejdspladser Placeres på følgende måde:
+Arbejdsfunktionerne, der skal have godt lys defineres nemt i et køkken:
+Start ved køkkenvasken, her er arbejdsplads nr. 1. Den er normalt 60×60 cm.
+Til højre herfor er tørreområdet for opvask, det er normalt 60×60 cm, det er arbejdsplads nr. 2.
+Til venstre for køkkenvasken er der normalt en skære- og tilberedningsplads, ofte på 120×60 cm, det er arbejdsplads nr. 3.
+Hæng en pendel på hver side af køkkenvasken, gerne lavt ca. 50-55 cm over bord, hvis der ikke er overskabe.
+Hæng også pendler, der hvor arbejdsplads nr. 3 starter, dernæst mellem 3 og 1 og igen mellem 1 og 2 og til sidst, hvor 2 slutter.
+Altså 4 pendler i alt.
+Forløb: Pendel, skæreplads, pendel, køkkenvask, pendel, tørreplads, pendel.
+Hvis der er overskabe i køkkenet, erstattes disse pendler med lavt placerede fremadlysende væglamper, placeret på samme måde som pendlerne, bare inde på væggen. Placeret så passende lavt, at de lyser under øjenhøjde, der regnes på 120-160 cm over gulv.
+Nu er der så meget lys i køkkenet, at det er nok med 2 maks. 3 mindre loftslamper til at lyse køkkenskabene op.
+Så er der godt lys i køkkenet til personen med synshandicap, men sandelig også til ægtefællen.
+Reflekterende overflader skal undgås. Overflader bør være diffust reflekterende, ensfarvede og i god kontrast til køkkenredskaber og –service.
+En eventuel emhætte bør monteres med en lampe placeret ved den forreste kant. Her kan vælges en diode på min Ra 96.
+Der bør etableres ekstra stikkontakter til opsætning af belysning, hvor det er påkrævet, f.eks. over komfur og køkkenbord. Stikkontakter og afbrydere skal stå i kontrast til væggene.
+Hovedafbrydere, sikringer etc. skal være nemme at nå, og funktioner som tændt eller slukket skal være tydelige at aflæse med store bogstaver og taktile symboler.
+Man skal kunne se hinanden under lampen, og samtidig må lampens inderside på ingen måde være lys og dermed genere synsmulighederne, dvs. den må meget gerne fremtræde ikke-lysende eller mørk og blændfri, idet lyset rammer bordet og ikke dit øje. Disse lamper findes i handelen. I pendlen kan bruges en god diode med Ra + 96, på f.eks. 13 eller 23 watt, der giver passende meget lys over bordet.
+Spisebordet bør være placeret, så det indfaldne dagslys kommer fra siden.
+Når et køkken skal anvendes af flere, bør det være muligt at hæve og sænke lysstyrken med en lysdæmper.
+
+[PAGE boliger/lufteplads-til-hunde]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Lufteplads til hunde
+Lufteplads til hunde
+Ethvert større bolig-/ejendomskompleks bør have en indhegnet lufteplads til hunde.
+Anbefaling:
+Ethvert større bolig-/ejendomskompleks bør have en indhegnet lufteplads til hunde. Denne skal have en varieret belægning af hensyn til hundens luftevaner. Belægning med perlesten og/eller græs og bede med lav beplantning i kanten kan anbefales.
+
+[PAGE boliger/opholdsrum-stue]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Opholdsrum/stue
+Opholdsrum/stue
+For blinde og svagsynede er det vigtigt, at et opholdsrum er indrettet funktionelt og logisk. Bevidst valg af farver og lys kan hjælpe personer med synshandicap med orienteringen.
+Det kan være vanskeligt at finde eller se genstande på en mønstret belægning, her et gulvtæppe, med lav kontrast.
+Anbefaling:
+Bevidst brug af farver gør det enklere at orientere sig. En væg med stærke farver kan fungere som referencevæg til orientering.
+Lyse flader reflekterer mere lys end mørke. Det er vigtigt at opretholde gode lysbetingelser i boligen, så personer med synshandicap kan orientere sig.
+Mønstrede gulvtæpper bør undgås, da de kan skabe synsforvirring og gøre det svært at se ting, der tabes på disse.
+
+[PAGE boliger/sovevaerelse]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Soveværelse
+Soveværelse
+For blinde og svagsynede er det vigtigt, at soveværelset er indrettet funktionelt og logisk. Bevidst valg af farver og lys kan hjælpe synshandicappede med orienteringen.
+Links til emner under  Soveværelse
+Soveværelsets indretning
+Vægge
+Vinduer
+Soveværelsets indretning
+Anbefaling:
+Sengen skal kunne placeres, så den står i nærheden af kontakter og afbrydere til lys, tv, radio og telefonstik.
+Garderobeskabe bør have skydedøre og indbygget lys, så det er nemmere for svagsynede at finde det rette tøj.
+Dørhåndtag og håndtag på skuffer skal være lette at få øje på. Det vil sige, at de skal have en farve, der står i kontrast til baggrunden.
+Mønstrede gulvtæpper bør undgås, da de kan skabe synsforvirring og gøre det svært at se ting, der tabes på disse.
+Vægge
+Personer med synshandicap bruger vægflader til at orientere sig efter. Det er dog vigtigt, at disse flader er tilgængelige.
+Anbefaling:
+Vægflader skal indrettes, så de kan anvendes til orientering. Se nærmere herom i
+afsnit Lofter og vægge
+Store vinduesflader reflekterer ikke lys og fungerer derfor dårligt som orienterende flader.
+Vinduer
+Vinduer bør forsynes med solafskærmning, så kontrasten mellem vinduesfladen og væggen ikke bliver for stor.
+Blænding er særligt et problem for svagsynede, idet blænding gør det umuligt for svagsynede at udnytte sit restsyn og orientere sig. Undgå derfor blænding forårsaget af direkte sollys eller indirekte fra kraftigt oplyste vægge.
+Anbefaling:
+Vinduer bør forsynes med solafskærmning. Indfald af modlys i gangretningen bør undgås.
+Store vinduesflader reflekterer ikke lys og kan derfor ikke anvendes til orientering i rum som vægge kan.
+Hvis store vinduesflader benyttes, bør den nederste del af vinduesfladen være synlig.
+
+[PAGE boliger/toilet-og-bad]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Toilet og bad
+Toilet og bad
+Et tilgængeligt bad og toilet for personer med synshandicap skal være indrettet funktionelt, så det er nemt at lokalisere håndvask, toilet, badefaciliteter mm. Det er vigtigt, at man kan nå at se sig i spejlet uden at blive blændet, og at fastmonteret udstyr har god kontrast til vægge og gulv, så det er nemt at finde og undgå sammenstød.
+Illustration af badeværelse med kontraster.
+Anbefaling:
+Badeværelsesudstyr som badekar, håndvask, WC og bidet skal stå i kontrast til væggens og gulvets farve, minimum lyshed på 0,4 .
+Genstande som toiletrulleholder, sæbeskåle og lyskontakter skal fremhæves med kontrast til omgivelserne.
+En brusekabine med skydedør skal have en farvekant rundt om skydedørens åbning.
+Armaturet skal placeres sådan, at man ikke uforvarende kommer til at stikke hovedet ind i det, når man bøjer sig ind over vasken.
+Skabe bør være indbygget i væggen, så de generer mindst muligt.
+Spejle skal placeres, så det er muligt at komme så tæt, at man kan se sig selv tydeligt.
+Lys opsat ved spejle skal oplyse den spejlendes ansigt, uden at lyset reflekteres fra spejlet. De fleste spejle med indbygget armatur tager ikke højde for dette.
+Spejlarmaturet skal placeres ca. 10-12 cm foran væggen eller direkte på væggen i de to spejlhjørner, og lyse ned mod håndvasken og IKKE ud mod ansigtet. Dette vil væggen gøre, men på en blændfri måde.
+En beskyttet lyskilde over bruseplads/badekar er fordelagtig, da den gør det lettere for personer med synshandicap at orientere sig under badet.
+Fliser, armatur og øvrigt inventar må ikke reflektere lyset og blænde.
+Gulvet skal være skridsikkert og let at rengøre. Eventuelle tæpper skal have en gummibagside, så de er skridsikre.
+Vandtemperaturen i en bruser bør kunne styres via en termostat.
+Fastmonteret håndtag til at støtte sig til i brusenichen eller ved badekarret er en fordel.
+Hvis der er vaskemaskine, skal det være muligt at afmærke den, så blinde og svagsynede selv kan betjene/indstille denne. Der udvikles i stigende grad vaskemaskiner, som udvikles til betjening via en app eller et touchpanel.
+Håndklædestænger, håndtag og lignende skal være fast monteret på væggene og stå i kontrast til omgivelserne. Knager i hovedhøjde på et badeværelse eller toilet skal undgås.
+
+[PAGE boliger/trapper]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Boliger
+Trapper
+Trapper
+Trapper udgør altid en potentiel fare for blinde og svagsynede, og der sker ofte faldulykker ved trapper, bl.a. fordi der er opsat for dårligt lys. Det er derfor væsentligt, at trapper er markeret korrekt.
+Se beskrivelse af trapper i
+afsnit Indendørs trapper
+.
+
+[PAGE stoerre-bygninger/affaldssortering]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Større bygninger
+Affaldssortering
+Affaldssortering
+I takt med øget behov og opmærksomhed på ressourcespild, har stadigt flere kommuner de senere år været interesserede i udvikle markering af affaldscontainere, så borgere med synshandicap kan identificere, hvilke beholdere, der er beregnet til specifikke fraktioner. Hverken farve eller form er tilstrækkelige indikationer.
+Pr. 1. juli 2021
+skal alle borgere i Danmark sortere affaldet efter samme standarder. Der er således udviklet en række piktogrammer og beskrivelser, som kommunerne skal stille til rådighed for borgerne. Også for mennesker med synshandicap. Det vil samtidig skabe et større incitament og volumen til at gøre affaldsbeholdere og containere tilgængelige vha. taktile afmærkninger og større kontraster i farve-valg, så borgere med synshandicap i langt højere grad selv kan håndtere affaldssortering.
+Dansk Blindesamfund har i flere år været i dialog med bl.a. Kommunernes Landsforening og Dansk Affaldsforening om løsninger, som ved hjælp af taktile følemærker, bogstaver og punkskrift på beholderens lår kan gøre disse identificerbare. I nogle
+kommuner
+har forsøgsordninger kørt i flere år med stor succes, og der er en voksende interesse for at skabe robuste og tydelige løsninger for borgere med synshandicap.
+Anbefaling:
+National afmærkningssystem
+Afmærkning skal tilgodese både blinde og svagsynede ift. taktilitet, punktskrift og god kontrast mellem skilt og beholder
+Beholdere står så vidt muligt på faste pladser, så det er let at finde den korrekte beholder.
+
+[PAGE stoerre-bygninger/afmaerkning-af-indgangspartier]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Større bygninger
+Afmærkning af indgangspartier
+Afmærkning af indgangspartier
+Det kan være en udfordring for blinde og svagsynede at finde indgangspartiet i en bygning. Farver og god, men ikke blændende belysning kan bruges bevidst for at fremhæve vigtige områder som indgangsdør, ringklokke, dørhåndtag og lignende. Når disse elementer står tydeligt frem og i kontrast til omgivelserne, er det lettere for personer med synshandicap at orientere sig og finde indgangen.
+Links til emner under  Afmærkning af indgangspartier
+Lokalisering af indgangspartiet
+Afmærkning af glaspartier
+Låsesystemer
+Porttelefoner og tilkaldeanlæg
+Vindfang
+Lokalisering af indgangspartiet
+God og retningsgivende belysning ved indgangspartiet gør det muligt for svagsynede at læse husnummer samt navneskilt, hvis disse i øvrigt er udformet, så svagsynede kan læse dem, samt finde dørtelefon, ringeklokke, døråbner, dørlås, dørgreb, brevsprække mm.
+En fontæne eller anden form for skulpturel udsmykning ved indgangen, hvor lyd indgår som en del af det kunstneriske udtryk, vil hjælpe blinde og svagsynede med at orientere sig.
+For at hjælpe blinde og svagsynede med at finde indgange, skal arealet ud for alle yderdøre (inkl. døre ved flugtveje og nødudgange i stueetagen samt have-, altan- og terrassedøre) markeres tydeligt taktilt med en kontrastfarve til den omkringliggende belægning. Det anbefales, at den taktile belægning etableres som et anlagt opmærksomhedsfelt, da det er mest følbart med fodsålen og den hvide stok.
+Hvis der anvendes skraberiste, skal de etableres i niveau med den omgivende belægning, hulstørrelse eller maskestørrelse på den smalle led må højest være 9 mm, så den hvide stok ikke går igennem risten.
+Blinde med førerhund kan have særlige problemer med metalriste, idet førerhundes kløer kan sætte sig fast i metalristen og brække af. Der bør derfor søges andre løsninger.
+En rist kan bruges som et opmærksomhedsfelt.
+Her giver risten information om et indgangsparti.
+Anbefaling:
+Ved indgangspartiet skal der være god og ikke blændende belysning, og indgangspartiet skal belyses stærkere end resten af adgangsvejen. Luminanskontrast mellem indgangsparti og facade skal være minimum 0,4, og indgangspartiet skal være belyst med minimum 150 lux om natten, mens der om dagen skal være placeret flere stærkt lysende armaturer helt ude i selve indgangene.
+Niveauet den første meter ind i bygningen skal være på 4-5000 lux, men herefter falde til normalt niveau. Grunden hertil er, at solskin er op til 110.000 lux, så 5000 lux = 22:1 altså lige akkurat til at se.
+En anden måde er at placere et antal klare halogenglødelamper i en lille klynge i indgangspartiet. Den høje luminans fra selve glødetråden er en rigtig god vejviser for det svækkede øje.
+Lyskilder ved indgangspartier skal være afskærmede, så de ikke blænder, og de skal have gode farvegengivende egenskaber, UGR under 15 og farvegengivelse PÅ MINIMUM Ra 96
+Dørtelefon, ringeklokke, døråbner, dørlås, dørgreb, brevsprække m.m. skal have en luminans på 5:1 – 25:1 enten ved hjælp af lys eller farve, så de er lette at lokalisere for personen med synshandicap.
+Husnummer og navneskilt bør belyses med særskilt rettet lyskilde min. 5:1 i forhold til omgivelserne.
+Brat overgang ved indgangen mellem stærkt lys og mørke over 25:1 skal undgås.
+Der bør udlægges en naturlig eller anlagt ledelinje fra fortov frem til indgangspartiet, for at lette orienteringen.
+Arealet ud for alle yderdøre markeres med et opmærksomhedsfelt med en kontrastfarve til den omkringliggende belægning. Opmærksomhedsfeltet bør have en forskel i lysrefleksionsværdi LRV på 60.
+Chaussésten anbefales ikke, da de er svære at skelne fra anden belægning og mærke med den hvide stok og fodsålerne.
+Der bør etableres en ledelinje fra fortov frem til indgangspartiet.
+Der kan anvendes en skraberist, der etableres i niveau med den omgivende belægning, hulstørrelse eller maskestørrelse på den smalle led må højest være 9 mm.
+Jf. BR 18 2 51.
+Kontrastfarver bruges til at fremhæve vigtige områder som indgangsdøren, ringklokken, dørhåndtaget, kaldeanlægget og lignende brugselementer.
+Skulptur eller fontæne med lyd kan hjælpe blinde og svagsynede med at finde indgangen.
+Bærende søjler må ikke udgøre en hindring for adgangen til bygningen. Søjlerne skal være tydeligt mærket eller være designet, så de i stedet hjælper med at identificere indgangen.
+Afmærkning af glaspartier
+Glaspartier er vanskelige at opfatte for blinde og svagsynede, men også for normaltseende. Glas kan, når der er lys på begge sider, opfattes som et hul i facaden, med stor risiko for kollision. Derfor bør alle glaspartier samt glasdøre markeres med en kontrastfarve og -materiale i forskellig højde. Nogle svagsynede ser lige frem i øjenhøjde, og andre orienterer sig langs gulvet med øjne og stok.
+Lyse farver kombineret med mørke farver gør det muligt at se markeringen i dagslys og i svagere kunstlys.
+Anbefaling:
+Glaspartier og glasdøre skal markeres i øjenhøjde (1,6 m), i højde med dørgreb (1,0 m), og i stokkehøjde (0,2 m), så partiet eller døren træder visuelt frem.
+Anvendes prikker, logo eller anden grafik, skal markeringerne være i reflekterende materiale og så store (gerne 0,1- 0,2 m), at de er synlige og sidde så tæt, at de opfattes som en ret linje.
+Forskel i lysrefleksionsværdi bør være mere end 60.
+Låsesystemer
+For blinde og svagsynede er det væsentligt, at såvel låsesystemer som forskellige adgangssystemer er lette både at betjene og lokalisere.
+Adgangssystemer i form af kort- og kodesystemer skal befinde sig ved siden af et eventuelt låsesystem, hvor de to ting ikke er integreret, og i en højde af 1 – 1,30 m over gulv/terræn. Hvor der er tale om en integreret løsning, skal systemet anbringes tæt på dørkarmen i en højde af 1 – 1,30 m over gulv/terræn. Adgangs- og låsesystemer skal have en kontrastfarve og være godt oplyst.
+Mange adgangssystemer er komplicerede og ikke særlig brugervenlige for blinde og svagsynede. Dette gælder f.eks. systemer, hvor man skal benytte kort med magnetstribe. Kortsystemer, der kræver, at et kort indføres i en læser fra bunden eller fra en skæv vinkel, og hvor det ikke klart fremgår af kortet, hvilken ende der skal stikkes ind hvor, kan være meget vanskelige at benytte. Sådanne systemer bør derfor undgås, hvis det er muligt. Det er bedre med et kontaktfrit chipkortsystem, hvor kortet blot skal føres hen i nærheden af den elektroniske læserenhed.
+Hvis adgangssystemet opererer med en kode og et numerisk tastatur er det vigtigt, at trykknapperne på tastaturet ikke er for små, og at tallene er tydelige. Trykknapperne må heller ikke være så følsomme, at man kan komme til at aktivere dem ved en fejltagelse. Tastaturet skal have layout som en telefon med 1, 2, 3 foroven, da mange blinde og svagsynede kender trykknappernes opstilling på en telefon. 5-tasten skal ligeledes være særligt fremhævet, så man kan lokalisere de øvrige knapper ud fra denne.
+For at særligt svagsynede kan benytte sådanne systemer er det endvidere vigtigt, at sådanne systemer er specielt godt oplyst. (jf. det
+Europæiske Tilgængelighedsdirektiv (EAA), 2019
+)
+Porttelefoner og tilkaldeanlæg
+Porttelefoner og tilkaldeanlæg skal være udført og placeret således, at blinde og svagsynede let kan finde dem. Sådanne systemer bør placeres på dørkarmen i umiddelbar nærhed af eventuelle dørhåndtag modsat hængselssiden, da dette er det mest naturlige sted at søge efter dem.
+Tal i betjeningspanel m.m. skal have layout som en telefon med 1, 2, 3 foroven, da mange blinde og svagsynede kender trykknappernes opstilling på en telefon. 5-tasten skal ligeledes være særligt fremhævet og markeret med taktil identifikation, så man kan lokalisere de øvrige knapper ud fra denne.
+Anbefaling:
+Porttelefoner og tilkaldeanlæg bør placeres i en højde på mellem 90 og 120 cm over gulv/terræn min 0,5 m fra indvendige hjørner.
+Porttelefoner og tilkaldeanlæg bør placeres modsat dørens hængsler. Herved bliver afstanden til dørhåndtag mindst mulig og betjeningen lettes. Samtidig har blinde lettere ved at finde anlægget.
+Porttelefoner og tilkaldeanlæg skal være godt belyst.
+Vindfang
+I smalle vindfang kan blinde og svagsynede risikere at blive klemt mellem indad- og udadgående døre. Udfordringen er størst for blinde med førerhund.
+For at blinde og svagsynede kan finde vej fra yderdør til inderdør i et vindfang, bør gulvfladen mellem dørene etableres med en naturlig ledelinje, dvs. med en farve og overfladestruktur, der står i kontrast til resten af gulvet.
+Anbefaling:
+Vindfang skal etableres så store, at blinde og svagsynede ikke kan komme i klemme mellem de indad- og udadgående døre. For at sikre dette bør dørene være hængslet i samme side og åbne i samme retning.
+Opdeling af særskilt ind- og udgang er mest optimalt.
+Gulvfladen mellem dørene gives en farve og overfladestruktur, der står i kontrast til resten af gulvet.
+
+[PAGE stoerre-bygninger/bad-og-omklaedningsrum-i-andre-bygninger-end-beboelsesbygninger]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Større bygninger
+Bad og omklædningsrum i andre bygninger end beboelsesbygninger
+Bad og omklædningsrum i andre bygninger end beboelsesbygninger
+Det er vigtigt, at bad og omklædningsrum er indrettet, så blinde og svagsynede kan orientere sig, finde de enkelte funktioner og ikke komme til skade.
+For blinde og svagsynede er det vigtigt ikke at komme til skade, hvorfor knager og lignende ikke skal rage ud i gangarealet.
+Anbefaling:
+En bruseplads skal være godt belyst. En beskyttet lyskilde over bruseplads/badekar er fordelagtig, da den gør det lettere for personer med synshandicap at orientere sig under badet. Ellers er det væsentligste, at fliser, armatur og øvrigt udstyr ikke reflekterer lyset og blænder.
+Selve brusepladsen eller badekarret bør fremhæves med en kontrastfarve, ligesom udstyr såsom armatur og brusehoved skal have en kontrastfarve.
+En skydedør til brusekabine skal være i kontrastfarve til den omgivende væg.
+Vandtemperaturen i en bruser bør kunne styres via en termostat. Termostatvandhanerne skal have tydelige tegn, fortrinsvis med taktile symboler for åben/lukket eller varmt/koldt.
+Mange blinde og svagsynede vil have glæde af et fastmonteret håndtag i en bruseniche og ved et badekar.
+Glaspartier og glasdøre er vanskelige at opfatte for personer med synshandicap, men også for andre. Derfor bør alle glaspartier i vægge og glasdøre markeres med et andet materiale end glas i forskellig højde: øjenhøjde (1,6 m), i højde med dørgreb (1,0 m), og i stokkehøjde (0,2 m), så partiet eller døren træder visuelt frem.
+Knager skal være lette at lokalisere og tydeligt afmærket f.eks. med kontrastfarve og placeres uden for gangarealet.
+Hylder og skabe til opbevaring skal forsynes med læse- og følbare cifre og symboler, så man selv kan finde sine ting igen.
+
+[PAGE stoerre-bygninger/belysning-i-bygninger]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Større bygninger
+Belysning i bygninger
+Belysning i bygninger
+Lys er en vigtig brik i det puslespil, der danner opfattelsen af en bygnings indre og ydre miljø. Godt lys er helt nødvendigt, hvis man skal se noget som helst, både med og uden synshandicap.
+Alle lyskilder skal være afskærmede og placeret således, at blænding undgås. Til almenbelysningen kan man med fordel anvende Uplight, loftet skal dog være i en lys farve, der ikke opsluger eller spejler lyset. Lyskilder med gode farvegengivende egenskaber skal anvendes for at sikre, at farver og kontraster udnyttes bedst muligt.
+Billederne illustrerer, hvordan en 20-årig hhv. en 80-årig opfatter samme objekt, under samme lysforhold. En 80-åring har brug for meget bedre lyskvalitet end en 20-årig. Dvs. rettet lys med variation, så trinene f.eks. er tydeligt mørkere på stødene og lysere på trinfladen eller omvendt. Foto: Norges Blindeforbund, Estetisk, trygt og tilgjengelig – en veileder for riktig utforming av bygg, 2013.
+Synsskarphed, kontrastskelneevne og adaptationshastighed falder alle med alderen, men det er fra ca. 40 års-alderen og frem, at de store ændringer sker. En forbedring af synsmuligheden i disse tilfælde vil være at indføre nogle store luminansspring (uden blænding) f.eks. 1:5-1:10. Et øget lysniveau i sig selv vil på ingen måde hjælpe det gamle eller handicappede øje til at se trinnenes placering og form.
+Anbefaling:
+Eksempel: i et undervisningslokale med almen belysning på 200 lux, vil det være hensigtsmæssigt at give eleven med et synshandicap en arbejdslampe, der kan lyse med 1.000-3.000 lux på bordet. Et højere generelt niveau i hele lokalet vil ikke hjælpe ret meget, hvorimod forskellen vil. Hvis læreren mest opholder sig i den ene ende af lokalet, vil det være rigtig godt at placere nogle spots for at fremhæve underviserens bevægelser. Gerne på ca. 600 lux (1:3) eller herover.
+Gangarealer 200 lux.
+På selve arbejdspladsen og kun dér 2.000 – 4.000 lux.
+For børn med lille synsstyrke eller lille synsfelt kan styrken i de fleste tilfælde sættes ned, især hvis lysfarven har en farvegengivelse på min. Ra 96.
+Men ved nærsynsopgaver (læsning, håndarbejde etc.) bør styrken være helt oppe på 1.500-3.000 lux.
+Den belysningsstyrke, der er nødvendig, afhænger naturligvis også af, hvor lyse de omgivende overflader er, det vil f.eks. sige, om det rum, man befinder sig i, er lyst eller mørkt. Belysningsstyrken afhænger imidlertid af øjnene, der ser, og nogle kan have behov for større, og andre for mindre belysningsstyrker. Derfor er differentierede anlæg med arbejdslamper til den enkelte at foretrække.
+Da lys aftager med kvadratet på afstanden, er det en betydelig ændring i lysniveau, der kan udføres med en lille ændring af arbejdslampens afstand til genstanden.
+Hvis man halverer afstanden fra f.eks. 1 m til 0,5 m, vil der være 4 gange så højt et lysniveau på genstanden som før. Hvis man placerer samme lampe 0,25 m fra genstanden, vil der være 16 gange så højt et niveau på genstanden. Man går i dette eksempel let fra 200 lux til 3.200 lux.
+Det skulle dække langt de flestes behov.
+For personer med et synshandicap, der er lysoverfølsomme, skal belysningsstyrken f.eks. ikke være så høj som angivet ovenfor. Dette vil nemlig genere deres øjne og skabe ubehag. Disse ønsker mindre lys, der ligger i den røde (varme) ende af lysskalaen med 2.700 Kelvin – eller 3.000 K – og så med moderat meget lys, eller en lampe med en lysgiver i 4.000 K, og så kun lidt lys.
+*K = Forkortelse for Kelvin. Farvetemperaturen måles i Kelvin. Lav farvetemperatur angiver “varmt” lys, f.eks. har en glødelampe en farvetemperatur på ca. 2.700 K, mens der findes lysstof rør, som har farvetemperaturer fra ca. 2.700-7.000 K. Høje farvetemperaturer (over 3.000 K) benævnes “koldt lys”.
+
+[PAGE stoerre-bygninger/betjeningsknapper-elektriske-afbrydere-og-stikkontakter]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Større bygninger
+Betjeningsknapper, elektriske afbrydere og stikkontakter
+Betjeningsknapper, elektriske afbrydere og stikkontakter
+For blinde og svagsynede er det en udfordring at lokalisere betjeningsknapper, elektriske afbrydere og stikkontakter m.m., da disse ofte er små. Det er derfor vigtigt, at betjeningsknapper m.m. er taktilt tydelige, så man kan mærke dem, og afmærket med en kontrastfarve.
+Er der tale om sikkerhedsafbrydere eller lignende, som man typisk alene skal benytte i en nødsituation, og hurtigt skal betjene, er det ekstra vigtigt, at der er tænkt over placeringen og markeringen.
+Betjeningsknapper bør være udstyret med taktile kendemærker og helst i en kontrastfarve.
+Anbefaling:
+Elektriske afbrydere og stikkontakter skal stå i kontrast til væggen, de er monteret på.
+Lysafbrydere på vægge med døre skal være placeret i den side, hvor dørgrebet sidder.
+Stikdåser bør generelt være installeret 100 – 120 cm over gulvets niveau.
+Afbrydere til lyset skal placeres således, at de kan betjenes fra rum, der normalt er belyst, for at undgå passage af mørke rum.
+Korrespondanceafbrydere skal anvendes, såfremt de betyder noget for sikkerheden og bekvemmeligheden.
+Sikkerhedsafbrydere eller lignende, skal særligt markeres og logisk placeres.
+Der bør være en kontrastfarve på væggen under en stikkontakt. Der kan fx. males en ramme rundt om stikkontrakten i en anden farve end vægfarven.
+
+[PAGE stoerre-bygninger/doere]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Større bygninger
+Døre
+Døre
+Det er væsentligt for orienteringen for personer med synshandicap, at døre skiller sig ud fra vægge og facader. For at lette lokaliseringen af en dør skal denne eller dørkarmen have en farve, der står i kontrast til farven på væggen eller facaden.
+Links til emner under  Døre
+Orientering
+Sidehængslede døre
+Automatiske skydedøre
+Karruseldøre
+Glasdøre
+Dørgreb
+Nødudgange, branddøre og lignende
+Orientering
+Personer med synshandicap benytter ofte dørtrinet som hjælp i orienteringen, ved hjælp af den hvide stok registreres det, hvornår en dør er passeret.
+Anbefaling:
+Alle døre, der åbnes manuelt, bør have dørgreb med en farve, der står i kontrast til dørens farve.
+Forskel i kontrast mellem dør eller dørkarm og væg skal være minimum 30 i forskel lysrefleksionsværdi LRV efter NCS-skalaen (ca. 0,4 forskel i lyshed).
+Sidehængslede døre
+For at blinde og svagsynede skal kunne færdes sikkert, skal alle sidehængte døre åbne ind i rummet. Det minimerer risikoen for at støde ind i en dør. Hvis døre åbner udad, er det vigtigt, at to sådanne døre ikke er placeret lige over for hinanden, da blinde og svagsynede kan risikere at blive klemt mellem disse.
+Sidehængslede døre, der åbnes manuelt, bør påmonteres en lukkemekanisme, så de ikke kan forlades i halvåben tilstand, med fare for kollision.
+Illustration af dør og karm i en gang, hvor der er tydelige kontraster.
+Anbefaling:
+Sidehængslede døre skal åbne ind i rum, medmindre det er flugtveje, og ikke udad.
+Sidehængslede døre bør påmonteres lukkemekanisme, så døren ikke efterlades halvåben.
+Det skal sikres, at blinde og svagsynede ikke kan komme i klemme mellem indad- og udadgående døre. For at sikre dette bør dørene være hængslet i samme side og åbne i samme retning.
+Døre med lukkemekanisme bør have en maksimal åbningskraft på 25 N (svarende til en vægt på ca. 2,5 kg).
+Automatiske skydedøre
+De mest tilgængelige døre for blinde og svagsynede er automatiske skydedøre. Automatiske døre anvendes mange steder som yderdøre, og skaber generelt god tilgængelighed for alle.
+Anbefaling:
+De mest tilgængelige døre er automatiske døre med berøringsløs føler.
+Det skal sikres, at automatiske døre er åbne længe nok, mindst 6-7 sekunder, så en dårligt gående eller blind med førerhund ubesværet kan passere.
+Trykknap til automatiske døre er vanskelige at lokalisere og anbefales ikke.
+Hvis man skal aktivere en knap eller lignende for at åbne en dør, skal det sikres, at aktiveringsenheden kan lokaliseres af blinde og svagsynede. Dette gøres bl.a. ved brug af kontrastfarver.
+Sidehængslede automatiske døre kan udgøre en fare for personer med synshandicap, der kommer gående i den retning, hvor døren slår op.
+Karruseldøre
+Karruseldøre er vanskelige at anvende for blinde og svagsynede. Især for førerhundebrugere kan det være svært at vurdere, hvor dørbladet er, når man træder ind i karrusellen, med risiko for kollision. Det er ligeledes svært at vurdere, hvornår man kan ‘stige af’ igen. Der bør være en sidedør som alternativ til karruseldøre, da man kan miste orienteringen eller blive utrygge ved situationen.
+Anbefaling:
+Da karruseldøre er vanskelige at anvende for personer med synshandicap, bør denne suppleres med en sidehængslet dør eller en skydedør i umiddelbar nærhed af karruseldøren.
+Er der etableret anlagte ledelinjer, bør denne føre frem til den sidehængslede dør eller skydedøren.
+Glasdøre
+Glasdøre er vanskelige at opfatte for blinde og svagsynede, men også for andre. Glas kan, når der er lys på begge sider, opfattes som et hul i facaden eller væggen, med stor risiko for kollision. Derfor bør alle glasdøre markeres med et materiale i kontrastfarve i forskellig højde. Markeringen skal placeres med hensyn til, at nogle svagsynede orienterer sig lige frem i øjenhøjde, nogle vil søge efter dørgreb og andre orientere sig langs gulvet med øjne og stok.
+Lyse farver kombineret med mørke farver gør det muligt at se markeringen i dagslys og i svagere kunstlys. Forskel i lysrefleksionsværdi bør være mindst 60.
+Se også afsnit Afmærkning af indgangspartier
+Markeret glasparti og glasdør, med markeringer i højde 1,6 m, 1,1 m og 0,2 m.
+Anbefaling:
+Glasdøre skal markeres i øjenhøjde (1,6 m), i højde med dørgreb (1,0 m), og i stokkehøjde (0,2 m), så døren træder visuelt frem.
+Anvendes prikker, logo eller anden grafik, skal markeringerne være i reflekterende materiale og så store (gerne 0,1- 0,2 m), at de er synlige og sidde så tæt, at de opfattes som en ret linje og med en lysrefleksionsværdi på mindst 60.
+Mærkningen af døren skal tydeligt kunne ses under alle lysforhold både inde fra bygningen og udefra.
+Glasdøre i glaspartier bør markeres særlig tydeligt, så døren kan skelnes fra resten af facaden. Døren kan evt. indrammes med et bredt bånd gerne 0,1-0,2 m, med en lysrefleksionsværdi på mindst 30.
+Hvis sidehængte glasdøre benyttes, er det en fordel, at trafikken ind og ud separeres.
+Dørgreb
+For at blinde og svagsynede skal kunne anvende dørgreb skal disse være synlige, lette at lokalisere, logisk placeret, lette at bruge og gode at gribe om.
+Anbefaling:
+Alle døre, der åbnes manuelt, bør have dørgreb med en farve, der står i kontrast til dørens farve.
+Blinde og svagsynede foretrækker ensidige vægtstangshåndtag og dørgreb, der er L-formede eller D-formede. Den åbne ende af et dørgreb bør altid være placeret ind mod døren, så det undgås, at et ærme sidder fast i håndtaget.
+Illustration af forskellige dørgreb.
+Nødudgange, branddøre og lignende
+Evakuering. Hvad er behovet?
+I tilfælde af brand og andre nødsituationer (oversvømmelser, storm, terror m.v.) kan der opstå situationer, hvor bygninger eller andre konstruktioner skal forlades hurtigt. Når potentielt livstruende situationer opstår, skal man hurtigt og effektivt kunne bringes i sikkerhed, dvs. i sikker afstand af faren.
+Erfaringen viser, at personer udsat for stress ofte søger imod kendte steder og personer. Derved vælges ofte de sædvanlige adgangsveje, som muligvis hurtigere kan udsætte personer for kritiske forhold. I jo højere grad alternative ruter er indarbejdet i daglige rutiner, jo større sandsynlighed er der for at en alternativ, og dermed mere sikker, flugtvej kan anvendes.
+Anbefaling:
+Tilgængelig skiltning, afmærkning af flugtveje: Eksisterende regelsæt foreskriver synlig afmærkning af flugtveje.
+Skilte med skrift i tilgængelig form (
+jf. afsnit Skilte og orienteringstavler
+) placeres i øjenhøjde. Dette vil også gavne normalt seende, idet eksempelvis røg kan sløre tekst på skilte placeret under loftet.
+Genkendelig udformning eller struktur af flugtvejsdøre: Dette kan eksempelvis sikres ved farvevalg (kontraster), men teksturen bør også afvige fra almindelige døre, således at blinde umiddelbart kan identificere disse med hånden.
+Placering af retningsgivende felt ud for flugtvejsdøre, som kan identificeres ved hjælp af fødder og den hvide stok anbefales ligeledes.
+Nedadgående flugtvejstrapper bør markeres med opmærksomhedsfelt i overensstemmelse med anvisninger givet i
+afsnit Indendørs orientering.
+Gelændere ved flugtvejstrapper bør være kontinuerte og indeholde taktil markering af etage og angivelse af afslutning. Ved afslutning af flugtvejstrapper bør der placeres et retningsgivende felt, således at den blinde person ledes ud af bygningen.
+Flugtvejs- og panikbelysning bør sikre, at et tilstrækkeligt lysniveau opretholdes for at lette identificering af flugtvejsruten. Dette vil ligeledes gavne personer med normalt syn.
+Det anbefales, at varsling udføres med tale for på tilstrækkelig vis at opnå entydig varsling af alle berørte, og som ikke kan lede til misforståelser.
+I offentligt tilgængeligt byggeri (fx indkøbscentre, biblioteker, transportterminaler) anbefales det, at personale er særligt trænet til også at håndtere og anvise flugtveje for personer med et synshandicap.
+På arbejdspladser eller i bygninger, hvor personer med et synshandicap jævnligt færdes (f.eks. kursuscentre, sportshaller, konkrete arbejdspladser) anbefales det, at der jævnligt gennemføres særligt tilrettelagte evakueringsøvelser, således at bl.a. personer med et synshandicap bliver gjort bekendt med alternative flugtvejsruter. Træningen bør ske af såvel ansatte som personer, som er blinde eller svagsynede.
+Branddøre i korridorer bør være sidehængt i den samme side, i hele korridorens længde. Hvis der er forskellige branddøre med forskellige bredder i en korridor, skal den bredeste dør altid sidde i samme side gennem hele korridoren.
+Nødudgange bør være forsynet med panikbar, dvs. en åbningsmekanisme i hele dørens bredde.
+
+[PAGE stoerre-bygninger/elevatorer]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Større bygninger
+Elevatorer
+Elevatorer
+For blinde, svagsynede og mange ældre borgere kan det være en udfordring at lokalisere en elevator, at tilkalde den, at komme med, at betjene den og at vide, hvornår man skal af.
+Links til emner under  Elevatorer
+Placering og reglement
+Betjeningspanel i elevatorstolen
+Placering og reglement
+Det er derfor vigtigt, at elevatorer placeres logisk i gangforløbet og indrettes, så de kan betjenes og anvendes af denne brugergruppe på lige fod med andre.
+Bygningsreglementet BR 10 §242
+stiller krav om, at bygninger med mindst én elevator skal opfylde kravene fra
+DS/EN 81-70
+(Dansk Standard, 2003c).
+Elevatoren skal give signal, når den stopper, gerne med angivelse af etagen med syntetisk tale. Ang. lydindikator og auditiv information i elevatoren, jf.
+EU direktiv EN 81-70, Maj 2003
+.
+Dansk Blindesamfund opfordrer dog til, at alle elevatorer opfylder nedenstående anvisninger, så de kan benyttes af personer med synshandicap.
+Anbefaling:
+Elevatorer placeres centralt og logisk i gangforløbet i forbindelse med bygningers væsentligste funktioner, så de er lette at lokalisere for personer med synshandicap.
+Personer med synshandicap genkender lettest en elevator frem for en almindelig dør, når den er indrykket i en mur, dørene er af metal og står i kontrast til farven på den omgivende væg.
+Umiddelbart før elevatordøren bør der anlægges et opmærksomhedsfelt.
+Betjeningsknappen for tilkald af elevatoren bør sidde på væggen, ikke på selve elevator, så ses den bedre. Placering af betjeningsknappen skal være i højde 0,9 -1,1 m og markeret taktilt med etagenummer.
+Der vil typisk være to knapper: en ’jeg-skal-op’ og en ’jeg-skal ned’. Derfor vil taktile pile opad og nedad være til stor hjælp, så man også får en elevator, der skal i den rigtige retning.
+Da man kan komme til at stige af på den forkerte etage, bør etagen angives som nummer i relief uden for elevatoren oven for betjeningsknappen for tilkald.
+Elevatordørene skal være åbne i så lang tid, at personer med begrænset førlighed kan komme ind eller ud uden at sidde fast i dørene. Dørlukningen skal være styret af en sensor, så dørene ikke kan gå i, når passagen er spærret.
+Belysningen må ikke være blændende, og brug af spotlights vil være fint.
+De indre vægge i elevatorstolen bør være af et mat materiale, der ikke reflekterer lyset, og have en farve, der står i kontrast til gulvet. Spejlvægge og meget reflekterende vægge giver ekstrem synsforvirring. Hvis væggene er dekoreret, f.eks. med reklamemateriale under glas, må overfladen ikke give refleksioner.
+Der bør opsættes håndlister langs elevatorvæggene, som man kan støtte sig til, når elevatoren er i bevægelse.
+Elevatoren skal give signal, når den stopper, gerne med angivelse af etagen med syntetisk tale.
+Betjeningspanel i elevatorstolen
+Betjeningspanelet i elevatoren kan være svært at anvende for personer med synshandicap, hvis knapperne på panelet ikke er taktilt markeret. Den taktile markering hjælper blinde og svagsynede med at skelne knapperne fra hinanden.
+Anbefaling:
+Betjeningsknapperne i elevatorstolen skal være lette at finde. Eftersom betjeningsknapperne generelt er af relativt ringe størrelse, bør de være placeret på et særskilt betjeningspanel der er i kontrast til væggen med knapper i kontrast til pladen.
+Betjeningsknapperne skal være så store som overhovedet muligt. De skal være designet, så man tydeligt kan føle knapperne, hvorfor betjeningsknapperne skal springe frem i forhold til betjeningspanelet.
+Betjeningsknapperne for stop- og nødsignal anbringes adskilt fra de øvrige knapper på betjeningspanelet med anden udformning og farve. Betjeningsknappen for alarm bør forsynes med syntetisk tale, så man kan få besked om, hvordan man skal forholde sig i en nødsituation.
+Betjeningsknappernes funktion skal markeres med store, tydelige ophøjede reliefbogstaver, tal eller symboler samt evt. punktskrift. Det skal placeres så tæt på den pågældende betjeningsknap som muligt. Den ideelle højde for bogstaver, tal og symboler er ca. 30 mm. Tal, symboler eller tekst kan placeres på selve knappen, hvis det ikke er muligt ved uheld at aktivere den.
+Det er ønskeligt, at punktskriftafmærkning er tydelig, overholder specifikationerne i
+afsnit 4.3.6 Punktskrift (Braille) på skilte
+, og at de placeres til venstre for knap eller touchfølsomt felt.
+Easy-touch knapper er umulige at betjene for personer med synshandicap, fordi det er for let at komme til at trykke på flere betjeningsknapper på en gang.
+For at døvblinde kan benytte elevatoren, skal betjeningspanelet desuden udstyres med punkter, som vibrerer, når man kommer til den ønskede etage.
+Jf. Elevatordirektiv (EN 81-70)
+
+[PAGE stoerre-bygninger/indendoers-orientering]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Større bygninger
+Indendørs orientering
+Indendørs orientering
+Alle har behov for særlige kendetegn i omgivelserne for at kunne orientere sig. Vores sanser modtager indtryk fra og stimuleres af omgivelserne, når vi bevæger os. God orientering giver stærke indikatorer af og information om, hvor personen er i en bygning eller i et miljø, hvordan man bruger det, og hvordan man kommer frem til et ønsket mål. Orienteringsproblemer opstår først, når vores sanser ikke modtager korrekte og tilstrækkelige informationer, så beslutningen om brug og rette vej kan foretages.
+Links til emner under  Indendørs orientering
+Vigtige elementer i orienteringen
+Orienteringspunkter og kendetegn
+Indendørs skiltning og orienteringstavler
+Receptionsområde
+Gangarealer og fælles adgangsveje
+Gulvbelægning
+Indendørs ledelinjesystem
+Naturlige indendørs ledelinjer
+Anlagte indendørs ledelinjer
+Indendørs opmærksomhedsfelter
+Lofter og vægge
+Farver og kontraster indendørs
+Retningsorienteret indendørs belysning
+Lyde / akustik
+Vigtige elementer i orienteringen
+Blinde og svagsynede har særligt store udfordringer i forhold til orientering. Det er derfor formålstjenligt, at der i planlægningen af byggeriet udarbejdes en strategi for, hvordan god og tilgængelig orientering etableres i bygningen.
+Følgende er vigtige elementer i orienteringen for blinde og svagsynede:
+Orienteringspunkter og kendetegn
+Skiltning og orienteringstavler
+Receptionsområde
+Gulvbelægning
+Ledelinjer og opmærksomhedsfelter
+Lofter og vægge
+Farver og kontraster
+Retningsorienteret belysning
+Lyde og akustik
+Orienteringspunkter og kendetegn
+Orienteringspunkter og kendetegn i miljøet er vigtige elementer for orienteringen for blinde og svagsynede. Anvendes orienteringsprincipper til at vise vej, bør de tilrettelægges efter enkle og overskuelige retningslinjer, så de er genkendelige i nærmiljøet som bygningsnære udearealer, bygninger, tilhørende bygningsafsnit og på etagerne.
+Et fuglebur kan fungere som et lydfyr og retningsgiver.
+Et lystårn og en ændring i belægningen kan give information om, at rummet ændrer sig.
+Anbefaling:
+Gode orienteringspunkter og kendetegn for blinde og svagsynede kan være:
+Retningsorienteret lys.
+Ledelinjer og opmærksomhedsfelter
+Tilgængelige taktile oversigtstavler
+Tilgængelige og enkle informationsskilte
+Tilgængelig digital information med oplæsning.
+Spejlbassin eller springvand med lys og/eller lyde, placeret ved væsentlige knudepunkter.
+Elementer som tredimensionel kunst af en vis størrelse.
+Rumlige figurer og sekvenser.
+Indendørs skiltning og orienteringstavler
+God skiltning og brug af oversigtstavler er en af de faktorer, der er afgørende for, hvor godt blinde og svagsynede kan færdes i og omkring en bygning.
+Skilte og orienteringstavler skal derfor altid placeres, så de er lette at finde og nemme at identificere f.eks. ved informationsknudepunkter, hvor man kan finde oplysninger om bygningens forskellige funktioner som afdelinger, kontorer, elevatorer, trapper, siddepladser og toiletter.
+Det første problem for personer med et synshandicap er overhovedet at lokalisere et skilt, det næste er at kunne læse skiltet. Skiltene bør derfor være placeret i tilknytning til eller på en væg i umiddelbar nærhed af indgangsdøren eller lige frem i gangretningen.
+Ingen skilte er brugbare for svagsynede, hvis det ikke er muligt at komme tæt ind til dem. Skilte skal derfor være anbragt således, at man kan komme tæt på og læse dem uden at stå i vejen for andre.
+Illustration af svagsynet kvinde står foran skilt, men kan ikke komme tæt på, fordi der står en stor potteplante foran.
+God kontrast mellem tekst og baggrundsfarve. Forskel min. 60 målt i lysrefleksionsværdi, LRV. Lysrefleksionsværdier for de enkelte farver kan f.eks. findes i atlas for NCS-farvesystemet. Lysrefleksionsværdierne trækkes fra hinanden. (SBi).
+Dårlig kontrast mellem tekst og baggrundsfarve.
+Anbefaling:
+Skilte og orienteringstavler skal altid placeres, så de er lette at finde og nemme at identificere.
+Skilte skal anbringes således, at man kan stå og læse dem uden at stå i vejen for andre.
+Grundfarve på skiltet skal stå i kontrast til farven på væggen eller baggrunden.
+Bogstaver og tal skal stå i kontrast til skiltets grundfarve.
+Størrelsen på bogstaverne skal tilpasses læseafstanden. Ligesom font skal være tydelig og brugbar for personer med synshandicap.
+Typerne bør udføres i relief, og hvor det er relevant i punktskrift.
+Information, herunder varsling, gives visuelt og auditivt og på en måde, som er klar, tydelig og let at forstå.
+Informationen bør suppleres med punktskrift og letforståelige taktile piktogrammer, hvor det er relevant.
+Skilte med reliefbogstaver og/eller punktskrift bør sættes i en højde, hvor det er muligt at nå med fingrene.
+Til hjælp for blinde, f.eks. diabetikere, der er ude af stand til at føle med fingrene, er det ønskeligt, at skiltning også suppleres med auditiv information.
+Se mere om udformningen og placeringen af skilte og orienteringstavler i afsnit
+Skilte og orienteringstavler.
+Receptionsområde
+For blinde og svagsynede er en bemandet reception af særlig betydning i forhold til mulighed at færdes i en bygning. I mange offentligt tilgængelige bygninger er der indrettet et receptionsområde med en bemandet reception, men desværre er der også steder, hvor dette er sparet væk og erstattet af skiltning.
+Administrationen i sådanne bygninger bør sikre, at de personer, der bemander en reception, er blevet undervist i eller oplyst om, hvordan de på bedste måde kan hjælpe bl.a. personer med et synshandicap, og sikre, at personen problemfrit finder den rette lokalitet eller person.
+Anbefaling:
+Offentlige bygninger bør have en bemandet reception, hvor man kan få oplysninger om husets forskellige funktioner som afdelinger, kontorer, elevatorer, trapper, siddepladser, toiletter mm.
+Personalet i receptionen bør være undervist i, hvordan man betjener bl.a. personer med et synshandicap.
+Receptionen bør altid findes synligt og centralt og i umiddelbar nærhed af indgangspartiet, hvor man naturligt vil lede efter den.
+Receptionsskranken bør udføres i et materiale med en kontrastfarve, der adskiller sig tydeligt fra omgivelserne, til hjælp for lokaliseringen. Receptionsskranker med store glaspartier med f.eks. talehul er vanskelige at lokalisere for personer med synshandicap.
+Akustikken omkring en reception skal planlægges nøje, idet baggrundsstøj for mange blinde og svagsynede kan skabe orienteringsproblemer.
+Retningsorienterende belysning er en stor hjælp til at finde receptionen.
+Gangarealer og fælles adgangsveje
+Personer med et synshandicap har udfordringer med både helt smalle og helt brede adgangsveje. I smalle korridorer vil blinde med den hvide stok eller førerhund ofte kollidere med andre. I helt brede gange, forhaller og foyerer kan blinde og svagsynede let miste orienteringen.
+En håndliste langs siden på en gang fungerer som ledelinje og hjælper blinde og svagsynede med orienteringen. En håndliste kan yderligere udformes, så den giver information om de omkringliggende fysiske omgivelser.
+Illustration af gang med håndlister i kontrastfarve til væggen.
+Håndlister kan bruges som retningsgiver og skabe tryghed for brugeren. Her kan brugeren følge håndlisten rundt i gangene på Fuglsangcentret, Dansk Blindesamfunds rehabiliterings- og feriecenter.
+Illustration af gang med åben dør og en brandslukker på siddende på væggen.
+Der findes mange små og elegante løsninger, som kan give blinde og svagsynede information om, hvor man befinder sig. Her er et eksempel fra Handicaporganisationernes Hus i Høje Taastrup, hvor tredje etage er markeret med tre små metal-dutter monteret på håndlisten ved trappen.
+Anbefaling:
+Gangarealer skal markeres ved forskelle i materialer, farver eller belysning.
+Håndlister opsættes som hjælp til orientering.
+Anvendelsen af ophøjede symboler på håndlisten kan give informationer som »etage«, »trapper nærmer sig« eller »der er en krydsende korridor«.
+Skabe med brandslukningsmateriel, vaske, radiatorer og lignende skal være indbygget i væggen, så de ikke rager ud i gangarealet. Hvis de ikke kan fjernes, bør de markeres med farve, som står i kontrast til baggrunden.
+Der bør etableres en ledelinje fra indgangen til receptionen, sådan at blinde og svagsynede let kan finde frem til et centralt informationspunkt.
+Gulvbelægning
+For blinde og svagsynede har gulvbelægningens karakter en særlig betydning. Materialevariation og brugen af kontrastfarver kan hjælpe ved orientering, og valg af gulvbelægningen har indflydelse på opfattelsen af lys og akustik i rummet.
+En afvekslende gulvbelægning kan have stor informationsværdi, når den veksler mellem at være fast og solid, blød og eftergivende, rungende og lyddæmpende. Ændringer i gulvbelægningen kan hjælpe folk til at identificere steder og kan anvendes til at angive en mulig fare (opmærksomhedsfelter).
+I store lokaler som forhaller og foyer kan man ved hjælp af gulvbelægningen markere gangbaner frem til forskellige funktioner (ledelinjer). Hvis designet udføres med omhu, kan det både blive æstetisk smukt og samtidig være brugbart for personer med et synshandicap.
+En stærkt mønstret gulvbelægning på f.eks. tæpper, vinyl eller linoleum kan skabe synsforvirring og skal bruges med omhu. Visse typer gulvbelægning kan gøre det svært at finde genstande, der er tabt på gulvet, og kan også ændre omridset af møbler og andre genstande placeret på gulvet. Det drejer sig især om genstande, hvis farve ligger tæt op ad nuancen på tæppet eller gulvets belægning.
+Illustration af et møntret gulvtæppe, som kan gøre det vanskeligt at finde eller opdage genstande eller møbler placeret på tæppet.
+Anbefaling:
+Gulvbelægningen i et gangareal må ikke være så reflekterende, at loftlyset blænder, når det rammer gulvet.
+Gangbaner i store lokaler kan markeres med en anden overfladestruktur og kontrastfare til den øvrige belægning.
+Gulvbelægningen bør være i kontrast til væggene. Alternativt bør fodpanelet udføres i kontrastfarve.
+Gulvbelægningen skal være mat for at undgå refleksioner fra vinduer eller lysopsætningen.
+Gulvbelægningen bør kontrastere med væggene, så personer med et synshandicap nemt kan se, hvor gulvet ender, og væggene begynder.
+Refleksioner i gulvbelægningen gør det mere besværligt for svagsynede at orientere sig.
+Skinnende belægning bør undgås, da det giver indtryk af at være glat.
+Stærkt mønstret gulvbelægning undgås.
+Indendørs ledelinjesystem
+Et indendørs ledelinjesystemet består af ledelinjer og opmærksomhedsfelter, der anvendes som hjælp for personer med et synshandicap til at orientere sig, markere gangforløb, holde retningen mod et mål, forbinde vigtige knudepunkter, gøre opmærksom på særlige interessepunkter, forhindringer eller farer.
+Ledelinjer kan bestå af naturlige eller anlagte ledelinjer.
+Naturlige indendørs ledelinjer
+Naturlige indvendige ledelinjer kan være elementer som måtter, håndlister, og væggen i en adgangsvej. Naturlige ledelinjer kan anvendes bevidst i forbindelse med orienteringen og ved mindre komplekse byggerier. Ved mere komplekst byggeri suppleres naturlige ledelinjer med anlagte (særlige) ledelinjer. Se 7.2.4.6.2 Anlagte indendørs ledelinjer.
+Anbefaling:
+Naturlige ledelinjer kan planlægges som:
+Vægge friholdt for inventar og uden fremspring, håndlister langs vægge, gelænder eller værn.
+En måtte med markant kant og kontrast til det omgivende gulv kan anvendes som retningsgiver fra indgang til receptionen.
+Mærkbare tæppelister i kontrastfarve mellem tæppe og øvrig gulvbelægning eller en taktil gummibelægning som kontrast til tæppebelægning.
+Retningsorienteret belysning. Se mere om belysning.
+Anlagte indendørs ledelinjer
+En anlagt indvendig ledelinje er anvendelig, hvor byggeriet er komplekst med mange valgmuligheder, hvor der er store åbne rum, der skal passeres, brede gange, hvor man ikke kan følge væggen, mange mennesker, der skal passeres, elementer, man kan støde ind i m.m. Det kan være aktuelt at etablere anlagte ledelinjer i byggeri som hospitaler, togstationer, busterminaler, rådhuse, museer og kulturhuse, hvor orienteringskompleksiteten er stor.
+Indendørs anlagte ledelinjer behøver ikke være så brede som udendørs ledelinjer, da belægningen indendørs normalt er jævn.
+Forsøg har vist, at ved anlagte indendørs ledelinjer er der ikke behov for opmærksomhedsfelter, hvor man skifter retning, her anlægges i stedet et ’tomt’ felt svarende til 60 x 60 cm. Forklaringen er, at den omkringliggende indendørs belægning er så jævn, at ledelinjen i overgangen til det tomme felt fremstår så tydelig og følbar, og at overgangen er tydelig nok i sig selv.
+Der findes et standard udendørs- og indendørs ledelinjesystem, som er nationalt udbredt i forbindelse med offentlig transport på DSB og Banedanmarks arealer, og i flere kommuner, med taktile knopper som opmærksomhedsfelt og taktile ribber som ledelinjer.
+Blind person står på ledelinje og opmærksomhedsfelt på Københavns Hovedbanegård. Ledelinje og opmærksomhedsfelt er nationalt udbredt på stationer og banegårde. Ledelinjerne og opmærksomhedsfelterne er tydeligt følbare med både stok og fod.
+Se mere om ledelinjesystemet i
+DSB´s tilgængelighedsvejledning
+.
+Dansk Blindesamfund vil gerne vejlede ved spørgsmål om ledelinjetyper.
+Indvendig ledelinje i stationsbygningen på Horsens station.
+Anbefaling:
+Der bør anlægges ledelinjer i byggeri som hospitaler, togstationer, busterminaler, butikscentre, rådhuse, museer og kulturhuse, hvor orienteringskompleksiteten er stor.
+Anlagte ledelinjer bør altid indtænkes, hvor naturlige ledelinjer ikke er mulige: Ved planlægning af store åbne rum, indgangshaller til bygninger, store mødesale og lignende.
+Anlagte ledelinjer forbinder de centrale funktioner som indgange og reception, butikker billetsalg og automater, toiletter og adgangsveje via trapper, elevatorer og døre.
+Den anlagte ledelinje skal være et sammenhængende taktilt belægningsbånd, der i kontrastfarve, højde (5 mm) og overfladestruktur afviger mærkbart fra sine tilgrænsende omgivelser.
+Den anlagte ledelinje skal stå i kontrast til den omkringliggende belægning med forskel i LRV: 60.
+Den anlagte ledelinjes taktile markering kan f.eks. have form af flere tydelige ribber. Undersøgelser har vist, at der skal være mindst to ribber, før ledelinjen indendørs er tydelig nok. Den taktile markering bør have en rundet afslutning, da denne er meget mere tydelig og bedre følbar end en flad.
+En anlagt ledelinje skal være fri for genstande som skilte, blomsterkrukker og andet inventar, og afstanden til genstande skal være minimum 60 cm målt fra ledelinjens midte.
+Den anlagte ledelinje starter og slutter altid med et opmærksomhedsfelt.
+Ved retningsskift etableres et ’tomt felt’ på 60 x 60 cm.
+Er der lydforskel ved berøring af ledelinjen og den omkringliggende belægning med den hvide stok, det kan være metal mod beton, eller en digital lyd, gives en ekstra hjælpende dimension.
+Anlagte ledelinjer bør anvendes sparsomt, da deres markeringsværdi ellers falder bort.
+Anlagte ledelinjer bør som udgangspunkt have en stor forskel i lysrefleksionsværdi i forhold til den omgivende belægning, svarende til min. 60 målt efter NCS-farvesystemet (ca. 0,75 forskel i lyshed).
+Ved udlægning af anlagte ledelinjer skal man være særlig opmærksom på, at den taktile markering er over niveau i forhold til den omgivende belægning.
+Ledelinjeelementerne skal placeres så tæt på hinanden, at man får fornemmelsen af en ubrudt linje, jf. ledelinjer på Hovedbanegården.
+Indendørs opmærksomhedsfelter
+Opmærksomhedsfelter anvendes ved vigtige funktioner, der ønskes opmærksomhed på, og ved fare som niveauspring, trapper og hængslede døre. Opmærksomhedsfelter anvendes ligeledes i forbindelse med start og afslutning af en ledelinje.
+Ved retningsskift indendørs etableres ikke opmærksomhedsfelter, men et ’tomt’ felt, jf. illustrationen.
+Der findes et standard udendørs- og indendørs ledelinjesystem, som er nationalt udbredt i forbindelse med offentlig transport på DSB og Banedanmarks arealer, og i flere kommuner, med taktile knopper som opmærksomhedsfelt og taktile ribber som ledelinjer. Dansk Blindesamfunds medlemmer er fortrolige med og kan anbefale dette system.
+Dansk Blindesamfund vil gerne vejlede ved spørgsmål om opmærksomhedsfelter.
+Illustration af en blind person, som stopper ved et opmærksomhedsfelt.
+Indvendige anlagt ledelinjer med ’tomt opmærksomhedsfelt’
+Opmærksomhedsfeltet fortæller den blinde eller svagsynede, at der er noget at være opmærksom på. Her er det en dør med automatisk døråbning.
+Anbefaling:
+Opmærksomhedsfelter anvendes ved vigtige funktioner, der ønskes opmærksomhed på som, informationstavler, receptioner og billetautomater.
+For at det kan betegnes et opmærksomhedsfelt, skal feltet med korrekt taktil markering have en udstrækning på minimum 90 X 90. Opmærksomhedsfeltet skal være let at føle med fødderne og med en stok. Feltets størrelse sikrer, at man ikke træder hen over feltet uden at opdage det.
+Opmærksomhedsfelter anvendes ved fare som niveauspring, trapper og hængslede døre.
+Foran trapper skal der etableres et anlagt opmærksomhedsfelt, som i udstrækning skal være mindst 90 cm x hele trappens bredde.
+Opmærksomhedsfelter anvendes altid i forbindelse med start og afslutning af en ledelinje.
+Opmærksomhedsfelter skal i kontrastfarve, højde (5 mm) og overfladestruktur afvige mærkbart fra de tilgrænsende omgivelser. Dansk Blindesamfund anbefaler derfor, at der altid anvendes anlagte opmærksomhedsfeltelementer, fordi den taktile markering her er meget tydelig.
+Den taktile markering på opmærksomhedsfeltet kan f.eks. have form af tydelige knopper i diagonalt mønster. Den diagonale placering har normalt den fordel, at risikoen for at “løbe igennem” feltet med den hvide stok uden at opdage, det minimeres.
+Den taktile markering bør have en rundet afslutning, da denne er meget mere tydelig og bedre følbar end en flad.
+Opmærksomhedsfeltet bør som udgangspunkt have en stor forskel i lysrefleksionsværdi i forhold til den omgivende belægning, svarende til min. 60 målt efter NCS-farvesystemet (ca. 0,75 forskel i lyshed).
+Faste tæpper kan anvendes som opmærksomhedsfelter indendørs ved f.eks. indgangspartier og receptionsskranker, hvis de taktilt og farvemæssigt er i kontrast til den omkringliggende belægning.
+Ved retningsskift etableres ikke opmærksomhedsfelter men et ’tomt’ felt, jf. illustrationen.
+Lofter og vægge
+For blinde og svagsynede har loft og vægge, deres farve og lys en særlig betydning. For mange mønstre og stærke eller mørke farver samt store spejle på vægge kan skabe forvirring i forhold til orienteringen.
+Væggene og loftet i et rum bør have en ensfarvet og mat farve for at give bedst mulighed for orientering. Blanke vægge bør undgås, idet blanke flader kan skabe blænding.
+Mørke overflader absorberer lyset og gør det vanskeligt for svagsynede at orientere sig. Vægge og loft bør holdes i lyse, blege farver, der ikke er lysabsorberende, det giver maksimalt lys og er med til at fordele lyset ligeligt i rummet. En kridhvid farve kan virke blændende, mens en knækket hvid kan være en god løsning.
+Meget kraftige farver og mønstre på væggene kan skabe synsforvirring i et rum.
+Anvendt bevidst, og på afgrænsede områder, kan kraftige farver og mønstre være med til at fremhæve væggen og hjælpe til orienteringen. Kraftige farver og mønstre kan anvendes til at gøre opmærksom på en potentiel fare f.eks. ved murfremspring og kanter.
+Malerier, gardiner og andre genstande kan på samme måde være med til at lette orienteringen for svagsynede.
+Brugen af gulv til loft-spejle, der giver illusionen af rum, forringer blinde og svagsynedes muligheder for at danne sig et realistisk indtryk af rummet.
+Glaspartier kan skabe problemer for orienteringen. Glasset kan overses med risiko for kollision.
+Anbefaling:
+Vægge og lofter bør være lyse og matte. Blanke overflader kan blænde.
+Undgå for mange mørke og spraglede overflader der forvirrer i forhold til orienteringen.
+Enkelte farvede flader med kontrast kan anvendes bevidst som et supplement til orientering eller ved markering af fare.
+Stormønstrede vægflader gør det umuligt at lokalisere hylder og lignende på væggen.
+En tydelig følbar overflade kan anvendes strategisk for at hjælpe på orienteringen.
+Ru overflader, f.eks. stenpuds, skal undgås, da mange blinde og svagsynede ønsker at følge væggene med hånden for at lokalisere genstande. En liste på væggen kan afhjælpe problemet, og derved undgås sår og rifter på fingrene.
+Gulv til loft spejle bør undgås, da det ændrer på rumopfattelsen.
+Områder, der inddeles med store glaspartier eller glasvægge, der går fra gulv til loft, skal markeres særligt.
+Se afsnit Afmærkning af indgangspartier
+. I BR 18 er det nu forudsat, at der foran store glasflader etableres værn, i form af rækværk eller håndliste i en højde på ca. 90 cm. (
+§ 238 BR18
+)
+Farver og kontraster indendørs
+Brug af kontrastfarver er væsentlig for orienteringen for personer med synshandicap. Fodpaneler, sokkelflader og lister (håndlister, rækværk) bør have en farve, der står i kontrast til omgivelserne, så opfattelse af rummet og hjælp til orienteringen understøttes.
+Når der vælges farver for at få skabt gode kontraster i miljøet, er det vigtigt at tænke på mætnings- og lysstyrke i farverne. Den bedste kontrast opnås, når kontrasten både indeholder farve- og luminanskontrast (se mere herom i afsnit
+Farver og kontraster
+). Luminanskontrast er nødvendig for at se tredimensionelt.
+På billedet ser man den tredimensionelle virkning. Kontrasten gør det lettere at finde døre og dørhåndtag.
+Illustration af døre, vægge, gulv og loft med forskellige farver og kontraster.
+Øjet er følsomt for mættede gule farver. Gul er derfor en god signalfarve. Ved at markere en genstand i en farve, som øjet har maksimal følsomhed over for, kan man fremhæve genstanden i forhold til dens omgivelser.
+Luminans
+”Luminans” betyder “lyshed”, eller hvor lys en flade opleves, når den bliver belyst. En lys flade har højere luminans end en mørk, fordi den lyse flade reflekterer mere lys mod vores øjne end den mørke flade”. Kilde
+EVU. 44151 Valg af lyskilder og armaturer, 2019
+”En flades lysrefleksionsværdi (LRV) er et mål for, hvor mange procent af det indfaldne lys, der reflekteres. Lysrefleksionsværdien (LRV) beregnes som forholdet mellem den reflekterende belysningsstyrke og den indfaldne belysningsstyrke. Den reflekterende belysningsstyrke måles i 30 cm afstand fra den reflekterende flade”. Kilde
+EVU. 44151 Valg af lyskilder og armaturer, 2019.
+Anbefalet kontrast i forhold til væg- og gulvfarver, målt som forskel i lysrefleksionsværdi (LRV) efter NCS-skalaen (NCS står for Natural Color System):
+Dørkarme, døre og fodlister: Min. 30 forskel i LRV (ca. 0,4 forskel i lyshed)
+Steder med fare, f.eks. trinforkanter: Min. 60 forskel i LRV (ca. 0,75 forskel i lyshed).
+Retningsorienteret indendørs belysning
+Se også afsnit 6.2.3 Lys
+.
+Belysning er et vigtigt parameter for svagsynede til opfattelsen af en bygnings indre og ydre miljø. Belysning kan med fordel for svagsynede planlægges og udføres retningsorienteret, så det fungerer som en naturlig ledelinje, der hjælper svagsynede og andre med at finde vej.
+Man kan med retningsorienteret belysning markere funktioner, bygningsdele og særlige orienteringspunkter, som man særligt vil rette særligt opmærksomheden mod.
+Det er af stor betydning, at der tages højde for et godt samspil mellem lys, farver og kontraster, idet det letter orienteringsmulighederne for svagsynede.
+Se afsnit Farver, lys og kontraster i rummet
+.
+Hvis bygningerne er uhensigtsmæssigt indrettet, og hvis der er valgt for stærke farver eller mange brogede mønstre, besværliggøres færden for personer med synshandicap.
+Hårde skygger med skarpe kanter og mørke midterpartier kan give anledning til synsillusioner. En skygge kan maskere, skjule eller kamuflere en mulig hindring eller give en illusion af at være kanten af et stykke møbel eller en del af en bygningsstruktur. En skygge med bløde kanter og forholdsvis blød midte fremhæver møbler, rum og genstande på en god måde, således at personer med synshandicap bedre kan orientere sig.
+Retningsændringer i adgangsforløbet bør fremhæves med belysning, så svagsynede bliver opmærksomme på, hvor der skal træffes et retningsvalg.
+For at gøre det lettere at finde udgange, elevatorer, trapper eller informationszoner fra adgangsvejen bør disse markeres ved hjælp af særlig rettet og ikke blændende belysning med et luminansspring på min 5:1 op til 25:1 enten opnået ved lys eller maling af flader.
+Blænding
+Blænding er et problem for alle, men et særligt problem for svagsynede. Blænding gør det umuligt for den svagsynede person at udnytte sit restsyn, skelne døre og se indretning og eventuelle forhindringer i adgangsforløbet.
+Vinduer for enden af en adgangsvej vil ofte skabe modlys med blænding til følge. Blænding kan også ske, når man går fra et svagt til et stærkt oplyst rum, eller når man kommer ude fra stærkt sollys og ind i et svagt oplyst rum.
+Ved opførelse af bygninger, der er åbne for publikum, bør man tilrettelægge forholdene sådan, at dagslyset udnyttes bedst muligt med mulighed for afskærmning, og at alle vinduer og sprosser altid er hvide (nedsætter ubehagsblændingen).
+Illustration af svagsynet person, der følger retningsorienteret belysning samt kontrastfarver i gulv, på vægge og døre, der hjælper med orienteringen.
+Illustration af vindue for enden af gang, der blænder den gående.
+Anbefaling:
+Bygninger bør planlægges og udføres med retningsorienteret belysning.
+Retningsændringer i adgangsforløbet bør belyses kraftigere.
+Belysning bør markere særlige orienteringspunkter.
+Udgange, elevatorer, trapper og informationszoner skal markeres ved stærkere og ikke blændende belysning.
+Blænding fra vinduer bør undgås. Dagslys kan dæmpes ved hjælp af gardiner, persienner, (udendørs eller indendørs), markiser, tonet glas eller lignende.
+Der skal tages hensyn til samspillet mellem lys, farver og kontraster.
+For at undgå farlige situationer er det vigtigt, at der ikke er generende reflekser i gulv og på vægge.
+Kraftige skygger med skarpe kanter og mørke kerner skal undgås.
+Lyde / akustik
+Blinde og stærkt svagsynede anvender i høj grad lyd – de akustiske forhold og ændringer i disse – til at orientere sig efter. Det er derfor vigtigt, at der tages hensyn til dette i planlægningen.
+Lang efterklangstid gør det vanskeligt for personer med synshandicap at lokalisere forhindringer. Hvis blinde og svagsynede skal kunne benytte sig af lyd i orienteringen, er de afhængige af en vis ekkoeffekt. Dette fordrer en konstruktion, som ikke giver en “død” akustik, men på den anden side tager hensyn til nødvendig dæmpning af rumklangen i store rum som korridorer, trappeopgange osv. Et rum med hårde overflader får lang efterklangstid, medens et rum fyldt med blødt materiale får en lille efterklangstid.
+Lyd er en positiv informationskilde, men for meget og for høj lyd kan skabe forvirring. Derfor bør al forstyrrende støj og lyde så vidt muligt undgås i et rum. Det er især af betydning på kontorer eller i opholdsrum, hvor det skal være muligt at koncentrere sig eller at føre en samtale.
+Det er af stor vigtighed for personer med synshandicap, at det er let at opfatte tale. Mundtlig kommunikation forstyrres både af et højt baggrundsstøjsniveau og af enkelte støjhændelser. Ved et lydtryksniveau på 60 dB(A) skal man anstrenge sig for at føre en almindelig samtale, men allerede ved 55 dB(A) bliver kommunikationen forstyrret.
+Se mere om akustik i
+Bygningsreglementet
+.
+Anbefaling:
+Lyd, der overlapper de lyde, blinde bruger til at orientere sig efter, bør undgås.
+Væg til væg-tæpper giver en helt død akustik, hvilket medfører, at blinde vanskeligt kan orientere sig og opfange modgående trafik.
+Akustikken omkring eksempelvis en reception skal planlægges nøje, idet baggrundsstøj kan skabe orienteringsproblemer.
+Efterklangstiden på kontorer eller i opholdsrum bør ikke være mere end 0,5 sekunder, så det er muligt at koncentrere sig eller at føre en samtale.
+Udstyr af forskellig art bør være så støjsvagt som muligt.
+I større varehuse og supermarkeder skal man tage hensyn til, at blinde er afhængige af hørelsen i orienteringen. Det gøres ved at dæmpe akustikken i lokalet så meget som muligt, uden at denne bliver helt død.
+Skulpturer, vandkunst eller særlige arkitektoniske elementer, der er lydgivende, kan hjælpe personer med synshandicap og andre med at orientere sig. Elementerne skal dog være anlagt bevidst i forhold til orientering i et retningsgivet forløb.
+
+[PAGE stoerre-bygninger/indendoers-ramper]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Større bygninger
+Indendørs ramper
+Indendørs ramper
+Det er væsentligt for blinde og svagsynede, at der ikke forekommer uvarslede niveauspring på adgangsvejene.
+Se ligeledes afsnit Afmærkning af udendørs trapper
+For blinde og svagsynede er det en god ide at opsætte en håndliste i forbindelse med en rampe, uanset rampens hældning, idet en håndliste er god at støtte sig til.
+For at gøre opmærksom på, hvor rampen starter og slutter, og minimere risikoen for at snuble, skal håndlisten forlænges med et vandret niveau på 30 cm før og efter rampeløbet.
+Man bør undgå ramper udført i metal, særligt den slags, hvor metallet er gennemhullet. Blinde og svagsynede har problemer med at bruge deres stok på denne type ramper, og førerhunde kan ikke lide at gå på dem. I visse tilfælde får hunden sine klør i klemme i metallets huller.
+Illustration af indendørs rampe med håndlister.
+Anbefaling:
+For ramper med en hældning over 1:25 gælder endvidere, at de skal forsynes med rækværk, håndlister og afmærkning samt hjulværn i begge sider i 15 – 20 cm’s højde, dog ikke hvor den ene side er en mur.
+Ramper af metalriste skal undgås.
+Håndlisten skal hele vejen have samme stigningsgrad som rampen.
+Håndlisten skal fortsætte over en eventuel repos.
+Håndlister forlænges med et vandret niveau 30 cm før og efter rampen
+Ramper skal være ekstra godt belyst med forskel på MINDST 5:1 (
+se mere herom i afsnit Lysets farveegenskaber
+) til omgivelserne for at gøre opmærksom på tilstedeværelsen af dette niveauspring.
+
+[PAGE stoerre-bygninger/indendoers-trapper]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Større bygninger
+Indendørs trapper
+Indendørs trapper
+Det er væsentligt for blinde og svagsynede, at der ikke forekommer uvarslede niveauspring på adgangsvejene inde i bygningen, det gælder både enkelte trin og trapper. Trapper udgør altid en potentiel fare for blinde og svagsynede, og der sker ofte faldulykker ved trapper. Det er derfor væsentligt, at trapper er markeret korrekt.
+Links til emner under  Indendørs trapper
+Placering og udformning af trin
+Fritstående indendørs trapper
+Håndlister
+Placering og udformning af trin
+Trapper indendørs er lige så farlige for personer med synshandicap som trapper udendørs. Trin og trapper skal derfor varsles med et opmærksomhedsfelt på 90 cm i hele trappens bredde. Dansk Blindesamfund anbefaler, at opmærksomhedsfeltet anlægges med anlagte opmærksomhedsfelter, da det er det mest følbare. Opmærksomhedsfeltet placeres umiddelbart før og efter trappen, så tæt på nederste trins forkant som muligt, og umiddelbart foran øverste udtrin (det første trin på trappen).
+Svagsynede har behov for at kunne skelne de enkelte trin, bedømme trappens længde og blive opmærksom på, hvornår et trappeløb starter og slutter. Er de enkelte trin ikke markeret, kan trappen virke som én lang stejl flade og øge fare for fald. For at tydeliggøre de enkelte trin skal trinforkanten markeres med en farve, der står i kontrast til trinflade og stødtrin. Kontrastmarkeringen bør have en bredde på 5 cm på både stødtrin og trinflade, så den kan ses, både når man går op og ned ad trappen.
+Man bør undgå trapper i metal, særligt den slags, hvor trinene er udført med huller. Blinde og svagsynede har problemer med at bruge deres stok på denne type trapper, og førerhunde kan ikke lide at gå på den. I visse tilfælde kan hunden få sine klør i klemme i metallets huller.
+Vindel- og spindeltrapper bør undgås i nybyggeri. Det er meget vanskeligt for blinde at orientere sig på vindel- og spindeltrapper, bl.a. fordi der er forskel på trinenes bredde. Førerhunde har meget svært ved at komme op ad trapper af denne type.
+Trapper konstrueret med rette vinkler og trappeafsatser med lige mange trin i hvert trappeløb er at foretrække. Hvis det er nødvendigt at ændre trappens retning, bør dette ske ved hjælp af en mellemrepos. Enkelttrin på trappeafsatserne skal undgås.
+Anbefaling:
+Trin og trapper varsles med anlagte opmærksomhedsfelter med en udstrækning på 90 cm x hele trappens bredde. Farven på opmærksomhedsfeltet skal være i kontrast til trappen og den omgivende belægning.
+Er trappen opdelt med et stort repos, eller er der ikke et naturligt lige forløb til næste del af trappen, skal trappeløbene opfattes som enkeltstående trapper, og der skal etableres anlagte opmærksomhedsfelter før og efter trappeløbet.
+Trapper bør ikke ligge i umiddelbar forlængelse af en ganglinje. Det er langt sikrere, at man skal foretage en bevidst retningsændring.
+En ledelinje bør føre hen til opmærksomhedsfeltet således, at man føres hen til den højre håndliste (gelænder) i toppen af trappen.
+Trinforkanter skal markeres med kontrastfarve på 5 cm på trinflade og stødtrin med skridhæmmende materiale. En forskel i lysrefleksionsværdi (LRV) på min. 60 anbefales.
+Trin i metal undgås.
+Vindel- og spindeltrapper undgås.
+Der skal opsættes særlig god og ikke blændende belysning, der belyser og fremhæver trappens trin.
+Fritstående indendørs trapper
+Undersiden af fritstående og ikke afskærmede trapper udgør en fare for personer med synshandicap. For at undgå kollision med ofte skarpkantede undersider, bør trappen afskærmes med et værn med stokkeværn. Blinde eller svagsynede vil finde den nederste del af værnet med den hvide stok.
+Illustration af underside af en trappe med trappeværn.
+Anbefaling:
+Afskærmningen af fritstående trapper etableres med værn i højden 1,2 m samt stokkeværn på 0,2 m.
+Trappeværnet skal placeres, så der under trappen opnås en fri højde på mindst 2,2 m.
+Håndlister
+For at støtte blinde og svagsynede, og sikre mod fald, skal der etableres gribeegnede håndlister på begge sider af trappen i en højde på ca. 0,8 m.
+For at gøre opmærksom på, hvor trappen starter og slutter, og minimere risikoen for at snuble, skal håndlisten forlænges med et vandret niveau 30 – 50 cm før og efter trappeløbet. Håndlisten skal hele vejen have samme stigningsgrad som trappen, og skal fortsætte over en eventuel repos, så den støtter og gør opmærksom på, at trappen fortsætter.
+Håndlistebeslag må ikke hindre en fortsat kontakt mellem hånden og håndlisten.
+For at orientere blinde og svagsynede om, hvilken etage man befinder sig på, bør der i forbindelse med trappen placeres et tal i relief på væggen dér, hvor håndlisten/gelænderet ender, eller placeres taktile knopper på oversiden af håndlisten, med antal knopper svarende til etagenummeret.
+Håndliste med taktile stifter, der med tre stifter angiver 3. etage.
+Anbefaling:
+Der etableres gribeegnede håndlister på begge sider af trappen i en højde på ca. 0,8 m over trinforkant.
+Håndlister forlænges med et vandret niveau 30 – 50 cm før og efter trappeløbet.
+Håndlister skal fortsætte ubrudt over eventuel repos.
+Håndlister bør i hver ende, på begge sider af trappen, og på oversiden forsynes med fingervenlig taktil oplysning om etage, perronnummer og lignende.
+Tal i relief opsættes på væggen, eller taktile knopper svarende til etagenummeret etableres på oversiden af håndlisten samt på begge sider af trappeløbet.
+
+[PAGE stoerre-bygninger/rulletrapper]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Større bygninger
+Rulletrapper
+Rulletrapper
+Blinde med førerhund er helt udelukket fra at benytte rulletrapper på grund af risikoen for beskadigelse af hundens poter. Er bygningen konstrueret sådan, at hovedtrafikken mellem etagerne foregår med rulletrappe, skal der derudover forefindes en lettilgængelig elevator og en almindelig trappe.
+Som regel består partiet før og efter de rullende trin af en taktil metalplade, som er føl- og hørebar i forhold til den omgivende belægning. I sådanne tilfælde er der ikke behov for at etablere et opmærksomhedsfelt foran rulletrappen. Det er dog en forudsætning, at den taktile metalplade er i kontrast til den omgivende belægning.
+Illustration af rulletrappe.
+Som regel er der et opmærksomhedsfelt både øverst og nederst ved en rulletrappe.
+Anbefaling:
+Blinde med førerhund kan ikke benytte rulletrapper, som derfor skal suppleres med almindelige trapper eller elevator.
+En ledelinje skal føre hen til midten af metalpladen/partiet før og efter de rullende trin, medmindre rulletrappen er placeret i gangretningen.
+Flytbare skilte eller udstilling af varer lige foran rulletrappen må ikke forekomme.
+Området umiddelbart før og efter rulletrappen skal være godt belyst.
+Det er fordelagtigt at udlægge et hhv. grønt eller rødt lys foran starten af rulletrappens forplader, for at gøre det enklere at skelne den rigtige køreretning. Grønt lys viser klar bane, rødt lys viser stop.
+
+[PAGE stoerre-bygninger/toiletter-i-andre-bygninger-end-beboelsesbygninger]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Større bygninger
+Toiletter i andre bygninger end beboelsesbygninger
+Toiletter i andre bygninger end beboelsesbygninger
+For blinde og svagsynede kan det være en udfordring at skelne mellem herre- og dametoiletter. Derfor bør yderdøre påføres let forståelige og følbare herre- og dame-piktogrammer.
+For blinde, der orienterer sig ved at føle sig frem, er det bedst med en opdeling mellem vaskeafdelingen og toilet(ter), da man ved lokalisering af faciliteter kan komme til at tage fejl af toiletkumme og håndvask. I vaskeafdelingen skal man kunne finde håndvask(e), sæbedispenser og håndtørrer m.m., der til hjælp for svagsynede står i kontrast til farven på væggen.
+Ved håndvasken bør der være opsat spejle, der skal være placeret sådan, at svagsynede har mulighed for at komme helt tæt ind til dem. Lyset skal opsættes, så det ikke reflekteres i spejlet.
+Hvis toiletterne er placeret i separate båse, bør toilettet være placeret modsat døren, så det er let at lokalisere uden at skulle føle sig for meget frem. Dette kan være en temmelig ubehagelig oplevelse på et offentligt tilgængeligt toilet, hvis man ved lokalisering af faciliteter tager fejl af urinal og toiletbåse.
+Toiletbåse og toiletrum med et enkelt wc bør altid have en knage placeret på døren, så man ved, hvor overtøjet kan hænges.
+Hvis der er tale om betalingstoiletter med automater, skal betalingsautomaten være indrettet og afmærket på en sådan måde, at den kan anvendes af blinde og svagsynede. Automater, der er centralt styret, og hvor man skal trykke på en bestemt knap på et panel for at anvende et bestemt toilet, kan ikke bruges. Bedre er de systemer, hvor der sidder et møntindkast på hver enkelt dør – her skal man dog taktilt afmærke, hvor og hvordan mønten skal indføres.
+Illustration af et taktilt dametoilet-skilt.
+Anbefaling:
+Yderdøre til toiletter påføres følbar piktogram for herre- eller dametoilet, forsynet med punktskrift.
+WC, håndvask, håndklædeholder, sæbedispenser m.v. bør stå i farvekontrast til deres baggrund en forskel i lysrefleksionsværdi LRV på 30 (svarende til ca. 0,4 på
+NCS skalaen
+).
+Spejle opsættes, så man kan komme helt tæt på. Lys ved spejlet skal kunne lyse ansigtet op, men må ikke reflekteres i spejlet.
+God og blændfri belysning med gode luminansspring 10:5:1 eller derover.
+Toiletbåse skal være placeret modsat døren, så det er let at lokalisere uden at skulle føle sig for meget frem.
+Knage placeres på den indvendige side af døren ved hvert toilet.
+Toiletautomater ved betalingstoiletter skal kunne betjenes af personer med synshandicap, fx ved lydgivere eller personlig assistance.
+
+[PAGE udearealer/adskillelse-af-gangbaner-og-fortove-til-andre-trafikantformer]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Adskillelse af gangbaner og fortove til andre trafikantformer
+Adskillelse af gangbaner og fortove til andre trafikantformer
+Det er vigtigt for personer med et synshandicap, at gangbaner, fortove og andre fodgængerområder er tydeligt adskilt fra andre trafikområder, ellers risikerer blinde og svagsynede at bevæge sig ud på områder med kørende trafik med fare for kollision. Det er vigtigt, at denne adskillelse er så tydelig, at blinde og svagsynede ikke er i tvivl om, at der sker en ændring i trafikområdet.
+Blind person går langs fortov, mod indgangsparti.
+Fortovet ’forsvinder’ og den blinde person er ved at gå ind i de parkerede cykler.
+Dig og dine data
+For at se denne video skal vi bruge dit samtykke til at anvende cookies. Det gør du ved at klikke på knappen nedenfor og derefter vælge “Accepter cookies”
+Opdater mit samtykke
+Anbefaling:
+Adskillelsen kan være i form af:
+en tydelig kantstenslysning på 5-9 cm mellem fortov og cykelsti
+en tydelig kantstenslysning på 7-12 cm mellem fortov og kørebane
+en bred græsrabat, værn eller håndlister med stokkeværn på 20 cm.
+
+[PAGE udearealer/adskillelse-af-trafikformer-adgangs-og-parkeringsarealer]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Adskillelse af trafikformer. Adgangs- og parkeringsarealer.
+Adskillelse af trafikformer. Adgangs- og parkeringsarealer.
+Det kan være en stor udfordring for mennesker med synshandicap at orientere sig på adgangs-, tilkørsels- og parkeringsarealer frem til en bygning. Ofte skal større eller mindre parkerings- eller tilkørselsarealer passeres for at nå frem til bygningens indgange. Det kan være til stor fare for blinde og svagsynede at bevæge sig uforvarende ind imellem parkerede og kørende biler.
+For at sikre, at blinde og svagsynede kan orientere sig og bevæge sig sikkert frem til indgange, er det vigtigt, at ovennævnte områder ikke flyder sammen som én flade, der blot er markeret med afstribninger på belægningen. Køre- og parkeringsarealer skal være tydeligt adskilt fra fodgængerarealer.
+Blind person går langs fortov, mod indgangsparti. Fortovet forsvinder, og den blinde person er ved at gå ind i parkerede cykler.
+Små vignetter viser eksempler på adskillelse af trafikformer, der kan anbefales: pullert. Små vignetter viser adskillelse, der ikke kan anbefales, hvis de står alene: vandrende, ledelinje og taktil markering.
+Anbefaling:
+Sikre adskillelser af trafikformerne for personer med synshandicap er en bred græsrabat, kantsten, tætstående pullerter, værn og håndlister, gerne i kombination med ledelinjer eller taktil belægning på fodgængerområdet.
+En ledelinje, en vandrende eller en taktil belægning bør ikke stå alene som adskillelse af trafikformer. Mange bilister kender ikke denne funktionsmarkering med stor risiko for, at den ignoreres.
+Henvisning til Bygningsreglements bestemmelser:
+https://bygningsreglementet.dk/br10_04_id263/0/42/2
+
+[PAGE udearealer/afmaerkning-af-udendoers-trapper]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Afmærkning af udendørs trapper
+Afmærkning af udendørs trapper
+Trapper udgør altid en potentiel fare for blinde og svagsynede, og der sker ofte faldulykker ved trapper. Det er derfor væsentligt, at trapper er markeret korrekt.
+Links til emner under  Afmærkning af udendørs trapper
+Synlighed og belysning
+Håndlister ved trapper
+Afskærmning af fritstående udendørs trapper
+Cykelslisker på udendørs trapper
+Synlighed og belysning
+Trapper bør ikke forekomme på udendørs gangbaner. Trapper, der er nødvendige for at passere højdeforskelle i terrænet, bør parallelforskydes med gangbaner, så de ikke kommer som en overraskelse for blinde og svagsynede.
+For at sikre, at blinde og svagsynede opdager trapper, skal disse som minimum markeres tydeligt med et anlagt opmærksomhedsfelt både før og efter trappen.
+Svagsynede har behov for at kunne skelne de enkelte trin, bedømme trappens længde og blive opmærksomme på, hvornår et trappeløb starter og slutter. Er de enkelte trin ikke markeret, kan trappen virke som én lang stejl flade, der flyder sammen med repos og omgivelser, og øger fare for fald på trappen. For at tydeliggøre de enkelte trin skal trinforkanten markeres med en farve, der står i kontrast til trinflade og stødtrin. Kontrastmarkeringen på trinforkanten bør have en bredde på fem cm på både stødtrin og trinflade og skal kunne ses, både når man går op og ned ad trappen. Gul farve med høj luminans er et godt valg til markering af trin på udendørs trapper, da erfaringer viser, at gul kan ses igennem et let lag af sne og is og har en god kontrastvirkning sammen med udvalgte farver.
+Trappeskakter ved gangbaner bør helt undgås. De er til stor fare for blinde og svagsynede. Ved eksisterende byggeri skal de afskærmes med værn i en højde på 80-90 cm over terræn og med stokkeværn i 20 cm højde. Trappenedgange af denne type skal belyses ekstra godt, og der skal etableres opmærksomhedsfelt foran trappen.
+Trinflader af gitterriste bør undgås; alternativt kan de gøres egnede for personer med den hvide stok ved at vælge gitterdimensioner på ca. 9 mm, det vil sige lidt under diameteren på de tyndeste hvide stokke. Trinflader med f.eks. drænhuller i metalplader kan give risiko for, at førerhundes kløer rives af, og denne type trinflader bør derfor undgås. Problemet kan evt. fjernes ved at ændre detailudformningen af fladerne eller montere trædeplader.
+Trappe med opmærksomhedsfelt, trinforkanter i kontrastfarve og håndlister.
+Anbefaling:
+Trapper i terræn skal placeres uden for gangbanen.
+Trapper skal markeres før og efter trappeløbet med et anlagt opmærksomhedsfelt på minimum 90 cm i dybden og i hele trappens bredde. Farven på opmærksomhedsfeltet skal være i kontrast til trappen og den omgivende belægning.
+En ledelinje bør føre hen til opmærksomhedsfeltet således, at man føres hen til den højre håndliste (gelænder) i toppen af trappen.
+Trinforkanter skal markeres med kontrastfarve på 5 cm på trinflade og stødtrin med skridhæmmende materiale. En forskel i lysrefleksionsværdi (LRV) på min. 60 anbefales.
+Af hensyn til personer med synshandicap bør trinflader med gitterriste, huller og lignende undgås eller udformes på en måde, så hvide stokke sikres mod at gå gennem trinfladerne, og førerhunde sikres mod at få beskadiget kløerne. (
+BR18 2.57
+).
+Der skal opsættes særlig god og ikke blændende belysning, der belyser og fremhæver trappens trin.
+Trappeskakter ved gangbaner skal undgås.
+Håndlister ved trapper
+For at støtte blinde og svagsynede og sikre mod fald skal der etableres gribeegnede håndlister på begge sider af trappen i en højde på ca. 0,8 m.
+For at gøre opmærksom på, hvor trappen starter og slutter, og minimere risikoen for at snuble, skal håndlisten forlænges med et vandret niveau 30 – 50 cm før og efter trappeløbet. Håndlisten skal fortsætte over en eventuel repos, så den støtter og gør opmærksom på, at trappen fortsætter.
+Anbefaling:
+Der etableres gribeegnede håndlister på begge sider af trappen i en højde på ca. 0,8 m over trinforkant.
+Håndlister forlænges med et vandret niveau 30 – 50 cm før og efter trappeløbet.
+Håndlister skal fortsætte over eventuel repos, så blinde og svagsynede ikke tror, at trappen er afsluttet.
+Afskærmning af fritstående udendørs trapper
+Undersiden af fritstående og ikke afskærmede trapper udgør en fare for personer med synshandicap. For at skabe opmærksomhed og undgå kollision med ofte skarpkantede undersider, bør trappen afskærmes med et værn med stokkeværn. Den blinde eller svagsynede vil finde den nederste del af værnet med den hvide stok og vil da blive advaret, så pågældende kan ændre retningen og komme uden om trappen.
+Underside af trappe med trappeværn.
+Anbefaling:
+Afskærmningen af fritstående trapper etableres med værn i højden 1,2 m samt stokkeværn på 0,2 m.
+Trappeværnet skal placeres, så der under trappen opnås en fri højde på mindst 2,2 m.
+Cykelslisker på udendørs trapper
+På trapper kan der etableres cykelslisker, blandt andet på adgangstrapper til togperroner.
+Den bedste placering af en cykelsliske på en trappe er, når føringsfuren for cyklen ligger under en håndliste. På den måde støder cyklens pedaler og styr lige akkurat ikke mod fenderen. Samtidig er skinnen langt nok inde, til at man kan støtte sig til håndlisten uden at støde mod og eventuelt falde over skinnen.
+Andre former for cykelslisker, der er bredt konstrueret på store adgangstrapper, så de både kan anvendes til cykler og til barnevogne, skal undgås, hvis de ikke er godt afskærmet. En del blinde og svagsynede er kommet til at gå på disse. I værste fald kan en person med et synshandicap risikere her helt at miste fodfæstet og falde ned ad trappen.
+Anbefaling:
+Føringsfuren for cyklen skal ligge under en håndliste, så føringsfurens yderste kant ligger 13 cm længere ude fra væggen end håndlistens yderste kant. Afstanden forudsætter, at skinnens yderkant – L-tværsnit – vinkles med den lille kant ud imod den gående, og at skinnen er skråtstillet.
+Føringsfuren skal slutte ved nederste trins forkant og begynde ved øverste trins forkant.
+Skinnens udformning ved trappefoden kan give anledning til, at blinde og svagsynede risikerer at støde ind i skinnen. Den nederste del af skinnen skal derfor affases fra 40 mm på selve trappeløbet til ca. 10 mm ved trappens fod.
+Brede cykelslisker bør undgås.
+
+[PAGE udearealer/belysning-paa-adgangsvejen]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Belysning på adgangsvejen
+Belysning på adgangsvejen
+Både seende og svagsynede er afhængige af god, varieret og retningsorienterende belysning på adgangsvejen for at kunne bevæge sig trygt og sikkert, orientere sig og finde vej.
+Luminansspring skal ligge mellem 3:1 og 25:1. Retningsgivende belysning opsat korrekt kan virke som en naturlig ledelinje for blinde og svagsynede, men det kræver, at belysningsarmaturer anbringes i samme side af og jævnt fordelt langs adgangsvejen. Det er vigtigt, at lyskilden er afskærmet, så lyset ikke blænder. Man kan sikre dette ved f.eks. at lade adgangsvejen belyse af lavtsiddende lamper, der sender lys ned på gangarealet og de nærmeste omgivelser.
+Det er vigtigt, at lyskilderne vedligeholdes, og at alle lamper er tændt.
+Belysningsarmaturer og kilder skal afstemmes, så det giver luminansspring mellem 3:1 og 25:1, og der ikke forekommer meget mørke og/eller meget oplyste områder (luminansspring på mere end 25:1). Personer med et synshandicap har svært ved at omstille øjet mellem mørke og lyse overgange, og forekommer dette, vil personen med synshandicap opleve ikke at kunne se noget.
+Der bør altid stå et belysningsarmatur, hvor der er en krydsning eller en retningsændring af adgangsvejen. Dette princip gælder ikke blot for adgangsvejen, men også for større anlæg som grønne områder, parker og åbne pladser.
+Der skal endvidere være ca. 5-25 gange så meget belysning i forhold til baggrunden af skilte og inventar samt trapper og forhindringer, man skal være særligt opmærksom på.
+Anbefaling:
+Luminansspring på adgangsvejen skal ligge mellem 3:1 og 25:1.
+Jf. afsnit Lysstyrken på synsobjekteter
+.
+Adgangsveje skal være belyst med minimum 30 lux. Hvis det er nødvendigt at se farver for at opfatte information, skal belysningen være på minimum 50 lux.
+Belysningsarmaturer skal være retningsorienterende og anbringes i samme side af adgangsvejen (virke som ledelinje).
+Lyskilden skal være afskærmet, så lyset ikke blænder.
+Lyskilderne skal vedligeholdes, så der ikke forekommer mørke pletter på adgangsvejen.
+Belysningsarmaturer placeres ved krydsninger eller retningsændringer af adgangsvejen og belyses sammen med overordnede og befærdede veje stærkest.
+Bratte overgange fra mørke til lys skal undgås.
+Skilte og inventar samt ramper, trappetrin og forhindringer, belyses med minimum 5 gange så meget lys som omgivelserne. Det vil sige 5:1.
+Indgangspartiet belyses ca. 5 gange stærkere end resten af adgangsvejen
+Lyskilder skal have gode farvegengivende egenskaber på minimum Ra 96. På adgangsveje kan Ra 90 dog accepteres.
+
+[PAGE udearealer/busstoppesteder]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Busstoppesteder
+Busstoppesteder
+Det kan være en stor udfordring for mennesker med synshandicap at finde frem til busstoppesteder, finde indgangsdøren til bussen, læse trafikinformationerne og passere sikkert over cykelstier frem til en bushelle.
+Det er derfor vigtigt, at busstoppesteder er planlagt, så de er logisk placeret i forhold til fodgængertrafikken, det vil bl.a. sige ved vejkryds, og hvor stier tangerer busruterne. Det er ligeledes vigtigt, at der etableres en naturlig eller anlagt ledelinje frem til busstoppestederne, så de er til at lokalisere. Ledelinjerne skal være forbundet med en taktil belægning som anlagte retnings- og opmærksomhedsfelter, der leder frem til stoppestedet samt en eventuel læskærm, et skilt, der fortæller om bustiderne og indgangsdøren til bussen.
+Der er stor fare for kollision med cyklister, når en person med et synshandicap skal krydse en cykelsti, der er placeret mellem bushellen og fortovet. Der sker desværre ofte sammenstød, og det øger usikkerheden og utrygheden hos blinde og svagsynede, der færdes i trafikken. Det er derfor et stort ønske fra Dansk Blindesamfund, at der etableres tydelig markering af overgange mellem bushellen og fortovet.
+Der kan ved busstoppesteder, hvor der holder flere busser, opstå problemer med at identificere/vide, hvilken bus der holder ved stoppestedet eller holder længere fremme eller tilbage. De løsninger, som kan tilgodese bl.a. behovet for blinde og svagsynede buspassagerer kan bestå af udvendig annoncering af buslinje og destination på bussen.
+Krydse en cykelsti
+Det kræver koncentration at krydse en cykelsti for at komme over til et busstoppested, når man er blind eller stærkt svagsynet.
+Markering på cykelstien
+Det kan være en hjælp for mennesker med synshandicap, at der er en markering på cykelstien, når man nærmer sig og passerer et busstoppested.
+Anbefaling:
+Busstoppesteder skal placeres logisk ved vejkryds, eller hvor stier tangerer busruter.
+Stoppestedet skal markeres efter gældende retningslinjer i Færdselsarealer for alle, med et udlagt retningsfelt afsluttet med et opmærksomhedsfelt.
+Der skal etableres naturlige eller anlagte ledelinjer frem til busstoppestedet, der tangerer retningsfelter og opmærksomhedsfelter.
+Der skal etableres opmærksomheds- og retningsfelter ved alle overgange mellem bushellen og fortovet.
+Der skal etableres fodgængerovergange med tilhørende vejskilt, på tværs af cykelstier mellem bushelle og fortov.
+Der bør etableres skærpende foranstaltning, der gør opmærksomhed på overgangen, som taktile og mærkbare smalle vejstriber på cykelstien.
+Der bør etableres ubetinget vigepligt før fodgængerovergangen.
+For nærmere beskrivelse af etablering af tilgængelige stoppesteder se
+Færdselsarealer for alle kap. 3.4 Busstoppesteder
+.
+På bussen bør der etableres udvendig annoncering af buslinje og destination.
+
+[PAGE udearealer/busterminaler]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Busterminaler
+Busterminaler
+Busterminaler med flydende stoppesteder, hvor den enkelte bus ikke har fast stoppested, eller hvor flere forskellige busser holder ved samme stoppested/buslomme, er utilgængelige for blinde og svagsynede. Blinde og svagsynede kan ikke læse og følge med på displays med tekster om skiftende bustider og ændringer af busholdepladser. Blinde og svagsynede har derfor behov for at kunne tilgå oplysningerne på anden vis.
+Digital buskøreplan
+Digital buskøreplan, hvor man ved hjælp af ’knapper’ kan scrolle op og ned og få oplæst køretider for de enkelte busruter.
+Flydende busstoppesteder
+Busterminaler med flydende busstoppesteder kan være vanskelige at finde rundt på som synshandicappet.
+Anbefaling:
+Der bør etableres ledelinjer til busterminalen fra de tilstødende arealer frem til ventearealer, fra digitale køreplaner og frem til de enkelte perroner.
+Busser til de enkelte ruter bør så vidt muligt holde på den samme plads ved en busterminal, så blinde og svagsynede ved gentagen benyttelse lettere kan finde frem til den relevante bus.
+Til hjælp for blinde og svagsynede bør der centralt på busterminalen opsættes en digital køreplan, der med tale fortæller om afgangstider og perronafgange. Den digitale køreplan kan med fordel indeholde et brugervenligt udkaldssystem, hvor blinde og svagsynede har mulighed for at udvælge en aktuel busafgang, der aktiverer et højtalerudkald, når bussen ankommer, og meddeler, hvilken perron bussen afgår fra.
+Der bør etableres udendørs såvel som indendørs annoncering af busafgange, med busnumre og retning/endestation.
+Der bør ved hver perron opsættes steler eller skiltning med taktil angivelse af perronnummeret samt retning mod busstoppestedet.
+Køreplaner og digitale skilte skal være opsat i korrekt højde og være læsbare for mennesker med synshandicap.
+Se Skilte og orienteringstavler
+Der bør opsættes et taktilt kort centralt på busterminalen, der angiver placering af elementer som perroner, taktile og digitale skilte.
+En fuld tilgængelig digital tjeneste, der giver besked om bussens ankomsttid, placering ved perronerne og eventuelle forsinkelser vil være en yderligere hjælp for blinde og svagsynede.
+
+[PAGE udearealer/cykelshunt]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Cykelshunt
+Cykelshunt
+Cykelshunts bruges til at give cyklisterne bedre fremkommelighed, når de skal foretage et højresving i signalregulerede kryds således, at de højresvingende cyklister kører uden om signalreguleringen.
+Cykelshunts kan give tilgængelighedsproblemer, hvis de udføres med vigepligt for fodgængere. Især blinde eller svagsynede har vanskeligt ved at opfatte vigepligtsforholdene og holde tilbage for hurtigt kørende cyklister ved cykelshunts.
+Anbefaling:
+Det anbefales at udforme cykelshunt med fodgængerfelt på tværs af cykelstien, således at cyklisterne får vigepligt for fodgængerne i shunten.
+For udformning af cykelshunts, se
+Færdselsarealer for alle kap. 3.3.10
+
+[PAGE udearealer/gangbaner-og-fodgaengeromraader]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Gangbaner og fodgængerområder
+Gangbaner og fodgængerområder
+Personer med et synshandicap kan færdes trygt og sikkert på lige fod med andre på gangbaner, fortove og andre fodgængerområder, når de er planlagt og indrettet tilgængeligt.
+Tilgængelige gangbaner og fodgængerområder forudsætter jævne, faste, plane og skridsikre belægninger, der er etableret med en integreret naturlig eller anlagt ledelinje som et orienteringsvenligt, logisk og enkelt forløb, der letter orienteringen og hjælper blinde og svagsynede på vej.
+Se afsnit om ledelinjer
+.
+Brosten eller brostenslignende belægninger undgås generelt i gangbaner, da de er ujævne med risiko for, at den hvide stok sætter sig fast. Hvor de anvendes som generel belægning, anlægges gangbanen som belægningsbånd med rækker af brede fliser eller skårne bordursten, der ligger tæt sammen.
+Personer med et synshandicap skal kunne bevæge sig frit på gangbaner uden fare for kollision. Ved opsætning af inventar, her tænkes på bænke, borde, lygtepæle, blomsterkasser, salgsboder, reklameskilte, cykelstativer etc. bør man have i tankerne, at blinde og svagsynede orienterer sig lettest, når der er frie lige gangarealer med mindst mulig fare for sammenstød. Ved systematisk og gennemtænkt opsætning af inventar opnår man, at blinde og svagsynede kan orientere sig og undgå sammenstød. Genstande langs gangbaner og fortove skal placeres i dertil indrettede zoner. Skilteskove samt uhensigtsmæssige udstillingsstativer skal undgås.
+Den hvide stok kan ikke fange genstande, der sidder i bryst- og hovedhøjde, hvorfor blinde og svagsynede risikerer at kollidere med sådanne og komme alvorligt til skade. Derfor bør mindste højde på åbentstående vinduer, butiksskilte, reklameflag, parasoller og udslåede markiser, der rækker ud i gangarealet, være 2,20 m over terræn (jf. anvisninger i Vejlovens bestemmelser, herunder
+Færdselsarealer for alle
+). Vinduer, der kan åbnes i hovedhøjde over gangarealer, bør generelt ikke forekomme.
+Skilte og stativer bør stå så tæt på bygningen som muligt, så man som blind eller svagsynet ikke risikerer at gå ind i dem.
+Anbefaling:
+Gangbaner etableres med en naturlig eller en anlagt ledelinje.
+Gangbaner etableres med jævne, plane og skridsikre belægninger.
+Brosten eller brostenslignende belægninger undgås generelt i gangbaner.
+Hvor brosten eller brostenslignende belægninger anvendes som generel belægning, anlægges gangbanen som belægningsbånd med rækker af brede fliser eller bordursten. Det skal i forbindelse hermed sikres, at der etableres en naturlig eller anlagt ledelinje, jf.
+afsnit Udendørs ledelinjesystem
+.
+Genstande langs gangbaner og fortove skal placeres i dertil indrettede zoner.
+Gadeinventar skal være godt oplyst om natten og have god kontrast til det omgivende miljø.
+Udstillingsmontrer skal anbringes uden for de naturlige gangarealer, og er de designet som åbne stativer, skal de forsynes med en fast markering i 20 cm’s højde, som kan mærkes med en stok. Se illustration:
+Gågademøbel med stokkeværn
+.
+Langs gangbaner skal der gøres opmærksom på eventuelle farer som trappenedgange til kældre ved anlagte opmærksomhedsfelter, og der kan gøres opmærksom på bænke, informationstavler, automater mm. ved hjælp af anlagte opmærksomhedsfelter.
+Frihøjden over fodgængerarealer som skiltning, markiser og udhæng skal mindst være 2,5 m.
+
+[PAGE udearealer/kombinerede-cykel-og-gangstier]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Kombinerede cykel- og gangstier
+Kombinerede cykel- og gangstier
+Personer med et synshandicap har mange udfordringer med kombinerede cykel- og gangstier. Cyklisten har “overtaget” på grund af sin fart og kan let trænge den gående ind til siden.
+Cyklisterne høres næsten ikke, og det gør, at mødet mellem blinde/svagsynede og cyklister kan blive farligt – faktisk for begge parter. Kombinerede cykel- og gangstier skal derfor så vidt muligt undgås og kun anvendes, hvor cykel- og gangtrafikken er af begrænset omfang, og hvor det ikke er muligt at anvende en anden løsning, fordi pladsforholdene er begrænsede.
+Kantsten mellem fortov og cykelsti er langt at foretrække og letter orienteringen for blinde og personer med nedsat syn og øger trygheden for blandt andet ældre.
+Anbefaling:
+Hvis kombinerede cykel- og gangstier absolut anlægges, ønsker Dansk Blindesamfund at der etableres en tydelig afgrænsning mellem fodgængerareal og cykelsti i form af en markant taktil belægning på mindst 30 cm, med en tydelig farve-/tonekontrast til den omgivende belægning mellem cykel- og gangdelen.
+Hvis kombinerede cykel- og gangstier absolut anlægges, ønsker Dansk Blindesamfund at der etableres en afgrænsning i form af en græsrabat, rækværk/værn eller håndlister med stokkeværn.
+
+[PAGE udearealer/legepladser]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Legepladser
+Legepladser
+Når man indretter legepladser, bør de indrettes, så de er tilgængelige for alle. Der er særlige forhold, man skal tage hensyn til, når brugerne er børn med synshandicap eller ledsagende voksne.
+Anbefaling:
+Der bør etableres tydelige og tilgængelige stisystemer, så blinde og svagsynede kan skelne mellem hovedforløb, sidestier og opholds- eller legearealer. Jf.
+afsnit Natur- og parkstier.
+Der kan opsættes tov som ledelinje/håndliste, der kan følges af blinde og svagsynede rundt på legepladsen.
+Legeredskaber bør konstrueres, så de stimulerer synssansen (farvekontraster, farvekombinationer, lys og skygge), høresansen (lyd fra legeredskaber, vandlegeredskaber, springvand) og følesansen (forskellige overflader, glatte, taktile, bløde, hårde).
+Det skal sikres, at legeredskaber, der kan udgøre en fare for kollision som gynger og vipper, er afskærmet.
+
+[PAGE udearealer/natur-og-parkstier]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Natur- og parkstier
+Natur- og parkstier
+Det er en stor udfordring for personer med et synshandicap at færdes i naturen og i parker på egen hånd, der ikke som i bymiljøer har definerede rum og færdselsarealer, der kan understøtte blinde eller svagsynedes færden.
+Links til emner under  Natur- og parkstier
+Planlægning og udførelse
+Beplantning
+Tydelige belægningsforskelle
+Planlægning og udførelse
+Planlægning og udførelse af natur- og parkområder forudsætter derfor en særlig opmærksomhed for at sikre god tilgængelighed.
+Personer med et synshandicap kan færdes trygt og sikkert og på lige fod med andre, når der er tilrettelagt og i særdeleshed er oplyst om tilgængelige stisystemer og adgangsveje frem mod eksempelvis bygninger, seværdigheder, hvilepladser, toiletter og kiosk. Det forudsætter en god planlægning og en tilgængelig adgang til information om forholdene.
+Et tilgængeligt stisystem for blinde og svagsynede forudsætter en jævn og fast belægning der er fri for inventar, og planlagt og etableret med en integreret naturlig og brugbar ledelinjer. Stisystemer og adgangsveje bør planlægges med et orienteringsvenligt, logisk og enkelt forløb der så vidt muligt anlægges i rette vinkler, der letter orienteringen for personen med synshandicap. Det er især vigtigt at stikrydsninger udformes i rette vinkler, så blinde og svagsynede bliver opmærksomme på, at der er valgmuligheder i forløbet. Langs stiforløbet kan der gøres opmærksom på bænke, informationstavler indgange mm. ved hjælp af anlagte opmærksomhedsfelter.
+Kanten af en grussti i en park eller i et naturområde kan fungere som naturlig ledelinje. Stisystemer bør anlægges logisk og enkelt, så det letter orienteringen for mennesker med synshandicap.
+Dig og dine data
+For at se denne video skal vi bruge dit samtykke til at anvende cookies. Det gør du ved at klikke på knappen nedenfor og derefter vælge “Accepter cookies”
+Opdater mit samtykke
+Anbefaling:
+Information om tilgængeligheden kan findes på f.eks. forvaltningens hjemmeside og/eller ved indgang til parken/naturområdet som god skiltning og gerne som reliefkort. Se afsnit
+Skilte og orienteringstavler
+og afsnit
+Tilgængelig udformning af taktile orienteringskort
+(reliefkort) og afsnit
+Digital information og kommunikation
+.
+Der etableres en jævn og fast belægning, der er fri for inventar.
+Der etableres naturlige og brugbare ledelinjer.
+Stisystemer og adgangsveje anlægges så vidt muligt i rette vinkler.
+Der gøres opmærksom på bænke, informationstavler indgange mm. ved hjælp af anlagte opmærksomhedsfelter.
+For at lette orienteringen for blinde og svagsynede og for andre, bør der skelnes mellem primære tilgængelige stier, der fører frem til hovedattraktioner, forskellige funktioner og øvrige eller sekundære stier.
+For at tydeliggøre stisystemerne er det vigtigt at afgrænse dem fra øvrige arealer som skovbund, græsarealer, grus-belægninger, parkeringsarealer og cykelstier.
+Stisystemer afgrænses ved en tydelig kantsten, følbar og tydelig belægningsskift, rækværk, stihegn eller lignende. Såkaldte “parkstakitter” i en højde på ca. 0,20 m må ikke anvendes til dette formål, da de er svære af registrere, og man kan snuble over dem. Etableres stihegn, bør det etableres med lukket bund eller med en liste eller et stokkeværn i højden 0,20 m, så det kan registreres og følges med den hvide stok.
+Belægningskanter skal være mindst 5-8 cm i højden, så de kan registreres med den hvide stok, eller førerhunden kan følge den.
+Græskanter skal være tydeligt markerede, helst skarpkantede, og være placeret op mod en jævn fast belagt sti eller flisebelægning, så de kan registreres med den hvide stok.
+Etableres der gangbroer eller trædebelægning hen over vådområder, er det vigtigt, at der er håndlister og stokkeværn som naturlig ledelinje for blinde og svagsynede.
+Håndlister med stokkeværn i 0,20 m’s højde etableres ved gangbroer eller trædebelægning.
+Stier renholdes for sne og is, blade, kogler og kviste.
+For at sikre god tilgængelighed bør der gennemføres regelmæssigt tilsyn og vedligeholdelse af stierne.
+Beplantning
+Beplantninger kan gøre gangbaner som stier, åbne pladser og parker mere attraktive. Mange træer, buske og planter tjener samtidig et godt formål for personer med et synshandicap, idet de kan anvendes til at orientere sig efter via deres duft, farve, form og eventuelle lyd, når vinden rusker i vegetationen. Men beplantningen skal placeres og vedligeholdes, så grene ikke hænger ud over fortove eller gangstier, så den gående kan få grene i øjnene. Nedfaldne blade, kogler, nødder etc. kan give problemer for gående, hvis de ligger på en gangbane, da de kan gøre overfladen glat og farlig at gå på. Træer og buske skal derfor vælges ud fra det kriterium, at de ikke kræver for meget vedligeholdelse.
+Beplantninger langs fortov og stier
+Beplantninger, der vokser langs fortov og offentlige stier, skal være beskåret, så der er en frihøjde under grene på mindst 2,2 meter.
+Derved undgår man som blind eller svagsynet at gå ind i lavthængende grene.
+Anbefaling:
+Træer, buske og planter placeres, så de hjælper blinde og svagsynede med orientering
+Frihøjde under grene fra trækroner skal være mindst 2,2 m over gangbanen
+Gangbaner friholdes for blade, kogler, nødder mm.
+Tydelige belægningsforskelle
+Valg af belægningstyper, herunder korrekt sammensætning, udlægning og vedligeholdelse er væsentlig for tilgængeligheden. Bevidst valg af farver, kontraster, overfladestruktur og taktil følbarhed, sågar akustiske refleksioner kan hjælpe blinde og svagsynede med at orientere sig og føle sig trygge. Jo flere af disse parametre, der er korrekt indarbejdet i belægningen, jo bedre er tilgængelighed for denne brugergruppe.
+Farvekontrast og skift i belægningsoverfladen som naturlige og anlagte ledelinjer kan anvendes til at vise vej, lede i en bestemt retning eller angive et retningsskift. Det klassiske ”københavner-fortov” er et typisk eksempel på en belægningsform med gode kontraster. Her er en række chaussésten placeret imellem to betonfliser. Det er således muligt både at skelne kontrasten mellem stenene med synet og med fødderne, og den hvide stok kan bruge rækken af chaussésten som en ledelinje.
+Anlagte opmærksomhedsfelter med farvekontrast til den øvrige belægning bør anvendes ved markering af indgange, ved retningsskift, trapper og trin, orienteringspunkter som skilte, reliefkort og ud for elevatorer og lifte. Det anlagte opmærksomhedsfelt lever op til Dansk Blindesamfunds ønske om tydelig følbarhed.
+Anbefaling:
+Taktil overflade med farvekontrast anlægges som hjælp til orienteringen.
+Anlagte opmærksomhedsfelter anvendes ved markering af indgange, ved retningsskift, trapper og trinforkanter, orienteringspunkter som skilte, reliefkort og ud for elevatorer og lifte.
+Chaussésten, brosten eller anden taktil belægning bør ikke anvendes som opmærksomhedsfelt, da de erfaringsmæssigt ikke er følbare nok. Se mere om
+anlagte opmærksomhedsfelter i afsnit Udendørs ledelinjesystem
+.
+
+[PAGE udearealer/orientering-ved-ankomstarealer]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Orientering ved ankomstarealer
+Orientering ved ankomstarealer
+Alle har behov for særlige kendetegn i omgivelserne for at kunne orientere sig. Vores sanser modtager indtryk fra og stimuleres af omgivelserne, når vi bevæger os. God orientering giver stærke indikatorer af og information om, hvor brugeren er i et miljø, hvordan man bruger det, og hvordan man kommer frem til et ønsket mål.
+Orienteringsproblemer opstår først, når vores sanser ikke modtager korrekte og tilstrækkelige informationer, så beslutning om brug og rette vej kan foretages.
+Mennesker med synshandicap har særlig store udfordringer i forhold til orientering. Det er derfor formålstjenligt, at der i planlægningen af byggeriet udarbejdes en strategi for, hvordan god og tilgængelig orientering etableres frem til og i bygningen.
+Følgende er vigtige elementer i orienteringen for personer med synshandicap:
+Orienteringspunkter og kendetegn
+Adskillelse af trafikformer
+Ledelinjer og opmærksomhedsfelter
+Belysning på adgangsvejen.
+
+[PAGE udearealer/orienteringspunkter-og-kendetegn]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Orienteringspunkter og kendetegn
+Orienteringspunkter og kendetegn
+Orienteringspunkter og kendetegn i miljøet er vigtige elementer for orienteringen for personen med synshandicap.
+Elementer som tredimensionel kunst af en vis størrelse, rummelige figurer, tårne med lys, spejlbassin eller springvand med eventuel lys og/eller lyde kan hjælpe den blinde eller svagsynede fodgænger med orienteringen, hvis de er placeret ved væsentlige knudepunkter.
+Et springvand kan bruges som et lydfyr og retningsgiver.
+Dig og dine data
+For at se denne video skal vi bruge dit samtykke til at anvende cookies. Det gør du ved at klikke på knappen nedenfor og derefter vælge “Accepter cookies”
+Opdater mit samtykke
+
+[PAGE udearealer/placering-og-markering-af-inventar]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Placering og markering af inventar
+Placering og markering af inventar
+På udearealer, på og langs fortov og stier, placeres bænke, skraldespande, skilte, automater, pølseboder, cykelstativer, venterum, tværbomme mm. Disse elementer er til glæde for alle, men kan samtidig være en forhindring for blinde og svagsynede, hvis inventaret ikke er afskærmet eller placeret og afmærket korrekt.
+Links til emner under  Placering og markering af inventar
+Lokalisere fast inventar
+Stibom
+Parkerede cykler
+Afmærkning og afspærring af vejarbejde
+Stilladser og advarselstavler
+Lokalisere fast inventar
+Det er derfor af stor vigtighed, at løst samt fast inventar anbringes uden for, men gerne langs med ganglinjer, så det er nemt at lokalise, men ikke er til gene for de gående.
+Det bør fremgå af lokalplaner eller retningslinjer for butiksejere, museer, restauranter m.m., at løst inventar som butiksskilte, udstillingsstativer og lignende ikke må placeres i ganglinjerne eller foran indgangsdøre, så blinde og svagsynede kan støde ind i det.
+Personer med synshandicap kan have problemer med at lokalisere fast inventar som pengeautomater, reliefkort, postkasser eller lignende og vil have glæde af, at det relevante brugsinventar er markeret med et opmærksomhedsfelt. Opmærksomhedsfeltet bør derfor placeres foran relevant inventar og i korrekt forbindelse med en naturlig eller en anlagt ledelinje.
+Anbefaling:
+For at sikre, at blinde og svagsynede ikke kolliderer med det opstillede inventar, skal løst som fast inventar placeres minimum 50 cm fra yderkanten af en anlagt eller naturlig ledelinje.
+Nedhængt inventar som skilte skal etableres med en frihøjde på minimum 2,2 m for at undgå kollision.
+Anlagte opmærksomhedsfelter etableres foran inventar og i korrekt forbindelse med naturlig eller anlagt ledelinje.
+Løst inventar må ikke placeres i ganglinjerne eller foran indgangsdøre.
+Stibom
+En bom kan være en grim overraskelse, hvis man som blind eller svagsynet ikke er adviseret om dens tilstedeværelse. Det er derfor en god ide med en markering i belægningen og nødvendigt, at bommen i øvrigt afmærkes. En lav tværbom kan opfattes i tide med den hvide stok, jf.
+DS 105
+.
+Tegningstekst: Principtegning af stibom. Dimension a: Hvor cyklister skal tvinges til at stå af: 150 – 180 cm. Hvor cyklister skal fartdæmpes: 4,0 m.
+Anbefaling:
+Stibomme markeres med anlagte opmærksomhedsfelter.
+Stibomme bør udføres med en lav tværbom/stokkeværn i 15-30 centimeters højde, afmærket med kontrastfarve og refleks.
+Blind person passerer markeret stibom. Det er vigtigt, at en bom er markeret med et opmærksomhedsfelt, så man ikke går direkte ind i den hårde bom.
+En fleksibel stibom er ikke helt så hård at gå ind i, da den åbner op, når den får et skub.
+Dig og dine data
+For at se denne video skal vi bruge dit samtykke til at anvende cookies. Det gør du ved at klikke på knappen nedenfor og derefter vælge “Accepter cookies”
+Opdater mit samtykke
+Parkerede cykler
+Blinde og svagsynede kan have særlige udfordringer med parkerede cykler, idet den hvide stok let bliver viklet ind i cyklens hjul. Cykelstativer skal derfor anbringes, så de ikke hindrer fri passage for den gående. Der bør derfor etableres cykelstativer uden for gangbanen, der dækker det lokale behov, så cykler ikke pga. manglende plads smides tilfældigt på gangbanen eller foran indgange. Er der etableret ledelinjer, er det vigtigt, at cykelstativerne er placeret i god afstand, så cyklister, der ikke kender ledelinjens funktion, uforvarende parkerer deres cykel på ledelinjen.
+Der bør tillige opsættes piktogrammer ved cykelstativerne, der viser ledelinjens funktion, og at denne skal friholdes for cykler og andre køretøjer.
+Piktogram af ledelinje og person med synshandicap.
+Piktogram, der viser, at cykler skal parkeres et andet sted end på ledelinjen.
+Når cykler parkeres på ledelinjen, er det vanskeligt at færdes, og man kan som synshandicappet komme til skade, hvis man falder over en cykel. Cykler skal derfor parkeres et andet sted, end ovenpå ledelinjen.
+Dig og dine data
+For at se denne video skal vi bruge dit samtykke til at anvende cookies. Det gør du ved at klikke på knappen nedenfor og derefter vælge “Accepter cookies”
+Opdater mit samtykke
+Cykler bør stå parkeret i cykelstativer for at holde gangbanen fri.
+Anbefaling:
+Cykelstativer anbringes uden for gangbanen.
+Cykelstativerne placeres i god afstand til ledelinjer.
+Der opsættes piktogrammer ved cykelstativerne, der viser ledelinjens funktion.
+Afmærkning og afspærring af vejarbejde
+Afspærringer, der benyttes ved gravearbejde på og ved gangarealer, skal markeres tydeligt både fysisk og visuelt. Snore og diagonalt opstillede standere skal absolut undgås som markering. Det er meget vigtigt, at markeringerne opsættes i god afstand fra det sted, hvor gravearbejdet foregår, mindst 1 m før.
+Det er afgørende for blinde og svagsynede, at Vejdirektoratets regler efterleves. Desværre overtrædes de jævnligt, dels på grund af sjusk og dels på grund af manglende viden om vigtigheden af at overholde reglerne, så en skærpelse af tilsynet med afmærkningen er påkrævet.
+Det vil være en god ide ved vejarbejde og lignende at orientere om vejarbejder via fx lokalradioer, tv-stationer samt lokale lydaviser.
+Anbefaling:
+I Vejdirektoratets publikation af september 2017, 9.10.05 Udstyr – Afmærkning, Vejregler for afmærkning af vejarbejder, 3.3 Kant og baggrundsafmærkning mm., s. 27-28
+https://vejregler.lovportaler.dk/showdoc.aspx?schultzlink=vd-2017-0106#pkt7.21
+) findes følgende bestemmelser for opsætning af sådanne markeringer:
+“For at forebygge, at blinde og svagsynede kommer til skade i udgravninger m.v., skal der, hvor sådanne personer sædvanligvis færdes, foretages en særlig afmærkning af vejarbejde på fortove og gangstier. Ved vejarbejde på fortov og gangsti forstås i denne forbindelse alle arbejder på eller nærmere end 50 cm fra kanten af fortov, gangsti, fodgængerfelt eller lignende.
+På de sider af arbejdsstedet, der er beliggende ind mod arealer, hvor fodgængere færdes, samt ved enderne af arbejdsstedet opsættes to stk. O 45 “Spærrebom” parallelt med underkanterne henholdsvis 10 – 20 og 70 – 80 cm over gangniveau.
+Spærrebomme og afskærmninger opsættes således, at de kan tåle et mindre stød uden at ændre stilling. Hvor der er udgravninger, skal de være således anbragt, at de forhindrer, at fodgængere falder i udgravningerne. Det vil lette færden for blinde og stærkt svagsynede, hvis der er en person til stede til at dirigere trafikken.
+Det er vigtigt, at vejarbejder og byggepladser afspærres, så blinde og svagsynede undgår at falde eller opleve farlige situationer.
+Stilladser og advarselstavler
+Opstillede stilladser kan være en udfordring for mennesker med synshandicap, da de ofte slet ikke er varslet eller ikke markeret korrekt, så blinde og svagsynede går ind i dem og kommer til skade, da stilladser ofte indeholder skarpe hjørner eller genstande.
+Stilladser skal have vandrette markeringer, så stokken kan opfange dem, så man ikke snubler og falder ind under stilladset.
+Der bør under ingen omstændigheder opsættes stilladser, der har diagonale sammenføjninger eller udstikkende genstande. Stilladser skal være markeret med kontrastfarve, gerne fluorescerende, i øjenhøjde.
+Hvor stilladser fylder så meget på fortove eller gangarealer, at det optager en del af gangbanen, skal der etableres et alternativt tilgængeligt fortov. Et skilt, der henviser til det modsatte fortov, er ikke tilstrækkeligt for en blind eller svagsynet. Ved stilladsarbejde, der optager en del af gangbanen, skal der omlægges en erstatningsgangbane forbi stilladsarbejdet. Erstatningsgangbanen skal være tilgængelig for blinde og svagsynede.
+Advarselstavler for ujævn vej, vejarbejde og lignende er ofte opsat midlertidigt. Disse opleves af mennesker med synshandicap som ekstra farlige, da man ikke er vant til tavler på dette sted. Derfor er det især vigtigt, at netop disse tavler hæves over hovedhøjde, og at de placeres på en sådan måde, at de ikke udgør en fare for kollision. Skiltets kant kan med fordel tilføjes en gummiramme, så kanten ikke er så skarp og til fare for fodgængere.
+Der henvises til
+Færdselsarealer for alle, kap. 3.8, om vejarbejde
+.
+Når stilladser har tydelige markeringer, undgår man som blind eller svagsynet at falde ind under stilladset.
+Skilt, der markerer vejarbejde.
+Anbefaling:
+Stilladser skal have vandrette markeringer dels i 20 cm højde, dels i 80 – 90 cm højde over gangarealet.
+Der må ikke opsættes stilladser, der har diagonale sammenføjninger eller udstikkende genstande under en højde på 2,20 m.
+Stilladser skal være markeret med kontrastfarve, gerne fluorescerende, i øjenhøjde 1,60 m over terræn.
+Hvor stilladser optager en del af gangbanen, skal der etableres et alternativt tilgængeligt fortov.
+Færdselstavler, midlertidige som permanente, skal have en minimumshøjde over gangarealet på 2,20 m. Dette gælder også underskilte.
+Advarselstavler for ujævn vej, vejarbejde og lignende skal have den rigtige højde og placeres på en sådan måde, at de ikke udgør en fare for kollision.
+
+[PAGE udearealer/pladser-og-byrum]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Pladser og byrum
+Pladser og byrum
+Blinde og svagsynede kan have svært ved at orientere sig og holde retningen over store åbne pladser og byrum, især når de er anlagt som ensartede flader.
+I planlægningen af pladser og byrum bør der derfor tages hensyn til blinde og svagsynedes behov for tydelige gangbaner og faste holdepunkter som kantsten, værn, ledelinjer eller tydelig og taktil materialevariation i underlaget. Hvis der ikke er tilstrækkeligt mange retningsorienterende elementer, er det svært for blinde og svagsynede at orientere sig og færdes trygt og sikkert.
+For at sikre god orienteringsmulighed bør gangbaner etableres med en naturlig eller en anlagt ledelinje. Ledelinjen hjælper blinde og svagsynede på vej og indikerer, at her er sikkert at gå. Det forudsætter dog, at der ikke er kørende trafik på gangbanen.
+Jf. afsnit Shared space
+.
+Gangbaner etableres med jævne, plane og skridsikre belægninger. Brosten eller brostenslignende belægninger undgås generelt i gangbaner, og hvor de anvendes som generel belægning, anlægges gangbanen som belægningsbånd bestående af: Brede fliser eller tre rækker bordursten.
+Fast og løst inventar skal placeres uden for gangbaner, men gerne lige ved, så det er muligt for personer med et synshandicap at registrere og anvende dem. Et anlagt opmærksomhedsfelt hjælper blinde og svagsynede med at registrere relevant inventar.
+Se afsnit Natur- og parkstier
+Skulpturer, vandkunst eller særlige arkitektoniske elementer kan hjælpe blinde og svagsynede og andre med at orientere sig, elementerne skal dog være meget synlige, eventuelt lydgivende og anlagt bevidst i forhold til orientering i et retningsgivende forløb.
+Beplantninger kan gøre åbne pladser mere attraktive. Træer og planter tjener et godt formål for personer med et synshandicap, idet de kan anvendes til at orientere sig efter via deres eventuelle duft, farve, form og eventuelle lyd, når vinden rusker i vegetationen. Men beplantningen skal placeres og vedligeholdes, så grene ikke hænger ud over gangbanen. Nedfaldne blade, kogler, nødder etc. kan give problemer for gående, når de ligger på en gangsti og derved gør stiens overflade glat og farlig at gå på.
+Pladsers og byrums funktion kan skifte over tid, forskellige arrangementer kan foregå i løbet af året, og nogle pladser og byrum skifter funktion i løbet af ugen; der kan åbnes eller lukkes for kørende trafik, afvikles arrangementer og torvedag. Det er vigtigt, at disse funktionsskift planlægges, så de tilgængelige gangbaner altid friholdes, så blinde og svagsynede og andre, uanset stedets funktion, kan anvende gangbanerne, orientere sig og færdes trygt og sikkert.
+Anbefaling:
+Der bør etableres tydelige gangbaner og faste holdepunkter som kantsten, værn, ledelinjer eller tydelig og taktil materialevariation i underlaget.
+Gangbaner bør etableres med en naturlig eller anlagt ledelinje,
+jf. afsnit Udendørs ledelinjesystem
+.
+Fast og løst inventar skal placeres uden for gangbaner. Et anlagt opmærksomhedsfelt hjælper blinde og svagsynede med at registrere relevant inventar.
+Se afsnit Taktile og visuelle markeringer.
+Beplantning, skulpturer, vandkunst eller særlige arkitektoniske elementer kan hjælpe blinde og svagsynede og andre med at orientere sig.
+Dig og dine data
+For at se denne video skal vi bruge dit samtykke til at anvende cookies. Det gør du ved at klikke på knappen nedenfor og derefter vælge “Accepter cookies”
+Opdater mit samtykke
+
+[PAGE udearealer/ramper-og-udligning-i-terraen]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Ramper og udligning i terræn
+Ramper og udligning i terræn
+Niveauforskelle i terræn, der udlignes med ramper, skal generelt placeres uden for ganglinjer, da de ellers udgør en fare for blinde og svagsynede.
+Personer med et synshandicap har behov for naturlige ledelinjer i terræn. Når der etableres en rampe, har blinde og svagsynede behov for hjælp til at finde rampen eller til at gå uden om den. Blinde og svagsynede har behov for at få støtte til at gå op eller ned ad rampen. Lovpligtige håndlister ved ramper med en hældning på 1:20, eller værn ved ramper med en hældning mellem 1:25 og 1:20 er til stor hjælp som naturlig ledelinje for blinde og svagsynede. Ramper med hældning mellem 1:25 og 1:20 kan i stedet for værn udføres som en terrænudligning uden fare for fald til siderne.
+Illustration af indendørs rampe med håndlister.
+Anbefaling:
+Blinde og svagsynede har behov for at kunne lokalisere rampen ved naturlig eller anlagt ledelinje.
+Blinde og svagsynede har brug for håndlister ved rampen, som kan anvendes som naturlig ledelinje.
+Jf. regler om håndlister og værn ved tjekliste for tilgængelighed BR18:
+https://www.sbi.dk/tilgaengelig…
+
+[PAGE udearealer/shared-space]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Shared space
+Shared space
+Blinde og svagsynede har store udfordringer med at færdes i shared space-områder, hvor der ikke er klare og definerede afgrænsninger mellem kørende og gående trafik, men derimod en sammenblanding af trafikformer.
+Links til emner under  Shared space
+Risiko for kollision
+Safe space
+Risiko for kollision
+Shared space kan betyde utryghed og direkte fare for mennesker med synshandicap og risiko for kollision med andre trafikanter, medmindre der indrettes såkaldt safe space.
+Anbefaling:
+På baggrund af nationale og internationale erfaringer kan Dansk Blindesamfund ikke anbefale etablering af shared space.
+Safe space
+Safe space er en type defineret gangbane i shared space, hvor personer med et synshandicap kan bevæge sig uden risiko for at komme ud på det areal, hvor kørsel kan foregå. Safe space bør indrettes med taktile virkemidler som naturlige ledelinjer eller anlagte ledelinjer, så blinde og svagsynede kan orientere sig og ikke risikere at bevæge sig ud i den kørende trafik. Safe space bør også indrettes, så den kørende trafik ikke kan komme ind over gangbanen f.eks. ved etablering af pullerter eller anden adskillende inventar langs safe space.
+Se mere om etablering af shared og safe space i ’Vejledning om anvendelse af shared space’, December 2013.
+Principskitser af de to hovedtyper safe space.
+Øverst:
+en løsning med en anlagt ledelinje. Her er afgrænsningen til kørearealet skabt med steler eller andet inventar. Denne type anbefaler Dansk Blindesamfund.
+Nederst:
+en løsning, hvor der arbejdes med en taktil forskel i begge sider af gangbanen. Denne løsning anbefaler Dansk Blindesamfund ikke.
+Anbefaling:
+Dansk Blindesamfund anbefaler, at der etableres anlagte ledelinjer, som blinde eller stærkt svagsynede kan orientere sig efter, og som er placeret, så denne gruppe naturligt holdes væk fra kørearealet. Den fysiske adskillelse mellem køreareal og safe space bør bestå af lodrette elementer som f.eks. pullerter eller andre inventarelementer.
+
+[PAGE udearealer/stationer]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Stationer
+Stationer
+Foruden Bygningsreglementet gælder der europæiske tilgængelighedskrav, når der er tale om togstationer og rullende materiel på det TransNationale Netværk (TEN-strækninger). Kravene til tilgængelighed har status af lov i EU gennem et tilhørende direktiv, og omfatter bygninger, perroner og rullende materiel.
+Links til emner under  Stationer
+Lovkrav
+Orientering på stationer
+Metrotog
+Letbaneanlæg
+Letbaner i storbyer
+Ledelinjer på togstationer og perroner
+Trapper på stationer og perroner
+Håndlister ved trapper på stationer
+Cykelslisker på trapper ved stationer
+Rulletrapper på stationer
+Lovkrav
+Lovkravene findes i TSI-PRM (Teknisk Specifikation for Interoperabilitet for Personer med Reduceret Mobilitet) for stationer. DSB har udarbejdet en tilgængelighedstjekliste, der gælder for DSB´s arealer. Tjeklisten findes på
+Builds hjemmeside.
+Banedanmark har indarbejdet TSI-PRM-kravene i banenormer.
+DSB har en handicapservice til ekstra personlig hjælp på nogle stationer.
+Læs mere om handicapservice hos DSB
+Orientering på stationer
+Tilgængelig adgang til offentlig transport er vigtig for en person med et synshandicap, da rejseformen gør det muligt at rejse på lige fod med alle andre. Tilgængelige stationer er en forudsætning for, at blinde og svagsynede kan benytte toget som transportmulighed og finde frem til aktuelle funktioner på stationerne, herunder den rigtige perron og den rigtige togvogn.
+Anbefaling:
+Tilgængelig og auditiv information er en stor hjælp for en person med et synshandicap, herunder oplysninger om afgangstider, eventuelle forsinkelser eller sporændringer, der er en forudsætning for at komme med det rette tog.
+Markering af og sikkert skift mellem forskellige banenet på en station er en forudsætning for, at personer med synshandicap kommer med det rigtige tog. Et ensartet ledelinjesystem, udlagt langs perronerne og på stationsområdet kan fremme dette skift for personen med synshandicap.
+Metrotog
+I 2002 blev de første metrotogbaner åbnet for passagerer i København. Disse baner er hovedsageligt etableret som undergrundsbaner, og de er førerløse, dvs. uden lokofører eller faste togførere.
+Metrobanerne er på forskellig vis forsynet med automatik. Der er udkald på stationerne inden tog ankommer og der er annoncering inde i togene om den station, toget ankommer til.
+Der er etableret automatiske barrierer, som sikrer, at passagerer, og effekter, ikke kan havne på skinnerne. De åbnes når toget er ankommet til stationen. På perronen er der opmærksomhedsfelter ud for dørene.
+Fra forplads til perron er der sikret fysisk tilgængelighed ved, at der er etableret opmærksomhedsfelter ved trapperne og ledelinjer som fører til rulletrapper og til elevatorer. Fra gadeplan er der først trappeløb ned til 1. niveau, og derfra typisk to rulletrappeløb ned til togperronen.
+De først etablerede linjer har samme endestation i den ene ende og gafler ud undervejs med tydelig hørbar annoncering før forgreningen.
+Eftersom stationerne er etableret i samme periode, er indretning og markeringer stort set ens for alle stationer og følger principper for tilgængelighed.
+Opkaldspunkterne med en info- og en alarmknap i Metroen er gule og findes på alle niveauer af stationerne:
+på platformen er de monteret på begge endevægge,
+på mellemniveauet typisk tæt på billetautomaterne
+og i alle tog ved dørene.
+Eftersom dørene i togene befinder sig i begge sider af vognen, er knapperne på en af væggene i vognene i nærheden af disse dørsæt.
+På opkaldspunkterne er der en grøn knap med taktil tekst INFO og en rød knap med taktil tekst ALARM. Trykker man på den røde alarmknap indikerer man til kontrolrumspersonalet at der er tale om en nødsituation og opkaldet besvares umiddelbart.
+Trykker man på den grønne infoknap indikerer man, at man har et mindre akut behov og der kan godt gå et par minutter før opkaldet besvares. Den kan man eksempelvis anvende til at bede om ekstra holdetid, når man skal af eller på. Det anbefales, at man bruger info-knappen monteret på endevæggen på peronniveau, inden man stiger på, oplyse hvilken station man er på og hvor man vil stå af. Så kan kontrolrumspersonalet holde toget til man er kommet ordentligt ind og ud. Det anvendes eksempelvis af kørestolsbrugere og børnehaver.
+Man kan også anvende opkaldspunktets info-knap til at anmode om assistance fra en steward eller gøre opmærksom på et problem, man har opdaget.
+Letbaneanlæg
+I 2019 blev en yderligere metrobane, Cityringen, åbnet.
+Cityringen er etableret som en cirkulær bane, som tilbyder tog i begge retninger. Desuden er der en afgrening til en “afstikker”, som metrotog i den ene retning følger, ligesom en yderligere afgrening er under etablering.
+Der er fokus på vurdering af tilgængeligheden fra forplads/gadeplan ned til metroperronen. Der er ikke fulgt den samme forudsigelige systematik på dette nye anlæg, som den “ældre” metrobane har udmærket sig med, især fordi der på Cityringen opereres med naturlige ledelinjer langs væggene i stedet for anlagte ledelinjer og fordi systematikken og indretning af adgangen varierer meget fra station til station. Cityringen knytter en række baner sammen, herunder den “gamle” metrobane og en række S-togs- og fjerntogsstationer.
+Letbaner i storbyer
+I Danmark er etablering af letbaner en ny form for befordring på gadeplan på et særligt reserveret areal på vejnettet.
+Letbaner er nu etableret i Aarhus og er under konstruktion i Odense og København. Letbaneanlæggene er inspireret af lignende anlæg i nabolande. Vognene kører på skinner ligesom de tidligere eksisterende sporvogne, men er i hovedsagen anlæg i særlige tranchér, idet de dog på visse strækninger er anlagt på veje, hvor biltrafik også findes. Letbaneskinnerne krydser en lang række trafikerede gader, og der er derfor etableret / planlagt forskellige former for trafiksignaler, som blandt andet skal sikre letbanetogene fortrin i deres drift.
+På- og afstigning sker på særlige letbaneperroner, hvoraf nogle er sideperroner, som findes direkte i forlængelse af fortovet, mens andre er såkaldte ø-perroner, hvor passagerer stiger på og af fra en perron med letbanetog på begge sider, men i hver sin retning. For at komme til eller fra en sådan perron, skal passagerer krydse letbaneskinner.
+I den forbindelse er der i de håndbøger, som beskriver og opstiller normer for disse anlæg, også anvist forskellige regler for lysregulering og akustiske lydsignaler ved lysregulering, så bl.a. passagerer med et synshandicap, kan krydse letbaneskinner sikkert.
+De tre nævnte letbaneanlæg er meget forskellige i føring, placering og i hvilket omfang de blandes med andre former for trafik.
+Fælles for alle tre anlæg er, at letbaneperronerne er forsynet med et tværgående opmærksomfelt ved opgangen, og at der langs kanten er etableret opmærksomhedsfelter med taktil knopafmærkning for at sikre, at personer med et synshandicap ikke befinder sig for tæt ved peronkanten og derved kan bringes i fare. Perronerne er ganske smalle, hvilket kan udgøre et problem for personer med et synshandicap for eksempel hvis der er mange personer og barnevogne m.v. på perronen.
+Der er opkaldspunkter på alle stationer og i tog.
+På stationerne er de altid placeret i læskærmen, hvor der også er linjekort og generel information. Som i Metroen er der en grøn og en rød knap med taktil tekst INFO og ALARM, og de virker på samme måde som i Metroen.
+I letbanetogene findes opkaldspunkterne både ved dørene og ved kørestolspladserne. Her er der én knap. Når man trykker på den kalder man op til togføreren. I det tilfælde, at han/hun ikke svarer indenfor 10 sekunder viderestilles opkaldet automatisk til kontrolrumspersonalet.
+Ledelinjer på togstationer og perroner
+At bevæge sig langs sporet på en perron er til stor fare for en person med et synshandicap, og der sker desværre uheld og ulykker en gang imellem, fordi personen med synshandicap træder forkert, eller er for tæt på perronkanten, når toget kører forbi. Moderne tog er næsten lydløse, og hvis der ikke er udlagt ledelinjer langs og i god afstand til perronkanten, er personen med synshandicap henvist til at bruge kanten som naturlig ledelinje, selv om det ikke er lovligt, og det medfører stor fare for kollision med toget eller fald ud på sporet. Det er derfor afgørende for blinde og svagsynede, at der udlægges ledelinjesystem langs perroner, dels for at anvise vej, dels for at gøre opmærksom på funktioner som trappeløb og rejsekortautomater m.m., men også for at undgå, at farlige situationer opstår.
+Det er vigtigt, at der er konsekvens og genkendelighed i de ledelinjesystemer, der udlægges på stationsområdet. Mange forskellige systemer på samme stations- og nærområde kan skabe unødig forvirring og usikkerhed i forhold til orienteringen.
+DSB og Banedanmark har udviklet et ledelinjesystem , som Dansk Blindesamfund har været med til at teste og godkende. Ledelinjesystemet er udlagt på visse stationer rundt i landet, til stor gavn for blinde og svagsynedes færden. DSB og Banedanmark stiller krav om, at skal udlægges ledelinjer på alle nyetablerede eller renoverede perroner, tunneller og broer. Dansk Blindesamfund anbefaler, at samme system anvendes i stationernes nærområder.
+DSB og Banedanmark har udarbejdet en læggevejledning til brug for udlægning af udvendige og indvendige ledelinjer inde i stationsbygninger og ude på forpladser og perroner. Ved arbejde på stationer kan denne rekvireres ved
+ejendomme@dsb.dk
+Indvendige anlagte ledelinjer med ’tomt opmærksomhedsfelt’
+Ledelinjer kan også findes inden døre. Bl.a. i ankomsthaller på banegårde.
+Ledelinje på perron på Københavns hovedbanegård. Ledelinjer sikrer, at mennesker med synshandicap kan færdes trygt på perronen i sikker afstand til perronkanten.
+Et opmærksomhedsfelt på Københavns hovedbanegård. Opmærksomhedsfelterne findes foran fx rulletrapper og elevatorer.
+Ledelinje på letbaneperron i Aarhus. Perronen er meget smal, så det er vigtigt, at blinde og svagsynede kan følge ledelinjen, så man ikke kommer for tæt på perronkanten.
+Dig og dine data
+For at se denne video skal vi bruge dit samtykke til at anvende cookies. Det gør du ved at klikke på knappen nedenfor og derefter vælge “Accepter cookies”
+Opdater mit samtykke
+Trapper på stationer og perroner
+Trapper udgør altid en potentiel fare for blinde og svagsynede, også på stationer, og der sker ofte faldulykker ved trapper. Det er derfor væsentligt, at trapper er markeret korrekt.
+For at sikre, at personer med synshandicap opdager trapper, skal trapper som minimum markeres tydeligt med et anlagt opmærksomhedsfelt både før og efter trappen.
+Svagsynede har behov for at kunne skelne de enkelte trin, bedømme trappens længde og blive opmærksom på, hvornår et trappeløb starter og slutter. Er de enkelte trin ikke markeret, kan trappen virke som én lang stejl flade, der flyder sammen med repos og omgivelser og øger fare for fald på trappen. For at tydeliggøre de enkelte trin skal trinforkanten markeres med en farve, der står i kontrast til trinflade og stødtrin. Kontrastmarkeringen på trinforkanten bør have en bredde på 5 cm på både stødtrin og trinflade og skal kunne ses, både når man går op og ned ad trappen. Gul farve med høj luminans er et godt valg til markering af trin på udendørs trapper, da erfaringer viser, at gul kan ses igennem et let lag af sne og is og har en god kontrastvirkning sammen med udvalgte farver.
+Trinflader af gitterriste bør undgås; alternativt kan de gøres egnede for personer, der bruger en hvid stok, ved at vælge gitterdimensioner på ca. 9 mm, lidt under diameteren på de tyndeste markeringsstokke. Trinflader med f.eks. drænhuller i metalplader kan give risiko for, at førerhundes kløer rives af, og denne type trinflader bør derfor også undgås. Problemet kan evt. fjernes ved at ændre detailudformningen af fladerne eller montere trædeplader.
+Trappe med håndliste.
+Anbefaling:
+Trapper skal markeres før og efter trappeløbet med et anlagt opmærksomhedsfelt på minimum 90 cm i dybden og i hele trappens bredde. Farven på opmærksomhedsfeltet skal være i kontrast til trappen og den omgivende belægning.
+En ledelinje kan føre hen til opmærksomhedsfeltet, der er placeret i forbindelse med trappen således, at man føres hen til den højre håndliste (gelænder), hvis der er ensrettet færdsel på trappen.
+Trinforkanter skal markeres med kontrastfarve på 5 cm på trinflade og stødtrin med skridhæmmende materiale. En forskel i lysrefleksionsværdi (LRV) på min. 60 anbefales.
+Af hensyn til personer med synshandicap bør trinflader med gitterriste, huller og lignende undgås eller udformes på en måde, så den hvide stok sikres mod at gå gennem trinfladerne, og førerhunde sikres mod at få beskadiget kløerne.
+Der skal desuden være opsat særlig god og ikke blændende belysning, der belyser og fremhæver trappens trin. Der henvises til
+Lysstyrken på synsobjektet
+.
+Trappeløb bør forsynes med stødtrin, for at undgå skader på fødder og ankler og beskadigelse af mobilitystokke.
+Se derudover DSB’s tilgængelighedsstandard på
+https://www.sbi.dk/tilgaengelig…
+Håndlister ved trapper på stationer
+Se DSB’s tilgængelighedsstandard på
+https://www.sbi.dk/tilgaengelighed/transport/dsb-tilgengelighedsstandard-2012/trapper-paa-adgangs-og-tilkorselsarealer
+Cykelslisker på trapper ved stationer
+På trapper kan der etableres cykelslisker, blandt andet på adgangstrapper til togperroner.
+Den bedste placering af en cykelsliske på en trappe er, når føringsfuren for cyklen ligger under en håndliste. På den måde støder cyklens pedaler og styr lige akkurat ikke mod fenderen. Samtidig er skinnen langt nok inde til, at man kan støtte sig til håndlisten uden at støde mod og eventuelt falde over skinnen.
+Andre former for cykelslisker, der er bredt konstrueret på store adgangstrapper, så de både kan anvendes til cykler og til barnevogne, skal undgås, hvis de ikke er godt afskærmet. En del blinde og svagsynede er kommet til at gå på disse. I værste fald kan en person med et synshandicap risikere her helt at miste fodfæstet og falde ned ad trappen.
+Trappe med cykelsliske i den ene side.
+Anbefaling:
+Føringsfuren for cyklen skal ligge under en håndliste, så føringsfurens yderste kant ligger 13 cm længere ude fra væggen end håndlistens yderste kant. Afstanden forudsætter, at skinnens yderkant – L-tværsnit – vinkles med den lille kant ud imod den gående, og at skinnen er skråtstillet.
+Føringsfuren skal slutte ved nederste trins forkant og begynde ved øverste trins forkant.
+Skinnens udformning ved trappefoden kan give anledning til, at blinde og svagsynede risikerer at støde ind i skinnen. Den nederste del af skinnen skal derfor affases fra 40 mm på selve trappeløbet til ca. 10 mm ved trappens fod.
+Brede cykelslisker bør undgås.
+Rulletrapper på stationer
+Læs mere i
+afsnit Rulletrapper
+
+[PAGE udearealer/strand]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Strand
+Strand
+Adgang til stranden kan være en udfordring for personer med et synshandicap. Der er sjældent etableret tilgængelige stier fra parkeringsarealerne og frem til vandkanten.
+Et godt eksempel på en tilgængelig strand findes ved Østerstrand i Fredericia. Her kan både mennesker med synshandicap og kørestolsbrugere ved egen hjælp komme fra parkeringsområdet og helt ud i vandet.
+Det er en fordel for blinde og svagsynede og for andre, hvis der etableres en adgangsvej med fast belægning og en naturlig ledelinje, som kan mærkes med den hvide stok.
+Når klitter og sandstranden skal forceres, kan man anlægge en fast eller flytbar gangbro eller udrulle køretæpper af træ, kunstbelægning eller gitterriste. Der bør derudover etableres mindst en gribeegnet håndliste, som blinde og svagsynede kan følge og støtte sig til.
+Strækninger med hældning bør have planker på tværs at gangretningen, da det mindsker risikoen for skridning i vådt og glat vejr. Kun skridhæmmende materiale bør anvendes.
+Anlægges en badebro med trappenedgang til vandet, bør der etableres gelænder på mindst en side af broen og på begge sider af trappen.
+Læs mere om tilgængelighed ved strand i
+DS 105 Udearealer for alle.
+Tilgængelig belægning mod strand.
+En træbro er etableret oven på sandet. Kanterne på broen kan følges og mærkes med den hvide stok. Plankerne er placeret på tværs af gangretningen, hvilket øger skridsikkerheden, når det bliver glat.
+Anbefaling:
+Der bør etableres en tilgængelig adgangsvej med fast belægning og en naturlig ledelinje fra parkeringsplads til strandkant.
+Der bør etableres mindst en gribeegnet håndliste langs den tilgængelige vej.
+Der bør kun anvendes skridhæmmende materiale.
+Der bør etableres gelænder på broer på mindst den ene side.
+Der bør etableres gelænder på begge sider af trapper.
+
+[PAGE udearealer/udendoers-ledelinjesystem]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Udendørs ledelinjesystem
+Udendørs ledelinjesystem
+Et ledelinjesystem er en taktil afmærkning, der anlægges for at skabe et sikkert og trygt miljø for mennesker med synshandicap.
+Links til emner under  Udendørs ledelinjesystem
+Ledelinjesystemet
+Orienterings- og ledelinjestrategi
+Naturlige ledelinjer
+Naturlige ledelinjer i rekreative områder
+Naturlige ledelinjer i byrum
+Anlagte ledelinjer
+Anlagte opmærksomhedsfelter
+Retningsfelter
+Planlægning og projektering af ledelinjer, retnings- og opmærksomhedsfelter
+Ledelinjesystemet
+Ledelinjesystemet består af ledelinjer, retnings- og opmærksomhedsfelter, der anvendes som hjælp for blinde og svagsynede til at: orientere sig, markere gangforløb, holde retningen mod et mål, forbinde vigtige knudepunkter, gøre opmærksom på særlige interessepunkter, forhindringer eller farer.
+Der skelnes mellem naturlige og anlagte ledelinjer. De to ledelinjetyper kan kombineres, og anvendes denne kombination, skal det sikres, at der er en gennemgående og logisk forbindelse mellem disse. Blinde og svagsynede må ikke udsættes for fare, skal ledes korrekt og må ikke miste orienteringen undervejs.
+Orienterings- og ledelinjestrategi
+Når det byggede miljø planlægges, bør der tages højde for, at mennesker med synshandicap skal kunne orientere sig. Der bør i planlægningen udarbejdes en orienteringsstrategi, der sikrer, at blinde og svagsynede kan bevæge sig uhindret fra A til B. I en sådan strategi bør man gennemgå mulige bevægelsesmønstre og sikre sig, at disse bevægelsesmønstre er omfattet af naturlige eller anlagte ledelinjer, så personen med synshandicap ikke mister orienteringen undervejs. Det er ligeledes vigtigt, at ledelinjesystemet er så enkelt, ligetil og med så få retningsskift som muligt.
+Ved en sådan strategi følger man principperne i Universelt Design, der betyder, at alle typer brugere får lettere ved at orientere sig.
+Anbefaling:
+I planlægning af byggeriet, herunder adgangsveje frem til bygningen, bør der udarbejdes en orienteringsstrategi, der sikrer, at blinde og svagsynede og andre kan bevæge sig uhindret fra A til B ad naturlige eller anlagte ledelinjer, fx i form af et
+Københavnerfortov
+.
+Naturlige ledelinjer
+Naturlige ledelinjer er elementer, som naturligt hører med i gademiljøet på en sådan måde, at personer med et synshandicap kan anvende dem som orienteringselementer og følge dem fra A til B, hvis de er placeret i et sammenhængende forløb.
+I de fysiske omgivelser findes der naturlige ledelinjer, som fungerer udmærket for blinde og svagsynede.
+Anbefaling:
+Naturlige ledelinjer kan bestå af værn, rækværk, husmure (uden fremspring) og græskanter.
+Naturlige ledelinjer skal være logisk placeret i gangbanen, så de er nemme at finde og følge med den hvide stok. De skal være tydeligt følbare, og i belægninger kunne mærkes gennem skosåler, og som hegn eller værn kunne følges med stok eller fingrene.
+En naturlig ledelinje skal være friholdt for inventar, og der skal være tilstrækkelig plads, så man uhindret kan passere andre fodgængere.
+Når naturlige og anlagte ledelinjer kombineres, skal det sikres, at der er en gennemgående og logisk forbindelse mellem disse.
+Blinde og svagsynede må ikke udsættes for fare, skal ledes korrekt og må ikke miste orienteringen på sin vej.
+Naturlige ledelinjer i rekreative områder
+I rekreative områder skal det sikres, at personer med et synshandicap kan færdes på lige fod med andre, der bør derfor i planlægningen indtænkes naturlige ledelinjer.
+Anbefaling:
+Stihegn, græskanter og tydelige belægningskanter mod bede kan anvendes som naturlige ledelinjer i rekreative områder.
+Se også afsnit Natur- og parkstier
+Naturlige ledelinjer i byrum
+Der findes naturlige ledelinjer i bymiljøet.
+Københavnerfortovet, der består af en fortovsbelægning med to rækker fliser og ét chausséstensskifte, er udbredt i Danmark og et godt eksempel. Chausséstensskiftet udgør her sammen med fortovet en ledelinje. Fodgængere med synshandicap er klar over, at følger de dette chausséstensskifte, går de midt på fortovet, og har en formodning om at kunne undgå diverse inventar som skilte, cykler, affaldsspande m.m.
+Se
+færdselsarealer for alle kap. 4.2.1
+for udlægning af naturlige ledelinjer som fx Københavnerfortov.
+Anbefaling:
+Københavnerfortovet kan anvendes som naturlig ledelinje.
+For at Københavnerfortovet kan fungere optimalt, er det vigtigt, at det planlægges med et sammenhængende chausséstensskifte, der ikke ender blindt.
+Chaussésten alene kan ikke udgøre en naturlig ledelinje, den skal altid forekomme i kombination med brede fliser og fortovsforløb.
+Naturlige ledelinjer i byrum kan derudover være værn med stokkeværn på 0,2 m, og husfacader uden fremspring og friholdt for inventar og cykler.
+Hække er mindre egnede som naturlige ledelinjer, da der dels kan være grene i øjenhøjde og dels være risiko for, at den hvide stok vikles ind i lavt hængende grene.
+Kantsten/kantskinne mod bede med en højde på 5-8 cm kan anvendes på stier, men kantsten langs fortov kan ikke anvendes som naturlig ledelinje, da der ofte er placeret inventar langs kantstenen med fare for kollision. Kantsten kan derimod give en fornemmelse af fortovets begrænsning og retning i forhold til kørebanen.
+Håndlister kan betragtes som en ’høj’ ledelinje og kan anvendes langs stier, ramper og broer mm som naturlig ledelinje.
+Anlagte ledelinjer
+En anlagt ledelinje er et sammenhængende taktilt belægningsbånd, der i kontrastfarve, højde og overfladestruktur afviger mærkbart fra sine tilgrænsende omgivelser.
+Når anlagte ledelinjer udlægges og integreres korrekt i miljøet, er det til stor hjælp for blinde og svagsynede. En god og brugbar ledelinje med integrerede opmærksomhedsfelter aktiverer både føle-, høre- og synssansen.
+Den anlagte ledelinje skal give visuel og følbar information og være let genkendelig og forståelig. Den anlagte ledelinje skal kunne følges ved brug af restsynet, den hvide stok og følbarhed gennem skosålen. Er der lydforskel ved berøring af ledelinjen og den omkringliggende belægning med den hvide stok, det kan være metal mod beton giver en ekstra hjælpende dimension.
+Der er igennem de senere år i udvikling og afprøvning af ledelinjeprincipper blevet etableret forskellige ledelinjer, som stadig forekommer, og som afviger fra den udformning, af udvendige ledelinjer, som anbefales af Dansk Blindesamfund. At disse ledelinjer stadig findes, er ikke udtryk for, at de nødvendigvis er lette at anvende, men snarere, at det af økonomiske og konstruktionsmæssige grunde ikke har været muligt at ændre dem. Således vil man kunne finde enstrengede ledelinjer ’marcipanbrødet’ og vandrender, ligesom man i flere byer har etableret ledelinjer, som består af metalstykker/-skinner, der er nedlagt i riller i belægningen, der danner et mønster, men ikke er sammenhængende. Sådanne løsninger kan Dansk Blindesamfund i lyset af indhøstede erfaringer ikke anbefales.
+Der findes et standard udendørs- og indendørs ledelinjesystem, som er nationalt udbredt i forbindelse med offentlig transport på DSB og Banedanmarks arealer, og i flere kommuner, med taktile knopper som opmærksomhedsfelt og taktile ribber som ledelinjer. Dansk Blindesamfund kan anbefale dette system. Se mere om ledelinjesystemet i
+DSB´s tilgængelighedsvejledning
+.
+Dansk Blindesamfund vil gerne vejlede ved spørgsmål om ledelinjetyper.
+For udlægning af anlagte ledelinjer udendørs i færdselsarealer, se også
+Færdselsarealer for alle
+.
+Anbefaling:
+Anlagte ledelinjer bør altid indtænkes, hvor naturlige ledelinjer ikke er mulige dvs. ved planlægning af store åbne pladser, særligt torve, ved trafikale knudepunkter, lufthavne, færgehavne, togstationer, busterminaler og busholdepladser, og hvor orienteringskompleksiteten er stor.
+Anlagte ledelinjer forbinder de centrale funktioner som indgange, af- og påstigning ved trafikknudepunkter, butikker og automater, toiletter og adgangsveje via trapper, elevatorer og døre.
+Den taktile markering kan f.eks. have form af flere tydelige ribber, jf. ISO 23599. Undersøgelser har vist, at der skal være mindst fire ribber udendørs og to ribber indendørs, før ledelinjen er tydelig nok. Den taktile markering bør have en rundet afslutning, da denne er meget mere tydelig og bedre følbar end en flad.
+Elementerne skal placeres så tæt på hinanden, at man får fornemmelsen af en ubrudt linje.
+En anlagt (særlig) ledelinje starter og slutter altid med et opmærksomhedsfelt.
+En anlagt ledelinje skal være fri for genstande som skilte, blomsterkrukker, elementer der indgår i terrorsikring og andet inventar, og afstanden til genstande skal være minimum 60 cm målt fra ledelinjens midte, eller 50 cm fra kant af en bred ledelinje. (Jf. Publikation om terror- og klimasikring)
+Anlagte ledelinjer bør anvendes sparsomt, da deres markeringsværdi ellers falder bort.
+Den anlagte ledelinje skal være et sammenhængende taktilt belægningsbånd, der i kontrastfarve, højde (5 mm) og overfladestruktur afviger mærkbart fra sine tilgrænsende omgivelser.
+Anlagte ledelinjer bør som udgangspunkt have en stor forskel i lysrefleksionsværdi i forhold til den omgivende belægning, svarende til min. 60 målt efter NCS-farvesystemet (ca. 0,75 forskel i lyshed).
+Når naturlige og anlagte ledelinjer kombineres, skal det sikres, at der er en gennemgående og logisk forbindelse mellem disse.
+Personen med synshandicap må ikke udsættes for fare, skal ledes korrekt og ikke miste orienteringen på sin vej.
+Ved udlægning af anlagte ledelinjer skal man være særlig opmærksom på, at den taktile markering er over niveau i forhold til den omgivende belægning.
+Anlagte opmærksomhedsfelter
+Opmærksomhedsfelter anvendes ved vigtige funktioner, der ønskes opmærksomhed på, samt ved fare som niveauspring, trappenedgange, hængslede døre og fodgængerovergange. Opmærksomhedsfelter skal anvendes i forbindelse med start og afslutning af en ledelinje samt ved retningsskift, og hvor ledelinjer krydser hinanden.
+Dansk Blindesamfund anbefaler, at der altid anvendes anlagte opmærksomhedsfeltelementer, hvor den taktile markering er meget tydelig og i kontrastfarve til omgivelserne.
+Der findes et standard udendørs- og indendørs ledelinjesystem, som er nationalt udbredt i forbindelse med offentlig transport på DSB og Banedanmarks arealer, og i flere kommuner, med taktile knopper som opmærksomhedsfelt og taktile ribber som ledelinjer. Dansk Blindesamfund anbefaler
+dette system
+.
+Dansk Blindesamfund står gerne til rådighed ved spørgsmål om opmærksomhedsfelttyper.
+For udlægning af udendørs opmærksomhedsfelter, se også Færdselsarealer for alle – Håndbog i tilgængelighed.
+Anbefaling:
+Anlagte opmærksomhedsfelter anvendes ved retningsskift.
+Anlagte opmærksomhedsfelter anvendes ved fare som niveauspring, trapper og hængslede døre.
+Anlagte opmærksomhedsfelter anvendes ved vigtige funktioner der ønskes opmærksomhed på.
+Foran trapper skal det anlagte opmærksomhedsfelt være med en udstrækning på 90 cm x hele trappens bredde.
+Anlagte opmærksomhedsfelter anvendes altid i forbindelse med start og afslutning af en ledelinje.
+Anlagte opmærksomhedsfelter skal i kontrastfarve, højde (5 mm) og overfladestruktur afvige mærkbart fra de tilgrænsende omgivelser.
+Den taktile markering kan f.eks. have form af tydelige knopper i diagonalt mønster. Den diagonale placering har normalt den fordel, at risikoen for at “løbe igennem” feltet med den hvide stok uden at opdage det minimeres. Den taktile markering bør have en rundet afslutning, da denne er meget mere tydelig og bedre følbar end en flad.
+Chaussésten og brosten samt anden ’taktil’ belægning frarådes som opmærksomhedsfelt, da det erfaringsmæssigt ikke er følbart nok for blinde og svagsynede.
+Den omgivende, plane belægning bør have så få fuger og ujævnheder som muligt, så ujævnheder ikke forveksles med opmærksomhedsfeltet.
+For at et markeret felt kan betegnes som et opmærksomhedsfelt, skal feltet med korrekt taktil markering have et areal på minimum 90 X 90. Opmærksomhedsfeltet skal være let at føle med fødderne og med en stok. Feltets størrelse sikrer, at man ikke træder henover feltet uden at opdage det.
+Det anlagte opmærksomhedsfelt bør som udgangspunkt have en stor forskel i lysrefleksionsværdi i forhold til den omgivende belægning, svarende til min. 60 målt efter NCS-farvesystemet (ca. 0,75 forskel i lyshed).
+Retningsfelter
+Retningsfelter er et taktilt felt, der anvendes sammen med opmærksomhedsfelter ved fodgængerovergange og ved busstoppesteder.
+’Færdselsarealer for alle’ definerer retningsfelter således:
+”Retningsfelter anvendes, hvor det er hensigtsmæssigt at give mennesker, som er blinde eller stærkt svagsynede, information om, hvilken retning de skal bevæge sig, f.eks. ud for fodgængerfelter, busstoppesteder og andre steder, hvor det er vanskeligt at markere gangretningen med knopfliser.
+Retningsfeltet udformes ved hjælp af ribber, som peger på tværs af gangretningen, f.eks. mod et fodgængerfelt eller et busstoppested.
+Se Afsnit 3.2 i Færdselsarealer for alle
+”Et retningsfelt er i princippet blot en ledelinje, hvor belægningen er gjort så bred, at den kan opdages, selv om man kommer gående skråt eller vinkelret på dens retning. Retningsfeltet får derved funktion både som opmærksomhedsfelt og ledelinje, hvilket kan udnyttes f.eks. ved fodgængerovergange”.
+Se afsnit 3.2. Færdselsarealer for alle
+.
+Der findes et standard udendørs- og indendørs ledelinjesystem, som er nationalt udbredt i forbindelse med offentlig transport på DSB og Banedanmarks arealer, og i flere kommuner, med taktile knopper som opmærksomhedsfelt og taktile ribber som ledelinjer. Dansk Blindesamfunds medlemmer er fortrolige med og kan anbefale dette system.
+Dansk Blindesamfund står gerne til rådighed ved spørgsmål om retningsfelttyper.
+Anbefaling:
+For udlægning af retningsfelter se Færdselsarealer for alle – Håndbog i tilgængelighed
+Planlægning og projektering af ledelinjer, retnings- og opmærksomhedsfelter
+Ved udlægning af anlagte ledelinjer, retnings- og opmærksomhedsfelter skal man være særlig opmærksom på, at den taktile markering er over niveau i forhold til den omgivende belægning. Placeres ledelinjen i belægninger med mange fuger eller ujævnheder, vil den ikke kunne mærkes tilstrækkelig tydeligt. Derfor bør ledelinjer, retnings- og opmærksomhedsfelter lægges i en plan og jævn belægning. Det anbefales at anvende et fast og hårdt fugemateriale omkring ledelinjer, retnings- og opmærksomhedsfelter, så der ikke opstår store åbne fugehuller, mens fliserne og den omkringliggende belægning forbliver jævn og uden huller eller kanter.
+Der findes et standard udendørs- og indendørs ledelinjesystem, som er nationalt udbredt i forbindelse med offentlig transport på DSB og Banedanmarks arealer, og i flere kommuner, med taktile knopper som opmærksomhedsfelt og taktile ribber som ledelinjer. Dansk Blindesamfunds medlemmer er fortrolige med og kan anbefale dette system.
+Dansk Blindesamfund gør opmærksom på, at der er særlige forhold, et sådant ledelinjesystem ved nyt design bør opfylde for at være egnet til at danne ledelinjer og retnings- og opmærksomhedsfelter til blinde og svagsynede. Det er væsentligt, at den taktile markering er meget tydelig, og derfor bør de særlige elementer opfylde en række krav i forhold til bl.a. højde og bredde på den taktile markering. Der henvises til
+ISO 21542
+og
+ISO FDIS 23599
+for den præcise geometri, da der desværre i årenes løb er udlagt adskillige ledelinjer og opmærksomhedsfelter, som efterfølgende ikke har været anvendelige.
+Dansk Blindesamfund vil meget gerne rådføres ved udvikling af nye ledelinjesystemer eller anvendelse af alternative løsninger, da der desværre gennem tiden har vist sig gode intentioner og kreative udlægninger af ledelinjer, som efterfølgende har vist sig ikke at være funktionsduelige for personer med et synshandicap. Vandrender, der er dækket med en ledelinje kan bruges, hvorimod åbne vandrender ikke fungerer.
+Anbefaling:
+Den taktile markering skal være over niveau i forhold til den omgivende belægning.
+Der bør anvendes et fast og hårdt fugemateriale.
+Elementerne skal placeres så tæt på hinanden, at man får fornemmelsen af en ubrudt linje.
+Der skal være mulighed for naturligt afløb af regn og lignende. Elementerne skal være fri for sne og is, og de skal tilses løbende, så fald over ujævn belægning undgås.
+For udlægning af ledelinjer, retnings- og opmærksomhedsfelter se også
+Færdselsarealer for alle
+
+[PAGE udearealer/vejkryds-og-fodgaengerfelter]
+TiBS
+Tilgængelighed for blinde og svagsynede
+Du er her:
+TiBS Forside
+Tilgængelighed i natur og bebyggede miljø
+Udearealer
+Vejkryds og fodgængerfelter
+Vejkryds og fodgængerfelter
+Tilgængelighed for personer med et synshandicap kan være en stor udfordring de steder, hvor den kørende trafik skal krydses.
+Links til emner under  Vejkryds og fodgængerfelter
+Betydningen af planlægning og indretning
+Rundkørsler
+Regulerede og uregulerede overgange
+Akustiske trafiksignaler
+Betydningen af planlægning og indretning
+Det kan være svært for blinde eller svagsynede at finde direkte over på den modsatte side af vejen og ikke ved et uheld ende ude midt i vejkrydset. En forbipasserende bils motorlarm kan skjule lyden fra en bagved kørende bil, og cyklister høres sjældent.
+Hvis der ingen andre fodgængere findes i nærheden, er den synshandicappede fodgænger fuldstændig overladt til sine egne sanser. For at sikre god tilgængelighed og sikkerhed for blinde og svagsynede er det derfor af stor betydning, at vejkryds og regulerede overgange planlægges og indrettes, så det er tydeligt, hvor og hvordan vejen kan krydses sikkert.
+Anbefaling:
+Dansk Blindesamfund ønsker markering med opmærksomheds- og retningsfelter ved regulerede overgange.
+Se Færdselsarealer for alle for specifik beskrivelse og anbefalinger.
+Rundkørsler
+Efter at rundkørslen som fænomen for år tilbage blev afløst af egentlige vejkryds, ses rundkørslen igen i stigende omfang taget i anvendelse i trafikplanlægningen både i byerne og udenfor byerne. Idéen med en rundkørsel er at erstatte trafikregulerede kryds med en mere flydende trafik.
+For en synshandicappet fodgænger er en rundkørsel ikke en ønskelig løsning, da man nemt kan miste orienteringen. For en person med nedsat syn giver det to væsentlige udfordringer, dels at finde retning og den ønskede vej, dels at der ikke er tilgængelig hjælp, som i regulerede kryds. Ved krydsning af de tilstødende afkørsler kan der opstå væsentlig fare for fodgængere med synshandicap, da det er svært at vurdere, hvornår der kommer højre-svingende biler. Vejdirektoratet og Dansk Blindesamfund arbejder derfor på at tilvejebringe en løsning, der svarer til den løsning, der anvendes ved lysregulerede vejkryds og fodgængerfelter, som anvist i
+Færdselsarealer for alle
+, figur 3.19. Udgangspunktet er, at man finder den vigtigste stikvej, der fører frem til rundkørslen, og markerer fodgængerfeltet, der krydser stikvejen , i form af et retningsfelt og et opmærksomhedsfelt, således at det bliver muligt for den synshandicappede trafikant at finde vej rundt i rundkørslen.
+I den forbindelse er det vigtigt at præcisere, at retningsfelter og opmærksomhedsfelter skal placeres længst væk fra vejbanen i rundkørslen.
+Anbefaling:
+Dansk Blindesamfund ønsker en markering af den vigtigste stikvej i en rundkørsel med retnings- og opmærksomhedsfelter som ved regulerede overgange
+Se Færdselsarealer for alle for specifik beskrivelse og anbefalinger.
+Regulerede og uregulerede overgange
+Det er vigtigt at skelne mellem regulerede og uregulerede overgange.
+I regulerede overgange, hvor der er fodgængerovergange med eller uden signalregulering, har den kørende trafik vigepligt. Her planlægges overgangen med særligt fokus på tilgængeligheden for fodgængere med synshandicap, så det er trygt at gå over. Det forudsætter dog et funktionelt restsyn eller at personen kan bruge mobilitetsfærdigheder til at krydse vejen ved en reguleret overgang.
+Ved de uregulerede overgange, hvor fodgængeren har vigepligt, markeres overgangen ikke for blinde og svagsynede, så det er vanskeligt at være opmærksom på, at der er fare ved at passere vejen, og at man er på egen hånd.
+I regulerede overgange forventer blinde og svagsynede at finde fodgængerfeltet i et kryds, dér hvor kantstenskurven begynder eller slutter. Når gaden skal krydses, forventes endvidere, at fodgængerfeltet går i en ret linje fra den ene side af gaden til den anden. Hvis fodgængerfeltet ikke er anlagt vinkelret, risikerer fodgængeren med synshandicap at gå direkte ud i krydset.
+God tilgængelighed anviser, hvordan man finder sikkert frem til de regulerede overgange ved hjælp af naturlige og anlagte ledelinjer, opmærksomheds- og retningsfelter. Fodgængerovergange placeres korrekt i forhold til fortovskanten, og trafikregulering forsynes med en stander, der markerer retningen af overgangen og antal heller, og akustiske trafiksignaler anviser, hvornår man trygt kan gå over vejen.
+Vibrationer på lyskryds
+Personer med synshandicap oplever ofte alvorlige udfordringer ved kryds uden lydfyr, men for personer med kombineret syns- og hørehandicap, er det en endnu større udfordring. Det gælder både personer, som – fx på grund af alder får et delvis høretab, men især døvblinde, dvs. personer med så nedsat hørelse, at de som dobbelt handicappede kun i ringe grad, eller slet ikke, kan navigere i trafikken ved hjælp af hørelsen.
+Her vil et almindeligt lydfyr med hørbare signaler ikke yde megen hjælp, hverken til at få gå-signal, eller til at holde retning ved at kunne navigere efter signal udsendt fra et lydfyr længere fremme i gangretningen.
+Behovet for at få et gå- eller vent-signal kan imødekommes, såfremt boksen på standeren med lydfyr er forsynet med et element, som udsender vibration. Ved hjælp af rytmen på vibrationerne kan en person med nedsat syn og hørelse med hånden mærke om sekvensen er langsom (vent) eller hurtig (gå).
+Anbefaling:
+At nymonterede lydfyr indeholder vibrator,
+At eksisterende lydfyr ved udskiftning tillige er forsynet med vibrator
+At vejreglen om signalanlæg ved revision indeholder anbefalinger herom.
+Fodgængerovergang ved fortovshjørne.
+Fodgængerovergang efter hjørne.
+Ledelinjer og retningsgiver ved et lyskryds.
+Lydfyr
+Blind person står ved lydfyr, der med lyd markerer, hvornår det er trygt at gå over.
+Lydfyr med taktil markering
+Standere viser retning samt antal heller på vejen over forgængerovergangen.
+Dig og dine data
+For at se denne video skal vi bruge dit samtykke til at anvende cookies. Det gør du ved at klikke på knappen nedenfor og derefter vælge “Accepter cookies”
+Opdater mit samtykke
+Anbefaling:
+I regulerede overgange med eller uden signalregulering etableres tilgængelighed for blinde og svagsynede.
+Uregulerede overgange markeres ikke. Det viser, at fodgængeren med synshandicap er på egen hånd.
+Enhver ændring af vejkryds med markeret fodovergang, hvor afmærkningen fjernes helt, udgør en øget risiko for synshandicappede når de skal krydse vejen. Denne udvikling kan Dansk Blindesamfund på ingen måde støtte.
+Fodgængerovergange skal etableres vinkelret på begge fortovskanter.
+Naturlige eller anlagte ledelinjer skal føre frem til den regulerede overgang.
+Den regulerede overgang skal etableres med retnings- og opmærksomhedsfelter.
+Trafikregulering skal forsynes med standere, der viser retning, antal heller, og lyd, der markerer, hvornår det er trygt at gå over.
+Akustiske trafiksignaler
+Registrering af grønt lys (gå) og rødt lys (vent/stop) har eksisteret i mere end 30 år. Ved hjælp af hørbare signaler kan en fodgænger med et synshandicap afgøre trafiklysets status og skift
+En løsning ved hjælp af lydsignaler kendes i en lang række lande. Desværre er der ikke en fælles kodeks for lyde, idet rytme, lydtype, aktiveringsmåde m.v. er forskellig fra land til land, selv om det grundlæggende må antages, at behovet er ens uanset geografisk placering.
+I Danmark findes akustiske lydsignaler på cirka 15 procent af alle landets lyskryds. Det kan konstateres, at der selv inden for Danmarks grænser er store variationer mellem det signal, som anvendes samt det udstyr, som regulerer og udsender hørbare signaler.
+Udover sådanne parametre som lydsignalets karakteristika, lydstyrke og eventuel aktivering, er der også variation mht. hvilken instans som kan bevilge og finansiere opsætning af lydsignalanlæg i lyskryds, hvem som står for vedligeholdelse, reparation af defekte anlæg m.v. Desuden varierer ansvaret afhængig af, om der er tale om et område, som kommunerne har ansvar for, eller om der er tale om en statsvej. Kommunerne er ikke forpligtet til at afsætte økonomi til akustiske signalanlæg og det kan derfor virke tilfældigt, om et nyt anlæg sættes op. I visse tilfælde involveres Dansk Blindesamfunds lokalkreds i prioriteringen.
+Et yderligere element er forbipasserendes og naboernes holdning til akustiske signalanlæg og om disse opfattes som gode og nødvendige eller irriterende. Mange naboers klager har ført til, at anlæg enten saboteres fysisk eller at lyden slukkes om natten, eller skrues ned på et meget lavt niveau.
+Akustiske signalers formål:
+Signalets rytme (hurtig, langsom) skal angive om trafiklyset er grønt (gå) eller rødt (vent/stop).
+Lyden skal samtidig bruges som navigeringsredskab, dvs. som et ledefyr, som fodgængeren med et synshandicap kan navigere efter for at holde retningen og dermed holde sig inden for fodgængerfeltet og nå sikkert over krydset.
+Nye retningslinjer
+I 2018 udgav vejdirektoratet nye retningslinjer for projektering af trafiksignaler, herunder projektering af akustiske trafiksignaler. Retningslinjerne skal sammenholdes med
+Bekendtgørelsen om anvendelse af vejafmærkning, bek.. nr. 1194, fra 2016
+om signalanlæg til lyd ved lyskryds.
+De nye retningslinjer, som altså ikke er obligatoriske, er blevet udformet efter grundige forsøg i akustiske laboratorier med involvering af en række personer med et synshandicap og med nedsat hørelse samt en række personer, som skal sikre, at hensynet til naboer og forebyggelse af nabogener imødegås.
+De nye regler indeholder følgende elementer:
+Orienteringslyd, pilottone, der kan høres i det vandrette plan og leder frem til fodgængerfeltet
+Lydgiver placeres på signalstander i en højde på 2,20 meter og pegende ud i lyskrydset, således at fodgængeren kan høre signalet på vej over krydset
+Lydsignalet i lydgiver (højttaler) har karakteristika, som er lette at høre i forbindelse med trafikstøj, som ikke spredes uhensigtsmæssigt og dermed både er lette at identificere i forhold til andre lyde i omgivelserne. Der er udvalgt nogle “bankelyde”, som er forskellig fra den sædvanligt anvendte lyd, nemlig en 880 Hz tone
+Lydgiver kan alternativt placeres 70-120 cm over terræn
+Lydgiver for ”gå” og ”vent” aktiveres ved mødet med den stander, der bærer lydgiveren, hvor man ved tryk på en knap kan sætte lyskrydset i gang. Det er vigtigt, at lyden først slås til, når der er et skift i cyklus. Denne bør have en omløbstid på min. to omgange, så der er tid til at nå sikkert over lyskrydset
+Lydgiveren suppleres med retningspil, der placeres vandret på samme stander som lydgiveren.
+Anbefaling:
+Ældre anlæg bør udskiftes med nye anlæg for at fremme funktionalitet, sikkerhed og imødegå naboklager
+Alle akustiske lydanlæg bør jævnligt efterses for at sikre tilstrækkelig volumen på lyd og at alle enhed virker
+Alle lyskryds bør så vidt muligt forsynes med lydsignaler i forbindelse med samtlige overgange samt på midterheller. Ved et fuldt lyskryds bør der dermed opsættes i alt 8 anlæg suppleret med anlæg på midterheller.
+Registrering af grønt lys (gå) og rødt lys (vent/stop) har eksisteret i mere end 30 år. Ved hjælp af hørbare signaler kan en fodgænger med et synshandicap afgøre trafiklysets status og skift
+

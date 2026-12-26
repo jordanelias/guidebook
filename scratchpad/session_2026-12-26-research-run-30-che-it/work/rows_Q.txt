@@ -1,0 +1,7 @@
+@q1 15 Percorsi_esterni
+Q min 120 140 min 120 R190
+C Switzerland, as this summary of the Swiss rules, made in 2020, gives it; every way outdoors, width; read from the drawing, in centimetres, which the text beside it does not repeat
+R c § ca § - § Norma SIA 500 or SN 640 075; the slides do not say which § su § nd
+S P4 n § 120 § cm § >= § min 120
+{Iw}
+E (Numbers of the drawing:) min 120 140 min 120 R190

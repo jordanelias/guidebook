@@ -1,0 +1,755 @@
+{
+"r9990": {
+"extraction_id": 9990,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"r10011": {
+"extraction_id": 10011,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s10047": {
+"table": "source_value_extractions",
+"extraction_id": 10047,
+"was": {
+"setting": "lifts of the metro of Turin, line 1, before they were changed; the buttons stood too high; told by a young woman of the group; no height is given"
+},
+"now": {
+"setting": "lifts of the metro of Turin, line 1, before they were changed; the buttons stood too high; reported by a young woman; no height is given"
+},
+"dry_run": false
+},
+"r10079": {
+"extraction_id": 10079,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"r10080": {
+"extraction_id": 10080,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"r10081": {
+"extraction_id": 10081,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"r10082": {
+"extraction_id": 10082,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s10108": {
+"table": "source_value_extractions",
+"extraction_id": 10108,
+"was": {
+"setting": "level shower in a home, Italy; for moving over to a seat, or for a shower chair with large wheels that the person drives; average; width"
+},
+"now": {
+"setting": "level shower in a home, Italy; for moving over to a seat, or for a shower chair with large wheels that the person drives; average; the shorter of the two sides; which is width and which length is not said"
+},
+"dry_run": false
+},
+"s10109": {
+"table": "source_value_extractions",
+"extraction_id": 10109,
+"was": {
+"setting": "level shower in a home, Italy; for moving over to a seat, or for a shower chair with large wheels that the person drives; average; length"
+},
+"now": {
+"setting": "level shower in a home, Italy; for moving over to a seat, or for a shower chair with large wheels that the person drives; average; the longer of the two sides; which is width and which length is not said"
+},
+"dry_run": false
+},
+"s10110": {
+"table": "source_value_extractions",
+"extraction_id": 10110,
+"was": {
+"setting": "level shower in a home, Italy; for a person in a shower chair who is helped; more where the chair is tipped back; width"
+},
+"now": {
+"setting": "level shower in a home, Italy; for a person in a shower chair who is helped; more where the chair is tipped back; the shorter of the two sides; which is width and which length is not said"
+},
+"dry_run": false
+},
+"s10111": {
+"table": "source_value_extractions",
+"extraction_id": 10111,
+"was": {
+"setting": "level shower in a home, Italy; for a person in a shower chair who is helped; more where the chair is tipped back; length"
+},
+"now": {
+"setting": "level shower in a home, Italy; for a person in a shower chair who is helped; more where the chair is tipped back; the longer of the two sides; which is width and which length is not said"
+},
+"dry_run": false
+},
+"r10123": {
+"extraction_id": 10123,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"s10144": {
+"table": "source_value_extractions",
+"extraction_id": 10144,
+"was": {
+"setting": "university buildings, and other schools alike, Italy; where a tactile path ends beside a classroom door that opens onto the corridor, in front of the plate with the number of the room; from the wall"
+},
+"now": {
+"setting": "university buildings, and other schools alike, Italy; very wide corridors where the walls cannot be used as a natural guide; where a tactile path ends beside a classroom door that opens onto the corridor, in front of the plate with the number of the room; from the wall"
+},
+"dry_run": false
+},
+"s10145": {
+"table": "source_value_extractions",
+"extraction_id": 10145,
+"was": {
+"setting": "university buildings, and other schools alike, Italy; where a tactile path ends beside a classroom door that opens onto the corridor, in front of the plate with the number of the room; to the side of the door jamb"
+},
+"now": {
+"setting": "university buildings, and other schools alike, Italy; very wide corridors where the walls cannot be used as a natural guide; where a tactile path ends beside a classroom door that opens onto the corridor, in front of the plate with the number of the room; to the side of the door jamb"
+},
+"dry_run": false
+},
+"s10163": {
+"table": "source_value_extractions",
+"extraction_id": 10163,
+"was": {
+"setting": "homes for older people, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read; between a stair that leads down and the side edge of a door"
+},
+"now": {
+"setting": "homes for older people, intergenerational housing and care buildings, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read; between a stair that leads down and the side edge of a door"
+},
+"dry_run": false
+},
+"s10167": {
+"table": "source_value_extractions",
+"extraction_id": 10167,
+"was": {
+"setting": "stairs in streets, ways and squares, Switzerland, by the standard on pedestrian space without obstacles; a summary, for whose scope the standard itself is to be read; edge at the side of a stair"
+},
+"now": {
+"setting": "stairs in streets, ways and squares, Switzerland, by the standard on pedestrian space without obstacles; a summary, for whose scope the standard itself is to be read; the table names only the \"edge of stairs\"; that it is the raised edge at the side is the reader's inference"
+},
+"dry_run": false
+},
+"s10172": {
+"table": "source_value_extractions",
+"extraction_id": 10172,
+"was": {
+"setting": "homes for older people, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"now": {
+"setting": "homes for older people, intergenerational housing and care buildings, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"dry_run": false
+},
+"s10173": {
+"table": "source_value_extractions",
+"extraction_id": 10173,
+"was": {
+"setting": "homes for older people, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"now": {
+"setting": "homes for older people, intergenerational housing and care buildings, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"dry_run": false
+},
+"s10177": {
+"table": "source_value_extractions",
+"extraction_id": 10177,
+"was": {
+"setting": "homes for older people, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"now": {
+"setting": "homes for older people, intergenerational housing and care buildings, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"dry_run": false
+},
+"s10180": {
+"table": "source_value_extractions",
+"extraction_id": 10180,
+"was": {
+"setting": "stairs of every kind, Switzerland; closed risers"
+},
+"now": {
+"setting": "stairs of every kind, Switzerland; closed risers with a projection of at most 3 cm"
+},
+"dry_run": false
+},
+"s10182": {
+"table": "source_value_extractions",
+"extraction_id": 10182,
+"was": {
+"setting": "homes for older people, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"now": {
+"setting": "homes for older people, intergenerational housing and care buildings, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"dry_run": false
+},
+"s10195": {
+"table": "source_value_extractions",
+"extraction_id": 10195,
+"was": {
+"setting": "homes for older people, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"now": {
+"setting": "homes for older people, intergenerational housing and buildings for care and assistance, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"dry_run": false
+},
+"s10196": {
+"table": "source_value_extractions",
+"extraction_id": 10196,
+"was": {
+"setting": "homes for older people, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"now": {
+"setting": "homes for older people, intergenerational housing and buildings for care and assistance, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"dry_run": false
+},
+"s10200": {
+"table": "source_value_extractions",
+"extraction_id": 10200,
+"was": {
+"setting": "homes for older people, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read; light on a stair; natural light, daylight sensors and a presence detector are named with it"
+},
+"now": {
+"setting": "homes for older people, intergenerational housing and buildings for care and assistance, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read; light on a stair; natural light, daylight sensors and a presence detector are named with it"
+},
+"dry_run": false
+},
+"s10205": {
+"table": "source_value_extractions",
+"extraction_id": 10205,
+"was": {
+"setting": "railings of stairs, Switzerland"
+},
+"now": {
+"setting": "railings of stairs with vertical bars, Switzerland"
+},
+"dry_run": false
+},
+"s10210": {
+"table": "source_value_extractions",
+"extraction_id": 10210,
+"was": {
+"setting": "homes for older people, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"now": {
+"setting": "homes for older people, intergenerational housing and buildings for care and assistance, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read"
+},
+"dry_run": false
+},
+"s10214": {
+"table": "source_value_extractions",
+"extraction_id": 10214,
+"was": {
+"setting": "homes for older people, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read; give or take 0.5 cm"
+},
+"now": {
+"setting": "homes for older people, intergenerational housing and buildings for care and assistance, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read; give or take 0.5 cm"
+},
+"dry_run": false
+},
+"s10216": {
+"table": "source_value_extractions",
+"extraction_id": 10216,
+"was": {
+"setting": "stairs in buildings open to the public and in blocks of flats, Switzerland, by the standard on building without obstacles; a summary, for whose scope the standard itself is to be read; ends of the handrail, turned down or to the side"
+},
+"now": {
+"setting": "stairs in buildings open to the public and in blocks of flats, Switzerland, by the standard on building without obstacles; a summary, for whose scope the standard itself is to be read; the projection above which the free end of a handrail must point down or be curved to the side; not an extension that is asked for"
+},
+"dry_run": false
+},
+"s10231": {
+"table": "source_value_extractions",
+"extraction_id": 10231,
+"was": {
+"setting": "ramp outdoors, Switzerland; how long or how steep is not said"
+},
+"now": {
+"setting": "ramp outdoors, Switzerland"
+},
+"dry_run": false
+},
+"s10235": {
+"table": "source_value_extractions",
+"extraction_id": 10235,
+"was": {
+"setting": "homes for older people, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read; depth of a landing"
+},
+"now": {
+"setting": "homes for older people, intergenerational housing and buildings for care and assistance, Switzerland, by planning directives; a summary, for whose scope the directives themselves are to be read; depth of a landing"
+},
+"dry_run": false
+},
+"c10079": {
+"extraction_id": 10079,
+"field": "root_ref_id",
+"old": "REF-01264",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"e10079": {
+"extraction_id": 10079,
+"field": "echo_of",
+"old": null,
+"new": "DM 236/89, as the handbook quotes it",
+"changed": true,
+"dry_run": false
+},
+"t10079": {
+"extraction_id": 10079,
+"field": "root_type",
+"old": "participatory_finding",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"s10079": {
+"table": "source_value_extractions",
+"extraction_id": 10079,
+"was": {
+"setting": "lifts in public and private buildings, Italy"
+},
+"now": {
+"setting": "lifts in public and private buildings, Italy; the handbook gives it as words of DM 236/89; the text of the decree held here has no such words"
+},
+"dry_run": false
+},
+"c10080": {
+"extraction_id": 10080,
+"field": "root_ref_id",
+"old": "REF-01264",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"e10080": {
+"extraction_id": 10080,
+"field": "echo_of",
+"old": null,
+"new": "DM 236/89, as the handbook quotes it",
+"changed": true,
+"dry_run": false
+},
+"t10080": {
+"extraction_id": 10080,
+"field": "root_type",
+"old": "participatory_finding",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"s10080": {
+"table": "source_value_extractions",
+"extraction_id": 10080,
+"was": {
+"setting": "lifts in public and private buildings, Italy"
+},
+"now": {
+"setting": "lifts in public and private buildings, Italy; the handbook gives it as words of DM 236/89; the text of the decree held here has no such words"
+},
+"dry_run": false
+},
+"c10081": {
+"extraction_id": 10081,
+"field": "root_ref_id",
+"old": "REF-01264",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"e10081": {
+"extraction_id": 10081,
+"field": "echo_of",
+"old": null,
+"new": "DM 236/89, as the handbook quotes it",
+"changed": true,
+"dry_run": false
+},
+"t10081": {
+"extraction_id": 10081,
+"field": "root_type",
+"old": "participatory_finding",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"s10081": {
+"table": "source_value_extractions",
+"extraction_id": 10081,
+"was": {
+"setting": "lifts in public and private buildings, Italy; a plate outside the lift, near the call button, that names destinations or services"
+},
+"now": {
+"setting": "lifts in public and private buildings, Italy; a plate outside the lift, near the call button, that names destinations or services; the handbook gives it as words of DM 236/89; the text of the decree held here has no such words"
+},
+"dry_run": false
+},
+"c10059": {
+"extraction_id": 10059,
+"field": "root_ref_id",
+"old": "REF-01264",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"e10059": {
+"extraction_id": 10059,
+"field": "echo_of",
+"old": null,
+"new": "Quaderno Tecnico del comune di Torino",
+"changed": true,
+"dry_run": false
+},
+"t10059": {
+"extraction_id": 10059,
+"field": "root_type",
+"old": "participatory_finding",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"k9973": {
+"extraction_id": 9973,
+"field": "comparator",
+"old": "=",
+"new": "approx",
+"changed": true,
+"dry_run": false
+},
+"k10133": {
+"extraction_id": 10133,
+"field": "comparator",
+"old": "approx",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"d10045MOB": {
+"link_id": 34417,
+"extraction_id": 10045,
+"retired": true,
+"dry_run": false
+},
+"d10045d410": {
+"link_id": 34418,
+"extraction_id": 10045,
+"retired": true,
+"dry_run": false
+},
+"d10045A-STABLE": {
+"link_id": 34419,
+"extraction_id": 10045,
+"retired": true,
+"dry_run": false
+},
+"d10046BLIND": {
+"link_id": 34420,
+"extraction_id": 10046,
+"retired": true,
+"dry_run": false
+},
+"d10046b210": {
+"link_id": 34421,
+"extraction_id": 10046,
+"retired": true,
+"dry_run": false
+},
+"d10046A-NOSIGHT": {
+"link_id": 34422,
+"extraction_id": 10046,
+"retired": true,
+"dry_run": false
+},
+"d10048MOB": {
+"link_id": 34432,
+"extraction_id": 10048,
+"retired": true,
+"dry_run": false
+},
+"d10048d450": {
+"link_id": 34433,
+"extraction_id": 10048,
+"retired": true,
+"dry_run": false
+},
+"d10048A-TIME": {
+"link_id": 34434,
+"extraction_id": 10048,
+"retired": true,
+"dry_run": false
+},
+"d10049LMB": {
+"link_id": 34435,
+"extraction_id": 10049,
+"retired": true,
+"dry_run": false
+},
+"d10049d445": {
+"link_id": 34436,
+"extraction_id": 10049,
+"retired": true,
+"dry_run": false
+},
+"d10049A-REACH": {
+"link_id": 34437,
+"extraction_id": 10049,
+"retired": true,
+"dry_run": false
+},
+"d10050BLIND": {
+"link_id": 34444,
+"extraction_id": 10050,
+"retired": true,
+"dry_run": false
+},
+"d10050b210": {
+"link_id": 34445,
+"extraction_id": 10050,
+"retired": true,
+"dry_run": false
+},
+"d10050A-NOSIGHT": {
+"link_id": 34446,
+"extraction_id": 10050,
+"retired": true,
+"dry_run": false
+},
+"d10051MOB": {
+"link_id": 34447,
+"extraction_id": 10051,
+"retired": true,
+"dry_run": false
+},
+"d10051d465": {
+"link_id": 34448,
+"extraction_id": 10051,
+"retired": true,
+"dry_run": false
+},
+"d10051A-REACH": {
+"link_id": 34449,
+"extraction_id": 10051,
+"retired": true,
+"dry_run": false
+},
+"d10057d450": {
+"link_id": 34476,
+"extraction_id": 10057,
+"retired": true,
+"dry_run": false
+},
+"d10057A-EFFORT": {
+"link_id": 34477,
+"extraction_id": 10057,
+"retired": true,
+"dry_run": false
+},
+"d10097A-REACH": {
+"link_id": 34590,
+"extraction_id": 10097,
+"retired": true,
+"dry_run": false
+},
+"d10099A-REACH": {
+"link_id": 34596,
+"extraction_id": 10099,
+"retired": true,
+"dry_run": false
+},
+"a10123d530": {
+"link_id": 34998,
+"extraction_id": 10123,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"d10123d420": {
+"link_id": 34666,
+"extraction_id": 10123,
+"retired": true,
+"dry_run": false
+},
+"a10205MOB": {
+"link_id": 34999,
+"extraction_id": 10205,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"a10205d450": {
+"link_id": 35000,
+"extraction_id": 10205,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"a10205A-STABLE": {
+"link_id": 35001,
+"extraction_id": 10205,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"d10205BLIND": {
+"link_id": 34901,
+"extraction_id": 10205,
+"retired": true,
+"dry_run": false
+},
+"d10205b210": {
+"link_id": 34902,
+"extraction_id": 10205,
+"retired": true,
+"dry_run": false
+},
+"a10205b114": {
+"link_id": 35002,
+"extraction_id": 10205,
+"lens": "icf_code",
+"code": "b114",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"x10010": {
+"extraction_id": 10010,
+"retired": true,
+"retired_at": "2026-12-26 20:39",
+"dry_run": false
+},
+"x10063": {
+"extraction_id": 10063,
+"retired": true,
+"retired_at": "2026-12-26 20:39",
+"dry_run": false
+},
+"x10064": {
+"extraction_id": 10064,
+"retired": true,
+"retired_at": "2026-12-26 20:39",
+"dry_run": false
+},
+"x10046": {
+"extraction_id": 10046,
+"retired": true,
+"retired_at": "2026-12-26 20:39",
+"dry_run": false
+},
+"en10060": {
+"translation_id": 5832,
+"status": "translated",
+"supersedes": 5578,
+"dry_run": false
+},
+"s10203": {
+"table": "source_value_extractions",
+"extraction_id": 10203,
+"was": {
+"setting": "homes and the private outdoor area of homes, Switzerland; also public buildings where no standard says anything; railing inside buildings; from a height of fall of more than 1.00 m; along the flight"
+},
+"now": {
+"setting": "homes and the private outdoor area of homes, Switzerland; also public buildings where no standard says anything; railing inside buildings; from a height of fall of more than 1.00 m; along the flight; the text beside the table says that railings of at most 90 cm only are allowed along the flight"
+},
+"dry_run": false
+}
+}

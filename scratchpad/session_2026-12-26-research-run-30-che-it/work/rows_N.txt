@@ -1,0 +1,278 @@
+@a1 13 Posteggi_accessibili
+Q Posteggi obliqui o perpendicolari la larghezza minima è di 3.50 m
+C {ch}; parking bay for disabled people, slanting or at right angles to the way
+R {n5}
+S P96 n § 3.50 § m § >= § larghezza minima 3.50 m § width of the bay as drawn, no zone beside it counted apart
+L MOB d470 A-REACH § c § persone in carrozzella § A person who uses a wheelchair needs the width to get out of the car
+E Slanting or perpendicular parking places: the minimum width is 3.50 m
+
+@a2 13 Posteggi_accessibili
+Q La pavimentazione deve essere piana o con una pendenza trasversale massima del 2%
+C {ch}; parking bay for disabled people
+R {n5}
+S P34 n § 2 § % § <= § massima del 2%
+L MOB d420 A-STABLE § c § persone in carrozzella § A wheelchair rolls away on a slope while the person moves from the car
+E The paving must be level or have a cross slope of at most 2%
+
+@a3 13 Posteggi_accessibili
+Q La superficie deve essere antisdrucciolevole
+C {ch}; parking bay for disabled people, whatever its position
+R {n5}
+S T263 q § antisdrucciolevole
+L MOB d450 A-STABLE § c § persone con difficoltà motorie § A person who walks with difficulty slips more easily
+E The surface must be slip-resistant
+
+@a4 14 Posteggi_accessibili
+Q Posteggi laterali la lunghezza minima è di 8.00 m
+C {ch}; parking bay for disabled people along the way
+R {n5}
+S P96 n § 8.00 § m § >= § lunghezza minima 8.00 m § length of the bay
+L MOB d470 A-REACH § c § persone in carrozzella § A person who uses a wheelchair needs the length to load it and get past the car
+E Lateral parking places: the minimum length is 8.00 m
+
+@a5 14 Posteggi_accessibili
+Q A fianco del posteggio riservare una superficie libera di 1.40 m
+C {ch}; free strip beside a parking bay for disabled people along the way, width
+R {n5}
+S P48 n § 1.40 § m § = § 1.40 m
+L MOB d420 A-REACH § c § persone in carrozzella § A person who uses a wheelchair needs the strip to move between car and wheelchair
+E Beside the parking place, keep free an area of 1.40 m
+
+@b1 15 Percorsi_esterni
+Q In tutti i percorsi, i cambiamenti di direzione con un angolo superiore a 45|il raggio di curvatura deve essere di 1.90 m
+C {ch}; every way outdoors, where it changes direction by more than 45 degrees; radius of the outer edge as drawn; indoors, in places used by many people, preferably the same
+R {n5}
+S P:radius n § 1.90 § m § = § 1.90 m
+{Iw}
+E On all routes, at changes of direction with an angle greater than 45°, the radius of curvature must be 1.90 m
+
+@c1 16 Rampe
+Q Larghezza minima 1.20 m
+C {ch}; width of a ramp
+R {n5}
+S P4 n § 1.20 § m § >= § larghezza minima 1.20 m
+{Iw}
+E Minimum width 1.20 m
+
+@c2 16 Rampe
+Q Pendenza massima 6 %
+C {ch}; ramp
+R {n5}
+S P3 n § 6 § % § <= § massima 6 %
+{Is}
+E Maximum gradient 6 %
+
+@c3 16 Rampe
+Q Pendenza trasversale massima 2 %
+C {ch}; ramp
+R {n5}
+S P34 n § 2 § % § <= § massima 2 %
+L MOB d465 A-EFFORT § c § persone in carrozzella § A cross slope pulls a wheelchair to one side
+E Maximum cross slope 2 %
+
+@c4 16 Rampe
+Q Dislivello massimo 1.50 m di preferenza con pianerottolo intermedio
+C {ch}; height gained by a ramp; preferably with a landing on the way
+R {n5}
+S P13 n § 1.50 § m § <= § massimo 1.50 m
+{Is}
+E Maximum difference of level 1.50 m, preferably with an intermediate landing
+
+@d1 17 Pianerottoli
+Q Prevedere un pianerottolo alla partenza e all’arrivo della rampa Lunghezza minima 1.40 m
+C {ch}; landing at the start and at the end of a ramp
+R {n5}
+S P35 n § 1.40 § m § >= § lunghezza minima 1.40 m
+{Iw}
+E Provide a landing at the start and at the end of the ramp. Minimum length 1.40 m
+
+@d2 17 Pianerottoli
+Q In caso di cambio di direzione prevedere una superficie minima 1.40 x 1.40 m
+C {ch}; landing of a ramp where the direction changes, length and width
+R {n5}
+S P35 n § 1.40 § m § >= § minima 1.40 x 1.40 m
+{Iw}
+E Where the direction changes, provide a minimum area of 1.40 x 1.40 m
+
+@e1 18 Porte_e_passaggi
+Q Larghezza minima 0.80 m
+C {ch}; clear opening of a door as drawn
+R {n5}
+S P9 n § 0.80 § m § >= § larghezza minima 0.80 m
+{Iw}
+E Minimum width 0.80 m
+
+@e2 18 Porte_e_passaggi
+Q Larghezza minima 0.80 m per passaggi fino a 0.60 m
+C {ch}; narrow place in a corridor, up to 0.60 m long
+R {n5}
+S P4 n § 0.80 § m § >= § larghezza minima 0.80 m
+{Iw}
+E Minimum width 0.80 m for passages up to 0.60 m
+
+@e3 18 Porte_e_passaggi
+Q Per passaggi da 0.60 a 2.00 m larghezza in luce m 1.00
+C {ch}; narrow place in a corridor, 0.60 to 2.00 m long
+R {n5}
+S P4 n § 1.00 § m § = § larghezza in luce m 1.00
+{Iw}
+E For passages from 0.60 to 2.00 m, clear width 1.00 m
+
+@e4 18 Porte_e_passaggi
+Q Soglie max. 25 mm
+C {ch}; doors and passages
+R {n5}
+S P24 n § 25 § mm § <= § max. 25 mm
+{It}
+E Thresholds max. 25 mm
+
+@f1 19 Corridoi_e_percorsi
+Q Larghezza minima 1.20 m
+C {ch}; corridors and ways; near doors or passages the width of the corridor and that of the door or passage together make at least 2.00 m
+R {n5}
+S P4 n § 1.20 § m § >= § larghezza minima 1.20 m
+{Iw}
+E Minimum width 1.20 m
+
+@f2 19 Corridoi_e_percorsi
+Q Larghezze inferiori comprese tra 1.00 e 1.20 m sono ammesse con riserva
+C {ch}; corridors and ways; allowed only with reservation, on what conditions the summary does not say
+R {n5}
+S P4 r § 1.00 to 1.20 § m § between § tra 1.00 e 1.20 m
+{Iw}
+E Smaller widths between 1.00 and 1.20 m are allowed with reservation
+
+@g1 20 Ascensori_-_dimensioni_della_cabina
+Q Ascensori interni larghezza 1.10 m profondità 1.40 m
+C {ch}; lift inside a building
+R {n5}
+S P94 n § 1.10 § m § = § larghezza 1.10 m § width of the car
+S P94 n § 1.40 § m § = § profondità 1.40 m § depth of the car
+{Iw}
+E Indoor lifts: width 1.10 m, depth 1.40 m
+
+@g2 20 Ascensori_-_dimensioni_della_cabina
+Q Ascensori in luoghi molto frequentati larghezza 1.10 m profondità 2.00 m
+C {ch}; lift in a place used by many people
+R {n5}
+S P94 n § 1.10 § m § = § larghezza 1.10 m § width of the car
+S P94 n § 2.00 § m § = § profondità 2.00 m § depth of the car
+{Iw}
+E Lifts in places used by many people: width 1.10 m, depth 2.00 m
+
+@g3 20 Ascensori_-_dimensioni_della_cabina
+Q Dimensioni minime ammesse con riserva larghezza 1.00 m profondità 1.25 m
+C {ch}; lift; allowed only with reservation, on what conditions the summary does not say
+R {n5}
+S P94 n § 1.00 § m § >= § larghezza 1.00 m § width of the car
+S P94 n § 1.25 § m § >= § profondità 1.25 m § depth of the car
+{Iw}
+E Minimum dimensions allowed with reservation: width 1.00 m, depth 1.25 m
+
+@h1 21 Ascensori
+Q L’atrio antistante l’ascensore deve presentare una superficie minima di 1.40 x 1.40 m
+C {ch}; floor in front of a lift, length and width
+R {n5}
+S P48 n § 1.40 § m § >= § minima di 1.40 x 1.40 m
+{Iw}
+E The lobby in front of the lift must have a minimum area of 1.40 x 1.40 m
+
+@h2 21 Ascensori
+Q Le porte adiacenti sono ammesse solo se le dimensioni della cabina sono di 1.40 x 1.40 m
+C {ch}; lift with doors on two adjoining sides; width and depth of the car
+R {n5}
+S P94 n § 1.40 § m § = § 1.40 x 1.40 m
+{Iw}
+E Adjacent doors are allowed only if the dimensions of the car are 1.40 x 1.40 m
+
+@i1 22 Locale_sanitario
+Q Ubicazione: contrariamente al passato il locale sanitario deve essere separato
+C {ch}; toilet for disabled people; in the drawing it stands apart from the rooms with the other toilets and has its own door
+R {n5}
+S T009 q § deve essere separato
+{Ik}
+E Location: unlike in the past, the toilet room must be separate
+
+@i2 23 Locale_sanitario
+Q Dimensioni min. 1.80 x 1.65 m
+C {ch}; toilet for disabled people
+R {n5}
+S P91 n § 1.80 § m § >= § min. 1.80 x 1.65 m § length of the room
+S P91 n § 1.65 § m § >= § min. 1.80 x 1.65 m § the other side of the room
+{Ik}
+E Dimensions min. 1.80 x 1.65 m
+
+@i3 23 Locale_sanitario
+Q Dimensioni porta 0.80 m Apertura porta verso l’esterno
+C {ch}; door of a toilet for disabled people
+R {n5}
+S P9 n § 0.80 § m § = § 0.80 m
+S T251 q § Apertura porta verso l’esterno
+{Iw}
+E Door dimensions 0.80 m. Door opens outwards
+
+@i4 23 Locale_sanitario
+Q 45 35 165 65 55 180 37
+C {ch}; toilet for disabled people; read from the drawing, in centimetres; the text beside it only says 'fitted as indicated'
+R {n5}
+S P81 n § 45 § cm § = § 45 § from the axis of the toilet to the side wall that carries the fixed rail
+S P55 n § 65 § cm § = § 65 § from the wall behind to the front of the toilet
+{Ik}
+E (Numbers of the drawing:) 45 35 165 65 55 180 37
+
+@j1 24 Locale_bagno
+Q Dimensioni ottimali 1.8 x 1.8 m
+C {ch}; bathroom with a bath; the size named as the best; the floor is to measure at least 3.8 square metres, which a room of 1.8 by 1.8 m does not reach
+R {n5}
+S P91 n § 1.8 § m § = § ottimali 1.8 x 1.8 m § length and width
+{Ik}
+E Optimal dimensions 1.8 x 1.8 m
+
+@j2 24 Locale_bagno
+Q Nessun lato del locale inferiore a 1.7 m
+C {ch}; bathroom with a bath; the floor is to measure at least 3.8 square metres
+R {n5}
+S P91 n § 1.7 § m § >= § inferiore a 1.7 m § any side of the room
+{Ik}
+E No side of the room less than 1.7 m
+
+@j3 24 Locale_bagno
+Q Dimensioni porta 0.80 m
+C {ch}; door of a bathroom
+R {n5}
+S P9 n § 0.80 § m § = § 0.80 m
+{Iw}
+E Door dimensions 0.80 m
+
+@k1 25 Cucina_lineare
+Q Nelle cucine lineari deve essere disponibile uno spazio libero di almeno 1.4 x 1.7 m
+C {ch}; kitchen along one wall; free floor before the fittings
+R {n5}
+S P48 n § 1.4 § m § >= § almeno 1.4 x 1.7 m § from the front of the fittings to the wall opposite, as drawn
+S P48 n § 1.7 § m § >= § almeno 1.4 x 1.7 m § along the fittings, as drawn
+{Ic}
+E In kitchens along one wall, a free space of at least 1.4 x 1.7 m must be available
+
+@k2 25 Cucina_lineare
+Q La distanza tra lavello e fornelli deve essere al minimo 0.25 m e al massimo 0.9 m
+C {ch}; kitchen along one wall or with two facing rows; the drawing beside the text gives 50 to 90 cm
+R {n5}
+S P92 r § 0.25 to 0.9 § m § between § al minimo 0.25 m e al massimo 0.9 m
+L MOB d630 A-EFFORT § c § persone in carrozzella § A person who uses a wheelchair slides a heavy pot along the worktop and cannot carry it
+E The distance between sink and hob must be at least 0.25 m and at most 0.9 m
+
+@k3 26 Cucina_parallela
+Q Nelle cucine a disposizione parallela, la distanza tra i fronti deve essere almeno di 1.2 m
+C {ch}; kitchen with two facing rows, between their fronts
+R {n5}
+S P48 n § 1.2 § m § >= § almeno di 1.2 m
+{Ic}
+E In kitchens with a parallel layout, the distance between the fronts must be at least 1.2 m
+
+@l1 27 Verifica_dell’accessibilità_nelle_domande_di_costruzione
+Q Errori più comuni: - assenza di posteggi - pendenza eccessiva delle rampe - presenza di scalini nei percorsi esterni o interni - ascensori e pianerottoli sottodimensionati - wc con disposizione errata degli apparecchi
+C Ticino, Switzerland; the most common mistakes the association finds when it checks applications for building permits; it does not say how many it checked
+R f § untraced § - § - § su § nd
+S T094 q § Errori più comuni
+L MOB d465 A-REACH § c § persone in carrozzella § Each of the mistakes named keeps a person who uses a wheelchair out or makes the building hard to use
+E Most common mistakes: no parking places; excessive gradient of the ramps; steps on routes outdoors or indoors; lifts and landings too small; toilets with the fittings wrongly placed

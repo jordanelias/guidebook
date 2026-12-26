@@ -1,0 +1,6 @@
+@p8 3 3._Conclusions_and_comparisons
+Q Suggested length/width of the current study based on the new mobility devices (2900/2700 mm in Figures 1A and 1B and 2650/2350 mm in Figure 1C) is longer/wider than the length/width recommended by the other benchmark literature and building regulations.
+C toilet room with washbasin, for the largest new devices, against Danish rules and guides (SBi 222, no year given; BR10; SBi 230 of 2012) and the international standard of 2011
+R f § dc § self § - § su § mixed
+S P91 q § is longer/wider than the length/width recommended by the other benchmark literature and building regulations
+{Lw}

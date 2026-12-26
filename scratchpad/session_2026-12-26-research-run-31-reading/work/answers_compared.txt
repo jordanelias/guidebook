@@ -1,0 +1,26 @@
+8|b210 (205 -> 257): shown 70.0 None points ● stated; DIFFERS {"convergence": [{"status": "single_axis", "rationale": "single evidence axis: clinical; supporting (non-governing) T3: REF-01126", "synthesis_approach": null}, {"status": "single_axis", "rationale": "single evidence axis: clinical; supporting (non-governing) T3: REF-00522, REF-01126", "synthesis_approach": null}]}
+8|BLIND (206 -> 258): shown 70.0 None points ● stated; DIFFERS {"convergence": [{"status": "single_axis", "rationale": "single evidence axis: clinical; supporting (non-governing) T3: REF-01126", "synthesis_approach": null}, {"status": "single_axis", "rationale": "single evidence axis: clinical; supporting (non-governing) T3: REF-00522, REF-01126", "synthesis_approach": null}]}
+5|A-SIZE (230 -> 259): shown 1850.0 None mm ◐ provisional; the same in every cell
+5|MOB (235 -> 260): shown 1800.0 None mm ○ stated; the same in every cell
+5|A-REACH (236 -> 261): shown 1800.0 None mm ○ stated; the same in every cell
+5|d465 (237 -> 262): shown 1800.0 None mm ○ stated; the same in every cell
+9|BLIND (238 -> 263): shown 1200.0 None mm ● stated; the same in every cell
+9|A-NOSIGHT (239 -> 264): shown 1200.0 None mm ● stated; the same in every cell
+9|b210 (240 -> 265): shown 1200.0 None mm ● stated; the same in every cell
+9|d450 (241 -> 266): shown 900.0 None mm ○ stated; the same in every cell
+24|d450 (242 -> 267): shown None 13.0 mm ○ stated; the same in every cell
+24|A-STABLE (243 -> 268): shown None 13.0 mm ○ stated; the same in every cell
+24|BLIND (244 -> 269): shown None 13.0 mm ○ stated; the same in every cell
+24|A-NOSIGHT (245 -> 270): shown None 13.0 mm ○ stated; the same in every cell
+24|b210 (246 -> 271): shown None 13.0 mm ○ stated; the same in every cell
+9|MOB (247 -> 272): shown 900.0 900.0 mm ● stated; the same in every cell
+9|A-REACH (248 -> 273): shown 900.0 900.0 mm ● stated; the same in every cell
+9|d465 (249 -> 274): shown 900.0 900.0 mm ● stated; the same in every cell
+24|MOB (250 -> 275): shown None 13.0 mm ○ stated; the same in every cell
+24|A-REACH (251 -> 276): shown None 13.0 mm ○ stated; the same in every cell
+24|d465 (252 -> 277): shown None 13.0 mm ○ stated; the same in every cell
+3|MOB (253 -> 278): shown None 5.0 % ● provisional; the same in every cell
+3|A-REACH (254 -> 279): shown None 5.0 % ● provisional; the same in every cell
+3|A-EFFORT (255 -> 280): shown None 5.0 % ● provisional; the same in every cell
+3|d465 (256 -> 281): shown None 5.0 % ● provisional; the same in every cell
+new gaps: 

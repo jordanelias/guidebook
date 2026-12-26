@@ -1,0 +1,87 @@
+{
+"n8": {
+"extraction_id": 9234,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-379",
+"lens": [
+{
+"link_id": 31549,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 31550,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 31551,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "stemversterking",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"n8.en": {
+"translation_id": 5113,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n6": {
+"extraction_id": 9235,
+"ref_id": "REF-01254",
+"parameter_id": null,
+"provision_term_id": "TERM-471",
+"lens": [
+{
+"link_id": 31552,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 31553,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 31554,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "De tactiele bedieningselementen kunnen niet worden gebruikt door personen met een visuele beperking",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1200
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"n6.en": {
+"translation_id": 5114,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

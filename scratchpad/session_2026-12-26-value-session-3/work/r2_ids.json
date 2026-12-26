@@ -1,0 +1,116 @@
+{
+"r29": {
+"gate_id": 29,
+"parameter_id": 30,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-3",
+"dry_run": false
+},
+"q30.0": {
+"gate_id": 42,
+"parameter_id": 30,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"r36": {
+"gate_id": 36,
+"parameter_id": 34,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-3",
+"dry_run": false
+},
+"q34.0": {
+"gate_id": 43,
+"parameter_id": 34,
+"identity_code": "MOB",
+"icf_code": "d465",
+"needs_code": "A-REACH",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"r37": {
+"gate_id": 37,
+"parameter_id": 34,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-3",
+"dry_run": false
+},
+"q34.1": {
+"gate_id": 44,
+"parameter_id": 34,
+"identity_code": null,
+"icf_code": null,
+"needs_code": "A-EFFORT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"r39": {
+"gate_id": 39,
+"parameter_id": 34,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-3",
+"dry_run": false
+},
+"q34b.0": {
+"gate_id": 45,
+"parameter_id": 34,
+"identity_code": "BLIND",
+"icf_code": "b210",
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"r35": {
+"gate_id": 35,
+"parameter_id": 66,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-3",
+"dry_run": false
+},
+"q66b.0": {
+"gate_id": 46,
+"parameter_id": 66,
+"identity_code": "BLIND",
+"icf_code": "b210",
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+},
+"r41": {
+"gate_id": 41,
+"parameter_id": 78,
+"verdict": "QUESTION",
+"resolved_by_session": "session_2026-12-26-value-session-3",
+"dry_run": false
+},
+"q78.0": {
+"gate_id": 47,
+"parameter_id": 78,
+"identity_code": "BLIND",
+"icf_code": "b210",
+"needs_code": "A-NOSIGHT",
+"verdict": "QUESTION",
+"trigger_tier": null,
+"trigger_evidence_type": null,
+"trigger_strength_source": "none: a question states no strength",
+"dry_run": false
+}
+}

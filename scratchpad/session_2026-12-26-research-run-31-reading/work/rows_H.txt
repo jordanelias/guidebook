@@ -1,0 +1,783 @@
+@a1 452 4.1.1_Car_parking
+Q A proportion of car parking spaces should be designed to be accessible|or part thereof, and
+C {sc}, with car parking in its grounds; planning rules may ask for more
+R own
+S T027 q § at least 1 per 20 parking spaces, or part thereof
+L MOB d470 A-REACH § n § wheelchair user
+
+@a2 452 4.1.1_Car_parking
+Q located on a road surface that is level (with a gradient of not more than 1 in 50)
+C {sc}; accessible parking space
+R own
+S P111 n § 1:50 § rise:run ratio § <= § 1 in 50
+{Cp}
+
+@a3 452 4.1.1_Car_parking
+Q not more than 45 m from a common entrance
+C {sc}; accessible parking space to a common entrance
+R own
+S P148 n § 45 § m § <=
+{Cp}
+
+@a4 452 4.1.1_Car_parking
+Q clearly marked with the international symbol of access, and e. provided with a dropped kerb access to an accessible route
+C {sc}; accessible parking space
+R own
+S T027 q § clearly marked with the international symbol of access
+S T579 q § provided with a dropped kerb access to an accessible route
+{Cp}
+
+@a5 452 4.1.1_Car_parking
+Q where perpendicular or at an angle to a road, at least 4.8 m long|and any road is shown
+C {sc}; accessible parking space at right angles or at an angle to a road
+R own
+S P96 n § 4.8 § m § >= §  § length
+S P96 n § 2.4 § m § >= §  § width, without the marked zone beside it
+S P97 n § 1.2 § m § >= §  § marked zone along each long side and between the end of the bay and any road
+{Cp}
+
+@a6 452 4.1.1_Car_parking
+Q where parallel to a road, at least 6.6 m long by 3.6 m wide
+C {sc}; accessible parking space parallel to a road
+R own
+S P96 n § 6.6 § m § >= §  § length
+S P96 n § 3.6 § m § >= §  § width
+{Cp}
+
+@a7 453 4.1.1_Car_parking
+Q To allow operation by a person who uses a wheelchair, equipment|above ground level.
+C {sc}; controls of ticket machines and the like in pedestrian areas beside accessible parking; above the ground
+R own
+S P25 n § 750 § mm § >= §  § the lower end
+S P25 n § 1.2 § m § <= §  § the upper end
+L MOB d445 A-REACH § n § person who uses a wheelchair
+
+@a8 453 4.1.2_Setting-down_points
+Q For the convenience of a person arriving at a building in a vehicle|principal entrance of each building.
+C {sc}, where there is a road in its grounds
+R own
+S T578 q § there should be a setting- down point close to a principal entrance of each building
+L MOB d470 A-REACH § c § a person may require assistance in alighting from a vehicle § A person who cannot walk far is set down near the door
+
+@a9 453 4.1.2_Setting-down_points
+Q This should be on a level surface|accessible route to the building.
+C {sc}; road at the place where people are set down, along it and across
+R own
+S P111 n § 1:50 § rise:run ratio § < § 1 in 50
+L MOB d470 A-REACH § c § a person may require assistance in alighting from a vehicle § A person gets out of a car and into a wheelchair there
+
+@a10 453 4.1.2_Setting-down_points
+Q On a busy vehicular route, such as a public highway|given in clause 4.1.1.
+C {sc}
+R own
+S T578 q § should be positioned outwith the road carriageway §  §  §  § on a busy road
+S T578 q § the size of the setting-down point should follow the recommendations for an on-street parking bay §  §  §  § the bay is at least 6.6 m long by 3.6 m wide (clause 4.1.1)
+L MOB d470 A-REACH § c § a person may require assistance in alighting from a vehicle § Helper and wheelchair need room beside the car
+
+@a11 453 4.1.3_Accessible_routes
+Q Routes to a building that are too steep, too narrow|impossible for many people.
+C routes to non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S T048 q § will make access difficult or impossible for many people
+H Routes to a building that are too steep, too narrow or poorly surfaced, or that contain steps or other obstructions § will make access difficult or impossible for many people § unnamed § unnamed
+L MOB d465 A-REACH § c § wheelchair user § Steps, steep and narrow ways stop a person who uses a wheelchair
+
+@a12 454 4.1.3_Accessible_routes
+Q An accessible route should contain no barriers|that may restrict access.
+C {rt}
+R own
+S T048 q § should contain no barriers, such as kerbs, steps or similar obstructions that may restrict access
+L MOB d465 A-REACH § c § wheelchair user § Steps and kerbs stop a person who uses a wheelchair
+
+@a13 454 4.1.3_Accessible_routes
+Q Street furniture can present a hazard|width of an accessible route.
+C {rt}
+R own
+S T237 q § should be located outwith the width of an accessible route
+L MOB d465 A-REACH § n § wheelchair user
+L BLIND b210 A-NOSIGHT § n § a person with a visual impairment
+
+@a14 454 4.1.3_Accessible_routes
+Q Street furniture can present a hazard|can be particularly hazardous.
+C routes to non-domestic buildings, Scotland; low bollards, and posts linked by a chain; said as a reason, without a study
+R {cf}
+S T246 q § low-level bollards or chain- linked posts, for example, can be particularly hazardous
+H low-level bollards or chain- linked posts § can be particularly hazardous § unnamed § unnamed
+L MOB d465 A-REACH § n § wheelchair user
+L BLIND b210 A-NOSIGHT § n § a person with a visual impairment
+
+@a15 454 4.1.3_Accessible_routes
+Q There should be an accessible route to the principal entrance|curtilage of the building.
+C {sc}; from a road and from any accessible parking in its grounds; also to any other entrance for a particular group, such as staff or visitors
+R own
+S T462 q § There should be an accessible route to the principal entrance to a building
+L MOB d465 A-REACH § c § wheelchair user § A person who uses a wheelchair comes in by the entrance everyone uses
+
+@a16 454 4.1.3_Accessible_routes
+Q as steeper gradients are more difficult to negotiate, level or gently sloping routes should be used where possible, in preference to ramps.
+C {rt}
+R own
+S P66 q § level or gently sloping routes should be used where possible, in preference to ramps
+{Cs}
+
+@a17 454 4.1.3_Accessible_routes
+Q An accessible route should be:|should not exceed 1 in 40.
+C {rt}
+R own
+S P66 n § 1:50 § rise:run ratio § <= § 1 in 50 § the part called level
+S P66 n § 1:20 § rise:run ratio § <= § 1 in 20 § the part called gently sloping, steeper than 1:50; it needs level rest points
+S P3 n § 1:12 § rise:run ratio § <= § 1 in 12 § the ramped part, steeper than 1:20; how long it may be hangs on the slope (table 4.4)
+S P34 n § 1:40 § rise:run ratio § <= § 1 in 40 § any part of it
+{Cs}
+
+@a18 454 4.1.3_Accessible_routes
+Q Gently sloping gradients should be provided with level rest points|1 in 40 and so on.
+C {rt}
+R own
+S P35 n § 1.5 § m § >= §  § level rest point on a stretch steeper than 1:50 and no steeper than 1:20
+S P67 n § 20 § m § <= §  § between level rest points at a slope of 1:30; the distance follows the slope
+S P67 n § 30 § m § <= §  § between level rest points at a slope of 1:40; the distance follows the slope
+{Cl}
+
+@a19 454 4.1.3_Accessible_routes
+Q Complementary steps - ramps are not necessarily safe|stepped means of access.
+C {rt}; beside any ramped access that rises more than 300 mm
+R own
+S T198 q § should be complemented by an alternate, stepped means of access
+L MOB d450 A-STABLE § n § ambulant person with mobility impairment
+
+@a20 454 4.1.3_Accessible_routes
+Q ramps are not necessarily safe or convenient for an ambulant person|negotiate than steps.
+C ramps to non-domestic buildings, Scotland, for people who walk with difficulty; said as a reason, without a study
+R {cf}
+S T089 q § can be more difficult and dangerous to negotiate than steps
+H ramps § are not necessarily safe or convenient for an ambulant person with mobility impairment § unnamed § unnamed
+L MOB d450 A-STABLE § n § ambulant person with mobility impairment
+
+@b1 454 4.1.4_Surface_of_an_accessible_route
+Q For safety and convenience in use, the surface|possibility of slipping.
+C {rt}
+R own
+S T194 q § firm, uniform and of a material and finish that will permit ease in manoeuvring
+S T263 q § a degree of traction that will minimise the possibility of slipping
+{Cm}
+{Ca}
+
+@b2 455 4.1.4_Surface_of_an_accessible_route
+Q Uneven surfaces, such as cobbles|should not be used.
+C {rt}; said without a study
+R {cf}
+S T194 q § will present difficulties to many people and should not be used
+H Uneven surfaces, such as cobbles, or looselaid materials, such as gravel § will present difficulties to many people § unnamed § unnamed
+{Cm}
+{Ca}
+
+@b3 455 4.1.4_Surface_of_an_accessible_route
+Q Surface elements such as drainage gratings|entrapment hazard.
+C {rt}
+R own
+S T138 q § should be of a type that will not create a trip or entrapment hazard
+{Cm}
+{Ca}
+
+@b4 455 4.1.4_Surface_of_an_accessible_route
+Q at a location where the footpath is level with a road surface|vehicular route.
+C footpath level with a road, at a dropped kerb for instance, on a route to a non-domestic building, Scotland
+R own
+S T010 q § tactile paving should be used to provide warning to a person with a visual impairment of the presence of a vehicular route
+L BLIND b210 A-NOSIGHT § n § a person with a visual impairment
+
+@b5 455 4.1.5_Length_of_accessible_routes
+Q The longer a pedestrian route, the greater difficulty|limited to 45 m.
+C whole length of an accessible route to an accessible entrance of a non-domestic building, Scotland; where many accessible parking spaces are provided and not all can lie so near, places to rest are asked for instead
+R own
+S P148 n § 45 § m § <=
+{Cl}
+L MOB d450 A-EFFORT § c § greater difficulty it can present to many people § A person who walks with difficulty tires on a long way
+
+@b6 455 4.1.5_Length_of_accessible_routes
+Q The longer a pedestrian route, the greater difficulty it can present to many people.
+C routes to non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S P148 q § the greater difficulty it can present to many people
+H The longer a pedestrian route § the greater difficulty it can present to many people § unnamed § unnamed
+L MOB d450 A-EFFORT § c § greater difficulty it can present to many people § A person who walks with difficulty tires on a long way
+
+@b7 455 4.1.5_Length_of_accessible_routes
+Q resting points with seating positioned outwith the width|furthest spaces.
+C route from accessible parking spaces that cannot all lie within 45 m of a principal entrance, at a stadium or shops for instance, Scotland; from the furthest spaces
+R own
+S P119 n § 50 § m § <=
+S T052 q § resting points with seating positioned outwith the width of the accessible route
+L MOB d450 A-EFFORT § c § greater difficulty it can present to many people § A person who walks with difficulty needs to sit on a long way
+
+@b8 455 4.1.6_Width_of_accessible_routes
+Q Any part of an accessible route to a building from accessible parking|minimum surface width of 1.8 m.
+C accessible route from accessible parking spaces or a setting-down point to a non-domestic building, Scotland
+R own
+S P4 n § 1.8 § m § >=
+{Cw}
+
+@b9 455 4.1.6_Width_of_accessible_routes
+Q Elsewhere, the clear and unobstructed surface width|not more than 10 m intervals along the route.
+C accessible route to a non-domestic building, Scotland, other than from accessible parking or a setting-down point
+R own
+S P4 n § 1.2 § m § >= §  § people going in one direction only; an escape route may need more
+S P48 n § 1.8 § m § >= §  § width of the passing place, where the route is narrower: at every junction and change of direction
+S P65 n § 10 § m § <= §  § between passing places, where the route is narrower than 1.8 m and its whole length is not visible
+{Cw}
+
+@b10 455 4.1.6_Width_of_accessible_routes
+Q a level footpath of not less than 1.0 m in width|any dropped kerb.
+C {rt}; level footpath behind the slope of a dropped kerb
+R own
+S P4 n § 1.0 § m § >=
+{Cw}
+
+@b11 455 4.1.6_Width_of_accessible_routes
+Q Any gate across an accessible route|850 mm.
+C {rt}; gate
+R own
+S P9 n § 850 § mm § >=
+{Cw}
+
+@c1 456 4.1.7_Accessible_entrance
+Q An entrance to a building that will be used as a principal means of access|restriction to passage as possible.
+C {sc}; also an entrance for a particular group, such as staff, and a direct way between buildings
+R own
+S T462 q § should be an accessible entrance, designed to present as little restriction to passage as possible
+{Cm}
+
+@c2 456 4.1.7_Accessible_entrance
+Q be readily identifiable from the general features of the building
+C {en}
+R own
+S T028 q § be readily identifiable from the general features of the building
+
+@c3 456 4.1.7_Accessible_entrance
+Q have an unobstructed entrance platt, measuring at least 1.5 m by 1.5 m|prevent standing water
+C {en}; level place before the door
+R own
+S P48 n § 1.5 § m § >= §  § length and width
+S P111 n § 1:50 § rise:run ratio § <= § 1 in 50 § fall across it, only where needed so that no water stands
+{Cw}
+
+@c4 456 4.1.7_Accessible_entrance
+Q where secured by a lock or other access control system|from the elements
+C {en}, where the door is kept locked or controlled in ordinary use; may be impracticable or barred by other permissions; an example of the least: 750 mm deep, across the width of the place before the door, its underside no more than 2.3 m above it
+R own
+S T259 q § have a canopy, recessed entrance or similar means of protecting people entering the building from the elements
+
+@c5 456 4.1.7_Accessible_entrance
+Q have a door leaf which provides a clear opening width of at least 800 mm
+C {en}; push bars and grab rails across the leaf are taken off
+R own
+S P9 n § 800 § mm § >=
+{Cw}
+
+@c6 456 4.1.7_Accessible_entrance
+Q be provided with a securely fixed internal floor finish|foot and wheeled traffic
+C {en}; inside the door, where reasonably practicable for a length of at least 1.8 m so that feet and wheels dry
+R own
+S T137 q § a securely fixed internal floor finish that will reduce tracking of dirt and moisture into the building
+{Cm}
+{Ca}
+
+@c7 456 4.1.7_Accessible_entrance
+Q if not a powered door, have an unobstructed space to the opening face|at least 300 mm
+C {en}; door not worked by power; beside the leading edge, on the opening face
+R own
+S P30 n § 300 § mm § >=
+{Cm}
+
+@c8 456 4.1.7_Accessible_entrance
+Q where it includes a revolving door, also have an adjacent side hinged door
+C {en} with a revolving door
+R own
+S T129 q § also have an adjacent side hinged door
+{Cm}
+
+@c9 457 4.1.7_Accessible_entrance
+Q to assist in preventing collisions, a clear glazed vision panel|other side of a door.
+C {en}; not a powered door with automatic sensors, nor where glass beside the door gives the same view
+R own
+S P114 n § 500 § mm § <=
+S T149 q § should give a zone of visibility from a height of not more than 500 mm to at least 1.5 m above finished floor level §  §  §  § a solid part between 800 mm and 1.15 m may interrupt it; clause 4.2.5 asks the same of doors across a corridor
+L MOB d465 A-REACH § c § wheelchair user § A person seated in a wheelchair sees and is seen through the low part of the panel
+
+@c10 457 4.1.7_Accessible_entrance
+Q where an intercom or entry control system is provided, it should be positioned between 900 mm and 1.2 m above floor level.
+C {en}
+R own
+S P25 n § 900 § mm § >= §  § the lower end
+S P25 n § 1.2 § m § <= §  § the upper end
+{Ck}
+
+@c11 457 4.1.7_Accessible_entrance
+Q It should include an inductive coupler|has been received.
+C {en} with an intercom or entry control
+R own
+S T360 q § an inductive coupler compatible with the ‘T’ setting on a personal hearing aid, together with a visual indicator that a call made has been received
+L DEAF b230 A-AT § n § personal hearing aid
+
+@c12 457 4.1.7_Accessible_entrance
+Q Controls should contrast visually with surrounding surfaces|central ‘5’ digit.
+C {en} with an intercom or entry control
+R own
+S T260 q § Controls should contrast visually with surrounding surfaces and any numeric keypad should follow the 12-button telephone convention, with an embossed locater to the central ‘5’ digit
+L BLIND b210 A-TACTILE § c § embossed locater to the central ‘5’ digit § A person who does not see finds the keys from the raised mark
+
+@d1 457 4.1.8_Powered_doors
+Q Use of a powered door will improve accessibility at an entrance to a building.
+C entrance of a non-domestic building, Scotland; the text warns that its form must not bring a new hazard
+R own
+S T130 q § will improve accessibility at an entrance to a building
+{Cm}
+
+@d2 458 4.1.8_Powered_doors
+Q Any manual control should be located at a height of between|front edge of the open door leaf.
+C powered door at the {en}, opened by push-pad or the like
+R own
+S P25 n § 750 § mm § >= §  § the lower end
+S P25 n § 1.0 § m § <= §  § the upper end
+S P31 n § 1.4 § m § >= §  § from the plane of the door or, where the door opens towards the person, from the front edge of the open leaf
+{Ck}
+
+@d3 458 4.1.8_Powered_doors
+Q A manual control should contrast visually with the surface on which it is mounted.
+C powered door at the {en}, opened by push-pad or the like
+R own
+S T167 q § should contrast visually with the surface on which it is mounted
+{Cv}
+
+@d4 458 4.1.8_Powered_doors
+Q signage to identify means of activation and warn of operation|using visual contrast
+C powered door at the {en}
+R own
+S T130 q § signage to identify means of activation and warn of operation
+S T130 q § sensors to ensure doors open swiftly enough and remain open long enough to permit safe passage in normal use and to avoid the door striking a person passing through
+S T130 q § identification of any opening vertical edge using visual contrast §  §  §  § swing door
+{Cv}
+L MOB d450 A-TIME § c § remain open long enough § A person who moves slowly is not struck by the door
+
+@d5 458 4.1.8_Powered_doors
+Q if on an escape route, or forming a lobby arrangement|direction of escape
+C powered door at the {en}, on an escape route, or in a lobby whose inner door is also powered or can be locked
+R own
+S T130 q § doors that, on failure of supply will either fail ‘open’ or have a break-out facility permitting doors to be opened in direction of escape
+{Cm}
+
+@d6 458 4.1.8_Powered_doors
+Q guarding to prevent collision with, or entrapment by a door leaf
+C powered door at the {en}; not where the guarding would bar the way to the door
+R own
+S T130 q § guarding to prevent collision with, or entrapment by a door leaf
+{Cb}
+
+@d7 458 4.1.8_Powered_doors
+Q Large powered revolving doors can be more convenient|swing or sliding door.
+C entrance of a non-domestic building, Scotland; large powered revolving door
+R own
+S T129 q § should therefore always be complemented by an adjacent powered swing or sliding door
+{Cm}
+
+@d8 458 4.1.8_Powered_doors
+Q Large powered revolving doors can be more convenient|hazard to some people.
+C entrance of a non-domestic building, Scotland; large powered revolving door, compared with a small one; said without a study
+R {cf}
+S T129 q § may still present a hazard to some people
+H Large powered revolving doors § may still present a hazard to some people § unnamed § unnamed
+
+@d9 458 4.1.9_Accessible_thresholds
+Q To be accessible, a door should not present unnecessary barriers|using a walking aid.
+C doors at entrances of and in non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S P24 q § might present difficulties to a wheelchair user or be an entrapment or trip hazard to an ambulant person, whether or not using a walking aid
+H a step or raised profile at a threshold § might present difficulties to a wheelchair user or be an entrapment or trip hazard to an ambulant person § unnamed § unnamed
+L MOB d465 A-REACH § n § wheelchair user
+L MOB d450 A-STABLE § n § walking aid
+
+@d10 458 4.1.9_Accessible_thresholds
+Q An accessible threshold should be designed to prevent the ingress of rain|reasonably practicable.
+C doors at entrances of and in non-domestic buildings, Scotland; it must also keep out rain
+R own
+S T022 q § should be level where this is reasonably practicable
+L MOB d465 A-REACH § c § wheelchair user § A person who uses a wheelchair rolls in without an edge § REF-01186
+
+@d11 458 4.1.9_Accessible_thresholds
+Q Where, an upstand is proposed, any projection should have a height|to the horizontal.
+C doors at entrances of and in non-domestic buildings, Scotland, only where a level threshold is not reasonably practicable; any upright part higher than 5 mm rounded, or chamfered to no more than 45 degrees
+R own
+S P24 n § 15 § mm § <=
+{Ce}
+L MOB d450 A-STABLE § c § trip hazard to an ambulant person § A person who walks with difficulty trips on an edge
+
+@e1 459 4.2.0_Introduction
+Q Lack of space can make movement around a building difficult for many people
+C circulation areas in non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S P48 q § can make movement around a building difficult for many people
+H Lack of space § can make movement around a building difficult for many people § unnamed § unnamed
+{Cm}
+
+@e2 460 4.2.1_Access_within_buildings
+Q Every storey and level of a building should be accessible.
+C {sc}; exceptions: plant rooms and places for trained staff; hotel storeys without shared or accessible rooms; up to half the public floor of a restaurant or bar where all services lie on the accessible part; car park storeys without accessible bays; and buildings of two storeys of no more than 100 square metres each with every service on the accessible storey
+R own
+S T140 q § Every storey and level of a building should be accessible
+L MOB d465 A-REACH § c § wheelchair user § A person who uses a wheelchair reaches the storey only by ramp or lift
+
+@e3 461 4.2.2_Corridors
+Q For example, a clear width of 1.8 m is the minimum that will allow two wheelchair users to pass safely.
+C corridor in a non-domestic building, Scotland; two wheelchair users passing each other; given as an example, without a source
+R own
+S P4 n § 1.8 § m § >=
+L MOB d465 A-REACH § n § wheelchair users
+
+@e4 461 4.2.2_Corridors
+Q All corridors therefore should have an unobstructed width of at least 1.2 m wide.
+C corridor in a non-domestic building, Scotland; where it is narrower than 1.8 m, passing places are needed; past a radiator or the like it may shrink to 1.1 m over 900 mm
+R own
+S P4 n § 1.2 § m § >=
+{Cw}
+
+@e5 461 4.2.2_Corridors
+Q where corridors are less than 1.8 m in width, manoeuvring or passing spaces|should be provided.
+C corridor narrower than 1.8 m in a non-domestic building, Scotland; space free of obstructions for turning or passing, best at junctions and changes of direction
+R own
+S P48 n § 1.8 § m § >= §  § length and width
+{Cw}
+
+@e6 461 4.2.2_Corridors
+Q other than on a wall opposite a doorway|over a maximum length of 900 mm.
+C corridor in a non-domestic building, Scotland; a radiator or the like, over no more than 900 mm of its length; not opposite a doorway nor in a passing place
+R own
+S P77 n § 100 § mm § <=
+S P4 n § 1.1 § m § = §  § width left beside it
+{Cw}
+
+@e7 461 4.2.2_Corridors
+Q within a building, unidentified gradients may disorient building users
+C rooms and ways inside non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S P66 q § unidentified gradients may disorient building users
+H unidentified gradients § may disorient building users § unnamed § unnamed
+
+@e8 461 4.2.3_Floor_surfaces
+Q Floor surfaces to corridors and circulation areas|possibility of slipping.
+C corridors and ways inside a non-domestic building, Scotland; when clean and dry
+R own
+S T137 q § should be uniform, permit ease in manoeuvring
+S T263 q § provides a level of traction that will minimise the possibility of slipping
+{Cm}
+{Ca}
+
+@e9 461 4.2.3_Floor_surfaces
+Q Where there is a change in the characteristics of materials|potential for trips.
+C change of floor covering on a way inside a non-domestic building, Scotland, tile to carpet for instance
+R own
+S T137 q § transition should be level
+S T450 q § differing surfaces should contrast visually to identify the change in material and reduce the potential for trips §  §  §  § where reasonably practicable
+{Cv}
+{Ca}
+
+@f1 462 4.2.4_Lobbies
+Q Any lobby provided at the entrance to or within a building|and a companion.
+C lobby at the entrance of or in a non-domestic building, Scotland, clear of any door swing; not a lobby leading only to toilets without an enlarged or accessible cubicle; the drawing shows lobbies at least 1.2 m wide
+R own
+S P48 n § 1.6 § m § >= §  § length of the space
+S P48 n § 750 § mm § >= §  § width of the space
+L MOB d465 A-REACH § n § person in a wheelchair
+
+@f2 462 4.2.4_Lobbies
+Q Where either door can be secured by a locking device|passage be denied.
+C lobby at the entrance of or in a non-domestic building, Scotland, where either door can be locked; width of the lobby; not a lobby leading only to toilets without an enlarged or accessible cubicle
+R own
+S P5 n § 1.5 § m § >=
+L MOB d465 A-REACH § n § wheelchair
+
+@f3 462 4.2.4_Lobbies
+Q where two sets of doors are located in close proximity, this can present a hazard and a potential barrier to access.
+C lobby in a non-domestic building, Scotland; said as a reason, without a study
+R {cf}
+S P48 q § can present a hazard and a potential barrier to access
+H two sets of doors are located in close proximity § this can present a hazard and a potential barrier to access § unnamed § unnamed
+{Cm}
+
+@f4 463 4.2.5_Internal_doors,_table_4.1
+Q Table 4.1 Width of doors|850 [2]
+C internal door of a non-domestic building, Scotland; push bars and handles across the leaf are taken off; in toilets, only the door to an enlarged or accessible cubicle
+R own
+S P9 n § 800 § mm § >= §  § corridor at least 1500 mm wide at the door
+S P9 n § 825 § mm § >= §  § corridor at least 1200 mm wide at the door; 800 mm where the door is approached head-on
+S P9 n § 850 § mm § >= §  § corridor at least 900 mm wide at the door, found only in existing buildings; 800 mm where the door is approached head-on
+{Cw}
+
+@f5 463 4.2.5_Internal_doors,_table_4.1
+Q The clear opening width may reduce to 800 mm where a door is approached head-on.
+C internal door of a non-domestic building, Scotland; approached head-on, in a corridor less than 1500 mm wide
+R own
+S P9 n § 800 § mm § >=
+{Cw}
+
+@f6 463 4.2.5_Internal_doors
+Q if not a powered door, have an unobstructed space next to the leading edge|at least 300 mm
+C internal door of a non-domestic building, Scotland, not worked by power; on its opening face; in toilets, only the door to an enlarged or accessible cubicle
+R own
+S P30 n § 300 § mm § >=
+{Cm}
+
+@f7 463 4.2.5_Internal_doors
+Q A door should not open onto a corridor|in a closed position.
+C {sc}; not the door of a cupboard or duct that is normally kept locked
+R own
+S T251 q § should not open onto a corridor in a manner that might create an obstruction
+{Cb}
+
+@f8 463 4.2.5_Internal_doors
+Q A clear glazed vision panel, as described in clause 4.1.7|solely to sanitary accommodation.
+C {sc}; may be left out for security in places of detention, or where light or noise must be kept out, unless the door swings both ways
+R own
+S T149 q § should be provided to any door across a corridor
+
+@f9 464 4.2.6_Door_closing_devices
+Q Heavy door leafs and strong closing devices|to many building users.
+C doors in non-domestic buildings, Scotland; said as a reason, without a study
+R {cf}
+S P6 q § can make an otherwise accessible door impassable to many building users
+H Heavy door leafs and strong closing devices § can make an otherwise accessible door impassable to many building users § unnamed § unnamed
+L MOB d445 A-EFFORT § c § force needed to open and pass through a door § A person with little strength cannot push the door
+
+@f10 464 4.2.6_Door_closing_devices
+Q A door should be capable of operating with an opening force|leading edge of the leaf.
+C door with a closing device in a non-domestic building, Scotland; measured at the leading edge of the leaf
+R own
+S P6 n § 30 § N § <= §  § first 30 degrees of opening
+S P6 n § 22.5 § N § <= §  § the rest of the swing
+L MOB d445 A-EFFORT § c § force needed to open and pass through a door § A person with little strength cannot push a heavy door
+
+@f11 464 4.2.6_Door_closing_devices
+Q A free swing device, which only has a closing action|creating a collision hazard.
+C door across a way inside a non-domestic building, Scotland; a device that closes the door only when an alarm goes off
+R own
+S T132 q § should not be fitted to a door across a circulation route as this permits the door to be left open at any angle, creating a collision hazard
+{Cb}
+
+@g1 464 4.2.7_Vertical_circulation_between_storeys
+Q Stairs within a building should be designed to be accessible|each level of a building.
+C {sc}
+R own
+S T198 q § There should be an accessible stair between each level of a building
+L MOB d450 A-STABLE § n § person with reduced mobility
+
+@g2 464 4.2.7_Vertical_circulation_between_storeys
+Q Generally, unassisted access between storeys should be provided by a passenger lift, with the installation meeting the recommendations of BS EN 81-70: 2003.
+C {sc}; besides the stair; not for the storeys and areas that clause 4.2.1 excepts
+R own
+S T014 q § unassisted access between storeys should be provided by a passenger lift
+L MOB d465 A-REACH § c § wheelchair user § A person who uses a wheelchair reaches the storey only by lift
+
+@g3 464 4.2.7_Vertical_circulation_between_storeys
+Q In such cases, where vertical travel is not more than 4.0 m|may be considered.
+C existing non-domestic buildings being altered, or new ones with small storeys, Scotland, where a passenger lift is not reasonably practicable; travel of no more than 4.0 m
+R own
+S T481 q § the installation of a powered lifting platform meeting the recommendations of BS 6440: 1999, may be considered
+L MOB d465 A-REACH § c § wheelchair user § A person who uses a wheelchair reaches the storey only by such a device
+
+@g4 464 4.2.7_Vertical_circulation_between_storeys
+Q a clear landing at least 1.5 m x 1.5 m in front of any lift entrance door
+C lift or lifting platform in a non-domestic building, Scotland; landing before the door
+R own
+S P48 n § 1.5 § m § >= §  § length and width
+{Cw}
+
+@g5 464 4.2.7_Vertical_circulation_between_storeys
+Q controls on each level served, between 900 mm|from any corner
+C lift or lifting platform in a non-domestic building, Scotland
+R own
+S P25 n § 900 § mm § >= §  § above the landing and, on a side wall of the car, above its floor; the lower end
+S P25 n § 1.1 § m § <= §  § above the landing and, on a side wall of the car, above its floor; the upper end
+S P89 n § 400 § mm § >= §  § controls in the car
+{Ck}
+
+@g6 464 4.2.7_Vertical_circulation_between_storeys
+Q on the landing of each level served, tactile call buttons and visual and tactile indication of the storey level
+C lift or lifting platform in a non-domestic building, Scotland; landing
+R own
+S T471 q § tactile call buttons
+S T499 q § visual and tactile indication of the storey level
+L BLIND b210 A-TACTILE § c § tactile § A person who does not see feels which floor it is and which button to press
+
+@g7 465 4.2.7_Vertical_circulation_between_storeys
+Q lift doors, handrails and controls that contrast visually with surrounding surfaces
+C lift or lifting platform in a non-domestic building, Scotland
+R own
+S T466 q § contrast visually with surrounding surfaces
+{Cv}
+
+@g8 465 4.2.7_Vertical_circulation_between_storeys
+Q a signalling system which gives notification that the lift is answering a call made from a landing
+C lift or lifting platform in a non-domestic building, Scotland; the text does not say whether the notice is seen or heard
+R own
+S T518 q § gives notification that the lift is answering a call made from a landing
+
+@g9 465 4.2.7_Vertical_circulation_between_storeys
+Q a means of two way communication|sounded and received.
+C lift or lifting platform in a non-domestic building, Scotland, when the alarm is set off
+R own
+S T419 q § a means of two way communication, operable by a person with a hearing impairment
+S T419 q § visual indicators that alarm has been sounded and received
+L DEAF b230 A-NOSOUND § n § person with a hearing impairment
+
+@g10 465 4.2.7_Vertical_circulation_between_storeys
+Q automatic lift door(s), with a clear opening width of at least 800 mm|contact with closing doors
+C passenger lift in a non-domestic building, Scotland; the doors
+R own
+S P9 n § 800 § mm § >=
+S T382 q § fitted with sensors that will prevent injury from contact with closing doors
+{Cw}
+
+@g11 465 4.2.7_Vertical_circulation_between_storeys
+Q a lift car at least 1.1 m wide by 1.4 m deep
+C passenger lift in a non-domestic building, Scotland
+R own
+S P94 n § 1.1 § m § >= §  § width
+S P94 n § 1.4 § m § >= §  § depth
+{Cw}
+
+@g12 465 4.2.7_Vertical_circulation_between_storeys
+Q within the overall dimensions of the lift car, a horizontal handrail|not containing a door
+C car of a passenger lift in a non-domestic building, Scotland; level rail on every wall without a door, easy to grip
+R own
+S P32 n § 900 § mm § =
+{Ca}
+
+@g13 465 4.2.7_Vertical_circulation_between_storeys
+Q within a lift car not offering through passage, a mirror|reversing out
+C passenger lift with doors on one side only in a non-domestic building, Scotland; above the handrail
+R own
+S T361 q § a mirror on the wall facing the doors, above handrail height, to assist a wheelchair user in reversing out
+{Hw}
+
+@g14 465 4.2.7_Vertical_circulation_between_storeys
+Q within the lift car, tactile storey selector buttons and, in a lift serving more than 2 storeys, visual and voice indicators of the storey reached
+C car of a passenger lift in a non-domestic building, Scotland
+R own
+S T479 q § tactile storey selector buttons
+S T219 q § visual and voice indicators of the storey reached §  §  §  § lift serving more than 2 storeys
+L BLIND b210 A-NOSIGHT § c § tactile storey selector buttons § A person who does not see feels the button and hears the floor
+
+@g15 465 4.2.7_Vertical_circulation_between_storeys
+Q a system which permits adjustment of the dwell time|level of use.
+C passenger lift in a non-domestic building, Scotland; the time the doors stand open can be set to suit how the lift is used
+R own
+S P76 q § a system which permits adjustment of the dwell time after which the lift doors close
+L MOB d465 A-TIME § c § dwell time § A person who moves slowly gets in before the doors close
+
+@h1 465 4.2.7_Vertical_circulation_between_storeys
+Q if serving a storey to which the public have access, have a platform size of 1100 mm wide by 1400 mm deep and a clear opening width to any door of 850 mm
+C powered lifting platform in a non-domestic building, Scotland, to a storey open to the public
+R own
+S P95 n § 1100 § mm § = §  § width
+S P95 n § 1400 § mm § = §  § depth
+S P9 n § 850 § mm § = §  § any door of the platform
+{Cw}
+
+@h2 465 4.2.7_Vertical_circulation_between_storeys
+Q if serving any other storey, have a platform size|any door of 800 mm
+C powered lifting platform in a non-domestic building, Scotland, to a storey not open to the public
+R own
+S P95 n § 1050 § mm § >= §  § width
+S P95 n § 1250 § mm § >= §  § depth
+S P9 n § 800 § mm § = §  § any door of the platform
+{Cw}
+
+@h3 465 4.2.7_Vertical_circulation_between_storeys
+Q be operated by a continuous pressure type control, of a form operable by a person with limited manual dexterity
+C powered lifting platform in a non-domestic building, Scotland
+R own
+S T481 q § be operated by a continuous pressure type control, of a form operable by a person with limited manual dexterity
+L LMB d440 A-PRECISION § n § limited manual dexterity
+
+@h4 465 4.2.7_Vertical_circulation_between_storeys
+Q be provided with a horizontal handrail, of a size and section that is easily gripped, 900 mm above the floor fitted to at least one side of the platform
+C powered lifting platform in a non-domestic building, Scotland; on at least one side
+R own
+S P32 n § 900 § mm § =
+{Ca}
+
+@h5 465 4.2.7_Vertical_circulation_between_storeys
+Q be provided with permanent and clear operating instructions located adjacent to or within the platform.
+C powered lifting platform in a non-domestic building, Scotland
+R own
+S T456 q § permanent and clear operating instructions located adjacent to or within the platform
+
+@h6 465 4.2.8_Vertical_circulation_within_storeys
+Q In addition to a stair, as described in guidance to Standard 4.3, a ramp|need not be provided
+C {sc}; not the areas that clause 4.2.1 excepts
+R own
+S T140 q § a ramp or lifting device should be provided to every change of level within a storey
+L MOB d465 A-REACH § c § wheelchair user § A person who uses a wheelchair passes a change of level only so
+
+@i1 466 4.2.9_Sleeping_accommodation_within_residential_buildings
+Q Within residential buildings, such as hotels|At least 1 bedroom in 20, or part thereof
+C hotels, halls of residence and the like, Scotland; in a place of lawful detention 1 in 100
+R own
+S T455 q § At least 1 bedroom in 20, or part thereof
+{Hw}
+
+@i2 466 4.2.9_Sleeping_accommodation_within_residential_buildings
+Q have an effective clear width of not less than 1.2 m|within the room
+C bedroom accessible to a wheelchair user in a hotel, hall of residence or the like, Scotland; between walls, fixed furniture and other fixed things
+R own
+S P48 n § 1.2 § m § >=
+{Cw}
+
+@i3 466 4.2.9_Sleeping_accommodation_within_residential_buildings
+Q contain a manoeuvring space of at least 1.5 m by 1.5 m, clear of obstructions, including furniture and any door swing
+C bedroom accessible to a wheelchair user in a hotel, hall of residence or the like, Scotland; clear of furniture and door swing
+R own
+S P48 n § 1.5 § m § >= §  § length and width
+{Cw}
+
+@i4 466 4.2.9_Sleeping_accommodation_within_residential_buildings
+Q have a clear space around at least one bed|manoeuvring space noted above
+C bedroom accessible to a wheelchair user in a hotel, hall of residence or the like, Scotland; around at least one bed; may overlap the manoeuvring space
+R own
+S P48 n § 700 § mm § >= §  § at the foot and along one side
+S P48 n § 1.5 § m § >= §  § along the other side
+{Cw}
+
+@i5 466 4.2.9_Sleeping_accommodation_within_residential_buildings
+Q include an assistance alarm that can be operated or reset|staff will be on duty.
+C bedroom accessible to a wheelchair user in a hotel, hall of residence or the like, Scotland
+R own
+S T515 q § an assistance alarm that can be operated or reset from a bed space, and is also operable from floor level
+S T515 q § a visual indicator provided both within and outside the bedroom §  §  §  § besides a sound that differs from the fire alarm, and a call where staff are on duty
+L MOB d410 A-REACH § c § operable from floor level § A person who has fallen calls from the floor
+{Cd}
+
+@i6 466 4.2.10_Fixed_counter_installations_at_service_points
+Q Fixed counter installations such as a reception desk|surfaces should be provided at two levels.
+C reception desk, serving counter and the like in a non-domestic building, Scotland; of several like counters at least one is lower
+R own
+S T226 q § should be accessible to a person who is standing, regardless of stature, or seated in a wheelchair
+L MOB d465 A-REACH § n § seated in a wheelchair
+L LPA - A-SIZE § c § regardless of stature § A person of short stature reaches the lower surface
+
+@i7 466 4.2.10_Fixed_counter_installations_at_service_points
+Q For standing users, this should be within a range of 950 mm|at least 1.2 m deep.
+C reception desk, serving counter and the like in a non-domestic building, Scotland
+R own
+S P29 n § 950 § mm § >= §  § for people who stand; the lower end
+S P29 n § 1.1 § m § <= §  § for people who stand; the upper end
+
+@i8 466 4.2.10_Fixed_counter_installations_at_service_points
+Q For seated users, this should be approximately 750 mm above floor level|at least 1.2 m deep.
+C lower part of a reception desk, serving counter and the like in a non-domestic building, Scotland, for people who sit; at least 900 mm of its width
+R own
+S P29 n § 750 § mm § approx § approximately 750 mm
+S P47 n § 500 § mm § >= §  § recess for the knees
+S P28 n § 700 § mm § >= §  § recess for the knees
+S P48 n § 1.2 § m § >= §  § depth of the floor in front
+L MOB d465 A-REACH § c § seated in a wheelchair § typically concerns wheelchair users
