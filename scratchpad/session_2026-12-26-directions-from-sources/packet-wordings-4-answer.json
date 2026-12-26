@@ -1,0 +1,44 @@
+{
+ "packet": "scratchpad/session_2026-12-26-directions-from-sources/packet-wordings-4.json",
+ "rows": [
+  {
+   "id": 4,
+   "ok": true
+  },
+  {
+   "id": 6,
+   "ok": true
+  },
+  {
+   "id": 7,
+   "ok": true
+  },
+  {
+   "id": 9,
+   "ok": true
+  },
+  {
+   "id": 25,
+   "ok": false,
+   "faults": [
+    {
+     "field": "notes",
+     "problem": "Extraction 4133 is cited for both statements. Its quote holds only the first (the upper limit could be raised, people of small stature); that many could not safely reach the lower limit of 380 mm is extraction 4173, on the same page.",
+     "correct": "REF-00468 (PDF p. 105, extraction 4133) says that the upper limit of reach could be raised for wheeled mobility users but that this may limit people of small stature, and (the same page, extraction 4173) that many could not safely reach the lower limit of 380 mm."
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "ok": true
+  },
+  {
+   "id": 68,
+   "ok": true
+  },
+  {
+   "id": 78,
+   "ok": true
+  }
+ ]
+}

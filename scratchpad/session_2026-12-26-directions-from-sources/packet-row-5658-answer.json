@@ -1,0 +1,22 @@
+{
+ "packet": "scratchpad/session_2026-12-26-directions-from-sources/packet-row-5658.json",
+ "rows": [
+  {
+   "id": 5658,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'what is hard is the weight of a larger door worked by hand' gives one burden as the whole. The passage explains the demands by two: power-assisted doors were too expensive to install (L4), and the larger manual doors that were fitted instead are very heavy (L5).",
+     "correct": "inner doors of homes built to the Lifetime Homes standards; the passage explains the demands by the cost of power-assisted doors (one participant) and the weight of the larger manual doors (another, extraction 1655); no width is given"
+    },
+    {
+     "field": "relations",
+     "problem": "Relation 748 is 'insufficient', which by the column's definition says the referent's value is NOT ENOUGH. The source does not say the doorways of the Lifetime Homes standards are not wide enough; it says that their being extra wide makes demands. (No field of the usual list covers a relation, so it is named here.)",
+     "correct": "no relation; retire relation 748"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

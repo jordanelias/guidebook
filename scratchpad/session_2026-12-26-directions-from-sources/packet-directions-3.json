@@ -1,0 +1,51 @@
+{
+ "rows": [
+  {
+   "id": 9,
+   "parameter": "door width",
+   "definition": "Clear opening width of accessible door",
+   "recorded_direction": "contested",
+   "direction_ref_id": "REF-00468",
+   "direction_rationale": "The sources disagree by group. For wheeled mobility users wider is better: 'The findings demonstrate that wider doors are better for accessibility and there is no need to put an upper limit on the size of doors in regulations at this time, although doors wider than this could pose some problems.' (REF-00468, PDF p. 114, extraction 4154; 'this' is the widest door tried, 1041 mm of clear opening). For older people with a visual impairment a very wide one can be a burden: 'some participants voiced concerns with regard to the demands of extra wide doorways required to ensure wheelchair access' (REF-01105, PDF p. 10, extraction 5658). What is hard is the weight of the larger door worked by hand: 'the doors are very heavy' (the same page, extraction 1655). One participant of the same study valued wider doorways (PDF p. 12, extraction 1657). REF-01105 gives no width.",
+   "files": {
+    "REF-00468": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt",
+    "REF-01105": "retrieval-log/session_2026-12-16-research-run-3-lrv-contrast/857495d89c2c4c1a-full-text.txt"
+   }
+  },
+  {
+   "id": 6,
+   "parameter": "operating force",
+   "definition": "Force required to operate hardware",
+   "recorded_direction": "lower_is_better",
+   "direction_ref_id": "REF-00468",
+   "direction_rationale": "The report states it for wheeled mobility users, of the closers of doors: 'they must be set to the lowest operating force possible to insure that they accommodate the broadest population' (REF-00468, PDF p. 114, extraction 4144). The Spanish order asks the same way that the tap of a drinking fountain 'requerirá poco esfuerzo' (shall require little effort; REF-01028, art. 27 a), extraction 2929). At the low end there is a bound for keys and buttons: 'The keys should not be so sensitive that they can be pressed in error.' (REF-01223, PDF p. 81, extraction 5513, which gives 3 N); it names no group for whom less force is worse.",
+   "files": {
+    "REF-00468": "retrieval-log/session_2026-11-06-pipeline-batch-2/e664fb2f8174f4f8-full-text.txt",
+    "REF-01028": "retrieval-log/session_2026-12-02-ccr-ca753641-j4c63c/d3a11fd3b687a168-full-text.txt",
+    "REF-01223": "retrieval-log/session_2026-12-26-research-run-17-low-vision-and-failures/e299effc1aad41d6-full-text.txt"
+   }
+  },
+  {
+   "id": 15,
+   "parameter": "visual character height",
+   "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+   "recorded_direction": "higher_is_better",
+   "direction_ref_id": "REF-01215",
+   "direction_rationale": "A participant with a developmental disability states it after visiting a public building: 'Make sure that all signage is in a larger font to make it easier to read.' (Participant 2, Table 2, PDF p. 9, extraction 5228). Participant 3 wishes the same of a digital board that would replace a printed list of rooms: 'It could have a bigger font and formatting with white space to make it easier to read.' (PDF p. 11), and found parking signs 'challenging to read because of the small font and weather conditions' (PDF p. 9, extraction 5313). They speak of the size of the font and give no measure; within one typeface the height of its capitals grows with that size.",
+   "files": {
+    "REF-01215": "retrieval-log/session_2026-12-25-research-run-16-can-en/12052d156f917bb9-full-text.txt"
+   }
+  },
+  {
+   "id": 68,
+   "parameter": "horizontal gap between platform and vehicle",
+   "definition": "Horizontal distance between the edge of a platform and the floor or step of a vehicle standing at it, which a wheel, foot or cane must cross.",
+   "recorded_direction": "lower_is_better",
+   "direction_ref_id": "REF-01203",
+   "direction_rationale": "The source states it for persons with disabilities who board a train: independent travel asks for 'minimal horizontal and vertical gap between the platform and the door sill of the train', and 'The target value for level access should be 0 mm horizontally and 0 mm vertically, with some deviation tolerances up to 50 mm horizontally and 25 mm vertically' (REF-01203, PDF p. 8, extractions 4546 and 4548). Of the 75 mm that the European rule allows it says: 'this is a gap that most wheelchairs’ wheels cannot overcome' (the same page, extraction 4544).",
+   "files": {
+    "REF-01203": "retrieval-log/session_2026-12-25-research-run-14-eu-fr/aa4dea460ed8893b-full-text.txt"
+   }
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-directions-from-sources",
+ "artifact": "sessions/session_2026-12-26-directions-from-sources.md",
+ "doctrine_sha": "52a4fd9",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-directions-from-sources.md",
+   "reason": "The record covers one data session: ten directions read from held sources, each sentence read first by an instance that did not choose it, the refused proposals named with their reasons, one independent critic (adversarial pass 43), an adjudication by an instance that wrote none of the rows, and a second reading of what the adjudicator wrote."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Four changes of a cell were made by hand, because no verb changes a recorded direction or the source it points at; all are logged, and one returns a cell to its earlier value."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first packet left out a sentence that bore on ambient noise; it was found before anything was written and the reader changed the verdict."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "About ninety parameters were never proposed, on the reading of the author alone; the critic sampled five of them."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Hand repairs were read in full by nobody else than their writers where they went through verbs: the figures, links and translations of the quality control of 24 December were not sampled."
+  }
+ ],
+ "bias_direction": "The directions follow the groups whose sources say something outright: wheelchair users, children with a hearing loss and people who use a white cane. Where the sources of other groups are silent, a direction stands that nobody of those groups has confirmed.",
+ "independent_reviewer_counterclaim": "The strongest objection is on door width: a study with people who are blind or see badly names extra wide doorways as demanding, and the critic holds that the record should say that the groups disagree. Two readers and, on a second look, the adjudicator found that the burden is the weight and price of those doors.",
+ "verdict": "DEVIATION-LOGGED"
+}
