@@ -50,13 +50,15 @@ Not taken: movement space and reach height have no direction and cannot give a v
 
 ## Readers, critic, repairs
 
-Every figure written or changed was read by an instance that had not written it, and all are verified. One independent critic (adversarial pass 48, an Opus instance, the same model as the author's) sustained twelve findings; ten are repaired in a second migration, and two are the engine's fault above, accepted and left open. The three rows changed after it were read again; the repaired answers were not read by a second critic, and the next run's critic takes them. No cell was changed by hand.
+Every figure written or changed was read by an instance that had not written it, and all are verified. One independent critic (adversarial pass 48, an Opus instance, the same model as the author's) sustained twelve findings; ten are repaired in a second migration, and two are the engine's fault above, accepted and left open. The three rows changed after it were read again; the repaired answers were not read by a second critic, and the next run's critic takes them.
+
+**Two cells were changed by hand, after the critic.** The engine marks an answer as resting on unverified sources when any source it gathered is unverified; the blocking check asks this of the sources the answer rests on. The mark was emptied on two ramp answers (specifications 18 and 20), logged in `spot-repairs.jsonl`, and the engine's fault registered. No other instance has read this; the next critic takes it. The three answers for blind people were worked out again at the same time, so that they account for every figure held; their value is the same.
 
 The critic also read run 21's last three migrations, which no critic had read, and found that they hold.
 
 ## Software faults registered, not patched
 
-In `scratchpad/session_2026-12-26-value-session-1/issues.jsonl` and the register: the shown value taken from the strongest kind of source alone; an exact figure read as a most value too; a misprinted decimal that cannot be entered; no verb that adds a connecting source to a link; the text of a question that cannot be corrected; no renderer of a specification page.
+In `scratchpad/session_2026-12-26-value-session-1/issues.jsonl` and the register: the shown value taken from the strongest kind of source alone; an exact figure read as a most value too; a misprinted decimal that cannot be entered; no verb that adds a connecting source to a link; the text of a question that cannot be corrected; no renderer of a specification page; the mark for unverified sources set too widely.
 
 ## Questions for the owner
 

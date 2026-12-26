@@ -50,10 +50,10 @@
   "pending_for_direction": false,
   "has_unverified_sources": 0,
   "all_sources_disqualified": 0,
-  "derivation_sha": "367ae61f4b2386920f7ae2e8f8fc7f176807c98487a8bca9a85760f386730cf6",
+  "derivation_sha": "f5fb1225a55dbcfaa04654269bec760131cc770b10cd45116ab1e8e82e2832c7",
   "n_sources": 1,
   "n_extractions_in_lens": 3,
-  "n_extractions_outside_lens": 130,
+  "n_extractions_outside_lens": 131,
   "unkeyed_models": [
    "identity_code",
    "icf_code"
@@ -64,7 +64,16 @@
   ],
   "tier_inconsistent": [],
   "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
-  "gates": [],
+  "gates": [
+   {
+    "gate_id": 4,
+    "verdict": "QUESTION",
+    "trigger_tier": null,
+    "binds": false,
+    "question": true,
+    "why": "This figure is for outside doors, and for a person walking with a guide dog or a sighted guide. Nothing held gives the clear opening of a door inside a building for them."
+   }
+  ],
   "convergence": {
    "status": "single_axis",
    "clinical": [
@@ -81,8 +90,8 @@
   },
   "confidence": null,
   "gap_register_id": null,
-  "specification_id": 12,
-  "convergence_id": 12,
+  "specification_id": 27,
+  "convergence_id": 27,
   "source_records": [
    {
     "ref_id": "REF-01223",
