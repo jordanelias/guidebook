@@ -1808,5 +1808,354 @@
 "translation_id": 5444,
 "status": "reviewed",
 "dry_run": false
+},
+"v9470.qc_rows": {
+"extraction_id": 9470,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9471.qc_rows": {
+"extraction_id": 9471,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9472.qc_rows": {
+"extraction_id": 9472,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9473.qc_rows": {
+"extraction_id": 9473,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9474.qc_rows": {
+"extraction_id": 9474,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9475.qc_rows": {
+"extraction_id": 9475,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9476.qc_rows": {
+"extraction_id": 9476,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9477.qc_rows": {
+"extraction_id": 9477,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9478.qc_rows": {
+"extraction_id": 9478,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9479.qc_rows": {
+"extraction_id": 9479,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9480.qc_rows": {
+"extraction_id": 9480,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9481.qc_rows": {
+"extraction_id": 9481,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9482.qc_rows": {
+"extraction_id": 9482,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9483.qc_rows": {
+"extraction_id": 9483,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9484.qc_rows": {
+"extraction_id": 9484,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9485.qc_rows": {
+"extraction_id": 9485,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9486.qc_rows": {
+"extraction_id": 9486,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9487.qc_rows": {
+"extraction_id": 9487,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9488.qc_rows": {
+"extraction_id": 9488,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9489.qc_rows": {
+"extraction_id": 9489,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9490.qc_rows": {
+"extraction_id": 9490,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9491.qc_rows": {
+"extraction_id": 9491,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9492.qc_rows": {
+"extraction_id": 9492,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9493.qc_rows": {
+"extraction_id": 9493,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9494.qc_rows": {
+"extraction_id": 9494,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9495.qc_rows": {
+"extraction_id": 9495,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9496.qc_rows": {
+"extraction_id": 9496,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9497.qc_rows": {
+"extraction_id": 9497,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9498.qc_rows": {
+"extraction_id": 9498,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9499.qc_rows": {
+"extraction_id": 9499,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9500.qc_rows": {
+"extraction_id": 9500,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9501.qc_rows": {
+"extraction_id": 9501,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9502.qc_rows": {
+"extraction_id": 9502,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9503.qc_rows": {
+"extraction_id": 9503,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9504.qc_rows": {
+"extraction_id": 9504,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9505.qc_rows": {
+"extraction_id": 9505,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9506.qc_rows": {
+"extraction_id": 9506,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9507.qc_rows": {
+"extraction_id": 9507,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9508.qc_rows": {
+"extraction_id": 9508,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9509.qc_rows": {
+"extraction_id": 9509,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9555.qc_rows": {
+"extraction_id": 9555,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9556.qc_rows": {
+"extraction_id": 9556,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v9565.qc_rows": {
+"extraction_id": 9565,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv5445": {
+"translation_id": 5445,
+"status": "reviewed",
+"dry_run": false
 }
 }

@@ -1,0 +1,45 @@
+{
+"q1": {
+"extraction_id": 9565,
+"ref_id": "REF-01261",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 32715,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 32716,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 32717,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"q1.en": {
+"translation_id": 5445,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}
