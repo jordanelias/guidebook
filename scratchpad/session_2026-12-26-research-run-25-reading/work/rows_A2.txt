@@ -1,0 +1,76 @@
+@b20 count
+Q Some advocates believe that only during the WALK interval|ability to hear cars.
+S V:count q § not as important to them, because of the possible negative effect on their ability to hear cars
+C voice that counts down the seconds left to cross a street; one of two views among people who speak for blind people, as the chapter reports it
+R f § un § self § - § su § nd
+H countdown information § having access to the countdown information is not as important to them, because of the possible negative effect on their ability to hear cars § unnamed § unnamed
+{Ab}
+
+@b24 count
+Q 4. Additional cognitive processing may be required|audible countdown.
+S V:count q § Additional cognitive processing may be required to interpret a verbal message
+C voice that counts down the seconds left to cross a street; the authors' fourth reason against it; before 2012
+R f § un § self § - § su § nd
+H audible countdown § Additional cognitive processing may be required to interpret a verbal message, such as an audible countdown § unnamed § unnamed
+{Ab}
+
+@b25 count
+Q 5. Pedestrians with visual impairments are not usually able|flashing don’t walk interval.
+S V:count q § may not provide information that is usable or advantageous
+S T551 q § the pedestrian traveling at 3.5 feet per second will not have time to reach the far side of the street before the end of the flashing don’t walk interval
+C voice that counts down the seconds left to cross a street that the person has not crossed before; the authors' fifth reason against it, with the example of 20 seconds and a street of eight lanes; before 2012
+R f § un § self § - § su § nd
+H countdown § the countdown may not provide information that is usable or advantageous § unnamed § unnamed
+L BLIND b210 A-NOSIGHT § n § Pedestrians with visual impairments
+
+@b26 count
+Q It is unlikely that countdown messages at an elevated volume|intelligible in traffic sounds.
+S V:count q § unlikely that countdown messages at an elevated volume will work as well
+C voice that counts down the seconds left to cross a street, made louder to guide people across, against a louder ticking tone from the far end; the authors' sixth reason against it; before 2012
+R f § un § self § - § su § nd
+H louder locator tone § It is unlikely that countdown messages at an elevated volume will work as well, because speech is not as localizable as a percussive tone § unnamed § unnamed
+{Ab}
+
+@b27 count
+Q For all of these reasons, at least until there is further research|special signalization or geometric situations.
+S T336 q § a) an audible equivalent to the visual WALK display, signifying the beginning of the pedestrian phase, b) pushbutton locator tones, providing information about the location of the pushbuttons, possibly with options for boosting the volume to provide directional information, and c) pushbutton information messages, which provide information about the street names, and special signalization or geometric situations
+C the only sounds that the authors want of a signal at a street crossing, at least until there is further research on a spoken countdown, on which blind people do not agree, as the chapter says; before 2012
+R own
+{Ab}
+
+@b1 beacon
+Q It is activated only when pedestrians hold the pushbutton in|more than a second.
+S T336 q § activated only when pedestrians hold the pushbutton in for more than a second
+C louder tone that guides people across a street, which some push buttons have; before 2012
+R f § un § self § - § su § nd
+{Ab}
+
+@b2 walk
+Q When the visual WALK sign is on, the recommended standard|beeping sound.
+S T336 q § a rapid ticking or beeping sound
+C sound that says walk at a signalled street crossing; a spoken message may serve too; before 2012
+R c § ca § - § a recommended standard the passage does not name § su § nd
+{Ab}
+
+@b3 walk
+Q Figuring out when to cross at an “exclusive pedestrian phase”|may be installed for all crossings.
+S T336 q § the regulations can allow for a speech message which announces “WALK sign is on for all crossings”, or the rapid tick sound may be installed for all crossings
+C junction where all crossings have walk at the same time, which the chapter calls confusing; what it reports of the regulations, before 2012
+R f § ca § - § regulations the passage does not name § su § nd
+{Ab}
+
+@b4 new
+Q APS provide information only about the status of the signal|running a red light.
+S T336 q § tells you that the Walk signal is on, NOT that it is safe to cross
+C sound that says walk at a signalled street crossing, where cars may still turn across it or run a red light; before 2012
+R f § un § self § - § su § nd
+H safe to cross § the APS Walk sound tells you that the Walk signal is on, NOT that it is safe to cross § unnamed § unnamed
+{Ab}
+
+@b5 using
+Q The pushbutton locator tone on the destination curb|middle of the street.
+S V:tone q § may not be audible from the middle of the street
+C tone of the push button on the far side, while one crosses a street; before 2012
+R f § un § - § Barlow, J.M., and Franck, L. (2005) Crossroads: Modern interactive intersections and Accessible Pedestrian Signals (the section is adapted from it) § su § nd
+H locator tone on the destination curb § may be audible as you approach the last lane of the street, but may not be audible from the middle of the street § unnamed § unnamed
+{Ab}

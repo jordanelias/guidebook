@@ -1,0 +1,550 @@
+{
+"gone8568": {
+"extraction_id": 8568,
+"retired": true,
+"retired_at": "2026-12-26 14:55",
+"dry_run": false
+},
+"gone8592": {
+"extraction_id": 8592,
+"retired": true,
+"retired_at": "2026-12-26 14:55",
+"dry_run": false
+},
+"gone8595": {
+"extraction_id": 8595,
+"retired": true,
+"retired_at": "2026-12-26 14:55",
+"dry_run": false
+},
+"gone8656": {
+"extraction_id": 8656,
+"retired": true,
+"retired_at": "2026-12-26 14:55",
+"dry_run": false
+},
+"gone8507": {
+"extraction_id": 8507,
+"retired": true,
+"retired_at": "2026-12-26 14:55",
+"dry_run": false
+},
+"gone8528": {
+"extraction_id": 8528,
+"retired": true,
+"retired_at": "2026-12-26 14:55",
+"dry_run": false
+},
+"set8450": {
+"table": "source_value_extractions",
+"extraction_id": 8450,
+"was": {
+"setting": "path that does not lie between inner walls, for drainage; from the report that explains the rule, not from its article 16, which gives no figure; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "path that does not lie between inner walls, for drainage; from the report that explains the rule, not from its article 16, which gives no figure; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; explanation of a binding rule, the figure itself not in the rule"
+},
+"dry_run": false
+},
+"set8454": {
+"table": "source_value_extractions",
+"extraction_id": 8454,
+"was": {
+"setting": "level difference of up to 18 cm; indoors every one, however small, needs a ramp; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "level difference of up to 18 cm; indoors every one, however small, needs a ramp; a difference of up to 2 cm out of doors, or between indoors and outdoors, needs none; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set8457": {
+"table": "source_value_extractions",
+"extraction_id": 8457,
+"was": {
+"setting": "level difference out of doors; why the Flemish rule sets this limit; no study is named; still crossed without help by most wheelchair users"
+},
+"now": {
+"setting": "level difference out of doors; why the Flemish rule sets this limit; no study is named; usually still crossed smoothly and without help by a wheelchair user"
+},
+"dry_run": false
+},
+"set8462": {
+"table": "source_value_extractions",
+"extraction_id": 8462,
+"was": {
+"setting": "landing between two ramps joined to one; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; where two slopes meet; landing of 120 by 150 cm, without saying which side lies along the ramp"
+},
+"now": {
+"setting": "landing between two ramps joined to one; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; where two slopes meet; landing of 120 by 150 cm, without saying which side lies along the ramp; by the report to the rule, only where the slope is steeper than four percent"
+},
+"dry_run": false
+},
+"set8463": {
+"table": "source_value_extractions",
+"extraction_id": 8463,
+"was": {
+"setting": "landing between two ramps joined to one; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; where the ramp changes direction; landing of 150 by 150 cm"
+},
+"now": {
+"setting": "landing between two ramps joined to one; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; where the ramp changes direction; landing of 150 by 150 cm; by the report to the rule, only where the slope is steeper than four percent"
+},
+"dry_run": false
+},
+"set8469": {
+"table": "source_value_extractions",
+"extraction_id": 8469,
+"was": {
+"setting": "open sides of a ramp that bridges more than 10 cm, and of its landings, over the whole length; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "open sides of a ramp that bridges more than 10 cm, and of its landings, over the whole length; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; by the report to the rule, only where the slope is steeper than four percent"
+},
+"dry_run": false
+},
+"set8470": {
+"table": "source_value_extractions",
+"extraction_id": 8470,
+"was": {
+"setting": "ramp that bridges more than 25 cm; a rail that ends in the air is turned to the floor or the wall; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "ramp that bridges more than 25 cm; a rail that ends in the air is turned to the floor or the wall; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; by the report to the rule, only where the slope is steeper than four percent"
+},
+"dry_run": false
+},
+"set8471": {
+"table": "source_value_extractions",
+"extraction_id": 8471,
+"was": {
+"setting": "ramp that bridges more than 25 cm; a rail that ends in the air is turned to the floor or the wall; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; horizontal, before the start and beyond the end of the ramp"
+},
+"now": {
+"setting": "ramp that bridges more than 25 cm; a rail that ends in the air is turned to the floor or the wall; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; horizontal, before the start and beyond the end of the ramp; by the report to the rule, only where the slope is steeper than four percent"
+},
+"dry_run": false
+},
+"set8472": {
+"table": "source_value_extractions",
+"extraction_id": 8472,
+"was": {
+"setting": "stair and its landings, over the whole length; not in the shared parts of flats and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; between the handrails, after finishing; 125 cm between unfinished walls"
+},
+"now": {
+"setting": "stair and its landings, over the whole length; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; between the handrails, after finishing; 125 cm between unfinished walls"
+},
+"dry_run": false
+},
+"set8473": {
+"table": "source_value_extractions",
+"extraction_id": 8473,
+"was": {
+"setting": "stair, after 17 steps at most; not in the shared parts of flats and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; depth of the landing"
+},
+"now": {
+"setting": "stair, after 17 steps at most; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; depth of the landing"
+},
+"dry_run": false
+},
+"set8474": {
+"table": "source_value_extractions",
+"extraction_id": 8474,
+"was": {
+"setting": "stair, after 17 steps at most; not in the shared parts of flats and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "stair, after 17 steps at most; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set8475": {
+"table": "source_value_extractions",
+"extraction_id": 8475,
+"was": {
+"setting": "steps of a stair, all as equal as possible; twice the riser and once the tread together 57 to 63 cm; not in the shared parts of flats and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "steps of a stair, all as equal as possible; twice the riser and once the tread together 57 to 63 cm or a multiple of that; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set8476": {
+"table": "source_value_extractions",
+"extraction_id": 8476,
+"was": {
+"setting": "steps of a stair, all as equal as possible; twice the riser and once the tread together 57 to 63 cm; not in the shared parts of flats and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; from nosing to nosing on the walking line"
+},
+"now": {
+"setting": "steps of a stair, all as equal as possible; twice the riser and once the tread together 57 to 63 cm or a multiple of that; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; from nosing to nosing on the walking line"
+},
+"dry_run": false
+},
+"set8477": {
+"table": "source_value_extractions",
+"extraction_id": 8477,
+"was": {
+"setting": "stair; a rail that ends in the air is turned to the floor or the wall; not in the shared parts of flats and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "stair; a rail that ends in the air is turned to the floor or the wall; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set8478": {
+"table": "source_value_extractions",
+"extraction_id": 8478,
+"was": {
+"setting": "stair; a rail that ends in the air is turned to the floor or the wall; not in the shared parts of flats and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; horizontal, before the start and beyond the end of the stair"
+},
+"now": {
+"setting": "stair; a rail that ends in the air is turned to the floor or the wall; not in the shared parts of flats, rooming houses and student houses that have a lift as article 21 asks; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; horizontal, before the start and beyond the end of the stair"
+},
+"dry_run": false
+},
+"set8487": {
+"table": "source_value_extractions",
+"extraction_id": 8487,
+"was": {
+"setting": "free and level passage of an entrance or doorway, after finishing; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; 105 cm before finishing; not the doors of flats, student rooms and rooms of homes, care institutions and prisons"
+},
+"now": {
+"setting": "free and level passage of an entrance or doorway, after finishing; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; 105 cm before finishing; not the entrance doors of flats, of rooms in rooming houses and student houses, and of rooms in care and welfare institutions, boarding schools and prisons, in larger buildings, where 85 cm may suffice"
+},
+"dry_run": false
+},
+"set8488": {
+"table": "source_value_extractions",
+"extraction_id": 8488,
+"was": {
+"setting": "free and level passage of an entrance or doorway, after finishing; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; entrance door of a flat, a student room or a room of a care institution, boarding school or prison, in larger buildings; 100 cm before finishing"
+},
+"now": {
+"setting": "free and level passage of an entrance or doorway, after finishing; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule; entrance door of a flat, a room in a rooming house or student house, or a room of a care or welfare institution, boarding school or prison, in larger buildings; 100 cm before finishing"
+},
+"dry_run": false
+},
+"set8494": {
+"table": "source_value_extractions",
+"extraction_id": 8494,
+"was": {
+"setting": "car park that belongs to a building, by number of places; from five places on they are also reserved; beyond a hundred, one more for every fifty; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "car park that belongs to a building, by number of places; from five places on they are also reserved; beyond a hundred, one more for every fifty; where the newly laid places are fewer than six per cent of all places, the duty is limited to the new places; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set8504": {
+"table": "source_value_extractions",
+"extraction_id": 8504,
+"was": {
+"setting": "wheelchair place among fixed seats of a hall or outdoor stand, on a level floor, with a turning space next to it; one more place for every fifty seats; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "wheelchair place among fixed seats of a hall or outdoor stand, on a level floor, with a turning space next to it; from fifty seats on, one more place for every fifty seats; where fewer seats are built, altered or added than the places required, the duty is limited to those seats; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set8536": {
+"table": "source_value_extractions",
+"extraction_id": 8536,
+"was": {
+"setting": "hotel or other tourist lodging with more than ten rooms or units after the works, of each kind on which works are done; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "hotel or other tourist lodging with more than ten rooms or units after the works, of each kind on which works are done; where the units built or altered are fewer than four per cent of that kind, the duty is limited to those units; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set115": {
+"table": "source_value_extractions",
+"extraction_id": 115,
+"was": {
+"setting": "ramp or path steeper than this needs level turning spaces, a landing, width and rails under article 19; gentler ones do not; from the report that explains the rule; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "slope of an access path in the direction of walking above which article 19 applies (turning spaces and width; landings and rails according to the level difference, length and turns); gentler ones need no rails or landings; from the report that explains the rule; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set252": {
+"table": "source_value_extractions",
+"extraction_id": 252,
+"was": {
+"setting": "level difference a ramp may bridge before it needs a landing; the clause can also be read as the whole height of the ramp, while its report speaks of a landing for every 50 cm; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"now": {
+"setting": "level difference a ramp steeper than four percent may bridge before it needs a landing; the clause can also be read as the whole height of the ramp, while its report asks for a landing for every 50 cm; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule"
+},
+"dry_run": false
+},
+"set8571": {
+"table": "source_value_extractions",
+"extraction_id": 8571,
+"was": {
+"setting": "entrance door of the building, a hinged door; level otherwise; the front door of the home has the same rule; shared parts of a block of flats with homes for people who use a wheelchair; common frame of reference of the Brussels region (2025)"
+},
+"now": {
+"setting": "entrance door of the building, a hinged door; only in a low-energy home may an edge of up to 2 cm stand, rounded or bevelled; the front door of the home has the same rule; shared parts of a block of flats with homes for people who use a wheelchair; common frame of reference of the Brussels region (2025)"
+},
+"dry_run": false
+},
+"set8597": {
+"table": "source_value_extractions",
+"extraction_id": 8597,
+"was": {
+"setting": "hall inside the front door; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)"
+},
+"now": {
+"setting": "hall inside the front door, clear also of the swing of any other doors that open onto it; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)"
+},
+"dry_run": false
+},
+"set8598": {
+"table": "source_value_extractions",
+"extraction_id": 8598,
+"was": {
+"setting": "beside the wardrobe of the hall, best in or near the hall, with a turning space in front of it; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)"
+},
+"now": {
+"setting": "in addition to the cloakroom of the hall, best in or near the hall, with a turning space in front of it; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)"
+},
+"dry_run": false
+},
+"set8602": {
+"table": "source_value_extractions",
+"extraction_id": 8602,
+"was": {
+"setting": "studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); switches, thermostats and the like"
+},
+"now": {
+"setting": "studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); switches, thermostats and the like; a remote alternative (mobile phone application, home automation) is accepted instead"
+},
+"dry_run": false
+},
+"set8603": {
+"table": "source_value_extractions",
+"extraction_id": 8603,
+"was": {
+"setting": "studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); switches, thermostats and the like"
+},
+"now": {
+"setting": "studio or flat with one bedroom, where a person may live alone; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); switches, thermostats and the like; a remote alternative (mobile phone application, home automation) is accepted instead"
+},
+"dry_run": false
+},
+"set8623": {
+"table": "source_value_extractions",
+"extraction_id": 8623,
+"was": {
+"setting": "shower to be reached without a step; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); rim of an extra flat shower tray, where the shower is not laid level with the floor"
+},
+"now": {
+"setting": "shower to be reached without a step; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); rim of an extra flat shower tray, where the shower is not laid level with the floor; where there is a tray, it may not overlap the transfer space beside the toilet"
+},
+"dry_run": false
+},
+"set8624": {
+"table": "source_value_extractions",
+"extraction_id": 8624,
+"was": {
+"setting": "shower to be reached without a step; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025)"
+},
+"now": {
+"setting": "shower to be reached without a step; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); where there is a tray, it may not overlap the transfer space beside the toilet"
+},
+"dry_run": false
+},
+"set8635": {
+"table": "source_value_extractions",
+"extraction_id": 8635,
+"was": {
+"setting": "toilet; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); top of the seat"
+},
+"now": {
+"setting": "toilet; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); top of the seat; the list for checking the home accepts 48 to 52 cm"
+},
+"dry_run": false
+},
+"set8641": {
+"table": "source_value_extractions",
+"extraction_id": 8641,
+"was": {
+"setting": "example drawing of an adapted bathroom, read from the image of the page; no sentence asks for it; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); both rails beside the toilet"
+},
+"now": {
+"setting": "example drawing of an adapted bathroom, read from the image of the page; no sentence asks for it; home built for a person who uses a wheelchair all the time; common frame of reference of the Brussels region (2025); free-standing rail beside the toilet, on the side where a person moves over; the arrow to the rail on the wall is drawn as long but has no figure"
+},
+"dry_run": false
+},
+"set8657": {
+"table": "source_value_extractions",
+"extraction_id": 8657,
+"was": {
+"setting": "handle of the front door of the building and of the home, which is to be easy to grasp; shared parts of a block of flats with homes for people who use a wheelchair; common frame of reference of the Brussels region (2025)"
+},
+"now": {
+"setting": "handle of the front door of the building and of the home, and of the doors inside the adapted home, which is to be easy to grasp; shared parts of a block of flats with homes for people who use a wheelchair; common frame of reference of the Brussels region (2025)"
+},
+"dry_run": false
+},
+"set8553": {
+"table": "source_value_extractions",
+"extraction_id": 8553,
+"was": {
+"setting": "free height below the ceiling; toilet room with an adult changing bench and a hoist; advice of the Flemish agency for accessibility (2025), which binds nobody; because of the ceiling hoist"
+},
+"now": {
+"setting": "free height below the ceiling; toilet room with an adult changing bench and a hoist; advice of the Flemish agency for accessibility (2025), which binds nobody; because of the ceiling hoist; 230 cm perhaps accepted, for instance in altered buildings or mobile units, if the changing bench can be raised and lowered"
+},
+"dry_run": false
+},
+"cmpd20.1": {
+"extraction_id": 8462,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"cmpd20.2": {
+"extraction_id": 8463,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"cmpd22.1": {
+"extraction_id": 8466,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"cmpd22.2": {
+"extraction_id": 8467,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"vaw30": {
+"extraction_id": 30,
+"field": "value_as_written",
+"old": null,
+"new": "vijf procent",
+"changed": true,
+"dry_run": false
+},
+"rolec2.1": {
+"extraction_id": 8538,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"rrc2.1": {
+"extraction_id": 8538,
+"field": "root_ref_id",
+"old": "REF-01253",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"rtc2.1": {
+"extraction_id": 8538,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rolec2.2": {
+"extraction_id": 8539,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"rrc2.2": {
+"extraction_id": 8539,
+"field": "root_ref_id",
+"old": "REF-01253",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"rtc2.2": {
+"extraction_id": 8539,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"d640": {
+"link_id": 29519,
+"extraction_id": 8599,
+"lens": "icf_code",
+"code": "d640",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl29181": {
+"link_id": 29181,
+"extraction_id": 8599,
+"retired": true,
+"dry_run": false
+},
+"scan": {
+"table": "source_scans",
+"scan_id": 275,
+"was": {
+"notes": "Read whole on 2026-12-26 in the text that the Flemish law service serves as valid on that day, with the report to the government that stands before it. It holds for buildings open to the public above 150 square metres, in the parts built, altered or extended with a permit; flats and rooms only in larger blocks and only in the shared parts; small buildings only for their entrance; protected monuments not at all; article 33 lets the authority allow departures. The report breaks off in the middle of its text on article 19 in this copy and on the live page; its drawings are left out there. Not recorded: articles on permits, advice and dates, and the measures before finishing."
+},
+"now": {
+"notes": "Read whole on 2026-12-26 in the text that the Flemish law service serves as valid on that day, with the report to the government that stands before it. The derived text loses the report from the middle of its text on article 19 to its end, because the page writes a bare smaller-than sign there; that part was read from the saved page itself. The drawings of the report are left out by the service. The rule holds for buildings open to the public above 150 square metres, in the parts built, altered or extended with a permit; flats and rooms only in larger blocks and only in the shared parts; small buildings only for their entrance; protected monuments not at all; article 33 lets the authority allow departures. The rule and its report differ in places: slopes of 7 percent from 25 to 35 cm in the report and 6.25 in the article; free height at doors 2.10 m and 2.09 m; free wall beside a door 45 cm finished and 50 cm unfinished in the report, the other way about in the article. Not recorded: articles on permits, advice and dates, and the measures before finishing."
+},
+"dry_run": false
+},
+"enc7": {
+"translation_id": 4580,
+"status": "translated",
+"supersedes": 4413,
+"dry_run": false
+},
+"enc9": {
+"translation_id": 4581,
+"status": "translated",
+"supersedes": 4415,
+"dry_run": false
+},
+"alv": {
+"table": "term_aliases",
+"form_id": 3753,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+}
+}

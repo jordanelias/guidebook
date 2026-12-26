@@ -1,0 +1,60 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-26-deaf-and-mobility/work/lifts.json",
+ "rows": [
+  {
+   "id": 8149,
+   "ok": true
+  },
+  {
+   "id": 8151,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Paragraph 5 applies paragraph 3 item 3 also to lifts forming part of the wheelchair users' route in a theatre (車椅子使用者用経路を構成するエレベーター…を含む); the setting omits them, and omits that the paragraph 1 lift is one used by many people (多数の者が利用する), which the sister rows state.",
+     "correct": "controls inside and in front of the lift that serves the storeys with rooms used by many people, with toilets, parking and other places for wheelchair users, and with an exit straight to the ground, where many people use it; by paragraph 5 also the lift on the way to the wheelchair places of a theatre; no height is given; not the lifts of special construction or use in article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  },
+  {
+   "id": 8152,
+   "ok": true
+  },
+  {
+   "id": 8153,
+   "ok": true
+  },
+  {
+   "id": 8154,
+   "ok": true
+  },
+  {
+   "id": 8155,
+   "ok": true
+  },
+  {
+   "id": 8156,
+   "ok": true
+  },
+  {
+   "id": 8157,
+   "ok": true
+  },
+  {
+   "id": 8158,
+   "ok": true
+  },
+  {
+   "id": 8418,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Paragraph 5 applies paragraph 3 item 2 also to lifts forming part of the wheelchair users' route in a theatre (車椅子使用者用経路を構成するエレベーター…を含む); the setting names the paragraph 4 extension but not this one.",
+     "correct": "the lift that serves the storeys with rooms used by many people, with toilets, parking and other places for wheelchair users, and with an exit straight to the ground, where many people use it; by paragraph 4 also every lift used by the general public, whichever storeys it serves; by paragraph 5 also the lift on the way to the wheelchair places of a theatre; not the lifts of special construction or use in article 8; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

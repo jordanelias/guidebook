@@ -1,0 +1,162 @@
+@c1 3 1.1
+Q Voor deze doelgroep bieden aangepaste toiletten|ontbreken van bepaalde hulpmiddelen.
+S T009 q § Voor deze doelgroep bieden aangepaste toiletten vaak te weinig functionaliteit
+C toilet for disabled people as the rules in Belgium ask for it, for people who need more room, equipment, time or help; no study is named
+R f § un § - § - § su § nd
+{Lc}
+L COM d530 § c § personen die extra ruimte, voorzieningen, tijd of assistentie nodig hebben tijdens een toiletbezoek § People who cannot use a toilet without help often have several disabilities at once
+H aangepaste toiletten § bieden aangepaste toiletten vaak te weinig functionaliteit § unnamed § unnamed
+E For this group adapted toilets often offer too little functionality because of the limited floor area and the lack of certain aids.
+
+@c2 3 1.1
+Q Changing places komen wel tegemoet|(sanitaire) toestellen.
+S T058 q § Changing places komen wel tegemoet aan deze behoeften omdat liggende verzorging mogelijk is
+S T474 q § Een tillift ondersteunt bij het uitvoeren van transfers van de rolstoel naar de (sanitaire) toestellen
+C {cp}
+R own
+{Lc}
+L COM d530 § c § personen die extra ruimte, voorzieningen, tijd of assistentie nodig hebben tijdens een toiletbezoek § People who cannot use a toilet without help often have several disabilities at once
+E Changing places do meet these needs, because care while lying down is possible. A hoist helps in carrying out transfers from the wheelchair to the (sanitary) fittings.
+
+@c3 3 1.1
+Q Een changing place biedt bijgevolg|300 cm x 400 cm groot).
+S T058 q § voldoende ruimte voor de persoon met een beperking en maximaal twee assistenten/verzorgers
+C floor of about 12 square metres; {cp}
+R own
+{Lc}
+E A changing place therefore offers enough room for the person with a disability and at most two assistants/carers. The room is about 12 m² (that is, about 300 cm x 400 cm in size).
+
+@c4 3 1.1
+Q Omdat de gemiddelde gebruiksduur|op een aangepast toilet.
+S T058 q § De changing place wordt dus altijd voorzien aanvullend op een aangepast toilet
+C because each visit takes longer than at an ordinary toilet; {cp}
+R own
+{Lc}
+E Because the average time of use of a changing place is longer than for an ordinary visit to the toilet, the changing place cannot be seen as a replacement for an adapted toilet. The changing place is therefore always provided in addition to an adapted toilet.
+
+@c5 3 1.2.1
+Q Er staan momenteel geen normen|te realiseren.
+S T058 q § Er is tot op heden dus geen wettelijke verplichting om een changing place te realiseren
+C Belgium in August 2025: the accessibility rules of Flanders, Brussels and Wallonia
+R f § un § - § - § su § nd
+{Lc}
+H Vlaamse, Brusselse of Waalse Gewestelijke stedenbouwkundige verordening § Er staan momenteel geen normen in de Vlaamse, Brusselse of Waalse Gewestelijke stedenbouwkundige verordening inzake toegankelijkheid over changing places § standard § named
+E There are at present no standards on changing places in the Flemish, Brussels or Walloon regional town-planning regulation on accessibility. For these rules impose standards only for adapted toilets. To date there is therefore no legal obligation to provide a changing place.
+
+@c6 3 1.2.2
+Q Inter raadt aan om in grote gebouwen|changing place te voorzien.
+S T058 q § in grote gebouwen met een publiek karakter en bij grote (tijdelijke) events een changing place te voorzien
+C such as stations and airports, motorway services, theatres, museums and stadiums, large hotels and shops, town halls and libraries, schools, hospitals, sports buildings and festivals; {cp}
+R own
+{Lc}
+E Inter recommends providing a changing place in large buildings of a public character and at large (temporary) events.
+
+@c7 4 2_Changing_place
+Q Er dient bovendien desinfecterende (hand)gel|aanwezig te zijn.
+S T427 q § Er dient bovendien desinfecterende (hand)gel aanwezig te zijn
+C {cp}
+R own
+{Lc}
+E Disinfecting (hand) gel should moreover be present.
+
+@c8 4 2_Changing_place
+Q De changing place moet goed worden onderhouden|gepoetst worden.
+S T431 q § De changing place moet goed worden onderhouden en dus op regelmatige basis gepoetst worden
+C {cp}
+R own
+{Lc}
+E The changing place must be well maintained and therefore be cleaned regularly.
+
+@c9 4 2_Changing_place
+Q Indien een personenalarmsysteem aanwezig is|te worden opgehangen.
+S T417 q § moet hier steeds een procedure aan worden gekoppeld zodat de oproep steeds wordt beantwoord
+C where there is a call for help; if an answer cannot always be promised, the number of the emergency services is to hang in plain sight; {cp}
+R own
+{Lc}
+E If a personal alarm system is present, a procedure must always be linked to it so that the call is always answered (e.g. by a desk clerk, caretaker …). - If the answering of the call cannot be guaranteed at all times, the number of the emergency services (112) should be displayed where it is clearly visible.
+
+@c10 5 2_Structuur_en_dimensionering
+Q De voorkeur gaat uit naar een netto ruimte|ifv inrichting.
+S P91 n § 300 § cm § >= § § one side
+S P91 n § 400 § cm § >= § § other side
+C preferred clear size, as it leaves most freedom in fitting out; at least 12 square metres in any case; a smaller or other shape only where the room around each fitting is shown to be kept; {cp}
+R own
+{Lc}
+E Preference is given to a net space of min. 300 cm x min. 400 cm, since this offers the most flexibility in fitting out.
+
+@c11 5 2_Structuur_en_dimensionering
+Q De changing place is minstens uitgerust|en een wastafel.
+S T289 q § verzorgingstafel (voor volwassenen)
+S T474 q § minstens uitgerust met een vrijstaand toilet, verzorgingstafel (voor volwassenen), tillift en een wastafel
+C the toilet stands free, with room on both sides; {cp}
+R own
+{Lc}
+E The changing place is fitted out at least with a free-standing toilet, a care table (for adults), a hoist and a washbasin.
+
+@c12 5 2_Structuur_en_dimensionering
+Q Afhankelijk van de locatie|drempelloze douchezone voorzien.
+S T189 q § wordt tevens een drempelloze douchezone voorzien
+C depending on the place or the use of the building; {cp}
+R own
+{Lc}
+E Depending on the location or the function of the building in which it is applied, a shower area without a threshold is also provided.
+
+@c13 5 2_Structuur_en_dimensionering
+Q Voldoende draagkrachtige wanden|kunnen worden bevestigd.
+S T270 q § Voldoende draagkrachtige wanden zodat beugels, de verzorgingstafel … veilig kunnen worden bevestigd
+C {cp}
+R own
+{Lc}
+E Walls strong enough for rails, the care table … to be fixed safely.
+
+@c14 5 2_Plafondhoogte
+Q Min. 240 cm vrije hoogte|in hoogte verstelbaar is.
+S P11 n § 240 § cm § >= § § because of the ceiling hoist
+S P11 n § 230 § cm § >= § § accepted perhaps, for instance in altered buildings or mobile units, if the changing bench can be raised and lowered
+C free height below the ceiling; {cp}
+R own
+{Lc}
+E Min. 240 cm free height required because of the use of a ceiling hoist. - Min. 230 cm free ceiling height may possibly also be acceptable (e.g. in conversions or mobile solutions), on condition that the care table is adjustable in height.
+
+@c15 5 2_Technieken
+Q een goede mechanische ventilatie is essentieel.|essentieel.
+S T315 q § een goede mechanische ventilatie is essentieel
+C {cp}
+R own
+{Lc}
+E good mechanical ventilation is essential.
+
+@c16 5 2_Technieken
+Q Zorg voor voldoende, egale verlichting.|(accentverlichting).
+S T511 q § Zorg voor voldoende, egale verlichting
+C in the middle of the room and at each fitting; {cp}
+R own
+{Lc}
+E Provide sufficient, even lighting. - Both centrally in the room and at each fitting (accent lighting).
+
+@c17 6 3_Ontwerptekeningen
+V The figure stands in a drawing, not in the text of the file; read from the page image 577baa38f49dd79a.p0005.png
+Q Ø180
+S P5 n § 180 § cm § = § § diameter of the circle drawn in the middle of the room; the drawing with a shower has the same
+C {ex}
+R own
+L MOB d465 A-REACH § c § transfers van de rolstoel § It decides whether a wheelchair can turn § REF-00468
+E Ø180
+
+@c18 6 3_Ontwerptekeningen
+V The words stand in a drawing, not in the text of the file; read from the page image 577baa38f49dd79a.p0005.png
+Q kapstokjes hoogte 140 cm en 120 cm
+S P25 n § 120 § cm § = § § lower coat hook, beside a higher one
+C {ex}
+R own
+L MOB d445 A-REACH § c § transfers van de rolstoel § It decides whether a person who sits in a wheelchair reaches it § REF-00468
+E coat hooks height 140 cm and 120 cm
+
+@c19 6 3_Ontwerptekeningen
+V The words stand in a drawing, not in the text of the file; read from the page image 577baa38f49dd79a.p0005.png
+Q horizontale beugel hoogte 85 cm
+S P87 n § 85 § cm § = § § level rail on the wall beside the changing bench
+C {ex}
+R own
+{Lc}
+E horizontal rail height 85 cm

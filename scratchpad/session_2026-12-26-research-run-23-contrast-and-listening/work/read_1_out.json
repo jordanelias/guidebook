@@ -1,0 +1,186 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-23-contrast-and-listening/work/read_1.json",
+ "rows": [
+  {
+   "id": 7627,
+   "ok": true
+  },
+  {
+   "id": 7628,
+   "ok": true
+  },
+  {
+   "id": 7629,
+   "ok": true
+  },
+  {
+   "id": 7630,
+   "ok": true
+  },
+  {
+   "id": 7631,
+   "ok": true
+  },
+  {
+   "id": 7632,
+   "ok": true
+  },
+  {
+   "id": 7633,
+   "ok": true
+  },
+  {
+   "id": 7634,
+   "ok": true
+  },
+  {
+   "id": 7635,
+   "ok": true
+  },
+  {
+   "id": 7636,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says audiologists 'can play a number of roles ... in advocating', not that they are to do so; and the passage names no country (the United States comes only from the Discussion, 'more accessibility to looping services in America').",
+     "correct": "public areas, named without a country (the Discussion speaks of America); what the authors say audiologists can help to argue for"
+    }
+   ]
+  },
+  {
+   "id": 7637,
+   "ok": true
+  },
+  {
+   "id": 7638,
+   "ok": true
+  },
+  {
+   "id": 7639,
+   "ok": true
+  },
+  {
+   "id": 7640,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'speech without a listening system' is not said in the passage; it is an inference stated as the source's condition.",
+     "correct": "meeting area (the passage speaks before of a meeting area, an auditorium or a lecture hall); taken from Ross 1992"
+    },
+    {
+     "field": "harm",
+     "problem": "The sentence says distance 'can significantly reduce the received level of speech' for listeners with hearing loss: a thing that makes hearing worse, yet it carries no harm mark.",
+     "correct": "1"
+    }
+   ]
+  },
+  {
+   "id": 7641,
+   "ok": true
+  },
+  {
+   "id": 7642,
+   "ok": true
+  },
+  {
+   "id": 7643,
+   "ok": true
+  },
+  {
+   "id": 7644,
+   "ok": true
+  },
+  {
+   "id": 7645,
+   "ok": false,
+   "faults": [
+    {
+     "field": "measured",
+     "problem": "The words 'perhaps because of' are the authors' guess, as the row's own setting says; the study did not observe or test it.",
+     "correct": "stated_unmeasured"
+    }
+   ]
+  },
+  {
+   "id": 7646,
+   "ok": true
+  },
+  {
+   "id": 7647,
+   "ok": true
+  },
+  {
+   "id": 7648,
+   "ok": true
+  },
+  {
+   "id": 7649,
+   "ok": true
+  },
+  {
+   "id": 7650,
+   "ok": true
+  },
+  {
+   "id": 7651,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The sign '¼' is the text layer's misreading of '=' on the printed page; in the cell it reads as one quarter before each percentage.",
+     "correct": "viewed the ramp down target and confused it for flat (NV = 22.6%, LV = 17.6%), or viewed the ramp up target and confused it for flat (NV = 22.7%, LV = 13.8%)"
+    }
+   ]
+  },
+  {
+   "id": 7652,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sentence closes the discussion of experiment 3 (walking against standing), which had 13 people, not 16 (Methods, p. 290: 'only 13 in experiment 3'); the walking condition is left out. That the step down is the most dangerous is the authors' remark, not a result.",
+     "correct": "13 people with moderate to severe low vision, in their 60s or younger; a grey walkway with rails in a room without windows, 7 inch step down; judged from 10 ft, after walking towards it from 20 ft or standing still; that it is the most dangerous to miss is the authors' remark, not a thing they tested"
+    },
+    {
+     "field": "measured",
+     "problem": "No danger was observed or measured; the authors assert it.",
+     "correct": "stated_unmeasured"
+    }
+   ]
+  },
+  {
+   "id": 7653,
+   "ok": true
+  },
+  {
+   "id": 7654,
+   "ok": true
+  },
+  {
+   "id": 7655,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "REF-01243, Discussion",
+   "page": null,
+   "quote": "many elder people with peripheral, central auditory and cognitive problems have a considerable difficulty in separating desired speech from other sounds when they merge together in a meeting area, an auditorium, or a lecture hall ( Helfer, 1991 ; Pichora-Fuller, 2003 ; Ross, 1992 ).",
+   "what": "harm finding: older people with hearing or cognitive problems cannot easily pick speech out in meeting rooms and halls"
+  },
+  {
+   "clause": "REF-01243, Discussion",
+   "page": null,
+   "quote": "The two most typical behaviors are either to avoid attending events or to participate by using any strategy that might be helpful in reducing the distance between communicators",
+   "what": "harm finding: background noise leads hearing aid users to stay away from events"
+  },
+  {
+   "clause": "REF-01244, Results, experiment 1",
+   "page": 291,
+   "quote": "The order of target performance, from best to worst, was the same for the low-vision group and those wearing the blur goggles: step up, step down, ramp up, ﬂat, and ramp down",
+   "what": "finding: of the five shapes the ramp down was recognised least; no row states the order"
+  }
+ ]
+}

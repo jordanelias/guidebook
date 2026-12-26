@@ -1,0 +1,98 @@
+{
+"s115": {
+"extraction_id": 115,
+"field": "setting",
+"old": null,
+"new": "ramp or path steeper than this needs level turning spaces, a landing, width and rails under article 19; gentler ones do not; from the report that explains the rule; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule",
+"changed": true,
+"dry_run": false
+},
+"s118": {
+"extraction_id": 118,
+"field": "setting",
+"old": null,
+"new": "ramp steeper than four percent, unless it already needs a landing because it bridges more than 50 cm; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule",
+"changed": true,
+"dry_run": false
+},
+"s252": {
+"extraction_id": 252,
+"field": "setting",
+"old": null,
+"new": "level difference a ramp may bridge before it needs a landing; the clause can also be read as the whole height of the ramp, while its report speaks of a landing for every 50 cm; building open to the public in Flanders, Belgium, or the shared parts of larger blocks of flats, in the parts built, altered or extended with a permit; binding rule",
+"changed": true,
+"dry_run": false
+},
+"measurement_paradigm115": {
+"extraction_id": 115,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"device_class115": {
+"extraction_id": 115,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"root_type118": {
+"extraction_id": 118,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"root_ref_id118": {
+"extraction_id": 118,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-00995",
+"changed": true,
+"dry_run": false
+},
+"measurement_paradigm118": {
+"extraction_id": 118,
+"field": "measurement_paradigm",
+"old": null,
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"device_class118": {
+"extraction_id": 118,
+"field": "device_class",
+"old": null,
+"new": "not_device_scoped",
+"changed": true,
+"dry_run": false
+},
+"m252": {
+"extraction_id": 252,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"root_type115": {
+"extraction_id": 115,
+"field": "root_type",
+"old": null,
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"root_ref_id115": {
+"extraction_id": 115,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-00995",
+"changed": true,
+"dry_run": false
+}
+}

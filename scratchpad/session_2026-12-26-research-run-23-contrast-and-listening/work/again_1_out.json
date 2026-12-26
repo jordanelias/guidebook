@@ -1,0 +1,65 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-23-contrast-and-listening/work/again_1.json",
+ "rows": [
+  {
+   "id": 7631,
+   "ok": true
+  },
+  {
+   "id": 7632,
+   "ok": true
+  },
+  {
+   "id": 7636,
+   "ok": true
+  },
+  {
+   "id": 7645,
+   "ok": true
+  },
+  {
+   "id": 7652,
+   "ok": true
+  },
+  {
+   "id": 7656,
+   "ok": true
+  },
+  {
+   "id": 7657,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source joins the problems with 'and' ('many elder people with peripheral, central auditory and cognitive problems'); the setting's 'or with trouble of memory and attention' applies the finding to older people with cognitive trouble alone, and names memory and attention, which the sentence does not. 'Many' is left out.",
+     "correct": "meeting area, auditorium or lecture hall; many old people with problems of hearing in the ear and the brain and of cognition; taken from Helfer 1991, Pichora-Fuller 2003 and Ross 1992"
+    }
+   ]
+  },
+  {
+   "id": 7658,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source gives staying away as one of 'the two most typical behaviors', the other being to take part and get nearer to the speaker by some strategy; value and setting together read as if staying away were what these people do.",
+     "correct": "events where there is noise in the background; people who wear hearing aids; one of the two most typical behaviours, the other being to take part and use a strategy that lessens the distance to the speaker, such as asking others to talk louder or changing seats; the passage names no source for it"
+    },
+    {
+     "field": "subject",
+     "problem": "The sentence is about background noise and what it makes hearing aid users do; it says nothing of the proportion of speech understood.",
+     "correct": "indoor ambient noise level"
+    }
+   ]
+  },
+  {
+   "id": 7659,
+   "ok": true
+  },
+  {
+   "id": 7660,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

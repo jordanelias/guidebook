@@ -1,0 +1,27 @@
+@j1 65 3.2.4
+Q When stairs empty into a circulation path|in all directions.
+S P4 q § extra dimension should be provided to allow uninterrupted ﬂow in all directions
+C {camp}; corridor or path into which a stair leads; no measure is given
+R own
+L DEAF d350 A-NOSOUND § c § When people engaged in signed conversation § The section is on people who sign while they walk
+
+@j2 46 2.3.2
+Q Placing windows at the end of building corridors|to the outdoors.
+S V:visual q § Placing windows at the end of building corridors reduces the sense of conﬁnement and provides a sense of openness and connection to the outdoors
+C {camp}
+R f § pf § self § - § su § nd
+L DEAF b230 A-NOSOUND § c § sense of security and well-being § Who cannot hear what goes on outside a closed corridor has to see it
+
+@j3 68 3.4.2
+Q Columns should be placed in a repetitive manner|walking and signing.
+S T217 q § Columns should be placed in a repetitive manner to provide interlocutors with vertical cues
+C {camp}; arcades along main ways inside or outside buildings; the spacing may change to mark an entrance, a change of level or a crossing
+R own
+L DEAF d350 A-NOSOUND § n § walking and signing
+
+@j4 67 3.3.4
+Q Textured edges on the ground plane at transitions|decision points.
+S T553 q § Textured edges on the ground plane at transitions between diﬀerent paths can provide subtle clues to the presence of thresholds, entrances and decision points
+C {camp}
+R f § pf § self § - § su § nd
+L DEAF d350 A-NOSOUND § c § signed conversation § The section is on thresholds that break off talk between people who sign

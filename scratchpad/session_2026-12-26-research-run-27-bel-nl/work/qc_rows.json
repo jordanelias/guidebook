@@ -1,0 +1,144 @@
+{
+"rows": [
+{
+"id": 988,
+"ref": "REF-01120",
+"subject": "door width",
+"definition": "Width left to pass through when an accessible door stands open, clear of its leaf",
+"claimed_value": "90",
+"claimed_unit": "cm",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "clear opening of a hinged door on an escape route for people who use a walking aid or a wheelchair, in a German workplace; where people do not meet others coming the other way the route is to be at least 1.00 m wide, and it may be narrowed in places to no less than 0.90 m: by doors where it serves up to 20 people, by fittings, furnishings or doors where it serves up to 5; where people with disabilities meet on the route it is to be 1.50 m wide",
+"quote": "Abb. 1: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Drehflügeltüren im Fluchtweg (Maße in cm): ≥90",
+"where": "Anhang A2.3, Abb. 1, S. 20",
+"english": "Fig. 1: Clear movement space and side approach in front of hinged doors on the escape route (dimensions in cm): ≥90",
+"groups": [
+"MOB (named_in_text): 'Gehhilfe'",
+"d450 (named_in_text): 'Gehhilfe'",
+"A-REACH (named_in_text): 'Gehhilfe'",
+"d465 (named_in_text): 'einen Rollstuhl benutzen'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01120",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 8560,
+"ref": "REF-01252",
+"subject": "accessible housing",
+"definition": "Dwelling designed or adapted for full use by disabled occupants, not merely visitable",
+"claimed_value": "Een woning die in het ene project als “aangepast” wordt gepresenteerd, voldoet niet noodzakelijk aan dezelfde normen in een ander project",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "homes in the Brussels region before 2025, as the region's secretary of state for equal opportunities judged it; no study is named",
+"quote": "Een woning die in het ene project als “aangepast” wordt gepresenteerd, voldoet niet noodzakelijk aan dezelfde normen in een ander project.",
+"where": "Inleiding, p. 2",
+"english": "A home that is presented as “adapted” in one project does not necessarily meet the same standards in another project.",
+"groups": [
+"MOB (context): 'rolstoelgebruiker' -- The home is meant for a person who uses a wheelchair",
+"d465 (context): 'rolstoelgebruiker' -- The home is meant for a person who uses a wheelchair",
+"A-REACH (context): 'rolstoelgebruiker' -- The home is meant for a person who uses a wheelchair"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "ontbreken van een gemeenschappelijke standaard",
+"stated": "unnamed",
+"quote": "heeft het ontbreken van een gemeenschappelijke standaard geleid tot een grote verscheidenheid aan praktijken"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 8690,
+"ref": "REF-01252",
+"subject": "accessible housing",
+"definition": "Dwelling designed or adapted for full use by disabled occupants, not merely visitable",
+"claimed_value": "Deze situatie creëert onzekerheid voor bewoners",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "homes called adapted without a common standard, in the Brussels region before 2025; no study is named",
+"quote": "Deze situatie creëert onzekerheid voor bewoners",
+"where": "Inleiding, p. 2",
+"english": "This situation creates uncertainty for residents",
+"groups": [
+"MOB (context): 'rolstoelgebruiker' -- The home is meant for a person who uses a wheelchair",
+"d465 (context): 'rolstoelgebruiker' -- The home is meant for a person who uses a wheelchair",
+"A-REACH (context): 'rolstoelgebruiker' -- The home is meant for a person who uses a wheelchair"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "ontbreken van een gemeenschappelijke standaard",
+"stated": "unnamed",
+"quote": "heeft het ontbreken van een gemeenschappelijke standaard geleid tot een grote verscheidenheid aan praktijken"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 8716,
+"ref": "REF-00995",
+"subject": "movement space",
+"definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"claimed_value": "maar wordt niets bepaald over de breedte ervan",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "width of the landing at the foot and head of a ramp, which the rules of Brussels and of the province of West Flanders leave open, so that a person may have to roll down backwards; as the Flemish government judged it in 2009; no study is named",
+"quote": "In de verordening van het Brussels Hoofdstedelijk Gewest en de provinciale verordening van West-Vlaanderen wordt enkel de lengte van het bordes bepaald, met name minstens 150 cm, maar wordt niets bepaald over de breedte ervan. Dit is echter ook nodig om er voor te zorgen dat het hellend vlak in elke situatie bruikbaar is en om te vermijden dat mensen in een rolstoel achterwaarts de helling moeten afrijden als hen op het einde van de helling niet de mogelijkheid geboden wordt om om te keren.",
+"where": "Verslag aan de Vlaamse Regering, artikel 19",
+"english": "In the regulation of the Brussels-Capital Region and the provincial regulation of West Flanders only the length of the landing is laid down, namely at least 150 cm, but nothing is laid down about its width. This too is needed, however, to ensure that the ramp is usable in every situation and to avoid people in a wheelchair having to ride down the ramp backwards if they are not offered the possibility of turning round at the end of the ramp.",
+"groups": [
+"MOB (named_in_text): 'mensen in een rolstoel'",
+"d465 (named_in_text): 'mensen in een rolstoel'",
+"A-REACH (named_in_text): 'mensen in een rolstoel'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "verordening van het Brussels Hoofdstedelijk Gewest",
+"stated": "named",
+"quote": "In de verordening van het Brussels Hoofdstedelijk Gewest en de provinciale verordening van West-Vlaanderen wordt enkel de lengte van het bordes bepaald"
+},
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "provinciale verordening van West-Vlaanderen",
+"stated": "named",
+"quote": "de provinciale verordening van West-Vlaanderen wordt enkel de lengte van het bordes bepaald"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+}
+]
+}

@@ -1,0 +1,518 @@
+@h1 2 Inleiding
+Q Een woning die in het ene project|in een ander project.
+S T068 q § Een woning die in het ene project als “aangepast” wordt gepresenteerd, voldoet niet noodzakelijk aan dezelfde normen in een ander project
+C homes in the Brussels region before 2025, as the region's secretary of state for equal opportunities judged it; no study is named
+R f § un § - § - § su § nd
+{Lr}
+H gemeenschappelijke standaard § heeft het ontbreken van een gemeenschappelijke standaard geleid tot een grote verscheidenheid aan praktijken § unnamed § unnamed
+E A home that is presented as “adapted” in one project does not necessarily meet the same standards in another project.
+
+@h2 26 0
+Q De deur heeft een vrije doorgang van 95 cm|103 cm, opening van 110 cm.
+S P9 n § 95 § cm § = § § entrance door of the building; the list for checking the plans says at least 95 cm
+S P151 n § 103 § cm § = § § leaf of the entrance door of the building
+C opening in the wall 110 cm; {sh}
+R own
+{Lr}
+E The door has a clear passage of 95 cm, door leaf 103 cm, opening of 110 cm.
+
+@h3 26 0
+Q De deur moet zowel aan de binnen- als aan de buitenkant|van het deurblad.
+S P5 n § 150 § cm § = § § inside and outside the entrance door of the building, clear of the swing of the leaf
+C {sh}
+R own
+{Lr}
+E The door shall have a turning space with a diameter of 150 cm, both on the inside and on the outside, clear of the radius of the door leaf.
+
+@h4 26 0
+Q Het werkgewicht van de deur|ingepland worden.
+S P6 q § Het werkgewicht van de deur is < of = 5kgF
+S T130 q § moet de automatisering van de deur ingepland worden
+C entrance door of the building; where more force is needed the door is to open by itself; {sh}
+R own
+L MOB d445 A-PRECISION § c § rolstoelgebruiker § A person who pushes a wheelchair or has weak arms cannot open a heavy door
+E The working weight of the door is < or = 5kgF. If this is not met, automation of the door shall be planned.
+
+@h5 26 0
+Q Aan de buitenkant heeft de muur|minimale lengte van 50 cm.
+S P30 n § 50 § cm § >= § § entrance door of the building, outside; the next sentence asks the same inside
+C wall in line with the closed door on the handle side; {sh}
+R own
+{Lr}
+E On the outside, the wall in line with the closed door, on the side of the handle, has a minimum length of 50 cm.
+
+@h6 26 0
+Q Als de handgreep een klassieke J-vorm heeft|80 cm boven de vloer bevindt.
+S P25 n § 80 § cm § = § § handle of the entrance door of the building
+S T472 q § Het is aan te raden om voor een verticale handgreep te kiezen, zodat hij door alle bewoners kan worden gebruikt
+C the same is asked of the doors along the way and in the home; {sh}
+R own
+{Lh}
+E If the handle has a classic J shape, it is at a height of 80 cm from the floor. It is advisable to choose a vertical handle, so that it can be used by all residents. In that case the handle shall be placed so that it is 80 cm above the floor.
+
+@h7 26 0
+Q De overschrijdingsdiepte van de muur|beide kanten van de deur.
+S P44 n § 25 § cm § <= § § both sides of the entrance door of the building; the same is asked of the doors along the way and in the home
+C {sh}
+R own
+{Lr}
+E The depth by which the wall projects beyond the closed door leaf may be no more than 25 cm on both sides of the door.
+
+@h8 26 0
+Q De deuropening mag geen niveauverschil hebben. Indien het|afgeschuind zijn.
+S P24 n § 2 § cm § <= § § only where the home is a low-energy one, and with a rounded or bevelled edge
+S T022 q § De deuropening mag geen niveauverschil hebben
+C entrance door of the building, a hinged door; level otherwise; the front door of the home has the same rule; {sh}
+R own
+{Lr}
+E The doorway may have no difference in level. If it is a low-energy home: the projection may be up to 2cm high, but then the edge shall be rounded/bevelled.
+
+@h9 26 0
+Q Gangen moeten een vrije doorgang|draairuimte hebben van 150 cm.
+S P4 n § 120 § cm § >= § § as long as every door onto the corridor has a turning space of 150 cm
+C {sh}
+R own
+{Lr}
+E Corridors shall offer a clear passage at least 120 cm wide, as long as all doors that open onto the corridor have a turning space of 150 cm.
+
+@h10 26 0
+Q De deuren hebben een vrije doorgang van 85 cm|opening van 100 cm.
+S P9 n § 85 § cm § = § § doors along the way to the home; the list for checking the plans says at least 85 cm
+S P151 n § 93 § cm § = § § leaf of the doors along the way to the home
+C opening in the wall 100 cm; {sh}
+R own
+{Lr}
+E The doors have a clear passage of 85 cm, door leaf 93 cm, opening of 100 cm.
+
+@h11 26 0
+Q De liftcabine is 110 cm breed|contactgevoelige rand.
+S P94 n § 110 § cm § = § § width; the list for checking says that width and depth cannot be exchanged
+S P94 n § 140 § cm § = § § depth; the list for checking says that width and depth cannot be exchanged
+S P9 n § 90 § cm § = § § door of the lift, which slides open by itself
+S T382 q § De deur heeft een contactgevoelige rand
+C lift, where there is one; {sh}
+R own
+{Lr}
+E The lift car is 110 cm wide and 140 cm deep. There shall be an automatic sliding door with a clear passage of 90 cm. The door has a touch-sensitive edge.
+
+@h12 26 0
+Q De bedieningsknoppen bevinden zich op een hoogte|draairuimte van 150 cm.
+S P25 r § 80 to 90 § cm § between § 80 tot 90 cm § buttons of the lift
+S P89 n § 50 § cm § = § § buttons of the lift
+C a turning space of 150 cm in front of the button on the landing; {sh}
+R own
+{Lh}
+E The control buttons are at a height of 80 to 90 cm, at 50 cm distance from an inside corner. On the outside the control button has a turning space of 150 cm.
+
+@h13 26 0
+Q De postbus van de aangepaste woning|van een holle hoek.
+S P25 r § 80 to 90 § cm § between § 80 tot 90 cm § lock of the letter box
+S P89 n § 50 § cm § = § § lock of the letter box
+C letter box of the home, with a turning space of 150 cm in front of it; {sh}
+R own
+{Lh}
+E The letter box of the adapted home shall be served by a turning space of 150 cm. The opening system is at a height of 80 to 90 cm from the floor, at 50 cm distance from an inside corner.
+
+@h14 26 0
+Q Als er een parkeerplaats bij de woning hoort|330 cm breed zijn.
+S P96 n § 330 § cm § = § § width
+C parking place that belongs to a home, wide enough to get out of the car in a wheelchair; {sh}
+R own
+{Lr}
+E If a parking place belongs to the home, it shall be possible to get out of the car with a wheelchair. The parking place shall therefore be 330 cm wide.
+
+@h15 26 0
+Q Indien een fietslokaal aanwezig is|diameter van 150 cm.
+S T158 q § moet het ook mogelijk zijn voor de personen met beperkte mobiliteit om er materiaal veilig onder te brengen: idealiter een gesloten box
+S P48 n § 110 § cm § = § § width, beside the wheelchair or tricycle that is put away, to move over to it
+S P48 n § 130 § cm § = § § depth, beside the wheelchair or tricycle that is put away, to move over to it
+C bicycle room of a block of flats, where there is one; with a turning space of 150 cm; {sh}
+R own
+L MOB d420 A-REACH § n § personen met beperkte mobiliteit
+E If there is a bicycle room, it shall also be possible for people with reduced mobility to store equipment there safely: ideally a closed box. The room shall be accessible through a door that meets the criteria of an interior door. Beside the space for the equipment (wheelchair, adapted cycle or third wheel…) there shall be a transfer space of 110 cm by 130 cm that is served by a turning space with a diameter of 150 cm.
+
+@h16 26 0
+Q Indien de afvalruimte met een badge|sokkel op de grond zijn.
+S P25 n § 90 § cm § = § § badge reader
+S P89 n § 50 § cm § = § § badge reader
+C refuse room of a block of flats that opens with a badge; no plinth on the floor; {sh}
+R own
+{Lh}
+E If the refuse room is opened with a badge, the device shall be at a height of 90 cm above the ground, at 50 cm distance from an inside corner. There may be no plinth on the floor.
+
+@h17 27 1
+Q De deur heeft een vrije doorgang van 95 cm|opening van 110 cm.
+S P9 n § 95 § cm § = § § front door of the home; the list for checking the plans says at least 95 cm
+C opening in the wall 110 cm; {ad}
+R own
+{Lr}
+E The door has a clear passage of 95 cm, door leaf 103 cm, opening of 110 cm.
+
+@h18 27 1
+Q Er wordt een uitzondering gemaakt|deel van de handgreep.
+S P30 q § aan de binnenkant kan de lengte worden genomen tussen de muur van de ingangsdeur en het centrale deel van de handgreep
+C front door of the home, inside: the 50 cm of free wall may there be measured to the middle of the handle; {ad}
+R own
+{Lr}
+E An exception is made for the door to the home: on the inside the length may be taken between the wall of the entrance door and the central part of the handle.
+
+@h19 28 2
+Q De gangen moeten een vrije doorgang|draairuimte hebben van 150 cm.
+S P4 n § 120 § cm § >= § § as long as every door onto the corridor has a turning space of 150 cm
+C corridor inside the home; {ad}
+R own
+{Lr}
+E The corridors shall offer a clear passage at least 120 cm wide, as long as all doors that open onto the corridor have a turning space of 150 cm.
+
+@h20 28 2
+Q De verplaatsingen moeten zonder niveauverschillen|vloerbekledingen.
+S T022 q § De verplaatsingen moeten zonder niveauverschillen kunnen gebeuren
+S P112 q § mogen er geen uitsteeksels zijn in de vloer door de verschillende vloerbekledingen
+C inside the home; {ad}
+R own
+{Lr}
+E It shall be possible to move about without differences in level. Moreover there may be no projections in the floor owing to the different floor coverings.
+
+@h21 11 2
+Q Indien de woning meerdere verdiepingen heeft|gemakkelijk demonteerbaar zijn.
+S T014 q § moet het mogelijk zijn om later een huislift te plaatsen
+S P94 n § 160 § cm § >= § § each side of the shaft kept free for a lift, not of the car
+C home on more than one floor, with an entrance and a turning space of 150 cm on every floor; {ab}
+R own
+{Lr}
+E If the home has several floors, it shall be possible to install a home lift later. The space for the future shaft shall therefore be planned: Minimum dimensions: 160 x 160 cm; Location: on all floors an entrance with a turning space of 150 by 150 cm. On the ground floor: sufficient lowering to guarantee access to the future lift car without a difference in height. On the upper floors: the floor at the future shaft shall be easy to dismantle.
+
+@h22 29 3
+Q Een inkomhal is verplicht.|deze inkomhal uitgeven.
+S T552 q § Een inkomhal is verplicht
+S P5 q § Er moet voorzien worden in een draairuimte in de inkomhal, buiten de straal van de deurvleugel
+C hall inside the front door; {ad}
+R own
+{Lr}
+E An entrance hall is compulsory. A turning space shall be provided in the entrance hall, clear of the radius of the door leaf and of any doors that open onto this entrance hall.
+
+@h23 30 4
+Q Er moet een opbergruimte aanwezig zijn|draairuimte zijn net voor deze ruimte.
+S T158 q § Deze opbergruimte moet minstens 100 cm breed en 60 cm diep zijn
+C beside the wardrobe of the hall, best in or near the hall, with a turning space in front of it; {ad}
+R own
+{Lr}
+E There shall be a storage space in the home. Ideally it is in or near the entrance hall. This storage space is an additional space to the cloakroom. This storage space shall be at least 100 cm wide and 60 cm deep. It takes the form of a wall cupboard, or of a free space on the floor when it is in the laundry room. There shall be a turning space just in front of this space.
+
+@h24 30 5
+Q De twee toestellen moeten zich naast elkaar bevinden.|net voor deze toestellen.
+S T084 q § De twee toestellen moeten zich naast elkaar bevinden
+C washing machine and dryer, with a turning space in front of them; {ad}
+R own
+{Lk}
+E The two appliances shall be next to each other. There shall be a turning space just in front of these appliances.
+
+@h25 30 5
+Q In iedere kamer van de woning moet minstens|50 cm afstand van een holle hoek
+S P25 n § 80 § cm § = § § one socket at least in every room
+S P89 n § 50 § cm § = § § one socket at least in every room
+C {ad}
+R own
+{Lh}
+E In every room of the home at least one socket shall be placed at a height of 80 cm above the floor and at 50 cm distance from an inside corner
+
+@h26 30 5
+Q op een hoogte van 80 tot 90 cm boven de vloer|domotica, enz.
+S P25 r § 80 to 90 § cm § between § 80 tot 90 cm § switches, thermostats and the like
+S P89 n § 50 § cm § = § § switches, thermostats and the like
+S T271 q § Een alternatief op afstand wordt geaccepteerd: toepassing op GSM, domotica, enz.
+C studio or flat with one bedroom, where a person may live alone; {ad}
+R own
+{Lh}
+E at a height of 80 to 90 cm above the floor; at a distance of 50 cm from an inside corner A remote alternative is accepted: mobile phone application, home automation, etc.
+
+@h27 31 6
+Q Minstens een kant van de tafel|150 cm aanwezig zijn.
+S P5 n § 150 § cm § = § § dining room and living room each, and one side at least of the dining table
+C {ad}
+R own
+{Lr}
+E At least one side of the dining room table shall have a turning space of 150 cm. In both the dining room and the living room a turning space of 150 cm shall be present.
+
+@h28 31 6
+Q Minstens een venster van de kamer|technisch mogelijk is.
+S P48 n § 90 § cm § = § § way up to the window
+S P63 n § 80 § cm § <= § § lower edge of the glass; ideally, where the building allows
+S T316 q § De beglazing is zo geplaatst dat een persoon in een rolstoel naar buiten kan kijken
+C one window at least of the living room; the bedroom has the same rule; {ad}
+R own
+L MOB d465 A-REACH § n § een persoon in een rolstoel
+E At least one window of the room is accessible through an access space of 90 cm. The glazing is placed so that a person in a wheelchair can look outside. Ideally, this begins at a maximum of 80 cm from the floor, if this is technically possible.
+
+@h29 32 7
+Q Harde watertoevoeren en -afvoeren|80 cm boven de vloer).
+S P28 n § 75 § cm § = § § lower edge of the worktop
+S P29 n § 80 § cm § = § § top of the worktop
+C kitchen; water pipes at most 60 cm above the floor and in the wall, so that the worktop can be fitted at this height; {ad}
+R own
+{Lk}
+E Hard water supplies and drains shall be built into the wall and may be at most 60 cm above the floor, so that a worktop can be installed at a comfortable height for a wheelchair user (lower edge of worktop: 75 cm, upper edge 80 cm above the floor).
+
+@h30 32 7
+Q De keuken moet minstens 360 cm|hoeven dragen.
+S P93 n § 360 § cm § >= § § in one piece or in an L
+S T348 q § Deze uitrusting moet zo geplaatst kunnen worden dat iemand in een rolstoel pannen kan hanteren zonder ze te hoeven dragen
+C free wall of a kitchen, for a worktop with sink, hob and one cupboard at least; {ad}
+R own
+{Lk}
+E The kitchen shall have at least 360 cm of uninterrupted or L-shaped wall space. In this way a worktop with a sink, a hob and at least one storage unit can be installed. It shall be possible to place this equipment so that someone in a wheelchair can handle pans without having to carry them.
+
+@h31 32 7
+Q Alle keukenbedieningselementen op het werkblad|50 cm diep zitten.
+S P26 n § 50 § cm § <= § § knobs, handles and switches on the worktop
+C fitted kitchen; {ad}
+R own
+{Lh}
+E All kitchen controls on the worktop (knobs, handles, switches, etc.) may be at most 50 cm deep.
+
+@h32 32 7
+Q De spoelbak is ingebouwd in het werkblad|tegen de hitte.
+S T190 q § is vrij van elk obstakel eronder (geen kastjes)
+S T376 q § De buitenkant van de spoelbakken is aan de onderkant thermisch geïsoleerd om de dijen van rolstoelgebruikers te beschermen tegen de hitte
+C sink of a fitted kitchen; drain pipes placed so that footrests do not strike them; {ad}
+R own
+L MOB d630 A-SELFCARE § n § rolstoelgebruikers
+E The sink is built into the worktop and is free of any obstacle below it (no cupboards). The drain pipes are placed so that the wheelchair footrests cannot strike them. The outside of the sink bowls is thermally insulated on the underside to protect the thighs of wheelchair users against the heat.
+
+@h33 32 7
+Q De kranen zijn hendel- of zwanenhalsmengkranen|worden ingesteld.
+S T191 q § De kranen zijn hendel- of zwanenhalsmengkranen die draaibaar zijn
+S T023 q § Thermostatische mengkranen zijn aanbevolen
+C fitted kitchen; {ad}
+R own
+{Lk}
+E The taps are lever or swan-neck mixer taps that can be swivelled. Thermostatic mixer taps are recommended: with these the water temperature can be set precisely and constantly.
+
+@h34 32 7
+Q Het werkblad moet 60 cm diep zijn|hoogte van 30 cm.
+S P28 n § 75 § cm § = § § free height below the worktop
+C worktop 60 cm deep in a fitted kitchen; plinths, where there are any, set back 20 cm up to a height of 30 cm; {ad}
+R own
+{Lk}
+E The worktop shall be 60 cm deep, with a laminate surface above a free height of 75 cm. If there are plinths, they shall be set back 20 cm from the front up to a height of 30 cm.
+
+@h35 32 7
+Q wordt ingeschakeld middels|op het werkblad.
+S P25 n § 80 § cm § = § § switch of the cooker hood; or on the worktop
+C fitted kitchen; {ad}
+R own
+{Lh}
+E is switched on by means of a switch at a height of 80 cm above the floor or on the worktop.
+
+@h36 34 8
+Q De deur van de doucheruimte moet voldoen|naar buiten toe openen.
+S T250 q § Het moet bij voorkeur een schuifdeur zijn
+S T192 q § als het een vleugeldeur is, moet ze naar buiten toe openen
+C bathroom of the home; {ad}
+R own
+{Lt}
+E The door of the shower room shall meet the criteria of an interior door. It shall preferably be a sliding door, but if it is a hinged door, it shall open outwards.
+
+@h37 34 8
+Q bij een maximale helling van 2%|meer dan 1 cm creëert.
+S P111 n § 2 § % § <= § § floor of the shower, for drainage
+S P24 n § 1 § cm § <= § § rim of an extra flat shower tray, where the shower is not laid level with the floor
+S T189 q § Een extra platte douchebak is aanvaardbaar als deze geen uitstekende rand van meer dan 1 cm creëert
+C shower to be reached without a step; {ad}
+R own
+{Lr}
+E with a maximum slope of 2% the water can drain away. An extra flat shower tray is acceptable if it creates no projecting edge of more than 1 cm.
+
+@h38 34 8
+Q Een obstakelvrije overzetruimte|toekomstige douchezitje.
+S P48 n § 130 § cm § >= § § depth
+S P48 n § 110 § cm § >= § § width, from the middle line of the seat
+C beside the shower seat, to move over from a wheelchair; on the same side as beside the toilet; {ad}
+R own
+{Lt}
+E A transfer space free of obstacles with a depth of at least 130 cm and a width of at least 110 cm. This transfer space is measured from the axis of the future shower seat.
+
+@h39 34 8
+Q Er moet een antislipvloer|aangelegd worden;
+S T263 q § Er moet een antislipvloer aangelegd worden
+C floor of the shower; {ad}
+R own
+{Lt}
+E A non-slip floor shall be laid;
+
+@h40 34 8
+Q De muren die grenzen aan de doucheruimte|kunnen worden geïnstalleerd.
+S P124 n § 1 § m § >= § 1 meter § height from the floor; walls beside the shower, for a seat and rails later; the walls beside the toilet have the same rule
+C {ad}
+R own
+{Lt}
+E The walls adjoining the shower room shall be reinforced up to a height of at least 1 metre so that a shower seat and grab rails can be installed in future.
+
+@h41 34 8
+Q De douchebak/ruimte moet minstens 90 cm|120 cm diep zijn.
+S P103 n § 90 § cm § >= § § width
+S P103 n § 120 § cm § >= § § depth
+C {ad}
+R own
+{Lt}
+E The shower tray/space shall be at least 90 cm wide and 120 cm deep.
+
+@h42 34 8
+Q aan de langste kant van de douchebak|voor de hoofdkraan.
+S P89 r § 40 to 60 § cm § between § tussen 40 en 60 cm § tap of the shower, on the long side, from the wall behind
+S P25 r § 90 to 95 § cm § between § 90 tot 95 cm § main tap of the shower
+C {ad}
+R own
+{Lh}
+E on the longest side of the shower tray, between 40 and 60 cm from the rear wall; at a height of 90 to 95 cm above the floor for the main tap.
+
+@h43 34 8
+Q Een overzetruimte in het verlengde van de deur|as van de toiletpot.
+S P48 n § 130 § cm § >= § § depth
+S P48 n § 110 § cm § >= § § width, from the middle line of the toilet
+C beside the toilet, in line with the door, to move over from a wheelchair; {ad}
+R own
+{Lt}
+E A transfer space in line with the door, with a minimum depth of 130 cm and a minimum width of 110 cm measured from the axis of the toilet.
+
+@h44 34 8
+Q De bovenrand van de wc-bril|pot en de wastafel.
+S P54 n § 50 § cm § = § § top of the seat
+S P61 n § 80 § cm § >= § § between toilet and washbasin
+C toilet; {ad}
+R own
+{Lt}
+E The upper edge of the toilet seat is at a height of 50 cm from the floor. A free passage at least 80 cm wide between the toilet and the washbasin.
+
+@h45 34 8
+Q De lavabo moet minstens 55 cm diep zijn.|aangrenzende muur.
+S P28 n § 75 § cm § >= § § below the washbasin
+S P60 n § 60 § cm § >= § § below the washbasin
+S P89 n § 50 § cm § >= § § taps of the washbasin, from their middle line to any wall beside them
+S P5 q § De lavabo moet voorzien zijn van een draairuimte. Deze mag ook voortlopen onder de lavabo
+C washbasin at least 55 cm deep, pipes along or in the wall; {ad}
+R own
+{Lr}
+E The washbasin shall be at least 55 cm deep. The washbasin shall be provided with a turning space. This may also continue below the washbasin. The space below it is free of obstacles and at least 75 cm high and 60 cm wide. The drains run along the walls or are built into them. The taps are placed at a minimum distance of 50 cm, measured from the axis and from every adjoining wall.
+
+@h46 35 8
+Q 35 cm
+S P134 n § 35 § cm § = § § both rails beside the toilet
+C example drawing of an adapted bathroom, read from the image of the page; no sentence asks for it; {ad}
+R own
+{Lt}
+E 35 cm
+
+@h47 36 9
+Q Een kant van het bed moet bediend zijn|van 150 cm.
+S P5 n § 150 § cm § = § § one side of the bed; the space may overlap the one for moving over
+C bedroom; {ad}
+R own
+{Lr}
+E One side of the bed shall be served by a turning space of 150 cm.
+
+@h48 36 9
+Q Aan de kant van de overzetruimte|60 cm boven de vloer.
+S P25 n § 60 § cm § = § § socket and switch beside the bed, 60 cm from its edge
+C bedroom, on the side where a person moves over from a wheelchair; {ad}
+R own
+{Lh}
+E On the side of the transfer space a socket and switch shall be fitted at 60 cm from the edge of the bed, 60 cm above the floor.
+
+@h49 36 9
+Q Voor iedere inwoner moet de slaapkamer|draairuimte van 150 cm.
+S T349 q § Minstens één opbergruimte moet toegankelijk zijn met een draairuimte van 150 cm
+C cupboard of the bedroom, at least 100 cm wide and 60 cm deep for each person who sleeps there (the list for checking the plans says 90 cm wide); {ad}
+R own
+{Lr}
+E For every resident the bedroom shall have a storage space at least 100 cm wide and 60 cm deep. At least one storage space shall be accessible with a turning space of 150 cm.
+
+@h50 36 9
+Q Indien de woning een slaapkamer bevat|bijkamer aangepast zijn.
+S T234 q § moeten minstens de hoofdkamer en een bijkamer aangepast zijn
+C home with more than one bedroom; with one bedroom, that one; {ad}
+R own
+{Lr}
+E If the home contains one bedroom, it shall be adapted. If the home contains several bedrooms, at least the main bedroom and one secondary bedroom shall be adapted.
+
+@h51 38 10
+Q De deur heeft een vrije doorgang van 95 cm|opening van 110 cm.
+S P9 n § 95 § cm § = § § door to a terrace, balcony or garden of the home; the list for checking the plans says at least 95 cm
+C opening in the wall 110 cm; {ad}
+R own
+{Lr}
+E The door has a clear passage of 95 cm, door leaf 103 cm, opening of 110 cm.
+
+@h52 38 10
+Q De deuropening mag geen niveauverschil|hebben.
+S T022 q § De deuropening mag geen niveauverschil hebben
+C door to a terrace, balcony or garden of the home; {ad}
+R own
+{Lr}
+E The doorway may have no difference in level.
+
+@h53 22 10
+Q Als er een uitsteeksel is|draairuimte van 150 cm.
+S P24 n § 5 § cm § <= § § measured from outside, only if a threshold ramp can be placed, with a turning space of 150 cm
+C door to a terrace, balcony or garden of the home; otherwise level; {ab}
+R own
+{Lr}
+E If there is a projection, it may be no more than 5 cm high in relation to the outside. In that case it shall be possible to place a threshold bridge. It shall be possible to serve this with a turning space of 150 cm.
+
+@h54 39 11
+Q De deuren hebben een vrije doorgang van 85 cm|opening van 100 cm.
+S P9 n § 85 § cm § = § § every door inside the home; the list for checking the plans says at least 85 cm
+C opening in the wall 100 cm; {ad}
+R own
+{Lr}
+E The doors have a clear passage of 85 cm, door leaf 93 cm, opening of 100 cm.
+
+@h55 39 11
+Q Het mogen vleugeldeuren of schuifdeuren zijn.|straal van 180°.
+S T250 q § De voorkeur gaat naar schuifdeuren om ruimte te besparen in de woning
+S T406 q § Indien het vleugeldeuren zijn, hebben ze een straal van 180°
+C doors inside the home; {ad}
+R own
+{Lr}
+E They may be hinged doors or sliding doors. Preference goes to sliding doors, to save space in the home. If they are hinged doors, they have a radius of 180°.
+
+@h56 39 11
+Q is er een draairuimte met een diameter|minstens 50 cm van een holle hoek
+S P5 n § 150 § cm § = § § both sides of every door inside the home, clear of the swing of the leaf
+S P30 n § 50 § cm § >= § § from the middle of the handle to an inside corner, both sides of every door inside the home
+C {ad}
+R own
+{Lr}
+E there is a turning space with a diameter of 150 cm clear of the radius of the door leaf; the middle of the handle is at a distance of at least 50 cm from an inside corner
+
+@h57 8 De_aanpasbare_woning
+Q zonder de draagstructuren aan te passen.
+S T071 q § zonder de draagstructuren aan te passen
+C later change into a home for a person who uses a wheelchair; the wall between bathroom and toilet may be taken out if that was planned from the start; the shared shafts and pipes of the building stay as they are and no living room is lost; {ab}
+R own
+{Lr}
+E without modifying the load-bearing structures.
+
+@h58 16 8
+Q Indien de aanpasbare woning meerdere verdiepingen|aanpasbare slaapkamer.
+S T068 q § moeten het toilet en de badkamer zich op dezelfde verdieping bevinden als de aanpasbare slaapkamer
+C home on more than one floor; {ab}
+R own
+{Lt}
+E If the adaptable home has several floors, the toilet and the bathroom shall be on the same floor as the adaptable bedroom.
+
+@h59 34 8
+Q Er wordt een stopcontact dicht bij|te kunnen installeren.
+S T432 q § Er wordt een stopcontact dicht bij de toiletpot geplaatst om een Japans WC te kunnen installeren
+C toilet that washes and dries the person, to be fitted later; {ad}
+R own
+{Lt}
+E A socket is placed close to the toilet so that a Japanese toilet can be installed.
+
+@h60 43 Checklist_voordeur_van_het_gebouw
+Q Bolvormige handgrepen|te vermijden.
+S T004 q § Bolvormige handgrepen zijn te vermijden
+C handle of the front door of the building and of the home, which is to be easy to grasp; {sh}
+R own
+L MOB d440 A-PRECISION § c § rolstoelgebruiker § A round knob asks for a grip that people with weak or stiff hands do not have
+E Spherical handles are to be avoided.

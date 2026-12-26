@@ -1,0 +1,14 @@
+9|MOB (112 -> 144): shown 900.0 900.0 mm ● stated; the same in every cell
+9|A-REACH (113 -> 145): shown 900.0 900.0 mm ● stated; the same in every cell
+9|d465 (114 -> 146): shown 900.0 900.0 mm ● stated; the same in every cell
+3|MOB (119 -> 147): shown None 5.0 % ● provisional; the same in every cell
+3|A-REACH (120 -> 148): shown None 5.0 % ● provisional; the same in every cell
+3|A-EFFORT (121 -> 149): shown None 5.0 % ● provisional; the same in every cell
+3|d465 (122 -> 150): shown None 5.0 % ● provisional; the same in every cell
+5|MOB (123 -> 151): shown 1800.0 None mm ○ stated; the same in every cell
+5|A-REACH (124 -> 152): shown 1800.0 None mm ○ stated; the same in every cell
+5|d465 (125 -> 153): shown 1800.0 None mm ○ stated; the same in every cell
+24|MOB (136 -> 154): shown None 13.0 mm ○ stated; the same in every cell
+24|A-REACH (137 -> 155): shown None 13.0 mm ○ stated; the same in every cell
+24|d465 (138 -> 156): shown None 13.0 mm ○ stated; the same in every cell
+new gaps: 

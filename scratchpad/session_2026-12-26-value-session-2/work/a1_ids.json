@@ -1,0 +1,340 @@
+{
+"rs110": {
+"specification_id": 110,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs109": {
+"specification_id": 109,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs111": {
+"specification_id": 111,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs108": {
+"specification_id": 108,
+"parameter_id": 3,
+"was_state": "provisional",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs103": {
+"specification_id": 103,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs106": {
+"specification_id": 106,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs104": {
+"specification_id": 104,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs101": {
+"specification_id": 101,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs107": {
+"specification_id": 107,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs102": {
+"specification_id": 102,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"rs105": {
+"specification_id": 105,
+"parameter_id": 9,
+"was_state": "stated",
+"retired": true,
+"superseded_by": null,
+"note": "the cell is determinable again; the row stays as history"
+},
+"deep": {
+"extraction_id": 8420,
+"ref_id": "REF-00987",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Openings more than 24 inches (610 mm) deep",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"deep>2366": {
+"relation_id": 1069,
+"from_extraction_id": 2366,
+"relation": "condition_on",
+"dry_run": false
+},
+"lift": {
+"extraction_id": 8421,
+"ref_id": "REF-00987",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "clear width of elevator doors",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"lift>2415": {
+"relation_id": 1070,
+"from_extraction_id": 2415,
+"relation": "condition_on",
+"dry_run": false
+},
+"lift>2418": {
+"relation_id": 1071,
+"from_extraction_id": 2418,
+"relation": "condition_on",
+"dry_run": false
+},
+"plat": {
+"extraction_id": 8422,
+"ref_id": "REF-00987",
+"parameter_id": null,
+"provision_term_id": "TERM-481",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Side doors and gates",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"plat>2442": {
+"relation_id": 1072,
+"from_extraction_id": 2442,
+"relation": "condition_on",
+"dry_run": false
+},
+"jp": {
+"extraction_id": 8423,
+"ref_id": "REF-00991",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "直接地上へ通ずる出入口のうち一以上のもの",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"jp.en": {
+"translation_id": 4297,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"jp>8111": {
+"relation_id": 1073,
+"from_extraction_id": 8111,
+"relation": "condition_on",
+"dry_run": false
+},
+"gb": {
+"extraction_id": 8424,
+"ref_id": "REF-00992",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "External doors to buildings used by the general public",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"gb>175": {
+"relation_id": 1074,
+"from_extraction_id": 175,
+"relation": "condition_on",
+"dry_run": false
+},
+"ie1": {
+"extraction_id": 8425,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "External doors and internal lobby doors at the entrance of buildings used by the general public",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"ie1>6780": {
+"relation_id": 1075,
+"from_extraction_id": 6780,
+"relation": "condition_on",
+"dry_run": false
+},
+"ie2": {
+"extraction_id": 8426,
+"ref_id": "REF-01018",
+"parameter_id": null,
+"provision_term_id": "TERM-058",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Entrance door to a changing places toilet",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"ie2>6781": {
+"relation_id": 1076,
+"from_extraction_id": 6781,
+"relation": "condition_on",
+"dry_run": false
+},
+"be": {
+"extraction_id": 8427,
+"ref_id": "REF-01044",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Au moins une porte d’entrée",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"be.en": {
+"translation_id": 4298,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"be>267": {
+"relation_id": 1077,
+"from_extraction_id": 267,
+"relation": "condition_on",
+"dry_run": false
+},
+"no": {
+"extraction_id": 8428,
+"ref_id": "REF-01233",
+"parameter_id": null,
+"provision_term_id": "TERM-560",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "I byggverk beregnet for mange personer",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"no.en": {
+"translation_id": 4299,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"no>6008": {
+"relation_id": 1078,
+"from_extraction_id": 6008,
+"relation": "condition_on",
+"dry_run": false
+},
+"ca": {
+"extraction_id": 8429,
+"ref_id": "REF-01234",
+"parameter_id": null,
+"provision_term_id": "TERM-481",
+"lens": [],
+"identities_proposed": [],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "if located at either end of the long side of the passenger-elevating device",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"ca>6241": {
+"relation_id": 1079,
+"from_extraction_id": 6241,
+"relation": "condition_on",
+"dry_run": false
+},
+"se>2610": {
+"relation_id": 1080,
+"from_extraction_id": 2610,
+"relation": "condition_on",
+"dry_run": false
+}
+}

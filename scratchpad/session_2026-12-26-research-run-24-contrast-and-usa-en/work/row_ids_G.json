@@ -1,0 +1,2438 @@
+{
+"g1.1": {
+"extraction_id": 7715,
+"ref_id": "REF-01247",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26364,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26365,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26366,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "numerical",
+"claimed_value": "8",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g1.2": {
+"extraction_id": 7716,
+"ref_id": "REF-01247",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26367,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26368,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26369,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "numerical",
+"claimed_value": "6",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g2": {
+"extraction_id": 7717,
+"ref_id": "REF-01247",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26370,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26371,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26372,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g3": {
+"extraction_id": 7718,
+"ref_id": "REF-01247",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26373,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26374,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26375,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Deaf individuals require wider sidewalks and pathways to accommodate movement while signing, particularly when gathered in groups of more than two people",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"g4": {
+"extraction_id": 7719,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 26376,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26377,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26378,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "run into risk of tripping, colliding with others, colliding with physical obstructions, or drifting into traffic",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1014
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g5": {
+"extraction_id": 7720,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 26379,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26380,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26381,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Bollards and other barriers such as street furniture, lighting, signage and planting should not be placed in pathways",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g6": {
+"extraction_id": 7721,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-573",
+"lens": [
+{
+"link_id": 26382,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26383,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26384,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "provide space to allow small groups to have stationary conversations outside of the flow of traffic",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g7": {
+"extraction_id": 7722,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-251",
+"lens": [
+{
+"link_id": 26385,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26386,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26387,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Doors should not swing into traﬃc ﬂow",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g8": {
+"extraction_id": 7723,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-251",
+"lens": [
+{
+"link_id": 26388,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26389,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26390,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Doors that swing into traﬃc lanes pose a collision hazard especially to people engaged in signed conversation",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1015
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g9": {
+"extraction_id": 7724,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-132",
+"lens": [
+{
+"link_id": 26391,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26392,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26393,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Doors with hold opens should be used whenever possible",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g10": {
+"extraction_id": 7725,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-568",
+"lens": [
+{
+"link_id": 26394,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26395,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26396,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "corners allow pedestrians to see others and avoid collisions",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g11.1": {
+"extraction_id": 7726,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 26397,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26398,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26399,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Stairs are an especially troubling barrier and pose serious tripping hazards to those distracted by conversation",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1016
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g11.2": {
+"extraction_id": 7727,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 26400,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26401,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26402,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ramps can help ease the ﬂow of conversation, minimizing hazards and inconvenience",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1017
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g12": {
+"extraction_id": 7728,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 26403,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26404,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26405,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Whenever possible ramps should be used, particularly at major circulation routes",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g13": {
+"extraction_id": 7729,
+"ref_id": "REF-01247",
+"parameter_id": 72,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26406,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26407,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26408,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "wider stairs are preferred",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g14": {
+"extraction_id": 7730,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-562",
+"lens": [
+{
+"link_id": 26409,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26410,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26411,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Wider landings not only reduce the chance of accidental collision, but can also provide places to stop and have a conversation",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g15": {
+"extraction_id": 7731,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 26412,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26413,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26414,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "This purpose is defeated, however, by ramps that are too narrow or conﬁgured with excessive switchbacks",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1018
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g16": {
+"extraction_id": 7732,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 26415,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26416,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26417,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Providing automatic sliding doors at major building entrances helps ease ﬂow into and out of buildings, especially for those engaged in signed conversations",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g17": {
+"extraction_id": 7733,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-250",
+"lens": [
+{
+"link_id": 26418,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26419,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26420,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Airlocks and vestibules should be built with sliding doors and properly sized to allow uninterrupted movement and signed conversation",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g18": {
+"extraction_id": 7734,
+"ref_id": "REF-01247",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26421,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26422,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26423,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Curbs pose a tripping hazard for those engaged in signed conversation",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1019
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g19": {
+"extraction_id": 7735,
+"ref_id": "REF-01247",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26424,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26425,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26426,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "eliminate curbs altogether",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g20": {
+"extraction_id": 7736,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 26427,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26428,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26429,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Textured warning strips can provide a clue to the presence of the roadway while avoiding the use of a curb",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g21": {
+"extraction_id": 7737,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-462",
+"lens": [
+{
+"link_id": 26430,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26431,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26432,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Providing glazing at major building entrances helps ease ﬂow into and out of buildings",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g22": {
+"extraction_id": 7738,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-149",
+"lens": [
+{
+"link_id": 26433,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26434,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26435,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "should utilize some amount of glass to allow visual access to the other side",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g23": {
+"extraction_id": 7739,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-574",
+"lens": [
+{
+"link_id": 26436,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26437,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26438,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "All habitable rooms should have at least one opening with an appropriate degree of transparency",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g24": {
+"extraction_id": 7740,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-574",
+"lens": [
+{
+"link_id": 26439,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26440,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26441,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "should be staggered to provide visual connectivity between floors and deep within buildings",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g25": {
+"extraction_id": 7741,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-574",
+"lens": [
+{
+"link_id": 26442,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26443,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26444,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "should consider the use of transoms or other high windows",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g26": {
+"extraction_id": 7742,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-569",
+"lens": [
+{
+"link_id": 26445,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26446,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26447,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Reflective surfaces should also be used in movement spaces to avoid collisions around corners and alert individuals when someone is approaching from behind",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g27": {
+"extraction_id": 7743,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-139",
+"lens": [
+{
+"link_id": 26448,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26449,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26450,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "highly reflective surfaces can create undesired conditions such as glare and visual clutter",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1020
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g28": {
+"extraction_id": 7744,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-570",
+"lens": [
+{
+"link_id": 26451,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26452,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26453,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Floor surfaces that allow for some degree of noticable vibration should be used in deﬁned spaces where deaf occupants may desire to initiate contact with one another through a tap on the ﬂoor or furniture",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g29": {
+"extraction_id": 7745,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-157",
+"lens": [
+{
+"link_id": 26454,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26455,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26456,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Mechanical equipment vibrations are very distracting to the heightened senses of deaf individuals",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1021
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g30": {
+"extraction_id": 7746,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-157",
+"lens": [
+{
+"link_id": 26457,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26458,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26459,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Mechanical vibrations should be limited with isolators on equipment and ductwork",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g31": {
+"extraction_id": 7747,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 26460,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26461,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26462,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "the ADA required strobes may need to be augmented with additional devices and or be used in conjunction with shaking devices",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g32": {
+"extraction_id": 7748,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-026",
+"lens": [
+{
+"link_id": 26463,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26464,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26465,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "used to “shake” beds, and chairs in conjunction with strobes alarms (See 2.7.3) as an additional means of alerting deaf individuals in case of an emergency",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g33": {
+"extraction_id": 7749,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-495",
+"lens": [
+{
+"link_id": 26466,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26467,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26468,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "All visual communication systems should be placed out of the path of direct sunlight to ensure full visibility throughout the day",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g34": {
+"extraction_id": 7750,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-169",
+"lens": [
+{
+"link_id": 26469,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26470,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26471,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "easily visible from all points in the room without being too obtrusive and startling",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g35": {
+"extraction_id": 7751,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-306",
+"lens": [
+{
+"link_id": 26472,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26473,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26474,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Round tables and horseshoe shaped tables are preferred",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g36": {
+"extraction_id": 7752,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-306",
+"lens": [
+{
+"link_id": 26475,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26476,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26477,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Square and rectangular tables present problems for deaf individuals in groups larger than four",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1022
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g37": {
+"extraction_id": 7753,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-303",
+"lens": [
+{
+"link_id": 26478,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26479,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26480,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "should accommodate a “horseshoe” seating arrangement",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g38": {
+"extraction_id": 7754,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-025",
+"lens": [
+{
+"link_id": 26481,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26482,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26483,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Screens should accommodate the simultaneous projection of visual displays and written text (CART)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g39": {
+"extraction_id": 7755,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-302",
+"lens": [
+{
+"link_id": 26484,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26485,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26486,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Spot or task lighting should be directed toward these areas to enable a clear view of visual communication while lighting levels are reduced for presentations",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g40": {
+"extraction_id": 7756,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-482",
+"lens": [
+{
+"link_id": 26487,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26488,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26489,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "ensure unobstructed visual access of the full stage area from every seat in the audience",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g41": {
+"extraction_id": 7757,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-052",
+"lens": [
+{
+"link_id": 26490,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26491,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26492,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "The seating should not have arms that restrict movement of the seated signer",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g42": {
+"extraction_id": 7758,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-298",
+"lens": [
+{
+"link_id": 26493,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26494,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26495,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "colors that are contrasting and complimentary to skin colors are best for backgrounds to sign language",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g43": {
+"extraction_id": 7759,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-139",
+"lens": [
+{
+"link_id": 26496,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26497,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26498,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Glare on surfaces can be distracting and disorienting for people holding a signed conversation",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1023
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g44": {
+"extraction_id": 7760,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-139",
+"lens": [
+{
+"link_id": 26499,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26500,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26501,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Highly reﬂective or specular surfaces for building skins, signage and other elements should be limited in order to reduce exterior glare",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g45": {
+"extraction_id": 7761,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 26502,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26503,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26504,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "an excess of visual contrast can produce visual noise that is disorienting and a potential cause of eyestrain",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1024
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g46": {
+"extraction_id": 7762,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-302",
+"lens": [
+{
+"link_id": 26505,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26506,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26507,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "A person standing in front of a bright window will be silhouetted, causing diﬃculty in reading facial expressions and making eye contact",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1025
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g47": {
+"extraction_id": 7763,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-161",
+"lens": [
+{
+"link_id": 26508,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26509,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26510,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Daylight should be balanced within a given space through multiple sources",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g48": {
+"extraction_id": 7764,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-163",
+"lens": [
+{
+"link_id": 26511,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26512,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26513,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "all windows shall be provided with adjustable shades",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g49": {
+"extraction_id": 7765,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-170",
+"lens": [
+{
+"link_id": 26514,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26515,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26516,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "sun light should be controlled to create a transition zone that makes the change in light level more gradual",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g50": {
+"extraction_id": 7766,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-464",
+"lens": [
+{
+"link_id": 26517,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26518,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26519,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Exterior paths should be shaded from direct sunlight whenever possible",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g51": {
+"extraction_id": 7767,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-159",
+"lens": [
+{
+"link_id": 26520,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26521,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26522,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "users should be given access to methods of dimming the lighting in their environment",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g52": {
+"extraction_id": 7768,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-195",
+"lens": [
+{
+"link_id": 26523,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26524,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26525,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "overall diﬀuse light with some degree of control by users",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g53": {
+"extraction_id": 7769,
+"ref_id": "REF-01247",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26526,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26527,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26528,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "spaces should be acoustically quiet with a minimum of background noise",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g54": {
+"extraction_id": 7770,
+"ref_id": "REF-01247",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26529,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26530,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26531,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "individuals using these devices can become isolated and unable to fully communicate and engage",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1026
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g55": {
+"extraction_id": 7771,
+"ref_id": "REF-01247",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 26532,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26533,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26534,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "low reverberation is required for speech intelligibility",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g56": {
+"extraction_id": 7772,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-171",
+"lens": [
+{
+"link_id": 26535,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26536,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26537,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Spaces such as classrooms should not be placed next to busy streets or mechanical rooms",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g57": {
+"extraction_id": 7773,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-330",
+"lens": [
+{
+"link_id": 26538,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26539,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26540,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "should be carefully dampened to prevent transmission of disruptive sound and should be isolated from building structural systems",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g58": {
+"extraction_id": 7774,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-398",
+"lens": [
+{
+"link_id": 26541,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26542,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26543,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Electromagnetic (EM) fields can be a serious source of interference for hearing aids",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1027
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g59": {
+"extraction_id": 7775,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-398",
+"lens": [
+{
+"link_id": 26544,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26545,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26546,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "should be located away from oﬃce, teaching and gathering spaces",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g60": {
+"extraction_id": 7776,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-322",
+"lens": [
+{
+"link_id": 26547,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26548,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26549,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "projects are designed collaboratively with their deaf stakeholders",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g61": {
+"extraction_id": 7777,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 26550,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26551,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26552,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Horizontal Datum should be designed to visually contrast with wall surfaces to be easily visible and highlight the shape of the room",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g62": {
+"extraction_id": 7778,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-301",
+"lens": [
+{
+"link_id": 26553,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26554,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26555,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "compose private spaces so that occupants will generally face toward the most open area of the room",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g63": {
+"extraction_id": 7779,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 26556,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26557,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 26558,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Circulation routes and layouts should be clear and intuitive",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g64": {
+"extraction_id": 7780,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 26559,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26560,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 26561,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Glass elevators lessen the feeling of conﬁnement, increase actual and perceived safety and allow visual connection to adjacent spaces",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g65": {
+"extraction_id": 7781,
+"ref_id": "REF-01247",
+"parameter_id": null,
+"provision_term_id": "TERM-195",
+"lens": [
+{
+"link_id": 26562,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 26563,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 26564,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Lamps should be diﬀuse and shielded to avoid glare",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+}
+}

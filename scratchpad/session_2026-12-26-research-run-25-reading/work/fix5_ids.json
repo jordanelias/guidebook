@@ -1,0 +1,70 @@
+{
+"root": {
+"extraction_id": 8041,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"s7875": {
+"table": "source_value_extractions",
+"extraction_id": 7875,
+"was": {
+"setting": "push button for people on foot at a street crossing; new or altered; the tone by which the button is found, louder than the sound around it and at most this much louder; A-weighted"
+},
+"now": {
+"setting": "push button for people on foot at a street crossing; new or altered; the tone by which the button is found, louder than the sound around it and at most this much louder; A-weighted; where a guiding sound is used, the tone is to be made louder while the don't walk sign flashes (R307.8.3)"
+},
+"dry_run": false
+},
+"s7890": {
+"table": "source_value_extractions",
+"extraction_id": 7890,
+"was": {
+"setting": "bench at a bus or tram stop, not one that is part of an accessible table; at a bench without ends, such as a round one, the space is part of the bench or at most 455 mm from its front; new or altered"
+},
+"now": {
+"setting": "bench at a bus or tram stop, not one inside a shelter, which follows its own rule (R309.2.2), and not one that is part of an accessible table; at a bench without ends, such as a round one, the space is part of the bench or at most 455 mm from its front; new or altered"
+},
+"dry_run": false
+},
+"r8041": {
+"extraction_id": 8041,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"e8041": {
+"extraction_id": 8041,
+"field": "echo_of",
+"old": "a standard the passage does not name (\"are supposed to be\")",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"s8041": {
+"table": "source_value_extractions",
+"extraction_id": 8041,
+"was": {
+"setting": "tone by which the push button of a street crossing is found; the chapter says what is supposed to be, by a standard it does not name here; before 2012; at all times except while the signal says walk"
+},
+"now": {
+"setting": "tone by which the push button of a street crossing is found; at all times except while the signal says walk; before 2012"
+},
+"dry_run": false
+},
+"s8070": {
+"table": "source_value_extractions",
+"extraction_id": 8070,
+"was": {
+"setting": "building: at least one way each from the street to the rooms people use, from those rooms to the toilet for wheelchair users, and from the parking for wheelchair users to the rooms; where the rooms lie only on the ground floor and the storey directly above or below, the way up or down between them is left out; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"now": {
+"setting": "building: at least one way each from the street to the rooms people use, from those rooms to the toilet for wheelchair users, and from the parking for wheelchair users to the rooms; in a public covered walkway, every way through it; for the way from the street to the rooms only, where the rooms lie only on the ground floor and the storey directly above or below, the way up or down between them is left out; buildings in Japan used by the general public or mainly by old or disabled people, of 2000 square metres or more, new, extended or changed in use"
+},
+"dry_run": false
+}
+}

@@ -1,0 +1,486 @@
+@p1 1190.1
+Q When the guidelines are adopted, with or without|compliance with the accessibility standards is mandatory.
+S T075 f § When the guidelines are adopted, with or without additions and modifications, as accessibility standards in regulations issued by other federal agencies
+C whom the American guidelines for streets bind: nobody until another federal body adopts them
+R own
+
+@p2 R101.4
+Q These guidelines do not address existing pedestrian facilities unless|covered entity.
+S T075 f § do not address existing pedestrian facilities unless the pedestrian facilities are altered at the discretion of a covered entity
+C pavements, crossings and other ways for people on foot that exist already in American streets
+R own
+
+@p3 R302.2
+Q Except as provided in R302.2.1|any curb .
+S P4 n § 1220 § mm § >= § § kerb not counted
+C {way}; more is asked for at medians and refuge islands and on paths shared with cyclists
+R own
+{Lw}
+
+@p4 R302.2.1
+Q The clear width of pedestrian access routes crossing medians|whichever is greater.
+S P4 n § 1525 § mm § >= § § where a path shared with cyclists crosses, at least as wide as the crossing if that is more
+C accessible way across a median or refuge island in a street; {al}
+R own
+{Lw}
+
+@p5 R302.2.2
+Q Obstructions, such as bollards, shall not reduce|edge of the obstruction.
+S P4 n § 1220 § mm § >= § § beside a bollard or other obstacle
+C path shared with cyclists along a street, whose accessible width is otherwise all the width meant for people on foot; {al}
+R own
+{Lw}
+
+@p6 R302.3
+Q Where the clear width of pedestrian access routes|60 inches (1525 mm) minimum.
+S P65 n § 61 § m § <= § § narrower than 1525 mm
+S P48 n § 1525 § mm § >= § § narrower than 1525 mm; passing place, length and width
+C {way}
+R own
+{Lw}
+
+@p7 R302.4.1
+Q the grade of the pedestrian access route shall not exceed 1:20|established for the adjacent street .
+S P66 n § 1:20 § rise:run ratio § <= § § along a road; where the street itself is steeper, no steeper than the street
+C {way}; not a ramp, dropped kerb or crossing
+R own
+{Ls}
+
+@p8 R302.4.2
+Q Where a pedestrian access route is not contained|1:20 (5.0%).
+S P66 n § 1:20 § rise:run ratio § <= § § away from a road
+C {way}; not a ramp or dropped kerb
+R own
+{Ls}
+
+@p9 R302.4.3
+Q the grade of the pedestrian access route shall be 1:20 (5.0%) maximum.|same as the superelevation.
+S P66 n § 1:20 § rise:run ratio § <= § § across a road at a crossing; as steep as the banked road where its design needs a bank of more than 1:20
+C {way}
+R own
+{Ls}
+
+@p10 R302.5.1
+Q The cross slope of a pedestrian access route not contained|1:48 (2.1%) maximum.
+S P34 n § 1:48 § rise:run ratio § <= § § not on a crossing, and not the part of a street that joins an accessible parallel parking bay to the nearest crossing
+C {way}
+R own
+{Lt}
+
+@p11 R302.5.2.1
+Q the cross slope of the pedestrian access route shall be|1:48 (2.1%) maximum.
+S P34 n § 1:48 § rise:run ratio § <= § § crossing at a junction where vehicles must stop or give way
+C {way}
+R own
+{Lt}
+
+@p12 R302.5.2.2
+Q the cross slope of the pedestrian access route shall be|1:20 (5.0%) maximum.
+S P34 n § 1:20 § rise:run ratio § <= § § crossing where nothing makes vehicles stop or give way
+C {way}
+R own
+{Lt}
+
+@p13 R302.5.2.3
+Q the cross slope of the pedestrian access route shall be|1:20 (5.0%) maximum.
+S P34 n § 1:20 § rise:run ratio § <= § § crossing at a junction with traffic lights or a pedestrian beacon
+C {way}
+R own
+{Lt}
+
+@p14 R302.5.2.4
+Q The cross slope of a pedestrian access route within a midblock|exceed the street grade .
+S P34 q § shall not exceed the street grade
+C {way}; crossing between junctions or at a roundabout
+R own
+{Lt}
+
+@p15 R302.6
+Q The walking surfaces of pedestrian access routes , elements|slip resistant
+S T194 q § shall be stable, firm, and slip resistant
+S T263 q § slip resistant
+C surfaces of accessible ways, elements and spaces along a street; {al}
+R own
+L MOB d465 A-REACH § c § walking surfaces of pedestrian access routes § {roll}
+L MOB d450 A-STABLE § c § slip resistant § {wal}
+
+@p16 R302.6.2
+Q Changes in level of ¼ inch (6.4 mm) maximum|(50.0%).
+S P112 n § 6.4 § mm § <= § § upright edge
+S P112 n § 13 § mm § <= § § edge bevelled no steeper than 1:2, from 6.4 mm up; a greater change of level is to be sloped at most 1:12, and above 150 mm to be a ramp
+C {way}, and other surfaces that must be accessible; none at all on dropped kerbs, ramps, stair treads, parking bays and the strips beside them
+R own
+L MOB d465 A-REACH § c § Changes in level § {roll}
+L MOB d450 A-STABLE § c § Changes in level § {wal}
+
+@p17 R302.6.3
+Q Horizontal openings in ground surfaces, such as those|½ inch (13 mm) in diameter.
+S P39 n § 13 § mm § <= § § gratings and joints, not the gaps beside rails; longer openings are allowed if they lie across the main direction of travel
+C {way}
+R own
+L MOB d465 A-REACH § c § Horizontal openings in ground surfaces § {roll}
+L MOB d450 A-STABLE § c § Horizontal openings in ground surfaces § {wal}
+
+@p18 R302.6.4.2.1
+Q At pedestrian at-grade rail crossings that cross tracks that are subject|3 inches (75 mm) wide maximum.
+S P39 n § 75 § mm § <= § § gap beside the rail, tracks under the federal rules for railway tracks
+C crossing for people on foot over railway tracks at their own level; {al}
+R own
+L MOB d465 A-REACH § c § flangeway gaps § {roll}
+L MOB d450 A-STABLE § c § flangeway gaps § {wal}
+
+@p19 R302.6.4.2.2
+Q At pedestrian at-grade rail crossings that cross tracks that are not subject|2½ inches (64 mm) wide maximum.
+S P39 n § 64 § mm § <= § § gap beside the rail, tracks not under the federal rules for railway tracks, such as may hold for trams
+C crossing for people on foot over rails at their own level; {al}
+R own
+L MOB d465 A-REACH § c § flangeway gaps § {roll}
+L MOB d450 A-STABLE § c § flangeway gaps § {wal}
+
+@p20 R303.2
+Q Signs identifying alternate pedestrian access routes|shall also be provided.
+S T492 q § shall be provided in advance of decision points
+S T420 q § Proximity actuated audible signs or other non-visual means within the public right-of-way of conveying the information that identifies the alternate pedestrian access route shall also be provided
+C way that takes the place of one closed for a time by works or the like; {al}
+R own
+L BLIND b210 A-NOSIGHT § c § non-visual means § People who do not see find the other way only by such means
+
+@p21 R303.4
+Q The minimum continuous clear width of alternate|temporarily closed pedestrian circulation path .
+S P4 n § 1220 § mm § >= § § kerb not counted; where it uses a way that exists already, no narrower than the way it replaces
+C way that takes the place of one closed for a time by works or the like; {al}
+R own
+{Lw}
+
+@p22 R303.6
+Q Where a channelizing device is used to delineate|turn or cross, gaps in the detectable edging are permitted.
+S T420 q § continuous detectable edging complying with R303.6 shall be provided throughout the length of the route
+C barrier that marks out a way in place of a closed one; gaps where people or vehicles turn or cross; {al}
+R own
+{Lc}
+
+@p23 R303.6.1
+Q The top of the top detectable edging shall be|above the walking surface
+S P117 n § 815 § mm § >= § § top edge
+C barrier that marks out a way in place of a closed one; {al}
+R own
+{Lc}
+
+@p24 R303.6.2
+Q The bottom of the bottom detectable edging|above the walking surface.
+S P78 n § 51 § mm § <= § § bottom edge
+C barrier that marks out a way in place of a closed one; {al}
+R own
+{Lc}
+
+@p25 R304.2.1
+Q The running slope of the curb ramp shall be|greater than 1:12 (8.3%).
+S P3 n § 1:12 § rise:run ratio § <= § § steeper only where the slope would have to be longer than 4.6 m, and then at least 4.6 m long
+C dropped kerb whose slope runs towards the street; {al}
+R own
+{Ls}
+
+@p26 R304.2.2
+Q The cross slope of a curb ramp run|specified by R302.5.
+S P34 n § 1:48 § rise:run ratio § <= § § at a crossing it may slope sideways as much as the crossing may
+C dropped kerb whose slope runs towards the street; {al}
+R own
+{Lt}
+
+@p27 R304.2.4
+Q A clear area 48 inches (1220 mm) wide minimum|1:20 (5.0%) maximum.
+S P48 n § 1220 § mm § >= § § length and width; on a path shared with cyclists as wide as the path
+S P66 n § 1:20 § rise:run ratio § <= § § slope in the direction of travel
+C free area at the foot of a dropped kerb whose slope runs towards the street, inside the crossing and outside the lanes of vehicles and cycles; {al}
+R own
+{Lw}
+
+@p28 R304.2.5
+Q When a change in direction is necessary|48 inches (1220 mm) long minimum.
+S P35 n § 1220 § mm § >= § § length and width; on a path shared with cyclists as wide as the path
+C landing at the top of a dropped kerb whose slope runs towards the street, needed where one must turn to reach it; {al}
+R own
+{Lw}
+
+@p29 R304.2.5
+Q Where a landing serves only one curb ramp, the landing slope|(2.1%) maximum.
+S P111 n § 1:48 § rise:run ratio § <= § § measured along the slope of the dropped kerb
+C landing at the top of a single dropped kerb whose slope runs towards the street; {al}
+R own
+{Lt}
+
+@p30 R304.2.6
+Q Where a pedestrian circulation path crosses|adjacent curb line .
+S P150 n § 1:10 § rise:run ratio § <= § § where the way for people on foot crosses the side of the dropped kerb
+C flared side of a dropped kerb whose slope runs towards the street; {al}
+R own
+L MOB d450 A-STABLE § c § slope of the flared side § {wal}
+
+@p31 R304.3.1
+Q The running slope of the curb ramp run shall be parallel|greater than 1:12 (8.3%).
+S P3 n § 1:12 § rise:run ratio § <= § § steeper only where the slope would have to be longer than 4.6 m, and then at least 4.6 m long
+C dropped kerb whose slope runs along the kerb; {al}
+R own
+{Ls}
+
+@p32 R304.3.2
+Q The cross slope of the curb ramp run|1:48 (2.1%) maximum.
+S P34 n § 1:48 § rise:run ratio § <= § § no exception
+C dropped kerb whose slope runs along the kerb; {al}
+R own
+{Lt}
+
+@p33 R304.3.4
+Q Landings shall be provided at the bottom of parallel|48 inches (1220 mm) long minimum.
+S P35 n § 1220 § mm § >= § § length and width
+C landing at the foot of a dropped kerb whose slope runs along the kerb; {al}
+R own
+{Lw}
+
+@p34 R304.3.4
+Q The cross slope of the landing shall be|curb ramp run.
+S P111 n § 1:48 § rise:run ratio § <= § § measured across the direction of travel on the slope; along it, it may slope as the road or the crossing does
+C landing at the foot of a dropped kerb whose slope runs along the kerb; {al}
+R own
+{Lt}
+
+@p35 R304.4.1
+Q The running slope of blended transition s|1:20 (5.0%) maximum.
+S P66 n § 1:20 § rise:run ratio § <= § § slope in the direction of travel
+C place where a pavement runs down flush to the road without a dropped kerb proper, often round a whole corner; {al}
+R own
+{Ls}
+
+@p36 R304.5.1.1
+Q The clear width of curb ramp runs (excluding any flared sides)|48 inches (1220 mm) minimum.
+S P90 n § 1220 § mm § >= § § flared sides not counted; on a path shared with cyclists as wide as the path
+C dropped kerb, or a place where a pavement runs down flush to the road; {al}
+R own
+{Lw}
+
+@p37 R305.1.1
+Q The truncated domes shall have a base diameter|0.2 inches (5.1 mm).
+S P20 n § 5.1 § mm § = § § base 23 to 36 mm across, top 50 to 65 percent of the base
+C {dw}
+R own
+{Lb}
+
+@p38 R305.1.2
+Q The truncated domes shall have a center-to-center|61 mm) maximum
+S P18 r § 41 to 61 § mm § between § § and at least 17 mm between their bases; not at cut edges or expansion joints
+C {dw}
+R own
+{Lb}
+
+@p39 R305.1.3
+Q Detectable warning surfaces shall contrast visually|dark-on-light.
+S T450 q § shall contrast visually with adjacent walking surfaces, either light-on-dark or dark-on-light
+C {dw}; no measure of contrast is given
+R own
+L BLIND b210 A-NOSIGHT § c § contrast visually with adjacent walking surfaces § {see}
+
+@p40 R305.1.4
+Q Detectable warning surfaces shall extend 24 inches|direction of pedestrian travel.
+S P121 n § 610 § mm § >= § § over the full width of the dropped kerb, opening, rail crossing or unprotected platform edge
+C {dw}
+R own
+{Lb}
+
+@p41 R305.2.1
+Q Where the ends of the bottom grade break are in front|where there is no curb .
+S P125 n § 150 § mm § <= § § from the edge of the road where there is no kerb; at the back of the kerb where there is one
+C {dw}, on a dropped kerb whose slope runs towards the street and ends at the kerb
+R own
+{Lb}
+
+@p42 R305.2.3
+Q On blended transition s, detectable warning surfaces|where there is no curb .
+S P125 n § 150 § mm § <= § § from the edge of the road where there is no kerb; at the back of the kerb where there is one
+C {dw}, where a pavement runs down flush to the road
+R own
+{Lb}
+
+@p43 R305.2.4
+Q At cut-through pedestrian refuge islands , detectable|without detectable warning surfaces .
+S P125 n § 150 § mm § <= § § from the edges of the island, or at the back of the kerb; at least 610 mm without domes between the two fields
+C {dw}, on a refuge island cut through at the level of the road
+R own
+{Lb}
+
+@p44 R305.2.5
+Q The edge of the detectable warning surface nearest the rail|centerline of the nearest rail.
+S P125 r § 1.8 to 4.6 § m § between § § from the middle of the nearest rail; before any gate
+C {dw}, on both sides of a crossing over rails that does not lie in a street
+R own
+{Lb}
+
+@p45 R205.2
+Q Curb ramps shall have detectable warning surfaces|pedestrian access routes .
+S T010 q § Curb ramps shall have detectable warning surfaces complying with R205.2.1. Blended transition s shall have detectable warning surfaces complying with R205.2.2
+C dropped kerb, or a place where a pavement runs down flush to the road, at a crossing; not where it only joins a parking bay or a place to get in and out of cars to the way; {al}
+R own
+{Lb}
+
+@p46 R205.7
+Q Pedestrian circulation paths at driveways controlled|complying with R305.2.8.
+S T010 q § shall have detectable warning surfaces complying with R305.2.8
+C way for people on foot where it meets a driveway with traffic lights or where vehicles must stop or give way; {al}
+R own
+{Lb}
+
+@p47 R205.5
+Q Boarding platform s at transit stops that are not protected|complying with R305.1 and R305.2.6.
+S T010 q § shall have detectable warning surfaces complying with R305.1 and R305.2.6
+C raised platform of a bus or tram stop in a street, along the edge where vehicles stand, unless screens or guards protect it; {al}
+R own
+{Lb}
+
+@p48 R306.4.1
+Q Detectable warning surfaces shall not be used|roundabout edge detection.
+S T010 q § shall not be used for roundabout edge detection
+C edge of the way for people on foot along a roundabout, where people are not meant to cross; {al}
+R own
+{Lb}
+
+@p49 R306.2
+Q pedestrian signal phase timing shall be based on|traveled way .
+S T551 q § calculated using a pedestrian walking speed of 3.5 ft/s (1.1 m/s) or less
+C time that a signal lets people on foot finish crossing a street, reckoned from the push button to the refuge island or the far side; a faster speed may be used where a device sees that people are still crossing and lengthens the time; {al}
+R own
+L MOB d450 A-TIME § c § pedestrian walking speed § {slow}
+L BLIND d460 A-TIME § c § pedestrian clearance time § {cross}
+
+@p50 R306.2
+Q The walk interval shall be 7 seconds minimum.
+S P:walk n § 7 § s § >= § § time for which the signal says walk, before the time to finish crossing begins
+C street crossing with signals for people on foot; {al}
+R own
+L MOB d450 A-TIME § c § walk interval § {slow}
+L BLIND d460 A-TIME § c § walk interval § {cross}
+
+@p51 R306.3
+Q An accessible walk indication complying with R308.2|first 7 seconds of the walk interval .
+S T336 q § shall have the same duration as the walk interval
+C sound and vibration that say when to cross at a signalled crossing; where the signal rests in walk it may be limited to the first 7 seconds; {al}
+R own
+{Lg}
+
+@p52 R306.4.1.1
+Q Where pedestrian crossing is not intended|24 inches (610 mm) wide minimum.
+S T217 q § shall be separated from the curb , crosswalk to crosswalk , with landscaping or other nonprepared surface
+C way for people on foot along a roundabout, where it does not lie against the kerb; the planted strip at least 610 mm wide; {al}
+R own
+{Lc}
+
+@p53 R306.4.1.2
+Q Where pedestrian crossing is not intended|15 inches (380 mm) maximum above the pedestrian circulation path .
+S T217 q § shall have a continuous and detectable vertical edge treatment along the street side of the pedestrian circulation path , from crosswalk to crosswalk
+S P78 n § 380 § mm § <= § § bottom edge of the upright edge along the street
+C way for people on foot along a roundabout, where it lies against the kerb and people are not meant to cross; {al}
+R own
+{Lc}
+
+@p54 R306.4.2
+Q Each multi-lane segment of the roundabout|or a raised crossing.
+S T336 q § shall provide a crosswalk treatment consisting of one or more of the following: a traffic control signal with a pedestrian signal head ; a pedestrian hybrid beacon ; a pedestrian actuated rectangular rapid flashing beacon; or a raised crossing
+C crossing at a roundabout over two or more lanes; {al}
+R own
+{Lx}
+
+@p55 R306.5
+Q Crosswalks at multi-lane channelized turn lanes|or a raised crossing.
+S T336 q § shall provide treatments consisting of one or more of the following: a traffic control signal with a pedestrian signal head ; a pedestrian hybrid beacon ; a pedestrian actuated rectangular rapid flashing beacon; or a raised crossing
+C crossing over a turning way of two or more lanes that an island splits from the junction; {al}
+R own
+{Lx}
+
+@p56 R307.4
+Q Pedestrian push buttons shall be located no greater than 5 feet|edge of the curb or pavement.
+S P:line n § 5 § ft § <= § § from the side of the dropped kerb or from the line of the crossing that lies farthest from the middle of the junction
+S P:kerb r § 1.5 to 10 § ft § between §
+C push button for people on foot at a street crossing; {al}
+R own
+L BLIND b210 A-NOSIGHT § c § Pedestrian push buttons shall be located § {find}
+L MOB d465 A-REACH § c § from the side of a curb ramp run § {rch}
+
+@p57 R307.4.1
+Q Where two pedestrian push buttons are provided|10 feet or more apart.
+S P:apart n § 10 § ft § >= § § in alterations where that cannot be done a spoken message is to tell the streets apart
+C two push buttons for people on foot on one street corner; {al}
+R own
+L BLIND b210 A-NOSIGHT § c § two pedestrian push buttons are provided on the same corner § {which}
+
+@p58 R307.7
+Q Where a pedestrian push button or a passive detection device|in lieu of an audible walk indication.
+S T336 q § shall activate a speech message that indicates the status of the beacon in lieu of an audible walk indication
+C crossing with a flashing light that warns drivers and no signal that says walk; the button is not to vibrate as if it said walk; {al}
+R own
+{Lg}
+
+@p59 R307.8.1
+Q Locator tones shall have a duration of 0.15 seconds or less|locator tone shall be silenced.
+S V:tone q § shall have a duration of 0.15 seconds or less and repeat at one-second intervals except when another audible indication from the same device is active
+C push button for people on foot at a street crossing; it may be silent where a device wakes it when somebody comes within 12 feet; {al}
+R own
+{Lg}
+
+@p60 R307.8.2
+Q Pedestrian push button locator tones shall be intensity responsive|maximum volume of 100 dBA.
+S P:heard r § 6 to 12 § ft § between § § or as far as the building line, if that is nearer
+S P107 n § 5 § dB § <= § § the tone by which the button is found, louder than the sound around it and at most this much louder
+S P106 n § 100 § dB § <= § § the tone by which the button is found, where it follows the noise of traffic; A-weighted
+C push button for people on foot at a street crossing; {al}
+R own
+{Lg}
+
+@p61 R307.8.3
+Q Where audible beaconing is used, the volume|shall be increased
+S V:tone q § the volume of the push button locator tone during the pedestrian change interval of the called pedestrian phase shall be increased
+C crossing whose sound is made to guide people across: louder from the far end, from both ends, or from a loudspeaker aimed at the middle of the crossing; {al}
+R own
+{Lg}
+
+@p62 R307.9
+Q Pedestrian push buttons shall have a tactile arrow|associated crosswalks .
+S T337 q § shall have a tactile arrow with high visual contrast that is aligned parallel to the direction of travel on their associated crosswalks
+C push button for people on foot at a street crossing; {al}
+R own
+{Lg}
+
+@p63 R308.2
+Q Accessible pedestrian signals shall have an audible|push button locator tone .
+S T336 q § shall have an audible and vibrotactile walk indication during the walk interval only. The audible walk indication shall be audible from the beginning of the associated crosswalk
+C signalled crossing; afterwards only the tone by which the button is found is heard; {al}
+R own
+{Lg}
+L DEAFBLIND b230 A-TACTILE § c § audible and vibrotactile walk indication § {db}
+
+@p64 R308.3.1
+Q Where an accessible pedestrian signal is provided at a single|880 Hz.
+S T336 q § shall be a percussive tone and repeat eight to ten ticks per second with multiple frequencies and a dominant component at 880 Hz
+C sound that says walk, at a single crossing or where two buttons on a corner stand at least 10 feet apart; {al}
+R own
+{Lg}
+
+@p65 R308.3.2
+Q In alterations , where it is technically infeasible|complies with R308.3.2.
+S T336 q § the audible walk indication for each signal shall be a speech walk message that complies with R308.3.2
+C altered street corner where two push buttons cannot stand 10 feet apart; {al}
+R own
+{Lg}
+
+@p66 R308.4
+Q Audible walk indications shall be louder than ambient sound|maximum volume of 100 dBA.
+S P107 n § 5 § dB § <= § § the sound that says walk, louder than the sound around it and at most this much louder; more is allowed where a long press on the button calls for a guiding sound
+S P106 n § 100 § dB § <= § § the sound that says walk, where it follows the noise of traffic; A-weighted
+C signalled crossing; {al}
+R own
+{Lg}
+
+@p67 R308.5
+Q The pedestrian push button shall vibrate during the walk interval .
+S T336 q § shall vibrate during the walk interval
+C push button of a signalled crossing; {al}
+R own
+{Lg}
+L DEAFBLIND b230 A-TACTILE § c § shall vibrate § {db}

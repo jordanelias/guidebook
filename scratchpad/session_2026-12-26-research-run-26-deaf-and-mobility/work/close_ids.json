@@ -1,0 +1,47 @@
+{
+"c1228": {
+"closed": "GAP-1228",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 13:34",
+"resolved_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"resolution_kind": "reason",
+"resolution_ref": "Other open gaps on the same country and language were named and were different matters; the flag for that exists and was used.",
+"dry_run": false
+},
+"c1229": {
+"closed": "GAP-1229",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 13:34",
+"resolved_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"resolution_kind": "reason",
+"resolution_ref": "Other open gaps on deaf people were named and were different matters; the flag for that exists and was used.",
+"dry_run": false
+},
+"c1230": {
+"closed": "GAP-1230",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 13:34",
+"resolved_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"resolution_kind": "reason",
+"resolution_ref": "The migration was tried on the working copy, which holds its rows already; nothing was written, and it was then applied to the database itself.",
+"dry_run": false
+},
+"c1231": {
+"closed": "GAP-1231",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 13:34",
+"resolved_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"resolution_kind": "reason",
+"resolution_ref": "The two cells say one thing and may not disagree; the tie was corrected in both.",
+"dry_run": false
+},
+"c1232": {
+"closed": "GAP-1232",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 13:34",
+"resolved_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"resolution_kind": "reason",
+"resolution_ref": "The verb writes only what a saved record can prove; that no verb takes this number is held as GAP-1235.",
+"dry_run": false
+}
+}

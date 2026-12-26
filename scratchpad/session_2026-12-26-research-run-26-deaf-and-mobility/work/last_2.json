@@ -1,0 +1,31 @@
+{
+"rows": [
+{
+"id": 8418,
+"ref": "REF-00991",
+"subject": "accessible lift",
+"definition": "Elevator meeting accessibility standards",
+"claimed_value": "車椅子の転回に支障がない構造",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "the lift that serves the storeys with toilets, parking and other places for wheelchair users, where many people use it; by paragraph 4 also every lift used by the general public, whichever storeys it serves; the higher standard in Japan, for buildings whose owner asks to have the plan approved, so not binding on others",
+"quote": "籠は、車椅子の転回に支障がない構造とすること。",
+"where": "第七条 3-2",
+"english": "The car shall be of a construction in which the turning of a wheelchair is not hindered.",
+"groups": [
+"MOB (named_in_text): '車椅子'",
+"d465 (named_in_text): '車椅子'",
+"A-REACH (named_in_text): '車椅子'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00991",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

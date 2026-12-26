@@ -1,0 +1,38 @@
+{
+"b": {
+"ref_id": "REF-01250",
+"corrected": [
+{
+"field": "volume",
+"was": null,
+"now": "54"
+},
+{
+"field": "issue",
+"was": null,
+"now": "10"
+},
+{
+"field": "pages",
+"was": null,
+"now": "682-690"
+},
+{
+"field": "journal_name",
+"was": null,
+"now": "International Journal of Audiology"
+},
+{
+"field": "publisher",
+"was": null,
+"now": "Informa UK Limited"
+},
+{
+"field": "issn",
+"was": null,
+"now": "1499-2027"
+}
+],
+"dry_run": false
+}
+}

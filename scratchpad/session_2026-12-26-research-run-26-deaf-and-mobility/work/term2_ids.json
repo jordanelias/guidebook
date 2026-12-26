@@ -1,0 +1,772 @@
+{
+"P2 p25 Kick plates.obs": {
+"observation_id": 1578,
+"created": true,
+"verbatim": "scoped"
+},
+"kick": {
+"term_id": "TERM-585",
+"canonical_en": "kick plates",
+"adjudication_id": 1601,
+"from_surface_form": "Kick plates",
+"from_ref_id": "REF-01251",
+"form_id": 3697,
+"form": "Kick plates",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"kick.d": {
+"term_id": "TERM-585",
+"canonical_en": "kick plates",
+"declined": true,
+"reason": "Whether there is such a plate and what it is made of; one source gives its height, 350 mm, which stands in the setting of its row.",
+"created_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"dry_run": false
+},
+"P2 p93 pullout board.obs": {
+"observation_id": 1579,
+"created": true,
+"verbatim": "scoped"
+},
+"board": {
+"term_id": "TERM-586",
+"canonical_en": "pullout board",
+"adjudication_id": 1602,
+"from_surface_form": "pullout board",
+"from_ref_id": "REF-01251",
+"form_id": 3698,
+"form": "pullout board",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"board.d": {
+"term_id": "TERM-586",
+"canonical_en": "pullout board",
+"declined": true,
+"reason": "Whether there is such a board, not a quantity.",
+"created_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"dry_run": false
+},
+"P2 p96 Cupboard doors.obs": {
+"observation_id": 1580,
+"created": true,
+"verbatim": "scoped"
+},
+"cup": {
+"term_id": "TERM-587",
+"canonical_en": "cupboard doors",
+"adjudication_id": 1603,
+"from_surface_form": "Cupboard doors",
+"from_ref_id": "REF-01251",
+"form_id": 3699,
+"form": "Cupboard doors",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"cup.d": {
+"term_id": "TERM-587",
+"canonical_en": "cupboard doors",
+"declined": true,
+"reason": "How such doors open; the angle has no unit held here and stands in the words of the rows.",
+"created_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"dry_run": false
+},
+"J j3 車椅子のすれ違いに支障がない場所.obs": {
+"observation_id": 1581,
+"created": true,
+"verbatim": "scoped"
+},
+"J j3 車椅子のすれ違いに支障がない場所.adj": {
+"adjudication_id": 1604,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j3 車椅子のすれ違いに支障がない場所.al": {
+"term_id": "TERM-188",
+"alias": "車椅子のすれ違いに支障がない場所",
+"language": "ja",
+"route": "observation",
+"form_id": 3700,
+"alias_type": "BROADER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j5 点状ブロック等.obs": {
+"observation_id": 1582,
+"created": true,
+"verbatim": "scoped"
+},
+"J j5 点状ブロック等.adj": {
+"adjudication_id": 1605,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j5 点状ブロック等.al": {
+"term_id": "TERM-010",
+"alias": "点状ブロック等",
+"language": "ja",
+"route": "observation",
+"form_id": 3701,
+"alias_type": "NARROWER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j8 突出物.obs": {
+"observation_id": 1583,
+"created": true,
+"verbatim": "scoped"
+},
+"J j8 突出物.adj": {
+"adjudication_id": 1606,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j8 突出物.al": {
+"term_id": "TERM-242",
+"alias": "突出物",
+"language": "ja",
+"route": "observation",
+"form_id": 3702,
+"alias_type": "BROADER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j11 蹴上げの寸法.obs": {
+"observation_id": 1584,
+"created": true,
+"verbatim": "scoped"
+},
+"J j11 蹴上げの寸法.adj": {
+"adjudication_id": 1607,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j11 蹴上げの寸法.al": {
+"term_id": "TERM-207",
+"alias": "蹴上げの寸法",
+"language": "ja",
+"route": "observation",
+"form_id": 3703,
+"alias_type": "SYNONYM",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j12 踏面の寸法.obs": {
+"observation_id": 1585,
+"created": true,
+"verbatim": "scoped"
+},
+"J j12 踏面の寸法.adj": {
+"adjudication_id": 1608,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j12 踏面の寸法.al": {
+"term_id": "TERM-206",
+"alias": "踏面の寸法",
+"language": "ja",
+"route": "observation",
+"form_id": 3704,
+"alias_type": "SYNONYM",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j16 段鼻の突き出し.obs": {
+"observation_id": 1586,
+"created": true,
+"verbatim": "scoped"
+},
+"J j16 段鼻の突き出し.adj": {
+"adjudication_id": 1609,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j16 段鼻の突き出し.al": {
+"term_id": "TERM-116",
+"alias": "段鼻の突き出し",
+"language": "ja",
+"route": "observation",
+"form_id": 3705,
+"alias_type": "SYNONYM",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j18 回り階段.obs": {
+"observation_id": 1587,
+"created": true,
+"verbatim": "scoped"
+},
+"J j18 回り階段.adj": {
+"adjudication_id": 1610,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j18 回り階段.al": {
+"term_id": "TERM-198",
+"alias": "回り階段",
+"language": "ja",
+"route": "observation",
+"form_id": 3706,
+"alias_type": "NARROWER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j30 籠の奥行き.obs": {
+"observation_id": 1588,
+"created": true,
+"verbatim": "scoped"
+},
+"J j30 籠の奥行き.adj": {
+"adjudication_id": 1611,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j30 籠の奥行き.al": {
+"term_id": "TERM-356",
+"alias": "籠の奥行き",
+"language": "ja",
+"route": "observation",
+"form_id": 3707,
+"alias_type": "NARROWER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j34 籠の幅.obs": {
+"observation_id": 1589,
+"created": true,
+"verbatim": "scoped"
+},
+"J j34 籠の幅.adj": {
+"adjudication_id": 1612,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j34 籠の幅.al": {
+"term_id": "TERM-356",
+"alias": "籠の幅",
+"language": "ja",
+"route": "observation",
+"form_id": 3708,
+"alias_type": "NARROWER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j42 車椅子使用者用便房.obs": {
+"observation_id": 1590,
+"created": true,
+"verbatim": "scoped"
+},
+"J j42 車椅子使用者用便房.adj": {
+"adjudication_id": 1613,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j42 車椅子使用者用便房.al": {
+"term_id": "TERM-009",
+"alias": "車椅子使用者用便房",
+"language": "ja",
+"route": "observation",
+"form_id": 3709,
+"alias_type": "NARROWER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j45 受け口の高さ.obs": {
+"observation_id": 1591,
+"created": true,
+"verbatim": "scoped"
+},
+"J j45 受け口の高さ.adj": {
+"adjudication_id": 1614,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j45 受け口の高さ.al": {
+"term_id": "TERM-490",
+"alias": "受け口の高さ",
+"language": "ja",
+"route": "observation",
+"form_id": 3710,
+"alias_type": "SYNONYM",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j48 車椅子使用者用客室.obs": {
+"observation_id": 1592,
+"created": true,
+"verbatim": "scoped"
+},
+"J j48 車椅子使用者用客室.adj": {
+"adjudication_id": 1615,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j48 車椅子使用者用客室.al": {
+"term_id": "TERM-455",
+"alias": "車椅子使用者用客室",
+"language": "ja",
+"route": "observation",
+"form_id": 3711,
+"alias_type": "SYNONYM",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j60 車椅子使用者用駐車施設.obs": {
+"observation_id": 1593,
+"created": true,
+"verbatim": "scoped"
+},
+"J j60 車椅子使用者用駐車施設.adj": {
+"adjudication_id": 1616,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j60 車椅子使用者用駐車施設.al": {
+"term_id": "TERM-027",
+"alias": "車椅子使用者用駐車施設",
+"language": "ja",
+"route": "observation",
+"form_id": 3712,
+"alias_type": "SYNONYM",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j62 案内板.obs": {
+"observation_id": 1594,
+"created": true,
+"verbatim": "scoped"
+},
+"J j62 案内板.adj": {
+"adjudication_id": 1617,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j62 案内板.al": {
+"term_id": "TERM-463",
+"alias": "案内板",
+"language": "ja",
+"route": "observation",
+"form_id": 3713,
+"alias_type": "SYNONYM",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"J j64 視覚障害者移動等円滑化経路.obs": {
+"observation_id": 1595,
+"created": true,
+"verbatim": "scoped"
+},
+"J j64 視覚障害者移動等円滑化経路.adj": {
+"adjudication_id": 1618,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"J j64 視覚障害者移動等円滑化経路.al": {
+"term_id": "TERM-048",
+"alias": "視覚障害者移動等円滑化経路",
+"language": "ja",
+"route": "observation",
+"form_id": 3714,
+"alias_type": "NARROWER",
+"jurisdiction": "JPN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p8 Resting areas.obs": {
+"observation_id": 1596,
+"created": true,
+"verbatim": "scoped"
+},
+"P p8 Resting areas.adj": {
+"adjudication_id": 1619,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p8 Resting areas.al": {
+"term_id": "TERM-092",
+"alias": "Resting areas",
+"language": "en",
+"route": "observation",
+"form_id": 3715,
+"alias_type": "BROADER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p12 cross-fall gradient.obs": {
+"observation_id": 1597,
+"created": true,
+"verbatim": "scoped"
+},
+"P p12 cross-fall gradient.adj": {
+"adjudication_id": 1620,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"P p14 raised kerb.obs": {
+"observation_id": 1598,
+"created": true,
+"verbatim": "scoped"
+},
+"P p14 raised kerb.adj": {
+"adjudication_id": 1621,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p14 raised kerb.al": {
+"term_id": "TERM-119",
+"alias": "raised kerb",
+"language": "en",
+"route": "observation",
+"form_id": 3716,
+"alias_type": "BROADER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p27 clear opening width.obs": {
+"observation_id": 1599,
+"created": true,
+"verbatim": "scoped"
+},
+"P p27 clear opening width.adj": {
+"adjudication_id": 1622,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p27 clear opening width.al": {
+"term_id": "TERM-021",
+"alias": "clear opening width",
+"language": "en",
+"route": "observation",
+"form_id": 3717,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p35 spy hole viewers.obs": {
+"observation_id": 1600,
+"created": true,
+"verbatim": "scoped"
+},
+"P p35 spy hole viewers.adj": {
+"adjudication_id": 1623,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p35 spy hole viewers.al": {
+"term_id": "TERM-363",
+"alias": "spy hole viewers",
+"language": "en",
+"route": "observation",
+"form_id": 3718,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p39 delayed self-closing mechanism.obs": {
+"observation_id": 1601,
+"created": true,
+"verbatim": "scoped"
+},
+"P p39 delayed self-closing mechanism.adj": {
+"adjudication_id": 1624,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p39 delayed self-closing mechanism.al": {
+"term_id": "TERM-132",
+"alias": "delayed self-closing mechanism",
+"language": "en",
+"route": "observation",
+"form_id": 3719,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p40 Rising butt hinges.obs": {
+"observation_id": 1602,
+"created": true,
+"verbatim": "scoped"
+},
+"P p40 Rising butt hinges.adj": {
+"adjudication_id": 1625,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p40 Rising butt hinges.al": {
+"term_id": "TERM-252",
+"alias": "Rising butt hinges",
+"language": "en",
+"route": "observation",
+"form_id": 3720,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p44 clear circulation space.obs": {
+"observation_id": 1603,
+"created": true,
+"verbatim": "scoped"
+},
+"P p44 clear circulation space.adj": {
+"adjudication_id": 1626,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p44 clear circulation space.al": {
+"term_id": "TERM-168",
+"alias": "clear circulation space",
+"language": "en",
+"route": "observation",
+"form_id": 3721,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p56 drop-down rail.obs": {
+"observation_id": 1604,
+"created": true,
+"verbatim": "scoped"
+},
+"P p56 drop-down rail.adj": {
+"adjudication_id": 1627,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p56 drop-down rail.al": {
+"term_id": "TERM-008",
+"alias": "drop-down rail",
+"language": "en",
+"route": "observation",
+"form_id": 3722,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p61 toilet roll holder.obs": {
+"observation_id": 1605,
+"created": true,
+"verbatim": "scoped"
+},
+"P p61 toilet roll holder.adj": {
+"adjudication_id": 1628,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p61 toilet roll holder.al": {
+"term_id": "TERM-424",
+"alias": "toilet roll holder",
+"language": "en",
+"route": "observation",
+"form_id": 3723,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p73 level access shower.obs": {
+"observation_id": 1606,
+"created": true,
+"verbatim": "scoped"
+},
+"P p73 level access shower.adj": {
+"adjudication_id": 1629,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p73 level access shower.al": {
+"term_id": "TERM-189",
+"alias": "level access shower",
+"language": "en",
+"route": "observation",
+"form_id": 3724,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P p88 knee recess.obs": {
+"observation_id": 1607,
+"created": true,
+"verbatim": "scoped"
+},
+"P p88 knee recess.adj": {
+"adjudication_id": 1630,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P p88 knee recess.al": {
+"term_id": "TERM-183",
+"alias": "knee recess",
+"language": "en",
+"route": "observation",
+"form_id": 3725,
+"alias_type": "BROADER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-166"
+],
+"seed_matches": [],
+"dry_run": false
+},
+"P p117 solid wall or panel below a window.obs": {
+"observation_id": 1608,
+"created": true,
+"verbatim": "scoped"
+},
+"P p117 solid wall or panel below a window.adj": {
+"adjudication_id": 1631,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"B b1 reverberation time.obs": {
+"observation_id": 1609,
+"created": true,
+"verbatim": "scoped"
+},
+"B b1 reverberation time.adj": {
+"adjudication_id": 1632,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B b1 reverberation time.al": {
+"term_id": "TERM-007",
+"alias": "reverberation time",
+"language": "en",
+"route": "observation",
+"form_id": 3726,
+"alias_type": "SYNONYM",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b3 SNR.obs": {
+"observation_id": 1610,
+"created": true,
+"verbatim": "scoped"
+},
+"B b3 SNR.adj": {
+"adjudication_id": 1633,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B b3 SNR.al": {
+"term_id": "TERM-374",
+"alias": "SNR",
+"language": "en",
+"route": "observation",
+"form_id": 3727,
+"alias_type": "SYNONYM",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P3 s1 S trap waste.obs": {
+"observation_id": 1611,
+"created": true,
+"verbatim": "scoped"
+},
+"trap": {
+"term_id": "TERM-588",
+"canonical_en": "S trap waste",
+"adjudication_id": 1634,
+"from_surface_form": "S trap waste",
+"from_ref_id": "REF-01251",
+"form_id": 3728,
+"form": "S trap waste",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"trap.d": {
+"term_id": "TERM-588",
+"canonical_en": "S trap waste",
+"declined": true,
+"reason": "Which way the pipe runs, not a quantity.",
+"created_by_session": "session_2026-12-26-research-run-26-deaf-and-mobility",
+"dry_run": false
+}
+}

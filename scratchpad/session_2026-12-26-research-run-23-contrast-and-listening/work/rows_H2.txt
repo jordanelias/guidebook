@@ -1,0 +1,23 @@
+@i8 Discussion
+Q In 1992, Ross found that any trivial|throughout the meeting area.
+S T396 q § any trivial change in distance can significantly reduce the received level of speech
+C meeting area (the passage speaks before of a meeting area, an auditorium or a lecture hall); taken from Ross 1992
+R f § un § - § Ross 1992 § su § nd
+H trivial change in distance § any trivial change in distance can significantly reduce the received level of speech § unnamed § unnamed
+L DEAF b230 A-NOSOUND § c § received level of speech § Said of older people with hearing loss in a meeting area or lecture hall
+
+@i11 Discussion
+Q many elder people with peripheral, central|lecture hall
+S T050 q § have a considerable difficulty in separating desired speech from other sounds when they merge together
+C meeting area, auditorium or lecture hall; old people with loss of hearing in the ear or the brain, or with trouble of memory and attention; taken from Helfer 1991, Pichora-Fuller 2003 and Ross 1992
+R f § un § - § Helfer 1991; Pichora-Fuller 2003; Ross 1992 § su § nd
+H a meeting area, an auditorium, or a lecture hall § have a considerable difficulty in separating desired speech from other sounds when they merge together in a meeting area, an auditorium, or a lecture hall § unnamed § unnamed
+L DEAF b230 A-NOSOUND § c § people with peripheral, central auditory and cognitive problems § Peripheral and central auditory problems are losses of hearing
+
+@i12 Discussion
+Q Background noise is a significant factor|distance between communicators
+S T050 q § avoid attending events
+C events where there is noise in the background; people who wear hearing aids; the passage names no source for it
+R f § un § - § - § su § nd
+H Background noise § The two most typical behaviors are either to avoid attending events § unnamed § unnamed
+L DEAF b230 A-NOSOUND § c § satisfaction with HAs § Said of people who wear hearing aids
