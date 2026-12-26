@@ -1,0 +1,52 @@
+{
+"gBLIND": {
+"match_id": "session_2026-12-26-resea-REF-01271-BLIND",
+"dry_run": false
+},
+"gDEAFBLIND": {
+"match_id": "session_2026-12-26-resea-REF-01271-DEAFBLIND",
+"dry_run": false
+},
+"gID": {
+"match_id": "session_2026-12-26-resea-REF-01271-ID",
+"dry_run": false
+},
+"gMOB": {
+"match_id": "session_2026-12-26-resea-REF-01271-MOB",
+"dry_run": false
+},
+"mBb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mBf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mHb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mHf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1356",
+"dry_run": false
+},
+"a1331": {
+"gap_id": "GAP-1331",
+"appended": true,
+"status": "OPEN",
+"chars": 779
+},
+"g1": {
+"gap_id": "GAP-1357",
+"dry_run": false
+}
+}

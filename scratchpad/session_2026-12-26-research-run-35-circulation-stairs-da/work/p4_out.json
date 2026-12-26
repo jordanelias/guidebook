@@ -1,0 +1,265 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-35-circulation-stairs-da/work/p4.json",
+ "rows": [
+  {
+   "id": 11111,
+   "ok": true
+  },
+  {
+   "id": 11112,
+   "ok": true
+  },
+  {
+   "id": 11113,
+   "ok": true
+  },
+  {
+   "id": 11114,
+   "ok": true
+  },
+  {
+   "id": 11115,
+   "ok": true
+  },
+  {
+   "id": 11116,
+   "ok": true
+  },
+  {
+   "id": 11117,
+   "ok": true
+  },
+  {
+   "id": 11118,
+   "ok": true
+  },
+  {
+   "id": 11119,
+   "ok": true
+  },
+  {
+   "id": 11120,
+   "ok": true
+  },
+  {
+   "id": 11121,
+   "ok": true
+  },
+  {
+   "id": 11122,
+   "ok": true
+  },
+  {
+   "id": 11123,
+   "ok": true
+  },
+  {
+   "id": 11124,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'as far as possible' (så vidt muligt) qualifies only the straight run; the stored words, that spiral and winding stairs should be avoided, carry no such softening",
+     "correct": "stairs outdoors on public ways; the straight run, as far as possible; advice, not a rule"
+    }
+   ]
+  },
+  {
+   "id": 11125,
+   "ok": true
+  },
+  {
+   "id": 11126,
+   "ok": true
+  },
+  {
+   "id": 11127,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "LPA, d445 and A-SIZE are linked by 'lave personer', but the source says that of the low rail only ('Den lave håndliste er til brug for børn og lave personer'); this row is the upper rail",
+     "correct": "drop LPA, d445 and A-SIZE from this row (they stay on 11128)"
+    }
+   ]
+  },
+  {
+   "id": 11128,
+   "ok": true
+  },
+  {
+   "id": 11129,
+   "ok": true
+  },
+  {
+   "id": 11130,
+   "ok": true
+  },
+  {
+   "id": 11131,
+   "ok": true
+  },
+  {
+   "id": 11132,
+   "ok": true
+  },
+  {
+   "id": 11133,
+   "ok": true
+  },
+  {
+   "id": 11134,
+   "ok": true
+  },
+  {
+   "id": 11135,
+   "ok": true
+  },
+  {
+   "id": 11136,
+   "ok": true
+  },
+  {
+   "id": 11137,
+   "ok": true
+  },
+  {
+   "id": 11138,
+   "ok": true
+  },
+  {
+   "id": 11139,
+   "ok": true
+  },
+  {
+   "id": 11140,
+   "ok": true
+  },
+  {
+   "id": 11141,
+   "ok": true
+  },
+  {
+   "id": 11142,
+   "ok": true
+  },
+  {
+   "id": 11143,
+   "ok": true
+  },
+  {
+   "id": 11144,
+   "ok": true
+  },
+  {
+   "id": 11145,
+   "ok": true
+  },
+  {
+   "id": 11146,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "the quoted sentence stands in the bullet list of section 5.14, before the heading 5.14.1",
+     "correct": "5.14, p. 77"
+    }
+   ]
+  },
+  {
+   "id": 11147,
+   "ok": true
+  },
+  {
+   "id": 11148,
+   "ok": true
+  },
+  {
+   "id": 11149,
+   "ok": true
+  },
+  {
+   "id": 11150,
+   "ok": true
+  },
+  {
+   "id": 11151,
+   "ok": true
+  },
+  {
+   "id": 11152,
+   "ok": true
+  },
+  {
+   "id": 11153,
+   "ok": true
+  },
+  {
+   "id": 11154,
+   "ok": true
+  },
+  {
+   "id": 11155,
+   "ok": true
+  },
+  {
+   "id": 11156,
+   "ok": true
+  },
+  {
+   "id": 11157,
+   "ok": true
+  },
+  {
+   "id": 11158,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "calm surroundings turned away from activity concern stimulus, not plain or easily understood information: A-PLAIN is not warranted and A-STIMULUS is missing",
+     "correct": "replace A-PLAIN by A-STIMULUS (context: 'rolige omgivelser og gerne vendt væk fra aktiviteter')"
+    }
+   ]
+  },
+  {
+   "id": 11159,
+   "ok": true
+  },
+  {
+   "id": 11160,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "5.13.2, Trappereglen",
+   "page": 73,
+   "quote": "En trappe er god at gå på, når grunden (trinnets vandrette dybde fra forkant til forkant) + to gange trinhøjden (lodrette højde på trinnet) ligger mellem 61 cm og 63 cm",
+   "what": "tread plus twice the riser between 61 and 63 cm; held only in the settings of 11116 and 11117"
+  },
+  {
+   "clause": "5.13.3",
+   "page": 75,
+   "quote": "Værn etableres, når der er risiko for at fald over 60 cm ned (DS/CEN/TR 17621)",
+   "what": "height of drop above which a guard is needed: over 60 cm, taken from DS/CEN/TR 17621; held only in settings"
+  },
+  {
+   "clause": "5.13.3",
+   "page": 75,
+   "quote": "Frihøjde over belægningen ≤100 mm.",
+   "what": "gap beneath a guard at most 100 mm above the paving"
+  },
+  {
+   "clause": "5.13.3, figure 5.47",
+   "page": 75,
+   "quote": "Visuel kontrast mindst 30%",
+   "what": "drawing after DS/ISO 21542: visual contrast of at least 30 % at the edge of the route where the ground slopes to the side"
+  },
+  {
+   "clause": "5.15.2",
+   "page": 80,
+   "quote": "Ved siden af bænken etableres plads til en kørestol, el-scooter, barne-/klapvogn mm. Den befæstede plads dimensioneres til en el-scooter, som har målene 0,70 x 1,5 meter.",
+   "what": "paved space beside the bench of a table, sized for an electric scooter of 0.70 x 1.5 m"
+  }
+ ]
+}

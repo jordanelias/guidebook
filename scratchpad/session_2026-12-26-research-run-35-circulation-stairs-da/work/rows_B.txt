@@ -1,0 +1,739 @@
+@c1 37 5.4
+Q Særlige ledelinjer bør altid indtænkes, hvor naturlige ledelinjer ikke er mulige|hvor orienteringskompleksiteten er stor.
+C {th}; large open squares, traffic hubs, airports, ferry ports, railway and bus stations and bus stops
+R {own}
+S T010 q § Særlige ledelinjer bør altid indtænkes, hvor naturlige ledelinjer ikke er mulige
+{V}
+E Special guide lines should always be considered where natural guide lines are not possible, i.e. when planning large open squares – especially market squares – at traffic hubs, airports, ferry ports, railway stations, bus terminals and bus stops, and where finding the way is very complex.
+
+@c2 37 5.4
+Q Naturlige ledelinjer anbefales ikke på stationer og togperroner.
+C stations and railway platforms; advice, not a rule
+R {own}
+S T217 q § anbefales ikke på stationer og togperroner
+{V}
+E Natural guide lines are not recommended at stations and on railway platforms.
+
+@c3 37 5.4
+Q Der bør altid anlægges et opmærksomhedsfelt ved skift af ledelinjetype.
+C {th}; where a natural guide line passes into a special one or the reverse
+R {own}
+S T010 q § et opmærksomhedsfelt ved skift af ledelinjetype
+{V}
+E A warning field should always be laid where the type of guide line changes.
+
+@c4 37 5.4
+Q Der bør dog ikke være mange forskellige typer ledelinjer inden for et område.
+C {th}; natural and special guide lines joined in one system
+R {own}
+S T010 q § ikke være mange forskellige typer ledelinjer inden for et område
+{V}
+E There should however not be many different types of guide line within one area.
+
+@c5 38 5.4.1
+Q På strækninger anbefales løsningen ikke som naturlig ledelinje,|kørende trafikanter.
+C {th}; a kerb that falls towards the road, along a stretch; at a crossing it can serve to find the direction
+R {own}
+S T217 q § anbefales løsningen ikke som naturlig ledelinje
+{V}
+E Along stretches the solution is not recommended as a natural guide line, as using it requires the cane to be moved out beyond the kerb, with the risk of hitting people in traffic.
+
+@c6 38 5.4.1
+Q Opadgående kant med et opspring på mindst 5 cm (for eksempel mod et plantebed).
+C {th}; edge that rises beside the walking zone, used as a natural guide line
+R {own}
+S P49 n § 5 § cm § >=
+{V}
+E Rising edge with an upstand of at least 5 cm (for example towards a planted bed).
+
+@c7 38 5.4.1
+Q Værn, rækværk, håndlister på trapper og ramper.
+C {th}; elements that can be natural guide lines
+R {own}
+S T217 q § Værn, rækværk, håndlister på trapper og ramper
+{V}
+E Guards, railings, handrails on stairs and ramps.
+
+@c8 38 5.4.1
+Q Græsrabat. Her er det vigtigt, at kanten vedligeholdes, så den fremstår tydelig.
+C {th}; edge of grass used as a natural guide line
+R {own}
+S T217 q § det vigtigt, at kanten vedligeholdes, så den fremstår tydelig
+{V}
+E Grass verge. Here it is important that the edge is maintained so that it stands out clearly.
+
+@c9 38 5.4.1
+Q En til to rækker chaussésten kan ikke alene udgøre en naturlig ledelinje, men skal altid forekomme i kombination med brede fliser og fortovsforløb.
+C {th}; rows of setts in a footway
+R {own}
+S T217 q § kan ikke alene udgøre en naturlig ledelinje
+{V}
+E One to two rows of setts cannot by themselves make a natural guide line, but must always occur in combination with wide slabs and the run of the footway.
+
+@c10 38 5.4.1
+Q En dansk test af en nyanlagt chaussestensrække tydede på,|omtrent samme resultat.
+C {th}; a newly laid row of setts, level with the slabs beside it; tests the handbook reports without naming them; users' organisations say that the row is very useful, perhaps because it sinks with time
+R f § un § - § en dansk test og en svensk test (ikke navngivet) § su § nd
+S T217 q § det ikke er let at følge den med mobilitystok eller under foden
+{V}
+H a line that is easy to follow § det ikke er let at følge den med mobilitystok eller under foden § unnamed § unnamed
+E A Danish test of a newly laid row of setts suggested that it is not easy to follow it with a mobility cane or underfoot, and a Swedish test of a newly laid double row of setts gave about the same result.
+
+@c11 38 5.4.1
+Q danske brugerorganisationer rapporterer den som meget brugbar for personer med synshandicap
+C a row of setts between even slabs in the footways of Danish towns; the handbook thinks that it becomes clear only with time, when it has sunk below the slabs
+R f § un § - § danske brugerorganisationer § su § nd
+S T217 q § meget brugbar for personer med synshandicap
+L BLIND b210 A-NOSIGHT § n § personer med synshandicap
+E Danish users' organisations report it as very useful for persons with a visual impairment
+
+@c12 39 5.4.2
+Q På perroner anbefales altid særlige ledelinjer.
+C railway platforms; advice, not a rule
+R {own}
+S T010 q § På perroner anbefales altid særlige ledelinjer
+{V}
+E On platforms special guide lines are always recommended.
+
+@c13 39 5.4.2
+Q Særlige ledelinjer placeres generelt – i modsætning til naturlige ledelinjer – i midten af en gangbane.
+C {th}; special guide lines laid in the paving
+R {own}
+S T010 q § i midten af en gangbane
+{V}
+E Special guide lines are generally placed – unlike natural guide lines – in the middle of a walking zone.
+
+@c14 39 5.4.2
+Q Mindst 80 cm jævn belægning på den ene side af ledelinjen af hensyn til personer, der bruger hjælpemidler på hjul.
+C {th}; beside a special guide line in the middle of a walking zone, on one side of it
+R {own}
+S P145 n § 80 § cm § >=
+L MOB d465 A-REACH § n § personer, der bruger hjælpemidler på hjul
+E At least 80 cm of even paving on one side of the guide line for the sake of persons who use aids on wheels.
+
+@c15 39 5.4.2
+Q Mindst 50 cm afstand fra ledelinje til andre belægninger/faste genstande.|gå ind i inventar.
+C {th}; special guide line in the middle of a walking zone; distance to other paving and to fixed objects
+R {own}
+S P146 n § 50 § cm § >=
+L BLIND b210 A-NOSIGHT § n § den blinde eller svagsynede fodgænger
+E At least 50 cm distance from the guide line to other paving or fixed objects. This is to ensure that the blind or partially sighted pedestrian can keep contact with the guide line without being confused by other paving or walking into furniture.
+
+@c16 40 5.4.2
+Q Knæk med opmærksomhedsfelt, hvis vinklen er større end 45°
+C {th}; change of direction of a special guide line; a bend of less than 45 degrees needs no field; a curve of more than 9.0 m radius is the other way to do it
+R {own}
+S T010 q § Knæk med opmærksomhedsfelt, hvis vinklen er større end 45°
+{V}
+E Bend with a warning field if the angle is more than 45°
+
+@c17 40 5.4.2
+Q Kurve med radius større end 9,0 meter.
+C {th}; change of direction of a special guide line by a curve; the other way is a bend
+R {own}
+S P161 n § 9.0 § m § >
+{V}
+E Curve with a radius of more than 9.0 metres.
+
+@c18 41 5.4.2
+Q Der bør altid anvendes mindst fire ribber på steder med høj risiko for personskade, for eksempel letbaneperroner.
+C {th}; special guide lines; three or four ribs elsewhere
+R {own}
+S T010 q § mindst fire ribber på steder med høj risiko for personskade
+{V}
+E At least four ribs should always be used in places with a high risk of injury, for example light rail platforms.
+
+@c19 41 5.4.2
+Q Mindste bredde (b) til yderside af det taktile areal skal være 25 cm jf. DS/ISO 23599.|bør bredden være mindst 55 cm jf. DS/ISO 23599.
+C {th}; special guide line, measured to the outer side of the area that can be felt
+R c § ca § - § DS/ISO 23599 § su § nd
+S P120 n § 25 § cm § >= § § 55 cm where a person who walks across or aslant is to find it
+S P120 n § 55 § cm § >= § § where a person who walks across it or aslant is to find it
+{V}
+E The smallest width (b) to the outer side of the tactile area must be 25 cm according to DS/ISO 23599. If the tactile area is to be found by a person walking aslant or at right angles to the guide line, the width should be at least 55 cm according to DS/ISO 23599.
+
+@c20 41 5.4.2
+Q Højde på ribberne skal være 4-5 mm jf. DS/ISO 23599.
+C {th}; three or four long ribs of a special guide line
+R c § ca § - § DS/ISO 23599 § su § nd
+S P19 r § 4 to 5 § mm § between
+{V}
+E The height of the ribs must be 4–5 mm according to DS/ISO 23599.
+
+@c21 41 5.4.3
+Q Chaussésten og brosten kan ikke bruges som opmærksomhedsfelt.
+C {th}; warning fields; tiles with studs work best by experience
+R {own}
+S T010 q § Chaussésten og brosten kan ikke bruges som opmærksomhedsfelt
+{V}
+E Setts and cobbles cannot be used as a warning field.
+
+@c22 41 5.4.3
+Q Et opmærksomhedsfelt skal være så bredt i gangretningen,|hvilket giver bedre muligheder ved anlæg.
+C {th}; warning field, in the direction of walking: one step, so that nobody passes over it without noticing; figure 5.17 gives both measures for guide lines that meet, crossings, bus stops, stairs and barriers
+R {own}
+S P121 n § 90 § cm § = § § recommended
+S P121 n § 80 § cm § >= § § the least
+{V}
+E A warning field must be so wide in the direction of walking that persons who are blind or have very low vision do not walk over the field without noticing it, i.e. one step. In Denmark this normally corresponds to 90 cm. In practice, fields down to 80 cm in the direction of walking can be made, which gives better possibilities when building.
+
+@c23 42 5.4.3
+Q Foran øverste trin af trappe, se afsnit 5.13.2 90 cm x trappens bredde 80 cm x trappens bredde
+C {th}; warning field before the topmost step of a stair, across its whole width; on very wide stairs with a guide line, 90 cm wide in the middle of the line (5.13.2)
+R {own}
+S P53 n § 90 § cm § = § § recommended
+S P53 n § 80 § cm § >= § § the least
+{V}
+E In front of the topmost step of a stair, see section 5.13.2: 90 cm x the width of the stair [recommended]; 80 cm x the width of the stair [minimum]
+
+@c24 42 5.4.3
+Q Et diagonalt mønster er at foretrække,|deres indbyrdes afstand ikke er for stor.
+C {th}; studs of a warning field; provided that they are large enough and not too far apart
+R {own}
+S T010 q § Et diagonalt mønster er at foretrække
+{V}
+E A diagonal pattern is preferable, as it reduces the risk that persons who are blind or partially sighted pass the field without noticing it with the cane. But it requires that the diameter of the studs is large enough and that their distance from each other is not too great.
+
+@c25 43 5.4.3
+Q Højde på knopper (h) på 4-5 mm
+C {th}; studs of a warning field, 25 to 35 mm across; figure 5.18 gives DS/ISO 23599 as the source
+R c § ca § - § DS/ISO 23599 § su § nd
+S P20 r § 4 to 5 § mm § between
+{V}
+E Height of studs (h) of 4–5 mm
+
+@c26 43 5.4.3
+Q Indbyrdes afstand (d) på 45-61 mm fra toppunkt til toppunkt.
+C {th}; studs of a warning field, from top to top, depending on their diameter; figure 5.18 gives DS/ISO 23599 as the source
+R c § ca § - § DS/ISO 23599 § su § nd
+S P18 r § 45 to 61 § mm § between
+{V}
+E Distance between them (d) of 45–61 mm from top to top.
+
+@c27 43 5.4.3
+Q Desuden bør opmærksomhedsfeltet udføres med kontrastfarve til den omgivende belægning.
+C {th}; warning fields
+R {own}
+S T450 q § kontrastfarve til den omgivende belægning
+{V}
+E In addition, the warning field should be made in a colour that contrasts with the surrounding paving.
+
+@c28 43 5.4.4
+Q idet flere elementer lægges parallelt, så at den samlede bredde bliver 80-90 cm, mens længden afhænger af forholdene på stedet
+C {th}; direction field: ribs side by side that show the way to a crossing or bus stop; the total width across the ribs, which a person walking along the footway crosses
+R {own}
+S P121 r § 80 to 90 § cm § between
+{V}
+E as several elements are laid in parallel, so that the total width becomes 80–90 cm, while the length depends on the conditions of the place
+
+@c29 43 5.4.5
+Q Ved anvendelse af metal bør der være stor opmærksom på om elementerne er skridsikre,|ikke falder af ved drift.
+C {th}; guide lines, warning and direction fields made of metal
+R {own}
+S T263 q § om elementerne er skridsikre, også i fugtigt vejr eller snevejr
+{V}
+{F}
+E When metal is used, great attention should be paid to whether the elements are slip-resistant, also in damp or snowy weather, and that any loose elements are fixed so that they do not fall off in use.
+
+@c30 43 5.4.5
+Q Termoplast kan være glat især lige efter anlæg.
+C {th}; guide lines, warning and direction fields made of thermoplastic
+R {fi}
+S T263 q § Termoplast kan være glat især lige efter anlæg
+{V}
+{F}
+H a surface that is not slippery § Termoplast kan være glat især lige efter anlæg § unnamed § unnamed
+E Thermoplastic can be slippery, especially just after it has been laid.
+
+@c31 43 5.4.5
+Q Generelt bør der ved valg af materiale være fokus på holdbarheden, da de ophøjede elementer er udsat for ekstra slid ved snerydning, fejning mm.
+C {th}; guide lines, warning and direction fields
+R {own}
+S T540 q § fokus på holdbarheden
+{V}
+E In general there should be focus on durability when choosing material, as the raised elements are exposed to extra wear from snow clearing, sweeping etc.
+
+@c32 45 5.4.6
+Q Opmærksomhedsfelt, 90 (80) cm dybt i gangbanens fulde bredde og placeret så man kan standse før bommen.
+C barriers at opening bridges and level crossings; warning field across the whole walking zone; advice, not a rule
+R {own}
+S P121 n § 90 § cm § = § § recommended
+S P121 n § 80 § cm § >= § § the least
+{V}
+E Warning field, 90 (80) cm deep across the full width of the walking zone and placed so that one can stop before the barrier.
+
+@c33 45 5.4.6
+Q Der bør anlægges visuelle og auditive signaler, for eksempel blinkende lys og akustiske faresignaler|samt hørehæmmede.
+C barriers at opening bridges and level crossings; a separate order holds for level crossings
+R {own}
+S T128 q § visuelle og auditive signaler, for eksempel blinkende lys og akustiske faresignaler
+{V}
+{D}
+E Visual and auditory signals should be provided, for example flashing lights and acoustic danger signals, especially for the sake of persons who are blind or have very low vision and hard-of-hearing people.
+
+@c34 46 5.5
+Q Nærværende vejledning fastlægger ikke en egentlig anbefaling til visuel kontrast. Der henvises til DS/EN 17210 og DS/CEN/TR 17621.
+C {th}; tactile elements and furniture against the paving around them; Michelson's formula is used; values after DS/CEN/TR 17621 follow on pages 46 and 47
+R {own}
+S T450 q § fastlægger ikke en egentlig anbefaling til visuel kontrast
+{V}
+E This guidance does not lay down an actual recommendation for visual contrast. Reference is made to DS/EN 17210 and DS/CEN/TR 17621.
+
+@c35 47 5.5
+Q Større flader kræver ikke så meget visuel kontrast for at kunne skelnes (30 %).|er 40 LRV.
+C {th}; larger surfaces such as ordinary guide lines and warning fields against the paving around them, by Michelson's formula (difference of the two light reflectance values divided by their sum), not by their difference in points; the handbook lays down no contrast of its own
+R c § ca § - § DS/CEN/TR 17621 § su § nd
+S T450 q § Større flader kræver ikke så meget visuel kontrast for at kunne skelnes (30 %)
+S P79 n § 40 § % § >= § 40 LRV § the lighter of the two surfaces
+{V}
+E Larger surfaces do not need as much visual contrast to be told apart (30 %). This holds for ordinary guide lines and warning fields. Recommended lowest light reflectance value for the light surface is 40 LRV.
+
+@c36 47 5.5
+Q Flader, der markerer steder med fare, skal være tydeligere|er 50 LRV.
+C {th}; surfaces that mark danger, such as warning fields at stairs and platform edges, against the surroundings, by Michelson's formula, not by their difference in points; the handbook lays down no contrast of its own
+R c § ca § - § DS/CEN/TR 17621 § su § nd
+S T450 q § højere kontrast til omgivelserne (60 %)
+S P79 n § 50 § % § >= § 50 LRV § the lighter of the two surfaces
+{V}
+E Surfaces that mark places with danger must be clearer and therefore have a higher contrast to the surroundings (60 %). This holds among other things for warning fields at stairs and platform edges. Recommended lowest light reflectance value for the light surface is 50 LRV.
+
+@c37 47 5.5
+Q Tekst og skiltning skal normalt have en høj visuel kontrast til baggrunden, mindst 60 %. Anbefalet mindste lysrefleksionsværdi for den lyse flade er 70 LRV.
+C {th}; text and signs against their ground, by Michelson's formula, not by the difference in points; the handbook lays down no contrast of its own
+R c § ca § - § DS/CEN/TR 17621 § su § nd
+S T378 q § en høj visuel kontrast til baggrunden, mindst 60 %
+S P79 n § 70 § % § >= § 70 LRV § the lighter of the two surfaces
+{V}
+E Text and signs must normally have a high visual contrast to the ground, at least 60 %. Recommended lowest light reflectance value for the light surface is 70 LRV.
+
+@c38 47 5.6
+Q Krydsningsmuligheder etableres med passende mellemrum ved alle naturlige overgange såsom kryds, sideveje og ved vigtige rejsemål.
+C {th}; no distance is given; as a rule also wherever there is public transport
+R {own}
+S T048 q § Krydsningsmuligheder etableres med passende mellemrum
+{W}
+{Fe}
+{N}
+E Possibilities to cross are provided at suitable intervals at all natural crossing places such as junctions, side roads and at important destinations.
+
+@c39 47 5.6
+Q Ved veje med væsentlig trafik i begge retninger bør der anlægges midterhelle,|mængden af fodgængere.
+C {th}; roads with much traffic both ways
+R {own}
+S T197 q § bør der anlægges midterhelle, så vejen kan krydses ad to omgange
+{F}
+{W}
+{N}
+{C}
+E On roads with substantial traffic in both directions a refuge island should be provided, so that the road can be crossed in two stages, and the width of the island should be fitted to the number of pedestrians.
+
+@c40 47 5.6
+Q Fodgængerovergange og krydsninger bør altid anlægges vinkelret på kantstenen.
+C {th}
+R {own}
+S T436 q § altid anlægges vinkelret på kantstenen
+{V}
+E Pedestrian crossings and crossing points should always be laid at right angles to the kerb.
+
+@c41 47 5.6
+Q Ved forsætning af midterheller bør der opsættes rækværk|kognitiv funktionsnedsættelse.
+C {th}; refuge island whose two halves are out of line with each other
+R {own}
+S T197 q § rækværk eller lignende til dirigering
+L BLIND b210 A-NOSIGHT § n § synshandicappede
+{C}
+E Where the parts of a refuge island are staggered, a railing or the like should be put up to direct people with a visual impairment and persons with a cognitive impairment.
+
+@d1 48 5.7.1
+Q Lydgiver som er retningsbestemt. Lyden er blandt de vigtigste funktioner for blinde og stærkt svagsynede.
+C signalled junctions; advice, not a rule, though the order on road markings holds rules for sound signals
+R {own}
+S T336 q § Lydgiver som er retningsbestemt
+L BLIND b210 A-NOSIGHT § n § blinde og stærkt svagsynede
+E Sound device that is directional. The sound is among the most important functions for blind people and people with very low vision.
+
+@d2 48 5.7.1
+Q Retningspil, som angiver retning af fodgængerfeltet, samt om der findes midterhelle.
+C signalled junctions; advice, not a rule
+R {own}
+S T337 q § Retningspil, som angiver retning af fodgængerfeltet, samt om der findes midterhelle
+{V}
+E Direction arrow showing the direction of the crossing and whether there is a refuge island.
+
+@d3 48 5.7.1
+Q Tryk for blinde og taktilt signal med pilottone. Vibration for døvblinde ved signal for grønt.
+C signalled junctions; advice, not a rule
+R {own}
+S T576 q § Tryk for blinde og taktilt signal med pilottone
+S T026 q § Vibration for døvblinde ved signal for grønt
+L BLIND b210 A-NOSIGHT § n § Tryk for blinde
+L DEAFBLIND b230 A-TACTILE § n § Vibration for døvblinde
+E Push button for blind people and tactile signal with a locator tone. Vibration for deafblind people at the green signal.
+
+@d4 48 5.7.1
+Q Radar- eller videodetektering i signaler med fodgængeranmeldelse, tillader personer med nedsat eller ingen håndfunktion at benytte fodgængerovergangen.
+C signalled crossings where people on foot must ask for green; section 5.7.2 makes this the usual choice; advice, not a rule
+R {own}
+S T167 q § Radar- eller videodetektering i signaler med fodgængeranmeldelse
+L LMB d440 A-PRECISION § n § personer med nedsat eller ingen håndfunktion
+E Radar or video detection in signals that pedestrians must call allows persons with reduced or no function of the hands to use the crossing.
+
+@d5 48 5.7.1
+Q Når der benyttes fodgængertryk ved tvungen fodgængeranmeldelse,|en ekstra separat stander ved rampen.
+C signalled crossing where people on foot must press a button; the ordinary post stands at the high kerb
+R {own}
+S T167 q § en ekstra separat stander ved rampen
+L MOB d465 A-REACH § n § person siddende i kørestol
+E When a push button is used where pedestrians must call the signal, a person sitting in a wheelchair can normally not reach from the ramp to the post at the high kerb, turn, operate the buttons and manoeuvre back to the ramp. Where pressing is required, an extra separate post must therefore always be put up at the ramp.
+
+@d6 48 5.7.1
+Q Høj kant i en bredde på minimum 90 (80) cm ud for retningsfelt.|stærkt svagsynede.
+C kerb at a signalled crossing where the direction field meets it; beside it the kerb is lowered; crossings without signals take the same kerb (5.8.1); advice, not a rule
+R {own}
+S P49 r § 9 to 12 § cm § between § § recommended, to part people on foot clearly from cars and cycles
+S P49 n § 6 § cm § >= § § the least that people who are blind or have very low vision can find for certain
+L BLIND b210 A-NOSIGHT § n § personer, der er blinde eller stærkt svagsynede
+E High kerb over a width of at least 90 (80) cm at the direction field. The height should be 9–12 cm for clear separation of pedestrians and cars or cycles. The kerb must be at least 6 cm to be registered safely by persons who are blind or have very low vision.
+
+@d7 49 5.7.1
+Q Retningsfelt fra den høje kant til facade eller bagkant af gangbane,|bestemme fodgængerfeltets retning.
+C signalled crossing; the field lies in the same direction as the crossing; crossings without signals take the same field (5.8.1); advice, not a rule
+R {own}
+S T010 q § Retningsfelt fra den høje kant til facade eller bagkant af gangbane
+S P121 n § 90 § cm § = § § recommended
+S P121 n § 80 § cm § >= § § the least
+L BLIND b210 A-NOSIGHT § n § personer, der er blinde eller stærkt svagsynede
+E Direction field from the high kerb to the house front or the back of the walking zone, laid in the same direction as the crossing. The direction field must be 90 (80) cm wide. The direction field helps persons who are blind or have very low vision to find the sound device, the high kerb and the push button and to tell the direction of the crossing.
+
+@d8 49 5.7.1
+Q En rampe med en lille hældning på højst 100 ‰ (1:10) tillader kørestols- og rollatorbrugere m.fl. at passere kantstenen og reducerer risikoen for at vælte.
+C ramp from the footway down to the road at a signalled crossing; also at crossings and side roads without signals (5.8.1, 5.9.2); advice, not a rule
+R {own}
+S P3 n § 1:10 § rise:run ratio § <=
+L MOB d465 A-EFFORT § n § kørestols- og rollatorbrugere
+E A ramp with a small slope of at most 100 per thousand (1:10) allows wheelchair and rollator users and others to pass the kerb and reduces the risk of tipping over.
+
+@d9 49 5.7.1
+Q Bredden bør være 1,5 meter eller mere, og som minimum 1,0 meter.
+C ramp level with the road at a signalled crossing; it varies with the width of the crossing; also at crossings and side roads without signals (5.8.1, 5.9.2); advice, not a rule
+R {own}
+S P90 n § 1.5 § m § >= § § recommended
+S P90 n § 1.0 § m § >= § § the least
+{W}
+E The width should be 1.5 metres or more, and at least 1.0 metre.
+
+@d10 49 5.7.1
+Q Opmærksomhedsfelt, som er 90 (80) cm dybt, etableret ud for rampen og den del af kantstenen, der er lavere end 6 cm.
+C signalled crossing, across the ramp and every part of the kerb lower than 6 cm; crossings without signals take the same field (5.8.1); advice, not a rule
+R {own}
+S P121 n § 90 § cm § = § § recommended
+S P121 n § 80 § cm § >= § § the least
+{V}
+E Warning field, 90 (80) cm deep, laid at the ramp and the part of the kerb that is lower than 6 cm.
+
+@d11 49 5.7.1
+Q Genkendelige symboler for grønt og rødt signal, da mange mennesker har svært ved at skelne mellem de to farver og brug af andre symboler for eksempel dyr eller kendte personer kan være svært for nogle personer at forstå.
+C signals for people on foot; section 5.7.4: a green walking and a red standing person, which the order on road markings lays down
+R {own}
+S T019 q § Genkendelige symboler for grønt og rødt signal
+{C}
+{V}
+E Recognisable symbols for the green and red signal, as many people find it hard to tell the two colours apart, and the use of other symbols, for example animals or famous people, can be hard for some people to understand.
+
+@d12 49 5.7.1
+Q Anbefalingerne for udformning af kantsten og fodgængerfelter i signalregulerede kryds er udtryk for et kompromis|blinde eller stærkt svagsynede.
+C kerbs and crossings at signalled junctions
+R {fi}
+S T196 q § et kompromis mellem forskellige gruppers modstridende behov
+L MOB d465 A-REACH § n § kørestols- og rollatorbrugere
+L BLIND b210 A-NOSIGHT § n § personer, der er blinde eller stærkt svagsynede
+E The recommendations for the design of kerbs and crossings at signalled junctions express a compromise between the conflicting needs of different groups, in this case wheelchair and rollator users as against persons who are blind or have very low vision.
+
+@d13 49 5.7.2
+Q Det skal sikres, at selve trykknappen kan benyttes af så mange personer som muligt. For eksempel ved at tryk kan aktiveres ved hjælp af arm eller albue.
+C signalled crossings with a push button; within reach of people who use aids on wheels
+R {own}
+S T167 q § tryk kan aktiveres ved hjælp af arm eller albue
+{W}
+L LMB d440 A-PRECISION § c § arm eller albue § A button that an arm or elbow can press serves people whose hands cannot § REF-01270
+E It must be ensured that the push button itself can be used by as many persons as possible, for example by making it possible to press it with an arm or elbow.
+
+@d14 49 5.7.2
+Q Lydsignaler er en central del af tilgængeligheden i et signalreguleret kryds og bør altid etableres, medmindre antallet af brugere forventes at være helt ubetydeligt.
+C signalled junctions; not where next to nobody is expected to use them; advice, not a rule
+R {own}
+S T336 q § bør altid etableres
+{V}
+E Sound signals are a central part of accessibility at a signalled junction and should always be provided, unless the number of users is expected to be quite insignificant.
+
+@d15 50 5.7.2
+Q Kvitteringslys, der angiver, at anmeldelsen er detekteret.
+C unit with push button and sound signal at a signalled crossing; advice, not a rule
+R {own}
+S T336 q § Kvitteringslys, der angiver, at anmeldelsen er detekteret
+{D}
+E Acknowledgement light, which shows that the call has been detected.
+
+@d16 50 5.7.3
+Q Hvor der færdes mange børn, ældre eller gangbesværede,|som projekteringsgrundlag.
+C signalled crossings where many children, old people or people who walk with difficulty pass; walking speed on which the green time is reckoned, for example 0.7 m/s; it can be used, it is not asked for
+R {own}
+S T342 q § anvendes en lavere fodgængerhastighed for eksempel 0,7 m/s
+L MOB d450 A-TIME § n § gangbesværede
+E Where many children, old people or people who walk with difficulty pass, a lower pedestrian speed, for example 0.7 m/s, can be used as the basis for design for the sake of the safety these pedestrians feel.
+
+@d17 51 5.7.3
+Q Hvis der er behov for at kunne forlænge fodgængergrøntiden, kan det eventuelt gøres ved hjælp af en særlig trykknapaktivering.
+C signalled crossings; a possibility, not asked for
+R {own}
+S T342 q § forlænge fodgængergrøntiden
+{Fe}
+{W}
+{N}
+E If there is a need to be able to lengthen the green time for pedestrians, this can possibly be done by a special push-button activation.
+
+@d18 51 5.7.4
+Q Benyttes der andre figurer|svært for nogle personer at forstå.
+C signals for people on foot
+R {fi}
+S T019 q § andre figurer for eksempel symboler af dyr, kendte personer eller lignende
+{C}
+H a green walking and a red standing person § kan det være svært for nogle personer at forstå § unnamed § unnamed
+E If other figures are used, for example symbols of animals, famous people or the like, it can be hard for some persons to understand.
+
+@d19 52 5.7.6
+Q Fodgængerfelt i kryds skal være mindst 2,5 m bredt, og fritliggende fodgængerfelt skal være mindst 4 m bredt.
+C marked crossings; the order on the use of road markings, section 197(4), quoted in the handbook, which itself recommends at least 3.5 m at junctions for the best accessible solution
+R f § ca § - § BEK nr. 426 af 13/04/2023 (§197 stk. 4) § su § nd
+S T196 q § Fodgængerfelt i kryds skal være mindst 2,5 m bredt
+{W}
+{V}
+E A crossing at a junction must be at least 2.5 m wide, and a crossing away from a junction must be at least 4 m wide.
+
+@d20 52 5.7.6
+Q Her anbefales en så høj kant som muligt, gerne 12 cm ved kørebane og 9 cm ved cykelsti.
+C signalled crossing, at the direction field; on narrow crossings it may be lowered towards the crossing, never below 6 cm; advice, not a rule
+R {own}
+S P49 n § 12 § cm § = § § towards the road
+S P49 n § 9 § cm § = § § towards a cycle track
+{V}
+E As high a kerb as possible is recommended here, preferably 12 cm at the road and 9 cm at a cycle track.
+
+@d21 52 5.7.6
+Q En udvendig rampe er mest hensigtsmæssig ved et smalt fortov, så det undgås, at rampen går ind i gangbanen og medfører et uhensigtsmæssigt stort tværfald.
+C {th}; kerb ramp at a crossing beside a narrow footway: built out into the road
+R {own}
+S T579 q § En udvendig rampe er mest hensigtsmæssig ved et smalt fortov
+{W}
+E An outer ramp is the most suitable at a narrow footway, so that the ramp does not run into the walking zone and cause an unsuitably great cross slope.
+
+@d22 52 5.7.6
+Q Der skal etableres opmærksomhedsfelter alle steder, hvor kantstenen har lysning under 6,0 cm.
+C crossings at junctions; wherever the kerb stands up less than 6 cm
+R {own}
+S T010 q § opmærksomhedsfelter alle steder, hvor kantstenen har lysning under 6,0 cm
+{V}
+E Warning fields must be laid everywhere the kerb stands up less than 6.0 cm.
+
+@d23 55 5.7.7
+Q 0-kant anlægges i en bredde på 1,5 meter (ved smalle fodgængerfelter ned til 1,0 meter).
+C refuge island of a signalled crossing: the part level with the road; crossings without signals take the same island (5.8.1); advice, not a rule
+R {own}
+S P90 n § 1.5 § m § =
+S P90 n § 1.0 § m § >= § § narrow crossings
+{W}
+E The level kerb (0 kerb) is made over a width of 1.5 metres (at narrow crossings down to 1.0 metre).
+
+@d24 55 5.7.7
+Q Ramperne anlægges med lav hældning, maksimalt 100 ‰ (1:10), hvilket tillader kørestols- og rollatorbrugere m.fl. lettere at passere kantsten.
+C refuge island of a signalled crossing; ramps to the road, and between warning field and direction field; advice, not a rule
+R {own}
+S P3 n § 1:10 § rise:run ratio § <=
+L MOB d465 A-EFFORT § n § kørestols- og rollatorbrugere
+E The ramps are made with a low slope, at most 100 per thousand (1:10), which allows wheelchair and rollator users and others to pass kerbs more easily.
+
+@d25 55 5.7.7
+Q En krydsningshelle bør som minimum være 2,0 meter bred.
+C refuge island; wider on roads with much traffic; its width is the way across it from one half of the road to the other
+R {own}
+S P122 n § 2.0 § m § >=
+{W}
+{V}
+E A refuge island should be at least 2.0 metres wide.
+
+@d26 55 5.7.7
+Q Kantstensopspring på minimum 6 cm.
+C refuge island of a signalled crossing: the raised part with the direction field; advice, not a rule
+R {own}
+S P49 n § 6 § cm § >=
+{V}
+E Kerb upstand of at least 6 cm.
+
+@d27 56 5.7.9
+Q Løsningen bør generelt undgås i forhold til universelt design,|blinde og stærkt svagsynede.
+C crossing where cars have a signal and the cycle track beside the road has none
+R {fi}
+S T340 q § Løsningen bør generelt undgås i forhold til universelt design
+L BLIND b210 A-NOSIGHT § n § blinde og stærkt svagsynede
+{C}
+H one signal for the whole crossing § Løsningen bør generelt undgås i forhold til universelt design, da løsningen kan være svær at forstå § unnamed § unnamed
+E The solution should generally be avoided from the point of view of universal design, as it can be hard to understand for children, persons with a cognitive impairment and blind people and people with very low vision.
+
+@d28 56 5.7.9
+Q Hvis der ikke er fodgængerfelt over cykelstien, kan personer,|bryde deres vigepligt.
+C crossing where cars have a signal and the cycle track has none; the sound signal stands on the island; a marked crossing over the cycle track should always be there
+R {fi}
+S T340 q § blive narret af lydsignalet på hellen til at krydse cykelstien
+L BLIND b210 A-NOSIGHT § n § personer, der er blinde eller stærkt svagtseende
+H a marked crossing over the cycle track § kan personer, der er blinde eller stærkt svagtseende, blive narret af lydsignalet § unnamed § unnamed
+E If there is no marked crossing over the cycle track, persons who are blind or have very low vision can be fooled by the sound signal on the island into crossing the cycle track, and break their duty to give way.
+
+@d29 56 5.7.10
+Q Imidlertid kan cykelshunts give tilgængelighedsproblemer,|ikke er signalreguleret.
+C signalled junctions where cyclists who turn right pass outside the signal
+R {fi}
+S T:shunt q § kan cykelshunts give tilgængelighedsproblemer
+{W}
+{V}
+H a crossing that the signal controls § kan cykelshunts give tilgængelighedsproblemer § unnamed § unnamed
+E However, cycle bypasses can give problems of accessibility, because they are typically made so that cyclists turning right ride round the signal, and their crossing with pedestrians is thus not controlled by a signal.
+
+@d30 57 5.7.10
+Q Helle mellem cykelshunt og kørebane.
+C cycle bypass at a signalled junction; the drawing 5.29 goes with it; no width is given; advice, not a rule
+R {own}
+S T:shunt q § Helle mellem cykelshunt og kørebane
+{W}
+{V}
+E Island between the cycle bypass and the road.
+
+@d31 58 5.8.1
+Q Anvendes fodgængerkrydsningen af mange blinde og personer med nedsat syn, bør det overvejes at anlægge et signalreguleret kryds med lydsignaler i stedet for.
+C crossings without signals; the same is said of roundabouts (5.10)
+R {own}
+S T336 q § overvejes at anlægge et signalreguleret kryds med lydsignaler i stedet for
+L BLIND b210 A-NOSIGHT § n § blinde og personer med nedsat syn
+E If the crossing is used by many blind people and persons with reduced sight, it should be considered to build a signalled junction with sound signals instead.
+
+@d32 58 5.8.2
+Q Opmærksomhedsfelt i fodgængerfeltets fulde bredde i stedet for kantstensopspring.
+C crossing that ends on a path divided at one level between walking and cycling, and crossing on a raised part of the road (5.8.3); the direction field lies behind it at one side; advice, not a rule
+R {own}
+S T010 q § Opmærksomhedsfelt i fodgængerfeltets fulde bredde i stedet for kantstensopspring
+{V}
+E Warning field across the full width of the crossing instead of a kerb upstand.
+
+@d33 59 5.8.3
+Q Fodgængerfelter placeret på hævet flader er fordelagtige for bl.a. kørestolsbrugere, da de dermed undgår at skulle passere to ramper ved krydsning af vejen.
+C {th}; crossing on a part of the road raised to the footway
+R {own}
+S T532 q § fordelagtige for bl.a. kørestolsbrugere
+L MOB d465 A-REACH § n § kørestolsbrugere
+E Crossings placed on raised surfaces are an advantage for wheelchair users among others, as they thereby avoid having to pass two ramps when crossing the road.
+
+@d34 59 5.8.3
+Q Taktil markering på mindst 30 cm, hvor kantstenslysningen er under 6,0 cm
+C {th}; along a raised part of the road with a crossing, and along a side road crossed without a marked crossing (5.9.2), where the kerb stands up less than 6 cm
+R {own}
+S P147 n § 30 § cm § >=
+{V}
+E Tactile marking of at least 30 cm where the kerb stands up less than 6.0 cm
+
+@d35 59 5.9.1
+Q Overkørsler er en god løsning på tilgængelighedsforholdene i vigepligtsregulerede kryds,|niveauspring ned og op.
+C junction where the side road gives way: the footway is carried on across it
+R {own}
+S T529 q § en god løsning på tilgængelighedsforholdene i vigepligtsregulerede kryds
+L BLIND b210 A-NOSIGHT § n § blinde eller stærkt svagsynede
+L MOB d465 A-REACH § n § kørestolsbrugere
+E Footways carried across are a good solution for accessibility at junctions where one road gives way, as among others blind people or people with very low vision get a trouble-free crossing without having to give way, and wheelchair users do not have to pass a change of level down and up.
+
+@d36 59 5.9.1
+Q Den jævne belægning bør være 1,5 meter bred for at imødese mødesituationer. Den jævne gangbane bør være minimum 1,0 meter bred.
+C {th}; footway carried on across a side road
+R {own}
+S P145 n § 1.5 § m § = § § so that people can meet
+S P145 n § 1.0 § m § >= § § the least; people on wheels must then give way to each other
+{W}
+E The even paving should be 1.5 metres wide to allow for people meeting. The even walking zone should be at least 1.0 metre wide.
+
+@d37 59 5.9.1
+Q I begge tilfælde bør gangbanen over overkørslen have samme bredde som på de tilstødende stykker fortov, og naturlige eller særlige ledelinjer bør trækkes igennem overkørslen.
+C {th}; footway carried on across a side road
+R {own}
+S T529 q § naturlige eller særlige ledelinjer bør trækkes igennem overkørslen
+{W}
+{V}
+E In both cases the walking zone across should have the same width as on the adjoining pieces of footway, and natural or special guide lines should be drawn on through the crossing.
+
+@d38 61 5.9.2
+Q Løsningen er udfordrende for flere brugergrupper og bør derfor generelt undgås i forhold til tilgængelighed.
+C side road crossed without a marked crossing, where people on foot must give way; common at junctions
+R {fi}
+S T533 q § bør derfor generelt undgås i forhold til tilgængelighed
+{W}
+{V}
+{C}
+H a footway carried on across the side road, or a marked crossing § Løsningen er udfordrende for flere brugergrupper § unnamed § unnamed
+E The solution is challenging for several user groups and should therefore generally be avoided from the point of view of accessibility.
+
+@d39 61 5.9.2
+Q Personer, der er blinde eller stærkt svagsynede, har særligt svært ved at benytte denne type krydsning.|standset ved vigelinjen.
+C side road crossed without a marked crossing, where people on foot must give way
+R {fi}
+S T533 q § har særligt svært ved at benytte denne type krydsning
+L BLIND b210 A-NOSIGHT § n § Personer, der er blinde eller stærkt svagsynede
+H a footway carried on across the side road, or a marked crossing § har særligt svært ved at benytte denne type krydsning § unnamed § unnamed
+E Persons who are blind or have very low vision find it especially hard to use this type of crossing. They can find it hard to keep the right direction, and they risk walking into a car that has stopped at the give-way line.
+
+@d40 61 5.9.2
+Q Undersøgelser har vist, at synshandicappede foretrækker at gå lidt ned ad sidegaden og krydse, hvor kantstenen er vinkelret på gangretningen
+C side road crossed without a marked crossing; studies the handbook does not name
+R f § un § - § undersøgelser (ikke navngivet) § su § nd
+S T339 q § gå lidt ned ad sidegaden og krydse, hvor kantstenen er vinkelret på gangretningen
+L BLIND b210 A-NOSIGHT § n § synshandicappede
+E Studies have shown that people with a visual impairment prefer to walk a little way down the side street and cross where the kerb is at right angles to the direction of walking
+
+@d41 62 5.9.3
+Q En krydsning uden fodgængerfelt anbefales ikke til personer, der er blinde eller stærkt svagsynede, da de har svært ved at orientere sig i forhold til de kørende.
+C place to cross a stretch of road with no marked crossing; only beside marked crossings; it can be aimed at wheelchair and rollator users
+R {own}
+S T533 q § anbefales ikke til personer, der er blinde eller stærkt svagsynede
+L BLIND b210 A-NOSIGHT § n § personer, der er blinde eller stærkt svagsynede
+E A crossing point without a marked crossing is not recommended for persons who are blind or have very low vision, as they find it hard to orient themselves in relation to the vehicles.
+
+@d42 62 5.10
+Q Personer, som er blinde eller stærkt svagsynede, har svært ved at orientere sig i rundkørsler,|kører ud af frafarten.
+C roundabouts
+R {fi}
+S T602 q § har svært ved at orientere sig i rundkørsler
+L BLIND b210 A-NOSIGHT § n § Personer, som er blinde eller stærkt svagsynede
+H ways that run in straight lines § de naturlige ganglinjer ofte ligger i kurver og ikke i rette linjer § unnamed § unnamed
+E Persons who are blind or have very low vision find it hard to orient themselves at roundabouts, because the natural walking lines often lie in curves and not in straight lines. In addition, persons who are blind or have very low vision and who stand at an exit find it hard to judge whether a car goes on round or leaves by the exit.
+
+@d43 62 5.10
+Q En geometri der sikrer, at bilernes hastighed bliver lav.|hvor de står.
+C roundabouts in towns; advice, not a rule
+R {own}
+S T602 q § En geometri der sikrer, at bilernes hastighed bliver lav
+L BLIND b210 A-NOSIGHT § n § synshandicappede
+E A geometry that ensures that the speed of the cars becomes low. This makes it easier for people with a visual impairment to judge whether a car goes on or leaves by the exit where they stand.
+
+@d44 62 5.10
+Q Gangbaner hele vejen rundt i rundkørslen suppleret med ledelinjer.
+C roundabouts in towns; warning and direction fields at the crossings, the direction field always on the side away from the roundabout; advice, not a rule
+R {own}
+S T602 q § Gangbaner hele vejen rundt i rundkørslen suppleret med ledelinjer
+{W}
+{V}
+E Walking zones all the way round the roundabout, supplemented by guide lines.
+
+@d45 62 5.10
+Q Midterheller i samtlige tilfarter, så kørebanen kan krydses ad to omgange.
+C roundabouts in towns; may be left out only where there is little room and speed is low already
+R {own}
+S T197 q § Midterheller i samtlige tilfarter
+{W}
+{V}
+{C}
+E Refuge islands on all approaches, so that the road can be crossed in two stages.

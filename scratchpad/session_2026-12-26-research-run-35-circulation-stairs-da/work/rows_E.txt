@@ -1,0 +1,395 @@
+@u1 29 2.1
+Q 36,1 pct. af blinde og stærkt svagsynede, at der er steder,|ikke kan finde vej.
+C Denmark, members of the association of the blind aged 16 to 64 asked by telephone (VIVE, 2017; 1138 answered); reported in the survey of 2020
+R f § mp § - § Amilon, Larsen, Østergaard og Rasmussen 2017 (VIVE), Blinde og stærkt svagsynedes levevilkår § su § nd
+S T028 q § steder, som de øn- sker at gå hen, men hvor de opgiver, fordi de ikke kan finde vej
+L BLIND b210 A-NOSIGHT § n § blinde og stærkt svagsynede
+H places to which blind people can find the way § hvor de opgiver, fordi de ikke kan finde vej § unnamed § unnamed
+E 36.1 per cent of blind people and people with very low vision [say] that there are places they wish to go to, but where they give up because they cannot find the way.
+
+@u2 26 1.4.1
+Q Opgravninger, stilladser, cykler, som henstilles på fortovet, skilte og caféborde,|helt ud af kurs
+C footways; the authors, after the Danish Association of the Blind (2015) and Chandler and Worsfold (2013)
+R f § un § - § Dansk Blindesamfund 2015; Chandler & Worsfold 2013 § su § nd
+S T237 q § det kan slå nogle personer helt ud af kurs
+{VB}
+H a footway kept free § bryder den rytme og det mønster, som den blinde fodgænger har lært at navigere efter § unnamed § unnamed
+E Diggings, scaffolding, bicycles left on the footway, signs and café tables are elements that break the rhythm and pattern by which the blind pedestrian has learned to navigate, and it can throw some persons completely off course
+
+@u3 26 1.4.1
+Q 95 % af blinde og svag- synede personer gennem en tre måneders periode har kollideret med gadeinventar i deres nærmiljø
+C United Kingdom, a count by the organisation of blind people RNIB (2015); reported in the Danish survey of 2020
+R f § un § - § Royal National Institute of blind people 2015 § su § nd
+S T237 q § har kollideret med gadeinventar i deres nærmiljø
+L BLIND b210 A-NOSIGHT § c § blinde og svag- synede personer § They are the people counted
+H a footway kept free § har kollideret med gadeinventar i deres nærmiljø § unnamed § unnamed
+E 95 % of blind and partially sighted persons have, over a period of three months, collided with street furniture in their neighbourhood
+
+@u4 26 1.4.2
+Q En førerhund kan lede uden om forhindringer i op til ca. 1.5 m højde, den finder altså heller ikke forhindringer i hovedhøjde
+C streets; people who walk with a guide dog; no source is named
+R {fi}
+S P11 q § ikke forhindringer i hovedhøjde
+L BLIND b210 A-NOSIGHT § c § førerhund § Guide dogs lead blind people
+H clear height over a way § den finder altså heller ikke forhindringer i hovedhøjde § unnamed § unnamed
+E A guide dog can lead round obstacles up to a height of about 1.5 m, so it does not find obstacles at the height of the head either
+
+@u5 30 2.3
+Q Uden retningsfelt mis- lykkes det for 17.9 % at finde det rigtige sted at stå|77.3 % kan holde retningen over krydset.
+C United States, Raleigh, a crossing with rounded corners tried by 16 blind people with and without a field whose bars lie across the way of walking; reported in the Danish survey of 2020
+R f § mp § - § Bentzen, Barlow, Scott, Guth, Long og Graham 2017 § fo § cane
+S T010 q § Med retningsfelt mislykkes det kun for 2.4 % at finde det rigtige sted at stå
+{VB}
+E Without a direction field 17.9 % fail to find the right place to stand and only 52.1 % can keep the direction across the junction. With a direction field only 2.4 % fail to find the right place to stand, and 77.3 % can keep the direction across the junction.
+
+@u6 31 2.3.1
+Q Resultatet er, at 97 % opdager, når de går fra en plan belægning til et knopfelt og omvendt, tilsvarende opdager 97 %, når de går ud over en kantsten på 40 mm. 85 % opdager, at de går fra en ledelinje til et knopfelt.
+C Denmark, Fredericia: 34 blind and partially sighted people, some of them blindfolded, tried studs, a kerb and a guide line; reported in the survey of 2020, one of whose authors made the test
+R f § mp § - § Ginnerup og Bredmose 2013 (SBi 2013:17) § fo § nd
+S T010 q § 97 % opdager, når de går fra en plan belægning til et knopfelt og omvendt
+{VB}
+E The result is that 97 % notice when they walk from an even paving to a field of studs and the reverse; likewise 97 % notice when they walk out over a kerb of 40 mm. 85 % notice that they walk from a guide line to a field of studs.
+
+@u7 31 2.3.1
+Q testpersonerne har van- skeligt ved at holde retningen over fodgængerfelterne, idet kun 51 % kan holde sig inden for fodgængerfeltets afgrænsninger
+C Denmark, Viborg: 15 blind or blindfolded people at a rebuilt junction that is not square and slopes; in Malmö 85 % kept the direction at a squarer, flatter junction where the sound beacons could not be turned off; reported in the survey of 2020, one of whose authors made the test
+R f § mp § - § Ginnerup og Bredmose 2013 (SBi 2013:17) § fo § nd
+S T436 q § kun 51 % kan holde sig inden for fodgængerfeltets afgrænsninger
+{VB}
+H a square junction without slopes § kun 51 % kan holde sig inden for fodgængerfeltets afgrænsninger § unnamed § unnamed
+E the test persons find it hard to keep the direction across the crossings, as only 51 % can stay within the bounds of the crossing
+
+@u8 31 2.3.1
+Q Et væsentligt hovedresultat i rapporten er, at lydfyr er den primære retningsgiver,|kunne orientere sig.
+C signalled junctions; the test of new crossings of 2013, reported in the survey of 2020
+R f § mp § - § Ginnerup og Bredmose 2013 (SBi 2013:17) § fo § nd
+S T336 q § lydfyr er den primære retningsgiver
+{VB}
+E An important main result of the report is that sound beacons are the primary means of telling the direction, as for many persons with a visual impairment they are the most important source for being able to orient themselves.
+
+@u9 32 2.3.2
+Q De fleste af del- tagerne fortæller, at de nogle gange afstår fra at gå ud i byen på grund af barrierer i miljøet
+C Norway, Oslo: 16 people aged 35 to 75 with a visual or a physical impairment, interviewed while walking; reported in the Danish survey of 2020
+R f § participatory_finding § - § Lid og Solvang 2016 § su § nd
+S T048 q § nogle gange afstår fra at gå ud i byen på grund af barrierer i miljøet
+L BLIND b210 - § c § synshandicap § People with a visual impairment were among those interviewed
+L MOB - A-REACH § c § fysiske funktionsnedsættelser § People with a physical impairment were among those interviewed
+H a town without barriers § afstår fra at gå ud i byen på grund af barrierer i miljøet § unnamed § unnamed
+E Most of the participants say that they sometimes refrain from going out into town because of barriers in the environment
+
+@v1 52 4.3
+Q Håndlister på trapper adskiller sig fra de øvrige fysiske elementer ved at være næsten lige væsentlige for alle fire synsgrupper,|4,3 for svagsynede.
+C {q}
+R {sv}
+S T134 q § næsten lige væsentlige for alle fire synsgrupper
+{VB}
+E Handrails on stairs differ from the other physical elements by being almost equally important for all four groups of sight, as they score 4.5 for completely blind, practically blind and people with very low vision, while they score 4.3 for people with low vision.
+
+@v2 53 4.3.1
+Q Det sværeste er som regel strækninger, hvor forretningsdrivende stiller skilte og vareudstillinger forskellige steder.
+C {r}
+R {sq}
+S T237 q § hvor forretningsdrivende stiller skilte og vareudstillinger forskellige steder
+{VB}
+H a footway kept free § Det sværeste er som regel strækninger § unnamed § unnamed
+E The hardest are as a rule stretches where shopkeepers put signs and goods on show in different places.
+
+@v3 53 4.3.1
+Q Hække som ikke klippes udgør en risiko.
+C {r}
+R {sq}
+S T331 q § Hække som ikke klippes udgør en risiko
+{VB}
+H hedges that are cut § Hække som ikke klippes udgør en risiko § unnamed § unnamed
+E Hedges that are not cut are a risk.
+
+@v4 53 4.3.1
+Q Shared spaces er utrygge for alle – men især for personer med synshandicap.
+C {r}
+R {sq}
+S T604 q § især for personer med synshandicap
+{VB}
+H a street where people on foot are kept apart § Shared spaces er utrygge for alle § unnamed § unnamed
+E Shared spaces feel unsafe for everyone – but above all for persons with a visual impairment.
+
+@v5 53 4.3.1
+Q Manglende fortov og udelukkende adskillelse fra vejbanen med hvide striber kræver mod og megen træning for den blinde person for at opnå sikker færden.
+C {r}; roads without a footway
+R {sq}
+S T332 q § udelukkende adskillelse fra vejbanen med hvide striber
+{VB}
+H a footway § kræver mod og megen træning for den blinde person § unnamed § unnamed
+E No footway, and only white stripes to separate from the roadway, demands courage and much training of the blind person to be able to move safely.
+
+@v6 53 4.3.1
+Q Hvor ledelinjer ikke findes, er man i mange tilfælde nødsaget til at lære borgeren en anden og længere rute|uden ledelinje.
+C {r}; open squares
+R {sq}
+S T010 q § Hvor ledelinjer ikke findes
+{VB}
+H a guide line over the square § nødsaget til at lære borgeren en anden og længere rute § unnamed § unnamed
+E Where there are no guide lines, one is in many cases forced to teach the client another and longer route to avoid the impossible passage of the open square without a guide line.
+
+@v7 53 4.3.1
+Q For mange ledelinjer kan ’drukne hinanden’,|anlægge designede ledelinjer.
+C {r}
+R {sq}
+S T010 q § For mange ledelinjer kan ’drukne hinanden’
+S T217 q § Hvis der findes naturlige ledelinjer, vil det være bedre at udnytte dem
+{VB}
+E Too many guide lines can "drown each other", so that the picture can become muddled and confuse the persons with a visual impairment. If there are natural guide lines, it will be better to make use of them than to lay designed guide lines.
+
+@v8 53 4.3.1
+Q Ledelinjer og opmærksomhedsfelter udlægges forskelligt|logisk og forudsi- geligt.
+C {r}
+R {sq}
+S T010 q § Ledelinjer og opmærksomhedsfelter udlægges forskelligt
+{VB}
+H guide lines laid by one set of rules § det er derfor vanskeligt og energikrævende for borgerne § unnamed § unnamed
+E Guide lines and warning fields are laid differently and thus not according to the guidelines; it is therefore hard and takes much energy for the clients to work out how the system of guide lines hangs together, when it is not logical and predictable.
+
+@v9 53 4.3.1
+Q Ledelinjer må ikke være slyngede og kunstneriske.
+C {r}
+R {sq}
+S T010 q § ikke være slyngede og kunstneriske
+{VB}
+E Guide lines must not be winding and artistic.
+
+@v10 53 4.3.1
+Q Vedligeholdelse af ledelinjer og opmærksomhedsfelter er en vigtig forudsætning for deres anvendelse.
+C {r}
+R {sq}
+S T540 q § Vedligeholdelse af ledelinjer og opmærksomhedsfelter
+{VB}
+E Maintenance of guide lines and warning fields is an important condition for their use.
+
+@v11 54 4.3.1
+Q Opmærksomhedsfelterne er især vigtige på heller, hvor der ikke er tid til at nå hele vejen over til modsatte fortov i en grøn-tid.
+C {r}; signalled junctions
+R {sq}
+S T197 q § hvor der ikke er tid til at nå hele vejen over
+{VB}
+E The warning fields are above all important on refuge islands where there is no time to get all the way across to the opposite footway in one green time.
+
+@v12 54 4.3.1
+Q Det er væsentligt lettere at tage afsæt i den rigtige retning fra en lige kantsten,|reguleret eller ej.
+C {r}; junctions with and without signals
+R {sq}
+S T339 q § tage afsæt i den rigtige retning fra en lige kantsten
+{VB}
+E It is considerably easier to set off in the right direction from a straight kerb, where one is to walk out at right angles, than from a kerb that is rounded. This holds whether or not the junction has signals.
+
+@v13 54 4.3.1
+Q Enkelte steder går fortov og vejbane ud i et uden niveauforskel.|med hvid stok.
+C {r}; places where footway and road lie at one level
+R {sq}
+S T450 q § markeret med andre sten og farver, men det er meget svært for de fleste med hvid stok
+L BLIND b210 A-NOSIGHT § n § de fleste med hvid stok
+L MOB d465 A-REACH § n § kørestolsbrugere
+H an edge that a cane finds § det er meget svært for de fleste med hvid stok § unnamed § unnamed
+E In a few places footway and roadway run into one without a difference of level. It is an advantage for wheelchair users. These places are – more or less – marked with other stones and colours, but it is very hard for most people with a white cane.
+
+@v14 54 4.3.1
+Q Nogle lydfyr bliver, af hensyn til naboklager, enten skruet så langt ned i lydstyrke el- ler slukket helt i perioder, at de ikke er funktionelle.
+C {r}; signalled junctions
+R {sq}
+S T336 q § af hensyn til naboklager
+{VB}
+H a sound beacon that can be heard § at de ikke er funktionelle § unnamed § unnamed
+E Some sound beacons are, because of complaints from neighbours, either turned down so far in volume or turned off completely for periods that they do not work.
+
+@v15 55 4.3.1
+Q Lydfyr bør også tilpasses personer med hørevanskeligheder fx med vibrationer, som det ses i udlandet.
+C {r}; signalled junctions
+R {sq}
+S T026 q § tilpasses personer med hørevanskeligheder fx med vibrationer
+L DEAFBLIND b230 A-TACTILE § c § personer med hørevanskeligheder § The survey is about people with a visual impairment; those who also hear badly are meant
+E Sound beacons should also be adapted to persons with difficulties in hearing, for example with vibrations, as is seen abroad.
+
+@v16 55 4.3.1
+Q Et lige trappeforløb, hvor håndlisten forløber vinkelret på trinene, er væsentligt.
+C {r}; stairs
+R {sq}
+S T198 q § Et lige trappeforløb
+{VB}
+E A straight run of stairs, where the handrail runs at right angles to the steps, is important.
+
+@v17 55 4.3.1
+Q Det er meget vigtigt at afspærre vejarbejder tydeligt (red. med stokkeværn),|skal afviges.
+C {r}; road works
+R {sq}
+S T420 q § meget vigtigt at afspærre vejarbejder tydeligt
+{VB}
+E It is very important to close off road works clearly (editors' note: with a cane rail), as they come unexpectedly in relation to the route that has been learned, which must then be departed from.
+
+@v18 56 4.4
+Q Den vurderede væsentlighed for følbar markering af shared space steg fra 4,5|personer med hørenedsættelse.
+C traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); mean marks for blind people; 13 teachers without and 35 with clients who also hear badly
+R {sv}
+S T604 q § følbar markering af shared space
+L DEAFBLIND b230 A-TACTILE § c § personer med hørenedsættelse § The people taught were blind and heard badly
+{VB}
+E The judged importance of tactile marking of shared space rose from 4.5 for the teachers who had not taught persons with reduced hearing to 5.0 for the teachers who had taught persons with reduced hearing.
+
+@v19 56 4.4
+Q For personer, som både var blinde og havde en kognitiv funktionsnedsættelse,|tværs af fortov i rundkørsler.
+C traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); mean marks given by teachers who had taught blind people with a cognitive impairment
+R {sv}
+S T010 q § tydelig følbarhed af ledelinjer og opmærksomhedsfelter
+{VB}
+L ID b164 A-PLAIN § c § havde en kognitiv funktionsnedsættelse § The people taught were blind and had a cognitive impairment
+E For persons who were both blind and had a cognitive impairment, it is seen that the teachers raised their judgments to the maximum 5.0 for three elements: a walking zone bounded so that it can be felt, guide lines and warning fields that can be clearly felt, and a direction field across the footway at roundabouts.
+
+@v20 56 4.4
+Q den vurderede væsentlighed af både opmærksomheds- og ret- ningsfelter på midterheller var højere|stoppe på midterhellen.
+C traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); teachers who had taught blind people who also walk with difficulty, against those who had not; the difference for the warning field is not significant (appendix 5); why is the authors' guess
+R {sv}
+S T197 q § ikke kan nå over krydset i en grøn-tid og derfor er nødt til at stoppe på midterhellen
+{VB}
+L MOB d450 A-TIME § c § fysiske funktionsnedsættelser fx gangbesvær § The people taught were blind and walked with difficulty
+E the judged importance of both warning and direction fields on refuge islands was higher among the teachers who had taught clients with physical impairments, for example difficulty in walking. This can probably be explained by the fact that these clients cannot get across the junction in one green time and therefore have to stop on the refuge island.
+
+@v21 57 4.4
+Q En synlig afgrænset gangbane blev vurderet mere væsentlig|sådanne borgere.
+C traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); for people with very low and low vision: 4.6 against 4.0 (appendix 5)
+R {sv}
+S T450 q § En synlig afgrænset gangbane
+{VB}
+L ID b164 A-PLAIN § c § kognitive funktionsnedsættelser § The people taught saw badly and had a cognitive impairment
+E A walking zone bounded so that it can be seen was judged more important by the teachers who had taught clients with cognitive impairments than by the teachers who had not taught such clients.
+
+@v22 57 4.5
+Q Sikkerheden i at holde retningen i et fodgængerfelt blev vurderet til 2,8|døvblinde borgere.
+C traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); 5 is very safe, 1 very unsafe
+R {sv}
+S T436 q § Sikkerheden i at holde retningen i et fodgængerfelt
+{VB}
+L DEAFBLIND b230 - § n § døvblinde borgere
+E The safety of keeping the direction in a crossing was judged 2.8 by the teachers who had taught completely blind and practically blind clients with reduced hearing, as against 3.3, which was the judgment of the teachers who had not taught deafblind clients.
+
+@v23 58 4.5.1
+Q Det er en kæmpe udfordring at skulle krydse en cykelsti,|at man er blind.
+C {r}
+R {sq}
+S T:buscross q § en kæmpe udfordring at skulle krydse en cykelsti
+{VB}
+H a crossing where cyclists stop § Det er en kæmpe udfordring at skulle krydse en cykelsti § unnamed § unnamed
+E It is a huge challenge to have to cross a cycle track when one has no way of judging whether cyclists are coming and how fast they are riding, and whether one can count on the cyclist having noticed that one is blind.
+
+@v24 58 4.5.1
+Q Rundkørsler er en særlig udfordring for borgere med synsproblemer,|lysregulerede kryds.
+C {r}; roundabouts
+R {sq}
+S T602 q § vanskeligt at vurdere, hvornår man kan krydse, da bilerne ikke holder stille
+{VB}
+H a junction with signals § Rundkørsler er en særlig udfordring for borgere med synsproblemer § unnamed § unnamed
+E Roundabouts are a special challenge for clients with sight problems, as it can be hard to judge when one can cross, because the cars do not stand still and rev up so that they can be heard, as at junctions with signals.
+
+@v25 59 4.6
+Q Den forholdsvist store standardafvigelse (helt op til 1,8) viser,|kunne færdes sikkert.
+C {q}; all 34 elements; read by the authors from the mean and one standard deviation
+R {sv}
+S T048 q § de svageste borgere er helt afhængige af samt- lige fysiske elementer for at kunne færdes sikkert
+{VB}
+E The relatively large standard deviation (up to 1.8) shows that there is great difference between the respondents' judgments – and thereby in what the clients can manage. That the importance of all physical elements was judged at the maximum 5.0 within the interval of uncertainty for at least one group of sight, we interpret to mean that the weakest clients depend entirely on all physical elements to be able to move about safely.
+
+@w1 62 5.1
+Q Aktiveringen skal kunne ske på god afstand fra lydfyret,|afsæt ud i fodgængerfeltet.
+C {k}; sound beacons at signalled junctions that a person with a visual impairment sets off, where neighbours are disturbed
+R {bu}
+S T336 q § Aktiveringen skal kunne ske på god afstand fra lydfyret
+{VB}
+E It must be possible to activate it at a good distance from the sound beacon, as the sound is not only used as a signal to walk or to wait for green light, but also as a landmark for where the person with a visual impairment is to stand to set off correctly into the crossing.
+
+@w2 62 5.1
+Q Opmærksomheden henledes på, at det er afgørende med flere ikke-visuelle signaler,|(fx grundet diabetes).
+C {k}; crossings
+R {bu}
+S T128 q § det er afgørende med flere ikke-visuelle signaler
+{VB}
+E Attention is drawn to the fact that several non-visual signals are decisive, as the direction fields, for example, cannot be felt in snow or by persons with reduced feeling in the feet (for example because of diabetes).
+
+@w3 62 5.1
+Q Forskning (Havik, Steyvers, Kooijman, & Melis-Dankers, 2015) dokumenterer,|sammenlignet med en konventionel rute.
+C shared space, 25 test persons; walking speeds lower, and several blind people could not complete the routes without help; reported in the Danish survey of 2020
+R f § mp § - § Havik, Steyvers, Kooijman og Melis-Dankers 2015 § fo § nd
+S T604 q § vanskeligere at færdes i shared space
+{VB}
+H an ordinary street § det for 25 testpersoner er vanskeligere at færdes i shared space § unnamed § unnamed
+E Research (Havik, Steyvers, Kooijman, & Melis-Dankers, 2015) documents that for 25 test persons it is harder to move about in shared space compared with a conventional route.
+
+@w4 62 5.1
+Q Vi vil derfor anbefale, at man nøje overvejer, om shared space er den bedste løsning.|som anbefalet i ’Færdselsarealer for alle’.
+C {k}
+R {bu}
+S T604 q § et safe space med både følbar og synlig afgrænsning til shared space
+{VB}
+E We will therefore recommend that one consider carefully whether shared space is the best solution. If this solution is chosen, it is important to provide a safe space with both tactile and visible boundaries to the shared space, as recommended in "Traffic areas for everyone".
+
+@w5 64 5.2
+Q man frygte, at ikke alle cyklister er opmærksomme på deres vigepligt
+C cycle bypass at a signalled junction, even with a marked crossing over it; safe for cyclists turning right as regards cars; what the authors fear
+R {fi}
+S T:shunt q § ikke alle cyklister er opmærksomme på deres vigepligt
+{VB}
+H a crossing that the signal controls § ikke alle cyklister er opmærksomme på deres vigepligt § unnamed § unnamed
+E one may fear that not all cyclists are aware of their duty to give way
+
+@w6 71 6.1
+Q Vi vil anbefale, at der i vejreglen ’Færdselsarealer for alle’|hvor fodgængerfelterne skrå- ner.
+C {k}; junctions that are large, skewed or irregular, and crossings that slope
+R {bu}
+S T010 q § lægge ledelinjer, fx nedstøbte ledelinjer med nedfræsede riller, hele vejen over
+{VB}
+E We will recommend that the road rule "Traffic areas for everyone" (Danish Road Directorate, 2017) be given an instruction to lay guide lines, for example cast-in guide lines with milled grooves, all the way across especially large or skewed and irregular junctions and at junctions where the crossings slope.
+
+@w7 63 5.2
+Q et forslag kunne være at forlænge en evt. bushelle tilbage til det regulerede kryds således, at buspassageren kan an- vende dette fodgængerfelt over cykelstien
+C {k}; bus stops just after a junction with signals; to be weighed by road experts
+R {bu}
+S T:buscross q § forlænge en evt. bushelle tilbage til det regulerede kryds
+{VB}
+E a proposal could be to extend a possible bus island back to the signalled junction, so that the bus passenger can use this crossing over the cycle track
+
+@w8 72 6.2
+Q Her skal repeteres, at stokkeværn (vandret bom 10-20 cm over terræn) på vejafspærringer|mest væsentligt.
+C traffic in Danish towns; barriers at road works; survey of teachers of orientation and mobility (2019)
+R {sv}
+S P78 r § 10 to 20 § cm § between
+S T420 q § ene af de to elementer, som blev vurderet mest væsentligt
+{VB}
+E It should be repeated here that a cane rail (horizontal bar 10–20 cm above the ground) on road barriers was one of the two elements judged most important.
+
+@w9 73 6.2
+Q Vi anbefaler, at kommu- nerne udarbejder og ikke mindst håndhæver et sådant regulativ.
+C {k}; rules of a municipality on where shops may put signs, clothes rails and café tables on footways
+R {bu}
+S T237 q § håndhæver et sådant regulativ
+{VB}
+E We recommend that the municipalities draw up and, not least, enforce such a regulation.
+
+@w10 73 6.2
+Q Sluttelig er det vigtigt, at personer med synshandicap orienteres om udformningen af nye og ombyggede anlæg.
+C {k}; new and rebuilt streets
+R {bu}
+S T322 q § personer med synshandicap orienteres om udformningen af nye og ombyggede anlæg
+{VB}
+E Finally, it is important that persons with a visual impairment are informed about the design of new and rebuilt installations.
+
+@w11 70 6
+Q Følgende elementer blev vurderet til 5.0 af de O&M instruktører,|yderligere ud over synet.
+C traffic in Danish towns and villages; survey of teachers of orientation and mobility (2019); five elements follow: the edge of shared space (reduced hearing; teaching in a village), the edge of a walking zone, guide lines and warning fields, and the direction field at roundabouts (cognitive impairments)
+R {sv}
+S T048 q § en funktionsnedsættelse yderligere ud over synet
+{VB}
+E The following elements were judged at 5.0 by the teachers who had taught completely blind and practically blind clients with an impairment besides that of sight.
+
+@w12 67 5.5
+Q Li- geledes giver det udfordringer at finde den rigtige bus på trafikterminaler, hvor busserne ikke har faste stoppesteder
+C {r}; transport terminals
+R {sq}
+S T028 q § hvor busserne ikke har faste stoppesteder
+{VB}
+H buses that stop at fixed places § giver det udfordringer at finde den rigtige bus på trafikterminaler § unnamed § unnamed
+E It likewise causes difficulties to find the right bus at transport terminals where the buses have no fixed stops
