@@ -1,0 +1,195 @@
+@gui2 25 3.3 Bauliche Wegeführung und Orientierung
+Q In komplexen Anlagen|nutzbar zu gestalten.
+S T010 qualitative § kann ein durchgängiges taktilvisuelles Leitsystem (geschlossene Wegekette) erforderlich sein
+R c § ca § self § - § su § nd
+C complex buildings and wide halls
+L BLIND b210 A-NOSIGHT § c § Leitsystem § A guiding system for touch and sight serves blind people and people who see badly
+E In complex facilities and in spacious halls a continuous tactile-visual guidance system (closed chain of routes) may be necessary in order to make particular routes usable.
+
+@tak 26 3.3 Bauliche Wegeführung und Orientierung
+Q Blinde Menschen sind auf|angewiesen.
+S V:tex qualitative § Blinde Menschen sind auf den taktilen Kontrast zwischen Wand und Tür angewiesen
+R c § ca § self § - § su § nd
+C doors in walls
+L BLIND b210 A-TACTILE § n § Blinde Menschen
+E Blind people depend on the tactile contrast between wall and door.
+
+@who 8 1.2.1 Physiologische Gegebenheiten
+Q Das Kontrastsehen kann reduziert|neurologische Probleme
+S P8 qualitative § Trübungen im Medium Auge (z. B. grauer Star, Alterungsprozess) neurologische Probleme
+R f § un § - § - § su § nd
+C what lessens the sight of contrast in a person: a clouded lens, ageing, neurological conditions
+L BLIND b210 A-NOSIGHT § c § Das Kontrastsehen kann reduziert sein § The passage says whose sight of contrast is weak
+E Contrast vision can be reduced by: clouding in the media of the eye (e.g. cataract, the ageing process); neurological problems
+
+@goodl 8 1.2.3 Beleuchtung
+Q Bei guter Beleuchtung sind|Grenzbereich liegen.
+S T511 qualitative § Bei guter Beleuchtung sind Kontraste erkennbar, auch wenn die Kontrastwerte im unteren Grenzbereich liegen
+R f § un § - § - § su § nd
+C good lighting; no level of light is given
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Under good lighting contrasts can be recognised even if the contrast values lie in the lower limiting range.
+
+@redb 8 1.2.3 Beleuchtung, Bildtext
+Q Diese Farbmuster haben alle|zu erkennen.
+S P8 qualitative § Bei geringer Helligkeit ist das Schwarz-Rot kaum mehr zu erkennen
+R f § un § - § - § su § nd
+C black against red, whose reckoned contrast K is 0.7, in low light; the brochure's reason for asking that the lighter surface reflect at least 0.5
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+H berechneten Kontrast (K) von 0,7 § Bei geringer Helligkeit ist das Schwarz-Rot kaum mehr zu erkennen § own_sample § inferred
+E These colour samples all have a calculated contrast (K) of 0.7. At low brightness the black-red can hardly be recognised any more.
+
+@reflh 9 1.3.1 Reflexionen
+Q Laut DIN 18040-1|zu rechnen ist“.
+S T139 qualitative § „mit erheblichen Kontrastminderungen oder Blendungswirkungen zu rechnen ist“
+R f § ca § REF-01040 § DIN 18040-1 § su § nd
+C shiny surfaces in buildings open to the public; section 5.3 of the standard as the brochure quotes it
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+H reflecting_surfaces § „mit erheblichen Kontrastminderungen oder Blendungswirkungen zu rechnen ist“ § unnamed § unnamed
+E According to DIN 18040-1 (Accessible building – planning principles – part 1: publicly accessible buildings), 5.3, reflecting (shiny) surfaces are to be avoided, because "considerable reductions of contrast or glare effects are to be expected".
+
+@dirt 9 1.3.3 Verschmutzung
+Q Verschmutzung verursacht eine|der Fall.
+S P8 qualitative § Verschmutzung verursacht eine oft sehr starke Minderung eines Kontrastes
+R f § un § - § - § su § nd
+C contrasts in use, markings on the floor above all
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+H dirt_on_markings § Verschmutzung verursacht eine oft sehr starke Minderung eines Kontrastes § unnamed § unnamed
+E Dirt often causes a very strong reduction of a contrast. This is particularly the case with floor markings.
+
+@clean 9 1.3.3 Verschmutzung
+Q Verschmutzung und Reinigungszyklen|zu berücksichtigen.
+S P8 qualitative § Verschmutzung und Reinigungszyklen sind darum bei der Planung zu berücksichtigen
+R c § ca § self § - § su § nd
+C planning of contrasts, those of floor markings above all
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Dirt and cleaning cycles are therefore to be taken into account in planning.
+
+@alone 10 1.4.2 Farbe und Helligkeitskontrast
+Q dass einer Farbe allein|zugeschrieben werden sollte
+S T378 qualitative § dass einer Farbe allein kein Informationswert zugeschrieben werden sollte
+R c § ca § self § - § su § nd
+C choice of colours for information
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E that no information value should be ascribed to a colour alone
+
+@conv 12 1.5.1 Wiedererkennungswert
+Q Leit- und Orientierungssysteme sind|genutzt werden.
+S T028 qualitative § sind besser erkennbar, wenn bei der Gestaltung kulturelle Konventionen genutzt werden
+R c § ca § self § - § su § nd
+C guiding and orientation systems, such as the white safety line on a railway platform or yellow and black safety markings
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Guidance and orientation systems are easier to recognise if cultural conventions are used in their design.
+
+@geo 13 1.5.1 Wiedererkennungswert
+Q Geometrische Muster wie|Kontrastwirkung erhöhen.
+S T153 qualitative § unterstützen die Wiedererkennung und können die Kontrastwirkung erhöhen
+R f § un § - § - § su § nd
+C geometric patterns used as markings, such as the stripes of a zebra crossing
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Geometric patterns such as the pattern of a zebra crossing support recognition and can increase the effect of contrast.
+
+@tape 13 1.5.1 Wiedererkennungswert, Bildtext
+Q Das schmale, gelbe Klebeband|gering ist
+S T216 qualitative § wirkt als Leitlinie, obwohl der Kontrast zum Natursteinbelag gering ist
+R f § un § - § - § su § nd
+C narrow yellow adhesive tape on a floor of natural stone, in a picture beside the example of the institute for blind people in Regensburg
+L BLIND b210 A-NOSIGHT § c § Blindeninstitut § The picture stands beside the example of an institute for blind people
+E The narrow yellow adhesive tape acts as a guide line although the contrast to the natural stone floor covering is low
+
+@begl 14 1.5.2 Hell-Dunkel-Kontrast
+Q Wenn die geplanten Farbtöne|sicherstellen.
+S T450 qualitative § kann ein Begleitstreifen eine Erschließungssituation akzentuieren und die notwendige Orientierung für sehbehinderte Personen sicherstellen
+R c § ca § self § - § su § nd
+C corridors where the colours of wall and floor give too little contrast; the example has an ash-grey strip in the floor and skirting boards of the same colour
+L BLIND b210 A-NOSIGHT § n § sehbehinderte Personen
+E If the planned colours give insufficient contrast values, an accompanying strip can accentuate a circulation situation and secure the necessary orientation for people with low vision.
+
+@san 14 1.5.2 Hell-Dunkel-Kontrast
+Q Strahlend weiße Sanitärkeramik|nutzbar.
+S T466 qualitative § Damit wird ein Sanitärraum auch für sehbehinderte Menschen ohne fremde Hilfe zugänglich und nutzbar
+R c § ca § self § - § su § nd
+C example of a toilet room: bright white ceramics before a matt black wall, light from the ceiling without glare, a light floor that stands out strongly from the wall
+L BLIND b210 A-NOSIGHT § n § sehbehinderte Menschen
+E Gleaming white sanitary ceramics stand out optimally against the matt black rear wall, set off without glare by indirect grazing light from the ceiling. Orientation is made easier by the light floor. It contrasts strongly with the wall and makes the edge of the room easy to recognise. A sanitary room thereby becomes accessible and usable without outside help for people with low vision too.
+
+@stri 15 2.1.3 Weitere Anforderungen nach Norm
+Q Ist der erforderliche Kontrastwert|Boden sein.
+S T465 qualitative § sind kontrastierende Begleitstreifen vorzusehen. Das können z. B. ein zu Wand und Türblatt kontrastreicher Türrahmen oder ein kontrastreicher Streifen zwischen Wand und Boden sein
+R c § ca § self § - § su § nd
+C where the materials or colours chosen do not give the contrast required
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E If the required contrast value cannot be achieved with the chosen materials or colours, contrasting accompanying strips are to be provided. These can be, for example, a door frame in strong contrast to the wall and the door leaf, or a high-contrast strip between wall and floor.
+
+@add 15 2.1.3 Weitere Anforderungen nach Norm
+Q Die Erkennbarkeit kann|verbessert werden.
+S T511 qualitative § kann zusätzlich durch gute Beleuchtung und Strukturunterschiede verbessert werden
+R c § ca § self § - § su § nd
+C elements that are to stand out, beside their contrast
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Recognisability can be further improved by good lighting and differences of texture.
+
+@tabl 16 2.1.3 Weitere Anforderungen nach Norm, Tabelle
+D Informieren: Bedienelemente, Kommunikationsanlagen, Ausstattungselemente, Griffe; Orientieren: Eingangsbereiche, Service-Schalter, Farbgestaltung in Innenräumen, z. B. dunkle Türzargen / helle Wand oder Wand / Boden; Leiten: Leitlinien/-streifen, Handläufe, Bodenmarkierungen, Sockelleisten; 1. Bedingung: K ≥ 0,4
+S P8 qualitative § K ≥ 0,4
+R c § ca § self § DIN 32975 § su § nd
+C controls, communication systems, fittings and handles; entrances, service counters, colours indoors such as dark door frames on a light wall, or wall against floor; guiding lines, handrails, floor markings and skirting boards; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Inform: controls, communication systems, fittings, handles; orient: entrance areas, service counters, colour design indoors, e.g. dark door frames / light wall, or wall / floor; guide: guiding lines/strips, handrails, floor markings, skirting boards; 1st condition: K ≥ 0.4
+
+@tabu 16 2.1.3 Weitere Anforderungen nach Norm, Tabelle
+D Informieren: Beschilderungen, Piktogramme; Orientieren: Wegweiser; Leiten: Fluchtwegkennzeichnungen; 1. Bedingung: K ≥ 0,7
+S P8 qualitative § K ≥ 0,7
+R c § ca § self § DIN 32975 § su § nd
+C signs, pictograms, direction signs and signs of escape routes; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Inform: signs, pictograms; orient: direction signs; guide: escape route signs; 1st condition: K ≥ 0.7
+
+@resv 16 2.2.1 Wartungswerte
+Q Bei horizontalen Flächen|hoch sein.
+S P8 qualitative § muss die Kontrastreserve in aller Regel relativ hoch sein
+R c § ca § self § - § su § nd
+C contrast when new above the least value, for markings on the floor, which wear and soil; it may be small for upright markings such as lettering indoors
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E With horizontal surfaces such as floor markings the contrast reserve must as a rule be relatively high.
+
+@inter 16 2.2.1 Wartungswerte
+Q In jedem Fall ist es sinnvoll|einbezogen werden.
+S P8 qualitative § Wartungsintervalle vorzugeben, damit sie in die Reinigungspläne einbezogen werden
+R c § ca § self § - § su § nd
+C upkeep of contrasts in buildings in use
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E In any case it makes sense to specify maintenance intervals so that they are included in the cleaning plans.
+
+@spieg 24 3.2 Markierung von Glasflächen
+Q Zusätzlich wird die Erkennbarkeit|stark eingeschränkt.
+S T253 qualitative § wird die Erkennbarkeit aufgrund von Spiegelungen und Reflexionen oft stark eingeschränkt
+R f § un § - § - § su § nd
+C glass doors, in corridors above all
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+H mirrorings_and_reflections_on_glass_doors § oft stark eingeschränkt § unnamed § unnamed
+E In addition, recognisability is often severely restricted by mirrorings and reflections.
+
+@glerk 24 3.2 Markierung von Glasflächen
+Q Glastüren, Glaswände oder|(DIN 18040-1).
+S T253 qualitative § müssen auch bei wechselnden Lichtverhältnissen und Hintergründen „deutlich erkennbar sein“
+R f § ca § REF-01040 § DIN 18040-1 § su § nd
+C glass doors, glass walls and walls with large glazed areas beside the ways inside a building open to the public; the standard as the brochure reports it
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E Glass doors, glass walls or walls with large glazed areas beside circulation areas inside a building must be "clearly recognisable" (DIN 18040-1) even under changing light conditions and backgrounds.
+
+@wang 24 3.1 Kennzeichnung von Treppen
+Q visuell kontrastierende Betonung|Schattenfuge
+S T198 qualitative § visuell kontrastierende Betonung der Treppenwangen, ggf. auch als ausreichend breite, kontrastierende Schattenfuge
+R c § ca § self § - § su § nd
+C the strings at the sides of a stair; a further measure beside the marks on the steps
+L BLIND b210 A-NOSIGHT § c § Menschen mit Sehbehinderung § The section is on people who see badly on stairs
+E visually contrasting emphasis on the strings of the stairs, where appropriate also as a sufficiently wide, contrasting shadow gap
+
+@raum 25 3.3 Bauliche Wegeführung und Orientierung
+Q visuell kontrastierende Raumgrenzen|Decke
+S P8 qualitative § visuell kontrastierende Raumgrenzen Boden–Wand–Decke
+R c § ca § self § - § su § nd
+C edges of a room: floor, wall and ceiling; no figure stands beside them
+L BLIND b210 A-NOSIGHT § c § sehbehinderter Menschen § The brochure is on contrast for people who see badly
+E visually contrasting boundaries of the room, floor–wall–ceiling

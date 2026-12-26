@@ -1,0 +1,466 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-18-eu-en/work/read_B.json",
+ "rows": [
+  {
+   "id": 5725,
+   "ok": true
+  },
+  {
+   "id": 5726,
+   "ok": true
+  },
+  {
+   "id": 5727,
+   "ok": true
+  },
+  {
+   "id": 5728,
+   "ok": true
+  },
+  {
+   "id": 5729,
+   "ok": true
+  },
+  {
+   "id": 5730,
+   "ok": true
+  },
+  {
+   "id": 5731,
+   "ok": true
+  },
+  {
+   "id": 5732,
+   "ok": true
+  },
+  {
+   "id": 5733,
+   "ok": true
+  },
+  {
+   "id": 5734,
+   "ok": true
+  },
+  {
+   "id": 5735,
+   "ok": true
+  },
+  {
+   "id": 5736,
+   "ok": true
+  },
+  {
+   "id": 5737,
+   "ok": true
+  },
+  {
+   "id": 5738,
+   "ok": true
+  },
+  {
+   "id": 5739,
+   "ok": true
+  },
+  {
+   "id": 5740,
+   "ok": true
+  },
+  {
+   "id": 5741,
+   "ok": true
+  },
+  {
+   "id": 5742,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "By drawing F the 1400 is counted from a line behind the front edge of the toilet, so the front of the bowl (about 180 mm by the drawing's scale) stands inside the 1400; it is not clear depth in front of the bowl. The setting leaves this out.",
+     "correct": "turn of 180 degrees in a toilet, changing or shower cubicle; depth, the width being at least 1700; in the drawing, where the front of the toilet bowl stands inside this depth"
+    }
+   ]
+  },
+  {
+   "id": 5743,
+   "ok": true
+  },
+  {
+   "id": 5744,
+   "ok": true
+  },
+  {
+   "id": 5745,
+   "ok": true
+  },
+  {
+   "id": 5746,
+   "ok": true
+  },
+  {
+   "id": 5747,
+   "ok": true
+  },
+  {
+   "id": 5748,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The dimension marks in drawing L span the height of the capital letters AB, not the height of the panel around them, whose edges stand clearly above and below the marks. The setting says the drawing 'marks a panel', so the figure reads as panel height.",
+     "correct": "symbols read from 10 m; height of the capital letters AB by the drawing, not of the panel around them"
+    }
+   ]
+  },
+  {
+   "id": 5749,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The dimension marks in drawing L span the height of the capital letters AB, not the height of the panel around them, whose edges stand clearly above and below the marks. The setting says the drawing 'marks a panel', so the figure reads as panel height.",
+     "correct": "symbols read from 20 m; height of the capital letters AB by the drawing, not of the panel around them"
+    }
+   ]
+  },
+  {
+   "id": 5750,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The dimension marks in drawing L span the height of the capital letters AB, not the height of the panel around them, whose edges stand clearly above and below the marks. The setting says the drawing 'marks a panel', so the figure reads as panel height.",
+     "correct": "symbols read from 50 m; height of the capital letters AB by the drawing, not of the panel around them"
+    }
+   ]
+  },
+  {
+   "id": 5751,
+   "ok": true
+  },
+  {
+   "id": 5752,
+   "ok": true
+  },
+  {
+   "id": 5753,
+   "ok": true
+  },
+  {
+   "id": 5754,
+   "ok": true
+  },
+  {
+   "id": 5755,
+   "ok": true
+  },
+  {
+   "id": 5756,
+   "ok": true
+  },
+  {
+   "id": 5757,
+   "ok": true
+  },
+  {
+   "id": 5758,
+   "ok": true
+  },
+  {
+   "id": 5759,
+   "ok": true
+  },
+  {
+   "id": 5760,
+   "ok": true
+  },
+  {
+   "id": 5761,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is defined as a lift, slope, wall or steps by which a disabled person gets into a swimming pool. The passage is on the entrance of a building: its steps, door and passageway.",
+     "correct": "a subject for the entrance of a building, such as main entrance; not accessible means of entry (TERM-384, swimming pools)"
+    }
+   ]
+  },
+  {
+   "id": 5762,
+   "ok": true
+  },
+  {
+   "id": 5763,
+   "ok": true
+  },
+  {
+   "id": 5764,
+   "ok": true
+  },
+  {
+   "id": 5765,
+   "ok": true
+  },
+  {
+   "id": 5766,
+   "ok": true
+  },
+  {
+   "id": 5767,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is a ground surface felt by foot or cane. The source speaks of contrasting materials and textures in a building and does not say they are on the floor or are warning or guiding surfaces.",
+     "correct": "a subject for contrast of materials and textures of surfaces in a building, not limited to the ground"
+    }
+   ]
+  },
+  {
+   "id": 5768,
+   "ok": true
+  },
+  {
+   "id": 5769,
+   "ok": true
+  },
+  {
+   "id": 5770,
+   "ok": true
+  },
+  {
+   "id": 5771,
+   "ok": true
+  },
+  {
+   "id": 5772,
+   "ok": true
+  },
+  {
+   "id": 5773,
+   "ok": true
+  },
+  {
+   "id": 5774,
+   "ok": true
+  },
+  {
+   "id": 5775,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is defined as a lift, slope, wall or steps by which a disabled person gets into a swimming pool. The passage is on the entrance of a building: its steps, door and passageway.",
+     "correct": "a subject for the entrance of a building, such as main entrance; not accessible means of entry (TERM-384, swimming pools)"
+    }
+   ]
+  },
+  {
+   "id": 5776,
+   "ok": true
+  },
+  {
+   "id": 5777,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject asks that the entrance most people use be the one a disabled person can use. The sentence asks only that entrances be easy to find.",
+     "correct": "wayfinding"
+    }
+   ]
+  },
+  {
+   "id": 5778,
+   "ok": true
+  },
+  {
+   "id": 5779,
+   "ok": true
+  },
+  {
+   "id": 5780,
+   "ok": true
+  },
+  {
+   "id": 5781,
+   "ok": true
+  },
+  {
+   "id": 5782,
+   "ok": true
+  },
+  {
+   "id": 5783,
+   "ok": true
+  },
+  {
+   "id": 5784,
+   "ok": true
+  },
+  {
+   "id": 5785,
+   "ok": true
+  },
+  {
+   "id": 5786,
+   "ok": true
+  },
+  {
+   "id": 5787,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage names people unusually sensitive to dust, damp, changes in temperature or background noise: people with allergies, with impaired cardiac and pulmonary functions or respiratory systems. No group is linked, though row 5785 takes its group from the same sentence.",
+     "correct": "people with impaired breathing or heart function and people with allergies (b440 Respiration functions; A-TRIGGER), basis context"
+    }
+   ]
+  },
+  {
+   "id": 5788,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage names people unusually sensitive to dust, damp, changes in temperature or background noise: people with allergies, with impaired cardiac and pulmonary functions or respiratory systems. No group is linked, though row 5785 takes its group from the same sentence. The row's own setting names them.",
+     "correct": "people with allergies and with impaired breathing or heart function (b440 Respiration functions; A-TRIGGER), basis context"
+    }
+   ]
+  },
+  {
+   "id": 5789,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The passage names people unusually sensitive to dust, damp, changes in temperature or background noise: people with allergies, with impaired cardiac and pulmonary functions or respiratory systems. No group is linked, though row 5785 takes its group from the same sentence.",
+     "correct": "people with impaired breathing or heart function and people with allergies (b440 Respiration functions), basis context"
+    }
+   ]
+  },
+  {
+   "id": 5790,
+   "ok": true
+  },
+  {
+   "id": 5791,
+   "ok": true
+  },
+  {
+   "id": 5792,
+   "ok": true
+  },
+  {
+   "id": 5793,
+   "ok": true
+  },
+  {
+   "id": 5794,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "1.1, the external environment",
+   "page": 5,
+   "quote": "Very often there are no signs there or if so they may be difficult to read.",
+   "what": "harm finding: signs missing or hard to read at a destination such as a bus stop"
+  },
+  {
+   "clause": "1.1, the external environment",
+   "page": 6,
+   "quote": "Narrow pavements and footpaths are difficult for those needing some extra space for moving around.",
+   "what": "harm finding: narrow footways"
+  },
+  {
+   "clause": "1.1, the external environment",
+   "page": 6,
+   "quote": "For most people, bumpy streets and streets with extremely smooth or slippery surfaces are difficult or even risky to cross -especially when it is raining or when wintry conditions prevail.",
+   "what": "harm finding: uneven or slippery surfaces"
+  },
+  {
+   "clause": "1.1, the external environment",
+   "page": 6,
+   "quote": "When ramps are used to make gradual transitions between different levels, the obstacles are reduced to minor hindrances.",
+   "what": "favourable finding that stands beside the harm in row 5755"
+  },
+  {
+   "clause": "1.1, the external environment",
+   "page": 6,
+   "quote": "Tall people constantly have to be on the look out and need to stoop to avoid low-hanging objects.",
+   "what": "harm finding: low-hanging objects over walkways, tall people"
+  },
+  {
+   "clause": "1.1, the external environment",
+   "page": 6,
+   "quote": "Those unfamiliar with the surroundings depend on clear signposting and this is frequently lacking.",
+   "what": "finding: clear signposting often lacking outdoors"
+  },
+  {
+   "clause": "1.1, buildings",
+   "page": 6,
+   "quote": "In the building itself, the corridors may be too narrow, and difficulties may arise because of the inadequate width of the doors and the space needed to use them.",
+   "what": "harm finding: corridors, doors and the space to use doors"
+  },
+  {
+   "clause": "1.1, buildings",
+   "page": 6,
+   "quote": "Many people can use stairs only with great difficulty, if at all. In particular, people with heavy luggage, prams, trolleys or wheelchairs depend on ramps and lifts. These facilities are certainly not present everywhere.",
+   "what": "harm finding: stairs without a lift or ramp"
+  },
+  {
+   "clause": "1.2, basic features 1",
+   "page": 8,
+   "quote": "Facilities like footpaths and corridors must be sufficiently broad, high and free of obstacles and so designed that people can orient themselves with ease.",
+   "what": "duty: footpaths and corridors"
+  },
+  {
+   "clause": "1.2, basic features 2",
+   "page": 8,
+   "quote": "Facilities like entrance gates and outer and inner doors must be sufficiently broad and high. There must be enough space in which to operate the doors and this should not require too much effort.",
+   "what": "duty: doors and gates; only the sentence on finding them is a row"
+  },
+  {
+   "clause": "1.2, basic features 4",
+   "page": 8,
+   "quote": "Sufficient space should be left around street furniture and the facilities in a building or dwelling, such as the sanitary facilities, so as to increase the usability of the facilities.",
+   "what": "duty: user space (runs on to PDF p. 9)"
+  },
+  {
+   "clause": "1.4, requirements in the external environment",
+   "page": 10,
+   "quote": "This means that all facilities like pavements, zebra crossings and exterior ramps must meet the requirements of visitability.",
+   "what": "duty: outdoors"
+  },
+  {
+   "clause": "1.4, visitable and adaptable buildings",
+   "page": 11,
+   "quote": "all facilities that are intended for use by visitors, i.e., the lobby, meeting rooms and toilets, must be visitable. The facilities which only the occupants (the staff) will use, must be adaptable.",
+   "what": "duty: which parts of a building must be visitable and which adaptable, workplaces included"
+  },
+  {
+   "clause": "1.4, exceptions to the rule",
+   "page": 11,
+   "quote": "There are facilities where a special kind of accessibility is demanded: special accommodation for the severely handicapped, rehabilitation centres and hospitals. The criteria are also not applicable for specific, individually oriented, alterations to workplaces or homes.",
+   "what": "exception to all criteria of chapter 2 (runs on to PDF p. 12); belongs at least in the note at the source"
+  },
+  {
+   "clause": "2.4, sitting, drawing E",
+   "page": 21,
+   "quote": "E = space needed for the three techniques in a toilet; ≥ 1000 (lower dimension)",
+   "what": "second width in drawing E: at least 1000 mm from the side wall across the space in front of the toilet; only the 1000 beside the bowl is a row"
+  },
+  {
+   "clause": "2.4, sitting, X",
+   "page": 21,
+   "quote": "X = line to reflect the transfer space needed if both right and left-sided transfers and/or assistance must be possible",
+   "what": "condition: the space of rows 5738 and 5739 serves transfer from one side; it is mirrored about line X where both sides or assistance must be possible"
+  },
+  {
+   "clause": "2.4, perceiving information",
+   "page": 22,
+   "quote": "The relevant information for quick and easy use of a building must be clearly visible and immediatety understandable.",
+   "what": "duty: information (wording from the web edition; cut off in the PDF text)"
+  }
+ ]
+}

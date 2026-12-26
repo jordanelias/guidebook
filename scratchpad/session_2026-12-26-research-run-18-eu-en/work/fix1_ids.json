@@ -1,0 +1,696 @@
+{
+"speed.o": {
+"observation_id": 1376,
+"created": true,
+"verbatim": "scoped"
+},
+"speed": {
+"term_id": "TERM-551",
+"canonical_en": "speed at which people are able to move",
+"adjudication_id": 1396,
+"from_surface_form": "speed at which people are able to move",
+"from_ref_id": "REF-01229",
+"form_id": 3517,
+"form": "speed at which people are able to move",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"speed.d": {
+"term_id": "TERM-551",
+"canonical_en": "speed at which people are able to move",
+"declined": true,
+"reason": "No kind of quantity holds a speed; the figures are kept in words.",
+"created_by_session": "session_2026-12-26-research-run-18-eu-en",
+"dry_run": false
+},
+"entr.o": {
+"observation_id": 1377,
+"created": true,
+"verbatim": "scoped"
+},
+"entr": {
+"term_id": "TERM-552",
+"canonical_en": "entrance area",
+"adjudication_id": 1397,
+"from_surface_form": "entrance area",
+"from_ref_id": "REF-01229",
+"form_id": 3518,
+"form": "entrance area",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"entr.d": {
+"term_id": "TERM-552",
+"canonical_en": "entrance area",
+"declined": true,
+"reason": "A provision, described by how it is made; its measures have their own entries.",
+"created_by_session": "session_2026-12-26-research-run-18-eu-en",
+"dry_run": false
+},
+"tex.o": {
+"observation_id": 1378,
+"created": true,
+"verbatim": "scoped"
+},
+"tex": {
+"term_id": "TERM-553",
+"canonical_en": "contrasting materials and textures",
+"adjudication_id": 1398,
+"from_surface_form": "Contrasting materials and textures",
+"from_ref_id": "REF-01229",
+"form_id": 3519,
+"form": "Contrasting materials and textures",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"tex.d": {
+"term_id": "TERM-553",
+"canonical_en": "contrasting materials and textures",
+"declined": true,
+"reason": "A provision, present or absent; it is not one quantity.",
+"created_by_session": "session_2026-12-26-research-run-18-eu-en",
+"dry_run": false
+},
+"s5690": {
+"table": "source_value_extractions",
+"extraction_id": 5690,
+"was": {
+"setting": "difference of more than 20 mm in floor level; the source calls it generally considered so"
+},
+"now": {
+"setting": "difference of more than 20 mm in floor level; a ramp with a gradient of less than 1:20 needs no stairs beside it (Nordic countries: stairs always necessary); the source calls it generally considered so"
+},
+"dry_run": false
+},
+"s5696": {
+"table": "source_value_extractions",
+"extraction_id": 5696,
+"was": {
+"setting": "height bridged by a ramp of 1:12.5 (8 %)"
+},
+"now": {
+"setting": "height bridged by a ramp of 1:12.5 (8 %), in millimetres; the source gives two figures and does not say which holds when"
+},
+"dry_run": false
+},
+"s5742": {
+"table": "source_value_extractions",
+"extraction_id": 5742,
+"was": {
+"setting": "turn of 180 degrees in a toilet, changing or shower cubicle; depth, the width being at least 1700; in the drawing"
+},
+"now": {
+"setting": "turn of 180 degrees in a toilet, changing or shower cubicle; depth, the width being at least 1700; in the drawing, where the front of the toilet bowl stands inside this depth"
+},
+"dry_run": false
+},
+"s5748": {
+"table": "source_value_extractions",
+"extraction_id": 5748,
+"was": {
+"setting": "symbols read from 10 m; height by the drawing, which marks a panel with two capital letters"
+},
+"now": {
+"setting": "symbols read from 10 m; height of the capital letters AB by the drawing, not of the panel around them"
+},
+"dry_run": false
+},
+"s5749": {
+"table": "source_value_extractions",
+"extraction_id": 5749,
+"was": {
+"setting": "symbols read from 20 m; height by the drawing, which marks a panel with two capital letters"
+},
+"now": {
+"setting": "symbols read from 20 m; height of the capital letters AB by the drawing, not of the panel around them"
+},
+"dry_run": false
+},
+"s5750": {
+"table": "source_value_extractions",
+"extraction_id": 5750,
+"was": {
+"setting": "symbols read from 50 m; height by the drawing, which marks a panel with two capital letters"
+},
+"now": {
+"setting": "symbols read from 50 m; height of the capital letters AB by the drawing, not of the panel around them"
+},
+"dry_run": false
+},
+"s406": {
+"table": "source_value_extractions",
+"extraction_id": 406,
+"was": {
+"setting": "Elements that mark obstacles and written and graphical information; luminance contrast K by the Michelson formula as the brochure states DIN 32975 requires (0.8 for black and white presentations). A scale of K, not LRV points and not percent. The source writes 0,7 with a decimal comma"
+},
+"now": {
+"setting": "Elements that mark obstacles and written and graphical information; luminance contrast K by the Michelson formula as the brochure states DIN 32975 requires (0.8 for black and white presentations). A scale of K, not LRV points and not percent. The source writes 0,7 with a decimal comma; the lighter surface reflects at least 0.5"
+},
+"dry_run": false
+},
+"s5811": {
+"table": "source_value_extractions",
+"extraction_id": 5811,
+"was": {
+"setting": "black on white or white on black, for lettering and symbols needed to use a building open to the public; to be aimed at; contrast K by Michelson's formula, on a scale of 0 to 1"
+},
+"now": {
+"setting": "black on white or white on black, for lettering and symbols needed to use a building open to the public; to be aimed at; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+},
+"dry_run": false
+},
+"s5812": {
+"table": "source_value_extractions",
+"extraction_id": 5812,
+"was": {
+"setting": "lettering and symbols that people need to find their way in a building open to the public and use it; they must also be freely accessible; contrast K by Michelson's formula, on a scale of 0 to 1"
+},
+"now": {
+"setting": "lettering and symbols that people need to find their way in a building open to the public and use it; they must also be freely accessible; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+},
+"dry_run": false
+},
+"s5840": {
+"table": "source_value_extractions",
+"extraction_id": 5840,
+"was": {
+"setting": "handrails and the edge marks of steps against what is around them, in buildings open to the public; contrast K by Michelson's formula, on a scale of 0 to 1"
+},
+"now": {
+"setting": "handrails and the edge marks of steps against what is around them, in buildings open to the public; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+},
+"dry_run": false
+},
+"s5846": {
+"table": "source_value_extractions",
+"extraction_id": 5846,
+"was": {
+"setting": "covering of steps"
+},
+"now": {
+"setting": "covering of steps, for safety marks that people who see badly recognise best; the brochure speaks of research results and names no study"
+},
+"dry_run": false
+},
+"s5854": {
+"table": "source_value_extractions",
+"extraction_id": 5854,
+"was": {
+"setting": "safety marks across the whole width of all-glass doors and doors with large glazed areas; contrast K by Michelson's formula, on a scale of 0 to 1"
+},
+"now": {
+"setting": "safety marks across the whole width of all-glass doors and doors with large glazed areas; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+},
+"dry_run": false
+},
+"s5866": {
+"table": "source_value_extractions",
+"extraction_id": 5866,
+"was": {
+"setting": "walls against the floor covering in corridors and other ways on one level, by skirting boards or dark strips at the edge where the surfaces are light; contrast by Michelson's formula, on a scale of 0 to 1"
+},
+"now": {
+"setting": "walls against the floor covering in corridors and other ways on one level, by skirting boards or dark strips at the edge where the surfaces are light; contrast by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+},
+"dry_run": false
+},
+"s5870": {
+"table": "source_value_extractions",
+"extraction_id": 5870,
+"was": {
+"setting": "door and its controls: frame against wall, leaf against frame, handle against leaf, button of an automatic door against wall; contrast K by Michelson's formula, on a scale of 0 to 1"
+},
+"now": {
+"setting": "door and its controls: frame against wall, leaf against frame, handle against leaf, button of an automatic door against wall; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5"
+},
+"dry_run": false
+},
+"a405figure_role": {
+"extraction_id": 405,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a406figure_role": {
+"extraction_id": 406,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5840figure_role": {
+"extraction_id": 5840,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5841figure_role": {
+"extraction_id": 5841,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5842figure_role": {
+"extraction_id": 5842,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5843figure_role": {
+"extraction_id": 5843,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5844figure_role": {
+"extraction_id": 5844,
+"field": "figure_role",
+"old": "claim",
+"new": "finding",
+"changed": true,
+"dry_run": false
+},
+"a5812echo_of": {
+"extraction_id": 5812,
+"field": "echo_of",
+"old": null,
+"new": "DIN 32975",
+"changed": true,
+"dry_run": false
+},
+"a5840echo_of": {
+"extraction_id": 5840,
+"field": "echo_of",
+"old": "DIN 18040-1",
+"new": "DIN 32975",
+"changed": true,
+"dry_run": false
+},
+"a5854echo_of": {
+"extraction_id": 5854,
+"field": "echo_of",
+"old": null,
+"new": "DIN 32975",
+"changed": true,
+"dry_run": false
+},
+"a5866echo_of": {
+"extraction_id": 5866,
+"field": "echo_of",
+"old": null,
+"new": "DIN 32975",
+"changed": true,
+"dry_run": false
+},
+"a5870echo_of": {
+"extraction_id": 5870,
+"field": "echo_of",
+"old": null,
+"new": "DIN 32975",
+"changed": true,
+"dry_run": false
+},
+"a5882echo_of": {
+"extraction_id": 5882,
+"field": "echo_of",
+"old": null,
+"new": "DIN 32975",
+"changed": true,
+"dry_run": false
+},
+"rl19573": {
+"link_id": 19573,
+"extraction_id": 5663,
+"retired": true,
+"dry_run": false
+},
+"l5663MOB": {
+"link_id": 20264,
+"extraction_id": 5663,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl19574": {
+"link_id": 19574,
+"extraction_id": 5663,
+"retired": true,
+"dry_run": false
+},
+"l5663d465": {
+"link_id": 20265,
+"extraction_id": 5663,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl19575": {
+"link_id": 19575,
+"extraction_id": 5663,
+"retired": true,
+"dry_run": false
+},
+"l5663A-REACH": {
+"link_id": 20266,
+"extraction_id": 5663,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl19576": {
+"link_id": 19576,
+"extraction_id": 5664,
+"retired": true,
+"dry_run": false
+},
+"l5664MOB": {
+"link_id": 20267,
+"extraction_id": 5664,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl19577": {
+"link_id": 19577,
+"extraction_id": 5664,
+"retired": true,
+"dry_run": false
+},
+"l5664d465": {
+"link_id": 20268,
+"extraction_id": 5664,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl19578": {
+"link_id": 19578,
+"extraction_id": 5664,
+"retired": true,
+"dry_run": false
+},
+"l5664A-REACH": {
+"link_id": 20269,
+"extraction_id": 5664,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"rl20023": {
+"link_id": 20023,
+"extraction_id": 5806,
+"retired": true,
+"dry_run": false
+},
+"l5806A-NOSOUND": {
+"link_id": 20270,
+"extraction_id": 5806,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"rl20122": {
+"link_id": 20122,
+"extraction_id": 5839,
+"retired": true,
+"dry_run": false
+},
+"l5839A-NOSIGHT": {
+"link_id": 20271,
+"extraction_id": 5839,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"l5787b440": {
+"link_id": 20272,
+"extraction_id": 5787,
+"lens": "icf_code",
+"code": "b440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [],
+"dry_run": false
+},
+"l5787A-TRIGGER": {
+"link_id": 20273,
+"extraction_id": 5787,
+"lens": "needs_code",
+"code": "A-TRIGGER",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [],
+"dry_run": false
+},
+"l5788b440": {
+"link_id": 20274,
+"extraction_id": 5788,
+"lens": "icf_code",
+"code": "b440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [],
+"dry_run": false
+},
+"l5788A-TRIGGER": {
+"link_id": 20275,
+"extraction_id": 5788,
+"lens": "needs_code",
+"code": "A-TRIGGER",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [],
+"dry_run": false
+},
+"l5789b440": {
+"link_id": 20276,
+"extraction_id": 5789,
+"lens": "icf_code",
+"code": "b440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [],
+"dry_run": false
+},
+"l5789A-TRIGGER": {
+"link_id": 20277,
+"extraction_id": 5789,
+"lens": "needs_code",
+"code": "A-TRIGGER",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [],
+"dry_run": false
+},
+"x5669": {
+"extraction_id": 5669,
+"retired": true,
+"retired_at": "2026-12-26 03:31",
+"dry_run": false
+},
+"x5761": {
+"extraction_id": 5761,
+"retired": true,
+"retired_at": "2026-12-26 03:31",
+"dry_run": false
+},
+"x5775": {
+"extraction_id": 5775,
+"retired": true,
+"retired_at": "2026-12-26 03:31",
+"dry_run": false
+},
+"x5767": {
+"extraction_id": 5767,
+"retired": true,
+"retired_at": "2026-12-26 03:31",
+"dry_run": false
+},
+"x5777": {
+"extraction_id": 5777,
+"retired": true,
+"retired_at": "2026-12-26 03:31",
+"dry_run": false
+},
+"x5864": {
+"extraction_id": 5864,
+"retired": true,
+"retired_at": "2026-12-26 03:31",
+"dry_run": false
+},
+"g3": {
+"table": "gaps",
+"gap_id": "GAP-1041",
+"was": {
+"description": "Contrast is recorded on two scales that no reader can compare. The German brochure REF-01069 gives nine demands as K by Michelson's formula, on a scale of 0 to 1 (0.4 for marks on floors and steps, doors, handrails and the edge of a floor; 0.7 for lettering, glass and dangers; 0.8 for black and white); no unit holds K, so they stand in words, while two older rows (405, 406) hold it with a unit the registry lacks. The parameter is defined as a difference of light reflectance values. For the same reason no direction is set from the brochure's sentence 'Je höher der Leuchtdichtekontrast, desto besser ist die Erkennbarkeit' (the higher the luminance contrast, the better the recognisability), p. 28: it speaks of the other scale."
+},
+"now": {
+"description": "Contrast is recorded on two scales that no reader can compare. The German brochure REF-01069 gives its demands as K by Michelson's formula, on a scale of 0 to 1 (0.4 for marks on floors and steps, doors, handrails and the edge of a floor; 0.7 for lettering, glass and dangers; 0.8 for black and white); no unit holds K, so they stand in words, while two older rows (405, 406) hold it with a unit the registry lacks. The parameter is defined as a difference of light reflectance values. For the same reason no direction is set from the brochure's sentence 'Je höher der Leuchtdichtekontrast, desto besser ist die Erkennbarkeit' (the higher the luminance contrast, the better the recognisability), p. 28: it speaks of the other scale."
+},
+"dry_run": false
+},
+"g6": {
+"closed": "GAP-1042",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-26 03:31",
+"resolved_by_session": "session_2026-12-26-research-run-18-eu-en",
+"resolution_kind": "reason",
+"resolution_ref": "The term 'contrasting materials and textures' was minted after the second reading, and the sentence stands in a row under it.",
+"dry_run": false
+},
+"scan": {
+"table": "source_scans",
+"scan_id": 236,
+"was": {
+"notes": "Read whole, 24 pages, on 2026-12-26, with the drawings of p. 14 to 22, in which nearly all measures stand; the text layer holds the legends only, cut off at the right on five pages, and the web edition of the same document holds them whole. Measures in the drawings are in millimetres, as the passages on ramps and floor levels show. The marks '+' beside heights are read as heights above the floor. On p. 11 a table sorts kinds of buildings and holds no measure."
+},
+"now": {
+"notes": "Read whole, 24 pages, on 2026-12-26, with the drawings of p. 14 to 22, in which nearly all measures stand; the text layer holds the legends only, cut off at the right on five pages, and the web edition of the same document holds them whole. Measures in the drawings are in millimetres, as the passages on ramps and floor levels show. The marks '+' beside heights are read as heights above the floor. The criteria do not hold for special housing for severely disabled people, rehabilitation centres and hospitals, nor for alterations made for one person at work or at home (p. 11 and 12). Trains and buses (p. 5) are left out."
+},
+"dry_run": false
+}
+}

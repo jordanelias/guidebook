@@ -1,0 +1,85 @@
+{
+"rows": [
+{
+"id": 5837,
+"ref": "REF-01069",
+"subject": "LRV contrast",
+"definition": "Light Reflectance Value difference between adjacent surfaces",
+"claimed_value": "K ≥ 0,7",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "warning of all places of danger and obstacles, and what must be found in an emergency: glass walls beside ways, bollards, fire-fighting equipment, controls for emergencies, emergency calls; contrast K by Michelson's formula, on a scale of 0 to 1; the lighter surface reflects at least 0.5; for black-and-white presentations K ≥ 0.8 is to be aimed at",
+"quote": "u. a. Glaswände oder großflächig verglaste Wände an Verkehrsflächen, Poller, Brandschutzeinrichtungen, Bedienelemente für den Notfall, Notrufanlagen 1. Bedingung: K ≥ 0,7",
+"where": "2.1.3 Weitere Anforderungen nach Norm, Tabelle, PDF p. 16",
+"english": "Among others glass walls or walls with large glazed areas beside circulation areas, bollards, fire protection equipment, controls for emergencies, emergency call systems. 1st condition: K ≥ 0.7",
+"groups": [
+"BLIND (context): 'sehbehinderter Menschen' -- The brochure is on contrast for people who see badly",
+"b210 (context): 'sehbehinderter Menschen' -- The brochure is on contrast for people who see badly",
+"A-NOSIGHT (context): 'sehbehinderter Menschen' -- The brochure is on contrast for people who see badly"
+],
+"relations": [],
+"echo_of": "DIN 32975",
+"root_type": "committee_assertion",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 5937,
+"ref": "REF-01069",
+"subject": "LRV contrast",
+"definition": "Light Reflectance Value difference between adjacent surfaces",
+"claimed_value": "ein Faktor von 2,5 (Orientierung, Bodenmarkierung)",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "orientation and floor markings: the light reflectance value of the lighter surface must be at least 2.5 times that of the darker; rounded up from 2.33, which the formula gives for the contrast K of 0.4 that the standard asks; the lighter surface reflects at least 0.5; the factor is higher where the contrast is found by an approximate method (a tolerance of 0.1 when makers' light reflectance values are used) or an allowance for wear and dirt is needed",
+"quote": "Anhand der Kontrasttabelle (siehe 2.1) wird bestimmt, ob für den erforderlichen Kontrast ein Faktor von 2,5 (Orientierung, Bodenmarkierung) oder 6 (Beschriftung, Sicherheitsmarkierung) zwischen den Hellbezugswerten der beiden Flächen erforderlich ist.",
+"where": "2.2.3 Vorgehen bei der Planung, PDF p. 17",
+"english": "By means of the contrast table (see 2.1) it is determined whether, for the required contrast, a factor of 2.5 (orientation, floor marking) or 6 (lettering, safety marking) between the light reflectance values of the two surfaces is required.",
+"groups": [
+"BLIND (context): 'sehbehinderter Menschen' -- The brochure is on contrast for people who see badly",
+"b210 (context): 'sehbehinderter Menschen' -- The brochure is on contrast for people who see badly",
+"A-NOSIGHT (context): 'sehbehinderter Menschen' -- The brochure is on contrast for people who see badly"
+],
+"relations": [],
+"echo_of": "DIN 32975",
+"root_type": "derived_calculation",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 5938,
+"ref": "REF-01069",
+"subject": "LRV contrast",
+"definition": "Light Reflectance Value difference between adjacent surfaces",
+"claimed_value": "6 (Beschriftung, Sicherheitsmarkierung)",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "lettering and safety markings: the light reflectance value of the lighter surface must be at least 6 times that of the darker; rounded up from 5.67, which the formula gives for the contrast K of 0.7 that the standard asks; the lighter surface reflects at least 0.5; the factor is higher where the contrast is found by an approximate method (a tolerance of 0.1 when makers' light reflectance values are used) or an allowance for wear and dirt is needed",
+"quote": "Anhand der Kontrasttabelle (siehe 2.1) wird bestimmt, ob für den erforderlichen Kontrast ein Faktor von 2,5 (Orientierung, Bodenmarkierung) oder 6 (Beschriftung, Sicherheitsmarkierung) zwischen den Hellbezugswerten der beiden Flächen erforderlich ist.",
+"where": "2.2.3 Vorgehen bei der Planung, PDF p. 17",
+"english": "By means of the contrast table (see 2.1) it is determined whether, for the required contrast, a factor of 2.5 (orientation, floor marking) or 6 (lettering, safety marking) between the light reflectance values of the two surfaces is required.",
+"groups": [
+"BLIND (context): 'sehbehinderter Menschen' -- The brochure is on contrast for people who see badly",
+"b210 (context): 'sehbehinderter Menschen' -- The brochure is on contrast for people who see badly",
+"A-NOSIGHT (context): 'sehbehinderter Menschen' -- The brochure is on contrast for people who see badly"
+],
+"relations": [],
+"echo_of": "DIN 32975",
+"root_type": "derived_calculation",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

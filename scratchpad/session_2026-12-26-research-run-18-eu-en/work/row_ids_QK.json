@@ -1,0 +1,86 @@
+{
+"fac25": {
+"extraction_id": 5937,
+"ref_id": "REF-01069",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 20412,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20413,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20414,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "ein Faktor von 2,5 (Orientierung, Bodenmarkierung)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 26,
+"dry_run": false
+},
+"fac25.en": {
+"translation_id": 3744,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"fac6": {
+"extraction_id": 5938,
+"ref_id": "REF-01069",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 20415,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 20416,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 20417,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "6 (Beschriftung, Sicherheitsmarkierung)",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 27,
+"dry_run": false
+},
+"fac6.en": {
+"translation_id": 3745,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

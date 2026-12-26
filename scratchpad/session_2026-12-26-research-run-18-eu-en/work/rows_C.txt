@@ -1,0 +1,978 @@
+@wA 14 2.2 Horizontal movement, widths
+D A = when people never have to pass one another; A ≥ 900
+S P4 numerical § 900 § mm § >=
+R c § ca § self § - § su § nd
+C walkway where people never have to pass one another; minimum level of the concept, in the drawing
+L MOB d465 A-REACH § c § walkway § Typically concerns wheelchair users: the drawing shows one in the walkway
+
+@wAn 14 2.2 Horizontal movement, widths
+D A = when people never have to pass one another; NC: A ≥ 1000
+S P4 numerical § 1000 § mm § >=
+R f § ca § - § NC § su § nd
+C walkway where people never have to pass one another; held desirable by the Nordic countries, in the drawing
+L MOB d465 A-REACH § c § walkway § Typically concerns wheelchair users: the drawing shows one in the walkway
+
+@wB 14 2.2 Horizontal movement, widths
+D B = when people pass each other occasionally; B ≥ 1200
+S P4 numerical § 1200 § mm § >=
+R c § ca § self § - § su § nd
+C walkway where people pass each other occasionally; minimum level of the concept, in the drawing
+L MOB d465 A-REACH § c § walkway § Typically concerns wheelchair users: the drawing shows one passing a person on foot
+
+@wBn 14 2.2 Horizontal movement, widths
+D B = when people pass each other occasionally; NC: B ≥ 1800
+S P4 numerical § 1800 § mm § >=
+R f § ca § - § NC § su § nd
+C walkway where people pass each other occasionally; held desirable by the Nordic countries, in the drawing
+L MOB d465 A-REACH § c § walkway § Typically concerns wheelchair users: the drawing shows one passing a person on foot
+
+@wC 14 2.2 Horizontal movement, widths
+D C = when people regularly have to pass one another; C ≥ 1500
+S P4 numerical § 1500 § mm § >=
+R c § ca § self § - § su § nd
+C walkway where people regularly have to pass one another; minimum level of the concept, in the drawing
+L MOB d465 A-REACH § c § walkway § Typically concerns wheelchair users: the drawing shows them passing people on foot, with a pram and on crutches
+
+@wCn 14 2.2 Horizontal movement, widths
+D C = when people regularly have to pass one another; NC: C ≥ 1800
+S P4 numerical § 1800 § mm § >=
+R f § ca § - § NC § su § nd
+C walkway where people regularly have to pass one another; held desirable by the Nordic countries, in the drawing
+L MOB d465 A-REACH § c § walkway § Typically concerns wheelchair users: the drawing shows them passing people on foot, with a pram and on crutches
+
+@wD 14 2.2 Horizontal movement, widths
+D D = when people are continually meeting and passing each other; D ≥ 1800
+S P4 numerical § 1800 § mm § >=
+R c § ca § self § - § su § nd
+C walkway where people continually meet and pass each other; minimum level of the concept, in the drawing
+L MOB d465 A-REACH § c § walkway § Typically concerns wheelchair users: the drawing shows two of them passing each other
+
+@wE 14 2.2 Horizontal movement, widths
+D E = when there is an occasional narrowing in the walkway; E = 850; ≤ 300
+S P4 numerical § 850 § mm § =
+R c § ca § self § - § su § nd
+C occasional narrowing in a walkway, no longer than 300 mm by the drawing; the sign before 850 is blurred in the drawing and may be "at least"
+L MOB d465 A-REACH § c § walkway § Typically concerns wheelchair users, who are the widest users of the walkway
+
+@wF 14 2.2 Horizontal movement, widths
+D F = when a 90-degree turn has to be made into a porch or a door opening; F: X + Y ≥ 2000
+S P48 numerical § 2000 § mm § >=
+R c § ca § self § - § su § nd
+C turn of 90 degrees from a walkway into a porch or door opening; the sum of the width of the walkway (X) and the width of the opening (Y), not one length; minimum level of the concept, in the drawing
+L MOB d465 A-REACH § c § when a 90-degree turn has to be made § Typically concerns wheelchair users: the drawing shows one making the turn
+
+@wFn 14 2.2 Horizontal movement, widths
+D F = when a 90-degree turn has to be made into a porch or a door opening; NC: X + Y ≥ 2250
+S P48 numerical § 2250 § mm § >=
+R f § ca § - § NC § su § nd
+C turn of 90 degrees from a walkway into a porch or door opening; the sum of the width of the walkway (X) and the width of the opening (Y), not one length; held desirable by the Nordic countries, in the drawing
+L MOB d465 A-REACH § c § when a 90-degree turn has to be made § Typically concerns wheelchair users: the drawing shows one making the turn
+
+@wG 14 2.2 Horizontal movement, widths
+D G = the speed at which people are able to move (this criterion is important, for instance, when determining how long automatic doors remain open and the rate at which pedestrian crossing lights change); G ≤ 0.5 m/s
+S T342 qualitative § G ≤ 0.5 m/s
+R c § ca § self § - § su § nd
+C speed of walking or rolling to be reckoned with when the time of a crossing signal is set, and the time an automatic door stays open
+L MOB d450 A-TIME § c § the speed at which people are able to move § Concerns people who walk or roll slowly and need the signal or door to wait
+
+@tH 15 2.2 Horizontal movement, turning space
+D H = space needed for a 90-degree turn; ≥ 1400; ≥ 1400
+S P48 numerical § 1400 § mm § >=
+R c § ca § self § - § su § nd
+C space for a turn of 90 degrees at a dead end, before a closed door or at equipment; length and width alike; minimum level of the concept, in the drawing
+L MOB d465 A-REACH § c § space needed for a 90-degree turn § Typically concerns wheelchair users: the drawing shows one turning
+
+@tIl 15 2.2 Horizontal movement, turning space
+D I = space needed for a 180-degree turn; ≥ 1700; ≥ 1400
+S P48 numerical § 1700 § mm § >=
+R c § ca § self § - § su § nd
+C space for a turn of 180 degrees at a dead end, before a closed door or at equipment; the longer side, the other being at least 1400; minimum level of the concept, in the drawing
+L MOB d465 A-REACH § c § space needed for a 180-degree turn § Typically concerns wheelchair users: the drawing shows one turning
+
+@tIw 15 2.2 Horizontal movement, turning space
+D I = space needed for a 180-degree turn; ≥ 1700; ≥ 1400
+S P48 numerical § 1400 § mm § >=
+R c § ca § self § - § su § nd
+C space for a turn of 180 degrees at a dead end, before a closed door or at equipment; the shorter side, the other being at least 1700; minimum level of the concept, in the drawing
+L MOB d465 A-REACH § c § space needed for a 180-degree turn § Typically concerns wheelchair users: the drawing shows one turning
+
+@tJ 15 2.2 Horizontal movement, turning space
+D J = practical guideline for 90-degree, 180-degree (and 360-degree) turns; 1500
+S P5 numerical § 1500 § mm § =
+R c § ca § self § - § su § nd
+C diameter of a circle for turns of 90, 180 and 360 degrees; called a practical guideline, in the drawing
+L MOB d465 A-REACH § c § practical guideline § Typically concerns wheelchair users, who turn on the spot in it
+
+@tK 15 2.2 Horizontal movement, turning space
+D K = practical guideline for easy 180-degree (and 360-degree) turns in an electric or other wheelchair; 1800
+S P5 numerical § 1800 § mm § =
+R c § ca § self § - § su § mixed
+C diameter of a circle for easy turns of 180 and 360 degrees in an electric or other wheelchair; called a practical guideline, in the drawing
+L MOB d465 A-REACH § n § wheelchair
+
+@hL 15 2.2 Horizontal movement, headroom
+D L = minimum headroom; L ≥ 2200
+S P11 numerical § 2200 § mm § >=
+R c § ca § self § - § su § nd
+C headroom above a walkway; minimum level of the concept, in the drawing
+L TALL d450 A-SIZE § c § headroom § Concerns tall people, who would have to stoop
+L BLIND b210 A-NOSIGHT § c § headroom § Concerns people who do not see what hangs over the way; the drawing shows one with a cane
+
+@hM 15 2.2 Horizontal movement, headroom
+D M = minimum headroom for doorways; M ≥ 2100; < 300
+S P11 numerical § 2100 § mm § >=
+R c § ca § self § - § su § nd
+C headroom in a doorway, over a length of less than 300 mm by the drawing; minimum level of the concept
+L TALL d450 A-SIZE § c § headroom § Concerns tall people, who would have to stoop
+L BLIND b210 A-NOSIGHT § c § headroom § Concerns people who do not see the lintel
+
+@hS 0/15 2.2 Horizontal movement, headroom
+Q Everyone should be able to use a walkway|stoop.
+S P11 qualitative § Everyone should be able to use a walkway without continually having to stoop
+R c § ca § self § - § su § nd
+C walkways, in general
+L TALL d450 A-SIZE § c § having to stoop § Concerns tall people, who have to stoop
+
+@lN 15 2.2 Horizontal movement, level surfaces
+D N = diameter of openings in the surface of walkways, such as floor grids or gratings; N ≤ 20
+S P39 numerical § 20 § mm § <=
+R c § ca § self § - § su § nd
+C openings of floor grids and gratings in a walkway; minimum level of the concept, in the drawing
+L MOB d465 A-REACH § c § openings in the surface of walkways § Typically concerns wheelchair users, whose small front wheels catch in openings
+L BLIND b210 A-NOSIGHT § c § openings in the surface of walkways § The drawing shows a person with a white cane at the grating, whose tip can catch
+
+@lNn 15 2.2 Horizontal movement, level surfaces
+D N = diameter of openings in the surface of walkways, such as floor grids or gratings; NC: N ≤ 5
+S P39 numerical § 5 § mm § <=
+R f § ca § - § NC § su § nd
+C openings of floor grids and gratings in a walkway; held desirable by the Nordic countries, in the drawing
+L MOB d465 A-REACH § c § openings in the surface of walkways § Typically concerns wheelchair users, whose small front wheels catch in openings
+L BLIND b210 A-NOSIGHT § c § openings in the surface of walkways § The drawing shows a person with a white cane at the grating, whose tip can catch
+
+@lP 15 2.2 Horizontal movement, level surfaces
+D P = smoothness of walking surface; P ≤ 5
+S P112 numerical § 5 § mm § <=
+R c § ca § self § - § su § nd
+C unevenness of the surface of a walkway; minimum level of the concept, in the drawing
+L MOB d450 A-STABLE § c § smoothness of walking surface § Typically concerns people who walk with difficulty and trip on small ridges
+
+@lQ 15 2.2 Horizontal movement, level surfaces
+D O = acceptable difference in floor levels without the need for special provisions; Q ≤ 20
+S P112 numerical § 20 § mm § <=
+R c § ca § self § - § su § nd
+C difference in floor level on a walkway that needs no lift, ramp or stairs; the legend calls it O, the drawing Q
+L MOB d465 A-REACH § c § difference in floor levels § Typically concerns wheelchair users: the drawing shows one before the step
+
+@lT 0/15 2.2 Horizontal movement, level surfaces
+Q The surface of walkways must be free|dangerous.
+S T194 qualitative § free from any irregularities which create obstacles or may be dangerous
+R c § ca § self § - § su § nd
+C surface of walkways
+L MOB d450 A-STABLE § c § irregularities which create obstacles § Concerns people who walk with difficulty or roll
+
+@oR1 15 2.2 Horizontal movement, means of orientation and warning
+D R = detectable markings defining a walkway; ≥ 50
+S P49 numerical § 50 § mm § >=
+R c § ca § self § - § su § nd
+C raised edge that marks the side of a walkway for a cane, by the drawing
+L BLIND b210 A-NOSIGHT § c § detectable markings § The passage is on what blind and partially sighted people depend on; the drawing shows a cane
+
+@oR2 15 2.2 Horizontal movement, means of orientation and warning
+D R = detectable markings defining a walkway; ≤ 300
+S P78 numerical § 300 § mm § <=
+R c § ca § self § - § su § nd
+C lower edge of what stands out into a walkway from the side, so that a cane finds it, by the drawing
+L BLIND b210 A-NOSIGHT § c § detectable markings § The passage is on what blind and partially sighted people depend on; the drawing shows a cane
+
+@oS 15 2.2 Horizontal movement, means of orientation and warning
+D S = area to be marked in order to give sufficient warning for objects in the walkway such as street furniture or a staircase; S = 600
+S P53 numerical § 600 § mm § =
+R c § ca § self § - § su § nd
+C area marked in front of a staircase, and of other objects in the walkway such as street furniture; its depth in the direction of travel, in the drawing
+L BLIND b210 A-NOSIGHT § c § give sufficient warning § The passage is on what blind and partially sighted people depend on
+
+@oSn 15 2.2 Horizontal movement, means of orientation and warning
+D S = area to be marked in order to give sufficient warning for objects in the walkway such as street furniture or a staircase; NC: S ≥ 1200
+S P53 numerical § 1200 § mm § >=
+R f § ca § - § NC § su § nd
+C area marked in front of a staircase, and of other objects in the walkway such as street furniture; its depth in the direction of travel; held desirable by the Nordic countries, in the drawing
+L BLIND b210 A-NOSIGHT § c § give sufficient warning § The passage is on what blind and partially sighted people depend on
+
+@oT 0/15 2.2 Horizontal movement, means of orientation and warning
+Q Especially blind and partially sighted|warning of obstacles.
+S T010 qualitative § continually dependent upon detectable markings clearly defining the walkway and giving early warning of obstacles
+R c § ca § self § - § su § nd
+C walkways, in general
+L BLIND b210 A-NOSIGHT § n § blind and partially sighted people
+
+@vMin 16 2.3 Vertical movement
+Q differences in height should be avoided|to a minimum
+S T090 qualitative § differences in height should be avoided or reduced to a minimum
+R c § ca § self § - § su § nd
+C walkways, in general
+L MOB d450 A-EFFORT § c § Not everyone can use the stairs § The passage asks for as little effort as possible for people who cannot use stairs or a slope
+
+@vNot 16 2.3 Vertical movement
+Q Not everyone can|for everyone.
+S T140 qualitative § Not everyone can use the stairs, nor is a sloping ramp suitable for everyone
+R f § un § - § - § su § nd
+C where heights differ and there are only stairs or only a ramp
+L MOB d450 A-EFFORT § c § Not everyone can use the stairs § Concerns people who cannot climb stairs, and people whom a slope does not suit
+H stairs_alone_or_a_ramp_alone § Not everyone can use the stairs, nor is a sloping ramp suitable for everyone § unnamed § unnamed
+
+@v20 16 2.3 Vertical movement
+Q it is generally considered|are needed
+S T140 qualitative § either a lift or a combination of stairs and a ramp are needed
+R c § ca § self § - § su § nd
+C difference of more than 20 mm in floor level; the source calls it generally considered so
+L MOB d450 A-EFFORT § c § Not everyone can use the stairs § Concerns people who cannot climb stairs, and people whom a slope does not suit
+
+@v120 16 2.3 Vertical movement
+Q a ramp with a gradient of less than 1:20|is unnecessary
+S P3 numerical § 1:20 § rise:run ratio § <
+R c § ca § self § - § su § nd
+C ramp that everyone can use, so that no stairs are needed beside it
+L MOB d465 A-EFFORT § c § can be used by everyone § Typically concerns wheelchair users, and people who walk with difficulty, on a slope
+
+@v120n 16 2.3 Vertical movement
+Q (NC: a complementary|always necessary)
+S T198 qualitative § a complementary staircase is always necessary
+R f § ca § - § NC § su § nd
+C beside a ramp of any gradient; criterion of the Nordic countries
+L MOB d450 A-EFFORT § c § complementary staircase § Concerns people who walk and find a slope harder than steps
+
+@rMin 16 2.3 Vertical movement, ramps
+Q The gradient of a ramp should be kept|to be bridged.
+S P3 qualitative § should be kept to a minimum
+R c § ca § self § - § su § nd
+C ramps, in general; the steepest gradient allowed depends on the height to be bridged
+L MOB d465 A-EFFORT § c § gradient of a ramp § Typically concerns wheelchair users: the effort of rolling up a slope
+
+@rA 16 2.3 Vertical movement, ramps
+D A = maximum gradient of a ramp up to 150/ 175 mm; A = 1:12⁵ (8%); ≤ 150/175
+S P3 numerical § 8 § % § <=
+R c § ca § self § - § su § nd
+C ramp that bridges a height of up to 150 or 175 mm; the source does not say which of the two holds when; maximum of the concept, in the drawing
+L MOB d465 A-EFFORT § c § maximum gradient of a ramp § Typically concerns wheelchair users: the effort of rolling up a slope
+
+@rB 16 2.3 Vertical movement, ramps
+D B = maximum gradient of a ramp up to 500 mm; B = 1:20 (5%); 500
+S P3 numerical § 5 § % § <=
+R c § ca § self § - § su § nd
+C ramp that bridges a height of up to 500 mm; maximum of the concept, in the drawing
+L MOB d465 A-EFFORT § c § maximum gradient of a ramp § Typically concerns wheelchair users: the effort of rolling up a slope
+
+@rAh 16 2.3 Vertical movement, ramps
+D A = maximum gradient of a ramp up to 150/ 175 mm; A = 1:12⁵ (8%); ≤ 150/175
+S P13 qualitative § ≤ 150/175
+R d § ca § self § - § su § nd
+C height bridged by a ramp of 1:12.5 (8 %)
+L MOB d465 A-EFFORT § c § maximum gradient of a ramp § Typically concerns wheelchair users: the effort of rolling up a slope
+
+@rBh 16 2.3 Vertical movement, ramps
+D B = maximum gradient of a ramp up to 500 mm; B = 1:20 (5%); 500
+S P13 numerical § 500 § mm § <=
+R d § ca § self § - § su § nd
+C height bridged by a ramp of 1:20 (5 %)
+L MOB d465 A-EFFORT § c § maximum gradient of a ramp § Typically concerns wheelchair users: the effort of rolling up a slope
+
+@liC1 17 2.3 Vertical movement, lifts
+D C = minimum floor area for a lift (platform); ≥ 1400; ≥ 1100
+S P94 numerical § 1400 § mm § >=
+R c § ca § self § - § su § nd
+C lift car or platform that takes a person in a wheelchair and whoever accompanies them; depth, from the door inward, in the drawing
+L MOB d465 A-REACH § c § minimum floor area for a lift § The passage asks for room for a person in a wheelchair and a companion
+
+@liC2 17 2.3 Vertical movement, lifts
+D C = minimum floor area for a lift (platform); ≥ 1400; ≥ 1100
+S P94 numerical § 1100 § mm § >=
+R c § ca § self § - § su § nd
+C lift car or platform that takes a person in a wheelchair and whoever accompanies them; width, in the drawing
+L MOB d465 A-REACH § c § minimum floor area for a lift § The passage asks for room for a person in a wheelchair and a companion
+
+@liD1 17 2.3 Vertical movement, lifts
+D D = minimum floor area for a staircase lift when the companion uses the stairs; ≥ 1200; ≥ 900
+S P95 numerical § 1200 § mm § >=
+R c § ca § self § - § su § nd
+C platform of a staircase lift, for a person in a wheelchair whose companion takes the stairs; length, in the drawing
+L MOB d465 A-REACH § c § staircase lift § The passage asks for room for a person in a wheelchair
+
+@liD2 17 2.3 Vertical movement, lifts
+D D = minimum floor area for a staircase lift when the companion uses the stairs; ≥ 1200; ≥ 900
+S P95 numerical § 900 § mm § >=
+R c § ca § self § - § su § nd
+C platform of a staircase lift, for a person in a wheelchair whose companion takes the stairs; width, in the drawing
+L MOB d465 A-REACH § c § staircase lift § The passage asks for room for a person in a wheelchair
+
+@liG 17 2.3 Vertical movement, lifts
+D G = space needed for turning in front of the lift door; 180°
+S P48 qualitative § space needed for turning in front of the lift door; 180°
+R c § ca § self § - § su § nd
+C in front of a lift door; the drawing gives the turn, 180 degrees, and no length; the space for such a turn is given elsewhere in the concept as 1700 by 1400 mm
+L MOB d465 A-REACH § c § space needed for turning § Typically concerns wheelchair users, who turn before the lift
+
+@liT 0/17 2.3 Vertical movement, lifts
+Q The floor area and the hoisting power|accompanies him.
+S T014 qualitative § adequate to take a person in a wheelchair and whoever accompanies him
+R c § ca § self § - § su § nd
+C floor area and hoisting power of a lift, the least asked for
+L MOB d465 A-REACH § n § a person in a wheelchair
+
+@sH 18 2.3 Vertical movement, steps and stairways
+D H = height of a tread; H ≤ 150/175
+S P71 qualitative § H ≤ 150/175
+R c § ca § self § - § su § nd
+C steps and stairways; in millimetres; the drawing gives two figures and does not say when each holds
+L MOB d450 A-STABLE § c § height of a tread § Typically concerns people who walk with difficulty and climb steps
+
+@sHn 18 2.3 Vertical movement, steps and stairways
+D H = height of a tread; NC: H ≤ 120/150
+S P71 qualitative § H ≤ 120/150
+R f § ca § - § NC § su § nd
+C steps and stairways; in millimetres; held desirable by the Nordic countries; the drawing gives two figures and does not say when each holds
+L MOB d450 A-STABLE § c § height of a tread § Typically concerns people who walk with difficulty and climb steps
+
+@sI 18 2.3 Vertical movement, steps and stairways
+D I = the depth of a tread according to the given formula; I = 630 - 2H
+S P70 qualitative § I = 630 - 2H
+R c § ca § self § - § su § nd
+C steps and stairways; depth in millimetres, H being the height of the step; the source works out no example
+L MOB d450 A-STABLE § c § the depth of a tread § Typically concerns people who walk with difficulty and climb steps
+
+@sJ 18 2.3 Vertical movement, steps and stairways
+D J = safe nosing; J ~ 15°
+S P33 qualitative § J ~ 15°
+R c § ca § self § - § su § nd
+C slope of the riser back from the upright, by the drawing; an angle, not a length
+L MOB d450 A-STABLE § c § safe nosing § Typically concerns people whose toes catch under the edge of a step
+
+@sJn 18 2.3 Vertical movement, steps and stairways
+D J = safe nosing; NC: J = 0
+S P33 qualitative § J = 0
+R f § ca § - § NC § su § nd
+C slope of the riser back from the upright: none; held desirable by the Nordic countries, in the drawing
+L MOB d450 A-STABLE § c § safe nosing § Typically concerns people whose toes catch under the edge of a step
+
+@sK1 18 2.3 Vertical movement, steps and stairways
+D K = height of a handrail giving sufficient support; K = 700/900
+S P32 numerical § 900 § mm § =
+R c § ca § self § - § su § nd
+C handrail of a stairway, the upper of two, by the drawing
+L MOB d450 A-STABLE § c § giving sufficient support § Concerns people who hold on to climb
+
+@sK2 18 2.3 Vertical movement, steps and stairways
+D K = height of a handrail giving sufficient support; K = 700/900
+S P32 numerical § 700 § mm § =
+R c § ca § self § - § su § nd
+C handrail of a stairway, the lower of two, by the drawing, which shows shorter people holding it
+L LPA d445 A-SIZE § c § giving sufficient support § Concerns people of short stature, who hold a lower rail
+L MOB d450 A-STABLE § c § giving sufficient support § Concerns people who hold on to climb
+
+@sL 18 2.3 Vertical movement, steps and stairways
+D L = length of a handrail at the start and end of a stairway that provides sufficient support and assistance; L ≥ 300
+S P50 numerical § 300 § mm § >=
+R c § ca § self § - § su § nd
+C handrail at the start and at the end of a stairway; minimum level of the concept, in the drawing
+L MOB d450 A-STABLE § c § sufficient support and assistance § Concerns people who hold on until they stand on the level
+L BLIND b210 A-NOSIGHT § c § at the start and end of a stairway § The drawing shows a person with a cane finding the end of the stair by the rail
+
+@dT 19 2.4 Various activities, use of doors
+Q Firstly, a doorway|locked out.
+S P9 qualitative § a doorway has to be wide enough to go through. If it is not, some people are quite literally locked out
+R f § un § - § - § su § nd
+C doorways, in general
+L MOB d465 A-REACH § c § someone in a wheelchair § The passage goes on to a person in a wheelchair
+H doorways_that_are_too_narrow § If it is not, some people are quite literally locked out § unnamed § unnamed
+
+@dS 19 2.4 Various activities, use of doors
+Q For instance, someone in a wheelchair|arc of the door.
+S P48 qualitative § enough space to operate the door handle and yet manoeuvre outside the opening arc of the door
+R c § ca § self § - § su § nd
+C at a hinged door
+L MOB d465 A-REACH § n § someone in a wheelchair
+
+@dE 19 2.4 Various activities, use of doors
+Q Opening a door must cost|possible.
+S P6 qualitative § as little energy as possible
+R c § ca § self § - § su § nd
+C opening a door
+L MOB d445 A-EFFORT § c § as little energy as possible § Concerns people with little strength in arms and hands
+
+@dA 19 2.4 Various activities, use of doors
+D A = opening without obstacles; A ≥ 850
+S P9 numerical § 850 § mm § >=
+R c § ca § self § - § su § nd
+C door open at 90 degrees, clear of the leaf, by the drawing; minimum level of the concept
+L MOB d465 A-REACH § c § opening without obstacles § Typically concerns wheelchair users: the drawing shows one at the door
+
+@dB 19 2.4 Various activities, use of doors
+D B = maximum opening resistance; B ≤ 30 N
+S P6 numerical § 30 § N § <=
+R c § ca § self § - § su § nd
+C opening a door; maximum of the concept, in the drawing
+L MOB d445 A-EFFORT § c § maximum opening resistance § Concerns people with little strength in arms and hands
+
+@dBn 19 2.4 Various activities, use of doors
+D B = maximum opening resistance; NC: B ≤ 10
+S P6 numerical § 10 § N § <=
+R f § ca § - § NC § su § nd
+C opening a door; held desirable by the Nordic countries; the drawing gives no unit beside 10, but newtons for the concept's own figure
+L MOB d445 A-EFFORT § c § maximum opening resistance § Concerns people with little strength in arms and hands
+
+@dC 19 2.4 Various activities, use of doors
+D C = a door approached from the side; 1150
+S P48 numerical § 1150 § mm § =
+R c § ca § self § - § su § nd
+C width of the passage in front of a door that opens into it and is approached from the side, by the drawing
+L MOB d465 A-REACH § c § approached from the side § Typically concerns wheelchair users, who work the handle outside the swing of the door
+
+@dCn 19 2.4 Various activities, use of doors
+D C = a door approached from the side; NC: A + C ≥ 2250
+S P48 numerical § 2250 § mm § >=
+R f § ca § - § NC § su § nd
+C door approached from the side; the sum of the clear width of the door (A) and the width of the passage (C), not one length; held desirable by the Nordic countries, in the drawing
+L MOB d465 A-REACH § c § approached from the side § Typically concerns wheelchair users, who work the handle outside the swing of the door
+
+@dD 19 2.4 Various activities, use of doors
+D X = space needed on the lock side of the door; Y = space needed outside the opening circle of the door; X + Y ≥ 1400
+S P48 numerical § 1400 § mm § >=
+R c § ca § self § - § su § nd
+C door that opens towards a person who comes from the front; the sum of the space at the lock side (X, at least 200) and the space beyond the swing of the door (Y), not one length; minimum level of the concept, in the drawing
+L MOB d465 A-REACH § c § space needed outside the opening circle § Typically concerns wheelchair users, who work the handle outside the swing of the door
+
+@dX 19 2.4 Various activities, use of doors
+D X = space needed on the lock side of the door; X ≥ 200
+S P30 numerical § 200 § mm § >=
+R c § ca § self § - § su § nd
+C door approached from the front that opens towards the person; with the space beyond the swing it must come to at least 1400; minimum level of the concept, in the drawing
+L MOB d465 A-REACH § c § space needed on the lock side § Typically concerns wheelchair users, whose footrests keep the hand from the handle
+
+@dXn 19 2.4 Various activities, use of doors
+D X = space needed on the lock side of the door; NC: X ≥ 450
+S P30 numerical § 450 § mm § >=
+R f § ca § - § NC § su § nd
+C door approached from the front that opens towards the person; held desirable by the Nordic countries, in the drawing
+L MOB d465 A-REACH § c § space needed on the lock side § Typically concerns wheelchair users, whose footrests keep the hand from the handle
+
+@carE 19 2.4 Various activities, use of doors
+D E = space needed for using a car door; E ≥ 1400
+S P97 numerical § 1400 § mm § >=
+R c § ca § self § - § su § nd
+C beside a parked car, from its side, for opening the door and getting in or out; minimum level of the concept, in the drawing, which also marks 900 mm between two cars parked end to end without saying what for
+L MOB d470 A-REACH § c § using a car door § Typically concerns people who get out of a car into a wheelchair, as drawn
+
+@carEn 19 2.4 Various activities, use of doors
+D E = space needed for using a car door; NC: E ≥ 1600
+S P97 numerical § 1600 § mm § >=
+R f § ca § - § NC § su § nd
+C beside a parked car, from its side, for opening the door and getting in or out; held desirable by the Nordic countries, in the drawing
+L MOB d470 A-REACH § c § using a car door § Typically concerns people who get out of a car into a wheelchair, as drawn
+
+@opA 20 2.4 Various activities, operating, reaching and holding
+D A = suitable height for door handles, light switches, public telephones and the service panel in a lift; 900; 1100
+S P25 range § 900 to 1100 § mm § between
+R c § ca § self § - § su § nd
+C door handles, light switches, public telephones and the service panel in a lift, used by all kinds of people; in the drawing
+L MOB d445 A-REACH § c § suitable height for door handles § Typically concerns people who reach from a wheelchair or from low down
+L LPA d445 A-SIZE § c § suitable height for door handles § Concerns people of short stature; the passage names those who are short
+
+@opAn 20 2.4 Various activities, operating, reaching and holding
+D A = suitable height for door handles, light switches, public telephones and the service panel in a lift; NC: A = 850
+S P25 numerical § 850 § mm § =
+R f § ca § - § NC § su § nd
+C door handles, light switches, public telephones and the service panel in a lift; held desirable by the Nordic countries, in the drawing
+L MOB d445 A-REACH § c § suitable height for door handles § Typically concerns people who reach from a wheelchair or from low down
+L LPA d445 A-SIZE § c § suitable height for door handles § Concerns people of short stature; the passage names those who are short
+
+@opB 20 2.4 Various activities, operating, reaching and holding
+D B = suitable height for coat hooks, book shelves, etc.; 400; 1350
+S P25 range § 400 to 1350 § mm § between
+R c § ca § self § - § su § nd
+C coat hooks, book shelves and the like, used by all kinds of people; in the drawing
+L MOB d445 A-REACH § c § suitable height for coat hooks § Typically concerns people who reach from a wheelchair, as drawn
+L LPA d445 A-SIZE § c § suitable height for coat hooks § Concerns people of short stature; the passage names those who are short
+
+@opC 20 2.4 Various activities, operating, reaching and holding
+D C = the space needed to operate a switch that is fixed in a corner; C ≥ 350
+S P89 numerical § 350 § mm § >=
+R c § ca § self § - § su § nd
+C switch on the wall beside an inside corner; minimum level of the concept, in the drawing
+L MOB d445 A-REACH § c § a switch that is fixed in a corner § Typically concerns wheelchair users, whose footrests keep the hand from the corner, as drawn
+
+@opCn 20 2.4 Various activities, operating, reaching and holding
+D C = the space needed to operate a switch that is fixed in a corner; NC: C ≥ 400
+S P89 numerical § 400 § mm § >=
+R f § ca § - § NC § su § nd
+C switch on the wall beside an inside corner; held desirable by the Nordic countries, in the drawing
+L MOB d445 A-REACH § c § a switch that is fixed in a corner § Typically concerns wheelchair users, whose footrests keep the hand from the corner, as drawn
+
+@opD 20 2.4 Various activities, operating, reaching and holding
+D D = suitable height for hand rails; D = 900
+S P32 numerical § 900 § mm § =
+R c § ca § self § - § su § nd
+C handrails in general, for as many people as possible; in the drawing, which shows a level floor
+L MOB d450 A-STABLE § c § suitable height for hand rails § Concerns people who hold on to walk
+
+@opE 20 2.4 Various activities, operating, reaching and holding
+D E = appropriate diameter for a handrail; 40/50
+S P51 range § 40 to 50 § mm § between § 40/50
+R c § ca § self § - § su § nd
+C handrails in general; in the drawing
+L MOB d440 A-STABLE § c § appropriate diameter for a handrail § Concerns people who grip the rail for support
+
+@opF 20 2.4 Various activities, operating, reaching and holding
+D F = space needed between the handrail and the surrounding elements such as the wall; F ≥ 45
+S P69 numerical § 45 § mm § >=
+R c § ca § self § - § su § nd
+C handrails in general; minimum level of the concept, in the drawing
+L MOB d440 A-STABLE § c § space needed between the handrail § Concerns people who grip the rail for support
+
+@opH 0/20 2.4 Various activities, operating, reaching and holding
+Q Handrails have to be fixed|in the hand.
+S T134 qualitative § They also need to feel firm in the hand
+R c § ca § self § - § su § nd
+C handrails in general
+L MOB d440 A-STABLE § c § firm in the hand § Concerns people who grip the rail for support
+
+@siA 21 2.4 Various activities, sitting
+D A = suitable height for sitting; 450; 500
+S P115 range § 450 to 500 § mm § between
+R c § ca § self § - § su § nd
+C height of seats that many people share, in restaurants, theatres, waiting rooms and toilets; an average, in the drawing
+L MOB d410 A-STABLE § c § suitable height for sitting § Concerns people who sit down and stand up with difficulty
+
+@siB 21 2.4 Various activities, sitting
+D B = suitable height for a working surface; B ≤ 800
+S P29 numerical § 800 § mm § <=
+R c § ca § self § - § su § nd
+C desks, tables and counters that many people share; an average, in the drawing
+L MOB d445 A-REACH § c § suitable height for a working surface § Typically concerns wheelchair users: the drawing shows one at the table
+
+@siC 21 2.4 Various activities, sitting
+D C = free space under a working surface; C ≥ 700
+S P28 numerical § 700 § mm § >=
+R c § ca § self § - § su § nd
+C height of the free space under desks, tables and counters that many people share; in the drawing
+L MOB d465 A-REACH § c § free space under a working surface § Typically concerns wheelchair users, whose knees go under the table, as drawn
+
+@siC6 21 2.4 Various activities, sitting
+D C = free space under a working surface; 600
+S P47 numerical § 600 § mm § =
+R c § ca § self § - § su § nd
+C depth of the free space under desks, tables and counters for a wheelchair user, by the drawing; with the wheelchair 1200 mm from its back
+L MOB d465 A-REACH § c § free space under a working surface § Typically concerns wheelchair users, whose knees go under the table, as drawn
+
+@trE1 21 2.4 Various activities, sitting
+D E = space needed for the three techniques in a toilet; ≥ 1000
+S P48 numerical § 1000 § mm § >=
+R c § ca § self § - § su § nd
+C beside the toilet bowl, on the open side, for moving over from a wheelchair without help; width, in the drawing
+L MOB d420 A-SELFCARE § c § space needed for the three techniques in a toilet § The passage is on people in wheelchairs who move over to a toilet
+
+@trE2 21 2.4 Various activities, sitting
+D E = space needed for the three techniques in a toilet; ≥ 1200
+S P48 numerical § 1200 § mm § >=
+R c § ca § self § - § su § nd
+C in front of the toilet bowl, for moving over from a wheelchair without help; depth beyond a bowl of 600 mm, in the drawing
+L MOB d420 A-SELFCARE § c § space needed for the three techniques in a toilet § The passage is on people in wheelchairs who move over to a toilet
+
+@trE3 21 2.4 Various activities, sitting
+D E = space needed for the three techniques in a toilet; 600
+S P55 numerical § 600 § mm § =
+R c § ca § self § - § su § nd
+C toilet as drawn, from the wall behind it to its front edge; the source does not ask for this length in words
+L MOB d420 A-SELFCARE § c § space needed for the three techniques in a toilet § The passage is on people in wheelchairs who move over to a toilet
+
+@trF1 21 2.4 Various activities, sitting
+D F = space needed to turn in a toilet, changing, shower cubicle; ≥ 1700; ≥ 1400
+S P48 numerical § 1700 § mm § >=
+R c § ca § self § - § su § nd
+C turn of 180 degrees in a toilet, changing or shower cubicle; width, the depth being at least 1400; in the drawing
+L MOB d465 A-SELFCARE § c § space needed to turn § Typically concerns wheelchair users, who turn in the cubicle
+
+@trF2 21 2.4 Various activities, sitting
+D F = space needed to turn in a toilet, changing, shower cubicle; ≥ 1700; ≥ 1400
+S P48 numerical § 1400 § mm § >=
+R c § ca § self § - § su § nd
+C turn of 180 degrees in a toilet, changing or shower cubicle; depth, the width being at least 1700; in the drawing
+L MOB d465 A-SELFCARE § c § space needed to turn § Typically concerns wheelchair users, who turn in the cubicle
+
+@trT 21 2.4 Various activities, sitting
+Q Every person in a wheelchair|its own space.
+S T009 qualitative § Every person in a wheelchair has his own particular method of transferring to another seat
+R f § un § - § - § su § nd
+C toilets, showers, changing rooms and homes; the source knows three main ways without help, each with its own need of space
+L MOB d420 A-SELFCARE § n § Every person in a wheelchair
+
+@trN 21 2.4 Various activities, sitting
+Q (NC: in public toilets left|must be possible)
+S T009 qualitative § in public toilets left, and right-sided transfers and transfers with assistance must be possible
+R f § ca § - § NC § su § nd
+C public toilets; criterion of the Nordic countries
+L MOB d420 A-SELFCARE § c § right-sided transfers § The passage is on people in wheelchairs who move over to a toilet
+
+@inG 22 2.4 Various activities, perceiving information
+D G = clear line of vision when standing; 1050; 1950
+S T482 qualitative § 1050; 1950
+R c § ca § self § - § su § nd
+C height in millimetres between which the view of people who stand must be open, tall and short, by the drawing
+L LPA b210 A-SIZE § c § clear line of vision when standing § The passage names the tall and the short and everyone in between
+L TALL b210 A-SIZE § c § clear line of vision when standing § The passage names the tall and the short and everyone in between
+
+@inI 22 2.4 Various activities, perceiving information
+D I = clear line of vision when sitting; 600; 1450
+S T482 qualitative § 600; 1450
+R c § ca § self § - § su § nd
+C height in millimetres between which the view of people who sit must be open, tall and short, by the drawing
+L MOB b210 A-REACH § c § clear line of vision when sitting § Typically concerns wheelchair users, who see from seated height
+L LPA b210 A-SIZE § c § clear line of vision when sitting § The passage names the tall and the short and everyone in between
+
+@inH 22 2.4 Various activities, perceiving information
+D H = the average height for information at 'reading distance'; H = 1500
+S P64 numerical § 1500 § mm § =
+R c § ca § self § - § su § nd
+C written information read from close by, people standing; an average, in the drawing
+L LPA d166 A-SIZE § c § the average height for information § The passage names the tall and the short and everyone in between
+
+@inL1 22 2.4 Various activities, perceiving information
+D L = sufficiently large symbols, depending on the distance at which they have to be read; 250; 10 m
+S P22 numerical § 250 § mm § =
+R c § ca § self § - § su § nd
+C symbols read from 10 m; height by the drawing, which marks a panel with two capital letters
+L BLIND b210 A-NOSIGHT § c § sufficiently large symbols § The passage goes on to partially sighted people, for whom visual information is difficult
+
+@inL2 22 2.4 Various activities, perceiving information
+D L = sufficiently large symbols, depending on the distance at which they have to be read; 400; 20 m
+S P22 numerical § 400 § mm § =
+R c § ca § self § - § su § nd
+C symbols read from 20 m; height by the drawing, which marks a panel with two capital letters
+L BLIND b210 A-NOSIGHT § c § sufficiently large symbols § The passage goes on to partially sighted people, for whom visual information is difficult
+
+@inL3 22 2.4 Various activities, perceiving information
+D L = sufficiently large symbols, depending on the distance at which they have to be read; 750; 50 m
+S P22 numerical § 750 § mm § =
+R c § ca § self § - § su § nd
+C symbols read from 50 m; height by the drawing, which marks a panel with two capital letters
+L BLIND b210 A-NOSIGHT § c § sufficiently large symbols § The passage goes on to partially sighted people, for whom visual information is difficult
+
+@inJ 0/22 2.4 Various activities, perceiving information
+Q J = sufficient contrast|door handles)
+S T378 qualitative § sufficient contrast between the information and the background (text, switches and door handles)
+R c § ca § self § - § su § nd
+C text, switches and door handles; no figure is given
+L BLIND b210 A-NOSIGHT § c § sufficient contrast § The passage goes on to partially sighted people, for whom visual information is difficult
+
+@inK 0/22 2.4 Various activities, perceiving information
+Q K = readily understood symbols|danger emergency
+S T019 qualitative § readily understood symbols combined with classic colour use: blue for information green for safety yellow for risky red for danger emergency
+R c § ca § self § - § su § nd
+C signs in buildings
+L ID b140 A-PLAIN § c § readily understood symbols § Concerns people who read words with difficulty and know a symbol and its colour
+
+@inM 0/22 2.4 Various activities, perceiving information
+Q By definition blind people are unable|over an intercom.
+S T471 qualitative § a relief is used on a switch for instance (M) or the information is given audibly over an intercom
+R c § ca § self § - § su § nd
+C important information in a building
+L BLIND b210 A-NOSIGHT § n § blind people
+
+@inN 0/22 2.4 Various activities, perceiving information
+Q For people with a hearing impairment|deaf people (P).
+S T128 qualitative § information is amplified (N) and where possible, made 'visible' for deaf people (P)
+R c § ca § self § - § su § nd
+C information given by sound in a building
+L DEAF b230 A-NOSOUND § n § people with a hearing impairment
+
+@pLvl 6 1.1 Obstacles in our present-day environment, the external environment
+Q On the other hand, sudden differences|partially sighted people.
+S T090 qualitative § sudden differences in level are insurmountable for people in wheelchairs, and they constitute difficult obstacles for many others
+R f § un § - § - § su § nd
+C streets and paths
+L MOB d465 A-REACH § n § people in wheelchairs
+H sudden_differences_in_level § sudden differences in level are insurmountable for people in wheelchairs § unnamed § unnamed
+
+@pLvb 6 1.1 Obstacles in our present-day environment, the external environment
+Q Sudden differences in level which|partially sighted people.
+S T450 qualitative § Sudden differences in level which are not signposted in one way or another are even dangerous for blind and partially sighted people
+R f § un § - § - § su § nd
+C streets and paths; a change of level that nothing marks
+L BLIND b210 A-NOSIGHT § n § blind and partially sighted people
+H differences_in_level_that_nothing_marks § even dangerous for blind and partially sighted people § unnamed § unnamed
+
+@pFur 6 1.1 Obstacles in our present-day environment, the external environment
+Q Street furniture may enhance|prams or luggage.
+S T237 qualitative § becomes a obstacle when located on a walkway. It may obstruct free passage for people in wheelchairs
+R f § un § - § - § su § nd
+C street furniture on a walkway
+L MOB d465 A-REACH § n § people in wheelchairs
+H street_furniture_on_a_walkway § It may obstruct free passage for people in wheelchairs § unnamed § unnamed
+
+@pObj 6 1.1 Obstacles in our present-day environment, the external environment
+Q Unexpected objects can be dangerous|partially sighted people
+S T237 qualitative § Unexpected objects can be dangerous for blind and partially sighted people
+R f § un § - § - § su § nd
+C movable things on a footway, such as shop displays, advertising boards, bicycles and rubbish bins
+L BLIND b210 A-NOSIGHT § n § blind and partially sighted people
+H movable_objects_on_a_footway § Unexpected objects can be dangerous for blind and partially sighted people § unnamed § unnamed
+
+@pTac 6 1.1 Obstacles in our present-day environment, the external environment
+Q In general, it is difficult for blind|often absent.
+S T010 qualitative § Physical indicators of this sort are often absent
+R f § un § - § - § su § nd
+C outdoors; the edges of pavements and changes in the surface of the footpath by which blind people find their way
+L BLIND b210 A-NOSIGHT § n § blind or partially sighted people
+H streets_without_tactile_elements § it is difficult for blind or partially sighted people to find their bearings out of doors § unnamed § unnamed
+
+@pCar 5 1.1 Obstacles in our present-day environment, the external environment
+Q People in wheelchairs and people with crutches|out of a car.
+S P97 qualitative § require extra room for getting in to or out of a car
+R f § un § - § - § su § nd
+C beside a parked car
+L MOB d470 A-REACH § n § People in wheelchairs and people with crutches
+
+@pEnt 6 1.1 Obstacles in our present-day environment, buildings
+Q Very often, the first obstacle|to open it.
+S T384 qualitative § There may be steps, the door may be too narrow or a lot of strength is needed to open it
+R f § un § - § - § su § nd
+C entrances of buildings
+L MOB d460 A-REACH § c § There may be steps § Steps and narrow doors shut out wheelchair users above all
+H entrances_with_steps_narrow_or_heavy_doors § the first obstacle in a building is the entrance § unnamed § unnamed
+
+@pLift 6 1.1 Obstacles in our present-day environment, buildings
+Q Sometimes the lifts are|too steep.
+S P94 qualitative § Sometimes the lifts are too small
+R f § un § - § - § su § nd
+C lifts in buildings
+L MOB d465 A-REACH § c § people with heavy luggage, prams, trolleys or wheelchairs § The passage names those who depend on lifts
+H lifts_that_are_too_small § Sometimes the lifts are too small § unnamed § unnamed
+
+@pRamp 6 1.1 Obstacles in our present-day environment, buildings
+Q Sometimes the lifts are|too steep.
+S P3 qualitative § the ramps too steep
+R f § un § - § - § su § nd
+C ramps in buildings
+L MOB d465 A-EFFORT § c § people with heavy luggage, prams, trolleys or wheelchairs § The passage names those who depend on ramps
+H ramps_that_are_too_steep § the ramps too steep § unnamed § unnamed
+
+@pSan 6 1.1 Obstacles in our present-day environment, buildings
+Q The space in sanitary facilities|inadequate.
+S P91 qualitative § The space in sanitary facilities is often inadequate
+R f § un § - § - § su § nd
+C toilets and washrooms in buildings
+L MOB d530 A-SELFCARE § c § space in sanitary facilities § Typically concerns wheelchair users, who need room to move over to the toilet
+H sanitary_facilities_with_too_little_space § often inadequate § unnamed § unnamed
+
+@pHigh 6 1.1 Obstacles in our present-day environment, buildings
+Q A coat rack that is mounted|light switches and signs.
+S P25 qualitative § A coat rack that is mounted too high cannot be used by short people, children or people in wheelchairs
+R f § un § - § - § su § nd
+C coat racks; the source says the same of cabinets, cash desks, telephones, letter boxes, light switches and signs
+L MOB d445 A-REACH § n § people in wheelchairs
+L LPA d445 A-SIZE § n § short people
+H fittings_mounted_too_high § cannot be used by short people, children or people in wheelchairs § unnamed § unnamed
+
+@pLow 6 1.1 Obstacles in our present-day environment, buildings
+Q People who are partially sighted depend|tonal contrasts.
+S T511 qualitative § a well-thought-out use of lighting, colours and tonal contrasts
+R c § ca § self § - § su § nd
+C buildings, in general
+L BLIND b210 A-NOSIGHT § n § People who are partially sighted
+
+@pTex 6 1.1 Obstacles in our present-day environment, buildings
+Q Contrasting materials and textures|information.
+S T010 qualitative § Contrasting materials and textures are essential for giving blind people their information
+R c § ca § self § - § su § nd
+C surfaces in buildings
+L BLIND b210 A-TACTILE § n § blind people
+
+@pGls 6 1.1 Obstacles in our present-day environment, buildings
+Q For example, the juxtaposition|orientation problems.
+S T139 qualitative § the juxtaposition of high-gloss surfaces, monochrome floors and floor-to-ceiling glazing can be a hazard and confusing for those with orientation problems
+R f § un § - § - § su § nd
+C buildings with high-gloss surfaces, floors of one colour and glazing from floor to ceiling side by side
+L BLIND b210 A-NOSIGHT § c § People who are partially sighted § The sentence stands under what partially sighted and blind people need
+L DEM b140 A-PLAIN § c § those with orientation problems § Orientation problems are typical of dementia; the source does not name it
+H gloss_plain_floors_and_full_glazing_together § can be a hazard and confusing for those with orientation problems § unnamed § unnamed
+
+@pHear 6 1.1 Obstacles in our present-day environment, buildings
+Q People with a hearing problem often|absorption factors.
+S P14 qualitative § often cannot distinguish the sound they wish to hear because of the cross-talk effect and superfluous background noise
+R f § un § - § - § su § nd
+C buildings; the source says it can often be avoided by looking at acoustics and absorption
+L DEAF b230 A-NOSOUND § n § People with a hearing problem
+H background_noise_and_cross_talk § often cannot distinguish the sound they wish to hear § unnamed § unnamed
+
+@pAmp 6 1.1 Obstacles in our present-day environment, buildings
+Q For instance, people with hearing difficulties|for them too.
+S T399 qualitative § depend on amplified auditory information in halls and at counters
+R c § ca § self § - § su § nd
+C halls and counters
+L DEAF b230 A-NOSOUND § n § people with hearing difficulties
+
+@pLit 6 1.1 Obstacles in our present-day environment, buildings
+Q For instance, people with hearing difficulties|for them too.
+S T511 qualitative § Good lighting is very important for them too
+R c § ca § self § - § su § nd
+C halls and counters, for people with hearing difficulties; the source does not say why
+L DEAF b230 A-NOSOUND § n § people with hearing difficulties
+
+@pHom 7 1.1 Obstacles in our present-day environment, houses
+Q This is true of so many|floor level.
+S T059 qualitative § the entrance area, corridors and interior doors are too narrow, the toilet is too small and there are insurmountable differences in floor level
+R f § un § - § - § su § nd
+C ordinary homes, for a visitor with a physical impairment or a temporary injury
+L MOB d460 A-REACH § c § physical handicap or temporary injury § The passage is on visitors with a physical impairment
+H homes_that_a_disabled_visitor_cannot_enter § there are insurmountable differences in floor level § unnamed § unnamed
+
+@pMove 7 1.1 Obstacles in our present-day environment, houses
+Q If a house cannot be altered|area or town.
+S T071 qualitative § The occupant certainly has to move and perhaps even to another area or town
+R f § un § - § - § su § nd
+C home that cannot be altered within reason for an occupant with a physical impairment
+L MOB d460 A-SELFCARE § n § an occupant with a physical handicap
+H homes_that_cannot_be_adapted § no longer suitable to live in § unnamed § unnamed
+
+@bSw 8 1.2 A matter of inclusion
+Q Surely a light switch one metre|alike
+S P25 numerical § 1 § m § = § one metre
+R c § ca § self § - § su § nd
+C light switch, given as an example of what a large adult and a small person can both use
+L LPA d445 A-SIZE § c § a small person § The switch is within reach of small people
+
+@bEasy 8 1.2 A matter of inclusion
+Q access to any building is easier|contains no steps.
+S T384 qualitative § the door opens smoothly and the passageway is high, wide and contains no steps
+R c § ca § self § - § su § nd
+C way into any building; easier for everybody, short, tall, stout, thin, strong or weak
+L BAR d460 A-SIZE § c § stout § The sentence names stout people among those for whom it is easier
+L LPA d460 A-SIZE § c § short § The sentence names short people among those for whom it is easier
+L TALL d460 A-SIZE § c § tall § The sentence names tall people among those for whom it is easier
+
+@bHt 8 1.2 A matter of inclusion, basic features
+Q Differences in height along walking routes|easy to climb.
+S T140 qualitative § avoided as much as possible, or be bridged by a lift or a ramp in combination with stairs that are easy to climb
+R c § ca § self § - § su § nd
+C walking routes
+L MOB d460 A-EFFORT § c § stairs that are easy to climb § Concerns people who climb with difficulty or not at all
+
+@bFind 8 1.2 A matter of inclusion, basic features
+Q it should be easy|the entrances.
+S T462 qualitative § it should be easy to find the entrances
+R c § ca § self § - § su § nd
+C entrance gates and outer and inner doors
+
+@bOp 9 1.2 A matter of inclusion, basic features
+Q The operating elements of the facilities|and audible.
+S T167 qualitative § within everyone's reach, not too much strength is needed for use and the information necessary for using them should be visible, tangible and audible
+R c § ca § self § - § su § nd
+C controls of the facilities in a building or street
+L MOB d445 A-REACH § c § within everyone's reach § Concerns people who reach from a wheelchair or with little strength
+L BLIND b210 A-NOSIGHT § c § visible, tangible and audible § Touch and sound serve those who do not see
+L DEAF b230 A-NOSOUND § c § visible, tangible and audible § Sight and touch serve those who do not hear
+
+@uRear 10 1.3 Universal design, equality
+Q in existing buildings, people in wheelchairs|for everyone.
+S T462 qualitative § the threshold is too high or the revolving door is too small. In such circumstances they have to use the rear entrance
+R f § un § - § - § su § nd
+C main doors of existing buildings
+L MOB d465 A-REACH § n § people in wheelchairs
+H main_doors_with_high_threshold_or_small_revolving_door § people in wheelchairs and people with prams cannot enter through the main doors § unnamed § unnamed
+
+@uOne 10 1.3 Universal design, equality
+Q everybody should be able to enter|for everyone.
+S T462 qualitative § one entrance for everyone
+R c § ca § self § - § su § nd
+C buildings, in general; provisions for some, such as braille lettering for blind people, are not excluded
+L MOB d465 A-REACH § c § people in wheelchairs § The passage is on wheelchair users sent to the rear entrance
+
+@aVis 10 1.4 Visitability and adaptability
+Q Every visitor must be able|equal fashion.
+S T059 qualitative § use the facilities appropriate to his visit in an independent and equal fashion
+R c § ca § self § - § su § nd
+C buildings and homes, for visitors
+
+@aLift 11 1.4 Visitability and adaptability, adaptable and visitable homes
+Q For example, if the staircase|could be installed.
+S T071 qualitative § if the staircase in the original design of the home is wide enough, a stairlift could be installed
+R c § ca § self § - § su § nd
+C homes; no width is given
+L MOB d450 A-EFFORT § c § a stairlift could be installed § Concerns occupants who can no longer climb the stairs
+
+@aBath 11 1.4 Visitability and adaptability, adaptable and visitable homes
+Q Also, if the bathroom has|can be achieved.
+S T476 qualitative § if the bathroom has sufficient space, a change in the position of fittings, e.g., the WC and bath, can be achieved
+R c § ca § self § - § su § nd
+C homes; no size is given
+L MOB d530 A-SELFCARE § c § a change in the position of fittings § Concerns occupants whose needs in the bathroom change
+
+@aWc 11 1.4 Visitability and adaptability, adaptable and visitable homes
+Q Once the features of accessibility|visit that home.
+S T059 qualitative § including the provision of an accessible WC, then any friend and relative will be able to visit that home
+R c § ca § self § - § su § nd
+C homes with an accessible way in
+L MOB d530 A-SELFCARE § c § an accessible WC § Typically concerns wheelchair users who visit
+
+@hAc 12 1.5 Health and safety, health
+Q Take steps to ensure good acoustics|dialogue.
+S T050 qualitative § good acoustics particularly in places where there is dialogue
+R c § ca § self § - § su § nd
+C places where people talk with each other
+L DEAF b230 A-NOSOUND § c § hard of hearing § The passage names people who are hard of hearing among those sensitive to their surroundings
+
+@hAid 12 1.5 Health and safety, health
+Q In locations where there is amplification|hearing aids.
+S T399 qualitative § provision must be made for people with individual hearing aids
+R c § ca § self § - § su § nd
+C places where speech is amplified
+L DEAF b230 A-AT § n § people with individual hearing aids
+
+@hDr 12 1.5 Health and safety, health
+Q Avoid down-draughts, heat|temperature.
+S T164 qualitative § Avoid down-draughts, heat and large differences in radiant temperature
+R c § ca § self § - § su § nd
+C indoor climate, in general
+
+@hMat 12 1.5 Health and safety, health
+Q Avoid the use of materials|dust particles.
+S T295 qualitative § Avoid the use of materials, air-conditioning units and equipment which emit any sort of radiation, gases or dust particles
+R c § ca § self § - § su § nd
+C indoor climate, in general; the passage names people with allergies and with impaired breathing or heart
+
+@hInd 12 1.5 Health and safety, health
+Q Make the internal climate|individual use.
+S T227 qualitative § Make the internal climate adaptable for individual use
+R c § ca § self § - § su § nd
+C indoor climate, in general
+
+@hSg 12 1.5 Health and safety, safety
+Q blind and partially sighted people require|in corridors.
+S T450 qualitative § signposting of sudden changes in height and obstacles on paths or in corridors
+R c § ca § self § - § su § nd
+C paths and corridors
+L BLIND b210 A-NOSIGHT § n § blind and partially sighted people
+
+@evL 7 1.1 Obstacles in our present-day environment, buildings
+Q In emergencies, people also|of a building.
+S V:evac qualitative § Evacuation lifts and refuges included in a design will enhance the safety features of a building
+R c § ca § self § - § su § nd
+C buildings, in an emergency; the source calls evacuation stressful and in need of good management
+
+@evO 13 1.5 Health and safety, safety
+Q Equitable lifesaving options should|non-evacuation strategies.
+S V:evac qualitative § Equitable lifesaving options should be provided for people in emergency situations
+R c § ca § self § - § su § nd
+C buildings, in a fire or another disaster; the source names evacuation in whole, in part or in phases, safety zones or refuges, and strategies without evacuation
+
+@liE 18 2.3 Vertical movement, lifts
+D E = required hoisting power of a lift; E ≥ 3500 N
+S V:hoist qualitative § E ≥ 3500 N
+R c § ca § self § - § su § nd
+C lift that takes a person in a wheelchair and whoever accompanies them; minimum level of the concept; the drawing stands at the top of the next page
+L MOB d465 A-REACH § c § a person in a wheelchair § The lift must raise a person with their wheelchair and a companion
+
+@liF 18 2.3 Vertical movement, lifts
+D F = required hoisting power of a staircase lift; F ≥ 2500 N
+S V:hoist qualitative § F ≥ 2500 N
+R c § ca § self § - § su § nd
+C staircase lift, for a person in a wheelchair whose companion takes the stairs; minimum level of the concept; the drawing stands at the top of the next page
+L MOB d465 A-REACH § c § a person in a wheelchair § The lift must raise a person with their wheelchair

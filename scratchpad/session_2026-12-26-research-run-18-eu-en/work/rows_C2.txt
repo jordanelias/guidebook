@@ -1,0 +1,163 @@
+@spd 14 2.2 Horizontal movement, widths
+D G = the speed at which people are able to move (this criterion is important, for instance, when determining how long automatic doors remain open and the rate at which pedestrian crossing lights change); G ≤ 0.5 m/s
+S V:speed qualitative § G ≤ 0.5 m/s
+R c § ca § self § - § su § nd
+C speed to be reckoned with, for instance when the time of a crossing signal or of an automatic door is set
+L MOB d450 A-TIME § c § the speed at which people are able to move § Concerns people who walk or roll slowly and need the signal or door to wait
+
+@liftE 0/16 2.3 Vertical movement
+Q A lift makes it possible for everyone|minimum of effort.
+S T140 qualitative § A lift makes it possible for everyone to bridge the difference with a minimum of effort
+R c § ca § self § - § su § nd
+C where heights differ on a walkway
+L MOB d450 A-EFFORT § c § Not everyone can use the stairs § Concerns people who cannot climb stairs, and people whom a slope does not suit
+
+@effort 0/16 2.3 Vertical movement
+Q But everyone using a walkway|as possible.
+S T090 qualitative § everyone using a walkway should be able to overcome the differences with as little effort as possible
+R c § ca § self § - § su § nd
+C differences of height on a walkway
+L MOB d450 A-EFFORT § c § with as little effort as possible § Concerns people for whom climbing or rolling up costs much strength
+
+@bear 0/15 2.2 Horizontal movement, means of orientation and warning
+Q When moving around people must be able|any obstacles.
+S T028 qualitative § people must be able to find their bearings and be made aware of any obstacles
+R c § ca § self § - § su § nd
+C walkways, in general
+L BLIND b210 A-NOSIGHT § c § blind and partially sighted people § The next sentence says who depends on this above all
+
+@sgn 5 1.1 Obstacles in our present-day environment, the external environment
+Q Very often there are no signs|difficult to read.
+S T028 qualitative § Very often there are no signs there or if so they may be difficult to read
+R f § un § - § - § su § nd
+C destination outdoors, such as a bus stop
+L BLIND b210 A-NOSIGHT § c § difficult to read § Signs that are hard to read shut out people who see badly first
+H signs_that_are_missing_or_hard_to_read § no signs there or if so they may be difficult to read § unnamed § unnamed
+
+@nar 6 1.1 Obstacles in our present-day environment, the external environment
+Q Narrow pavements and footpaths|moving around.
+S P4 qualitative § Narrow pavements and footpaths are difficult for those needing some extra space for moving around
+R f § un § - § - § su § nd
+C pavements and footpaths outdoors
+L MOB d465 A-REACH § c § those needing some extra space for moving around § Typically concerns wheelchair users and people who walk with aids
+H narrow_pavements § Narrow pavements and footpaths are difficult for those needing some extra space for moving around § unnamed § unnamed
+
+@bump 6 1.1 Obstacles in our present-day environment, the external environment
+Q For most people, bumpy streets|conditions prevail.
+S T194 qualitative § bumpy streets and streets with extremely smooth or slippery surfaces are difficult or even risky to cross
+R f § un § - § - § su § nd
+C streets, above all in rain or winter; for most people, by the source
+L MOB d450 A-STABLE § c § difficult or even risky to cross § Concerns people who walk with difficulty more than others
+H bumpy_smooth_or_slippery_streets § difficult or even risky to cross § unnamed § unnamed
+
+@rmp 6 1.1 Obstacles in our present-day environment, the external environment
+Q When ramps are used to make gradual|minor hindrances.
+S T089 qualitative § the obstacles are reduced to minor hindrances
+R f § un § - § - § su § nd
+C ramps that make a gradual way between two levels outdoors
+L MOB d465 A-REACH § c § people in wheelchairs § The next sentences set the ramp against the sudden change of level that a wheelchair cannot pass
+
+@tall 6 1.1 Obstacles in our present-day environment, the external environment
+Q Tall people constantly have to|low-hanging objects.
+S P11 qualitative § need to stoop to avoid low-hanging objects
+R f § un § - § - § su § nd
+C things hanging over ways outdoors
+L TALL d450 A-SIZE § n § Tall people
+H low-hanging_objects § Tall people constantly have to be on the look out and need to stoop § unnamed § unnamed
+
+@post 6 1.1 Obstacles in our present-day environment, the external environment
+Q Those unfamiliar with the surroundings|frequently lacking.
+S T028 qualitative § depend on clear signposting and this is frequently lacking
+R f § un § - § - § su § nd
+C outdoors, for people who do not know the place
+H places_without_clear_signposting § this is frequently lacking § unnamed § unnamed
+
+@corr 6 1.1 Obstacles in our present-day environment, buildings
+Q In the building itself, the corridors|to use them.
+S P4 qualitative § the corridors may be too narrow, and difficulties may arise because of the inadequate width of the doors and the space needed to use them
+R f § un § - § - § su § nd
+C corridors and doors inside buildings
+L MOB d465 A-REACH § c § wheelchairs § The passage names wheelchair users among those shut out
+H corridors_and_doors_that_are_too_narrow § the corridors may be too narrow § unnamed § unnamed
+
+@nolif 6 1.1 Obstacles in our present-day environment, buildings
+Q Many people can use stairs only|present everywhere.
+S T140 qualitative § people with heavy luggage, prams, trolleys or wheelchairs depend on ramps and lifts. These facilities are certainly not present everywhere
+R f § un § - § - § su § nd
+C buildings with several floor levels; many people use stairs with great difficulty, if at all
+L MOB d450 A-EFFORT § c § with great difficulty, if at all § Concerns people who climb with difficulty or not at all
+H buildings_without_ramps_or_lifts § These facilities are certainly not present everywhere § unnamed § unnamed
+
+@foot 8 1.2 A matter of inclusion, basic features
+Q Facilities like footpaths and corridors|with ease.
+S T048 qualitative § sufficiently broad, high and free of obstacles and so designed that people can orient themselves with ease
+R c § ca § self § - § su § nd
+C footpaths and corridors
+
+@gate 8 1.2 A matter of inclusion, basic features
+Q Facilities like entrance gates|too much effort.
+S V:entr qualitative § sufficiently broad and high. There must be enough space in which to operate the doors and this should not require too much effort
+R c § ca § self § - § su § nd
+C entrance gates and outer and inner doors
+
+@visb 11 1.4 Visitability and adaptability, visitable and adaptable buildings
+Q all facilities that are intended for use by visitors|must be adaptable.
+S T059 qualitative § the lobby, meeting rooms and toilets, must be visitable. The facilities which only the occupants (the staff) will use, must be adaptable
+R c § ca § self § - § su § nd
+C buildings with visitors and staff; a workplace must be simple to rearrange when the need arises
+
+@visx 10 1.4 Visitability and adaptability, requirements in the external environment
+Q This means that all facilities|requirements of visitability.
+S T059 qualitative § all facilities like pavements, zebra crossings and exterior ramps must meet the requirements of visitability
+R c § ca § self § - § su § nd
+C outdoors
+
+@trE4 21 2.4 Various activities, sitting
+D E = space needed for the three techniques in a toilet; ≥ 1000
+S P48 numerical § 1000 § mm § >=
+R c § ca § self § - § su § nd
+C in front of the toilet, from the side wall across, for moving over from a wheelchair without help; width, by the lower dimension of the drawing; the space beside the bowl is another 1000
+L MOB d420 A-SELFCARE § c § space needed for the three techniques in a toilet § The passage is on people in wheelchairs who move over to a toilet
+
+@trX 21 2.4 Various activities, sitting
+Q X = line to reflect the transfer|must be possible
+S T142 qualitative § line to reflect the transfer space needed if both right and left-sided transfers and/or assistance must be possible
+R c § ca § self § - § su § nd
+C toilet, changing or shower cubicle in which people move over from either side or with help; the space beside and before the bowl is then mirrored about the middle of the bowl, by the drawing
+L MOB d420 A-SELFCARE § c § right and left-sided transfers § The passage is on people in wheelchairs who move over to a toilet
+
+@inV 0/22 2.4 Various activities, perceiving information
+Q The relevant information for quick|understandable.
+S T028 qualitative § must be clearly visible and immediatety understandable
+R c § ca § self § - § su § nd
+C information needed to use a building quickly and easily
+
+@ent2 6 1.1 Obstacles in our present-day environment, buildings
+Q Very often, the first obstacle|to open it.
+S V:entr qualitative § There may be steps, the door may be too narrow or a lot of strength is needed to open it
+R f § un § - § - § su § nd
+C entrances of buildings
+L MOB d460 A-REACH § c § There may be steps § Steps and narrow doors shut out wheelchair users above all
+H entrances_with_steps_narrow_or_heavy_doors § the first obstacle in a building is the entrance § unnamed § unnamed
+
+@tex2 6 1.1 Obstacles in our present-day environment, buildings
+Q Contrasting materials and textures|information.
+S V:tex qualitative § Contrasting materials and textures are essential for giving blind people their information
+R c § ca § self § - § su § nd
+C surfaces in buildings
+L BLIND b210 A-TACTILE § n § blind people
+
+@easy2 8 1.2 A matter of inclusion
+Q access to any building is easier|contains no steps.
+S V:entr qualitative § the door opens smoothly and the passageway is high, wide and contains no steps
+R c § ca § self § - § su § nd
+C way into any building; easier for everybody, short, tall, stout, thin, strong or weak
+L BAR d460 A-SIZE § c § stout § The sentence names stout people among those for whom it is easier
+L LPA d460 A-SIZE § c § short § The sentence names short people among those for whom it is easier
+L TALL d460 A-SIZE § c § tall § The sentence names tall people among those for whom it is easier
+
+@find2 8 1.2 A matter of inclusion, basic features
+Q it should be easy|the entrances.
+S V:entr qualitative § it should be easy to find the entrances
+R c § ca § self § - § su § nd
+C entrance gates and outer and inner doors

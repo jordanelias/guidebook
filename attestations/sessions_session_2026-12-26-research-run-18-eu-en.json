@@ -1,0 +1,45 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-18-eu-en",
+ "artifact": "sessions/session_2026-12-26-research-run-18-eu-en.md",
+ "doctrine_sha": "8550484",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-18-eu-en.md",
+   "reason": "The record covers one research run on the European Union in English: twelve web searches, each planned before it was fired, three sources read whole and judged, every row read by another instance, one independent critic (adversarial pass 44), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "REF-01033 was not looked for in the Internet Archive: this session's permission check refused the request, and it was not tried another way."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Three figures stay preliminary: their settings were faulted at the last reading and the corrections were not read again."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "18 rows first gave the brochure and not the standard as the origin of a figure, against OD-180; the critic found nine of them and the adjudicator corrected all."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Four cells were changed by hand by the adjudicator, because no verb corrects them; all are logged."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "All web searches used one general engine and were judged from titles and addresses."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The repairs were read by another instance but not by a second critic."
+  }
+ ],
+ "bias_direction": "Most measures come from one expert concept of 1996 that names no study, drawn from the figure of a wheelchair user; most of the rest from one organisation of blind people that rests on German standards. The run says what was held right in Europe thirty years ago and what is asked for people who see badly, and very little of what European disabled people's organisations ask of buildings today.",
+ "independent_reviewer_counterclaim": "The strongest objection is that an organisation of blind people stood recorded as finding a minimum too low, which it does not say, and that demands of a standard stood as the organisation's own, so that they would have weighed more than they do.",
+ "verdict": "DEVIATION-LOGGED"
+}
