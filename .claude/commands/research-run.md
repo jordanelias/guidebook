@@ -58,6 +58,7 @@ the first SELECT on it:
   candidate keeps its own search. Never through a keyword search fired after the source was found. Fetch it with `retrieval_log.py` first
   and read the logged file only.
 - A search made to close a gap is logged with `log-search --gap-id`.
+- A lead found on a page saved in an earlier session is logged as a reconstruction (`log-search --backfill 1`).
 - Never type the owner's e-mail address into a command, a query or a file, nor give one to a service that asks for contact details.
   Unpaywall and Crossref's polite pool ask for one: use them without it or not at all.
 
@@ -65,7 +66,8 @@ the first SELECT on it:
 **sources read whole, the one from clear_first included**. The three runs by hand (2026-12-23 and 24) each admitted three sources with 20 to 25 searches
 and took 55 to 70 minutes, most of it judging: three sources gave between 81 and 225 recorded statements, each needing a translation and a second
 reader. At that size every run finished; none had room for more. Stop searching at either limit. Leads beyond it are staged as candidates with their
-topic, not read.
+topic, not read. An English lead already fetched when the limit is reached stays unjudged, with a note that it was
+retrieved; it is first in line the next time the topic is taken.
 
 **5. Finish what is admitted** (`run-pipeline` sections 3 and 4, and 5 for links and conflicts between figures). Nothing admitted is left for the next run. In this routine:
 
@@ -120,7 +122,10 @@ topic, not read.
   `scratchpad/<session>/reader-faults.md` (one line per fault not applied, with the reason), which the critic's brief names, before the
   critic. Mark verified the figures found right, giving the answer's path in `--reason` (`amend-extraction` compares the packet with the
   row as it stands). A corrected figure is read again as it stands, by someone who did not write the correction's words, before it is
-  marked.
+  marked. A row still faulted at its third reading stays preliminary, with the fault in `reader-faults.md`; there is no
+  fourth round.
+- The `stated` cell of a "falls short" relation is judged for that sentence: `named` when the label of what it falls short of
+  stands in the quote, `inferred` when the passage or source shows which rule or figure is meant, `unnamed` when neither does.
 - A setting names every condition that decides when the figure holds: the scope of the article, the exceptions of the clause, the level (minimum or
   recommended), and whether the figure is an example. Read the clause's opening and its exceptions before writing it; this was by far the commonest fault of the readings of 2026-12-25.
 - "Absent" with no tested value takes `raise-follow-up`; what is thin or missing takes `add-gap`; a lead takes `add-candidate`.
@@ -155,7 +160,7 @@ adjudicator itself writes or changes are read by a `second-reader` before they a
 in the pull request text.
 
 **8. Close.** `/batch-done`, with `load-issues` for this session's folder. Write `sessions/<session>.md` and its attestation as the last run did: what was admitted, the judgments the
-owner may want to look at, the critic's findings, what was not done and why, returns to an earlier stage. Commit transcripts and logs with the work. Run `scripts/preflight.sh`.
+owner may want to look at, the critic's findings, what was not done and why, returns to an earlier stage. Commit transcripts and logs with the work. Run `scripts/preflight.sh` with `GUIDEBOOK_DB_PATH` unset, so that it reads the canonical file.
 Run `db.py next-run` once more on the migrated database: the item just done must be gone from it, or the record says what it still owes.
 A software row of the register (`gaps.category` SW) that this run opened for a refusal that was right is closed with
 `close-gap --status CLOSED-INVALID --resolution-kind reason --resolution-ref '<why the refusal was right>'`. A run closes no other

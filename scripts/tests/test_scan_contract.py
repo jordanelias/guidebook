@@ -2345,7 +2345,9 @@ try:
     FREE31 = [t for t in FREE[30:] if not q("SELECT 1 FROM base_parameters WHERE term_id=?", t)
               and not q("SELECT 1 FROM parameter_declinations WHERE term_id=? AND revoked_at IS NULL", t)]
     T_IN = FREE31[0] if FREE31 else None
-    NAME_IN = q("SELECT canonical_en FROM terms WHERE term_id=?", T_IN)[0][0] if T_IN else ""
+    # The name scan_debt matches on, in whatever language it is: our English label stops being that name as soon as an
+    # instrument in another language is recorded using the concept (v_term_names).
+    NAME_IN = q("SELECT display_name FROM v_term_names WHERE term_id=?", T_IN)[0][0] if T_IN else ""
     CL31 = [{"locator_scheme": "TASK-FIXTURE clause", "loc_clause": "4.1",
              "clause_text": f"Clause 4.1 The {NAME_IN} of every primary route shall be not less than 1500 mm."},
             {"locator_scheme": "TASK-FIXTURE clause", "loc_clause": "4.2",
