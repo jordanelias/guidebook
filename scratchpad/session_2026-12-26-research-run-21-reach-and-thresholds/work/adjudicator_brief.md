@@ -18,4 +18,13 @@ You wrote none of the run's rows. Decide each of the critic's points (`scratchpa
 - The run of `qc_apply.py` with no failures.
 Final message, under 150 words: decisions by count, the gravest thing you corrected, anything only the owner can answer. Plain language in every text a reader may see. You have about 15 minutes; leave out what does not matter to a reader of the guidebook.
 
-PASS_LINE
+**The pass** is number 47; its sustained findings are 985 to 995, in the order of the critic's points 1 to 11 as far as they stand in its closing block (985 = point 1 … 994 = point 10; point 11 is in the text only: look the numbers up in `adversarial_findings`).
+
+**Notes from the author of the rows, for you to weigh, not to follow.**
+- 985 (does the study confirm the rule's 457 mm?): the report itself says its test "demonstrates" that 457 mm is acceptable; it tested 406 and 800 mm, on doors that are not recessed. If you find that this is no confirmation, no verb withdraws a relation; the way through verbs is to withdraw row 4177 and write it again without the relation (its answer for parameter 30 then shows the rule's mark). Look at `run-pipeline` section 4 and `scripts/assess/assess_cell.py` (`_confirmed_bands`) for what the edge does, and at the owner's question of 2026-12-26 on what accessible design is for: what does a wheelchair user lose if the mark is too strong, or too weak?
+- 987 (the university is left out of the byline): `correct-source --contributor 'corp|...'` credits a contributor whose name stands in the logged text; authors can be set from a JSON payload only.
+- 988 (year): the cover says November 2023, the revision record a final issue of 19 December 2024, the publisher's page 9 July 2025. The note of the reading (source_scans) says all three; `pub_year_note` is empty. See which verb reaches it before a hand fix.
+- 989 (lead REF-00037): `update-locator --status REFERENCE-ONLY` sets it back; REF-01239 is admitted now, so nothing stands in the way.
+- 992 (the stated cell of relations of harm) and 994 (a relation left on a withdrawn row): the same points were decided on run 20 (findings 971 and 973).
+- Point 11: the plan ordered the first five rows only; the other rows of REF-01139 are for later runs.
+- Row 7457 has no harm mark, though its quote opens "A particular difficulty occurred": the second reader let it stand.

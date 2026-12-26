@@ -1,0 +1,260 @@
+{
+"x4177": {
+"extraction_id": 4177,
+"retired": true,
+"retired_at": "2026-12-26 07:12",
+"dry_run": false
+},
+"n4177": {
+"extraction_id": 7484,
+"ref_id": "REF-00468",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25467,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25468,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25469,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "406",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"n4177.d445": {
+"link_id": 25470,
+"extraction_id": 7484,
+"lens": "icf_code",
+"code": "d445",
+"basis": "study_participants",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"p4155": {
+"extraction_id": 4155,
+"field": "measurement_paradigm",
+"old": "field_observation",
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"e7410": {
+"extraction_id": 7410,
+"field": "echo_of",
+"old": null,
+"new": "Pajon et al. 2021",
+"changed": true,
+"dry_run": false
+},
+"t7410": {
+"extraction_id": 7410,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"r7410": {
+"extraction_id": 7410,
+"field": "root_ref_id",
+"old": "REF-01238",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"g1096": {
+"gap_id": "GAP-1096",
+"appended": true,
+"status": "OPEN",
+"chars": 671
+},
+"c1237": {
+"ref_id": "REF-01237",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Edinburgh Napier University"
+}
+],
+"dry_run": false
+},
+"y1237": {
+"table": "evidence_sources",
+"ref_id": "REF-01237",
+"was": {
+"pub_year_note": null
+},
+"now": {
+"pub_year_note": "2023 is the date on the cover (November 2023). By its revision record the text held is the final issue of 19 December 2024, and the draft was of 14 November 2023; the publisher's page is dated 9 July 2025, and OpenAlex gives 2025."
+},
+"dry_run": false
+},
+"s1237": {
+"table": "source_scans",
+"scan_id": 243,
+"was": {
+"notes": "Read whole on 2026-12-26, 89 pages. The cover says November 2023; the revision record has a final issue of 19 December 2024; Transport Scotland's page is dated 9 July 2025. Phase 3 of a study of kerbs. The pages with pictures (21 to 23, 26, 44 to 58, 66) hold photographs, maps and charts; the text of the pages was compared with their images: no line of text is a picture, only the labels inside the charts and maps are. The authors make no recommendation on the height or layout of kerbs and call the findings tentative. The heights measured at the places stand in table 2-1 only: 110, 55 and 85 mm. Not read: the reports of phases 1 and 2."
+},
+"now": {
+"notes": "Read whole on 2026-12-26, 89 pages. The cover says November 2023; the revision record has a final issue of 19 December 2024; Transport Scotland's page is dated 9 July 2025. Phase 3 of a study of kerbs. The pages with pictures (21 to 23, 26, 44 to 58, 66) hold photographs, maps and charts; the text of the pages was compared with their images: no line of text is a picture, only the labels inside the charts and maps are. The authors make no recommendation on the height or layout of kerbs and call the findings tentative. The heights measured at the places stand in table 2-1 only: 110, 55 and 85 mm. Not read: the reports of phases 1 and 2. Its pages say 'Restricted' and that it is not to be shown without consent; the body that commissioned it, Transport Scotland, has put it on its public site, from which it was read."
+},
+"dry_run": false
+},
+"l37": {
+"ref_id": "REF-00037",
+"was": "RETIRED",
+"now": "REFERENCE-ONLY",
+"changed": true,
+"created_by_session": null,
+"screened_reason": null
+},
+"g1117": {
+"gap_id": "GAP-1117",
+"appended": true,
+"status": "OPEN",
+"chars": 532
+},
+"cand": {
+"candidate_id": "854",
+"dry_run": false
+},
+"g1098": {
+"table": "gaps",
+"gap_id": "GAP-1098",
+"was": {
+"description": "No work by an organisation of disabled people on reach and controls, and none by a professional body of occupational therapists, was listed by one search each in English on 2026-12-26 (searches 622 and 625). The same holds for thresholds and level entrances (searches 627 and 630), where the American guideline on home modification is for members only. One wording each: thin, not proven absent."
+},
+"now": {
+"description": "Four searches in English on 2026-12-26, one wording each, on reach and controls (622, 625) and on thresholds and level entrances (627, 630): no work was found that is known to be by an organisation of disabled people, and no guideline of a professional body of occupational therapists that could be read. Listed and not read, their authors not known from the list: a report by Lewis in the disability studies archive at Leeds (candidate 823), a report on access in Southampton and a report of the charity Scope on supermarkets (both staged). The document on home assessment of the Canadian association of occupational therapists was read earlier (candidate 86): two pages, no slope for ramps. The American guideline on home modification is for members only. Thin, not proven absent."
+},
+"dry_run": false
+},
+"s628": {
+"exec_id": 628,
+"appended": true,
+"chars": 451,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"rel930": {
+"table": "extraction_relations",
+"relation_id": 930,
+"was": {
+"to_kind": "unnamed"
+},
+"now": {
+"to_kind": "standard"
+},
+"dry_run": false
+},
+"s7383": {
+"table": "source_value_extractions",
+"extraction_id": 7383,
+"was": {
+"setting": "kerb as the edge of the footway, found with a cane; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews and on five visits"
+},
+"now": {
+"setting": "kerb as the edge of the footway, found with a cane; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews and on five visits; the conclusion of the report says that the height of the kerb plays a crucial role for users of a cane (PDF p. 69)"
+},
+"dry_run": false
+},
+"conf": {
+"updated": "CONF-0003"
+},
+"h7457": {
+"relation_id": 940,
+"from_extraction_id": 7457,
+"relation": "insufficient",
+"dry_run": false
+},
+"hf7457": {
+"table": "source_value_extractions",
+"extraction_id": 7457,
+"was": {
+"harm_finding": 0
+},
+"now": {
+"harm_finding": "1"
+},
+"dry_run": false
+},
+"m1237": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01237-DEAF",
+"was": {
+"mismatch_note": "None was chosen for deafness alone; the report says that hearing raised no great trouble with kerbs."
+},
+"now": {
+"mismatch_note": "None was chosen for deafness alone; the report says that hearing raised no great trouble with kerbs. The count of four is that of table 3-1; section 4.5 says that the user of a guide dog wears hearing aids too, which the table does not."
+},
+"dry_run": false
+},
+"p7457": {
+"extraction_id": 7457,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"p7469": {
+"extraction_id": 7469,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"g2x": {
+"gap_id": "GAP-1118",
+"dry_run": false
+},
+"prelim4155": {
+"extraction_id": 4155,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+}
+}

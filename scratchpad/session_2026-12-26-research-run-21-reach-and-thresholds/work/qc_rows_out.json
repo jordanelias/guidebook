@@ -1,0 +1,37 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-21-reach-and-thresholds/work/qc_rows.json",
+ "rows": [
+  {
+   "id": 4155,
+   "ok": true
+  },
+  {
+   "id": 7383,
+   "ok": true
+  },
+  {
+   "id": 7410,
+   "ok": true
+  },
+  {
+   "id": 7457,
+   "ok": true
+  },
+  {
+   "id": 7469,
+   "ok": true
+  },
+  {
+   "id": 7484,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the same report found pulling this door open harder than the door with 800 mm: Opening, pull side, rated maximal effort or impossible in 27% of trials at Door 2 against 13% at Door 1 (Table 3-6 c, PDF pp. 78 and 80). The row excludes closing but is silent on opening, so 406 mm beside the handle reads as enough for using the door from the pull side. The report does not say what caused the difference.",
+     "correct": "beside the latch on the pull side of a tested door of 1040 mm clear opening without a closer; going through was no harder than at a door of 825 mm with 800 mm there; pulling the door open was harder at this door (maximal effort or impossible in 27% of trials against 13%, PDF p. 78), and closing it is not meant; the authors conclude from it that the 457 mm asked for beside recessed doors is acceptable, a figure they did not test"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

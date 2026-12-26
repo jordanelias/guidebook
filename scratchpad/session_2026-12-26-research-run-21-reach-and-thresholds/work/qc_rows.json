@@ -1,0 +1,187 @@
+{
+"rows": [
+{
+"id": 4155,
+"ref": "REF-00468",
+"subject": "handle-side door clearance",
+"definition": "Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"claimed_value": "457",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "door set back in a wall, beside the latch on the side towards which it opens; some allowance is to be made in historic buildings where the recess is hard to change; whether the 305 mm asked for at other doors is enough the report cannot say",
+"quote": "457 mm (18 in.) clearance required in recessed doors is acceptable although we do not have data to demonstrate whether the 305 mm (12 in.) latch clearance on other doors is satisfactory.",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"english": null,
+"groups": [
+"MOB (study_participants): 'wheeled mobility device'",
+"d465 (study_participants): 'wheeled mobility device'",
+"A-REACH (study_participants): 'wheeled mobility device'",
+"d445 (study_participants): 'wheeled mobility device'"
+],
+"relations": [],
+"echo_of": "ADA-ABA Accessibility Guidelines",
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00987",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 7383,
+"ref": "REF-01237",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"claimed_value": "the height of the kerb was deemed to be of low importance, the requirement was only that the kerb was detectable",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "kerb as the edge of the footway, found with a cane; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews and on five visits; the conclusion of the report says that the height of the kerb plays a crucial role for users of a cane (PDF p. 69)",
+"quote": "Kerbs were usable as an indicator of the boundary if they could be detected using the cane, especially for individuals with low hearing capability. Notably, the height of the kerb was deemed to be of low importance, the requirement was only that the kerb was detectable.",
+"where": "4.8.2 Kerb strategies, PDF p. 65",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'using the cane'",
+"b210 (named_in_text): 'using the cane'",
+"A-NOSIGHT (named_in_text): 'using the cane'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "cane",
+"harm_finding": 0
+},
+{
+"id": 7410,
+"ref": "REF-01238",
+"subject": "threshold height",
+"definition": "Vertical height of a raised threshold or lower door stop above the floor it crosses.",
+"claimed_value": "the higher the speed and obstacle height, the higher the amplitude of vibrations",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "planks of 11, 16 and 27 mm in place of a door threshold, driven over at 0.6, 1.2 and 1.8 m/s in three models of powered wheelchair with a dummy in the seat; no person took part; the paper says that its earlier study showed the same, and gives no figure that compares the heights",
+"quote": "As demonstrated in the previous study [7], the higher the speed and obstacle height, the higher the amplitude of vibrations.",
+"where": "Results and discussion",
+"english": null,
+"groups": [
+"MOB (context): 'obstacle height' -- The wheelchairs tested are those of people who use a powered wheelchair",
+"d465 (context): 'obstacle height' -- The wheelchairs tested are those of people who use a powered wheelchair",
+"A-REACH (context): 'obstacle height' -- The wheelchairs tested are those of people who use a powered wheelchair"
+],
+"relations": [],
+"echo_of": "Pajon et al. 2021",
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "instrumented_physical_measurement",
+"device_class": "power_chair",
+"harm_finding": 0
+},
+{
+"id": 7457,
+"ref": "REF-01237",
+"subject": "crossing with a level part and a raised kerb side by side",
+"definition": "A street crossing with one part flush with the road for people who walk or roll with difficulty, and one part with a kerb that a cane can find.",
+"claimed_value": "expect the kerb to be detectable and dropped at the point of crossing",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "crossing points in newly rebuilt streets; what people who move with great difficulty and people who see very badly expect; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "A particular difficulty occurred for those who were of high physical impairment with respect to movement; and with high visual impairment, who expect the kerb to be detectable and dropped at the point of crossing.",
+"where": "3.8.2 Design inconsistency, PDF p. 38",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'high physical impairment with respect to movement'",
+"d465 (named_in_text): 'high physical impairment with respect to movement'",
+"A-REACH (named_in_text): 'high physical impairment with respect to movement'",
+"BLIND (named_in_text): 'high visual impairment'",
+"b210 (named_in_text): 'high visual impairment'",
+"A-NOSIGHT (named_in_text): 'high visual impairment'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "The existing provision",
+"stated": "unnamed",
+"quote": "A particular difficulty occurred for those"
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 7469,
+"ref": "REF-01239",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"claimed_value": "these regulations remain unsatisfactory for a large proportion of MWC users",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "rules for public buildings and squares, based mainly on space and on the steepest slope allowed; said as background after three earlier works; no rule is named",
+"quote": "However, the regulations are mainly based on the aspects of required space and maximum slope inclination [ 5 ]. Despite the improvement of the overall accessibility of public areas, these regulations remain unsatisfactory for a large proportion of MWC users",
+"where": "1. Introduction",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'MWC users'",
+"d465 (named_in_text): 'MWC users'",
+"A-REACH (named_in_text): 'MWC users'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the regulations",
+"stated": "unnamed",
+"quote": "these regulations remain unsatisfactory for a large proportion of MWC users"
+}
+],
+"echo_of": null,
+"root_type": "untraced",
+"root_ref_id": null,
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "manual_self_propelled",
+"harm_finding": 1
+},
+{
+"id": 7484,
+"ref": "REF-00468",
+"subject": "handle-side door clearance",
+"definition": "Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"claimed_value": "406",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "beside the latch on the pull side of a tested door of 1040 mm clear opening without a closer; going through was no harder than at a door of 825 mm with 800 mm there; closing the door is not meant; the authors conclude from it that the 457 mm asked for beside recessed doors is acceptable, a figure they did not test",
+"quote": "The lack of differences between the findings for the passage task on the pull sides of Doors 1, 800 mm (31.5 in.) latch clearance, and Door 2, 406 mm (16 in.) latch clearance, demonstrate that an 457 mm (18 in.) clearance required in recessed doors is acceptable although we do not have data to demonstrate whether the 305 mm (12 in.) latch clearance on other doors is satisfactory.",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"english": null,
+"groups": [
+"MOB (study_participants): 'wheeled mobility device'",
+"d465 (study_participants): 'wheeled mobility device'",
+"A-REACH (study_participants): 'wheeled mobility device'",
+"d445 (study_participants): 'wheeled mobility device'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-00468",
+"measurement_paradigm": "field_observation",
+"device_class": "mixed",
+"harm_finding": 0
+}
+]
+}

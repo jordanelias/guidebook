@@ -974,5 +974,53 @@
 "new": "verified",
 "changed": true,
 "dry_run": false
+},
+"v4155.qc_rows": {
+"extraction_id": 4155,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7383.qc_rows": {
+"extraction_id": 7383,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7410.qc_rows": {
+"extraction_id": 7410,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7457.qc_rows": {
+"extraction_id": 7457,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7469.qc_rows": {
+"extraction_id": 7469,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v7484.last_1": {
+"extraction_id": 7484,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
 }
 }
