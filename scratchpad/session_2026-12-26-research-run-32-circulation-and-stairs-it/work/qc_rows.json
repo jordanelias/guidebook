@@ -1,0 +1,91 @@
+{
+"rows": [
+{
+"id": 10007,
+"ref": "REF-01264",
+"subject": "cross slope",
+"definition": "Slope of a walking or wheeling surface at right angles to the direction of travel.",
+"claimed_value": "1",
+"claimed_unit": "%",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "pavements and pedestrian areas in streets and squares, Italy; slope across the way, over a width of at least 140 cm; the handbook calls it a basic principle recalled by the law and names no law here",
+"quote": "il mantenimento della pendenza trasversale all’1% per almeno 140 cm. Questo “spazio vitale” indispensabile alla sicurezza e alla mobilità in autonomia, è la naturale continuazione del “corridoio di casa” dove tutti si sentono sicuri e tutelati.",
+"where": "Part 2, G Piano orizzontale, p. 54",
+"english": "keeping the cross slope at 1% for at least 140 cm. This “vital space”, indispensable for safety and for getting about on one's own, is the natural continuation of the “corridor at home” where everybody feels safe and protected.",
+"groups": [
+"BLIND (context): 'senza tenere in considerazione anche i disabili visivi' -- The handbook asks that this level strip serve blind people as well as wheelchair users",
+"b210 (context): 'senza tenere in considerazione anche i disabili visivi' -- The handbook asks that this level strip serve blind people as well as wheelchair users",
+"A-NOSIGHT (context): 'senza tenere in considerazione anche i disabili visivi' -- The handbook asks that this level strip serve blind people as well as wheelchair users",
+"MOB (context): 'indispensabile alla sicurezza e alla mobilità in autonomia' -- The handbook asks for this strip for the safety of all, blind people and people with a movement disability; the review found that a wheelchair on ground that slopes to the side takes more force",
+"d465 (context): 'indispensabile alla sicurezza e alla mobilità in autonomia' -- The handbook asks for this strip for the safety of all, blind people and people with a movement disability; the review found that a wheelchair on ground that slopes to the side takes more force",
+"A-REACH (context): 'indispensabile alla sicurezza e alla mobilità in autonomia' -- The handbook asks for this strip for the safety of all, blind people and people with a movement disability; the review found that a wheelchair on ground that slopes to the side takes more force",
+"A-EFFORT (context): 'indispensabile alla sicurezza e alla mobilità in autonomia' -- The handbook asks for this strip for the safety of all, blind people and people with a movement disability; the review found that a wheelchair on ground that slopes to the side takes more force",
+"d450 (context): 'sicurezza pedonale per tutti' -- The handbook asks for this strip for everybody who goes on foot; the Belgian guide says that a slope to the side asks too much effort and strength of a person who walks with difficulty"
+],
+"relations": [],
+"echo_of": "the law, which the handbook does not name here; DM 236/89, point 8.2.1, has the same 1 % as the most allowed, without the 140 cm",
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01039",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10231,
+"ref": "REF-01265",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"claimed_value": "la presenza di corrimani ne aumenta la sicurezza",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "ramp outdoors, Switzerland",
+"quote": "Naturalmente la presenza di corrimani ne aumenta la sicurezza. Le rampe lunghe o ripide dovrebbero es- sere intervallate da un pianerottolo.",
+"where": "IV.3 Rampa, p. 19",
+"english": "Of course handrails make it safer. Long or steep ramps should be interrupted by a landing.",
+"groups": [
+"MOB (context): 'problemi di orientamento o mobilità' -- A person who walks with difficulty climbs safely only by steps, landings and rails that suit them",
+"d450 (context): 'problemi di orientamento o mobilità' -- A person who walks with difficulty climbs safely only by steps, landings and rails that suit them",
+"A-STABLE (context): 'problemi di orientamento o mobilità' -- A person who walks with difficulty climbs safely only by steps, landings and rails that suit them"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01265",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 10317,
+"ref": "REF-01039",
+"subject": "cross slope",
+"definition": "Slope of a walking or wheeling surface at right angles to the direction of travel.",
+"claimed_value": "1",
+"claimed_unit": "%",
+"value_as_written": null,
+"comparator": "<=",
+"figure_role": "claim",
+"setting": "path for people on foot outdoors that belongs to a building, Italy; private buildings and subsidised public housing, newly built or restructured; slope across the way",
+"quote": "La pendenza trasversale massima ammissibile è dell'1%.",
+"where": "D.M. 14-6-1989 n. 236, 8.2.1",
+"english": "The greatest slope to the side that is allowed is 1%.",
+"groups": [
+"MOB (context): 'persona su sedia a ruote' -- The clause on paths sizes them for a person in a wheelchair; the review found that a wheelchair on ground that slopes to the side takes more force",
+"d465 (context): 'persona su sedia a ruote' -- The clause on paths sizes them for a person in a wheelchair; the review found that a wheelchair on ground that slopes to the side takes more force",
+"A-REACH (context): 'persona su sedia a ruote' -- The clause on paths sizes them for a person in a wheelchair; the review found that a wheelchair on ground that slopes to the side takes more force",
+"A-EFFORT (context): 'persona su sedia a ruote' -- The clause on paths sizes them for a person in a wheelchair; the review found that a wheelchair on ground that slopes to the side takes more force"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01039",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

@@ -1,0 +1,47 @@
+{
+"c1321": {
+"closed": "GAP-1321",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 20:57",
+"resolved_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"resolution_kind": "reason",
+"resolution_ref": "The quantity had been merged into another; the rows were filed there.",
+"dry_run": false
+},
+"c1322": {
+"closed": "GAP-1322",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 20:57",
+"resolved_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"resolution_kind": "reason",
+"resolution_ref": "The gap was a different matter; the call that says so with --distinct-from succeeded.",
+"dry_run": false
+},
+"c1323": {
+"closed": "GAP-1323",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 20:57",
+"resolved_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"resolution_kind": "reason",
+"resolution_ref": "The gap was a different matter; the call that says so with --distinct-from succeeded.",
+"dry_run": false
+},
+"c1324": {
+"closed": "GAP-1324",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 20:57",
+"resolved_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"resolution_kind": "reason",
+"resolution_ref": "Two page images were held; the call that names the right one succeeded.",
+"dry_run": false
+},
+"c1325": {
+"closed": "GAP-1325",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 20:57",
+"resolved_by_session": "session_2026-12-26-research-run-32-circulation-and-stairs-it",
+"resolution_kind": "reason",
+"resolution_ref": "The refusal was right: the publisher had refused the article, and the search for other copies was given up. The public documents were fetched separately from their own sites.",
+"dry_run": false
+}
+}

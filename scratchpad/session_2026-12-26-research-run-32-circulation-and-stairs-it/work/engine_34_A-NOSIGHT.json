@@ -1,24 +1,24 @@
 [
  {
-  "value_min": 1.0,
+  "value_min": null,
   "value_max": 1.0,
   "value_unit": "%",
   "value_note": "value presented in 2 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in %, the canonical unit of its kind, converted from the stated '%', 'rise:run ratio'; the figure is taken from a building rule or standard, and no study is recorded as confirming it",
   "value_notations": [
    {
     "notation": "%",
-    "min": "1",
+    "min": null,
     "max": "1",
-    "min_mark": "stated",
+    "min_mark": null,
     "max_mark": "stated",
     "stated": true,
     "exact": true
    },
    {
     "notation": "rise:run ratio",
-    "min": "1:100",
+    "min": null,
     "max": "1:100",
-    "min_mark": "converted",
+    "min_mark": null,
     "max_mark": "converted",
     "stated": false,
     "exact": true
@@ -63,10 +63,10 @@
   "pending_for_direction": false,
   "has_unverified_sources": 0,
   "all_sources_disqualified": 0,
-  "derivation_sha": "3623b885738960b8c676eb1324d68894128b083436e8f1ca3462b77e8bbb94d8",
+  "derivation_sha": "343661a3d06a749aae2a526f577ecb5042b63795660537428049dd7995a4b147",
   "n_sources": 3,
   "n_extractions_in_lens": 5,
-  "n_extractions_outside_lens": 45,
+  "n_extractions_outside_lens": 46,
   "unkeyed_models": [
    "identity_code",
    "icf_code"
@@ -81,20 +81,20 @@
   "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
   "gates": [
    {
-    "gate_id": 38,
+    "gate_id": 54,
     "verdict": "QUESTION",
     "trigger_tier": null,
     "binds": false,
     "question": true,
-    "why": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors. On a ramp it allows none at all, because going up and being tilted sideways at the same time asks too much effort and strength of a person who walks with difficulty. No study held tries slopes to the side with people who walk."
+    "why": "The 1 percent is from a handbook of the Italian union of blind and partially sighted people. It asks for it on pavements, over a width of at least 140 cm, for the safety of everybody, and calls it a principle of the law. The Italian decree of 1989 on buildings has the same figure as the most that is allowed. Neither names a test. The handbook takes the figure from the law, and no study held confirms it, and so the mark is weak. The handbook of the British organisation RNIB, for ways to and around a building, and a guide by five Belgian associations allow 2 percent, with a strong mark. RNIB says that a greater slope to the side may lead a blind person off the right way. In a Scottish study people who see badly said that they can sometimes use the slope of the pavement towards the road to keep their direction; it gives no figure. Not known is whether a slope of 1 percent can still be felt and used so. No test held compares 1 percent with 2, and none says whether rain water still runs off well at 1."
    },
    {
-    "gate_id": 45,
+    "gate_id": 55,
     "verdict": "QUESTION",
     "trigger_tier": null,
     "binds": false,
     "question": true,
-    "why": "The 2 percent (1:50) is from the handbook of the British organisation RNIB, for ways to and around a building. A guide by five Belgian associations gives the same. RNIB says that a greater slope to the side may lead a blind person off the right way. In a Scottish study people who see badly said that they can sometimes use the slope of the pavement towards the road to keep their direction; it gives no figure."
+    "why": "The 1 percent is from a handbook of the Italian union of blind and partially sighted people. It asks for it on pavements, over a width of at least 140 cm, for the safety of everybody, and calls it a principle of the law. The Italian decree of 1989 on buildings has the same figure as the most that is allowed. Neither names a test. The handbook takes the figure from the law, and no study held confirms it, and so the mark is weak. A guide by five Belgian associations, whose own figures carry a strong mark, allows 2 percent, only where it is really needed, as for rain water outdoors, and on a ramp none at all. Rules in Spain and the United States allow about 2 percent on ramps too. The Belgian guide says that a slope to the side of a ramp, together with the climb, asks too much effort and strength of a person who walks with difficulty. No test with people who walk with difficulty is held. No test held compares 1 percent with 2, and none says whether rain water still runs off well at 1."
    }
   ],
   "convergence": {
@@ -118,8 +118,8 @@
   },
   "confidence": null,
   "gap_register_id": null,
-  "specification_id": 347,
-  "convergence_id": 347,
+  "specification_id": 355,
+  "convergence_id": 355,
   "source_records": [
    {
     "ref_id": "REF-01223",

@@ -4483,5 +4483,18 @@
 "translation_id": 5835,
 "status": "reviewed",
 "dry_run": false
+},
+"v10007.e2": {
+"extraction_id": 10007,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv5836": {
+"translation_id": 5836,
+"status": "reviewed",
+"dry_run": false
 }
 }

@@ -1,15 +1,15 @@
 [
  {
-  "value_min": 1.0,
+  "value_min": null,
   "value_max": 1.0,
   "value_unit": "%",
   "value_note": "composed from 4 of 5 governing claims: 1 state no parsable numeric bound ('Er mogen geen dwarshellingen aanwezig zijn') and contribute to the cell's STATE but not to this interval; the figure is taken from a building rule or standard, and no study is recorded as confirming it",
   "value_notations": [
    {
     "notation": "%",
-    "min": "1",
+    "min": null,
     "max": "1",
-    "min_mark": "stated",
+    "min_mark": null,
     "max_mark": "stated",
     "stated": true,
     "exact": true
@@ -85,9 +85,9 @@
   "pending_for_direction": false,
   "has_unverified_sources": 0,
   "all_sources_disqualified": 0,
-  "derivation_sha": "340c7c222de60e8345ae24ccd28716c6895c7c42db6d0f6662a5d3ef880eb887",
-  "n_sources": 18,
-  "n_extractions_in_lens": 47,
+  "derivation_sha": "cfd7bc7b9a4f5c92279ad2d2def4e1b7b526bb908049d40cbbd57a0ddce965d5",
+  "n_sources": 19,
+  "n_extractions_in_lens": 48,
   "n_extractions_outside_lens": 3,
   "unkeyed_models": [
    "icf_code",
@@ -103,28 +103,28 @@
   "falsification": "Overturned if the anchoring sources are retracted/superseded, or if value-level extraction shows the axes diverge (then divergence protocol \u00a73.3 applies and a synthesis approach is owed).",
   "gates": [
    {
-    "gate_id": 38,
+    "gate_id": 52,
     "verdict": "QUESTION",
     "trigger_tier": null,
     "binds": false,
     "question": true,
-    "why": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors. On a ramp it allows none at all, because going up and being tilted sideways at the same time asks too much effort and strength of a person who walks with difficulty. No study held tries slopes to the side with people who walk."
+    "why": "No slope to the side is better still. The 1 percent is from a handbook of the Italian union of blind and partially sighted people. It asks for it on pavements, over a width of at least 140 cm, for the safety of everybody, and calls it a principle of the law. The Italian decree of 1989 on buildings has the same figure as the most that is allowed. Neither names a test. The handbook takes the figure from the law, and no study held confirms it, and so the mark is weak. A guide by five Belgian associations, whose own figures carry a strong mark, allows 2 percent, only where it is really needed, as for rain water outdoors, and on a ramp none at all. Rules in Spain and the United States allow about 2 percent on ramps too. A handbook of the Brussels region says that a pavement sloping more than 2 percent to the side is tiring and can tip a wheelchair over, and that more than 5 percent makes it unusable; it names no study. A review of studies found that people in wheelchairs need more force on ground that slopes to the side. American rules for streets allow 5 percent on some crossings. No test held compares 1 percent with 2, and none says whether rain water still runs off well at 1."
    },
    {
-    "gate_id": 43,
+    "gate_id": 53,
     "verdict": "QUESTION",
     "trigger_tier": null,
     "binds": false,
     "question": true,
-    "why": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors, and on a ramp it allows none at all. Rules in Spain and the United States allow about 2 percent on ramps too. A handbook of the Brussels region says that a pavement sloping more than 2 percent to the side is tiring and can tip a wheelchair over, and that more than 5 percent makes it unusable; it names no study. A review of studies found that people in wheelchairs need more force on ground that slopes to the side. American rules for streets allow 5 percent on some crossings, and an American study of 2009, of which only the summary could be had and which is not counted, gives 5 percent as the most for a ramp over up to 6 m."
+    "why": "No slope to the side is better still. The 1 percent is from a handbook of the Italian union of blind and partially sighted people. It asks for it on pavements, over a width of at least 140 cm, for the safety of everybody, and calls it a principle of the law. The Italian decree of 1989 on buildings has the same figure as the most that is allowed. Neither names a test. The handbook takes the figure from the law, and no study held confirms it, and so the mark is weak. A guide by five Belgian associations, whose own figures carry a strong mark, allows 2 percent, only where it is really needed, as for rain water outdoors, and on a ramp none at all. Rules in Spain and the United States allow about 2 percent on ramps too. A handbook of the Brussels region says that a pavement sloping more than 2 percent to the side is tiring and can tip a wheelchair over, and that more than 5 percent makes it unusable; it names no study. A review of studies found that people in wheelchairs need more force on ground that slopes to the side. American rules for streets allow 5 percent on some crossings, and an American study of 2009, of which only the summary could be had and which is not counted, gives 5 percent as the most for a ramp over up to 6 m. No test held compares 1 percent with 2, and none says whether rain water still runs off well at 1."
    },
    {
-    "gate_id": 44,
+    "gate_id": 55,
     "verdict": "QUESTION",
     "trigger_tier": null,
     "binds": false,
     "question": true,
-    "why": "No slope to the side is better still: the guide by five Belgian associations behind this figure allows 2 percent only where it is really needed, as for rain water outdoors, and on a ramp it allows none at all. Rules in Spain and the United States allow about 2 percent on ramps too. A handbook of the Brussels region says that a pavement sloping more than 2 percent to the side is tiring and can tip a wheelchair over, and that more than 5 percent makes it unusable; it names no study. A review of studies found that people in wheelchairs need more force on ground that slopes to the side. American rules for streets allow 5 percent on some crossings, and an American study of 2009, of which only the summary could be had and which is not counted, gives 5 percent as the most for a ramp over up to 6 m."
+    "why": "The 1 percent is from a handbook of the Italian union of blind and partially sighted people. It asks for it on pavements, over a width of at least 140 cm, for the safety of everybody, and calls it a principle of the law. The Italian decree of 1989 on buildings has the same figure as the most that is allowed. Neither names a test. The handbook takes the figure from the law, and no study held confirms it, and so the mark is weak. A guide by five Belgian associations, whose own figures carry a strong mark, allows 2 percent, only where it is really needed, as for rain water outdoors, and on a ramp none at all. Rules in Spain and the United States allow about 2 percent on ramps too. The Belgian guide says that a slope to the side of a ramp, together with the climb, asks too much effort and strength of a person who walks with difficulty. No test with people who walk with difficulty is held. No test held compares 1 percent with 2, and none says whether rain water still runs off well at 1."
    }
   ],
   "convergence": {
@@ -152,6 +152,7 @@
     "REF-01018",
     "REF-01028",
     "REF-01032",
+    "REF-01039",
     "REF-01072",
     "REF-01120",
     "REF-01178",
@@ -165,8 +166,8 @@
   },
   "confidence": null,
   "gap_register_id": null,
-  "specification_id": 341,
-  "convergence_id": 341,
+  "specification_id": 349,
+  "convergence_id": 349,
   "source_records": [
    {
     "ref_id": "REF-00139",
@@ -242,6 +243,18 @@
    },
    {
     "ref_id": "REF-01032",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01039",
     "tier": 6,
     "evidence_type": "code",
     "grain": "code",

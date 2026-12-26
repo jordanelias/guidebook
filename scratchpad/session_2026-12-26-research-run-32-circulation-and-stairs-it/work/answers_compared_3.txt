@@ -1,0 +1,9 @@
+34|A-EFFORT (352 -> 352): shown None 1.0 % ○ stated; the same in every cell
+34|A-NOSIGHT (355 -> 355): shown None 1.0 % ○ stated; the same in every cell
+34|A-REACH (350 -> 350): shown None 1.0 % ○ stated; the same in every cell
+34|b210 (356 -> 356): shown None 1.0 % ○ stated; the same in every cell
+34|d450 (353 -> 353): shown None 1.0 % ○ stated; the same in every cell
+34|d465 (351 -> 351): shown None 1.0 % ○ stated; the same in every cell
+34|BLIND (354 -> 354): shown None 1.0 % ○ stated; the same in every cell
+34|MOB (349 -> 349): shown None 1.0 % ○ stated; the same in every cell
+new gaps: 
