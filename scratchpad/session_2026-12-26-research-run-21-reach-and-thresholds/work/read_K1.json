@@ -1,0 +1,1061 @@
+{
+"rows": [
+{
+"id": 7369,
+"ref": "REF-01237",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"claimed_value": "100",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": "=",
+"figure_role": "finding",
+"setting": "kerb between footway and road, found with a cane or by a guide dog; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews; the height of an ordinary kerb, not the least one that is found",
+"quote": "As a baseline, current standard kerbs (100mm upstand) have been noted to be of at least an acceptable height for a cane and guide dog to detect and recognise with respect to the older style footway compared to lower profile newly streetscaped footways.",
+"where": "3.3.1 Vision, PDF p. 27",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'a cane and guide dog'",
+"b210 (named_in_text): 'a cane and guide dog'",
+"A-NOSIGHT (named_in_text): 'a cane and guide dog'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "cane",
+"harm_finding": 0
+},
+{
+"id": 7397,
+"ref": "REF-01237",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"claimed_value": "while negotiating steps or going down a staircase a handrail is required",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "steps and stairs in streets; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "Also, for those using walking sticks and canes, while negotiating steps or going down a staircase a handrail is required.",
+"where": "3.3.3 Physical Movement, PDF p. 30",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'those using walking sticks'",
+"d450 (named_in_text): 'those using walking sticks'",
+"A-STABLE (named_in_text): 'those using walking sticks'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "cane",
+"harm_finding": 0
+},
+{
+"id": 7444,
+"ref": "REF-01237",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"claimed_value": "steps were generally difficult to negotiate, particularly downwards and on curves",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "steps in streets, mild or steep, for people who walk with a stick or cane; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "Hence, they also reported difficulty dealing with, either the mild or steep steps, as steps were generally difficult to negotiate, particularly downwards and on curves.",
+"where": "3.3.3 Physical Movement, PDF p. 30",
+"english": null,
+"groups": [
+"MOB (context): 'they also reported difficulty' -- The sentence before names people who use walking sticks and canes",
+"d450 (context): 'they also reported difficulty' -- The sentence before names people who use walking sticks and canes",
+"A-STABLE (context): 'they also reported difficulty' -- The sentence before names people who use walking sticks and canes"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "steps",
+"stated": "unnamed",
+"quote": "steps were generally difficult to negotiate"
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "cane",
+"harm_finding": 1
+},
+{
+"id": 7424,
+"ref": "REF-01237",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"claimed_value": "it may terminate at some distance before the location of the beacon post",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "tactile paving at signalled crossings whose lowered kerb is nearly level with the road; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "One of the challenges reported by participants with low visual capability is related to the use of tactile paving and its layout relative to the controlled crossing. When the tactile paving is constructed, it may terminate at some distance before the location of the beacon post. There may be a ramp to the kerb edge which is relatively flush with the vehicle trafficked carriageway. It emerged that identifying where the actual kerb of the crossings is located could be a significant problem.",
+"where": "3.4.1 Visually Affected Participants, PDF p. 31",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'participants with low visual capability'",
+"b210 (named_in_text): 'participants with low visual capability'",
+"A-TACTILE (named_in_text): 'participants with low visual capability'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the tactile paving",
+"stated": "unnamed",
+"quote": "One of the challenges reported by participants with low visual capability is related to the use of tactile paving and its layout relative to the controlled crossing. When the tactile paving is constructed, it may terminate at some distance before the location of the beacon post. There may be a ramp to the kerb edge which is relatively flush with the vehicle trafficked carriageway. It emerged that identifying where the actual kerb of the crossings is located could be a significant problem."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7425,
+"ref": "REF-01237",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"claimed_value": "tactile paving could occur in locations on the road or on footways without crossings, a potential source of confusion and apprehension",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "streets in general; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "There were accounts of tactile paving positioned in inappropriate places: tactile paving could occur in locations on the road or on footways without crossings, a potential source of confusion and apprehension.",
+"where": "3.4.1 Visually Affected Participants, PDF p. 31",
+"english": null,
+"groups": [
+"BLIND (context): 'tactile paving' -- The section is on people who see badly",
+"b210 (context): 'tactile paving' -- The section is on people who see badly",
+"A-TACTILE (context): 'tactile paving' -- The section is on people who see badly"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "tactile paving positioned in inappropriate places",
+"stated": "unnamed",
+"quote": "There were accounts of tactile paving positioned in inappropriate places: tactile paving could occur in locations on the road or on footways without crossings, a potential source of confusion and apprehension."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7429,
+"ref": "REF-01237",
+"subject": "street crossing with sound and light signals",
+"definition": "A street crossing where a light and a sound tell people on foot when to cross.",
+"claimed_value": "Not all have the audible signal to alert people to cross",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "signalled crossings; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "Not all have the audible signal to alert people to cross. This is difficult for people with different levels of hearing or visual capability.",
+"where": "3.4.1 Visually Affected Participants, PDF p. 32",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'visual capability'",
+"b210 (named_in_text): 'visual capability'",
+"A-NOSIGHT (named_in_text): 'visual capability'",
+"DEAF (named_in_text): 'different levels of hearing'",
+"b230 (named_in_text): 'different levels of hearing'",
+"A-NOSOUND (named_in_text): 'different levels of hearing'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the audible signal",
+"stated": "unnamed",
+"quote": "Not all have the audible signal to alert people to cross. This is difficult for people with different levels of hearing or visual capability."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7430,
+"ref": "REF-01237",
+"subject": "street crossing with sound and light signals",
+"definition": "A street crossing where a light and a sound tell people on foot when to cross.",
+"claimed_value": "do not have rotating haptic cones and tactile cones on the push button unit",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "signalled crossings; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "It was reported that many sets of traffic lights at controlled crossings do not have rotating haptic cones and tactile cones on the push button unit.",
+"where": "3.4.1 Visually Affected Participants, PDF p. 32",
+"english": null,
+"groups": [
+"BLIND (context): 'haptic cones and tactile cones' -- The turning cone tells by touch when to cross",
+"b210 (context): 'haptic cones and tactile cones' -- The turning cone tells by touch when to cross",
+"A-TACTILE (context): 'haptic cones and tactile cones' -- The turning cone tells by touch when to cross"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "many sets of traffic lights",
+"stated": "unnamed",
+"quote": "It was reported that many sets of traffic lights at controlled crossings do not have rotating haptic cones and tactile cones on the push button unit."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7431,
+"ref": "REF-01237",
+"subject": "street crossing with sound and light signals",
+"definition": "A street crossing where a light and a sound tell people on foot when to cross.",
+"claimed_value": "potential to be misidentified and may be of uncertain location",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "several signalled crossings beside one another, busy junctions; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "The audible signal has the potential to be misidentified and may be of uncertain location due to the general auditory environment at busy crossings. If a sound is generated at an adjacent or connected crossing, it has the potential for confusion as the low-capability individuals at adjacent crossings tend to think that they can cross the road.",
+"where": "3.4.1 Visually Affected Participants, PDF p. 32",
+"english": null,
+"groups": [
+"BLIND (context): 'audible signal' -- The section is on people who see badly, who go by the sound",
+"b210 (context): 'audible signal' -- The section is on people who see badly, who go by the sound",
+"A-NOSIGHT (context): 'audible signal' -- The section is on people who see badly, who go by the sound"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "The audible signal",
+"stated": "unnamed",
+"quote": "The audible signal has the potential to be misidentified and may be of uncertain location due to the general auditory environment at busy crossings. If a sound is generated at an adjacent or connected crossing, it has the potential for confusion as the low-capability individuals at adjacent crossings tend to think that they can cross the road."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7440,
+"ref": "REF-01237",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"claimed_value": "minimal or undetectable kerbs",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "newly pedestrianised streets; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "Participants reported that a number of newly pedestrianised areas they had experienced had minimal or undetectable kerbs. For considerable distances there is no kerb, which means there is no physical marker to prevent inadvertent excursion onto the road.",
+"where": "3.5 Cyclists and cycle lanes, PDF p. 32",
+"english": null,
+"groups": [
+"BLIND (context): 'undetectable kerbs' -- What marks the edge must be found by people who do not see it",
+"b210 (context): 'undetectable kerbs' -- What marks the edge must be found by people who do not see it",
+"A-NOSIGHT (context): 'undetectable kerbs' -- What marks the edge must be found by people who do not see it"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "newly pedestrianised areas",
+"stated": "unnamed",
+"quote": "Participants reported that a number of newly pedestrianised areas they had experienced had minimal or undetectable kerbs. For considerable distances there is no kerb, which means there is no physical marker to prevent inadvertent excursion onto the road."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7443,
+"ref": "REF-01237",
+"subject": "accessible parking",
+"definition": "Designated parking for disabled drivers/passengers",
+"claimed_value": "new cycle paths obstructing people on wheelchairs from safely accessing their parked cars",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "parking places on the road side of a cycle track, which must be crossed to reach the car; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "As well as this there was a perception of an emerging threat from new cycle paths obstructing people on wheelchairs from safely accessing their parked cars.",
+"where": "3.5 Cyclists and cycle lanes, PDF p. 33",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'people on wheelchairs'",
+"d465 (named_in_text): 'people on wheelchairs'",
+"A-REACH (named_in_text): 'people on wheelchairs'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "new cycle paths",
+"stated": "unnamed",
+"quote": "As well as this there was a perception of an emerging threat from new cycle paths obstructing people on wheelchairs from safely accessing their parked cars."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 7396,
+"ref": "REF-01237",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"claimed_value": "using kerbs to define the boundaries between footways, cycleways and the carriageway",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "town streets in Scotland; the authors' inference from the interviews; no height is given",
+"quote": "This point reinforces the importance of using kerbs to define the boundaries between footways, cycleways and the carriageway.",
+"where": "3.5 Cyclists and cycle lanes, PDF p. 34",
+"english": null,
+"groups": [
+"BLIND (context): 'define the boundaries' -- The report says that people who see badly walk into the cycle track where no kerb is felt",
+"b210 (context): 'define the boundaries' -- The report says that people who see badly walk into the cycle track where no kerb is felt",
+"A-NOSIGHT (context): 'define the boundaries' -- The report says that people who see badly walk into the cycle track where no kerb is felt"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 7415,
+"ref": "REF-01237",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"claimed_value": "individuals had inadvertently walked directly into roads and the cycle paths",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "streets without kerbs; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "One hazard identified and described was the absence of kerbs in some streets which makes users with capability variation vulnerable to stress and accidents. Examples were given where individuals had inadvertently walked directly into roads and the cycle paths.",
+"where": "3.6 Hazards, PDF p. 34",
+"english": null,
+"groups": [
+"BLIND (context): 'inadvertently walked directly into roads' -- An edge that is not felt is missed first by people who do not see it; the report says so of people who see badly (PDF p. 70)",
+"b210 (context): 'inadvertently walked directly into roads' -- An edge that is not felt is missed first by people who do not see it; the report says so of people who see badly (PDF p. 70)",
+"A-NOSIGHT (context): 'inadvertently walked directly into roads' -- An edge that is not felt is missed first by people who do not see it; the report says so of people who see badly (PDF p. 70)"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the absence of kerbs",
+"stated": "unnamed",
+"quote": "the absence of kerbs in some streets which makes users with capability variation vulnerable to stress and accidents"
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7433,
+"ref": "REF-01237",
+"subject": "firm and even path surface",
+"definition": "The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"claimed_value": "potholes on the roads and footways which can trap the wheelchairs, sticks, canes, and feet",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "streets in general; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "Also, identified as a general factor raising risk were the potholes on the roads and footways which can trap the wheelchairs, sticks, canes, and feet. Uneven slabs were noted to be enough to knock down users.",
+"where": "3.6 Hazards, PDF p. 34",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'wheelchairs'",
+"d465 (named_in_text): 'wheelchairs'",
+"A-REACH (named_in_text): 'wheelchairs'",
+"BLIND (named_in_text): 'canes'",
+"b210 (named_in_text): 'canes'",
+"A-NOSIGHT (named_in_text): 'canes'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the potholes on the roads and footways",
+"stated": "unnamed",
+"quote": "Also, identified as a general factor raising risk were the potholes on the roads and footways which can trap the wheelchairs, sticks, canes, and feet. Uneven slabs were noted to be enough to knock down users."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 7434,
+"ref": "REF-01237",
+"subject": "firm and even path surface",
+"definition": "The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"claimed_value": "Uneven slabs were noted to be enough to knock down users",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "streets in general; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "Also, identified as a general factor raising risk were the potholes on the roads and footways which can trap the wheelchairs, sticks, canes, and feet. Uneven slabs were noted to be enough to knock down users.",
+"where": "3.6 Hazards, PDF p. 34",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'wheelchairs'",
+"d465 (named_in_text): 'wheelchairs'",
+"A-REACH (named_in_text): 'wheelchairs'",
+"BLIND (named_in_text): 'canes'",
+"b210 (named_in_text): 'canes'",
+"A-NOSIGHT (named_in_text): 'canes'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the potholes on the roads and footways",
+"stated": "unnamed",
+"quote": "Also, identified as a general factor raising risk were the potholes on the roads and footways which can trap the wheelchairs, sticks, canes, and feet. Uneven slabs were noted to be enough to knock down users."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 7441,
+"ref": "REF-01237",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"claimed_value": "using surface colours to differentiate the cycle paths and the roads were perceived as helpful, nevertheless, risk levels remained too high",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "cycle tracks told from the road by colour alone; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "Design efforts using surface colours to differentiate the cycle paths and the roads were perceived as helpful, nevertheless, risk levels remained too high.",
+"where": "3.5 Cyclists and cycle lanes, PDF p. 34",
+"english": null,
+"groups": [],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "surface colours",
+"stated": "unnamed",
+"quote": "Design efforts using surface colours to differentiate the cycle paths and the roads were perceived as helpful, nevertheless, risk levels remained too high."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7391,
+"ref": "REF-01237",
+"subject": "reach height",
+"definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"claimed_value": "the buttons tend to be at a sensible height",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "push buttons at signalled crossings, in the words of a wheelchair user with a spinal injury; from a low recumbent cycle the same person calls them dreadful; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "As a wheelchair user, I've had very few problems because the buttons tend to be at a sensible height. And I don't tend to have to go into the road to press them and things like that.",
+"where": "3.6 Hazards, Quote 15, PDF p. 35",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'wheelchair user'",
+"d445 (named_in_text): 'wheelchair user'",
+"A-REACH (named_in_text): 'wheelchair user'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "manual_self_propelled",
+"harm_finding": 0
+},
+{
+"id": 7398,
+"ref": "REF-01237",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"claimed_value": "The clear use of consistent kerb types and heights to highlight boundaries",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": "edges of footways where tactile paving is used for several ends; put forward as a possible solution; no height is given",
+"quote": "The clear use of consistent kerb types and heights to highlight boundaries could provide a solution to this ambiguity.",
+"where": "3.8.1 Ambiguity of Tactile Footways and Gutters, PDF p. 36",
+"english": null,
+"groups": [
+"BLIND (context): 'highlight boundaries' -- The section is on what people who see badly feel underfoot",
+"b210 (context): 'highlight boundaries' -- The section is on what people who see badly feel underfoot",
+"A-NOSIGHT (context): 'highlight boundaries' -- The section is on what people who see badly feel underfoot"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 7412,
+"ref": "REF-01237",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"claimed_value": "a very shallow kerb that then sloped down to a shallow angle might not be as easily identifiable as some as a steeper or higher one",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "kerbs and lowered kerbs in general, in the words of a blind user of a cane, who accepts lowered kerbs that are conspicuous enough; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "a very shallow kerb that then sloped down to a shallow angle might not be as easily identifiable as some as a steeper or higher one. But, I recognize the need to have dropped out kerbs and that users are fine, as long as they are sufficiently conspicuous",
+"where": "3.8.1 Ambiguity of Tactile Footways and Gutters, PDF p. 37",
+"english": null,
+"groups": [
+"BLIND (context): 'identifiable' -- Participant 2 is registered blind and walks with a cane (table 3-1)",
+"b210 (context): 'identifiable' -- Participant 2 is registered blind and walks with a cane (table 3-1)",
+"A-NOSIGHT (context): 'identifiable' -- Participant 2 is registered blind and walks with a cane (table 3-1)"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "a very shallow kerb",
+"stated": "unnamed",
+"quote": "a very shallow kerb that then sloped down to a shallow angle might not be as easily identifiable as some as a steeper or higher one. But, I recognize the need to have dropped out kerbs and that users are fine, as long as they are sufficiently conspicuous"
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "cane",
+"harm_finding": 1
+},
+{
+"id": 7386,
+"ref": "REF-01237",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"claimed_value": "a consistent and distinctive layout without excessive height kerbs",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "newly rebuilt streets; what the ten disabled people interviewed asked for; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "The general consensus was for a consistent and distinctive layout without excessive height kerbs.",
+"where": "3.8.2 Design inconsistency, PDF p. 38",
+"english": null,
+"groups": [
+"MOB (context): 'without excessive height kerbs' -- The next sentences say that the kerbs there are hazardous for wheelchairs",
+"d465 (context): 'without excessive height kerbs' -- The next sentences say that the kerbs there are hazardous for wheelchairs",
+"A-REACH (context): 'without excessive height kerbs' -- The next sentences say that the kerbs there are hazardous for wheelchairs",
+"BLIND (context): 'distinctive layout' -- The next sentences name people with high visual impairment, who expect to detect the kerb",
+"b210 (context): 'distinctive layout' -- The next sentences name people with high visual impairment, who expect to detect the kerb",
+"A-NOSIGHT (context): 'distinctive layout' -- The next sentences name people with high visual impairment, who expect to detect the kerb"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 7392,
+"ref": "REF-01237",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"claimed_value": "encouraged confident progress through areas with tactile indicators",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "streets in general; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "Tactile paving was a familiar property of the streets and encouraged confident progress through areas with tactile indicators for the impaired users.",
+"where": "3.8.3 Design Inconsistency with Street Furniture, Obstacles, and Roadworks, PDF p. 39",
+"english": null,
+"groups": [
+"BLIND (context): 'tactile indicators' -- What is felt underfoot serves people who see badly",
+"b210 (context): 'tactile indicators' -- What is felt underfoot serves people who see badly",
+"A-TACTILE (context): 'tactile indicators' -- What is felt underfoot serves people who see badly"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+},
+{
+"id": 7426,
+"ref": "REF-01237",
+"subject": "maintenance of tactile paving surfaces",
+"definition": "Tactile paving is looked after when laid: worn studs and bars are replaced, and what is taken up for street works is put back.",
+"claimed_value": "the tactile indicators were removed due to utility work and omitted or incorrectly fixed back",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "street works; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "However, this trust was broken in cases where the tactile indicators were removed due to utility work and omitted or incorrectly fixed back.",
+"where": "3.8.3 Design Inconsistency with Street Furniture, Obstacles, and Roadworks, PDF p. 39",
+"english": null,
+"groups": [
+"BLIND (context): 'tactile indicators' -- What is felt underfoot serves people who see badly",
+"b210 (context): 'tactile indicators' -- What is felt underfoot serves people who see badly",
+"A-TACTILE (context): 'tactile indicators' -- What is felt underfoot serves people who see badly"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the tactile indicators were removed",
+"stated": "unnamed",
+"quote": "However, this trust was broken in cases where the tactile indicators were removed due to utility work and omitted or incorrectly fixed back."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7438,
+"ref": "REF-01237",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"claimed_value": "obstructions which include planters, bollards, bike racks and shops",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "footways with kerbs in streets with many shops; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "Navigation and situational awareness were affected on the kerbed footways resulting from obstructions which include planters, bollards, bike racks and shops.",
+"where": "3.8.3 Design Inconsistency with Street Furniture, Obstacles, and Roadworks, PDF p. 39",
+"english": null,
+"groups": [
+"BLIND (context): 'Navigation and situational awareness' -- Told by a blind user of a cane (Quote 22)",
+"b114 (context): 'Navigation and situational awareness' -- Told by a blind user of a cane (Quote 22)",
+"A-NOSIGHT (context): 'Navigation and situational awareness' -- Told by a blind user of a cane (Quote 22)"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "obstructions",
+"stated": "unnamed",
+"quote": "Navigation and situational awareness were affected on the kerbed footways resulting from obstructions which include planters, bollards, bike racks and shops."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "not_device_scoped",
+"harm_finding": 1
+},
+{
+"id": 7370,
+"ref": "REF-01237",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"claimed_value": "some athletic participants comfortable with traversing the kerbs of standard height",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "kerb of ordinary height (100 mm upstand by section 3.3.1) crossed in a wheelchair without a lowered part; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews; said of some athletic users only",
+"quote": "This was managed with varying degrees of difficulty, with some athletic participants comfortable with traversing the kerbs of standard height. However, other participants perceived these as a hazard and they were not able to ascend standard kerbs with their wheelchairs and aborted the manoeuvre as too risky.",
+"where": "3.9.2 Design and Features of Wheelchairs, PDF p. 40",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'wheelchairs'",
+"d465 (named_in_text): 'wheelchairs'",
+"A-REACH (named_in_text): 'wheelchairs'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 7371,
+"ref": "REF-01237",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"claimed_value": "they were not able to ascend standard kerbs with their wheelchairs",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "kerb of ordinary height (100 mm upstand by section 3.3.1) crossed in a wheelchair without a lowered part; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews; some of the wheelchair users",
+"quote": "However, other participants perceived these as a hazard and they were not able to ascend standard kerbs with their wheelchairs and aborted the manoeuvre as too risky.",
+"where": "3.9.2 Design and Features of Wheelchairs, PDF p. 40",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'with their wheelchairs'",
+"d465 (named_in_text): 'with their wheelchairs'",
+"A-REACH (named_in_text): 'with their wheelchairs'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "standard kerbs",
+"stated": "unnamed",
+"quote": "they were not able to ascend standard kerbs with their wheelchairs"
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 7372,
+"ref": "REF-01237",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"claimed_value": "the greatest problem faced while using a wheelchair is the height of the kerb due to the potential tipping hazard or inability to crest the kerb",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "kerb between road and footway; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "Participants indicated that it may be that the greatest problem faced while using a wheelchair is the height of the kerb due to the potential tipping hazard or inability to crest the kerb and move from the carriageway to the pedestrian footway.",
+"where": "3.9.2 Design and Features of Wheelchairs, PDF p. 41",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'using a wheelchair'",
+"d465 (named_in_text): 'using a wheelchair'",
+"A-REACH (named_in_text): 'using a wheelchair'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the height of the kerb",
+"stated": "unnamed",
+"quote": "the greatest problem faced while using a wheelchair is the height of the kerb"
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 7373,
+"ref": "REF-01237",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"claimed_value": "identified a greater hazard in ascending the kerbs to the footway",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "kerb between road and footway, in an electric wheelchair without small castors; one user, who can also walk with crutches; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "Participant 6 reported it to be easier descending kerbs with an electric wheelchair; without the small castors but identified a greater hazard in ascending the kerbs to the footway.",
+"where": "3.9.2 Design and Features of Wheelchairs, PDF p. 41",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'electric wheelchair'",
+"d465 (named_in_text): 'electric wheelchair'",
+"A-REACH (named_in_text): 'electric wheelchair'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the kerbs to the footway",
+"stated": "unnamed",
+"quote": "identified a greater hazard in ascending the kerbs to the footway"
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "power_chair",
+"harm_finding": 1
+},
+{
+"id": 7435,
+"ref": "REF-01237",
+"subject": "firm and even path surface",
+"definition": "The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"claimed_value": "generated vibrations and oscillation that caused severe back pain",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "footways, kerbs and roads rolled over in a wheelchair for a long time; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews",
+"quote": "With prolonged use, the uneven condition of the footways, kerbs, and roadway generated vibrations and oscillation that caused severe back pain. Extreme acceleration shocks, and vibrations from casters, could lead to immediate significant pain and muscle spasm.",
+"where": "3.9.2 Design and Features of Wheelchairs, PDF p. 41",
+"english": null,
+"groups": [
+"MOB (context): 'vibrations from casters' -- The passage is on the suspension of wheelchairs",
+"d465 (context): 'vibrations from casters' -- The passage is on the suspension of wheelchairs",
+"A-REACH (context): 'vibrations from casters' -- The passage is on the suspension of wheelchairs",
+"b280 (named_in_text): 'severe back pain'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the uneven condition of the footways, kerbs, and roadway",
+"stated": "unnamed",
+"quote": "With prolonged use, the uneven condition of the footways, kerbs, and roadway generated vibrations and oscillation that caused severe back pain. Extreme acceleration shocks, and vibrations from casters, could lead to immediate significant pain and muscle spasm."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 7379,
+"ref": "REF-01237",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"claimed_value": "able to identify the kerb with the use of their cane and noted they would be comfortable to traverse this kerb",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "kerb of Constitution Street, 110 mm upstand by table 2-1, visited with the researchers in autumn 2022, Edinburgh; one blind user of a cane who also hears badly",
+"quote": "During the site visit at Constitution Street, Participant 2 was able to identify the kerb with the use of their cane and noted they would be comfortable to traverse this kerb and crossing the road with the use of their cane.",
+"where": "4.2.1 Crossings, PDF p. 43",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'with the use of their cane'",
+"b210 (named_in_text): 'with the use of their cane'",
+"A-NOSIGHT (named_in_text): 'with the use of their cane'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "cane",
+"harm_finding": 0
+},
+{
+"id": 7423,
+"ref": "REF-01237",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"claimed_value": "the tactile paving was not providing any detectable difference to the participant using the cane at that location",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "crossing over a cycle track on Picardy Place, visited with the researchers in autumn 2022, Edinburgh; one blind user of a cane who also hears badly",
+"quote": "During the site visit at Picardy Place, they noted that it was impossible to tell when they were approaching the cycleway from the footway, see Figure 4-2. They reported that the tactile paving was not providing any detectable difference to the participant using the cane at that location.",
+"where": "4.2.1 Crossings, PDF p. 44",
+"english": null,
+"groups": [
+"BLIND (named_in_text): 'participant using the cane'",
+"b210 (named_in_text): 'participant using the cane'",
+"A-TACTILE (named_in_text): 'participant using the cane'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the tactile paving",
+"stated": "unnamed",
+"quote": "During the site visit at Picardy Place, they noted that it was impossible to tell when they were approaching the cycleway from the footway, see Figure 4-2. They reported that the tactile paving was not providing any detectable difference to the participant using the cane at that location."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "cane",
+"harm_finding": 1
+},
+{
+"id": 7442,
+"ref": "REF-01237",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"claimed_value": "too narrow for safe use as a wheelchair was forced to approach from the roadside",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "marked parking bays for disabled people along George Street, understood to date from before 2010, visited with the researchers in autumn 2022, Edinburgh; the width is not given",
+"quote": "Other participants observed that these older disabled parking areas were too narrow for safe use as a wheelchair was forced to approach from the roadside where little separation from traffic was available. This was considered hazardous for disabled users.",
+"where": "4.3.1 Longitudinal Kerbs, PDF p. 45",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'a wheelchair'",
+"d465 (named_in_text): 'a wheelchair'",
+"A-REACH (named_in_text): 'a wheelchair'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "these older disabled parking areas",
+"stated": "unnamed",
+"quote": "Other participants observed that these older disabled parking areas were too narrow for safe use as a wheelchair was forced to approach from the roadside where little separation from traffic was available. This was considered hazardous for disabled users."
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "mixed",
+"harm_finding": 1
+},
+{
+"id": 7377,
+"ref": "REF-01237",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"claimed_value": "a key problem for wheelchair users as it relates to the kerbing arrangements is the drop height more than the shape",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "signalled crossing on Constitution Street, visited with the researchers in autumn 2022, Edinburgh; the authors' conclusion from one wheelchair user (repeated for another, PDF p. 57)",
+"quote": "From observation and listening to the feedback from the participant a key problem for wheelchair users as it relates to the kerbing arrangements is the drop height more than the shape.",
+"where": "4.4.1 Controlled Crossings, PDF p. 48",
+"english": null,
+"groups": [
+"MOB (named_in_text): 'wheelchair users'",
+"d465 (named_in_text): 'wheelchair users'",
+"A-REACH (named_in_text): 'wheelchair users'"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "the drop height",
+"stated": "unnamed",
+"quote": "a key problem for wheelchair users as it relates to the kerbing arrangements is the drop height"
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "field_observation",
+"device_class": "manual_self_propelled",
+"harm_finding": 1
+},
+{
+"id": 7378,
+"ref": "REF-01237",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"claimed_value": "on-street parking that they considered to be untraversable",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "kerbs of George Street beside parking places (85 mm upstand for the street by table 2-1; the kerb meant is not measured), visited with the researchers in autumn 2022, Edinburgh; one wheelchair user with a spinal injury",
+"quote": "During the site visits at all locations Participant 5 expressed difficulty ascending and descending from various kerbs. Specifically at George Street where there was on-street parking that they considered to be untraversable.",
+"where": "4.4.3 Notable Kerb and Road Arrangements, PDF p. 49",
+"english": null,
+"groups": [
+"MOB (context): 'ascending and descending from various kerbs' -- Participant 5 uses a wheelchair (table 3-1)",
+"d465 (context): 'ascending and descending from various kerbs' -- Participant 5 uses a wheelchair (table 3-1)",
+"A-REACH (context): 'ascending and descending from various kerbs' -- Participant 5 uses a wheelchair (table 3-1)"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "various kerbs",
+"stated": "unnamed",
+"quote": "expressed difficulty ascending and descending from various kerbs"
+}
+],
+"echo_of": null,
+"root_type": "participatory_finding",
+"root_ref_id": "REF-01237",
+"measurement_paradigm": "participatory_spatial",
+"device_class": "manual_self_propelled",
+"harm_finding": 1
+}
+]
+}

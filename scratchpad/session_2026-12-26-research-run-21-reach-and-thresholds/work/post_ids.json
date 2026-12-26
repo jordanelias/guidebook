@@ -1,0 +1,444 @@
+{
+"K.std.obs": {
+"observation_id": 1435,
+"created": true,
+"verbatim": "scoped"
+},
+"K.std.adj": {
+"adjudication_id": 1458,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"K.std.al": {
+"term_id": "TERM-172",
+"alias": "standard kerbs",
+"language": "en",
+"route": "observation",
+"form_id": 3572,
+"alias_type": "BROADER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"K.cham.obs": {
+"observation_id": 1436,
+"created": true,
+"verbatim": "scoped"
+},
+"K.cham.adj": {
+"adjudication_id": 1459,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"K.btn.obs": {
+"observation_id": 1437,
+"created": true,
+"verbatim": "scoped"
+},
+"K.btn.adj": {
+"adjudication_id": 1460,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"K.rais2.obs": {
+"observation_id": 1438,
+"created": true,
+"verbatim": "scoped"
+},
+"K.rais2.adj": {
+"adjudication_id": 1461,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"K.rais2.al": {
+"term_id": "TERM-532",
+"alias": "raised table format of crossing",
+"language": "en",
+"route": "observation",
+"form_id": 3573,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"K.drain.obs": {
+"observation_id": 1439,
+"created": true,
+"verbatim": "scoped"
+},
+"K.drain.adj": {
+"adjudication_id": 1462,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"K.drain.al": {
+"term_id": "TERM-138",
+"alias": "metal, slotted drains",
+"language": "en",
+"route": "observation",
+"form_id": 3574,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"K.xfall.obs": {
+"observation_id": 1440,
+"created": true,
+"verbatim": "scoped"
+},
+"K.xfall.adj": {
+"adjudication_id": 1463,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"K.xfall.al": {
+"term_id": "TERM-117",
+"alias": "crossfall",
+"language": "en",
+"route": "observation",
+"form_id": 3575,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"K.time.obs": {
+"observation_id": 1441,
+"created": true,
+"verbatim": "scoped"
+},
+"K.time.adj": {
+"adjudication_id": 1464,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"K.time.al": {
+"term_id": "TERM-342",
+"alias": "crossing timing",
+"language": "en",
+"route": "observation",
+"form_id": 3576,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"V.curb.obs": {
+"observation_id": 1442,
+"created": true,
+"verbatim": "scoped"
+},
+"V.curb.adj": {
+"adjudication_id": 1465,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"V.curb.al": {
+"term_id": "TERM-172",
+"alias": "curb height",
+"language": "en",
+"route": "observation",
+"form_id": 3577,
+"alias_type": "SYNONYM",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"V.xf.obs": {
+"observation_id": 1443,
+"created": true,
+"verbatim": "scoped"
+},
+"V.xf.adj": {
+"adjudication_id": 1466,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"V.xf.al": {
+"term_id": "TERM-117",
+"alias": "grade of the cross-slope",
+"language": "en",
+"route": "observation",
+"form_id": 3578,
+"alias_type": "SYNONYM",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"V.worst.obs": {
+"observation_id": 1444,
+"created": true,
+"verbatim": "scoped"
+},
+"V.worst.adj": {
+"adjudication_id": 1467,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"V.worst.al": {
+"term_id": "TERM-137",
+"alias": "ground types",
+"language": "en",
+"route": "observation",
+"form_id": 3579,
+"alias_type": "BROADER",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"P.vib.obs": {
+"observation_id": 1445,
+"created": true,
+"verbatim": "scoped"
+},
+"P.vib.adj": {
+"adjudication_id": 1468,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"P.vib.al": {
+"term_id": "TERM-107",
+"alias": "obstacle height",
+"language": "en",
+"route": "observation",
+"form_id": 3580,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ls REF-01237 threshold-and-level-access": {
+"ref_id": "REF-01237",
+"slug": "threshold-and-level-access",
+"local_ref_id": "GB-301",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Which kerbs disabled people can cross or find: ten interviews, five visits to streets (chapters 3 and 4).",
+"dry_run": false
+},
+"ls REF-01237 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01237",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "GB-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Kerbs, lowered kerbs and slopes in a wheelchair, steps with a stick (3.3.3, 3.9.2, 4.8.1).",
+"dry_run": false
+},
+"ls REF-01237 reach-range-and-accessible-controls": {
+"ref_id": "REF-01237",
+"slug": "reach-range-and-accessible-controls",
+"local_ref_id": "GB-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Push buttons of signalled crossings: too high, or reached only from a slope (3.6, 4.6.1, 4.8.1).",
+"dry_run": false
+},
+"ls REF-01239 threshold-and-level-access": {
+"ref_id": "REF-01239",
+"slug": "threshold-and-level-access",
+"local_ref_id": "TH-301",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "The strain of climbing kerbs of 4 to 12 cm in a manual wheelchair (3.3); door thresholds were not studied.",
+"dry_run": false
+},
+"ls REF-01239 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01239",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "TH-301",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The strain of pushing a wheelchair up and across slopes and over kerbs: 34 studies (chapter 3).",
+"dry_run": false
+},
+"ls REF-01238 threshold-and-level-access": {
+"ref_id": "REF-01238",
+"slug": "threshold-and-level-access",
+"local_ref_id": "TH-302",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Planks of 11, 16 and 27 mm in place of a door threshold, crossed in powered wheelchairs.",
+"dry_run": false
+},
+"ls REF-01238 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01238",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "TH-302",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The shaking caused by a threshold, by height and speed.",
+"dry_run": false
+},
+"mfK": {
+"exec_id": 633,
+"slug": null,
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"mfV": {
+"exec_id": 634,
+"slug": null,
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"mbV": {
+"exec_id": 635,
+"slug": null,
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"s1": {
+"candidate_id": "835",
+"dry_run": false
+},
+"s2": {
+"candidate_id": "836",
+"dry_run": false
+},
+"s3": {
+"candidate_id": "837",
+"dry_run": false
+},
+"s4": {
+"candidate_id": "838",
+"dry_run": false
+},
+"s5": {
+"candidate_id": "839",
+"dry_run": false
+},
+"s6": {
+"candidate_id": "840",
+"dry_run": false
+},
+"s7": {
+"candidate_id": "841",
+"dry_run": false
+},
+"s8": {
+"candidate_id": "842",
+"dry_run": false
+},
+"s9": {
+"candidate_id": "843",
+"dry_run": false
+},
+"s10": {
+"candidate_id": "844",
+"dry_run": false
+},
+"mK": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mK2": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mV": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mV2": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mP": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mP2": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"conf": {
+"updated": "CONF-0003"
+},
+"g1": {
+"gap_id": "GAP-1095",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1096",
+"dry_run": false
+},
+"c1": {
+"candidate_id": "845",
+"dry_run": false
+},
+"c2": {
+"candidate_id": "846",
+"dry_run": false
+},
+"c3": {
+"candidate_id": "847",
+"dry_run": false
+},
+"c4": {
+"candidate_id": "848",
+"dry_run": false
+},
+"c6": {
+"candidate_id": "849",
+"dry_run": false
+},
+"c7": {
+"candidate_id": "850",
+"dry_run": false
+},
+"c8": {
+"candidate_id": "851",
+"dry_run": false
+},
+"c10": {
+"candidate_id": "852",
+"dry_run": false
+},
+"c11": {
+"candidate_id": "853",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1097",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-1098",
+"dry_run": false
+}
+}

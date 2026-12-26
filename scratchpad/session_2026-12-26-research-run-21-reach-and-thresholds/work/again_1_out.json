@@ -1,0 +1,259 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-21-reach-and-thresholds/work/again_1.json",
+ "rows": [
+  {
+   "id": 7372,
+   "ok": true
+  },
+  {
+   "id": 7374,
+   "ok": true
+  },
+  {
+   "id": 7375,
+   "ok": true
+  },
+  {
+   "id": 7376,
+   "ok": true
+  },
+  {
+   "id": 7379,
+   "ok": true
+  },
+  {
+   "id": 7393,
+   "ok": true
+  },
+  {
+   "id": 7394,
+   "ok": true
+  },
+  {
+   "id": 7395,
+   "ok": true
+  },
+  {
+   "id": 7400,
+   "ok": true
+  },
+  {
+   "id": 7401,
+   "ok": true
+  },
+  {
+   "id": 7402,
+   "ok": true
+  },
+  {
+   "id": 7405,
+   "ok": true
+  },
+  {
+   "id": 7406,
+   "ok": true
+  },
+  {
+   "id": 7407,
+   "ok": true
+  },
+  {
+   "id": 7410,
+   "ok": true
+  },
+  {
+   "id": 7418,
+   "ok": true
+  },
+  {
+   "id": 7419,
+   "ok": true
+  },
+  {
+   "id": 7420,
+   "ok": true
+  },
+  {
+   "id": 7421,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says 'controlled' crossings, which PDF p. 20 defines as crossings with some form of traffic control, 'e.g., Zebra, Pelican or Toucan'. 'Signalled' leaves the zebra crossing out and so narrows when the finding holds.",
+     "correct": "controlled crossings (zebra or signalled) of recent make over both a cycle track and the road; kerbs felt to be high together with steep crossfalls; no slope or height is given"
+    }
+   ]
+  },
+  {
+   "id": 7430,
+   "ok": true
+  },
+  {
+   "id": 7446,
+   "ok": true
+  },
+  {
+   "id": 7447,
+   "ok": true
+  },
+  {
+   "id": 7448,
+   "ok": true
+  },
+  {
+   "id": 7449,
+   "ok": true
+  },
+  {
+   "id": 7450,
+   "ok": true
+  },
+  {
+   "id": 7451,
+   "ok": true
+  },
+  {
+   "id": 7452,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says 'controlled' crossings, which PDF p. 20 defines as crossings with some form of traffic control, 'e.g., Zebra, Pelican or Toucan'. 'Signalled' leaves the zebra crossing out and so narrows when the finding holds.",
+     "correct": "controlled crossings (zebra or signalled); streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews"
+    }
+   ]
+  },
+  {
+   "id": 7453,
+   "ok": true
+  },
+  {
+   "id": 7454,
+   "ok": true
+  },
+  {
+   "id": 7455,
+   "ok": true
+  },
+  {
+   "id": 7456,
+   "ok": true
+  },
+  {
+   "id": 7457,
+   "ok": true
+  },
+  {
+   "id": 7458,
+   "ok": true
+  },
+  {
+   "id": 7459,
+   "ok": true
+  },
+  {
+   "id": 7460,
+   "ok": true
+  },
+  {
+   "id": 7461,
+   "ok": true
+  },
+  {
+   "id": 7462,
+   "ok": true
+  },
+  {
+   "id": 7463,
+   "ok": true
+  },
+  {
+   "id": 7464,
+   "ok": true
+  },
+  {
+   "id": 7465,
+   "ok": true
+  },
+  {
+   "id": 7466,
+   "ok": true
+  },
+  {
+   "id": 7467,
+   "ok": true
+  },
+  {
+   "id": 7468,
+   "ok": true
+  },
+  {
+   "id": 7469,
+   "ok": true
+  },
+  {
+   "id": 7470,
+   "ok": true
+  },
+  {
+   "id": 7471,
+   "ok": true
+  },
+  {
+   "id": 7472,
+   "ok": true
+  },
+  {
+   "id": 7473,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says 'controlled' crossings, which PDF p. 20 defines as crossings with some form of traffic control, 'e.g., Zebra, Pelican or Toucan'. 'Signalled' leaves the zebra crossing out and so narrows when the finding holds.",
+     "correct": "controlled crossings (zebra or signalled) of recent make that cross both a cycle track and the road; no distance is given"
+    }
+   ]
+  },
+  {
+   "id": 7474,
+   "ok": true
+  },
+  {
+   "id": 7475,
+   "ok": true
+  },
+  {
+   "id": 7476,
+   "ok": true
+  },
+  {
+   "id": 7477,
+   "ok": true
+  },
+  {
+   "id": 7478,
+   "ok": true
+  },
+  {
+   "id": 7479,
+   "ok": true
+  },
+  {
+   "id": 7480,
+   "ok": true
+  },
+  {
+   "id": 7481,
+   "ok": true
+  },
+  {
+   "id": 7482,
+   "ok": true
+  },
+  {
+   "id": 7483,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

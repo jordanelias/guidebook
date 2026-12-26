@@ -1,0 +1,32 @@
+{
+"rows": [
+{
+"id": 7484,
+"ref": "REF-00468",
+"subject": "handle-side door clearance",
+"definition": "Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"claimed_value": "406",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": null,
+"figure_role": "finding",
+"setting": "beside the latch on the pull side of a tested door of 1040 mm clear opening without a closer; going through was no harder than at a door of 825 mm with 800 mm there; pulling the door open was harder at this door (maximal effort or impossible in 27% of trials against 13%, PDF p. 78), and closing it is not meant; the authors conclude from it that the 457 mm asked for beside recessed doors is acceptable, a figure they did not test",
+"quote": "The lack of differences between the findings for the passage task on the pull sides of Doors 1, 800 mm (31.5 in.) latch clearance, and Door 2, 406 mm (16 in.) latch clearance, demonstrate that an 457 mm (18 in.) clearance required in recessed doors is acceptable although we do not have data to demonstrate whether the 305 mm (12 in.) latch clearance on other doors is satisfactory.",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"english": null,
+"groups": [
+"MOB (study_participants): 'wheeled mobility device'",
+"d465 (study_participants): 'wheeled mobility device'",
+"A-REACH (study_participants): 'wheeled mobility device'",
+"d445 (study_participants): 'wheeled mobility device'"
+],
+"relations": [],
+"echo_of": null,
+"root_type": "measurement_primary",
+"root_ref_id": "REF-00468",
+"measurement_paradigm": "field_observation",
+"device_class": "mixed",
+"harm_finding": 0
+}
+]
+}

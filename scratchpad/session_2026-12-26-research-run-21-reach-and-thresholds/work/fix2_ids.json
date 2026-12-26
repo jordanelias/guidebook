@@ -1,0 +1,134 @@
+{
+"s7376": {
+"table": "source_value_extractions",
+"extraction_id": 7376,
+"was": {
+"setting": "kerb of Constitution Street where there is no signalled crossing, 110 mm upstand for the place by table 2-1 (whether this kerb was measured is not said), visited with the researchers in autumn 2022, Edinburgh; a judgment noted while one highly able user crossed it; another wheelchair user called some kerbs of this street hazardous (PDF p. 49)"
+},
+"now": {
+"setting": "kerb of Constitution Street where there is no controlled crossing (signals or zebra), 110 mm upstand for the place by table 2-1 (whether this kerb was measured is not said), visited with the researchers in autumn 2022, Edinburgh; a judgment noted while one highly able user crossed it; another wheelchair user called some kerbs of this street hazardous (PDF p. 49)"
+},
+"dry_run": false
+},
+"s7387": {
+"table": "source_value_extractions",
+"extraction_id": 7387,
+"was": {
+"setting": "lowered kerb at the start of a street crossing, signalled or not; no slope is given"
+},
+"now": {
+"setting": "lowered kerb at the start of a street crossing, controlled by signals or a zebra or not; no slope is given"
+},
+"dry_run": false
+},
+"s7394": {
+"table": "source_value_extractions",
+"extraction_id": 7394,
+"was": {
+"setting": "signalled crossings, sometimes; no time is given"
+},
+"now": {
+"setting": "controlled crossings (signals or zebra), sometimes; no time is given"
+},
+"dry_run": false
+},
+"s7419": {
+"table": "source_value_extractions",
+"extraction_id": 7419,
+"was": {
+"setting": "lowered kerb at the start of a crossing, signalled or not, in a wheelchair; even or especially where stabilisers are fitted"
+},
+"now": {
+"setting": "lowered kerb at the start of a crossing, controlled by signals or a zebra or not, in a wheelchair; even or especially where stabilisers are fitted"
+},
+"dry_run": false
+},
+"s7421": {
+"table": "source_value_extractions",
+"extraction_id": 7421,
+"was": {
+"setting": "signalled crossings of recent make over both a cycle track and the road; kerbs felt to be high together with steep crossfalls; no slope or height is given"
+},
+"now": {
+"setting": "controlled crossings (signals or zebra) of recent make over both a cycle track and the road; kerbs felt to be high together with steep crossfalls; no slope or height is given"
+},
+"dry_run": false
+},
+"s7424": {
+"table": "source_value_extractions",
+"extraction_id": 7424,
+"was": {
+"setting": "tactile paving at signalled crossings whose lowered kerb is nearly level with the road; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews"
+},
+"now": {
+"setting": "tactile paving at controlled crossings (signals or zebra) whose lowered kerb is nearly level with the road; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews"
+},
+"dry_run": false
+},
+"s7446": {
+"table": "source_value_extractions",
+"extraction_id": 7446,
+"was": {
+"setting": "going down a kerb and up the one on the far side of a road in a wheelchair, for some users; many therefore keep to signalled crossings; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews"
+},
+"now": {
+"setting": "going down a kerb and up the one on the far side of a road in a wheelchair, for some users; many therefore keep to controlled crossings (signals or zebra); streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews"
+},
+"dry_run": false
+},
+"s7447": {
+"table": "source_value_extractions",
+"extraction_id": 7447,
+"was": {
+"setting": "going down a kerb and up the one on the far side of a road in a wheelchair, for some users; many therefore keep to signalled crossings; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews"
+},
+"now": {
+"setting": "going down a kerb and up the one on the far side of a road in a wheelchair, for some users; many therefore keep to controlled crossings (signals or zebra); streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews"
+},
+"dry_run": false
+},
+"s7448": {
+"table": "source_value_extractions",
+"extraction_id": 7448,
+"was": {
+"setting": "lowered kerb at a signalled crossing, told of a blind user of a cane; no height is given; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews"
+},
+"now": {
+"setting": "lowered kerb at a controlled crossing (signals or zebra), told of a blind user of a cane; no height is given; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews"
+},
+"dry_run": false
+},
+"s7452": {
+"table": "source_value_extractions",
+"extraction_id": 7452,
+"was": {
+"setting": "signalled crossings; streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews"
+},
+"now": {
+"setting": "controlled crossings (signals or zebra); streets of Edinburgh and other Scottish places as ten disabled people described them in online interviews"
+},
+"dry_run": false
+},
+"s7473": {
+"table": "source_value_extractions",
+"extraction_id": 7473,
+"was": {
+"setting": "signalled crossings of recent make that cross both a cycle track and the road; no distance is given"
+},
+"now": {
+"setting": "controlled crossings (signals or zebra) of recent make that cross both a cycle track and the road; no distance is given"
+},
+"dry_run": false
+},
+"s7477": {
+"table": "source_value_extractions",
+"extraction_id": 7477,
+"was": {
+"setting": "roads and footways at signalled crossings, worst where the holes lie close to kerbs"
+},
+"now": {
+"setting": "roads and footways at controlled crossings (signals or zebra), worst where the holes lie close to kerbs"
+},
+"dry_run": false
+}
+}

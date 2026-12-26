@@ -1,0 +1,2 @@
+# Second reading after correction, D2, run 21
+Read `reader_brief_D.md` in this folder first (same sources). Packet: scratchpad/session_2026-12-26-research-run-21-reach-and-thresholds/work/read_D2.json . Answer: read_D2_out.json in the same folder. Two rows, 4155 and 18, corrected after the first reading (the setting of 4155; the basis of the group MOB on 18). Read each as it stands now. No "direction" question this time.

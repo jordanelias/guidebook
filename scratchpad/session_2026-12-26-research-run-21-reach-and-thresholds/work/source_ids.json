@@ -1,0 +1,86 @@
+{
+"K": {
+"ref_id": "REF-01237",
+"linked_slug": "threshold-and-level-access",
+"local_ref_id": "GB-301",
+"dry_run": false
+},
+"P": {
+"ref_id": "REF-01238",
+"linked_slug": "threshold-and-level-access",
+"local_ref_id": "TH-302",
+"dry_run": false
+},
+"cK": {
+"candidate_id": 658,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01237",
+"suggested_slug": "threshold-and-level-access",
+"edge_owed": "db.py link-admission --exec-id 516 --ref-id REF-01237 --reason ... --session ..."
+},
+"lK": {
+"exec_id": 516,
+"ref_id": "REF-01237",
+"changed": true,
+"edge_added": true,
+"candidates": [
+658
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"cP": {
+"candidate_id": 661,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01238",
+"suggested_slug": "threshold-and-level-access",
+"edge_owed": "db.py link-admission --exec-id 518 --ref-id REF-01238 --reason ... --session ..."
+},
+"lP": {
+"exec_id": 518,
+"ref_id": "REF-01238",
+"changed": true,
+"edge_added": true,
+"candidates": [
+661
+],
+"results_admitted": {
+"was": 1,
+"now": 2
+},
+"other_admitting_execs": []
+},
+"V": {
+"ref_id": "REF-01239",
+"linked_slug": "threshold-and-level-access",
+"local_ref_id": "TH-301",
+"dry_run": false
+},
+"cV": {
+"candidate_id": 114,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01239",
+"suggested_slug": null,
+"edge_owed": "db.py link-admission --exec-id 76 --ref-id REF-01239 --reason ... --session ..."
+},
+"lV": {
+"exec_id": 76,
+"ref_id": "REF-01239",
+"changed": true,
+"edge_added": true,
+"candidates": [
+114
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+}
+}

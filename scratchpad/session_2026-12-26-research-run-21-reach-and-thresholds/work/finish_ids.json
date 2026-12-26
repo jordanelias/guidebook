@@ -1,0 +1,79 @@
+{
+"d985": {
+"finding_id": 985,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226071541_2026-12-26-research-run-21-reach-and-thresholds.sql",
+"disposed_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"disposed_at": "2026-12-26 07:15"
+},
+"d986": {
+"finding_id": 986,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226071541_2026-12-26-research-run-21-reach-and-thresholds.sql",
+"disposed_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"disposed_at": "2026-12-26 07:15"
+},
+"d987": {
+"finding_id": 987,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226071541_2026-12-26-research-run-21-reach-and-thresholds.sql",
+"disposed_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"disposed_at": "2026-12-26 07:15"
+},
+"d988": {
+"finding_id": 988,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226071541_2026-12-26-research-run-21-reach-and-thresholds.sql",
+"disposed_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"disposed_at": "2026-12-26 07:15"
+},
+"d989": {
+"finding_id": 989,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226071541_2026-12-26-research-run-21-reach-and-thresholds.sql",
+"disposed_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"disposed_at": "2026-12-26 07:15"
+},
+"d990": {
+"finding_id": 990,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226071541_2026-12-26-research-run-21-reach-and-thresholds.sql",
+"disposed_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"disposed_at": "2026-12-26 07:15"
+},
+"d991": {
+"finding_id": 991,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226071541_2026-12-26-research-run-21-reach-and-thresholds.sql",
+"disposed_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"disposed_at": "2026-12-26 07:15"
+},
+"d992": {
+"finding_id": 992,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226071541_2026-12-26-research-run-21-reach-and-thresholds.sql",
+"disposed_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"disposed_at": "2026-12-26 07:15"
+},
+"d993": {
+"finding_id": 993,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261226071541_2026-12-26-research-run-21-reach-and-thresholds.sql",
+"disposed_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"disposed_at": "2026-12-26 07:15"
+},
+"d994": {
+"finding_id": 994,
+"disposition": "REJECTED",
+"disposition_ref": "No verb withdraws a relation, and no answer or view shows one that hangs from a withdrawn row. The same was decided on run 20 (finding 973). Entered in issues.jsonl.",
+"disposed_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"disposed_at": "2026-12-26 07:15"
+},
+"close": {
+"pass_id": 47,
+"closed_at": "2026-12-26 07:15",
+"findings": 19,
+"unresolved": {},
+"database_only": {}
+}
+}

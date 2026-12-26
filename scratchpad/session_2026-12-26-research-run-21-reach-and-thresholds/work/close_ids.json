@@ -1,0 +1,83 @@
+{
+"GAP-1099": {
+"closed": "GAP-1099",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 07:15",
+"resolved_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"resolution_kind": "reason",
+"resolution_ref": "The source holds several files, and the tool rightly asks which; none was the full text.",
+"dry_run": false
+},
+"GAP-1100": {
+"closed": "GAP-1100",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 07:15",
+"resolved_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"resolution_kind": "reason",
+"resolution_ref": "A search for the text of a source is no mining; it was logged under a topic, as incidental.",
+"dry_run": false
+},
+"GAP-1101": {
+"closed": "GAP-1101",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 07:15",
+"resolved_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"resolution_kind": "reason",
+"resolution_ref": "The list was fetched for no source, so it cannot stand behind a mining search; it was logged under a topic.",
+"dry_run": false
+},
+"GAP-1102": {
+"closed": "GAP-1102",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 07:15",
+"resolved_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"resolution_kind": "reason",
+"resolution_ref": "Two leads carried the DOI, so stopping was right. That the DOI of one is wrong is GAP-1120.",
+"dry_run": false
+},
+"GAP-1103": {
+"closed": "GAP-1103",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 07:15",
+"resolved_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"resolution_kind": "reason",
+"resolution_ref": "The verb says plainly that a reason belongs to another state. That a retired lead can say no reason is GAP-1117.",
+"dry_run": false
+},
+"GAP-1104": {
+"closed": "GAP-1104",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 07:15",
+"resolved_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"resolution_kind": "reason",
+"resolution_ref": "The gaps named were read; the new one is another matter and was filed with --distinct-from.",
+"dry_run": false
+},
+"GAP-1105": {
+"closed": "GAP-1105",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 07:15",
+"resolved_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"resolution_kind": "reason",
+"resolution_ref": "The gaps named were read; the new one is another matter and was filed with --distinct-from.",
+"dry_run": false
+},
+"GAP-1106": {
+"closed": "GAP-1106",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 07:15",
+"resolved_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"resolution_kind": "reason",
+"resolution_ref": "The work is held as REF-00986; there was nothing to stage.",
+"dry_run": false
+},
+"GAP-1119": {
+"closed": "GAP-1119",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-26 07:15",
+"resolved_by_session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+"resolution_kind": "reason",
+"resolution_ref": "No fault: the author's command cut the output short with head, which closed the pipe.",
+"dry_run": false
+}
+}

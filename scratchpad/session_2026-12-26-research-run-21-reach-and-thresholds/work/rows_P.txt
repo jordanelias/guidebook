@@ -1,0 +1,14 @@
+@vib 0 Results and discussion
+Q As demonstrated in the previous study [7],|the higher the amplitude of vibrations.
+S P24 q § the higher the speed and obstacle height, the higher the amplitude of vibrations
+C planks of 11, 16 and 27 mm in place of a door threshold, driven over at 0.6, 1.2 and 1.8 m/s in three models of powered wheelchair with a dummy in the seat; no person took part
+R f measurement_primary REF-01238 - instrumented_physical_measurement power_chair
+L MOB d465 A-REACH § c § obstacle height § The wheelchairs tested are those of people who use a powered wheelchair
+
+@ctrl 0 Background
+Q When facing ground perturbations (GP),|in the worst cases, injuries.
+S P112 q § They can slide on the seat or even lose control of their PWC which can generate fatigue or, in the worst cases, injuries
+C bumps in the floor or ground, thresholds among them, in a powered wheelchair; said as background, without a source or a measurement
+R f un - - su power_chair
+L MOB d465 A-REACH § n § PWC users
+H ground perturbations § Q § unnamed § unnamed

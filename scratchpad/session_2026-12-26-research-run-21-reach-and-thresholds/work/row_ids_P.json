@@ -1,0 +1,78 @@
+{
+"vib": {
+"extraction_id": 7410,
+"ref_id": "REF-01238",
+"parameter_id": 24,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25217,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25218,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25219,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the higher the speed and obstacle height, the higher the amplitude of vibrations",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"ctrl": {
+"extraction_id": 7445,
+"ref_id": "REF-01238",
+"parameter_id": 112,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25330,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25331,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25332,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "They can slide on the seat or even lose control of their PWC which can generate fatigue or, in the worst cases, injuries",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+912
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+}
+}

@@ -1,0 +1,137 @@
+{
+ "packet": "scratchpad/session_2026-12-26-research-run-21-reach-and-thresholds/work/read_V.json",
+ "rows": [
+  {
+   "id": 7410,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The sentence credits the finding to the team's earlier study ('As demonstrated in the previous study [7]'). This paper analyses each plank height separately and gives no figure or test that compares the heights, but the setting reads as if the effect of height had been measured and tested here.",
+     "correct": "planks of 11, 16 and 27 mm in place of a door threshold, driven over at 0.6, 1.2 and 1.8 m/s in three models of powered wheelchair with a dummy in the seat; no person took part; the paper says its earlier study showed the same, and gives no figure that compares the heights"
+    }
+   ]
+  },
+  {
+   "id": 7445,
+   "ok": true
+  },
+  {
+   "id": 7401,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that several of the overground slope studies were on able-bodied people only (Table 2: Slavens, Bertocci, Qi, Kim, Wieczorek). The two sister rows on slope, 7399 and 7400, do say it.",
+     "correct": "slopes climbed in a manual wheelchair on a real ramp at a speed the person chose; a review; some of the studies with people who are not disabled"
+    }
+   ]
+  },
+  {
+   "id": 7403,
+   "ok": true
+  },
+  {
+   "id": 7408,
+   "ok": true
+  },
+  {
+   "id": 7405,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Neither the value nor the setting says what the shoulder moments increased with. The passage's sense is with the height of the kerb ('At the wrist, the increase with curb height was also more limited'; 'the higher the initial moment value (i.e. at a curb height of four centimeters), the higher the increase').",
+     "correct": "the higher the kerb, among kerbs of 4 to 12 cm climbed with momentum in a manual wheelchair; a review of two studies with 5 and 15 people with spinal cord injury; results varied very much from person to person; only going up was studied"
+    }
+   ]
+  },
+  {
+   "id": 7399,
+   "ok": true
+  },
+  {
+   "id": 7402,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The increase with the grade is cited to one study only, [14] (Table 3: 25 wheelchair users, treadmill, 0, 3 and 6 degrees); a second, [30] (7 people, 1.4 degrees), only compares with level ground. The setting spreads it over four studies and 1.4 to 6 degrees.",
+     "correct": "cross slopes of 0, 3 and 6 degrees on a treadmill in a manual wheelchair, 25 wheelchair users; a second study, of 7 people with spinal cord injury, found more force at 1.4 degrees than on the level"
+    },
+    {
+     "field": "echo_of",
+     "problem": "The stored value (increase with increasing grade) carries the single reference [14], the same study row 7403 names.",
+     "correct": "Richter et al. 2007"
+    }
+   ]
+  },
+  {
+   "id": 7404,
+   "ok": true
+  },
+  {
+   "id": 7406,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The finding is cited to four studies [15, 31, 34, 35], with 11 to 29 people each (Table 5). Twelve studies and 128 people are the whole ground-type section, so the setting overstates what the finding rests on.",
+     "correct": "floors rolled over in a manual wheelchair; a review; four studies with 11 to 29 wheelchair users"
+    }
+   ]
+  },
+  {
+   "id": 7407,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The finding is cited to four studies [15, 31, 34, 44], with 8 to 14 people each (Table 5), and grass and pavers were studied in one only [34]. Twelve studies and 128 people are the whole ground-type section, so the setting overstates what the finding rests on.",
+     "correct": "floors and grounds rolled over in a manual wheelchair; a review; four studies with 8 to 14 wheelchair users; grass was the hardest; grass and pavers in one study of 11 people only"
+    }
+   ]
+  },
+  {
+   "id": 7400,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'Up to 15' degrees is the range of all 25 slope studies. The 15-degree study (Bertocci 2019) measured no muscle activity; among the studies that did, the steepest slope was 12 degrees (Chow 2009, Table 2).",
+     "correct": "slopes climbed in a manual wheelchair pushed by the hand rims, mostly 2 to 5 degrees and up to 12; a review; the ten studies of slopes that measured muscles, some with people who are not disabled"
+    }
+   ]
+  },
+  {
+   "id": 7409,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "REF-01239, 3.4.2.3",
+   "page": null,
+   "quote": "Propulsion on low-pile carpet also presented low values in handrim forces, propelling torque, and output work and power",
+   "what": "The favourable counterpart of row 7407: low-pile carpet is easy to roll on, high-pile is not."
+  },
+  {
+   "clause": "REF-01239, 3.4.2.4",
+   "page": null,
+   "quote": "while similar to decreased voltage values were found from linoleum to carpet for these muscles in [ 38 ]",
+   "what": "Contrary finding of a second study on the same muscles as row 7409; without it 7409 stands as if uncontested."
+  },
+  {
+   "clause": "REF-01239, 1. Introduction",
+   "page": null,
+   "quote": "Despite the improvement of the overall accessibility of public areas, these regulations remain unsatisfactory for a large proportion of MWC users [ 5 – 7 ].",
+   "what": "Finding with harm: regulations based on required space and maximum slope fall short for many manual wheelchair users (cited to earlier works)."
+  },
+  {
+   "clause": "REF-01239, 3.2.2.3",
+   "page": null,
+   "quote": "The downhill glenohumeral joint contact force, assessed through a musculoskeletal model, was increased by the cross-slope with respect to level ground in every direction (posterior, superior, medial, and total)",
+   "what": "Load inside the downhill shoulder joint on a cross slope of 1.4 degrees (Holloway et al. 2015, 7 people with spinal cord injury)."
+  }
+ ]
+}

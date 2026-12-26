@@ -1,0 +1,45 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-26-research-run-21-reach-and-thresholds",
+ "artifact": "sessions/session_2026-12-26-research-run-21-reach-and-thresholds.md",
+ "doctrine_sha": "8550484",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-26-research-run-21-reach-and-thresholds.md",
+   "reason": "The record covers one run: three data steps ordered by the owner's answers, ten topic searches in English, three sources read whole and judged, every row read by another instance, one independent critic of another model (adversarial pass 47), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The ten searches were fired in two groups of five, each group after its five plans, not one at a time."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Three calls to indexes (two of OpenAlex, one of Crossref) and the search for the text of REF-01034 were logged after they ran; their expectations say that they were written afterwards."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first reading faulted 19 of 77 rows in some cell, above all settings that left out a condition or claimed more than the source."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The author recorded a study as confirming a rule's figure that the study had not tested, and retired a lead that names another work; the critic found both and both are undone."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The queue's first source, REF-01034, could not be read whole: its open copies answer with a browser check."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The repairs were read by other instances but not by a second critic."
+  }
+ ],
+ "bias_direction": "The kerb study heard ten people, most of them over sixty, in one country; the review measures strain in people who push a wheelchair by hand, most of them with spinal cord injury, and partly in people who are not disabled. People with intellectual disability, dementia or autism are not in these sources.",
+ "independent_reviewer_counterclaim": "The strongest objection is that a figure of a rule was shown with the full mark on the strength of a study that never tested it.",
+ "verdict": "DEVIATION-LOGGED"
+}

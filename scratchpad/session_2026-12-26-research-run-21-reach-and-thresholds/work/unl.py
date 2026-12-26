@@ -1,0 +1,1 @@
+import sqlite3,os;print([r[0] for r in sqlite3.connect(f"file:{os.environ['GUIDEBOOK_DB_PATH']}?mode=ro",uri=True).execute('select extraction_id from source_value_extractions x where retired_at is null and not exists (select 1 from v_live_lens_links k where k.extraction_id=x.extraction_id) and created_by_session=? order by 1',(os.environ['S'],))])

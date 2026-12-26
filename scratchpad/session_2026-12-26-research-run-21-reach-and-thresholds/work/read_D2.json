@@ -1,0 +1,67 @@
+{
+"rows": [
+{
+"id": 4155,
+"ref": "REF-00468",
+"subject": "handle-side door clearance",
+"definition": "Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"claimed_value": "457",
+"claimed_unit": "mm",
+"value_as_written": null,
+"comparator": ">=",
+"figure_role": "claim",
+"setting": "door set back in a wall, beside the latch on the side towards which it opens; some allowance is to be made in historic buildings where the recess is hard to change; whether the 305 mm asked for at other doors is enough the report cannot say",
+"quote": "457 mm (18 in.) clearance required in recessed doors is acceptable although we do not have data to demonstrate whether the 305 mm (12 in.) latch clearance on other doors is satisfactory.",
+"where": "4.3.9, PDF p. 114 (report p. 110)",
+"english": null,
+"groups": [
+"MOB (study_participants): 'wheeled mobility device'",
+"d465 (study_participants): 'wheeled mobility device'",
+"A-REACH (study_participants): 'wheeled mobility device'",
+"d445 (study_participants): 'wheeled mobility device'"
+],
+"relations": [],
+"echo_of": "ADA-ABA Accessibility Guidelines",
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00987",
+"measurement_paradigm": "field_observation",
+"device_class": "mixed",
+"harm_finding": 0
+},
+{
+"id": 18,
+"ref": "REF-00987",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"claimed_value": "least possible running slope",
+"claimed_unit": null,
+"value_as_written": null,
+"comparator": null,
+"figure_role": "claim",
+"setting": null,
+"quote": "To accommodate the widest range of users, provide ramps with the least possible running slope",
+"where": "Advisory 405.2",
+"english": null,
+"groups": [
+"d465 (context): 'To accommodate the widest range of users' -- Typically concerns wheelchair users: the slope of a ramp is what they must climb",
+"A-EFFORT (context): 'To accommodate the widest range of users' -- Typically concerns wheelchair users: the slope of a ramp is what they must climb",
+"MOB (context): 'To accommodate the widest range of users' -- Typically concerns wheelchair users: the slope of a ramp is what they must climb"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 17,
+"to_label": null,
+"stated": "named",
+"quote": "To accommodate the widest range of users, provide ramps with the least possible running slope"
+}
+],
+"echo_of": null,
+"root_type": "committee_assertion",
+"root_ref_id": "REF-00987",
+"measurement_paradigm": "stated_unmeasured",
+"device_class": "not_device_scoped",
+"harm_finding": 0
+}
+]
+}

@@ -1,0 +1,42 @@
+{
+"985": {
+"disposition": "REPAIRED",
+"reason": "The report tried 800, 406 and 508 mm beside the latch, not the rule's 457 mm. That 457 mm is acceptable beside a recessed door is the authors' conclusion, not a test. Row 4177 is withdrawn and written again as 7484 without the relation. The value for the space beside a door is unchanged; its mark falls from full to empty."
+},
+"986": {
+"disposition": "REPAIRED",
+"reason": "The sentence credits the finding to an earlier study, reference 7. Row 7410 now names that study and its origin is untraced; GAP-1096 says that the earlier paper was not read."
+},
+"987": {
+"disposition": "REPAIRED",
+"reason": "Edinburgh Napier University is credited as a contributor. Authors can be set from a data payload only, so it does not stand in the byline."
+},
+"988": {
+"disposition": "REPAIRED",
+"reason": "The year stays 2023, the date on the cover, with a note that gives the final issue (19 December 2024) and the publisher's page (9 July 2025). The note of the reading says that the pages are marked restricted and that the commissioner has published them."
+},
+"989": {
+"disposition": "REPAIRED",
+"reason": "REF-00037 is another work, by its title and authors. It is a live lead again. Its DOI stays wrong, because no verb corrects one; entered in issues.jsonl. REF-VERIFIED-003 holds nothing but the DOI and stays retired."
+},
+"990": {
+"disposition": "REPAIRED",
+"reason": "GAP-1098 is rewritten: it names what was listed and not read. The report of Scope is staged. The Canadian document needed no staging: it was read before (candidate 86)."
+},
+"991": {
+"disposition": "REPAIRED",
+"reason": "The note of search 628 now says that the list gives no year and does not link the two entries."
+},
+"992": {
+"disposition": "REPAIRED",
+"reason": "Accepted for one relation of 74: number 930 falls short of a rule, and now says so. For the others the point stays rejected, as on run 20 (finding 971): the source names a kerb or a pothole, the table has no kind for such a thing, and it allows no other pair of values through the verb."
+},
+"993": {
+"disposition": "REPAIRED",
+"reason": "Row 4155 now says that its figure was stated, not measured."
+},
+"994": {
+"disposition": "REJECTED",
+"reason": "No verb withdraws a relation, and no answer or view shows one that hangs from a withdrawn row. The same was decided on run 20 (finding 973). Entered in issues.jsonl."
+}
+}

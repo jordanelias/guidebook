@@ -1,0 +1,102 @@
+{
+"r1": {
+"exec_id": 622,
+"slug": "reach-range-and-accessible-controls",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-21-reach-and-thresholds/effabd76ec325199.json"
+},
+"r2": {
+"exec_id": 623,
+"slug": "reach-range-and-accessible-controls",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-21-reach-and-thresholds/c4f37f3431b1eb46.json"
+},
+"r3": {
+"exec_id": 624,
+"slug": "reach-range-and-accessible-controls",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-21-reach-and-thresholds/748632790a0979ea.json"
+},
+"r4": {
+"exec_id": 625,
+"slug": "reach-range-and-accessible-controls",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-21-reach-and-thresholds/01a46d0bcb73c589.json"
+},
+"r5": {
+"exec_id": 626,
+"slug": "reach-range-and-accessible-controls",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-21-reach-and-thresholds/b84cccc5292f5219.json"
+},
+"t1": {
+"exec_id": 627,
+"slug": "threshold-and-level-access",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-21-reach-and-thresholds/f58cf5713b9b4e33.json"
+},
+"t2": {
+"exec_id": 628,
+"slug": "threshold-and-level-access",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-21-reach-and-thresholds/e7234317725a9949.json"
+},
+"t3": {
+"exec_id": 629,
+"slug": "threshold-and-level-access",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-21-reach-and-thresholds/7527381d95c9c179.json"
+},
+"t4": {
+"exec_id": 630,
+"slug": "threshold-and-level-access",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-21-reach-and-thresholds/959a896e8da208a0.json"
+},
+"t5": {
+"exec_id": 631,
+"slug": "threshold-and-level-access",
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-26-research-run-21-reach-and-thresholds/28c72a16dfd7e332.json"
+}
+}

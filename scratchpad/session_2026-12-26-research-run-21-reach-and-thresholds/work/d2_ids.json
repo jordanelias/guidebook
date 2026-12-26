@@ -1,0 +1,64 @@
+{
+"t1108": {
+"extraction_id": 1108,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t1109": {
+"extraction_id": 1109,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t1115": {
+"extraction_id": 1115,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"t218": {
+"extraction_id": 218,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"r218": {
+"extraction_id": 218,
+"field": "root_ref_id",
+"old": "REF-00468",
+"new": "REF-00987",
+"changed": true,
+"dry_run": false
+},
+"t4155": {
+"extraction_id": 4155,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"r4155": {
+"extraction_id": 4155,
+"field": "root_ref_id",
+"old": "REF-00468",
+"new": "REF-00987",
+"changed": true,
+"dry_run": false
+},
+"c4177": {
+"relation_id": 865,
+"from_extraction_id": 4177,
+"relation": "confirms",
+"dry_run": false
+}
+}

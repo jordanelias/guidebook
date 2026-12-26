@@ -1,0 +1,492 @@
+@std 27 3.3.1 Vision
+Q As a baseline, current standard kerbs (100mm upstand)|newly streetscaped footways.
+S P49 n § 100 § mm § = § 100mm
+C kerb between footway and road, found with a cane or by a guide dog; {iv}; the height of an ordinary kerb, not the least one that is found
+R f participatory_finding REF-01237 - participatory_spatial cane
+L BLIND b210 A-NOSIGHT § n § a cane and guide dog
+
+@std2 40 3.9.2 Design and Features of Wheelchairs
+Q This was managed with varying degrees of difficulty,|aborted the manoeuvre as too risky.
+S P49 q § some athletic participants comfortable with traversing the kerbs of standard height
+C kerb of ordinary height (100 mm upstand by section 3.3.1) crossed in a wheelchair without a lowered part; {iv}; said of some athletic users only
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § n § wheelchairs
+
+@std3 40 3.9.2 Design and Features of Wheelchairs
+Q However, other participants perceived these as a hazard|aborted the manoeuvre as too risky.
+S P49 q § they were not able to ascend standard kerbs with their wheelchairs
+C kerb of ordinary height (100 mm upstand by section 3.3.1) crossed in a wheelchair without a lowered part; {iv}; some of the wheelchair users
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § n § with their wheelchairs
+H standard kerbs § they were not able to ascend standard kerbs with their wheelchairs § unnamed § unnamed
+
+@tip 41 3.9.2 Design and Features of Wheelchairs
+Q Participants indicated that it may be that the greatest problem|to the pedestrian footway.
+S P49 q § the greatest problem faced while using a wheelchair is the height of the kerb due to the potential tipping hazard or inability to crest the kerb
+C kerb between road and footway; {iv}
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § n § using a wheelchair
+H the height of the kerb § the greatest problem faced while using a wheelchair is the height of the kerb § unnamed § unnamed
+
+@elec 41 3.9.2 Design and Features of Wheelchairs
+Q Participant 6 reported it to be easier descending kerbs|ascending the kerbs to the footway.
+S P49 q § identified a greater hazard in ascending the kerbs to the footway
+C kerb between road and footway, in an electric wheelchair without small castors; one user, who can also walk with crutches; {iv}
+R f participatory_finding REF-01237 - participatory_spatial power_chair
+L MOB d465 A-REACH § n § electric wheelchair
+H the kerbs to the footway § identified a greater hazard in ascending the kerbs to the footway § unnamed § unnamed
+
+@cast 56 4.6.2 Uncontrolled Crossings
+Q They noted that the front wheels of the wheelchair were smaller|roll over the kerb.
+S P49 q § couldn’t roll over the kerb
+C kerb of Constitution Street, 110 mm upstand by table 2-1, {sv}; one user with paraplegia in a manual wheelchair, who crosses it by lifting the front wheels
+R f participatory_finding REF-01237 - participatory_spatial manual_self_propelled
+L MOB d465 A-REACH § n § front wheels of the wheelchair
+H the kerb § couldn’t roll over the kerb § unnamed § unnamed
+
+@able 56 4.6.2 Uncontrolled Crossings
+Q As a confident and highly able wheelchair user|less physically able in their manoeuvring.
+S P49 q § happy with this manoeuvre and height of the kerb
+C kerb of Constitution Street, 110 mm upstand by table 2-1, {sv}; one confident and highly able user with paraplegia
+R f participatory_finding REF-01237 - participatory_spatial manual_self_propelled
+L MOB d465 A-REACH § n § highly able wheelchair user
+
+@able2 56 4.6.2 Uncontrolled Crossings
+Q However, it was noted that the kerb was likely to be hazardous|less physically able in their manoeuvring.
+S P49 q § likely to be hazardous for many wheelchair users that were perhaps less experienced, less confident, or less physically able in their manoeuvring
+C kerb of Constitution Street, 110 mm upstand by table 2-1, {sv}; a judgment, nobody less able crossed it
+R f participatory_finding REF-01237 - participatory_spatial manual_self_propelled
+L MOB d465 A-REACH § n § many wheelchair users
+H the kerb § the kerb was likely to be hazardous for many wheelchair users § unnamed § unnamed
+
+@drop 48 4.4.1 Controlled Crossings
+Q From observation and listening to the feedback|is the drop height more than the shape.
+S P49 q § a key problem for wheelchair users as it relates to the kerbing arrangements is the drop height more than the shape
+C signalled crossing on Constitution Street, {sv}; the authors' conclusion from one wheelchair user (repeated for another, PDF p. 57)
+R f participatory_finding REF-01237 - field_observation manual_self_propelled
+L MOB d465 A-REACH § n § wheelchair users
+H the drop height § a key problem for wheelchair users as it relates to the kerbing arrangements is the drop height § unnamed § unnamed
+
+@geo 49 4.4.3 Notable Kerb and Road Arrangements
+Q During the site visits at all locations Participant 5|considered to be untraversable.
+S P49 q § on-street parking that they considered to be untraversable
+C kerbs of George Street beside parking places (85 mm upstand for the street by table 2-1; the kerb meant is not measured), {sv}; one wheelchair user with a spinal injury
+R f participatory_finding REF-01237 - participatory_spatial manual_self_propelled
+L MOB d465 A-REACH § c § ascending and descending from various kerbs § Participant 5 uses a wheelchair (table 3-1)
+H various kerbs § expressed difficulty ascending and descending from various kerbs § unnamed § unnamed
+
+@cane 43 4.2.1 Crossings
+Q During the site visit at Constitution Street, Participant 2 was able|with the use of their cane.
+S P49 q § able to identify the kerb with the use of their cane and noted they would be comfortable to traverse this kerb
+C kerb of Constitution Street, 110 mm upstand by table 2-1, {sv}; one blind user of a cane who also hears badly
+R f participatory_finding REF-01237 - participatory_spatial cane
+L BLIND b210 A-NOSIGHT § n § with the use of their cane
+
+@pic 51 4.5.1 Longitudinal Kerbing
+Q The participant noted that the kerb height separating the road|raised table arrangement crossing.
+S P49 q § the kerb height separating the road and the cycleway was acceptable, in general
+C kerb between road and cycle track on Picardy Place (55 mm upstand for the place by table 2-1; whether this kerb was measured is not said), {sv}; one user of a guide dog; not at the raised crossing
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-NOSIGHT § c § kerb height separating the road and the cycleway § Participant 7 sees badly and walks with a guide dog (table 3-1)
+
+@flat 50 4.5.1 Longitudinal Kerbing
+Q However, there was a part of the route|which could have resulted in a collision.
+S P49 q § they could not detect the boundary between the footway and the cycleway, which resulted in them moving into the cycleway by accident
+C place on Picardy Place where the kerb runs out to the level of the cycle track and no tactile paving marks it, {sv}; one user of a guide dog
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-NOSIGHT § c § could not detect the boundary § Participant 7 sees badly and walks with a guide dog (table 3-1)
+H kerbs flattened out to the level of the cycleway § they could not detect the boundary between the footway and the cycleway § unnamed § unnamed
+
+@cham 54 4.5.3 Cycleway Crossings with Guide Dog
+Q As can be seen in the figures above|differentiation between the routes.
+S P49 q § the guide dog and participant did not find these kerbs sufficient to assist in the differentiation between the routes
+C low chamfered kerb between footway and cycle track, {sv}; called possible by the authors, from watching one user of a guide dog
+R f participatory_finding REF-01237 - field_observation not_device_scoped
+L BLIND b210 A-NOSIGHT § n § guide dog and participant
+H lower profile chamfered kerb § did not find these kerbs sufficient § unnamed § unnamed
+
+@shal 37 3.8.1 Ambiguity of Tactile Footways and Gutters
+Q a very shallow kerb that then sloped down|as they are sufficiently conspicuous
+S P49 q § a very shallow kerb that then sloped down to a shallow angle might not be as easily identifiable as some as a steeper or higher one
+C kerbs and lowered kerbs in general, in the words of a blind user of a cane, who accepts lowered kerbs that are conspicuous enough; {iv}
+R f participatory_finding REF-01237 - participatory_spatial cane
+L BLIND b210 A-NOSIGHT § c § identifiable § Participant 2 is registered blind and walks with a cane (table 3-1)
+H a very shallow kerb § Q § unnamed § unnamed
+
+@cm1 86 Appendix C, Quote 21
+Q There is a very small, very low, sort of strip raised,|difficult to detect even when it's new.
+S P49 n § 1 § cm § approx § one centimetre
+C raised strip between a cycle track and the footway on a street in Glasgow that was being rebuilt, estimated by a blind user of a cane; it will wear away besides
+R f participatory_finding REF-01237 - participatory_spatial cane
+L BLIND b210 A-NOSIGHT § c § quite difficult to detect § Participant 2 is registered blind and walks with a cane (table 3-1)
+H strip raised § it's virtually useless and quite difficult to detect even when it's new § unnamed § unnamed
+
+@low 65 4.8.2 Kerb strategies
+Q Kerbs were usable as an indicator of the boundary|that the kerb was detectable.
+S P49 q § the height of the kerb was deemed to be of low importance, the requirement was only that the kerb was detectable
+C kerb as the edge of the footway, found with a cane; {iv} and on five visits
+R f participatory_finding REF-01237 - participatory_spatial cane
+L BLIND b210 A-NOSIGHT § n § using the cane
+
+@cruc 69 5.1 Conclusion
+Q Creating conspicuous edges is deemed essential|visually impaired users.
+S P49 q § Creating conspicuous edges is deemed essential § § § § no height is given
+C edges of footways, cycle tracks and roads; conclusion of the study, whose authors call its findings tentative
+R own
+L BLIND b210 A-NOSIGHT § n § visually impaired users
+
+@cruc2 69 5.1 Conclusion
+Q This was particularly noticeable for cane users,|differentiate spaces.
+S P49 q § the height of the kerb plays a crucial role in helping them navigate and differentiate spaces
+C edges of footways, cycle tracks and roads found with a cane; no height is given; elsewhere the report calls the height of low importance so long as the kerb is found (PDF p. 65)
+R f participatory_finding REF-01237 - participatory_spatial cane
+L BLIND b210 A-NOSIGHT § n § cane users
+
+@chmf 49 4.4.2 Cycleway Crossings
+Q As it relates to kerbs it has be seen|difficulties getting up and out.
+S P49 q § the chamfered arrangement can allow mobility impaired users to enter down onto the cycleway
+C kerb with a sloped face beside the cycle track on Picardy Place (55 mm upstand for the place by table 2-1), {sv}; it depends on momentum, wheels and user; watched with one user with a spinal injury
+R f participatory_finding REF-01237 - field_observation manual_self_propelled
+L MOB d465 A-REACH § n § mobility impaired users
+
+@chmf2 49 4.4.2 Cycleway Crossings
+Q As it relates to kerbs it has be seen|difficulties getting up and out.
+S P49 q § it can result in difficulties getting up and out
+C kerb with a sloped face beside the cycle track on Picardy Place (55 mm upstand for the place by table 2-1), {sv}; it depends on momentum, wheels and user; watched with one user with a spinal injury
+R f participatory_finding REF-01237 - field_observation manual_self_propelled
+L MOB d465 A-REACH § n § mobility impaired users
+H the chamfered arrangement § Q § unnamed § unnamed
+
+@none 34 3.6 Hazards
+Q One hazard identified and described was the absence of kerbs|roads and the cycle paths.
+S P49 q § individuals had inadvertently walked directly into roads and the cycle paths
+C streets without kerbs; {iv}
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-NOSIGHT § c § inadvertently walked directly into roads § An edge that is not felt is missed first by people who do not see it; the report says so of people who see badly (PDF p. 70)
+H the absence of kerbs § the absence of kerbs in some streets which makes users with capability variation vulnerable to stress and accidents § unnamed § unnamed
+
+@flat2 70 5.1 Conclusion
+Q Modern streetscaping trends to favour flattened kerbs|without proper awareness.
+S P49 q § these can pose a challenge for individuals with low visual capabilities, where individuals might inadvertently enter spaces with conflicting traffic
+C flattened kerbs of rebuilt streets, made so that people move freely; conclusion of the study
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-NOSIGHT § n § individuals with low visual capabilities
+H flattened kerbs § Q § unnamed § unnamed
+
+@inco 70 5.1 Conclusion
+Q These were observed to pose a disadvantage|due to inconsistent kerb heights.
+S P49 q § increasing the risk of tripping or falling due to inconsistent kerb heights
+C kerbs and raised crossings of differing design along a way; conclusion of the study
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-NOSIGHT § n § visually impaired users
+H inconsistent kerb heights § increasing the risk of tripping or falling due to inconsistent kerb heights § unnamed § unnamed
+
+@cons 38 3.8.2 Design inconsistency
+Q The general consensus was for a consistent|without excessive height kerbs.
+S P49 q § a consistent and distinctive layout without excessive height kerbs
+C newly rebuilt streets; what the ten disabled people interviewed asked for; {iv}
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L MOB d465 A-REACH § c § without excessive height kerbs § The next sentences say that the kerbs there are hazardous for wheelchairs
+L BLIND b210 A-NOSIGHT § c § distinctive layout § The next sentences name people with high visual impairment, who expect to detect the kerb
+
+@chan 69 5.1 Conclusion
+Q Raised edges, such as kerbs, can form barriers|reach their destination safely.
+S P49 q § can form barriers to mobility which can trap users within a channel, such as a cycleway or carriageway, or prevent them from entering an area
+C kerbs on both sides of a cycle track or road, without a lowered place near; conclusion of the study
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § c § trap users within a channel § Told of wheelchair users who get stuck between the kerbs of cycle tracks (PDF p. 33)
+H Raised edges, such as kerbs § Q § unnamed § unnamed
+
+@jam 62 4.8.1 Multi-capability Issues with Crossings
+Q In particular, the front caster wheels of wheelchairs|that might foul the surface.
+S P49 q § the front caster wheels of wheelchairs are small in diameter and may jam into the kerb corner
+C kerb at a crossing, signalled or not, rolled down or up in a wheelchair, stabilisers fitted or not
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § n § front caster wheels of wheelchairs
+H the kerb corner § may jam into the kerb corner § unnamed § unnamed
+
+@steep 62 4.8.1 Multi-capability Issues with Crossings
+Q For wheelchair users the dropped kerbs at the start|if the drop is too steep.
+S P3 q § the potential for tipping or falling over if the drop is too steep
+C lowered kerb at the start of a street crossing, signalled or not; no slope is given
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § n § For wheelchair users
+H the dropped kerbs at the start of crossing § the potential for tipping or falling over if the drop is too steep § unnamed § unnamed
+
+@roll 55 4.6.1 Crossing Signalised Junctions
+Q There was also a possibility of the wheelchair rolling forward|required for stable braking.
+S P66 q § a possibility of the wheelchair rolling forward into the road traffic as there was a gradient leading to the kerb edge
+C way down to a signalled crossing over graded tactile paving, Constitution Street, {sv}; one user with paraplegia; no slope is given
+R f participatory_finding REF-01237 - field_observation manual_self_propelled
+L MOB d465 A-REACH § n § the wheelchair
+H a gradient leading to the kerb edge § a possibility of the wheelchair rolling forward into the road traffic § unnamed § unnamed
+
+@xfall 65 4.8.2 Kerb strategies
+Q Participants reported that it was sometimes possible to orientate|crossfall towards the carriageway.
+S P34 q § sometimes possible to orientate themselves directionally by using a crossfall towards the carriageway
+C footway beside a road, for people who see badly; {iv} and on five visits; no slope is given
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b114 A-NOSIGHT § c § orientate themselves directionally § The passage is on how people who see badly find their way
+
+@xfall2 57 4.6.2 Uncontrolled Crossings
+Q The sloping footway, drainage covers,|turn over or tumble.
+S P34 q § hazards that could cause the wheelchair to turn over or tumble
+C sloping footway near a cycle track, Picardy Place, {sv}; one user with paraplegia; drain covers and crossing paths are named with it; no slope is given
+R f participatory_finding REF-01237 - participatory_spatial manual_self_propelled
+L MOB d465 A-REACH § n § the wheelchair
+H The sloping footway § Q § unnamed § unnamed
+
+@xfall3 62 4.8.1 Multi-capability Issues with Crossings
+Q Those participants with reduced physical movement noted|were the key challenges.
+S P34 q § kerbs they perceived as high with steep crossfalls to the carriageway crossing were the key challenges
+C crossings over road and cycle track; no slope is given
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § n § participants with reduced physical movement
+H steep crossfalls § kerbs they perceived as high with steep crossfalls to the carriageway crossing were the key challenges § unnamed § unnamed
+
+@btn 54 4.6.1 Crossing Signalised Junctions
+Q This wheelchair user noted that the push button unit|as can be seen in Figure 4-14.
+S P25 q § too high for them to use comfortably at wheelchair height
+C push button unit of a temporary signalled crossing on Constitution Street, {sv}; the permanent one beside it hung at about the same height; one user with paraplegia; the height is not given
+R f participatory_finding REF-01237 - participatory_spatial manual_self_propelled
+L MOB d445 A-REACH § n § wheelchair user
+H the push button unit § was too high for them to use comfortably at wheelchair height § unnamed § unnamed
+
+@btn2 35 3.6 Hazards, Quote 15
+Q As a wheelchair user, I've had very few problems|and things like that.
+S P25 q § the buttons tend to be at a sensible height
+C push buttons at signalled crossings, in the words of a wheelchair user with a spinal injury; from a low recumbent cycle the same person calls them dreadful; {iv}
+R f participatory_finding REF-01237 - participatory_spatial manual_self_propelled
+L MOB d445 A-REACH § n § wheelchair user
+
+@slp 63 4.8.1 Multi-capability Issues with Crossings
+Q Some push button unit positioning could require|in an unstable configuration.
+S T204 q § stop on the slope close to the carriageway leading them to attempt braking with one hand and pressing the button with the other
+C push button unit of a signalled crossing
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § n § wheelchair user
+H Some push button unit positioning § Q § unnamed § unnamed
+
+@tac1 44 4.2.1 Crossings
+Q During the site visit at Picardy Place, they noted|using the cane at that location.
+S T010 q § the tactile paving was not providing any detectable difference to the participant using the cane at that location
+C crossing over a cycle track on Picardy Place, {sv}; one blind user of a cane who also hears badly
+R f participatory_finding REF-01237 - participatory_spatial cane
+L BLIND b210 A-TACTILE § n § participant using the cane
+H the tactile paving § Q § unnamed § unnamed
+
+@tac2 31 3.4.1 Visually Affected Participants
+Q One of the challenges reported by participants|crossings is located could be a significant problem.
+S T010 q § it may terminate at some distance before the location of the beacon post
+C tactile paving at signalled crossings whose lowered kerb is nearly level with the road; {iv}
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-TACTILE § n § participants with low visual capability
+H the tactile paving § Q § unnamed § unnamed
+
+@tac3 31 3.4.1 Visually Affected Participants
+Q There were accounts of tactile paving positioned in inappropriate places|confusion and apprehension.
+S T010 q § tactile paving could occur in locations on the road or on footways without crossings, a potential source of confusion and apprehension
+C streets in general; {iv}
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-TACTILE § c § tactile paving § The section is on people who see badly
+H tactile paving positioned in inappropriate places § Q § unnamed § unnamed
+
+@tac4 39 3.8.3 Design Inconsistency with Street Furniture, Obstacles, and Roadworks
+Q Tactile paving was a familiar property of the streets|for the impaired users.
+S T010 q § encouraged confident progress through areas with tactile indicators
+C streets in general; {iv}
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-TACTILE § c § tactile indicators § What is felt underfoot serves people who see badly
+
+@tac5 39 3.8.3 Design Inconsistency with Street Furniture, Obstacles, and Roadworks
+Q However, this trust was broken|omitted or incorrectly fixed back.
+S T540 q § the tactile indicators were removed due to utility work and omitted or incorrectly fixed back
+C street works; {iv}
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-TACTILE § c § tactile indicators § What is felt underfoot serves people who see badly
+H the tactile indicators were removed § Q § unnamed § unnamed
+
+@rais 50 4.5.1 Longitudinal Kerbing
+Q The participant did not find the tactile paving helpful|safely utilise it.
+S T532 q § entirely at the same grade and level as the cycleway and does not provide them any directional information or feedback
+C raised crossing over a cycle track on Picardy Place with tactile paving on both sides, {sv}; one user of a guide dog
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-NOSIGHT § c § tactile paving § Participant 7 sees badly and walks with a guide dog (table 3-1)
+H the tactile paving § Q § unnamed § unnamed
+
+@rais2 50 4.5.1 Longitudinal Kerbing
+Q From the online interviews it was noted|previously discussed risks.
+S T532 q § the raised table format of crossing was not the preferred type of arrangement for many types of impaired user
+C crossings raised to the footway; {iv}
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-NOSIGHT § c § raised table format of crossing § The risk discussed is walking onto the cycle track unawares, because no kerb is felt
+H the raised table format of crossing § Q § unnamed § unnamed
+
+@aud1 32 3.4.1 Visually Affected Participants
+Q Not all have the audible signal to alert people|hearing or visual capability.
+S T336 q § Not all have the audible signal to alert people to cross
+C signalled crossings; {iv}
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-NOSIGHT § n § visual capability
+L DEAF b230 A-NOSOUND § n § different levels of hearing
+H the audible signal § Q § unnamed § unnamed
+
+@aud2 32 3.4.1 Visually Affected Participants
+Q It was reported that many sets of traffic lights|on the push button unit.
+S T336 q § do not have rotating haptic cones and tactile cones on the push button unit
+C signalled crossings; {iv}
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-TACTILE § c § haptic cones and tactile cones § The turning cone tells by touch when to cross
+H many sets of traffic lights § Q § unnamed § unnamed
+
+@aud3 32 3.4.1 Visually Affected Participants
+Q The audible signal has the potential to be misidentified|think that they can cross the road.
+S T336 q § potential to be misidentified and may be of uncertain location
+C several signalled crossings beside one another, busy junctions; {iv}
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-NOSIGHT § c § audible signal § The section is on people who see badly, who go by the sound
+H The audible signal § Q § unnamed § unnamed
+
+@std4 69 5.1 Conclusion
+Q However, it is essential to ensure that these crossings|in a positive manner.
+S T336 q § strategically located and adhere to standardised layouts
+C signalled crossings in Scottish towns; the layout meant is not described; conclusion of the study
+R own
+L BLIND b114 A-NOSIGHT § c § identify and engage with them § The report says that people who see badly must find each crossing anew
+L MOB d465 A-REACH § c § impaired users § The report says that wheelchair users look for a signalled crossing where a kerb is too risky
+
+@time 63 4.8.1 Multi-capability Issues with Crossings
+Q For wheelchair users in particular it was noted|increased risk and stress.
+S T342 q § insufficient time allowed for them to traverse controlled crossings comfortably
+C signalled crossings; no time is given
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-TIME § n § For wheelchair users
+H time allowed for them to traverse controlled crossings § The insufficient crossing timing was reported to lead to difficulties and increased risk and stress § unnamed § unnamed
+
+@time2 63 4.8.1 Multi-capability Issues with Crossings
+Q For visually impaired users this is compounded|unable to orientate themselves.
+S T342 q § the auditory signals stops before they have reached the far side and they are unable to orientate themselves
+C signalled crossings with a sound; no time is given
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-TIME § n § visually impaired users
+H the auditory signals § Q § unnamed § unnamed
+
+@surf 34 3.6 Hazards
+Q Also, identified as a general factor raising risk|enough to knock down users.
+S T194 q § potholes on the roads and footways which can trap the wheelchairs, sticks, canes, and feet
+S T194 q § Uneven slabs were noted to be enough to knock down users
+C streets in general; {iv}
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § n § wheelchairs
+L BLIND b210 A-NOSIGHT § n § canes
+H the potholes on the roads and footways § Q § unnamed § unnamed
+
+@vib 41 3.9.2 Design and Features of Wheelchairs
+Q With prolonged use, the uneven condition|significant pain and muscle spasm.
+S T194 q § generated vibrations and oscillation that caused severe back pain
+C footways, kerbs and roads rolled over in a wheelchair for a long time; {iv}
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § c § vibrations from casters § The passage is on the suspension of wheelchairs
+L - b280 - § n § severe back pain
+H the uneven condition of the footways, kerbs, and roadway § Q § unnamed § unnamed
+
+@cob 49 4.4.3 Notable Kerb and Road Arrangements
+Q For example, a cobbled footway section|as shown in Figure 4-8.
+S T194 q § caused painful vibration of the wheelchair and was difficult to traverse
+C cobbled footway across the way into a yard, Constitution Street, {sv}; one user with a spinal injury
+R f participatory_finding REF-01237 - participatory_spatial manual_self_propelled
+L MOB d465 A-REACH § n § the wheelchair
+L - b280 - § n § painful vibration
+H a cobbled footway section § Q § unnamed § unnamed
+
+@drain 63 4.8.1 Multi-capability Issues with Crossings
+Q The participants noted that metal, slotted drains|as they trapped wheels.
+S T138 q § metal, slotted drains were perceived as a hazard and were occasionally sited at crossings
+C drains in the road and footway, at crossings and elsewhere; the width of the slots is not given
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § c § trapped wheels § The wheels are those of wheelchairs, on which the passage is
+H metal, slotted drains § Q § unnamed § unnamed
+
+@clut 39 3.8.3 Design Inconsistency with Street Furniture, Obstacles, and Roadworks
+Q Navigation and situational awareness were affected|bike racks and shops.
+S T237 q § obstructions which include planters, bollards, bike racks and shops
+C footways with kerbs in streets with many shops; {iv}
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b114 A-NOSIGHT § c § Navigation and situational awareness § Told by a blind user of a cane (Quote 22)
+H obstructions § Q § unnamed § unnamed
+
+@con1 57 4.6.2 Uncontrolled Crossings
+Q It was raised by the participant that the kerb,|cycleway surfacing.
+S T450 q § cannot be easily seen due to poor contrast between the kerb and cycleway surfacing
+C kerb of the cycle track on Picardy Place, {sv}; one user with paraplegia
+R f participatory_finding REF-01237 - participatory_spatial manual_self_propelled
+L MOB d465 A-REACH § c § the kerb § Participant 8 uses a wheelchair and must judge the kerb before crossing it (table 3-1)
+H the kerb § cannot be easily seen due to poor contrast between the kerb and cycleway surfacing § unnamed § unnamed
+
+@con2 60 4.7.2 Key Sound and Vision Measurement Themes
+Q This principally affected wheelchair participants|relied on cane
+S T450 q § not significant in the case of very low vision individuals who relied on cane
+C how well kerbs are seen, by light, weather, colour and angle, {sv}; the sentence ends on the next page: 'or dog assistance'
+R f participatory_finding REF-01237 - field_observation mixed
+L MOB d465 A-REACH § n § wheelchair participants
+L BLIND b210 A-NOSIGHT § n § very low vision individuals
+
+@sep 32 3.5 Cyclists and cycle lanes
+Q Participants reported that a number of newly pedestrianised areas|onto the road.
+S T332 q § minimal or undetectable kerbs
+C newly pedestrianised streets; {iv}
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+L BLIND b210 A-NOSIGHT § c § undetectable kerbs § What marks the edge must be found by people who do not see it
+H newly pedestrianised areas § Q § unnamed § unnamed
+
+@sep2 34 3.5 Cyclists and cycle lanes
+Q Design efforts using surface colours|risk levels remained too high.
+S T332 q § using surface colours to differentiate the cycle paths and the roads were perceived as helpful, nevertheless, risk levels remained too high
+C cycle tracks told from the road by colour alone; {iv}
+R f participatory_finding REF-01237 - participatory_spatial not_device_scoped
+H surface colours § Q § unnamed § unnamed
+
+@sep3 34 3.5 Cyclists and cycle lanes
+Q This point reinforces the importance of using kerbs|cycleways and the carriageway.
+S T332 q § using kerbs to define the boundaries between footways, cycleways and the carriageway
+C town streets in Scotland; the authors' inference from the interviews; no height is given
+R own
+L BLIND b210 A-NOSIGHT § c § define the boundaries § The report says that people who see badly walk into the cycle track where no kerb is felt
+
+@park 45 4.3.1 Longitudinal Kerbs
+Q Other participants observed that these older disabled parking areas|hazardous for disabled users.
+S P96 q § too narrow for safe use as a wheelchair was forced to approach from the roadside
+C marked parking bays for disabled people along George Street, understood to date from before 2010, {sv}; the width is not given
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § n § a wheelchair
+H these older disabled parking areas § Q § unnamed § unnamed
+
+@park2 33 3.5 Cyclists and cycle lanes
+Q As well as this there was a perception|accessing their parked cars.
+S T027 q § new cycle paths obstructing people on wheelchairs from safely accessing their parked cars
+C parking places on the road side of a cycle track, which must be crossed to reach the car; {iv}
+R f participatory_finding REF-01237 - participatory_spatial mixed
+L MOB d465 A-REACH § n § people on wheelchairs
+H new cycle paths § Q § unnamed § unnamed
+
+@hand 30 3.3.3 Physical Movement
+Q Also, for those using walking sticks and canes,|a handrail is required.
+S T134 q § while negotiating steps or going down a staircase a handrail is required
+C steps and stairs in streets; {iv}
+R f participatory_finding REF-01237 - participatory_spatial cane
+L MOB d450 A-STABLE § n § those using walking sticks
+
+@step 30 3.3.3 Physical Movement
+Q Hence, they also reported difficulty dealing with,|downwards and on curves.
+S T198 q § steps were generally difficult to negotiate, particularly downwards and on curves
+C steps in streets, mild or steep, for people who walk with a stick or cane; {iv}
+R f participatory_finding REF-01237 - participatory_spatial cane
+L MOB d450 A-STABLE § c § they also reported difficulty § The sentence before names people who use walking sticks and canes
+H steps § steps were generally difficult to negotiate § unnamed § unnamed
+
+@simp 36 3.8.1 Ambiguity of Tactile Footways and Gutters
+Q The clear use of consistent kerb types|solution to this ambiguity.
+S P49 q § The clear use of consistent kerb types and heights to highlight boundaries
+C edges of footways where tactile paving is used for several ends; put forward as a possible solution; no height is given
+R own
+L BLIND b210 A-NOSIGHT § c § highlight boundaries § The section is on what people who see badly feel underfoot

@@ -1,0 +1,685 @@
+{
+"feel": {
+"extraction_id": 7471,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25419,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25420,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25421,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the kerb was useful and beneficial for the crossing of the cycleway as it provided a physical boundary that could be felt between the provisions",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 37,
+"dry_run": false
+},
+"dog": {
+"extraction_id": 7472,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 25422,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25423,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25424,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the dog also did not appear to detect the tactile paving",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+931
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"close": {
+"extraction_id": 7473,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 25425,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25426,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25427,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the tactile paving was positioned too close to the crossing point, with no ramp or tail to the kerb edge",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+932
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"close.MOB": {
+"link_id": 25428,
+"extraction_id": 7473,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"close.d465": {
+"link_id": 25429,
+"extraction_id": 7473,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"close.A-REACH": {
+"link_id": 25430,
+"extraction_id": 7473,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"back": {
+"extraction_id": 7474,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25431,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25432,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25433,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "tipping backwards inevitably led to injury or unseating and presented a difficult recovery position in a live roadway",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+933
+],
+"siblings_for_this_subject": 38,
+"dry_run": false
+},
+"con3": {
+"extraction_id": 7475,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 25434,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25435,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25436,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "aggravated by poor visual contrast between kerbs and roadway and between kerb and pavement",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+934
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"con3.BLIND": {
+"link_id": 25437,
+"extraction_id": 7475,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"con3.b210": {
+"link_id": 25438,
+"extraction_id": 7475,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"con3.A-NOSIGHT": {
+"link_id": 25439,
+"extraction_id": 7475,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"con4": {
+"extraction_id": 7476,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 25440,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25441,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25442,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "This principally affected wheelchair participants",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"pot": {
+"extraction_id": 7477,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 25443,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25444,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25445,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the wheelchairs becoming jammed in potholes and being unable to extricate themselves without assistance",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+935
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"press": {
+"extraction_id": 7478,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 25446,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25447,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25448,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Manoeuvring to locate and press the demand button was reported to lead to instability and disorientation",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+936
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"press.BLIND": {
+"link_id": 25449,
+"extraction_id": 7478,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"press.b114": {
+"link_id": 25450,
+"extraction_id": 7478,
+"lens": "icf_code",
+"code": "b114",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"press.A-NOSIGHT": {
+"link_id": 25451,
+"extraction_id": 7478,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"over": {
+"extraction_id": 7479,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-336",
+"lens": [
+{
+"link_id": 25452,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25453,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 25454,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the overlapping and changing of location of non-directional auditory signals can be disorientating and confusing",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+937
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"key3": {
+"extraction_id": 7480,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25455,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 25456,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 25457,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "a concern for visual impairment but only for detection when using sticks and guide dogs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 39,
+"dry_run": false
+},
+"key3m": {
+"extraction_id": 7481,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25458,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25459,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25460,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "also an issue for wheelchair users negotiating kerbs within the parameters of safety of their wheelchair designs and capabilities",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 40,
+"dry_run": false
+},
+"limit": {
+"extraction_id": 7482,
+"ref_id": "REF-01237",
+"parameter_id": 49,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 25461,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25462,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25463,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "often limited their ability to cross conveniently and safely dependant on kerb heights",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+938
+],
+"siblings_for_this_subject": 41,
+"dry_run": false
+},
+"tipf": {
+"extraction_id": 7483,
+"ref_id": "REF-01237",
+"parameter_id": null,
+"provision_term_id": "TERM-194",
+"lens": [
+{
+"link_id": 25464,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 25465,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 25466,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "my front caster caught the pavement, and it tipped me forward",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+939
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+}
+}
