@@ -1,0 +1,176 @@
+{
+"rt7643": {
+"extraction_id": 7643,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rr7643": {
+"extraction_id": 7643,
+"field": "measurement_paradigm",
+"old": "field_observation",
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"rt7654": {
+"extraction_id": 7654,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rr7654": {
+"extraction_id": 7654,
+"field": "measurement_paradigm",
+"old": "field_observation",
+"new": "stated_unmeasured",
+"changed": true,
+"dry_run": false
+},
+"l26188": {
+"link_id": 26188,
+"extraction_id": 7643,
+"retired": true,
+"dry_run": false
+},
+"l26190": {
+"link_id": 26190,
+"extraction_id": 7643,
+"retired": true,
+"dry_run": false
+},
+"l26221": {
+"link_id": 26221,
+"extraction_id": 7654,
+"retired": true,
+"dry_run": false
+},
+"l26223": {
+"link_id": 26223,
+"extraction_id": 7654,
+"retired": true,
+"dry_run": false
+},
+"jREF-01243": {
+"ref_id": "REF-01243",
+"corrected": [
+{
+"field": "journal_name",
+"was": null,
+"now": "Gerontology and Geriatric Medicine"
+},
+{
+"field": "volume",
+"was": null,
+"now": "1"
+}
+],
+"dry_run": false
+},
+"jREF-01244": {
+"ref_id": "REF-01244",
+"corrected": [
+{
+"field": "journal_name",
+"was": null,
+"now": "Investigative Opthalmology &amp; Visual Science"
+},
+{
+"field": "volume",
+"was": null,
+"now": "54"
+},
+{
+"field": "issue",
+"was": null,
+"now": "1"
+}
+],
+"dry_run": false
+},
+"c651": {
+"candidate_id": "883",
+"dry_run": false
+},
+"g1168": {
+"gap_id": "GAP-1168",
+"appended": true,
+"status": "OPEN",
+"chars": 668
+},
+"g1169": {
+"gap_id": "GAP-1169",
+"appended": true,
+"status": "OPEN",
+"chars": 791
+},
+"c643": {
+"candidate_id": "884",
+"dry_run": false
+},
+"2749>7668": {
+"relation_id": 1004,
+"from_extraction_id": 2749,
+"relation": "condition_on",
+"dry_run": false
+},
+"2750>7668": {
+"relation_id": 1005,
+"from_extraction_id": 2750,
+"relation": "condition_on",
+"dry_run": false
+},
+"3039>7669": {
+"relation_id": 1006,
+"from_extraction_id": 3039,
+"relation": "condition_on",
+"dry_run": false
+},
+"3039>7670": {
+"relation_id": 1007,
+"from_extraction_id": 3039,
+"relation": "condition_on",
+"dry_run": false
+},
+"n643": {
+"exec_id": 643,
+"appended": true,
+"chars": 896,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"m301": {
+"table": "citation_mining",
+"slug": "assistive-listening-systems",
+"local_ref_id": "EU-301",
+"was": {
+"notes": "[backward 2026-12-26 09:32] No reference list and no work named.\n\n[forward 2026-12-26 09:35] OpenAlex by the words of the title, 2026-12-26: nothing listed. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-23-contrast-and-listening: rewritten: The index was looked in afterwards."
+},
+"now": {
+"notes": "[backward 2026-12-26 09:32] No reference list and no work named.\n\n[forward 2026-12-26 09:32] OpenAlex by the words of the title, 2026-12-26: nothing listed. || CORRECTED 2026-12-26 by session_2026-12-26-research-run-23-contrast-and-listening: rewritten: The index was looked in afterwards."
+},
+"dry_run": false
+},
+"p1243": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-26-resea-REF-01243-DEAF",
+"was": {
+"mismatch_note": "Hard of hearing people with hearing aids only; a small group of older people from one place. Deaf people who sign and people with implants are not among them."
+},
+"now": {
+"mismatch_note": "Hard of hearing people with hearing aids only; a small group of older people from one place. Deaf people who sign and people with implants are not among them. Their hearing was not measured, and 7 of the 12 came back for the second session."
+},
+"dry_run": false
+}
+}
