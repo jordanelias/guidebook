@@ -1,0 +1,501 @@
+{
+"A a1 incline.obs": {
+"observation_id": 2028,
+"created": true,
+"verbatim": "scoped"
+},
+"A a1 incline.adj": {
+"adjudication_id": 2058,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A a1 incline.al": {
+"term_id": "TERM-001",
+"alias": "incline",
+"language": "en",
+"route": "observation",
+"form_id": 2,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"A a5 short but steep ramps.obs": {
+"observation_id": 2029,
+"created": true,
+"verbatim": "scoped"
+},
+"A a5 short but steep ramps.adj": {
+"adjudication_id": 2059,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"A a5 short but steep ramps.al": {
+"term_id": "TERM-089",
+"alias": "short but steep ramps",
+"language": "en",
+"route": "observation",
+"form_id": 4097,
+"alias_type": "NARROWER",
+"jurisdiction": null,
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b2 accesibilidad cognitiva.obs": {
+"observation_id": 2030,
+"created": true,
+"verbatim": "scoped"
+},
+"B b2 accesibilidad cognitiva.adj": {
+"adjudication_id": 2060,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B b2 accesibilidad cognitiva.al": {
+"term_id": "TERM-086",
+"alias": "accesibilidad cognitiva",
+"language": "es",
+"route": "observation",
+"form_id": 2289,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b4 Señalización accesible.obs": {
+"observation_id": 2031,
+"created": true,
+"verbatim": "scoped"
+},
+"B b4 Señalización accesible.adj": {
+"adjudication_id": 2061,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B b4 Señalización accesible.al": {
+"term_id": "TERM-028",
+"alias": "Señalización accesible",
+"language": "es",
+"route": "observation",
+"form_id": 4098,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b5 pictogramas para la señalización.obs": {
+"observation_id": 2032,
+"created": true,
+"verbatim": "scoped"
+},
+"B b5 pictogramas para la señalización.adj": {
+"adjudication_id": 2062,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B b5 pictogramas para la señalización.al": {
+"term_id": "TERM-019",
+"alias": "pictogramas para la señalización",
+"language": "es",
+"route": "observation",
+"form_id": 4099,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b11 estímulos sensoriales.obs": {
+"observation_id": 2033,
+"created": true,
+"verbatim": "scoped"
+},
+"B b11 estímulos sensoriales.adj": {
+"adjudication_id": 2063,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B b11 estímulos sensoriales.al": {
+"term_id": "TERM-073",
+"alias": "estímulos sensoriales",
+"language": "es",
+"route": "observation",
+"form_id": 4100,
+"alias_type": "BROADER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b18 lectura fácil.obs": {
+"observation_id": 2034,
+"created": true,
+"verbatim": "scoped"
+},
+"B b18 lectura fácil.adj": {
+"adjudication_id": 2064,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B b18 lenguaje claro.obs": {
+"observation_id": 2035,
+"created": true,
+"verbatim": "scoped"
+},
+"B b18 lenguaje claro.adj": {
+"adjudication_id": 2065,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B b18 lenguaje claro.al": {
+"term_id": "TERM-086",
+"alias": "lenguaje claro",
+"language": "es",
+"route": "observation",
+"form_id": 4101,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b18 lenguaje sencillo.obs": {
+"observation_id": 2036,
+"created": true,
+"verbatim": "scoped"
+},
+"B b18 lenguaje sencillo.adj": {
+"adjudication_id": 2066,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B b18 lenguaje sencillo.al": {
+"term_id": "TERM-086",
+"alias": "lenguaje sencillo",
+"language": "es",
+"route": "observation",
+"form_id": 4102,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b20 Código Técnico de la Edificación.obs": {
+"observation_id": 2037,
+"created": true,
+"verbatim": "scoped"
+},
+"B b20 Código Técnico de la Edificación.adj": {
+"adjudication_id": 2067,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B b20 Código Técnico de la Edificación.al": {
+"term_id": "TERM-075",
+"alias": "Código Técnico de la Edificación",
+"language": "es",
+"route": "observation",
+"form_id": 4103,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b26 recursos táctiles.obs": {
+"observation_id": 2038,
+"created": true,
+"verbatim": "scoped"
+},
+"B b26 recursos táctiles.adj": {
+"adjudication_id": 2068,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B b26 recursos táctiles.al": {
+"term_id": "TERM-499",
+"alias": "recursos táctiles",
+"language": "es",
+"route": "observation",
+"form_id": 4104,
+"alias_type": "BROADER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b36 comunicación aumentativa y alternativa.obs": {
+"observation_id": 2039,
+"created": true,
+"verbatim": "scoped"
+},
+"B b36 comunicación aumentativa y alternativa.adj": {
+"adjudication_id": 2069,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"B b49 itinerario peatonal accesible.obs": {
+"observation_id": 2040,
+"created": true,
+"verbatim": "scoped"
+},
+"B b49 itinerario peatonal accesible.adj": {
+"adjudication_id": 2070,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"C c2 rampa.obs": {
+"observation_id": 2041,
+"created": true,
+"verbatim": "scoped"
+},
+"C c2 rampa.adj": {
+"adjudication_id": 2071,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"C c2 rampa.al": {
+"term_id": "TERM-089",
+"alias": "rampa",
+"language": "es",
+"route": "observation",
+"form_id": 4105,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"C c4 personas con dificultades de comprensión.obs": {
+"observation_id": 2042,
+"created": true,
+"verbatim": "scoped"
+},
+"C c4 personas con dificultades de comprensión.adj": {
+"adjudication_id": 2072,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"C c7 sobrecarga de estímulos.obs": {
+"observation_id": 2043,
+"created": true,
+"verbatim": "scoped"
+},
+"C c7 sobrecarga de estímulos.adj": {
+"adjudication_id": 2073,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"C c7 sobrecarga de estímulos.al": {
+"term_id": "TERM-020",
+"alias": "sobrecarga de estímulos",
+"language": "es",
+"route": "observation",
+"form_id": 4106,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"C c14 evaluadoras y evaluadores de entornos.obs": {
+"observation_id": 2044,
+"created": true,
+"verbatim": "scoped"
+},
+"C c14 evaluadoras y evaluadores de entornos.adj": {
+"adjudication_id": 2074,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"C c17 Evacuación en caso de emergencia.obs": {
+"observation_id": 2045,
+"created": true,
+"verbatim": "scoped"
+},
+"C c17 Evacuación en caso de emergencia.adj": {
+"adjudication_id": 2075,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"C c17 Evacuación en caso de emergencia.al": {
+"term_id": "TERM-598",
+"alias": "Evacuación en caso de emergencia",
+"language": "es",
+"route": "observation",
+"form_id": 4107,
+"alias_type": "BROADER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"C c18 Acceso al entorno.obs": {
+"observation_id": 2046,
+"created": true,
+"verbatim": "scoped"
+},
+"C c18 Acceso al entorno.adj": {
+"adjudication_id": 2076,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"C c18 Acceso al entorno.al": {
+"term_id": "TERM-552",
+"alias": "Acceso al entorno",
+"language": "es",
+"route": "observation",
+"form_id": 4108,
+"alias_type": "BROADER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"C c31 puerta principal.obs": {
+"observation_id": 2047,
+"created": true,
+"verbatim": "scoped"
+},
+"C c31 puerta principal.adj": {
+"adjudication_id": 2077,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"C c31 puerta principal.al": {
+"term_id": "TERM-462",
+"alias": "puerta principal",
+"language": "es",
+"route": "observation",
+"form_id": 4109,
+"alias_type": "SYNONYM",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"C c33 puerta de entrada al edificio.obs": {
+"observation_id": 2048,
+"created": true,
+"verbatim": "scoped"
+},
+"C c33 puerta de entrada al edificio.adj": {
+"adjudication_id": 2078,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"C c33 puerta de entrada al edificio.al": {
+"term_id": "TERM-552",
+"alias": "puerta de entrada al edificio",
+"language": "es",
+"route": "observation",
+"form_id": 4110,
+"alias_type": "NARROWER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"C c38 una pantalla donde se suceden varios mensajes.obs": {
+"observation_id": 2049,
+"created": true,
+"verbatim": "scoped"
+},
+"C c38 una pantalla donde se suceden varios mensajes.adj": {
+"adjudication_id": 2079,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"C c36 icono.obs": {
+"observation_id": 2050,
+"created": true,
+"verbatim": "scoped"
+},
+"C c36 icono.adj": {
+"adjudication_id": 2080,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"C c36 icono.al": {
+"term_id": "TERM-019",
+"alias": "icono",
+"language": "es",
+"route": "observation",
+"form_id": 4111,
+"alias_type": "BROADER",
+"jurisdiction": "ESP",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"c2288": {
+"table": "term_aliases",
+"form_id": 2288,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+},
+"c1122": {
+"table": "term_aliases",
+"form_id": 1122,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "SYNONYM"
+},
+"dry_run": false
+},
+"B b18 lectura fácil.al": {
+"term_id": "TERM-086",
+"alias": "lectura fácil",
+"language": "es",
+"route": "observation",
+"form_id": 2288,
+"promoted": true,
+"alias_type_kept": "NARROWER",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"B b36 comunicación aumentativa y alternativa.al": {
+"term_id": "TERM-051",
+"alias": "comunicación aumentativa y alternativa",
+"language": "es",
+"route": "observation",
+"form_id": 1122,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

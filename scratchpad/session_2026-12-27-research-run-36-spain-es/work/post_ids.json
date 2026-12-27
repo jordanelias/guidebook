@@ -1,0 +1,72 @@
+{
+"gAUT": {
+"match_id": "session_2026-12-27-resea-REF-01273-AUT",
+"dry_run": false
+},
+"gNDV": {
+"match_id": "session_2026-12-27-resea-REF-01273-NDV",
+"dry_run": false
+},
+"gBRAIN": {
+"match_id": "session_2026-12-27-resea-REF-01273-BRAIN",
+"dry_run": false
+},
+"gMH": {
+"match_id": "session_2026-12-27-resea-REF-01273-MH",
+"dry_run": false
+},
+"gDEM": {
+"match_id": "session_2026-12-27-resea-REF-01273-DEM",
+"dry_run": false
+},
+"gMOB": {
+"match_id": "session_2026-12-27-resea-REF-01273-MOB",
+"dry_run": false
+},
+"mPb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mPf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mSf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1365",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-1366",
+"dry_run": false
+},
+"cd": {
+"table": "search_candidates",
+"candidate_id": 1001,
+"was": {
+"notes": "Fetched on 2026-12-27; the first pages read, not judged."
+},
+"now": {
+"notes": "Fetched on 2026-12-27, 167 pages, the first three read, not judged. FIRST TO READ of what disabled people's organisations say in Spanish: a handbook by rehabilitation staff of the organisation of the blind on light, contrast, streets, parks, buildings and transport."
+},
+"dry_run": false
+},
+"gID": {
+"match_id": "session_2026-12-27-resea-REF-01273-ID",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-1367",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1368",
+"dry_run": false
+}
+}

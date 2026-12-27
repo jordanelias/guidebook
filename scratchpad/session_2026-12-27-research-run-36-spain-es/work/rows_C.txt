@@ -1,0 +1,422 @@
+@c1 9 Presentación
+Q Las calles y plazas, las carreteras, los edificios y todos los espacios en general deben ser fáciles de entender para que todas y todos los usemos
+C {gu}
+R {own}
+S T232 q § deben ser fáciles de entender
+{Q}
+{X}
+E Streets and squares, roads, buildings and all spaces in general must be easy to understand so that all of us can use them
+
+@c2 14 ¿Qué_es_la_accesibilidad_cognitiva?
+Q cuando hay dos opciones equiparables como una rampa o una escalera, la mayoría de la población –con o sin silla de ruedas- tiende a preferir la rampa
+C public places in general; what the guide says one can often observe; no count is given; guide of the Spanish movement of people with intellectual or developmental disabilities (2018)
+R {un}
+S T089 q § tiende a preferir la rampa
+L MOB d465 A-REACH § n § con o sin silla de ruedas
+E when there are two comparable options such as a ramp or a stair, most of the population – with or without a wheelchair – tends to prefer the ramp
+
+@c3 17 La_metodología_debe_ser_participativa_e_inclusiva
+Q La opinión de las personas con dificultades de comprensión es la fuente más fiable de información a la hora de valorar si un entorno es comprensible (Belinchón y cols., 2014).
+C {gu}; taken from a study on schools which it names
+R f § un § - § Belinchón y cols., 2014 § su § nd
+S T521 q § la fuente más fiable de información
+{P}
+E The opinion of people with difficulties of understanding is the most reliable source of information when judging whether an environment is comprehensible (Belinchón et al., 2014).
+
+@c4 17 La_metodología_debe_ser_participativa_e_inclusiva
+Q siempre serán las personas con dificultades de comprensión quienes nos den mucha más información e identifiquen problemas que a menudo nos pasarán desapercibidos
+C {gu}; set against professionals without a disability, who can name many improvements too; what the movement says it has learned by experience
+R {un}
+S T521 q § identifiquen problemas que a menudo nos pasarán desapercibidos
+{P}
+E it will always be people with difficulties of understanding who give us much more information and identify problems that we will often fail to notice
+
+@c5 18 Algunos_principios_de_la_accesibilidad_cognitiva
+Q Disminuir la dependencia de la memorización como herramienta para recordar información.|nivel de comprensión de los receptores.
+C {gu}; what information has to fulfil to be accessible, after the American organisation The Arc
+R c § un § - § The Arc § su § nd
+S T086 q § Disminuir la dependencia de la memorización
+{P}
+L ID b144 A-LOWLOAD § c § personas con discapacidad intelectual § The principle is about leaning less on memory; it comes from an organisation of people with intellectual disability § REF-01273
+E Reduce the dependence on memorisation as a tool for remembering information. Use as many complementary formats as possible (visual, audio, multi-graphic). Reduce the need for the recipient to use complex organisational skills. Present in a vocabulary or reading level that comes close to the level of understanding of the recipients.
+
+@c6 19 Algunos_principios_de_la_accesibilidad_cognitiva
+Q aunque el entorno incorpore un diseño universal, señalización, encaminamientos u otros, las personas que se encuentran en él son facilitadoras naturales y pieza clave
+C {gu}
+R {own}
+S T:staff q § las personas que se encuentran en él son facilitadoras naturales y pieza clave
+{P}
+E even if the environment includes universal design, signage, marked routes or other things, the people who are in it are natural facilitators and a key part
+
+@c7 20 Algunos_principios_de_la_accesibilidad_cognitiva
+Q Situaciones como el ruido excesivo, la temperatura inadecuada o la sobrecarga de estímulos pueden suponer barreras que limitan el acceso.
+C {gu}; the next sentence says why: they cause unease, which lessens attention, makes it hard to tell what matters and to process information; no level is given
+R {un}
+S T020 q § barreras que limitan el acceso
+L ID b140 A-STIMULUS § c § personas con discapacidad intelectual o del desarrollo § The guide is made by the movement of people with intellectual or developmental disabilities; the passage is about too much noise, heat or stimuli § REF-01273
+L AUT b156 - § c § trastorno del espectro del autismo § The guide lists them among the people whom cognitive accessibility helps most; the passage is about too much noise, heat or stimuli § REF-01273
+H noise, temperature and stimuli that are too much § barreras que limitan el acceso § unnamed § unnamed
+E Situations such as excessive noise, unsuitable temperature or an overload of stimuli can amount to barriers that limit access.
+
+@c8 21 Algunos_principios_de_la_accesibilidad_cognitiva
+Q Otros entornos tienen elementos arquitectónicos reconocibles como una cúpula. Podemos utilizar estos elementos para facilitar la identificación y orientación.
+C {gu}
+R {own}
+S T:landmark q § utilizar estos elementos para facilitar la identificación y orientación
+{Q}
+E Other environments have recognisable architectural elements such as a dome. We can use these elements to make it easier to identify the place and find one's way.
+
+@c9 21 Algunos_principios_de_la_accesibilidad_cognitiva
+Q aunque se desaconseja el uso de siglas, algunas como RENFE son muy famosas y deberemos aprovechar esa particularidad
+C {gu}; names on signs; RENFE is the Spanish state railway
+R {own}
+S T086 q § se desaconseja el uso de siglas
+{P}
+E although the use of acronyms is advised against, some, such as RENFE, are very well known and we should make use of that peculiarity
+
+@c10 21 ¿Por_qué_es_importante_mejorar_la_accesibilidad_cognitiva?
+Q Los entornos ininteligibles o difíciles de entender generan incertidumbre, ansiedad, dependencia y pasividad|la vida social de las personas en general
+C {gu}; said of people in general
+R {un}
+S T232 q § generan incertidumbre, ansiedad, dependencia y pasividad
+{Q}
+L - d240 A-CALM § c § ansiedad § The passage says that places hard to understand cause anxiety § REF-01273
+H surroundings that cannot be understood § generan incertidumbre, ansiedad, dependencia y pasividad § unnamed § unnamed
+E Environments that are unintelligible or hard to understand generate uncertainty, anxiety, dependence and passivity, limiting people's creativity, their capacity to take initiatives and their social life in general
+
+@c11 28 El_equipo_de_evaluación
+Q se recomienda que haya una persona coordinadora por cada 4 ó 5 personas evaluadoras. Para garantizar que haya propuestas diversas, los equipos tendrán un mínimo de 3 personas evaluadoras.
+C {gu}; the team that judges a place
+R {own}
+S T521 q § un mínimo de 3 personas evaluadoras
+{P}
+E it is recommended that there be one coordinator for every 4 or 5 evaluators. To ensure that there are diverse proposals, the teams shall have a minimum of 3 evaluators.
+
+@c12 28 Persona_evaluadora
+Q Este rol debe ser desempeñado principalmente por una persona con dificultades de comprensión.
+C {gu}; the evaluator, beside a coordinator who writes the report
+R {own}
+S T521 q § principalmente por una persona con dificultades de comprensión
+{P}
+E This role must be carried out mainly by a person with difficulties of understanding.
+
+@c13 29 Persona_evaluadora
+Q Consideramos que el rol de la persona evaluadora es un rol profesional. Debe desempeñarlo una persona formada y con experiencia.
+C {gu}; people without training only as an exception: while they finish their training, or as a second team beside a trained one
+R {own}
+S T521 q § una persona formada y con experiencia
+{P}
+E We consider the role of the evaluator to be a professional role. It must be carried out by a person who is trained and has experience.
+
+@c14 31 Persona_evaluadora
+Q reclamamos que la labor de las evaluadoras y evaluadores de entornos sea reconocido como un empleo y, como tal, remunerado dignamente
+C {gu}; what the movement claims for the evaluators
+R {own}
+S T521 q § reconocido como un empleo y, como tal, remunerado dignamente
+{P}
+E we claim that the work of the evaluators of environments be recognised as a job and, as such, decently paid
+
+@c15 36 El_encargo
+Q Solicitar a las personas que nos encargan el trabajo un compromiso de incorporación de las propuestas de mejora. Podemos sugerirles cumplir con un porcentaje de ellas. Por ejemplo: el 60%.
+C {gu}; an agreement with whoever orders the evaluation; the 60 percent is an example
+R {own}
+S T521 q § un compromiso de incorporación de las propuestas de mejora
+{P}
+E Ask the people who commission the work from us for a commitment to take up the proposals for improvement. We can suggest that they fulfil a percentage of them. For example: 60%.
+
+@c16 37 El_proceso_de_evaluación_de_entornos
+Q No hay unos estándares o criterios específicos comunes suficientes, en lo que marca la legislación vigente española, para medir la accesibilidad cognitiva.
+C Spanish law as it stood in 2018, before the law of 2022 and the regulation of 2026 on cognitive accessibility; guide of the Spanish movement of people with intellectual or developmental disabilities
+R {un}
+S T075 q § No hay unos estándares o criterios específicos comunes suficientes
+{P}
+H la legislación vigente española § No hay unos estándares o criterios específicos comunes suficientes, en lo que marca la legislación vigente española § standard § named
+E There are not enough specific common standards or criteria, in what current Spanish legislation lays down, to measure cognitive accessibility.
+
+@c17 42 Fase_1._Identificación
+Q Evacuación en caso de emergencia. Quizá no se trata de un uso habitual, pero sí de un uso de impacto por las posibles consecuencias que puede acarrear su inaccesibilidad.
+C {gu}; what a team should judge, beside coming in, being received and using the toilet
+R {own}
+S T598 q § un uso de impacto por las posibles consecuencias que puede acarrear su inaccesibilidad
+{Q}
+E Evacuation in an emergency. It may not be a usual use, but it is one with an impact, because of the possible consequences that its inaccessibility can bring.
+
+@c18 42 Fase_1._Identificación
+Q Acceso al entorno. Siempre se recomendará incorporar este uso, con escasas excepciones.
+C {gu}; what a team should judge; also being received, where there is a desk, and using the toilet, where visitors can
+R {own}
+S T094 q § Siempre se recomendará incorporar este uso
+{Q}
+E Access to the environment. It will always be recommended to include this use, with few exceptions.
+
+@c19 45 La_cadena_de_accesibilidad
+Q no tiene sentido evaluar y mejorar la accesibilidad de un museo si el acceso desde el transporte público de uso más habitual es tan complejo que se convierte en el principal obstáculo para no disfrutarlo
+C {gu}; an example
+R {own}
+S T:chain q § no tiene sentido evaluar y mejorar la accesibilidad de un museo si el acceso desde el transporte público
+{Q}
+E it makes no sense to evaluate and improve the accessibility of a museum if the way to it from the most commonly used public transport is so complex that it becomes the main obstacle to enjoying it
+
+@c20 45 La_cadena_de_accesibilidad
+Q si no son fáciles de comprender- es posible que provoquen una experiencia frustrante
+C {gu}; the example is lockers in a museum where every visitor must leave a bag
+R {own}
+S T158 q § si no son fáciles de comprender- es posible que provoquen una experiencia frustrante
+{P}
+E if they are not easy to understand – they may cause a frustrating experience
+
+@c21 48 Fase_2._Observación_participante
+Q Recomendamos realizar las visitas con un mínimo de 8 personas, divididas en dos equipos de 4 personas.
+C {gu}; the visit to the place that is judged; each team goes at a different time
+R {own}
+S T521 q § un mínimo de 8 personas, divididas en dos equipos de 4 personas
+{P}
+E We recommend carrying out the visits with a minimum of 8 people, divided into two teams of 4.
+
+@c22 49 Fase_2._Observación_participante
+Q Es recomendable que quienes evalúen un entorno no lo conozcan con anterioridad porque lo más probable es que ya hayan aprendido a orientarse en él.
+C {gu}; the visit to the place that is judged
+R {own}
+S T521 q § no lo conozcan con anterioridad
+{Q}
+E It is advisable that those who evaluate an environment do not know it beforehand, because most likely they will already have learned to find their way in it.
+
+@c23 66 Retos_para_el_futuro
+Q Elaborar medidas y criterios técnicos para favorecer la accesibilidad cognitiva.
+C Spanish law and standards; what the movement of people with intellectual or developmental disabilities asked for in 2018
+R {own}
+S T075 q § medidas y criterios técnicos para favorecer la accesibilidad cognitiva
+{P}
+E Draw up technical measures and criteria to favour cognitive accessibility.
+
+@c24 106 Modelo_de_informe
+Q Información desactualizada, incorrecta, con poco detalle, muy compleja, en formatos no accesibles, ofrecida demasiado rápido
+C {gu}; examples of barriers met in the surroundings
+R {un}
+S T086 q § Información desactualizada, incorrecta, con poco detalle, muy compleja
+{P}
+{X}
+H information as it is met § Información desactualizada, incorrecta, con poco detalle, muy compleja § unnamed § unnamed
+E Information that is out of date, wrong, with little detail, very complex, in formats that are not accessible, or given too fast
+
+@c25 106 Modelo_de_informe
+Q Accesos y trayectos no identificados correctamente, señales mal situadas o difíciles de entender
+C {gu}; examples of barriers met in the surroundings
+R {un}
+S T028 q § señales mal situadas o difíciles de entender
+{Q}
+{X}
+H signs and ways as they are met § señales mal situadas o difíciles de entender § unnamed § unnamed
+E Entrances and routes not correctly identified, signs badly placed or hard to understand
+
+@c26 106 Modelo_de_informe
+Q pueden llegar a impedir la entrada a las personas con discapacidad al espacio
+C {gu}; attitudes that come from prejudice, as a barrier of the people in a place
+R {un}
+S T:staff q § impedir la entrada a las personas con discapacidad
+{P}
+H attitudes that come from prejudice § impedir la entrada a las personas con discapacidad al espacio § unnamed § unnamed
+E may even prevent people with disabilities from entering the space
+
+@c27 115 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q El equipo evaluador se siente inseguro, confuso y nervioso ante la falta de referencias orientativas.
+C {mu}; with a printed map, on which they came to lean
+R {pf}
+S T:landmark q § inseguro, confuso y nervioso ante la falta de referencias orientativas
+{Q}
+L - d240 A-CALM § n § inseguro, confuso y nervioso
+H a way without anything to go by § inseguro, confuso y nervioso ante la falta de referencias orientativas § unnamed § unnamed
+E The evaluating team feels insecure, confused and nervous at the lack of reference points.
+
+@c28 115 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q El equipo evaluador no consiguió entender el motivo de que fueran diferentes y se sentía confusión frente al cambio de diseño de las señales.
+C {mu}; signs to the museum for people on foot and others for vehicles
+R {pf}
+S T028 q § se sentía confusión frente al cambio de diseño de las señales
+{Q}
+H signs of two designs for one place § se sentía confusión frente al cambio de diseño de las señales § unnamed § unnamed
+E The evaluating team did not manage to understand why they were different, and there was confusion at the change in the design of the signs.
+
+@c29 115 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q Las señales para peatones eran escasas y las flechas no conseguían indicar la dirección correcta.
+C {mu}; the team ended by following the signs for vehicles
+R {pf}
+S T028 q § las flechas no conseguían indicar la dirección correcta
+{Q}
+H the signs for people on foot § eran escasas y las flechas no conseguían indicar la dirección correcta § unnamed § unnamed
+E The signs for pedestrians were scarce and the arrows failed to show the right direction.
+
+@c30 115 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q se pueden percibir tres señales de forma simultánea que indican direcciones diferentes.|para ser leída en un punto diferente del camino.
+C {mu}; this led one of the two groups to take the less good way, to the entrance of the offices
+R {pf}
+S T028 q § no consiguió entender que cada señal estaba pensada para ser leída en un punto diferente del camino
+{Q}
+H three signs seen at once § no consiguió entender que cada señal estaba pensada para ser leída en un punto diferente del camino § unnamed § unnamed
+E three signs can be seen at the same time that point in different directions. The evaluating team did not manage to understand that each sign was meant to be read at a different point of the way.
+
+@c31 116 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q No encontramos referencias ni indicaciones hacia la puerta principal, hasta estar a la altura de la puerta de las oficinas
+C {mu}; past a car park that is not made for people on foot; the team had taken the door of the offices for that of the museum
+R {pf}
+S T462 q § No encontramos referencias ni indicaciones hacia la puerta principal
+{Q}
+H a main door that nothing points to § No encontramos referencias ni indicaciones hacia la puerta principal § unnamed § unnamed
+E We found no references or indications towards the main door until we were level with the door of the offices
+
+@c32 116 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q Los pivotes que cierran el paso a vehículos en la entrada principal se asociaron por el equipo evaluador con prohibición de paso y les hizo dudar si estaban en la entrada destinada al público.
+C {mu}
+R {pf}
+S T552 q § se asociaron por el equipo evaluador con prohibición de paso
+{Q}
+H bollards against vehicles at the entrance § se asociaron por el equipo evaluador con prohibición de paso § unnamed § unnamed
+E The bollards that close the main entrance to vehicles were associated by the evaluating team with a ban on passing, and made them doubt whether they were at the entrance meant for the public.
+
+@c33 116 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q El equipo evaluador no pudo diferenciar la puerta de salida de la puerta de entrada al edificio.
+C {mu}; the small notice on the way-out door was noticed only a few centimetres from it
+R {pf}
+S T552 q § no pudo diferenciar la puerta de salida de la puerta de entrada
+{Q}
+H two doors, in and out, that look alike § no pudo diferenciar la puerta de salida de la puerta de entrada al edificio § unnamed § unnamed
+E The evaluating team could not tell the exit door from the entrance door of the building.
+
+@c34 117 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q En las bocas de metro no pudimos localizarnos de forma intuitiva, pues las salidas están muy separadas en el espacio y no se puede ver la una desde la otra.
+C {mu}; the team did not know which way out of the station is nearest the museum
+R {pf}
+S T232 q § no pudimos localizarnos de forma intuitiva
+{Q}
+H ways out of a station that cannot be seen from one another § no pudimos localizarnos de forma intuitiva § unnamed § unnamed
+E At the metro entrances we could not locate ourselves intuitively, since the exits are very far apart and one cannot be seen from the other.
+
+@c35 117 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q La siglas del museo facilitaron al equipo evaluador el reconocimiento del camino|los carteles del edificio).
+C {mu}; only because the team had learned the initials from the web page
+R {pf}
+S T028 q § facilitaron al equipo evaluador el reconocimiento del camino
+{Q}
+E The initials of the museum made it easier for the evaluating team to recognise the way (through the signs) and to identify the place (through the coloured bands and the posters on the building).
+
+@c36 117 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q El icono de museo de las señales es bastante frecuente y reconocido por gran parte del equipo evaluador.
+C {mu}
+R {pf}
+S T019 q § reconocido por gran parte del equipo evaluador
+{Q}
+E The museum icon on the signs is fairly common and was recognised by a large part of the evaluating team.
+
+@c37 117 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q La cúpula del museo sirvió como referencia en un momento en que el equipo evaluador se había perdido, gracias a que la conocían por haber visto una foto del museo en la página web.
+C {mu}
+R {pf}
+S T:landmark q § sirvió como referencia en un momento en que el equipo evaluador se había perdido
+S T:prep q § la conocían por haber visto una foto del museo en la página web
+{Q}
+E The dome of the museum served as a reference at a moment when the evaluating team had got lost, because they knew it from having seen a photo of the museum on the web page.
+
+@c38 117 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q el soporte es una pantalla donde se suceden varios mensajes, lo que supone que el cartel no está siempre visible y que las personas con una velocidad de lectura más lenta encuentren dificultades
+C {mu}; a notice of welcome at the entrance, which itself invites people to go in; no time is given
+R {pf}
+S T484 q § el cartel no está siempre visible y que las personas con una velocidad de lectura más lenta encuentren dificultades
+L ID d166 A-TIME § c § personas con una velocidad de lectura más lenta § The team is made up of people with difficulties of understanding; the passage is about reading slowly § REF-01273
+H a screen on which messages follow one another § las personas con una velocidad de lectura más lenta encuentren dificultades § unnamed § unnamed
+E the support is a screen on which several messages follow one another, which means that the notice is not always visible and that people who read more slowly have difficulties
+
+@c39 117 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q Incluir un mapa fácil de entender descargable en la página web, donde se especifique el nombre de la salida de metro más cercana al museo.
+C {mr}; the map is to show the way that leads to the main door
+R {own}
+S T:prep q § un mapa fácil de entender descargable en la página web
+{Q}
+E Include an easy-to-understand map that can be downloaded from the web page, giving the name of the metro exit nearest the museum.
+
+@c40 118 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q unificar el diseño de las señales para vehículos y para peatones. Sería positivo utilizar en todas las señales la misma simbología e iconografía.
+C {mr}; as far as possible
+R {own}
+S T028 q § unificar el diseño de las señales para vehículos y para peatones
+{Q}
+E unify the design of the signs for vehicles and for pedestrians. It would be good to use the same symbols and icons on all the signs.
+
+@c41 118 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q Colocar una señal que indique hacia la entrada principal en la esquina
+C {mr}; at the corner where the two groups had doubted
+R {own}
+S T028 q § una señal que indique hacia la entrada principal
+{Q}
+E Place a sign pointing towards the main entrance at the corner
+
+@c42 118 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q Escribir el nombre del museo, o sus siglas, en la cúpula o sobre la fachada principal de forma que las siglas formen una sola palabra y las palabras una sola frase
+C {mr}; so that the parts are not taken for separate messages
+R {own}
+S T552 q § el nombre del museo, o sus siglas, en la cúpula o sobre la fachada principal
+{Q}
+E Write the name of the museum, or its initials, on the dome or on the main façade in such a way that the initials form a single word and the words a single phrase
+
+@c43 119 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q Poner el nombre del museo en la verja de la puerta principal separado de cualquier otra información.|cualquier otra información adyacente.
+C {mr}
+R {own}
+S T552 q § el nombre del museo en la verja de la puerta principal separado de cualquier otra información
+{Q}
+E Put the name of the museum on the railings of the main door, apart from any other information. Use both the initials and the full name, and give it greater size and prominence than any other information next to it.
+
+@c44 119 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q Mantener el cartel “bienvenidos” en un soporte fijo sobre la puerta de entrada al edificio, evitando que esté sobre la puerta de salida.
+C {mr}; a notice that says welcome; also on the railings, against the forbidding look of the bollards
+R {own}
+S T552 q § en un soporte fijo sobre la puerta de entrada al edificio
+{Q}
+E Keep the "welcome" notice on a fixed support over the entrance door of the building, and avoid having it over the exit door.
+
+@c45 119 Modelo_de_informe:_llegada_y_acceso_al_museo
+Q Identificar la puerta de entrada con elementos decorativos en verde.|identificar la puerta de salida con rojo.
+C {mr}; by film on the glass or paint on the frame, for example; what people who do not tell red from green make of it is not said
+R {own}
+S T233 q § Identificar la puerta de entrada con elementos decorativos en verde
+{Q}
+E Identify the entrance door with decorative elements in green. Vinyl film can be used, or the door frame can be painted, etc. In the same way, identify the exit door with red.
+
+@c46 120 Modelo_de_informe:_recomendaciones_generales
+Q ofrece la información necesaria en cada momento para localizar elementos y espacios, situar al individuo con respecto a ellos y trasladarse con facilidad y comodidad de la manera más autónoma posible
+C {gu}; a system of signs that is cognitively accessible: what the signs are made of, where they stand, what they say and how many there are
+R {own}
+S T028 q § ofrece la información necesaria en cada momento
+{Q}
+E offers the information needed at each moment to locate elements and spaces, to place the individual in relation to them and to move about easily and comfortably as independently as possible
+
+@c47 120 Modelo_de_informe:_recomendaciones_generales
+Q Es fundamental que un espacio accesible cognitivamente tenga personal de atención suficiente y adecuadamente formado en la interacción con personas con necesidades especiales y comunicación para todas las personas.
+C {gu}; because only people can answer what is particular to one person
+R {own}
+S T:staff q § personal de atención suficiente y adecuadamente formado
+{P}
+E It is essential that a cognitively accessible space have enough reception staff, adequately trained in dealing with people with special needs and in communication for everyone.
+
+@c48 120 Modelo_de_informe:_recomendaciones_generales
+Q Garantizar que esta información escrita está en lectura fácil y formatos adaptados supone garantizar la comprensión y accesibilidad en la mayor parte de la visita.
+C {gu}; leaflets and guides of a museum or another place that teaches and shows
+R {own}
+S T086 q § lectura fácil y formatos adaptados
+{P}
+E Guaranteeing that this written information is in easy reading and adapted formats means guaranteeing understanding and accessibility for most of the visit.
+
+@c49 36 El_encargo
+Q Ofrecer una formación a todo el personal del entorno sobre accesibilidad cognitiva y, si tienen personal de atención al público, una formación específica
+C {gu}; offered to whoever orders the evaluation
+R {own}
+S T:staff q § una formación a todo el personal del entorno sobre accesibilidad cognitiva
+{P}
+E Offer training to all the staff of the environment on cognitive accessibility and, if they have staff who deal with the public, specific training
+
+@c50 60 Fase_3._Informe
+Q Es fundamental y de gran interés incorporar en el informe testimonios del equipo evaluador, con sus propias palabras.
+C {gu}; the report on a place that was judged
+R {own}
+S T521 q § testimonios del equipo evaluador, con sus propias palabras
+{P}
+E It is essential and of great interest to include in the report testimonies of the evaluating team, in their own words.

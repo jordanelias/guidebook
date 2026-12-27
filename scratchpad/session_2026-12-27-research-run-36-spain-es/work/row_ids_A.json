@@ -1,0 +1,590 @@
+{
+"a1": {
+"extraction_id": 11381,
+"ref_id": "REF-00986",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39138,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39139,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39140,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "much more demanding to the shoulder joint than level propulsion",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a2": {
+"extraction_id": 11382,
+"ref_id": "REF-00986",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39141,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39142,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39143,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "6",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a3": {
+"extraction_id": 11383,
+"ref_id": "REF-00986",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39144,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39145,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39146,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "12",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a4": {
+"extraction_id": 11384,
+"ref_id": "REF-00986",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39147,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39148,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39149,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "descending a ramp (997 ± 1043 N)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a5": {
+"extraction_id": 11385,
+"ref_id": "REF-00986",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39150,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39151,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39152,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "demanding to the shoulder joint",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"a6": {
+"extraction_id": 11386,
+"ref_id": "REF-00986",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39153,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39154,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39155,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "place the highest load on the shoulder",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"a7": {
+"extraction_id": 11387,
+"ref_id": "REF-00986",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39156,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39157,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39158,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "three times higher peak GHCF",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"a8": {
+"extraction_id": 11388,
+"ref_id": "REF-00986",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39159,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39160,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39161,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "3.5 times higher mean and peak GHCF",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"a9": {
+"extraction_id": 11389,
+"ref_id": "REF-00986",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39162,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39163,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39164,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "2.2 higher peak GHCF",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"a10": {
+"extraction_id": 11390,
+"ref_id": "REF-00986",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39165,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39166,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39167,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "could lead to local fatigue, possibly resulting in a less stable shoulder joint",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1573
+],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"a11": {
+"extraction_id": 11391,
+"ref_id": "REF-00986",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 39168,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39169,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39170,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "rarely propel longer distances over inclinations of more than 3",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"a12": {
+"extraction_id": 11392,
+"ref_id": "REF-00986",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 39171,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39172,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39173,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "increases shoulder load",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a13": {
+"extraction_id": 11393,
+"ref_id": "REF-00986",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 39174,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39175,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39176,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "635 turns",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a14": {
+"extraction_id": 11394,
+"ref_id": "REF-00986",
+"parameter_id": null,
+"provision_term_id": "TERM-349",
+"lens": [
+{
+"link_id": 39177,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39178,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 39179,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "not so demanding for the shoulder joint",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a1.on.a2": {
+"relation_id": 1574,
+"from_extraction_id": 11381,
+"relation": "condition_on",
+"dry_run": false
+},
+"a4.on.a3": {
+"relation_id": 1575,
+"from_extraction_id": 11384,
+"relation": "condition_on",
+"dry_run": false
+},
+"a5.on.a3": {
+"relation_id": 1576,
+"from_extraction_id": 11385,
+"relation": "condition_on",
+"dry_run": false
+},
+"a6.on.a2": {
+"relation_id": 1577,
+"from_extraction_id": 11386,
+"relation": "condition_on",
+"dry_run": false
+},
+"a6.on.a3": {
+"relation_id": 1578,
+"from_extraction_id": 11386,
+"relation": "condition_on",
+"dry_run": false
+}
+}

@@ -1,0 +1,2874 @@
+{
+"c1": {
+"extraction_id": 11447,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 39340,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39341,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39342,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "deben ser fáciles de entender",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c1.AUT": {
+"link_id": 39343,
+"extraction_id": 11447,
+"lens": "identity_code",
+"code": "AUT",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT"
+],
+"dry_run": false
+},
+"c1.NDV": {
+"link_id": 39344,
+"extraction_id": 11447,
+"lens": "identity_code",
+"code": "NDV",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV"
+],
+"dry_run": false
+},
+"c1.BRAIN": {
+"link_id": 39345,
+"extraction_id": 11447,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN"
+],
+"dry_run": false
+},
+"c1.MH": {
+"link_id": 39346,
+"extraction_id": 11447,
+"lens": "identity_code",
+"code": "MH",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN",
+"MH"
+],
+"dry_run": false
+},
+"c1.DEM": {
+"link_id": 39347,
+"extraction_id": 11447,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN",
+"MH",
+"DEM"
+],
+"dry_run": false
+},
+"c1.A-LOWLOAD": {
+"link_id": 39348,
+"extraction_id": 11447,
+"lens": "needs_code",
+"code": "A-LOWLOAD",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"ADHD",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"NDV"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN",
+"MH",
+"DEM"
+],
+"dry_run": false
+},
+"c1.en": {
+"translation_id": 6949,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c2": {
+"extraction_id": 11448,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 39349,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 39350,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 39351,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "tiende a preferir la rampa",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c2.en": {
+"translation_id": 6950,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c3": {
+"extraction_id": 11449,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-521",
+"lens": [
+{
+"link_id": 39352,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39353,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39354,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "la fuente más fiable de información",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c3.en": {
+"translation_id": 6951,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c4": {
+"extraction_id": 11450,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-521",
+"lens": [
+{
+"link_id": 39355,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39356,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39357,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "identifiquen problemas que a menudo nos pasarán desapercibidos",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c4.en": {
+"translation_id": 6952,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c5": {
+"extraction_id": 11451,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-086",
+"lens": [
+{
+"link_id": 39358,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39359,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39360,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Disminuir la dependencia de la memorización",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c5.b144": {
+"link_id": 39361,
+"extraction_id": 11451,
+"lens": "icf_code",
+"code": "b144",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"dry_run": false
+},
+"c5.A-LOWLOAD": {
+"link_id": 39362,
+"extraction_id": 11451,
+"lens": "needs_code",
+"code": "A-LOWLOAD",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"ADHD",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"NDV"
+],
+"identities_written": [
+"ID"
+],
+"dry_run": false
+},
+"c5.en": {
+"translation_id": 6953,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c6": {
+"extraction_id": 11452,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-621",
+"lens": [
+{
+"link_id": 39363,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39364,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39365,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "las personas que se encuentran en él son facilitadoras naturales y pieza clave",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c6.en": {
+"translation_id": 6954,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c7": {
+"extraction_id": 11453,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-020",
+"lens": [
+{
+"link_id": 39366,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39367,
+"lens": "icf_code",
+"code": "b140"
+},
+{
+"link_id": 39368,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "barreras que limitan el acceso",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1582
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c7.AUT": {
+"link_id": 39369,
+"extraction_id": 11453,
+"lens": "identity_code",
+"code": "AUT",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID",
+"AUT"
+],
+"dry_run": false
+},
+"c7.b156": {
+"link_id": 39370,
+"extraction_id": 11453,
+"lens": "icf_code",
+"code": "b156",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID",
+"AUT"
+],
+"dry_run": false
+},
+"c7.en": {
+"translation_id": 6955,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c8": {
+"extraction_id": 11454,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-624",
+"lens": [
+{
+"link_id": 39371,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39372,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39373,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "utilizar estos elementos para facilitar la identificación y orientación",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c8.en": {
+"translation_id": 6956,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c9": {
+"extraction_id": 11455,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-086",
+"lens": [
+{
+"link_id": 39374,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39375,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39376,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "se desaconseja el uso de siglas",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c9.en": {
+"translation_id": 6957,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c10": {
+"extraction_id": 11456,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 39377,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39378,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39379,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "generan incertidumbre, ansiedad, dependencia y pasividad",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1583
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c10.d240": {
+"link_id": 39380,
+"extraction_id": 11456,
+"lens": "icf_code",
+"code": "d240",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"dry_run": false
+},
+"c10.A-CALM": {
+"link_id": 39381,
+"extraction_id": 11456,
+"lens": "needs_code",
+"code": "A-CALM",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"DEM",
+"ID",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID"
+],
+"dry_run": false
+},
+"c10.en": {
+"translation_id": 6958,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c11": {
+"extraction_id": 11457,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-521",
+"lens": [
+{
+"link_id": 39382,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39383,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39384,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "un mínimo de 3 personas evaluadoras",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c11.en": {
+"translation_id": 6959,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c12": {
+"extraction_id": 11458,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-521",
+"lens": [
+{
+"link_id": 39385,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39386,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39387,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "principalmente por una persona con dificultades de comprensión",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c12.en": {
+"translation_id": 6960,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c13": {
+"extraction_id": 11459,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-521",
+"lens": [
+{
+"link_id": 39388,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39389,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39390,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "una persona formada y con experiencia",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"c13.en": {
+"translation_id": 6961,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c14": {
+"extraction_id": 11460,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-521",
+"lens": [
+{
+"link_id": 39391,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39392,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39393,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "reconocido como un empleo y, como tal, remunerado dignamente",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"c14.en": {
+"translation_id": 6962,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c15": {
+"extraction_id": 11461,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-521",
+"lens": [
+{
+"link_id": 39394,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39395,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39396,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "un compromiso de incorporación de las propuestas de mejora",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"c15.en": {
+"translation_id": 6963,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c16": {
+"extraction_id": 11462,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-075",
+"lens": [
+{
+"link_id": 39397,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39398,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39399,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "No hay unos estándares o criterios específicos comunes suficientes",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1584
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c16.en": {
+"translation_id": 6964,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c17": {
+"extraction_id": 11463,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-598",
+"lens": [
+{
+"link_id": 39400,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39401,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39402,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "un uso de impacto por las posibles consecuencias que puede acarrear su inaccesibilidad",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c17.en": {
+"translation_id": 6965,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c18": {
+"extraction_id": 11464,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-094",
+"lens": [
+{
+"link_id": 39403,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39404,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39405,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Siempre se recomendará incorporar este uso",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c18.en": {
+"translation_id": 6966,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c19": {
+"extraction_id": 11465,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-626",
+"lens": [
+{
+"link_id": 39406,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39407,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39408,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "no tiene sentido evaluar y mejorar la accesibilidad de un museo si el acceso desde el transporte público",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c19.en": {
+"translation_id": 6967,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c20": {
+"extraction_id": 11466,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-158",
+"lens": [
+{
+"link_id": 39409,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39410,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39411,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "si no son fáciles de comprender- es posible que provoquen una experiencia frustrante",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c20.en": {
+"translation_id": 6968,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c21": {
+"extraction_id": 11467,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-521",
+"lens": [
+{
+"link_id": 39412,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39413,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39414,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "un mínimo de 8 personas, divididas en dos equipos de 4 personas",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"c21.en": {
+"translation_id": 6969,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c22": {
+"extraction_id": 11468,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-521",
+"lens": [
+{
+"link_id": 39415,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39416,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39417,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "no lo conozcan con anterioridad",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"c22.en": {
+"translation_id": 6970,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c23": {
+"extraction_id": 11469,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-075",
+"lens": [
+{
+"link_id": 39418,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39419,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39420,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "medidas y criterios técnicos para favorecer la accesibilidad cognitiva",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c23.en": {
+"translation_id": 6971,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c24": {
+"extraction_id": 11470,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-086",
+"lens": [
+{
+"link_id": 39421,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39422,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39423,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Información desactualizada, incorrecta, con poco detalle, muy compleja",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1585
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c24.AUT": {
+"link_id": 39424,
+"extraction_id": 11470,
+"lens": "identity_code",
+"code": "AUT",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT"
+],
+"dry_run": false
+},
+"c24.NDV": {
+"link_id": 39425,
+"extraction_id": 11470,
+"lens": "identity_code",
+"code": "NDV",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV"
+],
+"dry_run": false
+},
+"c24.BRAIN": {
+"link_id": 39426,
+"extraction_id": 11470,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN"
+],
+"dry_run": false
+},
+"c24.MH": {
+"link_id": 39427,
+"extraction_id": 11470,
+"lens": "identity_code",
+"code": "MH",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN",
+"MH"
+],
+"dry_run": false
+},
+"c24.DEM": {
+"link_id": 39428,
+"extraction_id": 11470,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN",
+"MH",
+"DEM"
+],
+"dry_run": false
+},
+"c24.A-LOWLOAD": {
+"link_id": 39429,
+"extraction_id": 11470,
+"lens": "needs_code",
+"code": "A-LOWLOAD",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"ADHD",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"NDV"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN",
+"MH",
+"DEM"
+],
+"dry_run": false
+},
+"c24.en": {
+"translation_id": 6972,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c25": {
+"extraction_id": 11471,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 39430,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39431,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39432,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "señales mal situadas o difíciles de entender",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1586
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c25.AUT": {
+"link_id": 39433,
+"extraction_id": 11471,
+"lens": "identity_code",
+"code": "AUT",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT"
+],
+"dry_run": false
+},
+"c25.NDV": {
+"link_id": 39434,
+"extraction_id": 11471,
+"lens": "identity_code",
+"code": "NDV",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV"
+],
+"dry_run": false
+},
+"c25.BRAIN": {
+"link_id": 39435,
+"extraction_id": 11471,
+"lens": "identity_code",
+"code": "BRAIN",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN"
+],
+"dry_run": false
+},
+"c25.MH": {
+"link_id": 39436,
+"extraction_id": 11471,
+"lens": "identity_code",
+"code": "MH",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN",
+"MH"
+],
+"dry_run": false
+},
+"c25.DEM": {
+"link_id": 39437,
+"extraction_id": 11471,
+"lens": "identity_code",
+"code": "DEM",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN",
+"MH",
+"DEM"
+],
+"dry_run": false
+},
+"c25.A-LOWLOAD": {
+"link_id": 39438,
+"extraction_id": 11471,
+"lens": "needs_code",
+"code": "A-LOWLOAD",
+"basis": "context",
+"connection_ref_id": "REF-01273",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"ADHD",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"NDV"
+],
+"identities_written": [
+"ID",
+"AUT",
+"NDV",
+"BRAIN",
+"MH",
+"DEM"
+],
+"dry_run": false
+},
+"c25.en": {
+"translation_id": 6973,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c26": {
+"extraction_id": 11472,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-621",
+"lens": [
+{
+"link_id": 39439,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39440,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39441,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "impedir la entrada a las personas con discapacidad",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1587
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c26.en": {
+"translation_id": 6974,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c27": {
+"extraction_id": 11473,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-624",
+"lens": [
+{
+"link_id": 39442,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39443,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39444,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "inseguro, confuso y nervioso ante la falta de referencias orientativas",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1588
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c27.d240": {
+"link_id": 39445,
+"extraction_id": 11473,
+"lens": "icf_code",
+"code": "d240",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"dry_run": false
+},
+"c27.A-CALM": {
+"link_id": 39446,
+"extraction_id": 11473,
+"lens": "needs_code",
+"code": "A-CALM",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"DEM",
+"ID",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID"
+],
+"dry_run": false
+},
+"c27.en": {
+"translation_id": 6975,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c28": {
+"extraction_id": 11474,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 39447,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39448,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39449,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "se sentía confusión frente al cambio de diseño de las señales",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1589
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c28.en": {
+"translation_id": 6976,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c29": {
+"extraction_id": 11475,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 39450,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39451,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39452,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "las flechas no conseguían indicar la dirección correcta",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1590
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c29.en": {
+"translation_id": 6977,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c30": {
+"extraction_id": 11476,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 39453,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39454,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39455,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "no consiguió entender que cada señal estaba pensada para ser leída en un punto diferente del camino",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1591
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c30.en": {
+"translation_id": 6978,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c31": {
+"extraction_id": 11477,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-462",
+"lens": [
+{
+"link_id": 39456,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39457,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39458,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "No encontramos referencias ni indicaciones hacia la puerta principal",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1592
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c31.en": {
+"translation_id": 6979,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c32": {
+"extraction_id": 11478,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-552",
+"lens": [
+{
+"link_id": 39459,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39460,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39461,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "se asociaron por el equipo evaluador con prohibición de paso",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1593
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c32.en": {
+"translation_id": 6980,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c33": {
+"extraction_id": 11479,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-552",
+"lens": [
+{
+"link_id": 39462,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39463,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39464,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "no pudo diferenciar la puerta de salida de la puerta de entrada",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1594
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c33.en": {
+"translation_id": 6981,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c34": {
+"extraction_id": 11480,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 39465,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39466,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39467,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "no pudimos localizarnos de forma intuitiva",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1595
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c34.en": {
+"translation_id": 6982,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c35": {
+"extraction_id": 11481,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 39468,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39469,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39470,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "facilitaron al equipo evaluador el reconocimiento del camino",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"c35.en": {
+"translation_id": 6983,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c36": {
+"extraction_id": 11482,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-019",
+"lens": [
+{
+"link_id": 39471,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39472,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39473,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "reconocido por gran parte del equipo evaluador",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c36.en": {
+"translation_id": 6984,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c37.1": {
+"extraction_id": 11483,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-624",
+"lens": [
+{
+"link_id": 39474,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39475,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39476,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "sirvió como referencia en un momento en que el equipo evaluador se había perdido",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c37.1.en": {
+"translation_id": 6985,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c37.2": {
+"extraction_id": 11484,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-625",
+"lens": [
+{
+"link_id": 39477,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39478,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39479,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "la conocían por haber visto una foto del museo en la página web",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c37.2.en": {
+"translation_id": 6986,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c38": {
+"extraction_id": 11485,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-484",
+"lens": [
+{
+"link_id": 39480,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39481,
+"lens": "icf_code",
+"code": "d166"
+},
+{
+"link_id": 39482,
+"lens": "needs_code",
+"code": "A-TIME"
+}
+],
+"identities_proposed": [],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "el cartel no está siempre visible y que las personas con una velocidad de lectura más lenta encuentren dificultades",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+1596
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c38.en": {
+"translation_id": 6987,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c39": {
+"extraction_id": 11486,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-625",
+"lens": [
+{
+"link_id": 39483,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39484,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39485,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "un mapa fácil de entender descargable en la página web",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c39.en": {
+"translation_id": 6988,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c40": {
+"extraction_id": 11487,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 39486,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39487,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39488,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "unificar el diseño de las señales para vehículos y para peatones",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"c40.en": {
+"translation_id": 6989,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c41": {
+"extraction_id": 11488,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 39489,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39490,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39491,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "una señal que indique hacia la entrada principal",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"c41.en": {
+"translation_id": 6990,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c42": {
+"extraction_id": 11489,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-552",
+"lens": [
+{
+"link_id": 39492,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39493,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39494,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "el nombre del museo, o sus siglas, en la cúpula o sobre la fachada principal",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c42.en": {
+"translation_id": 6991,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c43": {
+"extraction_id": 11490,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-552",
+"lens": [
+{
+"link_id": 39495,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39496,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39497,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "el nombre del museo en la verja de la puerta principal separado de cualquier otra información",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c43.en": {
+"translation_id": 6992,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c44": {
+"extraction_id": 11491,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-552",
+"lens": [
+{
+"link_id": 39498,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39499,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39500,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "en un soporte fijo sobre la puerta de entrada al edificio",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"c44.en": {
+"translation_id": 6993,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c45": {
+"extraction_id": 11492,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-233",
+"lens": [
+{
+"link_id": 39501,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39502,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39503,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "Identificar la puerta de entrada con elementos decorativos en verde",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c45.en": {
+"translation_id": 6994,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c46": {
+"extraction_id": 11493,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 39504,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39505,
+"lens": "icf_code",
+"code": "b114"
+},
+{
+"link_id": 39506,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "ofrece la información necesaria en cada momento",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"c46.en": {
+"translation_id": 6995,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c47": {
+"extraction_id": 11494,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-621",
+"lens": [
+{
+"link_id": 39507,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39508,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39509,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "personal de atención suficiente y adecuadamente formado",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c47.en": {
+"translation_id": 6996,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c48": {
+"extraction_id": 11495,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-086",
+"lens": [
+{
+"link_id": 39510,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39511,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39512,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "lectura fácil y formatos adaptados",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c48.en": {
+"translation_id": 6997,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c49": {
+"extraction_id": 11496,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-621",
+"lens": [
+{
+"link_id": 39513,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39514,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39515,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "una formación a todo el personal del entorno sobre accesibilidad cognitiva",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c49.en": {
+"translation_id": 6998,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c50": {
+"extraction_id": 11497,
+"ref_id": "REF-01273",
+"parameter_id": null,
+"provision_term_id": "TERM-521",
+"lens": [
+{
+"link_id": 39516,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 39517,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 39518,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "testimonios del equipo evaluador, con sus propias palabras",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"c50.en": {
+"translation_id": 6999,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}
