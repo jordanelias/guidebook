@@ -11089,4 +11089,6 @@ Given in session https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN, after 
 CONDITION: `research_batch_dod.py` on a session that logged no search and admitted no source, and wrote rows from sources already held.
 ACTION: (1) The search-pass and admission checks do not hold such a session red. (2) A session that wrote nothing, or admitted a source without a search, still fails.
 [Clause (2) is the recorder's reading.]
+SUPERSEDES: references/project-standards.md :: "A batch that searches nothing and admits nothing is red on R1, R9a and R9b by construction"
+[OD-84 was resolved under delegation. Its other clauses stand. A carry-only batch that wrote no row at all still fails.]
 DATE: 2026-12-27 — owner statement, quoted above.
