@@ -11079,3 +11079,14 @@ CONDITION: a research run before 2026-12 that fails `scripts/audit/research_batc
 ACTION: (1) Repair what can be repaired truthfully. (2) Delete nothing. (3) Never backdate or rewrite what happened to make a check pass; a fault of order is recorded with its reason.
 [Clause (3) is the recorder's reading, from research contract R8 (never backfill searches).]
 DATE: 2026-12-27 — owner statement, quoted above.
+
+## Owner instruction 2026-12-27: fix the run check for runs that never searched
+
+Given in session https://claude.ai/code/session_01Ub36iPaTrwAH43cQtQtdRN, after the report that two runs fail only because they worked from held sources. Quoted:
+
+> "fix the check for the runs that never searched"
+
+CONDITION: `research_batch_dod.py` on a session that logged no search and admitted no source, and wrote rows from sources already held.
+ACTION: (1) The search-pass and admission checks do not hold such a session red. (2) A session that wrote nothing, or admitted a source without a search, still fails.
+[Clause (2) is the recorder's reading.]
+DATE: 2026-12-27 — owner statement, quoted above.
